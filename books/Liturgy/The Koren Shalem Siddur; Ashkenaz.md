@@ -30390,7 +30390,7 @@ Please pay attention, my masters.
 **עמידה לשחרית, מנחה ומעריב**
 
 
-**AMIDA FOR SHAḤARIT, MINḤA, AND MA'ARIV**</small
+**AMIDA FOR SHAḤARIT, MINḤA, AND MA'ARIV**
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Amida for Yom Tov 4

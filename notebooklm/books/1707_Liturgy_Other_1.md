@@ -3400,7 +3400,7 @@ There has long been a custom among Sephardim – increasingly adopted by Ashkena
 [https://torahapp.org/share/book/Rabbi%20Sacks%20on%20Siddur/s/The%20Cycle%20of%20Life,_Zeved%20HaBat/r/11](https://torahapp.org/share/book/Rabbi%20Sacks%20on%20Siddur/s/The%20Cycle%20of%20Life,_Zeved%20HaBat/r/11)
 
 
-יְשִׂמֵךְ *May God make you like:* the traditional blessing given by parents to daughters. יְבָרֶכְךָ יהוה *May the LORD</small bless you:* the Priestly Blessing (Num. 6:24–26).
+יְשִׂמֵךְ *May God make you like:* the traditional blessing given by parents to daughters. יְבָרֶכְךָ יהוה *May the LORD bless you:* the Priestly Blessing (Num. 6:24–26).
 
 
 ###### Rabbi Sacks on Siddur, The Cycle of Life, Zeved HaBat 12
