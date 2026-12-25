@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 283, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 3)
+Version (En): Sefaria Community Translation (Segments: 2)
 
 
 ## Chapter 1
@@ -404,9 +404,6 @@ Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Antholo
 
 
 וילכד דוד מהיבוסי את מצודת ציון היא עיר דוד ואמר דוד ביום ההוא כל מי שיכה יבוסי ויגע בצנור והוא המרזב שנשפכים ממנו המים וישחית עם השחתתו את הצנור הפסחים והעורים שהם שנואי נפש דוד מצד שימנעוהו מלבוא אל הבית יהיה לו גמול כך וכך ולא פירש על כן היו אומרים יש שם עור ופסח הנה באמת זה ימנע דוד מלבא אל הבית והנה אפשר השחתתו בזה האופן מזולת הסרת הברית אשר כרתו האבות כי הוא ישחית הבנין אשר בו הציור ובהשחתתו ישחתו הצלמים האלו ואפשר שנאמר בפירוש זה הענין שהוא אפשר שהוא שם מקום אחד אי אפשר שיכנסו בו אם לא יעברו לפני אלו הצלמים והיו אלו הצלמים עשויים באופן מהתחבולה שיניעו מקלות של ברזל רבי המשקל תנועה חזקה בדרך שלא יוכל אדם לעבור שם כדי שלא יכו אותן הצלמים באותן המקלות וכבר שמענו שכבר נעשו צלמים כאלה בקצת המקומות והנה המצאת כמו זאת התחבולה אין בה מהקושי למי שיבין בחכמת המשקולות ובהנעה במים וברוח ובכסף חי ואין הנה מקום החקירה לבאר איך יתכן זה והנה עשו אותן הצלמים בדמות עורים ופסחים לפי שמדרך העורים והפסחים שיהיה להם מקל יהיו נשענים בו והנה ידמה שאצל הצנור היו אלו הצלמים והיו מוציאין המים מפיהם והיה נכנס מהמים בהם מה שהיה בו רושם מהנעת אלו המקלות ולזה היה צריך כל איש להשמר שלא יכנס שם ובהכות האיש בצנור בדרך שלא ישפכו המים לאותן הצלמים יקל יותר להשחית אותן הצלמים:
-
-
-“And David conquered the stronghold of Zion which is the city of David. And David said on that day; "Whoever smites the Jebusites and reaches the tzinor…” (Shmuel II 5:7-8) The tzinor is the drainage channel out which the water flows. With the elimination of the tzinor one would also destroy the blind and lame whom David hated because they prevented him from coming into the house. The one who does this will receive some reward which was not made explicit, therefore they said that there were ‘blind and lame’ there while in reality it was this (the tzinor) which prevented David from coming into the house. Perhaps its destruction, aside from removing the covenant which the forefathers made with the Yevusi, is the destruction of the building where these images were. With the destruction of this tzinor these idols would be destroyed. It is possible that one can say in explanation that there was possibly a place that one could not enter without passing before these idols. And these idols were made in such a way that they caused extremely heavy iron rods to swing powerfully across the entrance, therefore no one could pass lest they be struck by the rods. We have heard that such statues have been made in a few places, and such an idea is not so difficult to conceive for one who understands the motions of weights, winds, water and mercury – but this is not the place to explain how such things are possible. They made these idols in the form of the blind and lame because blind and lame people have sticks on which they lean. It appears to me that these idols were next to the drainage channel and they discharged the water out of their mouths. Some of the water would actually enter into them in order to move these sticks. This is why everyone had to beware not to enter there, and that when someone struck the drainage channel in order that water no longer flowed into these idols it would be far easier to destroy them.
 
 
 

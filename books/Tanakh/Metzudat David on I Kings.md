@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1173, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
-
 
 ## Chapter 1
 
@@ -4653,9 +4651,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
 **ואבחר בדוד וגו׳.** שעל ידו בא ההכנה לבחור בירושלים לבנות בה בית:
 
 
-but I chose David – Because at his hands came the preparation for the choice of Jerusalem as the place for the building of My house.
-
-
 
 ### Verse 18
 
@@ -6383,9 +6378,6 @@ but I chose David – Because at his hands came the preparation for the choice o
 
 
 **סגר וכו׳.** רצה לומר: מאז היתה פרוצה חומת עיר דוד, לצאת ולבוא בה אל המלך, להגיש אליו דברי ריבותם, והנה שלמה סגר הפרצה, כאילו אינו חושש לעשות משפט העם:
-
-
-and closed up – that is to say, from the beginning the wall of the city of David was breached in order that people could go in and out in order to bring their complaints to the king. And now see, Shlomo closed up the breach as if he has no concern for administering justice to the people.
 
 
 

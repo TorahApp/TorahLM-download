@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 124, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
-
 
 ## Chapter 1
 
@@ -719,9 +717,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
 
 
 **הוי מוראה ונגאלה.** יש להתאונן על ירושלים המטונפת ומלוכלכת העיר המאנה ואונסת את הבריות:
-
-
-Woe to her who is filthy and polluted – One should mourn for Jerusalem which has become dirtied and filthy, the city which defraud and oppresses the populace:
 
 
 

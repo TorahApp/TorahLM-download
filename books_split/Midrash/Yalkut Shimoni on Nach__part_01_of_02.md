@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Yalkut Shimoni on Nach (Segments: 5294, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 45)
+Version (En): Sefaria Community Translation (Segments: 31)
 
 # Yalkut Shimoni on Nach — part 1 of 2
 
@@ -6409,9 +6409,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 ויתחתן שלמה את פרעה וגו'. א"ר יהוודה אמר רב לעולם ידור אדם במקום רבו שכל ימים שהיה שמעי בן גרא קיים לא נשא שלמה את בת פרעה. והתניא אל ידור, לא קשיא הא דכייף ליה הא דלא כייף ליה, ובשעה שנשא שלמה את בת פרעה ירד גבריאל ונעץ קנה בים והעלה הים שרטון, ובשעה שעשה ירבעם בן נבט שני עגלים של זהב נבנה עליהם כרך הגדול שברומי. ויתחתן שלמה גיירי גיורה וכו' (בפי"א). ויאהב שלמה את ה' ארבע שנים עד שלא התחיל לבנות את הבית, אבל משהתחיל לבנות את הבית ויקח את בת פרעה ויביאה אל עיר דוד, כשתמצא לומר כי על אפי ועל חמתי היתה לי העיר הזאת מן היום אשר בנו אותה. אבל לעת זקנת שלמה סמוך למיתתו שרתה עליו רוח הקדש ואמר שלשה ספרים משלי ושיר השירים וקהלת:
 
 
-“And Solomon became allied by marriage to Pharaoh king of Egypt…” (Melachim I 3:1) R’ Yehudah said in the name of Rav: one should always live in the same place as his teacher because so long as Shimi ben Geira was alive, Shlomo did not marry Pharaoh’s daughter. But we have a teaching that says one should not live in the same place? This is not a difficulty. The first applies when one is subservient to him, the second when one is not. At the moment when Shlomo married Pharaoh’s daughter the angel Gavriel came down and stuck a reed in the sea, which gathered a sandbank around it. At the moment when Yerovam ben Navat built his two golden calves, the great city of Rome was built upon this bank. ‘And Shlomo became allied by marriage’ he surely converted her… “And Solomon loved the Lord…” (Melachim I 3:3) for four years until he began to build the House, but once he began to build the house “…and took Pharaoh's daughter, and brought her into the city of David…” (Melachim I 3:1) This is what we find it said “For this city has aroused My anger and My wrath since the day they built it…” (Yirmiyahu 32:31) But in Shlomo’s old age, right before he died, the Holy Spirit rested on him and he spoke out three books – Proverbs, Song of Songs and Ecclesiastes.
-
-
 
 ## Remez 173
 
@@ -6726,9 +6723,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 
 
 הוא ההיכל לפני א"ר יהושע בן לוי שכל הפונים פונים בו, בנוי לתלפיות תל שכל פיות פונות אליו ומתפללים בברכות, בונה ירושלים(בק"ש) [בבהמ"ז] פורס סוכת שלום וגו' (בברכת המזון) [בק"ש], מנחם ציון בבנין ירושלים ובשנה האחת עשרה בירח בול, בירח (ב) שבוללים לבהמה מתוך הבית. דבר אחר מהו בירח בול בירח שהארץ עושה בולין בולין. דבר אחר מהו בירח בול בירח מבול חסר מ' כנגד ארבעים יום, שאע"פ שנשבע הקב"ה כי מי נח זאת לי אעפ"כ מ' יום בכל שנה היו אותם הימים עושים רושם בעולם עד שעמד שלמה ובנה את בית המקדש ופסקו אותם מ' יום לפיכך כתיב חסר מ' כנגד ארבעים יום שפסקו. משנעשה הבית בירח בול נעשה נעול (ג) י"ב חדש והיו הכל ממלמלים על שלמה לומר לא בנה של בת שבע הוא היאך הקב"ה משרה שכינתו לתוך מעשה ידיו והקב"ה חשב לערב שמחת בית המקדש בחדש שנולד בו אברהם, בירח האיתנים זה חדש תשרי ולמה קורא אותו ירח האיתנים שנולד בו אברהם שנאמר משכיל לאיתן האזרחי. וכיון שנפתח בחדש מועדות והקריב הקרבנות וירדה האש אמר הקב"ה עכשו נשלמה המלאכה שנאמר ותשלם כל המלאכה, ועל זה נאמר עמקו מחשבותיך. וכן אתה מוצא במלאכת המשכן, א"ר חנינא בכ"ה בכסליו נגמר מלאכת המשכן ועשה מקופל עד אחד בניסן, כמו שכתוב ביום הראשון באחד לכחדש תקים את משכן, והיו ישראל ממלמלין על משה לומר למה לא הוקם מיד שמא דופי אירע בו והקב"ה חשב לערב שמחת המשכן בחדש שנולד בו יצחק דכתיב לושי ועשי עוגות ואמרו לו שוב אשרוב אליך, ומעתה הפסיד כסלו שנגמרה בו המלאכה אמר הקב"ה עלי לשלם, מה שלם לו הקב"ה חנוכת חשמונאי, וכן מרחשון עתיד הקב"ה לשלם לו:
-
-
-... ….R’ Chanina said - on the twenty-fifth of Kislev the work of the tabernacle was completed, but it was left folded up until Nisan, as it is written "On the day of the first month, on the first of the month, you shall set up the Mishkan of the Tent of Meeting.” (Shemot 40:2) Israel were murmuring against Moshe saying ‘why wasn’t it erected immediately, maybe some flaw happened to it?’ The Holy One intended to mingle the joy of the tabernacle with the month in which Yitzchak was born, as it says “…knead and make cakes,” (Bereshit 18:6) and they said to him “…At the appointed time, I will return to you, at this time next year…” (Bereshit 18:14) Now because of this the month of Kislev, in which the work of the tabernacle was completed, lost out. The Holy One said ‘it is incumbent upon Me to make restitution.’ What restitution did the Holy One make? The rededication of the Temple by the Hasmoneans, and so too the Holy One will compensate Marcheshvan in the future.
 
 
 
@@ -10347,9 +10341,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 כי על אפי ועל חמתי היתה לי העיר הזאת מיום אשר בנו אותה עד היום הזה להסירה מעל פני, יכול עד עכשו הרי הוא בחמה ת"ל ויהי בשלם סכו ומעונתו בציון (טז) החזיר לה שם הראשון, וכה"א ההר חמד אלהים לשבתו הרי הוא בחמדה ותאוה מלמד שכפר לה חרבנה, ומנין שאין השכינה חוזרת לתוכה עד שתעשה הר שנאמר ויקרא אברהם שם המקום ההוא וגו' עד בהר ה' יראה, ואומר זכור ה'' לבני אדום את יום ירושלים אימתי לכשיעקרו יסודותיה שנאמר האומרים ערו ערו עד היסוד בה:
 
 
-“For this city has aroused My anger and My wrath since the day they built it until this day, to remove it from before My face.” (Yirmiyahu 32:31) Perhaps until this day He is in anger? The scripture says “His Tabernacle was in Shalem, and His dwelling place in Zion,” (Tehillim 76:3) He returned her original name. So too it says “…the mountain that God desired for His dwelling…” (Tehillim 68:17) meaning that it is still cherished and desired. This teaches that her destruction brought atonement for her sins. From where do we learn that the Presence will not return to her until she becomes a mountain, as it says “And Avraham named that place, The Lord will see, as it is said to this day: On the mountain, the Lord will be seen.” (Bereshit 22:14) And it says “Remember, O Lord, for the sons of Edom, the day of Jerusalem…” (Tehillim 137:7) When? Once her foundations have been uprooted, as it says "Raze it, raze it, down to its foundation!" (ibid.)
-
-
 ###### Yalkut Shimoni on Nach 321:2
 
 [https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/321:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/321:2)
@@ -13296,9 +13287,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 והלבנון באדיר יפול, אמר ליה ריב"ז לאספסינוס שלם עלך מלכא שלם עלך מלכא, א"ל איחייבת תרי קטלי, חדא דקרית לי מלכא ולא מלכא אנא, ועוד אי מלכא אנא עד האידנא אמאי לא אתית לגבאי, א"ל דקאמרת לאו מלכא אנא אי לאו מלכא את לא הוה מימסרא ירושלים בידך שנאמר והלבנון באדיר יפול ואין אדיר אלא מלך שנאמר והיה אדירו ממנו וגו', ואין לבנון אלא בית המקדש שנאמר גלעד אתה לי ראש הלבנון, וכתיב ההר הטוב הזה והלבנון, ולמה נקרא שמו לבנון על שם שמלבין עונותיהם של ישראל:
 
 
-“…and the Lebanon shall fall through a mighty one.” (Yeshayahu 10:34) R’ Yochanan ben Zakkai said to Vespasian ‘peace unto, oh king! Peace unto you, oh king!’ He replied ‘you have made yourself twice-liable for death. First, because you called me king and I am not a king. Second, because if I am a king, then why have you not come to me before now?’ R’ Yochanan said back to him ‘that which you said, that you are not a king – if you are not a king then Jerusalem would not have been handed over to you, as it says “…and the Lebanon shall fall through a mighty one.” A mighty one only refers to a king, as it says “And their prince shall be from them…” (Yirmiyahu 30:21) And Lebanon only refers to the Holy Temple, as it says “…You are as Gilead to me, O head of the Lebanon…” (Yirmiyahu 22:6) and it is written “this good mountain and the Lebanon.” (Devarim 3:25) And why is it called Lebanon? Because it bleaches away (malbin) the sins of Israel.
-
-
 ###### Yalkut Shimoni on Nach 415:16
 
 [https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/415:16](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/415:16)
@@ -14889,9 +14877,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 אל תיראי תולעת יעקב. מה תולעת זו אינה מכה את הארזים אלא בפה, כך ישראל אין להם אלא תפלה, וכן הוא אומר וייראו מאד ויצעקו בני ישראל אל ה'. תפשו אומנות אבותם אברהם יצחק ויעקב, באברהם נאמר בית אל מים והעי מקדם וגו' ויטע אשל בבאר שבע, ביצחק כתיב ויצא יצחק לשוח בשדה, ביעקב נאמר ויפגע במקום, וכה"א ואני נתתי לך שכם אחד וגו', וכי בחרבו ובקשתו לקח והא כתיב כי לא בקשתי אבטח וחרבי לא תושיעני, אלא זו תפלה, וכן בדוד הוא אומר אתה בא אלי בחרב ובחנית וגו', ואומר אלה ברכב ואלה בסוסים וגו', וכן באסא הוא אומר ויקרא אסא אל ה' אלהיו. במשה הוא אומר ונצעק אל ה' וישמע קולנו, א"ל אתם מתגאים על שהוריש לכם אביכם הקול קול יעקב וישמע ה' את קולנו, ואנו מתגאים במה שהוריש לנו אבינו ועל חרבבך תחיה שנאמר ויאמר אליו אדום לא תעבור בי פן בחרב אצא לקראתך:
 
 
-... R’ Yochanan said: every acacia tree which the nations of the world uprooted from Jerusalem the Holy One will return in the future, as it says “I will give in the desert cedars, acacia trees…” (Isaiah 41:19) And desert always refers to Jerusalem, as it says “…Zion has become a desert, Jerusalem a desolation.”
-
-
 ###### Yalkut Shimoni on Nach 450:2
 
 [https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/450:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/450:2)
@@ -15560,9 +15545,6 @@ And she sat under a palm tree - as it is not the way of women to seclude themsel
 
 
 ארבעה דברים שאל ירמיה את הקב"ה, בשעה שפירש הימנו, על שתים השיבו ועל שתים לא השיבו, ואלו הם, מאיסה וגעילה, עזיבה ושכיחה, לפי שראה ירמיה הדיינים המשונים שהעביר על ירושלים והוא עומד ומתמיה לומר אפשר הקב"ה שב עליהם מעתה והוא שואל מהקב"ה הללו ארבעה דברים, וכן הוא אומר בסוף מגילת קינות למה לנצח תשכחנו תעזבנו לאורך ימים כי אם מאוס מאסתנו קצפת עלינו אעד מאד, משל למלך שהיה לו מטרונא והיתה חביבה עליו ביותר וע"י שהיתה המטרונא יודעת שהמלך מחבבה יותר מדאי היתה פושעת על כבודו של מלך ומפלגת על גזרותיו, פעם אחת גזר עליה וגזר על עבדיו שיבאו ויגררו אותה בשערה. שושבינה שהיה שם עומד ומתמיה, כיון שרואה כן רץ מיד ובא לפני המלך, א"ל מרי המלך אמור לי מה יש בדעתך אם יש בדעתך לשוב אליה שליט האדם באשתו, ואם אין בדעתך לשוב אליה היה לך לגרשה שלתך ותנשא לאחר, כך אמר ירמיהו לפני הקב"ה רבש"ע המאוס מאסת את יהודה אלא אם בציון געלה נפשך אם יש בדעתך לשוב אליה מדוע הכיתנו ואין מרפא. א"ל לך לרבך ולרבו של רבך משה רבן של כל הנביאים כך אמרתי לו בסוף כל התוכחות ואף גם זאת בהיותם בארץ אויביהם לא מאסתים ולא געלתים (כתוב ברמז רצ"ד). הרי על שתים השיבו ועל שתים לא השיבו, כיון שראתה ציון שד' דברים שאל ירמיה מאת הקב"ה מאיסה וגעילה עזיבה ושכיחה והשיבו הקב"ה על מאיסה וגעילה ולא השיבו על עזיבה ושכיחה התחילה תובעת שתים ותאמר ציון עזבני ה' וה' שכחני.
-
-
-Jeremiah asked the Holy One four things at the hour when he separated from Him, on two he received an answer and on two he did not. They are: despising, rejection, abandonment and forgetting. Since Jeremiah saw the outlandish judgments which He brought upon Jerusalem he stood astonished, saying: is it possible that the Holy One will return to them after this? Then he asked the Holy One about these four things. So it says at the end of the scroll of lamentations “Why do You forget us forever, forsake us so long?” (Lamentations 5:20) “For if You have utterly rejected us, You have been exceedingly wroth against us.” (Lamentations 5:22) This is like a king who had a matron who was very beloved to him. Because the matron knew that the king loved her too much she violated the king’s honor and transgressed his decrees. One time decreed upon her that his servants come and drag her by her hair. Her dear friend who was present stood astonished, and seeing this immediately ran to come before the king. He said to him: my master the king, tell me what you intend. If you intend to return to her, then a man should rule over his wife. If you do not intend to return to her, you should divorce her that she can go and marry another. So Jeremiah said before the Holy One: Master of the World! “Have You indeed rejected Judah? Has Your soul despised Zion?” (Jeremiah 14:19) If Your intention is to return to her “Why have You smitten us and we have no cure?” (ibid.) He replied: go to your teacher, and to the teacher of your teacher – Moshe, the teacher of all the prophets. This is what I said to him at the end of all the curses: “But despite all this, while they are in the land of their enemies, I will not despise them nor will I reject them…” (Leviticus 26:44) Here we see that on two he received an answer and on two he did not. Since Zion saw that Jeremiah asked four things of the Holy One - despising, rejection, abandonment and forgetting – and that the Holy One answered him about despising and rejection but not about abandonment and forgetting, she began to make claims regarding the other two. “And Zion said, ‘The Lord has forsaken me, and the Lord has forgotten me.’” (Isaiah 49:14) Another explanation. And Zion said, ‘The Lord has forsaken me, and has forgotten me.’ The verse doesn’t say this, but rather ‘The Lord has forsaken me, and the Lord has forgotten me.’ Why does it say ‘the Lord and the Lord’? She said to Him: even the two attributes of mercy which are written about You “Lord, Lord, benevolent God, Who is compassionate and gracious…” (Exodus 34:6) have abandoned me and forgotten me. Another explanation. He forfeited me to all the nations, gleanings, forgotten sheaves and the corners of the fields as it says “When you reap the harvest of your Land…you shall leave these for the poor person and for the stranger.” (Leviticus 23:22) Another explanation. ‘The Lord has forsaken me (azavtani).’ He loaded me up with many punishments as it is written “You shall surely help along with him (azov ta’azov).” (Exodus 23:5) Another explanation. ‘The Lord has forsaken me.’ That is, made me worth abandoning, as it is written “…and the Lord shall pour out their vessels.” (Isaiah 3:17) This comes to teach that He hinted to their springs and they poured forth and they were sunk in blood and abandoned and they cast them away. The Holy One said to them: complainers the sons of complainers! I was engaged with the first man, in order to make him a helpmate, as it says “…I shall make him a helpmate opposite him,” (Genesis 2:18) and he complained about Me, “The woman whom You gave to be with me she gave me…” (Genesis 3:12) I was engaged with Yaakov’s son to make him king over Egypt, “Now Joseph was the ruler over the land…” (Genesis 42:6) and He complained before Me, saying “My way has been hidden from the Lord…” (Isaiah 40:27) Even his sons did the same in the wilderness! I was engaged in choosing for them an easy food like that which kings eat, so that not one of them should be seized by indigestion or diarrhea, and they complained before Me, saying “…and we are disgusted with this rotten bread.” (Numbers 21:5) So too Zion did to Me. I was engaged in removing the kingdoms from the world, haven’t I already removed Babylon, Maday and Greece? I was about to cause the fourth kingdom to pass away and she complained before Me, saying ‘You have abandoned me, You have forgotten me.’ Another explanation. Knesset Yisrael said before the Holy One: You have forgotten that might which my children mentioned before you at the sea “The Eternal's strength…” (Exodus 15:2) Another explanation. “And Zion said, ‘The Lord has forsaken me, and the Lord has forgotten me.’” (Isaiah 49:14) Forsaken is the same as forgotten! R’ Elazar said: Knesset Yisrael said before the Holy One – Master of the World! A man who marries another wife in addition to his first still remembers the actions of the first, but You have forsaken me. The Holy One replied to her – my daughter, I created twelve constellations in the firmament opposite the twelve tribes and for each constellation I created thirty troops, and for each troop I created thirty routes, and on each route I created thirty legions, and for each legion I created thirty camps, and for each camp I created thirty squares, and for each square I created three hundred and sixty-five stars like the number of the days of the solar calendar. All of these I created only for you, and you say ‘He has forgotten me, He has abandoned me?!’ “Shall a woman forget her sucking child (ulah)…” (Isaiah 49:15) I will never forget the burnt offerings (olot) and firstborns which you offered before Me. She said before Him - Master of the World! Since there is no forgetting before Your Holy Throne, maybe then You will not forget what I did with the Golden Calf? He replied to her – I will also forget this. She said before Him – Master of the World! Since there is forgetting before Your Holy Throne, maybe you will forget what I did at Mount Sinai? He said to her “I will not forget you.” (ibid.)
 
 
 ###### Yalkut Shimoni on Nach 470:2
@@ -18575,9 +18557,6 @@ Rabbi Natan and Rabbi Acha said in the name of Rabbi Simon, "The gematria (numer
 
 
 תניא ר' אליעזר אומר (ב) בחמישי נהפכו מי מצרים לדם, בו ביום יצאו אבותינו ממצירם, בו ביום עמדו מי הירדן לפני ארון ה', בו ביום סתם חזקיהו כל המעינות, בחמישי ברח יונה מפני אלהים, ולמה ברח שפעם ראשונה שלחו להשיב את ערי ישראל ועמדו דבריו (ג) שנאמר הוא השיב את ערי ישראל, פעם שנית שלחו על ירושלים להחריבה, כיון שעשו תשובה עשה הקב"ה ברוב רחמיו ונחם על הרעה ולא החריבה וקראו אותו נביא השקר, פעם שלישית שלחו אל נינוה להחריבה, דן יונה בינו לבין עצמו ואמר יודע אני שהגוים קרובי תשובה הם ויעשו תשובה ומשלה רוגזי על ישראל ולא די שישראל קורין אותי נביא השקר אלא אף עובדי אלילים קורין אותי נביא השקר אברח למקום שאין כבודו שם, משל למלך בשר ודם שמתה אשתו כשהיא מניקה ובקש אשה מניקה להניק את בנו, מה עשה קרא למניקתו להניק את בנו כדי שלא יאבד ברעב, מה עשתה מניקתו של מלך הניחה את בנו וברחה, כיון שראה המלך כך שלח אגרת לתפשה ולחבשה בבית האסרוין ולהורידה למקום שיש בו נחשים ועקרבים, לימים עמד המלך על פי הבאר והיתה בוכה וצועקת למלך, נתגלגלו רחמי המלך עליה והפקיד הממלך להעלותה ולהחזירה. כך יונה כיון שברח מן הקב"ה הסגירו בים במעי הדג עד שצעק לפני הקב"ה והוציאו, ירד ליפו ולא מצא אניה לירד שם והיתה אניה מיפו מהלך שני ימים, מה עשה הקב"ה הביא עליה רוח סערה והחזירה ליפו וראה יונה ושמח שמחה גדולה אמר עכשו אני יודע שדרכי מיושרת לפני, אמר להם ארד עמכם, אמרו לו הרי אני הולכים לאיי הים תרשישה, א"ל אעפ"כ, בשמחת לבו של יונה הקדים ונתן שכרה שנאמר ויתן שכרה וירד בה, פרשו לים עמד עליהם רוח סערה מימינם ומשמאלם וכל האניות עוברות ובאות בשלום ובשתיקה ואותה אניה בצרה גדולה וחשבה להשבר, ר' חנינא אומר משביים לשון היו באניה וכל אחד אלוהו בידו ומשתחוים ואומרים נקרא איש אל אלוהו והאל אשר יענה ויציל הוא האלהים וקראו ולא הועילו מאומה, יונה בצרת נפשו נקרדם ויעף לו, בא אליו רב החובל אמר לו אנו עומדים בין מות לחיים ואתה נרדם מאיזה עם אתה, אמר לו עברי אנכי, אמרו לו שמענו שאלהיך גדול קום קרא אל אלהיך אולי יעשה לנו ככל נפלאותיו שעשה בים, אמר להם בשבילי צרה זאת שאוני והטילוני אל היום. א"ר שמעון עדיין לא קבלו עליהם להשליכו לים עד שהפילו גורלות ונפל הגורל על יונה, מה עשו נטלו כלים שבאניה והשליכום לים להקל מעליהם ולא הועילו, רצו לחזור ליבשה ולא יכלו, נטלו את יונה והעמידוהו על ירכתי הספי נה, אמרו רבון העולמים אל תתן עלינו דם נקי שאין אנו יודעים מה מעשה של זה האיש, הטילו אותו עד ארכבותיו והים עומד מזעפו נשאו אותו אצלם והים הולך וסוער, הטילו אותו עד טבורו והים עומד מזעפו, נשאו אותו אצלם והים עומד וסוער, הטילו אוו על צוארו וכו' (כדלעיל) עד שהטילו כולו שנאמר וישאאו את יונה. ר' מאיר אומר ממונה היה הדג לבלוע את יונה מששת ימי בראשית שנאמר וימן ה' דג גדול, נכנס לתוך פיו כאדם שנכנס לביהכ"נ גדולה והיו שתי עיניו כחלונות אמר פנסאות מאירות ליונה, ר' מאיר אומר מרגלית היתה תלויה במעיו של דג ומאירה ליונה כשמש הזה שהאיר בגבורה וראה יונה כל מה שבימים ובתהומות, א"ל הדג ליונה אי אתה יודע שיומי בא להתאכל לתוך פיו של לויתן, אמר לו הוליכני אצלו ואני מציל אותי ואותך מפיו, הוליכו אצל לויתן, אמר לו בשבילך ירדתי לראות את מדורך בים, ולא עוד אלא שאני עתיד לירד וליתן חבל בראשך ולעשות סעודה ממך לצדיקים, הראהו חותמו של אברהם אבינו הביט לברית וראה לויתן וברח מלפניו מהלך שני ימים, אמר לו אני הצלתיך מפיו של לויתן הראני כל מה שבימים ובתהומות, והראהו נחל גדול של אוקינוס שנאמר ונהר יסובבני, והראהו שבילי ים סוף שעברו ישראל בתוכם שנאמר סוף חבוש לראשי, והראהו מקום שמשברי הים אליו יוצא שנאמר כל משבריך וגליך עלי עברו והראהו עמודי ארץ במכוניה שנאמר הארץ בריחיה בעדי לעולם, והראהו שאול תחתית שנאמר מבטן שאול שועתי, והראהו גיהנם שנאמר ותעל משחת חיי, והראהו היכל ה' שנאמר לקצבי הרים, מכאן אנו למדים שירושלים על שבעה הרים עומדת, וראה שם אבן שתיה קבועה בתהומות, וראה שם בני קרח עומדים ומתפללים עליה, והיה יונה שלשה ימים ושלשה לילות במעי הדג ולא התפלל, אמר הקב"ה אני הרחבתי לו מקום במעי דג זכר כדי שלא יצטער והוא אינו מתפלל אני מזמן דגה מעוברת שס"ה אלפים רבבות דגים קטנים כדי שיצטער ויתפלל לפני, מפני שהקב"ה מתאוה לתפלתן של צדיקים, באותה שעה זימן לו הקב"ה דגה מעוברת ואמרה לו דגה לדג איש נביא שבמעיך שגרני הקב"ה לבלעו אם אתה פולטו הרי טוב ואם לאו אני בולעך עמו, אמר לה מי יודע אם הדבר שאתה אומר אמת, אמר לו לויתן, הלכו אצל לויתן, אמרה לו דגה לויתן מלך על כל דגי הים אי אתה יודע ששגרני הקב"ה אצל דג זה לבלוע איש נביא שבמעיו, אמר לה הן, אמר לו דג ללויתן אימתי, אמר לו בשלש שעות אחרונות כשירד הקב"ה לצחק בי שמעתי כן, מיד פלטו ובלעתו הדגה והיה בצער גדול מתוך הדוחק ומתוך הטנוף, מיד כוון לבו בתפלה שנאמר ויתפלל יונה וגו' במעי הדגה, אמר רבון העולמים אנה אלך מרוחך ואנה מפניך אברח אם אסק שמים וגו' אתה מלך על כל הממלכות ואדון על כל רוזני תבל, כסאך שמי שמים וארץ הדום רגליך, מלכותך במרום וממשלתך בעומק, מעשי כל האדם גלויים לפנים ותעלומות כל גבר פרושות לך, דרכי כל אדם אתה חוקר ומצעדי כל חי אתה בוחן, סתרי כליות אתה יודע, רזי לבבות אתה מבין, כל מסתרים גלוים גך, אין תעלומות לפני כסא כבודך ואין נסתר מנגד עיניך, כל רז ורז אתה סודר וכל דבר ודבר אתה סח, בכל מקום אתה שם, עיניך צופות רעים וטובים בבקשה ממך ענני מבטן שאול והושיעני במצולה ותבא באזניך שועתי ומלא בקשתי, שאתה יושב ברחוק ושומע בקרוב, נקראת מעלה ומוריד נא העלני, נקראת ממית ומחיה הגעתי למות החייני, ולא נענה עד שיחצא דבר זה מפיו ואשר נדרתי להעלות את לויתן ולעשותו לפניהם אשלם ביום ישועות ישראל ואני בקול תודה אזבחה לך, מיד רמז הקב"ה לדג והקיא את יונה תתקס"ח פרסאות ליבשה וראו המלחים את כל האותות והנפלאות שעשה הקב"ה עם יונה והשליכו איש את אלהיו שנאמר משמרים הבלי שוא, וחזרו ליפו ועלו לירושלים ומלו בשר ערלתם שנאמר וייראו האנשים יראה גדולה וגו', (ד) וכי זבח זבחו, אלא ברית מיללה שהוא כדם זבח ונדרו איש אשתו ובניו וכל אשו לו לאלהי יונה ונדרו ושלמו ועליהם הוא אומר ועל גרי הצדק:
-
-
-It was taught that R’ Eliezer says: the waters of Egypt were turned to blood on the fifth day of the week. On that very day our ancestors left Egypt, on that very day the waters of the Jordan stood still before the ark of the Lord, on that very day Hezekiah blocked up all of the springs. Yonah fled before God on the fifth day of the week. And why did he flee? Because the first time God sent him to bring the cities of Israel to repentance and his words succeeded, as it says ‘he restored the cities of Israel.’ (see Kings II 14:25) The second time Gd sent him against Jerusalem to destroy it. Since they repented, the Holy One acted out of the abundance of His mercy, regretted the evil, and did not destroy it. Then they called him a false prophet. The third time God sent him against Nineveh to destroy it. Yonah took counsel with himself and said: I know that the nations are easily moved to repentance and my anger will be disposed of on Israel. It is not enough that Israel calls me a false prophet, should even the nations call me so?! I will flee to a place where His glory is not found. This is like a king of flesh and blood whose wife died while she was nursing and he sought a wet nurse to nurse his son. What did he do? He called to his wet nurse to nurse his son that he not die of hunger. What did the king’s wet nurse do? She left his son and fled. When the king saw that this was so he sent out a message to seize her and detain her in prison and to lower her down into a place with snakes and scorpions. After a few days the king stood at the lip of the pit and she was weeping and crying out to him. The mercy of the king was awakened for her and he gave order that she be lifted out and returned before him. So too Yonah. Since he fled from the Holy One, He locked him up in the belly of the fish until he cried out before the Holy One and He brought him forth. He went down to Yaffo and found no ship on which to flee, because the ship was already two days out from Yaffo. What did the Holy One do? He brought a storm wind upon it and returned it to Yaffo. Yonah saw this and rejoiced greatly, saying: now I know that my path is smooth before me. He said to them: I will go with you. They said to him: we are going to the far islands of Tarshish. He replied: nonetheless! Out of Yonah’s great joy he paid them in advance, as it says “…paid its hire, and went down into it…” (Jonah 1:3) They set out to sea and a storm wind came against them from their left and their right. All the other boats were passing to and fro in peace and quiet while their ship was in great distress and looked as if it would founder. R’ Chanina says: there were representatives of all seventy languages on that boat, each one had his god in his hand and was prostrating himself. They said: everyone call out to their god and the one who answers and saves is the true god. They called out and it did no good. In his distress and exhaustion, Yonah fell asleep. The captain of the ship came to him and said: we are hanging between life and death and you are sleeping! From what people are you? He replied: I am a Hebrew. He said to him: we have heard that your god is great. Get up and call to your god, maybe he will do for us like all the wonders that he did at the sea. He said to them: this distress is because of me. Lift me up and toss me into the sea. R’ Shimon said: they did not resolve to throw him into the sea until they drew lots and the lot fell out on Yonah. What did they do? They took all of the baggage from the ship and threw it into the sea in order to lighten their load, but it did not help. They wanted to return to land, but they were not able. They took Yonah and stood him on the edge of the ship, saying: Master of the World! Do not place upon us innocent blood, because we do not know what this man has done. They lowered his legs into the water and the sea calmed, they lifted him up and it raged again. They lowered him in to his belly and the sea calmed, they drew him back up to them and it raged again. They lowered him in to his neck and so on until they lowered him all the way, as it says “And they picked Jonah up and cast him into the sea…” (Jonah 1:15) R’ Meir says: the fish was appointed to swallow Yonah from the six days of creation, as it says “And the Lord appointed a huge fish…” (Jonah 2:1) He entered its mouth like a man who entered a great synagogue and his two eyes were like windows. He said – lanterns are giving light for Yonah. R’ Meir says: there was a pearl hanging in the belly of the fish which gave light for Yonah like the sun at its strength in the midday and Yonah saw all that was in the seas and in the depths. The fish said to Yonah: don’t you know that my day to be eaten by leviathan has arrived? He said to him: bring me to him and I will save both you and me from his mouth. The fish brought him to leviathan and he said: for you I descended, to see your dwelling place in the sea. Furthermore, in the future I will come down and put a rope around your head in order to make a feast out of you for the righteous. Yonah showed him the seal of our father Avraham (circumcision). Leviathan saw it and fled before him a distance of two days. Then Yonah said to the fish: I saved you from leviathan, now show me everything which is in the seas and the depth. It showed him the great river of the waters of the ocean as it says, “…and a river surrounded me…” (Jonah 2:4) It showed him the paths of the Red Sea through which Israel passed as it says, “…the weeds were wrapped about my head.” (Jonah 2:6) It showed him the place from which the waves of the sea come forth as it says, “…all Your breakers and waves passed over me.” (Jonah 2:4) It showed him the pillars of the earth on its base as it says, “…the earth with her bars closed on me forever…” (Jonah 2:7) It showed him the lowest part of the netherworld as it says, “…out of the belly of She’ol I cried…” (Jonah 2:3) It showed him Gehinnom as it says, “…yet you have brought up my life from the pit…” (Jonah 2:7) It showed him the palace of the Lord as it says, “I went down to the bottom of the mountains…” (Jonah 2:7) From here we learn that Jerusalem stands on seven mountains. And he saw there the foundation stone fixed in the deeps, and he saw there also the sons of Korach standing and praying for it. Jonah was three days and three nights in the belly of the fish without praying. The Holy One said: I made a broad space for him in the belly of a male fish in order that he not be distressed and he isn’t praying! I will prepare a fish that is pregnant with three hundred and sixty five thousands and tens of thousands of little fish in order that he be distressed and pray before me. This is because the Holy One desires the prayers of the righteous. In that hour the Holy One brought a pregnant fish and she said to the other fish: the Holy One sent me to swallow up the prophet who is in your belly. If you will spit him out, good. If not I will swallow you with him. He said to her: who knows if what you say is true? She replied: leviathan. They went to leviathan and she said to him: leviathan, king over all the fish of the sea! Do you not know that the Holy One sent me to this fish to swallow the prophet who is in his belly? He said to her: yes. The fish said to leviathan: when? He replied: in the last three hours, when the Holy One descends to play with me. Thus I heard. He immediately spit out Yonah. The female fish right away swallowed him and he was in great distress because of the confinement and the filth. He immediately focused his heart in prayer, as it says “And Jonah prayed to the Lord his God, from the belly of the fish.” (Jonah 2:2) He said: Master of the World! Where can I go to escape Your spirit and to where can I flee from before You? “If I ascend to the heavens, there You are…” (Psalms 139:8) You are King over all kingdoms and Master over all rulers of the world. The high heavens are Your throne and the earth is Your footstool. Your kingdom is on high and Your dominion in the deeps, the actions of all humanity are revealed before You and the secrets of all men spread out before You. You search out the ways of all people and examine the footsteps of all living things. You know the hidden things of the kidneys and the secrets of the heart You understand. All which is hidden is revealed before You, there are no secrets before the throne of your glory and nothing shielded from Your eyes. You collect every secret and tell every single thing. You are there in every place, Your eyes see evil and good. I beseech You, answer me from the belly of Sheol and save me from the depths. Let my cry come into Your ears and fulfill my request because You sit far away and hear as if near. You are called the One who lifts up and casts down, please lift me up! You are called the One who kills and gives life, I have reached the point of death – revive me! He was not answered until he said this: that which I vowed to bring up leviathan and prepare him before them, I will fulfill on the day of Israel’s salvation. “But I-with a voice of thanks will I sacrifice to You…” (Jonah 2:10) Immediately the Holy One gestured to the fish and she vomited Yonah nine hundred and sixty eight parsa to dry land. The sailors saw all the signs and wonders which the Holy One did with Yonah and everyone threw away his god, as it says “Those who keep worthless futilities…” (Jonah 2:9) They returned to Yaffo, went up to Jerusalem and circumcised the flesh of their foreskins, as it says “And the men feared the Lord exceedingly…” (Jonah 1:16) And did they make sacrifices?! Rather they performed circumcision which is like the blood of sacrifice. Each man vowed his wife, children and all he had to the Gd of Yonah, and fulfilled his vow. Of them it says ‘and on the righteous converts.’
 
 
 ###### Yalkut Shimoni on Nach 550:3
@@ -21934,9 +21913,6 @@ Why does the text announce him (by name), and his wife, and his sons? Because th
 כי השתות יהרסון. רב יהודה ורב עינא חד אמר אילו חזקיהו וסיעתו נהרסין צדיק מה פעל, וחד אמר אילו בית המקדש יהררס צדיק מה פעל, עולא אמר אילו מחשבותיו של אותו רשע אינן נהרסות צדיק מה פעל, בשלמא למאן דאמר מחשבותיו של אותו רשע היינו דכתיב כי השתות יהרסון, ולמאן דאמר נמי בית המקדש דתנן אבן אחת היתה שם מימות הנביאים הראשונים ושתיה היתה נקראת, אלא למען דאמר חזקיה וסיעתו היכא אשכחנא צדיקי דאתקרו שתות, דכתיב כי לה' מצוקי ארץ וישת עליהם תבל, ואיתימא מהכא הגדיל עצה הפליא תושיה, אמר רבי יוחנן למה נקרא שמה תושיה שמתשת כחו של אדם.
 
 
-“For when the foundations were destroyed…” Rav Yehudah and Rav Eina, one said ‘if Hezekiah and his supporters had been destroyed then what would the Righteous have accomplished?’ and one said ‘if the Temple were destroyed, then what would the Righteous have accomplished?’ Ulah said ‘if the thoughts of that wicked man were not thwarted, then what would the righteous have accomplished? The verse makes sense according to the one who says it refers to the thoughts of the wicked one, that is why it says “for the foundations were destroyed.” So too according to the one who says it refers to the Holy Temple, as it is taught, there was a stone there from the time of the first prophets, and it was called shetiyah. But according to the one who says it refers to Hezekiah and his supporters, where do we find that righteous people are called foundation? It is written “For the pillars of the earth are the Lord's, and He placed the world upon them.” (Shmuel I 2:8) Or one can demonstrate it from here “He gave marvelous counsel, made great wisdom.” (Isaiah 28:29) Rebbe Yochanan said, why is it (the Torah) called wisdom (toshia)? Because it wears out (mateshet) one’s strength.
-
-
 ###### Yalkut Shimoni on Nach 653:2
 
 [https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/653:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/653:2)
@@ -21945,18 +21921,12 @@ Why does the text announce him (by name), and his wife, and his sons? Because th
 דבר אחר שניתנה בחשאי מפני השטן.
 
 
-Another explanation: because it was given in secret due to the accuser.
-
-
 ###### Yalkut Shimoni on Nach 653:3
 
 [https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/653:3](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/653:3)
 
 
 דבר אחר דברים של תהו שהעולם משותת עליהם. ד"א אמר דוד לפני הקב"ה אם נטפשת ועזבת את יעקב שהוא שתיית עולם שנאמר וצדיק יסוד עולם מה פעולות פעלת לפועלי מצות (כג) אם השיתין שהם רואין את התהום עמדו רשעים ופגרום צדיק העולם וכו'. א"ר זעירא נשיין דנהגין דלא למשתי יין מן דאב עליל מנהג שבו פסקה אבן השתיה, ומה טעם כי השתות יהרסון צדיק מה פעל. כל הדברים תלויין במנהג, נשי דנהיגי דלא למעבד עובדא באפוקי שבתא אינו מנהג, עד דתתפני סדרא מנהג, בתרי וחמשה אינו מנהג, עד דתתפני תעניתא מנהג, בערבתא אינו מנהג, במנחתא ולעיל מנהג, ביומא דירחא מנהג. ה' בהיכל קדשו ה' בשמים כסאו (ברמז קצ"ה), א"ר סימון ראה מה כתיב כי עתה תצאי מקריה ושכנת בשדה ושכנתי כתיב אע"פ שחרב ביהמ"ק ונעשה שדה אעפ"כ שכינתי שם, א"ר ינאי מלך ב"ו כשנכנס בטרקלין אינו יודע מה בקיטון והקב"ה אינו כן ה' בהיכל קדשו ה' בשמים כסאו צופה ומביט לכל באי עולם ואין העין שולטת בו. זה אחד מהדברים שכסא של מטן מכוון שכנגד כסא של מעלן, וכה"א תביאמו ותטעמו בהר נחלתך מכון לשבתך, וכה"א בנה בניתי בית זבול לך וגו':
-
-
-Another explanation: formless words of on which the world rests. Another explanation: David said before the Holy One, if you have left and abandoned Ya’akov, who is the foundation of the world, as it says “the righteous is the foundation of the world,” (Mishle 10:25) what acts have You done for the ones who keep the commandments? If wicked ones arise and destroy the foundations which face the deeps, the righteous of the world…R’ Yannai said: When a king of flesh and blood enters into the storeroom, he doesn’t know what is in the bed chamber. Not so the Holy One! “The Lord is in His Holy Temple. The Lord-His throne is in Heaven…” (Tehillim 11:4) Looking out and gazing upon all the dwellers of the earth – but no eye sees Him. This is one of the instances when the throne below is aligned with the throne above, as it says “You shall bring them and plant them on the mount of Your heritage, directed toward Your habitation…” (Shemot 15:17) And so to it says “I have surely built You a house to dwell in…” (Melachim I 8:13)
 
 
 
@@ -26516,9 +26486,6 @@ Another [explanation]: "For the Conductor..." For He who [it is as if He] leaps 
 ויהי בשלם סוכו. אמר רבי ברכיה מתחלת בריתו של עולם עשה לו הקב"ה סוכה בירושלים כביכול היה מתפלל בתוכה ואומר יהי רצון שיעשו בני רצוני כדי שלא אחריב ביתי ומקדשי, וכיון שחרב הוא מתפלל ואומר יהי רצון שיעשו בני תשובה שאקרב בנין ביתי, תדע לך שכן הוא שנאמר והביאותים אל הר קדשי וגו' בית תפלתם לא נאמר אלא בית תפלתי מלמד שהקב"ה מתפלל (כתוב ברמז תפ"ח):
 
 
-His tabernacle was in Shalem – R’ Brachia said: from the beginning of the creation of the world the Holy One made for Himself a tabernacle in Jerusalem. He, so to speak, would pray in it and say ‘may be willed that My children will do My will, in order that I not destroy My house and sanctuary. Since it was destroyed He prays and says ‘may it be willed that my children repent that I bring nearer the building of My house. You should know that this is indeed the case as it says, “I will bring them to My holy mount, and I will cause them to rejoice in My house of prayer…” (Isaiah 56:7) It says My house of prayer, not their house of prayer. This teaches us that Gd prays.
-
-
 
 ## Remez 814
 
@@ -27378,9 +27345,6 @@ His tabernacle was in Shalem – R’ Brachia said: from the beginning of the cr
 
 
 לבני קרח מזמור שיר יסודתו בהררי קדש אוהב ה' שערי ציון מכל משכנות יעקב. אמר ליה רבא לרפרס בר פפא אימא לן מר מהני מילי מעליותא דאמרת לן משמיה דרב חסדא במילי דבי כנישתא, אמר ליה הכי אמר רב חסדא מאי דכתיב אוהב ה' שערי ציון מכל משכנות יעקב אוהב ה' שערים המצויינים בהלכה יוותר מבתי כנסיות ובתי מדרשות, והיינו דאמר רבי חייא בר אבא משמיה דעולא מיום שחרב בית המקדש אין לו להקב"ה בעולמו אלא ארבע אמות של הלכה בלבד (ברמז תצ"ה). ד"א אוהב ה' שערי ציון וגו'. זה שאמר הכתוב עניה סוערה לא נחמה הנה אנכי מרביץ בפוך אבניך ויסדתיך בספירים ושמתי כדכד שמשותיך וגו' אמרו בני קרח אימתי דתעביד כדין אנן אמרין לך שירין וזמרין לבני קרח מזמור שיר, אימתי, יסודתו בהררי קדש. ד"א יסודתו בהררי קדש יסודתו של ירושלים בזכות שני הרים של קדושה הר סיני והר המוריה. ד"א יסודתו בהררי קדש כדכתיב והיה ביום ההוא נכון יהיה הר בית ה' בראש ההרים ונשא מגבעות ונהרו אליו כל הגוים, אמר רבי פנחס בשם רבי ראובן עתיד הקב"ה להביא לסיני ותבור וכרמל וליתן ירושלים בראשם אמר רבי חנינא ולא עוד אלא שהוא עתיד להיות מזמר והם עונין אחריו שנאמר ונשא הוא מגבעות וכתיב וכנניהו שר הלוים במשא יסור. אוהב ה' שערי ציון, בכל מדינה ומדינה יש למלך פלטין אחד לאיזה הוא אוהב מכלם פלטין שהוא בתוך מדינתו, אמר לו הקב"ה מחבב אני בתי כנסיות ובתי מדרשות ולמי אני מחבב יותר מהם שערי ציון שהיא פלטין שלי:
-
-
-“Of the sons of Korah, a song with musical accompaniment, whose foundation is on the mountains of the Sanctuary. The Lord loves the gates of Zion more than all the dwellings of Jacob.” (Psalms 87:1-2) Raba said to Rafrem bar Pappa: let the master tell us some of the precious words you said to us in the synagogue in the name of R’ Chisdah. He replied: This is what R’ Chisdah said ‘what does the verse “The Lord loves the gates of Zion more than all the dwellings of Jacob” mean? It means that God loves the gates distinguished by the way of Jewish law (halacha) more than the synagogues and the study halls. This is what R’ Chiya bar Aba said in the name of Ulah: from the day on which the Holy Temple was destroyed the Holy One has nothing in the world except for the four cubits of the law... Another explanation of “whose foundation is on the mountains of the Sanctuary.” (Tehillim 87:1) The foundation of Jerusalem is in the merit of two sacred mountains – Mount Sinai and Mount Moriah.
 
 
 
@@ -38624,6 +38588,727 @@ His tabernacle was in Shalem – R’ Brachia said: from the beginning of the cr
 
 
 יש הבל אשר נעשה על הארץ. דרש רב נחמן בר רב חסדא אשריהם הצדיקים שמגיע אלקים בעולם הזה כמעשה הרשעים בעולם הבא, ואוי לרשעים שמגיע אליהם בעולם הזה כמעשה הצדיקים בעולם הבא:
+
+
+
+## Remez 979
+
+###### Yalkut Shimoni on Nach 979:1
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:1](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:1)
+
+
+הכל כאשר לכל מקרה אחד לצדיק ולרשע. שלמה מביט בכל הדורות ורואה דברים שמגיעים לרשעים מגיעים לצדיקים ואמר הכל כאשר לכל, מקרה אחד לצדיק זה אברהם שנאמר כי ידעתיו למען אשר יצוה וגו', ולרשע זה נמרוד שהמריד כל באי עולם על הקב"ה זה מת וזה מת הוי מקרה אחד לצדיק ולרשע, לטוב ולטהור ולטמא. לטוב זה דוד שנאמר וישלח ויביאהו והוא אדמוני עם יפה עינים וטוב רואי, ולטמא זה נבוכדנאצר זה בנה יסודות בית המקדש ומלך ארבעים שנה וזה החריב בית המקדש ומלך ארבעים שנה, ולזובח זה שלמה שכתוב בו ויזבח שלמה את זבח השלמים, ולאשר איננו זובח זה ירבעם שבטל את ישראל שלא לעלות לירושלים, זה מלך אחר זה.
+
+
+###### Yalkut Shimoni on Nach 979:2
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:2)
+
+
+דבר אחר לצדיק זה נח, רבי פנחס בשם רבי יוחנן בשם רבי יוסי הגלילי נח כשהוא יוצא מן התיבה הכישו הארי ושברו. ולרשע זה פרעה נכה בשעה שבקש לישב על כסא שלמה לא היה יודע מנגנון שלו והכישו הארי, זה מת צולע וזה מת צולע, לזובח זה יאשיהו שנאמר וירם יאשיהו לבני העם צאן, ולאשר איננו זובח זה אחאב, זה מת בחצים וזה מת בחצים. לטוב זה משה שנאמר ותרא אותו כי טוב הוא, ולטהור זה אהרן שמטהר עונותיהם של ישראל ולחוטא אלו מרגלים, אותם לא נכנסו לארץ ומשה ואהרן לא נכנסו לארץ. הנשבע זה צדקיהו שנאמר וגם במלך נבוכדנאצר מרד אשר השביעו באלקים, כאשר שבועה ירא זה שמשון דכתיב ויאמר להם שמשון השבעו לי פן תפגעו בי אתם, זה מת בניקור עינים וזה מת בניקור עינים.
+
+
+###### Yalkut Shimoni on Nach 979:3
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:3](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:3)
+
+
+דבר אחר כטוב אלו בניו של אהרן כחוטא זה קרח ועדתו, אלו מקריבין ונשרפין ואלו מקריבין ונשרפין. אמרו מלאכי השרת לפני הקב"ה למה קנסת מיתה על אדם הראשון א"ל מצוה קלה צויתיו ועבר על צוויי, א"ל רבש"ע והלא משה ואהרן שקיימו כל התורה מאל"ף ועד תי"ו למה קנסת עליהם מיתה, אמר להם מקרה אחד לצדיק ולרשע:
+
+
+###### Yalkut Shimoni on Nach 979:4
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:4](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:4)
+
+
+כי מי אשר יחבר אל כל החיים, א"ר יוחנן יבחר כתיב [מי יבחר יצ"ט מיצה"ר אלו צדיקים מי יבחר יצה"ר מיצ"ט אלו הרשעים]. אל כל החיים יש בטחון שכל זמן שאדם חי יש בו בטחון ותקוה לעשות תשובה, וכיון שמת אבדה תקותו, מה טעם במות אדם רשע תאבד תקוה:
+
+
+###### Yalkut Shimoni on Nach 979:5
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:5](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:5)
+
+
+כי לכלב חי הוא טוב מן האריה המת, בעולם הזה מי שהוא כלב יכול ליעשות ארי, ומי שהוא ארי אינו יכול ליעשות כלב. אדרינוס שחיק עצמות אמר ליה לרבי יהושע בן חנניה אנא טב ממשה רבך, אמר ליה למה, אמר ליה דנא חי והוא מת דכתיב כי לכלב חי וגו', אמר ליה את גזור דלא ידליק נורא ברומי שלשה ימים, א"ל אין, מיד גזר ואמר דלא ידליק נורא ברומי, ברמשא קדמא סלקון מטיילא על אגר פלטין דידיה ורבי יהושע בן חנניה עמיה, תלא אפוי וחמא תננא סלקא מן זווי רחיקא, אמר ליה למה דין תננא, אמר ליה את אשכח דוכסא באיש ועל אסיא למיבדקיניה ואמר לא אפשר עד דשתי חמימי, תלא אפוי וחמא תננא בזוו אחריתי, אמר ליה תננא למה, א"ל את משכח איפרכיא באיש ועאל אסיא למבדקיניה ואמר לא אפשר עד דמיחם בלגין אמר תפח רוחיה דההוא גברא, עד דהוא גבן בחייה לא קמת גזרתיה אפילו חד יומא, ברם משה רבינו משעה שכתב לנו התורה לא תבערו אש חמיתא יהודאי מדליק נורא בשבתא. א"ל מה קשי לענא דתרעי בין שבעין דובין, אמר ליה חציף ההוא נטורא דהוא נטר ליה מכלהון:
+
+
+###### Yalkut Shimoni on Nach 979:6
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:6](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:6)
+
+
+כי החיים יודעים שימותו. רבי חייא ורבי יונתן הוו מסגו ביני קיברי הוה קא גרר אתכלתא דרבי יונתן על קברא, אמר ליה רבי חייא סלקיה דלא לימרו למחר הם באים אצלנו ועכשיו הם מחרפים אותנו, אמר ליה ומי ידעי והכתיב כי החיים יודעים שימותו והמתים אינם יודעים מאומה, א"ל אם קרית לא שנית ואם שנית לא שלשת ואם שלשת לא פרשו לך, כי החיים יודעים שימותו אלו הצדיקים שאפילו במיתתם קרואים חיים שנאמר ובניהו בן יהוידע בן איש חי, וכי בניהו בן איש חי וכולי עלמא בני מיתי נינהו, אלא בן איש חי שאפילו במיתתו קרוי חי, והמתים אינם יודעים מאומה לאו רשעים שאפילו בחייהם נקראים מתים שנאמר ואתה חלל רשע נשיא ישראל. גם אהבתם גם שנאתם, בדור המבול הכתוב מדבר. גם אהבתם שהיו אוהבים לע"א. גם שנאתם שהיו שונאים להקב"ה, גם קנאתם שהיו מקנאים להקב"ה בע"א שלהם כבר אבדה וחלק אין להם לעולם הבא:
+
+
+###### Yalkut Shimoni on Nach 979:7
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:7](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:7)
+
+
+לך אכול בשמחה לחמך, רבי עזריה בשם רבי יהודה בר סימון פתר קריא באברהם, כשחזר מן העקדה אמר שמא ח"ו נמצא בו פסול ולא נתקבל קרבני, יצאה בת קול ואמרה לו לך אכול בשמחה לחמך, ובשעה שהתינוקות מתפטרים מבית רבן בת קול אומרת להם לך אכול בשמחה לחמך, ובשעה שהצדיקים נפטרים המלאכים מקדימין ואומרין להם לך אכול בשמחה לחמך:
+
+
+###### Yalkut Shimoni on Nach 979:8
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:8](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:8)
+
+
+בכל עת יהיו בגדיך לבנים. תנן התם רבי אליעזר אומר שוב יום אחד לפני מיתתך, שאלו תלמידיו את רבי אליעזר וכי אדם יודע אי זה יום ימות, אמר להם וכל שכן ישוב היום שמא ימות למחר, ונמצא כל ימיו בתשובה, ואף שלמה אמר בחכמתו בכל עת יהיו בגדיך לבנים, אריב"ז למלך שזמן לעבדיו ולא קבע להם זמן, פקחים שבהם קשטו את עצמם וישבו על פתח בית המלך, אמרו כלום חסר בבית המלך, טפשים שבהם הלכו למלאכתם אמרו כלום יש סעודה שאין בה טורח, פתאום בקש המלך את עבדיו, פקחים שבהם נכנסו לפניו כשהם מקושטים, טפשים נכנסו מלוכלכים, שמח המלך לקראת הפקחים וכעס לקראת הטפשים, אמר הללו שקשטו עצמן לסעודה ישבו ויאכלו והללו שלא קשטו את עצמן יעמדו ויראו. זיוותאי חתנו של רבי אמיר אומר אף הם נראים כשמשים, אלא אלו ואלו יושבים הללו אוכלים והללו רעבים, הללו שותים והללו צמאים, שנאמר לכן כה אמר ה' הנה עבדי יאכלו ואתם תרעבו.
+
+
+###### Yalkut Shimoni on Nach 979:9
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:9](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:9)
+
+
+דבר אחר בכל עת יהיו בגדיך לבנים זה ציצית, ושמן על ראשך אל יחסר אלו תפילין:
+
+
+###### Yalkut Shimoni on Nach 979:10
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:10](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:10)
+
+
+ראה חיים עם אשה, בני רבי בשם עדה קדושה אמרו קנה לך דברי אומנות עם דברי תורה, מ"ט ראה חיים זו תורה, עם אשה זו אומנות, ולמה קורין אותה עדה קדושה שהיו משלשין את היום, שליש לתורה, שליש לתפלה, שליש למלאכה, וי"א על שהיו יגעים בתורה בימות החורף ובמלאכה בימות הקיץ, רבי יצחק בן אלעזר קרי ליה לרבי שמלאי ורבי ברקאי עדה קדושה, ולמה קוראים נחום איש קדש קדשים שלא הביט בצורת מטבע כל ימיו, ולמה קראו רבי רבינו הקדוש ששלא הביט במילתו מימיו, אנטונינוס אמר ליה לרבינו כד גזר אסתכל בהדא גזרתי. אמר ליה בשלי לא הסתכלתי מימי בדידך אסתכל:
+
+
+###### Yalkut Shimoni on Nach 979:11
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:11](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:11)
+
+
+כל אשר תמצא ידך לעשות בכחך עשה, עשה תשובה עד שאתה בכחך, עד שהנר דולק תן לו שמן עד שלא יכבה הנר, כבה הנר אין השמן מועיל כלום:
+
+
+###### Yalkut Shimoni on Nach 979:12
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:12](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:12)
+
+
+כי אין מעשה וחשבון וגו' בשאול אשר אתה הולך שמה. [ר' בון מסרס הדין קרייא, אם יודע אתה שאין מעשה וחשבון בשאול, כל אשר תמצא ידך לעשות בכחך עשה]:
+
+
+###### Yalkut Shimoni on Nach 979:13
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:13](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:13)
+
+
+שבתי וראה תחת השמש, מדבר ביעקב, לא לקלים המרוץ, אתמול וישא יעקב רגליו, והיום ויאסוף רגליו, ולא לגבורים המלחמה אתמול ויגש יעקב ויגל את האבן כאדם שמעביר פקק מן הצלוחית, והיום וישאו בני ישראל את יעקב אביהם אפילו כלי קטן אינו יכול לסבול. ולא לחכמים לחם, אתמול ויזבח יעקב זבח בהר, והיום שובו שברו לנו מעט אכל. לא לנבונים עושר, אתמול ויפרץ האיש מאד מאד מלמד שנפרצה לו פרצה מעין דוגמא של העולם הבא, והיום אמר לו יוסף וכלכלתי אותך שם. לא ליודעים חן, אתמול ידעתי בני ידעתי יודע אני מעשה ראובן בבלהה ומעשה יהודה בתמר, והיום מפייס ליוסף אם נא מצאתי חן בעיניך. (בירמיה רמז רפ"ד).
+
+
+###### Yalkut Shimoni on Nach 979:14
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:14](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:14)
+
+
+דבר אחר לא לקלים המרוץ זה עשהאל שנאמר ועשהאל קל ברגליו, כיון דמטא שעתא ויכהו אבנר אל החמש. ולא לגבורים המלחמה זה אבנר, דאמר רבי איסא נוח לו לאדם לזוז כותל של שש אמות מלזוז רגל אחד של אבנר, וכיון דמטא שעתא הכמות נבל ימות אבנר, לא לחכמים לחם זה שלמה דכתיב ויהי לחם שלמה ליום וגו', וכיון דמטא שעתא חנוני חנוני אתם רעי. לא ליודעים חן זה יהושע, דאמר רבי איסא ששה דברים דבר יהושע בפני רבו ולא נגמל חסד בעיניו, ואלו הם אחד במנוי זקנים וירץ הנער ויגד למשה ויאמר אדוני משה כלאם, אמר לו המקנא אתה לי הלואי אתה כיוצא בי הלואי כל ישראל כיוצא בך שנאמר ומי יתן כל עם ה' נביאים, ואחד במעשה העגל קול מלחמה במחנה, אמר ליה משה ליהושע אדם שהוא עתיד לנהוג שררה על ששים רבוא אינו יודע להבחין בין קול לקול.
+
+
+###### Yalkut Shimoni on Nach 979:15
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:15](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:15)
+
+
+דבר אחר מדבר במשה לא לקלים המרוץ אתמול היה עולה לרקיע כנשר ועכשיו הירדן חבל של אמה איננו עובר, ולא לגבורים המלחמה אתמול מלכי צבאות ידודון ידודון אפילו מלכיהון דמלאכיא אפילו מיכאל אפילו גבריאל מרתתין לפניו, ועכשיו כי יגורתי מפני האף והחמה. לא לחכמים לחם אתמול היה עשוי קומסקלטור של פלטין של פרעה והיום קראו לו ויאכל לחם, לא לנבונים עושר אתמול היה מסיח כעשיר שוב מחרון אפך, סלח נא, למה ה' יחרה אפך, ועשיו מסיח כרש ואתחנן מתנת חנם. גם לא ליודעים חן, אתמול היה יודע היאך לרצות בוראו קומה ה', שובה ה', ועכשיו משהתחנן לו נאמר לו הן קרבו ימיך:
+
+
+###### Yalkut Shimoni on Nach 979:16
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:16](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:16)
+
+
+גם לא ידע האדם את עתו כדגים (הנאספים) [שנאחזים] במצודה רעה, מאי מצודה רעה, אמר ריש לקיש זה חכה:
+
+
+###### Yalkut Shimoni on Nach 979:17
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:17](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:17)
+
+
+עיר קטנה ואנשים בה מעט, אמר רמי בר אבא עיר קטנה זה הגוף, ואנשים בה מעט אלו האברים, ובא אליה מלך גדול זה יצר הרע, ומצא בה (ילד) [איש] מסכן חכם זה יצר הטוב, ובנה עליה מצודים גדולים אלו עונות, ומלט הוא את העיר בחכמתו אלו תורה ומעשים טובים. ואדם לא זכר את האיש המסכן לית דמדכר ליה ליצר הטוב.
+
+
+###### Yalkut Shimoni on Nach 979:18
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:18](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:18)
+
+
+דבר אחר עיר קטנה זה העולם, ואנשים בה מעט זה דור המבול, ובא אליה מלך גדול זה הקב"ה. ובנה עליה מצודים גדולים עקמן וכמנן, ומצא בה איש מסכן חכם זה נח, ומלט הוא את העיר בחכמתו שנאמר ויקח מכל הבהמה הטהורה. ואדם לא זכר את האיש המסכן ההוא, אמר הקב"ה לית אתון מנהרין ליה אנא מנהר ליה שנאמר ויזכור אלקים את נח.
+
+
+###### Yalkut Shimoni on Nach 979:19
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:19](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:19)
+
+
+דבר אחר עיר קטנה זה מצרים. ואנשים בה מעט אלו אחי יוסף, ובא אליה מלך גדול זה יוסף, ובנה עליה מצודים גדולים, אמר להם מרגלים אתם, ומצא בה איש מסכן חכם זה יהודה, ומלט הוא את העיר בחכמתו ויגש אליו יהודה.
+
+
+###### Yalkut Shimoni on Nach 979:20
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:20](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:20)
+
+
+דבר אחר עיר קטנה זה המדבר, ואנשים בה מעט זה דור המדבר, ובא אליה מלך גדול זה הקב"ה. ובנה עליה מצודים גדולים הרף ממני ואשמידם. ומצא בה איש מסכן חכם זה משה שנאמר עיר גבורים עלה חכם. ומלט הוא את העיר בחכמתו למה ה' יחרה אפך בעמך. ואדם לא זכר את האיש המסכן ההוא, אמר הקב"ה אם אדם לא זכרו אני זוכרו שנאמר ויזכור ימי עולם משה (עבדו) [עמו] ד"א עיר קטנה זו מצרים, ואנשים בה מעט אלו המצריים, ובא אליה מלך גדול זה פרעה. ובנה עליה מצודים גדולים אלו חלומותיו, ומצא בה איש מסכן חכם זה יוסף אין נבון וחכם כמוך, ומלט הוא את העיר בחכמתו שנאמר וחמש את ארץ מצרים. ואדם לא זכר ולא זכר שר המשקים, אמר הקב"ה אתם לא הזכרתם אותו אני אזכור אותו ויהי מקץ וגו':
+
+
+###### Yalkut Shimoni on Nach 979:21
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:21](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:21)
+
+
+וחכמת מסכן בזויה, וכי ר' עקיבא וחבריו עשירים שנשמע את דבריהם והלא הם גזרו על הצבור והם מקיימין, אלא מהו וחכמת מסכן, שממסכן מדברי תורה שמלמד לאחרים והוא בעצמו אינו מקיים לפיכך דבריו אינם נשמעים, מזרזין לאחרים לא תלוו ברבית והם מלוין ברבית:
+
+
+###### Yalkut Shimoni on Nach 979:22
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:22](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:22)
+
+
+דברי חכמים בנחת נשמעים. אלו הדרשנים, מזעקת אלו המתורגמנין.
+
+
+###### Yalkut Shimoni on Nach 979:23
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:23](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:23)
+
+
+דבר אחר זה עמרם ובית בו שאמרה לו בתו אבא גזרותיך קשין משל פרעה. מזעקת אלו דתן ואבירם:
+
+
+###### Yalkut Shimoni on Nach 979:24
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:24](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:24)
+
+
+טובה חכמה, זה חכמתו של יעקב. מכלי קרב של עשו, מה עשה זיינם מבפנים והלבישם לבנים מבחוץ והתקין עצמו לשלשה דברים, לתפלה הצילני, לדורון ותעבור המנחה, למלחמה והיה המחנה הנשאר לפליטה:
+
+
+###### Yalkut Shimoni on Nach 979:25
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:25](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:25)
+
+
+דבר אחר טובה חכמה עם נחלה זה משה. מכלי קרב זה שלמה אף על פי שעשה שלמה עשר מנורות עשרה שלחנות לא היו מקריבים אלא בכלים שעשה משה. חליל שבמקדש של משה היה של קנה היה ונשבר ותקנוהו [ולא] היה קולו ערב כמות שהיה וחזרו ונטלוהו וחזר כמות שהיה, צלצל שבמקדש של משה היה ושל נחשת היה ונשבר ותקנוהו ולא היה קולו ערב כמות שהיה וחזרו ונטלוהו וחזר לכמות שהיה, מכתשת שבמקדש של משה היתה, נשברה ותקנוה ולא היתה מפטמת כמו שהיתה וחזרו ונטלוהו וחזרה לכמות שהיתה. אלו שני כלים שנשברו בבנין ראשון ולא היה שולט בהם חלודה דכתיב נחשת ממורט, וכתיב וכלי נחשת מוצהב וכתיב שנים חמודות כזהב, תרין אמוראין חד מנהון (כתיבין) [אמר כל אחד ואחר שקול כתרין] דדהב, וחד אמר תין מנהון (דתרין) [כחד] דדהב. מגריפה, רב ושמואל חד אמר י' נקבים הוו בה וכל אחד ואחד היה מוציא [עשרה מיני זמר, נמצאת כולה] היתה מוציאה אלף מיני זמר. תנא ה' קולות היו נשמעים מיריחו, מיריחו היו שומעין קול גביני כרוז. וי"א אף קולו של כהן גדול בשעה שהיה מזכיר את השם בכנויו. מיריחו היו מריחין ריח פטום הקטרת, רבי אלעזר אומר עזים היו בבית אבא (כהני מדבר) [בהרי מכוור] והיו מתעטשות מריח הקטרת. אמר רבי חייא כתוב אחד אומר בנבל עשור, וכתוב אחד אומר אודך בכנור, הא כיד אלא הוא נבל הוא כנור, אלא נימין יתרין היו בין זה לזה. אמר רבי חייא למה נרא שמו נבל על שם שהיה מנבל כל מיני זמר, (רב הונא בשם ר' יוסיף ע"י שהיה וכו'). תני ר' שמעון בן גמליאל שילוח היה מוציא מים כאיסר אחד באו (ונסכינהו והלכו המים) והרחיבוהו ונתמעטו החזירוהו לכמות שהיה ונתרבו מימיו. ד"א טובה חכמה זו סרח בת אשר שנאמר ותבא אל כל העם בחכמתה מכלי קרב שביד יואב (כתוב בשמואל ברמז קנ"ב):
+
+
+###### Yalkut Shimoni on Nach 979:26
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:26](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:26)
+
+
+וחוטא אחד וגו' זה עשו וישב ביום ההוא עשו לדרכו שעירה מפני הבושה. יראה אדם עצמו כאלו חציו זכאי וחציון חייב, עשה מצ ות אחת אשריו שהכריע את עצמו לכף זכות, עבר עבירה אחת אוי לו שהכריע את עצמו לכף חובה שנאמר וחוטא אחד יאבד טובה הרבה, בשביל חטא יחידי שעשה זה אבד ממנו טובה הרבה, ר' אלעזר ב"ר שמעון אומר לפי שהעולם נדון אחר רובו והיחיד נדון אחר רובו עשה מצוה אחת אשריו שהכריע את עצמו ואת כל העולם לכף זכות, עבר עבירה אחת אוי לו שהכריע את עצמו ואת כל העולם לכף חובה שנאמר וחוטא אחד יאבד טובה הרבה בשביל חטא יחידי שעשה זה אבד ממנו ומן העולם טובה הרבה, רשב"י אומר אפילו צדיק גמור כל ימיו ומרד באחרונה אבד את כל הראשונות שנאמר צדקת הצדיק לא תצילנו ביום פשעו, ואפילו רשע גמור כל ימיו ועשה תשובה באחרונה אין מזכירין לו את רשעו שנאמר ורשעת הרשע לא יכשל בה ביום שובו מרשעו:
+
+
+###### Yalkut Shimoni on Nach 979:27
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:27](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:27)
+
+
+זבובי מות יבאיש, אמר רבא יצר הרע דומה לזבוב ויושב על שני מפתחי הלב שנאמר זבובי מות יבאיש יביע שמן רוקח:
+
+
+###### Yalkut Shimoni on Nach 979:28
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:28](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:28)
+
+
+לב חכם לימינו, שנו רבותינו שתי כליות יש לו לאדם, אחת יוצעתו לטובה, ואחת יועצתו לרעה, מסתברא דטוב לימינו שנאמר לב חכם לימינו. לב חכם לימינו זה יעקב שנאמר ויקם יעקב וישא את בניו וגו'. ולב כסיל לשמאלו זה עשו שנאמר ויקח עשו את נשיו ואחר כך את בניו.
+
+
+###### Yalkut Shimoni on Nach 979:29
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:29](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:29)
+
+
+דבר אחר לב חכם לימינו אלו הצדיקים שהוגים בתורה שנתנה בימין. ולב כסיל לשמאלו אלו הרשעים שנותנים לבם להתעשר שנאמר בשמאלה עושר וכבוד.
+
+
+###### Yalkut Shimoni on Nach 979:30
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:30](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:30)
+
+
+דבר אחר לב חכם לימינו זה משה. ולב כסיל לשמאלו אלו בני ראובן ובני גד שעשו העיקר טפל, אבל משה אמר בנו לכם ערים לטפכם ואחר כך וגדרות לצאנכם:
+
+
+###### Yalkut Shimoni on Nach 979:31
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:31](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:31)
+
+
+אם רוח המושל תעלה עליך, מדבר בנח, אמר נח כשם שלא נכנסתי אלא ברשות כך איני יוצא מן התבה אלא ברשות, בא אל התבה ויבא נח, צא מן התבה ויצא נח. אמר רבי יודן בר אלעאי אלו הייתי שם הייתי שוברה ויוצא לי, אלא אמר נח כשם שלא נכנסתי אלא ברשות כך איני יוצא אלא ברשות:
+
+
+###### Yalkut Shimoni on Nach 979:32
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:32](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:32)
+
+
+ראיתי עבדים על סוסים, זה נבוכדנאצר שהחריב את בית המקדש ולא נכנס לתוכו שהיה מתירא, מה עשה מיכאל ירד ואחז בסוסו והכניסו לתוך קדש הקדשים, ורח הקדש אומרת ראיתי עבדים על סוסים זה נבוכדנאצר, ושרים הולכים כעבדים זה מיכאל שנאמר כי אם מיכאל שרכם.
+
+
+###### Yalkut Shimoni on Nach 979:33
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:33](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:33)
+
+
+דבר אחר ראיתי עבדים והמדנים מכרו אותו אל מצרים, אמר רבי אבין הלוי בר חמא (בין) [בני] האמה מוכרין (ובין) [ובני] העבד קונים בין אלו ובין אלו נמכר יוסף:
+
+
+###### Yalkut Shimoni on Nach 979:34
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:34](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:34)
+
+
+חופר גומץ בו יפול. אתה מוצא במחשבה שחשבו המצרים לאבד את ישראל בה אני מאבדם (כתוב בירמיה רמז שי"ט):
+
+
+###### Yalkut Shimoni on Nach 979:35
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:35](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:35)
+
+
+ופורץ גדר ישכנו נחש, שנו רבותינו לא ישא אדם ויתן עם המינים ואין מתרפאין מהם אפילו לחיי שעה, ומעשה בבן דמא בן אחותו של רבי ישמעאל שנשכו נחש כו' אמר ליה ישמעאל אחי הנח לי ואביא לך מקרא מן התורה שהוא מותר, לא הספיק לגמור את הדבר עד שיצאה נשמתו, קרא עליו רבי ישמעאל אשריך בן דמא שגופך טהור ויצאת נשמתך בטהרה ולא עברת על דברי חבריך כו' (שהיו אומרים), ופורץ גדר ישכנו נחש, אומר לנחש מפני מה אתה מצוי בין הגדרות א"ל מפני שפרצתי גדרו של עולם:
+
+
+###### Yalkut Shimoni on Nach 979:36
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:36](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:36)
+
+
+אם קהה הברזל והוא לא פנים קלקל. אמר רבי אמי אם ראית דור ששמים קהין עליו כברזל, בשביל מעשיהם שהם מקולקלים, מאי תקנתיה יגדיל ברחמים שנאמר וחילים יגבר, ויתרון הכשיר וכ"ש היכא דהוכשרו מעשיהם מעיקרא. אמר ריש לקיש אם ראית למיד שתלמודו קהה עליו כברזל, משום משנתו שאינה סדורה לו שנאמר והוא לא פנום קלקל, מאי תקנתיה ירבה בישיבה שנאמר וחילים יגבר, ויתרון הכשיר חכמה, כל שכן היכא דסדורה לו משנתו מעיקרא, ריש לקיש הוה מסדר מתניתא ארבעים זימנין כנגד ארבעים יום שנתנה בהם התורה ועייל לקמיה דרבי יוחנן. אמר רבא אם ראית תלמיד שתלמודו קהה עליו, בשביל רבו שאינו מסביר לו פנים שנאמר והוא לא פנים קלקל, מאי תקנתיה ירבה עליו רעים שנאמר וחילים יגבר, ויתרון הכשיר חכמה, כ"ש דהוכשרו מעשיו לפני רבו מעיקרא:
+
+
+###### Yalkut Shimoni on Nach 979:37
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:37](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:37)
+
+
+אם ישוך הנחש בלא לחש, אמר רבי אמי אם ראית דור שהשמים משתחנין עליו כנחשת מלהוריד טל ומטר בשביל לוחשי לחישות שאין באותו הדור. מאי תקנתן ילכו אצל מי שיודע ללחוש, וכל מי שיודע ללחוש ואינו לוחש מה הנאה יש לו, ואם לחש ועלתה בידו והגיס דעתו מביא אף לעולם שנאמר מקנה אף על עולה. אמר רבא שני ת"ח הדרים בעיר אחת [ואין] נוחין זה לזה בהלכה מתקנאין באף ומעלין אותו שנאמר מקנה אף על עולה. ריש לקיש אמר לעתיד לבא מתקבצין כל החיות אצל הנחש ואמים לו ארי דורס ואוכל, זאב טורף ואוכל, אתה מה הנאה יש לך, א"ל ומה יתרון לבעל הלשון, ומפני מה אתה נושך באבר אחד וכל האברים מרגישין, א"ל ולי מה אתם שואלים, אמרו לבעל הלשון שהוא עומד כאן והורג ברומי, ומפני מה אתה הולך ושותת לשונך אמר להם היא גרמה לי, ומפי מה אתה מצוי בין הגדרות וכו' (לעיל):
+
+
+###### Yalkut Shimoni on Nach 979:38
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:38](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:38)
+
+
+אי לך ארץ שמלכך נער, עד מתי יושבים בדין עד זמן סעודה, אמר רב חמא מאי קראה אי לך ארץ שמלכך נער ושריך בבקר יאכלו, אשריך ארץ שמלכך בן חורים ושריך בעת יאכלו בגבורה של תורה ולא בשתית יין:
+
+
+###### Yalkut Shimoni on Nach 979:39
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:39](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:39)
+
+
+בעצלתים ימך המקרה, א"ר אלעזר בשביל עצלות שהיה בהם בישראל שלא עסקו בתורה נעשו שונאים של הקב"ה [מך] שנאמר המקרה, ואין מקרה אלא הקב"ה שנאמר המקרה במים, ואומר ואם מך הוא, ואין מך אלא עני שנאמר ואם מך הוא ההוא דהוה קאמר ואזיל היא ניימא ודיקולא שפיל, א"ל שמואל לרב יהודה שיננא קרא כתיב בעצלתים ימך המקרה ובשפלות ידים ידלף הבית.
+
+
+###### Yalkut Shimoni on Nach 979:40
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:40](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:40)
+
+
+דבר אחר בעצלתים ימך המקרה מי גרם לאשה הזאת שהיא שופעת דמים, על ידי שהיא מתעצלת לבדוק את עצמה אם טמאה היא אם לאו, לפי ששנו רבותינו היד המרבה לבדוק בנשים משובחת. מעשה בשפחתו של רבן גמליאל שהיתה מפנה חביות לבית החביות והיתה בודקת עצמה על כל חבית וחבית, באחרונה בדקה עצמה ונמצאת טמאה ונתירא רבן שמעון בן גמליאל לומר שמא נטמאו כל הטהרות, קרא לה רבן גמליאל אמר לה לא היית בודקת עצמך, אמרה לו חייך אדוני שהייתי בודקת עצמי על כל חבית וחבית ובאחרונה נמצאתי טמאה, הוי על ידי שהאשה מתעצלת היא שופעת דמים, ואין המקרה אלא דמים שנאמר את מקורה הערה. ובשפלות ידים ידלף הבית ואשה כי יזוב וגו':
+
+
+###### Yalkut Shimoni on Nach 979:41
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:41](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:41)
+
+
+גם במדעך מלך אל תקלל, מלך שבדורך אל תקלל. ובחדרי משכבך אל תקלל עשיר, עשיר שבדורך אל תקלל. כי עוף השמים יוליך הקול, אמר רבי ירמיה זה העורב חכמת טיאורין, ובעל כנפים יגיד דבר, משום אזנים לכותל. כתיב כי אם ה' יגפנו, אמר ליה הקב"ה גם במדעך מלך אל תקלל וכו' (כתוב בשמואל ברמז קל"ח). אמר רבי אבין לא במדע שנתתי לך יותר מחיה ועוף ובהמה תהא מחרף ומגדף לפני, בראתי לך שתי עינים ולה שתי עינים, לך שתי אזנים ולה שתי אזנים דמיתיך להם נמשל כבהמות נדמו שתקתים פני כבודך, כמה טובות עשיתי לך ואין אתה מבין אדם ביקר ולא יבין,
+
+
+###### Yalkut Shimoni on Nach 979:42
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:42](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:42)
+
+
+דבר אחר גם במדעך מלך אל תקלל מלכו של עולם, אל תקלל עשיר עשירו של עולם. כי עוף השמים יוליך את הקול, אמר רבי לוי יש קול יוצא לטובה וישמע ה' את קול דבריכם ויאמר היטיבו וגו'. יש קול יוצא לרעה וישמע ה' את קול דבריכם ויקצוף. ובעל כנפים יגיד דבר, א"ר אבא בשעה שהאדם ישן, הגוף אומר לנשמה, והנשמה לנפש, והנפש למלאך, והמלאך לכרוב, וכרוב לבעל כנפים, ובעל כנפים יגיד דבר לפני מי שאמר והיה העולם.
+
+
+###### Yalkut Shimoni on Nach 979:43
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:43](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:43)
+
+
+דבר אחר גם במדעך מלך אל תקלל זה משה דכתיב ויהי בישורון מלך. אל תקלל עשיר זה משה א"ר חנין מחצב של סנפירינון ברא הקב"ה בתוך אהלו ומשם העשיר משה הה"ד פסל לך הפסולת שלך. כי עוף השמים יוליך את הקול, קול שטס ועולה לשמים. ובעל כנפים יגיד דבר שהוגד לה בסיני הוצא את המקלל. ד"א קולס של מדברי לשון הרע, לפיכך קול של בעלי כנפים מכפר על אותו הקול שנאמר ולקח למטהר שתי צפרים חיות, ובעל כנפים אלו המלאכים שכתוב בהם שש כנפים לאחד:
+
+
+###### Yalkut Shimoni on Nach 979:44
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:44](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:44)
+
+
+שלח לחמך על פני המים. מעשה באדם אחד שהיה רגיל בצדקה, נכנס וישב בספינה באת הרוח וטבעה את הספינה ביום וראהו רבי עקיבא ובא להעיד על אשתו שתנשא לאחר והלך אצל ישיבה להעיד עליו ולא הגיע עת לעמוד עד שבא אותו האיש ועמד לפניו, אמר ליה בני לא אתה שטבעת בים, א"ל הן, א"ל ומי העלך, א"ל רבי צדקה שעשיתי, א"ל בני מגין אתה יודע, אמר ליה כשירדתי למקום מצולה שמעתי קול רעש גדול שהיו אומרים זה לזה רוץ ונעלה אותו האיש שהוא בעל צדקה, באותה שעה פתח רבי עקיבא ברוך שבחר בתורה ובדברי חכמים, שכך כתיב שלח לחמך על פני המים וגו':
+
+
+###### Yalkut Shimoni on Nach 979:45
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:45](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:45)
+
+
+מעשה בבימין הצדיק שהיה ממונה על קופה של צדקה, ובאת אלמנה אחת ועמדה לפניו א"ל רבי פרנסני, א"ל העבודה שאין בקופה של צדקה כלום, אמרה ליה רבי אם אין אתה מפרנסני נמצאת מאבד אלמנה ושבעה בניה, עמד ופרנסה משלו כדי פרנסתה, לימים חלה בנימין הצדיק והיה מצטער על המטה, אמרו מלאכי השרת לפני הקב"ה רבש"ע אתה אמרת כל המקיים נפש אחת מישראל כאלו קיים עולם מלא, בנימין הצדיק שקיים אלמנה ושבע בניה ימות לשנים מועטות, באותה שעה בקשו מלאכי השרת רחמים קרעו לקו קקגזר דינו והוסיפו לו עשרים ושתים שנה על שנותיו:
+
+
+###### Yalkut Shimoni on Nach 979:46
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:46](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:46)
+
+
+תן חלק לשבעה. רבי אליעזר ורבי יהושע, רבי אליעזר אומר הן חלק לשבעה אלו ז' ימי השבת, וגם לשמונה אלו שמונת ימי המילה, רבי יהושע אומר תן חלק לשבעה אלו שבעת ימי הפסח, וגם לשמונה אלו שמונת ימי החג.
+
+
+###### Yalkut Shimoni on Nach 979:47
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:47](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:47)
+
+
+דבר אחר תן חלק לשבעה אלו שבעת ימי החג. וגם לשמונה הזהר אף בקדושת יום השמיני, רבי יודן בר סימון בשם רבי מאיר אומר אם נתת חלק לשבעת ימי הנדה אתה זוכה לבן ואתה מולו לשמונה, וכן הוא אומר וטמאה שבעת ימים כימי נדת דותה, מה כתיב אחריו וביום השמיני ימול, ר' נחמיה אומר תן חלק לשבעה זה דור שמל משה לשבעה, וגם לשמונה זה דור שמל יהושע לשמונה. רבי סימון פתר קירא במלואים תן חלק לשבעה כי שבעת ימים ימלא את ידכם, וגם לשמונה ויהי ביום השמיני:
+
+
+###### Yalkut Shimoni on Nach 979:48
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:48](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:48)
+
+
+בבקר זרע את זרעך ולערב אל תנח ידך. תניא רבי יהושע אומר נשא אשה בילדותו ישא אשה בזקנותו היו לו בנים בילדותו יהיו לו בנים בזקנותו, שנאמר בבקר זרע את זרעך ולערב אל תנח ידך, רבי עקיבא אומר למד תורה בילדותו ילמוד תורה בזקנותו שנאמר בבקר זרע את זרעך, היו לו תלמידים בילדותו יהיו לו תלמידים בזקנותו. כי אינך יודע אי זה יכשר הזה או זה ואם שניהם כאחד טובים, אמרו י"ב אלף זוגות תלמידים היו לו לר' עקיבא מגבת ועד אנטיפרס וכלום מתו בפרק אחד מפני שלא נהגו כבוד זה בזה, והיה העולם שמם, עד שבא רבי עקיבא אצל רבותינו שבדרום ושנאה להם, ר' מאיר ורבי יהודה ורבי יוסי ורבי שמעון ור' אלעזר בן שמוע הן והן העמידו את השעה, תנא כלם מתו בין פסח לעצרת, א"ר חייא בר אבא ואי תימא רב אידי בר אבין כלם מתו במיתה רעה, אמר רב נחמן בר יצחק מאי היא זו אסכרה. רבי דוסתאי ב"ר ינאי אומר בכרת. אם אחרת וזרעת ברביעה ראשונה אל תשב לך ברביעה שניה שמא יבא ברד לעולם ויתקיימו האחרונות, אם אחרת וזרעת ברביעה שניה אל תשב לך ברביעה שלישית שמא יבא שדפון לעולם וישתדפו הראשונות ויתקיימו האחרונות כי אינך יודע אי זה יכשר:
+
+
+###### Yalkut Shimoni on Nach 979:49
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:49](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:49)
+
+
+מעשה בחסיד אחד שנתן דינר לעני בערב ראש השנה בשני בצורת, (והלך ולן בביתו) והקניטתו אשתו, והלך ולן בבית הקברות ושמע שתי רוחות מספרות זו עם זו אמרה אחת לחברתה חברתי בואי ונשוט בעולם ונדע מה פורענות באה לעולם, אמרה לה איני יכולה מפני שאני קבורה במחצלת של קנים, אלא לכי את ומה שאתה שומעת בואי ואמרי לי, הלכה ושטה ובאת ואמרה לה חברתה מה שמעת מאחורי הפרגוד, אמרה לה שמעתי שאומרים כל הזורע ברביעה ראשונה ברד מלקה אותו, הלך וזרע ברביעה שניה, של כל העולם כלו לקה ושלו לא לקה, לשנה האחרת הלך ולן בבית הקברות ושמע שתי רוחות מספרות וכו' (כדלעיל) עד שמעתי שהזורע ברביעה שניה שדפון מלקה אותו, הלך וזרע ברביעה ראשונה, של כל העולם כלו נשדף ושלו לא נשדף, אמרה לו אשתו מפני מה אשתקד של כל העולם כלו לקה ושלך לא לקה, ועכשיו של כל העולם כלו נשדף ושלך לא נשדף, סח לה כל המאורע, אמרו לא היו ימים מועטים עד שנפלה מריבה בין אשתו של החסיד ובין אמה של זו, אמרה לה בואי ואראך בתך שבורה במחצלת של קנים, לשנה אחרת הלך ולן בבית הקברות ושמע אותן שתי רוחות שמספרות זו עם זו בואי ונשוט בעולם ונדע מה פורענות עתיד לבא לעולם, א"ל דייך דברים שביני לבינך נשמעו בין החיים. נתת פרוטה לעני שחרית ובא עני אחד ועמד לפניך ערבית אם יש בידך ליתן לו תן לו, ואם לאו פטרהו מיד, ואל תאמר איני נותן כבר נתתי שחרית לאחר כי אינך יודע אי זה יכשר אי זה הגון ובן אבות. אם למדת תורה בעשרך אל תשב [בטל] בשעת עניות, לפי שטוב לאדם שיעשה מעט בדוחק ממאה פעמים ברוחה:
+
+
+###### Yalkut Shimoni on Nach 979:50
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:50](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:50)
+
+
+שמח בחור בילדותך. אמר רב הונא עד כאן דברי יצר הרע, מכאן ואילך דברי יצר הטוב, ריש לקיש אמר עד כאן לדברי תורה מכאן ואילך למעשים טובים. א"ר שמואל בר יצחק בקשו חכמים לגנוז ספר קהלת שמצאו בו דברים שמטים לצד מינות, אמרו וכי כך שלמה צריך לומר שמח בחור בילדותך וגו', משה אמר ולא תתורו אחרי לבבכם ואחרי עיניכם, ושלמה אמר והלך בדרכי לבך הותרה הרצועה לית דין ולית דיין, כיון שאמר ודע כי על כל אלה יביאך האלקים במשפט אמרו יפה אמר שלמה:
+
+
+###### Yalkut Shimoni on Nach 979:51
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:51](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:51)
+
+
+ודע כי על כל האלה. רבי חייא רבה ור' שמעון בן חלפתא, רבי חייא אמר ללסטים שברח מפני הקוסטינר אמר ליה המעט בריצה שלא תתיגע בחזרה, רבי שמעון בן חלפתא אומר לאחד ששט על המים אמרו ליה המעט בהליכה שלא תתיגע בחזרה, א"ר יאשיה לאחד שגנב את המכס וכיון דאיתצד אמר ליה אייתא מוכסא. אמר להון הן, אמרו לו מה את סבר דאנן בעיין דהדא זימנא, אנן בעיין דכל זימניא דהוה יליף גנוב מוכסא. ודע כי על כל אלה, אמר רבי לוי לעוף שהוא נתון בכלוב ובא חברו ועמד על גביו אמר לו אשריך מה מזונותיך מצויים לך, אמר במזונותי אתה מסתכל ובמצודה אי אתה מסתכל. ודע כי על כל אלה, משל לבן בליעל שנכנס לחנות אמר אייתי צמידא וחמר טוב וקופר שמן, היה יושב ואוכל ולא היה לו מה לשלם, בקש לצאת התחילו שוברין את שניו:
+
+
+###### Yalkut Shimoni on Nach 979:52
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:52](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:52)
+
+
+והסר כעסך מלבך והעבר רעה מבשרך. אמר רבי שמואל בר נחמני א"ר יותנן כל הכועס כל מיני גהינום שולטים בו, ואין רעה אלא גיהנם שנאמר וגם רשע ליום רעה, ולא עוד אלא שתחתוניות שולטות בו שנאמר ונתן ה' לך שם לב רגז וכליון עינים ודאבון נפש, אי זהו דבר שמכלה את העינים ומדאיב את הנפש הוי אומר זה תחתוניות:
+
+
+###### Yalkut Shimoni on Nach 979:53
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:53](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:53)
+
+
+אמר רב צורבא דרבנן דרתח אורייתא מרתחא ליה שנאמר הלא כה דברי כאש, אמר רב אשי כל תלמיד חכם שאינו קשה כברזל אינו תלמיד חכם שנאמר וכפטיש יפוצץ סלע, אמר רבינא מיבעי לאינש נפשיה בניחותא דכתיב והסר כעסך מלבך וגו':
+
+
+###### Yalkut Shimoni on Nach 979:54
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:54](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:54)
+
+
+כי הילדות והשחרות הבל, אמר רבי יצחק דברים שאדם עושה בילדותו משחרין פניו לעת זקנותו:
+
+
+###### Yalkut Shimoni on Nach 979:55
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:55](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:55)
+
+
+וזכור את בוראיך. תנן עקביא בן מהללאל אומר הסתכל בשלשה דברים ואין אתה בא לידי עבירה, דע מאין באת, ומה למעלה ממך, ולאן אתה הולך, א"ר אבא בר כהנא בשם רבי פסי ורבי יהושע דסיכנין בשם רבי לוי שלשתם דרש רבי עקיבא מתוך תיבה אחת בוראיך, בארך, בורך, בוראך. בארך זה ליחה סרוחה. בורך זה רמה ותולעה. בוראך זה מלך מלכי המלכים הקב"ה. בימי בחורותיך. תני רבי שמעון בן אלעזר [עושה צדקה] עד שאתה מוצא ומצוי לך. עד אשר לא יבאו ימי הרעה אלו ימי הזקנה. והגיעו שנים אשר תאמר אין לי בהם חפץ אלו ימי המשיח שאין בהם לא זכות ולא חובה. עד אשר לא תחשך השמש זה הפדחת. והאור זה החטם. והירח זה הנשמה. והכוכבים אלו הלסתות. ושבו העבים אחר הגשם זה מאור עיניו של אדם, אמר שמואל האי דמעתא עד ארבעין שנין הדרא. ביום שיזועו שומרי הבית אלו הכסלים והצלעות. והתעותו אנשי החיל אלו השוקים. ובטלו הטוחנות כי מעטו אלו השנים וההמסס. וחשכו הרואות בארובות אלו העינים, אמר ליה קיסר לרבי יהושע בן חנניה אמאי לא אתית לבי אבידן, אמר ליה טור תלג סחרנוהי גלידין כלב חי לא נבחין טחנוהי לא טחנין, בי רב אמרי עד דלא אבידנא בחישנא. אמר ליה רבי לרבי שמעון בן חלפתא מפני מה לא הקבלנו פנים כדרך שהקבילו אבותי לאבותיך, אמר ליה סלעים נעשו גבוהים, רחוקים נעשו קרובים, קרובים נעשו רחוקים, שתים נעשים שלש, משים שלום בבית בטל. תניא ר' יוסי בן קיסמא אומר טבא תרתי מתלת, ווי לחדא דאזלא ולא אתיא, מאי חיא אמר רב חסדא ינקותא, כי אתא רב דימי אמר ינקותא כלילא דורדא, סיבותא כלילא דחילפי. עד אמר לא ירחק חבל הכסף זה חוט השדרה. ותרץ גולת הזהב זו האמה. ותשבר כד על המבוע זה כרס. ונרוץ הגלגל אל הכור זה פרש שנאמר וזריתי פרש על פניכם. וסגרו דלתים בשוק אלו נקביו של אדם. בשפל קול הטחנה, קורקבן שאינו טוחן, ויקום לקול הצפור שאפילו צפור דרור מגערתו משנתו, כד שמע צפרין מצייצין אמר בלביה ליסטיא אינון. וישחו כל בנות השיר. שרים ושרות דומות עליה כשיחה. גם מגבוה ייראו שאפילו גבשושיות דומות כהרי הררים. והתחתים בדרך אית תמן מחתין ואית תמן מסקין, בשעה שמתהלך בדרך נעשו לו תווהין תווהין. וינאץ השקד זה הקבליבוסת. ויסתבל החגב אלו העגבות. ותפר האביונה זו חמדה.
+
+
+###### Yalkut Shimoni on Nach 979:56
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:56](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:56)
+
+
+דבר אחר ויסתבל החגב זו לוז של שדרה. אדרינוס שחיק עצמות שאל לרבי יהושע בן חנניה אמר ליה מהיכן הקב"ה מכין את האדם לעתיד לבא, אמר ליה מלוז של שדרה, אמר ליה מן הן אנת מודיע לי, אייתיה קימוי נתנו במים ולא נמחה, בריחים ולא נמחה, באש ולא נשרף, נתנו על הסדן והכה עליו נחלק הסדן ונבקע הפטיש והלוז לא חסר:
+
+
+###### Yalkut Shimoni on Nach 979:57
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:57](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:57)
+
+
+כי הולך האדם אל בית עולמו. מלמד שכל צדיק וצדיק עושין לו מדור לפי כבודו, משל למלך בשר ודם שנכנס הוא ועבדיו למדינה כשהם נכנסים נכנסים בשער אחד, כשהם לנים נותנים לכל אחד מדור לפי כבודו:
+
+
+###### Yalkut Shimoni on Nach 979:58
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:58](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:58)
+
+
+והרוח תשוב אל האלהים אשר נתנה. תנה לו כמו שנתנה לך, משל למה הדבר דומה למלך בשר ודם שחלק בגדי מלכות לעבדיו פקחין שבהם קפלוס ופניחום בקופסא, טפשין שבהם הלכו ועשו בהם מלאכה, לימים בקש המלך את בגדיו פקחים החזירום לו מגוהצים, טפשים החזירום לו מלוכלכים, שמח המלך לקראת פקחין וכעס לקראת טפשין, על פקחין אמר כלי ינתנו לאוצרותיהם וילכו לבתיהם לשלום, ועל טפשין אמר כלי ינתנו לכובס והם יחבשו בבית האסורין, אף הקב"ה על גופן של צדיקים הוא אומר יבא שלום ינוחו על משכבותם, ועל נשמתם הוא אומר והיתה נפש אדוני צרורה בצרור החיים (בשמואל ברמז קל"ד). וסבבו בשוק הסופדים, בני גלילא אמרו עשה דברים לפני מטתך, בני יהודה אומרים עשה דברים אחר מטתך, ולא פליגי מר כי אתריה ומר כי אתריה:
+
+
+###### Yalkut Shimoni on Nach 979:59
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:59](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:59)
+
+
+וישוב העפר על הארץ כשהיה, רבי חלקיה ורבי פנחס בשם ר' סימון אימתי תשוב הרוח אל האלהים כששב העפר כשהיה. ואת נפש אויבך יקלענה בתוך כף הקלע, רבי שמואל בר נחמני מתני לה בשם רבי אבדימי דמן חיפה לכהן חבר שמסר לכהן עם הארץ כבר תרומה, ואמר לו ראה שאני טהור וביתי טהור וככר שנתתי לך טהורה אם אתה נותנה לי כדרך שנתתיה לך מוטב ואם לאו הריני זורקה לפניך:
+
+
+###### Yalkut Shimoni on Nach 979:60
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:60](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:60)
+
+
+וישוב העפר אל הארץ, א"ר אבהו כל הנאמר בפני המת יודע עד שיסתום הגולל, פליגי בה רבי חייא ורבי שמעון פן פזי חד אמר עד שיסתום הגולל, וחד אמר עד שיתעכל הבשל, מאן דאמר עד שיתעכל דכתיב אך בשרו עליו יכאב וגו'. ומאן דאמר עד שיסתום הגולל דכתיב וישוב העפר על הארץ. הנהו קפולאי דהוו קפלי בארעא דרב נחמן בר יצחק, נחר בהון רב אחא בר יאשיה, אמרו ליה לרב נחמן נחר בן גברא, אתא אמר ליה מנו מר, אמר ליה אנא אחי בר יאשיה, אמר ליה ולאו אמר רב מרי עתידי צדיקי דהוו עפרא, אמר ליה ומנו מרי (אמר ליה) לא ידענא ליה, אמר ליה והא קרא כתיב וישוב העפר על הארץ, אמר ליה דאקרייך קהלת לא אקרייך משלי דכתיב ורקב עצמות קנאה, מי שיש לו קנאה בלבו עצמותיו מרקיבין ושאין לו קנאה בלבו אין עצמותיו מרקיבין, חזייה דאית ביה מששא, אמר ליה ליקום מר לגו ביתא, אמר ליה גלית אדעתך דאפילו נביאי לא איקרי לך דכתיב וידעתם כי אני ה' בפתחי את קברותיכם, אמר ליה והא כתיב כי עפר אתה ואל עפר תשוב, אמר ליה ההוא שעה אחת קודם תחית המתים:
+
+
+###### Yalkut Shimoni on Nach 979:61
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:61](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:61)
+
+
+דבר אחר וזכור את בוראיך בימי בחורותיך. רבי יהושע דסיכנין בשם רבי לוי זכרו את בוראכם עד שבחורותיכם קיימת, עד שברית כהונה קיימת שכתוב ובחור אותו מכל שבטי ישראל לכהן לי, עד שברית לויה קיימת שכתוב בו כי בו בחר ה' אלהיך מכל שבטיך, עד שברית מלכות קיימת שכתוב בו ויבחר בדוד עבדו, עד שברית ירושלים קיימת שכתוב בו העיר אשר בחרתי בה, עד שברית בית המקדש קיימת הכתיב ועתה בחרתי והקדשתי את הבית הזה, עד שאתה קיים דכתיב ובך בחר ה' אלהיך, עד אשר לא יבאו ימי הרעה ימי הגולה, והגיעו שנים אשר תאמר אין לי בהם חפץ לא טובה ולא רעה, עד אשר לא תחשך השמש זו מלכות בית דוד שנאמר בו וכסאו כשמש נגדי. והאור זו התורה שכתוב בה כי נר מצוה ותורה אור. והירח אלו סנהדרין, דתניא סנהדרין היתה כחצי גורן עגולה. והכוכבים אלו הרבנים דכתיב ומצדיקי הרבים ככוכבים. ושבו העבים אחר הגשם, אתה מוצא כל נבואות הקשות והרעות שהתנבא עליהם ירמיה לא באו עליהם אלא לאחר חרבן הבית. ביום שיזועו שומרי הבית אלו משמרות כהונה ולויה. והתעותו אני החיל אלו הכהנים. אמר ר' אבא בר כהנא כ"ב אלף לויים הניף אהרן ביום אחד שנאמר והניף אהרן את הלוים, א"ר חנינא המוראה הזה דבר קל הוא והיה זורקה על הכבש שלשים ושתים אמות באחורי ידיו. ובטלו הטוחנות אלו משניות גדולות כגון משנתו של רבי חייא ומשנתו של בר קפרא. כי מעטו זה התלמוד שהוא בלול בהם. וחשכו הרואות בארובות, אתה מוצא בשעה שגלו ישראל בין עובדי אלילים לא היה אחד מהם יכול לסבור תלמודו, וסגרו דלתים אלו דלתי נחושתן בן אלנתן שהיו פתוחים לרוחה. בשפל קול הטחנה על ידי שלא נתעסקו בדברי תורה, א"ר שמואל בר נחמני נמשלו ישראל כטוחנות הריחים, מה הרחים הזו אינה בטלה לא ביום ולא בלילה, כן ישראל לא יבטלו מן התורה לא ביום ולא בלילה שנאמר והגית בו יומם ולילה. ויקום לקול הצפור זה נבוכדנאצר, א"ר לוי י"ח שנה היתה בת קול יוצאת ואומרת בפלטין של נבוכדנאצר עבדא בישא זיל ואחריב ביתא דמרך דבני מרך לא שמעין ליה. וישחו כל בנות השיר שעלה ובטל את השיר מן בית המקדש. גם מגבוה ייראו, מגבהו של עולם מתירא אמר לא בעי אלא מצמצמא יתיה כד עבד לסביה. והתחתים בדרך, ר' אבא בר כהנא ורבי לוי"ד אמר חתיתא של דרך נפלה עליו, ורבי לוי אמר [התחיל מתווה תוואים שנאמר כי עמד מלך בבל על אם הדרך וגו']. וינאץ השקד זה נבואתו של ירמיה מקל שקד אני רואה, א"ר אלעזר מה סימנו של שקד משעה שהוא מציץ עד שגומר פירותיו אחד ועשרים יום, כך משבעה עשר בתמוז עד תשעה באב אחד ועשרים יום. ויסתבל החגב זה צלמו של נבוכדנצר, א"ר יוחנן אשכחית כל דרומיה שתין כו' (כתוב ברמז שמ"ו). ותפר האביונה חזרו. וסבבו בשוק הסופדים זה גלותו של יכניה שהיו מכוסים שחורים מבפנים ומלובשים לבנים מבחוץ. עד אשר לא ירתק חבל הכסף זה שלשלת של יוחסין. ותרוץ גולת הזהב אלו דברי תורה הנחמדים מזהב ומפז. ותשבר כד על המבוע, תרי אמוראי, חד אמר כדו של ברוך על מבועו של ירמיהו, וחד אמר כדו של ירמיהו על מבועו של ברוך מפיו יקרא אלי, ונרוץ הגלגל אל הבור זה בבל שהוא זוטו של עולם. וישוב העפר על הארץ כשהיה, מבבל היו ולבבל חזרו. והרוח תשוב אל האלהים אשר נתנה זה רוח הקדש כיון שנסתלקה רוח הקדש גלו:
+
+
+###### Yalkut Shimoni on Nach 979:62
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:62](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:62)
+
+
+ויותר שהיה קהלת חכם עוד למד דעת את העם. דרש רבא למד דעת את העם דאגמרה בסימני טעמין ואסברה במאי דדמי ליה. ואזן וחקר, אמר עולא אמר רבי אלעזר בתחלה היתה תורה דומה לכפיפה שאין לה אזנים, עד שבא שלמה ועשה לה אזנים, אמר רב יהודה אמר שמואל בשעה שתקן שלמה עירובין ונטילת ידים יצאה בת קול ואמרה לו בני אם חכם לבך ישמח לבי גם אני:
+
+
+###### Yalkut Shimoni on Nach 979:63
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:63](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:63)
+
+
+בקש קהלת למצוא דברי חפץ, בקש קהלת לעמוד על עסקי פרה אמר לו כתוב יושר דברי אמת, כבר כתבתי לך על ספרו של יושר הלא היא כתובה על ספר הישר, עשה בישרות עשה באמונה גזרה גזרתי חקה חקקתי אין לך להרהר אחריה זאת חקת התורה.
+
+
+###### Yalkut Shimoni on Nach 979:64
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:64](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:64)
+
+
+דבר אחר בקש קהלת לעמוד על מתן שכרן של מצות, הדא הוא דכתיב כי חסד חפצתי, אמר לו הקב"ה וכתוב יושר דברי אמת האל הנאמן שומר הברית והחסד. ד"א בקש שלמה לעמוד הקץ כמד"א אם תעירו ואם תעוררו את האהבה עד שתחפץ, וכתוב יושר כי יום נקם בלבי (ברמז תרמ"ב):
+
+
+###### Yalkut Shimoni on Nach 979:65
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:65](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:65)
+
+
+דבר אחר בקש קהלת להיות כמשה רבינו שכתוב בו ותחסרהו מעט מאלהים, רב ושמואל, חד אמר חמשים שערי בינה נבראו בעולם וכולם נתנו למשה בהר סיני חסר אחד שנאמר ותחסרהו מעט מאלהים, יצאה בת קול ואמרה לו וכתוב יושר דברי אמת ולא קם נביא עוד בישראל כמשה, וחד אמר בנביאים לא קם אבל במלכים קם, אלא מה אני מקיים בקש קהלת למצוא דברי חפץ, בקש קהלת לדון דינים שבלב בלא עדים ובלא התראה, יצאת בת קול ואמרה לו וכתוב יושר על פי שנים עדים או שלשה עדים:
+
+
+###### Yalkut Shimoni on Nach 979:66
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:66](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:66)
+
+
+דברי חכמים כדרבונות, המשנה קרא אותו מרדע ומקרא קרא אותו דרבן ומלמד דכתיב במלמד הבקר, ולהציב הדרבן, אמר רבי נתן מרדע שמורה דעה לפרה, דרבנן שמורה בינה לפרה, מלמד שמלמד הפרה לחרוש, כך הם דברי תורה מלמדים דעה לבני אדם. ד"א כדרבונות, א"ר ברכיה כדור בנות, ככדור מינקתא שהם (מלקטים) [מקלעין] בה מיד ליד, כך משה קבל תורה מסיני ומסרה ליהושע וכו':
+
+
+###### Yalkut Shimoni on Nach 979:67
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:67](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:67)
+
+
+וכמשמרות קבועים לא נאמר אלא נטועים מפני שהמסמר יש לו [שושנה] שהוא נוח לשלוף לכך נאמר כמשמרות נטועים. (שדימו) [שרשיו] של אילן הנטועים קשים לעקור אבל אין לו כח ככחו של ברזל, והמסמר של ברזל יש לו כח. נתן לדברי תורה כחן של ברזל וכמטעי שרשיו של אילן.
+
+
+###### Yalkut Shimoni on Nach 979:68
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:68](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:68)
+
+
+דבר אחר כשם ששרשי אילן נשרשים בכל מקום אף דברי תורה נכנסים ונשרשים בכל הגוף, אימתי הן נטועים כמסמרות בזמן שבעלי תורה נכנסין לתלמוד והם נאספין לשמוע.
+
+
+###### Yalkut Shimoni on Nach 979:69
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:69](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:69)
+
+
+דבר אחר בזמן שבעליהם נאספים מהם. כל זמן שרבו קיים הוא מפליג, כל זמן שאני נצרך הרי רבי לפני ואני שואלו, מת רבו הרי יגע ביום ובלילה לקים תלמודו יודע הוא שאין לו למי ישאל:
+
+
+###### Yalkut Shimoni on Nach 979:70
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:70](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:70)
+
+
+ויותר מהמה בני הזהר, יותר מדברי תורה הוי זהיר בדברי סופרים למה שאלו באת לכתוב דבריהם לא היה קץ לסופרים. עשות ספרים הרבה אין קץ, מהו ויותר מהמה בני הזהר שלא תקרא בספרים חיצונים יותר מהמה, משמרות נטועים כשם שמשמרות כהונה כ"ד כך כ"ד ספרים.
+
+
+###### Yalkut Shimoni on Nach 979:71
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:71](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:71)
+
+
+דבר אחר דברי חכמים כדרבונות, למה נמשלו דברי תורה לדרבן, לומר לך מה הדרבן הזה מכוין את הפרה לתלמיה [להוציא] חיים לעולם אף דברי תורה מכוונת את לב לומדיה מדרכי מיתה לדרכי חיים, אי מה דרבן זה מיטלטל אף דברי תורה מיטלטלין, תלמוד לומר וכמשמרות נטועים, אי מה מסמר זה חסר ולא יתר אף דברי תורה מחסרין ולא מיתרין, תלמוד לומר נטועים מה נטיעה פרה ורבה אף דברי תורה פרים ורבים. בעלי אסופות אלו תלמידי חכמים שיושבים אסופות אסופות ועוסקים בתורה הללו מטמאים והללו מטהרים הללו אוסרים והללו מתירים, הללו פוסלים והללו מכשירים, שמא יאמר אדם הואיל והללו מטמאים והללו מטהרין היאך אני לומד תורה, תלמוד לומר כלם נתנו מרועה אחד (לא) כלם אל אחד נתנם וכלם פרנס אחד אמרן מפי אדון כל המעשים ברוך הוא, שנאמר וידבר אלהים את כל הדברים האלה, אף אתה עשה אזנך כאפרכסת. וכמשמרות כתיב אם קבעת אותו כמשמר הם משמרין אותך. השומע מפי חכם כשומע מפי סנהדרין שנאמר בעלי אסופות וכתיב אספה לי שבעים איש, והשומע מפי סנהדרין כשומע מפי משה שנאמר נתנו מרועה אחד.
+
+
+###### Yalkut Shimoni on Nach 979:72
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:72](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:72)
+
+
+דבר אחר מרועה אחד מפי הקב"ה שנאמר רועה ישראל האזינה:
+
+
+###### Yalkut Shimoni on Nach 979:73
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:73](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:73)
+
+
+ויותר מהמה בני הזהר, הזהר מדברי סופרים יותר מדברי תורה, שדברי תורה יש בהם עשה ולא תעשה ודברי סופרים כל העובר עליהם חייב מיתה, ושמא תאמר הואיל ויש בהם ממש מפני מה לא נכתבו, עשות ספרים אין קץ ולהג הרבה יגיעת בשר, מתקיף לה רבא מי כתיב לעג להג כתיב, אלא כל ההוגה בהם טועם טעם בשר:
+
+
+###### Yalkut Shimoni on Nach 979:74
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:74](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:74)
+
+
+סוף דבר הכל נשמע, אמר רבי חלבו כל אדם שיש לו יראת שמים סוף דבריו נשמעים שנאמר סוף דבר הכל נשמע וגו'. מאי כל האדם, א"ר אליעזר אמר הקב"ה כל העולם כלו לא נברא אלא בשביל זה, א"ר אבא בר כהנא שקול זה כנגד כל העולם כלו, שמעון בן זומא אומר כל העולם כלו לא נברא אלא לצוות לזה:
+
+
+###### Yalkut Shimoni on Nach 979:75
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:75](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:75)
+
+
+[סוף דבר הכל נשמע סוף דבורו של אדם הכל משמיעין את מעשיו, כשר היה פלוני זה, ירא שמים היה פלוני זה. אתון ושאלון לשלמה סופיה דכולא מה, אמר להון סוף דבר. אמר ר' לוי למה קורין אותו דבר דדביר טבין עם בישין, ולמה קורין אותו גוביי דגבי דינא דאינשא ודברייתא, שבשעה שאדם נפטר מן העולם הקב"ה אומר למלאכי השרת ראו מה הבריות אומרות עליו כשר היה ירא שמים היה פלוני זה, מיד מטתו פורחת באויר]:
+
+
+###### Yalkut Shimoni on Nach 979:76
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:76](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:76)
+
+
+כי את כל מעשה האלהים יביא במשפט. רבי יוחנן כי הוה מטי להאי קרא בכי עבד שרבו שוקל לו שגגות כזדונות תקנה שלו. מאי על כל נעלם, אמר רב זה ההורג כינה בפני חברו ונמאס, ושמואל אמר זה הרק בפני חברו ונמאס, מאי אם טוב ואם רע, אמרי דבי ר' ינאי זה הנותן צדקה לעני בפרהסיא, וכי הא דרבי ינאי חזא לההוא גברא דהוה קא יהיב זוזא לעניא בפרהסיא אמר מוטב דלא יהבת ליה מדיהבת ליה וכספתיה. דבי רבי שילא אמרי זה הנותן צדקה לאשה בסתר וקא מייתי לה לידי חשדא, ורב אמר זה המשגר בשר לאשתו שאינו מחותך בערב שבתות, ושמואל אמר זה הממציא מעות לעני בשעת דחקו:
+
+
+###### Yalkut Shimoni on Nach 979:77
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:77](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:77)
+
+
+כד דמך ר' לוי בר סיסי, עאל אבא בר אבוה דשמואל ואפטר עלוי סוף דבר הכל נשמע וגו', למה היה ר' לוי בר סיסי דומה, למלך שהיה לו כרם והיו בו מאה גפנים והיו עושות הכרם כלו, כך היה ר' לוי חביב להקב"ה ככל האדם, הדא הוא דכתיב כי זה כל האדם:
+
+
+###### Yalkut Shimoni on Nach 979:78
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:78](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/979:78)
+
+
+תם ונשלם:
+
+
+
+## Remez 980
+
+###### Yalkut Shimoni on Nach 980:1
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/980:1](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/980:1)
+
+
+שיר השירים. שיר המשובח והמעולה שבשירים, ראב"ע עבד לה מתלא לאחד שהוליך סאה של חטים לנחתום ואמר הוצא ממנו קמח ואחר כך הוצא לי ממנה סולת ואחר כך הוצא לי גלוסקא, כך מכל חכמתו של שלמה לא סילת אלא שיר השירים לישראל, כל השירים קדש ושיר השירים קדש קדשים, רבי עקיבא אומר אין העולם כדאי כיום שניתן בו שיר השירים. שיר השירים, נאמר שיר ושבח למי שעשאנו שירים בעולם, כמא דאתמר והלילו שירות היכל שבחוי דהיכלא. נאמר שיר ושבח למי שעתיד להשרות עלינו רוח הקדש, והיכן נאמר רבי חנינא בר פפא אמר בים נאמר שיר השירים קדמו שרים אחר נוגנים רבי יודן ברבי סימון אמר בסיני נאמר שיר השירים שנאמר יצפון לישרים תושיה. תני בשם רבי נתן הקב"ה אמרו שנאמר שיר השירים אשר לשלמה למי שהשלום שלו, ר"ג אומר מלאכי השרת אמרוהו שיר שאמרו אותו שרים של מעלה, רבי אייבו אמר שיר חד שירים תרין הא תלתא שירים, רבי יודא ברבי סימון אמר שיר השירים כלה חדא ואלין אינון תרתין אוחרנייתא שיר המעלות לשלמה, מזמור שיר חנוכת הבית לדוד, שלמה אמרו ותלאו בדוד, כשתמצא לומר כל מעשיו היו משולשים, שלש מעלות עלה, מעלה ראשונה כי הוא רודה בכל עבר הנהר, מעלה שניה ושלמה היה מושל בכל הממלכות, השלישית וישב שלמה על כסא ה'. שלש ירידות ירד, בתחלה משלי שלמה בן דוד מלך ישראל, חזר להיות מלך בירושלים אני קהלת הייתי מלך על ישראל בירושלים, חזר להיות מלך על ביתו הנה מטתו שלשלמה. שלש עולמות ראה, רבי יודן ורבי חוניא, רבי יודן אמר מלך והדיוט ומלך, עשיר ועני ועשיר חכם וטפש וחכם, ומה טעם, את ראיתי בימי הבלי, רבי חוניא אמר מלך והדיוט, עשיר ועני, חכם וטפש, מה טעם, אני קהלת ייתי מלך כד הוינא הוינא וכדו לית אנא. שלש עבירות עבר, ולא ירבה לו נשים, ולא ירבה לו סוסים, וכסף וזהב לא ירבה לו. שלש שטנים נזדווגו לשלמה, ויקם ה' לו שטן (לשלמה) את רזון ויהי שטן לישראל כל ימי שלמה, שלשה ממשלות משל, משלי שלמה בן דוד, משלי שלמה בן חכם, גם אלה משלי שלמה. שלש הבלים, הבל חד, הבלים תרין. שלש שמות נקראו לו, ידידיה, קהלת, שלמה, ריב"ל אמר שבעה, אגור, יקא, למואל, לאיתיאל, ומודה רבי שמואל בר נחמני באלין ארבעתיא, אלא שנתכנה בהם והוצרכו להדרש, אגור שאגר דברי תורה, יקא שחקיא דברי תורה כספל הזה שהוא מתמלא בן שעתו ומתפנה בן שעתו למואל שנאם לאל יכול אני להרבות ולא לחטוא, איתיאל [אתי אל] ואוכל. שלשה ספרים כתב, משלי, שיר השירים, וקהלת, שלשה שירים כנגד שלשה עולמות, העולם הזה שבע ביום הללתיך. ולימות המשיח למנצח על השמינית. ולעולם הבא בנבל עשור. שיר השירים שהוא חביב מכל השירים, לפי שיש בו שבח להקב"ה ראשו כתם פז, שבח חתורה ודגלו עלי אהבה, שבח ישראל כשושנה בין החוחים, שבח קבוץ גליות תשורי מראש אמנה, ולמה כל השירי מרווחין והיא דחוקה על ידי שרמז בו שעבוד דכתיב מצאוני השומרים:
+
+
+###### Yalkut Shimoni on Nach 980:2
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/980:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/980:2)
+
+
+אשר לשלמה, למי שהשלום שלו ונוהג שלום עם בריותיו חמה זורחת על הצדיקים ועל הרשעים ועושה שלום בין מלאכים שנאמר עושה שלום במרומיו, שהמים אין מכבים אשו של ברקים, והברקים אין שורפים המים, חמה ולבנה וכוכבים הן של אש ורצים והולכים ושלום בינים ואינם מזיקין זה לזה, וכן אתה מוצא ואש מתלקחת בתוך הברד שהיו יורדין שניהם כאחד ולא היו מזיקין זה לזה, וכן בהר סיני עביו עברו ברד וגחלי אש בארץ אי אפשר לשור לראות הארי אבל במרום השור והארי במרכבה, רבי אומר מי שהשלים לבנים מה שגזר לאבות כי גר יהיה זרעך:
+
+
+
+## Remez 981
+
+###### Yalkut Shimoni on Nach 981:1
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:1](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:1)
+
+
+ישקני מנשיקות פיהו. דברי תורה שנתנו בנשיקה, רבי חגי בשם ר' ישמעאל כבשים ללבושך, כבשים כתיב כשתלמידיך קטנים היה כובש לפניהם, הגדילו ונעשו תלמידי חכמים הוי מגלה להם סתרי תורה, א"ר יצחק ואותי צוה ה' בעת ההיא, יש דברים שאמר לי לומר ביני לבין עצמי, אמר ר' אילא ישקני מנשיקות יש דברי שמשיקי עליהם את הפה, כתוב אחד אומר בלבי צפנתי אמרתך, וכתוב אחד אומר בשפתי ספרתי. ד"א ישקני מנשיקות א"ר יוחנן מלאך אחד יוצא לפני כל דבור ודבור ומחזר על כל אחד ואחד מישראל ואומר לו מקבל אתה עליך את הדבר הזה, כך וכך מצות יש בו, כך וכך קלים וחמורים יש בו, כך וכך גזרות שוות יש בו, כך וכך עונשים יש בו, כך וכך שכר יש בו, ואומר לו הן, וחוזר ואומר לו מקבל אתה עליך אלהותו של הקב"ה, ואומר לו כן והן, מיד הוא נושקו על פיו, משל למלך שהיה מבקש לישא לו אשה בת טובים וגניסין שלח אצלה שליח ואמרה לו איני כדאי לשפחתו אלא רצוני לשמוע הדבר מפיו, כך תבעו רצוננו לראות את מלכנו, הדא הוא דכתיב וישב משה את דברי העם אל ה', ומשעה ששמעו אנכי מפי הגבורה היו למדין ולא שכחין, כשאמרו למשה דבר אתה עמנו חזרו להיות למדין ושכחין, חזרו ואמרו משה בשר ודם עובר כך תלמודו עובר, חזרו אצל משה ואמרו לו משה רבינו הלואי יגלה פעם שניה, הלואי ישקני מנשיקות פיהו כמות שהיה, הלואי יתקע תורתו בלבנו כמות שהיה, אמר להם אין זו עכשו, לעתיד בא הוא שנאמר נתתי את תורתי (בלב) [בקרבם] ועל לבם אכתבנה. אמר ר' נחמיה בשעה ששמעו ישראל בסיני לא יהיה לך נעקר יצר הרע מלבם, וכיון שאמרו דבר אתה עמנו חזר יצר הרע למקומו וכו', עד לעתיד לבא הוא, דכתיב והסירותי את לב האבן, ר' אליעזר אומר משל למלך שהיה לו מרתף של יין, נכנס אורח הראשון מזג לוכוס, השני מזג לו כוס, וכן לשלישי ולרביעי, בא בנו ונתן לו כל המרתף, כך אדם הראשון נתן לו שש מצות, נח נתוסף לו אבר מן החי, אברהם על המילה, יצחק חנכו לשמונה, יעקב גיד הנשה, יהודה יבמה, כיון שעמדו ישראל על הר סיני ואמרו כל אשר דבר ה' נעשה ונשמע נעשו לו לאומה נתנה להם כל התורה כלה רמ"ח מצות עשה ושס"ה מצות לא תעשה, א"ר יוסי בר חנינא משל למלך שהיה מחלק אפסניות ללגיונותיו על ידי דוכסין על ידי איפרכין על ידי איסטרטליטין, כיון שבא בנו נתן לו מיד ליד, אמר ר' יצחק משל למלך שהיה או כל אפיצטלין וכיון שבא בנו שמטה מפיו ונתנה לו, כך ה' יתן חכמה לכל, אבל מפיו דעת ותבונה לישראל, רבי יודה ורבי נחמיה ורבנן, רבי יודה אומר שני חברים שהם יושבים ועוסקים בהלכה אומר הקב"ה משיקות הם עלי, ורבי נחמיה אמר אפילו הבל היוצא מפיהם, כמא דאת אמר ואיוב הבל יפצה פיהו, אמר הקב"ה משיקות הם עלי. ורבנן אמרין סוף נפשותיהן עתידין להנטל בנשיקה, וכן אתה מוצא במשה ואהרן, אם עמלת בתורה סופך להשיק לאחרים, סוף שדבריך מתנשקין, סוף שפתותיך מתנשקות, סוף שהכל משיקין לך. ישקני מנשיקות, יזיינני יטהרני ידביקני ישקני, יזיינני כמא דאת אמר נושקי רומי קשת, א"ר שמואל בר נחמני מה הזיין מתקיים לבעליו כך דברי תורה מתקיימין על כל מי שהוא עמל בהן כל צרכן, רב הונא בשם ר' אחא שמע ליה מן הדין רוממות אל בגרונם וחרב פיפיות בידם, פיפיות שהיא אוכלת משני צדדים נותנת חיים בעולם הזה וחיים לעולם הבא. ישקני יטהרני כמשיק שני גבים זה לזה והם טהורים זה מזה, כמא דאת אמר כמשק גבים שוקק בו. ישקני ידביקני, כמא דאת אמר וקול כנפי החיות משיקות אשה אל אחותה. יוציא לי נשיקות מתוך פיהו שתי נשיקות אחת בעולם הזה ויפח באפיו נשמת חיים, ולעתיד לבא ונתתי רוחי בכם וחייתם. פיהו ולא נשיקה ביד:
+
+
+###### Yalkut Shimoni on Nach 981:2
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:2](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:2)
+
+
+כי טובים דודיך מיין. דברי תורה קרובים הם זה לזה, כמא דאת אמר או דודו או בן דודו יגאלנו, אמר רבי שמעון בר אבא חביבים דברי סופרים כדברי תורה שנאמר וחכך כיין הטוב, חבריא בשם ר' יוחנן חמורים דברי סופרים מדברי תורה שנאמר כי טובים דודיך מיין, האומר אין תפילין לעבור על דברי תורה פטור, חמש טוטפות להוסיף על דברי סופרים חייב, רבי אבא בר כהנא בשם ר' יהודה בן פזי שמע לה מן הדא, א"ר טרפון פעם אחת הייתי מלך והטיתי לקרות כדברי בית שמאי וסכנתי בעצמי מפני הלסטין, אלו לא קרא עבר על מצות עשה, ועכשו שקרא כדברי בית שמאי חייב מיתה בעצמו. בדברי תורה כתיב ונתן אליך אות או מופת, בדברי סופרים כתיב על פי התורה אשר יורוך. כי טובים דודיך מיין נמשלו דברי תורה ליין ומים (כתוב בישעיה רמז תפ"ג):
+
+
+###### Yalkut Shimoni on Nach 981:3
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:3](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:3)
+
+
+שאל רבי יהושע את רבי ישמעאל אחי היאך אתה קורא כי טובים דודיך מיין או דודיך מיין, אמר ליה כי טובים דודיך מיין, אמר ליה אינו כן חברו מוכיח עליו לריח שמניך טובים וגו', ונעייניה להאי קרא דשייליה פשטיה דקרא במאי כתיב כי אתא רב דימי אמר אמרה כנסת ישראל לפני הקב"ה ערבים דברי דודים יותר מיינה של תורה. דרש רב נחמן בר רב חסדא למה תלמיד חכם דומה לצלוחית של פלייטון מכוסה אין ריחו נודף מגולה ריחו נודף, ולא עוד אלא אפילו (בני אדם המסוכין) [דברים המכוסין] ממנו מתגלין לו, אל תקרי עלמות אלא עלומות, ולא עוד אלא שאפילו מלאך המות אוהבו, אל תקרי עלמות אלא על מות, ולא עוד אלא שנוחל שני עולמות, אל תקרי עלמות אלא עולמות. ד"א ישקני מנשיקות פיהו אלו עשרת הדברות ששמעו מפי הגבורה, למה אמר מנשיקות, שתי נשיקות אחת עשרת הדברות ואחת קבלת התורה. כי טובים דודיך מיין, מה היין תנחומין אף דברי תורה תנחומין דכתיב ביה תנחומיך ישעשעו נפשי. מה היין כל מה שמתישן משתבח, אף דברי תורה כל מה שמתישנין בגוף משתבחין. ד"א כי טובים דודיך מיין זה הלמד תורה בילדותו כדכתיב את מי יורה דעה וגו' גמולי מחלב עתיקי משדים. ד"א מה יין אין מתקיים אלא בפחות שבכלים אף דברי תורה אין מתקיימין אלא במי שדעתו שפלה. ד"א כי טובים דודיך אלו האבות. מיין אלו הנשיאים. ד"א דודיך אלו הקרבנות, מיין אלו הנסכים. ד"א טובים אלו ישראל, מיי"ן אלו שבעים אומות:
+
+
+###### Yalkut Shimoni on Nach 981:4
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:4](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:4)
+
+
+לריח שמניך טובים שמן תורק שמך. אמר רבי ברכיה למה היה אברהם דומה לצלוחית של פלסמון מוקפת צמיד פתיל ומונחת בזוית ולא היה ריחו נודף, כיון שהיתה מיטלטלת היתה ריחה נודף. כך אמר הקב"ה לאברהם אבינו טלטל עצמך ממקום למקום ושמך מתגדל בעולם:
+
+
+###### Yalkut Shimoni on Nach 981:5
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:5](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:5)
+
+
+על כן עלמות אהבוך, האהבנו לך עלמות הרבה דכתיב ואת הנפש אשר עשו בחרן. א"ר ברכיה בשעה שאתה מביא לנו אורה שמך מתגדל בעולם, גרים מתגיירין באותה שעה, כגון יתרו שמע ואתא, רחב שמעה ואתת, הה"ד בראותו ילדיו וגו' ומה כתיב אחריו וידעו תועי רוח בינה. ד"א עלמות אהבוך אלו בעלי תשובה. עלמות אהבוך אלו דורו של שמד וכו'. ד"א עלמות אהבוך על שהעלמת מהם מתן שכרן של צדיקים לעתיד לבא אהבוך. עלמות אהבוך א"ר ברכיה ורבי חלבו ועולא בריה דרבי אליעזר בשם ר' חנינא עתיד הקב"ה ליעשות ראש חולה של צדיקים לעתיד לבא. ומה טעם שיתו לבכם לחילה וכו'. והם חלים לפניו כעלמות והם מראים באצבע כי זה אלקים אלקינו וגו' הוא ינהגנו על מות. כעלמות כמא דאת אמ בתוך עלמות תופפות. ד"א על מות עולם שאין בו מיתה. ד"א כי טובים דודיך מיין לריח שמניך אי מה יין כל זמן שהוא מתיישן הוא חסר אף דברי תורה כן, תלמוד לומר לריח שמניך טובים כשם שאין השמן חסר כך אין דברי תורה חסרים. ד"א למה נמשלו בשמן, מה שמן רפואה לאדם ומצהיל פנים כך דברי תורה מאירות עינים רפאות תהי לשרך. ד"א למה נמשלו בשמן אם יתן קורטוב (שמן) [מים] בתוך חבית של (מים) [שמן] קורטוב [שמן] יוצא כנגדו, כך מי שהוא מלא חכמה הכניס דברי בטלה דברי תורה יוצאים לפי מה שהוא. ד"א לריח שמניך זה חזקיה ודורו שנאמר וחבל עול מפני שמן. היה רבי חדקא אומר מן הדא אתה למד שריח הצדיקים יפה וניכר משל רשעים, שכן הוא אומר ויקח משה את עצמות יוסף שהיה ריחו הולך, וכן אתה מוצא ביצחק ראה ריח בני כריח שדה שיה ריחו של יעקב ניכר מריחו של עשו, יש שמן שיש לו ריח ואין לו מראה יכול אף דברי תורה כן, תלמוד לומר שמן תורק שמך כשמן שמריקין אותו מכלי אל כלי וריחו נודף ומראה נאה. ד"א אם עשית התורה שנמשלה בשמן שמך הולך בכל העולם והאומות אוהבים ואתך שנאמר על כן עלמות אהבוך אלו המלכיות שנאמר ועלמות אין מספר.
+
+
+###### Yalkut Shimoni on Nach 981:6
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:6](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:6)
+
+
+דבר אחר עלמות אהבוך העולם הזה והעולם הבא. דא"ר ינאי ראשונים נתת להם ריח מצות, אדם נתת לו שבע מצות כו', אבל אנו כשבאנו לסיני כאדם שמערה מפי חבית היה מערה לנו המצות שנאמר שמן תורק שמך, א"ר ברכיה כשם שהשמן מאיר כך התורה מאירה. על כן על מות אהבוך העולם הזה והעולם בא.
+
+
+###### Yalkut Shimoni on Nach 981:7
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:7](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:7)
+
+
+דבר אחר אומות העולם באים ומתגיירין מי היה זה יתרו וישמע יתרו מתן תורה שמע ובא:
+
+
+###### Yalkut Shimoni on Nach 981:8
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:8](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:8)
+
+
+משכני אחריך נרוצה. אמר ר' יוחנן ממה שנתת לנו ארץ טובה ורחבה אחריך נרוצה לארעא טבתא דמתקריא משכנתא, אמר ר' יהושע בן לוי ממה שנתת לנו ארץ זבת חלב ודבש אחריך נרוצה לארעא רבתא דמתקריא משכנתא, רבנן אמרין על שהשרית שכינתך בינינו אחריך נרוצה, רבי מאיר אומר בשעה שעמדו ישראל על הר סיני אמר להם הקב"ה הביאו לכם ערבים שאתם שומרים את התורה ואני נותנה לכם, א"ל אבותינו ערבים אותנו, אמר להם יש לי עליהם, אברהם על מה שאמר במה אדע, יצחק על שאהב עשו, יעקב על שאמר נסתרה דרכי מה', א"ל בנינו ערבים אותנו, א"ל הם ערבים טובים שנאמר מפי עוללים ויונקים יסדת עוז, ואין עוז אלא תורה שנאמר ה' עוז לעמו יתן, בזמן שהלוה נתפש ואין לו מה לשלם מי נתפש לא הערב, הוי ותשכח תורת אלקיך אשכח בניך גם אני, א"ר אחא גם אני כביכול מי יאמר לפני ברכו לא התינוקות הוי לשוא הכיתי את בניכם, למה מוסר לא לקחו. משכני ממה שנתת לי בזת שכני, בזת הים, בזת סיחון ועוג בזת שלשים ואחד מלכים. אחריך נרוצה ממה שגרית בי שכני הרעים. אחריך נרוצה, א"ר אבין משל למלך שכעס על המטרונא גירה בה שכניה הרעים והיתה צווחת אדוני המלך בוא והושיעני, כך ויצעקו בני ישראל אל ה'. אמר רבי יהודה צריך יהודאה לחרובא עביד תתובתא יאי מסכנותא לברתא דיעקב כערקא סומקא אקדליה דסוסיא חיורא. משכני אחריך נרוצה ממה שנטלת ממני משכון גדול, חרבן ראשון ושני לא נתמשכן אלא על ידינו, משכני אחריך נרוצה הדא הוא דכתיב ויסע משה את ישראל, אמרו ישראל למשה להיכן אתה מוליכנו, א"ל לאלים, ומאלים לאלוש, ומאלוש למרה, וממרה לרפידים, ומרפידים לסיני, אמרין ליה לכל מה דאת נסבן אנו עמך דבקה נפשי אחריך, משל לאחד שלקח אשה מן הכפר הוליכה ממקום למקום כו'. אמר רבי יוסי בר איקא מקרא מכריז ואומר משכני אם למקרא מקרא ואם למשנה משנה אם לתלמוד תלמוד אם לתוספתא לתוספתא אם לאגדה לאגדה.
+
+
+###### Yalkut Shimoni on Nach 981:9
+
+[https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:9](https://torahapp.org/share/book/Yalkut%20Shimoni%20on%20Nach/r/981:9)
+
+
+דבר אחר משכני בגלות, על מנת אחריך נרוצה לעתיד לבא, והקב"ה אומר לה על כן משכתיך חסד, עד עכשו הייתי מקצר ימי השעבוד שהיה גלוי לפני שאתם חוזרים לשעבוד, אבל עכשו משכתי אתכם מן הגאולה, משתגאלו בפעם הזאת אין אתם חוזרים לשעבוד:
 
 
 

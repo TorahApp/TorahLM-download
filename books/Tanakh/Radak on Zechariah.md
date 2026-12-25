@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Radak on Nach (Segments: 451, License: unknown)
 
-Version (En): McCaul Translation; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 49)
+Version (En): McCaul Translation; Sefaria Community Translation (Segments: 45)
 
 
 ## Chapter 1
@@ -1961,9 +1961,6 @@ And the angel of the Lord answered" i. e., either he who was standing among the 
 **כה אמר.** זאת הפרשה נחמה לעתיד לימות המשיח במלחמת גוג ומגוג שיבואו על ירושלם ואז אקנא בעבורה וחמה גדולה אשפוך על כל הגוים הבאים עליה:
 
 
-So said – This section is a consolation for the future, for the days of the messiah during the war of Gog and Magog which will come upon Jerusalem. Then I will be jealous for her sake and I will pour out great fury upon all the nations that come against her:
-
-
 
 ### Verse 3
 
@@ -1973,9 +1970,6 @@ So said – This section is a consolation for the future, for the days of the me
 
 
 **כה אמר, ונקראה ירושלם עיר האמת.**כמו שהבטיח שארית ישראל לא יעשו עולה ולא ידברו כזב הוא הדין לכל ארץ ישראל וזכר ירושלם שהיא ראש הממלכה ועוד מפני הר ה' הר הקדש שלא יחללוהו עוד זרים:
-
-
-So said the Lord – And Jerusalem will be called the city of truth as He promised “The remnant of Israel shall neither commit injustice nor speak lies…” (Tzefaniah 3:13) The same is true for all of the land of Israel, but the verse specified Jerusalem because she is the head of the kingdom. And furthermore because of the mountain of the Lord, the holy mountain which will no longer be profaned by strangers:
 
 
 
@@ -3639,9 +3633,6 @@ So said the Lord – And Jerusalem will be called the city of truth as He promis
 **והיה, אבן מעמסה.** המשילה תחלה לסף רעל והוסיף להמשילה לאבן מעמסה ר"ל כל היגיעים להלחם על ירושלם ילקו בה כמו האבן הגדולה שהיא לעומסיה למעמס גדול ולמשא כבד ובעוד שמרימים אותה מן הארץ להרימה על כתפם יעשו בה שריטות בידיהם ומנסים בה כחם אנשים רבים ובהסיעם אותה ישרט בידיהם כן יאספו על ירושלם כל גויי הארץ וכלם יהיו נאספים בה מעמסה מן ויעמוס איש על חמורו ועמסים על החמורים ענין משא וכת"י אבן תקלא לכל עממיא כל אנסהא אתבזזא יתבזזון וגו':
 
 
-a stone of burden – She is compared first to a cup of weakness, and then the prophet goes on to compare her to a stone of burden. This is to say - all those who wear themselves out fighting against Jerusalem will be beaten by her. This is like a great stone which is a tremendous burden and a heavy load to those who bear it. Furthermore, while they are lifting it off the ground to place it on their shoulders it will gash their hands. Many men test their strength against it and through carrying it gash their hands. So all the nations of the world will gather against Jerusalem, they will all be gathered together in her. The word burden (maamasa) is as in “…and each one loaded (va’yaamos) his donkey…” (Genesis 44:13) Loading something on a donkey relates to a burden. Targum Yonatan translated it into Aramaic as “a heavy stone for all nations, all who rob her will surely be plundered…”
-
-
 
 ### Verse 4
 
@@ -4175,9 +4166,6 @@ And it shall come to pass on that day - on the day that he mentioned that there 
 
 
 **והיה ה' למלך.**כשיראו הגוים הבאים על ירושלם אלה הנפלאות הנזכרות יכירו כי ה' הוא המולך על כל הארץ ומשגיח בתחתונים ועושה בהם כרצונו והטבעים הופך לעשות רצון יראיו כי הכל מעשה ידיו:
-
-
-And the Lord shall become King - When the nations who come to Jerusalem see the wonders mentioned here, they will recognize that the Lord reigns over all the earth and exerts His providence on the lower world. He does with them as he pleases, and nature is transformed to do the will of those who fear Him, because everything is the work of His hands:
 
 
 ###### Radak on Zechariah 14:9:2

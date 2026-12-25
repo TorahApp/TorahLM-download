@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 274, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
-
 
 ## Chapter 1
 
@@ -1127,9 +1125,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
 **כי מציון.** כי התורה האמיתית היא היוצאת מציון ואין זולתה בעולם:
 
 
-For out of Zion – because the true Torah is that which comes out from Zion, and there is no other in the world:
-
-
 
 ### Verse 3
 
@@ -1242,9 +1237,6 @@ For out of Zion – because the true Torah is that which comes out from Zion, an
 
 
 **ואתה מגדל עדר.** על עיר ציון יאמר שהוא המגדל אשר יאספו שם ברגלים כל שבטי ישראל המכונים בהרבה מן המקומות בשם עדר ולתוספת ביאור אמר עופל בת ציון ור״ל אתה ציון הנה אליך תבוא קבוצת הצולעה והנדחה:
-
-
-And you-tower of the flock – This is said of the city of Zion. It is a tower to which all the tribes of Israel, who are called a flock in many places, gather on the festivals. And it says ‘the tower of the daughter of Zion’ for further clarification. That is to say that the limping, driven out masses will come to you Zion.
 
 
 ###### Metzudat David on Micah 4:8:2

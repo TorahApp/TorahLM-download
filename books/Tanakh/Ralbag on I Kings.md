@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 502, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 31)
+Version (En): Sefaria Community Translation (Segments: 30)
 
 
 ## Chapter 1
@@ -2086,9 +2086,6 @@ He did not call Solomon his brother to eat with him because he knew that he woul
 
 
 **בנה בניתי זבול לך.** אמר על צד המשל להתמדת הראות שכינת הש"י בבית המקדש יותר ממה שיתראה בשאר המקומות שהוא בנה שידור בו הש"י ויהיה מכון לשבתו לנצח כאמרו זאת מנוחתי עד עד וזה כי אחר שנגלה זה המקום הקדוש נאסרה העבודה בזולת המקום ההוא כמו שנתבאר בתורה כאמרו כי לא באתם עד עתה אל המנוחה והנחלה:
-
-
-I have surely built You a house to dwell in – He said this as a metaphor for the constant appearance of the Divine Presence in the Holy Temple, far more than it was seen in the other places built for Gd to dwell. This is to be a settled dwelling place forever, as it says “This is My resting place forever…” (Tehillim 132:14) This is because once this holy place was revealed it was forbidden to perform the Divine service in any other place than this one, as is explained in the Torah “For you have not yet come to the resting place or to the inheritance…” (Devarim 12:9)
 
 
 

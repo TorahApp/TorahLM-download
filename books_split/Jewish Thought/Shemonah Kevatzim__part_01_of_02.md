@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rav Kook public files (Segments: 5630, License: unknown)
 
-Version (En): Shmonah Kvatzim, trans. Yaacov David Shulman. 2025; Selected Paragraphs from Arfilei Tohar, trans. Yaacov Dovid Shulman; Sefaria Community Translation; Shemonah Kevatzim trans. Dov Frank; Rabbi Mike Feuer, 2019 (Segments: 3789)
+Version (En): Shmonah Kvatzim, trans. Yaacov David Shulman. 2025; Selected Paragraphs from Arfilei Tohar, trans. Yaacov Dovid Shulman; Sefaria Community Translation; Shemonah Kevatzim trans. Dov Frank (Segments: 3787)
 
 # Shemonah Kevatzim — part 1 of 2
 
@@ -20270,7 +20270,8 @@ And his good inclination is strengthened through the overall phenomena that appe
 הניסים מבארים הם את האמונה האלהית, שהיא ממעל לכל גבול, והשלמות האלהית נקבע ע"י אמונה קדושה זו בנפש.
 
 
-Miracles clarify Divine faith, which is above all boundaries, and through this holy faithfulness Divine wholeness is fixed in the soul (nefesh). When emunah entirely completes its task, bringing the soul (neshama) to light, then faith in miracles and the remembrance of them will no longer be necessary to selfhood. But the wholeness of emunah, in its lofty holiness, only comes through establishing an active, faithful, connection to miracles. The Exodus from Egypt, and the miracles bound up with it, is their foundation which will continue to last until the days of the messiah. Then the Exodus will no longer be the essential foundation, but rather a secondary element or even something which has already served its whole purpose. “…They shall no longer say, "As the Lord lives, Who brought up the children of Israel from the land of Egypt," But, "As the Lord lives, Who brought up and Who brought the seed of the house of Israel from the northland and from all the lands where I have driven them, and they shall dwell on their land." (Jeremiah 23:7-8) The messianic light will restore the supernal brilliance of humanity to its might, and it will be higher than any Divine revelation which has been until now, and even the Torah of this world will be as insubstantial vapor in comparison to the Torah of messiah. The supernal brilliance of primordial man draws the dew of its sacred and joyous life from the present, it does not require the past. It draws from the depths of consciousness and life, not from memory.
+**Miracles and Beyond Miracles**
+Miracles explain what faith in the Divine is: it transcends every boundary. When a person has holy faith, knowledge of the Divine wholeness is established in his soul.
 
 
 ###### Shemonah Kevatzim 1:416:2
@@ -28104,7 +28105,8 @@ This will generates wonders in the world. It constantly impels all existence to 
 כל מה שמסתכל האדם יותר במעלתו הרוחנית, ככה ימצא, שאינו צריך לציוריו שום הגבלה. אדרבא, יצייר כח המצייר כל מה שיש בכחו. וגם אם כהנה וכהנה יצייר גודל ועז, עדיין לא יגיע לשיעור טפה מן הים ממה שיש לגדל ולרומם.
 
 
-The more one gazes upon their spiritual stature, so they will find that there is no cause for limiting their conceptions. On the contrary, let one’s power of conception conceive all that is within its ability, and even if it occasionally conceives of something great and mighty, it still will not have achieved more than a drop of the lofty greatness of which it is capable. How great the joy which comes from such a free gaze, when it is accompanied by the play of positive imagination. It has not yet achieved one portion in the limitless tens of thousands of the true Eden that dwells within all existence, all of which is a revelation of the transcendent playfulness, and Eden is the rock of all the ages to come
+**Visualizations and Eden**
+The more a person considers his spiritual level, the more he will find that his visualizations require no boundary. On the contrary, his power to visualize should visualize everything it can. Even if, in whatever way, he visualizes greatness and strength, it will still not be as much as a drop in the ocean compared to what he should magnify and elevate.
 
 
 ###### Shemonah Kevatzim 1:585:2
@@ -52312,9 +52314,6 @@ Let each person express in truth and sincerity what their soul reveals to them. 
 
 
 כל פעם שהלב דופק דפיקה רוחנית באמת, כל פעם שרעיון חדש ואצילי נולד, הרינו מקשיבים, כמו קול מלאך ד' דופק, נוקש על דלתי נשמתנו, מבקש שנפתח לו את פתחנו, למען יופיע אלינו בכליל הדרו. וכל מה שנפגשהו ברוח יותר משוחררה, בלב יותר טהור, ברגש יותר איתן ונערץ, בחשק יותר פנימי ורציני לאהבת היותר נשגב, היותר מכובד ומרומם, ככה המון נשמות מאוצלות אלינו יופיע, ויזריח בנגהו את חשכתנו. ומשאנו ומתננו עם העולם הרוחני, האוביקטיבי, ילך הלוך והתקדש, והיחשים ילכו ויתחזקו, ההרגל יפעל עלינו לישב דעתנו במנוחה ובצלילות הדעת, וכשרון ההופעה, השריד מגדולת הוד הנבואה, יחל לפעם אותנו, ויביא לנו בכנפיו מרפא. בטוחים נהיה מכל הזיה, מכל רשעה, מכל שקר, שאפשר להדמיון להעליב אותנו בהם, אם נחזיק בחזקה בעץ החיים של תורת אבות, בנועם מוסרה, במצותיה ופקודיה בכל ארחות החיים, ביחשנו הנאמן לאדם הכללי, למשפחה ולאומה, לחיים ולכל משאלותיהם. ועם זה אין אנו צריכים כלל להיות כבולים בכבלים החברתיים, שהם מחנקים את הרוח העליונה החפשית, שהם מחללים את הקודש, הבא מעולם העליון, מעלמא דחירו, אשר שם דרור נתן לשרעפים, חירות מוחלטה לשאיפה, חופש גמור לנטית הרצון, וליצירה. וכגודל החופש כן תגדל הקדושה, כה יתרוממו החיים. ואני בד' אעלוזה, אגילה באלהי ישעי.
-
-
-Every time the heart beats with a true spiritual pulse, every time a new, noble idea is born, we are listening. It is like the voice of the angel of G–d knocking, tapping at the dors of our soul, asking us to open up in order that it can appear to us in the fullness of its glory. And the more free our spirit and pure our soul when we meet it, with emotion admirable and mighty, with the most serious and deep desire for the highest, most elevated and honorable love, so multitudes of noble souls manifest, illuminating our darkness with their glow. Our give and take with the objective, spiritual world is progressively sanctified, and our connections to it strengthened. Habit works upon us, settling our minds through calm and clarity of consciousness, and the capacity for manifestation, that fragment from the majestic grandeur of prophecy, begins to move us – bringing us healing upon its wings. We will be secure from all delusion, from any evil or lie with which the imagination could insult us, if we hold fast to the tree of life of the Torah of our fathers, to its pleasant guidance, to its order and commands over all the paths of life, in our relationship to humanity, to family and nation, to life and all its matters. And with this we have no need at all to be bound by communal ties which choke the transcendent free spirit; they desecrate the holy, that which comes from the highest world, from the world of freedom where free rein is given to thought, absolute liberty to aspiration complete freedom to the inclinations of the will, to creation. And as freedom expands, holiness increases and life becomes more elevated. “And will I rejoice in the LORD, exult in the God who delivers me.” (Habakuk 3:18) Let everyone bring into being that which their soul shows them, in truth and simplicity, bringing to fruition their spiritual potential without deception. And from sparks such as these great torches of light will be formed, lighting up the whole world with their glory. It from pieces of inner truth such as these, that the great truth will appear.
 
 
 

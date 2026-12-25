@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tanakh, Venice, 1617-1619 (Segments: 4019, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Wikisource Mikraot Gedolot (Segments: 167)
+Version (En): Sefaria Community Translation; Wikisource Mikraot Gedolot (Segments: 157)
 
 
 ## Introduction
@@ -7361,9 +7361,6 @@ Magnifying: "And to Your name shall I sing," (Psalm 18:50) for it "magnifies" (P
 מזמור, חנוכת הבית - יש אומרים: שצוה דוד שינגנו המשוררים זה המזמור בחנוכת הבית הראשון. ויש אומרים: בחנוכת הבית השני או השלישי, כי דמה ימי הגלות לימי החולי כאשר אפרש. והקרוב אלי: כי זה המזמור חברו בחנוכת ביתו בית ארזים, כי הכתוב לא הזכיר בית השם וכמוהו: עור ופסח לא יבוא אל הבית כאשר פירשתי במקומו, ואותו הזמן חלה דוד ויחי מחליו. ויאמר רבי משה: כי דוד התאבל כאשר אמר לו נתן כי הוא לא יבנה הבית לשם וכאשר אמר לו, כי שלמה בנו יבנה הבית אז התאזר שמחה תחת אבלו כי בנו כמוהו ולא יחרפהו האויב. ואמר: כי יגון הנפש נמשל לחולי הגון ויותר קשה, כדרך: רוח איש יכלכל מחלהו.
 
 
-A psalm; a song of dedication of the House – There are those who say that David commanded that the singers play this song at the dedication of the First Temple, and those who say at the dedication of the Second Temple or the Third, because he compared the time of exile to a time of sickness as I will explain. It seems to me that he composed this song at the dedication of his own house, the House of Cedars, because the psalm does not mention the House of God. This usage is similar to “The blind and the lame shall not come into the house,” (Samuel II 5:8) as I explained there. At that time David fell sick and then recovered from his sickness. R’ Moshe said that David mourned when Natan told him that he would not build the house for the Lord. When he told him that Shlomo his son would build the house he was clothed with joy in place of his mourning because his son was like him, and his enemies could not disparage him. And he said that suffering of the soul is similar to physical suffering, and even worse in the sense that “A man's spirit will sustain his illness…” (Proverbs 18:14)
-
-
 
 ### Verse 2
 
@@ -13291,9 +13288,6 @@ And "thoughts and insights" - that my heart thought.
 
 
 מציון - שהוא באמצע היישוב באורך וברוחב.
-
-
-From Zion – Which is in the middle of the inhabited world by length and breadth
 
 
 ###### Ibn Ezra on Psalms 50:2:2
@@ -20461,9 +20455,6 @@ From Zion – Which is in the middle of the inhabited world by length and breadt
 
 
 ויהי בשלם - היא ירושלם אולי נקראה כן, כי היא שלימה כנגד שער השמים, או שהיא ראויה להיות בשלום, או קראוה כן על דרך תפלה, כדרך: שאלו שלום ירושלם.
-
-
-His tabernacle was in Shalem – This is referring to Jerusalem. Perhaps she is called Shalem because she is perfectly positioned opposite the gate of heaven, or that she is fit to be in peace. Or perhaps they called her thus in a prayerful fashion, like “ask for the peace of Jerusalem…” (Tehillim 122:6)
 
 
 
@@ -35496,9 +35487,6 @@ He who was rescued, he is obligated to thank Him. This is righteousness.
 שיר המעלות, שמחתי באומרים - אמר רבי משה: כי זה השיר אמרו דוד שיאמר עם הזמירות בבית השם בעת שיבנה הבית. ורבי ישועה אמר: כי זה בעבור הבית שהקים לו דוד בציון. ויש אומרים: על הבית השלישי כל אחד מישראל אומרים: שמחתי באומרים - הם עולי רגלים.
 
 
-I rejoiced when they said to me – R’ Moshe said that David composed this song that it be said with the songs in the House of God when it will be built. R’ Yeshua said that this song was for the House which David built in Zion. There are those that say it refers to the Third House when every member of Israel will say ‘I rejoiced when they said to me’ as they go up for the pilgrimage festivals:
-
-
 
 ### Verse 2
 
@@ -35519,9 +35507,6 @@ I rejoiced when they said to me – R’ Moshe said that David composed this son
 
 
 ירושלם - היתה דומה בשלש רגלים למדינה שהתחברו אליה כל בנותיה מסביב בעת הפחד.
-
-
-Jerusalem – On the three festivals it was like a city into which all her children gathered from the surrounding area in a time of fear:
 
 
 
@@ -35809,9 +35794,6 @@ Jerusalem – On the three festivals it was like a city into which all her child
 
 
 ירושלים הרים - שהם עומדים סביבה והשם סביב עמו בתוכה, על כן לא יוכל האויב לבוא לצור על ירושלים.
-
-
-Jerusalem has mountains – because they stand around her, and the Lord surrounds His people within her. Therefore the enemy cannot come lay siege to Jerusalem:
 
 
 
@@ -36580,9 +36562,6 @@ Why does it say "from the depth"? Because of the depth of poverty and low status
 עד אמצא - ידענו כל הארץ לשם היא כולה, רק יש מקומות נכבדים שהם יותר נכבדים, על כן: וזה שער השמים.
 
 
-Until I find – We know that all of the land is the Lord’s, only there are honored places which are more honored. Therefore “…and this is the gate of heaven.” (Genesis 28:17)
-
-
 
 ### Verse 6
 
@@ -36594,18 +36573,12 @@ Until I find – We know that all of the land is the Lord’s, only there are ho
 הנה - אמר רבי משה: שמענוה על ידי דוד שהיה מאפרתה. והנכון בעיני: כי בימים שעברו היו אומרים בני איש ששמענו מפי נביאים, כי המקום הנבחר קרוב הוא אל בית לחם אפרתה, רק המקום לא נודע אם מזרח בית לחם או מערבו או לצפונו או לדרומו, וידוע כי עד היום אין בין ירושלם ובין בית לחם רק כמו שלש פרסאות.
 
 
-Behold – R’ Moshe (ben Jikatelia) said: we heard it at the hands of David who was from Ephratha. The correct understanding in my eyes is that in days gone by people would say that we heard from the mouth of the prophets that the chosen place is close to Bet Lechem Ephratha. Only, it was unknown whether the place was to the east of Bet Lechem, the west, north or south. It is known that until today there is only a distance of three parsangs between Jerusalem and Bet Lechem:
-
-
 ###### Ibn Ezra on Psalms 132:6:2
 
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/132:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/132:6:2)
 
 
 בשדה יער - ששם גורן ארונה היבוסי.
-
-
-in the fields of the forest – where the threshing floor of Aravna the Jebusite is located.
 
 
 
@@ -36699,9 +36672,6 @@ in the fields of the forest – where the threshing floor of Aravna the Jebusite
 
 
 כי - הזכיר ציון בעבור שנקראה עיר דוד, כי שמח בהגלות לו כי הר בית ה' הוא ציון.
-
-
-For – It mentions Zion because it is called the city of David, since he rejoiced when it was revealed to him that the mountain of the House of the Lord is Zion.
 
 
 

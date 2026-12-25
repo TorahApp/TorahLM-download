@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 419, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
-
 
 ## Chapter 1
 
@@ -573,9 +571,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
 
 
 **זבול.** מדור כמו מזבול קדשך (ישעיה סג):
-
-
-Dwell – This means a dwelling place, as in “…the dwelling of Your holiness…” (Yeshayahu 63:15)
 
 
 ###### Metzudat Zion on II Chronicles 6:2:2

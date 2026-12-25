@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 2944, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 6)
+Version (En): Sefaria Community Translation (Segments: 2)
 
 
 ## Chapter 1
@@ -15473,9 +15473,6 @@ Really, like the clay is in the potters hands to do with it as he wants, you are
 **כי יש יום.** הנה יום מוכן אשר הצופים העומדים בהרים יקראו בקול קומו ונעלה אל ציון אל ה׳ כי באה הגאולה וחזרה השכינה למקומה לציון:
 
 
-For there is a day – There is a day prepared on which the scouts who stand on the mountains will call aloud ‘Rise! Let us go up to Zion, to the Lord’ because the redemption has come and the Divine Presence returned to her place in Zion:
-
-
 
 ### Verse 7
 
@@ -15917,9 +15914,6 @@ For there is a day – There is a day prepared on which the scouts who stand on 
 
 
 **בשובי.** בעת אשיב בני השבי למקומם יאמרו יברכך ה׳ אתה נוה הצדק והוא ירושלים:
-
-
-when I return – At the time when I bring back the children of captivity to their place they will say ‘May the Lord bless You, dwelling of righteousness’ which refers to Jerusalem.
 
 
 ###### Metzudat David on Jeremiah 31:23:3
@@ -17542,18 +17536,12 @@ when I return – At the time when I bring back the children of captivity to the
 **וזה אשר יקרא לה.** וזה השם אשר יקרא המקום לירושלים:
 
 
-and this is the name that He shall call it – This is the name which God will call Jerusalem:
-
-
 ###### Metzudat David on Jeremiah 33:16:2
 
 [https://torahapp.org/share/book/Metzudat%20David%20on%20Jeremiah/r/33:16:2](https://torahapp.org/share/book/Metzudat%20David%20on%20Jeremiah/r/33:16:2)
 
 
 **ה׳ צדקנו.** ה׳ יצדיק אותנו בזמן קיומה:
-
-
-the Lord is our righteousness – God will make us righteous when she (Jerusalem) is reestablished.
 
 
 

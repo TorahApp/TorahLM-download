@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 937, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 170)
+Version (En): Sefaria Community Translation (Segments: 169)
 
 
 ## Chapter 1
@@ -8040,9 +8040,6 @@ He oppressed Israel with a lot of strength.
 
 
 **יבוס היא ירושלם.** מחוז היה בירושלים ונקראת ׳יבוס׳ (יהושע טו סג), ודוד לכדה (דברי הימים א יא ד ו):
-
-
-Jebus, which was Jerusalem – There was a district within Jerusalem which was called Yevus and David conquered it
 
 
 

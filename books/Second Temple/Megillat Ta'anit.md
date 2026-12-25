@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Warsaw, 1874 (Segments: 79, License: Public Domain)
 
-Version (En): Megillat Taanit, trans. Solomon Zeitlin; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 43)
+Version (En): Megillat Taanit, trans. Solomon Zeitlin; Sefaria Community Translation (Segments: 41)
 
 
 ## Nisan
@@ -119,7 +119,7 @@ On the 14th thereof (was slaughtered) the Minor Passover, on which it is forbidd
 **בְּעֶשְׂרִין וּתְּלָתָא בֵיהּ נַפְקוּ בְנֵי חַקְרָא מִיְרוּשָׁלֵם:**
 
 
-**On the twenty-third of Iyar the residents of the Chakra** (the fortress built by the Greeks in the time of Antiochus to dominate the Temple Mount) **went out from Jerusalem.**
+On the 23rd thereof the garrison departed from Jerusalem.
 
 
 ###### Megillat Ta'anit, Iyar 6
@@ -128,9 +128,6 @@ On the 14th thereof (was slaughtered) the Minor Passover, on which it is forbidd
 
 
 הוא דכתיב וילכוד דוד את מצודת ציון היא עיר דוד זה הוא מקום הקראים עכשיו שהיו מצירים לבני ירושלים ולא היו ישראל יכולין לצאת ולבוא מפניהם ביום אלא בלילה וכשגבר בית חשמונאי הגלו אותם משם ואותו היום שעקרום עשאוהו י"ט:
-
-
-This is what is written “And David conquered the stronghold of Zion which is the city of David.” (Shmuel I 5:7) this is the place of the karaites (?) right now. Since they were troubling the people of Jerusalem and they were unable to go out or in except at night, they declared the day they were driven out as a holiday.
 
 
 ###### Megillat Ta'anit, Iyar 7
@@ -504,7 +501,7 @@ On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mo
 **בכ"ה ביה יום חנוכה תמניא יומין דִלָא לְמִסְפָּד:<strong>**</strong>
 
 
-**On the twenty fifth of the month is Channuka, eight days on which one does not eulogize**
+On the 25th thereof is the day of Hanukkah: eight days it is forbidden to mourn.
 
 
 ###### Megillat Ta'anit, Kislev 8
@@ -515,7 +512,7 @@ On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mo
 כשנכנסו יונים להיכל טמאו כל השמנים שבהיכל וכשגברה יד בית חשמונאי ונצחום בדקו ולא מצאו אלא פך אחד שהיה מונח בחותמו של כהן הגדול שלא נטמא ולא היה בו להדליק אלא יום אחד ונעשה בו נס והדליקו ח' ימים. לשנה אחרת קבעו ח' י"ט. ומה ראו לעשות חנוכה ח' ימים והלא חנוכה שעשה משה במדבר לא עשה אלא שבעה ימים שנא' ומפתח אהל מועד לא תצאו שבעת ימים וגו' ואומר ויהי המקריב ביום הראשון את קרבנו וגו' ובשביעי הקריב אפרים. וכן מצינו בחנוכה שעשה שלמה שלא עשה אלא שבעת ימים שנא' כי חנוכת המזבח עשו שבעת הימים והחג ז' ימים ומה ראו לעשות חנוכה זו ח' ימים אלא בימי מלכות יון נכנסו בית חשמונאי להיכל ובנו את המזבח ושדוהו בשיד ותקנו בו כלי שרת והיו מתעסקין בו ח' ימים. ומה ראו להדליק את הנרות אלא בימי מלכות יון שנכנסו בית חשמונאי להיכל שבעה שפודין של ברזל בידם וחפום בעץ והדליקו בהם את המנורה. ומה ראו לגמור בהם את הלל אלא שכל תשועה ותשועה שהקב"ה עושה להם לישראל היו מקדימין לפניו בהלל בשירה ובשבח ובהודאה כענין שנא' ויענו בהלל ובהודו לה' כי טוב וגו' מצות חנוכה נר איש וביתו והמהדרין נר לכל נפש ונפש והמהדרין מן המהדרין בש"א יום ראשון מדליק שמונה מכאן ואילך פוחת והולך ובה"א יום ראשון מדליק א' מכאן ואילך מוסיף והולך. שני זקנים היו בצידן אחד עשה כדברי ב"ש ואחד עשה כדברי ב"ה זה נותן טעם לדבריו וזה נותן טעם לדבריו זה אומר כפרי החג וזה אומר מעלין בקודש ואין מורידין. מצות הדלקתה משתשקע החמה עד שתכלה רגל מן השוק ומצוה להניחה על פתח ביתו מבחוץ ואם היה דר בעליה מניחה בחלון הסמוכה לרה"ר ואם מתירא מן הלצים מניחה על פתח ביתו מבפנים ובשעת הסכנה מניחה על שלחנו ודיו:
 
 
-because when the Greeks entered the Temple they defiled all the oil there. When the hand of the Hasmoneans was made strong and they defeat the Greeks, they checked (in the Temple) and only found one jar of oil sealed with the mark of the High Priest which remained undefiled. Though there was only enough in it to light for one day, a miracle occurred through it and they lit the Temple lamps from it for eight days. The following year they decreed these to be eight days of celebration. And what justification did they see for making Channuka eight days? Wasn’t the dedication (channuka) which Moshe did in the wilderness only seven days? As it says “And you shall not leave the entrance of the Tent of Meeting for seven days…” (Vayikra 8:33) And it says “The one who brought his offering on the first day was…” (Bamidbar 7:12) and on the seventh day Ephraim made his offering. So too we find at the dedication which Shlomo made that it only lasted seven days, as it says “…for the inauguration of the altar they made seven days, and the feast seven days.” (Divre HaYamim II 7:9) So what reason did they see to make this dedication eight days? In the days of the kingdom of Greece the Hasmoneans entered the Temple, built the altar, plastered it with plaster and for seven days they were preparing the vessels for service. The re-dedication done by the Hasmoneans it to be marked for all generations. And why is it a practice for all generations? They fixed it when they came out from a narrow place into broad spaces, and they said praises and thanksgiving, lighting lamps in purity. Since the Greeks had gone into the Temple and defiled all the vessels, there was nothing with which to light. When the Hasmoneans were victorious, they brought seven skewers of iron, covered them with tin and began to light.
+When the Greeks entered the sanctuary, they defiled all the oils that were in the sanctuary, and when the Hasmonean clan triumphed and defeated them, they checked and found only a single jar of oil that was left with the high priest's seal that had not been defiled, and there was only enough in it to light for a single day, and a miracle occurred with it and it lit for eight days. The following year, they established eight days of holiday.
 
 
 
@@ -657,7 +654,7 @@ On the 12th thereof is the day of Tyrian.
 **בתליסר ביה יום נקנור<strong>**</strong>
 
 
-**On the thirteenth of that month is the Day of Nikanor.**
+On the 13th thereof is the day of Nicanor.
 
 
 ###### Megillat Ta'anit, Adar 6
@@ -666,9 +663,6 @@ On the 12th thereof is the day of Tyrian.
 
 
 אמרו נקנור א' מאפרכים של מלכי יונים היה עובר לאלכסנדריא. בכל יום ויום היה מניף ידו כנגד ירושלים וכנגד בית המקדש ומחרף ומגדף ומנאץ ואומר מתי יפלו בידי ואהרוס את המגדל הזה וכשגברה מלכות בית חשמונאי ונצחום נכנסו לחילות שלו והיו הורגין עד שהגיעו לקרוכין שלו וחתכו את ראשו וקצצו בהונות ידיו ורגליו ותלאוהו נגד ירושלים וכתוב מלמטן הפה שדבר בגאוה וידים שהיו מניפות נגד יהודה וירושלים ועל ב"ה נקמה זו תעשה בהם ובאותו היום שעשו לו כך עשאוהו י"ט.
-
-
-Nikanor, general of the Greek kings, when passing through to Alexandria daily would wave his hand against Jerusalem and the Holy Temple blaspheming, insulting and disparaging them, saying ‘when will she fall into my hands that I may destroy her?’ When the hand of the Hasmoneans became strong they went down amongst his soldiers and killed until they came to those closest to him. They cut off their heads and chopped off their thumbs and big toes, and then cut off his head, chopped off his limbs and hung them across from the Holy Temple. They said ‘the mouth that spoke arrogantly and the hand which waved against Yehudah, Jerusalem and the Holy Temple – let this revenge be done to them. They made the day that they did this a day of celebration.
 
 
 ###### Megillat Ta'anit, Adar 7

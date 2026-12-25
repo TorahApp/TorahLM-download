@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 3570, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 21)
+Version (En): Sefaria Community Translation (Segments: 15)
 
 
 ## Chapter 1
@@ -10175,9 +10175,6 @@ And to his seed. And so shall be done for his seed for eternity.
 **נהר פלגיו.** פלגי הנהר היוצא מבה״‎מ כמ״‎ש והנה מים יוצאים (יחזקאל מ״‎ז) המים ההם ישמחו יושבי עיר אלהים שהוא מקום קדוש אשר שם משכני עליון:
 
 
-But as for the river- The rivulets of the river which comes out from the Holy Temple, as it is written "…and behold there was water coming out…" (Ezekiel 47:1) Those waters will cause the inhabitants of the city of Gd, which is the holy place and the location of the supernal dwelling, to rejoice.
-
-
 
 ### Verse 6
 
@@ -10422,9 +10419,6 @@ But as for the river- The rivulets of the river which comes out from the Holy Te
 
 
 **בעיר אלהינו.** ר״‎ל כשתשרה שכינתו בירושלים הר קדשו אז הוא גדול ומהולל בפי כל:
-
-
-In the city of our God – that is to say that when He causes His Presence to rest in Jerusalem, His holy mountain. Then He will be great and very much praised in the mouths of all.
 
 
 
@@ -20676,9 +20670,6 @@ Let them not stand before you to categorize me.
 
 
 **נכבדות.** וזה לפי שמדובר בך אתה ציון אמרות נכבדות כי סנהדרין יושבים בה ועוסקים בתורה ולזה תקרא עיר אלהים עד עולם:
-
-
-Glorious things – Glorious things will be spoken about you Zion, because the Sanhedrin dwells within you, occupied with Torah. Because of this you are called the city of God, forever.
 
 
 
@@ -32099,9 +32090,6 @@ v'Nichr'ah- this is the bending of the head and part of the body. Nivrechah- thi
 **יברכך ה׳‎.** כי יברך ה׳‎ מציון מקור שפע הברכות כולן:
 
 
-May the Lord bless you – Because the Lord will bless from Zion the source of influx and all blessings:
-
-
 ###### Metzudat David on Psalms 128:5:2
 
 [https://torahapp.org/share/book/Metzudat%20David%20on%20Psalms/r/128:5:2](https://torahapp.org/share/book/Metzudat%20David%20on%20Psalms/r/128:5:2)
@@ -32722,18 +32710,12 @@ May the Lord bless you – Because the Lord will bless from Zion the source of i
 **כטל חרמון.** כמו הטל היורד מהר חרמון על הררי ציון הנמוכים ממנו כן באה השפע באמצעות המלך ליתר העם:
 
 
-As the dew of Hermon – Like the dew which descends from Mount Hermon onto the mountains of Zion which are lower than it, so comes the influx by way of the king to the rest of the people.
-
-
 ###### Metzudat David on Psalms 133:3:2
 
 [https://torahapp.org/share/book/Metzudat%20David%20on%20Psalms/r/133:3:2](https://torahapp.org/share/book/Metzudat%20David%20on%20Psalms/r/133:3:2)
 
 
 **כי שם.** בציון צוה ה׳‎ את הברכה והחיים עד העולם ר״‎ל בציון באה שפע ותחל ראשונה על המלך המולך בה וממנו יושפע על בני העם ולכן טוב הדבר שיהיו לאחדים:
-
-
-for there in Zion the Lord commanded the blessing, life forever. That is to say that the inflow comes to Zion and rests first on the king who rules there, and from there it is poured out on the rest of the people. Therefore it is good that they be united.
 
 
 

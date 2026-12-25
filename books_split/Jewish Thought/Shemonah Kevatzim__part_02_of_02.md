@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rav Kook public files (Segments: 5630, License: unknown)
 
-Version (En): Shmonah Kvatzim, trans. Yaacov David Shulman. 2025; Selected Paragraphs from Arfilei Tohar, trans. Yaacov Dovid Shulman; Sefaria Community Translation; Shemonah Kevatzim trans. Dov Frank; Rabbi Mike Feuer, 2019 (Segments: 3789)
+Version (En): Shmonah Kvatzim, trans. Yaacov David Shulman. 2025; Selected Paragraphs from Arfilei Tohar, trans. Yaacov Dovid Shulman; Sefaria Community Translation; Shemonah Kevatzim trans. Dov Frank (Segments: 3787)
 
 # Shemonah Kevatzim — part 2 of 2
 
@@ -5056,9 +5056,6 @@ The hatred of wickedness, when it is great and deep, must at firstcome together 
 
 
 רצונו של האדם הוא קשור ברצון האלהים, והוא נובע מזיו אורו. רק כל זמן שאין האדם מגלה בעצמו את היחש הזה,אין מתגלה ברצונו אותה הסגולה האלהית שבו. אבל כל מה שהאדם משים אל לבו לדעת, שאין לנו שום רצון אחר כי אם התגלות מאור הרצון האלהי, לפי מדת הגילוי הזה מתגלה כח הסגולה ברצונו להיות פועל, מהוה, מחדש וגוזר. ולפי אותה המדה באה התפלה, ומראה את נפלאותיה, ובא גם כן הביטוי הרגיל ועושה נפלאות, ולפעמים גם שלא בכונה, כמו ברכת חכם וקללתו על תנאי, אף על פי שלא נתקיים התנאי, ושגגה היוצאת מלפני השליט, לטוב ולמוטב, וגם בהתגלותה של איזה תנועה, כמו שליף חד מסאניה ואתי מטרא. טרם יקראו ואני אענה, עוד הם מדברים ואני אשמע.
-
-
-Man’s will is bound up with the Divine Will, and flows from the radiance of its light. Only so long as one does not reveal this connection in himself, the Divine treasure within his will is not revealed. But in so far as man sets his heart to know that we have no will other than a revelation from the light of the Divine will - according to the extent this is revealed, the precious ability of his will to affect, bring to be, innovate and decree is revealed. And according to that measure comes prayer and shows its wonders, and even common expression comes and works wonders as well, sometimes without intention like the blessings and curses of a Sage which are given on condition, even though the condition is not fulfilled, or the unintentional act of a leader, for better or worse; and even in the revelation of some simple motion like the slipping off of one shoe causing rain to come. (Berachot 20a) “Before they call, I will answer; and while they are yet speaking, I will hear.” (Isaiah 65:24)
 
 
 

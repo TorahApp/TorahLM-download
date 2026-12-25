@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1096, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
-
 
 ## Chapter 1
 
@@ -7538,9 +7536,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 1)
 
 
 **במקום.** בעבור כל השדה סביב הגורן:
-
-
-For the place – for all the field around the threshing-floor
 
 
 

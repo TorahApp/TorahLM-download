@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 705, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 20)
+Version (En): Sefaria Community Translation (Segments: 19)
 
 
 ## Chapter 1
@@ -4865,9 +4865,6 @@ What does my lord speak: meaning "speak your word and I am here to fulfil it as 
 
 
 **אל כתף.** אשר עמדה בכתף היבוסי מנגב, אם כן היבוסי היא ירושלים עמדה בנחלת בנימין:
-
-
-to the side – which stood on the southern side of the Jebusites. If so then the Jebusites means Jerusalem, which was located in the inheritance of Benyamin.
 
 
 

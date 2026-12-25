@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1830, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 30)
+Version (En): Sefaria Community Translation (Segments: 14)
 
 
 ## Introduction
@@ -5653,9 +5653,6 @@ A song for the dedication of the house. The entire psalm was crafted to give tha
 **שיר מזמור,** מזמור זה נתיסד על סער גדול שהיה בעת ההיא מפוצץ הרים ומשבר סלעים, ובהר ציון ששם ג"כ היה הסער לא הזיק מאומה, כי ה' השוכן בהר הזה הגין עליה, והיה הסער הזה להם לטובה כי אז התחברו מלכי ארץ וירדו באניות תרשיש לכבוש את ארץ ישראל, והסער הזה שבר אניותיהם והכה בים חילם, והוא קרוב עם המזמור שלמעלה סי' מ"ו:
 
 
-A song, a psalm – This psalm is founded on the great storm that occurred at that time which shattered mountains and broke rocks. Even though the storm raged on Mount Zion as well nothing there was harmed because the Lord who dwells on this mountain protected it. This storm was for the good of Israel, because at that time the kings of the land joined together and came from Tarshish in ships to conquer the land of Israel. This storm broke their ships and drove their armies into the sea. This psalm is closely related to psalm 46.
-
-
 
 ### Verse 2
 
@@ -5960,9 +5957,6 @@ A song, a psalm – This psalm is founded on the great storm that occurred at th
 
 
 **מציון,**ואלהים יופיע שכינתו מציון, שמשם יבא לשפוט את החנפים ולגלות רעתם:
-
-
-From Zion – And Gd will cause His Presence to appear from Zion, because from there He will come to judge the hypocrites and to expose their evil:
 
 
 
@@ -9432,9 +9426,6 @@ From Zion – And Gd will cause His Presence to appear from Zion, because from t
 
 
 **ויהי בשלום סוכו,** בירושלים ששם ישבו ההמון, שם היה סוכתו של ה', שהסוכה היא דירת עראי, **ומעונתו בציון,** בציון שם ישבו המלך והסנהדרין וכהני ה', שם היה מעונתו בקביעות כי שם היה מקדש ה':
-
-
-His tabernacle was in Shalem – In Jerusalem because there the masses settled, there was Gd’s tabernacle (sukkah) because a tabernacle is a temporary dwelling. And His dwelling place in Tzion. In Tzion the king, the Sanhedrin and the priest of Gd sat, there His dwelling was permanent because there was the Sanctuary of Gd.
 
 
 
@@ -13063,9 +13054,6 @@ His tabernacle was in Shalem – In Jerusalem because there the masses settled, 
 
 
 **לספר,** ר"ל לפתח בני תמותה כדי שהם יספרו אח"כ שם ה' ותהלתו בירושלים, לעתיד כשיקבצו עמים וממלכות לעבוד את ה', ושם ה' מורה על פרסום שמו שהוא בורא העולם ומחדשו ומנהיגו, זה יספרו בציון, ששם יושבים החכמים והכהנים שהם ידעו את שם ה', ותהלתו הוא מצד דרכיו והנהגתו רחום וחנון, זה ידעו אף ההמון שישבו בירושלים בכל העיר:
-
-
-That men may declare – That is to say, to develop all mortal men that they declare afterwards the name of the Lord and His praise in Jerusalem in the future, when all nations and kingdoms gather together to serve the Lord. The phrase ‘the name of the Lord’ indicates the spread of His name as creator of the world, renewer and controller. This will be declared in Zion because the wise men and the priests reside there, who know the name of the Lord. ‘His praise’ refers to His ways and guidance which are merciful and filled with grace. This will be known even to the masses who reside in Jerusalem, through the whole city.
 
 
 
@@ -17612,9 +17600,6 @@ That men may declare – That is to say, to develop all mortal men that they dec
 **שיר המעלות לדוד,** מדבר בשבח ירושלים, מצייר את האומה בכללה כגוף אחד המורכב מאיברים פרטים שונים וירושלים היא העיר שחוברה לה יחדיו ויתחברו האיברים הפרטים, להיות גוף שלם יחול בו רוח החיים ונפש המשכלת ונפש האלהית, והנה בית ה' הנמצא בה היא הכלי המכין את הגויה הכללית אל חול השכינה ונפש האלהית בה, אמנם העיר עצמה היא כלב ומוח בגויה אשר יכינו אותה אל קבלת נפש החים ונפש המשכלת, עפ"ז יאמר הנה **שמחתי באומרים לי בית ה' נלך,** מצד ששם ה' שכן והוא משכן השכינה והאלהות בקדש, אמנם.
 
 
-A song of ascents of David – This psalm is speaking the praise of Jerusalem. It describes the nation in its totality as one body made up of different individual limbs and Jerusalem as “a city that was joined together within itself…” (Psalms 122:3) The individual limbs join together to become a whole body which can contain the spirit of life, an intellect and a Godly soul. The House of God is located within her and it is the vessel which prepares the whole body to receive the Divine Presence and the Godly soul. The city itself is like the heart and brain within the body, which prepare it to receive the vital force and the intellect. In light of this it says “I rejoiced when they said to me, ‘Let us go to the house of the Lord,’” because there God dwells and He makes the Divine Presence and Godliness to come to rest in holiness.
-
-
 
 ### Verse 2
 
@@ -17668,9 +17653,6 @@ A song of ascents of David – This psalm is speaking the praise of Jerusalem. I
 
 
 **שאלו,** אחר שבאר שירושלים היא המעמדת חבור הגויה הכללית ואחדותה, אומר כמו שאם תשאל לשלום הגויה האישיית נשיב לו ששלומה תלוי אם האיברים והכחות שבגויה מקושרים ויש להם שלום יחדיו, כי בעת יעשה פירוד ביניהם אז יבא המות, כן אם ישאלו לשלום ירושלים נאמר התשובה ששלומה תלוי אם **ישליו אהביך,** אם אוהבי ירושלים יהיה ביניהם שלוה פנימית בזה תלוי שלום ירושלים, אחר שעקר ענין ירושלים היא אחדות האומה, וא"כ אם יתעורר בין אישיהם ריב ומדנים ופירוד לבבות לא נמצא שלום ירושלים, כי עקר שלומה היא אם היא כעיר שחוברה לה יחדיו, לא אם יתפרדו, והנה יש הבדל בין שלום ובין שלוה ששלום הוא השלום החיצוני ושלוה הוא השלוה הפנימית, אמר שע"י שישראל יהיה להם שלוה פנימית, שעל זה אמר **אוהביך,** שיהיה אהבה ביניהם הגם שלא יהיה להם שלום עם אויביהם החיצונים זה יגרום שלום ירושלים החיצון, ואז ע"י.
-
-
-Request – It has been explained that Jerusalem is that which upholds the connectivity of the wholeness of the body and its unity. Now it goes on to say that just as if asked about the welfare of the personal body one would reply that its peace depends on whether its limbs and powers are connected and in peace with each other, because at the moment one divides between them then death comes, so too if one asks after the peace of Jerusalem the answer is that her peace depends on the tranquility of those who love her. The peace of Jerusalem depends on whether there is inner tranquility between those who love her. This is because the primary essence of Jerusalem is the unity of the nation, and if this is so then if strife and struggle arise between her people and an estrangement of hearts occurs, there will be no peace found for the city. Her primary peace is herself with herself “…like a city that was joined together within itself,” (Psalms 122:3) and not if they are divided. There is a difference between peace and tranquility, because 'peace' indicates an external peace and 'tranquility' an inner tranquility. Thus the psalm says that through Israel having inner tranquility, which is why it calls them her lovers, because there is love between them even if they have no peace from their external enemies, this will bring about the external peace of Jerusalem.
 
 
 
@@ -18065,9 +18047,6 @@ Request – It has been explained that Jerusalem is that which upholds the conne
 **יברכך ה' מציון,** עוד תזכה להתברך מציון שהוא ברכת כלל ישראל היוצא מציון אשר שם צוה ה' את הברכה לכל העם, וברכה זו תקבל אתה מן הכלל וגם אתה תשתדל לטובת הכלל **וראה בטוב ירושלים** לראות בטוב ירושלים ובהצלחת הכלל, על זה יהיו מיוחדים **כל ימי חייך,** שתיחד כל ימיך לטובת הכלל לראות טובם ואשרם:
 
 
-May the Lord bless you from Zion – You will yet merit to be blessed from Zion which is the blessing of the wholeness of Israel that comes out from Zion where the Lord commanded blessing for the whole people. You will receive this blessing from the whole and you will also strive for the good of the whole. and see the good of Jerusalem – to see the good of Jerusalem and the success of the whole. Through this all the days of your life will be special, because you will devote all your days to the good of the whole, to see their happiness and good:
-
-
 
 ### Verse 6
 
@@ -18311,9 +18290,6 @@ May the Lord bless you from Zion – You will yet merit to be blessed from Zion 
 **עד אמצא מקום לה', א.** שימצא המקום ששם יבנה המקדש, כמ"ש והיה המקום אשר יבחר ה' מכל שבטיכם ולא ידעו תחלה איה המקום הנבחר, **ב.** **משכנות לאביר יעקב,** שאחר שמצא המקום, יבנה שם המקדש ששם ישכון ה' בקביעות, ויען שזה שישכון ה' על הארץ במקום מיוחד נתגלה ליעקב בחלום ואמר אין זה כי אם בית אלהים לכן אמר לאביר יעקב, וכן כמו שיעקב נדר שם נדר ואמר והאבן הזאת יהיה בית אלהים, לכן אמר אשר נדר לאביר יעקב:
 
 
-Until I find a place for the Lord – 1] That the place be found where the Sanctuary will be built, as it is written “And it will be, that the place the Lord, your God, will choose…” (Deuteronomy 12:11) and they did not know at first where the chosen place was. 2] dwellings for the Mighty One of Jacob, after the place is found. the Sanctuary (where the Lord will dwell permanently), will be built. Since the fact that the Lord will dwell on earth in a particular place was revealed to Yaakov in a dream, and he said “This is none other than the house of God…” (Genesis 28:17) therefore the verse says ‘for the One of Jacob.’ So too, just as Yaakov swore an oath there and said “Then this stone, which I have placed as a monument, shall be a house of God…” (Genesis 28:22) the psalm says “…he vowed to the Mighty One of Jacob.” (Psalms 132:2)
-
-
 
 ### Verse 6
 
@@ -18400,9 +18376,6 @@ Until I find a place for the Lord – 1] That the place be found where the Sanct
 
 
 **כי בחר ה' בציון,** שבחירת זרע דוד היה ע"ש בחירות ציון כנ"ל ואמר שתחלה בחר ה' בציון על צד הבחירה נגד יתר מקומות, ואח"כ **שם אוה למושב לו** היה לו חפץ במקום עצמו מזולת ההשקף היחוסי נגד שאר מקומות:
-
-
-For the Lord has chosen Zion – Because the choice of the seed of David was for the sake of the choice of Zion as I explained above. And it says that in the beginning the Lord chose Zion in the sense of a choice which excludes all other places, and afterwards ‘He desired it for His habitation,’ He desired the place in and of itself without looking at it in relation to rejecting anywhere else.
 
 
 
@@ -18496,9 +18469,6 @@ For the Lord has chosen Zion – Because the choice of the seed of David was for
 **כטל חרמון,** ולפעמים תגיע השפע על המוכן לה ע"י אמצעי באופן שתגיע תחלה אל מקום בלתי מכוון בעצם וראשונה, כדי שתריק על מקום הראוי, כטל חרמון שאינו מכוון לצורך הר חרמון רק **שיורד על הררי ציון, כי שם צוה ה' את הברכה,** שעקר הברכה יורד בשביל הר ציון והולך דרך הר חרמון, כי הטל המביא חיים בהר חרמון אינם חיים מתמידים עד העולם, ואינם חיים נצחיים, אבל החיים אשר בהר ציון הם חיים נצחיים עד העולם, כן שפע העושר והקנינים שהגיע אל זבולון לא הגיעו אליו רק לצורך יששכר שימצא ריוח לעסוק בתורה ולקנות על ידם חיי עד, והגיעו ליששכר באמצעות זבולון, ובזה היה זבולון דומה כהר חרמון שמקבל הטל בשביל הר ציון:
 
 
-Like the dew of Hermon – Sometimes the inflow will reach that which is prepared for it by means of an intermediary, such that it arrives first at a place for which it is not essentially intended in order to pour out from there onto the proper place. This is like the dew of Hermon which is not intended for the needs of mount Hermon, rather that it descend on the mountains of Zion because there God has commanded the blessing. The primary blessing comes down for the sake of Mount Zion and goes by way of Mount Hermon, because the life which the dew brings to Mount Hermon is not constant life which lasts forever, and is not eternal life. But the life which is on Mount Zion is eternal, everlasting life. Similarly, the abundance of wealth and possessions which came to Zevulun only came to them for the sake of Yissachar, in order that they would have the freedom to occupy themselves with Torah and through them to acquire eternal life. These came to Yissachar through the means of Zevulun, and in this Zevulun was like Mount Hermon which receives the dew for the sake of Mount Zion.
-
-
 
 ## Chapter 134
 
@@ -18511,9 +18481,6 @@ Like the dew of Hermon – Sometimes the inflow will reach that which is prepare
 
 
 **שיר המעלות,** בשיר הזה יסד פינה נפלאה על יסודי האמונה, והוא שהמקור העליון אשר לא יכזבו מימיו, יתברך ויתרבה ע"י מעשה התחתונים, כי ה' ישפיע הטוב לטובים והשפע למוכנים, ובעת שהדור בלתי ראוים לקבלו אז מעין נרפש ומקור משחת וצינורי השפע לא יריקו ברכתם וזה ענין הברכה שישראל מברכים את ה', שהוא שבמעשיהם הטובים ובתפלותיהם ימלא את הברכה העליונה פלג אלהים מלא מי החסד הטובה ורחמים, ועל הארץ יריקוה, וכשירעו מעשיהם יבשו אפיקי מים ונהר יחרב ויבש, וכמ"ש חז"ל שישראל מוסיפים כח בגבורה של מעלה, והברכה צורך גבוה, וכמ"ש בספר ארצות החיים (בארץ יהודה סי' ה') בפי' מלת ברוך בכמה ראיות, וז"ש **הנה ברכו את ה',** ר"ל תנו לו ברכה את גולות עלית ואת גולות תחתית על ידי מעשיכם הטובים, אתם **כל עבדי ה' העומדים בבית ה' בלילות,** כעבדים נאמנים העובדים ביום ובלילה ולא ימושו ממשמרתם רגע, אתם תברכו את ה' ותתנו עז לאלהים:
-
-
-Song of ascents – There is within this song a wondrous cornerstone to the foundations of faith. This is that the supernal source, whose waters never fail, is blessed and increased through the actions of those below because the Lord pours out good to the good and abundance to those who are prepared. When the generation is not fit to receive this, then the spring is muddied, the source is ruined and the channels will not pour out their blessings, this is the notion of the blessing with which Israel blesses the Lord. Through their good deeds and prayers the supernal pool is filled, the river of God is filled with the waters of loving kindness, goodness and mercy, and it pours out upon the land. And when their actions are evil the streams of water dry up and the river becomes dry and desolate, as the Sages taught ‘Israel adds strength to the power above.’ Blessing is for the sake of the One above, as is written in the book The Lands of the Living (in the Land of Yehudah, 5) in explanation of the word ‘blessed’ with many proofs. This is what is written “Behold, bless the Lord,” that is to say – give Him blessing, exiles above and exiles below, through your good deeds. You “all servants of the Lord who stand in the house of the Lord at night,” like faithful servants who labor day and night and never leave their post for a moment, bless the Lord and give might unto God.
 
 
 
@@ -18536,9 +18503,6 @@ Song of ascents – There is within this song a wondrous cornerstone to the foun
 
 
 **יברכך,** מפרש במה תברכו את ה', היינו שתתנו לו כח ועז שיוכל לברכך, שזה תלוי במעשיך, ואתה תברכהו תמלא אותו ברכה שיוכל להשפיעו אליך בענין **שיברכך ה' מציון,** שברכתך לא תהיה ע"י המערכת וסדרי תהלוכות השמים **רק מציון,** עפ"י האדים הדקים ורסיסי טל העולה ממטה ממעשי ציון ועבודתם, **מאת עושה שמים וארץ,** שהיא הברכה הבלתי נמשך מן השמים אל הארץ, רק מאת ה' למעלה אשר הוא העושה שניהם ומשפיע עליהם ברכה השגחיית נסיית:
-
-
-May the Lord bless you – It is explaining in what way you bless the Lord. That is, that you give Him strength and might in order that He be able to bless you, because this depends on your actions. You should bless Him, that is - fill Him with blessing in order that He can pour it out on you. What does ‘May the Lord bless you from Zion’ mean? That your blessing will not come from the structure and orders of the workings of the heavens, but rather from Zion. It will come through the delicate vapors and the drops of dew which rise up from below, from the acts of Zion and their service. From ‘He Who made heaven and earth,’ which is the blessing that does not derive from the heavens or the earth, but rather from the Lord above who made them both and pours out miraculous, providential blessing upon them.
 
 
 
@@ -18731,9 +18695,6 @@ May the Lord bless you – It is explaining in what way you bless the Lord. That
 **שברוך ה' מציון,** שתעלה הברכה מציון, ולפי זכות ציון תרד, יען היותו שוכן ירושלים ומשגיח על מעשה העם אשר בתוכה, לברכם כפי מעשיהם ועבודתם בקדש:
 
 
-Blessed is the Lord from Zion – Blessing arises from Zion, and according to the merit of Zion it descends into the world, because He dwells in Jerusalem and watches over all the actions of the people within it, to bless them according to their actions and their sacred service.
-
-
 
 ## Chapter 136
 
@@ -18861,9 +18822,6 @@ Blessed is the Lord from Zion – Blessing arises from Zion, and according to th
 **על**, נתיסד לשנה הראשונה שכבש כורש את בבל, **על נהרות בבל** מה שבכינו בבבל והתאבלנו על ציון, לא היה בעבור שאבדנו הטובות הגשמיות מהעושר והקנינים שדות וכרמים, כי גם **על נהרות בבל שם ישבנו**, ר"ל שם ישבנו ישיבת קבע, והיה לנו גם שם נחלת שדה וכרם כמ"ש (ירמיהו כ״ט:ה׳) בנו בתים ושבו נטעו כרמים ואכלו את פרין, ובכ"ז **גם בכינו בזכרנו את ציון**, מפני שזכרנו קדושת ציון, ששם היה הבהמ"ק והעבודה והשכינה ע"ז בכינו, על האושר הרוחני שנאבד מאתנו:
 
 
-**By** – This song was laid down in the first year after Cyrus conquered Babylon. **By the rivers of Babylon** – In Babylon we were not weeping and mourning Zion for the sake of the material goods we had lost, the wealth and possessions, fields and vineyards, because also ‘by the rivers of Babylon, there we sat’ meaning we had an established settlement. We also had there fields and vineyards, as it is written “build houses and live in them, plant vineyards and eat their fruits” (Jeremiah 29:5) Nevertheless, we also wept when we remembered Zion because we recalled the holiness of Zion, where the there was the Holy Temple, the service and the Divine Presence. For this we wept, for the spiritual joy which was lost to us.
-
-
 
 ### Verse 2
 
@@ -18906,9 +18864,6 @@ Blessed is the Lord from Zion – Blessing arises from Zion, and according to th
 
 
 **אם אשכחך ירושלים תשכח ימיני**, ימליץ שכמו שהימין היא מוכנת אל האדם בכל תנועותיו ועסקיו, כן ירושלים היא חבת כל תנועותינו ועסקינו, עד שא"א לשכחה כמו שא"א לשכח את הימין, ויותר מזה כי **תדבק לשוני לחכי אם לא אזכרכי**, שכל דבורי הוא בך ואם לא אדבר מזכרונך אהיה כאלם אשר לשונו לחכה דבקה, ולא לבד בעת שאני גולה וסורה, כי גם **אם לא אעלה את ירושלים על ראש שמחתי**, גם אם אשמח בהצלחת עולם תהיה ירושלים עולה עליהם, עד שכל שמחה תהפך לעוצב ע"י זכרון חורבנה:
-
-
-If I forget you, O Jerusalem – The verse is putting forward the idea that just as the right hand is ready for all one’s motions and occupations, so Jerusalem is the beloved of all our motions and occupations. Therefore it is impossible to forget her just as it is impossible to forget one’s right hand. Even more than this, “May my tongue cling to my palate, if I do not remember you…” (Psalms 137:6), that all my speech is about you and if I do not speak of your memories I will be as a mute whose tongue is stuck to his palate. Not only when I am exiled and wandering, but also “…if I do not bring up Jerusalem at the beginning of my joy,” (ibid.) also if I am rejoicing in worldly success Jerusalem should be above it all, to the point where all joy is overturned to sadness through the memory of her destruction:
 
 
 
@@ -20226,9 +20181,6 @@ Close, bring more proof regarding the divine providence from the one close to al
 
 
 **בונה ירושלים ה',** באר שהזמר והתהלה שמדבר בה הוא על שה' בעצמו בונה ירושלים. שבהשגחתו הפרטיית מתעסק בבנינה שתהיה עיר אלהים קדוש משכני עליון, והוא בעצמו **יכנס** לתוכה **את נדחי ישראל,** הנדחים בארבע כנפות הארץ, (או מדבר על כינוס השבטים והתחברותם בה, כמו שכתוב ירושלים הבנויה כעיר שחברה לה יחדיו, כמו שפרשתי שם):
-
-
-The Lord is the builder of Jerusalem – This song and the praises which it speaks are over the fact that the Lord Himself builds Jerusalem. That with His particular providence He is occupied with its building, that it should be “…the city of God, the holy place of the dwellings of the Most High…” (Psalms 46:5) And that He Himself will bring the scattered of Israel back into it, those driven to the four corners of the earth. (Or it is speaking about the ingathering of the tribes and their joining to one another in it, as it is written “The built-up Jerusalem is like a city that was joined together within itself,” (Psalms 122:3) as I explained there):
 
 
 

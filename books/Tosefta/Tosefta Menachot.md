@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tosefta Menahot - Machon Mamre (Segments: 112, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer (Segments: 4)
+Version (En): Sefaria Community Translation (Segments: 3)
 
 
 ## Chapter 1
@@ -960,7 +960,4 @@ The two loaves [of Shavuot] that were missing: [If they were missing] before the
 
 
 בראשונה היו מכניסין עורות קדשים ללשכת בית הפרווה והיו מחלקין אותו בערבית לכל בית אב שבאותו היום והיו גדולי כהונה באין ונוטלין אותן בזרוע התקינו שיהו מחלקין אותו בערבי שבת לכל משמר ומשמר ועדיין היו גדולי כהונה באין ונוטלין אותן בזרוע עמדו בעלים והקדישום לשמים אמרו לא היו ימים מועטין עד שחיפו כהנים פני כל האולם בטבלאות של זהב מאה על מאה ועל עובי דינר זהב מה שמחפין עד הרגל וברגל מקפלין אותן ומניחין אותן ע"ג מעלות בהר הבית כדי שיראו העם את מלאכתו שהיא נאה ושלא נטה בה כלום אחר הרגל חוזרין וקובעין אותם במקומם. אבא שאול אומר קורות שקמה היו ביריחו והיו בעלי אגרוף באין ונוטלין אותן בזרוע עמדו בעלים והקדישום לשמים אמרו לא הקדישו בעלים לשמים אלא קורות שקמה בלבד על אלו ועל כיוצא בהן ועל דומה להן ועל העושין כמעשיהן היה אבא שאול בן בטנית ואבא יוסי בן יוחנן איש ירושלים אומר אוי לי מבית ביתוס אוי לי מאלתן אוי לי מבית קתרוס אוי לי מקלמוסן אוי לי מבית אלחנן אוי לי מבית לחישתן אוי לי מבית אלישע אוי לי מקולמוסן אוי לי מבית ישמעאל בן פאבי שהם כהנים גדולים ובניהם גזברים וחתניהן אמרכלין ועבדיהן באין וחובטין עלינו במקלות. א"ר יוחנן בן תורתא מפני מה חרבה שילה מפני בזיון קדשים שבתוכה. ירושלים בנין הראשון מפני מה חרבה מפני עבודת כוכבים וגלוי עריות ושפיכות דמים שהיו בתוכה. אבל באחרונה מכירין אנו בהן שהן עמלים בתורה וזהירין במעשרות מפני מה גלו מפני שאוהבין את הממון ושונאין איש את רעהו ללמדך שקשה שנאת איש את רעהו לפני המקום ושקלה הכתוב כנגד עבודת כוכבים וגלוי עריות ושפיכות דמים אבל בבנין האחרון שעתידה לבנות בחיינו ובימינו מה נאמר בו (ישעיהו ב) והיה באחרית הימים נכון יהיה הר בית ה' בראש ההרים וגו' והלכו עמים רבים ואמרו לכו ונעלה אל הר ה' ואל בית אלהי יעקב וגו' ואומר (ירמיהו לא) כי יש יום קראו נוצרים בהר אפרים קומו ונעלה ציון אל ה' אלהינו.
-
-
-...R’ Yochanan ben Turta said: why was Shiloh destroyed? Because there they treated holy offerings disgracefully. Why was the first building of Jerusalem destroyed? Because of the idolatry, sexual immorality and spilling of blood that was in its midst. But we know that in the later one (Second Temple period) they labored in Torah and were careful with tithes, so why were they exiled? Because they loved money and each one hated his fellow. This comes to teach you that hating one’s fellow is difficult in God’s eyes, and the Torah considered it equivalent to idolatry, sexual immorality and the spilling of blood: But the final building which will be built in the future, in our days in our life, what is said about it? “And it shall be at the end of the days, that the mountain of the Lord's house shall be firmly established at the top of the mountains…And many peoples shall go, and they shall say, "Come, let us go up to the Lord's mount, to the house of the God of Jacob…” (Isaiah 2:2-3) “For there is a day, the watchers shall call on the mountains of Ephraim; Rise! Let us go up to Zion, to the Lord, our God.” (Jeremiah 31:5)
 

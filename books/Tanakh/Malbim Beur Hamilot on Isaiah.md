@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1397, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 8)
+Version (En): Sefaria Community Translation (Segments: 7)
 
 
 ## Chapter 1
@@ -10182,9 +10182,6 @@ A road, a highway. (35:8) and between Lord and our God I explained the differenc
 
 
 **לציון לירושלם.** ציון מצודת ציון ומציין המלכות והמקדש והסנהדרין, וירושלים שם ישבו העם, ומציין ענין העם וקבוצם וכדומה, כמ"ש למעלה (ב' ג', ד' ג' ד', יו"ד לב, לא ט', לז כב, ולק' נב א' ב' ח' ט', סב א') :
-
-
-To Zion, to Jerusalem – Zion refers to the stronghold of Zion and represents the kingship, the Temple and the Sanhedrin. Jerusalem was the dwelling place of the masses and represents the gathering of the people and the like, as I wrote above.
 
 
 
