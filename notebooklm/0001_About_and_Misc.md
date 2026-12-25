@@ -23,8 +23,6 @@ The project sources texts from Sefaria, Halachipedia, the Dicta Library, and pod
 - **Setup guide**: https://torahlm.org/about#add-ai — add TorahLM to any AI assistant
 - **GitHub (downloads)**: https://github.com/TorahApp/TorahLM-download —
   per-book Markdown (`books/<Category>/<Book>.md`) and the combined NotebookLM sources
-- **GitHub (Dicta)**: https://github.com/TorahApp/TorahLM-dicta — Dicta library
-  books and their NotebookLM sources
 - **Sefaria Source**: https://www.sefaria.org
 - **Halachipedia Source**: https://www.halachipedia.com
 - **Dicta Library**: https://dicta.org.il
@@ -350,58 +348,58 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Tanakh
 
-- 1001_Tanakh_1.md (433,118 words)
-- 1002_Tanakh_2.md (478,793 words)
-- 1003_Tanakh_3.md (506,996 words)
-- 1004_Tanakh_4.md (333,224 words)
+- 1001_Tanakh_1.md (433,776 words)
+- 1002_Tanakh_2.md (480,874 words)
+- 1003_Tanakh_3.md (445,343 words)
+- 1004_Tanakh_4.md (398,872 words)
 
 ### Talmud Bavli
 
-- 1005_Talmud_Bavli_1_Shabbat.md (507,741 words)
+- 1005_Talmud_Bavli_1_Shabbat.md (507,743 words)
 - 1006_Talmud_Bavli_2.md (506,334 words)
-- 1007_Talmud_Bavli_3.md (505,992 words)
+- 1007_Talmud_Bavli_3.md (505,990 words)
 - 1008_Talmud_Bavli_4.md (507,433 words)
 - 1009_Talmud_Bavli_5.md (507,918 words)
-- 1010_Talmud_Bavli_6.md (492,900 words)
+- 1010_Talmud_Bavli_6.md (492,901 words)
 - 1011_Talmud_Bavli_7_Bava_Batra.md (490,036 words)
-- 1012_Talmud_Bavli_8.md (495,255 words)
-- 1013_Talmud_Bavli_9_Pesachim.md (461,003 words)
+- 1012_Talmud_Bavli_8.md (495,243 words)
+- 1013_Talmud_Bavli_9_Pesachim.md (460,996 words)
 - 1014_Talmud_Bavli_10_Menachot.md (459,609 words)
 - 1015_Talmud_Bavli_11.md (505,983 words)
-- 1016_Talmud_Bavli_12.md (502,029 words)
-- 1017_Talmud_Bavli_13.md (492,249 words)
-- 1018_Talmud_Bavli_14.md (505,836 words)
+- 1016_Talmud_Bavli_12.md (502,027 words)
+- 1017_Talmud_Bavli_13.md (492,251 words)
+- 1018_Talmud_Bavli_14.md (505,837 words)
 - 1019_Talmud_Bavli_15.md (491,005 words)
-- 1020_Talmud_Bavli_16.md (476,102 words)
-- 1021_Talmud_Bavli_17.md (502,607 words)
-- 1022_Talmud_Bavli_18.md (504,539 words)
-- 1023_Talmud_Bavli_19.md (506,668 words)
-- 1024_Talmud_Bavli_20.md (446,068 words)
-- 1025_Talmud_Bavli_21.md (455,880 words)
+- 1020_Talmud_Bavli_16.md (476,126 words)
+- 1021_Talmud_Bavli_17.md (502,613 words)
+- 1022_Talmud_Bavli_18.md (504,540 words)
+- 1023_Talmud_Bavli_19.md (506,669 words)
+- 1024_Talmud_Bavli_20.md (446,070 words)
+- 1025_Talmud_Bavli_21.md (455,881 words)
 
 ### Talmud Yerushalmi
 
-- 1026_Talmud_Yerushalmi_1.md (507,668 words)
-- 1027_Talmud_Yerushalmi_2.md (506,623 words)
-- 1028_Talmud_Yerushalmi_3.md (498,056 words)
-- 1029_Talmud_Yerushalmi_4.md (503,963 words)
-- 1030_Talmud_Yerushalmi_5.md (504,334 words)
-- 1031_Talmud_Yerushalmi_6.md (504,705 words)
-- 1032_Talmud_Yerushalmi_7.md (466,602 words)
-- 1033_Talmud_Yerushalmi_8.md (492,269 words)
+- 1026_Talmud_Yerushalmi_1.md (507,672 words)
+- 1027_Talmud_Yerushalmi_2.md (506,633 words)
+- 1028_Talmud_Yerushalmi_3.md (498,063 words)
+- 1029_Talmud_Yerushalmi_4.md (503,979 words)
+- 1030_Talmud_Yerushalmi_5.md (504,337 words)
+- 1031_Talmud_Yerushalmi_6.md (504,708 words)
+- 1032_Talmud_Yerushalmi_7.md (466,606 words)
+- 1033_Talmud_Yerushalmi_8.md (492,278 words)
 
 ### Mishnah
 
-- 1034_Mishnah_1.md (496,502 words)
-- 1035_Mishnah_2.md (450,228 words)
+- 1034_Mishnah_1.md (496,503 words)
+- 1035_Mishnah_2.md (450,242 words)
 
 ### Mishnah Commentary Rambam And Bartenura
 
-- 1036_Mishnah_Commentary_Rambam_And_Bartenura_1.md (508,292 words)
+- 1036_Mishnah_Commentary_Rambam_And_Bartenura_1.md (508,294 words)
 - 1037_Mishnah_Commentary_Rambam_And_Bartenura_2.md (507,220 words)
-- 1038_Mishnah_Commentary_Rambam_And_Bartenura_3.md (506,758 words)
-- 1039_Mishnah_Commentary_Rambam_And_Bartenura_4.md (506,850 words)
-- 1040_Mishnah_Commentary_Rambam_And_Bartenura_5.md (504,237 words)
+- 1038_Mishnah_Commentary_Rambam_And_Bartenura_3.md (506,760 words)
+- 1039_Mishnah_Commentary_Rambam_And_Bartenura_4.md (507,112 words)
+- 1040_Mishnah_Commentary_Rambam_And_Bartenura_5.md (505,818 words)
 
 ### Mishnah Commentary Tosafot Yom Tov
 
@@ -409,194 +407,194 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Tanakh Targum
 
-- 1042_Tanakh_Targum_1.md (480,235 words)
+- 1042_Tanakh_Targum_1.md (486,375 words)
 - 1043_Tanakh_Targum_2.md (462,278 words)
 
 ### Tanakh Commentary Rashi
 
-- 1044_Tanakh_Commentary_Rashi_1.md (507,229 words)
-- 1045_Tanakh_Commentary_Rashi_2.md (507,062 words)
-- 1046_Tanakh_Commentary_Rashi_3.md (504,587 words)
-- 1047_Tanakh_Commentary_Rashi_4.md (387,672 words)
+- 1044_Tanakh_Commentary_Rashi_1.md (507,235 words)
+- 1045_Tanakh_Commentary_Rashi_2.md (507,067 words)
+- 1046_Tanakh_Commentary_Rashi_3.md (504,591 words)
+- 1047_Tanakh_Commentary_Rashi_4.md (387,673 words)
 
 ### Talmud Bavli Commentary Rashi
 
-- 1048_Talmud_Bavli_Commentary_Rashi_1.md (502,476 words)
-- 1049_Talmud_Bavli_Commentary_Rashi_2.md (486,740 words)
+- 1048_Talmud_Bavli_Commentary_Rashi_1.md (502,486 words)
+- 1049_Talmud_Bavli_Commentary_Rashi_2.md (486,741 words)
 - 1050_Talmud_Bavli_Commentary_Rashi_3.md (494,125 words)
 - 1051_Talmud_Bavli_Commentary_Rashi_4.md (499,831 words)
-- 1052_Talmud_Bavli_Commentary_Rashi_5.md (488,550 words)
-- 1053_Talmud_Bavli_Commentary_Rashi_6.md (503,742 words)
-- 1054_Talmud_Bavli_Commentary_Rashi_7.md (279,406 words)
+- 1052_Talmud_Bavli_Commentary_Rashi_5.md (488,553 words)
+- 1053_Talmud_Bavli_Commentary_Rashi_6.md (503,744 words)
+- 1054_Talmud_Bavli_Commentary_Rashi_7.md (279,427 words)
 
 ### Talmud Bavli Commentary Tosafot
 
-- 1055_Talmud_Bavli_Commentary_Tosafot_1.md (507,680 words)
-- 1056_Talmud_Bavli_Commentary_Tosafot_2.md (499,887 words)
-- 1057_Talmud_Bavli_Commentary_Tosafot_3.md (507,923 words)
-- 1058_Talmud_Bavli_Commentary_Tosafot_4.md (508,266 words)
-- 1059_Talmud_Bavli_Commentary_Tosafot_5.md (503,488 words)
-- 1060_Talmud_Bavli_Commentary_Tosafot_6.md (488,862 words)
-- 1061_Talmud_Bavli_Commentary_Tosafot_7_on_Bava_Batra.md (503,518 words)
-- 1062_Talmud_Bavli_Commentary_Tosafot_8.md (500,262 words)
-- 1063_Talmud_Bavli_Commentary_Tosafot_9.md (357,112 words)
+- 1055_Talmud_Bavli_Commentary_Tosafot_1.md (504,838 words)
+- 1056_Talmud_Bavli_Commentary_Tosafot_2.md (496,407 words)
+- 1057_Talmud_Bavli_Commentary_Tosafot_3.md (505,413 words)
+- 1058_Talmud_Bavli_Commentary_Tosafot_4.md (508,283 words)
+- 1059_Talmud_Bavli_Commentary_Tosafot_5.md (492,287 words)
+- 1060_Talmud_Bavli_Commentary_Tosafot_6.md (490,668 words)
+- 1061_Talmud_Bavli_Commentary_Tosafot_7_on_Bava_Batra.md (503,569 words)
+- 1062_Talmud_Bavli_Commentary_Tosafot_8.md (486,754 words)
+- 1063_Talmud_Bavli_Commentary_Tosafot_9.md (393,391 words)
 
 ### Tanakh Commentary Ibn Ezra
 
-- 1064_Tanakh_Commentary_Ibn_Ezra_1.md (506,852 words)
-- 1065_Tanakh_Commentary_Ibn_Ezra_2.md (504,670 words)
-- 1066_Tanakh_Commentary_Ibn_Ezra_3.md (466,186 words)
+- 1064_Tanakh_Commentary_Ibn_Ezra_1.md (508,477 words)
+- 1065_Tanakh_Commentary_Ibn_Ezra_2.md (508,257 words)
+- 1066_Tanakh_Commentary_Ibn_Ezra_3.md (479,179 words)
 
 ### Tanakh Commentary Rashbam And Malbim Beur
 
-- 1067_Tanakh_Commentary_Rashbam_And_Malbim_Beur.md (411,562 words)
+- 1067_Tanakh_Commentary_Rashbam_And_Malbim_Beur.md (411,563 words)
 
 ### Tanakh Commentary Acharonim Additional
 
 - 1068_Tanakh_Commentary_Acharonim_Additional_1.md (508,433 words)
-- 1069_Tanakh_Commentary_Acharonim_Additional_2.md (507,520 words)
-- 1070_Tanakh_Commentary_Acharonim_Additional_3_Torah_Temimah_on_Torah.md (349,958 words)
-- 1071_Tanakh_Commentary_Acharonim_Additional_4.md (507,943 words)
-- 1072_Tanakh_Commentary_Acharonim_Additional_5.md (508,482 words)
-- 1073_Tanakh_Commentary_Acharonim_Additional_6.md (508,100 words)
-- 1074_Tanakh_Commentary_Acharonim_Additional_7.md (508,504 words)
-- 1075_Tanakh_Commentary_Acharonim_Additional_8.md (504,047 words)
-- 1076_Tanakh_Commentary_Acharonim_Additional_9.md (506,550 words)
+- 1069_Tanakh_Commentary_Acharonim_Additional_2.md (507,891 words)
+- 1070_Tanakh_Commentary_Acharonim_Additional_3_Torah_Temimah_on_Torah.md (352,997 words)
+- 1071_Tanakh_Commentary_Acharonim_Additional_4.md (507,844 words)
+- 1072_Tanakh_Commentary_Acharonim_Additional_5.md (508,506 words)
+- 1073_Tanakh_Commentary_Acharonim_Additional_6.md (508,136 words)
+- 1074_Tanakh_Commentary_Acharonim_Additional_7.md (501,041 words)
+- 1075_Tanakh_Commentary_Acharonim_Additional_8.md (505,455 words)
+- 1076_Tanakh_Commentary_Acharonim_Additional_9.md (507,989 words)
 
 ### Tanakh Commentary Classical Collected
 
-- 1077_Tanakh_Commentary_Classical_Collected_1.md (507,384 words)
-- 1078_Tanakh_Commentary_Classical_Collected_2.md (507,692 words)
-- 1079_Tanakh_Commentary_Classical_Collected_3.md (498,931 words)
-- 1080_Tanakh_Commentary_Classical_Collected_4.md (505,866 words)
-- 1081_Tanakh_Commentary_Classical_Collected_5.md (508,049 words)
-- 1082_Tanakh_Commentary_Classical_Collected_6.md (508,242 words)
-- 1083_Tanakh_Commentary_Classical_Collected_7.md (503,996 words)
-- 1084_Tanakh_Commentary_Classical_Collected_8.md (497,602 words)
-- 1085_Tanakh_Commentary_Classical_Collected_9.md (502,485 words)
+- 1077_Tanakh_Commentary_Classical_Collected_1.md (507,957 words)
+- 1078_Tanakh_Commentary_Classical_Collected_2.md (508,195 words)
+- 1079_Tanakh_Commentary_Classical_Collected_3.md (508,050 words)
+- 1080_Tanakh_Commentary_Classical_Collected_4.md (508,297 words)
+- 1081_Tanakh_Commentary_Classical_Collected_5.md (508,442 words)
+- 1082_Tanakh_Commentary_Classical_Collected_6.md (508,363 words)
+- 1083_Tanakh_Commentary_Classical_Collected_7.md (508,164 words)
+- 1084_Tanakh_Commentary_Classical_Collected_8.md (508,375 words)
+- 1085_Tanakh_Commentary_Classical_Collected_9.md (490,510 words)
 
 ### Tanakh Commentary Rishonim
 
-- 1086_Tanakh_Commentary_Rishonim_1.md (508,458 words)
-- 1087_Tanakh_Commentary_Rishonim_2.md (508,472 words)
-- 1088_Tanakh_Commentary_Rishonim_3.md (508,087 words)
-- 1089_Tanakh_Commentary_Rishonim_4_Rabbeinu_Bahya.md (453,867 words)
-- 1090_Tanakh_Commentary_Rishonim_5_Rabbeinu_Bahya.md (263,340 words)
-- 1091_Tanakh_Commentary_Rishonim_6_Rabbeinu_Bahya.md (296,584 words)
-- 1092_Tanakh_Commentary_Rishonim_7.md (508,300 words)
-- 1093_Tanakh_Commentary_Rishonim_8.md (506,244 words)
-- 1094_Tanakh_Commentary_Rishonim_9.md (508,534 words)
-- 1095_Tanakh_Commentary_Rishonim_10.md (507,340 words)
-- 1096_Tanakh_Commentary_Rishonim_11.md (505,921 words)
-- 1097_Tanakh_Commentary_Rishonim_12.md (506,067 words)
-- 1098_Tanakh_Commentary_Rishonim_13.md (507,698 words)
-- 1099_Tanakh_Commentary_Rishonim_14.md (508,534 words)
+- 1086_Tanakh_Commentary_Rishonim_1.md (508,505 words)
+- 1087_Tanakh_Commentary_Rishonim_2.md (508,475 words)
+- 1088_Tanakh_Commentary_Rishonim_3.md (508,591 words)
+- 1089_Tanakh_Commentary_Rishonim_4_Rabbeinu_Bahya.md (454,555 words)
+- 1090_Tanakh_Commentary_Rishonim_5_Rabbeinu_Bahya.md (263,664 words)
+- 1091_Tanakh_Commentary_Rishonim_6_Rabbeinu_Bahya.md (296,958 words)
+- 1092_Tanakh_Commentary_Rishonim_7.md (508,142 words)
+- 1093_Tanakh_Commentary_Rishonim_8.md (506,609 words)
+- 1094_Tanakh_Commentary_Rishonim_9.md (507,590 words)
+- 1095_Tanakh_Commentary_Rishonim_10.md (508,208 words)
+- 1096_Tanakh_Commentary_Rishonim_11.md (508,384 words)
+- 1097_Tanakh_Commentary_Rishonim_12.md (507,661 words)
+- 1098_Tanakh_Commentary_Rishonim_13.md (508,539 words)
+- 1099_Tanakh_Commentary_Rishonim_14.md (508,584 words)
 - 1100_Tanakh_Commentary_Rishonim_15_Abarbanel_on_Torah.md (398,204 words)
-- 1101_Tanakh_Commentary_Rishonim_16.md (508,530 words)
-- 1102_Tanakh_Commentary_Rishonim_17.md (508,407 words)
-- 1103_Tanakh_Commentary_Rishonim_18.md (507,578 words)
+- 1101_Tanakh_Commentary_Rishonim_16.md (506,120 words)
+- 1102_Tanakh_Commentary_Rishonim_17.md (505,636 words)
+- 1103_Tanakh_Commentary_Rishonim_18.md (507,289 words)
 - 1104_Tanakh_Commentary_Rishonim_19.md (505,515 words)
-- 1105_Tanakh_Commentary_Rishonim_20.md (508,052 words)
-- 1106_Tanakh_Commentary_Rishonim_21.md (506,913 words)
-- 1107_Tanakh_Commentary_Rishonim_22.md (506,823 words)
+- 1105_Tanakh_Commentary_Rishonim_20.md (507,863 words)
+- 1106_Tanakh_Commentary_Rishonim_21.md (506,914 words)
+- 1107_Tanakh_Commentary_Rishonim_22.md (501,799 words)
 
 ### Tanakh Commentary Malbim
 
-- 1108_Tanakh_Commentary_Malbim_1.md (506,478 words)
-- 1109_Tanakh_Commentary_Malbim_2.md (506,622 words)
-- 1110_Tanakh_Commentary_Malbim_3.md (501,673 words)
-- 1111_Tanakh_Commentary_Malbim_4.md (497,840 words)
+- 1108_Tanakh_Commentary_Malbim_1.md (508,204 words)
+- 1109_Tanakh_Commentary_Malbim_2.md (506,623 words)
+- 1110_Tanakh_Commentary_Malbim_3.md (501,679 words)
+- 1111_Tanakh_Commentary_Malbim_4.md (497,846 words)
 - 1112_Tanakh_Commentary_Malbim_5.md (498,932 words)
-- 1113_Tanakh_Commentary_Malbim_6.md (439,285 words)
+- 1113_Tanakh_Commentary_Malbim_6.md (441,060 words)
 
 ### Tanakh Commentary Additional Classics
 
-- 1114_Tanakh_Commentary_Additional_Classics_1.md (508,423 words)
-- 1115_Tanakh_Commentary_Additional_Classics_2.md (502,675 words)
+- 1114_Tanakh_Commentary_Additional_Classics_1.md (505,938 words)
+- 1115_Tanakh_Commentary_Additional_Classics_2.md (504,591 words)
 
 ### Halakhah Shulchan Arukh
 
-- 1116_Halakhah_Shulchan_Arukh_1_Orach_Chayim.md (508,289 words)
-- 1117_Halakhah_Shulchan_Arukh_2.md (403,211 words)
-- 1118_Halakhah_Shulchan_Arukh_3_Yoreh_Deah.md (465,717 words)
-- 1119_Halakhah_Shulchan_Arukh_4_Choshen_Mishpat.md (435,781 words)
-- 1120_Halakhah_Shulchan_Arukh_5_Tur.md (490,944 words)
+- 1116_Halakhah_Shulchan_Arukh_1_Orach_Chayim.md (508,307 words)
+- 1117_Halakhah_Shulchan_Arukh_2.md (403,292 words)
+- 1118_Halakhah_Shulchan_Arukh_3_Yoreh_Deah.md (465,720 words)
+- 1119_Halakhah_Shulchan_Arukh_4_Choshen_Mishpat.md (435,787 words)
+- 1120_Halakhah_Shulchan_Arukh_5_Tur.md (490,945 words)
 - 1121_Halakhah_Shulchan_Arukh_6_Tur.md (299,470 words)
 
 ### Halakhah Peninei Halakhah
 
-- 1122_Halakhah_Peninei_Halakhah_1.md (507,504 words)
+- 1122_Halakhah_Peninei_Halakhah_1.md (507,505 words)
 - 1123_Halakhah_Peninei_Halakhah_2.md (504,715 words)
-- 1124_Halakhah_Peninei_Halakhah_3.md (482,831 words)
-- 1125_Halakhah_Peninei_Halakhah_4.md (492,276 words)
-- 1126_Halakhah_Peninei_Halakhah_5.md (461,375 words)
+- 1124_Halakhah_Peninei_Halakhah_3.md (483,230 words)
+- 1125_Halakhah_Peninei_Halakhah_4.md (492,283 words)
+- 1126_Halakhah_Peninei_Halakhah_5.md (461,643 words)
 - 1127_Halakhah_Peninei_Halakhah_6.md (479,201 words)
 
 ### Halakhah Mishneh Torah
 
-- 1128_Halakhah_Mishneh_Torah_1.md (503,978 words)
-- 1129_Halakhah_Mishneh_Torah_2.md (473,039 words)
-- 1130_Halakhah_Mishneh_Torah_3.md (506,064 words)
-- 1131_Halakhah_Mishneh_Torah_4.md (486,511 words)
+- 1128_Halakhah_Mishneh_Torah_1.md (503,976 words)
+- 1129_Halakhah_Mishneh_Torah_2.md (473,047 words)
+- 1130_Halakhah_Mishneh_Torah_3.md (506,065 words)
+- 1131_Halakhah_Mishneh_Torah_4.md (486,564 words)
 - 1132_Halakhah_Mishneh_Torah_5.md (486,968 words)
 - 1133_Halakhah_Mishneh_Torah_6.md (487,218 words)
-- 1134_Halakhah_Mishneh_Torah_7.md (482,044 words)
-- 1135_Halakhah_Mishneh_Torah_8.md (416,681 words)
+- 1134_Halakhah_Mishneh_Torah_7.md (482,068 words)
+- 1135_Halakhah_Mishneh_Torah_8.md (416,765 words)
 
 ### Halakhah Shulchan Arukh Commentaries
 
-- 1136_Halakhah_Shulchan_Arukh_Commentaries_1_Mishnah_Berurah.md (507,201 words)
+- 1136_Halakhah_Shulchan_Arukh_Commentaries_1_Mishnah_Berurah.md (507,202 words)
 - 1137_Halakhah_Shulchan_Arukh_Commentaries_2.md (508,311 words)
-- 1138_Halakhah_Shulchan_Arukh_Commentaries_3.md (503,891 words)
+- 1138_Halakhah_Shulchan_Arukh_Commentaries_3.md (503,973 words)
 - 1139_Halakhah_Shulchan_Arukh_Commentaries_4_Arukh_HaShulchan.md (508,459 words)
 - 1140_Halakhah_Shulchan_Arukh_Commentaries_5_Arukh_HaShulchan.md (508,512 words)
 - 1141_Halakhah_Shulchan_Arukh_Commentaries_6_Arukh_HaShulchan.md (508,429 words)
 - 1142_Halakhah_Shulchan_Arukh_Commentaries_7_Arukh_HaShulchan.md (508,420 words)
 - 1143_Halakhah_Shulchan_Arukh_Commentaries_8_Arukh_HaShulchan.md (508,579 words)
-- 1144_Halakhah_Shulchan_Arukh_Commentaries_9_Arukh_HaShulchan.md (508,481 words)
-- 1145_Halakhah_Shulchan_Arukh_Commentaries_10_Arukh_HaShulchan.md (508,392 words)
-- 1146_Halakhah_Shulchan_Arukh_Commentaries_11.md (508,279 words)
-- 1147_Halakhah_Shulchan_Arukh_Commentaries_12.md (506,793 words)
+- 1144_Halakhah_Shulchan_Arukh_Commentaries_9_Arukh_HaShulchan.md (508,519 words)
+- 1145_Halakhah_Shulchan_Arukh_Commentaries_10_Arukh_HaShulchan.md (508,483 words)
+- 1146_Halakhah_Shulchan_Arukh_Commentaries_11.md (506,590 words)
+- 1147_Halakhah_Shulchan_Arukh_Commentaries_12.md (500,306 words)
 - 1148_Halakhah_Shulchan_Arukh_Commentaries_13_Siftei_Kohen_on_Shulchan_Arukh_Choshen_Mishpat.md (508,348 words)
-- 1149_Halakhah_Shulchan_Arukh_Commentaries_14.md (503,010 words)
-- 1150_Halakhah_Shulchan_Arukh_Commentaries_15_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (498,168 words)
-- 1151_Halakhah_Shulchan_Arukh_Commentaries_16_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (506,221 words)
-- 1152_Halakhah_Shulchan_Arukh_Commentaries_17_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (501,038 words)
-- 1153_Halakhah_Shulchan_Arukh_Commentaries_18_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (508,579 words)
-- 1154_Halakhah_Shulchan_Arukh_Commentaries_19.md (501,974 words)
-- 1155_Halakhah_Shulchan_Arukh_Commentaries_20_Peri_Megadim_on_Orach_Chayim.md (508,498 words)
-- 1156_Halakhah_Shulchan_Arukh_Commentaries_21_Peri_Megadim_on_Orach_Chayim.md (508,424 words)
-- 1157_Halakhah_Shulchan_Arukh_Commentaries_22.md (507,655 words)
-- 1158_Halakhah_Shulchan_Arukh_Commentaries_23.md (507,891 words)
-- 1159_Halakhah_Shulchan_Arukh_Commentaries_24.md (505,131 words)
-- 1160_Halakhah_Shulchan_Arukh_Commentaries_25.md (502,167 words)
-- 1161_Halakhah_Shulchan_Arukh_Commentaries_26_Ketzot_HaChoshen_on_Shulchan_Arukh_Choshen_Mishpat.md (503,763 words)
-- 1162_Halakhah_Shulchan_Arukh_Commentaries_27.md (505,225 words)
-- 1163_Halakhah_Shulchan_Arukh_Commentaries_28_Machatzit_HaShekel_on_Orach_Chayim.md (505,056 words)
-- 1164_Halakhah_Shulchan_Arukh_Commentaries_29.md (508,104 words)
-- 1165_Halakhah_Shulchan_Arukh_Commentaries_30_Meirat_Einayim_on_Shulchan_Arukh_Choshen_Mishpat.md (508,507 words)
-- 1166_Halakhah_Shulchan_Arukh_Commentaries_31.md (505,941 words)
-- 1167_Halakhah_Shulchan_Arukh_Commentaries_32.md (506,251 words)
-- 1168_Halakhah_Shulchan_Arukh_Commentaries_33.md (499,806 words)
-- 1169_Halakhah_Shulchan_Arukh_Commentaries_34_Urim_VeTumim_Tumim.md (504,354 words)
-- 1170_Halakhah_Shulchan_Arukh_Commentaries_35.md (496,796 words)
-- 1171_Halakhah_Shulchan_Arukh_Commentaries_36.md (497,646 words)
-- 1172_Halakhah_Shulchan_Arukh_Commentaries_37.md (508,021 words)
-- 1173_Halakhah_Shulchan_Arukh_Commentaries_38.md (502,911 words)
-- 1174_Halakhah_Shulchan_Arukh_Commentaries_39.md (506,840 words)
-- 1175_Halakhah_Shulchan_Arukh_Commentaries_40.md (504,699 words)
-- 1176_Halakhah_Shulchan_Arukh_Commentaries_41.md (500,208 words)
-- 1177_Halakhah_Shulchan_Arukh_Commentaries_42.md (507,896 words)
-- 1178_Halakhah_Shulchan_Arukh_Commentaries_43.md (501,182 words)
-- 1179_Halakhah_Shulchan_Arukh_Commentaries_44.md (507,628 words)
-- 1180_Halakhah_Shulchan_Arukh_Commentaries_45.md (505,575 words)
+- 1149_Halakhah_Shulchan_Arukh_Commentaries_14.md (503,070 words)
+- 1150_Halakhah_Shulchan_Arukh_Commentaries_15_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (502,778 words)
+- 1151_Halakhah_Shulchan_Arukh_Commentaries_16_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (493,034 words)
+- 1152_Halakhah_Shulchan_Arukh_Commentaries_17_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (508,161 words)
+- 1153_Halakhah_Shulchan_Arukh_Commentaries_18_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (495,081 words)
+- 1154_Halakhah_Shulchan_Arukh_Commentaries_19.md (508,190 words)
+- 1155_Halakhah_Shulchan_Arukh_Commentaries_20.md (498,782 words)
+- 1156_Halakhah_Shulchan_Arukh_Commentaries_21_Peri_Megadim_on_Orach_Chayim.md (508,499 words)
+- 1157_Halakhah_Shulchan_Arukh_Commentaries_22_Peri_Megadim_on_Orach_Chayim.md (508,424 words)
+- 1158_Halakhah_Shulchan_Arukh_Commentaries_23.md (507,655 words)
+- 1159_Halakhah_Shulchan_Arukh_Commentaries_24.md (507,891 words)
+- 1160_Halakhah_Shulchan_Arukh_Commentaries_25.md (508,406 words)
+- 1161_Halakhah_Shulchan_Arukh_Commentaries_26.md (507,463 words)
+- 1162_Halakhah_Shulchan_Arukh_Commentaries_27_Ketzot_HaChoshen_on_Shulchan_Arukh_Choshen_Mishpat.md (503,763 words)
+- 1163_Halakhah_Shulchan_Arukh_Commentaries_28.md (493,896 words)
+- 1164_Halakhah_Shulchan_Arukh_Commentaries_29_Machatzit_HaShekel_on_Orach_Chayim.md (505,056 words)
+- 1165_Halakhah_Shulchan_Arukh_Commentaries_30.md (499,540 words)
+- 1166_Halakhah_Shulchan_Arukh_Commentaries_31_Meirat_Einayim_on_Shulchan_Arukh_Choshen_Mishpat.md (508,508 words)
+- 1167_Halakhah_Shulchan_Arukh_Commentaries_32.md (505,942 words)
+- 1168_Halakhah_Shulchan_Arukh_Commentaries_33.md (507,643 words)
+- 1169_Halakhah_Shulchan_Arukh_Commentaries_34.md (502,410 words)
+- 1170_Halakhah_Shulchan_Arukh_Commentaries_35_Urim_VeTumim_Tumim.md (504,354 words)
+- 1171_Halakhah_Shulchan_Arukh_Commentaries_36.md (496,796 words)
+- 1172_Halakhah_Shulchan_Arukh_Commentaries_37.md (497,647 words)
+- 1173_Halakhah_Shulchan_Arukh_Commentaries_38.md (504,657 words)
+- 1174_Halakhah_Shulchan_Arukh_Commentaries_39.md (502,648 words)
+- 1175_Halakhah_Shulchan_Arukh_Commentaries_40.md (506,840 words)
+- 1176_Halakhah_Shulchan_Arukh_Commentaries_41.md (507,483 words)
+- 1177_Halakhah_Shulchan_Arukh_Commentaries_42.md (507,897 words)
+- 1178_Halakhah_Shulchan_Arukh_Commentaries_43.md (507,789 words)
+- 1179_Halakhah_Shulchan_Arukh_Commentaries_44.md (507,753 words)
+- 1180_Halakhah_Shulchan_Arukh_Commentaries_45.md (493,217 words)
 - 1181_Halakhah_Shulchan_Arukh_Commentaries_46.md (501,453 words)
-- 1182_Halakhah_Shulchan_Arukh_Commentaries_47.md (495,605 words)
-- 1183_Halakhah_Shulchan_Arukh_Commentaries_48.md (508,239 words)
+- 1182_Halakhah_Shulchan_Arukh_Commentaries_47.md (496,083 words)
+- 1183_Halakhah_Shulchan_Arukh_Commentaries_48.md (495,647 words)
 - 1184_Halakhah_Shulchan_Arukh_Commentaries_49.md (506,397 words)
-- 1185_Halakhah_Shulchan_Arukh_Commentaries_50.md (486,331 words)
-- 1186_Halakhah_Shulchan_Arukh_Commentaries_51.md (501,029 words)
-- 1187_Halakhah_Shulchan_Arukh_Commentaries_52.md (222,131 words)
+- 1185_Halakhah_Shulchan_Arukh_Commentaries_50.md (501,280 words)
+- 1186_Halakhah_Shulchan_Arukh_Commentaries_51.md (508,365 words)
+- 1187_Halakhah_Shulchan_Arukh_Commentaries_52.md (316,973 words)
 
 ### Halakhah Beit Yosef
 
@@ -606,101 +604,101 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 - 1191_Halakhah_Beit_Yosef_4_Beit_Yosef.md (508,539 words)
 - 1192_Halakhah_Beit_Yosef_5_Beit_Yosef.md (508,284 words)
 - 1193_Halakhah_Beit_Yosef_6_Beit_Yosef.md (508,292 words)
-- 1194_Halakhah_Beit_Yosef_7_Beit_Yosef.md (392,813 words)
+- 1194_Halakhah_Beit_Yosef_7_Beit_Yosef.md (392,812 words)
 
 ### Halakhah Practical
 
 - 1195_Halakhah_Practical_1_Shulchan_Arukh_HaRav.md (508,571 words)
 - 1196_Halakhah_Practical_2.md (508,047 words)
-- 1197_Halakhah_Practical_3.md (483,152 words)
-- 1198_Halakhah_Practical_4.md (465,621 words)
+- 1197_Halakhah_Practical_3.md (483,402 words)
+- 1198_Halakhah_Practical_4.md (465,623 words)
 - 1199_Halakhah_Practical_5_Ben_Ish_Hai.md (463,921 words)
 - 1200_Halakhah_Practical_6.md (451,567 words)
-- 1201_Halakhah_Practical_7.md (434,670 words)
+- 1201_Halakhah_Practical_7.md (434,671 words)
 
 ### Halakhah Rishonim
 
-- 1202_Halakhah_Rishonim_1.md (508,110 words)
-- 1203_Halakhah_Rishonim_2.md (502,030 words)
-- 1204_Halakhah_Rishonim_3.md (500,589 words)
-- 1205_Halakhah_Rishonim_4.md (508,369 words)
-- 1206_Halakhah_Rishonim_5_Ohr_Zarua.md (361,602 words)
-- 1207_Halakhah_Rishonim_6.md (502,554 words)
-- 1208_Halakhah_Rishonim_7.md (490,124 words)
+- 1202_Halakhah_Rishonim_1.md (508,351 words)
+- 1203_Halakhah_Rishonim_2.md (502,064 words)
+- 1204_Halakhah_Rishonim_3.md (500,693 words)
+- 1205_Halakhah_Rishonim_4.md (499,028 words)
+- 1206_Halakhah_Rishonim_5_Ohr_Zarua.md (362,462 words)
+- 1207_Halakhah_Rishonim_6.md (505,662 words)
+- 1208_Halakhah_Rishonim_7.md (500,784 words)
 - 1209_Halakhah_Rishonim_8.md (503,074 words)
 - 1210_Halakhah_Rishonim_9.md (495,069 words)
-- 1211_Halakhah_Rishonim_10_Haamek_Sheilah_on_Sheiltot_dRav_Achai_Gaon.md (507,462 words)
-- 1212_Halakhah_Rishonim_11.md (478,593 words)
-- 1213_Halakhah_Rishonim_12.md (502,754 words)
-- 1214_Halakhah_Rishonim_13.md (430,170 words)
+- 1211_Halakhah_Rishonim_10_Haamek_Sheilah_on_Sheiltot_dRav_Achai_Gaon.md (505,560 words)
+- 1212_Halakhah_Rishonim_11.md (482,856 words)
+- 1213_Halakhah_Rishonim_12.md (503,098 words)
+- 1214_Halakhah_Rishonim_13.md (430,190 words)
 
 ### Responsa Geonim Rishonim And Chatam Sofer
 
-- 1215_Responsa_Geonim_Rishonim_And_Chatam_Sofer_1.md (508,230 words)
-- 1216_Responsa_Geonim_Rishonim_And_Chatam_Sofer_2.md (508,566 words)
-- 1217_Responsa_Geonim_Rishonim_And_Chatam_Sofer_3.md (508,181 words)
-- 1218_Responsa_Geonim_Rishonim_And_Chatam_Sofer_4.md (508,238 words)
-- 1219_Responsa_Geonim_Rishonim_And_Chatam_Sofer_5.md (504,231 words)
-- 1220_Responsa_Geonim_Rishonim_And_Chatam_Sofer_6.md (505,280 words)
-- 1221_Responsa_Geonim_Rishonim_And_Chatam_Sofer_7_Responsa_Chatam_Sofer.md (508,534 words)
-- 1222_Responsa_Geonim_Rishonim_And_Chatam_Sofer_8_Responsa_Chatam_Sofer.md (508,422 words)
-- 1223_Responsa_Geonim_Rishonim_And_Chatam_Sofer_9.md (501,771 words)
-- 1224_Responsa_Geonim_Rishonim_And_Chatam_Sofer_10.md (505,637 words)
-- 1225_Responsa_Geonim_Rishonim_And_Chatam_Sofer_11.md (507,757 words)
+- 1215_Responsa_Geonim_Rishonim_And_Chatam_Sofer_1.md (504,551 words)
+- 1216_Responsa_Geonim_Rishonim_And_Chatam_Sofer_2.md (506,453 words)
+- 1217_Responsa_Geonim_Rishonim_And_Chatam_Sofer_3_Teshuvot_HaRivash.md (504,731 words)
+- 1218_Responsa_Geonim_Rishonim_And_Chatam_Sofer_4.md (504,245 words)
+- 1219_Responsa_Geonim_Rishonim_And_Chatam_Sofer_5.md (505,266 words)
+- 1220_Responsa_Geonim_Rishonim_And_Chatam_Sofer_6.md (507,678 words)
+- 1221_Responsa_Geonim_Rishonim_And_Chatam_Sofer_7_Responsa_Chatam_Sofer.md (508,564 words)
+- 1222_Responsa_Geonim_Rishonim_And_Chatam_Sofer_8_Responsa_Chatam_Sofer.md (508,573 words)
+- 1223_Responsa_Geonim_Rishonim_And_Chatam_Sofer_9.md (504,855 words)
+- 1224_Responsa_Geonim_Rishonim_And_Chatam_Sofer_10.md (507,060 words)
+- 1225_Responsa_Geonim_Rishonim_And_Chatam_Sofer_11.md (498,938 words)
 - 1226_Responsa_Geonim_Rishonim_And_Chatam_Sofer_12.md (499,586 words)
-- 1227_Responsa_Geonim_Rishonim_And_Chatam_Sofer_13.md (497,704 words)
-- 1228_Responsa_Geonim_Rishonim_And_Chatam_Sofer_14.md (507,067 words)
-- 1229_Responsa_Geonim_Rishonim_And_Chatam_Sofer_15.md (432,201 words)
+- 1227_Responsa_Geonim_Rishonim_And_Chatam_Sofer_13.md (504,353 words)
+- 1228_Responsa_Geonim_Rishonim_And_Chatam_Sofer_14.md (508,364 words)
+- 1229_Responsa_Geonim_Rishonim_And_Chatam_Sofer_15.md (457,016 words)
 
 ### Chasidut General
 
-- 1230_Chasidut_General_1.md (508,250 words)
-- 1231_Chasidut_General_2_Beer_Mayim_Chaim.md (478,158 words)
-- 1232_Chasidut_General_3_Kedushat_Levi.md (491,696 words)
-- 1233_Chasidut_General_4.md (506,719 words)
-- 1234_Chasidut_General_5_Sefat_Emet.md (372,325 words)
-- 1235_Chasidut_General_6.md (508,619 words)
-- 1236_Chasidut_General_7_Shem_MiShmuel.md (507,863 words)
-- 1237_Chasidut_General_8_Shem_MiShmuel.md (499,684 words)
-- 1238_Chasidut_General_9.md (503,665 words)
-- 1239_Chasidut_General_10_Arvei_Nachal.md (481,066 words)
-- 1240_Chasidut_General_11.md (506,710 words)
-- 1241_Chasidut_General_12.md (473,167 words)
-- 1242_Chasidut_General_13.md (498,667 words)
+- 1230_Chasidut_General_1.md (507,045 words)
+- 1231_Chasidut_General_2_Beer_Mayim_Chaim.md (478,192 words)
+- 1232_Chasidut_General_3_Arvei_Nachal.md (481,065 words)
+- 1233_Chasidut_General_4.md (506,745 words)
+- 1234_Chasidut_General_5_Kedushat_Levi.md (491,749 words)
+- 1235_Chasidut_General_6.md (506,734 words)
+- 1236_Chasidut_General_7_Sefat_Emet.md (372,325 words)
+- 1237_Chasidut_General_8.md (481,260 words)
+- 1238_Chasidut_General_9_Shem_MiShmuel.md (478,433 words)
+- 1239_Chasidut_General_10_Shem_MiShmuel.md (496,906 words)
+- 1240_Chasidut_General_11_Shem_MiShmuel.md (464,716 words)
+- 1241_Chasidut_General_12.md (499,897 words)
+- 1242_Chasidut_General_13.md (475,884 words)
 
 ### Chasidut Breslov
 
-- 1243_Chasidut_Breslov_1_Likutei_Moharan.md (507,784 words)
-- 1244_Chasidut_Breslov_2.md (489,492 words)
-- 1245_Chasidut_Breslov_3.md (503,405 words)
+- 1243_Chasidut_Breslov_1_Likutei_Moharan.md (507,783 words)
+- 1244_Chasidut_Breslov_2.md (489,515 words)
+- 1245_Chasidut_Breslov_3.md (503,438 words)
 - 1246_Chasidut_Breslov_4_Likutei_Halakhot.md (501,315 words)
 - 1247_Chasidut_Breslov_5_Likutei_Halakhot.md (505,259 words)
 - 1248_Chasidut_Breslov_6_Likutei_Halakhot.md (494,468 words)
-- 1249_Chasidut_Breslov_7_Likutei_Halakhot.md (499,559 words)
+- 1249_Chasidut_Breslov_7_Likutei_Halakhot.md (499,562 words)
 
 ### Chasidut Chabad
 
-- 1250_Chasidut_Chabad_1.md (505,996 words)
-- 1251_Chasidut_Chabad_2_Likkutei_Torah.md (500,757 words)
+- 1250_Chasidut_Chabad_1.md (506,000 words)
+- 1251_Chasidut_Chabad_2_Likkutei_Torah.md (500,759 words)
 
 ### Chasidut Core Expansion
 
-- 1252_Chasidut_Core_Expansion_1_Toldot_Yaakov_Yosef.md (507,679 words)
-- 1253_Chasidut_Core_Expansion_2.md (507,423 words)
-- 1254_Chasidut_Core_Expansion_3.md (505,404 words)
-- 1255_Chasidut_Core_Expansion_4.md (488,236 words)
+- 1252_Chasidut_Core_Expansion_1_Toldot_Yaakov_Yosef.md (507,703 words)
+- 1253_Chasidut_Core_Expansion_2.md (507,426 words)
+- 1254_Chasidut_Core_Expansion_3.md (505,423 words)
+- 1255_Chasidut_Core_Expansion_4.md (488,307 words)
 
 ### Chasidut Izhbitz And Rav Tzadok
 
-- 1256_Chasidut_Izhbitz_And_Rav_Tzadok_1.md (502,715 words)
-- 1257_Chasidut_Izhbitz_And_Rav_Tzadok_2.md (503,105 words)
-- 1258_Chasidut_Izhbitz_And_Rav_Tzadok_3.md (504,821 words)
-- 1259_Chasidut_Izhbitz_And_Rav_Tzadok_4_Peri_Tzadik.md (494,139 words)
-- 1260_Chasidut_Izhbitz_And_Rav_Tzadok_5.md (267,629 words)
+- 1256_Chasidut_Izhbitz_And_Rav_Tzadok_1.md (502,743 words)
+- 1257_Chasidut_Izhbitz_And_Rav_Tzadok_2.md (503,173 words)
+- 1258_Chasidut_Izhbitz_And_Rav_Tzadok_3.md (505,114 words)
+- 1259_Chasidut_Izhbitz_And_Rav_Tzadok_4_Peri_Tzadik.md (494,763 words)
+- 1260_Chasidut_Izhbitz_And_Rav_Tzadok_5.md (267,786 words)
 
 ### Chasidut Bnei Yissaschar
 
-- 1261_Chasidut_Bnei_Yissaschar_1.md (485,976 words)
+- 1261_Chasidut_Bnei_Yissaschar_1.md (487,989 words)
 - 1262_Chasidut_Bnei_Yissaschar_2_Agra_DeKala.md (435,570 words)
 
 ### Musar
@@ -710,17 +708,17 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 ### Musar Rishonim
 
 - 1264_Musar_Rishonim_1.md (494,301 words)
-- 1265_Musar_Rishonim_2.md (458,071 words)
+- 1265_Musar_Rishonim_2.md (458,074 words)
 
 ### Musar Acharonim
 
 - 1266_Musar_Acharonim_1.md (507,974 words)
 - 1267_Musar_Acharonim_2_Shenei_Luchot_HaBerit.md (495,238 words)
 - 1268_Musar_Acharonim_3_Shenei_Luchot_HaBerit.md (483,904 words)
-- 1269_Musar_Acharonim_4_Shenei_Luchot_HaBerit.md (506,266 words)
-- 1270_Musar_Acharonim_5.md (505,012 words)
-- 1271_Musar_Acharonim_6.md (499,260 words)
-- 1272_Musar_Acharonim_7.md (444,328 words)
+- 1269_Musar_Acharonim_4_Shenei_Luchot_HaBerit.md (506,276 words)
+- 1270_Musar_Acharonim_5.md (505,340 words)
+- 1271_Musar_Acharonim_6.md (499,276 words)
+- 1272_Musar_Acharonim_7.md (444,333 words)
 
 ### Philosophy
 
@@ -730,84 +728,84 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Philosophy Rav Kook And Soloveitchik
 
-- 1276_Philosophy_Rav_Kook_And_Soloveitchik.md (416,348 words)
+- 1276_Philosophy_Rav_Kook_And_Soloveitchik.md (416,352 words)
 
 ### Philosophy Ramchal
 
-- 1277_Philosophy_Ramchal.md (361,834 words)
+- 1277_Philosophy_Ramchal.md (361,956 words)
 
 ### Kabbalah
 
-- 1278_Kabbalah_1_Zohar.md (496,023 words)
-- 1279_Kabbalah_2_Zohar.md (424,896 words)
-- 1280_Kabbalah_3_Zohar.md (501,413 words)
-- 1281_Kabbalah_4.md (500,530 words)
+- 1278_Kabbalah_1_Zohar.md (496,010 words)
+- 1279_Kabbalah_2_Zohar.md (424,901 words)
+- 1280_Kabbalah_3_Zohar.md (501,422 words)
+- 1281_Kabbalah_4.md (501,039 words)
 
 ### Kabbalah Arizal And Baal Hasulam
 
-- 1282_Kabbalah_Arizal_And_Baal_Hasulam_1.md (486,722 words)
-- 1283_Kabbalah_Arizal_And_Baal_Hasulam_2.md (487,163 words)
+- 1282_Kabbalah_Arizal_And_Baal_Hasulam_1.md (486,725 words)
+- 1283_Kabbalah_Arizal_And_Baal_Hasulam_2.md (487,420 words)
 
 ### Kabbalah Classics Additional
 
 - 1284_Kabbalah_Classics_Additional_1.md (503,826 words)
-- 1285_Kabbalah_Classics_Additional_2.md (478,133 words)
+- 1285_Kabbalah_Classics_Additional_2.md (478,205 words)
 - 1286_Kabbalah_Classics_Additional_3.md (433,060 words)
 - 1287_Kabbalah_Classics_Additional_4_Reshit_Chokhmah.md (493,686 words)
-- 1288_Kabbalah_Classics_Additional_5_Pardes_Rimmonim.md (479,302 words)
+- 1288_Kabbalah_Classics_Additional_5_Pardes_Rimmonim.md (479,312 words)
 
 ### Kabbalah Zohar Commentaries Core
 
-- 1289_Kabbalah_Zohar_Commentaries_Core_1.md (496,918 words)
-- 1290_Kabbalah_Zohar_Commentaries_Core_2.md (416,527 words)
+- 1289_Kabbalah_Zohar_Commentaries_Core_1.md (496,956 words)
+- 1290_Kabbalah_Zohar_Commentaries_Core_2.md (416,719 words)
 
 ### Midrash Rabbah
 
-- 1291_Midrash_Rabbah_1_Bereshit_Rabbah.md (508,122 words)
-- 1292_Midrash_Rabbah_2.md (484,829 words)
-- 1293_Midrash_Rabbah_3.md (489,939 words)
-- 1294_Midrash_Rabbah_4.md (499,378 words)
-- 1295_Midrash_Rabbah_5.md (394,061 words)
+- 1291_Midrash_Rabbah_1.md (505,379 words)
+- 1292_Midrash_Rabbah_2.md (499,954 words)
+- 1293_Midrash_Rabbah_3.md (490,240 words)
+- 1294_Midrash_Rabbah_4.md (499,753 words)
+- 1295_Midrash_Rabbah_5.md (394,085 words)
 
 ### Midrash Halakhah
 
-- 1296_Midrash_Halakhah_1.md (490,067 words)
-- 1297_Midrash_Halakhah_2.md (489,415 words)
-- 1298_Midrash_Halakhah_3.md (480,191 words)
+- 1296_Midrash_Halakhah_1.md (490,068 words)
+- 1297_Midrash_Halakhah_2.md (489,516 words)
+- 1298_Midrash_Halakhah_3.md (480,196 words)
 
 ### Midrash Aggadah
 
-- 1299_Midrash_Aggadah_1.md (508,245 words)
-- 1300_Midrash_Aggadah_2.md (508,681 words)
+- 1299_Midrash_Aggadah_1.md (507,114 words)
+- 1300_Midrash_Aggadah_2.md (508,654 words)
 - 1301_Midrash_Aggadah_3_Yalkut_Shimoni_on_Torah.md (504,860 words)
 - 1302_Midrash_Aggadah_4.md (507,436 words)
-- 1303_Midrash_Aggadah_5.md (504,613 words)
-- 1304_Midrash_Aggadah_6_Midrash_Tanchuma.md (507,140 words)
-- 1305_Midrash_Aggadah_7.md (502,617 words)
-- 1306_Midrash_Aggadah_8.md (506,245 words)
+- 1303_Midrash_Aggadah_5.md (504,615 words)
+- 1304_Midrash_Aggadah_6_Midrash_Tanchuma.md (507,147 words)
+- 1305_Midrash_Aggadah_7.md (502,631 words)
+- 1306_Midrash_Aggadah_8.md (506,261 words)
 - 1307_Midrash_Aggadah_9.md (507,483 words)
-- 1308_Midrash_Aggadah_10.md (507,623 words)
+- 1308_Midrash_Aggadah_10.md (507,632 words)
 - 1309_Midrash_Aggadah_11.md (504,782 words)
 - 1310_Midrash_Aggadah_12.md (507,706 words)
-- 1311_Midrash_Aggadah_13.md (456,502 words)
+- 1311_Midrash_Aggadah_13.md (456,503 words)
 
 ### Sifrei Mitzvot
 
 - 1312_Sifrei_Mitzvot_1.md (508,552 words)
-- 1313_Sifrei_Mitzvot_2.md (508,611 words)
-- 1314_Sifrei_Mitzvot_3.md (508,579 words)
-- 1315_Sifrei_Mitzvot_4.md (508,575 words)
-- 1316_Sifrei_Mitzvot_5_Minchat_Chinukh.md (508,395 words)
-- 1317_Sifrei_Mitzvot_6.md (508,566 words)
-- 1318_Sifrei_Mitzvot_7.md (508,502 words)
-- 1319_Sifrei_Mitzvot_8.md (472,258 words)
+- 1313_Sifrei_Mitzvot_2.md (508,626 words)
+- 1314_Sifrei_Mitzvot_3.md (508,583 words)
+- 1315_Sifrei_Mitzvot_4.md (508,571 words)
+- 1316_Sifrei_Mitzvot_5_Minchat_Chinukh.md (506,806 words)
+- 1317_Sifrei_Mitzvot_6.md (508,575 words)
+- 1318_Sifrei_Mitzvot_7.md (508,507 words)
+- 1319_Sifrei_Mitzvot_8.md (476,975 words)
 
 ### Liturgy
 
-- 1320_Liturgy_1.md (508,350 words)
-- 1321_Liturgy_2.md (508,359 words)
-- 1322_Liturgy_3.md (507,824 words)
-- 1323_Liturgy_4.md (406,876 words)
+- 1320_Liturgy_1.md (508,343 words)
+- 1321_Liturgy_2.md (508,467 words)
+- 1322_Liturgy_3.md (507,396 words)
+- 1323_Liturgy_4.md (411,548 words)
 
 ### Tanakh Commentary Metzudot
 
@@ -816,15 +814,15 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Tanakh Commentary Kli Yakar
 
-- 1326_Tanakh_Commentary_Kli_Yakar_1.md (478,986 words)
-- 1327_Tanakh_Commentary_Kli_Yakar_2.md (410,205 words)
+- 1326_Tanakh_Commentary_Kli_Yakar_1.md (479,009 words)
+- 1327_Tanakh_Commentary_Kli_Yakar_2.md (410,218 words)
 
 ### Rabbi Sacks
 
-- 1328_Rabbi_Sacks_1.md (453,413 words)
-- 1329_Rabbi_Sacks_2.md (495,512 words)
-- 1330_Rabbi_Sacks_3.md (467,853 words)
-- 1331_Rabbi_Sacks_4.md (415,696 words)
+- 1328_Rabbi_Sacks_1.md (453,447 words)
+- 1329_Rabbi_Sacks_2.md (495,544 words)
+- 1330_Rabbi_Sacks_3.md (467,905 words)
+- 1331_Rabbi_Sacks_4.md (415,732 words)
 
 ### Rav Kook And Teichtal
 
@@ -836,63 +834,63 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 - 1334_Responsa_Modern_1.md (502,543 words)
 - 1335_Responsa_Modern_2_Shoel_uMeshiv_Mahadura_I.md (347,243 words)
 - 1336_Responsa_Modern_3.md (501,036 words)
-- 1337_Responsa_Modern_4.md (505,536 words)
+- 1337_Responsa_Modern_4.md (505,539 words)
 - 1338_Responsa_Modern_5_Shoel_uMeshiv_Mahadura_II.md (484,500 words)
-- 1339_Responsa_Modern_6.md (508,414 words)
+- 1339_Responsa_Modern_6.md (508,418 words)
 - 1340_Responsa_Modern_7.md (470,042 words)
 - 1341_Responsa_Modern_8_Shoel_uMeshiv_Mahadura_III.md (274,190 words)
 - 1342_Responsa_Modern_9.md (494,519 words)
 - 1343_Responsa_Modern_10_Shoel_uMeshiv_Mahadura_IV.md (271,601 words)
-- 1344_Responsa_Modern_11.md (488,764 words)
+- 1344_Responsa_Modern_11.md (488,812 words)
 - 1345_Responsa_Modern_12_Mishpetei_Uziel.md (494,733 words)
 - 1346_Responsa_Modern_13_Mishpetei_Uziel.md (217,927 words)
-- 1347_Responsa_Modern_14_Mishpetei_Uziel.md (477,107 words)
-- 1348_Responsa_Modern_15.md (468,639 words)
-- 1349_Responsa_Modern_16_Responsa_Benei_Banim.md (466,845 words)
-- 1350_Responsa_Modern_17.md (495,919 words)
-- 1351_Responsa_Modern_18.md (500,964 words)
+- 1347_Responsa_Modern_14_Mishpetei_Uziel.md (477,114 words)
+- 1348_Responsa_Modern_15.md (468,640 words)
+- 1349_Responsa_Modern_16_Responsa_Benei_Banim.md (469,076 words)
+- 1350_Responsa_Modern_17.md (496,662 words)
+- 1351_Responsa_Modern_18.md (500,968 words)
 - 1352_Responsa_Modern_19.md (405,732 words)
 
 ### Talmud Bavli Rishonim Core
 
 - 1353_Talmud_Bavli_Rishonim_Core_1.md (508,313 words)
-- 1354_Talmud_Bavli_Rishonim_Core_2.md (508,488 words)
-- 1355_Talmud_Bavli_Rishonim_Core_3.md (508,166 words)
+- 1354_Talmud_Bavli_Rishonim_Core_2.md (508,493 words)
+- 1355_Talmud_Bavli_Rishonim_Core_3.md (508,165 words)
 - 1356_Talmud_Bavli_Rishonim_Core_4.md (508,329 words)
-- 1357_Talmud_Bavli_Rishonim_Core_5.md (505,520 words)
-- 1358_Talmud_Bavli_Rishonim_Core_6.md (505,586 words)
-- 1359_Talmud_Bavli_Rishonim_Core_7.md (506,932 words)
+- 1357_Talmud_Bavli_Rishonim_Core_5.md (505,513 words)
+- 1358_Talmud_Bavli_Rishonim_Core_6.md (505,583 words)
+- 1359_Talmud_Bavli_Rishonim_Core_7.md (506,956 words)
 - 1360_Talmud_Bavli_Rishonim_Core_8.md (505,714 words)
 - 1361_Talmud_Bavli_Rishonim_Core_9.md (508,141 words)
-- 1362_Talmud_Bavli_Rishonim_Core_10.md (508,384 words)
-- 1363_Talmud_Bavli_Rishonim_Core_11.md (507,815 words)
+- 1362_Talmud_Bavli_Rishonim_Core_10.md (502,898 words)
+- 1363_Talmud_Bavli_Rishonim_Core_11.md (508,018 words)
 - 1364_Talmud_Bavli_Rishonim_Core_12.md (507,641 words)
 - 1365_Talmud_Bavli_Rishonim_Core_13.md (507,372 words)
 - 1366_Talmud_Bavli_Rishonim_Core_14.md (505,300 words)
-- 1367_Talmud_Bavli_Rishonim_Core_15.md (508,418 words)
-- 1368_Talmud_Bavli_Rishonim_Core_16.md (502,974 words)
-- 1369_Talmud_Bavli_Rishonim_Core_17.md (502,160 words)
-- 1370_Talmud_Bavli_Rishonim_Core_18.md (507,508 words)
-- 1371_Talmud_Bavli_Rishonim_Core_19.md (503,914 words)
-- 1372_Talmud_Bavli_Rishonim_Core_20.md (504,938 words)
-- 1373_Talmud_Bavli_Rishonim_Core_21.md (506,351 words)
-- 1374_Talmud_Bavli_Rishonim_Core_22.md (507,354 words)
-- 1375_Talmud_Bavli_Rishonim_Core_23.md (498,652 words)
-- 1376_Talmud_Bavli_Rishonim_Core_24.md (507,186 words)
-- 1377_Talmud_Bavli_Rishonim_Core_25.md (498,185 words)
-- 1378_Talmud_Bavli_Rishonim_Core_26.md (494,446 words)
+- 1367_Talmud_Bavli_Rishonim_Core_15.md (503,098 words)
+- 1368_Talmud_Bavli_Rishonim_Core_16.md (507,340 words)
+- 1369_Talmud_Bavli_Rishonim_Core_17.md (505,439 words)
+- 1370_Talmud_Bavli_Rishonim_Core_18.md (508,092 words)
+- 1371_Talmud_Bavli_Rishonim_Core_19.md (504,121 words)
+- 1372_Talmud_Bavli_Rishonim_Core_20.md (504,945 words)
+- 1373_Talmud_Bavli_Rishonim_Core_21.md (508,362 words)
+- 1374_Talmud_Bavli_Rishonim_Core_22.md (507,641 words)
+- 1375_Talmud_Bavli_Rishonim_Core_23.md (506,795 words)
+- 1376_Talmud_Bavli_Rishonim_Core_24.md (507,453 words)
+- 1377_Talmud_Bavli_Rishonim_Core_25.md (502,621 words)
+- 1378_Talmud_Bavli_Rishonim_Core_26.md (502,319 words)
 
 ### Tanakh Commentary Alshekh
 
-- 1379_Tanakh_Commentary_Alshekh_1.md (505,662 words)
-- 1380_Tanakh_Commentary_Alshekh_2_on_Torah.md (409,012 words)
-- 1381_Tanakh_Commentary_Alshekh_3.md (503,504 words)
+- 1379_Tanakh_Commentary_Alshekh_1.md (506,913 words)
+- 1380_Tanakh_Commentary_Alshekh_2_on_Torah.md (410,641 words)
+- 1381_Tanakh_Commentary_Alshekh_3.md (503,831 words)
 
 ### Tanakh Commentary Modern Additional
 
-- 1382_Tanakh_Commentary_Modern_Additional_1.md (491,307 words)
-- 1383_Tanakh_Commentary_Modern_Additional_2.md (405,148 words)
-- 1384_Tanakh_Commentary_Modern_Additional_3.md (487,226 words)
+- 1382_Tanakh_Commentary_Modern_Additional_1.md (504,139 words)
+- 1383_Tanakh_Commentary_Modern_Additional_2.md (405,149 words)
+- 1384_Tanakh_Commentary_Modern_Additional_3.md (487,313 words)
 
 ### Tanakh Commentary Minchat Shai
 
@@ -901,52 +899,52 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 ### Tanakh Commentary Chida
 
 - 1386_Tanakh_Commentary_Chida_1.md (341,248 words)
-- 1387_Tanakh_Commentary_Chida_2.md (506,838 words)
-- 1388_Tanakh_Commentary_Chida_3.md (443,799 words)
+- 1387_Tanakh_Commentary_Chida_2.md (508,481 words)
+- 1388_Tanakh_Commentary_Chida_3.md (443,819 words)
 
 ### Tanakh Targum Ketuvim
 
-- 1389_Tanakh_Targum_Ketuvim.md (402,060 words)
+- 1389_Tanakh_Targum_Ketuvim.md (402,539 words)
 
 ### Mishnah Commentary Classical Full
 
-- 1390_Mishnah_Commentary_Classical_Full_1.md (508,261 words)
-- 1391_Mishnah_Commentary_Classical_Full_2.md (495,939 words)
-- 1392_Mishnah_Commentary_Classical_Full_3.md (500,206 words)
-- 1393_Mishnah_Commentary_Classical_Full_4.md (491,415 words)
-- 1394_Mishnah_Commentary_Classical_Full_5.md (491,183 words)
-- 1395_Mishnah_Commentary_Classical_Full_6.md (491,358 words)
-- 1396_Mishnah_Commentary_Classical_Full_7.md (493,308 words)
-- 1397_Mishnah_Commentary_Classical_Full_8.md (496,146 words)
-- 1398_Mishnah_Commentary_Classical_Full_9.md (495,135 words)
-- 1399_Mishnah_Commentary_Classical_Full_10.md (396,859 words)
+- 1390_Mishnah_Commentary_Classical_Full_1.md (508,300 words)
+- 1391_Mishnah_Commentary_Classical_Full_2.md (508,334 words)
+- 1392_Mishnah_Commentary_Classical_Full_3.md (508,320 words)
+- 1393_Mishnah_Commentary_Classical_Full_4.md (505,306 words)
+- 1394_Mishnah_Commentary_Classical_Full_5.md (507,770 words)
+- 1395_Mishnah_Commentary_Classical_Full_6.md (506,056 words)
+- 1396_Mishnah_Commentary_Classical_Full_7.md (507,671 words)
+- 1397_Mishnah_Commentary_Classical_Full_8.md (506,340 words)
+- 1398_Mishnah_Commentary_Classical_Full_9.md (506,746 words)
+- 1399_Mishnah_Commentary_Classical_Full_10.md (312,901 words)
 
 ### Talmud Bavli Petach Einayim
 
-- 1400_Talmud_Bavli_Petach_Einayim.md (440,565 words)
+- 1400_Talmud_Bavli_Petach_Einayim.md (440,751 words)
 
 ### Mishnah Commentary Additional
 
-- 1401_Mishnah_Commentary_Additional_1.md (505,052 words)
-- 1402_Mishnah_Commentary_Additional_2.md (316,320 words)
+- 1401_Mishnah_Commentary_Additional_1.md (505,935 words)
+- 1402_Mishnah_Commentary_Additional_2.md (318,159 words)
 
 ### Talmud Bavli Minor Rishonim And Later Commentaries
 
-- 1403_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_1.md (508,543 words)
-- 1404_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_2.md (506,818 words)
-- 1405_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_3.md (505,669 words)
-- 1406_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_4.md (507,402 words)
-- 1407_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_5.md (507,744 words)
-- 1408_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_6.md (506,947 words)
+- 1403_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_1.md (508,552 words)
+- 1404_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_2.md (507,379 words)
+- 1405_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_3.md (505,667 words)
+- 1406_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_4.md (507,407 words)
+- 1407_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_5.md (507,998 words)
+- 1408_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_6.md (507,162 words)
 - 1409_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_7.md (506,889 words)
-- 1410_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_8.md (504,545 words)
-- 1411_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_9.md (505,144 words)
-- 1412_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_10.md (218,495 words)
+- 1410_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_8.md (504,842 words)
+- 1411_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_9.md (505,576 words)
+- 1412_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_10.md (218,496 words)
 
 ### Talmud Bavli Maharsha Halachot
 
-- 1413_Talmud_Bavli_Maharsha_Halachot_1.md (489,761 words)
-- 1414_Talmud_Bavli_Maharsha_Halachot_2.md (465,868 words)
+- 1413_Talmud_Bavli_Maharsha_Halachot_1.md (489,754 words)
+- 1414_Talmud_Bavli_Maharsha_Halachot_2.md (465,863 words)
 
 ### Talmud Yerushalmi Penei Moshe
 
@@ -959,72 +957,72 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 ### Talmud Yerushalmi Additional Commentaries
 
 - 1420_Talmud_Yerushalmi_Additional_Commentaries_1.md (508,552 words)
-- 1421_Talmud_Yerushalmi_Additional_Commentaries_2.md (507,707 words)
+- 1421_Talmud_Yerushalmi_Additional_Commentaries_2.md (507,706 words)
 - 1422_Talmud_Yerushalmi_Additional_Commentaries_3.md (507,270 words)
 - 1423_Talmud_Yerushalmi_Additional_Commentaries_4.md (506,467 words)
 - 1424_Talmud_Yerushalmi_Additional_Commentaries_5.md (507,998 words)
 - 1425_Talmud_Yerushalmi_Additional_Commentaries_6.md (507,716 words)
-- 1426_Talmud_Yerushalmi_Additional_Commentaries_7.md (507,625 words)
+- 1426_Talmud_Yerushalmi_Additional_Commentaries_7.md (507,621 words)
 - 1427_Talmud_Yerushalmi_Additional_Commentaries_8.md (508,368 words)
-- 1428_Talmud_Yerushalmi_Additional_Commentaries_9.md (499,412 words)
+- 1428_Talmud_Yerushalmi_Additional_Commentaries_9.md (499,413 words)
 - 1429_Talmud_Yerushalmi_Additional_Commentaries_10.md (499,708 words)
-- 1430_Talmud_Yerushalmi_Additional_Commentaries_11.md (496,673 words)
+- 1430_Talmud_Yerushalmi_Additional_Commentaries_11.md (496,674 words)
 - 1431_Talmud_Yerushalmi_Additional_Commentaries_12.md (398,201 words)
 
 ### Talmud Bavli Steinsaltz
 
-- 1432_Talmud_Bavli_Steinsaltz_1.md (508,276 words)
-- 1433_Talmud_Bavli_Steinsaltz_2.md (497,698 words)
-- 1434_Talmud_Bavli_Steinsaltz_3.md (499,981 words)
-- 1435_Talmud_Bavli_Steinsaltz_4.md (507,259 words)
-- 1436_Talmud_Bavli_Steinsaltz_5.md (502,025 words)
-- 1437_Talmud_Bavli_Steinsaltz_6.md (479,331 words)
-- 1438_Talmud_Bavli_Steinsaltz_7.md (505,240 words)
-- 1439_Talmud_Bavli_Steinsaltz_8.md (480,663 words)
-- 1440_Talmud_Bavli_Steinsaltz_9.md (488,156 words)
-- 1441_Talmud_Bavli_Steinsaltz_10.md (503,535 words)
-- 1442_Talmud_Bavli_Steinsaltz_11.md (505,040 words)
+- 1432_Talmud_Bavli_Steinsaltz_1.md (508,281 words)
+- 1433_Talmud_Bavli_Steinsaltz_2.md (497,717 words)
+- 1434_Talmud_Bavli_Steinsaltz_3.md (499,990 words)
+- 1435_Talmud_Bavli_Steinsaltz_4.md (507,268 words)
+- 1436_Talmud_Bavli_Steinsaltz_5.md (502,034 words)
+- 1437_Talmud_Bavli_Steinsaltz_6.md (479,332 words)
+- 1438_Talmud_Bavli_Steinsaltz_7.md (505,258 words)
+- 1439_Talmud_Bavli_Steinsaltz_8.md (480,677 words)
+- 1440_Talmud_Bavli_Steinsaltz_9.md (488,161 words)
+- 1441_Talmud_Bavli_Steinsaltz_10.md (503,654 words)
+- 1442_Talmud_Bavli_Steinsaltz_11.md (505,094 words)
 
 ### Mishnah Commentary Avot And Additional Classics
 
-- 1443_Mishnah_Commentary_Avot_And_Additional_Classics_1.md (508,322 words)
-- 1444_Mishnah_Commentary_Avot_And_Additional_Classics_2.md (508,420 words)
-- 1445_Mishnah_Commentary_Avot_And_Additional_Classics_3.md (507,997 words)
-- 1446_Mishnah_Commentary_Avot_And_Additional_Classics_4.md (507,983 words)
-- 1447_Mishnah_Commentary_Avot_And_Additional_Classics_5.md (353,553 words)
+- 1443_Mishnah_Commentary_Avot_And_Additional_Classics_1.md (508,268 words)
+- 1444_Mishnah_Commentary_Avot_And_Additional_Classics_2.md (508,275 words)
+- 1445_Mishnah_Commentary_Avot_And_Additional_Classics_3.md (508,466 words)
+- 1446_Mishnah_Commentary_Avot_And_Additional_Classics_4.md (508,442 words)
+- 1447_Mishnah_Commentary_Avot_And_Additional_Classics_5.md (363,485 words)
 
 ### Minor Tractates
 
-- 1448_Minor_Tractates.md (408,118 words)
+- 1448_Minor_Tractates.md (408,121 words)
 
 ### Talmud Bavli Additional Minor
 
-- 1449_Talmud_Bavli_Additional_Minor_1.md (508,446 words)
-- 1450_Talmud_Bavli_Additional_Minor_2.md (508,491 words)
-- 1451_Talmud_Bavli_Additional_Minor_3.md (508,540 words)
-- 1452_Talmud_Bavli_Additional_Minor_4.md (508,530 words)
-- 1453_Talmud_Bavli_Additional_Minor_5.md (508,454 words)
-- 1454_Talmud_Bavli_Additional_Minor_6.md (508,513 words)
-- 1455_Talmud_Bavli_Additional_Minor_7.md (508,492 words)
-- 1456_Talmud_Bavli_Additional_Minor_8.md (508,403 words)
-- 1457_Talmud_Bavli_Additional_Minor_9.md (508,473 words)
+- 1449_Talmud_Bavli_Additional_Minor_1.md (508,504 words)
+- 1450_Talmud_Bavli_Additional_Minor_2.md (508,464 words)
+- 1451_Talmud_Bavli_Additional_Minor_3.md (508,561 words)
+- 1452_Talmud_Bavli_Additional_Minor_4.md (508,434 words)
+- 1453_Talmud_Bavli_Additional_Minor_5.md (508,467 words)
+- 1454_Talmud_Bavli_Additional_Minor_6.md (508,516 words)
+- 1455_Talmud_Bavli_Additional_Minor_7.md (508,451 words)
+- 1456_Talmud_Bavli_Additional_Minor_8.md (508,421 words)
+- 1457_Talmud_Bavli_Additional_Minor_9.md (508,527 words)
 - 1458_Talmud_Bavli_Additional_Minor_10.md (508,444 words)
-- 1459_Talmud_Bavli_Additional_Minor_11.md (508,489 words)
-- 1460_Talmud_Bavli_Additional_Minor_12.md (508,486 words)
-- 1461_Talmud_Bavli_Additional_Minor_13.md (508,554 words)
-- 1462_Talmud_Bavli_Additional_Minor_14.md (508,272 words)
-- 1463_Talmud_Bavli_Additional_Minor_15.md (432,198 words)
+- 1459_Talmud_Bavli_Additional_Minor_11.md (508,518 words)
+- 1460_Talmud_Bavli_Additional_Minor_12.md (508,369 words)
+- 1461_Talmud_Bavli_Additional_Minor_13.md (508,440 words)
+- 1462_Talmud_Bavli_Additional_Minor_14.md (508,469 words)
+- 1463_Talmud_Bavli_Additional_Minor_15.md (439,666 words)
 
 ### Talmud Chidushei Chatam Sofer
 
-- 1464_Talmud_Chidushei_Chatam_Sofer_1.md (464,068 words)
-- 1465_Talmud_Chidushei_Chatam_Sofer_2.md (448,600 words)
-- 1466_Talmud_Chidushei_Chatam_Sofer_3.md (503,764 words)
+- 1464_Talmud_Chidushei_Chatam_Sofer_1.md (464,107 words)
+- 1465_Talmud_Chidushei_Chatam_Sofer_2.md (448,635 words)
+- 1466_Talmud_Chidushei_Chatam_Sofer_3.md (503,831 words)
 
 ### Mishneh Torah Commentaries
 
-- 1467_Mishneh_Torah_Commentaries_1.md (508,562 words)
-- 1468_Mishneh_Torah_Commentaries_2.md (508,479 words)
+- 1467_Mishneh_Torah_Commentaries_1.md (508,564 words)
+- 1468_Mishneh_Torah_Commentaries_2.md (508,483 words)
 - 1469_Mishneh_Torah_Commentaries_3.md (508,502 words)
 - 1470_Mishneh_Torah_Commentaries_4.md (508,442 words)
 - 1471_Mishneh_Torah_Commentaries_5.md (508,417 words)
@@ -1033,28 +1031,28 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 - 1474_Mishneh_Torah_Commentaries_8.md (508,563 words)
 - 1475_Mishneh_Torah_Commentaries_9.md (508,455 words)
 - 1476_Mishneh_Torah_Commentaries_10.md (508,481 words)
-- 1477_Mishneh_Torah_Commentaries_11.md (508,535 words)
-- 1478_Mishneh_Torah_Commentaries_12.md (508,517 words)
-- 1479_Mishneh_Torah_Commentaries_13.md (508,434 words)
-- 1480_Mishneh_Torah_Commentaries_14.md (508,462 words)
-- 1481_Mishneh_Torah_Commentaries_15.md (508,506 words)
-- 1482_Mishneh_Torah_Commentaries_16.md (508,487 words)
-- 1483_Mishneh_Torah_Commentaries_17.md (508,516 words)
-- 1484_Mishneh_Torah_Commentaries_18.md (508,451 words)
-- 1485_Mishneh_Torah_Commentaries_19.md (508,445 words)
-- 1486_Mishneh_Torah_Commentaries_20.md (508,545 words)
-- 1487_Mishneh_Torah_Commentaries_21.md (508,556 words)
-- 1488_Mishneh_Torah_Commentaries_22.md (508,540 words)
-- 1489_Mishneh_Torah_Commentaries_23.md (508,476 words)
-- 1490_Mishneh_Torah_Commentaries_24.md (508,479 words)
-- 1491_Mishneh_Torah_Commentaries_25.md (508,491 words)
-- 1492_Mishneh_Torah_Commentaries_26.md (508,475 words)
-- 1493_Mishneh_Torah_Commentaries_27.md (508,470 words)
-- 1494_Mishneh_Torah_Commentaries_28.md (508,469 words)
-- 1495_Mishneh_Torah_Commentaries_29.md (508,545 words)
-- 1496_Mishneh_Torah_Commentaries_30.md (508,607 words)
-- 1497_Mishneh_Torah_Commentaries_31.md (508,484 words)
-- 1498_Mishneh_Torah_Commentaries_32.md (172,500 words)
+- 1477_Mishneh_Torah_Commentaries_11.md (508,553 words)
+- 1478_Mishneh_Torah_Commentaries_12.md (508,499 words)
+- 1479_Mishneh_Torah_Commentaries_13.md (508,531 words)
+- 1480_Mishneh_Torah_Commentaries_14.md (508,463 words)
+- 1481_Mishneh_Torah_Commentaries_15.md (508,424 words)
+- 1482_Mishneh_Torah_Commentaries_16.md (508,504 words)
+- 1483_Mishneh_Torah_Commentaries_17.md (508,497 words)
+- 1484_Mishneh_Torah_Commentaries_18.md (508,547 words)
+- 1485_Mishneh_Torah_Commentaries_19.md (508,490 words)
+- 1486_Mishneh_Torah_Commentaries_20.md (508,551 words)
+- 1487_Mishneh_Torah_Commentaries_21.md (508,558 words)
+- 1488_Mishneh_Torah_Commentaries_22.md (508,508 words)
+- 1489_Mishneh_Torah_Commentaries_23.md (508,531 words)
+- 1490_Mishneh_Torah_Commentaries_24.md (508,456 words)
+- 1491_Mishneh_Torah_Commentaries_25.md (508,521 words)
+- 1492_Mishneh_Torah_Commentaries_26.md (508,443 words)
+- 1493_Mishneh_Torah_Commentaries_27.md (508,522 words)
+- 1494_Mishneh_Torah_Commentaries_28.md (508,539 words)
+- 1495_Mishneh_Torah_Commentaries_29.md (508,551 words)
+- 1496_Mishneh_Torah_Commentaries_30.md (508,623 words)
+- 1497_Mishneh_Torah_Commentaries_31.md (508,542 words)
+- 1498_Mishneh_Torah_Commentaries_32.md (176,101 words)
 
 ### Mishneh Torah Commentaries More
 
@@ -1064,11 +1062,11 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Midrash Rabbah Commentaries
 
-- 1502_Midrash_Rabbah_Commentaries.md (478,829 words)
+- 1502_Midrash_Rabbah_Commentaries.md (486,186 words)
 
 ### Talmud Bavli Penei Yehoshua And Maharam
 
-- 1503_Talmud_Bavli_Penei_Yehoshua_And_Maharam_1.md (492,569 words)
+- 1503_Talmud_Bavli_Penei_Yehoshua_And_Maharam_1.md (492,556 words)
 - 1504_Talmud_Bavli_Penei_Yehoshua_And_Maharam_2.md (505,428 words)
 - 1505_Talmud_Bavli_Penei_Yehoshua_And_Maharam_3.md (503,403 words)
 - 1506_Talmud_Bavli_Penei_Yehoshua_And_Maharam_4.md (397,782 words)
@@ -1077,36 +1075,36 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Talmud Bavli Shita Mekubetzet And Acharonim
 
-- 1509_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_1.md (506,880 words)
+- 1509_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_1.md (507,348 words)
 - 1510_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_2_Shita_Mekubetzet_on_Ketubot.md (503,462 words)
 - 1511_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_3.md (502,596 words)
-- 1512_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_4.md (505,312 words)
-- 1513_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_5.md (507,499 words)
-- 1514_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_6_Shita_Mekubetzet_on_Bava_Metzia.md (504,166 words)
-- 1515_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_7.md (507,801 words)
-- 1516_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_8.md (490,913 words)
-- 1517_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_9.md (497,069 words)
+- 1512_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_4.md (508,312 words)
+- 1513_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_5.md (508,529 words)
+- 1514_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_6_Shita_Mekubetzet_on_Bava_Metzia.md (506,830 words)
+- 1515_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_7.md (503,793 words)
+- 1516_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_8.md (491,285 words)
+- 1517_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_9.md (503,841 words)
 - 1518_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_10.md (489,546 words)
-- 1519_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_11.md (392,615 words)
+- 1519_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_11.md (392,623 words)
 
 ### Talmud Bavli Maharam Schiff
 
-- 1520_Talmud_Bavli_Maharam_Schiff.md (458,515 words)
+- 1520_Talmud_Bavli_Maharam_Schiff.md (458,524 words)
 
 ### Midrash Commentaries
 
-- 1521_Midrash_Commentaries_1.md (506,911 words)
-- 1522_Midrash_Commentaries_2.md (505,026 words)
-- 1523_Midrash_Commentaries_3.md (506,770 words)
-- 1524_Midrash_Commentaries_4.md (507,358 words)
-- 1525_Midrash_Commentaries_5.md (507,455 words)
-- 1526_Midrash_Commentaries_6.md (478,562 words)
+- 1521_Midrash_Commentaries_1.md (506,991 words)
+- 1522_Midrash_Commentaries_2.md (506,575 words)
+- 1523_Midrash_Commentaries_3.md (508,160 words)
+- 1524_Midrash_Commentaries_4.md (507,712 words)
+- 1525_Midrash_Commentaries_5.md (507,376 words)
+- 1526_Midrash_Commentaries_6.md (504,857 words)
 
 ### Tosefta Vilna And Textual Notes
 
-- 1527_Tosefta_Vilna_And_Textual_Notes_1.md (508,392 words)
-- 1528_Tosefta_Vilna_And_Textual_Notes_2.md (459,265 words)
-- 1529_Tosefta_Vilna_And_Textual_Notes_3.md (473,513 words)
+- 1527_Tosefta_Vilna_And_Textual_Notes_1.md (508,439 words)
+- 1528_Tosefta_Vilna_And_Textual_Notes_2.md (478,642 words)
+- 1529_Tosefta_Vilna_And_Textual_Notes_3.md (506,774 words)
 
 ### Beur Hagra
 
@@ -1114,37 +1112,37 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Liturgy Haggadah Commentaries
 
-- 1531_Liturgy_Haggadah_Commentaries_1.md (502,317 words)
-- 1532_Liturgy_Haggadah_Commentaries_2.md (503,354 words)
+- 1531_Liturgy_Haggadah_Commentaries_1.md (502,579 words)
+- 1532_Liturgy_Haggadah_Commentaries_2.md (504,372 words)
 
 ### Liturgy High Holidays
 
-- 1533_Liturgy_High_Holidays_1.md (470,282 words)
-- 1534_Liturgy_High_Holidays_2.md (435,879 words)
+- 1533_Liturgy_High_Holidays_1.md (470,831 words)
+- 1534_Liturgy_High_Holidays_2.md (435,928 words)
 
 ### Responsa Major Acharonim
 
-- 1535_Responsa_Major_Acharonim_1.md (477,211 words)
-- 1536_Responsa_Major_Acharonim_2_Responsa_Rav_Pealim.md (466,740 words)
-- 1537_Responsa_Major_Acharonim_3.md (490,296 words)
-- 1538_Responsa_Major_Acharonim_4.md (483,492 words)
-- 1539_Responsa_Major_Acharonim_5.md (440,031 words)
+- 1535_Responsa_Major_Acharonim_1.md (478,833 words)
+- 1536_Responsa_Major_Acharonim_2_Responsa_Rav_Pealim.md (469,951 words)
+- 1537_Responsa_Major_Acharonim_3.md (491,760 words)
+- 1538_Responsa_Major_Acharonim_4.md (483,493 words)
+- 1539_Responsa_Major_Acharonim_5.md (440,033 words)
 - 1540_Responsa_Major_Acharonim_6.md (507,469 words)
 - 1541_Responsa_Major_Acharonim_7_Sheilat_Yaavetz.md (446,274 words)
 - 1542_Responsa_Major_Acharonim_8.md (505,588 words)
 - 1543_Responsa_Major_Acharonim_9_Teshuvot_Maharsham_Volume_III.md (355,780 words)
 - 1544_Responsa_Major_Acharonim_10_Beer_Yitzchak.md (354,870 words)
-- 1545_Responsa_Major_Acharonim_11.md (504,907 words)
-- 1546_Responsa_Major_Acharonim_12.md (502,723 words)
+- 1545_Responsa_Major_Acharonim_11.md (505,095 words)
+- 1546_Responsa_Major_Acharonim_12.md (502,726 words)
 - 1547_Responsa_Major_Acharonim_13.md (462,583 words)
 - 1548_Responsa_Major_Acharonim_14.md (502,540 words)
 
 ### Halakhah Tur Commentaries
 
 - 1549_Halakhah_Tur_Commentaries_1_Bach.md (508,478 words)
-- 1550_Halakhah_Tur_Commentaries_2_Bach.md (508,557 words)
+- 1550_Halakhah_Tur_Commentaries_2_Bach.md (508,577 words)
 - 1551_Halakhah_Tur_Commentaries_3_Bach.md (426,348 words)
-- 1552_Halakhah_Tur_Commentaries_4_Bach.md (508,076 words)
+- 1552_Halakhah_Tur_Commentaries_4_Bach.md (508,077 words)
 - 1553_Halakhah_Tur_Commentaries_5_Bach.md (431,160 words)
 - 1554_Halakhah_Tur_Commentaries_6_Drisha.md (479,726 words)
 - 1555_Halakhah_Tur_Commentaries_7_Drisha.md (508,400 words)
@@ -1156,75 +1154,75 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 ### Halakhah Acharonim
 
 - 1560_Halakhah_Acharonim_1.md (474,143 words)
-- 1561_Halakhah_Acharonim_2.md (489,339 words)
-- 1562_Halakhah_Acharonim_3.md (471,560 words)
-- 1563_Halakhah_Acharonim_4.md (445,231 words)
+- 1561_Halakhah_Acharonim_2.md (489,343 words)
+- 1562_Halakhah_Acharonim_3.md (471,880 words)
+- 1563_Halakhah_Acharonim_4.md (445,232 words)
 
 ### Tosefta Lieberman And Commentaries
 
-- 1564_Tosefta_Lieberman_And_Commentaries_1.md (505,863 words)
-- 1565_Tosefta_Lieberman_And_Commentaries_2.md (488,182 words)
-- 1566_Tosefta_Lieberman_And_Commentaries_3.md (494,296 words)
-- 1567_Tosefta_Lieberman_And_Commentaries_4.md (490,586 words)
-- 1568_Tosefta_Lieberman_And_Commentaries_5.md (450,559 words)
+- 1564_Tosefta_Lieberman_And_Commentaries_1.md (506,933 words)
+- 1565_Tosefta_Lieberman_And_Commentaries_2.md (492,660 words)
+- 1566_Tosefta_Lieberman_And_Commentaries_3.md (497,543 words)
+- 1567_Tosefta_Lieberman_And_Commentaries_4.md (493,045 words)
+- 1568_Tosefta_Lieberman_And_Commentaries_5.md (453,972 words)
 
 ### Reference Works Additional
 
-- 1569_Reference_Works_Additional_1.md (433,221 words)
+- 1569_Reference_Works_Additional_1.md (433,239 words)
 - 1570_Reference_Works_Additional_2_Seder_HaDorot.md (398,718 words)
 
 ### Second Temple Core
 
-- 1571_Second_Temple_Core.md (328,006 words)
+- 1571_Second_Temple_Core.md (328,084 words)
 
 ### Midrash Lekach Tov
 
-- 1572_Midrash_Lekach_Tov.md (506,433 words)
+- 1572_Midrash_Lekach_Tov.md (506,267 words)
 
 ### Jewish Thought Rishonim
 
-- 1573_Jewish_Thought_Rishonim_1.md (503,741 words)
-- 1574_Jewish_Thought_Rishonim_2_Akeidat_Yitzchak.md (487,971 words)
-- 1575_Jewish_Thought_Rishonim_3_Akeidat_Yitzchak.md (484,805 words)
-- 1576_Jewish_Thought_Rishonim_4.md (466,606 words)
-- 1577_Jewish_Thought_Rishonim_5.md (470,568 words)
-- 1578_Jewish_Thought_Rishonim_6.md (504,708 words)
+- 1573_Jewish_Thought_Rishonim_1.md (503,775 words)
+- 1574_Jewish_Thought_Rishonim_2_Akeidat_Yitzchak.md (488,130 words)
+- 1575_Jewish_Thought_Rishonim_3_Akeidat_Yitzchak.md (484,848 words)
+- 1576_Jewish_Thought_Rishonim_4.md (466,686 words)
+- 1577_Jewish_Thought_Rishonim_5.md (481,602 words)
+- 1578_Jewish_Thought_Rishonim_6.md (504,746 words)
 - 1579_Jewish_Thought_Rishonim_7.md (456,743 words)
 
 ### Jewish Thought Acharonim
 
-- 1580_Jewish_Thought_Acharonim_1.md (503,347 words)
-- 1581_Jewish_Thought_Acharonim_2.md (499,229 words)
+- 1580_Jewish_Thought_Acharonim_1.md (503,353 words)
+- 1581_Jewish_Thought_Acharonim_2.md (499,269 words)
 - 1582_Jewish_Thought_Acharonim_3.md (488,111 words)
-- 1583_Jewish_Thought_Acharonim_4.md (494,304 words)
-- 1584_Jewish_Thought_Acharonim_5.md (488,403 words)
+- 1583_Jewish_Thought_Acharonim_4.md (494,377 words)
+- 1584_Jewish_Thought_Acharonim_5.md (488,417 words)
 - 1585_Jewish_Thought_Acharonim_6.md (465,189 words)
-- 1586_Jewish_Thought_Acharonim_7.md (481,702 words)
+- 1586_Jewish_Thought_Acharonim_7.md (481,729 words)
 
 ### Chasidut Founding Dynasties
 
-- 1587_Chasidut_Founding_Dynasties_1.md (505,289 words)
-- 1588_Chasidut_Founding_Dynasties_2.md (504,336 words)
-- 1589_Chasidut_Founding_Dynasties_3.md (501,309 words)
-- 1590_Chasidut_Founding_Dynasties_4.md (477,746 words)
-- 1591_Chasidut_Founding_Dynasties_5.md (462,632 words)
-- 1592_Chasidut_Founding_Dynasties_6.md (478,093 words)
-- 1593_Chasidut_Founding_Dynasties_7.md (495,969 words)
-- 1594_Chasidut_Founding_Dynasties_8_Tiferet_Shlomo.md (456,934 words)
-- 1595_Chasidut_Founding_Dynasties_9.md (471,778 words)
+- 1587_Chasidut_Founding_Dynasties_1.md (498,686 words)
+- 1588_Chasidut_Founding_Dynasties_2_Yismach_Moshe.md (500,288 words)
+- 1589_Chasidut_Founding_Dynasties_3.md (500,385 words)
+- 1590_Chasidut_Founding_Dynasties_4.md (498,477 words)
+- 1591_Chasidut_Founding_Dynasties_5.md (485,070 words)
+- 1592_Chasidut_Founding_Dynasties_6.md (475,455 words)
+- 1593_Chasidut_Founding_Dynasties_7.md (505,950 words)
+- 1594_Chasidut_Founding_Dynasties_8.md (496,444 words)
+- 1595_Chasidut_Founding_Dynasties_9.md (504,901 words)
 
 ### Kabbalah Zohar Commentaries
 
-- 1596_Kabbalah_Zohar_Commentaries_1_Ketem_Paz_on_Zohar.md (503,621 words)
-- 1597_Kabbalah_Zohar_Commentaries_2.md (399,892 words)
+- 1596_Kabbalah_Zohar_Commentaries_1_Ketem_Paz_on_Zohar.md (503,946 words)
+- 1597_Kabbalah_Zohar_Commentaries_2.md (399,919 words)
 - 1598_Kabbalah_Zohar_Commentaries_3_Mikdash_Melekh_on_Zohar.md (153,651 words)
 - 1599_Kabbalah_Zohar_Commentaries_4_Mikdash_Melekh_RaMaZ_Commentary_on_Zohar.md (363,112 words)
 - 1600_Kabbalah_Zohar_Commentaries_5_Ohr_HaChammah_on_Zohar.md (506,950 words)
 - 1601_Kabbalah_Zohar_Commentaries_6_Ohr_HaChammah_on_Zohar.md (508,470 words)
 - 1602_Kabbalah_Zohar_Commentaries_7_Ohr_HaChammah_on_Zohar.md (508,102 words)
 - 1603_Kabbalah_Zohar_Commentaries_8_Ohr_HaChammah_on_Zohar.md (383,632 words)
-- 1604_Kabbalah_Zohar_Commentaries_9_Sulam_on_Zohar.md (455,376 words)
-- 1605_Kabbalah_Zohar_Commentaries_10_Sulam_on_Zohar.md (482,141 words)
+- 1604_Kabbalah_Zohar_Commentaries_9_Sulam_on_Zohar.md (455,379 words)
+- 1605_Kabbalah_Zohar_Commentaries_10_Sulam_on_Zohar.md (482,149 words)
 - 1606_Kabbalah_Zohar_Commentaries_11_Sulam_on_Zohar.md (484,794 words)
 - 1607_Kabbalah_Zohar_Commentaries_12_Sulam_on_Zohar.md (444,278 words)
 - 1608_Kabbalah_Zohar_Commentaries_13_Sulam_on_Zohar.md (200,419 words)
@@ -1238,10 +1236,10 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 - 1613_Maharal_Hartman_Notes_5_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (481,121 words)
 - 1614_Maharal_Hartman_Notes_6_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (479,680 words)
 - 1615_Maharal_Hartman_Notes_7_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (477,705 words)
-- 1616_Maharal_Hartman_Notes_8_by_Rabbi_Yehoshua_Hartman_on_Netzach_Yisrael.md (506,515 words)
+- 1616_Maharal_Hartman_Notes_8_by_Rabbi_Yehoshua_Hartman_on_Netzach_Yisrael.md (506,517 words)
 - 1617_Maharal_Hartman_Notes_9_by_Rabbi_Yehoshua_Hartman_on_Netivot_Olam.md (470,901 words)
 - 1618_Maharal_Hartman_Notes_10_by_Rabbi_Yehoshua_Hartman_on_Netivot_Olam.md (76,936 words)
-- 1619_Maharal_Hartman_Notes_11_by_Rabbi_Yehoshua_Hartman_on_Ohr_Chadash.md (491,482 words)
+- 1619_Maharal_Hartman_Notes_11_by_Rabbi_Yehoshua_Hartman_on_Ohr_Chadash.md (491,485 words)
 - 1620_Maharal_Hartman_Notes_12.md (503,727 words)
 - 1621_Maharal_Hartman_Notes_13_by_Rabbi_Yehoshua_Hartman_on_Tiferet_Yisrael.md (420,850 words)
 
@@ -1249,70 +1247,70 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 - 1622_Rav_Amiel_1.md (494,916 words)
 - 1623_Rav_Amiel_2_Darkhei_Moshe_Amiel.md (292,249 words)
-- 1624_Rav_Amiel_3.md (489,867 words)
-- 1625_Rav_Amiel_4_HaMiddot_leCheker_haHalakhah.md (469,051 words)
+- 1624_Rav_Amiel_3.md (489,892 words)
+- 1625_Rav_Amiel_4_HaMiddot_leCheker_haHalakhah.md (469,271 words)
 - 1626_Rav_Amiel_5_Sermons_Unto_My_People.md (363,192 words)
 
 ### Chasidut Breslov Additional
 
-- 1627_Chasidut_Breslov_Additional_1_Likkutei_Etzot.md (190,585 words)
-- 1628_Chasidut_Breslov_Additional_2_Likutei_Tefilot.md (507,291 words)
-- 1629_Chasidut_Breslov_Additional_3.md (382,019 words)
+- 1627_Chasidut_Breslov_Additional_1_Likkutei_Etzot.md (190,586 words)
+- 1628_Chasidut_Breslov_Additional_2_Likutei_Tefilot.md (507,294 words)
+- 1629_Chasidut_Breslov_Additional_3.md (382,050 words)
 
 ### Chasidut Chabad Additional
 
-- 1630_Chasidut_Chabad_Additional_1.md (505,758 words)
+- 1630_Chasidut_Chabad_Additional_1.md (505,761 words)
 - 1631_Chasidut_Chabad_Additional_2_Sources_and_References_on_Likkutei_Torah.md (313,255 words)
-- 1632_Chasidut_Chabad_Additional_3.md (390,737 words)
+- 1632_Chasidut_Chabad_Additional_3.md (390,763 words)
 
 ### Reference Works
 
-- 1633_Reference_Works_1_Sefer_HeArukh.md (481,133 words)
-- 1634_Reference_Works_2.md (476,258 words)
-- 1635_Reference_Works_3.md (357,309 words)
+- 1633_Reference_Works_1_Sefer_HeArukh.md (481,132 words)
+- 1634_Reference_Works_2.md (474,671 words)
+- 1635_Reference_Works_3.md (357,366 words)
 
 ### Tanakh Rishonim Additional
 
-- 1636_Tanakh_Rishonim_Additional_1.md (467,070 words)
-- 1637_Tanakh_Rishonim_Additional_2.md (391,004 words)
-- 1638_Tanakh_Rishonim_Additional_3_Toledot_Yitzchak_on_Torah.md (174,417 words)
+- 1636_Tanakh_Rishonim_Additional_1.md (467,075 words)
+- 1637_Tanakh_Rishonim_Additional_2.md (391,031 words)
+- 1638_Tanakh_Rishonim_Additional_3_Toledot_Yitzchak_on_Torah.md (175,660 words)
 
 ### Tanakh Acharonim Additional
 
-- 1639_Tanakh_Acharonim_Additional_1.md (505,033 words)
+- 1639_Tanakh_Acharonim_Additional_1.md (505,260 words)
 - 1640_Tanakh_Acharonim_Additional_2.md (502,013 words)
-- 1641_Tanakh_Acharonim_Additional_3_Ohel_Yaakov_on_Torah.md (501,043 words)
+- 1641_Tanakh_Acharonim_Additional_3_Ohel_Yaakov_on_Torah.md (501,069 words)
 - 1642_Tanakh_Acharonim_Additional_4.md (504,226 words)
-- 1643_Tanakh_Acharonim_Additional_5.md (501,770 words)
+- 1643_Tanakh_Acharonim_Additional_5.md (502,114 words)
 - 1644_Tanakh_Acharonim_Additional_6_Pardes_Yosef.md (289,791 words)
-- 1645_Tanakh_Acharonim_Additional_7.md (506,616 words)
+- 1645_Tanakh_Acharonim_Additional_7.md (507,485 words)
 - 1646_Tanakh_Acharonim_Additional_8.md (488,665 words)
-- 1647_Tanakh_Acharonim_Additional_9.md (475,069 words)
-- 1648_Tanakh_Acharonim_Additional_10.md (480,693 words)
-- 1649_Tanakh_Acharonim_Additional_11.md (508,436 words)
-- 1650_Tanakh_Acharonim_Additional_12.md (499,131 words)
-- 1651_Tanakh_Acharonim_Additional_13.md (506,391 words)
-- 1652_Tanakh_Acharonim_Additional_14.md (479,250 words)
-- 1653_Tanakh_Acharonim_Additional_15.md (502,896 words)
-- 1654_Tanakh_Acharonim_Additional_16.md (304,200 words)
+- 1647_Tanakh_Acharonim_Additional_9.md (475,073 words)
+- 1648_Tanakh_Acharonim_Additional_10.md (480,719 words)
+- 1649_Tanakh_Acharonim_Additional_11.md (508,470 words)
+- 1650_Tanakh_Acharonim_Additional_12.md (500,603 words)
+- 1651_Tanakh_Acharonim_Additional_13.md (506,489 words)
+- 1652_Tanakh_Acharonim_Additional_14.md (479,493 words)
+- 1653_Tanakh_Acharonim_Additional_15.md (502,897 words)
+- 1654_Tanakh_Acharonim_Additional_16.md (304,201 words)
 
 ### Tanakh Modern Commentary Additional
 
 - 1655_Tanakh_Modern_Commentary_Additional_1.md (283,278 words)
-- 1656_Tanakh_Modern_Commentary_Additional_2_Covenant_and_Conversation_Family_Edition.md (378,061 words)
+- 1656_Tanakh_Modern_Commentary_Additional_2_Covenant_and_Conversation_Family_Edition.md (378,326 words)
 
 ### Talmud Yerushalmi Ohr Layesharim
 
-- 1657_Talmud_Yerushalmi_Ohr_Layesharim_1_on_Jerusalem_Talmud_Berakhot.md (457,806 words)
-- 1658_Talmud_Yerushalmi_Ohr_Layesharim_2.md (370,972 words)
-- 1659_Talmud_Yerushalmi_Ohr_Layesharim_3.md (334,702 words)
-- 1660_Talmud_Yerushalmi_Ohr_Layesharim_4.md (491,241 words)
-- 1661_Talmud_Yerushalmi_Ohr_Layesharim_5.md (491,282 words)
-- 1662_Talmud_Yerushalmi_Ohr_Layesharim_6_on_Jerusalem_Talmud_Sanhedrin.md (352,714 words)
+- 1657_Talmud_Yerushalmi_Ohr_Layesharim_1_on_Jerusalem_Talmud_Berakhot.md (457,914 words)
+- 1658_Talmud_Yerushalmi_Ohr_Layesharim_2.md (371,027 words)
+- 1659_Talmud_Yerushalmi_Ohr_Layesharim_3.md (334,743 words)
+- 1660_Talmud_Yerushalmi_Ohr_Layesharim_4.md (491,273 words)
+- 1661_Talmud_Yerushalmi_Ohr_Layesharim_5.md (491,388 words)
+- 1662_Talmud_Yerushalmi_Ohr_Layesharim_6_on_Jerusalem_Talmud_Sanhedrin.md (352,835 words)
 
 ### Talmud Bavli Reshimot Shiurim
 
-- 1663_Talmud_Bavli_Reshimot_Shiurim_1.md (462,705 words)
+- 1663_Talmud_Bavli_Reshimot_Shiurim_1.md (462,706 words)
 - 1664_Talmud_Bavli_Reshimot_Shiurim_2.md (496,205 words)
 - 1665_Talmud_Bavli_Reshimot_Shiurim_3_on_Kiddushin.md (500,719 words)
 - 1666_Talmud_Bavli_Reshimot_Shiurim_4_on_Bava_Kamma.md (383,566 words)
@@ -1341,30 +1339,30 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 ### Kabbalah Arizal Additional
 
-- 1680_Kabbalah_Arizal_Additional_1.md (485,680 words)
+- 1680_Kabbalah_Arizal_Additional_1.md (485,681 words)
 - 1681_Kabbalah_Arizal_Additional_2.md (404,643 words)
 - 1682_Kabbalah_Arizal_Additional_3_Shaar_HaKavanot.md (293,748 words)
 
 ### Midrash Halakhah Commentaries
 
-- 1683_Midrash_Halakhah_Commentaries_1_Chafetz_Chaim_on_Sifra.md (323,151 words)
-- 1684_Midrash_Halakhah_Commentaries_2_Raavad_on_Sifra.md (191,304 words)
+- 1683_Midrash_Halakhah_Commentaries_1_Chafetz_Chaim_on_Sifra.md (323,152 words)
+- 1684_Midrash_Halakhah_Commentaries_2_Raavad_on_Sifra.md (192,544 words)
 
 ### Halakhah Additional
 
 - 1685_Halakhah_Additional_1.md (506,876 words)
 - 1686_Halakhah_Additional_2_Brit_Moshe.md (451,560 words)
 - 1687_Halakhah_Additional_3_Brit_Moshe.md (136,777 words)
-- 1688_Halakhah_Additional_4_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,530 words)
-- 1689_Halakhah_Additional_5_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,557 words)
-- 1690_Halakhah_Additional_6_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (486,956 words)
-- 1691_Halakhah_Additional_7_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (484,526 words)
+- 1688_Halakhah_Additional_4_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,540 words)
+- 1689_Halakhah_Additional_5_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,093 words)
+- 1690_Halakhah_Additional_6_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (488,601 words)
+- 1691_Halakhah_Additional_7_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (485,509 words)
 
 ### Responsa Acharonim Additional
 
 - 1692_Responsa_Acharonim_Additional_1.md (417,534 words)
 - 1693_Responsa_Acharonim_Additional_2_Admat_Kodesh.md (386,884 words)
-- 1694_Responsa_Acharonim_Additional_3_Binyan_Olam.md (376,418 words)
+- 1694_Responsa_Acharonim_Additional_3_Binyan_Olam.md (376,419 words)
 - 1695_Responsa_Acharonim_Additional_4_Divrei_Rivot.md (424,930 words)
 - 1696_Responsa_Acharonim_Additional_5.md (495,244 words)
 - 1697_Responsa_Acharonim_Additional_6_Teshuva_MeAhava_Part_I.md (207,194 words)
@@ -1377,23 +1375,23 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 ### Chasidut Additional Works
 
 - 1703_Chasidut_Additional_Works_1.md (479,487 words)
-- 1704_Chasidut_Additional_Works_2.md (504,746 words)
-- 1705_Chasidut_Additional_Works_3.md (490,623 words)
+- 1704_Chasidut_Additional_Works_2.md (504,748 words)
+- 1705_Chasidut_Additional_Works_3.md (490,703 words)
 - 1706_Chasidut_Additional_Works_4_Sidduro_Shel_Shabbat.md (185,311 words)
 
 ### Liturgy Other
 
-- 1707_Liturgy_Other_1.md (413,469 words)
-- 1708_Liturgy_Other_2.md (494,464 words)
+- 1707_Liturgy_Other_1.md (413,518 words)
+- 1708_Liturgy_Other_2.md (494,470 words)
 - 1709_Liturgy_Other_3.md (489,370 words)
-- 1710_Liturgy_Other_4_Machzor_Rosh_Hashanah_Ashkenaz_Linear.md (372,832 words)
-- 1711_Liturgy_Other_5_Machzor_Yom_Kippur_Ashkenaz_Linear.md (450,496 words)
-- 1712_Liturgy_Other_6_Selichot_Nusach_Lita_Linear.md (456,952 words)
+- 1710_Liturgy_Other_4_Machzor_Rosh_Hashanah_Ashkenaz_Linear.md (373,058 words)
+- 1711_Liturgy_Other_5_Machzor_Yom_Kippur_Ashkenaz_Linear.md (450,716 words)
+- 1712_Liturgy_Other_6_Selichot_Nusach_Lita_Linear.md (457,007 words)
 - 1713_Liturgy_Other_7_Maavar_Yabbok.md (177,897 words)
 
 ### Musar Additional
 
-- 1714_Musar_Additional_1.md (478,729 words)
+- 1714_Musar_Additional_1.md (478,823 words)
 - 1715_Musar_Additional_2.md (468,531 words)
 
 ### Talmud Other
@@ -1405,11 +1403,11 @@ the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 - 1718_Midrash_Other_1.md (476,155 words)
 - 1719_Midrash_Other_2_Ein_Yaakov_Glick_Edition.md (355,152 words)
-- 1720_Midrash_Other_3.md (436,377 words)
+- 1720_Midrash_Other_3.md (436,380 words)
 
 ### Kabbalah Other
 
-- 1721_Kabbalah_Other_1.md (415,419 words)
+- 1721_Kabbalah_Other_1.md (415,926 words)
 - 1722_Kabbalah_Other_2.md (479,528 words)
 
 ### Jewish Thought Other
