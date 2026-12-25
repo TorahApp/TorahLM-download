@@ -4941,7 +4941,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/5](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_10%3B%20The%20Birth%20of%20Responsibility/r/5)
 
 
-עם החופש נולדה גם האחריות. אם איננו****חופשיים, אם מעשינו הם רק תוצר של חוקי טבע, כי אז איננו בעלי אחריות. אולי אני חסר מזל, אך לעולם איני אשם, שכן הדברים שקרו לי ובעטיי היו חייבים לקרות כך. חופש, בחירה, פעולה מוסרית, אחריות דיווח, ערך אישי, אשמה, גמול, כפרה, מחילה — כולם רשת מושגית אחת שנולדה כולה בתנ״ך. בלעדיה, הנוף המוסרי של המערב לא היה מה שהִנוֹ.
+עם החופש נולדה גם האחריות. אם איננו חופשיים, אם מעשינו הם רק תוצר של חוקי טבע, כי אז איננו בעלי אחריות. אולי אני חסר מזל, אך לעולם איני אשם, שכן הדברים שקרו לי ובעטיי היו חייבים לקרות כך. חופש, בחירה, פעולה מוסרית, אחריות דיווח, ערך אישי, אשמה, גמול, כפרה, מחילה — כולם רשת מושגית אחת שנולדה כולה בתנ״ך. בלעדיה, הנוף המוסרי של המערב לא היה מה שהִנוֹ.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 2; The Theology of Responsibility, 10; The Birth of Responsibility 6
@@ -5619,7 +5619,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_11%3B%20Divine%20Initiative,%20Human%20Initiative/r/31](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_11%3B%20Divine%20Initiative,%20Human%20Initiative/r/31)
 
 
-תהליך דומה מתרחש במעבר בין שלוש חטיבות התנ״ך — התורה, הנביאים והכתובים. התורה קדושה יותר מספרי הנביאים, וספרי הנביאים קדושים יותר מספרי הכתובים, משום שבמעבר בין חטיבה לחברתה מתחוללת ירידה הדרגתית מהשמים אל הארץ. בתורה אלוהים מדבר אל****בני האדם; בנביאים, הוא מדבר דרך בני אדם; ובכתובים, בני אדם מדברים אל אלוהים.
+תהליך דומה מתרחש במעבר בין שלוש חטיבות התנ״ך — התורה, הנביאים והכתובים. התורה קדושה יותר מספרי הנביאים, וספרי הנביאים קדושים יותר מספרי הכתובים, משום שבמעבר בין חטיבה לחברתה מתחוללת ירידה הדרגתית מהשמים אל הארץ. בתורה אלוהים מדבר אל בני האדם; בנביאים, הוא מדבר דרך בני אדם; ובכתובים, בני אדם מדברים אל אלוהים.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 2; The Theology of Responsibility, 11; Divine Initiative, Human Initiative 32
@@ -5921,7 +5921,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_12%3B%20The%20Holy%20and%20the%20Good/r/12](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%202%3B%20The%20Theology%20of%20Responsibility,_12%3B%20The%20Holy%20and%20the%20Good/r/12)
 
 
-מובן שאני מפשט פה את הדברים. דורות של לימוד וספריות שלמות הוקדשו לשאלות הללו. אלא שהם כמעט לא נגעו בסוגיה החשובה לנו כאן: כיצד משנה הדת את החיים המוסריים, אפילו אם****אנו מסכימים שכדי להיות מוסרי אין הכרח להיות דתי? בעמודים הבאים אראה כיצד היא משנה אותם בשלושה היבטים.
+מובן שאני מפשט פה את הדברים. דורות של לימוד וספריות שלמות הוקדשו לשאלות הללו. אלא שהם כמעט לא נגעו בסוגיה החשובה לנו כאן: כיצד משנה הדת את החיים המוסריים, אפילו אם אנו מסכימים שכדי להיות מוסרי אין הכרח להיות דתי? בעמודים הבאים אראה כיצד היא משנה אותם בשלושה היבטים.
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 2; The Theology of Responsibility, 12; The Holy and the Good 13
@@ -9577,7 +9577,7 @@ footnotes:
 [https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_20%3B%20On%20Dreams%20and%20Responsibilities/r/39](https://torahapp.org/share/book/To%20Heal%20a%20Fractured%20World%3B%20The%20Ethics%20of%20Responsibility/s/Part%203%3B%20The%20Responsible%20Life,_20%3B%20On%20Dreams%20and%20Responsibilities/r/39)
 
 
-• שהמקום שבו **מה שאנו רוצים להיות** נפגש עם**מה שצריך להיעשות**.****הוא המקום שאלוהים רוצה שנהיה בו;
+• שהמקום שבו **מה שאנו רוצים להיות** נפגש עם**מה שצריך להיעשות**. הוא המקום שאלוהים רוצה שנהיה בו;
 
 
 ###### To Heal a Fractured World; The Ethics of Responsibility, Part 3; The Responsible Life, 20; On Dreams and Responsibilities 40

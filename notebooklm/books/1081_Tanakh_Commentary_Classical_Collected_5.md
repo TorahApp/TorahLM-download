@@ -55512,7 +55512,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Radak%20on%20Ezekiel/r/45:12:1](https://torahapp.org/share/book/Radak%20on%20Ezekiel/r/45:12:1)
 
 
-**** ואמר
+ואמר
 
 
 ###### Radak on Ezekiel 45:12:2

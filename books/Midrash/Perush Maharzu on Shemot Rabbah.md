@@ -4068,7 +4068,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 3209, License: Public Domai
 [https://torahapp.org/share/book/Perush%20Maharzu%20on%20Shemot%20Rabbah/r/5:1:1](https://torahapp.org/share/book/Perush%20Maharzu%20on%20Shemot%20Rabbah/r/5:1:1)
 
 
-****כל סימן זה אין מקומו כאן אלא לקמן ריש סי' י' וכן הוא בהדיא בתנחומא כאן בסי' כ"ז וע' שי"ר פסוק זה:
+כל סימן זה אין מקומו כאן אלא לקמן ריש סי' י' וכן הוא בהדיא בתנחומא כאן בסי' כ"ז וע' שי"ר פסוק זה:
 
 
 ###### Perush Maharzu on Shemot Rabbah 5:1:2

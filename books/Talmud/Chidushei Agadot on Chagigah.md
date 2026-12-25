@@ -473,7 +473,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/7a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/7a:1)
 
 
-****וקר רגלך מבית רעך כו'. בפשיטות פריך מהאי קרא כאילו הוא פשטיה דקרא דאיירי בקרבנות משום דכל ספר משלי הנמשל ממנו הוא פשטיה ומשמעו הוא המשל ואינו פשטיה כמ"ש גם זה מתוך הסוגיא דפ"ק דחולין ע"ש ונראה עוד בזה דלפי פשטיה הוה ל"ל הוקר עצמך מבית רעך וע"כ דרשו רגלך ע"ש שלש רגלים כשאתה עולה לרגל הוקר מלבא שם בחטאות ואשמות כמפורש לעיל:
+וקר רגלך מבית רעך כו'. בפשיטות פריך מהאי קרא כאילו הוא פשטיה דקרא דאיירי בקרבנות משום דכל ספר משלי הנמשל ממנו הוא פשטיה ומשמעו הוא המשל ואינו פשטיה כמ"ש גם זה מתוך הסוגיא דפ"ק דחולין ע"ש ונראה עוד בזה דלפי פשטיה הוה ל"ל הוקר עצמך מבית רעך וע"כ דרשו רגלך ע"ש שלש רגלים כשאתה עולה לרגל הוקר מלבא שם בחטאות ואשמות כמפורש לעיל:
 
 
 ###### Chidushei Agadot on Chagigah 7a:2
@@ -578,7 +578,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/10a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/10a:1)
 
 
-****ליוצא ולבא כו' זה הפורש כו'. תחלת המקרא זה כי לפני הימים שכר אדם לא נהיה גו' ובפרק חלק אמרו שהוא קץ מגולה כמבואר שם [בחידושינו] שהוא מפורש בסוף כל התוכחות שבמשנה תורה והתמכרתם ואין קונה. וע"ז אמר שם מאי וליוצא ולבא אין שלום שדבר זה הוא הנאמר בתחלת כל התוכחות דהיינו ארור אתה בבואך וארור אתה בצאתך דאין זה מקץ מגולה לפי פשוטו וע"כ דרשו ביה שם אף ת"ח שכתוב בו שלום רב גו' כו' עי"ש הכי נמי הכא מה"ט דרשו ביה כיון שיצא אדם מדבר הלכה כו' דהיינו שלא יהיה בידו הלכה ברורה למר כדאית ליה בפורש מהלכה למקרא ולמר כדאית ליה מתלמוד למשנה או מתלמוד ירושלמי לבבלי. וזה מכלל קץ מגולה כמפורש פרק תולין עתידה תורה שתשתכח כו' ומסיק שלא ימצאו הלכה ברורה כו' ומסיים בהאי קרא מן הצר לפום הך דרשה הוא היצה"ר כפרש"י שם בלשון א' שהוא המסית ומדיח בכל זה:
+ליוצא ולבא כו' זה הפורש כו'. תחלת המקרא זה כי לפני הימים שכר אדם לא נהיה גו' ובפרק חלק אמרו שהוא קץ מגולה כמבואר שם [בחידושינו] שהוא מפורש בסוף כל התוכחות שבמשנה תורה והתמכרתם ואין קונה. וע"ז אמר שם מאי וליוצא ולבא אין שלום שדבר זה הוא הנאמר בתחלת כל התוכחות דהיינו ארור אתה בבואך וארור אתה בצאתך דאין זה מקץ מגולה לפי פשוטו וע"כ דרשו ביה שם אף ת"ח שכתוב בו שלום רב גו' כו' עי"ש הכי נמי הכא מה"ט דרשו ביה כיון שיצא אדם מדבר הלכה כו' דהיינו שלא יהיה בידו הלכה ברורה למר כדאית ליה בפורש מהלכה למקרא ולמר כדאית ליה מתלמוד למשנה או מתלמוד ירושלמי לבבלי. וזה מכלל קץ מגולה כמפורש פרק תולין עתידה תורה שתשתכח כו' ומסיק שלא ימצאו הלכה ברורה כו' ומסיים בהאי קרא מן הצר לפום הך דרשה הוא היצה"ר כפרש"י שם בלשון א' שהוא המסית ומדיח בכל זה:
 
 
 ###### Chidushei Agadot on Chagigah 10a:2
@@ -621,7 +621,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/11b:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/11b:1)
 
 
-****עריות בשלשה כו' מוקי לה בסתרי עריות כו'. פרש"י שאין מפורשות כגון בתו מאנוסתו ואם חמיו כו' עכ"ל ולשון סתרי לא משמע כן ומתוך ספר ישן למדתי לפרש סתרי ממש וסוד איסור עריות כגון סוד איסור אחותו דהשטן מונה את ישראל באיסורה שהרי עולם בתחלת בנינו היה שקין והבל נשאו אחותם ואין האדם דן בשכלו לאסור וכן באיסור אחות אשתו אין אדם דן בשכלו שמטתו של יעקב שלימה היתה ונשא אחות אשתו והנך תרי דשקלי וטרי בהדדי ולא שמעו טעם סוד בזה מרבן ואתי למשרי איסורא בעריות כי האי והשתא ניחא דהוה סתרי עריות דומה ממש למעשה בראשית ולמעשה מרכבה שהם ודאי סודות ודברים נסתרים ממש:
+עריות בשלשה כו' מוקי לה בסתרי עריות כו'. פרש"י שאין מפורשות כגון בתו מאנוסתו ואם חמיו כו' עכ"ל ולשון סתרי לא משמע כן ומתוך ספר ישן למדתי לפרש סתרי ממש וסוד איסור עריות כגון סוד איסור אחותו דהשטן מונה את ישראל באיסורה שהרי עולם בתחלת בנינו היה שקין והבל נשאו אחותם ואין האדם דן בשכלו לאסור וכן באיסור אחות אשתו אין אדם דן בשכלו שמטתו של יעקב שלימה היתה ונשא אחות אשתו והנך תרי דשקלי וטרי בהדדי ולא שמעו טעם סוד בזה מרבן ואתי למשרי איסורא בעריות כי האי והשתא ניחא דהוה סתרי עריות דומה ממש למעשה בראשית ולמעשה מרכבה שהם ודאי סודות ודברים נסתרים ממש:
 
 
 ###### Chidushei Agadot on Chagigah 11b:2
@@ -648,7 +648,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/12a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/12a:1)
 
 
-****יון שסרח נתן ידיו עליו ומיעטו שנאמר כו'. דבשתי ידים של הקב"ה נברא האדם מתחלה כדאמרינן במדרש מדכתיב ידיך עשוני גו' הידים הם ב' מדותיו שהם הרחמים והדין כמבואר דברזה באורך ברפ"ק דכתובות וכיון שסרח בראו שנים בב' ידים שהם הרחמים והדין ומיעטו ובמדרש ילקוט הוסיף בזה המאמר ומיעטו והעמידו על מאה כו' וכ"ה בפרק הספינה דקומתו של אדם הראשון היה ק' אמה והיינו אחר שסרח ומיעטו ויש רמז בזה ותשת עלי כפך כף גי' מאה:
+יון שסרח נתן ידיו עליו ומיעטו שנאמר כו'. דבשתי ידים של הקב"ה נברא האדם מתחלה כדאמרינן במדרש מדכתיב ידיך עשוני גו' הידים הם ב' מדותיו שהם הרחמים והדין כמבואר דברזה באורך ברפ"ק דכתובות וכיון שסרח בראו שנים בב' ידים שהם הרחמים והדין ומיעטו ובמדרש ילקוט הוסיף בזה המאמר ומיעטו והעמידו על מאה כו' וכ"ה בפרק הספינה דקומתו של אדם הראשון היה ק' אמה והיינו אחר שסרח ומיעטו ויש רמז בזה ותשת עלי כפך כף גי' מאה:
 
 
 ###### Chidushei Agadot on Chagigah 12a:2
@@ -878,7 +878,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/13a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/13a:1)
 
 
-****מופלא ממך בל תדרוש ובמכוסה כו'. הכפל בזה נראה שרמז אכל ה"מ דמתניתין במופלא היינו במעשה המרכבה מה למעלה ומה למטה כו' אל תדרוש ובמכוסה ממך גם במעשה בראשית אל תחקור מי שאינו בקי בטבעי מעשה בראשית אך במה שהרשית התבונן אמר התבונן בלשון ציווי כמ"ש החוקרים והפלוסופים דיש לאדם לחקור על מציאותו מתוך הברואים שבעולם ואין לך עסק בנסתרות דהיינו בסתרי עריות כדאמרינן לעיל:
+מופלא ממך בל תדרוש ובמכוסה כו'. הכפל בזה נראה שרמז אכל ה"מ דמתניתין במופלא היינו במעשה המרכבה מה למעלה ומה למטה כו' אל תדרוש ובמכוסה ממך גם במעשה בראשית אל תחקור מי שאינו בקי בטבעי מעשה בראשית אך במה שהרשית התבונן אמר התבונן בלשון ציווי כמ"ש החוקרים והפלוסופים דיש לאדם לחקור על מציאותו מתוך הברואים שבעולם ואין לך עסק בנסתרות דהיינו בסתרי עריות כדאמרינן לעיל:
 
 
 ###### Chidushei Agadot on Chagigah 13a:2
@@ -1282,7 +1282,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/15a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/15a:1)
 
 
-****היה עומד כו'. וראהו בן זומא ולא עמד כו'. ובירושלמי גרסי' שהיה מהלך בדרך ובן זומא בא כנגדו שאל בשלומו ולא השיבו כו' ולפי זה ניחא כפשטיה שא"ל ר"י כשהיה טרוד כ"כ בדרך מאין באת ולאן אתה הולך ולפי גירסת תלמוד שלנו שלא עמד מפניו עיין פרש"י ועוד יש לפרש שחשב ר"י שלא עמד מפניו בשביל שנתגאה שאין ראוי לו לעמוד מפני רבי יהושע וע"כ א"ל לשון הזה מאין ולאין בן זומא שאין לאדם להתגאות אבל יחשוב כי בריאתו שפילה מאין מטפה סרוחה ולאן אתה הולך למקום עפר כו' וא"ל צופה הייתי כו' דמתוך טרדת העיון לא נתתי לבי לעמוד לפניך:
+היה עומד כו'. וראהו בן זומא ולא עמד כו'. ובירושלמי גרסי' שהיה מהלך בדרך ובן זומא בא כנגדו שאל בשלומו ולא השיבו כו' ולפי זה ניחא כפשטיה שא"ל ר"י כשהיה טרוד כ"כ בדרך מאין באת ולאן אתה הולך ולפי גירסת תלמוד שלנו שלא עמד מפניו עיין פרש"י ועוד יש לפרש שחשב ר"י שלא עמד מפניו בשביל שנתגאה שאין ראוי לו לעמוד מפני רבי יהושע וע"כ א"ל לשון הזה מאין ולאין בן זומא שאין לאדם להתגאות אבל יחשוב כי בריאתו שפילה מאין מטפה סרוחה ולאן אתה הולך למקום עפר כו' וא"ל צופה הייתי כו' דמתוך טרדת העיון לא נתתי לבי לעמוד לפניך:
 
 
 **Who was standing, etc. and ben Zoma saw him and did not stand, etc.:** And in the Yerushalmi, we teach [the version] that he was walking on the path and Ben Zoma came across from him. [Rabbi Yehoshua] greeted him and he did not answer him, etc. And according to this, it is fine like its simple meaning - that when he was so preoccupied with the way, Rabbi Yehoshua said to him, "From where are you coming and to where are you going?" But according to the version of our Gemara (Bavli), in which he did not stand before him, see the explanation of Rashi. But it can also be explained that Rabbi Yehoshua thought that he did not stand before him because he was being haughty, [thinking] that it is not fitting for him to stand before Rabbi Yehoshua. Hence he said this expression to him - "from where and to where, Ben Zoma" - for a person should not be haughty. Rather he should consider that his creation was lowly: 'From where - from a putrid drop; and to where are you going, to a place of dust, etc.' So he said to him, "I was looking, etc." - from preoccupation with the contemplation, my mind did not allow me to get up before you.
@@ -1563,7 +1563,7 @@ Version (En): Sefaria Community Translation (Segments: 31)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/16a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Chagigah/r/16a:1)
 
 
-****אי דרש כו' ואתה מרבבות קודש כו'. מפי' הערוך אות הוא ברבבות שלו פי' שאין במלאכים דומה לו והוא ראה מלאכים דומים למטטרון וידע דלאו קודשא ב"ה עכ"ל וזה מסכים לפירוש שני של רש"י מאי דרש שלא טעה כמו שטעה אחר עכ"ל דהיינו שטעה על שישב מטטרון חשב שתי רשויות הן:
+אי דרש כו' ואתה מרבבות קודש כו'. מפי' הערוך אות הוא ברבבות שלו פי' שאין במלאכים דומה לו והוא ראה מלאכים דומים למטטרון וידע דלאו קודשא ב"ה עכ"ל וזה מסכים לפירוש שני של רש"י מאי דרש שלא טעה כמו שטעה אחר עכ"ל דהיינו שטעה על שישב מטטרון חשב שתי רשויות הן:
 
 
 **"What verse did he expound, etc. "and He came from the holy myriads, etc.":** The Arukh explained: He is distinguished among His myriads - meaning there are none among the angels similar to Him. But [R. Akiva] saw angels similar to Meitatron, so he knew that he was not the Holy One, blessed be He. To here are his [words]. And this agrees with Rashi's second explanation: What did he expound, that he did not err like Acher erred. To here are his [words]. Meaning that he erred about Meitatron sitting, thinking that there were two authorities.

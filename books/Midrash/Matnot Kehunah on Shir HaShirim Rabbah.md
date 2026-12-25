@@ -4946,7 +4946,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 1816, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Shir%20HaShirim%20Rabbah/r/1:17:2:4](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Shir%20HaShirim%20Rabbah/r/1:17:2:4)
 
 
-****אני עונתי. לשון עניית קול שירה:
+אני עונתי. לשון עניית קול שירה:
 
 
 ###### Matnot Kehunah on Shir HaShirim Rabbah 1:17:2:5

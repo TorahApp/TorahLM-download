@@ -66732,7 +66732,7 @@ This is the meaning of “*m’lichei* birds,” for they are “as birds trappe
 [https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/4:11:31](https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/4:11:31)
 
 
-וַאֲזַי כְּשֶׁנִּתְגַּלֶּה הָרָצוֹן, אֲזַי נַעֲשֶׂה יִרְאָה, וְעַל־יְדֵי יִרְאָה מְקַבְּלִין הַחֶסֶד כַּנַּ"ל. וְזֶה גַּם כֵּן בְּחִינַת פָּרְחוּ, בְּחִינַת: וְהִנֵּה פָּרַח מַטֵּה אַהֲרֹן לְבֵית לֵוִי, הַיְנוּ בְּחִינַת הַשְׁפָּעַת הַחֶסֶד עַל־יְדֵי הַיִּרְאָה, שֶׁנַּעֲשֶׂה עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל: ****
+וַאֲזַי כְּשֶׁנִּתְגַּלֶּה הָרָצוֹן, אֲזַי נַעֲשֶׂה יִרְאָה, וְעַל־יְדֵי יִרְאָה מְקַבְּלִין הַחֶסֶד כַּנַּ"ל. וְזֶה גַּם כֵּן בְּחִינַת פָּרְחוּ, בְּחִינַת: וְהִנֵּה פָּרַח מַטֵּה אַהֲרֹן לְבֵית לֵוִי, הַיְנוּ בְּחִינַת הַשְׁפָּעַת הַחֶסֶד עַל־יְדֵי הַיִּרְאָה, שֶׁנַּעֲשֶׂה עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל:
 
 
 And when Divine Will is revealed, it leads to fear of Heaven, through which we are able to receive lovingkindness, as discussed above. *PaRChu* (flew off) alludes to this as well, as in “and behold! the staff of Aharon the Levite *PaRaCh* (had blossomed).” This refers to the bestowal of lovingkindness produced by the fear of Heaven when Divine Will is revealed.
@@ -69758,7 +69758,7 @@ And this is “Happy are you, O land whose king is a free man”—that *Malkhut
 [https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/7:10:18](https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/7:10:18)
 
 
-וְזֶה בְּחִינַת (תענית ה:): אֵין מְסִיחִין בִּסְעֻדָּה, כִּי אָז, בִּשְׁעַת סְעֻדָּה, מֵאִיר הֶאָרַת הָרָצוֹן, שֶׁהוּא בְּחִינַת הֶאָרַת הַמַּקִּיפִים, שֶׁהֵם בְּחִינַת שְׁתִיקָה, בְּחִינַת: שְׁתֹק, כָּךְ עָלָה בְּמַחֲשָׁבָה, כַּנַּ"ל: ****
+וְזֶה בְּחִינַת (תענית ה:): אֵין מְסִיחִין בִּסְעֻדָּה, כִּי אָז, בִּשְׁעַת סְעֻדָּה, מֵאִיר הֶאָרַת הָרָצוֹן, שֶׁהוּא בְּחִינַת הֶאָרַת הַמַּקִּיפִים, שֶׁהֵם בְּחִינַת שְׁתִיקָה, בְּחִינַת: שְׁתֹק, כָּךְ עָלָה בְּמַחֲשָׁבָה, כַּנַּ"ל:
 
 
 This is also the principle: One should not talk during a meal (Taanit 5b). For it is then, during a meal, that the revelation of Desire manifests. This is synonymous with the light of the *makifim,* which are the concept of silence: “Be silent! Thus has it arisen in thought,” as discussed above.

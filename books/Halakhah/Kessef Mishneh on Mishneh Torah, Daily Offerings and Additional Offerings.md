@@ -508,7 +508,7 @@ Version (He): Torat Emet 363 (Segments: 259, License: Public Domain)
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:5:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/3:5:1)
 
 
-****כתב הראב"ד וכיצד חותה וכו'. עד שנתאכלו במערכה א"א אין זה בנוסחא המדוייקת לענין קטרת אלא לענין תרומת הדשן עכ"ל. ואני אומר פשטא דמתניתין שבפרק הנזכר משמע דלענין קטרת מיתניא ואיני יודע נוסחא אחרת:
+כתב הראב"ד וכיצד חותה וכו'. עד שנתאכלו במערכה א"א אין זה בנוסחא המדוייקת לענין קטרת אלא לענין תרומת הדשן עכ"ל. ואני אומר פשטא דמתניתין שבפרק הנזכר משמע דלענין קטרת מיתניא ואיני יודע נוסחא אחרת:
 
 
 

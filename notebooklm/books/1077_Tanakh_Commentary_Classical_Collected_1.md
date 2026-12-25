@@ -2302,7 +2302,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Ralbag%20Esther/s/Benefits/r/52](https://torahapp.org/share/book/Ralbag%20Esther/s/Benefits/r/52)
 
 
-**<b>שבח והודאה ותהלה. לאל נורא עלילה. אשר עזרנו להשלים פירוש המגלה:** </b>
+**שבח והודאה ותהלה. לאל נורא עלילה. אשר עזרנו להשלים פירוש המגלה:**
 
 
 ###### Ralbag Esther, Benefits 53
@@ -41458,7 +41458,7 @@ The land of the Hittim. These aren't the Hittim from the 7 nations.
 [https://torahapp.org/share/book/Radak%20on%20Judges/r/5:16:1](https://torahapp.org/share/book/Radak%20on%20Judges/r/5:16:1)
 
 
-****ואומר לו
+ואומר לו
 
 
 And I shall say to him...
@@ -41483,7 +41483,7 @@ And I shall say to him...
 [https://torahapp.org/share/book/Radak%20on%20Judges/r/5:17:1](https://torahapp.org/share/book/Radak%20on%20Judges/r/5:17:1)
 
 
-****וכן
+וכן
 
 
 And likewise,
@@ -44369,7 +44369,7 @@ Shibboleth (שִׁבֹּלֶת) – Just as they would test them with this word,
 [https://torahapp.org/share/book/Radak%20on%20Judges/r/17:3:1](https://torahapp.org/share/book/Radak%20on%20Judges/r/17:3:1)
 
 
-****והשיב הכסף לאמו ואמרה לו אמו אחר שהשבת אותו לי הנה הקדשתי הכסף מידי לך שתעשה ממנו פסל ומסכה ועתה אשיבנו לך שתעשה ממנו הפסל ולא רצה מיכה להשתדל בו לעשות הפסל ומסכה והשיבו פעם אחרת לאמו ואמו לקחה מאתים כסף ונתנתם לצורף לעשות פסל ומסכה והמאתים כסף היו שכר הצורף ובתשע מאות כסף עשה הפסל והמסכה:
+והשיב הכסף לאמו ואמרה לו אמו אחר שהשבת אותו לי הנה הקדשתי הכסף מידי לך שתעשה ממנו פסל ומסכה ועתה אשיבנו לך שתעשה ממנו הפסל ולא רצה מיכה להשתדל בו לעשות הפסל ומסכה והשיבו פעם אחרת לאמו ואמו לקחה מאתים כסף ונתנתם לצורף לעשות פסל ומסכה והמאתים כסף היו שכר הצורף ובתשע מאות כסף עשה הפסל והמסכה:
 
 
 

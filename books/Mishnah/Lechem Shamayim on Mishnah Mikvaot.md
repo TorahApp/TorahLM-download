@@ -566,7 +566,7 @@ Version (He): Jerusalem, 1978 (Segments: 80, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Mikvaot/r/7:5:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Mikvaot/r/7:5:1)
 
 
-**ונפל**לתוכן קרטוב יין כו' ל"פ **והוא שלא שינו מראה המקוה. הרא"ש. <b>וזו** משנה שאינה צריכה. דפשיטא קורטוב מ"פ אינן משנין מראיו. שהרי אפילו בשלשה לוגין ואף בפחות. אינו משנה מראיהן. **והא** היינו טעמיה דריב"ן דחשיב להו כאילו הכל מים. צורך לומר בארבעים סאה. אע"ג דיין אדום הוא. ומשנה מראה דשלשה לוגין. </b>
+**ונפל**לתוכן קרטוב יין כו' ל"פ **והוא שלא שינו מראה המקוה. הרא"ש. וזו משנה שאינה צריכה. דפשיטא קורטוב מ"פ אינן משנין מראיו. שהרי אפילו בשלשה לוגין ואף בפחות. אינו משנה מראיהן. והא היינו טעמיה דריב"ן דחשיב להו כאילו הכל מים. צורך לומר בארבעים סאה. אע"ג דיין אדום הוא. ומשנה מראה דשלשה לוגין.**
 
 
 ###### Lechem Shamayim on Mishnah Mikvaot 7:5:2
@@ -732,7 +732,7 @@ Version (He): Jerusalem, 1978 (Segments: 80, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Mikvaot/r/10:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Mikvaot/r/10:2:1)
 
 
-**<b>והתפלה**עיין מו"ק א"ח (סל"ט). </b>
+**והתפלה עיין מו"ק א"ח (סל"ט).**
 
 
 

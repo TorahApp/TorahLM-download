@@ -544,7 +544,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Sotah/r/4:3:2:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Sotah/r/4:3:2:1)
 
 
-[השלמות: **ר' יצחק בריה דר' חייה <b>רובה** בשם כו'.</b> —צ"ל: בריה דר"ח **כתובה** (וביבמות [פ"ד, ה' רע"ג] הנוסח מטי בה, והוא ט"ס).]
+[השלמות: **ר' יצחק בריה דר' חייה רובה בשם כו'.** —צ"ל: בריה דר"ח **כתובה** (וביבמות [פ"ד, ה' רע"ג] הנוסח מטי בה, והוא ט"ס).]
 
 
 

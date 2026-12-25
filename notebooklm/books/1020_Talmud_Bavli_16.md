@@ -15011,7 +15011,7 @@ The Gemara continues its treatment of the recitation of *Shema* upon one’s bed
 אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: כׇּל הָעוֹסֵק בַּתּוֹרָה — יִסּוּרִין בְּדֵילִין הֵימֶנּוּ, שֶׁנֶּאֱמַר: ״וּבְנֵי רֶשֶׁף יַגְבִּיהוּ עוּף״. וְאֵין ״עוּף״ אֶלָּא תּוֹרָה, שֶׁנֶּאֱמַר ״הֲתָעִיף עֵינֶיךָ בּוֹ וְאֵינֶנּוּ״, וְאֵין ״רֶשֶׁף״ אֶלָּא יִסּוּרִין, שֶׁנֶּאֱמַר: ״מְזֵי רָעָב וּלְחֻמֵי רֶשֶׁף״.
 
 
-Regarding this unclear verse, **Rabbi Shimon ben Lakish said: If one engages in Torah** study, **suffering stays away from him, as it is stated: “And the sparks fly upward.”** And **fly** means **nothing other than Torah, <b>as it is stated: “Will you set your eyes upon it? It is gone;** and sparks</b> means **nothing other than suffering, as it is stated: “Wasting of hunger, and the devouring of the sparks,”** equating devouring sparks with wasting hunger, as both are types of suffering. From here, we derive that through Torah, fly, one is able to distance himself, upward, from suffering, sparks.
+Regarding this unclear verse, **Rabbi Shimon ben Lakish said: If one engages in Torah** study, **suffering stays away from him, as it is stated: “And the sparks fly upward.”** And **fly** means **nothing other than Torah, as it is stated: “Will you set your eyes upon it? It is gone; and sparks** means **nothing other than suffering, as it is stated: “Wasting of hunger, and the devouring of the sparks,”** equating devouring sparks with wasting hunger, as both are types of suffering. From here, we derive that through Torah, fly, one is able to distance himself, upward, from suffering, sparks.
 
 
 ###### Berakhot 5a:7
@@ -16130,7 +16130,7 @@ In passing, the Gemara explains why it was necessary for Elijah to repeat, “an
 וְאִם מְשַׂמְּחוֹ מַה שְּׂכָרוֹ? אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: זוֹכֶה לַתּוֹרָה שֶׁנִּתְּנָה בַּחֲמִשָּׁה קוֹלוֹת, שֶׁנֶּאֱמַר: ״וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבֹּקֶר וַיְהִי קֹלֹת וּבְרָקִים וְעָנָן כָּבֵד עַל הָהָר וְקֹל שׁוֹפָר וְגוֹ׳. וַיְהִי קוֹל הַשֹּׁפָר וְגוֹ׳ וְהָאֱלֹהִים יַעֲנֶנּוּ בְקוֹל״.
 
 
-**What is his reward if he causes** the groom **to rejoice? <b>Rabbi Yehoshua ben Levi said:** He is privileged</b> to acquire **the Torah, which was given with five voices, as it is stated: “And it was on the third day, when it was morning, there were sounds [*kolot*], and lightning and a thick cloud upon the mountain, and the voice of the *shofar*”** (Exodus 19:16). The plural *kolot* indicates at least two sounds, while “the voice of the shofar” is one more. The passage continues: **“And when the voice of the *shofar*** grew louder and louder, Moses spoke **and God answered him by a voice”** (Exodus 19:19). Along with the three previous voices, the second shofar and the voice with which God answered Moses amount to a total of five voices at the revelation at Sinai.
+**What is his reward if he causes** the groom **to rejoice? Rabbi Yehoshua ben Levi said: He is privileged** to acquire **the Torah, which was given with five voices, as it is stated: “And it was on the third day, when it was morning, there were sounds [*kolot*], and lightning and a thick cloud upon the mountain, and the voice of the *shofar*”** (Exodus 19:16). The plural *kolot* indicates at least two sounds, while “the voice of the shofar” is one more. The passage continues: **“And when the voice of the *shofar*** grew louder and louder, Moses spoke **and God answered him by a voice”** (Exodus 19:19). Along with the three previous voices, the second shofar and the voice with which God answered Moses amount to a total of five voices at the revelation at Sinai.
 
 
 ###### Berakhot 6b:31
@@ -28540,7 +28540,7 @@ One formula for the prayer recited in places of danger is cited in the mishna. A
 אֲמַר לֵיהּ אֵלִיָּהוּ לְרַב יְהוּדָה אֲחוּהּ דְּרַב סַלָּא חֲסִידָא: לָא תִּרְתַּח וְלָא תִּחְטֵי. לָא תִּרְוֵי וְלָא תִּחְטֵי. וּכְשֶׁאַתָּה יוֹצֵא לַדֶּרֶךְ, הִמָּלֵךְ בְּקוֹנְךָ וָצֵא. מַאי הִמָּלֵךְ בְּקוֹנְךָ וָצֵא? אָמַר רַבִּי יַעֲקֹב אָמַר רַב חִסְדָּא: זוֹ תְּפִלַּת הַדֶּרֶךְ. וְאָמַר רַבִּי יַעֲקֹב אָמַר רַב חִסְדָּא: כׇּל הַיּוֹצֵא לַדֶּרֶךְ צָרִיךְ לְהִתְפַּלֵּל תְּפִלַּת הַדֶּרֶךְ.
 
 
-On the topic of prayers recited while traveling and in times of danger, the Gemara discusses the traveler’s prayer. When he appeared to him, **Elijah** the Prophet **said to Rav Yehuda brother of Rav Sala Ḥasida: Do not get angry and you will not sin. Do not get drunk and you will not sin. And when you set out on a journey, consult with your Creator, and** then **set out. The Gemara asks: <b>What**is the meaning of: **Consult with your Creator, and**then **set out?**Rabbi Ya’akov said</b> that **Rav Ḥisda said: That is the traveler’s prayer. And Rabbi Ya’akov said** that **Rav Ḥisda said:** It is not only good advice, but established *halakha* that **anyone who sets out on a journey must recite the traveler’s prayer** prior to embarking on his journey.
+On the topic of prayers recited while traveling and in times of danger, the Gemara discusses the traveler’s prayer. When he appeared to him, **Elijah** the Prophet **said to Rav Yehuda brother of Rav Sala Ḥasida: Do not get angry and you will not sin. Do not get drunk and you will not sin. And when you set out on a journey, consult with your Creator, and** then **set out. The Gemara asks: What is the meaning of: Consult with your Creator, and then set out? Rabbi Ya’akov said** that **Rav Ḥisda said: That is the traveler’s prayer. And Rabbi Ya’akov said** that **Rav Ḥisda said:** It is not only good advice, but established *halakha* that **anyone who sets out on a journey must recite the traveler’s prayer** prior to embarking on his journey.
 
 
 ###### Berakhot 29b:17
@@ -35660,7 +35660,7 @@ in the case of a waiter, **because from the outset, they prefer to establish** t
 תָּא שְׁמַע: נָשִׁים מְזַמְּנוֹת לְעַצְמָן, וַעֲבָדִים מְזַמְּנִים לְעַצְמָן, נָשִׁים וַעֲבָדִים וּקְטַנִּים אִם רָצוּ לְזַמֵּן — אֵין מְזַמְּנִין. וְהָא נָשִׁים אֲפִילּוּ מְאָה וְהָא מְאָה נָשֵׁי כִּתְרֵי גַּבְרֵי דָּמְיָין, וְקָתָנֵי נָשִׁים מְזַמְּנוֹת לְעַצְמָן וַעֲבָדִים מְזַמְּנִין לְעַצְמָן!
 
 
-The Gemara cites yet another proof. **Come and hear: Women form a *zimmun* for themselves and slaves form a *zimmun* for themselves;** however, **women, slaves, and minors,** even **if they wish to form a *zimmun*** together, **they may not form a *zimmun*. <b>But aren’t one hundred women** considered **the equivalent of two men,** in that they cannot constitute a prayer quorum? **And** yet, the *baraita* **teaches** that **women form a *zimmun* for themselves and**Canaanite**slaves form a *zimmun* for themselves**. Apparently, like women, two men can form a *zimmun* on their own.</b>
+The Gemara cites yet another proof. **Come and hear: Women form a *zimmun* for themselves and slaves form a *zimmun* for themselves;** however, **women, slaves, and minors,** even **if they wish to form a *zimmun*** together, **they may not form a *zimmun*. But aren’t one hundred women considered the equivalent of two men, in that they cannot constitute a prayer quorum? And yet, the *baraita* teaches that women form a *zimmun* for themselves and Canaanite slaves form a *zimmun* for themselves. Apparently, like women, two men can form a *zimmun* on their own.**
 
 
 ###### Berakhot 45b:3
@@ -35792,7 +35792,7 @@ The Gemara now explains **the matter** of Rav’s statement **itself: Rav Dimi b
 וְהִלְכְתָא כְּמָר זוּטְרָא. מַאי טַעְמָא? — כֵּיוָן דְּבָעֵי לְאַדְכּוֹרֵי שֵׁם שָׁמַיִם — בְּצִיר מֵעֲשָׂרָה לָאו אוֹרַח אַרְעָא.
 
 
-The Gemara concludes: **And the *halakha* is in accordance with** the opinion of **Mar Zutra. <b>What**is**the reason? Because**in****a *zimmun* of ten **they need to mention the Name of Heaven,**and****it is**not proper conduct**to invoke the Name of Heaven with **fewer than ten** people present.</b>
+The Gemara concludes: **And the *halakha* is in accordance with** the opinion of **Mar Zutra. What is the reason? Because in a *zimmun* of ten they need to mention the Name of Heaven, and it is not proper conduct to invoke the Name of Heaven with fewer than ten people present.**
 
 
 ###### Berakhot 45b:15
@@ -36491,7 +36491,7 @@ The Gemara offers several answers: **Abaye said:** The mishna is referring to a 
 תָּנוּ רַבָּנַן: אֵיזֶהוּ עַם הָאָרֶץ? — כֹּל שֶׁאֵינוֹ קוֹרֵא קְרִיאַת שְׁמַע עַרְבִית וְשַׁחֲרִית, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: כֹּל שֶׁאֵינוֹ מַנִּיחַ תְּפִילִּין. בֶּן עַזַּאי אוֹמֵר: כֹּל שֶׁאֵין לוֹ צִיצִית בְּבִגְדוֹ. רַבִּי נָתָן אוֹמֵר: כֹּל שֶׁאֵין מְזוּזָה עַל פִּתְחוֹ. רַבִּי נָתָן בַּר יוֹסֵף אוֹמֵר: כֹּל שֶׁיֵּשׁ לוֹ בָּנִים וְאֵינוֹ מְגַדְּלָם לְתַלְמוּד תּוֹרָה. אֲחֵרִים אוֹמְרִים: אֲפִילּוּ קָרָא וְשָׁנָה וְלֹא שִׁמֵּשׁ תַּלְמִידֵי חֲכָמִים הֲרֵי זֶה עַם הָאָרֶץ. אָמַר רַב הוּנָא: הֲלָכָה כַּאֲחֵרִים.
 
 
-The Gemara cites a *baraita* with additional opinions with regard to the defining characteristics of an *am ha’aretz*: **The Sages taught: Who is an *am ha’aretz*? One who does not recite *Shema* in the evening and morning. This is <b>the statement of Rabbi Eliezer.** Rabbi Yehoshua says:</b> An *am ha’aretz* is **one who does not don phylacteries. Ben Azzai says:** An *am ha’aretz* is **one who does not have ritual fringes on his garment. Rabbi Natan says:** An *am ha’aretz* is **one who does not have a *mezuza* on his doorway. Rabbi Natan bar Yosef says:** An *am ha’aretz* is **one who has children but** who does not want them to study Torah, so he **does not raise them to** engage in **Torah study. *Aḥerim* say: Even if one read the Bible and studied Mishna and did not serve Torah scholars** to learn from them the meaning of the Torah that he studied, **that is an *am ha’aretz*. Rav Huna said: The *halakha* is in accordance with** the opinion of ***Aḥerim*.**
+The Gemara cites a *baraita* with additional opinions with regard to the defining characteristics of an *am ha’aretz*: **The Sages taught: Who is an *am ha’aretz*? One who does not recite *Shema* in the evening and morning. This is the statement of Rabbi Eliezer. Rabbi Yehoshua says:** An *am ha’aretz* is **one who does not don phylacteries. Ben Azzai says:** An *am ha’aretz* is **one who does not have ritual fringes on his garment. Rabbi Natan says:** An *am ha’aretz* is **one who does not have a *mezuza* on his doorway. Rabbi Natan bar Yosef says:** An *am ha’aretz* is **one who has children but** who does not want them to study Torah, so he **does not raise them to** engage in **Torah study. *Aḥerim* say: Even if one read the Bible and studied Mishna and did not serve Torah scholars** to learn from them the meaning of the Torah that he studied, **that is an *am ha’aretz*. Rav Huna said: The *halakha* is in accordance with** the opinion of ***Aḥerim*.**
 
 
 ###### Berakhot 47b:7
@@ -39673,7 +39673,7 @@ May we return unto thee : The following are the points of variance !
 
 This mishna, which includes all of this chapter’s *mishnayot*, contains a series of blessings and *halakhot* that are not recited at specific times, but rather in response to various experiences and events. 
 
-**MISHNA:<strong> One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**</strong>
+**MISHNA: One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**
 
 
 ###### Berakhot 54a:2

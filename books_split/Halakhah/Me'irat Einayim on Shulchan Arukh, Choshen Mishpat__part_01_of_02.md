@@ -56583,7 +56583,7 @@ The same applies where both of them are poor or both of them are wealthy, and th
 [https://torahapp.org/share/book/Me%27irat%20Einayim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:17](https://torahapp.org/share/book/Me%27irat%20Einayim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/291:17)
 
 
-**** העלה הבהמה לראש ההר עפ"ר שם כתבתי דאפי' העלוה לרעות כל שאינו מרעה בהר יותר טוב מבמקום אחר חייב אם העלה שם ונפלה:
+העלה הבהמה לראש ההר עפ"ר שם כתבתי דאפי' העלוה לרעות כל שאינו מרעה בהר יותר טוב מבמקום אחר חייב אם העלה שם ונפלה:
 
 
 ###### Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 291:18

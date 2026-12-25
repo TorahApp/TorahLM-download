@@ -1134,7 +1134,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:23:1)
 
 
-**שריך. שלמונים.** מגזרת שלם ישלם (שמות כ"ב ה').****והטעם שהיו מטי משפט, ואומר הדיין תן לי כך, ואני אשלם לך הגמול בהשפטך עם רעך:
+**שריך. שלמונים.** מגזרת שלם ישלם (שמות כ"ב ה'). והטעם שהיו מטי משפט, ואומר הדיין תן לי כך, ואני אשלם לך הגמול בהשפטך עם רעך:
 
 
 שלמנים *Rewards.* (Comp. Exod. 22:5). They perverted judgment; the judge said, Give me such and such a sum, and it shall stand thee in good part in thy lawsuit with thy neighbour.
@@ -2338,7 +2338,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:9:1)
 
 
-**הכרת.** יש אומרים מגזרת כרת, והישר מגזרת הכירוהו (בראשית מ"ב ח').****והדגש לחסרון הנ"ון, והנה נרא' במלת ינכר שונא (משלי כ"ו כ"ד), והטעם מי שיכיר בפנים לדעת תולדת הגוף, הם יענו ויודו דרך האמת, אין צריך לעדי' על כן:
+**הכרת.** יש אומרים מגזרת כרת, והישר מגזרת הכירוהו (בראשית מ"ב ח'). והדגש לחסרון הנ"ון, והנה נרא' במלת ינכר שונא (משלי כ"ו כ"ד), והטעם מי שיכיר בפנים לדעת תולדת הגוף, הם יענו ויודו דרך האמת, אין צריך לעדי' על כן:
 
 
 הכרת. According to some, the cutting off, derived from כרת to cut off, but more correctly, the knowing of; comp. הכירהו they knew him (Gen. 42:8); the Dagesh in כ indicates the omission of the radical נ which appears in ינכר He is known (Prov. 26:24).¹² He who is able to judge of the constitution of the whole body from the face will find in it the declaration and confession of the truth; no further evidence is wanted.¹³
@@ -7790,7 +7790,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:11:1)
 
 
-**והיה.** שנית, כנגד גאולת מצרים, והנה לאות כי על ימי המשיח ידבר, כי גאולת בית שני לא היתה גאולה שלימה, כי כל השבטים גם כל יהודה לא שבו אל ארצם,****והמפרש על חזקיהו שהתקבצו למלכותו כאשר ראו כי נמלטה ירושלם ומת סנחריב אחרי מות רובי [צ"ל רוב] מחנהו:
+**והיה.** שנית, כנגד גאולת מצרים, והנה לאות כי על ימי המשיח ידבר, כי גאולת בית שני לא היתה גאולה שלימה, כי כל השבטים גם כל יהודה לא שבו אל ארצם, והמפרש על חזקיהו שהתקבצו למלכותו כאשר ראו כי נמלטה ירושלם ומת סנחריב אחרי מות רובי [צ"ל רוב] מחנהו:
 
 
 *The second time*, with regard to the deliverance from Egypt. This verse may be taken as a proof¹² that the prophet in the whole passage refers to the Messianic period; for the restoration during the second temple was not. complete,¹³ since not all the tribes, and not even all the men of Judah, returned to Palestine. He who refers the chapter to Hezekiah finds in this verse the description of the return of the people¹⁴ to Palestine, when they found that Jerusalem had escaped uninjured, and that Sennacherib had died after the loss of the greater part of his army.¹⁵
@@ -24998,7 +24998,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:22:2)
 
 
-והנה טעם**קרבו [ריבכם וגו']**עם ישראל [ידבר]****שלא היו מאמינים, והיו עובדים גם בבבל צלמים וטעם ריבכם עד שנראה אי זה טוב:
+והנה טעם**קרבו [ריבכם וגו']**עם ישראל [ידבר] שלא היו מאמינים, והיו עובדים גם בבבל צלמים וטעם ריבכם עד שנראה אי זה טוב:
 
 
 The imperative produce is addressed to those Israelites, who did not trust in God, but worshipped idols even in Babylon; they are told to produce (ריבכם) their cause, that is, their evidence, to show which is the righteous side. The imperative shew הגידו is addressed to the idols.²⁸
@@ -27005,7 +27005,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/44:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/44:3:1)
 
 
-**כי אצק וגו'.** כמו שאצק מים על מקום צמא כן אצק רוח קדשי או רוח ישעי,****ונדגש צד"י אצק לחסרון היו"ד, וכמוהו בטרם אצרך בבטן (ירמיה א' ה'):
+**כי אצק וגו'.** כמו שאצק מים על מקום צמא כן אצק רוח קדשי או רוח ישעי, ונדגש צד"י אצק לחסרון היו"ד, וכמוהו בטרם אצרך בבטן (ירמיה א' ה'):
 
 
 *For I will pour water,* etc. As I pour water over the place that is thirsty, so will I pour out the spirit of my holiness, or of my salvation, etc. אֶצּׁק *I will pour out.* The Dagesh in צ compensates for the י which is omitted;² comp. אצרך I shall form thee (Jer. 1:5)
@@ -32797,7 +32797,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/52:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/52:14:3)
 
 
-וטעם **כן.** כאילו אמר היה כן.****כן משחת מאיש. והנה משחת תאר השם:
+וטעם **כן.** כאילו אמר היה כן. כן משחת מאיש. והנה משחת תאר השם:
 
 
 כן משחת מאיש מראהו *His visage is so marred more than any man*. Supply לאמר saying before this sentence.²³ משחת *Marred*. It is an adjective.
@@ -87846,7 +87846,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:1)
 
 
-**אלהים** – יש אומרים: כי צדיק פועל גם ישפוט אשר יזעום ה' בכל יום, והטעם הוא שופט תמיד. ולפי דעתי: כי **צדיק** תאר לשופט.<b>
+**אלהים** – יש אומרים: כי צדיק פועל גם ישפוט אשר יזעום ה' בכל יום, והטעם הוא שופט תמיד. ולפי דעתי: כי **צדיק** תאר לשופט.
 
 
 ###### Ibn Ezra on Psalms 7:12:2
@@ -87854,7 +87854,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:2)
 
 
-ואל זועם</b> – השם **בכל יום** קשור עם הפסוק שהוא אחריו, **אם לא ישוב**ותחסור מלת אשר, כמו: להתחזק עם לבבם שלם, כאילו הוא **ואם לא ישוב** אשר **חרבו ילטוש.** ויש אומרים: **כי אל** – כמו אלה, על דרך: אל נולדו להרפא.
+ואל זועם – השם **בכל יום** קשור עם הפסוק שהוא אחריו, **אם לא ישוב**ותחסור מלת אשר, כמו: להתחזק עם לבבם שלם, כאילו הוא **ואם לא ישוב** אשר **חרבו ילטוש.** ויש אומרים: **כי אל** – כמו אלה, על דרך: אל נולדו להרפא.
 
 
 ###### Ibn Ezra on Psalms 7:12:3

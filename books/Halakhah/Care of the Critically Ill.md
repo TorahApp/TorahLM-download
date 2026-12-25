@@ -2491,7 +2491,7 @@ Even if we accept the opinion of Rebbe Eliezer that there will be no illness in 
 [https://torahapp.org/share/book/Care%20of%20the%20Critically%20Ill/s/Responsa%20of%20Rav%20Moshe%20Feinstein,_Iggeros%20Moshe,%20Orach%20Chaim%20IV%2080/r/1](https://torahapp.org/share/book/Care%20of%20the%20Critically%20Ill/s/Responsa%20of%20Rav%20Moshe%20Feinstein,_Iggeros%20Moshe,%20Orach%20Chaim%20IV%2080/r/1)
 
 
-**יצאו להציל מתי מותרין לחזור למקומן .<b>**</b>
+**יצאו להציל מתי מותרין לחזור למקומן .**
 
 
 *Emergency Medical Personnel and the Observance of the Sabbath*

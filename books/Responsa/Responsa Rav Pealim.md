@@ -29,7 +29,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Introduction/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Introduction/r/1)
 
 
-****הקדמת המחבר נר״ו
+הקדמת המחבר נר״ו
 
 
 ###### Responsa Rav Pealim, Volume I, Introduction 2
@@ -104,7 +104,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Preface/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Preface/r/1)
 
 
-****פתיחה הספר בס"ד.
+פתיחה הספר בס"ד.
 
 
 ###### Responsa Rav Pealim, Volume I, Preface 2
@@ -13317,7 +13317,7 @@ It is known that we have received a warning from our master Rabbi Chaim Vital, o
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20II,_Introduction/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20II,_Introduction/r/1)
 
 
-****הקדמת המחבר נר״ו
+הקדמת המחבר נר״ו
 
 
 ###### Responsa Rav Pealim, Volume II, Introduction 2
@@ -29631,7 +29631,7 @@ Question 15: Regarding saying "Emet [אמת] (truth)" at the end of Shema after 
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20III,_Introduction/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20III,_Introduction/r/1)
 
 
-****הקדמת המחבר נר״ו
+הקדמת המחבר נר״ו
 
 
 ###### Responsa Rav Pealim, Volume III, Introduction 2
@@ -38990,14 +38990,6 @@ Question 15: Regarding saying "Emet [אמת] (truth)" at the end of Shema after 
 
 
 ### Kuntres Beit Tefillah
-
-###### Responsa Rav Pealim, Volume III, Kuntres Beit Tefillah 1
-
-[https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20III,_Kuntres%20Beit%20Tefillah/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20III,_Kuntres%20Beit%20Tefillah/r/1)
-
-
-****
-
 
 ###### Responsa Rav Pealim, Volume III, Kuntres Beit Tefillah 2
 

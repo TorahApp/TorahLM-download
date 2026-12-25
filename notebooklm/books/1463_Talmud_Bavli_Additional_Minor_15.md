@@ -14121,7 +14121,7 @@ Fortunate is one who fulfils the will of God: The Tosafot Yom Tov explains that 
 [https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Soferim/r/18:4:1](https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Soferim/r/18:4:1)
 
 
-**** בק"ש נ"ל דתיבת בק"ש מיותר דהא בהדיא תנן בפ"ג דברכות דנשים פטורות מק"ש:
+בק"ש נ"ל דתיבת בק"ש מיותר דהא בהדיא תנן בפ"ג דברכות דנשים פטורות מק"ש:
 
 
 ###### Nachalat Ya'akov on Tractate Soferim 18:4:2
@@ -15089,7 +15089,7 @@ Version (He): Talmud Bavli, Vilna 1883 ed. (Segments: 473, License: Public Domai
 [https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Semachot/r/1:14:1](https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Semachot/r/1:14:1)
 
 
-**** הלשון בהלכה זאת אינו מדוקדק אבל בגמרא דברכות גרסי׳ הכי אין קורץ אבות אלא לשלשה דהיינו אברהם יצחק ויעקב ואין קירין אמהות אלא לארבע שרה רבקה רחל ולאה עכ"ל וכן ראויה להיות הכא:
+הלשון בהלכה זאת אינו מדוקדק אבל בגמרא דברכות גרסי׳ הכי אין קורץ אבות אלא לשלשה דהיינו אברהם יצחק ויעקב ואין קירין אמהות אלא לארבע שרה רבקה רחל ולאה עכ"ל וכן ראויה להיות הכא:
 
 
 
@@ -20994,7 +20994,7 @@ Version (He): Talmud Bavli, Vilna 1883 ed. (Segments: 115, License: Public Domai
 [https://torahapp.org/share/book/Nuschaot%20from%20Manuscripts%20on%20Tractate%20Soferim/r/18:6:2](https://torahapp.org/share/book/Nuschaot%20from%20Manuscripts%20on%20Tractate%20Soferim/r/18:6:2)
 
 
-**** (הל"ז) והקורא בט' באב אומר:
+(הל"ז) והקורא בט' באב אומר:
 
 
 

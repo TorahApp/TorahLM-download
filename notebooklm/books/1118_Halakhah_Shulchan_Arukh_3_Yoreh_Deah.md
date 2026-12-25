@@ -30284,8 +30284,8 @@ The Redemption of the firstborn depends solely on being the first issue of the w
 מצוה עשה להפריש תרומה מהעיסה וליתנה לכהן שנאמר ראשית עריסותיכם תרימו תרומה וראשית זה אין לו שיעור מן התורה אפילו הפריש כשעורה פטר את העיסה והעושה כל עיסתו חלה לא עשה כלום עד שישייר מקצת ומדברי סופרים מפרישין אחד מכ"ד מן העיסה והנחתום העושה למכור בשוק מפריש א' ממ"ח ואם נטמאה העיסה בשוגג או באונס אף בעל הבית מפריש אחד ממ"ח:
 
 
-**Separation of challah: whether challah of the land of Israel or challah of the diaspora. Contianing 5 sections:<b>
- It is a positive commandment to separate a contribution from the dough and to give it to priest, as it is said: "the first of your dough you shall contribute [as] a contribution" (Num. 15:20) - and "first" - this does not have a [specific] amount from the Torah - even if one separated [an amount] like a grain of barley has exempted the dough. And one who make all of one's dough challah has done nothing until one leaves over some. And from the words of the Sages, we separate 1/24 of the dough, and a baker who makes [it] to sell in the market separates 1/48. And if the dough becomes ritually impure by accident or compulsion [i.e. forces out of one's control], even the householder separates 1/48.**</b>
+**Separation of challah: whether challah of the land of Israel or challah of the diaspora. Contianing 5 sections:
+ It is a positive commandment to separate a contribution from the dough and to give it to priest, as it is said: "the first of your dough you shall contribute [as] a contribution" (Num. 15:20) - and "first" - this does not have a [specific] amount from the Torah - even if one separated [an amount] like a grain of barley has exempted the dough. And one who make all of one's dough challah has done nothing until one leaves over some. And from the words of the Sages, we separate 1/24 of the dough, and a baker who makes [it] to sell in the market separates 1/48. And if the dough becomes ritually impure by accident or compulsion [i.e. forces out of one's control], even the householder separates 1/48.**
 
 
 ###### Shulchan Arukh, Yoreh De'ah 322:2

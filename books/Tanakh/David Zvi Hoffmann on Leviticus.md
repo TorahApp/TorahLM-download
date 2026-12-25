@@ -19728,7 +19728,7 @@ Bähr, symbolik II 189 ff., Hengstenberg, die opfer der heil. Schrift., Kurz, de
 [https://torahapp.org/share/book/David%20Zvi%20Hoffmann%20on%20Leviticus/r/21:17:1](https://torahapp.org/share/book/David%20Zvi%20Hoffmann%20on%20Leviticus/r/21:17:1)
 
 
-**טז-יז. מזרעך.** הרמב"ן מעיר**** הערה קולעת, כי המומים שבפרשה זו, וכן הטומאות להלן, כב ד הם רק כאלו שאפשרים הם בעתיד לגבי צאצאי אהרן, שהרי באהרן עצמו (וכנראה גם בבניו) לא אירעו דברים כאלה.
+**טז-יז. מזרעך.** הרמב"ן מעיר הערה קולעת, כי המומים שבפרשה זו, וכן הטומאות להלן, כב ד הם רק כאלו שאפשרים הם בעתיד לגבי צאצאי אהרן, שהרי באהרן עצמו (וכנראה גם בבניו) לא אירעו דברים כאלה.
 
 
 ###### David Zvi Hoffmann on Leviticus 21:17:2

@@ -926,7 +926,7 @@ If he said to him, "Sell me aged wine," and he said to him, "[This is from] last
 חזקת תגר בכל מקום דמאי ואחד הנכרי ואחד הישראל ואחד הכותי במה דברים אמורים בזמן שמביאין לו מישראל אבל מביאין לו מן הנכרי ומן הכותי חזקתו ודאי איזהו תגר כל שהביא ושנה ושלש.
 
 
-[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time¹**<b>.**</b>
+[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time¹**.**
 
 footnotes:
 ¹ וְשָׁנָה, וְשִׁלֵּשׁ (see Shab. 61a:16)

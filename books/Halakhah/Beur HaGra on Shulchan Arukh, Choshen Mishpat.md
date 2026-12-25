@@ -42540,7 +42540,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (Segments: 9034, L
 [https://torahapp.org/share/book/Beur%20HaGra%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/175:120](https://torahapp.org/share/book/Beur%20HaGra%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/175:120)
 
 
-**** י"א דלא. מדאמרי' טוב שכן קרוב וזהו דוקא בכה"ג:
+י"א דלא. מדאמרי' טוב שכן קרוב וזהו דוקא בכה"ג:
 
 
 ###### Beur HaGra on Shulchan Arukh, Choshen Mishpat 175:121

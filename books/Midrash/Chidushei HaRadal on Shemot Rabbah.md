@@ -6230,7 +6230,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 1173, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20HaRadal%20on%20Shemot%20Rabbah/r/28:1:2](https://torahapp.org/share/book/Chidushei%20HaRadal%20on%20Shemot%20Rabbah/r/28:1:2)
 
 
-(ב) ****עיקר הדרשה ג"כ על ושבית שביו:
+(ב) עיקר הדרשה ג"כ על ושבית שביו:
 
 
 ###### Chidushei HaRadal on Shemot Rabbah 28:1:3
@@ -8838,7 +8838,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 1173, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20HaRadal%20on%20Shemot%20Rabbah/r/38:7:1](https://torahapp.org/share/book/Chidushei%20HaRadal%20on%20Shemot%20Rabbah/r/38:7:1)
 
 
-(לא) ****(במ"כ ד"ה יבוא קודש כו' מנחות (נ"ג:):
+(לא) (במ"כ ד"ה יבוא קודש כו' מנחות (נ"ג:):
 
 
 ###### Chidushei HaRadal on Shemot Rabbah 38:7:2

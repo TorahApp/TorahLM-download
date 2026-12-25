@@ -2176,7 +2176,7 @@ Version (He): Ein Yosef, Jerusalem, 1974 (Segments: 851, License: unknown)
 [https://torahapp.org/share/book/Ein%20Yosef%20on%20Sefer%20HaMitzvot/r/30:1](https://torahapp.org/share/book/Ein%20Yosef%20on%20Sefer%20HaMitzvot/r/30:1)
 
 
-**הציווי שנצטוו הכהנים להסיר את האפר בכל יום מעל גבי המזבח וזוהי שקוראים: "תרומת הדשן". והוא אמרו יתעלה: "ולבש הכהן מדו בד ומכנסי בד וגו' והרים את הדשן" (****ויקרא ו<b>, ג,).**</b>
+**הציווי שנצטוו הכהנים להסיר את האפר בכל יום מעל גבי המזבח וזוהי שקוראים: "תרומת הדשן". והוא אמרו יתעלה: "ולבש הכהן מדו בד ומכנסי בד וגו' והרים את הדשן" (****ויקרא ו, ג,).**
 
 
 ###### Ein Yosef on Sefer HaMitzvot 30:2

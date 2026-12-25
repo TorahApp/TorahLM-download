@@ -26740,7 +26740,7 @@ Cause us to rejoice, Adonoy, our God, with Elijah the prophet, Your servant, and
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/18)
 
 
-**חזן: <b>יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה</b> כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
+**חזן: יְהַלְלוּ אֶת־שֵׁם יְהֹוָה** כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
 
 
 **They** will praise the Name of Adonoy for His Name alone is exalted.

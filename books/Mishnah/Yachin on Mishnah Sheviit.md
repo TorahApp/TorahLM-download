@@ -4081,8 +4081,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 569, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1)
 
 
-****
- או או:
+או או:
 
 
 

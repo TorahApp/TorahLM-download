@@ -18591,7 +18591,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Radak%20on%20Isaiah/r/45:10:1](https://torahapp.org/share/book/Radak%20on%20Isaiah/r/45:10:1)
 
 
-****וכן המשילו לבן שאמר לאב:
+וכן המשילו לבן שאמר לאב:
 
 
 ###### Radak on Isaiah 45:10:2

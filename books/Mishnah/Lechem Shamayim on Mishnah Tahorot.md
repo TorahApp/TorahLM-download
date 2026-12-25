@@ -707,7 +707,7 @@ Version (He): Jerusalem, 1978 (Segments: 86, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Tahorot/r/9:9:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Tahorot/r/9:9:1)
 
 
-****פרודים כן נקראין גם בכתוב. עבשו פרודות ובעדויות אוכל פרוד אינו מצטרף דבר"ד.
+פרודים כן נקראין גם בכתוב. עבשו פרודות ובעדויות אוכל פרוד אינו מצטרף דבר"ד.
 
 
 ###### Lechem Shamayim on Mishnah Tahorot 9:9:2

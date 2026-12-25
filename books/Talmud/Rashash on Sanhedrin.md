@@ -4614,7 +4614,7 @@ Version (He): Vilna Edition (Segments: 950, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Sanhedrin/r/70a:6](https://torahapp.org/share/book/Rashash%20on%20Sanhedrin/r/70a:6)
 
 
-רש"י (במשנה) **ד"ה <b>ואע"פ. דדילמא ממאכל אחרינא כו'.**כצ"ל:</b>
+רש"י (במשנה) **ד"ה ואע"פ. דדילמא ממאכל אחרינא כו'. כצ"ל:**
 
 
 ###### Rashash on Sanhedrin 70a:7

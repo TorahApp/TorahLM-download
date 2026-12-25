@@ -8678,7 +8678,7 @@ Therefore, necessity presses on this person: just as his spirit has risen to liv
 והקישור הפנימי לפרטיות הדייקנות של ארחות החיים המעשיים, שהוא עומד הכן על בסיסו בימי הקטנות, ישאר על עמדו, ועוד יותר הידור וחמדת קודש בימי הגדלות, בעת ביכור המחשבה האצילית העליונה, אשר האמת של שכר ועונש לא יהיה עוד הגורם העקרי בדחיפת החיים המוסריים, כ"א התשוקה האידיאלית, לחיים שיש בהם תוכן מדעי ומוסרי במלא מובנו.
 
 
-Then this person’s inner link to the most particular****details of the ways of his practical life—a link that stood firmly upon its foundation during his days of smallness—will remain in its place, and with even more beauty and lovely holiness during his days of greatness, as his supernal, noble thought is granted pride of place, when the principal factor in the impetus of his ethical life is no longer the truth of reward and punishment but rather an ideal yearning for a life that possesses knowledge and ethical character in its full sense.
+Then this person’s inner link to the most particular details of the ways of his practical life—a link that stood firmly upon its foundation during his days of smallness—will remain in its place, and with even more beauty and lovely holiness during his days of greatness, as his supernal, noble thought is granted pride of place, when the principal factor in the impetus of his ethical life is no longer the truth of reward and punishment but rather an ideal yearning for a life that possesses knowledge and ethical character in its full sense.
 
 
 

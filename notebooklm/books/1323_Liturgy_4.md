@@ -16897,7 +16897,7 @@ May the Father of mercy have compassion on the people borne by Him, and may He r
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Mincha,_Berich%20Shemei/r/17](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Mincha,_Berich%20Shemei/r/17)
 
 
-**חזן: <b>יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה</b> כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
+**חזן: יְהַלְלוּ אֶת־שֵׁם יְהֹוָה** כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
 
 
 *The Chazzan takes the Torah and says:*

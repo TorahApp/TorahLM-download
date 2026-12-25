@@ -4448,8 +4448,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1)
 
 
-****
- ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
+ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
 
 
 
@@ -4676,7 +4675,6 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1)
 
 
-****
 וי"ג בפני כל אדם אפילו לפני אותן שתדמה שהן יותר שפלים ממך. ואפילו בפני אותן שירצו להשפילך ביותר. ואמר מאד מאד, דהיינו הענוה המאדיי שלך לא תסתפק בה לחשוב לימר הנני שפל רוח די, אלא תהיה שפל רוח מלחשוב שאתה שפל רוח. א"נ להכי קאמר מאד מאד, היינו לא לבד בדיבור, שזהו גאותך כאומר הנה יש בי כל המעלות ולא חסר לי רק הענוה, אקבע גם האבן טוב הזה בכתרי אלא מאד מאד הוי שפל רוח גם בפנים במחשבותיך:
 
 
@@ -9485,8 +9483,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1)
 
 
-****
- כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
+כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
 
 
 
@@ -35912,8 +35909,7 @@ Version (He): Wikisource (Segments: 650, License: CC-BY-SA)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1)
 
 
-****
- דבסתומה אי אפשר ליגע באפרוח שבפנים:
+דבסתומה אי אפשר ליגע באפרוח שבפנים:
 
 
 
@@ -42974,8 +42970,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 564, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1)
 
 
-****
- ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
+ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
 
 
 
@@ -55967,8 +55962,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 278, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1)
 
 
-****
- כשהוקרבו הבזיכין:
+כשהוקרבו הבזיכין:
 
 
 
@@ -69448,8 +69442,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1)
 
 
-****
- ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
+ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
 
 
 
@@ -69900,8 +69893,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1)
 
 
-****
- ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
+ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
 
 
 
@@ -72732,8 +72724,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1)
 
 
-****
- ואבן ארוך כמה טפחים מחברן:
+ואבן ארוך כמה טפחים מחברן:
 
 
 
@@ -84117,8 +84108,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1)
 
 
-****
- או של וכו':
+או של וכו':
 
 
 
@@ -92612,8 +92602,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1)
 
 
-****
- ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
+ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
 
 
 
@@ -98282,8 +98271,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1)
 
 
-****
- או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
+או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
 
 
 
@@ -103085,8 +103073,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1)
 
 
-****
- או או קתני:
+או או קתני:
 
 
 
@@ -105367,8 +105354,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1)
 
 
-****
- רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
+רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
 
 
 

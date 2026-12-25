@@ -416,7 +416,7 @@ Version (He): Vilna Edition (Segments: 312, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Keritot/r/6a:3](https://torahapp.org/share/book/Rashash%20on%20Keritot/r/6a:3)
 
 
-**שם**(בסה"ע)**.<b>**צ"ל מתרומה חדשה כמש"כ בסמוך:</b>
+**שם**(בסה"ע)**. צ"ל מתרומה חדשה כמש"כ בסמוך:**
 
 
 ###### Rashash on Keritot 6a:4

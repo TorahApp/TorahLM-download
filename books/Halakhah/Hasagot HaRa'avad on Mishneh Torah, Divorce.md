@@ -395,7 +395,7 @@ Version (He): ToratEmet (Segments: 40, License: unknown)
 [https://torahapp.org/share/book/Hasagot%20HaRa%27avad%20on%20Mishneh%20Torah%2C%20Divorce/r/10:23:1](https://torahapp.org/share/book/Hasagot%20HaRa%27avad%20on%20Mishneh%20Torah%2C%20Divorce/r/10:23:1)
 
 
-<b>ואינו חייב לרפאותה וכו'. כתב ראב"ד ז"ל ואם בת רפואה היא למה לא יהא חייב לרפאותה וכמה יש שמשתטות מחמת חולי וחוזרות ומתרפאות, עכ"ל:
+ואינו חייב לרפאותה וכו'. כתב ראב"ד ז"ל ואם בת רפואה היא למה לא יהא חייב לרפאותה וכמה יש שמשתטות מחמת חולי וחוזרות ומתרפאות, עכ"ל:
 
 
 ###### Hasagot HaRa'avad on Mishneh Torah, Divorce 10:23:2

@@ -129,7 +129,7 @@ Version (He): Vilna Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Makkot/r/3b:1](https://torahapp.org/share/book/Maharam%20on%20Makkot/r/3b:1)
 
 
-**** בגמ' אלא מה ת"ל שנת השמיטה לומר לך יש שמיטה אחרת וכו' כצ"ל:
+בגמ' אלא מה ת"ל שנת השמיטה לומר לך יש שמיטה אחרת וכו' כצ"ל:
 
 
 ###### Maharam on Makkot 3b:2
@@ -383,7 +383,7 @@ Version (He): Vilna Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Makkot/r/8b:1](https://torahapp.org/share/book/Maharam%20on%20Makkot/r/8b:1)
 
 
-**** ד"ה טמא יהיה וכו' וקשה לישתוק מאשר ומטמא יהיה וכו' כצ"ל:
+ד"ה טמא יהיה וכו' וקשה לישתוק מאשר ומטמא יהיה וכו' כצ"ל:
 
 
 
@@ -546,7 +546,7 @@ Version (He): Vilna Edition (Segments: 107, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Makkot/r/14b:1](https://torahapp.org/share/book/Maharam%20on%20Makkot/r/14b:1)
 
 
-**** גמ' ד"ה הכי גריס רש"י וכו' ואייתר ליה עיקר כרת בלאחותו לדונו בכרת ולא במלקות ואחותו דסיפא לאחותו שהיא בת אביו ובת אמו וכו' כצ"ל:
+גמ' ד"ה הכי גריס רש"י וכו' ואייתר ליה עיקר כרת בלאחותו לדונו בכרת ולא במלקות ואחותו דסיפא לאחותו שהיא בת אביו ובת אמו וכו' כצ"ל:
 
 
 

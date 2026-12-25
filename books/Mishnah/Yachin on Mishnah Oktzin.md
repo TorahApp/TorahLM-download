@@ -303,8 +303,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 259, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oktzin/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oktzin/r/1:24:1)
 
 
-****
- מדאינן רק יד. דכיון דכבר נתיבשו השרשים לא מחשבו תו שרשן לשמור רטיבתן. רק שע"י שהשרשין מחוברין בהן נוח לאחזן בהן:
+מדאינן רק יד. דכיון דכבר נתיבשו השרשים לא מחשבו תו שרשן לשמור רטיבתן. רק שע"י שהשרשין מחוברין בהן נוח לאחזן בהן:
 
 
 

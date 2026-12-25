@@ -13672,14 +13672,6 @@ Version (He): Friedberg Edition (Segments: 36, License: unknown)
 **ומפשיטין את כולו וכו'.** בפרק כל כתבי (דף קט"ז) ת"ר י"ד שחל להיות בשבת מפשיטין את הפסח עד החזה דברי ר' ישמעאל בנו של ר"י בן ברוקה וחכ"א מפשיטין את כולו ואמרו שם מאי אהדרו ליה חבריא לר' ישמעאל בנו של ר"י בן ברוקה הכי קאמרו ליה אם מצילין תיק הספר עם הספר לא נפשיט את הפסח מעורו ואמרו שם במסקנא והא אביי ורבא דאמרי תרוייהו מודה ר"ש בפסיק רישיה ולא ימות ותירצו דשקיל ליה בברזי ע"כ. משמע דאפילו לרבנן מן החזה ואילך לא היה מפשיט בי"ד דחל להיות בשבת אלא בברזי כלומר בחתיכות דקות ומפשיט וחותך. והתימה מהרב מהרר"י קארו ז"ל שכתב דרבינו ז"ל פסק דלא כר"י בן ברוקא ולכך כתב מפשיטין את כולו דא"כ תיקשי דאמאי לא כתב דמן החזה ואילך שקול בברזי ואפי' נאמר דרבינו ז"ל מ"ש כאן הוא בחול אבל כשחל להיות בשבת לעולם דאין מפשיטין אלא עד החזה ופסק כר"י בן ברוקה ודלא כהרב מוהררי"ק ז"ל מ"מ קשה דלא פירש רבינו ז"ל כלל בי"ד שחל להיות בשבת אלא אדרבה סתם וכתב כמעשהו בחול כך מעשהו בשבת. ואולי יש לתרץ לרבינו ז"ל שלא אמרו בגמרא כן אלא מפני מאי דאהדרו חברייא לרבי ישמעאל אבל רבנן עולם דסברי דהפשט בחול ובשבת שוה ולדבריו דר' ישמעאל השיבו * ופסק כרבנן ולכך סתם וכתב כמעשהו בחול כך מעשהו בשבת ואין דעת התוס' ז"ל כן בריש פ' אלו דברים (דף ס"ח) ומ"מ כוונת רבינו ז"ל אפשר דכך היא: * [כזה כתבו תוספות בשבת קי"ז. לחד תירוצא]:
 
 
-###### Lechem Mishneh on Mishneh Torah, Paschal Offering 1:14:3
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/1:14:3](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Paschal%20Offering/r/1:14:3)
-
-
-****
-
-
 
 ### Halakhah 18
 
@@ -15761,14 +15753,6 @@ Version (He): Friedberg Edition (Segments: 99, License: unknown)
 
 
 **והשלחן ארכו י"ב טפחים וכו'.** פסק רבינו ז"ל כר"מ משום דכיון דהלכה כאבא שאול דהבזיכין היו בצד המערכה ולא עליה וכמו שנתבאר למעלה אם כן ע"כ הלכה כר"מ דאל"כ לא היו הבזיכין בצד המערכה דלר' יהודה כל השלחן מלא בלחם הפנים ולא נשאר מקום פנוי לבזיכין: * [וכן הקשה התוי"ט בפי"א מ"ה דמנחות וע"ש באריכות]:
-
-
-###### Lechem Mishneh on Mishneh Torah, Daily Offerings and Additional Offerings 5:9:4
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:9:4](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:9:4)
-
-
-****
 
 
 
@@ -18154,14 +18138,6 @@ Version (He): Friedberg Edition (Segments: 65, License: unknown)
 
 
 **והעופות והעצים וכו'.** בפ"ה מה' ערכין כתב רבינו ז"ל כן ושם הארכתי. [לא מצאתי בל"מ שום אריכות]:
-
-
-###### Lechem Mishneh on Mishneh Torah, Things Forbidden on the Altar 6:4:2
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/6:4:2](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/6:4:2)
-
-
-****
 
 
 

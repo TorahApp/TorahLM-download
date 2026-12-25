@@ -29096,7 +29096,7 @@ Version (He): ToratEmet (Segments: 40, License: unknown)
 [https://torahapp.org/share/book/Hasagot%20HaRa%27avad%20on%20Mishneh%20Torah%2C%20Divorce/r/10:23:1](https://torahapp.org/share/book/Hasagot%20HaRa%27avad%20on%20Mishneh%20Torah%2C%20Divorce/r/10:23:1)
 
 
-<b>ואינו חייב לרפאותה וכו'. כתב ראב"ד ז"ל ואם בת רפואה היא למה לא יהא חייב לרפאותה וכמה יש שמשתטות מחמת חולי וחוזרות ומתרפאות, עכ"ל:
+ואינו חייב לרפאותה וכו'. כתב ראב"ד ז"ל ואם בת רפואה היא למה לא יהא חייב לרפאותה וכמה יש שמשתטות מחמת חולי וחוזרות ומתרפאות, עכ"ל:
 
 
 ###### Hasagot HaRa'avad on Mishneh Torah, Divorce 10:23:2
@@ -47594,7 +47594,7 @@ And anyone who has it, etc., etc. Name (page 8) Mimra Daral:
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Prayer%20and%20the%20Priestly%20Blessing/r/13:1:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Prayer%20and%20the%20Priestly%20Blessing/r/13:1:1)
 
 
-****עניני ההפטרות כתב רבינו בסוף ספר זה אצל נוסח התפלות והברכות:
+עניני ההפטרות כתב רבינו בסוף ספר זה אצל נוסח התפלות והברכות:
 
 
 
@@ -53365,7 +53365,7 @@ The forms of animals: The Ra’avad wrote that the likeness of four faces togeth
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Foreign%20Worship%20and%20Customs%20of%20the%20Nations/r/9:10:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Foreign%20Worship%20and%20Customs%20of%20the%20Nations/r/9:10:1)
 
 
-****וכתב עוד הראב"ד אבל אם יש דרך אחרת וכו'. א"א אין דבריו מיושבים כלל וכו' שאין כאן חשד עכ"ל. נראה שהוא ז"ל מדקדק מלשון רבינו שכתב ונקרה והלך בזו דדוקא בשקרה מקרה שהלך בזו אבל לכתחלה לא ילך בזו ולפיכך כתב אין דבריו מיושבים וכו'. ואני אומר שגם רבינו סבר כן שמותר לכתחלה ולא כתב ונקרה לומר דדוקא בשקרה מקרה שרי ולא לכתחלה אלא אורחא דמלתא נקט:
+וכתב עוד הראב"ד אבל אם יש דרך אחרת וכו'. א"א אין דבריו מיושבים כלל וכו' שאין כאן חשד עכ"ל. נראה שהוא ז"ל מדקדק מלשון רבינו שכתב ונקרה והלך בזו דדוקא בשקרה מקרה שהלך בזו אבל לכתחלה לא ילך בזו ולפיכך כתב אין דבריו מיושבים וכו'. ואני אומר שגם רבינו סבר כן שמותר לכתחלה ולא כתב ונקרה לומר דדוקא בשקרה מקרה שרי ולא לכתחלה אלא אורחא דמלתא נקט:
 
 
 ###### Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 9:10:2

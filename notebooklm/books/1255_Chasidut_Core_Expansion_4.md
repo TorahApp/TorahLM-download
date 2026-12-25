@@ -32,7 +32,7 @@ Version (He): R' Zadok -- Dover Tzedek (Segments: 331, License: Public Domain)
 [https://torahapp.org/share/book/Dover%20Tzedek/s/Title%20Page/r/2](https://torahapp.org/share/book/Dover%20Tzedek/s/Title%20Page/r/2)
 
 
-**דובר צדק** ****
+**דובר צדק**
 
 
 ###### Dover Tzedek, Title Page 3

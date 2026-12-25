@@ -22876,7 +22876,7 @@ Version (En): Sefaria Community Translation (Segments: 7)
 [https://torahapp.org/share/book/Maggid%20Devarav%20leYaakov/s/Introduction/r/3](https://torahapp.org/share/book/Maggid%20Devarav%20leYaakov/s/Introduction/r/3)
 
 
-**שלמה במוהר"ר אברהם** מלויצק****
+**שלמה במוהר"ר אברהם** מלויצק
 
 
 ###### Maggid Devarav leYaakov, Introduction 4

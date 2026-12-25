@@ -9508,7 +9508,7 @@ In addition, that which was called **trumpet** was called ***shofar*** in later 
 פָּתוּרְתָּא — פָּתוּרָא, פָּתוּרָא — פָּתוּרְתָּא. לְמַאי נָפְקָא מִינַּהּ? לְמִקָּח וּמִמְכָּר.
 
 
-Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called <b>*petorata*** in later generations.</b> The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
+Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called *petorata* in later generations.** The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
 
 
 ###### Sukkah 34a:12

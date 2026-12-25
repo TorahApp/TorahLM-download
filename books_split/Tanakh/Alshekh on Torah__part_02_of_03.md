@@ -4232,7 +4232,7 @@ And first it says **"their father's flock"** (Shemot 2:16) and after that it say
 [https://torahapp.org/share/book/Alshekh%20on%20Torah/s/Exodus/r/15:1:10](https://torahapp.org/share/book/Alshekh%20on%20Torah/s/Exodus/r/15:1:10)
 
 
-**** יחזקאל בן בוזי הכהן:
+יחזקאל בן בוזי הכהן:
 
 
 ###### Alshekh on Torah, Exodus 15:1:11

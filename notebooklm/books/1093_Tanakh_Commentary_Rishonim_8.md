@@ -2568,7 +2568,7 @@ Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, M
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/12:12:3](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/12:12:3)
 
 
-**למכה מצרים בבכוריהם.** מדלא כתיב 'למכה בכורי מצרים', אלא "**למכה מצרים בבכוריהם**"****, אף כי לא היו במצרים:
+**למכה מצרים בבכוריהם.** מדלא כתיב 'למכה בכורי מצרים', אלא "**למכה מצרים בבכוריהם**" , אף כי לא היו במצרים:
 
 
 ###### Gur Aryeh on Shemot 12:12:4
@@ -2866,7 +2866,7 @@ Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, M
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/12:29:1](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Shemot/r/12:29:1)
 
 
-**הוא ובית דינו.** ואף על גב דכתיב (פסוק יב) "ועברתי" ולא המלאך, לא היה עושה המכה אלא הקב"ה, כי כל מקום שכתוב "וה'" שפירושו **הוא ובית דינו****** – טפילים הם אצל הקב"ה שהוא העיקר, וכמו שהוא יתברך עיקר והם טפלים אצלו, כך בהכאה הוא יתברך עיקר המכה ליקח מהם עיקר נפשם, ובית דין טפלים אצלו להכות דבר שאינו עיקר. והקשה הרא"ם (פסוק יב) דאיך נפרש "וה' הכה כל בכור בארץ" '**הוא ובית דינו**' שאם כן גם "וה' המטיר" (בראשית יט, כד) **הוא ובית דינו**, והרי שם היו המלאכים שלוחים להפוך את סדום, ולא קשיא מידי, דודאי דאף על גב שבאו המלאכים להפוך את סדום, מכל מקום לענין המטר **הוא ובית דינו** המטיר בלבד, כי הפוך הערים בפני עצמו, דכתיב (איוב כח, ט) "בחלמיש שלח ידו":
+**הוא ובית דינו.** ואף על גב דכתיב (פסוק יב) "ועברתי" ולא המלאך, לא היה עושה המכה אלא הקב"ה, כי כל מקום שכתוב "וה'" שפירושו **הוא ובית דינו** – טפילים הם אצל הקב"ה שהוא העיקר, וכמו שהוא יתברך עיקר והם טפלים אצלו, כך בהכאה הוא יתברך עיקר המכה ליקח מהם עיקר נפשם, ובית דין טפלים אצלו להכות דבר שאינו עיקר. והקשה הרא"ם (פסוק יב) דאיך נפרש "וה' הכה כל בכור בארץ" '**הוא ובית דינו**' שאם כן גם "וה' המטיר" (בראשית יט, כד) **הוא ובית דינו**, והרי שם היו המלאכים שלוחים להפוך את סדום, ולא קשיא מידי, דודאי דאף על גב שבאו המלאכים להפוך את סדום, מכל מקום לענין המטר **הוא ובית דינו** המטיר בלבד, כי הפוך הערים בפני עצמו, דכתיב (איוב כח, ט) "בחלמיש שלח ידו":
 
 
 ###### Gur Aryeh on Shemot 12:29:2
@@ -10819,7 +10819,7 @@ Astonished. יתמהו means they were startled and strengthened.
 **הוסיף ה' בששי בגמר כו' שהתנה עמהם על מנת כו'.** פירוש לכן ברא שמים וארץ:
 
 
-**The letter ה<b>**[=5] was added... He stipulated with them... </b>I.e., Hashem created heaven and earth for this end [that Bnei Yisrael should accept the the Five Books of the Torah].
+**The letter ה[=5] was added... He stipulated with them...**I.e., Hashem created heaven and earth for this end [that Bnei Yisrael should accept the the Five Books of the Torah].
 
 
 ###### Siftei Chakhamim, Genesis 1:31:2
@@ -14825,7 +14825,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **שנאמר הנפילים היו בארץ.** רוצה לומר דרפאים היינו ענקים ונפילים הם ג"כ ענקים שהיו בדור המבול והוא נשאר מאותן ענקים שבדור המבול ופי' וישאר אך נח שהיה גונח כדפירש רש"י ואשר אתו מטורח הבהמות ואשר אתו בתיבה:
 
 
-**As is written, “The נפילים<b> were upon the land.”**Rashi is saying that רפאים means giants, and the נפילים also were giants who lived in the generation of the Flood. Og was a remnant of the giants who lived in the generation of the Flood. [According to this explanation,] אך נח [previously translated as “only Noach”] means as Rashi explained on 7:23: “He was coughing and spitting blood...” And ואשר אתו (those with him) means: “ ... from the toil and burden of the animals that were *with him* in the ark.” </b>
+**As is written, “The נפילים were upon the land.” Rashi is saying that רפאים means giants, and the נפילים also were giants who lived in the generation of the Flood. Og was a remnant of the giants who lived in the generation of the Flood. [According to this explanation,] אך נח [previously translated as “only Noach”] means as Rashi explained on 7:23: “He was coughing and spitting blood...” And ואשר אתו (those with him) means: “ ... from the toil and burden of the animals that were *with him* in the ark.”**
 
 
 ###### Siftei Chakhamim, Genesis 14:13:3
@@ -15210,7 +15210,7 @@ The text, therefore, reads ולא נשא**, in the masculine form.**Rashi is ans
 **לקחתה בדברים כו'.** כיון דעיקר האדם היא דעתו ולא יוכל לקחת דעתו כ"א בדברים טובים מושך דעתו לרצונו:
 
 
-**She took her with words ...** [Rashi knows this]****because the mind is the main part of a person, and one can “take” a person’s mind only with good words that draw his mind to what one wants.
+**She took her with words ...** [Rashi knows this] because the mind is the main part of a person, and one can “take” a person’s mind only with good words that draw his mind to what one wants.
 
 
 ###### Siftei Chakhamim, Genesis 16:3:2
@@ -15474,7 +15474,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **אבל ימול לשון יפעל.** כלומר שהוא הנימול עצמו לא המל את אחרים כמו ונמלתם שאם כן יחסר בקרא הפועל:
 
 
-**But ימול<b> is the form יִפָrֵל.**I.e., [it is the passive form,] referring to the one who is being circumcised, not the circumciser, as in ונמלתם. Otherwise the verse would be lacking the active party. </b>
+**But ימול is the form יִפָrֵל. I.e., [it is the passive form,] referring to the one who is being circumcised, not the circumciser, as in ונמלתם. Otherwise the verse would be lacking the active party.**
 
 
 ###### Siftei Chakhamim, Genesis 17:11:3
@@ -15507,7 +15507,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **שיש יליד בית נמול לאחד.** רוצה לומר ליום א' כמו שמפורש שם כשלקחו שנים שפחה מעוברת זה שפחה וזה עוברה:
 
 
-**There is a יליד בית<b> that is circumcised on the first**. I.e., on the first day. This case is explained in Shabbos 135b: Two people jointly bought a pregnant maidservant. One bought the maidservant herself, and the other, the embryo. [Note: This entry relates to a phrase that was once printed in Rashi’s commentary.] </b>
+**There is a יליד בית that is circumcised on the first. I.e., on the first day. This case is explained in Shabbos 135b: Two people jointly bought a pregnant maidservant. One bought the maidservant herself, and the other, the embryo. [Note: This entry relates to a phrase that was once printed in Rashi’s commentary.]**
 
 
 ###### Siftei Chakhamim, Genesis 17:13:3
@@ -15584,7 +15584,7 @@ As if it were written להמול**...**[I.e.,] although it is in the imperative 
 **בימי אברהם נתמעטו השנים כבר וכו'.** כתב הרא"ם לא הבנותי דבריו בזה כי אע"פ שנתמעטו השנים בימי אברהם עדיין הקושיא במקומה עומדת שלא היה לו לתמוה על זה כי יחס הק' אל קע"ה שהם שנותיו של אברהם כיחס הת"ק אל תתק"נ שהם שנותיו של נח בקרוב וכו' והאריך בקושיא. ונראה כי עיקר תמיהת אברהם היה על שהיו שניהם זקנים דאפשר שיוליד זקן עם אשתו ילדה אבל ששניהם זקנים וילדו הוא דבר תמוה ובזה יתיישב קושית הרא"ם ודו"ק. ועוד הקשה מה פריך רש"י מנח והרי גבי נח על פי הגזירה היתה שנסתמו מעיינו כדי שלא יוליד בן שיגיע לעונשין קודם למבול יש לומר כי לא היה בגזירה אלא שנסתם מעיינו אבל מה שהוליד אחר ה' מאות שנה לא בגזירה היה אלא בטבע ודו"ק:
 
 
-**In the days of Avraham, life was already shorter ...**[Rashi is answering the question:] Why was Avraham surprised that Sarah should give birth at 90?] The*****Re’m* writes: I do not understand Rashi’s answer. Although life was shorter in Avraham’s days, the question stands: Avraham’s age of 100 when compared to his lifespan of 175 is about the same as an age of 500 when compared to Noach’s lifespan of 950. Thus, Avraham should not have been surprised. The *Re’m*elaborated on this difficulty. But it seems to me that Avraham’s surprise was because they both were old. An elderly man can beget children if his wife is young, whereas if they both are elderly it is surprising. This resolves the *Re’m’s* difficulty. The *Re’m*also asks: Why did Rashi base his question on Noach? Noach [was different, because] Hashem decreed that he should not be able to beget children, so that his [oldest] son would not reach punishable age before the Flood. The answer is: Hashem decreed only that he should not beget [until then]. But the fact that he was able to beget at 500 was natural.
+**In the days of Avraham, life was already shorter ...**[Rashi is answering the question:] Why was Avraham surprised that Sarah should give birth at 90?] The *Re’m* writes: I do not understand Rashi’s answer. Although life was shorter in Avraham’s days, the question stands: Avraham’s age of 100 when compared to his lifespan of 175 is about the same as an age of 500 when compared to Noach’s lifespan of 950. Thus, Avraham should not have been surprised. The *Re’m*elaborated on this difficulty. But it seems to me that Avraham’s surprise was because they both were old. An elderly man can beget children if his wife is young, whereas if they both are elderly it is surprising. This resolves the *Re’m’s* difficulty. The *Re’m*also asks: Why did Rashi base his question on Noach? Noach [was different, because] Hashem decreed that he should not be able to beget children, so that his [oldest] son would not reach punishable age before the Flood. The answer is: Hashem decreed only that he should not beget [until then]. But the fact that he was able to beget at 500 was natural.
 
 
 ###### Siftei Chakhamim, Genesis 17:17:3
@@ -17235,7 +17235,7 @@ Onkelos translates it וצלח**[he split] as in וצלחו [they split]...**It 
 **מוכן היה לכך מששת ימי בראשית.** דהי' לו לכתוב וירא איל אחר נאחז והנה למה לי אלא מלמד שהיה מוכן לכך וכו':
 
 
-**It was prepared for this purpose from the Six Days of Creation.** [Rashi knows this] because it should have said וירא איל אחר נאחז. Why does it say והנה? Perforce, to teach that “it was prepared for this purpose...”****
+**It was prepared for this purpose from the Six Days of Creation.** [Rashi knows this] because it should have said וירא איל אחר נאחז. Why does it say והנה? Perforce, to teach that “it was prepared for this purpose...”
 
 
 ###### Siftei Chakhamim, Genesis 22:13:2
@@ -17738,7 +17738,7 @@ Because the verb “drink” does not take an א. Rashi is saying: [If it means 
 **הרי אם משמש בלשון אשר ובלשון כי כו'.** דקשה ליה דאם משמע דספק לו אם דבר והא דיבר ומתרץ אם משמע בלשון אשר ובל' כי כמו עד כי יבא שילה (להלן מט י) דהיינו אם משמע בל' אשר:
 
 
-Here אם**is used as a term for אשר<b> as well as**כי... </b>Rashi is answering the question: אם [in its usual sense of “if”] implies uncertainty whether Eliezer spoke. Yet, he surely spoke! Rashi answers: אם [also] means “that,” [as seen from the] כי in עד כי יבא שילה (49:10), where כי means “that.” [And since כי means אם, as Rashi explains here, it follows that] אם means “that.”
+Here אם**is used as a term for אשר as well as כי...**Rashi is answering the question: אם [in its usual sense of “if”] implies uncertainty whether Eliezer spoke. Yet, he surely spoke! Rashi answers: אם [also] means “that,” [as seen from the] כי in עד כי יבא שילה (49:10), where כי means “that.” [And since כי means אם, as Rashi explains here, it follows that] אם means “that.”
 
 
 ###### Siftei Chakhamim, Genesis 24:33:2
@@ -20273,7 +20273,7 @@ It is not possible to rest My Divine Presence upon youI will be with you” cann
 **כל טובתן של רשעים רעה היא אצל הצדיקים.** ונ"ל דה"ק שאל תדבר עמו מה שהי' טוב בעיניך כלומר שישוב עמך לחרן והוא רעה אצלו כי כל זמן שיהי' מחובר אצל רשע אין השכינה שורה עליו וק"ל:
 
 
-**All that is considered good by the wicked is bad as regards to the righteous.** [Accordingly,] it seems that the verse means: Do not speak with Yaakov that which is good for you, that he should return with you to Charan, since for him that is bad — for as long as Yaakov associates with a wicked person, the Divine Presence will not rest upon him. ****
+**All that is considered good by the wicked is bad as regards to the righteous.** [Accordingly,] it seems that the verse means: Do not speak with Yaakov that which is good for you, that he should return with you to Charan, since for him that is bad — for as long as Yaakov associates with a wicked person, the Divine Presence will not rest upon him.
 
 
 ###### Siftei Chakhamim, Genesis 31:26:1
@@ -23331,7 +23331,7 @@ For maintaining**the country.**I.e., it is not for [maintaining] the soil but fo
 **דין אבא למלכא כו'.** זה חבר למלך:
 
 
-**...**דין אבא למלכא****This is the king’s colleague.
+**...**דין אבא למלכא This is the king’s colleague.
 
 
 ###### Siftei Chakhamim, Genesis 41:43:2
@@ -28337,7 +28337,7 @@ And not because his power is strong. ולא מן קדם דחיליה תקיף me
 **יהא מוצג במקומו.** לא מכאן ואילך, שהרי כבר הי' מוצג:
 
 
-**Shall remain in its place.** [Rashi is explaining that although יצג is in the future tense], it****does not mean “*will* remain,” starting from now. This is because the sheep and cattle were already in their place.
+**Shall remain in its place.** [Rashi is explaining that although יצג is in the future tense], it does not mean “*will* remain,” starting from now. This is because the sheep and cattle were already in their place.
 
 
 ###### Siftei Chakhamim, Exodus 10:26:1
@@ -36987,7 +36987,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **אברהם אביהם כו'.** דאם לא כן מאי זכור לאברהם אם היה הוא צדיק הרי קבל שכר ושוב אינו מחוייב בעבורו לבניו כלום:
 
 
-**Their father Avraham. . .** [Rashi knows that Avraham “has not yet received his reward”] because otherwise, why does it say, “Remember Avraham”? He already received his reward for his righteousness, and Hashem is no longer obligated on Avraham’s account to help his children.****
+**Their father Avraham. . .** [Rashi knows that Avraham “has not yet received his reward”] because otherwise, why does it say, “Remember Avraham”? He already received his reward for his righteousness, and Hashem is no longer obligated on Avraham’s account to help his children.
 
 
 ###### Siftei Chakhamim, Exodus 32:13:2
@@ -38241,7 +38241,7 @@ Even**its edge.** [Rashi knows this] because otherwise, [if ונגוע meant lit
 **כמו והכבד את לבו כו'.** דק"ל דוהותר משמע שמצוה הוא להותר וזה אינו דהא אינו מצוה להותיר לכך מפרש כמו ולהותיר וכן מצינו נמי תיבות שנחסרין למ"ד כמו והכבד ולהכבד והכות ולהכות:
 
 
-**As in “( והכבד<b> )**to harden </b>**his heart” . . .** Rashi is answering the question: Does והותר , [which is in the imperative,] not imply that it is a mitzvah to leave over? But this is not so; there is no such mitzvah. Therefore Rashi explains that it conveys ולְהוֹתִיר , [in the infinitive], and that there are other such words [in the infinitive which are] missing a ל , such as והכבד , [meaning] ולְהַכְבִד , and והכות , [meaning] ולְהַכוֹת .
+**As in “( והכבד ) to harden****his heart” . . .** Rashi is answering the question: Does והותר , [which is in the imperative,] not imply that it is a mitzvah to leave over? But this is not so; there is no such mitzvah. Therefore Rashi explains that it conveys ולְהוֹתִיר , [in the infinitive], and that there are other such words [in the infinitive which are] missing a ל , such as והכבד , [meaning] ולְהַכְבִד , and והכות , [meaning] ולְהַכוֹת .
 
 
 ###### Siftei Chakhamim, Exodus 37:1:1

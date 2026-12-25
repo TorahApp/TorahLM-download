@@ -4149,7 +4149,7 @@ and as a result of such a development ואבדם מהרה, from hunger, which is
 [https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/17:12:1](https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/17:12:1)
 
 
-**וְהָאִישׁ אֲשֶׁר יַעֲשֶׂה בְזָדוֹן.** שֶׁיּוֹרֶה הֲלָכָה לְמַעֲשֶׂה נֶגֶד הוֹרָאַת בֵּית דִּין הַגָּדוֹל. **וּמֵת הָאִישׁ הַהוּא**, עַל פִּי בֵּית דִּין הַגָּדוֹל, וּבָזֶה </b>כָּל הָעָם יִשְׁמְעוּ וְיִירָאוּ</b>.
+**וְהָאִישׁ אֲשֶׁר יַעֲשֶׂה בְזָדוֹן.** שֶׁיּוֹרֶה הֲלָכָה לְמַעֲשֶׂה נֶגֶד הוֹרָאַת בֵּית דִּין הַגָּדוֹל. **וּמֵת הָאִישׁ הַהוּא**, עַל פִּי בֵּית דִּין הַגָּדוֹל, וּבָזֶה כָּל הָעָם יִשְׁמְעוּ וְיִירָאוּ.
 
 
 והאיש אשר יעשה בזדון, who deliberately hands down a ruling to be applied forthwith, which is against that handed down by the Supreme Court, ומת האיש ההוא, he is to be executed at the behest of the Supreme Court, and thereby all the people will hear about it and the absolute authority of the Sanhedrin will be preserved and the people will remain in awe of it.

@@ -50,7 +50,7 @@ Version (En): Sefaria Community Translation (Segments: 17)
 [https://torahapp.org/share/book/Malbim%20on%20Isaiah/s/Introduction/r/4](https://torahapp.org/share/book/Malbim%20on%20Isaiah/s/Introduction/r/4)
 
 
-**מבוא המחברת<b>**</b>
+**מבוא המחברת**
 
 
 ###### Malbim on Isaiah, Introduction 5

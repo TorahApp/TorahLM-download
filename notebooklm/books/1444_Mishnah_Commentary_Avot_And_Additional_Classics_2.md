@@ -21509,7 +21509,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:1:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:1:1)
 
 
-<b>חוץ לקדרה במקום הנגוב, כצ"ל:
+חוץ לקדרה במקום הנגוב, כצ"ל:
 
 
 ###### Eliyahu Rabbah on Mishnah Tahorot 2:1:2
@@ -21517,7 +21517,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:1:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:1:2)
 
 
-**אם יש בו כביצה הכל טמא אין בו הוא טמא והכל טהור כצ"ל.**</b> ומהכא שמעינן אוכלי' ליטמא עצמן ומשקים לטמא אחרים בכל שהוא. ואוכלים לטמא אחרים. הוא דצריך כביצה:
+**אם יש בו כביצה הכל טמא אין בו הוא טמא והכל טהור כצ"ל.** ומהכא שמעינן אוכלי' ליטמא עצמן ומשקים לטמא אחרים בכל שהוא. ואוכלים לטמא אחרים. הוא דצריך כביצה:
 
 
 
@@ -21555,7 +21555,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:3:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:3:2)
 
 
-<b>השני פסול גרסינן:
+השני פסול גרסינן:
 
 
 ###### Eliyahu Rabbah on Mishnah Tahorot 2:3:3
@@ -21563,7 +21563,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:3:3](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:3:3)
 
 
-ולא מטמא.</b> דאין שני עושה שלישי בחולין:
+ולא מטמא. דאין שני עושה שלישי בחולין:
 
 
 ###### Eliyahu Rabbah on Mishnah Tahorot 2:3:4
@@ -21609,7 +21609,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:5:1](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:5:1)
 
 
-<b>הרביעי פסול גרסינן:
+הרביעי פסול גרסינן:
 
 
 ###### Eliyahu Rabbah on Mishnah Tahorot 2:5:2
@@ -21617,7 +21617,7 @@ Version (He): Vilna, 1901 (Segments: 122, License: unknown)
 [https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:5:2](https://torahapp.org/share/book/Eliyahu%20Rabbah%20on%20Mishnah%20Tahorot/r/2:5:2)
 
 
-**והחמישי נאכל בנזיד הקדש.**</b> משנה שאינה צריכה היא דחמישי עצמה קדש היא אלא איידי דקתני ברישא בחולין ותרומה קתני נמי הכא:
+**והחמישי נאכל בנזיד הקדש.** משנה שאינה צריכה היא דחמישי עצמה קדש היא אלא איידי דקתני ברישא בחולין ותרומה קתני נמי הכא:
 
 
 

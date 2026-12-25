@@ -8782,7 +8782,7 @@ Because God Himself encompasses and ultimately unifies both Tiferet and Malchut,
 [https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:2](https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:2)
 
 
-**תם ונשלם שבח לאל בורא עולם<b>**</b>
+**תם ונשלם שבח לאל בורא עולם**
 
 
 ###### Peri Tzadik, Bechukotai 14:3
@@ -8790,7 +8790,7 @@ Because God Himself encompasses and ultimately unifies both Tiferet and Malchut,
 [https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:3](https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:3)
 
 
-**אודה<b> לד' על כל הטוב אשר גמלני וזכני לברך על המוגמר ולהיות נטפל לקודש לסדר ולהעתיק ולהביא לביה"ד את הספר הקדוש הזה. כה יזכני ה' להוציא לאור עולם יתר חלקי הפר"צ ויתר הכי"ק הנמצאים. ועל הטוב יזכר שם בני הח' המהולל כ' דוד יהודא הכהן שיחי' אשר טרח ויגע הרבה בהגהת הספה"ק הזה. זכות קדושת תורת אדומור אא"ח הגה"ק זצוקללה"ה יעמוד לי ולזרעי ול"ז עד עולם אמן:**</b>
+**אודה לד' על כל הטוב אשר גמלני וזכני לברך על המוגמר ולהיות נטפל לקודש לסדר ולהעתיק ולהביא לביה"ד את הספר הקדוש הזה. כה יזכני ה' להוציא לאור עולם יתר חלקי הפר"צ ויתר הכי"ק הנמצאים. ועל הטוב יזכר שם בני הח' המהולל כ' דוד יהודא הכהן שיחי' אשר טרח ויגע הרבה בהגהת הספה"ק הזה. זכות קדושת תורת אדומור אא"ח הגה"ק זצוקללה"ה יעמוד לי ולזרעי ול"ז עד עולם אמן:**
 
 
 ###### Peri Tzadik, Bechukotai 14:4
@@ -8798,7 +8798,7 @@ Because God Himself encompasses and ultimately unifies both Tiferet and Malchut,
 [https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:4](https://torahapp.org/share/book/Peri%20Tzadik/s/Bechukotai/r/14:4)
 
 
-**דבר המביא לביהד"פ<b>**</b>
+**דבר המביא לביהד"פ**
 
 
 

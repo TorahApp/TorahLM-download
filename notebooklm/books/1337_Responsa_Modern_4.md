@@ -5671,14 +5671,6 @@ footnotes:
 
 ## Teshuva 51
 
-###### B'Mareh HaBazak Volume I 51:1
-
-[https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:1](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:1)
-
-
-****
-
-
 ###### B'Mareh HaBazak Volume I 51:2
 
 [https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:2](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:2)
@@ -11053,7 +11045,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20VII/r/1:2](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20VII/r/1:2)
 
 
-**א. חישוב זמן ברכת קידוש לבנה בחו"ל<b>**</b>
+**א. חישוב זמן ברכת קידוש לבנה בחו"ל**
 
 
 ###### B'Mareh HaBazak Volume VII 1:3

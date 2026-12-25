@@ -1480,7 +1480,7 @@ For Ezra was delayed on the journey for four months, and they had to wait for th
 [https://torahapp.org/share/book/Malbim%20on%20Ezra/r/7:10:1](https://torahapp.org/share/book/Malbim%20on%20Ezra/r/7:10:1)
 
 
-**כי עזרא**, מבאר מ"ש שבא כיד אלהיו הטובה עליו, ר"ל שנלוה עליו השגחה פרטית לשמרו בדרך ולהביאו אל המקום, וזה היה בזכות התורה [כנ"ל ו'] **כי הכין לבבו** לג' דברים, א] **לדרוש את תורת ה'** שדרש וחקר ענינה בעצמו, ב] **ולעשות**, שלא המדרש הוא העיקר אלא המעשה, ג] **וללמד בישראל** ללמד לאחרים בין ****חק בין **משפט**, וי"ל שכלל בחק מדרשי התורה שבע"פ שנקרא חקי ה' כמ"ש בס' התו"ה בכ"מ:
+**כי עזרא**, מבאר מ"ש שבא כיד אלהיו הטובה עליו, ר"ל שנלוה עליו השגחה פרטית לשמרו בדרך ולהביאו אל המקום, וזה היה בזכות התורה [כנ"ל ו'] **כי הכין לבבו** לג' דברים, א] **לדרוש את תורת ה'** שדרש וחקר ענינה בעצמו, ב] **ולעשות**, שלא המדרש הוא העיקר אלא המעשה, ג] **וללמד בישראל** ללמד לאחרים בין חק בין **משפט**, וי"ל שכלל בחק מדרשי התורה שבע"פ שנקרא חקי ה' כמ"ש בס' התו"ה בכ"מ:
 
 
 **“For Ezra”**—Scripture explains the statement that he arrived “because the good hand of his God was upon him.” That is, he was accompanied by particular Divine Providence, which protected him on the journey and brought him to his destination. This was in the merit of the Torah [as explained above on verse 6], **for he had prepared his heart** for three things: first, **“to expound the Torah of Hashem”**—he personally studied and investigated its meaning; second, **“and to practice it”**—for study is not the essential thing, but practice; and third, **“and to teach in Israel”**—to teach others both **statute** and **ordinance**. It may be that “statute” includes the interpretations of the Oral Torah, which are called “the statutes of Hashem,” as I have written frequently in HaTorah VeHaMitzvah.

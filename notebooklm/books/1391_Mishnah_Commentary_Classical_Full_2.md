@@ -4081,8 +4081,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 569, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1)
 
 
-****
- או או:
+או או:
 
 
 
@@ -8149,8 +8148,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1)
 
 
-****
- אי או:
+אי או:
 
 
 
@@ -9865,8 +9863,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1)
 
 
-****
- או או:
+או או:
 
 
 
@@ -12193,8 +12190,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1)
 
 
-****
- וכ"כ שאר וכו':
+וכ"כ שאר וכו':
 
 
 
@@ -52258,8 +52254,7 @@ AND HE HID THE BOOK OF REMEDIES. For they had a Book of Remedies, in which were 
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1)
 
 
-****
- שמקריבין בט"ז בניסן:
+שמקריבין בט"ז בניסן:
 
 
 
@@ -59028,8 +59023,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 353, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:42:1)
 
 
-****
- הכבש ארכו ל"ב אמה ורחבו ט"ז אמה, לאחר שנתחו התמיד, מעלין הכהנים הנתחים, ומניחין אותן בכבש, בחציו שלמטה, בחצי רחבו שלצד מערבה, והולכין לקרות שמע בלשכת הגזית, ויוצאין ומקטירין הקטורת ומטיבין הנרות, ואח"כ כהנים אחרים מעלין הנתחים מהכבש למזבח. מיהו להכי הניחום תחלה במערב, כדי להניח פנוי דרך הכהנים למערכה שעל המזבח שהיה במזרח, וי"ל דלהכי הניחום במערב, לצד השכינה. מיהו ביש מוסף, מדחביבי וקדישי מוספים טפי, מניחים המוספים במערב, ואברי תמיד במזרח. ויש גורסים ברישא דמתני' במזרח, ונ"ל טעמם, שיניחום מכוון נגד המערכה שלמעלה, ולפיכך אף שיש מוסף אין אברי תמיד משתני' ממקומן, דתדיר קודם, רק הניחו אברי מוסף בצד שכנגדו. ולהכי מניחין אברי התמיד בחצי כבש שלמטה, כדי שלא יהו קרובים למזבח ויהיה ניכר הולכתן לשם, ויהיה ניכר ג"כ אח"כ לאין יוליכום למזבח:
+הכבש ארכו ל"ב אמה ורחבו ט"ז אמה, לאחר שנתחו התמיד, מעלין הכהנים הנתחים, ומניחין אותן בכבש, בחציו שלמטה, בחצי רחבו שלצד מערבה, והולכין לקרות שמע בלשכת הגזית, ויוצאין ומקטירין הקטורת ומטיבין הנרות, ואח"כ כהנים אחרים מעלין הנתחים מהכבש למזבח. מיהו להכי הניחום תחלה במערב, כדי להניח פנוי דרך הכהנים למערכה שעל המזבח שהיה במזרח, וי"ל דלהכי הניחום במערב, לצד השכינה. מיהו ביש מוסף, מדחביבי וקדישי מוספים טפי, מניחים המוספים במערב, ואברי תמיד במזרח. ויש גורסים ברישא דמתני' במזרח, ונ"ל טעמם, שיניחום מכוון נגד המערכה שלמעלה, ולפיכך אף שיש מוסף אין אברי תמיד משתני' ממקומן, דתדיר קודם, רק הניחו אברי מוסף בצד שכנגדו. ולהכי מניחין אברי התמיד בחצי כבש שלמטה, כדי שלא יהו קרובים למזבח ויהיה ניכר הולכתן לשם, ויהיה ניכר ג"כ אח"כ לאין יוליכום למזבח:
 
 
 
@@ -59064,8 +59058,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 353, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:45:1)
 
 
-****
- ר"ל שמקום הנחתן בסובב, משום ששם היה למעלה מחצי ארכו של כבש, והטעם כדי לפרסם לעם שהיום ר"ח:
+ר"ל שמקום הנחתן בסובב, משום ששם היה למעלה מחצי ארכו של כבש, והטעם כדי לפרסם לעם שהיום ר"ח:
 
 
 
@@ -99071,8 +99064,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 599, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1)
 
 
-****
- דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
+דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
 
 
 
@@ -99287,8 +99279,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1)
 
 
-****
- השתא מפרש כנויי נדרים מה הן:
+השתא מפרש כנויי נדרים מה הן:
 
 
 
@@ -105077,8 +105068,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1)
 
 
-****
- וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
+וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
 
 
 
@@ -132679,8 +132669,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 687, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1)
 
 
-****
- ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
+ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
 
 
 
@@ -151910,8 +151899,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 582, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1)
 
 
-****
- [ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
+[ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
 
 
 

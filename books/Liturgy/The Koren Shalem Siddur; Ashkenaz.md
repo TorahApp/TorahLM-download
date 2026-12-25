@@ -1219,7 +1219,7 @@ say twice each day –
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Accepting%20the%20Sovereignty%20of%20Heaven/r/8](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Accepting%20the%20Sovereignty%20of%20Heaven/r/8)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -4585,7 +4585,7 @@ We have turned away from Your commandments and good laws, to no avail, for You a
 **י״ג מדות**
 
 
-<b>THIRTEEN ATTRIBUTES OF DIVINE COMPASSION(.b)
+THIRTEEN ATTRIBUTES OF DIVINE COMPASSION(.b)
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Viduy 8
@@ -5958,7 +5958,7 @@ in all their dwelling places – and let us say: Amen.
 וִיקַבֵּץ נִדָּחֵֽינוּ מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ, וְנֹאמַר אָמֵן.
 
 
-יְהִי רָצוֹן</b> May it be the will of our Father in heaven that we may hear and be given good tidings of salvation and consolation,
+יְהִי רָצוֹן May it be the will of our Father in heaven that we may hear and be given good tidings of salvation and consolation,
 and that our dispersed be gathered from the four quarters of the earth – and let us say: Amen.
 
 
@@ -7624,7 +7624,7 @@ May it be Your will, Lord my God and the God of my ancestors, to provide my hous
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Personal%20Supplications/r/12](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Personal%20Supplications/r/12)
 
 
-</b>פרשת היראה<b>
+פרשת היראה
 
 
 **THE CHAPTER OF REVERENCE**
@@ -9632,7 +9632,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Ma%27ariv%20for%20Weekdays/r/14](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Ma%27ariv%20for%20Weekdays/r/14)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -12210,7 +12210,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Shema%20before%20Sleep%20at%20Night/r/7](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Shema%20before%20Sleep%20at%20Night/r/7)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -18110,7 +18110,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessings%20of%20the%20Shema/r/39](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessings%20of%20the%20Shema/r/39)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.

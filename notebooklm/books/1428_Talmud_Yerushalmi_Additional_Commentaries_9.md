@@ -18658,7 +18658,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Sotah/r/4:3:2:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Sotah/r/4:3:2:1)
 
 
-[השלמות: **ר' יצחק בריה דר' חייה <b>רובה** בשם כו'.</b> —צ"ל: בריה דר"ח **כתובה** (וביבמות [פ"ד, ה' רע"ג] הנוסח מטי בה, והוא ט"ס).]
+[השלמות: **ר' יצחק בריה דר' חייה רובה בשם כו'.** —צ"ל: בריה דר"ח **כתובה** (וביבמות [פ"ד, ה' רע"ג] הנוסח מטי בה, והוא ט"ס).]
 
 
 
@@ -23154,7 +23154,7 @@ Version (He): Jerusalem, 1940 (Segments: 139, License: Public Domain)
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Nazir/r/5:1:9:2](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Nazir/r/5:1:9:2)
 
 
-[השלמות: **פרה פרנון. פי' <b>נכסי מלוג** ואי אפשר לטורפן. שם אם בשגילגל בנזרו.</b> — פי' שנהג בהיתר (פ"מ וק"ע). והנה בלשון הירושלמי "גילגל" הוא לשון מצטער כמו בכתובות פ"ז ה"א "מגלגלת עמו שלשים יום" ובנדרים פי"א ה"א "אדם מגלגל ברחיצה אין אדם מגלגל בכביסה" (ע' מ"ש במעשרות פ"ב עמ' 106) לכן נראה להגיה "אם בשזילזל" וכן בכל הסוגיא.]
+[השלמות: **פרה פרנון. פי' נכסי מלוג ואי אפשר לטורפן. שם אם בשגילגל בנזרו.** — פי' שנהג בהיתר (פ"מ וק"ע). והנה בלשון הירושלמי "גילגל" הוא לשון מצטער כמו בכתובות פ"ז ה"א "מגלגלת עמו שלשים יום" ובנדרים פי"א ה"א "אדם מגלגל ברחיצה אין אדם מגלגל בכביסה" (ע' מ"ש במעשרות פ"ב עמ' 106) לכן נראה להגיה "אם בשזילזל" וכן בכל הסוגיא.]
 
 
 
@@ -37331,7 +37331,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/3:1:17:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/3:1:17:1)
 
 
-[השלמות: **ר' אמי <b>עבר** ר' חזקיה כו'.</b> — כ"ה בנזיר ובתוה"א.]
+[השלמות: **ר' אמי עבר ר' חזקיה כו'.** — כ"ה בנזיר ובתוה"א.]
 
 
 
@@ -38003,7 +38003,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/6:1:9:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/6:1:9:1)
 
 
-[השלמות: **ר' <b>נחמיה** (כצ"ל) אמר המוציא כו'.</b> — בב"ב [ל"ח ב'] הפלוגתא מחולפת ועי או"ז ח"א סימן קל"ט.]
+[השלמות: **ר' נחמיה (כצ"ל) אמר המוציא כו'.** — בב"ב [ל"ח ב'] הפלוגתא מחולפת ועי או"ז ח"א סימן קל"ט.]
 
 
 

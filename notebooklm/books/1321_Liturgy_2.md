@@ -60858,7 +60858,7 @@ The recitation of Hallel is performed standing up and on the first day of Chasho
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Prayers%20for%20Three%20Festivals,_Amidah/r/65](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Prayers%20for%20Three%20Festivals,_Amidah/r/65)
 
 
-**<b>בשבועות, סוכות, ושמיני עצרת** אומרים </b>
+**בשבועות, סוכות, ושמיני עצרת אומרים**
 
 
 ###### Siddur Edot HaMizrach, Prayers for Three Festivals, Amidah 66
@@ -69158,7 +69158,7 @@ On the tenth month, my oppressors raised an embankment against my city. On the t
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Mishna%20Study%20for%20Shabbat,_Pirkei%20Avot/r/80](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Mishna%20Study%20for%20Shabbat,_Pirkei%20Avot/r/80)
 
 
-**<b><b><b>יא** רִבִּי יוֹנָתָן אוֹמֵר, כָּל־הַמְקַיֵּם אֶת־הַתּוֹרָה מֵעוֹנִי, סוֹפוֹ לְקַיְּמָהּ מֵעֹשֶׁר. וְכָל־הַמְבַטֵּל אֶת־הַתּוֹרָה מֵעֹשֶׁר, סוֹפוֹ לְבַטְּלָהּ מֵעוֹנִי:</b></b></b>
+**יא רִבִּי יוֹנָתָן אוֹמֵר, כָּל־הַמְקַיֵּם אֶת־הַתּוֹרָה מֵעוֹנִי, סוֹפוֹ לְקַיְּמָהּ מֵעֹשֶׁר. וְכָל־הַמְבַטֵּל אֶת־הַתּוֹרָה מֵעֹשֶׁר, סוֹפוֹ לְבַטְּלָהּ מֵעוֹנִי:**
 
 
 ###### Siddur Edot HaMizrach, Mishna Study for Shabbat, Pirkei Avot 81

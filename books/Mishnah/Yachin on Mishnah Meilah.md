@@ -770,8 +770,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 278, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1)
 
 
-****
- כשהוקרבו הבזיכין:
+כשהוקרבו הבזיכין:
 
 
 

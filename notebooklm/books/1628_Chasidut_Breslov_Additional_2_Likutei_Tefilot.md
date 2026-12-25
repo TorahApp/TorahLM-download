@@ -36017,7 +36017,7 @@ Help us cling to true Tzaddikim and all pious men of truth.
 וְנֶאֱמַר, תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּעְתָּ לַאֲבוֹתֵינוּ מִימֵי קֶדֶם.
 
 
-**“**Give****truth to Jacob, kindness to Abraham, as You promised our fathers from the earliest days.”
+**“**Give truth to Jacob, kindness to Abraham, as You promised our fathers from the earliest days.”
 
 
 ###### Likutei Tefilot, Volume I 79:21

@@ -126922,7 +126922,7 @@ say twice each day –
 [https://torahapp.org/share/book/The%20Koren%20Yom%20Kippur%20Mahzor%3B%20Ashkenaz/s/Shaharit,_Accepting%20the%20Sovereignty%20of%20Heaven/r/7](https://torahapp.org/share/book/The%20Koren%20Yom%20Kippur%20Mahzor%3B%20Ashkenaz/s/Shaharit,_Accepting%20the%20Sovereignty%20of%20Heaven/r/7)
 
 
-*Aloud:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Aloud:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Aloud:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -129045,7 +129045,7 @@ We have sinned, our Rock; / forgive us, our Creator.
 מָלְאָה הָאָֽרֶץ קִנְיָנֶֽךָ׃
 הַמֶּֽלֶךְ הַמְרוֹמָם לְבַדּוֹ מֵאָז
 הַמְשֻׁבָּח וְהַמְפֹאָר וְהַמִּתְנַשֵּׂא מִימוֹת עוֹלָם.
-אֱלֹהֵי עוֹלָם<b>בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ
+אֱלֹהֵי עוֹלָםבְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ
 אֲדוֹן עֻזֵּֽנוּ, צוּר מִשְׂגַּבֵּֽנוּ
 מָגֵן יִשְׁעֵֽנוּ, מִשְׂגָּב בַּעֲדֵֽנוּ.
 אֵל בָּרוּךְ גְּדוֹל דֵּעָה
@@ -137742,7 +137742,7 @@ Halleluya!
 
 
 וּבְנֻחֹה יֹאמַר When the Ark came to rest, Moses would say: “Return,
-O LORD, to the myriad thousands of Israel.” Advance, LORD, to Your resting place, You and Your mighty Ark. Your priests are clothed in righteousness, and Your devoted ones sing in joy. For the sake of Your servant David, do not reject Your anointed one. For I give you good instruction; do not forsake My Torah. **** It is a tree of life to those who grasp it, and those who uphold it are happy. Its ways are ways of pleasantness, and all its paths are peace. Turn us back, O LORD, to You, and we will return. Renew our days as of old.
+O LORD, to the myriad thousands of Israel.” Advance, LORD, to Your resting place, You and Your mighty Ark. Your priests are clothed in righteousness, and Your devoted ones sing in joy. For the sake of Your servant David, do not reject Your anointed one. For I give you good instruction; do not forsake My Torah. It is a tree of life to those who grasp it, and those who uphold it are happy. Its ways are ways of pleasantness, and all its paths are peace. Turn us back, O LORD, to You, and we will return. Renew our days as of old.
 
 
 
@@ -144983,7 +144983,7 @@ We have sinned, our Rock; forgive us, our Creator.
 וְהָאָֽרֶץ אֶזְכֹּר׃
 
 
-זְכָר</b> Remember the covenant of our fathers, as You have said,
+זְכָר Remember the covenant of our fathers, as You have said,
 “I will remember My covenant with Jacob,
 and also My covenant with Isaac,
 and also My covenant with Abraham I will remember,

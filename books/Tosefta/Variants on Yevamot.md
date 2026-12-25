@@ -9414,7 +9414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Yevamot/r/6:7:64](https://torahapp.org/share/book/Variants%20on%20Yevamot/r/6:7:64)
 
 
-****| ד אומרים.
+| ד אומרים.
 
 
 ###### Variants on Yevamot 6:7:65

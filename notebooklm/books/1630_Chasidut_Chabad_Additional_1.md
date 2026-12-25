@@ -26960,7 +26960,7 @@ Version (He): Kehot Publication Society (Segments: 22469, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Tzav/r/7b:1](https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Tzav/r/7b:1)
 
 
-**** כי נער . . וממצרים קראתי לבני:הושע יא, א.
+כי נער . . וממצרים קראתי לבני:הושע יא, א.
 
 
 ###### Sources and References on Likkutei Torah, Tzav 7b:2
@@ -42971,7 +42971,7 @@ Version (He): Kehot Publication Society (Segments: 22469, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Behar/r/21a:22](https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Behar/r/21a:22)
 
 
-**** בד"ה אני ישנה:|לקמן שה"ש לד, ג ופי' עלה במחשבה יש ג' מיני מחשבות.
+בד"ה אני ישנה:|לקמן שה"ש לד, ג ופי' עלה במחשבה יש ג' מיני מחשבות.
 
 
 ###### Sources and References on Likkutei Torah, Behar 21a:23
@@ -91510,7 +91510,7 @@ Version (He): Kehot Publication Society (Segments: 22469, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Balak/r/37a:39](https://torahapp.org/share/book/Sources%20and%20References%20on%20Likkutei%20Torah/s/Balak/r/37a:39)
 
 
-**** רוב הנשמות הם מבי"ע:|עיין תו"א משפטים עד, ג.
+רוב הנשמות הם מבי"ע:|עיין תו"א משפטים עד, ג.
 
 
 ###### Sources and References on Likkutei Torah, Balak 37a:40

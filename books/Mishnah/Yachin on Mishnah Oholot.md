@@ -842,8 +842,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1)
 
 
-****
- או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
+או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
 
 
 
@@ -5645,8 +5644,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1)
 
 
-****
- או או קתני:
+או או קתני:
 
 
 
@@ -7927,8 +7925,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1)
 
 
-****
- רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
+רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
 
 
 

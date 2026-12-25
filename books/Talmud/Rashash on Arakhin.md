@@ -2898,7 +2898,7 @@ Version (He): Vilna Edition (Segments: 341, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Arakhin/r/33b:6](https://torahapp.org/share/book/Rashash%20on%20Arakhin/r/33b:6)
 
 
-**רש"י ד"ה גואלין לעולם**(בסופו)**.<b>**צ"ל</b>
+**רש"י ד"ה גואלין לעולם**(בסופו)**. צ"ל**
 
 
 ###### Rashash on Arakhin 33b:7

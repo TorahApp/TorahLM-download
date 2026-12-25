@@ -114,7 +114,7 @@ Version (He): Jerusalem, 1978 (Segments: 37, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Tevul%20Yom/r/2:7:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Tevul%20Yom/r/2:7:1)
 
 
-****חבית מלאה משקין של תרומה.
+חבית מלאה משקין של תרומה.
 
 
 ###### Lechem Shamayim on Mishnah Tevul Yom 2:7:2

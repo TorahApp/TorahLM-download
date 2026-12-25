@@ -6518,8 +6518,7 @@ Version (He): Wikisource (Segments: 650, License: CC-BY-SA)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1)
 
 
-****
- דבסתומה אי אפשר ליגע באפרוח שבפנים:
+דבסתומה אי אפשר ליגע באפרוח שבפנים:
 
 
 

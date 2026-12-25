@@ -2914,7 +2914,7 @@ The Alphabet is apparently the work of a late author who pored over the book of 
 [https://torahapp.org/share/book/Otzar%20Midrashim/s/The%20Aleph%20Bet%20of%20ben%20Sira/r/1:34](https://torahapp.org/share/book/Otzar%20Midrashim/s/The%20Aleph%20Bet%20of%20ben%20Sira/r/1:34)
 
 
-נ׳) **נור דליק *(נ"א* <b>נור קליל**=*אש קטנה ומעטה)* מוקיד גדישין סגיאין.</b>
+נ׳) **נור דליק *(נ"א* נור קליל=*אש קטנה ומעטה)* מוקיד גדישין סגיאין.**
 
 
 ###### Otzar Midrashim, The Aleph Bet of ben Sira 1:35
@@ -18593,7 +18593,7 @@ Midrash Levanat HaSapir is a midrash on the Torah in the style of kabbalah, in A
 [https://torahapp.org/share/book/Otzar%20Midrashim/s/Feast%20of%20Leviathan/r/1](https://torahapp.org/share/book/Otzar%20Midrashim/s/Feast%20of%20Leviathan/r/1)
 
 
-*ע'* **<b>גן עדן וגיהנם**</b>
+*ע'* **גן עדן וגיהנם**
 
 
 

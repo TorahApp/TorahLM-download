@@ -586,7 +586,7 @@ It is customary to recite a פסוק that corresponds to one’s name here
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/49](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/49)
 
 
-**יִֽהְי֥וּ לְרָצ֨וֹן** ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃****
+**יִֽהְי֥וּ לְרָצ֨וֹן** ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Night, Arvit 50
@@ -597,7 +597,7 @@ It is customary to recite a פסוק that corresponds to one’s name here
 נהוג שהיחיד ישאל כאן את צרכיו ואז יחזור על הפסוק יהיו לרצון, וכן מי ששכח לומר עננו יאמרנו כאן
 
 
-One who forgot to recite עננו should say it here. It is customary to pray for personal requests at this point and repeat יהיו לרצון again.****
+One who forgot to recite עננו should say it here. It is customary to pray for personal requests at this point and repeat יהיו לרצון again.
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Night, Arvit 51

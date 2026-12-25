@@ -10510,8 +10510,8 @@ Young, Julian, *The Death of God and the Meaning of Life*, London, Routledge, 20
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/For%20Further%20Reading/r/7](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/For%20Further%20Reading/r/7)
 
 
-**פרק ב: בשתי תודעות המוח הימני והמוח השמאלי 
-דוידג׳, נורמן, <b>המוח הגמיש: סיפורים של ניצחון אישי מקו החזית של חקר המוח**, מאנגלית: חנה עמית, ירושלים: כתר, 2009. 
+פרק ב: בשתי תודעות המוח הימני והמוח השמאלי 
+דוידג׳, נורמן, **המוח הגמיש: סיפורים של ניצחון אישי מקו החזית של חקר המוח**, מאנגלית: חנה עמית, ירושלים: כתר, 2009. 
 דמסיו, אנטוניו ר׳, **ההרגשה של מה שקורה: גוף ורגש ביצירת התודעה**, מאנגלית: עמוס כרמל, ירושלים: מכון ברנקו וייס לטיפוח החשיבה, 2003. 
 דמסיו, אנטוניו ר׳, **השגיאה של דקארט: רגשות, היגיון והמוח האנושי**, מאנגלית: דפנה בנאי, חולון: כנרת, 1998. 
 טיילור, ג׳יל בולטה, **התקף התובנה שלי: סיפור אמיתי**, מאנגלית: נעמי כרמל, בן שמן: מודן, 2010. 
@@ -10716,7 +10716,7 @@ Scott, Eugenie Carol, *Evolution vs. Creationism: An Introduction*, Westport, Gr
 Slifkin, Nosson, *The Challenge of Creation: Judaism׳s Encounter with Science, Cosmology, and Evolution*, Ramat Bet Shemesh, Zoo Torah, 2006. 
 Slifkin, Nosson, *The Science of Torah: The Reflection of Torah in the Laws of Science, the Creation of the Universe and the Development of Life*, Southfield, Targum, 2001. 
 Stove, D. C., *Darwinian Fairytales: Selfish Genes, Errors of Heredity, and Other Fables of Evolution*, New York, Encounter, 2007. 
-<b>הדת בעיני חוקרי מוח ודרוויניסטים 
+הדת בעיני חוקרי מוח ודרוויניסטים 
 Atran, Scott, *In Gods We Trust: The Evolutionary Landscape of Religion*, Oxford, Oxford University Press, 2002. 
 Beauregard, Mario, and Denyse O׳Leary, *The Spiritual Brain: A Neuroscientist׳s Case for the Existence of the Soul*, New York, HarperOne, 2007. 
 Boyer, Pascal, *Religion Explained: The Evolutionary Origins of Religious Thought*, New York, Basic, 2001. 

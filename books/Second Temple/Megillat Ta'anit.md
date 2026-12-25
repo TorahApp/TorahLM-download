@@ -26,7 +26,7 @@ Version (En): Megillat Taanit, trans. Solomon Zeitlin; Sefaria Community Transla
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/1)
 
 
-**אִילֵין יוֹמַיָא דִלָא לְהִתְעַנָאָה בְּהוֹן. וּמִקְצַתְהוֹן דִלָא לְמִסְפָּד בְּהוֹן:<strong>**</strong>
+**אִילֵין יוֹמַיָא דִלָא לְהִתְעַנָאָה בְּהוֹן. וּמִקְצַתְהוֹן דִלָא לְמִסְפָּד בְּהוֹן:**
 
 
 These are the days on which one is not allowed to fast, and on some of them it is not permitted to mourn.
@@ -37,7 +37,7 @@ These are the days on which one is not allowed to fast, and on some of them it i
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/2](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/2)
 
 
-**מִן רֵישׁ יַרְחָא דְנִיסָן וְעַד תְּמַנְיָא בֵיהּ אִיתּוֹקָם תְּמִידָא דִלָא לְמִסְפָּד: <strong>**</strong>
+**מִן רֵישׁ יַרְחָא דְנִיסָן וְעַד תְּמַנְיָא בֵיהּ אִיתּוֹקָם תְּמִידָא דִלָא לְמִסְפָּד:**
 
 
 From [on] the 1st [until the 8th] of Nisan was established the Daily offering,- mourning is forbidden.
@@ -56,7 +56,7 @@ From [on] the 1st [until the 8th] of Nisan was established the Daily offering,- 
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/4](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/4)
 
 
-**וּמִתְּמַנְיָא בֵיהּ וְעַד סוֹף מוֹעֲדָא אִיתּוֹתָב חַגָא דִשְׁבֻעַייָא דִי לָא לְמִסְפָּד:<strong>**</strong>
+**וּמִתְּמַנְיָא בֵיהּ וְעַד סוֹף מוֹעֲדָא אִיתּוֹתָב חַגָא דִשְׁבֻעַייָא דִי לָא לְמִסְפָּד:**
 
 
 From the 8th thereof until the close of the festival (of Passover) a holiday (of a week) was declared during which it is forbidden to mourn.
@@ -78,7 +78,7 @@ From the 8th thereof until the close of the festival (of Passover) a holiday (of
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/1)
 
 
-**בְּשִׁבְעָה בְּאִייָר חַנוּכַּת שׁוּר יְרוּשָׁלָיִם דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּשִׁבְעָה בְּאִייָר חַנוּכַּת שׁוּר יְרוּשָׁלָיִם דִלָא לְמִסְפָּד:**
 
 
 On the 7th of Iyyar was the dedication of the wall of Jerusalem, and it is forbidden to mourn thereon.
@@ -97,7 +97,7 @@ On the 7th of Iyyar was the dedication of the wall of Jerusalem, and it is forbi
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/3)
 
 
-**בְּאַרְבָּעָה עָשָׂר בֵּיה נְכִיסַת פִּסְחָא זְעִירָא דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּאַרְבָּעָה עָשָׂר בֵּיה נְכִיסַת פִּסְחָא זְעִירָא דִלָא לְמִסְפָּד:**
 
 
 On the 14th thereof (was slaughtered) the Minor Passover, on which it is forbidden to mourn.
@@ -157,7 +157,7 @@ On the 27th thereof was discontinued payment of the tribute (from Judah and Jeru
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/1)
 
 
-**בְּשִׁבְעָה עָשָׂר בְּסִיוָן אַחִידַת מִגְדַל צוֹר: <strong>**</strong>
+**בְּשִׁבְעָה עָשָׂר בְּסִיוָן אַחִידַת מִגְדַל צוֹר:**
 
 
 On the 14th of Sivan the tower of the Fort was captured.
@@ -176,7 +176,7 @@ On the 14th of Sivan the tower of the Fort was captured.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/3)
 
 
-**בֲּחַמִשָׁה עָשָׂר בֵּיהּ וּבְשִׁיתָּא עָשָׂר בֵּיהּ גָלוּ אַנְשֵׁי בֵית שְׁאָן וְאַנְשֵׁי בִּקְעַתָא: <strong>**</strong>
+**בֲּחַמִשָׁה עָשָׂר בֵּיהּ וּבְשִׁיתָּא עָשָׂר בֵּיהּ גָלוּ אַנְשֵׁי בֵית שְׁאָן וְאַנְשֵׁי בִּקְעַתָא:**
 
 
 On the 15th and 16th thereof the people of Bethshean {Scythopolis} and the valley were exiled.
@@ -195,7 +195,7 @@ On the 15th and 16th thereof the people of Bethshean {Scythopolis} and the valle
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/5)
 
 
-**בְּעֶשׂרִים וַחֲמִשָׁה בֵּיהּ אִתְנַטִילוּ דִימַסְנָאִי מִיְהוּדָה וּמִירוּשָׁלֵם:<strong>**</strong>
+**בְּעֶשׂרִים וַחֲמִשָׁה בֵּיהּ אִתְנַטִילוּ דִימַסְנָאִי מִיְהוּדָה וּמִירוּשָׁלֵם:**
 
 
 On the 25th thereof the publicans were removed from Judah and Jerusalem.
@@ -217,7 +217,7 @@ On the 25th thereof the publicans were removed from Judah and Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tammuz/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tammuz/r/1)
 
 
-**בְּאַרְבָּעָה עָשָׂר בְּתַּמוּז עַדָא סְפַר גְזֵירָתָא דִלָא לְמִסְפָּד: <strong>**</strong>
+**בְּאַרְבָּעָה עָשָׂר בְּתַּמוּז עַדָא סְפַר גְזֵירָתָא דִלָא לְמִסְפָּד:**
 
 
 On the 4th (10th) of Tammuz the book of decrees was removed (on which it is not allowed to mourn).
@@ -299,7 +299,7 @@ On the 24th thereof we returned to our Law.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/1)
 
 
-**בְּשִׁבְעָה בְּאֶלוּל יוֹם חַנוּכַּת שׁוּר יְרוּשָׁלֵם דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּשִׁבְעָה בְּאֶלוּל יוֹם חַנוּכַּת שׁוּר יְרוּשָׁלֵם דִלָא לְמִסְפָּד:**
 
 
 On the 7th of Elul was the day of the dedication of the wall of Jerusalem, on which it is forbidden to mourn.
@@ -318,7 +318,7 @@ On the 7th of Elul was the day of the dedication of the wall of Jerusalem, on wh
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/3)
 
 
-**בְּשִׁבְעָה עָשָׂר בֵיה אִיתְנַטִילוּ רוֹמָאֵי מִיְהוּדָה וּמִיְרוּשָׁלֵם:<strong>**</strong>
+**בְּשִׁבְעָה עָשָׂר בֵיה אִיתְנַטִילוּ רוֹמָאֵי מִיְהוּדָה וּמִיְרוּשָׁלֵם:**
 
 
 On the 17th thereof the Romans evacuated Judah and Jerusalem.
@@ -337,7 +337,7 @@ On the 17th thereof the Romans evacuated Judah and Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/5)
 
 
-**בְעֶשְׂרִין וּתְּרֵין בֵיה תַּבְנָא לְקַטְלָא מְשַׁמְדַיָא:<strong>**</strong>
+**בְעֶשְׂרִין וּתְּרֵין בֵיה תַּבְנָא לְקַטְלָא מְשַׁמְדַיָא:**
 
 
 On the 22nd thereof we began to slay the wicked.
@@ -381,7 +381,7 @@ On the 3rd of Tishri were removed the 'mentions' on documents.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/1)
 
 
-**בעשרים ושלשה במרחשון ויסתתר סוריגא מן עזרתא<strong>**</strong>
+**בעשרים ושלשה במרחשון ויסתתר סוריגא מן עזרתא**
 
 
 On the 23rd of Heshvan the Sorega was torn away from the 'Azarah.
@@ -400,7 +400,7 @@ On the 23rd of Heshvan the Sorega was torn away from the 'Azarah.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/3)
 
 
-**בכ"ה ביה אחידת שומרון שורא<strong>**</strong>
+**בכ"ה ביה אחידת שומרון שורא**
 
 
 On the 25th thereof the wall of Samaria was captured.
@@ -419,7 +419,7 @@ On the 25th thereof the wall of Samaria was captured.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/5)
 
 
-**בעשרים ושבעה ביה תבת סולתא למיסק על מדבחא<strong>**</strong>
+**בעשרים ושבעה ביה תבת סולתא למיסק על מדבחא**
 
 
 On the 27th thereof they began again to bring the offerings of fine flour upon the altar.
@@ -441,7 +441,7 @@ On the 27th thereof they began again to bring the offerings of fine flour upon t
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/1)
 
 
-**בתלתא בכסליו איתנטילו סימותא מן דרתא<strong>**</strong>
+**בתלתא בכסליו איתנטילו סימותא מן דרתא**
 
 
 On the 3rd of Kislev the ensigns were removed from the Court.
@@ -460,7 +460,7 @@ On the 3rd of Kislev the ensigns were removed from the Court.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/3)
 
 
-**בשבעה בו י"ט<strong>**</strong>
+**בשבעה בו י"ט**
 
 
 On the 7th thereof (a holiday).
@@ -479,7 +479,7 @@ On the 7th thereof (a holiday).
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/5)
 
 
-**בעשרים וחד ביה יום הר גריזין דִלָא לְמִסְפָּד:<strong>**</strong>
+**בעשרים וחד ביה יום הר גריזין דִלָא לְמִסְפָּד:**
 
 
 On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mourn).
@@ -498,7 +498,7 @@ On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mo
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/7](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/7)
 
 
-**בכ"ה ביה יום חנוכה תמניא יומין דִלָא לְמִסְפָּד:<strong>**</strong>
+**בכ"ה ביה יום חנוכה תמניא יומין דִלָא לְמִסְפָּד:**
 
 
 On the 25th thereof is the day of Hanukkah: eight days it is forbidden to mourn.
@@ -523,7 +523,7 @@ When the Greeks entered the sanctuary, they defiled all the oils that were in th
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tevet/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tevet/r/1)
 
 
-**בעשרים ושמונה בטבת יתיבא כנישתשא על דינא<strong>**</strong>
+**בעשרים ושמונה בטבת יתיבא כנישתשא על דינא**
 
 
 On the 28th of Tebeth the Sanhedrin sat in judgement.
@@ -613,7 +613,7 @@ On the 28th thereof Antiochus (the king) departed from Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/1)
 
 
-**בתמניא ובתשעה באדר יום תרועת מיטרא.<strong>**</strong>
+**בתמניא ובתשעה באדר יום תרועת מיטרא.**
 
 
 The 8th and 9th of Adar they supplicated and sounded blasts for rain.
@@ -632,7 +632,7 @@ The 8th and 9th of Adar they supplicated and sounded blasts for rain.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/3)
 
 
-**בתרין עשר ביה יום טוריינוס<strong>**</strong>
+**בתרין עשר ביה יום טוריינוס**
 
 
 On the 12th thereof is the day of Tyrian.
@@ -651,7 +651,7 @@ On the 12th thereof is the day of Tyrian.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/5)
 
 
-**בתליסר ביה יום נקנור<strong>**</strong>
+**בתליסר ביה יום נקנור**
 
 
 On the 13th thereof is the day of Nicanor.
@@ -670,7 +670,7 @@ On the 13th thereof is the day of Nicanor.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/7](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/7)
 
 
-**בארבעה עשר ביה ובחמשה עשר ימי פוריא אינון דִלָא לְמִסְפָּד:<strong>**</strong>
+**בארבעה עשר ביה ובחמשה עשר ימי פוריא אינון דִלָא לְמִסְפָּד:**
 
 
 On the 14th and 15th thereof (are the days of) Purim, on which it is not allowed to mourn.
@@ -689,7 +689,7 @@ On the 14th and 15th thereof (are the days of) Purim, on which it is not allowed
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/9](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/9)
 
 
-**בשיתא עשר ביה שריו למבנא שור ירושלים דִלָא לְמִסְפָּד:<strong>**</strong>
+**בשיתא עשר ביה שריו למבנא שור ירושלים דִלָא לְמִסְפָּד:**
 
 
 On the 16th thereof was begun the building of the wall of Jerusalem; it is forbidden to mourn thereon.
@@ -708,7 +708,7 @@ On the 16th thereof was begun the building of the wall of Jerusalem; it is forbi
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/11](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/11)
 
 
-**בשבעה עשר ביה קמו עממיא על פליטת ספריא במדינת בליקי' ובית זבדאי והוו פורקין לבית ישראל<strong>**</strong>
+**בשבעה עשר ביה קמו עממיא על פליטת ספריא במדינת בליקי' ובית זבדאי והוו פורקין לבית ישראל**
 
 
 On the 17th thereof the Gentiles arose against the refugees of (?) Sepphoris in the province of Chalcis and in Beth Zabdain, but there came salvation (to the Jews).
@@ -727,7 +727,7 @@ On the 17th thereof the Gentiles arose against the refugees of (?) Sepphoris in 
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/13](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/13)
 
 
-**בעשרים ביה צמאו עמא למטרא ונחת להון<strong>**</strong>
+**בעשרים ביה צמאו עמא למטרא ונחת להון**
 
 
 On the 20th thereof the people fasted for rain (and it descended).
@@ -746,7 +746,7 @@ On the 20th thereof the people fasted for rain (and it descended).
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/15](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/15)
 
 
-**בעשרים ותמניא ביה אתת בשורתא טבתא ליהודאי דלא יעידון מפתגמי אורייתא די לא למספד.<strong>**</strong>
+**בעשרים ותמניא ביה אתת בשורתא טבתא ליהודאי דלא יעידון מפתגמי אורייתא די לא למספד.**
 
 
 On the 28th thereof the glad tidings reached the Jews that they were not to be restrained from the study of the Law. It is not permitted to mourn thereon.
@@ -765,7 +765,7 @@ On the 28th thereof the glad tidings reached the Jews that they were not to be r
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/17](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/17)
 
 
-**לכן כל אינש דאיתי עלוהי מן קדמת דנא יאסר בצלו<strong>**</strong>
+**לכן כל אינש דאיתי עלוהי מן קדמת דנא יאסר בצלו**
 
 
 ###### Megillat Ta'anit, Adar 18

@@ -77870,7 +77870,7 @@ Version (En): Sefaria Community Translation (Segments: 5)
 [https://torahapp.org/share/book/Peri%20Megadim%20on%20Yoreh%20De%27ah/s/Mishbezot%20Zahav/r/65:8:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Yoreh%20De%27ah/s/Mishbezot%20Zahav/r/65:8:1)
 
 
-****ששוחט לעצמו ומוכר לאחרים. כן הגיה הט"ז ועמ"ש בסי"א בש"ך אות ב':
+ששוחט לעצמו ומוכר לאחרים. כן הגיה הט"ז ועמ"ש בסי"א בש"ך אות ב':
 
 
 ###### Peri Megadim on Yoreh De'ah, Mishbezot Zahav 66:1:1

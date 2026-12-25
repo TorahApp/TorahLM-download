@@ -10821,14 +10821,6 @@ footnotes:
 
 ## Teshuva 439
 
-###### Teshuvot HaRivash 439:1
-
-[https://torahapp.org/share/book/Teshuvot%20HaRivash/r/439:1](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/439:1)
-
-
-****
-
-
 ###### Teshuvot HaRivash 439:2
 
 [https://torahapp.org/share/book/Teshuvot%20HaRivash/r/439:2](https://torahapp.org/share/book/Teshuvot%20HaRivash/r/439:2)

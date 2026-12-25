@@ -19634,8 +19634,8 @@ On festivals there is no need to perform shnayim mikra. RAMA: Similarly, there i
 זמן תפלת מוסף מיד אחר תפלת השחר ואין לאחרה יותר מעד סוף שבע שעות ואם התפלל אותה אחר שבע שעות נקרא פושע ואע"פ כן יצא ידי חובתו מפני שזמנה כל היום ואם שכח ולא התפלל עד שעבר כל זמנה אין לה תשלומין ויש בה נשיאת כפים: הגה ואם התפלל אותה קודם תפלת שחרית יצא (אהל מועד בשם הרשב"א ר"י פ' תפלת השחר):
 
 
-**The laws pertaining to the mussaf prayers on shabbat, 5 seifim:<b>
-he time for the Mussaf prayer is immediately after the prayer of dawn (Shacharit) and one may not delay it (Mussaf) past the end of the first seven hours of the day. And if one prayed it after the seven hours he is called a sinner even though he fulfilled his obligation since its time is all day. And if one forgot and did not pray past its entire time, it (Mussaf) does not have tashlumin (another prayer to make up for it). And (Mussaf) has the raising of the hands (Birkat Kohanim). Rema: And if one prayed it before the Shacharit prayer he fulfilled his obligation. (Ohel Moed in the name of the Rashba; the R"i, perek Tefilot HaShachar)**</b>
+**The laws pertaining to the mussaf prayers on shabbat, 5 seifim:
+he time for the Mussaf prayer is immediately after the prayer of dawn (Shacharit) and one may not delay it (Mussaf) past the end of the first seven hours of the day. And if one prayed it after the seven hours he is called a sinner even though he fulfilled his obligation since its time is all day. And if one forgot and did not pray past its entire time, it (Mussaf) does not have tashlumin (another prayer to make up for it). And (Mussaf) has the raising of the hands (Birkat Kohanim). Rema: And if one prayed it before the Shacharit prayer he fulfilled his obligation. (Ohel Moed in the name of the Rashba; the R"i, perek Tefilot HaShachar)**
 
 
 ###### Shulchan Arukh, Orach Chayim 286:2
@@ -38218,8 +38218,8 @@ If a holiday falls on Friday, we do not make either yard or techum eruvs (even i
 מותר ליטול צפרנים בין דיד בין דרגל אפי' במספרים: הגה אבל יש מחמירין ואוסרים וכן הוא המנהג להחמיר שלא ליטלן בין בסכין בין במספרים אם לא לצורך מצות טבילה שנוטלן כדרכן בחול: (סמ"ק ותוס')
 
 
-**Cutting Nails on Chol HaMoed. Containing 2 paragraphs:<b>
- It is permitted to cut fingernails and toenails, even with scissors. Rema: But there are some who are stringent and forbid this. The practice is to be stringent not to cut them, whether with a knife or scissors, if it is not for the mitzvah of immersion, when they should be cut as they are normally done on a weekday (Sma"k and Tosafot).**</b>
+**Cutting Nails on Chol HaMoed. Containing 2 paragraphs:
+ It is permitted to cut fingernails and toenails, even with scissors. Rema: But there are some who are stringent and forbid this. The practice is to be stringent not to cut them, whether with a knife or scissors, if it is not for the mitzvah of immersion, when they should be cut as they are normally done on a weekday (Sma"k and Tosafot).**
 
 
 ###### Shulchan Arukh, Orach Chayim 532:2

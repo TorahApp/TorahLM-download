@@ -3142,7 +3142,7 @@ Version (He): Vilna Edition (Segments: 392, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Niddah/r/61a:1](https://torahapp.org/share/book/Maharam%20on%20Niddah/r/61a:1)
 
 
-**** בגמ' א"ר יוחנן מתשובתו של אותו צדיק אתה יודע מה היה בלבו וכו'. פירוש מהתשובה שהשיב הקב"ה להצדיק משה רבינו אתה יודע מה בלבו של משה::
+בגמ' א"ר יוחנן מתשובתו של אותו צדיק אתה יודע מה היה בלבו וכו'. פירוש מהתשובה שהשיב הקב"ה להצדיק משה רבינו אתה יודע מה בלבו של משה::
 
 
 ###### Maharam on Niddah 61a:2

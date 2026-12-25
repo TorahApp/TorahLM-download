@@ -779,7 +779,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:2:1)
 
 
-**<b>ה'** טעם שמעתי שמעך</b> שהודיעו השם דבר הרעב.
+**ה' טעם שמעתי שמעך** שהודיעו השם דבר הרעב.
 
 
 ###### Ibn Ezra on Habakkuk 3:2:2
@@ -1073,7 +1073,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:12:1)
 
 
-**<b>בזעם** הטעם כאשר תזעם על הים ועל הנהרים, ככה כאשר תצעד בזעם אל הארץ</b> מיד תדוש גוים.
+**בזעם הטעם כאשר תזעם על הים ועל הנהרים, ככה כאשר תצעד בזעם אל הארץ** מיד תדוש גוים.
 
 
 
@@ -1127,7 +1127,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:14:2)
 
 
-**<b>במטיו** על הרשע לבדו נקבת ראשו, שהוא ראשו ומלך על פרזיו, והנה עתה יסערו</b> יתנועעו כמו: ואסערם.
+**במטיו על הרשע לבדו נקבת ראשו, שהוא ראשו ומלך על פרזיו, והנה עתה יסערו** יתנועעו כמו: ואסערם.
 
 
 ###### Ibn Ezra on Habakkuk 3:14:3

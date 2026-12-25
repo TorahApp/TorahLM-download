@@ -3401,7 +3401,7 @@ How to synthesize events due to Providence with the natural cause of events.
 [https://torahapp.org/share/book/Akeidat%20Yitzchak/r/56:1:2](https://torahapp.org/share/book/Akeidat%20Yitzchak/r/56:1:2)
 
 
-**פרשת אלה פקודי<b>**</b>
+**פרשת אלה פקודי**
 
 
 Parashat VeEle Pekudei

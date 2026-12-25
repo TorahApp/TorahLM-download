@@ -300,7 +300,7 @@ Version (He): Vilna Edition (Segments: 306, License: Public Domain)
 [https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Berakhot/r/5a:2](https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Berakhot/r/5a:2)
 
 
-**** רש"י בד"ה ואם תלמיד חכם כו' דיו בכך נ"ב פי' בתורתו:
+רש"י בד"ה ואם תלמיד חכם כו' דיו בכך נ"ב פי' בתורתו:
 
 
 ###### Chokhmat Shlomo on Berakhot 5a:3
@@ -1522,7 +1522,7 @@ Version (He): Vilna Edition (Segments: 306, License: Public Domain)
 [https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Berakhot/r/28a:2](https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Berakhot/r/28a:2)
 
 
-**** שם ולמחר ליתבר א"ל לית לך כו' מב"ה אפילו שעה אחת דתנן כו' אמר להם מותר אני לבא בקהל כו' כצ"ל:
+שם ולמחר ליתבר א"ל לית לך כו' מב"ה אפילו שעה אחת דתנן כו' אמר להם מותר אני לבא בקהל כו' כצ"ל:
 
 
 ###### Chokhmat Shlomo on Berakhot 28a:3

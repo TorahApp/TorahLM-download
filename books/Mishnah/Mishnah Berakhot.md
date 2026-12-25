@@ -413,7 +413,7 @@ This mishna discusses how, after the fact, a more general blessing exempts one f
 עַל דָּבָר שֶׁאֵין גִּדּוּלוֹ מִן הָאָרֶץ אוֹמֵר שֶׁהַכֹּל. עַל הַחֹמֶץ וְעַל הַנּוֹבְלוֹת וְעַל הַגּוֹבַאי אוֹמֵר שֶׁהַכֹּל. עַל הֶחָלָב וְעַל הַגְּבִינָה וְעַל הַבֵּיצִים אוֹמֵר שֶׁהַכֹּל. רַבִּי יְהוּדָה אוֹמֵר, כָּל שֶׁהוּא מִין קְלָלָה אֵין מְבָרְכִין עָלָיו:
 
 
-**And over** a food **item whose growth is not from the ground, one recites: By whose word all things came to be.** And **over vinegar,** wine that fermented and spoiled, **and over *novelot*,** dates that spoiled, **and over locusts, one recites: By whose word all things came to be. So too, <b>over milk, and over cheese, and over eggs, one recites:** By whose word **all things** came to be. Rabbi Yehuda says:</b> Over **any** food item **that is a type** resulting from a **curse, one does not recite a blessing over it** at all. None of the items listed exist under normal conditions, and they come about as the result of a curse.
+**And over** a food **item whose growth is not from the ground, one recites: By whose word all things came to be.** And **over vinegar,** wine that fermented and spoiled, **and over *novelot*,** dates that spoiled, **and over locusts, one recites: By whose word all things came to be. So too, over milk, and over cheese, and over eggs, one recites: By whose word all things came to be. Rabbi Yehuda says:** Over **any** food item **that is a type** resulting from a **curse, one does not recite a blessing over it** at all. None of the items listed exist under normal conditions, and they come about as the result of a curse.
 
 
 ###### Mishnah Berakhot 6:4
@@ -632,7 +632,7 @@ The mishna cites an additional dispute: **One who ate and forgot and did not rec
 
 
 This mishna, which includes all of this chapter’s *mishnayot*, contains a series of blessings and *halakhot* that are not recited at specific times, but rather in response to various experiences and events.
-**MISHNA:<strong> One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**</strong>
+**MISHNA: One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**
 
 
 ###### Mishnah Berakhot 9:2

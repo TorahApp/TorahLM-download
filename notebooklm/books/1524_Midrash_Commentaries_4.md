@@ -62413,7 +62413,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 1816, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Shir%20HaShirim%20Rabbah/r/1:17:2:4](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Shir%20HaShirim%20Rabbah/r/1:17:2:4)
 
 
-****אני עונתי. לשון עניית קול שירה:
+אני עונתי. לשון עניית קול שירה:
 
 
 ###### Matnot Kehunah on Shir HaShirim Rabbah 1:17:2:5
@@ -128738,7 +128738,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 3209, License: Public Domai
 [https://torahapp.org/share/book/Perush%20Maharzu%20on%20Shemot%20Rabbah/r/5:1:1](https://torahapp.org/share/book/Perush%20Maharzu%20on%20Shemot%20Rabbah/r/5:1:1)
 
 
-****כל סימן זה אין מקומו כאן אלא לקמן ריש סי' י' וכן הוא בהדיא בתנחומא כאן בסי' כ"ז וע' שי"ר פסוק זה:
+כל סימן זה אין מקומו כאן אלא לקמן ריש סי' י' וכן הוא בהדיא בתנחומא כאן בסי' כ"ז וע' שי"ר פסוק זה:
 
 
 ###### Perush Maharzu on Shemot Rabbah 5:1:2

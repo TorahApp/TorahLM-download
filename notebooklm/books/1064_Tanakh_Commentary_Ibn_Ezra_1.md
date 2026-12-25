@@ -67716,7 +67716,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3)
 
 
-ומלת **וכבס<b> פעל שלא נקרא שם פועלו:**</b>
+ומלת **וכבס פעל שלא נקרא שם פועלו:**
 
 
 *Ve-khubbas* (it shall be washed) is a *pu’al*.⁹³

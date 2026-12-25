@@ -13823,7 +13823,7 @@ I will satisfy him with length of days; I will show him my redemption.
 שְׁבָחָא וְשִׁירָא דִי אֲמַר אָדָם קַדְמָאָה עַל יוֹמָא דְשַׁבַּתָּא:
 
 
-**A psalm and <b>song** that the first Adam uttered concerning **the Sabbath day.**</b>
+**A psalm and song that the first Adam uttered concerning the Sabbath day.**
 
 
 ###### Aramaic Targum to Psalms 92:2
@@ -17708,7 +17708,7 @@ May the word of **the LORD add upon you, upon you and upon your children!**
 אֲרוּם אַצְלֵי אוּדְנֵיהּ לִי וּבְיוֹמַי אֲנָא קָרֵי:
 
 
-**For He turned His hear to me, and in my days I call.<b>**</b>
+**For He turned His hear to me, and in my days I call.**
 
 
 ###### Aramaic Targum to Psalms 116:3
@@ -18077,7 +18077,7 @@ The Word of **the LORD is my help; and I will see** the punishment of **my foes.
 תּוּקְפִי וְתוּשְׁבַּחְתִּי דְחִיל עַל כָּל עַלְמָא יְיָ אֲמַר בְּמֵימְרֵיהּ וַהֲוָה לִי לְפָרִיק:
 
 
-**My strength and my<b>praise is**awesome against all the world; **the LORD** said in His Word that **He will be my salvation.**</b>
+**My strength and mypraise is awesome against all the world; the LORD said in His Word that He will be my salvation.**
 
 
 ###### Aramaic Targum to Psalms 118:15

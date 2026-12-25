@@ -1649,7 +1649,7 @@ Version (He): Vilna Edition (Segments: 483, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Sanhedrin/r/42b:3](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Sanhedrin/r/42b:3)
 
 
-**<b>מכאן** עד סוף הפרק לא רציתי להעלות על הספר מחידושי הלכות רק מחידושי אגדות מפני שלא למדתי אז בישיבה בהיותי ביריד לובלין</b>:
+**מכאן עד סוף הפרק לא רציתי להעלות על הספר מחידושי הלכות רק מחידושי אגדות מפני שלא למדתי אז בישיבה בהיותי ביריד לובלין**:
 
 
 

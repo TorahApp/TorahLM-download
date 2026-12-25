@@ -147,7 +147,7 @@ In order to make the ideas contained in the main edition of the *Covenant Conver
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/15)
 
 
-**IT ONCE HAPPENED** is a story****that illustrates or complements the ideas found in *The Core Idea*and the *Thinking More Deeply*sections. These stories are appropriate for all ages.
+**IT ONCE HAPPENED** is a story that illustrates or complements the ideas found in *The Core Idea*and the *Thinking More Deeply*sections. These stories are appropriate for all ages.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 16
@@ -8290,7 +8290,7 @@ Which means: We do not understand what is happening to us now until we can look 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_I%3B%20The%20Future%20of%20the%20Past/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_I%3B%20The%20Future%20of%20the%20Past/r/15)
 
 
-*During his stay, Rabbi Sudak also met a local**** Gander resident called Ed Brake, an elderly man who, hearing a rabbi was on the island, wanted to share his story. He was Jewish but had hidden his identity for decades – Brake was born in Nazi Germany and his parents had saved him and his brother by finding a British family to care for them. (Later, when Rabbi Sudak finally reached home again, he sent Ed Brake a kippa, tallit, and siddur, and later learned from his son that before he died, he had asked to be buried with these sacred Jewish items.)*
+*During his stay, Rabbi Sudak also met a local Gander resident called Ed Brake, an elderly man who, hearing a rabbi was on the island, wanted to share his story. He was Jewish but had hidden his identity for decades – Brake was born in Nazi Germany and his parents had saved him and his brother by finding a British family to care for them. (Later, when Rabbi Sudak finally reached home again, he sent Ed Brake a kippa, tallit, and siddur, and later learned from his son that before he died, he had asked to be buried with these sacred Jewish items.)*
 
 
 ###### Covenant and Conversation Family Edition, Vayigash, I; The Future of the Past 16
@@ -11457,7 +11457,7 @@ Storytelling has always been central to the Jewish tradition. But what is truly 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/4)
 
 
-2.**** *On that day tell your child*, “I do this because of what the Lord did for me when I came out of Egypt” (Shemot 13:8).
+2. *On that day tell your child*, “I do this because of what the Lord did for me when I came out of Egypt” (Shemot 13:8).
 
 
 ###### Covenant and Conversation Family Edition, Bo, I; Writing My Own Chapter 5
@@ -11465,7 +11465,7 @@ Storytelling has always been central to the Jewish tradition. But what is truly 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/5)
 
 
-3.**** In days to come, when your child asks you, “What does this mean?” *say*, “With a mighty hand the Lord brought us out of Egypt, out of the land of slavery” (Shemot 13:14).
+3. In days to come, when your child asks you, “What does this mean?” *say*, “With a mighty hand the Lord brought us out of Egypt, out of the land of slavery” (Shemot 13:14).
 
 
 ###### Covenant and Conversation Family Edition, Bo, I; Writing My Own Chapter 6
@@ -19575,7 +19575,7 @@ The Torah contains the details of *how* to do this, but only the *haftara* tells
 
 
 ***IT ONCE HAPPENED…***
-From the screenplay of the film of**** *Dead Poets Society:*
+From the screenplay of the film of *Dead Poets Society:*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 12
@@ -19583,7 +19583,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/12](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/12)
 
 
-***Mr. Keating****: Gentlemen, open your texts to page 21 of the introduction. Mr. Perry, will you read the opening paragraph of the preface, entitled “Understanding Poetry”?*****
+***Mr. Keating****: Gentlemen, open your texts to page 21 of the introduction. Mr. Perry, will you read the opening paragraph of the preface, entitled “Understanding Poetry”?*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 13
@@ -19591,7 +19591,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/13)
 
 
-***Perry****: “‘Understanding Poetry,’ by Dr. J. Evans Pritchard, Ph.D. To fully understand poetry, we must first be fluent with its meter, rhyme, and figures of speech. Then ask two questions: one, how artfully has the objective of the poem been rendered, and two, how important is that objective? Question one rates the poem’s perfection; question two rates its importance. And once these questions have been answered, determining a poem’s greatness becomes a relatively simple matter.*****
+***Perry****: “‘Understanding Poetry,’ by Dr. J. Evans Pritchard, Ph.D. To fully understand poetry, we must first be fluent with its meter, rhyme, and figures of speech. Then ask two questions: one, how artfully has the objective of the poem been rendered, and two, how important is that objective? Question one rates the poem’s perfection; question two rates its importance. And once these questions have been answered, determining a poem’s greatness becomes a relatively simple matter.*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 14
@@ -19607,7 +19607,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/15)
 
 
-***Mr. Keating****: Now I want you to rip out that page. Go on, rip out the entire page. You heard me, rip it out. Rip it out! Rip! Be gone, J. Evans Pritchard, Ph.D. Rip. Shred. Tear. Rip it out!*****
+***Mr. Keating****: Now I want you to rip out that page. Go on, rip out the entire page. You heard me, rip it out. Rip it out! Rip! Be gone, J. Evans Pritchard, Ph.D. Rip. Shred. Tear. Rip it out!*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 16
@@ -21942,7 +21942,7 @@ In our day and age, social media has become a place overflowing with hateful spe
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/10)
 
 
-*So we wanted to say thank you. Not just because you are doing your job but because you give everyone a sense of peace. You are keeping the streets clean and safe. You are doing an amazing job by coming to work. We cannot live in a safe, clean city without you!**** So thank you! Like our police and medical teams, you are also superheroes!*
+*So we wanted to say thank you. Not just because you are doing your job but because you give everyone a sense of peace. You are keeping the streets clean and safe. You are doing an amazing job by coming to work. We cannot live in a safe, clean city without you! So thank you! Like our police and medical teams, you are also superheroes!*
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 11
@@ -28298,7 +28298,7 @@ Then comes a big anti-climax. The people start complaining. Soon we read:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/4)
 
 
-*“The rabble with them began to crave other food, and again the Israelites started wailing and said, ‘If only we had meat to eat! We remember the fish we ate in Egypt at no cost* –**** *also the cucumbers, melons, leeks, onions, and garlic. But now we have lost our appetite; we never see anything but this manna!’”* (Bemidbar 11:4–6).
+*“The rabble with them began to crave other food, and again the Israelites started wailing and said, ‘If only we had meat to eat! We remember the fish we ate in Egypt at no cost* – *also the cucumbers, melons, leeks, onions, and garlic. But now we have lost our appetite; we never see anything but this manna!’”* (Bemidbar 11:4–6).
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 5
@@ -28322,7 +28322,7 @@ There was something monstrous about this behaviour of the people and it caused M
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/7)
 
 
-*“He asked the Lord, ‘Why have You brought this trouble on Your servant? What have I done to displease You that You put the burden of all these people on me? Did I conceive all these people? Did I give birth to them?…**** I cannot carry all these people by myself; the burden is too heavy for me. If this is how You are going to treat me, please go ahead and kill me* –**** *if I have found favour in Your eyes* –**** *and do not let me face my own ruin’”* (Bemidbar 11:11–15).
+*“He asked the Lord, ‘Why have You brought this trouble on Your servant? What have I done to displease You that You put the burden of all these people on me? Did I conceive all these people? Did I give birth to them?… I cannot carry all these people by myself; the burden is too heavy for me. If this is how You are going to treat me, please go ahead and kill me* – *if I have found favour in Your eyes* – *and do not let me face my own ruin’”* (Bemidbar 11:11–15).
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 8
@@ -35645,7 +35645,7 @@ This law is not about land ownership as such. In general, a landowner has the ri
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaetchanan,_I%3B%20The%20Infinite%20Game/r/17](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaetchanan,_I%3B%20The%20Infinite%20Game/r/17)
 
 
-*“Exactly,” said his father with a smile. “This is just what Hashem is asking of us. Not only to keep the rules, which are the mitzvot, but also to always do ‘the right thing,’ which sometimes requires more. In the end Arsenal did do the right thing. The team and their manager Arsène**** Wenger were upset by the misunderstanding, and wanted to play the game under fairer conditions, so they offered a rematch. This had never happened in the history of the FA Cup. And Arsenal won the rematch and progressed to the next round, although sadly they lost in the semi-final, so this year’s team has already gone one better. Let’s hope they win it for you on your bar mitzva!”*
+*“Exactly,” said his father with a smile. “This is just what Hashem is asking of us. Not only to keep the rules, which are the mitzvot, but also to always do ‘the right thing,’ which sometimes requires more. In the end Arsenal did do the right thing. The team and their manager Arsène Wenger were upset by the misunderstanding, and wanted to play the game under fairer conditions, so they offered a rematch. This had never happened in the history of the FA Cup. And Arsenal won the rematch and progressed to the next round, although sadly they lost in the semi-final, so this year’s team has already gone one better. Let’s hope they win it for you on your bar mitzva!”*
 
 
 ###### Covenant and Conversation Family Edition, Vaetchanan, I; The Infinite Game 18
@@ -36568,7 +36568,7 @@ God will never break the covenant, even if we do, because of His *ḥesed*. Tana
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/31)
 
 
-**I believe that *ḥesed* is the highest achievement of the moral life.** It is what Rut did for Naomi, and Boaz for Rut, and from that kindness came David, Israel’s greatest king.**** Reciprocal altruism – I do this for you, and you do this for me – is universal among social animals. *Ḥesed* is not. In *ḥesed* God created the universe. **In *ḥesed* we create moments of moral beauty that bring joy and hope where there was darkness and despair.**
+**I believe that *ḥesed* is the highest achievement of the moral life.** It is what Rut did for Naomi, and Boaz for Rut, and from that kindness came David, Israel’s greatest king. Reciprocal altruism – I do this for you, and you do this for me – is universal among social animals. *Ḥesed* is not. In *ḥesed* God created the universe. **In *ḥesed* we create moments of moral beauty that bring joy and hope where there was darkness and despair.**
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 32
@@ -40809,7 +40809,7 @@ The people of whom God Himself said, “My child, My firstborn, Israel” (Shemo
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nitzavim,_I%3B%20Why%20Be%20Jewish%3F/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nitzavim,_I%3B%20Why%20Be%20Jewish%3F/r/37)
 
 
-We are part of a story that began long before we were born and will continue long after we are no longer here, and the question for all of us is: Will we continue the story? The hopes of a hundred generations of our ancestors rest on our willingness to do so. Deep in our collective memory the words of Moshe continue to resonate. “It *is not with you alone* that I am making this sworn covenant, but with…*whoever is not here* with us today.”**** That means us. **I believe we are each a key player in this story. We can live it. We can abandon it. But it is a choice we cannot avoid, and it has immense consequences. The future of the covenant rests with us.**
+We are part of a story that began long before we were born and will continue long after we are no longer here, and the question for all of us is: Will we continue the story? The hopes of a hundred generations of our ancestors rest on our willingness to do so. Deep in our collective memory the words of Moshe continue to resonate. “It *is not with you alone* that I am making this sworn covenant, but with…*whoever is not here* with us today.” That means us. **I believe we are each a key player in this story. We can live it. We can abandon it. But it is a choice we cannot avoid, and it has immense consequences. The future of the covenant rests with us.**
 
 
 ###### Covenant and Conversation Family Edition, Nitzavim, I; Why Be Jewish? 38

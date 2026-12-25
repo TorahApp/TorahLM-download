@@ -156294,7 +156294,7 @@ to make the Torah great and to glorify it.
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/129](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz%20Linear/s/Mincha,_Berich%20Shemei/r/129)
 
 
-**חזן: <b>יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה</b>
+**חזן: יְהַלְלוּ אֶת־שֵׁם יְהֹוָה**
 
 
 **They** will praise the Name of Adonoy

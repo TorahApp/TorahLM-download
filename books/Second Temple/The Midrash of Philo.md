@@ -4405,7 +4405,7 @@ Perhaps he resolved his doubts, an additional cause being added, for sorrow seiz
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:1)
 
 
-**מהו: "לא שאינך מגיש כראוי, אלא שאינך מחַלֵק כראוי"?**²⁸⁷****
+**מהו: "לא שאינך מגיש כראוי, אלא שאינך מחַלֵק כראוי"?**²⁸⁷
 
 footnotes:
 ²⁸⁷ בשבעים:... οὐκ, ἐὰν ὀρθῶς προσενέγκῃς, ὀρθῶς δὲ μὴ διέλῃς, ἥμαρτες; ἡσύχασον כלומר: "האם לא חטאת אם הבאת את קרבנך כראוי אבל לא חילקת אותו כראוי^ -הַשְקֵט". ובמסורה: "הלא אם תיטיב שאת ואם לא תיטיב לפתח חטאת רובץ". מתרגומם ברור, שהם פירשו את העברית: הלא, אם תיטיב שאת (קרבנך), אבל לא תיטיב לפְתֹחַ (כלומר, לחַלקוֹ), - חָטָאתָ. פילון מסבב ומקצר קצת את לשונם, אבל מחזיק במשמעותו.
@@ -4444,7 +4444,7 @@ In the first place, we must understand that right division and improper division
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:4](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:4)
 
 
-**מהו: "אתה חטאתָ, הַשְׁקֵט"?**²⁹⁰****
+**מהו: "אתה חטאתָ, הַשְׁקֵט"?**²⁹⁰
 
 footnotes:
 ²⁹⁰ ראה לעיל הע' 287.
@@ -4767,7 +4767,7 @@ This is especially an example by which to take warning; for the Deity listens to
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:11:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:11:1)
 
 
-**מדוע נתקלל (קין) על הארץ?**³⁰²****
+**מדוע נתקלל (קין) על הארץ?**³⁰²
 
 footnotes:
 ³⁰² זו גירסת המתרגם הארמני. אבל בשבעים: ,ἐπικατάρατος σὺ ἀπὸ τῆς γῆς, כמו במסורה: "ארור אתה מן האדמה". אין ספק, שתשובת פילון מבוססת על נוסח המסורה והשבעים, וכן הוא גורס ב"על עבודת האדמה", כב.
@@ -4899,7 +4899,7 @@ This also is a general principle; for in all evils there are some things which a
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:13:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:13:1)
 
 
-**מהו: "גדולה אשמָתי מלעזבני"?**³⁰⁶****
+**מהו: "גדולה אשמָתי מלעזבני"?**³⁰⁶
 
 footnotes:
 ³⁰⁶ כך בשבעים: Μείζων ἡ αἰτία μου τοῦ ἀφεθῆναί με, ובמסורה: "גדול עוני מנשוא". וכן גם להלן במובאות מספריו האחרים של פילון.
@@ -5241,7 +5241,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:23:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:23:1)
 
 
-**מדוע מאשים למך את עצמו, לאחר חמש דורות, על רצח האח (הבל) על־ידי קין אביו הקדמון. כי (הכתוב) אומר: "אמר לנשיו עדה וצלה: איש הרגתי לפצעי וילד לחבורתי, אם נדרש מקין עונש פי שבעה, אזי מלמך (יידרש) פי שבעים ושבעה"?**³³⁰****
+**מדוע מאשים למך את עצמו, לאחר חמש דורות, על רצח האח (הבל) על־ידי קין אביו הקדמון. כי (הכתוב) אומר: "אמר לנשיו עדה וצלה: איש הרגתי לפצעי וילד לחבורתי, אם נדרש מקין עונש פי שבעה, אזי מלמך (יידרש) פי שבעים ושבעה"?**³³⁰
 
 footnotes:
 ³³⁰ כך לפי השבעים: ὅτι ἑπτάκις ἐκδεδίκηται ἐκ Καιν, ἐκ δὲ Λαμεχ ἑβδομηκοντάκις ἑπτά, ובמסורה: "כי שבעתים יוקם קין ולמך שבעים ושבעה".
@@ -5425,7 +5425,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:26:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:26:1)
 
 
-**מדוע קיווה אנוש, בנו של שת, לקרוא בשם ה' אלהים?**³⁴³****
+**מדוע קיווה אנוש, בנו של שת, לקרוא בשם ה' אלהים?**³⁴³
 
 footnotes:
 ³⁴³ שאלת פילון מבוססת על נוסח השבעים: οὗτος ἤλπισεν ἐπικαλεῖσθαι τὸ ὄνομα κυρίου τοῦ θεοῦ. שתירגמוהו: "(אנוש) קיווה לקרוא בשם ה' האלהים". נוסח המסורה הוא: "אז הוחל לקרא בשם ה'". השבעים מפרשים "הוחל" משרש "יחל", ומוסיפים את התיבה "האלהים".
@@ -5587,7 +5587,7 @@ It can neither be lawful to enumerate a wicked and sinful murderer either in the
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:21:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:21:1)
 
 
-**מדוע נאמר, שחנוך, אשר התחרט, חי מאה ששים וחמש שנה לפני שעשה תשובה, ולאחר שעשה תשובה (חי) מאתים שנה?**³⁵⁴****
+**מדוע נאמר, שחנוך, אשר התחרט, חי מאה ששים וחמש שנה לפני שעשה תשובה, ולאחר שעשה תשובה (חי) מאתים שנה?**³⁵⁴
 
 footnotes:
 ³⁵⁴ פי' שהרי ברוב שנותיו הראשונות לא עשה תשובה (ראה בשו"ת הבאה).
@@ -5619,7 +5619,7 @@ God appointed by the law the fountains of all good things to be under the princi
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:22:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:22:1)
 
 
-**מהו: "וחנוך היה רצוי לאלהים, מאתים שנה אחרי הולידו את מתושלח"?**³⁵⁰****
+**מהו: "וחנוך היה רצוי לאלהים, מאתים שנה אחרי הולידו את מתושלח"?**³⁵⁰
 
 footnotes:
 ³⁵⁰ כך בשבעים: ὐηρέστησεν δὲ Ενωχ τῷ θεῷ μετὰ τὸ γεννῆσαι αὐτὸν τὸν Μαθουσαλα διακόσια ἔτη ובמסורה: "ויתהלך חנוך את האלהים אחרי הולידו את מתושלח שלש מאות שנה". וראה גם להלן לפסוק כג-כד שו"ת בראשית א, פה.
@@ -5681,7 +5681,7 @@ In the first place, the year contains three hundred and sixty-five days; therefo
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:23:3](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:23:3)
 
 
-**מדוע אחרי סופו של חנוך מוסיף (הכתוב) ואומר "היה רצוי לאלהים"?**³⁵⁴****
+**מדוע אחרי סופו של חנוך מוסיף (הכתוב) ואומר "היה רצוי לאלהים"?**³⁵⁴
 
 footnotes:
 ³⁵⁴ פי' שהרי ברוב שנותיו הראשונות לא עשה תשובה (ראה בשו"ת הבאה).
@@ -7710,7 +7710,7 @@ Do you not all shrink back in astonishment when you hear these words, by reason 
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:5:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:5:1)
 
 
-**מדוע אומר (הכתוב): "נֹח עשה את כל אשר צוה אותו ה' אלהים"?**⁸⁵****
+**מדוע אומר (הכתוב): "נֹח עשה את כל אשר צוה אותו ה' אלהים"?**⁸⁵
 
 footnotes:
 ⁸⁵ כך בשבעים  κύριος ὁ θεός, כלומר: "ה' אלהים", ובמסורה רק: "ה'".
@@ -7895,7 +7895,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:11:11](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:11:11)
 
 
-**מהוּ: "נבקעו כל מעינות תהום וזרמי השמים נפתחו"?**¹⁰⁶****
+**מהוּ: "נבקעו כל מעינות תהום וזרמי השמים נפתחו"?**¹⁰⁶
 
 footnotes:
 ¹⁰⁶ במסורה: "נבקעו כל מעינות תהום רבה וארבות השמים נפתחו".
@@ -9007,7 +9007,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:18:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:18:1)
 
 
-**מדוע כאשר נכנסו לתיבה היה הסֵדר "הוא ובניו", ואחר כך "נשותיו (ונשי) בניו" (שם ז, ז), ואילו כשיצאו הוחלף (הסֵדר), כי (הכתוב) אומר: "נח יצא ואשתו"**¹⁹⁸**, ואחר כך "ובניו ונשי בניו"?**¹⁹⁹****
+**מדוע כאשר נכנסו לתיבה היה הסֵדר "הוא ובניו", ואחר כך "נשותיו (ונשי) בניו" (שם ז, ז), ואילו כשיצאו הוחלף (הסֵדר), כי (הכתוב) אומר: "נח יצא ואשתו"**¹⁹⁸**, ואחר כך "ובניו ונשי בניו"?**¹⁹⁹
 
 footnotes:
 ¹⁹⁸ כך בשבעים: καὶ ἐξῆλθεν Νωε καὶ ἡ γυνὴ αὐτοῦ. ובמסורה: "ויצא נח ובניו".
@@ -9134,7 +9134,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:20:5](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:20:5)
 
 
-**מדוע נאמר ש(נח) בנה מזבח ל"אלהים" ולא ל"ה'"?**²⁰⁸****
+**מדוע נאמר ש(נח) בנה מזבח ל"אלהים" ולא ל"ה'"?**²⁰⁸
 
 footnotes:
 ²⁰⁸ רוב כתבי־יד השבעים הכתובים באותיות גדולות, גורסים כאן θεῷ ל"אלהים", ולא κυρίῳ =ל"ה'" כמו במסורה. גירסתו של פילון מתאימה לגירסת כתבי־יד אלה (ראה מרקוס, הערה d, עמ' 132). וראה שו"ת בראשית ב, נג (לא תורגם בספרנו).
@@ -9701,7 +9701,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:4:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:4:1)
 
 
-**מהו "בשר בדם הנפש לא תאכלו"?**²⁵⁹****
+**מהו "בשר בדם הנפש לא תאכלו"?**²⁵⁹
 
 footnotes:
 ²⁵⁹ כך בשבעים: πλὴν κρέας ἐν αἵματι ψυχῆς οὐ φάγεσθε. ובמסורה: "אך בשר בנפשו דמו לא תאכלו".
@@ -9802,7 +9802,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:5:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:5:1)
 
 
-**מהו: "את דם נפשותיכם אדרֹש מכל החיות ומיד איש אחיו"?**²⁷¹****
+**מהו: "את דם נפשותיכם אדרֹש מכל החיות ומיד איש אחיו"?**²⁷¹
 
 footnotes:
 ²⁷¹ פילון מקצר את הפסוק, ושם: "ואך את דמכם לנפשתיכם אדרש, מיד כל חיה אדרשנו, ומיד האדם, מיד איש אחיו אדרש את נפש האדם".
@@ -10039,7 +10039,7 @@ Mentioning four men, Noah and his sons, he says that these were obedient. Becaus
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:20:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:20:1)
 
 
-**מהו: "נֹח החל להיות חַקְלָאִי"?**²⁹¹****
+**מהו: "נֹח החל להיות חַקְלָאִי"?**²⁹¹
 
 footnotes:
 ²⁹¹ כן בשבעים: Καὶ ἤρξατο Νωε ἄνθρωπος γεωργὸς γῆς ובמסורה: "איש האדמה". ובפשיטא: "ושרי נוח עבדא בארעא", באנקלוס: "ושרי נח גבר פלח בארעא", ויב"ע: "ושרי נח למהוי גבר פלח בארעא".
@@ -10202,7 +10202,7 @@ It was very natural for it to be a subject of anxiety and doubt to him in what q
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:1)
 
 
-**מהו: "שתה מן היין ונעשה שתוי"?**³⁰⁹****
+**מהו: "שתה מן היין ונעשה שתוי"?**³⁰⁹
 
 footnotes:
 ³⁰⁹ כן בשבעים. ובתרגומים: ורוי. ובמסורה: "וישת מן היין וישכר".
@@ -10241,7 +10241,7 @@ In the first place, the just man did not drink the wine, but a portion of the wi
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:4](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:4)
 
 
-**מהו: "התגלה בביתו"?**³¹²****
+**מהו: "התגלה בביתו"?**³¹²
 
 footnotes:
 ³¹² כן בשבעים: ἐν τῷ οἴκῳ αὐτοῦ. ובמסורה: "ויתגל בתוך אהלה". וראה להלן נֹח הע' 333.
@@ -10778,7 +10778,7 @@ Since he has the name denoting breadth (namely Japhet), being expanded in his gr
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/10:8:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/10:8:1)
 
 
-**מדוע הוליד כוש את נמרוד, שהחל להיות "צייד גדול" לפני ה': "על כן יאמרו כנמרוד ענק־ציד לפני אלהים" ?**³⁴⁹****
+**מדוע הוליד כוש את נמרוד, שהחל להיות "צייד גדול" לפני ה': "על כן יאמרו כנמרוד ענק־ציד לפני אלהים" ?**³⁴⁹
 
 footnotes:
 ³⁴⁹ בשבעים: ענק ציד לפני ה' אלקים, על כן יאמרו כנמרוד ענק ציד לפני אלקים. ואילו במסורה: "הוא היה גבור ציד לפני ה', על כן יאמר כנמרד גבור ציד לפני ה'".
@@ -11360,7 +11360,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:11:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:11:1)
 
 
-**מהו: "והצפורים ירדו על הפגרים המבותרים"?**²⁹****
+**מהו: "והצפורים ירדו על הפגרים המבותרים"?**²⁹
 
 footnotes:
 ²⁹ כך בשבעים. ובמסורה: "וירד העיט על הפגרים".
@@ -11891,7 +11891,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:17:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:17:1)
 
 
-**מהו: "והנה תנור מעַשֵן ולפיד אש אשר עברו בתווך בין הגזרים"?**⁶⁷****
+**מהו: "והנה תנור מעַשֵן ולפיד אש אשר עברו בתווך בין הגזרים"?**⁶⁷
 
 footnotes:
 ⁶⁷ כך בשבעים. ובמסורה: "והנה תנור עשן ולפיד אש אשר עבר בין הגזרים האלה".
@@ -12308,7 +12308,7 @@ The sacred writer here sums up with his approbation the marriage of the good on 
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/16:4:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/16:4:1)
 
 
-**מהו: "וראתה כי הרתה, וגבירתה לא נכבדה לפניה"?**⁸⁵****
+**מהו: "וראתה כי הרתה, וגבירתה לא נכבדה לפניה"?**⁸⁵
 
 footnotes:
 ⁸⁵ במסורה: "ותרא כי הרתה ותקל גבירתה בעיניה". וראה להלן הע' 88.
@@ -13431,7 +13431,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/17:10:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/17:10:1)
 
 
-**מהו: "המול לכם כל זכר, ותמולו את בשר הערלה"?**¹⁴⁸****
+**מהו: "המול לכם כל זכר, ותמולו את בשר הערלה"?**¹⁴⁸
 
 footnotes:
 ¹⁴⁸ במסורה: "ונמלתם את בשר ערלתכם".

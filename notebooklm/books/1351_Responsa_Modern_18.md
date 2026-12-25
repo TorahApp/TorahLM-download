@@ -3608,7 +3608,7 @@ footnotes:
 [https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20V/r/5:1](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20V/r/5:1)
 
 
-ניו יורק , ארה"ב, תמוז, תשנ"ט****
+ניו יורק , ארה"ב, תמוז, תשנ"ט
 
 
 ###### B'Mareh HaBazak Volume V 5:2

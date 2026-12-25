@@ -4395,7 +4395,7 @@ Version (En): Sefaria Community Translation (Segments: 17)
 [https://torahapp.org/share/book/Malbim%20on%20Isaiah/s/Introduction/r/4](https://torahapp.org/share/book/Malbim%20on%20Isaiah/s/Introduction/r/4)
 
 
-**מבוא המחברת<b>**</b>
+**מבוא המחברת**
 
 
 ###### Malbim on Isaiah, Introduction 5
@@ -50774,7 +50774,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 213)
 **מיד,** מפרש מ"ש שהיה להם אז העת להולד, כי אני חשבתי אשר **מיד שאול אפדם** שיעשו תשובה ע"י רוב הצרות וחבלי יולדה ובזה אפדם מיד מלך אשור, **ואגאלם ממות,** ומשל השאול הוא הגלות, ומשל המות הוא ההרג שהרג בם, שחשב ה' שיצילם שלא יגלם מן הארץ וגם שלא יהרוג בם הרג רב, ובזה יולדו מחדש, אבל הם לא עמדו על המשבר ולא עשו תשובה, ועתה **אהי דבריך מות,** מסב פניו אל המות והשאול, וידבר אליו בנוכח, עתה לא די שלא פדיתי אותם מידך, כי אני אהיה מעתה הדבר שלך אתה מות! הדבר שהוא השליח שאתה שולח להמית אהיה אנכי, ר"ל אהיה השליח שלך להמיתם ולכלותם.
 
 
-**From the hand:** He explains the statement that the time had arrived for them to be born. I had thought that **I would redeem them from the power of the grave</b—that their many afflictions and labor pains would bring them to repentance, through which I would redeem them from the hand of the king of Assyria—<b>and rescue them from death.** The grave represents exile, while death represents the slaughter inflicted upon them. Hashem intended to save them both from exile from their land and from widespread killing, through which they would be born anew. But they did not reach the birth opening and did not repent. Therefore, **I will become your plague, O death.** He turns toward death and the grave and addresses them directly: Not only will I no longer redeem them from your hand, but from now on I Myself will become your plague, O death—the agent you send to put them to death. That is, I will become your emissary to kill and destroy them.
+**From the hand:** He explains the statement that the time had arrived for them to be born. I had thought that I would redeem them from the power of the grave</b—that their many afflictions and labor pains would bring them to repentance, through which I would redeem them from the hand of the king of Assyria—**and rescue them from death.** The grave represents exile, while death represents the slaughter inflicted upon them. Hashem intended to save them both from exile from their land and from widespread killing, through which they would be born anew. But they did not reach the birth opening and did not repent. Therefore, **I will become your plague, O death.** He turns toward death and the grave and addresses them directly: Not only will I no longer redeem them from your hand, but from now on I Myself will become your plague, O death—the agent you send to put them to death. That is, I will become your emissary to kill and destroy them.
 
 
 ###### Malbim on Hosea 13:14:2

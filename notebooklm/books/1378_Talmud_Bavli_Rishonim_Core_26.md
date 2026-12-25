@@ -730,7 +730,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/9a:5](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/9a:5)
 
 
-**תד"ה ועוד**(בסופו)**.<b>**נראה למחוק תיבת טמאה כי קרא דוהאוכל מנבלתה כו' בבהמה טהורה כתיב:</b>
+**תד"ה ועוד**(בסופו)**. נראה למחוק תיבת טמאה כי קרא דוהאוכל מנבלתה כו' בבהמה טהורה כתיב:**
 
 
 
@@ -1252,7 +1252,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/16a:8](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/16a:8)
 
 
-**תד"ה ב"ש**(בגליון)**.<b>**(ודע שנדפס שלא במקומו וצריך להציגו להלן בתוך קושיות התוס' על פרש"י בדברי ב"ה) צריכה לב"ש בדיקה בכל תשמיש לפרש"י אבל לפר"י א"ש. </b>כצ"ל:
+**תד"ה ב"ש**(בגליון)**. (ודע שנדפס שלא במקומו וצריך להציגו להלן בתוך קושיות התוס' על פרש"י בדברי ב"ה) צריכה לב"ש בדיקה בכל תשמיש לפרש"י אבל לפר"י א"ש.**כצ"ל:
 
 
 ###### Rashash on Niddah 16a:9
@@ -2380,7 +2380,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/28a:1](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/28a:1)
 
 
-רש"י ד"ה וטהרו לו (שברה"ע)**.<b>**בכה"ד צ"ל ארבעה בה' כי הכוונה הוא על טפחים:</b>
+רש"י ד"ה וטהרו לו (שברה"ע)**. בכה"ד צ"ל ארבעה בה' כי הכוונה הוא על טפחים:**
 
 
 ###### Rashash on Niddah 28a:2
@@ -4514,7 +4514,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/53a:5](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/53a:5)
 
 
-**רש"י ד"ה בשלמא בלא רבי**(בסופו)**.<b>**תיבת כולו שיעורו כמו כו' בכ"מ:</b>
+**רש"י ד"ה בשלמא בלא רבי**(בסופו)**. תיבת כולו שיעורו כמו כו' בכ"מ:**
 
 
 ###### Rashash on Niddah 53a:6
@@ -7194,7 +7194,7 @@ Version (He): Vilna Edition (Segments: 312, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Keritot/r/6a:3](https://torahapp.org/share/book/Rashash%20on%20Keritot/r/6a:3)
 
 
-**שם**(בסה"ע)**.<b>**צ"ל מתרומה חדשה כמש"כ בסמוך:</b>
+**שם**(בסה"ע)**. צ"ל מתרומה חדשה כמש"כ בסמוך:**
 
 
 ###### Rashash on Keritot 6a:4
@@ -14866,7 +14866,7 @@ Version (He): Vilna Edition (Segments: 341, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Arakhin/r/33b:6](https://torahapp.org/share/book/Rashash%20on%20Arakhin/r/33b:6)
 
 
-**רש"י ד"ה גואלין לעולם**(בסופו)**.<b>**צ"ל</b>
+**רש"י ד"ה גואלין לעולם**(בסופו)**. צ"ל**
 
 
 ###### Rashash on Arakhin 33b:7
@@ -15854,7 +15854,7 @@ Version (He): Vilna Edition (Segments: 664, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bekhorot/r/11b:2](https://torahapp.org/share/book/Rashash%20on%20Bekhorot/r/11b:2)
 
 
-תד"ה דגנך (בסופו)**.<b>**מש"כ הצ"ק טעם החילוק משום דת"ג במיתה. שגה מאד דהא גם ת"מ במיתה כמש"כ הרמב"ם בפ"י מהלכות חרומה ה"ד ובפי"ט מהלכות סנהדרין ה"ב. ומי סני ליה הא דמסקינן בגמרא מקרא לפטור מת"מ:</b>
+תד"ה דגנך (בסופו)**. מש"כ הצ"ק טעם החילוק משום דת"ג במיתה. שגה מאד דהא גם ת"מ במיתה כמש"כ הרמב"ם בפ"י מהלכות חרומה ה"ד ובפי"ט מהלכות סנהדרין ה"ב. ומי סני ליה הא דמסקינן בגמרא מקרא לפטור מת"מ:**
 
 
 ###### Rashash on Bekhorot 11b:3
@@ -29232,7 +29232,7 @@ Version (He): Vilna Edition (Segments: 1153, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Chullin/r/121b:3](https://torahapp.org/share/book/Rashash%20on%20Chullin/r/121b:3)
 
 
-**רש"י ד"ה למאי**(בסופו)**.<b>**צ"ל כטהורה בכ"ף:</b>
+**רש"י ד"ה למאי**(בסופו)**. צ"ל כטהורה בכ"ף:**
 
 
 ###### Rashash on Chullin 121b:4
@@ -29415,7 +29415,7 @@ Version (He): Vilna Edition (Segments: 1153, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Chullin/r/124a:3](https://torahapp.org/share/book/Rashash%20on%20Chullin/r/124a:3)
 
 
-**תד"ה שהם. וה"ה כו'**עד סה"ד**.<b>**והרמב"ם בחבורו פ"א מהל' אה"ט הי"ב כתב והנוגע טהור שאין חבורי אדם חבור. והכסף משנה הקשה מהא דאת שבא לכלל מגע בא לכלל משא ונדחק מאד. והתוי"ט הביאו והוסיף ביאור ואינו מובן. ולי נראה דכוונת הרמב"ם בנוגע במקצתו וזהו שסיים שאין חיבורי אדם חבור. אבל אם נגע בשני החציים מודה דטמא דיש נוגע וחוזר ונוגע:</b>
+**תד"ה שהם. וה"ה כו'**עד סה"ד**. והרמב"ם בחבורו פ"א מהל' אה"ט הי"ב כתב והנוגע טהור שאין חבורי אדם חבור. והכסף משנה הקשה מהא דאת שבא לכלל מגע בא לכלל משא ונדחק מאד. והתוי"ט הביאו והוסיף ביאור ואינו מובן. ולי נראה דכוונת הרמב"ם בנוגע במקצתו וזהו שסיים שאין חיבורי אדם חבור. אבל אם נגע בשני החציים מודה דטמא דיש נוגע וחוזר ונוגע:**
 
 
 
@@ -37708,7 +37708,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/64a:2](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/64a:2)
 
 
-**רש"י**(ברה"ע)**.<b>**מה שנדפס בגליון נ"א ולא הוא שבוש:</b>
+**רש"י**(ברה"ע)**. מה שנדפס בגליון נ"א ולא הוא שבוש:**
 
 
 ###### Rashash on Zevachim 64a:3
@@ -38116,7 +38116,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/73b:2](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/73b:2)
 
 
-**רש"י ד"ה ותנן**(בסה"ע)**.<b>**נראה דצ"ל מכשרינן הנך דפיישי</b>:
+**רש"י ד"ה ותנן**(בסה"ע)**. נראה דצ"ל מכשרינן הנך דפיישי**:
 
 
 
@@ -38182,7 +38182,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/76b:1](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/76b:1)
 
 
-ברש"י (בסה"ע)**.<b>**הנקודות מיותרות כי נמשך הדבור עם הא שבדף הסמוך:</b>
+ברש"י (בסה"ע)**. הנקודות מיותרות כי נמשך הדבור עם הא שבדף הסמוך:**
 
 
 ###### Rashash on Zevachim 76b:2
@@ -38841,7 +38841,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/99a:1](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/99a:1)
 
 
-רש"י [**ד"ה הפוסלני******(בסה"ע)**. וכן לגבי תרומה באומר נשמרתי כו'.**כצ"ל:
+רש"י [**ד"ה הפוסלני** (בסה"ע)**. וכן לגבי תרומה באומר נשמרתי כו'.**כצ"ל:
 
 
 
@@ -52838,7 +52838,7 @@ Version (He): Vilna Edition (Segments: 950, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Sanhedrin/r/70a:6](https://torahapp.org/share/book/Rashash%20on%20Sanhedrin/r/70a:6)
 
 
-רש"י (במשנה) **ד"ה <b>ואע"פ. דדילמא ממאכל אחרינא כו'.**כצ"ל:</b>
+רש"י (במשנה) **ד"ה ואע"פ. דדילמא ממאכל אחרינא כו'. כצ"ל:**
 
 
 ###### Rashash on Sanhedrin 70a:7
@@ -104091,7 +104091,7 @@ Version (He): Vilna Edition (Segments: 362, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Nazir/r/66a:4](https://torahapp.org/share/book/Rashash%20on%20Nazir/r/66a:4)
 
 
-****(סוף הלכה ג') דאר"י בשם ר' ינאי אל נא תהי כמת תסגר מה ימי הסגר ז' אף ימי המת ז'. כצ"ל וכ"ה במדרש ב"ר פ' ק' וכדמוכח ג"כ בירושלמי בפ' ואלו מגלחין. והקה"ע במחכ"ת צלל במים אדירים והעלה חרס בידו ושכח גם ד"ע בירושלמי שם:
+(סוף הלכה ג') דאר"י בשם ר' ינאי אל נא תהי כמת תסגר מה ימי הסגר ז' אף ימי המת ז'. כצ"ל וכ"ה במדרש ב"ר פ' ק' וכדמוכח ג"כ בירושלמי בפ' ואלו מגלחין. והקה"ע במחכ"ת צלל במים אדירים והעלה חרס בידו ושכח גם ד"ע בירושלמי שם:
 
 
 ###### Rashash on Nazir 66a:5

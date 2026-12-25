@@ -33090,7 +33090,7 @@ Version (En): The Commentary of Radak to Chronicles: A Translation with Introduc
 אמר דוד בן יוסף בן קמחי הספרדי: זה הספר – ספר "דברי הימים" – מכתבי הקדש, ובכללם נכתב לפי שיש בו ספור דברי הימים למלכי יהודה. והחל לספר היחש מאדם ועד נח דרך קצרה, ומנח עד אברהם, ומאברהם עד דוד כי הוא העקר (דה"א א,א-ב,טו); לפיכ' הניח לספר יחש בני ישראל כלם אלא יהודה (שם ב,ג ואי') עד בואו אל דוד (שם ב,טו), ואחר כן ספר מיחש שאר השבטים (שם ד,כד-ח,מ) להודיע מספרם בימי דוד. וכל מה שהזכיר בינתים מיחשי אמות העולם – לספר יחש העולם על סדר, כמו שנכתב בספר בראשית; ובשאר היחשים כלם הלך הולך ומקצר.
 
 
-</b>David son of Joseph, the Spaniard, of the Kimḥi family said: This book, the book of Chronicles, is among the Holy Scriptures: it was written together with them because it contains an account of the history of the Judean kings. It begins by presenting, in abridged form, the genealogy from Adam to Noah; then from Noah to Abraham; and then from Abraham to David (1 Chr 1:1–2:15) because he is the essential one. Indeed, before it reaches David (2:15), it does not bother presenting the full genealogy of the Israelites—only that of Judah (2:3 ff.). Only afterward does it present some of the lines of the other tribes, in order to provide their population totals in the time of David (4:24–8:40). All genealogies of other nations of the world that it provides along the way serve to produce an orderly account of the world’s ancestry, the way it appears in the book of Genesis. But it presents all the rest of the genealogies with progressive abridgement. It also presents the kings of Edom, because eight kings and eleven chiefs ruled over them before any king ruled over the Israelites (1:43–54). But while among their kings there was not one who was the son of a previous king—rather, because people from other places dominated them, kings from those places ruled over them—each king in the Davidic dynasty was the son of a previous king. And for all the antiquity of the Edomite kingdom, it did not withstand the first king of Israel, namely David, as the text says, “and … the Edomites became vassals of David” (2 Sam 8:14). For even though Saul ruled over Israel first, this was not the primary kingship, and he reigned for only two years (1 Sam 13:1). (He nevertheless did do battle with the Edomites, and they could not contend with him [1 Sam 14:47[; but it was David who subjugated them [2 Sam 8:14].) The Davidic kingship, however, is the primary one according to the tradition and prophecy transmitted by our father Jacob and by our teacher Moses, may they be at peace; for Jacob said “The scepter shall not depart from Judah” (Gen 49:10), and Moses said “Hear, O Lord, the voice of Judah, and restore him to his people” (Deut 33:7).
+David son of Joseph, the Spaniard, of the Kimḥi family said: This book, the book of Chronicles, is among the Holy Scriptures: it was written together with them because it contains an account of the history of the Judean kings. It begins by presenting, in abridged form, the genealogy from Adam to Noah; then from Noah to Abraham; and then from Abraham to David (1 Chr 1:1–2:15) because he is the essential one. Indeed, before it reaches David (2:15), it does not bother presenting the full genealogy of the Israelites—only that of Judah (2:3 ff.). Only afterward does it present some of the lines of the other tribes, in order to provide their population totals in the time of David (4:24–8:40). All genealogies of other nations of the world that it provides along the way serve to produce an orderly account of the world’s ancestry, the way it appears in the book of Genesis. But it presents all the rest of the genealogies with progressive abridgement. It also presents the kings of Edom, because eight kings and eleven chiefs ruled over them before any king ruled over the Israelites (1:43–54). But while among their kings there was not one who was the son of a previous king—rather, because people from other places dominated them, kings from those places ruled over them—each king in the Davidic dynasty was the son of a previous king. And for all the antiquity of the Edomite kingdom, it did not withstand the first king of Israel, namely David, as the text says, “and … the Edomites became vassals of David” (2 Sam 8:14). For even though Saul ruled over Israel first, this was not the primary kingship, and he reigned for only two years (1 Sam 13:1). (He nevertheless did do battle with the Edomites, and they could not contend with him [1 Sam 14:47[; but it was David who subjugated them [2 Sam 8:14].) The Davidic kingship, however, is the primary one according to the tradition and prophecy transmitted by our father Jacob and by our teacher Moses, may they be at peace; for Jacob said “The scepter shall not depart from Judah” (Gen 49:10), and Moses said “Hear, O Lord, the voice of Judah, and restore him to his people” (Deut 33:7).
 
 
 ###### Radak on I Chronicles, Introduction 2
@@ -51730,7 +51730,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:4:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:4:1)
 
 
-**והתענג על יהוה ויתן לך משאלת לבך:** אם תעשה זה שצויתיך ת**תענג על יי'**, כלומר תמצא **תענ**ו**ג** בו בכל מה שתתאוה והוא **יתן לך משאלת לבך**.****ובא הצוי (**והתענג**) במקום אי"תן, כמו: ומת בהר (דברים לב ג) כמו תמות; ושים בסלע קנך (במדבר כד כא) כמו תשים. או פרוש **והתענג**: שתשמח בעבודתך את יי' ותהיה נהנה בה, והוא יפיק תאותך.
+**והתענג על יהוה ויתן לך משאלת לבך:** אם תעשה זה שצויתיך ת**תענג על יי'**, כלומר תמצא **תענ**ו**ג** בו בכל מה שתתאוה והוא **יתן לך משאלת לבך**. ובא הצוי (**והתענג**) במקום אי"תן, כמו: ומת בהר (דברים לב ג) כמו תמות; ושים בסלע קנך (במדבר כד כא) כמו תשים. או פרוש **והתענג**: שתשמח בעבודתך את יי' ותהיה נהנה בה, והוא יפיק תאותך.
 
 
 
@@ -52388,7 +52388,7 @@ footnotes:
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:33:2](https://torahapp.org/share/book/Radak%20on%20Psalms/r/37:33:2)
 
 
-**ולא ירשיענו בהשפטו:**לפני המושל במה שהעלילו****ה**רשע**, אלא יצא נקי וצדיק מלפניו, ולא תתקים מחשבת הרשע.
+**ולא ירשיענו בהשפטו:**לפני המושל במה שהעלילו ה**רשע**, אלא יצא נקי וצדיק מלפניו, ולא תתקים מחשבת הרשע.
 
 
 
@@ -79526,7 +79526,7 @@ There are manuscripts [of the book of Psalms] in which this verse [115:1] is not
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:131:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/119:131:1)
 
 
-**פי.** דרך משל אמר מרוב התאוה שהתאויתי****למצותיך פי פערתי אליה ואשאפה ולשון שאיפה הוא משיכת האויר אל הפה כמו הרעב התאב מאד אל המאכל, ויביאו לו מאכל מרוב תאוה יפער פיו אל המאכל קודם שיגיעו אליו והנה שואף קודם המאכל: ומלת **יאבתי.** היא יחידה במקרא ועניינה כמו תאבתי:
+**פי.** דרך משל אמר מרוב התאוה שהתאויתי למצותיך פי פערתי אליה ואשאפה ולשון שאיפה הוא משיכת האויר אל הפה כמו הרעב התאב מאד אל המאכל, ויביאו לו מאכל מרוב תאוה יפער פיו אל המאכל קודם שיגיעו אליו והנה שואף קודם המאכל: ומלת **יאבתי.** היא יחידה במקרא ועניינה כמו תאבתי:
 
 
 
@@ -82956,7 +82956,7 @@ There are manuscripts [of the book of Psalms] in which this verse [115:1] is not
 [https://torahapp.org/share/book/Radak%20on%20Psalms/r/139:23:1](https://torahapp.org/share/book/Radak%20on%20Psalms/r/139:23:1)
 
 
-**חקרני.******לפי שזכר כי מחשבת הרשעים רעה באמונת האל יתברך אמר חקרני האל ית' יודע לבי תראה כי לבבי ישר באמונתך וכפל הענין לחזק:
+**חקרני.** לפי שזכר כי מחשבת הרשעים רעה באמונת האל יתברך אמר חקרני האל ית' יודע לבי תראה כי לבבי ישר באמונתך וכפל הענין לחזק:
 
 
 ###### Radak on Psalms 139:23:2

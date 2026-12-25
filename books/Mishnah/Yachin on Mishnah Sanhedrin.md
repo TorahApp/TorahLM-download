@@ -3956,8 +3956,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 582, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1)
 
 
-****
- [ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
+[ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
 
 
 

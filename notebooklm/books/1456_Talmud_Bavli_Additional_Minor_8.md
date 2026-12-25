@@ -15973,7 +15973,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/r/156](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/r/156)
 
 
-**** ובכתמים
+ובכתמים
 
 
 
@@ -17178,7 +17178,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/1](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/1)
 
 
-**** מה
+מה
 
 
 ###### Divrey Chamudot on Niddah, Hilchot Mikvaot 2
@@ -18082,7 +18082,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/114](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/114)
 
 
-**** האבר והבשר המדולדלים באדם. וכתב סמ"ג בסי' רמ"ה וז"ל השיב ר"י כי יבלת בכל מקום שתהיה בגוף ותבלול בעין אינם חוצצין שהם בטלי בגוף וכן תלתלים של בשר וכיוצא בהם ויתרת אפילו עומדת ליחתך ואבר ובשר המדולדלין באדם שנינו שאינן חוצצין ואפי' עומדין ליחתך עכ"ל כתב הב"י דנראה שהיה גורס בתוספתא אבר ובשר המדולדלין באדם אינם חוצצין ע"כ ורמ"א כתב בהגהותיו יבלת או יתרת ואינן מדולדלים אינם חוצצין נראה שהוא גורס כן בסמ"ג ליישבו עם גירסתינו שבתוספתא:
+האבר והבשר המדולדלים באדם. וכתב סמ"ג בסי' רמ"ה וז"ל השיב ר"י כי יבלת בכל מקום שתהיה בגוף ותבלול בעין אינם חוצצין שהם בטלי בגוף וכן תלתלים של בשר וכיוצא בהם ויתרת אפילו עומדת ליחתך ואבר ובשר המדולדלין באדם שנינו שאינן חוצצין ואפי' עומדין ליחתך עכ"ל כתב הב"י דנראה שהיה גורס בתוספתא אבר ובשר המדולדלין באדם אינם חוצצין ע"כ ורמ"א כתב בהגהותיו יבלת או יתרת ואינן מדולדלים אינם חוצצין נראה שהוא גורס כן בסמ"ג ליישבו עם גירסתינו שבתוספתא:
 
 
 ###### Divrey Chamudot on Niddah, Hilchot Mikvaot 115

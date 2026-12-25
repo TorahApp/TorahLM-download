@@ -48286,7 +48286,7 @@ Chapter Six returns to the matter of the provisional guilt offering in order to 
 **וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ וְאַתָּה קַח־לְךָ בְּשָׂמִים רֹאשׁ מׇר־דְּרוֹר חֲמֵשׁ מֵאוֹת וְקִנְּמׇן־בֶּשֶׂם מַחֲצִיתוֹ חֲמִשִּׁים וּמָאתָיִם וּקְנֵה־בֹשֶׂם חֲמִשִּׁים וּמָאתָֽיִם׃ וְקִדָּה חֲמֵשׁ מֵאוֹת בְּשֶׁקֶל הַקֹּדֶשׁ וְשֶׁמֶן זַיִת הִֽין׃ וְעָשִׂיתָ אֹתוֹ שֶׁמֶן מִשְׁחַת־קֹדֶשׁ רֹקַח מִרְקַחַת מַעֲשֵׂה רֹקֵחַ שֶׁמֶן מִשְׁחַת־קֹדֶשׁ יִהְיֶֽה׃** (שמות ל, כב-כה)
 
 
-Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices, of pure myrrh five hundred shekels, and of sweet cinnamon half so much, two hundred and fifty shekels, and of sweet calamus two hundred and fifty shekels, and of cassia five hundred shekels, after the shekel of the sanctuary, and of olive oil a hin: and thou shalt make it an oil of holy ointment, an ointment compounded after the art of the perfumer: it shall be a holy anointing oil. (Exodus 30:22-25)<i/>
+Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices, of pure myrrh five hundred shekels, and of sweet cinnamon half so much, two hundred and fifty shekels, and of sweet calamus two hundred and fifty shekels, and of cassia five hundred shekels, after the shekel of the sanctuary, and of olive oil a hin: and thou shalt make it an oil of holy ointment, an ointment compounded after the art of the perfumer: it shall be a holy anointing oil. (Exodus 30:22-25)
 
 
 ###### Introductions to the Babylonian Talmud, Keritot, Introduction to Perek I 4

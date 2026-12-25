@@ -9658,7 +9658,7 @@ He will understand how each is different from the others and how he was imprison
 [https://torahapp.org/share/book/Orchot%20Tzadikim/s/Simanei%20Sefer%20HaMiddot/r/1](https://torahapp.org/share/book/Orchot%20Tzadikim/s/Simanei%20Sefer%20HaMiddot/r/1)
 
 
-**אורחות צדיקים סימני ספר המידות<b>**</b>
+**אורחות צדיקים סימני ספר המידות**
 
 
 Orchot Tzadikim Simanei Sefer HaMiddot

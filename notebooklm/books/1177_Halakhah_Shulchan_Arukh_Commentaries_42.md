@@ -18495,7 +18495,7 @@ Like Legal Counselors: See the Bach who brings here the Talmudic passage about t
 [https://torahapp.org/share/book/Pitchei%20Teshuva%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/278:7](https://torahapp.org/share/book/Pitchei%20Teshuva%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/278:7)
 
 
-**** במשכון של עו"א. עבה"ט וע' בתשובת פני יהושע ח"ב סימן ק"ד פסק דהוי ספיקא דדינא ולכן נוטל החצי מן פי שנים עש"ה:
+במשכון של עו"א. עבה"ט וע' בתשובת פני יהושע ח"ב סימן ק"ד פסק דהוי ספיקא דדינא ולכן נוטל החצי מן פי שנים עש"ה:
 
 
 ###### Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 278:8

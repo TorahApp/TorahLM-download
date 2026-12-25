@@ -732,7 +732,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/3:1:17:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/3:1:17:1)
 
 
-[השלמות: **ר' אמי <b>עבר** ר' חזקיה כו'.</b> — כ"ה בנזיר ובתוה"א.]
+[השלמות: **ר' אמי עבר ר' חזקיה כו'.** — כ"ה בנזיר ובתוה"א.]
 
 
 
@@ -1404,7 +1404,7 @@ footnotes:
 [https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/6:1:9:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Eretz%20Yisrael%20on%20Jerusalem%20Talmud%20Berakhot/r/6:1:9:1)
 
 
-[השלמות: **ר' <b>נחמיה** (כצ"ל) אמר המוציא כו'.</b> — בב"ב [ל"ח ב'] הפלוגתא מחולפת ועי או"ז ח"א סימן קל"ט.]
+[השלמות: **ר' נחמיה (כצ"ל) אמר המוציא כו'.** — בב"ב [ל"ח ב'] הפלוגתא מחולפת ועי או"ז ח"א סימן קל"ט.]
 
 
 

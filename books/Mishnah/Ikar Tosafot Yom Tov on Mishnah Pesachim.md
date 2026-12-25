@@ -1418,7 +1418,7 @@ Version (He): Torat-Emet (Segments: 235, License: CC-BY-NC)
 [https://torahapp.org/share/book/Ikar%20Tosafot%20Yom%20Tov%20on%20Mishnah%20Pesachim/r/8:1:1](https://torahapp.org/share/book/Ikar%20Tosafot%20Yom%20Tov%20on%20Mishnah%20Pesachim/r/8:1:1)
 
 
-(א) <b>לַעֲשׂוֹת שִׂמְחַת הַחַג:
+(א) לַעֲשׂוֹת שִׂמְחַת הַחַג:
 
 
 ###### Ikar Tosafot Yom Tov on Mishnah Pesachim 8:1:2
@@ -1426,7 +1426,7 @@ Version (He): Torat-Emet (Segments: 235, License: CC-BY-NC)
 [https://torahapp.org/share/book/Ikar%20Tosafot%20Yom%20Tov%20on%20Mishnah%20Pesachim/r/8:1:2](https://torahapp.org/share/book/Ikar%20Tosafot%20Yom%20Tov%20on%20Mishnah%20Pesachim/r/8:1:2)
 
 
-(ב) בִּמְקוֹם שֶׁהִיא רוֹצָה.</b> מוֹקִים בַּגְּמָרָא שֶׁבֵּרְרָה בִשְׁעַת שְׁחִיטָה לְאֵיזֶה מָקוֹם הִיא רוֹצָה, דְּאִם לֹא כֵן אֵין בְּרֵרָה כוּ'. וְקָא מַשְׁמַע לָן דְּאִי לֹא בֵרְרָה אֵינָהּ אוֹכֶלֶת כְּלָל, אַף עַל גַּב דְּסָלְקָא דַעְתָּךְ דְּבָתַר בַּעְלָהּ גְּרִירָא טְפֵי:
+(ב) בִּמְקוֹם שֶׁהִיא רוֹצָה. מוֹקִים בַּגְּמָרָא שֶׁבֵּרְרָה בִשְׁעַת שְׁחִיטָה לְאֵיזֶה מָקוֹם הִיא רוֹצָה, דְּאִם לֹא כֵן אֵין בְּרֵרָה כוּ'. וְקָא מַשְׁמַע לָן דְּאִי לֹא בֵרְרָה אֵינָהּ אוֹכֶלֶת כְּלָל, אַף עַל גַּב דְּסָלְקָא דַעְתָּךְ דְּבָתַר בַּעְלָהּ גְּרִירָא טְפֵי:
 
 
 ###### Ikar Tosafot Yom Tov on Mishnah Pesachim 8:1:3

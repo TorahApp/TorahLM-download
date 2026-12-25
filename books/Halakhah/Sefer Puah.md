@@ -71788,7 +71788,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_XII%20Contraception/r/79:58](https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_XII%20Contraception/r/79:58)
 
 
-**מבוא רפואי**⁴²****
+**מבוא רפואי**⁴²
 
 footnotes:
 ⁴² מבוסס על דברים שכתב למחברי הספר ד"ר רענן טל – מומחה בכירורגיה אורולוגית, עוסק בתפקוד מיני ובפוריות הגבר, ורופא בכיר ביחידה לנוירואורולוגיה במרכז הרפואי רמב"ם.
@@ -90303,7 +90303,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/95](https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/95)
 
 
-**בדי השלחן** – הרב שרגא פייוול כהן, בדי השלחן, על שלחן ערוך יורה דעה, חלק הלכות נדה וחלק הלכות טבילה, הוצאת <SMALL>RABBI JACOB JOSEPH SCHOOL PRESS, ניו יורק תש"ם-תשס"ב.
+**בדי השלחן** – הרב שרגא פייוול כהן, בדי השלחן, על שלחן ערוך יורה דעה, חלק הלכות נדה וחלק הלכות טבילה, הוצאת RABBI JACOB JOSEPH SCHOOL PRESS, ניו יורק תש"ם-תשס"ב.
 
 
 ###### Sefer Puah, Fourth Volume; Gynecology, Diseases, Society and Research, Bibliography 96

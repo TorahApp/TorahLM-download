@@ -12258,7 +12258,7 @@ I heard an amazing midrash: "And it was evening and it was morning, one day" - f
 [https://torahapp.org/share/book/Penei%20David/s/Leviticus,_Behar%20%20%20Bechukotai/r/10:11](https://torahapp.org/share/book/Penei%20David/s/Leviticus,_Behar%20%20%20Bechukotai/r/10:11)
 
 
-<b>ויראת מאלהיך.<b> אין לפרש שמלוה אותם הוא ואומר כי הם של גוי דאפי' הם של גוי אסור להלוותם לישראל כדאמרינן באיזהו נשך אלא ה"פ התולה מעותיו ביד גוי שמוסרן ביד הגוי ומלוה אותם הגוי לישראל בשבילו:
+ויראת מאלהיך. אין לפרש שמלוה אותם הוא ואומר כי הם של גוי דאפי' הם של גוי אסור להלוותם לישראל כדאמרינן באיזהו נשך אלא ה"פ התולה מעותיו ביד גוי שמוסרן ביד הגוי ומלוה אותם הגוי לישראל בשבילו:
 
 
 ###### Penei David, Leviticus, Behar   Bechukotai 10:12

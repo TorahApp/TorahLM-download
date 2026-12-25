@@ -14389,7 +14389,7 @@ And we pour the third cup and he recites the Grace after the meal. And afterward
 **נב. דין סדר תפלת המועדות ערבית ושחרית ומוסף ומנחה ודין יקנה״ז**
 
 
-**52: the Law of the Order of Prayer for Festivals — Evening and Morning and Musaf and Afternoon, and the law of Yaknehaz<b>**</b>
+**52: the Law of the Order of Prayer for Festivals — Evening and Morning and Musaf and Afternoon, and the law of Yaknehaz**
 
 
 ###### Kol Bo 52:2
@@ -16890,7 +16890,7 @@ And there are those that wonder: How was this custom good in the eyes of the Sag
 [https://torahapp.org/share/book/Kol%20Bo/r/62:37](https://torahapp.org/share/book/Kol%20Bo/r/62:37)
 
 
-כתב הרי״ף ז״ל כל תענית שאין היולדת שותה בו אין מברכי׳ על היין של ברכת מילה לפי שצריך לטעום ואם אינו טועם מוציא שם שמים לבטלה עכ״ל. כל הצומות האלה עתידין לבטל לימות המשיח ולא עוד שעתיד להיות ימים טובים וימי משתה ושמחה שנאמר צום הרביעי וכו׳ האמת והשלום אהבו. **נשלם סדר ט׳ באב וארבעה צומות ת״ל. <b>**</b>
+כתב הרי״ף ז״ל כל תענית שאין היולדת שותה בו אין מברכי׳ על היין של ברכת מילה לפי שצריך לטעום ואם אינו טועם מוציא שם שמים לבטלה עכ״ל. כל הצומות האלה עתידין לבטל לימות המשיח ולא עוד שעתיד להיות ימים טובים וימי משתה ושמחה שנאמר צום הרביעי וכו׳ האמת והשלום אהבו. **נשלם סדר ט׳ באב וארבעה צומות ת״ל.**
 
 
 
@@ -17719,8 +17719,8 @@ And we are accustomed to blow the shofar in all the places of Israel on the firs
 [https://torahapp.org/share/book/Kol%20Bo/r/66:11](https://torahapp.org/share/book/Kol%20Bo/r/66:11)
 
 
-**תשובת הבא.<b> שיש לו הנאה בקושי אבר מאד וימנע עצמו ואל יוסיף ואל ישחית זרעו עוד זו הוא תשובת הבא. 
-**</b>
+**תשובת הבא. שיש לו הנאה בקושי אבר מאד וימנע עצמו ואל יוסיף ואל ישחית זרעו עוד זו הוא תשובת הבא. 
+**
 
 
 ###### Kol Bo 66:12
@@ -17728,8 +17728,8 @@ And we are accustomed to blow the shofar in all the places of Israel on the firs
 [https://torahapp.org/share/book/Kol%20Bo/r/66:12](https://torahapp.org/share/book/Kol%20Bo/r/66:12)
 
 
-**תשובת הגדר. <b>יגדור עצמו מדבר זה ואל יסתכל עוף ובהמה וחיה בשעה שהן נזקקי׳ זה לזה פן יקשה אברו ולא יטה ולא ידבר דבר מעניני תאוה זו היא תשובת הגדר. 
-**</b>
+**תשובת הגדר. יגדור עצמו מדבר זה ואל יסתכל עוף ובהמה וחיה בשעה שהן נזקקי׳ זה לזה פן יקשה אברו ולא יטה ולא ידבר דבר מעניני תאוה זו היא תשובת הגדר. 
+**
 
 
 ###### Kol Bo 66:13
@@ -17737,8 +17737,8 @@ And we are accustomed to blow the shofar in all the places of Israel on the firs
 [https://torahapp.org/share/book/Kol%20Bo/r/66:13](https://torahapp.org/share/book/Kol%20Bo/r/66:13)
 
 
-**תשובת המשקל. <b>כפי הוצאת הזרע ישקול בעצמו שלא יחמם בחמו׳ מרחץ ויקבל ענוי הגוף במשקל ההנאה וידאג לבו למען ימנע מתענוגות בני האדם. 
-**</b>
+**תשובת המשקל. כפי הוצאת הזרע ישקול בעצמו שלא יחמם בחמו׳ מרחץ ויקבל ענוי הגוף במשקל ההנאה וידאג לבו למען ימנע מתענוגות בני האדם. 
+**
 
 
 ###### Kol Bo 66:14
@@ -17746,8 +17746,8 @@ And we are accustomed to blow the shofar in all the places of Israel on the firs
 [https://torahapp.org/share/book/Kol%20Bo/r/66:14](https://torahapp.org/share/book/Kol%20Bo/r/66:14)
 
 
-**תשובת הכתוב. <b>כפי חומר הכתוב יעשה ילקה יורה לכל שחטא. ואם בא על הפנויה בתולה או בעולה בין כדרכה בין שלא כדרכה יחשוב בלבו מה שחטא בביאת פנויה זו יתן אל לבו כשבא עליה שלא טבלה וכל אשה רואה נדות וכיון שלא טבלה הרי הוא בכרת.
-**</b>
+**תשובת הכתוב. כפי חומר הכתוב יעשה ילקה יורה לכל שחטא. ואם בא על הפנויה בתולה או בעולה בין כדרכה בין שלא כדרכה יחשוב בלבו מה שחטא בביאת פנויה זו יתן אל לבו כשבא עליה שלא טבלה וכל אשה רואה נדות וכיון שלא טבלה הרי הוא בכרת.
+**
 
 
 ###### Kol Bo 66:15

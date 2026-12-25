@@ -24,7 +24,7 @@ Version (He): Venice, 1760 (Segments: 2807, License: Public Domain)
 [https://torahapp.org/share/book/Maskil%20LeDavid/s/Introduction/r/1](https://torahapp.org/share/book/Maskil%20LeDavid/s/Introduction/r/1)
 
 
-**<b>י**</b>ציבא **א**יהי **א**ורייתא. **ה**דא **ה**דורא **ד**כנתא. **ו**רדא **י**אה **נ**הוריתא. **ה**יכלא **ה**לולא **י**תירתא.
+**י**ציבא **א**יהי **א**ורייתא. **ה**דא **ה**דורא **ד**כנתא. **ו**רדא **י**אה **נ**הוריתא. **ה**יכלא **ה**לולא **י**תירתא.
 
 
 ###### Maskil LeDavid, Introduction 2
@@ -32532,7 +32532,7 @@ And the words of Rashi are surprising, because our sages in Bereshit Rabbah (Ber
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/30:37:2](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/30:37:2)
 
 
-**ועוד לקח מקל לח לוז.** הוצרך להוסיף '**ועוד לקח מקל לח לוז**'****כדי לתרץ [למה] (שלא) אמר "ולוז" בוי"ו, ותירץ שהוא מחובר למעלה, וכאילו כתיב '**ועוד לקח מקל לח לוז**':
+**ועוד לקח מקל לח לוז.** הוצרך להוסיף '**ועוד לקח מקל לח לוז**' כדי לתרץ [למה] (שלא) אמר "ולוז" בוי"ו, ותירץ שהוא מחובר למעלה, וכאילו כתיב '**ועוד לקח מקל לח לוז**':
 
 
 

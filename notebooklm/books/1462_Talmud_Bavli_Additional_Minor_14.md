@@ -25392,7 +25392,7 @@ Version (He): Kisse Rahamim, Livorno, 1803 (Segments: 130, License: Public Domai
 [https://torahapp.org/share/book/Kisse%20Rahamim%20on%20Tractate%20Kallah/r/3:4:3](https://torahapp.org/share/book/Kisse%20Rahamim%20on%20Tractate%20Kallah/r/3:4:3)
 
 
-**<b>גדול היה ר' עקיבא וכו'**</b>. כלומר אל תתמה איך ר' עקיבא מנגד לדברי רבותיו כי באותו פרק היה גדול בתורה:
+**גדול היה ר' עקיבא וכו'**. כלומר אל תתמה איך ר' עקיבא מנגד לדברי רבותיו כי באותו פרק היה גדול בתורה:
 
 
 ###### Kisse Rahamim on Tractate Kallah 3:4:4

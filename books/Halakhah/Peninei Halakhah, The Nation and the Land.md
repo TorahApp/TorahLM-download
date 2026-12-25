@@ -2696,14 +2696,6 @@ footnotes:
 היה מקרה שחיילים קיבלו פקודה לנסוע בשבת כדי לפנות מאחז יהודי שלא אושר כחוק, וכיוון שלא היה בזה צורך של פיקוח נפש – אסור היה להם לנסוע. ובשעה כזו אסור להיות טיפש או פחדן, וכאשר אין צד של פיקוח נפש, יש לסרב פקודה.
 
 
-###### Peninei Halakhah, The Nation and the Land 4:9:6
-
-[https://torahapp.org/share/book/Peninei%20Halakhah%2C%20The%20Nation%20and%20the%20Land/r/4:9:6](https://torahapp.org/share/book/Peninei%20Halakhah%2C%20The%20Nation%20and%20the%20Land/r/4:9:6)
-
-
-****
-
-
 ###### Peninei Halakhah, The Nation and the Land 4:9:7
 
 [https://torahapp.org/share/book/Peninei%20Halakhah%2C%20The%20Nation%20and%20the%20Land/r/4:9:7](https://torahapp.org/share/book/Peninei%20Halakhah%2C%20The%20Nation%20and%20the%20Land/r/4:9:7)

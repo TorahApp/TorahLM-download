@@ -1523,7 +1523,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Ralbag%20Esther/s/Benefits/r/52](https://torahapp.org/share/book/Ralbag%20Esther/s/Benefits/r/52)
 
 
-**<b>שבח והודאה ותהלה. לאל נורא עלילה. אשר עזרנו להשלים פירוש המגלה:** </b>
+**שבח והודאה ותהלה. לאל נורא עלילה. אשר עזרנו להשלים פירוש המגלה:**
 
 
 ###### Ralbag Esther, Benefits 53

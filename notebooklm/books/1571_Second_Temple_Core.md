@@ -26,7 +26,7 @@ Version (En): Megillat Taanit, trans. Solomon Zeitlin; Sefaria Community Transla
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/1)
 
 
-**אִילֵין יוֹמַיָא דִלָא לְהִתְעַנָאָה בְּהוֹן. וּמִקְצַתְהוֹן דִלָא לְמִסְפָּד בְּהוֹן:<strong>**</strong>
+**אִילֵין יוֹמַיָא דִלָא לְהִתְעַנָאָה בְּהוֹן. וּמִקְצַתְהוֹן דִלָא לְמִסְפָּד בְּהוֹן:**
 
 
 These are the days on which one is not allowed to fast, and on some of them it is not permitted to mourn.
@@ -37,7 +37,7 @@ These are the days on which one is not allowed to fast, and on some of them it i
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/2](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/2)
 
 
-**מִן רֵישׁ יַרְחָא דְנִיסָן וְעַד תְּמַנְיָא בֵיהּ אִיתּוֹקָם תְּמִידָא דִלָא לְמִסְפָּד: <strong>**</strong>
+**מִן רֵישׁ יַרְחָא דְנִיסָן וְעַד תְּמַנְיָא בֵיהּ אִיתּוֹקָם תְּמִידָא דִלָא לְמִסְפָּד:**
 
 
 From [on] the 1st [until the 8th] of Nisan was established the Daily offering,- mourning is forbidden.
@@ -56,7 +56,7 @@ From [on] the 1st [until the 8th] of Nisan was established the Daily offering,- 
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/4](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Nisan/r/4)
 
 
-**וּמִתְּמַנְיָא בֵיהּ וְעַד סוֹף מוֹעֲדָא אִיתּוֹתָב חַגָא דִשְׁבֻעַייָא דִי לָא לְמִסְפָּד:<strong>**</strong>
+**וּמִתְּמַנְיָא בֵיהּ וְעַד סוֹף מוֹעֲדָא אִיתּוֹתָב חַגָא דִשְׁבֻעַייָא דִי לָא לְמִסְפָּד:**
 
 
 From the 8th thereof until the close of the festival (of Passover) a holiday (of a week) was declared during which it is forbidden to mourn.
@@ -78,7 +78,7 @@ From the 8th thereof until the close of the festival (of Passover) a holiday (of
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/1)
 
 
-**בְּשִׁבְעָה בְּאִייָר חַנוּכַּת שׁוּר יְרוּשָׁלָיִם דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּשִׁבְעָה בְּאִייָר חַנוּכַּת שׁוּר יְרוּשָׁלָיִם דִלָא לְמִסְפָּד:**
 
 
 On the 7th of Iyyar was the dedication of the wall of Jerusalem, and it is forbidden to mourn thereon.
@@ -97,7 +97,7 @@ On the 7th of Iyyar was the dedication of the wall of Jerusalem, and it is forbi
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Iyar/r/3)
 
 
-**בְּאַרְבָּעָה עָשָׂר בֵּיה נְכִיסַת פִּסְחָא זְעִירָא דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּאַרְבָּעָה עָשָׂר בֵּיה נְכִיסַת פִּסְחָא זְעִירָא דִלָא לְמִסְפָּד:**
 
 
 On the 14th thereof (was slaughtered) the Minor Passover, on which it is forbidden to mourn.
@@ -157,7 +157,7 @@ On the 27th thereof was discontinued payment of the tribute (from Judah and Jeru
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/1)
 
 
-**בְּשִׁבְעָה עָשָׂר בְּסִיוָן אַחִידַת מִגְדַל צוֹר: <strong>**</strong>
+**בְּשִׁבְעָה עָשָׂר בְּסִיוָן אַחִידַת מִגְדַל צוֹר:**
 
 
 On the 14th of Sivan the tower of the Fort was captured.
@@ -176,7 +176,7 @@ On the 14th of Sivan the tower of the Fort was captured.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/3)
 
 
-**בֲּחַמִשָׁה עָשָׂר בֵּיהּ וּבְשִׁיתָּא עָשָׂר בֵּיהּ גָלוּ אַנְשֵׁי בֵית שְׁאָן וְאַנְשֵׁי בִּקְעַתָא: <strong>**</strong>
+**בֲּחַמִשָׁה עָשָׂר בֵּיהּ וּבְשִׁיתָּא עָשָׂר בֵּיהּ גָלוּ אַנְשֵׁי בֵית שְׁאָן וְאַנְשֵׁי בִּקְעַתָא:**
 
 
 On the 15th and 16th thereof the people of Bethshean {Scythopolis} and the valley were exiled.
@@ -195,7 +195,7 @@ On the 15th and 16th thereof the people of Bethshean {Scythopolis} and the valle
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Sivan/r/5)
 
 
-**בְּעֶשׂרִים וַחֲמִשָׁה בֵּיהּ אִתְנַטִילוּ דִימַסְנָאִי מִיְהוּדָה וּמִירוּשָׁלֵם:<strong>**</strong>
+**בְּעֶשׂרִים וַחֲמִשָׁה בֵּיהּ אִתְנַטִילוּ דִימַסְנָאִי מִיְהוּדָה וּמִירוּשָׁלֵם:**
 
 
 On the 25th thereof the publicans were removed from Judah and Jerusalem.
@@ -217,7 +217,7 @@ On the 25th thereof the publicans were removed from Judah and Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tammuz/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tammuz/r/1)
 
 
-**בְּאַרְבָּעָה עָשָׂר בְּתַּמוּז עַדָא סְפַר גְזֵירָתָא דִלָא לְמִסְפָּד: <strong>**</strong>
+**בְּאַרְבָּעָה עָשָׂר בְּתַּמוּז עַדָא סְפַר גְזֵירָתָא דִלָא לְמִסְפָּד:**
 
 
 On the 4th (10th) of Tammuz the book of decrees was removed (on which it is not allowed to mourn).
@@ -299,7 +299,7 @@ On the 24th thereof we returned to our Law.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/1)
 
 
-**בְּשִׁבְעָה בְּאֶלוּל יוֹם חַנוּכַּת שׁוּר יְרוּשָׁלֵם דִלָא לְמִסְפָּד:<strong>**</strong>
+**בְּשִׁבְעָה בְּאֶלוּל יוֹם חַנוּכַּת שׁוּר יְרוּשָׁלֵם דִלָא לְמִסְפָּד:**
 
 
 On the 7th of Elul was the day of the dedication of the wall of Jerusalem, on which it is forbidden to mourn.
@@ -318,7 +318,7 @@ On the 7th of Elul was the day of the dedication of the wall of Jerusalem, on wh
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/3)
 
 
-**בְּשִׁבְעָה עָשָׂר בֵיה אִיתְנַטִילוּ רוֹמָאֵי מִיְהוּדָה וּמִיְרוּשָׁלֵם:<strong>**</strong>
+**בְּשִׁבְעָה עָשָׂר בֵיה אִיתְנַטִילוּ רוֹמָאֵי מִיְהוּדָה וּמִיְרוּשָׁלֵם:**
 
 
 On the 17th thereof the Romans evacuated Judah and Jerusalem.
@@ -337,7 +337,7 @@ On the 17th thereof the Romans evacuated Judah and Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Elul/r/5)
 
 
-**בְעֶשְׂרִין וּתְּרֵין בֵיה תַּבְנָא לְקַטְלָא מְשַׁמְדַיָא:<strong>**</strong>
+**בְעֶשְׂרִין וּתְּרֵין בֵיה תַּבְנָא לְקַטְלָא מְשַׁמְדַיָא:**
 
 
 On the 22nd thereof we began to slay the wicked.
@@ -381,7 +381,7 @@ On the 3rd of Tishri were removed the 'mentions' on documents.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/1)
 
 
-**בעשרים ושלשה במרחשון ויסתתר סוריגא מן עזרתא<strong>**</strong>
+**בעשרים ושלשה במרחשון ויסתתר סוריגא מן עזרתא**
 
 
 On the 23rd of Heshvan the Sorega was torn away from the 'Azarah.
@@ -400,7 +400,7 @@ On the 23rd of Heshvan the Sorega was torn away from the 'Azarah.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/3)
 
 
-**בכ"ה ביה אחידת שומרון שורא<strong>**</strong>
+**בכ"ה ביה אחידת שומרון שורא**
 
 
 On the 25th thereof the wall of Samaria was captured.
@@ -419,7 +419,7 @@ On the 25th thereof the wall of Samaria was captured.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Cheshvan/r/5)
 
 
-**בעשרים ושבעה ביה תבת סולתא למיסק על מדבחא<strong>**</strong>
+**בעשרים ושבעה ביה תבת סולתא למיסק על מדבחא**
 
 
 On the 27th thereof they began again to bring the offerings of fine flour upon the altar.
@@ -441,7 +441,7 @@ On the 27th thereof they began again to bring the offerings of fine flour upon t
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/1)
 
 
-**בתלתא בכסליו איתנטילו סימותא מן דרתא<strong>**</strong>
+**בתלתא בכסליו איתנטילו סימותא מן דרתא**
 
 
 On the 3rd of Kislev the ensigns were removed from the Court.
@@ -460,7 +460,7 @@ On the 3rd of Kislev the ensigns were removed from the Court.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/3)
 
 
-**בשבעה בו י"ט<strong>**</strong>
+**בשבעה בו י"ט**
 
 
 On the 7th thereof (a holiday).
@@ -479,7 +479,7 @@ On the 7th thereof (a holiday).
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/5)
 
 
-**בעשרים וחד ביה יום הר גריזין דִלָא לְמִסְפָּד:<strong>**</strong>
+**בעשרים וחד ביה יום הר גריזין דִלָא לְמִסְפָּד:**
 
 
 On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mourn).
@@ -498,7 +498,7 @@ On the 21st thereof was the day of Mt. Gerizim (on which it is not allowed to mo
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/7](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Kislev/r/7)
 
 
-**בכ"ה ביה יום חנוכה תמניא יומין דִלָא לְמִסְפָּד:<strong>**</strong>
+**בכ"ה ביה יום חנוכה תמניא יומין דִלָא לְמִסְפָּד:**
 
 
 On the 25th thereof is the day of Hanukkah: eight days it is forbidden to mourn.
@@ -523,7 +523,7 @@ When the Greeks entered the sanctuary, they defiled all the oils that were in th
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tevet/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Tevet/r/1)
 
 
-**בעשרים ושמונה בטבת יתיבא כנישתשא על דינא<strong>**</strong>
+**בעשרים ושמונה בטבת יתיבא כנישתשא על דינא**
 
 
 On the 28th of Tebeth the Sanhedrin sat in judgement.
@@ -613,7 +613,7 @@ On the 28th thereof Antiochus (the king) departed from Jerusalem.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/1](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/1)
 
 
-**בתמניא ובתשעה באדר יום תרועת מיטרא.<strong>**</strong>
+**בתמניא ובתשעה באדר יום תרועת מיטרא.**
 
 
 The 8th and 9th of Adar they supplicated and sounded blasts for rain.
@@ -632,7 +632,7 @@ The 8th and 9th of Adar they supplicated and sounded blasts for rain.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/3](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/3)
 
 
-**בתרין עשר ביה יום טוריינוס<strong>**</strong>
+**בתרין עשר ביה יום טוריינוס**
 
 
 On the 12th thereof is the day of Tyrian.
@@ -651,7 +651,7 @@ On the 12th thereof is the day of Tyrian.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/5](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/5)
 
 
-**בתליסר ביה יום נקנור<strong>**</strong>
+**בתליסר ביה יום נקנור**
 
 
 On the 13th thereof is the day of Nicanor.
@@ -670,7 +670,7 @@ On the 13th thereof is the day of Nicanor.
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/7](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/7)
 
 
-**בארבעה עשר ביה ובחמשה עשר ימי פוריא אינון דִלָא לְמִסְפָּד:<strong>**</strong>
+**בארבעה עשר ביה ובחמשה עשר ימי פוריא אינון דִלָא לְמִסְפָּד:**
 
 
 On the 14th and 15th thereof (are the days of) Purim, on which it is not allowed to mourn.
@@ -689,7 +689,7 @@ On the 14th and 15th thereof (are the days of) Purim, on which it is not allowed
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/9](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/9)
 
 
-**בשיתא עשר ביה שריו למבנא שור ירושלים דִלָא לְמִסְפָּד:<strong>**</strong>
+**בשיתא עשר ביה שריו למבנא שור ירושלים דִלָא לְמִסְפָּד:**
 
 
 On the 16th thereof was begun the building of the wall of Jerusalem; it is forbidden to mourn thereon.
@@ -708,7 +708,7 @@ On the 16th thereof was begun the building of the wall of Jerusalem; it is forbi
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/11](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/11)
 
 
-**בשבעה עשר ביה קמו עממיא על פליטת ספריא במדינת בליקי' ובית זבדאי והוו פורקין לבית ישראל<strong>**</strong>
+**בשבעה עשר ביה קמו עממיא על פליטת ספריא במדינת בליקי' ובית זבדאי והוו פורקין לבית ישראל**
 
 
 On the 17th thereof the Gentiles arose against the refugees of (?) Sepphoris in the province of Chalcis and in Beth Zabdain, but there came salvation (to the Jews).
@@ -727,7 +727,7 @@ On the 17th thereof the Gentiles arose against the refugees of (?) Sepphoris in 
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/13](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/13)
 
 
-**בעשרים ביה צמאו עמא למטרא ונחת להון<strong>**</strong>
+**בעשרים ביה צמאו עמא למטרא ונחת להון**
 
 
 On the 20th thereof the people fasted for rain (and it descended).
@@ -746,7 +746,7 @@ On the 20th thereof the people fasted for rain (and it descended).
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/15](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/15)
 
 
-**בעשרים ותמניא ביה אתת בשורתא טבתא ליהודאי דלא יעידון מפתגמי אורייתא די לא למספד.<strong>**</strong>
+**בעשרים ותמניא ביה אתת בשורתא טבתא ליהודאי דלא יעידון מפתגמי אורייתא די לא למספד.**
 
 
 On the 28th thereof the glad tidings reached the Jews that they were not to be restrained from the study of the Law. It is not permitted to mourn thereon.
@@ -765,7 +765,7 @@ On the 28th thereof the glad tidings reached the Jews that they were not to be r
 [https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/17](https://torahapp.org/share/book/Megillat%20Ta%27anit/s/Adar/r/17)
 
 
-**לכן כל אינש דאיתי עלוהי מן קדמת דנא יאסר בצלו<strong>**</strong>
+**לכן כל אינש דאיתי עלוהי מן קדמת דנא יאסר בצלו**
 
 
 ###### Megillat Ta'anit, Adar 18
@@ -33166,7 +33166,7 @@ Perhaps he resolved his doubts, an additional cause being added, for sorrow seiz
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:1)
 
 
-**מהו: "לא שאינך מגיש כראוי, אלא שאינך מחַלֵק כראוי"?**²⁸⁷****
+**מהו: "לא שאינך מגיש כראוי, אלא שאינך מחַלֵק כראוי"?**²⁸⁷
 
 footnotes:
 ²⁸⁷ בשבעים:... οὐκ, ἐὰν ὀρθῶς προσενέγκῃς, ὀρθῶς δὲ μὴ διέλῃς, ἥμαρτες; ἡσύχασον כלומר: "האם לא חטאת אם הבאת את קרבנך כראוי אבל לא חילקת אותו כראוי^ -הַשְקֵט". ובמסורה: "הלא אם תיטיב שאת ואם לא תיטיב לפתח חטאת רובץ". מתרגומם ברור, שהם פירשו את העברית: הלא, אם תיטיב שאת (קרבנך), אבל לא תיטיב לפְתֹחַ (כלומר, לחַלקוֹ), - חָטָאתָ. פילון מסבב ומקצר קצת את לשונם, אבל מחזיק במשמעותו.
@@ -33205,7 +33205,7 @@ In the first place, we must understand that right division and improper division
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:4](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:7:4)
 
 
-**מהו: "אתה חטאתָ, הַשְׁקֵט"?**²⁹⁰****
+**מהו: "אתה חטאתָ, הַשְׁקֵט"?**²⁹⁰
 
 footnotes:
 ²⁹⁰ ראה לעיל הע' 287.
@@ -33528,7 +33528,7 @@ This is especially an example by which to take warning; for the Deity listens to
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:11:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:11:1)
 
 
-**מדוע נתקלל (קין) על הארץ?**³⁰²****
+**מדוע נתקלל (קין) על הארץ?**³⁰²
 
 footnotes:
 ³⁰² זו גירסת המתרגם הארמני. אבל בשבעים: ,ἐπικατάρατος σὺ ἀπὸ τῆς γῆς, כמו במסורה: "ארור אתה מן האדמה". אין ספק, שתשובת פילון מבוססת על נוסח המסורה והשבעים, וכן הוא גורס ב"על עבודת האדמה", כב.
@@ -33660,7 +33660,7 @@ This also is a general principle; for in all evils there are some things which a
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:13:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:13:1)
 
 
-**מהו: "גדולה אשמָתי מלעזבני"?**³⁰⁶****
+**מהו: "גדולה אשמָתי מלעזבני"?**³⁰⁶
 
 footnotes:
 ³⁰⁶ כך בשבעים: Μείζων ἡ αἰτία μου τοῦ ἀφεθῆναί με, ובמסורה: "גדול עוני מנשוא". וכן גם להלן במובאות מספריו האחרים של פילון.
@@ -34002,7 +34002,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:23:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:23:1)
 
 
-**מדוע מאשים למך את עצמו, לאחר חמש דורות, על רצח האח (הבל) על־ידי קין אביו הקדמון. כי (הכתוב) אומר: "אמר לנשיו עדה וצלה: איש הרגתי לפצעי וילד לחבורתי, אם נדרש מקין עונש פי שבעה, אזי מלמך (יידרש) פי שבעים ושבעה"?**³³⁰****
+**מדוע מאשים למך את עצמו, לאחר חמש דורות, על רצח האח (הבל) על־ידי קין אביו הקדמון. כי (הכתוב) אומר: "אמר לנשיו עדה וצלה: איש הרגתי לפצעי וילד לחבורתי, אם נדרש מקין עונש פי שבעה, אזי מלמך (יידרש) פי שבעים ושבעה"?**³³⁰
 
 footnotes:
 ³³⁰ כך לפי השבעים: ὅτι ἑπτάκις ἐκδεδίκηται ἐκ Καιν, ἐκ δὲ Λαμεχ ἑβδομηκοντάκις ἑπτά, ובמסורה: "כי שבעתים יוקם קין ולמך שבעים ושבעה".
@@ -34186,7 +34186,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:26:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/4:26:1)
 
 
-**מדוע קיווה אנוש, בנו של שת, לקרוא בשם ה' אלהים?**³⁴³****
+**מדוע קיווה אנוש, בנו של שת, לקרוא בשם ה' אלהים?**³⁴³
 
 footnotes:
 ³⁴³ שאלת פילון מבוססת על נוסח השבעים: οὗτος ἤλπισεν ἐπικαλεῖσθαι τὸ ὄνομα κυρίου τοῦ θεοῦ. שתירגמוהו: "(אנוש) קיווה לקרוא בשם ה' האלהים". נוסח המסורה הוא: "אז הוחל לקרא בשם ה'". השבעים מפרשים "הוחל" משרש "יחל", ומוסיפים את התיבה "האלהים".
@@ -34348,7 +34348,7 @@ It can neither be lawful to enumerate a wicked and sinful murderer either in the
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:21:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:21:1)
 
 
-**מדוע נאמר, שחנוך, אשר התחרט, חי מאה ששים וחמש שנה לפני שעשה תשובה, ולאחר שעשה תשובה (חי) מאתים שנה?**³⁵⁴****
+**מדוע נאמר, שחנוך, אשר התחרט, חי מאה ששים וחמש שנה לפני שעשה תשובה, ולאחר שעשה תשובה (חי) מאתים שנה?**³⁵⁴
 
 footnotes:
 ³⁵⁴ פי' שהרי ברוב שנותיו הראשונות לא עשה תשובה (ראה בשו"ת הבאה).
@@ -34380,7 +34380,7 @@ God appointed by the law the fountains of all good things to be under the princi
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:22:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:22:1)
 
 
-**מהו: "וחנוך היה רצוי לאלהים, מאתים שנה אחרי הולידו את מתושלח"?**³⁵⁰****
+**מהו: "וחנוך היה רצוי לאלהים, מאתים שנה אחרי הולידו את מתושלח"?**³⁵⁰
 
 footnotes:
 ³⁵⁰ כך בשבעים: ὐηρέστησεν δὲ Ενωχ τῷ θεῷ μετὰ τὸ γεννῆσαι αὐτὸν τὸν Μαθουσαλα διακόσια ἔτη ובמסורה: "ויתהלך חנוך את האלהים אחרי הולידו את מתושלח שלש מאות שנה". וראה גם להלן לפסוק כג-כד שו"ת בראשית א, פה.
@@ -34442,7 +34442,7 @@ In the first place, the year contains three hundred and sixty-five days; therefo
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:23:3](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/5:23:3)
 
 
-**מדוע אחרי סופו של חנוך מוסיף (הכתוב) ואומר "היה רצוי לאלהים"?**³⁵⁴****
+**מדוע אחרי סופו של חנוך מוסיף (הכתוב) ואומר "היה רצוי לאלהים"?**³⁵⁴
 
 footnotes:
 ³⁵⁴ פי' שהרי ברוב שנותיו הראשונות לא עשה תשובה (ראה בשו"ת הבאה).
@@ -36471,7 +36471,7 @@ Do you not all shrink back in astonishment when you hear these words, by reason 
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:5:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:5:1)
 
 
-**מדוע אומר (הכתוב): "נֹח עשה את כל אשר צוה אותו ה' אלהים"?**⁸⁵****
+**מדוע אומר (הכתוב): "נֹח עשה את כל אשר צוה אותו ה' אלהים"?**⁸⁵
 
 footnotes:
 ⁸⁵ כך בשבעים  κύριος ὁ θεός, כלומר: "ה' אלהים", ובמסורה רק: "ה'".
@@ -36656,7 +36656,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:11:11](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/7:11:11)
 
 
-**מהוּ: "נבקעו כל מעינות תהום וזרמי השמים נפתחו"?**¹⁰⁶****
+**מהוּ: "נבקעו כל מעינות תהום וזרמי השמים נפתחו"?**¹⁰⁶
 
 footnotes:
 ¹⁰⁶ במסורה: "נבקעו כל מעינות תהום רבה וארבות השמים נפתחו".
@@ -37768,7 +37768,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:18:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:18:1)
 
 
-**מדוע כאשר נכנסו לתיבה היה הסֵדר "הוא ובניו", ואחר כך "נשותיו (ונשי) בניו" (שם ז, ז), ואילו כשיצאו הוחלף (הסֵדר), כי (הכתוב) אומר: "נח יצא ואשתו"**¹⁹⁸**, ואחר כך "ובניו ונשי בניו"?**¹⁹⁹****
+**מדוע כאשר נכנסו לתיבה היה הסֵדר "הוא ובניו", ואחר כך "נשותיו (ונשי) בניו" (שם ז, ז), ואילו כשיצאו הוחלף (הסֵדר), כי (הכתוב) אומר: "נח יצא ואשתו"**¹⁹⁸**, ואחר כך "ובניו ונשי בניו"?**¹⁹⁹
 
 footnotes:
 ¹⁹⁸ כך בשבעים: καὶ ἐξῆλθεν Νωε καὶ ἡ γυνὴ αὐτοῦ. ובמסורה: "ויצא נח ובניו".
@@ -37895,7 +37895,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:20:5](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/8:20:5)
 
 
-**מדוע נאמר ש(נח) בנה מזבח ל"אלהים" ולא ל"ה'"?**²⁰⁸****
+**מדוע נאמר ש(נח) בנה מזבח ל"אלהים" ולא ל"ה'"?**²⁰⁸
 
 footnotes:
 ²⁰⁸ רוב כתבי־יד השבעים הכתובים באותיות גדולות, גורסים כאן θεῷ ל"אלהים", ולא κυρίῳ =ל"ה'" כמו במסורה. גירסתו של פילון מתאימה לגירסת כתבי־יד אלה (ראה מרקוס, הערה d, עמ' 132). וראה שו"ת בראשית ב, נג (לא תורגם בספרנו).
@@ -38462,7 +38462,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:4:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:4:1)
 
 
-**מהו "בשר בדם הנפש לא תאכלו"?**²⁵⁹****
+**מהו "בשר בדם הנפש לא תאכלו"?**²⁵⁹
 
 footnotes:
 ²⁵⁹ כך בשבעים: πλὴν κρέας ἐν αἵματι ψυχῆς οὐ φάγεσθε. ובמסורה: "אך בשר בנפשו דמו לא תאכלו".
@@ -38563,7 +38563,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:5:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:5:1)
 
 
-**מהו: "את דם נפשותיכם אדרֹש מכל החיות ומיד איש אחיו"?**²⁷¹****
+**מהו: "את דם נפשותיכם אדרֹש מכל החיות ומיד איש אחיו"?**²⁷¹
 
 footnotes:
 ²⁷¹ פילון מקצר את הפסוק, ושם: "ואך את דמכם לנפשתיכם אדרש, מיד כל חיה אדרשנו, ומיד האדם, מיד איש אחיו אדרש את נפש האדם".
@@ -38800,7 +38800,7 @@ Mentioning four men, Noah and his sons, he says that these were obedient. Becaus
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:20:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:20:1)
 
 
-**מהו: "נֹח החל להיות חַקְלָאִי"?**²⁹¹****
+**מהו: "נֹח החל להיות חַקְלָאִי"?**²⁹¹
 
 footnotes:
 ²⁹¹ כן בשבעים: Καὶ ἤρξατο Νωε ἄνθρωπος γεωργὸς γῆς ובמסורה: "איש האדמה". ובפשיטא: "ושרי נוח עבדא בארעא", באנקלוס: "ושרי נח גבר פלח בארעא", ויב"ע: "ושרי נח למהוי גבר פלח בארעא".
@@ -38963,7 +38963,7 @@ It was very natural for it to be a subject of anxiety and doubt to him in what q
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:1)
 
 
-**מהו: "שתה מן היין ונעשה שתוי"?**³⁰⁹****
+**מהו: "שתה מן היין ונעשה שתוי"?**³⁰⁹
 
 footnotes:
 ³⁰⁹ כן בשבעים. ובתרגומים: ורוי. ובמסורה: "וישת מן היין וישכר".
@@ -39002,7 +39002,7 @@ In the first place, the just man did not drink the wine, but a portion of the wi
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:4](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/9:21:4)
 
 
-**מהו: "התגלה בביתו"?**³¹²****
+**מהו: "התגלה בביתו"?**³¹²
 
 footnotes:
 ³¹² כן בשבעים: ἐν τῷ οἴκῳ αὐτοῦ. ובמסורה: "ויתגל בתוך אהלה". וראה להלן נֹח הע' 333.
@@ -39539,7 +39539,7 @@ Since he has the name denoting breadth (namely Japhet), being expanded in his gr
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/10:8:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/10:8:1)
 
 
-**מדוע הוליד כוש את נמרוד, שהחל להיות "צייד גדול" לפני ה': "על כן יאמרו כנמרוד ענק־ציד לפני אלהים" ?**³⁴⁹****
+**מדוע הוליד כוש את נמרוד, שהחל להיות "צייד גדול" לפני ה': "על כן יאמרו כנמרוד ענק־ציד לפני אלהים" ?**³⁴⁹
 
 footnotes:
 ³⁴⁹ בשבעים: ענק ציד לפני ה' אלקים, על כן יאמרו כנמרוד ענק ציד לפני אלקים. ואילו במסורה: "הוא היה גבור ציד לפני ה', על כן יאמר כנמרד גבור ציד לפני ה'".
@@ -40121,7 +40121,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:11:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:11:1)
 
 
-**מהו: "והצפורים ירדו על הפגרים המבותרים"?**²⁹****
+**מהו: "והצפורים ירדו על הפגרים המבותרים"?**²⁹
 
 footnotes:
 ²⁹ כך בשבעים. ובמסורה: "וירד העיט על הפגרים".
@@ -40652,7 +40652,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:17:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/15:17:1)
 
 
-**מהו: "והנה תנור מעַשֵן ולפיד אש אשר עברו בתווך בין הגזרים"?**⁶⁷****
+**מהו: "והנה תנור מעַשֵן ולפיד אש אשר עברו בתווך בין הגזרים"?**⁶⁷
 
 footnotes:
 ⁶⁷ כך בשבעים. ובמסורה: "והנה תנור עשן ולפיד אש אשר עבר בין הגזרים האלה".
@@ -41069,7 +41069,7 @@ The sacred writer here sums up with his approbation the marriage of the good on 
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/16:4:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/16:4:1)
 
 
-**מהו: "וראתה כי הרתה, וגבירתה לא נכבדה לפניה"?**⁸⁵****
+**מהו: "וראתה כי הרתה, וגבירתה לא נכבדה לפניה"?**⁸⁵
 
 footnotes:
 ⁸⁵ במסורה: "ותרא כי הרתה ותקל גבירתה בעיניה". וראה להלן הע' 88.
@@ -42192,7 +42192,7 @@ footnotes:
 [https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/17:10:1](https://torahapp.org/share/book/The%20Midrash%20of%20Philo/r/17:10:1)
 
 
-**מהו: "המול לכם כל זכר, ותמולו את בשר הערלה"?**¹⁴⁸****
+**מהו: "המול לכם כל זכר, ותמולו את בשר הערלה"?**¹⁴⁸
 
 footnotes:
 ¹⁴⁸ במסורה: "ונמלתם את בשר ערלתכם".

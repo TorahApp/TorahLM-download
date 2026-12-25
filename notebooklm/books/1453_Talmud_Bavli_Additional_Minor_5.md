@@ -1825,7 +1825,7 @@ Version (He): Vilna Edition (Segments: 789, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/6b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/6b:1)
 
 
-****וחתניהם חתן בעל אחותי פסול לי ואני לו שאני אחי חמותו ואני לחתן בעל אחות אבי בן אחי חמותו ולחתן בעל אחות אמי בן אחות חמותו אני. מילתיה דרב נחמן מחתניהם דקתני במתני' קא יליף וקמ"ל רב נחמן דכשם שהחתן פסול לאחי חמות כך אחי חמות פסול לחתן:
+וחתניהם חתן בעל אחותי פסול לי ואני לו שאני אחי חמותו ואני לחתן בעל אחות אבי בן אחי חמותו ולחתן בעל אחות אמי בן אחות חמותו אני. מילתיה דרב נחמן מחתניהם דקתני במתני' קא יליף וקמ"ל רב נחמן דכשם שהחתן פסול לאחי חמות כך אחי חמות פסול לחתן:
 
 
 ###### Nimukei Yosef on Sanhedrin 6b:2
@@ -3293,7 +3293,7 @@ Version (He): Vilna Edition (Segments: 789, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/13a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/13a:1)
 
 
-****מתני' דיני ממונות דנין ביום וגומרין בלילה:
+מתני' דיני ממונות דנין ביום וגומרין בלילה:
 
 
 ###### Nimukei Yosef on Sanhedrin 13a:2
@@ -6180,7 +6180,7 @@ Version (He): Vilna Edition (Segments: 789, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/19b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Sanhedrin/r/19b:1)
 
 
-****כל ישראל יש להם:
+כל ישראל יש להם:
 
 
 ###### Nimukei Yosef on Sanhedrin 19b:2
@@ -16450,7 +16450,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/7b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/7b:1)
 
 
-****פרק שלישי
+פרק שלישי
 
 
 ###### Nimukei Yosef on Yevamot 7b:2
@@ -17076,7 +17076,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/10b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/10b:1)
 
 
-****פרק רביעי
+פרק רביעי
 
 
 ###### Nimukei Yosef on Yevamot 10b:2
@@ -18979,7 +18979,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/17a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/17a:1)
 
 
-****(תניא הכל מודים בבא על הנדה ועל הסוטה ועל שומרת יבם שאין הולד ממזר):
+(תניא הכל מודים בבא על הנדה ועל הסוטה ועל שומרת יבם שאין הולד ממזר):
 
 
 ###### Nimukei Yosef on Yevamot 17a:2

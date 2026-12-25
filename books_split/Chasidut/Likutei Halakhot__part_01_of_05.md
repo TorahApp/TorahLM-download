@@ -5121,7 +5121,7 @@ footnotes:
 **CHANUKAH TZEDAKAH TO THE POOR**
 Here Reb Noson will connect Chanukah, the *Ohr HaPanim*, and the mitzvah of *tzedakah*, charity.
 
-**This also relates to the** custom **on Chanukah for the poor to go around** from house to house **collecting** *tzedakah* that is called “**Chanukah money.”**¹¹² **This is an expression of the illumination of the Supernal *Panim***—**that HaShem shines His *Panim* towards us, into our homes. For the only way to receive “the Light of the *Panim* of the Living King”**¹¹³.”</b>¹¹⁴114 Reb Noson is here equating *tZeDeK* charity). ,צדקה) ness) with *tZeDaKah*
+**This also relates to the** custom **on Chanukah for the poor to go around** from house to house **collecting** *tzedakah* that is called “**Chanukah money.”**¹¹² **This is an expression of the illumination of the Supernal *Panim***—**that HaShem shines His *Panim* towards us, into our homes. For the only way to receive “the Light of the *Panim* of the Living King”**¹¹³.”¹¹⁴114 Reb Noson is here equating *tZeDeK* charity). ,צדקה) ness) with *tZeDaKah*
 
 footnotes:
 ¹¹² This custom, commonly known by its Yiddish name “Chanukah gelt,” is brought in Shulchan Arukh, Magen Avraham 670.
@@ -5545,7 +5545,7 @@ A person should strengthen himself like a lion to rise up in the morning … so 
 עַל פִּי הַתּוֹרָה ״תִּקְעוּ תּוֹכָחָה״ בְּלִקּוּטֵי תִּנְיָנָא סִימָן ח׳, עַיֵּן שָׁם כָּל הַתּוֹרָה מֵרֵישָׁא לְסֵיפָא.
 
 
-This discourse is **based on** Rebbe Nachman’s <b>lesson *Tik’u Tokhachah*, LM II, 8. Study the full lesson there, from start to finish.
+This discourse is **based on** Rebbe Nachman’s lesson *Tik’u Tokhachah*, LM II, 8. Study the full lesson there, from start to finish.
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 5:1:3
@@ -6023,7 +6023,7 @@ footnotes:
 **RENEWAL**
 Having explained that as a judgment-prayer, Tikkun Chatzot brings us to a revelation of HaShem’s glory, Reb Noson expounds the next stage in the night’s devotions: learning Torah. He shows how this too aligns with the key concepts highlighted from Rebbe Nachman’s lesson, particularly *emunah* in *chiddush ha-olam*.
 
-**And,** as cited above from the Rebbe’s lesson,⁵⁵ **the** magnification and revelation of HaShem’s **glory causes** the spirit of **prophecy,** the clarity of His Immanence, **to be channeled** into the world. **This corresponds to the Torah, which** is encapsulated in the Ten Commandments and **includes all ten levels of prophecy. Through** the spirit of prophecy, <b>the *medameh* is refined, which in turn brings about the essential revelation of holy *emunah*.
+**And,** as cited above from the Rebbe’s lesson,⁵⁵ **the** magnification and revelation of HaShem’s **glory causes** the spirit of **prophecy,** the clarity of His Immanence, **to be channeled** into the world. **This corresponds to the Torah, which** is encapsulated in the Ten Commandments and **includes all ten levels of prophecy. Through** the spirit of prophecy, the *medameh* is refined, which in turn brings about the essential revelation of holy *emunah*.
 
 footnotes:
 ⁵⁵ See §1 and notes 15 and 20 above. The Rebbe discusses these topics in §5-§8 of his lesson.
@@ -6037,7 +6037,7 @@ footnotes:
 וְזֶהוּ בְּחִינַת עֵסֶק הַתּוֹרָה שֶׁצְּרִיכִין לַעֲסֹק אַחַר חֲצוֹת, שֶׁאָז עִקַּר הַזְּמַן הַמֻּבְחָר לַעֲסֹק בַּתּוֹרָה, כַּמּוּבָא. כִּי עֵסֶק הַתּוֹרָה אָז זֶה בְּחִינַת הַמְשָׁכַת רוּחַ נְבוּאָה הַנַּ״ל, כִּי כָּל הַמַּדְרֵגוֹת שֶׁל נְבוּאָה כְּלוּלִים בַּתּוֹרָה כַּנַּ״ל.
 
 
-**This is the** very **idea underlying the Torah study a person must engage in after midnight, which is the most ideal time for such study, as brought** in Kabbalah.⁵⁶ **Engaging in Torah study then,** after the recital of Tikkun Chatzot has revealed HaShem’s glory, <b>equates with channeling the spirit of prophecy, since all the levels of prophecy are included in the Torah.
+**This is the** very **idea underlying the Torah study a person must engage in after midnight, which is the most ideal time for such study, as brought** in Kabbalah.⁵⁶ **Engaging in Torah study then,** after the recital of Tikkun Chatzot has revealed HaShem’s glory, equates with channeling the spirit of prophecy, since all the levels of prophecy are included in the Torah.
 
 footnotes:
 ⁵⁶ The ideal time for Torah study is after midnight, after waking from sleep (Zohar II, 27a; Pardes Rimonim, Shaar 8, Perek 19; see also Tur, Orach Chaim 238).
@@ -6108,7 +6108,7 @@ footnotes:
 **THE NEW SONG**
 After exploring the deeper meaning of the nighttime devotions, Reb Noson turns to the final subject of the Rebbe’s lesson: the new song of the future that emerges by dint of our perfection of *emunah* in *chiddush ha-olam*. Although this new song will fully manifest only in the future world, through the power of the *tzaddik’s* prayer of *din* we can awaken it even now, in the melodies and songs of praise in our morning prayers.
 
-Sing to HaShem a new song, for He has performed wonders”</b>— **is channeled** into the world. **All the songs and praises that we recite in the morning, in the Shacharit prayer,** stem **from** this song of the World to Come, **since all the present-day songs and praises are channeled from the voice**⁶¹ **of the song that will burst forth in the future.**
+Sing to HaShem a new song, for He has performed wonders”— **is channeled** into the world. **All the songs and praises that we recite in the morning, in the Shacharit prayer,** stem **from** this song of the World to Come, **since all the present-day songs and praises are channeled from the voice**⁶¹ **of the song that will burst forth in the future.**
 
 footnotes:
 ⁶¹ See note 28 above, that “voice” here refers to the melody of the new song that will be sung when HaShem renews His creation in the future.
@@ -6296,7 +6296,7 @@ Reb Noson concludes with the significance of purifying the hands with water.
 וְזֶה בְּחִינַת יָארצַייט, שֶׁהוּא הַיּוֹם שֶׁמֵּת בּוֹ אָבִיו אוֹ אִמּוֹ, שֶׁאוֹמְרִים אָז קַדִּישׁ (יורה דעה סימן שעו, סעיף ד ברמ״א), וּמִתְעַנִּין בּוֹ (ארח חיים סימן תקסח, סעיף ח).
 
 
-**</b>SAYING KADDISH ON A YAHRTZEIT**
+SAYING KADDISH ON A YAHRTZEIT
 Before clarifying how the concepts he has developed thus far apply to our morning devotions and prayers, Reb Noson introduces the topics of *yahrtzeit* and the recital of Kaddish, and shows how these connect to revealing *daat*.
 
 **Now,** all **this** that we have said about the revelation of *daat* following sleep **is conceptually related to *yahrtzeit*, the anniversary of the passing of one’s father or mother, when one recites Kaddish and fasts.**⁷⁴
@@ -6378,7 +6378,7 @@ footnotes:
 וְזֶהוּ ״אָמֵן יְהֵא שְמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְכוּ׳, לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחֱמָתָא״, שֶׁכָּל זֶה הוּא בְּחִינַת הַשִּׁיר שֶׁיִּתְעַר לֶעָתִיד הַנַּ״ל, שֶׁהוּא לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא וְכוּ׳.
 
 
-**And this is** why we then say, **“Amen. May His Great Name be blessed forever and for all eternity. Blessed and praised … more exalted than any blessing and song, praise and consolation.” All of this corresponds to the song that will burst forth in the future, which is** likewise <b>“more exalted than any blessing and song.”
+**And this is** why we then say, **“Amen. May His Great Name be blessed forever and for all eternity. Blessed and praised … more exalted than any blessing and song, praise and consolation.” All of this corresponds to the song that will burst forth in the future, which is** likewise “more exalted than any blessing and song.”
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 5:7:7
@@ -6707,7 +6707,7 @@ The soul of **David, on the other hand, is** the soul of **Mashiach,** the one w
 שֶׁזֶּהוּ בְּחִינַת (תהלים מה, ד): ״חֲגוֹר חַרְבְּךָ עַל יָרֵךְ גִבּוֹר וְכוּ׳״, עַד ״עַמִּים תַּחְתֶּיךָ יִפְּלוּ בְּלֵב אוֹיְבֵי הַמֶּלֶךְ״. וְכֵן הַפָּסוּק (שם קי, ב): ״מַטֵה עֻזְּךָ יִשְׁלַח ה׳ מִצִּיּוֹן וְכוּ׳״, שֶׁמֵּבִיא שָׁם בְּהַתּוֹרָה הַנַּ״ל לְעִנְיַן הַתְּפִלָּה הַנַּ״ל, נֶאֱמַר עִקָּרוֹ עַל דָּוִד מָשִׁיחַ, שֶׁעָלָיו נֶאֱמַר (שם קי, א): ״נְאֻם ה׳ לַאדֹנִי שֵׁב לִימִינִי עַד אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ, מַטֵּה עֻזְּךָ וְכוּ׳״, כִּי הוּא יִגְמֹר הַגְּאֻלָּה בִּשְׁלֵמוּת, כִּי הוּא יוֹשֵב לִימִין הַשֵּׁם־יִתְבָּרַךְ, עַד יָשִׁית אוֹיְבָיו הֲדוֹם לְרַגְלָיו וְכוּ׳.
 
 
-**This** final redemption brought about through the might of Mashiach **is referenced in “O mighty warrior, gird your sword upon your thigh,”** alluding to the sword of prayer,¹⁰⁸ **until** such time that **“nations fall beneath you, [and your arrows pierce] the hearts of the king’s enemies.” In a similar vein, the verse “HaShem will dispatch from Tzion the staff of your strength,” which is cited in the** Rebbe’s **lesson in regard to prayer,**¹⁰⁹ **was said mainly about David-Mashiach. He is** also **the subject of** the preceding verse, **“The word of HaShem to my master: <b>‘Sit at My right, until I make your enemies your footstool’… the staff of your strength…”** Mashiach **will fully complete the redemption, for he sits at HaShem’s “right,”**¹¹⁰ the side of *chesed*,¹¹¹, ¹¹² **until He makes his enemies his footstool.**
+**This** final redemption brought about through the might of Mashiach **is referenced in “O mighty warrior, gird your sword upon your thigh,”** alluding to the sword of prayer,¹⁰⁸ **until** such time that **“nations fall beneath you, [and your arrows pierce] the hearts of the king’s enemies.” In a similar vein, the verse “HaShem will dispatch from Tzion the staff of your strength,” which is cited in the** Rebbe’s **lesson in regard to prayer,**¹⁰⁹ **was said mainly about David-Mashiach. He is** also **the subject of** the preceding verse, “The word of HaShem to my master: **‘Sit at My right, until I make your enemies your footstool’… the staff of your strength…”** Mashiach **will fully complete the redemption, for he sits at HaShem’s “right,”**¹¹⁰ the side of *chesed*,¹¹¹, ¹¹² **until He makes his enemies his footstool.**
 
 footnotes:
 ¹⁰⁸ See LM I, 2:1.

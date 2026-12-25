@@ -1128,7 +1128,7 @@ footnotes:
 ראוי לשאול מה ראה הקב"ה לעשות מכת בכורות בכבודו ובעצמו ולא עשאו בידי מלאך כמו שהייתה מכת מחנה מלך אשור שנאמר בה "ויצא מלאך ה' ויך במחנה אשור" וגו', ומה שאמרו חכמינו ז"ל "אני ה' אני הוא שהבחנתי בין טיפה לטיפה ובין בכור לשאינו בכור" (פסיקתא רבתי – י"ז), והחזיק בזה רבי שמעון בן יוחאי בספר הזוהר, דרך דרש הוא.
 
 
-**Seventy-first Gate**: Why did the Holy One see fit to perform the plague of the first born completely on his own and not through an angel, as he smote the camp of the Assyrians, as is it stated, “That night an angel of the Lord went out and struck … the Assyrian camp”? (11Kings 19:35) Yet here what do the sages say? “I am the One Who distinguished in Egypt between the drop of seed that became a firstborn and the drop of seed that did not become a firstborn.”²⁵****Rabbi Shimon Bar Yochai offered a way of expounding this in the Zohar.²⁶
+**Seventy-first Gate**: Why did the Holy One see fit to perform the plague of the first born completely on his own and not through an angel, as he smote the camp of the Assyrians, as is it stated, “That night an angel of the Lord went out and struck … the Assyrian camp”? (11Kings 19:35) Yet here what do the sages say? “I am the One Who distinguished in Egypt between the drop of seed that became a firstborn and the drop of seed that did not become a firstborn.”²⁵ Rabbi Shimon Bar Yochai offered a way of expounding this in the Zohar.²⁶
 
 footnotes:
 ²⁵ Baba Metzia 61b
@@ -2640,7 +2640,7 @@ For the child who doesn’t know to ask, we answer by explaining the verse, “I
 והותרו עם זה הספקות אשר בשער שלושים, ל"א, ל"ב ול"ג ושער ל"ד.
 
 
-We have now answered all the questions!****
+We have now answered all the questions!
 
 
 

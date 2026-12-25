@@ -9325,7 +9325,7 @@ And the words of Rashi are surprising, because our sages in Bereshit Rabbah (Ber
 [https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/30:37:2](https://torahapp.org/share/book/Gur%20Aryeh%20on%20Bereishit/r/30:37:2)
 
 
-**ועוד לקח מקל לח לוז.** הוצרך להוסיף '**ועוד לקח מקל לח לוז**'****כדי לתרץ [למה] (שלא) אמר "ולוז" בוי"ו, ותירץ שהוא מחובר למעלה, וכאילו כתיב '**ועוד לקח מקל לח לוז**':
+**ועוד לקח מקל לח לוז.** הוצרך להוסיף '**ועוד לקח מקל לח לוז**' כדי לתרץ [למה] (שלא) אמר "ולוז" בוי"ו, ותירץ שהוא מחובר למעלה, וכאילו כתיב '**ועוד לקח מקל לח לוז**':
 
 
 

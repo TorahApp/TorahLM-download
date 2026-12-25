@@ -730,7 +730,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/9a:5](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/9a:5)
 
 
-**תד"ה ועוד**(בסופו)**.<b>**נראה למחוק תיבת טמאה כי קרא דוהאוכל מנבלתה כו' בבהמה טהורה כתיב:</b>
+**תד"ה ועוד**(בסופו)**. נראה למחוק תיבת טמאה כי קרא דוהאוכל מנבלתה כו' בבהמה טהורה כתיב:**
 
 
 
@@ -1252,7 +1252,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/16a:8](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/16a:8)
 
 
-**תד"ה ב"ש**(בגליון)**.<b>**(ודע שנדפס שלא במקומו וצריך להציגו להלן בתוך קושיות התוס' על פרש"י בדברי ב"ה) צריכה לב"ש בדיקה בכל תשמיש לפרש"י אבל לפר"י א"ש. </b>כצ"ל:
+**תד"ה ב"ש**(בגליון)**. (ודע שנדפס שלא במקומו וצריך להציגו להלן בתוך קושיות התוס' על פרש"י בדברי ב"ה) צריכה לב"ש בדיקה בכל תשמיש לפרש"י אבל לפר"י א"ש.**כצ"ל:
 
 
 ###### Rashash on Niddah 16a:9
@@ -2380,7 +2380,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/28a:1](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/28a:1)
 
 
-רש"י ד"ה וטהרו לו (שברה"ע)**.<b>**בכה"ד צ"ל ארבעה בה' כי הכוונה הוא על טפחים:</b>
+רש"י ד"ה וטהרו לו (שברה"ע)**. בכה"ד צ"ל ארבעה בה' כי הכוונה הוא על טפחים:**
 
 
 ###### Rashash on Niddah 28a:2
@@ -4514,7 +4514,7 @@ Version (He): Vilna Edition (Segments: 791, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Niddah/r/53a:5](https://torahapp.org/share/book/Rashash%20on%20Niddah/r/53a:5)
 
 
-**רש"י ד"ה בשלמא בלא רבי**(בסופו)**.<b>**תיבת כולו שיעורו כמו כו' בכ"מ:</b>
+**רש"י ד"ה בשלמא בלא רבי**(בסופו)**. תיבת כולו שיעורו כמו כו' בכ"מ:**
 
 
 ###### Rashash on Niddah 53a:6

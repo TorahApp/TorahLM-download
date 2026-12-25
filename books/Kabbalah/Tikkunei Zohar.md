@@ -9620,7 +9620,7 @@ footnotes:
 ואיהי נקודה דקמץ 
 א' לתתא כגוונא דא . 
 יחודיה. 
-לעילא איהו כגוונא דא ***** 
+לעילא איהו כגוונא דא * 
 תגא על ספר תורה 
 לתתא כגוונא דא 
 נקודה דאוריתא. 
@@ -14486,7 +14486,7 @@ footnotes:
 ולכל דרין דהוו אבתריה.
 
 
-**Opened** ****Rabbi Shim’on a discourse and said: 
+**Opened** Rabbi Shim’on a discourse and said: 
 O higher-ones! 
 Prepare yourselves and make haste, 
 with weapons of war against the snake, 
@@ -15096,7 +15096,7 @@ footnotes:
 דלא יתון למיכל בשר בחלב
 
 
-**Arose** ****Rabbi Shim’on****upon his feet. 
+**Arose** Rabbi Shim’on upon his feet. 
 He opened with a loud voice and said: 
 ‘Elijah! Elijah! 
 Descend here with permission of your Master, 
@@ -21582,7 +21582,7 @@ which are the Holy Name of the blessed Holy One.
 
 ואיהי סתימא מסטרא אחרא כלפי רשיעייא 
 דבזמנא דאתיין לאסתכלא בה 
-חזרת אנפין לאחורא מנייהו כגוונא דא**** .
+חזרת אנפין לאחורא מנייהו כגוונא דא .
 
 
 And it is closed from the other side towards the wicked, 
@@ -22681,9 +22681,9 @@ footnotes:
 ושמים בזרת תכן 
 ודא אִ. 
 וכל בשליש עפר הארץ 
-ודא אְ****(נ"א אׂ ) 
+ודא אְ (נ"א אׂ ) 
 ושקל בפלס הרים 
-ודא****אֵ. 
+ודא אֵ. 
 וגבעות במאזנים 
 ודא אֻ
 
@@ -23013,7 +23013,7 @@ footnotes:
 
 
 ואינון *חמש תקונין דמדה 
-דאינון לקבליהו****אָ אֵ אֹ אִ אֻ.
+דאינון לקבליהו אָ אֵ אֹ אִ אֻ.
 
 
 And these are the five constructs of ‘the measure’, 
@@ -24264,7 +24264,7 @@ footnotes:
 
 ולזמנין 
 איהי עטרה על רישא דאת ו' 
-כגוונא דא**** . 
+כגוונא דא . 
 ורזא דמלה נוטה שמים כיריעה. 
 ודא רזא דרישא דאת **א**.
 
@@ -24287,7 +24287,7 @@ footnotes:
 
 
 ולזמנין 
-נחית תחותוי כגוונא דא ****קמץ.
+נחית תחותוי כגוונא דא קמץ.
 
 
 And sometimes, 
@@ -24769,7 +24769,7 @@ letters in action,
 for there, the vowel-points depend upon speech, 
 letters upon deed, 
 7 Zayins are like this ש² ² 
-so it is that the****ז²³, the seventh, 
+so it is that the ז²³, the seventh, 
 do not require crowns, like] 
 the crownlets¹.
 
@@ -26163,7 +26163,7 @@ footnotes:
 **קם** סבא חד פתח ואמר 
 ודאי ה' אית בה תלת ווי"ן 
 דאינון ח"י ברכאן: 
-כגוונא דא**** . 
+כגוונא דא . 
 דאתמר בהון 
 וברכות לראש צדיק.
 
@@ -31068,7 +31068,7 @@ YQV”Q is in every place to receive Her.
 
 
 ד״א 
-**שׁמעוּ******הרים את ריב יי׳. 
+**שׁמעוּ** הרים את ריב יי׳. 
 מאן ריב יי׳ ומאן הרים 
 ריב ה׳ דא שכינתא. 
 הרים אלין אבהן. 
@@ -33054,7 +33054,7 @@ Two points which are of the *segolta*¹,
 rise to that one point on its wings, 
 and are made into Y-H. 
 And this is: *the rivers have risen, Y”Y* 
-– they are the 2 points of****א¹: 
+– they are the 2 points of א¹: 
 Yod¹² above and Yod¹² below, 
 they raise Vav¹² upon [its wings] wings.
 
@@ -48227,7 +48227,7 @@ comprising the five books of the Torah,
 and She was made a crownlet upon its head, 
 in every one of its letters, 
 of those known letters of the Scroll of the Torah. 
-like this:**** ¹.²
+like this: ¹.²
 
 footnotes:
 ¹ ֝

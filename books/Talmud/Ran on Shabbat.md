@@ -481,7 +481,7 @@ Version (He): Vilna Edition (Segments: 2959, License: Public Domain)
 [https://torahapp.org/share/book/Ran%20on%20Shabbat/r/2b:1](https://torahapp.org/share/book/Ran%20on%20Shabbat/r/2b:1)
 
 
-****לא נצרכה והכרמלית דקתני אלא לאוסופי כרמלית אחריתי כגון קרן זוית שכנס בית שלו בתוך שלו והניח מקרקעו [סמוך] לרה"ר ולא ניחא תשמישתיה. שאין יכולין ליכנס לה דרך הלוכן:
+לא נצרכה והכרמלית דקתני אלא לאוסופי כרמלית אחריתי כגון קרן זוית שכנס בית שלו בתוך שלו והניח מקרקעו [סמוך] לרה"ר ולא ניחא תשמישתיה. שאין יכולין ליכנס לה דרך הלוכן:
 
 
 ###### Ran on Shabbat 2b:2
@@ -4500,7 +4500,7 @@ Version (He): Vilna Edition (Segments: 2959, License: Public Domain)
 [https://torahapp.org/share/book/Ran%20on%20Shabbat/r/15a:1](https://torahapp.org/share/book/Ran%20on%20Shabbat/r/15a:1)
 
 
-****התחתון תחתון של כפת הרקיע הסמוך לארץ:
+התחתון תחתון של כפת הרקיע הסמוך לארץ:
 
 
 ###### Ran on Shabbat 15a:2
@@ -19898,7 +19898,7 @@ Version (He): Vilna Edition (Segments: 2959, License: Public Domain)
 [https://torahapp.org/share/book/Ran%20on%20Shabbat/r/56a:5](https://torahapp.org/share/book/Ran%20on%20Shabbat/r/56a:5)
 
 
-****מסננת שמשמרין בה שמרי יין ומותח פיה בכל צד בעגול ונעשת כאהל על חלל הכלי אע"ג דעביד אהלא ביו"ט שרי דרבי אליעזר סבר ליה דמכשירי אוכל נפש אע"פ שאפשר לעשותן מערב יו"ט דוחין יו"ט כדאיתא בגמרא:
+מסננת שמשמרין בה שמרי יין ומותח פיה בכל צד בעגול ונעשת כאהל על חלל הכלי אע"ג דעביד אהלא ביו"ט שרי דרבי אליעזר סבר ליה דמכשירי אוכל נפש אע"פ שאפשר לעשותן מערב יו"ט דוחין יו"ט כדאיתא בגמרא:
 
 
 ###### Ran on Shabbat 56a:6

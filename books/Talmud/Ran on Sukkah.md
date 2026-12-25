@@ -1394,7 +1394,7 @@ Version (He): Vilna Edition (Segments: 584, License: Public Domain)
 [https://torahapp.org/share/book/Ran%20on%20Sukkah/r/8a:1](https://torahapp.org/share/book/Ran%20on%20Sukkah/r/8a:1)
 
 
-****בש"א:
+בש"א:
 
 
 ###### Ran on Sukkah 8a:2

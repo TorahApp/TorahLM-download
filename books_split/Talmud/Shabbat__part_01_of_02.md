@@ -7778,7 +7778,7 @@ The second object whose name was changed: That which was called **willow [*arava
 ״פָּתוּרָה״ — ״פָּתוּרְתָּא״, ״פָּתוּרְתָּא״ — ״פָּתוּרָה״. לְמַאי נָפְקָא מִינָּה? לְמִקָּח וּמִמְכָּר.
 
 
-The third item whose name was changed: That which was called ***petora***, originally meaning a large table, was called in later generations ***petorata*, and that which was called <b>*petorata*, orginally meaning a small table, was called <b>*petora*** in later generations. The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: With regard **to** the laws of **buying and selling.** A person who orders a *petora* should know that he ordered a small table and not a large one.</b></b>
+The third item whose name was changed: That which was called ***petora***, originally meaning a large table, was called in later generations ***petorata*, and that which was called *petorata*, orginally meaning a small table, was called *petora* in later generations. The Gemara asks: What is the practical halakhic difference that emerges from the change of name? The Gemara answers: With regard to the laws of buying and selling. A person who orders a *petora* should know that he ordered a small table and not a large one.**
 
 
 ###### Shabbat 36a:5

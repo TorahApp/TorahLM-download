@@ -26,7 +26,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/5a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/5a:1)
 
 
-****שלש מאות להיכן הלכו א"ל כו'. ר"ל למה לא כללן עם השאר ויפדו גם הם את הבכורות ולא יהיו זקוקים הרע"ג בכורים העודפים ממנין לפדיון כן פירש"י בחומש והיינו שחשדו למשה שעשה כן להעשיר לאהרן ולבניו שיקבלו כסף פדיון של רע"ג העודפים וק"ל:
+שלש מאות להיכן הלכו א"ל כו'. ר"ל למה לא כללן עם השאר ויפדו גם הם את הבכורות ולא יהיו זקוקים הרע"ג בכורים העודפים ממנין לפדיון כן פירש"י בחומש והיינו שחשדו למשה שעשה כן להעשיר לאהרן ולבניו שיקבלו כסף פדיון של רע"ג העודפים וק"ל:
 
 
 ###### Chidushei Agadot on Bekhorot 5a:2
@@ -72,7 +72,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/8a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/8a:1)
 
 
-****ולאותו רשע לא מצינו חבר כו'. דהוא נתקלל ע"י שהסית את חוה:
+ולאותו רשע לא מצינו חבר כו'. דהוא נתקלל ע"י שהסית את חוה:
 
 
 ###### Chidushei Agadot on Bekhorot 8a:2
@@ -137,7 +137,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/31a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/31a:1)
 
 
-****ר"י ור"ש אומרים בין כך כו'. שנאמר שובו בנים שובבים לפי פירש"י ניחא דמייתי גם שעשה עבירות בפרהסיא דהיינו שובבים קאמר קרא שובו לקבלו אבל לפי' התוס' שם שעשה דברי חבירות בפרהסיא לא ידענא מאי ראייה וק"ל:
+ר"י ור"ש אומרים בין כך כו'. שנאמר שובו בנים שובבים לפי פירש"י ניחא דמייתי גם שעשה עבירות בפרהסיא דהיינו שובבים קאמר קרא שובו לקבלו אבל לפי' התוס' שם שעשה דברי חבירות בפרהסיא לא ידענא מאי ראייה וק"ל:
 
 
 ###### Chidushei Agadot on Bekhorot 31a:2
@@ -194,7 +194,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/36a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/36a:1)
 
 
-****עד שיעלו בעלי תריסין כו'. עיין פירש"י ובערוך פירש בעלי תריסין כמשמעו שהיו מלכי יון מפקידים עם מלכי ישראל ונשיאיהם לעזור אותן וליתן אימתן כו' ע"ש וכן משמע בפ' תפלת השחר שאמרו דלא ליתי עבדי דר"ג ולצערי לרבנן וק"ל:
+עד שיעלו בעלי תריסין כו'. עיין פירש"י ובערוך פירש בעלי תריסין כמשמעו שהיו מלכי יון מפקידים עם מלכי ישראל ונשיאיהם לעזור אותן וליתן אימתן כו' ע"ש וכן משמע בפ' תפלת השחר שאמרו דלא ליתי עבדי דר"ג ולצערי לרבנן וק"ל:
 
 
 
@@ -205,7 +205,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/44b:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/44b:1)
 
 
-****א"ל באודנא כו'. פירש"י אפי' בתוך אזנה הייתי מטיל כו'. עכ"ל ועי"ל דקאמר באזנה כלומר דהיינו מן הצד ולא כנגדה כדלקמן הך אתתא לא תיקום להדיא באנפי ינוקא ואגיסא לית לן בה ואפילו אתתא קאמר כמ"ש התוספות לקמן וק"ל:
+א"ל באודנא כו'. פירש"י אפי' בתוך אזנה הייתי מטיל כו'. עכ"ל ועי"ל דקאמר באזנה כלומר דהיינו מן הצד ולא כנגדה כדלקמן הך אתתא לא תיקום להדיא באנפי ינוקא ואגיסא לית לן בה ואפילו אתתא קאמר כמ"ש התוספות לקמן וק"ל:
 
 
 ###### Chidushei Agadot on Bekhorot 44b:2
@@ -251,7 +251,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/55a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Bekhorot/r/55a:1)
 
 
-****למה נקרא שמו ירדן שיורד מדן כו'. אע"ג דבימי משה נקרא ירדן ולא נקרא לשם דן עד שכבשו אותה בימי השופטים כמפורש בקרא מצינו דכתיב קרא לעתיד כדאמרי' פ"ק דכתובות חדקל ההולך קדמת אשור כו' ומי הואי אלא דעתידה כו' ע"ש:
+למה נקרא שמו ירדן שיורד מדן כו'. אע"ג דבימי משה נקרא ירדן ולא נקרא לשם דן עד שכבשו אותה בימי השופטים כמפורש בקרא מצינו דכתיב קרא לעתיד כדאמרי' פ"ק דכתובות חדקל ההולך קדמת אשור כו' ומי הואי אלא דעתידה כו' ע"ש:
 
 
 

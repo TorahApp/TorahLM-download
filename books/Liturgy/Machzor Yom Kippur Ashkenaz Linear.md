@@ -155416,7 +155416,7 @@ Shield of Dovid.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz%20Linear/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/100](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz%20Linear/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/100)
 
 
-**חזן: <b>יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה</b>
+**חזן: יְהַלְלוּ אֶת־שֵׁם יְהֹוָה**
 
 
 **They** will praise the Name of Adonoy

@@ -1802,8 +1802,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 687, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1)
 
 
-****
- ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
+ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
 
 
 

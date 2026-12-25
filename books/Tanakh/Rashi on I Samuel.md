@@ -3462,7 +3462,7 @@ footnotes:
 **יְרֻבַּעַל.** זֶה גִּדְעוֹן:
 
 
-****יְרֻבַּעַל. This is Gideon.⁶
+יְרֻבַּעַל. This is Gideon.⁶
 
 footnotes:
 ⁶ Shoftim 6:32. See Maseches Rosh Hashanah 25a.

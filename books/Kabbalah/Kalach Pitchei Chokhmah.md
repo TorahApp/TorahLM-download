@@ -3943,7 +3943,7 @@ The sway which the Unlimited holds over each of them is considered as the other 
 **וזה המקום נקרא שהוא חלל,** חלל ר"ל מה שיש לו בית קיבול לקבל אחרים. וזה ר"ל מדרגה אחת, שבחינתה נותנת שצריכים למצוא בה אחרים סבולים ממנה. דרך משל, מלכות נותנת בחינתה שיהיו נמצאים עולמות סבולים ממנה, כמו ענפים שלה - נקרא שיש לה בית קיבול. ועד שנמצאת היא לבדה, ואין העולמות נמצאים - בית קיבול שלה חלול. וכשימצאו העולמות סבולים בה - נקרא שחלל שלה מלא.
 
 
-**Part 3: This place or space is said to be empty** (חלל, *chalal*,****literally “hollow”) in the sense that it serves as a container to hold others. It is a particular level whose essence is such that it needs others to exist in and depend upon it (like a space waiting to be built up, which is empty as long as it is not filled with buildings). Since the essence of Malchut is to enable worlds to exist and be dependent upon it like branches, we say metaphorically that it has a “container”. And as long as only this level existed and the worlds did not exist, we say that the container was “hollow” and “empty”. Since the worlds dependent upon it came into existence, we say that its hollow is full.
+**Part 3: This place or space is said to be empty** (חלל, *chalal*, literally “hollow”) in the sense that it serves as a container to hold others. It is a particular level whose essence is such that it needs others to exist in and depend upon it (like a space waiting to be built up, which is empty as long as it is not filled with buildings). Since the essence of Malchut is to enable worlds to exist and be dependent upon it like branches, we say metaphorically that it has a “container”. And as long as only this level existed and the worlds did not exist, we say that the container was “hollow” and “empty”. Since the worlds dependent upon it came into existence, we say that its hollow is full.
 
 
 ###### Kalach Pitchei Chokhmah 26:25
@@ -5566,7 +5566,7 @@ God has already shown how all kinds of power in the world, as long as they remai
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/31:5](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/31:5)
 
 
-חלקי המאמר הזה הם ג'. ח"א, **הסדר הראשון** וכו', יבאר סדר הראשון הנקרא א"ק. ח"ב, **והוא סדר** וכו', יבאר שזהו סדר השם ב"ה. ח"ג, **וזה הענין** וכו',**** יבאר ענינו של הסדר הזה מהו:
+חלקי המאמר הזה הם ג'. ח"א, **הסדר הראשון** וכו', יבאר סדר הראשון הנקרא א"ק. ח"ב, **והוא סדר** וכו', יבאר שזהו סדר השם ב"ה. ח"ג, **וזה הענין** וכו', יבאר ענינו של הסדר הזה מהו:
 
 
 The proposition has three parts: **Part 1: The first order...** This explains the first order, which is called Adam Kadmon. **Part 2: This is the order...** This explains that this order is that of the Name, blessed be He. **Part 3: This means that...** This explains the meaning and purpose of this order.
@@ -7632,7 +7632,7 @@ This is the same as we said above (Opening 27) regarding the Residue. It is a ca
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/40:4](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/40:4)
 
 
-חלקי המאמר הזה ב'. ח"א, **זה החומר הכללי,** והוא ההנחה בכלל בענין התחלקות החומר לפרטים. ח"ב, **כי האצילות** וכו',**** והוא ביאור וטעם וה הענין:
+חלקי המאמר הזה ב'. ח"א, **זה החומר הכללי,** והוא ההנחה בכלל בענין התחלקות החומר לפרטים. ח"ב, **כי האצילות** וכו', והוא ביאור וטעם וה הענין:
 
 
 The proposition consists of two parts. **Part 1: This general material...** This is the general principle relating to the division of the material into its details. **Part 2: For Atzilut...** This explains the reason behind this.
@@ -13576,7 +13576,7 @@ The third reason why the flow of influence must be a combination of Kindness and
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/73:4](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/73:4)
 
 
-חלקי המאמר הזה ב'. ח"א **חיבור** וכו',**** והוא שהחיבור הוא השלמות. ח"ב, **ולכן** וכו', והיינו שבזה - ההדרגה:
+חלקי המאמר הזה ב'. ח"א **חיבור** וכו', והוא שהחיבור הוא השלמות. ח"ב, **ולכן** וכו', והיינו שבזה - ההדרגה:
 
 
 There are two parts to this proposition: **Part 1: The connection...** When the male and female aspects are connected, this is perfection. **Part 2: Accordingly...** It is in the degree of the connection that there are differences.
@@ -14396,7 +14396,7 @@ In the light of this we must understand the Partzufim of Atzilut, their arrangem
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/81:7](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/81:7)
 
 
-וזהו: **הוא שורש כל ההנהגה,** אך האמת הוא,**** שזה הסדר לא נודע לנו, וסדר הפרצופים היוצא מזה - נודע לנו. דוק מינה, שסדר האצילות הוא הסדר שרצה הרצון העליון לגלות לנו, אך זה הסדר מושרש בשרשו בעומק גדול, שאינו רוצה לגלות לנו: **באמת,** אף על פי שאינו נראה כך, האמת הוא כך, כי אין אנחנו רואים ההנהגה אלא מפרצופי האצילות, אלא שידענו ששרשו בכאן כנ"ל:
+וזהו: **הוא שורש כל ההנהגה,** אך האמת הוא, שזה הסדר לא נודע לנו, וסדר הפרצופים היוצא מזה - נודע לנו. דוק מינה, שסדר האצילות הוא הסדר שרצה הרצון העליון לגלות לנו, אך זה הסדר מושרש בשרשו בעומק גדול, שאינו רוצה לגלות לנו: **באמת,** אף על פי שאינו נראה כך, האמת הוא כך, כי אין אנחנו רואים ההנהגה אלא מפרצופי האצילות, אלא שידענו ששרשו בכאן כנ"ל:
 
 
 Thus the connection of MaH with BaN **...is the true root of the entire governmental order.** However, the truth is that this root order is not known to us: only the order of the Partzufim which emerges from this root is known to us. We may thus infer that the order of Atzilut is the order which the Supreme Will wanted to reveal to us, but this very order itself is very deeply rooted in its own root, which He does not want to reveal to us. **...the true root...** Even though it does not seem so, this is really the true root, because while we only see the government emerging from the Partzufim of Atzilut, we know that its root lies here.
@@ -20798,7 +20798,7 @@ These ascents and descents create differences between the weekdays and Shabbat a
 [https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:4](https://torahapp.org/share/book/Kalach%20Pitchei%20Chokhmah/r/132:4)
 
 
-חלקי המאמר הזה ב'. ח"א, **שם המאציל** וכו', והוא ענין הנפש היתרה. ח"ב, **ולכן גם** והוא**** ענין העליות בספירות לפי זה:
+חלקי המאמר הזה ב'. ח"א, **שם המאציל** וכו', והוא ענין הנפש היתרה. ח"ב, **ולכן גם** והוא ענין העליות בספירות לפי זה:
 
 
 This proposition consists of two parts. **Part 1: The Emanator…** This explains the concept of the Additional Soul. **Part 2: Correspondingly…** This explains the corresponding ascents in the Sefirot.

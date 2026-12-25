@@ -7925,7 +7925,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/10](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/10)
 
 
-קניתי מצטרף לאותם פעלים מהסיפורים שניתחנו קודם, שמשמעותם מתגלה רק במבט לאחור: רק משלמדנו את התנ״ך כולו וחזרנו לקרוא את הסיפור לאור התמונה המלאה. שלא במתכוון סיפק את הפירוש המעמיק ביותר דווקא ז׳אן־ז׳אק רוסו. ב<b>מסה על מקורו ועל יסודותיו של האי־שוויון בין בני־האדם הוא כתב:
+קניתי מצטרף לאותם פעלים מהסיפורים שניתחנו קודם, שמשמעותם מתגלה רק במבט לאחור: רק משלמדנו את התנ״ך כולו וחזרנו לקרוא את הסיפור לאור התמונה המלאה. שלא במתכוון סיפק את הפירוש המעמיק ביותר דווקא ז׳אן־ז׳אק רוסו. במסה על מקורו ועל יסודותיו של האי־שוויון בין בני־האדם הוא כתב:
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 15; The Will to Power or the Will to Life 11

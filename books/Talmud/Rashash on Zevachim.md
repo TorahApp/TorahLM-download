@@ -2795,7 +2795,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/64a:2](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/64a:2)
 
 
-**רש"י**(ברה"ע)**.<b>**מה שנדפס בגליון נ"א ולא הוא שבוש:</b>
+**רש"י**(ברה"ע)**. מה שנדפס בגליון נ"א ולא הוא שבוש:**
 
 
 ###### Rashash on Zevachim 64a:3
@@ -3203,7 +3203,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/73b:2](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/73b:2)
 
 
-**רש"י ד"ה ותנן**(בסה"ע)**.<b>**נראה דצ"ל מכשרינן הנך דפיישי</b>:
+**רש"י ד"ה ותנן**(בסה"ע)**. נראה דצ"ל מכשרינן הנך דפיישי**:
 
 
 
@@ -3269,7 +3269,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/76b:1](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/76b:1)
 
 
-ברש"י (בסה"ע)**.<b>**הנקודות מיותרות כי נמשך הדבור עם הא שבדף הסמוך:</b>
+ברש"י (בסה"ע)**. הנקודות מיותרות כי נמשך הדבור עם הא שבדף הסמוך:**
 
 
 ###### Rashash on Zevachim 76b:2
@@ -3928,7 +3928,7 @@ Version (He): Vilna Edition (Segments: 513, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/99a:1](https://torahapp.org/share/book/Rashash%20on%20Zevachim/r/99a:1)
 
 
-רש"י [**ד"ה הפוסלני******(בסה"ע)**. וכן לגבי תרומה באומר נשמרתי כו'.**כצ"ל:
+רש"י [**ד"ה הפוסלני** (בסה"ע)**. וכן לגבי תרומה באומר נשמרתי כו'.**כצ"ל:
 
 
 

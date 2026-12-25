@@ -41459,7 +41459,7 @@ In summation; according to this last explanation (of רש״י) the תקנה was 
 **However in the second פרק of** מסכת **גיטין there is one** (ריש לקיש) **who maintains that** the חכמים **instituted** to write a date in a גט because of פירי –
 
 אבל משום שמא יחפה על בת אחותו¹⁸ לא חיישינן משום דזנות לא שכיח –
-**However** this מ״ד maintains **that** we cannot say that the reason the חכמים were מתקן זמן בגיטין is **because perhaps he will cover up for his niece,** he negates this view and maintains that **we are not concerned** for שמא יחפה **since זנות is not prevalent.** The question is why there by זמן there is no תקנה because of זנות, however here by the wedding we make a תקנה because of our concern for זנות?!**** 
+**However** this מ״ד maintains **that** we cannot say that the reason the חכמים were מתקן זמן בגיטין is **because perhaps he will cover up for his niece,** he negates this view and maintains that **we are not concerned** for שמא יחפה **since זנות is not prevalent.** The question is why there by זמן there is no תקנה because of זנות, however here by the wedding we make a תקנה because of our concern for זנות?! 
 
 תוספות answers:
 ויש לומר דהתם קאמר זנות דאתי לידי מיתה דהיינו בהתראה¹⁹ ובעדים לא שכיח –
@@ -41819,7 +41819,7 @@ And he lived after all the אמוראים, and therefore the syntax in the entir
 **שהרי כאן רב אשי עונה על דבריו –
 For here רב אשי responds to the words of** רב אחאי**; indicating that he lived** (at least) during the time of רב אשי (or earlier) –
 **אלא אומר רבינו תם שהוא אמורא וכל אמורא היה תופס לשונו –**
-**Rather, says the ר״ת that** this**** רב אחאי **was an אמורא, and every אמורא had his** unique **expression;** in this case it was פריך ר״א and פשיט ר״א, and we find the same by others –
+**Rather, says the ר״ת that** this רב אחאי **was an אמורא, and every אמורא had his** unique **expression;** in this case it was פריך ר״א and פשיט ר״א, and we find the same by others –
 **כמו מגדף בה רבי אבהו (סנהדרין ג,ב) תהי בה ר׳ יוחנן (בבא קמא קיב,ב) לייט עלה אביי⁵ (ברכות כט,ב):**
 **Like; רבי אבהו swore, ר׳ יוחנן wondered, אביי cursed it.**
 
@@ -41846,14 +41846,14 @@ footnotes:
 לא נשאו לא קתני אלא לא נישאו - מקובלין היו כך לקרות לא נישאו ועוד דאי לא נשאו אאנשים קאי ה"ל למימר נמי בלשון רבים ואוכלות משלהם:
 
 
-**לא נשאו¹ לא קתני אלא לא נישאו — The *Mishnah* does not read;** The men **did not marry, but rather,** the women were not married</b>
+**לא נשאו¹ לא קתני אלא לא נישאו — The *Mishnah* does not read;** The men **did not marry, but rather,** the women were not married
 
 OVERVIEW
 רב אחאי infers from the fact that the משנה reads לא נישאו instead of לא נשאו, that the delay was because of the women. תוספות explains how the גמרא knew that it should be read נישאו, even though that the actual spelling is always נשאו (without a יו״ד), whether it refers to the men or to the women.²
 --------------------------------–
 
 מקובלין היו כך לקרות לא נישאו –
-**It was an accepted** tradition**** by the אמוראים **to read** it **לא נישאו** (not לא נשאו) –
+**It was an accepted** tradition by the אמוראים **to read** it **לא נישאו** (not לא נשאו) –
 
 ועוד דאי לא נשאו אאנשים קאי הוה ליה למימר נמי בלשון רבים³ ואוכלות⁴ משלהם:
 **And furthermore if** it reads לא נשאו and it **is referring to the men** (that they did not marry the women), the משנה **should have also concluded in the plural; ‘and** the women **eat from them’**, the men; instead of stating it in the singular, ‘and they eat from him’.
@@ -42226,7 +42226,7 @@ The גמרא concluded that the ruling of רבא that אין אונס בגיטי
 **The explanation** (why she is called a פרוצה) is that **even if there is a rumor that he was אניס, she will say that** she knows for sure that **he was not אניס** (even if she does not know whether he was אניס or not) –
 
 או אפילו כשתדע היא עצמה דאניס ואחרים לא ידעו –
-**Or** furthermore **even if she herself knows that he was אניס but others do not know** that he was אניס, she will (lie and claim he was not אניס and) remarry illegally (if we assume יש אונס בגיטין).**** ⁷
+**Or** furthermore **even if she herself knows that he was אניס but others do not know** that he was אניס, she will (lie and claim he was not אניס and) remarry illegally (if we assume יש אונס בגיטין). ⁷
 
 תוספות asks:
 ואם תאמר מת תוך י״ב חודש נמי יהא גט מהאי טעמא⁸ –
@@ -42411,7 +42411,7 @@ After the גמרא cited the initial view of רבא that אין אונס בגי�
 
 תוספות concurs with the ruling of the ר״ת:
 וכן נראה דאליבא דאיכא דאמרי הוו פירכי מכל הני דמייתי סייעתא ללישנא קמא –
-**And so it seems** that the הלכה is כלישנא קמא that אין אונס בגיטין, **for according to the איכא דאמרי** (who maintain יש אונס בגיטין) **there are refutations** to this view **from all** the sources**** from which the גמרא **brought as a support to the ל״ק;** and even though the א״ד respond to these difficulties, nevertheless –
+**And so it seems** that the הלכה is כלישנא קמא that אין אונס בגיטין, **for according to the איכא דאמרי** (who maintain יש אונס בגיטין) **there are refutations** to this view **from all** the sources from which the גמרא **brought as a support to the ל״ק;** and even though the א״ד respond to these difficulties, nevertheless –
 
 ולא סמכינן אשינויי דחיקי –
 We cannot rely on these inadequate answers.
@@ -42464,7 +42464,7 @@ It is evident that according to רבא there is טענת אונס by an אונס
 **That by an אונס which is altogether uncommon like** the אונס in פרק **מי שאחזו, even according to the ל״ק of רבא here** (who maintains אין אונס)**,** we say **יש אונס** –
 
 דלא שייך התם לתקן משום צנועות ומשום פרוצות¹³ –
-**For it is not applicable to enact** in such a case**** a ruling of אין אונס **because of the צנועות and because of the פרוצות;** and תוספות explains –
+**For it is not applicable to enact** in such a case a ruling of אין אונס **because of the צנועות and because of the פרוצות;** and תוספות explains –
 
 דלעולם לא סברי צנועות דנפל עליו הבית או שהכישו נחש כיון דלא שכיח כלל¹⁴ –
 **For the צנועות will never imagine that the house collapsed on him or that a snake bit him, since it is לא שכיח כלל** –
@@ -42776,7 +42776,7 @@ The word **ברביעי is not precise, since the** גמרא **asks later, ‘**
 **Rather** (the reason he mentions ברביעי), **since he mentioned previously that** a בתולה **which is married ברביעי should be killed** (which meant specifically רביעי) –
 
 דהתם מקפידים על קביעות יום כדי להעבירם על דתם –
-**For there the** גוים**** specifically **minded the fixed day** for a wedding (רביעי), **in order to turn them away from their religion;** so since the גמרא initially mentioned רביעי –
+**For there the** גוים specifically **minded the fixed day** for a wedding (רביעי), **in order to turn them away from their religion;** so since the גמרא initially mentioned רביעי –
 
 נקט ליה נמי הכא ברביעי:
 The גמרא **mentioned רביעי here too** even though it was not specifically רביעי.
@@ -42858,7 +42858,7 @@ In summation; the view of the ר״ת is that ביאה with a גוי (while it is
 
 תוספות offers a final proof that if she was נבעלה ברצון to a גוי she is אסורה לבעלה:
 ואמר נמי במגילה (דף טו,א) כאשר אבדתי אבדתי¹⁶ כאשר אבדתי מבית אבא¹⁷ אבדתי ממך¹⁸ –
-**And t**he גמרא, **in** מסכת **מגילה, also explains** the פסוק of **כאשר אבדתי אבדתי** to mean **just as I was lost from my father’s house I am lost from you** (מרדכי) -**** 
+**And t**he גמרא, **in** מסכת **מגילה, also explains** the פסוק of **כאשר אבדתי אבדתי** to mean **just as I was lost from my father’s house I am lost from you** (מרדכי) - 
 
 אלמא לגבי בעלה לא חשיבא בעילת מצרי כביאת בהמה והוא הדין לבועל¹⁹ –
 **It is evident** (from these three גמרות) that **regarding her husband, the בעילה of a גוי is not considered like the ביאה of a בהמה,** (for she becomes אסורה לבעלה), **and the same rule applies to the בועל** that even if he is a גוי she is אסורה to the בועל as well.
@@ -43038,7 +43038,7 @@ Initially when the ברייתא stated ומסכנה ואילך נהגו העם �
 
 תוספות anticipates a difficulty:
 כי פריך לעיל ליעקרוה לא משני תקנה דרבנן מקמי גזרה כולי כדמשני הכא² –
-**When the גמרא asked previously** (when we assumed that the סכנה was תיהרג), **‘let us abolish’** the תקנת חכמים, the גמרא **did not answer** there **as it answers** here**** that **תקנה דרבנן מקמי גזרה, etc.** we do not abolish –
+**When the גמרא asked previously** (when we assumed that the סכנה was תיהרג), **‘let us abolish’** the תקנת חכמים, the גמרא **did not answer** there **as it answers** here that **תקנה דרבנן מקמי גזרה, etc.** we do not abolish –
 
 תוספות responds:
 משום דלעיל פריך וליעקרוה ויקבעו³ יום אחר⁴ –
@@ -43335,7 +43335,7 @@ The גמרא later states¹ that this ברייתא is supportive of ר׳ יוח�
 **And now** it turns out that **we are more lenient regarding אנינות which is a דאורייתא, than by אבילות, which is** only מדרבנן –
 
 מידי דהוה אנעילת סנדל ועטיפת הראש וכפיית המטה:
-**This is similar** to the prohibition of **wearing shoes,** the obligation of **wrapping the head** with a טלית**, and turning over the beds,** which are observed during the אבילות period but not during אנינות (we are stricter by**** אבילות more than אנינות).
+**This is similar** to the prohibition of **wearing shoes,** the obligation of **wrapping the head** with a טלית**, and turning over the beds,** which are observed during the אבילות period but not during אנינות (we are stricter by אבילות more than אנינות).
 
 SUMMARY
 It is possible to assume that בעיל בעילת מצוה is after the burial, and פורש is because of דם בתולים. It is only because of הוא ישן וכו׳ that we derive the rule that דברים שבצנעה נוהג. We are stricter by אבילות more than by אנינות
@@ -43508,7 +43508,7 @@ In summation: according to the ר״י one who has small children may remarry ת�
 **And it is the view** of תוספות, **that** in a case **where he has small children he can marry a woman** (תוך ל׳), **and even if she is also an אבילה;** he may do this since she attends to his children –
 
 ואף על פי שאפשר באחרת כדמוכח בעובדא דיוסף הכהן שהיתה אבילה מאחותה –
-**And even though it is possible** for him **to marry another** woman who is not an אבילה, nevertheless it is permitted,**** ¹³ **as is evident in the story of יוסף הכהן where** (his new wife) **was an אבילה because of her sister’s** death –
+**And even though it is possible** for him **to marry another** woman who is not an אבילה, nevertheless it is permitted, ¹³ **as is evident in the story of יוסף הכהן where** (his new wife) **was an אבילה because of her sister’s** death –
 
 תוספות discounts this proof:
 ומיהו אין כל כך ראיה דשמא שאני התם לפי שהיא תרחם על בני אחותה יותר מאחרת –
@@ -43738,7 +43738,7 @@ The גמרא states that the ברייתא, which rules that during the שבעת 
 
 תוספות answers:
 אלא נראה לרבינו יצחק דרב ושמואל מפלגי⁴ בין חתן למועד ושבת –
-**Rather it is the view of the ר״י that רב ושמואל differentiate between** the שמחה of a **חתן** (where he is forbidden from תה״מ) **and מועד ושבת** (where it is optional).**** ⁵
+**Rather it is the view of the ר״י that רב ושמואל differentiate between** the שמחה of a **חתן** (where he is forbidden from תה״מ) **and מועד ושבת** (where it is optional). ⁵
 
 תוספות asks:
 אבל קשה דכל אותן הימים הוא ישן בין האנשים משמע אפילו בשבת –
@@ -43795,11 +43795,11 @@ OVERVIEW
 It is the view of the ר״י, that הצעת המטה here refers to spreading out the linen which is an ‘act of endearment’, therefore the נדה is prohibited from doing it for her husband –
 
 אבל הצעת כרים וכסתות שאינן דברים של חיבה שרי לנדה² –
-However a נדה is permitted**** to**** spread out the pillows and quilts **for her husband,** since they are not acts of endearment **they will not cause forbidden relations** –
+However a נדה is permitted to spread out the pillows and quilts **for her husband,** since they are not acts of endearment **they will not cause forbidden relations** –
 
 תוספות proves this distinction between הצעת סדינין and הצעת כרים וכסתות:
 והביא ראיה מדתנן בפרק אף על פי³ (לקמן נט,ב) הכניסה לו ג׳ שפחות אינה מצעת לו המטה –
-And**** the ר״י bought proof from the משנה in פרק אע״פ which states; **if the wife** brought into **the marriage** three maids, she is not **required** to make his bed –
+And the ר״י bought proof from the משנה in פרק אע״פ which states; **if the wife** brought into **the marriage** three maids, she is not **required** to make his bed –
 
 ואינה עושה בצמר ארבע יושבת בקתדרא –
 And is not **required** to spin wool. **If she brought in** four **maids,** she may sit in a **lounge** chair; she is not even required to do the work of a woman who was הכניסה לו ג׳ –
@@ -43829,10 +43829,10 @@ And this is also indicated **in our גמרא,** where **רב הונא** mentions
 מיהו לספרים דלא גרסי במשנה אלא ואינה מצעת המטה ולא גרסי לו ובגמרא גרסינן לו⁷ –
 However according to those text that do not read in the משנה **the way it was said previously ואינה מצעת 
 
-ו המטה,** but rather **their text reads** אינה מצעת המטה**** omitting the word לו, but in the גמרא **their text** reads ׳לו׳; according to this גירסא –
+ו המטה,** but rather **their text reads** אינה מצעת המטה omitting the word לו, but in the גמרא **their text** reads ׳לו׳; according to this גירסא –
 
 אין ראיה משם⁸ שיהו תרי גווני הצעה –
-There is no proof from there that there are two types of**** הצעת **המטה** (one of spreading the sheets which is חבה and the other of placing the pillows and quilts which is a טורח), but rather there is only one הצעת המטה, which includes both sheets and pillows, etc. and there is no contradiction between the משנה which states ואין מצעת המטה and the גמרא which states ומצעת 
+There is no proof from there that there are two types of הצעת **המטה** (one of spreading the sheets which is חבה and the other of placing the pillows and quilts which is a טורח), but rather there is only one הצעת המטה, which includes both sheets and pillows, etc. and there is no contradiction between the משנה which states ואין מצעת המטה and the גמרא which states ומצעת 
 
 ו המטה –
 
@@ -44041,7 +44041,7 @@ But how were they **allowed** to skip over **the coffins**, since the גולל �
 
 תוספות asks an additional question:
 ועוד דבפרק בהמה המקשה (שם עב,ב⁴) דריש על פני השדה⁵ לרבות גולל ודופק –
-And furthermore **ר״ע** in פרק בהמה המקשה derives **from the פסוק of** על פני השדה, that**** it includes**** the גולל ודופק that they are מטמא (if one touches them) –
+And furthermore **ר״ע** in פרק בהמה המקשה derives **from the פסוק of** על פני השדה, that it includes the גולל ודופק that they are מטמא (if one touches them) –
 
 ולפירוש הקונטרס הלא ארון אינו על פני השדה⁶ –
 However, according to sרש״י׳ interpretation, the coffin is not ‘on the face of the field’, so how can we derive טומאת גולל ודופק, which is a part of the coffin, from the words ע״פ השדה, which indicate something which is open to the air.
@@ -44094,7 +44094,7 @@ And one can say; even though it is unusual to make coffin covers from animals �
 Nevertheless we find many unusual cases which the גמרא discusses in order to study and receive a reward, for studying even the most unusual circumstances –
 
 כדאמרינן בפרק המקשה (חולין ע,א) בלעתו חולדה והוציאתו והכניסתו והקיאתו ויצא מאליו מהו –
-As **the גמרא** queries**** in פרק המקשה; ‘a weasel swallowed **the fetus in the womb,** and took **the swallowed fetus** out **of the womb (while it was inside the weasel)** and **then** placed **the swallowed fetus back** inside **the womb** and coughed it out **into the womb** and **then the fetus** left **the womb** on its own; what is the **ruling regarding whether this fetus it is a פטר רחם (since initially it exited the womb encased by the weasel and did not touch the כותלי הרחם). The גמרא there asks another (strange) query -**
+As **the גמרא** queries in פרק המקשה; ‘a weasel swallowed **the fetus in the womb,** and took **the swallowed fetus** out **of the womb (while it was inside the weasel)** and **then** placed **the swallowed fetus back** inside **the womb** and coughed it out **into the womb** and **then the fetus** left **the womb** on its own; what is the **ruling regarding whether this fetus it is a פטר רחם (since initially it exited the womb encased by the weasel and did not touch the כותלי הרחם). The גמרא there asks another (strange) query -**
 
 הדביק שני רחמים ויצא מזה לזה מהו אף על פי שלא יבא לעולם –
 He attached **the openings** of two wombs **to each other** and **the fetus** emerged from one **womb** into the other **womb;** what is the **ruling whether the second animal is considered to have had a פטר רחם (since it emerged into the world from רחם of the second animal); the גמרא asks these unusual queries** even though **these two cases** will never happen, nevertheless the גמרא there discusses it, similarly the גמרא can discuss regarding using a בעל חי as a גולל.
@@ -44127,7 +44127,7 @@ And you should not ask; according to ר׳ יהושע when does the אבילות 
 תוספות replies, that is not difficult –
 
 דיש לומר דכי מהדרי אפייהו דקוברין –
-For we can say that when the gravediggers**** turn their faces away from the grave (they finished the burial process), that is when the אבילות begins if there is no מצבה –
+For we can say that when the gravediggers turn their faces away from the grave (they finished the burial process), that is when the אבילות begins if there is no מצבה –
 
 כדאמרינן במועד קטן (דף כב,א) דהנהו דלא אזלי בתר שכבא מכי מהדרי אפייהו –
 As **רבא** said in מו״ק; ‘that those who do not follow after the deceased **to the cemetery,** as soon as they turn their face away (and begin returning home) the אבילות begins for them’.
@@ -44136,7 +44136,7 @@ As **רבא** said in מו״ק; ‘that those who do not follow after the deceas
 וקשה לרבינו יצחק על פירוש רבינו תם דתניא בתוספתא דאהלות בפרק¹⁶ ד׳ –
 And the ר״י has a question on the explanation of the ר״ת; for we learnt in a תוספתא of אהלות in the fourth פרק –
 
-אמר רבי יהודה שתי אבנים גדולות של**** ארבעה ארבעה טפחים שעשאן גולל לקבר –
+אמר רבי יהודה שתי אבנים גדולות של ארבעה ארבעה טפחים שעשאן גולל לקבר –
 
 ר״י said; ‘two large stones each **the size** of four טפחים that he made **both of** them into a גולל for **one** grave –
 
@@ -44159,8 +44159,8 @@ So the women entered **the room where the מת was,** and tied the rope to the �
 And the men went and brought their קרבן פסח that evening. This concludes the תוספתא.
 
 משמע שלא היו יכולין הנשים לקוברו עד שמשכו האנשים מבחוץ את הגולל –
-It seems that the women could not bury him until the men outside would pull the גולל; **now comes the question on the ר״ת — ואם גולל הויא מצבה למה לא קברוהו בלא מצבה עד אחר הפסח –
-And if גולל is a מצבה, why did not <b>the women** bury him without a מצבה until after פסח (the women were able to bury him as the story indicates, why did they need the גולל) –
+It seems that the women could not bury him until the men outside would pull the גולל; now comes the question on the ר״ת — ואם גולל הויא מצבה למה לא קברוהו בלא מצבה עד אחר הפסח –
+And if גולל is a מצבה, why did not **the women** bury him without a מצבה until after פסח (the women were able to bury him as the story indicates, why did they need the גולל) –
 
 אלא ודאי הוא כסוי ארון כפירוש הקונטרס ולפי שהיה של אבן היה כבד כל כך:
 Rather it is like רש״י that **the גולל** is the covering of the coffin and since it was made of stone it was so heavy that the women could not take it to the cemetery (but once it was there they were able to bury him).
@@ -44229,7 +44229,7 @@ HER** (the שבת) **will surely be put to death’,** so how can the text read 
 
 הכי נמי הוי לשון זכר² כל העושה בו מלאכה (שם לה³) שומר שבת מחללו (ישעיה נו⁴) –
 **Is also used in the masculine** form **as it is written, ‘whoever does work in
-HIM** (שבת)’,**** and it is also written, ‘**he who guards the שבת from desecrating
+HIM** (שבת)’, and it is also written, ‘**he who guards the שבת from desecrating
 HIM**. This explains the גירסא of ישחוט 
 
 ו עוף, for שבת may be used in the masculine form.
@@ -44857,7 +44857,7 @@ The ר״ת explained that he needs to extract the blood **now** so that he will 
 And according to the explanation of **the ר״ת we have to understand** when the **גמרא** states later **that if we assume that** דם חבורי מיחבר, **then** if לדם הוא צריך, it is forbidden to be בועל בתחלה בשבת, (for he is making a חבורה) –
 
 אף על גב דהויא מלאכה שאינה צריכה לגופה⁵ דשריא במקום צערא גבי⁶ מורסא⁷ –
-Even though **according to the ר״ת this חבורה** is a מלאכה שאינה צריכה לגופה, which **(although it is אסור מדרבנן, nevertheless)** it is permitted **to do a משאצל״ג** where there is pain, **as we know** concerning **bursting** an**** abscess, so here too it should also be permitted to do this משאצל״ג since he is performing a בעילת מצוה; why is it אסור –
+Even though **according to the ר״ת this חבורה** is a מלאכה שאינה צריכה לגופה, which **(although it is אסור מדרבנן, nevertheless)** it is permitted **to do a משאצל״ג** where there is pain, **as we know** concerning **bursting** an abscess, so here too it should also be permitted to do this משאצל״ג since he is performing a בעילת מצוה; why is it אסור –
 
 תוספות replies that even though a משאצל״ג is מותר במקום צער, nevertheless –
 
@@ -45093,7 +45093,7 @@ It was said in the name of רב that it is forbidden to tighten a stopper in a b
 
 תוספות asks:
 וקשה לרבינו תם דהא סחיטה משום ליבון⁶ ולא שייכא בשאר משקים –
-**And the ר״ת has a difficulty** with this explanation, **for סחיטה** is forbidden **on account of ליבון (whitening,** or **cleaning/laundering), but ליבון is not applicable by other liquids** except for water.**** תוספות explains why there is no סחיטה by שאר משקים –**** 
+**And the ר״ת has a difficulty** with this explanation, **for סחיטה** is forbidden **on account of ליבון (whitening,** or **cleaning/laundering), but ליבון is not applicable by other liquids** except for water. תוספות explains why there is no סחיטה by שאר משקים – 
 
 דכל דבר המלכלך את בולעו כגון יין ושכר ושמן לא שייך ליבון בסחיטתו אלא דוקא במים⁷ –
 **For anything which stains the** material **which absorbs it, for instance wine, beer, and oil, there can be no ליבון when wringing it out, only by** wringing out **water** can it be considered ליבון –
@@ -45118,7 +45118,7 @@ It was said in the name of רב that it is forbidden to tighten a stopper in a b
 
 תוספות offers one final example of גזירה משום סחיטה by water:
 ובפרק ב׳ דביצה (דף יח,א ושם) אומר דלכולא עלמא אין מטבילין את הכלים –
-**And in the second פרק of** מסכת ביצה **the** ברייתא **states that everyone agrees that we do not immerse clothes** in a מקוה**** on יו״ט –
+**And in the second פרק of** מסכת ביצה **the** ברייתא **states that everyone agrees that we do not immerse clothes** in a מקוה on יו״ט –
 
 ומפרש בגמרא גזירה משום סחיטה –
 **And** רב יוסף **explained** the reason for this prohibition **in the גמרא there,** for there is a גזירה because of סחיטה.
@@ -45210,7 +45210,7 @@ A second option according to the ר״י:
 **And we can also say that** סחיטה בשאר משקין **is אסור** לכתחלה מדרבנן because of מפרק –
 
 ואף על גב דהוי פסיק רישיה דלא ניחא ליה אסור לכתחילה לרבי שמעון –
-**And even though it is a פס״ר דלא ניחא ליה,** nevertheless **it is** still **אסור לכתחלה** מדרבנן**** (even) according to ר״ש –
+**And even though it is a פס״ר דלא ניחא ליה,** nevertheless **it is** still **אסור לכתחלה** מדרבנן (even) according to ר״ש –
 
 כמו במלאכה שאינה צריכה לגופה²⁹ –
 **Just like a משאצ״ל** is forbidden מדרבנן according to ר״ש, the same will apply to a פס״ר דלא ניחא ליה by אין מתכוין that it is אסור לכתחלה.
@@ -45487,7 +45487,7 @@ OVERVIEW
 **For there is no requirement that** these four nights **be רצופין, as we learnt in a ברייתא in the last פרק of** מסכת **נדה –**
 
 מעשה ונתן לה ד׳ לילות מתוך י״ב חדש –
-**‘There was a story where** רבי **allowed her four nights within** a span of **twelve months’;** it is evident that רצופין are not required, therefore we must conclude that the ברייתא is teaching us that מותר לבעול בשבת בתחלה –****
+**‘There was a story where** רבי **allowed her four nights within** a span of **twelve months’;** it is evident that רצופין are not required, therefore we must conclude that the ברייתא is teaching us that מותר לבעול בשבת בתחלה –
 
 תוספות responds to the difficulty:⁵
 
@@ -45512,7 +45512,7 @@ OVERVIEW
 תוספות responds; the גמרא did not ask from the ברייתא in נדה –
 
 אלא דפריך ליה מגופה דברייתא והא עד מוצאי שבת ארבעה לילות קתני⁹ –
-**But rather** the גמרא preferred **to challenge** this view (that one may not be בועל בשבת) **from this ברייתא itself,** as אביי asked, ‘**but** the ברייתא **states; four nights until מוצ״ש’,** indicating that one may be בועל בשבת as well.****
+**But rather** the גמרא preferred **to challenge** this view (that one may not be בועל בשבת) **from this ברייתא itself,** as אביי asked, ‘**but** the ברייתא **states; four nights until מוצ״ש’,** indicating that one may be בועל בשבת as well.
 
 תוספות asks:
 ואם תאמר מעיקרא דמשני לבר משבת מה עלה בדעתו והא קתני בהדיא ד׳ לילות¹⁰ –
@@ -45692,7 +45692,7 @@ footnotes:
 חוץ מן התפילין שנאמר בהן פאר – ואמרינן בפרק בתרא דמועד קטן (דף טו.) מדאמר ליה רחמנא ליחזקאל פארך חבוש עליך מכלל דלעלמא אסור ובקונטרס דפי' שנאמר בהן פאר ואבל מעולל בעפר קרנו וראשו היינו ליתן טעם דלא נילף שאר מצות מתפילין וא"ת ומאי שנא לגבי תפילין אמרינן דדוקא ליחזקאל נאמר ולא לשאר אבלים וגבי תלמוד תורה ילפינן שאר אבלים מיחזקאל דאמרינן (שם) אבל אסור בתלמוד תורה מדאמר ליה רחמנא ליחזקאל האנק דום ויש לומר דלאסור גמרינן דמדאסר רחמנא ליחזקאל לכ"ע נמי אסור אבל להתיר לא גמרינן דליה לחודיה למשרי אתא:
 
 
-**חוץ מן התפילין שנאמר בהן פאר — <b>Except for תפילין;** regarding which **it states, פאר**
+חוץ מן התפילין שנאמר בהן פאר — **Except for תפילין;** regarding which **it states, פאר**
 
 OVERVIEW
 ר׳ אבא taught that an אבל is obligated in all the מצות except for תפילין since the פסוק refers to it as פאר (splendor). תוספות discusses how this explains that an אבל is exempt from donning תפילין.
@@ -45781,7 +45781,7 @@ The גמרא states that the dispute of the two ברייתות (whether the חת
 **And** אביי **also established that the dispute** of the **ברייתות** (whether the חתן is פטור מק״ש on ליל שבת), is dependent on **whether** we assume **that not being able to be בעיל is considered a טירדא** דמצוה or not. אביי preferred that interpretation of the argument of the two ברייתות, rather than interpreting that they argue whether it is מותר לבעול בתחלה בשבת or not. The reason for sאביי׳ preference is –
 
 כדי לאוקמי כשמואל כל מה שיכול:
-**In order to establish** the ruling of **שמואל (**that it is אסור לבעול בתחלה בשבת)**** ⁴as much as possible.
+**In order to establish** the ruling of **שמואל (**that it is אסור לבעול בתחלה בשבת) ⁴as much as possible.
 
 SUMMARY
 אביי preferred (whenever possible) to offer a dubious answer (of טרדא דמצוה) which nonetheless establishes the תנאים according to שמואל (that אסור לבעול בתחלה בשבת), rather than saying there are (other) תנאים who disagree with שמואל.
@@ -45848,8 +45848,8 @@ The גמרא cited a ברייתא which stated that the חכמים permitted ל�
 **However on שבת where the** חתן **has no intent to be בעיל בעילה גמורה, what טרדא is there** to exempt him from reciting ק״ש –
 
 ומשני לשאינו בקי פירוש⁸ לפי שאינו בקי בשעת קריאת שמע –
-**And** the גמרא **answered ‘**there is a טרדא **to the one who is not a בקי’; the explanation** of this answer is **that** even the בקי **is not a בקי at the time** when one is obligated in **ק״ש — דאפילו הבקיאין בשעת מעשה קודם מעשה יראים שלא יהיו בקיאין הילכך טרודים כולם:
-<b>For even the בקיאין during the time of בעילה, however before the act** (when it is the time to recite ק״ש) **they are concerned that they will not be בקיאין; therefore everyone is טרוד** at the time of ק״ש.
+**And** the גמרא **answered ‘**there is a טרדא **to the one who is not a בקי’; the explanation** of this answer is **that** even the בקי **is not a בקי at the time** when one is obligated in ק״ש — דאפילו הבקיאין בשעת מעשה קודם מעשה יראים שלא יהיו בקיאין הילכך טרודים כולם:
+**For even the בקיאין during the time of בעילה, however before the act** (when it is the time to recite ק״ש) **they are concerned that they will not be בקיאין; therefore everyone is טרוד** at the time of ק״ש.
 
 SUMMARY
 There is no פס״ר since בקיאין בהטייה; however they are still פטור מק״ש (on שבת) since they are not confident in their בקיאות. There can be more טרדא by a בעילה גמורה than by הטייה.
@@ -45924,7 +45924,7 @@ The question of יאמרו בקי מותר שאינו בקי אסור is (not a 
 **However by a ‘**regular’ **הטייה** (regarding which the גמרא here states רוב בקיאין הן) **a woman will not become pregnant** from such a ביאה with הטייה –
 
 ולהכי בההיא דחגיגה ליכא למיחש בהטייה אלא לדשמואל:
-**And therefore by that** case **in** מסכת **חגיגה** (where the בתולה was pregnant) **there is no concern** that she became pregnant through a regular **הטייה;** she could become pregnant **only** with the type of הטייה **which שמואל** was capable, and that הטייה is uncommon.**** 
+**And therefore by that** case **in** מסכת **חגיגה** (where the בתולה was pregnant) **there is no concern** that she became pregnant through a regular **הטייה;** she could become pregnant **only** with the type of הטייה **which שמואל** was capable, and that הטייה is uncommon. 
 
 SUMMARY
 We assume that each person is part of the רוב בקיאין בהטייה. Only שמואל was able to impregnate a woman בהטייה.
@@ -46169,14 +46169,14 @@ OVERVIEW
 -----------------------–
 
 פירוש¹ לצורך אוכל נפש² הותרה נמי שלא לצורך אוכל נפש –
-**The explanation** of the phrase מתוך שהותרה לצורך הותרה נמי שלא לצורך is, that since a מלאכה is permitted **for the sake of** providing **food** for a **person, it is also permitted** even if there **is no need of אוכל נפש — ובלבד שיהא צורך הנאת היום או צורך קיום מצוה ביום טוב –
-<b>Provided that a need of enjoying the יום** טוב, **or a need to fulfil a מצוה,** which needs to be done **on יו״ט,** is being met**.** תוספות offers examples of צורך קיום מצוה ביו״ט –
+**The explanation** of the phrase מתוך שהותרה לצורך הותרה נמי שלא לצורך is, that since a מלאכה is permitted **for the sake of** providing **food** for a **person, it is also permitted** even if there is no need of אוכל נפש — ובלבד שיהא צורך הנאת היום או צורך קיום מצוה ביום טוב –
+**Provided that a need of enjoying the יום** טוב, **or a need to fulfil a מצוה,** which needs to be done **on יו״ט,** is being met**.** תוספות offers examples of צורך קיום מצוה ביו״ט –
 
 כההיא דהוצאת³ קטן למולו⁴ וספר תורה לקרות בו ולולב לצאת בו (ביצה דף יב,א) –
 **Like those** cases **of taking out a קטן** into a רה״ר **in order to circumcise him, and** taking out a **ס״ת** into a רה״ר **to read it, or** taking out a **לולב** to a רה״ר **to fulfill** the מצוה of נטילת ד׳ מינים, which the ב״ה permit –
 
 אבל שלא לצורך היום כלל לא כמו הוצאת אבנים⁵ דמיחייב –
-**However if there is no צורך היום at all, like taking out stones, it is not** permitted, **and he is חייב** (מלקות)**** for doing a מלאכה ביו״ט.
+**However if there is no צורך היום at all, like taking out stones, it is not** permitted, **and he is חייב** (מלקות) for doing a מלאכה ביו״ט.
 
 תוספות offers another example of שלא לצורך היום כלל:
 והאופה מיום טוב לחול לרב חסדא דאמר לוקה (שם דף כא,א) משום דלית ליה הואיל⁶ –
@@ -46184,7 +46184,7 @@ OVERVIEW
 
 תוספות anticipates some difficulties with his ruling that there must be a צורך היום:
 ושחיטת עולת נדבה⁷ דשרי לבית הלל (שם דף כ,ב⁸) –
-**And** regarding**** the ruling **of ב״ה who permit offering an עולת נדבה on יו״ט**, where there is seemingly no צורך היום –
+**And** regarding the ruling **of ב״ה who permit offering an עולת נדבה on יו״ט**, where there is seemingly no צורך היום –
 
 תוספות responds:
 היינו משום שלא יהא שלחנך מלא ושלחן רבך חסר⁹ –
@@ -46266,7 +46266,7 @@ Because our רה״ר is only a כרמלית since they are not wide sixteen אמ
 **And regarding this which we have established in פרק אמרו לו and in the first פרק of** מסכת ביצה –
 
 דיש עירוב והוצאה ליום טוב³² –
-**That there is עירוב והוצאה on יו״ט**; presumably referring to ע״ח, which**** contradicts this which תוס׳ just assumed that there is no (need for) עירובי חצירות on יו״ט –
+**That there is עירוב והוצאה on יו״ט**; presumably referring to ע״ח, which contradicts this which תוס׳ just assumed that there is no (need for) עירובי חצירות on יו״ט –
 
 תוספות replies:
 נראה דאיירי בעירובי תחומין³³ –
@@ -46899,7 +46899,7 @@ The גמרא cites a dispute whether we conclude the ברכת אירוסין wit
 
 תוספות cites פרש״י and rejects it:
 ומה שפירש בקונטרס דמשום דבלשון קדושה היא חתמי בה כמו בקידושא אינו נראה³ –
-**And that which רש״י explained that** the reason ב״א is similar to קידוש is **because** the ב״א is said **with an expression of קדושה** (אשר קדשנו)**** (like קידוש),⁴ therefore **we conclude** ב״א **with a** ברכה (מקדש ישראל וכו׳), **just as** we conclude **the קידוש** with a ברכה (מקדש השבת); this explanation is not acceptable.
+**And that which רש״י explained that** the reason ב״א is similar to קידוש is **because** the ב״א is said **with an expression of קדושה** (אשר קדשנו) (like קידוש),⁴ therefore **we conclude** ב״א **with a** ברכה (מקדש ישראל וכו׳), **just as** we conclude **the קידוש** with a ברכה (מקדש השבת); this explanation is not acceptable.
 
 תוספות asks:
 קצת קשה מאן דלא חתים בה מאי שנא מברכת התורה דחתמינן בה באשר בחר בנו⁵ –
@@ -46910,7 +46910,7 @@ The גמרא cites a dispute whether we conclude the ברכת אירוסין wit
 
 תוספות replies:
 ושמא לא היה חותם בה:
-**And perhaps** indeed**** the מ״ד who is not חותם by ב״א **was not חותם by** ברכת התורה.
+**And perhaps** indeed the מ״ד who is not חותם by ב״א **was not חותם by** ברכת התורה.
 
 SUMMARY
 ב״א is in between ברכת הפירות and קידוש in size. One compares it to ברכת הפירות (since it is shorter than קידוש) and is not חותם, and the other compares it to קידוש (since it is longer than ברכת הפירות) and is חותם. The one who is not חותם by ב״א, may not have been חותם by ברכה״ת as well.
@@ -47233,7 +47233,7 @@ However according to פרש״י there is no difficulty at all –
 **For when** the ברייתא **taught ואבלים מן המנין that means** (as רש״י explains) **to have** the אבל **join for a זימון to** be able to say נברך שאכלנו משלו –
 
 אבל ברכת אבלים⁴ שמברכים בברכת המזון קאמר רבי יוחנן דאינו מן המנין –
-**However, ר״י said** that**** regarding **the ברכת אבלים which is said during ברהמ״ז,** the אבל **is not part of the מנין** and we need ten others present to say ברכת אבלים.**** There is therefore no contradiction between ר״י and the ברייתא! What is the sגמרא׳ question?!
+**However, ר״י said** that regarding **the ברכת אבלים which is said during ברהמ״ז,** the אבל **is not part of the מנין** and we need ten others present to say ברכת אבלים. There is therefore no contradiction between ר״י and the ברייתא! What is the sגמרא׳ question?!
 
 תוספות offers his explanation of כי תניא ההיא בברהמ״ז:
 לכך צריך לפרש⁵ כי תניא ההיא בברכת המזון היינו ברכת אבלים שבברכת המזון –
@@ -47304,7 +47304,7 @@ In our גמרא there are three statements of ר׳ יוחנן (in the following 
 **And if it would** only **mention that one** [‘c’], **I may have said the opposite,** that –
 
 דוקא מיום ראשון ואילך אבל ביום ראשון שייכי¹⁰ טפי ומברכים לה בלא י׳:
-**Only from the first day onwards** do we require ten besides the אבלים, **however on the first day the** אבלים **have a greater connection and we can make this blessing without ten** non mourners, but rather the mourner can be part of the ten**.**¹¹**** Therefore we have the second statement that even on the first day אין אבלים מן המנין.
+**Only from the first day onwards** do we require ten besides the אבלים, **however on the first day the** אבלים **have a greater connection and we can make this blessing without ten** non mourners, but rather the mourner can be part of the ten**.**¹¹ Therefore we have the second statement that even on the first day אין אבלים מן המנין.
 
 SUMMARY
 If we are גורס ׳אלא׳, there are two statements of ר״י regarding רחבה. If we are not גורס ׳אלא׳, there are three statements, one regarding שורה, one regarding רחבה without פנים חדשות and the last with פנים חדשות.
@@ -47353,14 +47353,14 @@ We can ascertain that a woman is a בתולה if during the first ביאה the h
 ---------------------–
 
 פירש בקונטרס דטענת דמים לא קאמר¹ כגון שנאבדה המפה² –
-**רש״י explained that** the husband **did not claim a טענת דמים,** either**** because **the cloth was lost**, so we are unsure if there was דם בתולים or not –
+**רש״י explained that** the husband **did not claim a טענת דמים,** either because **the cloth was lost**, so we are unsure if there was דם בתולים or not –
 
 או שהיא ממשפחת דורקטי³ שאין להם דמים⁴ –
 **Or because she was from the דורקטי family, who do not have דם** בתולים, so there can be no טענת דמים, only the טענה of פתח פתוח.
 
 תוספות offers an alternate explanation why there was no טענת דמים:
 ורבינו חננאל מפרש דבוגרת⁵ ומוכת עץ⁶ אין להם דמים –
-**And the ר״ח explains that a בוגרת and a מוכת עץ have no דם** בתולים**** (therefore there can be no טענת דמים) –
+**And the ר״ח explains that a בוגרת and a מוכת עץ have no דם** בתולים (therefore there can be no טענת דמים) –
 
 אבל אין פתחן פתוח ויכול לטעון טענת פתח פתוח –
 **However their פתח is not פתוח** (if they are still בתולות), **therefore he can** only **claim the טענה of פתח פתוח** that she is not a בתולה, for if she were, her פתח would be closed (even though she is a מוכת עץ or a בוגרת).
@@ -47397,7 +47397,7 @@ We can ascertain that a woman is a בתולה if during the first ביאה the h
 **Since this is so** (that there is a בוגרת that has דם בתולים טובא), **it is impossible that any בוגרת should not be פתחה סתום, even if she has no דם** בתולים –
 
 ואם כן יש לה טענת בתולים בפתח פתוח –
-**So therefore** (since every בוגרת is פתחה סתום) **there should be טענת בתולים of פתח פתוח by** the בוגרת, why does the ברייתא**** state that a בוגרת has no טענת בתולים –
+**So therefore** (since every בוגרת is פתחה סתום) **there should be טענת בתולים of פתח פתוח by** the בוגרת, why does the ברייתא state that a בוגרת has no טענת בתולים –
 
 ומשני אי דקטעין פתח פתוח הכי נמי דיש לה טענת בתולים –
 **And** the גמרא **answered, if he would claim פתח פתוח; indeed he would have a טענת בתולים,** however –
@@ -47521,7 +47521,7 @@ The גמרא explained that the ruling of ר׳ אלעזר regarding טענת פ�
 
 תוספות asks (1):
 ואם תאמר אכתי איכא ספק ספיקא ספק באונס ספק ברצון –
-**And if you will say; there still is a ספק ספיקא** (and she should be מותרת לבעלה), first there is the ספק of **ספק באונס** (where she is מותרת)**** or **ספק ברצון** (where she is אסורה) –
+**And if you will say; there still is a ספק ספיקא** (and she should be מותרת לבעלה), first there is the ספק of **ספק באונס** (where she is מותרת) or **ספק ברצון** (where she is אסורה) –
 
 ואם תמצא לומר ברצון ספק כשהיא קטנה¹ ופתוי קטנה אונס הוא² –
 **But even if you will assume it was ברצון** (where she is אסורה)**,** nevertheless there is an additional **ספק** that perhaps she was נבעלה **while she was** still **a קטנה, and seducing a קטנה** is the equivalent **of אונס** (which makes her מותרת לבעלה ישראל) –
@@ -47553,7 +47553,7 @@ And if you will say; but let us place her בחזקת היתר to her husband?
 
 תוספות answers:
 ואומר רבינו יצחק דהאי רובא דברצון אינו רוב גמור אלא הוי מדרבנן¹² –
-**And the ר״י answers, that this רוב** which assumes that it was **ברצון is not a valid רוב, but rather it is a** רוב **מדרבנן;** it is not a definitive רוב**** (and מדאורייתא there still remains the ספק of אונס or רצון) –
+**And the ר״י answers, that this רוב** which assumes that it was **ברצון is not a valid רוב, but rather it is a** רוב **מדרבנן;** it is not a definitive רוב (and מדאורייתא there still remains the ספק of אונס or רצון) –
 
 והלכך במקום ספק ספיקא שרי ובמקום חד ספיקא חשבי רבנן רצון לגבי אונס רובא¹³ –
 **So therefore when there is a ספק ספיקא** (there is another ספק besides ספק באונס ספק ברצון, like ספק תחתיו ספק אינו תחתיו), she is **permitted** לבעלה (because we include the ספק באונס to make it a ספק ספיקא), **however where there is only one ספק** (by the קטנה where the ספק is ספק באונס ספק ברצון), **the רבנן considered רצון to be a רוב compared to אונס** (because אונסא קלא יש לו) and it overpowers the חזקה היתר לבעלה.
@@ -47572,7 +47572,7 @@ And we find something similar regarding a child who was found next to the dough�
 איכא ספק ספיקא דספק מוכת עץ ספק דרוסת איש –
 **There still is a ספק ספיקא, for** there is the **ספק** that perhaps she merely is a **מוכת עץ** (so she is מותרת) **¹⁶** or **perhaps she is a דרוסת איש** (where she is אסורה) –
 [באשת¹⁷ כהן אית לן למימר אם תמצא לומר דאינה מוכת עץ –
-**[**And if**** we are discussing an **אשת כהן we can say even if she is not a מוכת עץ,** but rather a דרוסת איש –
+**[**And if we are discussing an **אשת כהן we can say even if she is not a מוכת עץ,** but rather a דרוסת איש –
 
 מכל מקום ספק תחתיו ספק אין תחתיו –
 **Nevertheless** there is the **ספק of תחתיו** (where she is אסורה) or **ספק אין תחתיו** (where she is מותרת); and if we are discussing –

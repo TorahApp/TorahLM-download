@@ -1559,7 +1559,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/33:20:1](https://torahapp.org/share/book/Avi%20Ezer/s/Genesis/r/33:20:1)
 
 
-****.עיין לקמן שכתב הרב שיעקב קרא אל 
+.עיין לקמן שכתב הרב שיעקב קרא אל 
 המזבח אלהי ישראל וכו'. ונעלם מן הרב מאמר ר' אלעזר במגלה פרק ב' ויקרא לו יעקב מבעי 
 ליה וכו':
 
@@ -4831,7 +4831,7 @@ Our Sages said, "That a letter Beth was added...etc." The commentators longed to
 [https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:36:1](https://torahapp.org/share/book/Avi%20Ezer/s/Leviticus/r/26:36:1)
 
 
-****.הא לך מה שהשבתי על אשר נשאלתי בדקדוק הרשב"ם בחקותי. בפסוק 
+.הא לך מה שהשבתי על אשר נשאלתי בדקדוק הרשב"ם בחקותי. בפסוק 
 והבאתי מרך שכתב מ"ם של מרך עיקר. דע שבין לרשב"ם ובין להרב"ע הוא תיבת מרך שם 
 המקרה ולדברי רש"י בגמרא חולין מ"ט בפרשו על נתמרך שם משמע דמורך ורכך שני שרשים 
 ולהם הוראה אחת כמו הלך לך אבל דעת רשב"ם אינו כן כידוע לך מלשונו אם תקרא ככתבו. 

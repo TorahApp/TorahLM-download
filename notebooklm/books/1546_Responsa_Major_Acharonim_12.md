@@ -18174,7 +18174,7 @@ Version (He): Warsaw, 1901 (Segments: 2502, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger/r/191:5](https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger/r/191:5)
 
 
-ידידו **עקיבא** בהרב מהר"ם זצללה"ה****
+ידידו **עקיבא** בהרב מהר"ם זצללה"ה
 
 
 ###### Teshuvot Rabbi Akiva Eiger 191:6

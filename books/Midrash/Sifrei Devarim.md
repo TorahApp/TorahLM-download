@@ -16874,7 +16874,7 @@ footnotes:
 **do not form factions *(‘agudot*].**²¹¹
 **Rather, you should all be a unified faction.**
 **And, similarly, He says:**
-**“He has grounded His faction (*‘agudato*) on the earth”** (Am. 9:6). ****²¹²
+**“He has grounded His faction (*‘agudato*) on the earth”** (Am. 9:6). ²¹²
 
 footnotes:
 ²¹¹ The assonance of words formed from different roots (g-w-d and (‘-g-d) inspires this famous midrashic homily.
@@ -21134,7 +21134,7 @@ The Teaching states:
 **Inferring from what is stated:**
 **“*Do not work* the Firstling of your oxen,**
 **and *do not shear* the Firstling of your flocks” (Dt. 15:19)—**
-**this teaches thatit is prohibited to shear or work a Firstling**. ****³⁸⁰
+**this teaches thatit is prohibited to shear or work a Firstling**. ³⁸⁰
 **I might infer only that**
 **[this prohibition] applies to a Firstling**.
 **On what basis do I know**
@@ -22775,7 +22775,7 @@ this teaches that
 **if he wishes to bring the offering**
 **from the Cattle-tithe, he may do so?**
 **The Teaching states:**
-**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ****⁴⁶⁷
+**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ⁴⁶⁷
 
 footnotes:
 ⁴⁶⁷ Cf. M. Men. 7:6, Pisqa’ 129.2 and H:447, Pisqa’ 137, n. 3 for a contrasting interpretation. I follow JN1:330.
@@ -27764,7 +27764,7 @@ On this basis you teach:
 **If they reply: Even so!—**
 **he may accept the honor,**
 **for it is said:**
-**“This rule is applied to the unwitting killer”}**²¹⁴ ****(Dt. 19:4).
+**“This rule is applied to the unwitting killer”}**²¹⁴ (Dt. 19:4).
 
 footnotes:
 ²¹³ H:204-205; JN2:61-62.
@@ -28872,7 +28872,7 @@ But in fact, they stand before the All-Present!
 **And in this connection,**
 **He states:**
 **“Do not wonder why the old days were better than today,**
-**for such a question does not proceed from wisdom”** (Ecc. 7:10). ****²⁷⁵
+**for such a question does not proceed from wisdom”** (Ecc. 7:10). ²⁷⁵
 
 footnotes:
 ²⁷⁵ Cf. T. RH. 2:3. A virtually identical parallel to Pisqa’ 190.3 appears at Pisqa’ 153.2.
@@ -42004,7 +42004,7 @@ here, *response* **(**Dt. 25:9) is specified,
 and elsewhere, response (Dt. 27:15) is specified.
 Just as response mentioned elsewhere
 refers to response in the sacral tongue (Dt. 27:15),
-so, too, response ****mentioned here
+so, too, response mentioned here
 **refers to response in the sacral tongue.**⁴⁸¹
 
 footnotes:
@@ -44876,7 +44876,7 @@ Neither load-bearing nor long journeys for me today!
 **saying: I will arise and flood the world?**
 **Rather, all is in accord with what has been said:**
 **“When I made the breakers My limit for it**
-**and set up its barriers and inlets”** (Job 38:10). ****¹
+**and set up its barriers and inlets”** (Job 38:10). ¹
 And, moreover:
 “I said: Up to here you may come, but no farther!
 Here your surging waves will stop!” (Job 38:11)
@@ -55285,7 +55285,7 @@ footnotes:
 **or a field sown with barley**
 **is clearly visible as such—**
 **so did He show him the entire world**
-**in the Valley of Jericho.**¹³⁹****
+**in the Valley of Jericho.**¹³⁹
 
 footnotes:
 ¹³⁹ Cf. ibid.

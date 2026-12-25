@@ -6989,7 +6989,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Introduction/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Introduction/r/1)
 
 
-****הקדמת המחבר נר״ו
+הקדמת המחבר נר״ו
 
 
 ###### Responsa Rav Pealim, Volume I, Introduction 2
@@ -7064,7 +7064,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Preface/r/1](https://torahapp.org/share/book/Responsa%20Rav%20Pealim/s/Volume%20I,_Preface/r/1)
 
 
-****פתיחה הספר בס"ד.
+פתיחה הספר בס"ד.
 
 
 ###### Responsa Rav Pealim, Volume I, Preface 2

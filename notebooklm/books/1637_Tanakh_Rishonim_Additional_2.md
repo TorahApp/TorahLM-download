@@ -5442,7 +5442,7 @@ Version (En): Sefaria Community Translation (Segments: 8)
 [https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/8:24:1](https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/8:24:1)
 
 
-**רק הרחק לא תרחיקו ללכת.******יותר****מדרך שלשת ימים:
+**רק הרחק לא תרחיקו ללכת.** יותר מדרך שלשת ימים:
 
 
 ###### Ralbag Beur HaMilot on Torah, Exodus 8:24:2
@@ -7469,7 +7469,7 @@ Version (En): Sefaria Community Translation (Segments: 8)
 [https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/20:3:1](https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/20:3:1)
 
 
-**על פני.******ר"ל על עצמותי והרצון בזה שאע"פ שתאמין בי לא תשתתף עמי אלהים אחרים לתת להם חלק באלהות או יהיה הרצון בזה על השגחתי וירצה בזה שלא תאמין שיהיה לנו מנהיג אחר זולת השגחת השם יתעלה וזה כי מה שיסודר מהגרמים השמימיים הוא מהשם יתעלה והוא שליט להמיר הסדור ההוא כאשר יקרה ממנו רע לדבקים בו כמו שנתבאר מענין יציאת מצרים ולזה אין ראוי להאמין ההנהגה והממשלה על הנמצאות כי אם מהשם יתעלה אשר בשמים ממעל הם הככבים והנה אמר לפי שרבים טעו בהם וחשבו שיהיו אלוהות מפני מה שיראו מהפעולות השופעות מהם בזה העולם השפל ולא השגיחו כי גבוה עליהם הוא אשר נאצלו ממנו אלו הפעולות באמצעותם כמו שהתבאר בטבעייות ובאלהייות:
+**על פני.** ר"ל על עצמותי והרצון בזה שאע"פ שתאמין בי לא תשתתף עמי אלהים אחרים לתת להם חלק באלהות או יהיה הרצון בזה על השגחתי וירצה בזה שלא תאמין שיהיה לנו מנהיג אחר זולת השגחת השם יתעלה וזה כי מה שיסודר מהגרמים השמימיים הוא מהשם יתעלה והוא שליט להמיר הסדור ההוא כאשר יקרה ממנו רע לדבקים בו כמו שנתבאר מענין יציאת מצרים ולזה אין ראוי להאמין ההנהגה והממשלה על הנמצאות כי אם מהשם יתעלה אשר בשמים ממעל הם הככבים והנה אמר לפי שרבים טעו בהם וחשבו שיהיו אלוהות מפני מה שיראו מהפעולות השופעות מהם בזה העולם השפל ולא השגיחו כי גבוה עליהם הוא אשר נאצלו ממנו אלו הפעולות באמצעותם כמו שהתבאר בטבעייות ובאלהייות:
 
 
 ###### Ralbag Beur HaMilot on Torah, Exodus 20:4:1
@@ -8216,7 +8216,7 @@ This appearance is accompanied by a burnt offering, as it says: "shall not be se
 [https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/24:13:1](https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/24:13:1)
 
 
-**ויקם משה ויהושע.******בן נון משרתו מבין הזקנים ויעל משה אל הר האלהים והוא הר סיני:
+**ויקם משה ויהושע.** בן נון משרתו מבין הזקנים ויעל משה אל הר האלהים והוא הר סיני:
 
 
 ###### Ralbag Beur HaMilot on Torah, Exodus 24:14:1
@@ -9096,7 +9096,7 @@ This appearance is accompanied by a burnt offering, as it says: "shall not be se
 [https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/28:41:2](https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Exodus/r/28:41:2)
 
 
-**ומשחת אותם.******בשמן המשחה:
+**ומשחת אותם.** בשמן המשחה:
 
 
 ###### Ralbag Beur HaMilot on Torah, Exodus 28:41:3
@@ -22694,7 +22694,7 @@ This appearance is accompanied by a burnt offering, as it says: "shall not be se
 [https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Deuteronomy/r/6:2:1](https://torahapp.org/share/book/Ralbag%20Beur%20HaMilot%20on%20Torah/s/Deuteronomy/r/6:2:1)
 
 
-**<b>אתה ובנך ובן בנך וכל ימי חייך.**</b> רוצה לומר כל הדורות הנמשכים ממך זה אחר זה ולזה אמר אתה ובנך ובן בנך והנה הוא כאלו אמר כל הימים אשר יתקיים לך זה אחר זה הנה זה באור מה שיצטרך אל ביאור לזאת הפרשה:
+**אתה ובנך ובן בנך וכל ימי חייך.** רוצה לומר כל הדורות הנמשכים ממך זה אחר זה ולזה אמר אתה ובנך ובן בנך והנה הוא כאלו אמר כל הימים אשר יתקיים לך זה אחר זה הנה זה באור מה שיצטרך אל ביאור לזאת הפרשה:
 
 
 ###### Ralbag Beur HaMilot on Torah, Deuteronomy 6:4:1

@@ -285,7 +285,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 שֵׁיצֵי יְיָ וְלָא חָס יָת כָּל עִידִית יַעֲקֹב פַּגֵּר בְּרוּגְזֵיהּ כְּרַכֵּי כְנִשְׁתָּא דְבֵית יְהוּדָה אַמְטֵי לְאַרְעָא אַפֵּיס מַלְכוּתָהָא וְרַבְרְבָנָהָא:
 
 
-**The Lord destroyed and did not spare any of the choice dwellings of the House of <b>Jacob. In his anger he destroyed the Congregation of the House of Judah and brought them to the ground. He broke the kingdom, crushed her leaders.**</b>
+**The Lord destroyed and did not spare any of the choice dwellings of the House of Jacob. In his anger he destroyed the Congregation of the House of Judah and brought them to the ground. He broke the kingdom, crushed her leaders.**
 
 
 ###### Aramaic Targum to Lamentations 2:3
@@ -296,7 +296,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 קִצֵּץ בִּתְקוֹף רְגָז יָת כָּל יְקָרֵיהּ דְיִשְׂרָאֵל אַרְתַּע לְאָחוֹרָא יַד יְמִינֵיהּ וְלָא סַיַּע לְעַמֵּיהּ מִן קֳדָם בְּעֵיל דְבָבָא וְאַדְלֵיק בְּבֵית יַעֲקֹב כְּאֶשָּׁתָא דִמְשַׁלְהֲבָא אֲכָלַת חֲזוֹר חֲזוֹר:
 
 
-**In his fierce anger he cut off all the glory of Israel. He drew back his right hand and did not help his people <b>from before the enemy and he burned in the House of Jacob like a searing fire which consumes on all sides.**</b>
+**In his fierce anger he cut off all the glory of Israel. He drew back his right hand and did not help his people from before the enemy and he burned in the House of Jacob like a searing fire which consumes on all sides.**
 
 
 ###### Aramaic Targum to Lamentations 2:4
@@ -318,7 +318,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 הֲוָה יְיָ דָמֵי כִבְעֵיל דְבָבָא שֵׁיצֵי יִשְׂרָאֵל שֵׁיצֵי כָל בִּרְנְיָתָהָא חַבִּיל כָּל קִירְוֵי פַּצִּיחָהָא וְאַסְגֵי בִּכְנִישְׁתָּא דְּבֵית יְהוּדָה אֲבֵילוּתָא וַאֲנִינוּתָא:
 
 
-**The Lord has become like an enemy. He destroyed Israel. He destroyed all her forts and razed all her open cities. He has increased in the Congregation of<b> the House of Judah mourning and grief.**</b>
+**The Lord has become like an enemy. He destroyed Israel. He destroyed all her forts and razed all her open cities. He has increased in the Congregation of the House of Judah mourning and grief.**
 
 
 ###### Aramaic Targum to Lamentations 2:6
@@ -329,7 +329,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 וְשֵׁרַשׁ כְּגִינְתָא בֵּית מוּקְדְשֵׁיהּ חִבֵּל אֲתַר מְזוּמָן לְכַפָּרָא עַל עַמֵּיהּ אִינְשֵׁי יְיָ בְּצִיּוֹן חֶדְוַת יוֹמָא טָבָא וְשַׁבְּתָא וּשְׁנָא בִתְקוֹף רוּגְזֵיהּ מַלְכָּא וְכַהֲנָא רַבָּא:
 
 
-**He uprooted his Temple like a garden. He razed the place appointed for the atonement of his people.<b> The Lord has caused**the joy of**the festival and the Sabbath to be forgotten and in his fierce anger he hates the king and** high **priest.**</b>
+**He uprooted his Temple like a garden. He razed the place appointed for the atonement of his people. The Lord has caused the joy of the festival and the Sabbath to be forgotten and in his fierce anger he hates the king and high priest.**
 
 
 ###### Aramaic Targum to Lamentations 2:7
@@ -340,7 +340,7 @@ Jerusalem said, when she was delivered into the hand of Nebuchadnezzar, **“I 
 אַשְׁלֵי יְיָ מַדְבְּחֵיהּ בְּעַט מַקְדְשֵׁיהּ מְסַר בְּיַד בְּעֵיל דְבָבָא שׁוּרֵי בִּירְנְיָתָהָא קָלָא יַהֲבוּ בְּבֵית מוּקְדְּשָׁא דַייָ כְּקַל עַמָּא בֵית יִשְׂרָאֵל דִמְצַלְיָין בְּגַוֵיהּ בְּיוֹמָא דְפִסְחָא:
 
 
-**The Lord has abandoned the house of <b>his altar. He has trampled his Temple. He has handed over the walls of the forts to the enemy. They raised a shout in the Temple of the Lord like** the shout of the people of the House of Israel praying in it on **the day of Passover.**</b>
+**The Lord has abandoned the house of his altar. He has trampled his Temple. He has handed over the walls of the forts to the enemy. They raised a shout in the Temple of the Lord like the shout of the people of the House of Israel praying in it on the day of Passover.**
 
 
 ###### Aramaic Targum to Lamentations 2:8
@@ -406,7 +406,7 @@ The young men of Israel **ask their mother, “Where is the bread and wine?” 
 מָה אַסְעִיד בָּךְ וּמָה אֱהֵא מְדַמֵּי לָךְ כְּנִישְׁתָּא דִירוּשְׁלֵם מַה אַחְבִּיר לָךְ וֶאֱהֵי מְנַחֵם לִיךְ בְּתוּלְתָּא דִכְנִישְׁתָּא דְצִיּוֹן אֲרוּם סַגִּיא תִבְרִיךְ כִּסְגִיאוּת תְּבִיר גִלְלֵי יַמָּא רַבָּא בְּעִידַן נַחְשׁוּלֵיהּ וּמָן הוּא אַסְיָא דִּי יָסֵי יָתִיךְ מִן מְרָעַיִךְ:
 
 
-**What can I bring to bear witness to you? Or to what can I compare you, O Congregation of Jerusalem? How shall I befriend you that I may console you, O Virgin of the Congregation of Zion? For great is <b>your breaking, as great as the**breaking of the waves of the Great **Sea** during the season of their gales. And who is the doctor **who can heal you** of your affliction?</b>
+**What can I bring to bear witness to you? Or to what can I compare you, O Congregation of Jerusalem? How shall I befriend you that I may console you, O Virgin of the Congregation of Zion? For great is your breaking, as great as the breaking of the waves of the Great Sea during the season of their gales. And who is the doctor who can heal you of your affliction?**
 
 
 ###### Aramaic Targum to Lamentations 2:14
@@ -450,7 +450,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 עָבַד יְיָ מַה דְחָשִׁיב גְמַר מֵימָר פּוּמֵיהּ דִּי פַקֵּיד לְמשֶׁה נְבִיָּא מִן יוֹמִין קַדְמָאִין דְאִי לָא נַטְרִין בְּנֵי יִשְׂרָאֵל יָת פִּקוּדַיָּא דַייָ עָתִיד לְאִתְפְּרַע מִנְהוֹן פַּגַּר וְלָא חָס וְאַחְדֵי עָלַיִךְ בְּעֵיל דְבָבָא אֲרֵים יְקַר מְעִיקַיִךְ:
 
 
-**The Lord has done what he planned. He completed the Memra of his mouth<b> that he commanded**to Moses the prophet**long ago:**that if the children of Israel did not keep the commandments of the Lord he was going to punish them. **He destroyed and had no mercy. He has caused the enemy to rejoice over you for he has exalted your oppressors.**</b>
+**The Lord has done what he planned. He completed the Memra of his mouth that he commanded to Moses the prophet long ago: that if the children of Israel did not keep the commandments of the Lord he was going to punish them. He destroyed and had no mercy. He has caused the enemy to rejoice over you for he has exalted your oppressors.**
 
 
 ###### Aramaic Targum to Lamentations 2:18
@@ -461,7 +461,7 @@ The false **prophets** within you, they **have seen falsehood for you** and 
 צָוַח לִבְּהוֹן קֳדָם יְיָ דִרְחִים עֲלֵיהוֹן שׁוּרָא יְקָרָא דְצִיּוֹן זִילְגִי כְּנַחְלָא דִמְעִין יְמָם וְלֵילְיָא לָא תִתְּנִין תַּנְחוּמִין לְצַעֲרַיִךָ לְפַיְגָא צְלוֹתָא דִּי לָךְ וְלָא תִשְׁתּוֹק עֵינָךְ מִלְמִדְמָע:
 
 
-**The heart of Israel cried out before the Lord, to have mercy on them. <b>O wall of the city of Zion, weep tears like a torrent day and night. Give no**comfort to your sorrows, to**slacken**in the prayer that is**yours. May your eyes not cease**from weeping.</b>
+**The heart of Israel cried out before the Lord, to have mercy on them. O wall of the city of Zion, weep tears like a torrent day and night. Give no comfort to your sorrows, to slacken in the prayer that is yours. May your eyes not cease from weeping.**
 
 
 ###### Aramaic Targum to Lamentations 2:19
@@ -783,7 +783,7 @@ He brings forth **new**wonders **in the mornings; great is your faithfulness.*
 טַב יְיָ לְסוֹבְרִין לְפוּרְקָנֵיהּ לְנַפְשָׁא דִתְבַע אוּלְפָנֵיהּ:
 
 
-**The Lord is good to those who hope**for his salvation; **to the soul who seeks his**instruction.****
+**The Lord is good to those who hope**for his salvation; **to the soul who seeks his**instruction.
 
 
 ###### Aramaic Targum to Lamentations 3:26
@@ -1069,7 +1069,7 @@ Like **streams of water my eyes flowed** with tears **because of the destruct
 בְּכוּתָא דְעֵינִי אִסְתַּקְפַת לִמְרַע נַפְשִׁי עַל חוּרְבַּן פִּילְכֵי דְעַמִּי וְנִווּל בְּנָתָא דִירוּשְׁלֵם קַרְתִּי:
 
 
-The weeping of **my eyes is the cause**of the affliction of **my soul /bover the destruction of the districts of my people and the humiliation of <b>the daughters**of Jerusalem, **my city.**</b>
+The weeping of **my eyes is the cause**of the affliction of **my soul /bover the destruction of the districts of my people and the humiliation of the daughters of Jerusalem, my city.**
 
 
 ###### Aramaic Targum to Lamentations 3:52
@@ -1526,7 +1526,7 @@ And after this **your iniquity will be finished, O Congregation of Zion and**yo
 מֵימָנָא בְּכַסְפָּא שְׁתֵינָא קִיסָנָא בְדָמִין יֵיתוּן:
 
 
-**We drink our water for money and our wood comes at a price.<b>**</b>
+**We drink our water for money and our wood comes at a price.**
 
 
 ###### Aramaic Targum to Lamentations 5:5

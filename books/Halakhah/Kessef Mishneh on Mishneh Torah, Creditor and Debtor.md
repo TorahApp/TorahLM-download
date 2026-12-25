@@ -571,14 +571,6 @@ Version (He): Friedberg Edition (Segments: 84, License: unknown)
 **וישבע היסת.** ( * שנשאר עוד חמשה ימים) בטור ח"מ סי' ע"ג העתיק לשון רבינו ואין שם תיבת היסת וכן נראה לי דתיבת היסת ט"ס היא דמה ענין היסת לכאן דאין היסת אלא בנשבע לפטור עצמו והכא במלוה על המשכון הוא נשבע שבועה כעין דאורייתא ובמלוה בשטר אם נדמהו לאומר פרעתיך היה לנו לומר פרע מיד ואם יאמר השבע לי שלא קבעת לי זמן אז ישבע לו ואיפשר לקיים הגירסא משום דאיכא למימר דלא דמי לאומר פרעתיך כיון שמודה שהוא חייב לו אלא הוי כאילו תובע הלוה למלוה חייב אתה להמתין לי כך וכך ימים ולפיכך חייב המלוה לישבע היסת: * (עי' במל"מ)
 
 
-###### Kessef Mishneh on Mishneh Torah, Creditor and Debtor 13:7:3
-
-[https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Creditor%20and%20Debtor/r/13:7:3](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Creditor%20and%20Debtor/r/13:7:3)
-
-
-****
-
-
 
 ## Chapter 14
 

@@ -9877,7 +9877,7 @@ Version (En): Sefaria Community Translation (Segments: 74)
 [https://torahapp.org/share/book/Me%27irat%20Einayim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:17](https://torahapp.org/share/book/Me%27irat%20Einayim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/396:17)
 
 
-**** ואם אחר שהזיק התם. כצ"ל ודוקא תם דאינו משלם אלא מגופו דינא הכי משא"כ במועד אחר שהזיק יכול השומר לומר לבעלי' הרי שלך לפניך ואני אשוה את נפשי עם הניזק דהרי אינו משתלם מגופו:
+ואם אחר שהזיק התם. כצ"ל ודוקא תם דאינו משלם אלא מגופו דינא הכי משא"כ במועד אחר שהזיק יכול השומר לומר לבעלי' הרי שלך לפניך ואני אשוה את נפשי עם הניזק דהרי אינו משתלם מגופו:
 
 
 ###### Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 396:18

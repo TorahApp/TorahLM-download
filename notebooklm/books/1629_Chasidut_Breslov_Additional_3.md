@@ -21347,7 +21347,7 @@ May we, even we, attain the true, ultimate goal of all created beings in the wor
 [https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/28:31](https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/28:31)
 
 
-</b>לְשַׁבַּת־קוֹדֶשׁ<b>
+לְשַׁבַּת־קוֹדֶשׁ
 
 
 **For the Holy Shabbat**
@@ -27921,7 +27921,7 @@ Perform wondrous and awesome miracles for us, the miracles of Purim. Bring about
 [https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/37:33](https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/37:33)
 
 
-<b>לְפֶּסַח
+לְפֶּסַח
 רִבּוֹנוֹ שֶׁל עוֹלָם, מְחַיֵּה חַיִּים, אֱלֹהִים חַיִּים וּמֶלֶךְ עוֹלָם. רַחֵם עָלֵינוּ וְהַחֲיֵינוּ וְקַיְּמֵנוּ, וְקַדְּשֵׁנוּ וְטַהֲרֵנוּ מִטֻּמְאַת מֵת שֶׁהִיא אֲבִי אֲבוֹת הַטֻּמְאָה, שֶׁהֵם הִרְהוּרֵי נִאוּף שֶׁהִתְגַּבְּרוּ וְהִתְפַּשְּׁטוּ בָּעוֹלָם מְאֹד, עַד אֲשֶׁר טָבַעְנוּ בִּיוֵן מְצוּלָה וְאֵין מָעֳמָד, בָּאנוּ בְמַעֲמַקֵּי מַיִם וְשִׁבֹּלֶת שְׁטָפָתְנוּ.
 
 
@@ -32589,7 +32589,7 @@ In Your compassion, command that all of the objects that we have lost, whether i
 
 
 וְזַכֵּנוּ בְּרַחֲמֶיךָ הָרַבִּים לְקַיֵּם מִצְוַת תְּקִיעַת שׁוֹפָר בְּרֹאשׁ הַשָּׁנָה בִּשְׁלֵמוּת כָּרָאוּי בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ"ג מִצְוֹת הַתְּלוּיִם בָּהּ, בְּאֵימָה וּבְיִרְאָה וּבְאַהֲבָה וּבְשִׂמְחָה וְחֶדְוָה גְּדוֹלָה, 
-</b>לְרֹאשׁ־הַשָּׁנָה<b>
+לְרֹאשׁ־הַשָּׁנָה
 
 
 **For Rosh HaShanah**

@@ -18581,8 +18581,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 561, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Mikvaot/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Mikvaot/r/3:21:1)
 
 
-****
- וכולהו או או קתני:
+וכולהו או או קתני:
 
 
 
@@ -34999,8 +34998,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 247, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Zavim/r/5:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Zavim/r/5:62:1)
 
 
-****
- דאף דכ"ח נטמא מאוירו. נבלת עוף טהור אמ"ט רק לאדם בבית הבליעה. והבולע גופיה אף דמטמא בגדים אמ"ט לאדם וכ"ח:
+דאף דכ"ח נטמא מאוירו. נבלת עוף טהור אמ"ט רק לאדם בבית הבליעה. והבולע גופיה אף דמטמא בגדים אמ"ט לאדם וכ"ח:
 
 
 
@@ -39822,8 +39820,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 259, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oktzin/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oktzin/r/1:24:1)
 
 
-****
- מדאינן רק יד. דכיון דכבר נתיבשו השרשים לא מחשבו תו שרשן לשמור רטיבתן. רק שע"י שהשרשין מחוברין בהן נוח לאחזן בהן:
+מדאינן רק יד. דכיון דכבר נתיבשו השרשים לא מחשבו תו שרשן לשמור רטיבתן. רק שע"י שהשרשין מחוברין בהן נוח לאחזן בהן:
 
 
 

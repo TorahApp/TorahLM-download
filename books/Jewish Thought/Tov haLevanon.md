@@ -32603,7 +32603,7 @@ _____________________________________MISSING TEXT_______________________________
 **איננה כי אם באומץ הבורא וכו'**כלומר עדיין לא הגיעו למדרגת אברהם אבינו ע"ה שאין זה רק מחמת שהבורא עוזר אותם ומסייעם מהתגברות היצר שעליהם בעבור שכל השתדלותם בעבודתו וכדרך הבא לטהר שמסייעין אותו משא"כ אברהם אבינו ע"ה הגיע למדרגה זו בלא עזר מהבורא, שאחר שהבורא נסה אותו בזה ודאי שלא עזרו:
 
 
-**it exists only due to the Creator's strengthening them and His helping them<b> -- except for Avraham, who reached this level without G-d's help because since the Creator tested him in this, certainly He did not help him to attain it.**</b>
+**it exists only due to the Creator's strengthening them and His helping them -- except for Avraham, who reached this level without G-d's help because since the Creator tested him in this, certainly He did not help him to attain it.**
 
 
 ###### Tov haLevanon, Tenth Treatise on Devotion to God 4:7

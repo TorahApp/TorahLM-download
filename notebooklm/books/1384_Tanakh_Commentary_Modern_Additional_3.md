@@ -626,7 +626,7 @@ I save my deepest thanks for my wife Elaine, and our children, Joshua, Dina, and
 
 
 בראשית
-<strong>אמונתו של אלוהים<strong>
+אמונתו של אלוהים
 
 
 *Bereshit* 
@@ -916,7 +916,7 @@ Have faith in God’s faith in us and you will find the path from darkness to li
 
 
 נח
-<strong>חותמו של אלוהים</strong/>
+**חותמו של אלוהים**
 
 
 *Noaḥ* 
@@ -1164,7 +1164,7 @@ The great religious challenge is: Can I see a trace of God in the face of a stra
 
 
 לך לך
-<strong>הולדתה של מוכוונוּת־הפְּנים</strong/>
+**הולדתה של מוכוונוּת־הפְּנים**
 
 
 *Lekh Lekha* 
@@ -1348,7 +1348,7 @@ This life-changing idea of inner-directedness – the courage to be different �
 
 
 וירא
-<strong>הרווח שבינינו</strong/>
+**הרווח שבינינו**
 
 
 *Vayera* 
@@ -1605,7 +1605,7 @@ footnotes:
 
 
 חיי שרה
-<strong>האיש הזקן בעולם</strong/>
+**האיש הזקן בעולם**
 
 
 *Ḥayei Sara* 
@@ -1816,7 +1816,7 @@ This is a transformative idea. To survive tragedy and trauma, first build the fu
 
 
 תולדות
-<strong>למה יצחק? למה יעקב?</strong/>
+**למה יצחק? למה יעקב?**
 
 
 *Toledot* 
@@ -2097,7 +2097,7 @@ That is a life-changing idea. We are as great as our ideals. If we truly believe
 
 
 ויצא
-**ממעמקים**<big/>
+**ממעמקים**
 
 
 *Vayetzeh* 
@@ -2556,7 +2556,7 @@ Hence this *parasha*’s life-changing idea: If you find yourself struggling wit
 
 
 וישב
-<strong>ניצחון ההפתעה ותבוסת הייאוש</strong/>
+**ניצחון ההפתעה ותבוסת הייאוש**
 
 
 *Vayeshev* 
@@ -2818,7 +2818,7 @@ Seen through the eye of faith, today’s curse may be the beginning of tomorrow�
 
 
 מקץ
-<strong>יהודים וכלכלה</strong/>
+**יהודים וכלכלה**
 
 
 *Miketz* 
@@ -3037,7 +3037,7 @@ What can be changed need not be endured. Human suffering is not a fate to be bor
 
 
 ויגש
-<strong>הפסיכותרפיסט הראשון</strong/>
+**הפסיכותרפיסט הראשון**
 
 
 *Vayigash* 
@@ -3265,7 +3265,7 @@ We can’t all be Joseph, but thanks to Rabbi Schneur Zalman of Liadi in spiritu
 
 
 ויחי
-<strong>מה סליחה צריכה</strong/>
+**מה סליחה צריכה**
 
 
 *Vayeḥi* 
@@ -3543,7 +3543,7 @@ Which is why Judaism remains the eternal alternative. What matters is not outwar
 
 
 שמות
-**ה׳ אוהב את המתווכחים**<big/>
+**ה׳ אוהב את המתווכחים**
 
 
 *Shemot* 
@@ -3808,7 +3808,7 @@ When you learn to listen to views different from your own, realising that they a
 
 
 וארא
-**בשביל חופש־רצון צריך לעבוד**<big/>
+**בשביל חופש־רצון צריך לעבוד**
 
 
 *Va’era* 
@@ -4034,7 +4034,7 @@ Freedom is a muscle that needs to be exercised: use it or lose it. That is a lif
 
 
 בא
-**הסיפור שאנו מספרים**<big/>
+**הסיפור שאנו מספרים**
 
 
 *Bo* 
@@ -4236,7 +4236,7 @@ With the hindsight of thirty-three centuries we can see how right Moses was. A s
 
 
 בשלח
-<strong>דרך ארוכה שהיא קצרה</strong/>
+**דרך ארוכה שהיא קצרה**
 
 
 *Beshallaḥ* 
@@ -4405,7 +4405,7 @@ It seems, therefore, that the circuitous route by which God led the Israelites w
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Beshallah%3B%20The%20Longer,%20Shorter%20Road/r/16](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Beshallah%3B%20The%20Longer,%20Shorter%20Road/r/16)
 
 
-וכך, כבר בשחר הולדתו למד עם ישראל ש**הישג בר־קיימא נרכש בדרך ארוכה**.****כמאמר שלום חנוך, מה שבא בקלוּת באותה הקלוּת ייעלם. במחקריו של אנדֶרס אריקסון (שזכו לתפוצה בציבור הרחב בזכות כתיבתו הפופולרית של מלקולם גלדוול) נמצא כי בתחומים רבים נדרשות עשרת אלפים שעות הכשרה ותרגול כדי להגיע לגדוּלה.¹ קורותיהן של מדינות רבות שהוקמו לאחר מלחמת העולם השנייה ופירוק האימפריות מלמדים שאין די בהחלטת או״ם כדי לכונן דמוקרטיה, ואין די בהצהרת זכויות אדם כדי לבסס חופש. אנשים המנסים להתעשר במהירות מגלים פעמים רבות שעושרם דומה לקיקיון של יונה: בן לילה היה ובן לילה אבד. מי שמחפש קיצורי דרך מוצא את עצמו, כמו המשוררת מתחילת דברינו, בתוך הבור.
+וכך, כבר בשחר הולדתו למד עם ישראל ש**הישג בר־קיימא נרכש בדרך ארוכה**. כמאמר שלום חנוך, מה שבא בקלוּת באותה הקלוּת ייעלם. במחקריו של אנדֶרס אריקסון (שזכו לתפוצה בציבור הרחב בזכות כתיבתו הפופולרית של מלקולם גלדוול) נמצא כי בתחומים רבים נדרשות עשרת אלפים שעות הכשרה ותרגול כדי להגיע לגדוּלה.¹ קורותיהן של מדינות רבות שהוקמו לאחר מלחמת העולם השנייה ופירוק האימפריות מלמדים שאין די בהחלטת או״ם כדי לכונן דמוקרטיה, ואין די בהצהרת זכויות אדם כדי לבסס חופש. אנשים המנסים להתעשר במהירות מגלים פעמים רבות שעושרם דומה לקיקיון של יונה: בן לילה היה ובן לילה אבד. מי שמחפש קיצורי דרך מוצא את עצמו, כמו המשוררת מתחילת דברינו, בתוך הבור.
 
 footnotes:
 ¹ ראו Anders Ericsson, Peak: Secrets from the New Science of Expertise, Boston: Mariner, 2017; Malcolm Gladwell, Outliers, New York: Little, Brown, 2013. כמובן, כפי שציינו רבים, לא בכל התחומים הדבר נכון, ובכל מקרה התרגול אינו הגורם הרלוונטי היחיד.
@@ -4467,7 +4467,7 @@ Today’s world is full of books, videos, and programmes promising a fast track 
 
 
 יתרו
-<strong>קשר של נאמנות ואהבה</strong/>
+**קשר של נאמנות ואהבה**
 
 
 *Yitro* 
@@ -4728,7 +4728,7 @@ Covenant lifts our horizon from self-interest to the common good. There is nothi
 
 
 משפטים
-<strong>כוחה של אמפתיה</strong/>
+**כוחה של אמפתיה**
 
 
 *Mishpatim* 
@@ -4999,7 +4999,7 @@ Not everyone can do what the elderly Japanese man did, and certainly not everyon
 
 
 תרומה
-<strong>המשכן ואפקט איקאה</strong/>
+**המשכן ואפקט איקאה**
 
 
 *Teruma* 
@@ -5211,7 +5211,7 @@ Hence the life-changing lesson: If you want people to value something, get them 
 
 
 תצוה
-<strong>להימחץ כדי להאיר</strong/>
+**להימחץ כדי להאיר**
 
 
 *Tetzaveh* 
@@ -5410,7 +5410,7 @@ That is what Henry did. Renata still suffered. So did he. But their spirit preva
 
 
 כי תשא
-<strong>כעס: הוראות שימוש</strong/>
+**כעס: הוראות שימוש**
 
 
 *Ki Tissa* 
@@ -5694,7 +5694,7 @@ Maimonides on Moses teaches us that we should try to conquer our feelings of ang
 
 
 ויקהל
-<strong>מֵעבר לָעצמי</strong/>
+**מֵעבר לָעצמי**
 
 
 *Vayak’hel* 
@@ -5954,7 +5954,7 @@ This is why self-help has its limits. A prisoner cannot release himself from pri
 
 
 פקודי
-<strong>חלל לחול, חלל לקודש</strong/>
+**חלל לחול, חלל לקודש**
 
 
 *Pekudei* 
@@ -6297,7 +6297,7 @@ If this is so, we have before us an idea with life-transforming implications. Th
 
 
 ויקרא
-**הקריאה**<big/>
+**הקריאה**
 
 
 *Vayikra* 
@@ -6604,7 +6604,7 @@ This is a life-changing idea. For each of us God may have a task: work to perfor
 
 
 צו
-**יהדות היא הודיה**<big/>
+**יהדות היא הודיה**
 
 
 *Tzav* 
@@ -6846,7 +6846,7 @@ It is also embedded in our collective name. The word *modeh*, “I give thanks,�
 
 
 שמיני
-<strong>יתרונו הגדול של החיסרון</strong/>
+**יתרונו הגדול של החיסרון**
 
 
 *Shemini* 
@@ -7121,7 +7121,7 @@ Better by far to know you are imperfect than to believe you are perfect. God lov
 
 
 תזריע
-<strong>כוחו של הרע</strong/>
+**כוחו של הרע**
 
 
 *Tazria* 
@@ -7366,7 +7366,7 @@ Hence the life-changing idea that the way we use words shapes our social environ
 
 
 מצורע
-**כוחו של שבח**<big/>
+**כוחו של שבח**
 
 
 *Metzora* 
@@ -7630,7 +7630,7 @@ This is why I found Lena Rustin’s work to have such profound spiritual implica
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/22](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/22)
 
 
-הטכניקה הזו, כאמור, גם מחוללת תמורה במערכות יחסים ומצילה נישואים. היא מרפאת את מה שלשון הרע משחית. לשון הרע הורס יחסים. לשון הטוב מתקן אותם. זה נכון לא רק בזוגיות ובמשפחה אלא גם בקהילות, בארגונים ובעסקים. על כן: בכל מערכת יחסים החשובה לכם, חלקו שבח מדי יום. ראיית הטוב בזולת, ואמירת שבחים על כך, הופכות אתכם וגם אותו לאנשים טובים יותר, ומחזקת את הקשר ביניכם.****זהו רעיון משנה־חיים ממש.
+הטכניקה הזו, כאמור, גם מחוללת תמורה במערכות יחסים ומצילה נישואים. היא מרפאת את מה שלשון הרע משחית. לשון הרע הורס יחסים. לשון הטוב מתקן אותם. זה נכון לא רק בזוגיות ובמשפחה אלא גם בקהילות, בארגונים ובעסקים. על כן: בכל מערכת יחסים החשובה לכם, חלקו שבח מדי יום. ראיית הטוב בזולת, ואמירת שבחים על כך, הופכות אתכם וגם אותו לאנשים טובים יותר, ומחזקת את הקשר ביניכם. זהו רעיון משנה־חיים ממש.
 
 
 What is more, her technique transforms relationships and saves marriages. It heals what *lashon hara* harms. Evil speech destroys relationships. Good speech mends them. This works not only in marriages and families, but also in communities, organisations, and businesses. So, in any relationship that matters to you, deliver praise daily. Seeing and praising the good in people makes them better people, makes you a better person, and strengthens the bond between you. This really is a life-changing idea.
@@ -7659,7 +7659,7 @@ What is more, her technique transforms relationships and saves marriages. It hea
 
 
 אחרי מות
-<strong>טהרה וכפרה — או שיבה וחזרה</strong/>
+**טהרה וכפרה — או שיבה וחזרה**
 
 
 *Aḥarei Mot* 
@@ -7963,7 +7963,7 @@ Hence the life-changing idea: Sometimes we find our life is on the wrong track, 
 
 
 קדושים
-<strong>האהבה משוועת לסדר</strong/>
+**האהבה משוועת לסדר**
 
 
 *Kedoshim* 
@@ -8220,7 +8220,7 @@ Hence the life-changing idea that we have forgotten for far too long: Love is no
 
 
 אמור
-<strong>יומן המשימות השנתי</strong/>
+**יומן המשימות השנתי**
 
 
 *Emor* 
@@ -8512,7 +8512,7 @@ Hence the life-changing magic of the Jewish calendar. Philosophy seeks timeless 
 
 
 בהר
-<strong>אנחנו מה שאין לנו</strong/>
+**אנחנו מה שאין לנו**
 
 
 *Behar* 
@@ -8781,7 +8781,7 @@ But at a simple personal level, it contains a genuinely life-changing idea. Thin
 
 
 בחוקותי
-<strong>בחיפוש אחר ה״למה״</strong/>
+**בחיפוש אחר ה״למה״**
 
 
 *Beḥukkotai* 
@@ -8930,7 +8930,7 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/12)
 
 
-**ה׳ מסתיר את פניו מהאדם כשהאדם מסתיר את פניו מה׳**.****כך מבין הרמב״ם את הפרשה, ולהבנה זו יש זיקה מפתיעה לאמירתו של ניטשה כי ״אלוהים מת״. כאשר פניו של אלוהים מוסתרות, נשאר רק ״אפס אינסופי״ ו״חלל ריק״. אך המת כאן, מי שחדל להיות, איננו אלוהים חלילה אלא האדם כחיה־המחפשת־משמעות. במקומו באה, כפי שניטשה ידע היטב, האדם כחיה־הרוצה־עוצמה. ומשם קצרה הדרך לניהיליזם ולברבריות.
+**ה׳ מסתיר את פניו מהאדם כשהאדם מסתיר את פניו מה׳**. כך מבין הרמב״ם את הפרשה, ולהבנה זו יש זיקה מפתיעה לאמירתו של ניטשה כי ״אלוהים מת״. כאשר פניו של אלוהים מוסתרות, נשאר רק ״אפס אינסופי״ ו״חלל ריק״. אך המת כאן, מי שחדל להיות, איננו אלוהים חלילה אלא האדם כחיה־המחפשת־משמעות. במקומו באה, כפי שניטשה ידע היטב, האדם כחיה־הרוצה־עוצמה. ומשם קצרה הדרך לניהיליזם ולברבריות.
 
 
 God hides His face from man when man hides his face from God. That is how Maimonides understands the *parasha*, and it is strikingly similar to Nietzsche’s claim that “God is dead.” When God is eclipsed, all that remains is “infinite nothing” and “empty space.” What dies is not God but man, the meaning-seeking animal. In his place, as Nietzsche knew, comes man the power-seeking animal. From there it is a short step to nihilism and barbarism.
@@ -9025,7 +9025,7 @@ For everything there is a meaning. It does not always say: This is why such-and-
 
 
 במדבר
-<strong>שני המסעות</strong/>
+**שני המסעות**
 
 
 *Bemidbar* 
@@ -9261,7 +9261,7 @@ So, in answer to Tim Ferris’ question, “What do you do when you feel overwhe
 
 
 נשא
-<strong>שאו את ראש הזולת</strong/>
+**שאו את ראש הזולת**
 
 
 *Naso* 
@@ -9461,7 +9461,7 @@ For this is the life-changing idea: We are as important as we make other people 
 
 
 בהעלותך
-<strong>אמונה וחברות</strong/>
+**אמונה וחברות**
 
 
 *Behaalotekha* 
@@ -9734,7 +9734,7 @@ Hence the life-changing idea: We tend to become what our friends are. So choose 
 
 
 שלח
-<strong>המרגלים בטיפול קוגניטיבי</strong/>
+**המרגלים בטיפול קוגניטיבי**
 
 
 *Shelaḥ* 
@@ -9992,7 +9992,7 @@ Hence the life-changing idea: Never let negative emotions distort your perceptio
 
 
 קורח
-<strong>הפופוליסט הראשון</strong/>
+**הפופוליסט הראשון**
 
 
 *Koraḥ* 
@@ -10252,7 +10252,7 @@ Hence the life-changing idea: If you seek to learn, grow, pursue truth, and find
 
 
 חוקת
-<strong>בצל המוות, לאור הסופיות</strong/>
+**בצל המוות, לאור הסופיות**
 
 
 *Ḥukkat* 
@@ -10598,7 +10598,7 @@ Hence the life-changing idea: We can emerge from the shadow of death if we allow
 
 
 בלק
-<strong>עם לבדד</strong/>
+**עם לבדד**
 
 
 *Balak* 
@@ -10875,7 +10875,7 @@ None of this is to diminish the seriousness with which we must join with others 
 
 
 פינחס
-<strong>יצירת המופת האבודה</strong/>
+**יצירת המופת האבודה**
 
 
 *Pinḥas* 
@@ -11070,7 +11070,7 @@ The life-changing idea here is surely simple yet profound: If we truly wish to h
 
 
 מטות
-<strong>נושא או מושא</strong/>
+**נושא או מושא**
 
 
 *Matot* 
@@ -11379,7 +11379,7 @@ Things happen to us and they affect us, sometimes very deeply. To that extent we
 
 
 מסעי
-<strong>אנחנו העם הנוסע</strong/>
+**אנחנו העם הנוסע**
 
 
 *Masei* 
@@ -11613,7 +11613,7 @@ Hence the life-changing idea: Life is a journey, not a destination. We should ne
 
 
 דברים
-<strong>פצעי אוהב</strong/>
+**פצעי אוהב**
 
 
 *Devarim* 
@@ -11820,7 +11820,7 @@ It is easy to criticise, hard to defend. But the midrash about Moses tells us a 
 
 
 ואתחנן
-<strong>איך משמרים אהבה</strong/>
+**איך משמרים אהבה**
 
 
 *Va’etḥanan* 
@@ -12070,7 +12070,7 @@ Hence the life-changing idea: If you seek to make love undying, build around it 
 
 
 עקב
-<strong>לשמוע. אבל באמת לשמוע</strong/>
+**לשמוע. אבל באמת לשמוע**
 
 
 *Ekev* 
@@ -12351,7 +12351,7 @@ Twenty years ago I sat in a lecture hall in a university in Jerusalem and listen
 
 
 ראה
-<strong>הבט קדימה באומץ</strong/>
+**הבט קדימה באומץ**
 
 
 *Re’eh* 
@@ -12610,7 +12610,7 @@ Hence the life-changing idea: We are bigger than what happens to us. There is al
 
 
 שופטים
-<strong>מֶלך שהוא עֶבד</strong/>
+**מֶלך שהוא עֶבד**
 
 
 *Shofetim* 
@@ -12945,7 +12945,7 @@ Hence the life-changing idea: To lead is to serve. The greater your success, the
 
 
 כי תצא
-<strong>הון חברתי וחמורים רובצים</strong/>
+**הון חברתי וחמורים רובצים**
 
 
 *Ki Tetzeh* 
@@ -13211,7 +13211,7 @@ footnotes:
 
 
 כי תבוא
-<strong>מה הסיפור שלנו</strong/>
+**מה הסיפור שלנו**
 
 
 *Ki Tavo* 
@@ -13512,7 +13512,7 @@ What made the biblical story unique was its focus on redemption. In partnership 
 
 
 ניצבים
-<strong>העולם מחכה לכם</strong/>
+**העולם מחכה לכם**
 
 
 *Nitzavim* 
@@ -13850,7 +13850,7 @@ Don’t wait for the world to get better. Take the initiative yourself. The worl
 
 
 וילך
-<strong>ההר השני</strong/>
+**ההר השני**
 
 
 *Vayelekh* 
@@ -14053,7 +14053,7 @@ Hence the life-changing idea: Whatever your achievements, there is always a seco
 
 
 האזינו
-<strong>משה והאינטליגנציה הרגשית </strong/>
+**משה והאינטליגנציה הרגשית**
 
 
 *Haazinu* 
@@ -14356,7 +14356,7 @@ Speak from the heart to the heart, and mind and deed will follow.
 
 
 וזאת הברכה
-<strong>סימפוניה בלתי גמורה</strong/>
+**סימפוניה בלתי גמורה**
 
 
 *Vezot Haberakha* 
@@ -21367,7 +21367,7 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Yitro,_1/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Yitro,_1/r/2)
 
 
-איזה מכנה משותף אפשר להעלות על הדעת בין עצה מעשית של מדייני אחד לבין מילותיה הנצחיות של ההתגלות האלוהית? יש כאן ניגוד מכוון, וניגוד זה חשוב. תורת הממשל היעיל איננה תורה יהודית דווקא. היא חלק ממה שמכונה "חוכמה": חוכמתה האוניברסלית של האנושות. לעם ישראל היו לאורך השנים צורות הנהגה רבות: נביאים, זקנים, שופטים ומלכים בימי המקרא; נשיא תחת שלטון רומא וראש גלות בבבל; שבעה טובי העיר ומגוון צורות של אוליגרכיה, ועוד מבנים שלטוניים אחרים עד הכנסת הנבחרת באופן דמוקרטי ועד בכלל. **צורות שלטון אינן אמתות נצחיות ואינן ייחודיות לישראל**. אין זה מקרה שהמקום היחיד שבו התורה מצווה על עם ישראל (או מתירה לו, תלוי בפירוש) לחקות אומות אחרות הוא מינוי מלך: ״כִּי תָבֹא אֶל הָאָרֶץ... וְאָמַרְתָּ אָשִׂימָה עָלַי מֶלֶךְ **כְּכָל הַגּוֹיִם**אֲשֶׁר****סְבִיבֹתָי – שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ״ (דברים יז, יד-טו).
+איזה מכנה משותף אפשר להעלות על הדעת בין עצה מעשית של מדייני אחד לבין מילותיה הנצחיות של ההתגלות האלוהית? יש כאן ניגוד מכוון, וניגוד זה חשוב. תורת הממשל היעיל איננה תורה יהודית דווקא. היא חלק ממה שמכונה "חוכמה": חוכמתה האוניברסלית של האנושות. לעם ישראל היו לאורך השנים צורות הנהגה רבות: נביאים, זקנים, שופטים ומלכים בימי המקרא; נשיא תחת שלטון רומא וראש גלות בבבל; שבעה טובי העיר ומגוון צורות של אוליגרכיה, ועוד מבנים שלטוניים אחרים עד הכנסת הנבחרת באופן דמוקרטי ועד בכלל. **צורות שלטון אינן אמתות נצחיות ואינן ייחודיות לישראל**. אין זה מקרה שהמקום היחיד שבו התורה מצווה על עם ישראל (או מתירה לו, תלוי בפירוש) לחקות אומות אחרות הוא מינוי מלך: ״כִּי תָבֹא אֶל הָאָרֶץ... וְאָמַרְתָּ אָשִׂימָה עָלַי מֶלֶךְ **כְּכָל הַגּוֹיִם**אֲשֶׁר סְבִיבֹתָי – שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ״ (דברים יז, יד-טו).
 
 
 ###### Covenant and Conversation; Hebrew Edition, Yitro, 1 3
@@ -24023,7 +24023,7 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Ki%20Tisa,_3/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Ki%20Tisa,_3/r/15)
 
 
-כמובן, כשהנבדקים אתיאיסטים או אגנוסטיים, אין הבדל. שום דברי כיבושין דתיים אינם משפיעים עליהם. אולם בקרב המאמינים, ההבדל מובהק. **אנשים המאמינים באלוהים מעניש מרמים וגונבים פחות מאנשים המאמינים באלוהים מוחל וסולח.**ניסויים נוספים בדקו כיצד מתייחסים המאמינים לטרמפיסטים במצבי טוב־משותף מהסוג שתיארנו לעיל. התוצאות מפליאות. **אנשים המאמינים באלוהים מעניש, מענישים את זולתם פחות מאנשים המאמינים באל מוחל וסולח.**⁹****אנשים המאמינים כי, כמאמר התורה, אלוהים ״נקה לא ינקה״, נכונים יותר להשאיר את מלאכת הענישה לאלוהים. **אלה המתמקדים בסליחה האלוהית נוטים יותר ליטול לידיהם את מלאכת הנקם ושילם**.
+כמובן, כשהנבדקים אתיאיסטים או אגנוסטיים, אין הבדל. שום דברי כיבושין דתיים אינם משפיעים עליהם. אולם בקרב המאמינים, ההבדל מובהק. **אנשים המאמינים באלוהים מעניש מרמים וגונבים פחות מאנשים המאמינים באלוהים מוחל וסולח.**ניסויים נוספים בדקו כיצד מתייחסים המאמינים לטרמפיסטים במצבי טוב־משותף מהסוג שתיארנו לעיל. התוצאות מפליאות. **אנשים המאמינים באלוהים מעניש, מענישים את זולתם פחות מאנשים המאמינים באל מוחל וסולח.**⁹ אנשים המאמינים כי, כמאמר התורה, אלוהים ״נקה לא ינקה״, נכונים יותר להשאיר את מלאכת הענישה לאלוהים. **אלה המתמקדים בסליחה האלוהית נוטים יותר ליטול לידיהם את מלאכת הנקם ושילם**.
 
 footnotes:
 ⁹ שם, עמ׳ 47-44.
@@ -25387,7 +25387,7 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Vayikra,_2/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Vayikra,_2/r/2)
 
 
-אחד הרעיונות הפשוטים ביותר, וגם העמוקים ביותר, על נושא זה הוא מִשֶּׁל רבי שניאור זלמן מלאדי, האדמו״ר הראשון מחב״ד. הוא הבחין בתופעה תחבירית מוזרה בפסוק השני של פרשת השבוע שלנו: ״דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם: **אָדָם כִּי יַקְרִיב מִכֶּם**קָרְבָּן לַה׳, מִן הַבְּהֵמָה מִן הַבָּקָר וּמִן הַצֹּאן תַּקְרִיבוּ אֶת קָרְבַּנְכֶם״ (ויקרא א, ב). ברור מן הפסוק כי ״האדם״ הוא ״מכם״, ״מבני ישראל״, ואילו ה״קרבן״ הוא ״מן הבהמה״, ועל כן אפשר היה לצפות שסדר המילים שהדגשנו יהיה אחר: **אָדָם מִכֶּם כִּי יַקְרִיב**.****מסביר רבי שניאור זלמן: הקרבן הוא אכן מאיתנו, מתוכנו; מהות הקרבן היא שאנו מקריבים את עצמנו. אנו מקריבים לה׳ את יכולותינו, את מרצנו, את מחשבותינו ואת רגשותינו. הצורה הפיזית של הקרבן – בעל חיים המועלה על המזבח – היא רק ביטוי חיצוני לפעולה פנימית. הקרבן האמתי הוא ״מִכֶּם״. אנחנו נותנים לה׳ משהו מעצמנו.¹
+אחד הרעיונות הפשוטים ביותר, וגם העמוקים ביותר, על נושא זה הוא מִשֶּׁל רבי שניאור זלמן מלאדי, האדמו״ר הראשון מחב״ד. הוא הבחין בתופעה תחבירית מוזרה בפסוק השני של פרשת השבוע שלנו: ״דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם: **אָדָם כִּי יַקְרִיב מִכֶּם**קָרְבָּן לַה׳, מִן הַבְּהֵמָה מִן הַבָּקָר וּמִן הַצֹּאן תַּקְרִיבוּ אֶת קָרְבַּנְכֶם״ (ויקרא א, ב). ברור מן הפסוק כי ״האדם״ הוא ״מכם״, ״מבני ישראל״, ואילו ה״קרבן״ הוא ״מן הבהמה״, ועל כן אפשר היה לצפות שסדר המילים שהדגשנו יהיה אחר: **אָדָם מִכֶּם כִּי יַקְרִיב**. מסביר רבי שניאור זלמן: הקרבן הוא אכן מאיתנו, מתוכנו; מהות הקרבן היא שאנו מקריבים את עצמנו. אנו מקריבים לה׳ את יכולותינו, את מרצנו, את מחשבותינו ואת רגשותינו. הצורה הפיזית של הקרבן – בעל חיים המועלה על המזבח – היא רק ביטוי חיצוני לפעולה פנימית. הקרבן האמתי הוא ״מִכֶּם״. אנחנו נותנים לה׳ משהו מעצמנו.¹
 
 footnotes:
 ¹ רבי שניאור זלמן מלאדי, ליקוטי תורה, ברוקלין, ניו יורק, תשמ״ד, ויקרא.
@@ -37590,7 +37590,7 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Ki%20Tavo,_1/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%3B%20Hebrew%20Edition/s/Ki%20Tavo,_1/r/14)
 
 
-פסקה זו מוכרת לרבים משום שעוד מימי בית שני, אם לא קודם, היא חלק מרכזי מן ההגדה של פסח, ועליה מושתת הסיפור שאנו מספרים בליל הסדר. אך הנה כי כן, במקורה היא נאמרה בהבאת הביכורים, לא בפסח; מחג השבועות ואילך. זה מפליא, משום שכאשר מביאים ביכורים, כאשר מודים לה׳ על הארץ ועל תבואתה ועל פירותיה, מתבקש יותר לשבח אותו כאלוהי הטבע, לא כאלוהי ההיסטוריה; לדבֵּר על בריאת העולם, לא על מעשיו של יעקב אבינו ועל יציאת מצרים. הסיפור המסופר במקרא ביכורים מסביר מדוע אני, מביא הביכורים, נמצא כאן, ולמה העם שאני שייך אליו הנו העם שהנו ומדוע מקומו הוא ״המקום הזה״. לא היה כדבר הזה בעולם העתיק, ואין כמוהו גם בימינו. כדבריו של יוסף חיים ירושלמי בספרו הקלסי **זָכוֹר**,² היהודים הם העם הראשון שראה את אלוהים בתוך ההיסטוריה, העם הראשון שמצא בהיסטוריה משמעות־על,**העם הראשון שעשה את הזיכרון לחובה דתית**.****
+פסקה זו מוכרת לרבים משום שעוד מימי בית שני, אם לא קודם, היא חלק מרכזי מן ההגדה של פסח, ועליה מושתת הסיפור שאנו מספרים בליל הסדר. אך הנה כי כן, במקורה היא נאמרה בהבאת הביכורים, לא בפסח; מחג השבועות ואילך. זה מפליא, משום שכאשר מביאים ביכורים, כאשר מודים לה׳ על הארץ ועל תבואתה ועל פירותיה, מתבקש יותר לשבח אותו כאלוהי הטבע, לא כאלוהי ההיסטוריה; לדבֵּר על בריאת העולם, לא על מעשיו של יעקב אבינו ועל יציאת מצרים. הסיפור המסופר במקרא ביכורים מסביר מדוע אני, מביא הביכורים, נמצא כאן, ולמה העם שאני שייך אליו הנו העם שהנו ומדוע מקומו הוא ״המקום הזה״. לא היה כדבר הזה בעולם העתיק, ואין כמוהו גם בימינו. כדבריו של יוסף חיים ירושלמי בספרו הקלסי **זָכוֹר**,² היהודים הם העם הראשון שראה את אלוהים בתוך ההיסטוריה, העם הראשון שמצא בהיסטוריה משמעות־על,**העם הראשון שעשה את הזיכרון לחובה דתית**.
 
 footnotes:
 ² יוסף חיים ירושלמי, זכור, עברית: שמואל שביב, תל אביב: עם עובד, תשמ״ח.

@@ -21085,7 +21085,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Kitzur%20Sefer%20Haredim%20of%20Rabbi%20Elazar%20Azcari/r/1](https://torahapp.org/share/book/Kitzur%20Sefer%20Haredim%20of%20Rabbi%20Elazar%20Azcari/r/1)
 
 
-****קיצור ספר חרדים - מצות משה****
+**קיצור ספר חרדים - מצות משה**
 הקיצור נעשה בידי בעל **חיי אדם**
 **פרק א - מצות עשה מן התורה התלויות בלב:**
  שיאמין שיש אלוה שהמציא כל הנמצאות מן האין המוחלט ומשגיח ומושל בהם כרצונו, כדכתיב: "אנכי ה' אלוהיך אשר הוצאתיך", ר"ל שאני משגיח. והראיה: ש"הוצאתיך מארץ מצרים". 

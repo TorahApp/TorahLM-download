@@ -51294,7 +51294,7 @@ Babylonian kutah - it's made from moldy bread and milk. They would dip foods int
 [https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Pesachim/r/3:5:1](https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Pesachim/r/3:5:1)
 
 
-**שְׂאֹר.** שֶׁלֹּא הֶחְמִיץ כָּל צָרְכּוֹ: [סָדוּק].</b> דֶּרֶךְ הַבָּצֵק כְּשֶׁמַּחְמִיץ נַעֲשֶׂה סְדָקִים סְדָקִים:
+**שְׂאֹר.** שֶׁלֹּא הֶחְמִיץ כָּל צָרְכּוֹ: [סָדוּק]. דֶּרֶךְ הַבָּצֵק כְּשֶׁמַּחְמִיץ נַעֲשֶׂה סְדָקִים סְדָקִים:
 
 
 שיאור – that did not ferment all the way: [cracks] it is the manner of dough that rfermits that it makes many cracks.

@@ -40786,7 +40786,7 @@ All regular residents in Israel are to dwell in a sukkah during the festival. On
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2)
 
 
-**ונגפתם לפני איביכם<b>היינו <b>ורדו בכם שנאיכם** כנגד ונפלו אויביכם לפניכם והיא מכה ששית.</b></b>
+**ונגפתם לפני איביכםהיינו ורדו בכם שנאיכם כנגד ונפלו אויביכם לפניכם והיא מכה ששית.**
 
 
 ונגפתם לפני אויביכם, “you will be smitten before your enemies.” This is the reverse of the blessing that “you will pursue and overwhelm those who hate you.” This is the sixth of the seven plagues.

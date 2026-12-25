@@ -2571,7 +2571,7 @@ Version (En): Sefaria Community Translation (Segments: 9)
 
 
 **בשביתת שאר ימים טובים יש שש מצות עשה ואילו הן
- <b>**</b>לשבות (א) בראשון של פסח שנא׳ ביום הראשון מקרא קודש:
+**לשבות (א) בראשון של פסח שנא׳ ביום הראשון מקרא קודש:
 
 
 ###### Sefer Mitzvot Gadol, Positive Commandments 34:1
@@ -5208,7 +5208,7 @@ Laws of Shofar - It is a positive commandment to sound the shofar on Rosh Hashan
 
 
 **אחרי שסיימנו מ״ע של תורה נחל לבאר מצות עשה שהם מד״ס ומהם מדברי נביאים והם חמש מצות. מצות עירובין. מצות אבל. מצות תשעה באב. מצות מגילה. מצות חנוכה. וכבר בארנו מצות נטילת ידים שהיא מד״ס בהל׳ ברכות [לעיל].
-<b>**</b>
+**
 
 
 ###### Sefer Mitzvot Gadol, Rabbinic Commandments, Laws of Eruvin 2

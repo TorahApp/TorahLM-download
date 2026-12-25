@@ -36807,7 +36807,7 @@ footnotes:
 **ויבוא עתיד במקום עבר…**
 
 
-**ויבוא עתיד במקום עבר** (When future tense comes instead of past tense):****
+**ויבוא עתיד במקום עבר** (When future tense comes instead of past tense):
 
 
 ###### Malbim Ayelet HaShachar 45:2
@@ -42509,7 +42509,7 @@ In a place where the verb, the subject, and a preposition/pronoun that indicates
 וכל זה אינו תלוי במקרה. רק בכל מקום שמקדים את המלה רוצה לדייק את המלה לאיזה דיוק, כמו "עליו" ולא על חברו וכדומה (ויקרא ס' רעו. מצורע ס' קלא). וכן במה שכתוב "אשר יפול מהם אל תוכו", "והזה עליו מן הדם", שהקדים את המלה אל השם – יש בו דיוק (שמיני ס' קכו, אחרי ס' מח)
 
 
-And none of this is accidental. Only in a place where the preposition/pronoun comes first does it mean to be precise with the preposition/pronoun, like **** *עליו*(upon him) - and not על חברו (upon his friend), etc. And moreover, when it is written אשר יפול מהם אל תוכו (whereinto any of them fall)⁴³³ and והזה עליו מן הדם (And he shall sprinkle of the blood upon it with his finger)⁴³⁴, the preposition/pronoun precedes the noun – so it comes to be precise.
+And none of this is accidental. Only in a place where the preposition/pronoun comes first does it mean to be precise with the preposition/pronoun, like *עליו*(upon him) - and not על חברו (upon his friend), etc. And moreover, when it is written אשר יפול מהם אל תוכו (whereinto any of them fall)⁴³³ and והזה עליו מן הדם (And he shall sprinkle of the blood upon it with his finger)⁴³⁴, the preposition/pronoun precedes the noun – so it comes to be precise.
 
 footnotes:
 ⁴³³ Leviticus 11:33.
@@ -52663,7 +52663,7 @@ Or for example,שכר focuses on one’s wages for a period of time, and it focu
 ויש עוד הבדל שה'שכר' מיוחס רק אל מי ששכרוהו, לא אל מה שפעל על ידי אמצעי. וה'פעולה' תתיחס גם במה שפעל על ידי אמצעי. (קדושים סימן ל)
 
 
-And there are more differences in thatשכר only refers to who gets paid, not what is worked on through a middleman. But **** פעולהrefers also to what gets worked on through a middleman.
+And there are more differences in thatשכר only refers to who gets paid, not what is worked on through a middleman. But פעולהrefers also to what gets worked on through a middleman.
 
 
 
@@ -54804,7 +54804,7 @@ The pronoun**ההוא** (that) always comes to makes things precise. And it is i
 
 *When Leviticus 7:20 says,*והנפש אשר תאכל בשר מזבח השלמים אשר ליהוה וטמאתו עליו ונכרתה הנפש ההוא מעמיה*(But the soul that eats of the flesh of the sacrifice of peace-offerings, that pertain to the LORD, having his uncleanness upon him, that soul shall be cut off from his people), it uses the language*הנפש ההוא*(that soul). The Malbim is referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷³.*
 
-*And when Leviticus 17:3-4 says,איש איש מבית ישראל אשר ישחט שור או כשב או עז במחנה או אשר ישחט מחוץ למחנה. ואל פתח אהל מועד לא הביאו להקריב קרבן ליהוה לפני משכן יהוה דם יחשב לאיש ההוא דם שפך ונכרת האיש ההוא מקרב עמו. (What man soever there be of the house of Israel, that kills an ox, or lamb, or goat, in the camp, or that kills it without the camp, and has not brought it to the door of the tent of meeting, to present it as an offering to the LORD before the tabernacle of the LORD, blood shall be imputed to that man; he has shed blood; and that man shall be cut off from among his people), it uses the language**** האיש ההוא (that man). The Malbim is also referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷⁴.*
+*And when Leviticus 17:3-4 says,איש איש מבית ישראל אשר ישחט שור או כשב או עז במחנה או אשר ישחט מחוץ למחנה. ואל פתח אהל מועד לא הביאו להקריב קרבן ליהוה לפני משכן יהוה דם יחשב לאיש ההוא דם שפך ונכרת האיש ההוא מקרב עמו. (What man soever there be of the house of Israel, that kills an ox, or lamb, or goat, in the camp, or that kills it without the camp, and has not brought it to the door of the tent of meeting, to present it as an offering to the LORD before the tabernacle of the LORD, blood shall be imputed to that man; he has shed blood; and that man shall be cut off from among his people), it uses the language האיש ההוא (that man). The Malbim is also referring to this when he claims that the sin cannnot be unwilling, unintentional, or mistaken⁷⁷⁴.*
 
 footnotes:
 ⁷⁷³ Malbim, HaTorah v’HaMitzvah Tzav 132.

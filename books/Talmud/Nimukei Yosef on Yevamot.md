@@ -2263,7 +2263,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/7b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/7b:1)
 
 
-****פרק שלישי
+פרק שלישי
 
 
 ###### Nimukei Yosef on Yevamot 7b:2
@@ -2889,7 +2889,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/10b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/10b:1)
 
 
-****פרק רביעי
+פרק רביעי
 
 
 ###### Nimukei Yosef on Yevamot 10b:2
@@ -4792,7 +4792,7 @@ Version (He): Vilna Edition (Segments: 1679, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/17a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Yevamot/r/17a:1)
 
 
-****(תניא הכל מודים בבא על הנדה ועל הסוטה ועל שומרת יבם שאין הולד ממזר):
+(תניא הכל מודים בבא על הנדה ועל הסוטה ועל שומרת יבם שאין הולד ממזר):
 
 
 ###### Nimukei Yosef on Yevamot 17a:2

@@ -11343,7 +11343,7 @@ footnotes:
 
 **ב
 
-<b>חציצה** בנתינת הגט</b>
+חציצה בנתינת הגט**
 
 
 ###### Reshimot Shiurim on Sukkah 37a:6
@@ -11364,7 +11364,7 @@ footnotes:
 
 **ג
 
-<b>חציצה** בנטילת לולב</b>
+חציצה בנטילת לולב**
 
 
 ###### Reshimot Shiurim on Sukkah 37a:8

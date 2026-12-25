@@ -260,7 +260,7 @@ Version (He): Talmud Bavli, Vilna 1883 ed. (Segments: 473, License: Public Domai
 [https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Semachot/r/1:14:1](https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Semachot/r/1:14:1)
 
 
-**** הלשון בהלכה זאת אינו מדוקדק אבל בגמרא דברכות גרסי׳ הכי אין קורץ אבות אלא לשלשה דהיינו אברהם יצחק ויעקב ואין קירין אמהות אלא לארבע שרה רבקה רחל ולאה עכ"ל וכן ראויה להיות הכא:
+הלשון בהלכה זאת אינו מדוקדק אבל בגמרא דברכות גרסי׳ הכי אין קורץ אבות אלא לשלשה דהיינו אברהם יצחק ויעקב ואין קירין אמהות אלא לארבע שרה רבקה רחל ולאה עכ"ל וכן ראויה להיות הכא:
 
 
 

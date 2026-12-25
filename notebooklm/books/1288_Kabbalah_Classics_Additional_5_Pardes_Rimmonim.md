@@ -1330,7 +1330,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/20:1](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/20:1)
 
 
-**שער עשרים** יחסנו אותו בשם **שער השמות** מפני שבו יתבאר****שאר השמות שאינם נמחקים ומנין פרקיו שלשה עשר
+**שער עשרים** יחסנו אותו בשם **שער השמות** מפני שבו יתבאר שאר השמות שאינם נמחקים ומנין פרקיו שלשה עשר
  **פרק א** חלוף שבין שם בן ד' שבת"ת ושם בן ד' שהוא שם העצם ושם מתבאר ענין שמות בן ד' לכל ספיר' ושם א' לכלם ושמות שאינם נמחקים ושם מתבאר שש' אהיה בכת' ושם בן ד' בת"ת עם שמתעל' כתר על הת"ת ושם העתקנו דברי שערי אורה ובארנו דבריו והשגנו עליו
 
 
@@ -1646,7 +1646,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:7](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:7)
 
 
-**פרק ז** בערך אות זיין****
+**פרק ז** בערך אות זיין
 
 
 ###### Pardes Rimmonim, Index 23:8
@@ -1694,7 +1694,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:13](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:13)
 
 
-**פרק יג** בערך אות מם****
+**פרק יג** בערך אות מם
 
 
 ###### Pardes Rimmonim, Index 23:14

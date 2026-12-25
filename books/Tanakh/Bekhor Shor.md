@@ -26447,7 +26447,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/15:19:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/15:19:1)
 
 
-**** הזכר **תקדיש.** תנהג בו מנהג קודש, שלא תעבוד בו, שאינו שלך לעשות בו מלאכתך, ולא ליקח גיזה שלו:
+הזכר **תקדיש.** תנהג בו מנהג קודש, שלא תעבוד בו, שאינו שלך לעשות בו מלאכתך, ולא ליקח גיזה שלו:
 
 
 ###### Bekhor Shor, Deuteronomy 15:20:1
@@ -26455,7 +26455,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/15:20:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/15:20:1)
 
 
-**** אלא ל**אכול לפני** הקב"ה, לאחר זריקת־דמו והקטרת אימורים יזכו בו כהנים משלחן־גבוה:
+אלא ל**אכול לפני** הקב"ה, לאחר זריקת־דמו והקטרת אימורים יזכו בו כהנים משלחן־גבוה:
 
 
 ###### Bekhor Shor, Deuteronomy 15:23:1
@@ -26543,7 +26543,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/16:10:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/16:10:1)
 
 
-****ו**מסת** לשון מס, כמו (אסתר י, א) וישם המלך אחשורוש מס, מכאן אמרו רבותינו (חגיגה ח, א) שאין מביאין חגיגה וראייה וכל דבר שבחובה אלא מן החולין, כלומר מס הוא שהטיל עליך לתת משלך, ולפי הפשט משמע: כפי השגת ידו:
+ו**מסת** לשון מס, כמו (אסתר י, א) וישם המלך אחשורוש מס, מכאן אמרו רבותינו (חגיגה ח, א) שאין מביאין חגיגה וראייה וכל דבר שבחובה אלא מן החולין, כלומר מס הוא שהטיל עליך לתת משלך, ולפי הפשט משמע: כפי השגת ידו:
 
 
 ###### Bekhor Shor, Deuteronomy 16:11:1
@@ -30411,7 +30411,7 @@ the zeal of Pinchas
 [https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/31:20:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Deuteronomy/r/31:20:1)
 
 
-****ש**אכל ושבע ודשן**, ומתוך כך נתייהר, ולא רצה לקבל עול מצותי, אלא פנה אל האלילים אחרים, (שבת קלח, ב) למלאות תאותו, וגלה באשמתו, ואני בדין עשיתי::
+ש**אכל ושבע ודשן**, ומתוך כך נתייהר, ולא רצה לקבל עול מצותי, אלא פנה אל האלילים אחרים, (שבת קלח, ב) למלאות תאותו, וגלה באשמתו, ואני בדין עשיתי::
 
 
 ###### Bekhor Shor, Deuteronomy 31:21:1

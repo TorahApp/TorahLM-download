@@ -3415,7 +3415,7 @@ footnotes:
 [ולכשתמצא לומר נחלקו בזה בבלי וירושלמי לדעת תנא דת"כ שמנה חמש עשרה נשים פוטרות כו' ולא פירש מה הן כתנא דמשנתינו ומחולקים בבלי וירושלמי מה כוון תנא דת"כ למלאות זה הענין כאשר יבואר.]
 
 
-****[The Netziv’s Addendum to Chapter 11]¹⁵
+[The Netziv’s Addendum to Chapter 11]¹⁵
 AS WE WILL EXPLAIN, the Babylonian and Jerusalem Talmuds disagree as to what the *tanna* in *Toras Kohanim*¹ intended [to include in the fifteen categories of women]. As the *Toras Kohanim* only states, “… there are fifteen categories of women who exempt their co-wives and the co-wives of their co-wives [from *halitzah* and *yibbum*], ad infinitem,” and unlike the [the Mishnah in] *Yevamos*, the *tanna* in *Toras Kohanim* does not list the fifteen types of women. It will be explained, that the Jerusalem and Babylonian Talmuds disagree regarding how the *tanna* of the *Toras Kohanim* [analyzes the facts of the fifteen types of women], so as to assure that the enumeration of the fifteen types of women is complete.
 
 footnotes:
