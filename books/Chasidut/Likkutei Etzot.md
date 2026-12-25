@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Likutei Etzot - rabenubook.com (Segments: 1308, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 1253)
+Version (En): Advice. Breslov Research Inst., 2015; Sefaria Community Translation (Segments: 1253)
 
 
 ## Introduction to First Edition

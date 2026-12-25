@@ -94,10 +94,10 @@ On the other hand, if a woman experiences uterine bleeding during the eleven day
 רָאֲתָה גַם בַּיּוֹם הַשְּׁלִישִׁי – נַעֲשֵׂית זָבָה גְדוֹלָה, וְלֹא תִטְהַר עַד שֶׁיִּהְיוּ לָהּ שִׁבְעָה יָמִים נְקִיִּים חוּץ מִיּוֹם שֶׁפּוֹסֶקֶת בּוֹ. וְטוֹבֶלֶת בַּיּוֹם הַשְּׁבִיעִי לְאַחַר הָנֵץ הַחַמָּה מִיָּד אֶלָּא שֶׁאֲסוּרָה לְשַׁמֵּשׁ שֶׁמָּא תִרְאֶה וְתִסְתּוֹר. (טור; יורה דעה, קפג)
 
 
-If the bleeding occurs on three or more consecutive days, the woman acquires the status of a *zavah gedolah* (major *zavah*), who needs to count seven blood-free days (*shiva neki’im*) before immersing in the *mikveh.*², she continues to count seven days followed by eleven days consecutively and her status depends on which part of this cycle she experiences uterine bleeding. While the Rambam’s method of calculation fits better with certain Talmudic passages, it is more difficult to explain its practical applications.
+If the bleeding occurs on three or more consecutive days, the woman acquires the status of a *zavah gedolah* (major *zavah*), who needs to count seven blood-free days (*shiva neki’im*) before immersing in the *mikveh.*²
 
 footnotes:
-² This is the method of counting according to the explanation of Rashi and most other authorities. The Rambam has a different method: from the time in her life that she is first a niddah
+² This is the method of counting according to the explanation of Rashi and most other authorities. The Rambam has a different method: from the time in her life that she is first a niddah, she continues to count seven days followed by eleven days consecutively and her status depends on which part of this cycle she experiences uterine bleeding. While the Rambam’s method of calculation fits better with certain Talmudic passages, it is more difficult to explain its practical applications.
 
 
 ###### A Lifetime Companion to the Laws of Jewish Family Life, Part One; The Study Guide, Chapter 1; Hilchot Niddah; Biblical and Rabbinic 14
@@ -1123,10 +1123,10 @@ So says God Creator of the heavens, He is the Lord who fashioned the earth; He e
 וּמָעוּךְ וְכָתוּת וְנָתוּק וְכָרוּת לֹא תַקְרִיבוּ לַד' וּבְאַרְצְכֶם לֹא תַעֲשׂוּ.
 
 
-This verse not only states that one cannot bring a sacrifice of an animal whose genitalia have been damaged, but that one is also prohibited to inflict such damage. As stated in the *Shuchan Aruch*⁵ EH 5:11.:
+This verse not only states that one cannot bring a sacrifice of an animal whose genitalia have been damaged, but that one is also prohibited to inflict such damage. As stated in the *Shuchan Aruch*⁵:
 
 footnotes:
-⁵ Shulchan Aruch
+⁵ Shulchan Aruch EH 5:11.
 
 
 ###### A Lifetime Companion to the Laws of Jewish Family Life, Part Four; Medical Issues, Chapter 3; Birth Control 18

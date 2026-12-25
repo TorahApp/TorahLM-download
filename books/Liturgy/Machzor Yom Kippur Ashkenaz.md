@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Machzor. Metsudah Publications, New York - Heb (paragraph ed.) (Segments: 3029)
 
-Version (En): Majzor para Rosh Hashaná y Iom Kipur, Marcos Edery, Marshall T. Meyer, Seminario Rabínico Latinoamericano. 2020 [es] (Segments: 2248)
+Version (En): The Metsudah Machzor. Metsudah Publications, New York - Eng (paragraph ed.); Sefaria Community Translation (Segments: 2070)
 
 
 ## Kaporos
@@ -1882,7 +1882,7 @@ May our prayer ascend, reach, be heard and accepted. Accept the prayer of Your p
 Light is sown¹ for the righteous and for the upright in heart—joy²
 
 footnotes:
-¹ Light is sown for the righteous in this world, but the harvest of that light awaits the future world.—RadakOthers say that while the light may sometimes be hidden like the seed in the earth, it is sure to spring forth.
+¹ Light is sown for the righteous in this world, but the harvest of that light awaits the future world.—Radak Others say that while the light may sometimes be hidden like the seed in the earth, it is sure to spring forth.
 ² Tehillim 97:11.
 
 
@@ -1906,7 +1906,7 @@ With the consent of the Almighty, and consent of this congregation, in a convoca
 
 footnotes:
 ³ The court of man.
-⁴ Anyone who has transgressed either a law of the Torah or Rabbinic law is called an “Avaryan” (transgressor) and is subject to excommunication from the community and hence cannot be included in any prayer or service which requires a quorum. (See Periesha to Tur Shulchan Aruch section 619, also Shulchan Aruch Yoreh Deah 324). Special permission is thus required in order to include them in our prayers. The above declaration is based on a talmudic statement: “Rabbi Shimon Chasidah says: A public fast wherein Jewish transgressors do not participate is not a [true] fast.” This is deduced from the fact that though the odor of galbanum is unpleasant, Scripture included it among the fragrant spices of the incense-offering.—Maseches Kerisos 6bAccording to Bach (Ibid.) permission granted is not a blanket dispensation but is predicated on the assumption that these transgressors will repent. This is implied in the words: עַל דַעַת הַמָקוֹם, with the consent of Hashem.
+⁴ Anyone who has transgressed either a law of the Torah or Rabbinic law is called an “Avaryan” (transgressor) and is subject to excommunication from the community and hence cannot be included in any prayer or service which requires a quorum. (See Periesha to Tur Shulchan Aruch section 619, also Shulchan Aruch Yoreh Deah 324). Special permission is thus required in order to include them in our prayers. The above declaration is based on a talmudic statement: “Rabbi Shimon Chasidah says: A public fast wherein Jewish transgressors do not participate is not a [true] fast.” This is deduced from the fact that though the odor of galbanum is unpleasant, Scripture included it among the fragrant spices of the incense-offering.—Maseches Kerisos 6b According to Bach (Ibid.) permission granted is not a blanket dispensation but is predicated on the assumption that these transgressors will repent. This is implied in the words: עַל דַעַת הַמָקוֹם, with the consent of Hashem.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Kol Nidrei 7
@@ -2584,7 +2584,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 
 footnotes:
 ⁵⁰ Were it not for the intervention of the wondrous power of Hashem’s grace, our moral and physical entity would have long ceased, as a consequence of our transgressions. This would have been our fate in accordance with the law of cause and effect which functions in Hashem’s world according to His will. It is only Hashem Himself, He Who originally ordained that law, Who in the omnipotence of His will, can also suspend that law. Only He can cause the wrong which was done to become as if it had never occurred. Only Hashem can uproot in its entirety the sin and consequential effect of sin. He has assured this wondrous power of His benevolent grace to every Jew who fulfills the true purpose of Yom Kippur by doing teshuva, true repentance. Thus we cry out to Him “Blot out and remove our transgressions and sins from before Your eyes” for in the words of the prophet, Hashem alone blots out our transgressions.
-⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 ⁵² Yeshaya 42:25. This implies that our sins will be blotted out so thoroughly that not even the slightest trace will remain. Thus says Hashem, “and your sins, I will not recall” because there will be nothing left to recall.—Metsudas Dovid
 ⁵³ The word פְּשָׁעֶיךָ, your transgressions, which implies a wanton disregard of Hashem’s will is compared to an עָב, a thick cloud. Just as a thick cloud darkens the earth so too, our transgressions cause darkness in our lives.—Malbim
 ⁵⁴ The word חַטֹּאתֶיךָ, your sins, which implies error, or sins committed unknowingly, is compared to an עָנָן, a mist cloud, which does not cause such terrible darkness. So too, our sins do not create such severe blackness in our lives.—Malbim
@@ -4033,7 +4033,7 @@ footnotes:
 for My own sake;⁵¹ of the evil ones of Your nation; Let the iniquity of your dear ones be sought and not found⁴⁵ as you have promised with Your word.
 
 footnotes:
-⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 ⁴⁵ The expression is found in Yirmiyahu 50:20.
 
 
@@ -12628,9 +12628,6 @@ footnotes:
 אוֹר עוֹלָם בְּאוֹצַר חַיִּים. אוֹרוֹת מֵאֹֽפֶל אָמַר וַיֶּֽהִי:
 
 
-¡Dios! Luz del Universo, Fuente de toda vida, Por Su Verbo, de las tinieblas la luz surgió.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Yishtabach 19
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/19)
@@ -12639,18 +12636,12 @@ footnotes:
 סְלַח לְגוֹי קָדוֹשׁ. בְּיוֹם קָדוֹשׁ. מָרוֹם וְקָדוֹשׁ:
 
 
-Oh Dios, Santo y Sublime, perdona en este santo día, al pueblo consagrado a Ti.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Yishtabach 21
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/21)
 
 
 חָטָֽאנוּ צוּרֵֽנוּ. סְלַח לָֽנוּ יוֹצְרֵֽנוּ:
-
-
-Hemos pecado, oh Protector; perdónanos, oh Creador.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Yishtabach 22
@@ -12826,19 +12817,12 @@ footnotes:
 בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-*Oficiante y Congregación:*
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 7
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/7)
 
 
 מַלְכוּתוֹ בִּקְהַל עֲדָתִי. וּכְבוֹדוֹ הִיא אֱמוּנָתִי. אֵלָיו בִּקַּֽשְׁתִּי לְכַפֵּר עֲו‍ֹן חַטָּאתִי. וּבְיוֹם צוֹם כִּפּוּר סְלִיחָתִי. יַעֲנֶה וְיֹאמַר סָלַֽחְתִּי:
-
-
-Su reino proclamo entre las congregaciones de mi pueblo. Su gloria es mi fe. A Él invoco para obtener mi perdón. En este día de ayuno, respóndeme: ¡He perdonado!
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 9
@@ -12849,18 +12833,12 @@ Su reino proclamo entre las congregaciones de mi pueblo. Su gloria es mi fe. A �
 **חזן: קָדוֹשׁ אַדִּיר בַּעֲלִיָּתוֹ:**
 
 
-Oh Dios Santo, Tú eres poderoso en el firmamento.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 10
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/10](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/10)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 11
@@ -12871,18 +12849,12 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ בִּתְשׁוּבָה שָׁת סְלִיחָתוֹ:**
 
 
-Oh Dios Santo, Tú perdonas y aceptas el arrepentimiento.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 12
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/12](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/12)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 13
@@ -12893,18 +12865,12 @@ Bendito sea Su glorioso nombre.
 (מלכותו בקהל עדתי וכו')
 
 
-Su reino proclamo entre las congregaciones de mi pueblo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 14
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/14](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/14)
 
 
 **חזן: קָדוֹשׁ גִּלָּה לְעַמּוֹ סוֹד דָּתוֹ:**
-
-
-Oh Dios Santo, Tú revelaste a Tu pueblo la profundidad de Tu ley.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 15
@@ -12915,18 +12881,12 @@ Oh Dios Santo, Tú revelaste a Tu pueblo la profundidad de Tu ley.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 16
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/16](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/16)
 
 
 **חזן: קָדוֹשׁ דָּץ עַל כַּפָּרַת צֹאן מַרְעִיתוֹ:**
-
-
-Oh Dios Santo, Tú Te regocijas con el perdón de Tus hijos.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 17
@@ -12937,18 +12897,12 @@ Oh Dios Santo, Tú Te regocijas con el perdón de Tus hijos.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 18
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/18)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 19
@@ -12959,18 +12913,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 **חזן: קָדוֹשׁ הַסּוֹלֵֽחַ לַאֲיֻמָּתוֹ:**
 
 
-Oh Dios Santo, Tú perdonas a Tus creyentes.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 20
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/20](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/20)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 21
@@ -12981,9 +12929,6 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ וְעַמּוֹ יְמַלְּלוּ גְבוּרָתוֹ:**
 
 
-Oh Dios Santo, Tu pueblo proclama la grandeza de Tus acciones.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 22
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/22](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/22)
@@ -12992,18 +12937,12 @@ Oh Dios Santo, Tu pueblo proclama la grandeza de Tus acciones.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 23
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/23](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/23)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 24
@@ -13022,18 +12961,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 26
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/26](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/26)
 
 
 **חזן: קָדוֹשׁ חָפֵץ בְּעִנּוּי נֶֽפֶשׁ תַּמָּתוֹ:**
-
-
-Oh Dios Santo, Tú deseas la sinceridad de Tu pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 27
@@ -13044,18 +12977,12 @@ Oh Dios Santo, Tú deseas la sinceridad de Tu pueblo.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 28
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/28](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/28)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 29
@@ -13066,18 +12993,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 **חזן: קָדוֹשׁ טַהֵר טְמֵאִים בְּמֵי זְרִיקָתוֹ:**
 
 
-Oh Dios Santo, Tú rocías Tu pureza y purificas a Tus hijos.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 30
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/30](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/30)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 31
@@ -13088,18 +13009,12 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ יַלְבִּין כַּשֶּֽׁלֶג חֲטָאֵי סְגֻלָּתוֹ:**
 
 
-Oh Dios Santo, Tú purificas como la nieve los errores de Tu pueblo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 32
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/32](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/32)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 33
@@ -13110,18 +13025,12 @@ Bendito sea Su glorioso nombre.
 (מלכותו בקהל עדתי וכו')
 
 
-Su reino proclamo entre las congregaciones de mi pueblo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 34
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/34](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/34)
 
 
 **חזן: קָדוֹשׁ כַּפֵּר לְעַמְּךָ יִשְׂרָאֵל שִׁגְגָתוֹ:**
-
-
-Oh Dios Santo, Tú perdonas los errores de Tu pueblo Israel.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 35
@@ -13132,18 +13041,12 @@ Oh Dios Santo, Tú perdonas los errores de Tu pueblo Israel.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 36
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/36](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/36)
 
 
 **חזן: קָדוֹשׁ לְיוֹם אֶחָד בַּשָּׁנָה שָׁת קְרִיאָתוֹ:**
-
-
-Oh Dios Santo, Tú llamas a Ti a los seres humanos en este día.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 37
@@ -13154,18 +13057,12 @@ Oh Dios Santo, Tú llamas a Ti a los seres humanos en este día.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 38
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/38](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/38)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 39
@@ -13176,18 +13073,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 **חזן: קָדוֹשׁ מוֹחֵל וְסוֹלֵֽחַ לַעֲדָתוֹ:**
 
 
-Oh Dios Santo, Tú absuelves los errores de Tus hijos amados.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 40
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/40](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/40)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 41
@@ -13198,18 +13089,12 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ נִרְאָה בְּהַר מְרוֹם הָרִים עֲמִידָתוֹ:**
 
 
-Oh Dios Santo, Tú revelaste Tu gloria en el monte Sinaí.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 42
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/42](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/42)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 43
@@ -13220,18 +13105,12 @@ Bendito sea Su glorioso nombre.
 (מלכותו בקהל עדתי וכו')
 
 
-Su reino proclamo entre las congregaciones de mi pueblo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 44
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/44](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/44)
 
 
 **חזן: קָדוֹשׁ סוֹלֵֽחַ וְטוֹב לְסוֹבְלֵי עֹל יִרְאָתוֹ:**
-
-
-Oh Dios Santo, Tú eres clemente y benévolo con los que Te veneran.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 45
@@ -13242,18 +13121,12 @@ Oh Dios Santo, Tú eres clemente y benévolo con los que Te veneran.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 46
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/46](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/46)
 
 
 **חזן: קָדוֹשׁ עָו‍ֹן יְכַפֵּר וְלֹא יָעִיר כָּל חֲמָתוֹ:**
-
-
-Oh Dios Santo, Tú perdonas, Tú eres indulgente.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 47
@@ -13264,18 +13137,12 @@ Oh Dios Santo, Tú perdonas, Tú eres indulgente.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 48
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/48](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/48)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 49
@@ -13286,18 +13153,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 **חזן: קָדוֹשׁ פְּשָׁעִים מַעֲבִיר בְּצִדְקָתוֹ:**
 
 
-Oh Dios Santo, Con Tu bondad absuelves los errores.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 50
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/50](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/50)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 51
@@ -13308,18 +13169,12 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ צוֹם הֶעָשׂוֹר יְקַבֵּל לִתְשׁוּבָתוֹ:**
 
 
-Oh Dios Santo, en este día Tú aceptas el arrepentimiento.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 52
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/52](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/52)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 53
@@ -13330,18 +13185,12 @@ Bendito sea Su glorioso nombre.
 (מלכותו בקהל עדתי וכו')
 
 
-Su reino proclamo entre las congregaciones de mi pueblo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 54
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/54](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/54)
 
 
 **חזן: קָדוֹשׁ קְדוֹשִׁים יַעֲרִֽיצוּ קְדֻשָּׁתוֹ:**
-
-
-Oh Dios Santo, reúne al pueblo consagrado a Ti, con Tu clemencia.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 55
@@ -13352,18 +13201,12 @@ Oh Dios Santo, reúne al pueblo consagrado a Ti, con Tu clemencia.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 56
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/56](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/56)
 
 
 **חזן: קָדוֹשׁ רַחוּם וְחַנּוּן וְאֵין זוּלָתוֹ:**
-
-
-Oh Dios Santo, Tú eres misericordioso y clemente, nadie Te iguala.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 57
@@ -13374,18 +13217,12 @@ Oh Dios Santo, Tú eres misericordioso y clemente, nadie Te iguala.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 58
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/58](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/58)
 
 
 (מלכותו בקהל עדתי וכו')
-
-
-Su reino proclamo entre las congregaciones de mi pueblo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 59
@@ -13396,18 +13233,12 @@ Su reino proclamo entre las congregaciones de mi pueblo.
 **חזן: קָדוֹשׁ שׁוֹכֵן שְׁחָקִים בִּמְכוֹן שִׁבְתּוֹ:**
 
 
-Oh Dios Santo, los cielos son la residencia de Tu gloria.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 60
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/60](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/60)
 
 
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
-
-
-Bendito sea Su glorioso nombre.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 61
@@ -13418,9 +13249,6 @@ Bendito sea Su glorioso nombre.
 **חזן: קָדוֹשׁ תַּרְשִׁישִׁים יַגִּֽידוּ תִפְאַרְתּוֹ:**
 
 
-Oh Dios Santo, en los cielos, las huestes angelicales proclaman Tu gloria.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 62
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/62](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/62)
@@ -13429,18 +13257,12 @@ Oh Dios Santo, en los cielos, las huestes angelicales proclaman Tu gloria.
 קהל: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ:
 
 
-Bendito sea Su glorioso nombre.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 63
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/63](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/63)
 
 
 מַלְכוּתוֹ בִּקְהַל עֲדָתִי. וּכְבוֹדוֹ הִיא אֱמוּנָתִי. אֵלָיו בִּקַּֽשְׁתִּי לְכַפֵּר עֲו‍ֹן חַטָּאתִי. וּבְיוֹם צוֹם כִּפּוּר סְלִיחָתִי. יַעֲנֶה וְיֹאמַר סָלַֽחְתִּי:
-
-
-Su reino proclamo entre las congregaciones de mi pueblo. Su gloria es mi fe, a Él invoco para obtener mi perdón. En este día de ayuno, respóndeme: ¡He perdonado!
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Eil Adon 64
@@ -13556,7 +13378,7 @@ footnotes:
 **Hear, Yisrael:** Adonoy is our God, Adonoy is One.⁵⁸
 
 footnotes:
-⁵⁸ Devorim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity. —AvudrahamCustomarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
+⁵⁸ Devorim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity. —Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Recitation of Shema 7
@@ -13570,7 +13392,7 @@ footnotes:
 Blessed [is His] Name, Whose glorious kingdom is forever and ever.⁵⁹
 
 footnotes:
-⁵⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a.When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devorim
+⁵⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devorim
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Recitation of Shema 8
@@ -13715,7 +13537,7 @@ footnotes:
 
 footnotes:
 ⁹² As it is said, “‘And a redeemer will come to Tziyon and to those of Yaakov who repent of their transgression,’ said Adonoy” (Yeshaya 59:20).
-⁹³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt. —Tzelosa d’AvrahamOur faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
+⁹³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt. —Tzelosa d’Avraham Our faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
 
 
 
@@ -14045,7 +13867,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 
 footnotes:
 ²⁹ Were it not for the intervention of the wondrous power of Hashem’s grace, our moral and physical entity would have long ceased, as a consequence of our transgressions. This would have been our fate in accordance with the law of cause and effect which functions in Hashem’s world according to His will. It is only Hashem Himself, He Who originally ordained that law, Who in the omnipotence of His will, can also suspend that law. Only He can cause the wrong which was done to become as if it had never occurred. Only Hashem can uproot in its entirety the sin and consequential effect of sin. He has assured this wondrous power of His benevolent grace to every Jew who fulfills the true purpose of Yom Kippur by doing teshuva, true repentance. Thus we cry out to Him “Blot out and remove our transgressions and sins from before Your eyes” for in the words of the prophet, Hashem alone blots out our transgressions.
-³⁰ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+³⁰ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 ³¹ Yeshaya 42:25. This implies that our sins will be blotted out so thoroughly that not even the slightest trace will remain. Thus says Hashem, “and your sins, I will not recall” because there will be nothing left to recall.—Metsudas Dovid
 ³² The word פְּשָׁעֶיךָ, your transgressions, which implies a wanton disregard of Hashem’s will is compared to an עָב, a thick cloud. Just as a thick cloud darkens the earth so too, our transgressions cause darkness in our lives.—Malbim
 ³³ The word חַטֹּאתֶיךָ, your sins, which implies error, or sins committed unknowingly, is compared to an עָנָן, a mist cloud, which does not cause such terrible darkness. So too, our sins do not create such severe blackness in our lives.—Malbim
@@ -15193,18 +15015,12 @@ Until the day of his death, You wait for him to repent; that he may turn to the 
 אֱנוֹשׁ מַה יִּזְכֶּה. וּצְבָא דוֹק לֹא זַכּוּ בְעֵינֶֽיךָ: בַּלַּחִים אִם תִּבְעַר הָאֵשׁ. מַה בֶּחָצִיר יָבֵשׁ: גָּלוּי לְךָ חֽשֶׁךְ כְּמוֹ אוֹר. מְשׁוֹטֵט כֹּל בְּעַֽיִן: דִּירָתְךָ בַּסֵֽתֶר. וּגְלוּיוֹת לְךָ כָּל נִסְתָּרוֹת: הַדָּן יְחִידִי. וְהוּא בְאֶחָד וּמִי יְשִׁיבֶֽנּוּ: וְעַל גּוֹי וְעַל אָדָם יַֽחַד יִנְטֶה קָו. וְאֵין מִי יַרְשִֽׁיעַ: זֹאת יָבִין כָּל יְצִיר. וְלֹא יַתְעוֹ יֶֽצֶר. לַחֲטוֹא לַיּוֹצֵר: חֲתֻלַּת בְּאֵרוֹ. חֲפִירַת בּוֹרוֹ. חֶשְׁבּוֹן בּוֹרְאוֹ: טָמֵא מִשְּׁאֵרוֹ. וּמִטַּמֵּא בְעוֹדוֹ. וּמְטַמֵּא בְמוֹתוֹ: יְמֵי חַיָּיו תֹּֽהוּ. וְלֵילוֹתָיו בֹּֽהוּ. וְעִנְיָנָיו הָֽבֶל: כַּחֲלוֹם מֵהָקִיץ נִדְמָה. בַּלָּהוֹת יְבַעֲתֽוּהוּ תָמִיד: לַֽיְלָה לֹא יִשְׁכַּב. יוֹמָם לֹא יָנֽוּחַ. עַד יֻרְדַּם בַּקָּֽבֶר: מַה יִּתְאוֹנֵן אָדָם חַי. דַּיּוֹ אֲשֶׁר הוּא חָי: נוֹלַד לְעָמָל וִיגִיעָה. אַשְׁרָיו אִם יְהִי יְגִיעוֹ בְּדַת אֱמֶת: סוֹפוֹ עַל רֹאשׁוֹ מוֹכִֽיחַ. וְלָֽמָּה יַחֲנִיף: עוֹד חוֹתָמוֹ מְעִידוֹ עַל פָּעֳלוֹ. וּמַה יִּגְנֹב דַּֽעַת: פּוֹעֵל צְדָקוֹת אִם יְהִי. יְלַוּֽוּהוּ לְבֵית עוֹלָמוֹ: צוֹפֶה בְחָכְמָה אִם יְהִי. עִמּוֹ תִּתְלוֹנֵן בְּכֶלְחוֹ: קָצוּף בְּדָמִים וּבְמִרְמָה אִם יְהִי. חֲרוּצִים יָמָיו: רְצוֹנוֹ וְחֶפְצוֹ בִּהְיוֹת בְּמוּסָר. יָנוּב בְּשֵׂיבָה טוֹבָה: חזן שֵׁם טוֹב אִם יִקְנֶה. מִשֵּׁמוֹת נְעִימִים אֲשֶׁר יִקָּרֵא: תַּֽחַת כֵּן לָכֵן יוֹם הַמִּיתָה. מִיּוֹם לֵדָה הוּטַב:
 
 
-¿Cómo puede el hombre ser meritorio ante Ti, pues aún Tus huestes angelicales no logran Tu beneplácito? Cuando los árboles lozanos son presa de llamas, ¿qué podrá hacer el heno fenecido? Tu omnisciencia todo devela, Tu luz ilumina todo lo tenebroso. Tu morada es objeto de misterio, mas Tú develas nuestros más ocultos designios. Sólo Tú eres juez Único, Tu voluntad es única, ¿quién osaría contrariarla? Tú sometes a pueblos e individuos a Tu justicia, ¿quién podría impugnar Tu justicia? Tenga presente todo ser esta enseñanza, para que su corazón no se desvíe en pos de sus instintos para que no erre ante su Creador: ¿De dónde procede, cuál es su origen? ¿Hacia dónde va? ¡Ante Dios su creador tendrá que rendir cuentas! ¿Cuál es el sentido de su vida? Sus días carecen de sentido, sus noches no tienen significado. ¡Todos sus proyectos vanidad! Cual sueño fugaz es su vida, cual pesadilla que con constancia lo atormenta. De noche no encuentra quietud, de día no reposa, y así transcurre su vida hasta que desciende al sepulcro. Mas ¿por qué habrá de quejarse el hombre mientras vive? La vida debería bastarle. Pues aunque su tarea es ardua, e ímproba su labor, feliz el hombre que se entrega a la ley y a la verdad. Su mismo fin testifica su origen ¿por qué habrá de vivir en ficción? Él mismo rubrica sus actos, ¿cómo podrá disimularlos? Únicamente sus buenas acciones lo conducirán hasta su eterna morada. Si la sabiduría él ha buscado, ella lo acompañará hasta el fin de sus días. Mas si el engaño y la perfidia él ha sembrado, su vida él ha condenado. Mas una vida de virtud, proporciona una vejez lozana y próspera.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 16
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/16](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/16)
 
 
 עַד יוֹם מוֹתוֹ תְּחַכֶּה לוֹ לִתְשׁוּבָה. לְהַנְטוֹתוֹ לִתְחִיָּה:
-
-
-Hasta sus últimos días, Tú esperas el retorno del pecador, pues Tú quieres brindarle la vida.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 17
@@ -15235,10 +15051,6 @@ And You are faithful to restore the dead to life. Blessed are You, Adonoy, Resur
 
 
 אִחַֽדְתָּ יוֹם זֶה בַּשָּׁנָה. תְּרוּפָה וְצָרִי שַׂמְתּוֹ לְשׁוֹשַׁנָּה. בְּשָׁלֵם בִּהְיוֹת סֻכָּךְ בָּרִאשֹׁנָה. שֵׁרוּתוֹ כִּפֵּר פִּשְׁעֵי יְשֵׁנָה: גּוֹלִים מִנָּוָךְ זְרוּיִים מֵהָֽלְאָה. רוֹן מְפִיקִים לְחַתֵּל תְּלָאָה. דִּכְּאוּת רֽוּחַ וָשֶֽׁבֶר נַהֲלָאָה. קָדוֹשׁ חֲשׁוֹב כְּזִבְחֵי הַעֲלָאָה: הֻתְמָם מֵרֶֽחֶם יוֹשֵׁב אֹהָלִים. צוּרָתוֹ בְּכִסְאֲךָ חַֽקְתָּ כְּהִלִּים. וְלָדָיו חוֹן בְּעֹֽצֶר נִקְהָלִים. פְּאֵרְךָ מַבִּיעִים וְשִׁמְךָ מְהַלְּלִים: זֶֽבֶד שִׁמְךָ שִׁתַּֽפְתָּ בִּשְׁמָם. עֲמוּתִים לְךָ כַּחוֹתָם לְשׂוּמָם. חָשְׂכֵם מֵאֶֽנֶף בְּלִי לְהַאֲשִׁימָם. סֵֽפֶר חַיִּים יְהִי רִשּׁוּמָם: טֹֽרַח עָו‍ֹן וְכֹֽבֶד מַשָּׂא. נַעֵר בְּצוּל מְחוֹת בַּהֲמָסָה. יֶעֱרַב שִֽׂיחַ עֲנִיָּה וּרְמוּסָה. מִנִּיחוֹחֵי כָלִיל בְּאֶֽבֶן מַעֲמָסָה: כְּלוּלַת אֲהָבִים אָנָּא זְכֹר. כְּלִמַּת נְעוּרִים עוֹד מִלִּזְכֹּר: חזן לְבֶן יַקִּירָךְ זָכֹר תִּזְכֹּר. לְמַֽעַן חִלָּךְ לַעֲבָדֶֽיךָ זְכֹר:
-
-
-*Oficiante:*
-Bienaventurado el hombre que se hizo de buen nombre, pues es ese el mejor de los títulos. Si así lo hiciere entonces para él será: “mejor el día de la muerte que el día del nacimiento”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 21
@@ -15309,19 +15121,12 @@ We beseech You, Merciful One, atone the iniquity of those who stand [here] to de
 **חזן: מוֹרֶה חַטָּאִים סְלוֹל לְהִתְהַלֵּךְ. מְלַמֵּד לְהַדְרִֽיכִי בְּדֶֽרֶךְ אֵלֵךְ:**
 
 
-Piut compuesto por Meshulam Ben Kalonymos
-Oh Dios, Tú que señalas a los errados la senda a seguir, indícame el camino que habré de seguir, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 30
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/30](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/30)
 
 
 **קהל: אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ:**
-
-
-“Quiero cantar Tu gloria Dios mío”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 31
@@ -15332,18 +15137,12 @@ Oh Dios, Tú que señalas a los errados la senda a seguir, indícame el camino q
 **חזן: שַֽׁחַר וָנֶֽשֶׁף אֲיַחֵד לְהַמְלִיכֶֽךָ. שׁוֹכֵן עַד וְאֵין כְּעֶרְכֶּֽךָ:**
 
 
-Oh Dios Eterno, a quien nadie puede emular, al amanecer y al anochecer proclamo Tu unidad y Tu reino, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 32
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/32](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/32)
 
 
 **קהל: בְּכָל יוֹם אֲבָרְכֶֽךָּ:**
-
-
-“Diariamente Te invoco”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 33
@@ -15354,18 +15153,12 @@ Oh Dios Eterno, a quien nadie puede emular, al amanecer y al anochecer proclamo 
 **חזן: לִבִּי חָרֵד עֲבוֹדָתְךָ לִתְמֹד. לְהַעֲרִיץ קְדֻשָּׁתְךָ בְּמִשְׁמָר אֶעֱמֹד:**
 
 
-Mi corazón ansía servirte con constancia; para proclamar Tu Santidad con firmeza, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 34
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/34](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/34)
 
 
 **קהל: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד:**
-
-
-“Magno es Adonai y excelso”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 35
@@ -15376,18 +15169,12 @@ Mi corazón ansía servirte con constancia; para proclamar Tu Santidad con firme
 חזן וקהל: **אָנָּא סְלַח נָא. פֶּֽשַׁע וְעָו‍ֹן שָׂא נָא. וְכֹחֲךָ יִגְדַּל נָא. קָדוֹשׁ:**
 
 
-Oh Dios, Te imploramos, perdona nuestras transgresiones, omite nuestras iniquidades, manifiesta Tu Poder, oh Dios Santo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 36
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/36](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/36)
 
 
 **חזן: מְיַחֲלִים לְחַסְדְּךָ זֶֽרַע עֲמוּסֶֽיךָ. מַלֵּא מִשְׁאֲלוֹתָם וְיִשְׂמְחוּ חוֹסֶֽיךָ:**
-
-
-Tu pueblo esperanzado, implora Tu benevolencia, cumple sus deseos, oh Dios, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 37
@@ -15398,18 +15185,12 @@ Tu pueblo esperanzado, implora Tu benevolencia, cumple sus deseos, oh Dios, pues
 **קהל: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶֽׂיךָ:**
 
 
-“Las generaciones glorifican Tus obras”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 38
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/38](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/38)
 
 
 **חזן: בְּחִלּוּי וָצוֹם גָּשִׁים לְעָבְדֶּֽךָ. בְּרוּאִים כִּי הֵם לִכְבוֹדֶֽךָ:**
-
-
-Creados para cantar Tu gloria, Te invocan con plegarias y ayunos, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 39
@@ -15420,18 +15201,12 @@ Creados para cantar Tu gloria, Te invocan con plegarias y ayunos, pues:
 **קהל: הֲדַר כְּבוֹד הוֹדֶֽךָ:**
 
 
-“Quieren cantar Tu magnificencia”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 40
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/40](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/40)
 
 
 **חזן: יְקַר מַלְכוּתְךָ בְּרַֽעַד יַאֲמִֽירוּ. יִחוּדְךָ בְּזָּר לֹא יָמִֽירוּ:**
-
-
-Temblorosos relatan el esplendor de Tu Reino, guardan fidelidad a Tu Unicidad, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 41
@@ -15442,18 +15217,12 @@ Temblorosos relatan el esplendor de Tu Reino, guardan fidelidad a Tu Unicidad, p
 **קהל: וֶעֱזוּז נוֹרְאוֹתֶֽיךָ יֹאמֵֽרוּ:**
 
 
-“Relatan la grandeza de Tus acciones”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 42
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/42](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/42)
 
 
 חזן וקהל: **אָֽנָּא רַחוּם כַּפֵּר. עֲו‍ֹן צָגִים תְּהִלָּתְךָ לְסַפֵּר. וְיֻחָֽקוּ לְחַיִּים טוֹבִים בַּסֵּֽפֶר. קָדוֹשׁ:**
-
-
-Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar Tus loores. Concédeles una vida feliz, ¡oh Dios Santo! Inscríbelos en Tu libro de vida.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 43
@@ -15464,18 +15233,12 @@ Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar 
 **חזן: רוֹן פְּגִיעוֹת לְפָנֶֽיךָ יְרַבֵּֽעוּ. רַֽחַשׁ הִלּוּלָךְ בַּיּוֹם יְשַׂבֵּֽעוּ:**
 
 
-Cuatro oraciones a Ti elevan en este día; profusamente todos los días cantan Tus loores pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 44
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/44](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/44)
 
 
 **קהל: זֶֽכֶר רַב טוּבְךָ יַבִּֽיעוּ:**
-
-
-“Expresan la magnitud de Tu bondad”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 45
@@ -15486,18 +15249,12 @@ Cuatro oraciones a Ti elevan en este día; profusamente todos los días cantan T
 **חזן: בֹּֽקֶר אֶעֱרָךְ לְךָ חִנּוּנַי. בִּפְנוֹת עֶֽרֶב תִּמְחֶה זְדוֹנַי:**
 
 
-Al amanecer Te elevo mis súplicas, al anochecer concédeme Tu perdón, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 46
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/46](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/46)
 
 
 **קהל: חַנּוּן וְרַחוּם יְהֹוָה:**
-
-
-“Clemente y misericordioso es Adonai”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 47
@@ -15508,18 +15265,12 @@ Al amanecer Te elevo mis súplicas, al anochecer concédeme Tu perdón, pues:
 **חזן: יָהּ כֹּֽפֶר אֶשְׁכֹּל. יִכְבּשׁ עִוּוּיֵֽנוּ וְיֹאמְרוּ הַכֹּל:**
 
 
-Oh Dios Protector y Clemente, absuelve nuestros errores para que todos proclamen:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 48
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/48](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/48)
 
 
 **קהל: טוֹב יְהֹוָה לַכֹּל:**
-
-
-“Su bondad extiende sobre Sus criaturas”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 49
@@ -15530,18 +15281,12 @@ Oh Dios Protector y Clemente, absuelve nuestros errores para que todos proclamen
 חזן וקהל: **אָֽנָּא סְלַח נָא. פֶּֽשַׁע וְעָו‍ֹן שָׂא נָא. וְכֹחֲךָ יִגְדַּל נָא. קָדוֹשׁ:**
 
 
-Oh Dios, Te imploramos, perdona nuestras transgresiones, omite nuestras iniquidades, manifiesta Tu Poder, oh Dios Santo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 50
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/50](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/50)
 
 
 **חזן: קוֹמֵם אִוּוּי קִרְיַת מְשׂוֹשֶֽׂךָ. קְדֻשַּׁת אַבְנֵי נֵֽזֶר בְּנוֹסְסֶֽךָ:**
-
-
-Reconstruye, oh Dios, la ciudad de Tu regocijo; reconstruye Tu sagrado Santuario, que antaño consideraste como joya de Tu corona, entonces: ...
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 51
@@ -15552,18 +15297,12 @@ Reconstruye, oh Dios, la ciudad de Tu regocijo; reconstruye Tu sagrado Santuario
 **קהל: יוֹדֽוּךָ יְהֹוָה כָּל מַעֲשֶֽׂיךָ:**
 
 
-“Toda Tu creación Te loará”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 52
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/52](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/52)
 
 
 **חזן: לְוִיֶּֽיךָ וַחֲסִידֶֽיךָ בְּנֹֽעַם יְזַמֵּֽרוּ. לְבוּשֵׁי שְׂרָד רֶֽקַח יְתַמֵּֽרוּ:**
-
-
-Tus piadosos Levitas agradables melodías entonarán, con ropajes de gloria se ataviarán, y a Ti Te servirán, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 53
@@ -15574,18 +15313,12 @@ Tus piadosos Levitas agradables melodías entonarán, con ropajes de gloria se a
 **קהל: כְּבוֹד מַלְכוּתְךָ יֹאמֵֽרוּ:**
 
 
-“Contarán la gloria de Tu Reino”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 54
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/54](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/54)
 
 
 **חזן: וּשְׁתוּלִים בְּנָוָךְ יַפְרִֽיחוּ בְּחַצְרוֹתָיו. וִינוּבוּן בְּשֵׂיבָה דְּשֵׁנִים בְּטִירוֹתָיו:**
-
-
-Plantados en Tus atrios florecerán; aún en su vejez prosperarán, lozanos en Tu Santuario permanecerán:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 55
@@ -15596,18 +15329,12 @@ Plantados en Tus atrios florecerán; aún en su vejez prosperarán, lozanos en T
 **קהל: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרוֹתָיו:**
 
 
-“Para instruir a los hombres con Tus obras”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 56
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/56](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/56)
 
 
 חזן וקהל: **אָֽנָּא רַחוּם כַּפֵּר. עֲו‍ֹן צָגִים תְּהִלָּתְךָ לְסַפֵּר. וְיֻחָֽקוּ לְחַיִּים טוֹבִים בַּסֵּֽפֶר. קָדוֹשׁ**
-
-
-Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar Tus loores. Concédeles una vida feliz, ¡oh Dios Santo! Inscríbelos en Tu libro de vida.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 57
@@ -15618,18 +15345,12 @@ Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar 
 **חזן: נִצְחָךְ יְנַגְּנוּ תְּמִימִים וּשְׁלֵמִים. נָשְׂאֲךָ כִּסְאֲךָ בְּבֵית עוֹלָמִים:**
 
 
-¡Tus piadosos con integridad a Ti cantarán, oh Eterno! Cuando restaures Tu Trono en Tu eterno Santuario pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 58
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/58](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/58)
 
 
 **קהל: מַלְכוּתְךָ מַלְכוּת כָּל עוֹלָמִים:**
-
-
-“Tu Reino es eterno”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 59
@@ -15640,18 +15361,12 @@ Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar 
 **חזן: יַֽחַד בְּכַנֶּסְךָ לְשִׁכְנְךָ גְּאוּלִים. יַלְבִּישֽׁוּךָ עֹז כְּעוֹבְרֵי גַלִּים:**
 
 
-Oh Dios, cuando redimas a Tu pueblo y lo reúnas en Tu Santuario, ellos cantarán Tu gloria como lo hicieron nuestros padres a las orillas del Mar Rojo, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 60
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/60](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/60)
 
 
 **קהל: סוֹמֵךְ יְהֹוָה לְכָל הַנּוֹפְלִים:**
-
-
-“Alienta Adonai a los débiles”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 61
@@ -15662,18 +15377,12 @@ Oh Dios, cuando redimas a Tu pueblo y lo reúnas en Tu Santuario, ellos cantará
 **חזן: מַבִּֽיעֵי טוּבְךָ בְּוַֽעַד יִתְחַבֵּֽרוּ. מֵחִים חֲשׁוֹב תַּֽחַן יְדַבֵּֽרוּ:**
 
 
-En congregaciones se reúnen para expresar la magnitud de Tu bondad. Considera sus plegarias como ofrendas sinceras, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 62
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/62](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/62)
 
 
 **קהל: עֵינֵי כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ:**
-
-
-“Todos elevan sus esperanzas hacia Ti”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 63
@@ -15684,18 +15393,12 @@ En congregaciones se reúnen para expresar la magnitud de Tu bondad. Considera s
 חזן וקהל: **אָֽנָּא סְלַח נָא. פֶּֽשַׁע וְעָו‍ֹן שָׂא נָא. וְכֹחֲךָ יִגְדַּל נָא. קָדוֹשׁ:**
 
 
-Oh Dios, Te imploramos, perdona nuestras transgresiones, omite nuestras iniquidades, manifiesta Tu Poder, oh Dios Santo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 64
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/64](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/64)
 
 
 **חזן: וִדּוּיָם יְנֽוֹחַח כְּשַׁי עָדֶֽיךָ. וִישֻׁלַּם פָּרִים אֶֽרֶשׁ עֵדֶֽיךָ:**
-
-
-Considera sus súplicas como sinceros sacrificios. Acepta cual ofrendas la invocación de ellos, Tus Testigos, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 65
@@ -15706,18 +15409,12 @@ Considera sus súplicas como sinceros sacrificios. Acepta cual ofrendas la invoc
 **קהל: פּוֹתֵֽחַ אֶת יָדֶֽךָ:**
 
 
-“Tú abres Tu mano pródiga”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 66
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/66](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/66)
 
 
 **חזן: סֶֽלָה בְּרַחֲמָיו יָצִיץ מֵחֲרַכָּיו. סְלֽוֹחַ יַרְבֶּה לְעַם מְבוֹרָכָיו:**
-
-
-Surge desde Tus cielos, manifiesta Tu bondad oh Dios, a Tu pueblo y bendícelo, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 67
@@ -15728,18 +15425,12 @@ Surge desde Tus cielos, manifiesta Tu bondad oh Dios, a Tu pueblo y bendícelo, 
 **קהל: צַדִּיק יְהֹוָה בְּכָל דְּרָכָיו:**
 
 
-“Las sendas de Adonai son justas”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 68
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/68](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/68)
 
 
 **חזן: חִין יִֽשַׁע מִגּוֹי מְקוֹרָאָיו. חוֹן יָחוֹן קוֹרְאֵי מִקְרָאָיו:**
-
-
-Concede la salvación al pueblo que Te invoca, agracia con Tu bondad al pueblo que celebra Tus festividades, pues:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 69
@@ -15750,18 +15441,12 @@ Concede la salvación al pueblo que Te invoca, agracia con Tu bondad al pueblo q
 **קהל: קָרוֹב יְהֹוָה לְכָל קוֹרְאָיו:**
 
 
-“Cercano está Dios, a todos los que Le invocan”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 70
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/70](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/70)
 
 
 חזן וקהל: **אָֽנָּא רַחוּם כַּפֵּר. עָו‍ֹן צָגִים תְּהִלָּתְךָ לְסַפֵּר. וְיֻחָֽקוּ לְחַיִּים טוֹבִים בַּסֵּֽפֶר. קָדוֹשׁ:**
-
-
-Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar Tus loores. Concédeles una vida feliz, ¡oh Dios Santo! Inscríbelos en Tu libro de vida.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 71
@@ -15772,18 +15457,12 @@ Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar 
 **חזן: זֶה אֵלִי פֶּֽלֶא עֽוֹשֶׂה. זַעֲקָתֵֽנוּ יִֽרֶץ וְשׂוֹטְנֵֽינוּ יְעַסֶּה:**
 
 
-Éste es mi Dios, Él hace maravillas. Acepta nuestro clamor frustra a nuestros adversarios, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 72
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/72](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/72)
 
 
 **קהל: רְצוֹן יְרֵאָיו יַעֲשֶׂה:**
-
-
-“Él satisface la voluntad de los que Le veneran”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 73
@@ -15794,18 +15473,12 @@ Oh Dios clemente, absuelve el error de Tus fieles aquí congregados piua cantar 
 **חזן: קִוּוּי יִתֵּן לְלוֹ מַשְׁלִיךְ יְהָבָיו. קָדוֹשׁ פְּשָׁעֵֽינוּ יְכַסֶּה בַּאֲהָבָיו:**
 
 
-No defrauda a los esperanzados en Él, oh Santo, olvida nuestros errores, hazlo por Tu amor, pues:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 74
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/74](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/74)
 
 
 **קהל: שׁוֹמֵר יְהֹוָה אֶת כָּל אֹהֲבָיו:**
-
-
-“Él eterno protege a los que Le aman”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 75
@@ -15816,9 +15489,6 @@ No defrauda a los esperanzados en Él, oh Santo, olvida nuestros errores, hazlo 
 **חזן: קַבֵּל צְקוֹנִי כִּבְמִכְלַל יֹֽפִי. קוֹלִי תַּאֲזִין וְתַצְלִיל דֹּֽפִי:**
 
 
-Acepta mis oraciones como antaño en Tu Santuario, oye mi voz aleja mis pecados, entonces:
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 76
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/76](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/76)
@@ -15827,18 +15497,12 @@ Acepta mis oraciones como antaño en Tu Santuario, oye mi voz aleja mis pecados,
 **קהל: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי:**
 
 
-“Tus loores, oh Adonai, pronunciará mi boca”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 77
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/77](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/77)
 
 
 חזן וקהל: **אָנָּא סְלַח נָא. פֶּֽשַׁע וְעָו‍ֹן שָׂא נָא. וְכֹחֲךָ יִגְדַּל נָא. קָדוֹשׁ:**
-
-
-Oh Dios, Te imploramos, perdona nuestras transgresiones, omite nuestras iniquidades, manifiesta Tu Poder, oh Dios Santo.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 79
@@ -15970,20 +15634,12 @@ King, Who dwells in eternity alone, will You reign forever and ever the Almighty
 וּבְכֵן וְאַתָּה כְּרַחוּם סְלַח לָֽנוּ:
 
 
-*Oficiante:*
-¡Tú eres clemente, perdónanos pues!
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 95
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/95](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/95)
 
 
 אָנָּא אֱלֹהִים חַיִּים. תִּכְתֹּב דְּבֵקֶֽיךָ לְחַיִּים. כִּי עִמְּךָ מְקוֹר חַיִּים. ואתה:
-
-
-*Congregación:*
-¡Oh Eterno! Tú que concedes la vida, inscribe a Tus hijos para la vida, pues en Tus manos está la fuente de la vida.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 96
@@ -15994,18 +15650,12 @@ King, Who dwells in eternity alone, will You reign forever and ever the Almighty
 בְּעֵת רָצוֹן תַּעֲנֶה תְחִנָּתִי. שִׁמְעָה יְהֹוָה צֶֽדֶק הַקְשִֽׁיבָה רִנָּתִי. אַל תַּעְלֵם אָזְנְךָ לְרַוְחָתִי לְשַׁוְעָתִי. ואתה:
 
 
-Manifiéstame Tu gloria, acepta mi plegaria, oye, oh Adonai mi justa causa, atiende a mi súplica. No cierres Tus oídos ante mis suspiros y mi súplica.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 97
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/97](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/97)
 
 
 גִּעֲיַת קוֹרְאֶֽיךָ בִּתְפִלַּת שַֽׁחַר. רְצֵה וְהַלְבֵּן אֹֽדֶם כַּצַּֽחַר. אֲדֹנָי הַקְשִֽׁיבָה וַעֲשֵׂה אַל תְּאַחַר. ואתה:
-
-
-Acepta nuestro clamor al amanecer, purifícanos de todos nuestros errores. Adonai escúchanos, acelera el plazo de nuestra salvación.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 98
@@ -16016,18 +15666,12 @@ Acepta nuestro clamor al amanecer, purifícanos de todos nuestros errores. Adona
 דַּלּֽוֹתִי וְלִי יְהוֹשִֽׁיעַ. קֹוֶֽיךָ בַּל תַּרְשִֽׁיעַ. מְדַבֵּר בִּצְדָקָה רַב לְהוֹשִֽׁיעַ. ואתה:
 
 
-En mi debilidad, Dios me salvará, no condenes oh Dios, a los que en Ti esperan, Tu verbo es la justicia, Tú eres fuente de salvación.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 99
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/99](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/99)
 
 
 הַצְּפוּפִים יַֽחַד לְעָבְדֶּֽךָ. צִבְאוֹת צֹאן יָדֶֽךָ. הַרְאֵֽנוּ יְהֹוָה חַסְדֶּֽךָ. ואתה:
-
-
-Congregados estamos para servirte, somos Tu pueblo e hijos de Tu Providencia, manifiéstanos oh Dios, Tu benevolencia.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 100
@@ -16038,18 +15682,12 @@ Congregados estamos para servirte, somos Tu pueblo e hijos de Tu Providencia, ma
 וּמַרְבִּים תַּֽחַן וָעֶֽתֶר. פֶּֽלֶל לַחֲשֵֽׁנוּ הֵעָתֵר. אַתָּה אֵל מִסְתַּתֵּר. ואתה:
 
 
-Oh Dios, Tú que eres inescrutable, acepta nuestras plegarias que a raudales a Ti Te dirigimos.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 101
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/101](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/101)
 
 
 זַעֲקָתֵֽנוּ שְׁעֵה אוֹתָֽנוּ לְצַדְּקָה. עֵֽרֶךְ שׁוּעֵֽנוּ כְּתִמּוּר דַּקָּה מִן הַדַּקָּה. לְךָ יְהֹוָה הַצְּדָקָה. ואתה:
-
-
-Nuestro clamor, habrás de aceptar, favorécenos, oh Dios,
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 102
@@ -16060,18 +15698,12 @@ Nuestro clamor, habrás de aceptar, favorécenos, oh Dios,
 חַטְּאֵֽנוּ בְאֵזוֹב וְטַהֲרֵֽנוּ. סָמְכֵֽנוּ סִתְרֵֽנוּ וְשִׂבְרֵֽנוּ. אֲנַֽחְנוּ הַחֹֽמֶר וְאַתָּה יוֹצְרֵֽנוּ. ואתה:
 
 
-considera nuestra plegaria cual incienso, Tuya es la justicia. Tú eres nuestro refugio, y nuestro sostén, estamos en Tus manos cual arcilla en manos del alfarero.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 103
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/103](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/103)
 
 
 טָהוֹר קְשׁוֹב חִנּוּנַי. נַקֵּֽנִי מִכֶּֽתֶם עֲו‍ֹנַי. מִקְוֵה יִשְׂרָאֵל יְהֹוָה. ואתה:
-
-
-¡Purifícanos, oh Señor! Tú eres la esperanza de Israel, por eso Tú habrás de purificarnos y absolvernos.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 104
@@ -16082,18 +15714,12 @@ considera nuestra plegaria cual incienso, Tuya es la justicia. Tú eres nuestro 
 יֶהֱמוּ מֵעֶֽיךָ עָלֵֽינוּ. מַהֵר רַחֲמֶֽיךָ יְקַדְּמֽוּנוּ. וְאַתָּה יְהֹוָה אָבִֽינוּ. ואתה:
 
 
-Tú eres nuestro Padre apiádate de nosotros, oh Adonai, manifiéstanos con premura Tu bondad.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 105
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/105](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/105)
 
 
 כְּרַחוּם תְּכַפֵּר עָו‍ֹן. לַכֹּל תִּשָּׂא עָו‍ֹן. וְאַל לָעַד תִּזְכּוֹר עָו‍ֹן: וְאַתָּה כְּרַחוּם סְלַח לָֽנוּ:
-
-
-Tú eres clemente y absuelves los errores de toda la humanidad. No para siempre habrás de recordar nuestros desaciertos, perdónanos oh Dios.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 107
@@ -16277,7 +15903,7 @@ Praise God! He divided the world into thirds²⁰ with His [left] hand He establ
 footnotes:
 ²⁰ Yeshaya 40:12. One third desert, one third habitation, and one third rivers and oceans (Rashi, ibid.).
 ²¹ Yeshaya 48:13
-²² Ibid. It is implied that the left hand constructed the earth at the same time that the right hand constructed the heavens (Metsudah, ibid.)The term “טִפְּחָה” indicates that the heavens were measured according to the scale of Hashem’s hand.—Ibn Ezra
+²² Ibid. It is implied that the left hand constructed the earth at the same time that the right hand constructed the heavens (Metsudah, ibid.) The term “טִפְּחָה” indicates that the heavens were measured according to the scale of Hashem’s hand.—Ibn Ezra
 ²³ Yeshaya 40:22. The commentaries explain that the heavens form a sphere which encompasses the earthly globe.—Rashi, Ibn Ezra
 
 
@@ -16661,19 +16287,12 @@ footnotes:
 וּבְכֵן תְּנוּ עֹז לֵאלֹהִים עַל יִשְׂרָאֵל גַּאֲוָתוֹ:
 
 
-Piut compuesto por Meshulam Ben Kalonymus. Siglo X.
-Atribuid a Dios el poder. ¡Su gloria resplandece sobre Israel!
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 155
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/155](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/155)
 
 
 עַל יִשְׂרָאֵל אֱמוּנָתוֹ. עַל יִשְׂרָאֵל בִּרְכָתוֹ. עַל יִשְׂרָאֵל גַּאֲוָתוֹ. עַל יִשְׂרָאֵל דִּבְרָתוֹ. עַל יִשְׂרָאֵל הַדְרָתוֹ. עַל יִשְׂרָאֵל וְעִידָתוֹ. עַל יִשְׂרָאֵל זְכִירָתוֹ. עַל יִשְׂרָאֵל חֶמְלָתוֹ. עַל יִשְׂרָאֵל טָהֳרָתוֹ. עַל יִשְׂרָאֵל יִשְׁרָתוֹ. עַל יִשְׂרָאֵל כַּנָּתוֹ. עַל יִשְׂרָאֵל לְאֻמָּתוֹ. עַל יִשְׂרָאֵל מַלְכוּתוֹ. עַל יִשְׂרָאֵל נְעִימָתוֹ. עַל יִשְׂרָאֵל סְגֻלָּתוֹ. עַל יִשְׂרָאֵל עֲדָתוֹ. עַל יִשְׂרָאֵל פְּעֻלָּתוֹ. עַל יִשְׂרָאֵל צִדְקָתוֹ. עַל יִשְׂרָאֵל קְדֻשָּׁתוֹ. עַל יִשְׂרָאֵל רוֹמְמוּתוֹ. עַל יִשְׂרָאֵל שְׁכִינָתוֹ. עַל יִשְׂרָאֵל תִּפְאַרְתּוֹ.
-
-
-Él reveló a Israel Su verdad, Les concedió Su bendición, les manifestó Su gloria. Él reveló a Israel Su verbo, Les manifestó Su resplandor, ellos son Sus testigos. Él recuerda a Israel, Su misericordia los ampara. Su pureza canta Israel, Su rectitud Él les develó. Israel es Su pueblo,·Su heredad. Su Reino, Su Congregación amada. Israel es Su elegido, Su asamblea a Él consagrada, Israel es testigo de Su obra, de Su justicia. Israel proclama Su Santidad, Su magnificencia. Israel percibe Su Divinidad, Su gloria.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 156
@@ -16716,9 +16335,6 @@ Atribuid a Dios el poder. ¡Su gloria resplandece sobre Israel!
 וּבְכֵן אֵין כָּמֽוֹךָ בָאֱלֹהִים אֲדֹנָי וְאֵין כְּמַעֲשֶֽׂיךָ:
 
 
-Por eso proclamamos todos: “Ningún poder se iguala a Ti, Adonai, Ninguna obra s.e asemeja a Tu creación”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 161
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/161](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/161)
@@ -16727,18 +16343,12 @@ Por eso proclamamos todos: “Ningún poder se iguala a Ti, Adonai, Ninguna obra
 אֵין כָּמֽוֹךָ בְּאַדִּירֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בִּבְרֽוּרֵי מַֽטָּה: אֵין כָּמֽוֹךָ בִּגְדֽוּדֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּדָֽרֵי מַֽטָּה: אֵין כָּמֽוֹךָ בַּהֲמֽוֹנֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בִּוְעֽוּדֵי מַֽטָּה: אֵין כָּמֽוֹךָ בְּזַכֵּי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בַּחֲיָֽלֵי מַֽטָּה: אֵין כָּמֽוֹךָ בִּטְהֽוֹרֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּיַקִּֽירֵי מַֽטָּה: אֵין כָּמֽוֹךָ בִּכְרֽוּבֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּלִגְיֽוֹנֵי מַֽטָּה: אֵין כָּמֽוֹךָ בְּמַלְאֲכֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בִּנְגִֽידֵי מַֽטָּה: אֵין כָּמֽוֹךָ בְּשַׂרְפֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּעָרִֽיצֵי מַֽטָּה: אֵין כָּמֽוֹךָ בִּפְלִיאֵי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּצִבְאוֹת מַֽטָּה: אֵין כָּמֽוֹךָ בִּקְדֽוֹשֵׁי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּרֽוֹזְנֵי מַֽטָּה: חזן אֵין כָּמֽוֹךָ בְּשִׁנְאַנֵּי מַֽעְלָה. וְאֵין כְּמַעֲשֶֽׂיךָ בְּתַקִּֽיפֵי מַטָּה:
 
 
-Nadie se iguala a Ti, ni en los cielos, ni en la tierra. Nadie Te iguala en las huestes angelicales, Nadie emula Tus obras entre los pobladores del Universo. Nadie se asemeja a Ti, en las multitudes celestiales, Nadie se asemeja a Ti, en las congregaciones terrenales. Nadie, aún en los cielos, iguala Tu pureza, Nadie en la tierra emula Tu poder. Nadie entre los ángeles Te iguala, Nadie entre Tus amados en la tierra iguala Tu grandeza.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 162
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/162](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/162)
 
 
 וּבְכֵן נְאַדֶּרְךָ חַי עוֹלָמִים:
-
-
-¡Glorifiquemos pues, al Eterno! A Ti pertenecen, oh Eterno:
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 164
@@ -16991,18 +16601,12 @@ song and praise [pertain] to Him Who lives eternally;
 וּבְכֵן נַאֲמִירְךָ אֱלֹהֵֽינוּ בְּאֵימָה:
 
 
-¡Por eso Te exaltamos con reverencia, oh Dios!
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 188
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/188](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/188)
 
 
 נַאֲמִירָךְ בְּאֵימָה. נְבָרְכָךְ בְּבִינָה. נְגַדְלָךְ בִּגְדֻלָּה. נִדְרְשָׁךְ בְּדֵעָה. נְהַדְּרָךְ בְּהוֹדָיָה. נוֹדָךְ בִּוְעִידָה. נַזְכִּירָךְ בְּזִמְרָה. נְחַסְּנָךְ בְּחִילָה. נַטְעִימָךְ בְּטָהֳרָה. נְיַחֲדָךְ בְּיִרְאָה. נְכַבְּדָךְ בִּכְרִיעָה. נְלַבְּבָךְ בִּלְמִידָה. נַמְלִיכָךְ בִּמְלוּכָה. נְנַצְּחָךְ בִּנְעִימָה. נְשַׂגְּבָךְ בִּשְׂרָרָה. נַעֲרִיצָךְ בַּעֲנָוָה. נְפָאֲרָךְ בִּפְצִיחָה. נְצַלְצְלָךְ בְּצָהֳלָה. נַקְדִּישָׁךְ בִּקְרִיאָה: חזן נְרוֹמְמָךְ בִּרְנָנָה. נְשׁוֹרְרָךְ בִּשְׁבָחָה. נַתְמִידָךְ בִּתְהִלָּה:
-
-
-Te exaltamos con reverencia y Te bendecimos con discernimiento. Te atribuimos la grandeza, Te invocamos con nuestro conocimiento. Te rendimos honores con agradecimiento, Te loamos en multitudes. Te elevamos cánticos, cantamos Tu poder con trepidación, Meditamos en Ti con pureza, proclamamos Tu Unicidad con veneración. Proclamamos Tu gloria con sumisión, Buscamos Tu esencia por el estudio. Te atribuimos el Reino, Te glorificamos con agradables melodías. Te atribuimos el dominio, Te loamos con humildad. Cantamos Tus loores con regocijo, Te servimos con alegría. Invocamos Tu Santidad, Te enaltecemos con oraciones. Te dirigimos preces y cánticos, eternamente Te loaremos.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 189
@@ -17013,18 +16617,12 @@ Te exaltamos con reverencia y Te bendecimos con discernimiento. Te atribuimos la
 וּבְכֵן רוֹמְמוּ יְהֹוָה אֱלֹהֵֽינוּ וְהִשְׁתַּחֲווּ לַהֲדוֹם רַגְלָיו קָדוֹשׁ הוּא:
 
 
-Exaltad a Adonai nuestro Dios, y aceptad Sus venerados mandamientos pues Santo es Él.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 190
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/190](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/190)
 
 
 רוֹמְמוּ אֵל מֶֽלֶךְ נֶאֱמָן. קָדוֹשׁ הוּא בָּרוּךְ בְּכָל זְמָן: רוֹמְמוּ גּוֹמֵל חֲסָדִים. קָדוֹשׁ הוּא דָּתוֹתָיו דּוֹדִים: רוֹמְמוּ הַנִּקְדָּשׁ בִּצְדָקָה. קָדוֹשׁ הוּא וּמַאֲזִין צְעָקָה: רוֹמְמוּ זֵרֵת שְׁחָקִים. קָדוֹשׁ הוּא חִכּוֹ מַמְתַקִּים: רוֹמְמוּ טוֹב לַכֹּל. קָדוֹשׁ הוּא יוֹדֵֽעַ הַכֹּל: רוֹמְמוּ כָּבוֹד אוֹמֵר כֻּלּוֹ בְּהֵיכָלוֹ. קָדוֹשׁ הוּא לְהַקְדִּישׁוֹ וּלְעַלּוֹ: רוֹמְמוּ מוֹנֶה מִסְפָּר לַכּוֹכָבִים. קָדוֹשׁ הוּא נִצָּב בַּעֲדַת כְּרוּבִים: רוֹמְמוּ סוֹבֵל בִּזְרוֹעוֹ עוֹלָם. קָדוֹשׁ הוּא עִזּוּז וּמִכֹּל נֶעְלָם: רוֹמְמוּ פּוֹדֶה וְחוֹנֵן יְדִידִים. קָדוֹשׁ הוּא צִדְקָתוֹ שָׁמַֽיִם מַגִּידִים: רוֹמְמוּ קָרוֹב לְקוֹרְאָיו. קָדוֹשׁ הוּא רוֹצֶה יְרֵאָיו: חזן רוֹמְמוּ שׁוֹמֵֽעַ תְּפִלּוֹת. קָדוֹשׁ הוּא הוּא תִּפְאַרְתּוֹ בְּמַקְהֵלוֹת:
-
-
-Exaltad al Rey de la Verdad, Él es Santo y bendecido a través de todos los tiempos. Exaltadlo, pues Él prodiga el bien y la merced. Con Su Santidad nos reveló Sus leyes de amor. La justicia es Su santificación ¡exaltadlo, pues! Con Su Santidad Él oye el clamor de los que Le invocan. Exaltadlo, pues Él ha creado el firmamento. Su Verbo es agradable, Su ley, dulce a nuestro paladar. Exaltadlo, pues Su bondad extiende a toda Su creación. Su Santidad penetra todos nuestros actos. Exaltadlo y loadlo, pues en Su Santuario todos proclaman Su Gloria, Su Santidad cantan, a Él elevan loores. Exaltadlo, pues Él estableció el número ilimitado de estrellas, Sus huestes angelicales proclaman: Su Santidad. Él sostiene con Su poder al Universo. Él es Santo y Todopoderoso, Su existencia es objeto de misterio. Él rescata con Su gracia a Sus hijos bienamados; Su Santidad los cielos proclaman. Exaltadlo todos, pues Él está cercano a los que Lo invocan. Él es Santo, y ama a los que Lo veneran. Exaltadlo todos, pues Él oye nuestras preces, Él es Santo; las congregaciones proclaman Su gloria.
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Reader's Repetition of the Amidah 191
@@ -18853,9 +18451,6 @@ And You, Merciful One, accept the penitent. Concerning repentance, You promised 
 אַל תִּירָא יַעֲקֹב שֽׁוּבוּ בָנִים שׁוֹבָבִים שׁוּבָה יִשְׂרָאֵל: הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ שֽׁוּבָה יִשְׂרָאֵל עַד יְהֹוָה אֱלֹהֶֽיךָ כִּי כָשַֽׁלְתָּ בַּעֲו‍ֹנֶֽךָ: וְנֶאֱמַר קְחוּ עִמָּכֶם דְּבָרִים וְשֽׁוּבוּ אֶל יְהֹוָה אִמְרוּ אֵלָיו כָּל תִּשָּׂא עָו‍ֹן וְקַח טוֹב וּנְשַׁלְּמָה פָרִים שְׂפָתֵֽינוּ: וְאַתָּה רַחוּם מְקַבֵּל שָׁבִים. וְעַל הַתְּשׁוּבָה מֵרֹאשׁ הִבְטַחְתָּֽנוּ. וְעַל הַתְּשׁוּבָה עֵינֵֽינוּ מְיַחֲלוֹת לָךְ: וּמֵאַהֲבָתְךָ יְהֹוָה אֱלֹהֵֽינוּ שֶׁאָהַֽבְתָּ אֶת יִשְׂרָאֵל עַמֶּֽךָ. וּמֵחֶמְלָתְךָ מַלְכֵּֽנוּ שֶׁחָמַֽלְתָּ עַל בְּנֵי בְרִיתֶֽךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת יוֹם (הַשַּׁבָּת הַזֶּה לִקְדֻשָּׁה וְלִמְנוּחָה וְאֶת יוֹם) צוֹם הַכִּפֻּרִים הַזֶּה. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָו‍ֹן וּלְכַפָּֽרַת פָּֽשַׁע:
 
 
-No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he aquí que no duerme ni dormita el guardián de Israel. Así dijo Tu profeta: Retorna, oh Israel, a Adonai tu Dios, pues has tropezado por tus errores. Proveéos de palabras, y volved a Adonai. Decidle: “Perdona nuestros delitos y acepta el bien. Te ofreceremos las palabras de nuestros labios a modo de ofrenda”. Tú eres clemente, oh Dios, aceptas el arrepentimiento de los que retornan a Ti. Tú nos aseguraste aceptar nuestro arrepentimiento, pues por eso depositamos nuestra esperanza en el arrepentimiento que Tú estableciste. Es por Tu amor Adonai, Dios nuestro, que conferiste a Tu pueblo Israel, y por la compasión que otorgaste a todos Tus hijos, que nos concediste Adonai, Dios nuestro este Día (de Shabat para santidad y quietud y este día) del Perdón, para absolver todos nuestros errores y culpas.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Sanctification of the Day 111
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/111](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/111)
@@ -18928,18 +18523,12 @@ No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he a
 מִי אֵל כָּמֽוֹךָ: אֲהַלֶּלְךָ בְּקוֹל רָם. מָגֵן אַבְרָהָם. מִי אֵל כָּמֽוֹךָ: בְּיָדְךָ מִמְתִים. מְחַיֵּה הַמֵּתִים. מִי אֵל כָּמֽוֹךָ: גָּדְלְךָ אֶדְרשׁ. הַמֶּֽלֶךְ הַקָּדוֹשׁ. מִי אֵל כָּמֽוֹךָ: דּוֹרֵשׁ אִמְרֵי דַּֽעַת. חוֹנֵן הַדָּֽעַת. מִי אֵל כָּמֽוֹךָ: הָאוֹמֵר שֽׁוּבָה. הָרוֹצֶה בִּתְשׁוּבָה. מִי אֵל כָּמֽוֹךָ: וּמוֹחֵל וְסוֹלֵֽחַ. הַמַּרְבֶּה לִסְלֹֽחַ. מִי אֵל כָּמֽוֹךָ: קוֹל רִנָּה וְתוֹדוֹת. הַטּוֹב לְךָ לְהוֹדוֹת. מִי אֵל כָּמֽוֹךָ: רָם בָּרֵךְ קְהַל הֲמוֹנָי. יְבָרֶכְךָ יְהֹוָה. מִי אֵל כָּמֽוֹךָ: שְׁכִינָתְךָ שָׁלוֹם. עוֹשֶׂה הַשָּׁלוֹם. מִי אֵל כָּמֽוֹךָ: תָּבֹא בְרָכָה אֲלֵיכֶם. וְנֹאמַר תְּפִלָּה עֲלֵיכֶם. מִי אֵל כָּמֽוֹךָ: תַּעֲבֹר עַל פֶּֽשַׁע. לְעַם שָֽׁבֵי פֶֽשַׁע:
 
 
-¿Quién Te iguala, oh Dios? Quiero elevar mis preces y loarte, protector de Abraham. En Tus manos está nuestra vida, Tú concedes la vida eterna. Oh Rey Santo, humildemente yo inquiero Tu grandeza. Tú amas la sabiduría y el conocimiento, Tú nos dotas de sapiencia. Tú nos llamas diciendo: Retornad. Tú aceptas nuestro arrepentimiento; Tú prodigas el perdón, concedes la absolución. Te dirigimos cánticos y agradecimientos, cuán bueno es elevarte loores. Oh Altísimo, bendice a Tu pueblo, a Tus multitudes. Pues así está dicho en Tu Torá: “Adonai te bendiga”. Tu presencia es la paz, Tú eres hacedor de la paz. Derrama Tu bendición sobre Tus fieles así todos oraremos al unísono y diremos: ¿Quién Te iguala, oh Dios? Perdona, oh Dios, a Tu pueblo, acepta su arrepentimiento.
-
-
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Sanctification of the Day 120
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/120](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/120)
 
 
 כַּכָּתוּב עַל יַד נְבִיאֶֽךָ מִי אֵל כָּמֽוֹךָ נֹשֵׂא עָו‍ֹן וְעוֹבֵר עַל פֶּֽשַׁע לִשְׁאֵרִית נַחֲלָתוֹ לֹא הֶחֱזִיק לָעַד אַפּוֹ כִּי חָפֵץ חֶֽסֶד הוּא: יָשׁוּב יְרַחֲמֵֽנוּ יִכְבּשׁ עֲו‍ֹנוֹתֵֽינוּ וְתַשְׁלִיךְ בִּמְצוּלוֹת יָם כָּל חַטֹּאתָם: וְכָל חַטֹּאת עַמְּךָ בֵּית יִשְׂרָאֵל תַּשְׁלִיךְ בִּמְקוֹם אֲשֶׁר לֹא יִזָּכְרוּ וְלֹא יִפָּקְדוּ וְלֹא יַעֲלוּ עַל לֵב לְעוֹלָם: וְנֶאֱמַר תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶֽדֶם:
-
-
-Pues así dijo Tu profeta: “¿Quién te iguala, oh Dios?” Tú perdonas la iniquidad y omites la rebeldía del remanente de Tu pueblo. Su ira es efímera, pues Él ama la misericordia. Él volverá a tener piedad de nosotros, hollará nuestras iniquidades. Y arrojará a las profundidades del mar todos nuestros pecados. Todos los errores de Tu pueblo Israel, habrás de arrojar a lugar remoto y recóndito para que sean olvidados para siempre. “Concederás Tu verdad a Jacob, Tu merced a Abraham. Así lo prometiste a nuestros padres en días pretéritos.”
 
 
 ###### Machzor Yom Kippur Ashkenaz, The Morning Prayers, Sanctification of the Day 121
@@ -21860,18 +21449,12 @@ While his soul is yet in him, God hopes for the repentance [of man] who was form
 אֱנוֹשׁ אֵיךְ יִצְדַּק פְּנֵי יוֹצְרוֹ. וְהַכֹּל גָּלוּי לוֹ תַּעֲלוּמוֹ וְסִתְרוֹ. בְּזֹאת יְכֻפַּר עֲו‍ֹנוֹ וְיִגְהֶה מְזוֹרוֹ. אִם יָשׁוּב טֶֽרֶם יִכְבֶּה נֵרוֹ: עוד
 
 
-¿Cómo puede el ser humano alegar rectitud ante Su Creador, quien conoce todos sus designios, y aún sus más ocultos secretos? Mas es con el arrepentimiento que puede lograr la absolución por sus delitos y la curación para su espíritu. Torna a Dios, oh hombre, antes que tu vida cual débil luz, deje de flamear.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 15
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/15](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/15)
 
 
 גַּם חֽשֶׁךְ לֹא יַחֲשִׁיךְ מִמֶּֽנּוּ. אִם יַסְתִּיר פָּנָיו הוּא יְשׁוּרֶֽנּוּ. דָּפְיוֹ וְרִשְׁעוֹ עַל פָּנָיו יַעֲנֶֽנּוּ. יִתְרוֹן לוֹ אִם בְּחַיָּיו יוֹדֶֽנּוּ: עוד
-
-
-La oscuridad no podrá amparar tus acciones, pues Él las penetra con Su luz. Tu propio mal se erige en testigo contra Ti, oh ser mortal. Tu única ventaja es: reconocer la perfidia de tus acciones mientras la vida anima tu ser.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 16
@@ -21882,18 +21465,12 @@ La oscuridad no podrá amparar tus acciones, pues Él las penetra con Su luz. Tu
 הֵן שָׁמַֽיִם לֹא זַֽכּוּ בְעֵינָיו. אַף כִּי נִתְעָב בַּאֲשָׁמָיו וּבַעֲו‍ֹנָיו. וְזֵד לָֽמָּה לֹא יָבִין בְּרַעְיוֹנָיו. הֲלֹא יוֹמוֹ וְאֵידוֹ נֹֽכַח פָּנָיו: עוד
 
 
-Aun los cielos con su pureza no son perfectos ante Dios, ¿podrás serlo tú, hombre recubierto de culpa y error? ¿Por qué eres presuntuoso, por qué no entiendes que el final de tus días no es tan remoto?
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 17
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/17](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/17)
 
 
 זְהָבוֹ וּסְגֻלַּת עָשְׁרוֹ בַּל יוֹעִילֶֽנּוּ. לָתֵת כָּפְרוֹ בְּיוֹם עֶבְרָה לְהוֹעִילֶֽנּוּ. חֶֽסֶד וּצְדָקָה אִם רָדַף בְּעוֹדֶֽנּוּ. לְפָנָיו יַהֲלוֹךְ וּכְבוֹד בּוֹרְאוֹ יַאַסְפֶֽנּוּ: עוד
-
-
-Tu oro y tus apreciadas riquezas no podrán rescatar tu alma en el día aciago. Mas si la bondad y la rectitud son tus cualidades durante tu vida, ellas te acompañarán, hasta la gloria de tu Creador que te acogerá.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 18
@@ -21904,9 +21481,6 @@ Tu oro y tus apreciadas riquezas no podrán rescatar tu alma en el día aciago. 
 טוֹב לַגֶּֽבֶר לִשָּׂא עֹל תּוֹרָה. לְקַיֵּם חֻקֶּֽיהָ בְּאַהֲבָה בְּיִרְאָה וּבְטָהֳרָה. יְמֵי חַיָּיו תַּנְחֶֽנּוּ מְסִלָּה יְשָׁרָה. תִּנְצְרֶֽנּוּ בִּגְבוּרָה. וּלְתֶֽחִי תְּשִׂיחֶֽנּוּ לְעֶזְרָה: עוד
 
 
-Feliz es el hombre que acepta los deberes que la Torá le impone, quien con amor sus preceptos observa, quien la venera con la pureza de sus actos. Pues la Torá lo conducirá por la senda de la rectitud durante ésta, su vida terrena, y lo ayudará a merecer la vida eterna.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 19
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/19)
@@ -21915,18 +21489,12 @@ Feliz es el hombre que acepta los deberes que la Torá le impone, quien con amor
 שַׁדַּי הִנְּנוּ בְיָדְךָ כְּיוֹצֵר חֹֽמֶר. רְצוֹנְךָ לְהַחֲיוֹת וְלֹא לְהָמִית וּלְגַמֵּר: חזן
 
 
-Oh Dios Todopoderoso, henos en Tus manos cual arcilla en manos del alfarero. Tu deseo es concedernos la vida, y no la muerte y el fin.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 20
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/20](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/20)
 
 
 תְּיַשֵּׁר לְבָבֵֽנוּ בְּיִרְאָתְךָ לְהַחֲטִיב וּלְהֵאָמֵר. קַיְּמֵֽנוּ לְחַיִּים וְנוֹדְךָ לְעוֹלָם וּנְזַמֵּר:
-
-
-Danos firmeza durante nuestra vida para que cantemos Tu gloria hasta la eternidad, diciendo:
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 21
@@ -22444,18 +22012,12 @@ Master! at the voice of Your people, remember Your mercy. Awesome and Holy One.
 אָדוֹן לְקוֹל עַמֶּֽךָ. זְכֹר רַחֲמֶיךָ. נוֹרָא וְקָדוֹשׁ:
 
 
-Oh Dios, despierte Tu misericordia ante el clamor de Tu pueblo. Pues Te veneramos oh Dios Santo.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 84
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/84](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/84)
 
 
 ובְכֵן וְאַתָּה כְּרַחוּם סְלַח לָֽנוּ:
-
-
-Tú que eres clemente, concédenos el perdón.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 85
@@ -22466,18 +22028,12 @@ Tú que eres clemente, concédenos el perdón.
 אַל תִּזְכָּר לָֽנוּ עֲו‍ֹנוֹתֵֽינוּ. הַצִּילֵֽנוּ מִצָּרֵֽינוּ. כָּל אֲשֶׁר חָשְׁבוּ עָלֵֽינוּ. ואתה :
 
 
-No nos hagas víctimas de nuestros delitos, oh Dios, libéranos de nuestros adversarios, frustra sus infames designios.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 86
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/86](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/86)
 
 
 בְּשִׁמְךָ נִקְרָא וְתַעֲנֵֽנוּ. וְתַשְׁבֵּר אֶת עֻלֵּֽנוּ. וְאַתָּה תִּמְלֹךְ עָלֵֽינוּ. ואתה :
-
-
-Cuando invoquemos Tu nombre, oh Dios, respóndenos, rompe el yugo de nuestra opresión, manifiesta Tu Reino sobre nosotros tan solo Tú.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 87
@@ -22488,18 +22044,12 @@ Cuando invoquemos Tu nombre, oh Dios, respóndenos, rompe el yugo de nuestra opr
 גֹּֽדֶל רַחֲמֶֽיךָ תּוֹדִֽיעַ. וּמַלְכוּתְךָ עָלֵֽינוּ תוֹפִֽיעַ. וּכְאָז אוֹתָֽנוּ תוֹשִֽׁיעַ. ואתה :
 
 
-Revélanos la magnitud de Tu benevolencia, manifiéstanos el esplendor de Tu Soberanía, concédenos la salvación como antaño lo hicieras.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 88
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/88](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/88)
 
 
 דְּבָרְךָ נִצָּב לְעוֹלָם. זְכָר נָא אֲבוֹת הָעוֹלָם. וְהָקֵם בְּרִיתְךָ לְעוֹלָם. ואתה :
-
-
-Tu promesa es eterna. Recuerda oh Dios, Tu Pacto habrás de mantener hasta la eternidad.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 89
@@ -22510,18 +22060,12 @@ Tu promesa es eterna. Recuerda oh Dios, Tu Pacto habrás de mantener hasta la et
 הֵרָצֵה לָֽנוּ כְּמֵאָז. וְתֶן לָֽנוּ עָז. וְנִלְמַד נֶחֱמָדִים מִפָּז. ואתה :
 
 
-Agrácianos como antaño, concédenos fortaleza, para que podamos meditar en Tu Torá, más preciosa que el oro, el más fino.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 90
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/90](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/90)
 
 
 וְהַשְׁקִֽיפָה מִמְּעוֹן קָדְשֶֽׁךָ. וְקוֹמֵם אֶת מִקְדָּשֶֽׁךָ. וְנַעֲרִיץ בְּכָל יוֹם קְדֻשָּׁתֶֽךָ. ואתה :
-
-
-Surge desde la morada de Tu Santidad, restaura Tu Santuario, y allí a diario proclamaremos Tu Santidad.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 91
@@ -22532,18 +22076,12 @@ Surge desde la morada de Tu Santidad, restaura Tu Santuario, y allí a diario pr
 זְכֹר צִדְקַת רִאשׁוֹנִים. וּסְלַח נָא לָאַחֲרוֹנִים. וְתוֹשִׁיבֵם אֶל אֲרֻבּוֹתֵֽיהֶם כַּיּוֹנִים. ואתה :
 
 
-Recuerda, oh Dios, la rectitud de nuestros antecesores, hazlo por ellos y perdona a las generaciones postreras, hazlos retornar a la tierra de Israel, cual palomas que regresan a sus nidos.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 92
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/92](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/92)
 
 
 חֽוּסָה עַל צֹאן מַרְעִיתֶֽךָ. וּבָרֵךְ אֶת נַחֲלָתֶֽךָ. וְלַמְּדֵם כְּאָז דָּתֶֽךָ. ואתה :
-
-
-Apiádate de Tu pueblo, que antaño condujeras, bendice a Tu heredad, enséñales de nuevo los preceptos de Tu ley, oh Dios.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 93
@@ -22554,18 +22092,12 @@ Apiádate de Tu pueblo, que antaño condujeras, bendice a Tu heredad, enséñale
 טָהוֹר תַּרְאֶה כְבוֹדֶֽךָ. וְתוֹדִֽיעַ בָּֽנוּ הוֹדֶֽךָ. וְנִסְבֹּל עֹל מוֹרָאֲךָ וְיִחוּדֶֽךָ. ואתה :
 
 
-Con Tu pureza, manifiéstanos Tu gloria, haznos ver Tu esplendor, para que aceptemos Tu fe y proclamemos Tu Unicidad.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 94
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/94](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/94)
 
 
 יְרֵאֶֽיךָ יִשְׂמְחוּ בָךְ. וּבְכָל יוֹם יִשְׁתַּחֲווּ לָךְ. וְגוֹי וּמַמְלָכָה יַעַבְדוּ לָֽךְ. ואתה :
-
-
-Tus creyentes se regocijarán, a diario se prosternarán ante Ti; toda nación, todo reino, a Ti Te servirán.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 95
@@ -22576,18 +22108,12 @@ Tus creyentes se regocijarán, a diario se prosternarán ante Ti; toda nación, 
 כְּרַחֲמֶֽיךָ עֲשֵׂה עִמָּֽנוּ. כִּי בְכָל יוֹם לְךָ קָרָֽאנוּ. יְהֹוָה צְבָאוֹת עִמָּֽנוּ. ואתה :
 
 
-Retribúyenos de acuerdo a Tu misericordia, pues todos los días Te invocamos diciendo: “Adonai Tsebaot está con nosotros”.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 96
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/96](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/96)
 
 
 לְבַדְּךָ תִּמְלֹךְ כְּמֵרֵאשִׁית. וְתָשִׁית עֵינֶֽיךָ בְּרֵאשִׁית. בִּמְקוֹם כּוֹנַֽנְתָּ מֵרֵאשִׁית. ואתה :
-
-
-Sólo Tú reinarás como antaño, con Tu Providencia, restaurarás el Santuario que desde el principio para morada de Tu gloria elegiste.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 97
@@ -22598,18 +22124,12 @@ Sólo Tú reinarás como antaño, con Tu Providencia, restaurarás el Santuario 
 מַלְכוּתְךָ עָלֵֽינוּ תְגַלֶּה. נוֹרְאוֹתֶֽיךָ נֶחֱזֶה וְנִתְעַלֶּה. וּמִצִּיּוֹן בְּרַחֲמֶֽיךָ תִּגָּלֶה. ואתה :
 
 
-Manifiéstanos Tu reino, haznos ver Tus maravillas. Desde Sión, de nuevo con Tu misericordia Te revelarás.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 98
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/98](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/98)
 
 
 נְחֵֽנוּ בַאֲמִתֶּֽךָ. וְשַׂמְּחֵֽנוּ בִּישׁוּעָתֶֽךָ. כִּי אֲנַֽחְנוּ עַמְּךָ וְנַחֲלָתֶֽךָ. ואתה :
-
-
-Condúcenos con Tu verdad, regocíjanos con Tu salvación, pues somos Tu pueblo y Tu heredad.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 99
@@ -22620,18 +22140,12 @@ Condúcenos con Tu verdad, regocíjanos con Tu salvación, pues somos Tu pueblo 
 שִׂימֵֽנוּ בְרָכָה בָּאָֽרֶץ. וּתְנַעֵר רְשָׁעִים מֵאָֽרֶץ. וְנֵשֵׁב לָבֶֽטַח בָּאָֽרֶץ. ואתה :
 
 
-Tórnanos en bendición de la tierra, desarraiga a los impíos de la tierra, para que vivamos en paz en la tierra.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 100
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/100](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/100)
 
 
 עֲנֵֽנוּ בִּדְבַר אֲמִתֶּֽךָ. וְהוֹשִׁיעֵֽנוּ בֶּאֱמוּנָתֶֽךָ. כִּי אֲנַֽחְנוּ עַמְּךָ וְצֹאן מַרְעִיתֶֽךָ. ואתה :
-
-
-Respóndenos con Tu verbo y Tu verdad, sálvanos por amor a Tu fe, pues somos los hijos de Tu Providencia.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 101
@@ -22642,18 +22156,12 @@ Respóndenos con Tu verbo y Tu verdad, sálvanos por amor a Tu fe, pues somos lo
 פָּנֶֽיךָ הָאֵר בְּצִיּוֹן. וּמְלֹךְ עָלֵֽינוּ בְּצִבְיוֹן. וְתָסִיר טֻמְאָה מִצִּיּוֹן. ואתה :
 
 
-Ilumina con Tu Presencia a Sión, muéstranos Tu esplendoroso reino. Purifica con Tu Santidad a Sión.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 102
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/102](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/102)
 
 
 צַדִּיק אַתָּה בַּכֹּל. וְרַחֲמֶֽיךָ גְדוֹלִים עַל כֹּל. מִיָּדְךָ הוּא וּלְךָ הַכֹּל. ואתה :
-
-
-Todas Tus sendas son justas, Tu magna benevolencia concedes a toda Tu creación, prodigas todo, pues todo Te pertenece.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 103
@@ -22664,18 +22172,12 @@ Todas Tus sendas son justas, Tu magna benevolencia concedes a toda Tu creación,
 קָרוֹב אַתָּה לְכָל קוֹרְאֶֽיךָ. רַחֵם עַל מַמְלִיכֶֽיךָ. כִּי הֵם מַעֲשֵׂה יָדֶֽיךָ. ואתה :
 
 
-Tú estás cercano a los que Te invocan. Manifiesta Tu clemencia a los que proclaman Tu Reino, pues ellos son la obra de Tu creación.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 104
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/104](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/104)
 
 
 רַחוּם סְלַח נָא לְעָו‍ֹן. כִּי כָל אָדָם מָלֵא עָו‍ֹן. וְאַתָּה תְּכַפֵּר עָו‍ֹן. ואתה :
-
-
-Perdona nuestros errores con Tu indulgencia, pues todo mortal en pecado incurre, mas Tú absuelves el error. No nos desampares, pues nosotros portamos
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 105
@@ -22686,18 +22188,12 @@ Perdona nuestros errores con Tu indulgencia, pues todo mortal en pecado incurre,
 שִׁמְךָ בָּֽנוּ נִקְרָא וְאַל תַּנִּיחֵֽנוּ. נִקְרָאֲךָ וְאַתָּה תַעֲנֵֽנוּ. וּלְמַעַנְךָ הָאֵר עֵינֵֽינוּ. ואתה : חזן
 
 
-Tu nombre, cuando Te invoquemos, respóndenos. Hazlo por Tu causa, ilumina nuestros ojos con Tu luz.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 106
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/106](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/106)
 
 
 תֹּֽאַר פָּנֶֽיךָ תַּרְאֵֽנוּ. וּבְתוֹרָתְךָ תְּחַכְּמֵֽנוּ. וּבְמִרְעֶה טוֹב וְשָׁמֵן תַּרְעֵֽנוּ. וְאַתָּה כְּרַחוּם סְלַח לָֽנוּ:
-
-
-Revélanos la gloria de Tu Presencia, otórganos la sapiencia de Tu Torá. Concédenos nuestro sustento con Tu abundancia, con Tu clemencia, perdónanos, oh Dios.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 107
@@ -22956,9 +22452,6 @@ But not so is the work of our God! God spreads the earth over empty space that i
 וּבְכֵן לְנוֹרָא עֲלֵיהֶם בְּאֵימָה יַעֲרִֽיצוּ:
 
 
-Por eso Te exaltamos, pues Tú circundas al mundo con Tu luz.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 135
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/135](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/135)
@@ -23021,9 +22514,6 @@ Por eso Te exaltamos, pues Tú circundas al mundo con Tu luz.
 
 
 וְאָבִֽיתָה תְהִלָּה. מִסְּרֽוּחֵי מַֽעַשׂ. מִשְּׂבֵֽעֵי רֹֽגֶז. מֵּעֲדוּרֵי אֱמֶת. מֵעֲמֽוּסֵי בָֽטֶן. וְהִיא תְהִלָּתֶֽךָ:
-
-
-...
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Reader's Repetition of the Amidah 143
@@ -23963,9 +23453,6 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 
 
 תֻּשְׂגַּב לְבַדְּךָ וְתִמְלֹךְ עַל כֹּל בְּיִחוּד: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
-
-
-Únicamente Tú eres exaltado, y Tu Unidad reina sobre toda la creación; pues así está escrito en la visión de Tu profeta: “Dios reinará sobre todo el Universo, en aquel día el Eterno será Único, y Su nombre Único”.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, Kedushah 67
@@ -25146,9 +24633,6 @@ For because of our many inquities, and the iniquities of our fathers, we are lac
 
 
 מַה נְדַבֵּר פְּנֵי מֵישָׁרִים דּוֹבֵר. וּמַה נַּעֲנֶה לְמִמֶּֽנּוּ מַעֲנֶה. וּמַה נִּצְטַדָּק פְּנֵי לוֹבֵשׁ צְדָקָה. גְּמָלָֽנוּ טוֹבוֹת וְשִׁלַּֽמְנֽוּהוּ רָעוֹת. וּמַה יֶּשׁ לָֽנוּ עוֹד צְדָקָה וְלִזְעֹק עוֹד אֶל פְּנֵי הַמֶּֽלֶךְ:
-
-
-¿Qué podemos argüir? ¿Podemos justificar nuestras acciones? Tú nos has prodigado el bien, mas nosotros hemos retribuido con el mal. ¿Acaso en nuestra bondad, podríamos ampararnos para invocarle, oh Dios?
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, The Avodah Service 69
@@ -26390,9 +25874,6 @@ And You, Merciful One, accept the penitent. Concerning repentance, You promised 
 אַל תִּירָא יַעֲקֹב שֽׁוּבוּ בָנִים שׁוֹבָבִים שׁוּבָה יִשְׂרָאֵל: הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ שֽׁוּבָה יִשְׂרָאֵל עַד יְהֹוָה אֱלֹהֶֽיךָ כִּי כָשַֽׁלְתָּ בַּעֲו‍ֹנֶֽךָ: וְנֶאֱמַר קְחוּ עִמָּכֶם דְּבָרִים וְשֽׁוּבוּ אֶל יְהֹוָה אִמְרוּ אֵלָיו כָּל תִּשָּׂא עָו‍ֹן וְקַח טוֹב וּנְשַׁלְּמָה פָרִים שְׂפָתֵֽינוּ: וְאַתָּה רַחוּם מְקַבֵּל שָׁבִים. וְעַל הַתְּשׁוּבָה מֵרֹאשׁ הִבְטַחְתָּֽנוּ. וְעַל הַתְּשׁוּבָה עֵינֵֽינוּ מְיַחֲלוֹת לָךְ: וּמֵאַהֲבָתְךָ יְהֹוָה אֱלֹהֵֽינוּ שֶׁאָהַֽבְתָּ אֶת יִשְׂרָאֵל עַמֶּֽךָ. וּמֵחֶמְלָתְךָ מַלְכֵּֽנוּ שֶׁחָמַֽלְתָּ עַל בְּנֵי בְרִיתֶֽךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת יוֹם (הַשַּׁבָּת הַזֶּה לִקְדֻשָּׁה וְלִמְנוּחָה וְאֶת יוֹם) צוֹם הַכִּפֻּרִים הַזֶּה. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָו‍ֹן וּלְכַפָּֽרַת פָּֽשַׁע:
 
 
-No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he aquí que no duerme ni dormita el Guardián de Israel. Así dijo Tu profeta: Retorna, oh Israel, a Adonai tu Dios, pues has tropezado por tus errores. Proveéos de palabras, y volved a Adonai. Decidle: “Perdona nuestros delitos y acepta el bien. Te ofreceremos las palabras de nuestros labios a modo de ofrenda”. Tú eres clemente, oh Dios, aceptas el arrepentimiento de los que a Ti retornan. Tú nos aseguraste aceptar el arrepentimiento, pues por eso depositamos nuestra esperanza en el arrepentimiento que Tú estableciste. Es por Tu amor Adonai, Dios nuestro, que conferiste a Tu pueblo Israel, y por la compasión que otorgaste a todos Tus hijos: que nos concediste Adonai, Dios nuestro este Día (de Shabat para santidad y quietud y este día) del Perdón, para absolver todos nuestros errores y culpas.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, The Ten Martyrs 107
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/107](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/107)
@@ -26433,18 +25914,12 @@ No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he a
 מִי אֵל כָּמֽוֹךָ: אַדִּיר וְנָאֶה. בּוֹרֵא דוֹק וָחֶֽלֶד. מִי אֵל כָּמֽוֹךָ: גּוֹלֶה עֲמוּקוֹת. דּוֹבֵר צְדָקוֹת. מִי אֵל כָּמֽוֹךָ: הָדוּר בִּלְבוּשׁוֹ. וְאֵין זוּלָתוֹ. מִי אֵל כָּמֽוֹךָ: זוֹקֵף כְּפוּפִים. חוֹנֵן דַּלִּים. מִי אֵל כָּמֽוֹךָ: טְהוֹר עֵינַֽיִם. יוֹשֵׁב שָׁמַֽיִם. מִי אֵל כָּמֽוֹךָ: שׁוֹכֵן שְׁחָקִים. תּוֹמֵךְ תְּמִימִים. מִי אֵל כָּמֽוֹךָ: נֹשֵׂא עָו‍ֹן. וְעוֹבֵר עַל פֶּֽשַׁע. מִי אֵל כָּמֽוֹךָ:
 
 
-¿QUIÉN TE IGUALA, OH DIOS? Tú eres el Todopoderoso y Glorioso, creador de los cielos y la tierra. Tú nos revelaste Tus profundas enseñanzas, Tu palabra es la rectitud. La magnificencia Te circunda, nadie puede emularte. Tú levantas a los sometidos, agracias a los débiles. Tu Providencia es la pureza que Te circunda en los cielos, Tu morada. Tú desde Tus alturas sostienes a los íntegros. Tú perdonas los errores y omites las transgresiones. ¿QUIÉN TE IGUALA, OH DIOS?
-
-
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, The Ten Martyrs 112
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/112](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/112)
 
 
 כַּכָּתוּב עַל יַד נְבִיאֶֽךָ מִי אֵל כָּמֽוֹךָ נוֹשֵׂא עָו‍ֹן וְעוֹבֵר עַל פֶּֽשַׁע לִשְׁאֵרִית נַחֲלָתוֹ לֹא הֶחֱזִיק לָעַד אַפּוֹ כִּי חָפֵץ חֶֽסֶד הוּא: יָשׁוּב יְרַחֲמֵֽנוּ יִכְבּשׁ עֲו‍ֹנוֹתֵֽינוּ וְתַשְׁלִיךְ בִּמְצוּלוֹת יָם כָּל חַטֹּאתָם: וְכָל חַטֹּאת עַמְּךָ בֵּית יִשְׂרָאֵל תַּשְׁלִיךְ בִּמְקוֹם אֲשֶׁר לֹא יִזָּכְרוּ וְלֹא יִפָּקְדוּ וְלֹא יַעֲלוּ עַל לֵב לְעוֹלָם: וְנֶאֱמַר תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶּֽדֶם:
-
-
-Tú perdonas la iniquidad y omites la rebeldía del remanente de Tu pueblo. Su ira es efímera, pues Él ama la misericordia. Él volverá a tener piedad de nosotros, hollará nuestras iniquidades. Y arrojará a las profundidades del mar todos nuestros pecados. Todos los errores de Tu pueblo Israel, habrás de arrojar a lugar remoto y recóndito para que sean olvidados para siempre. “Concederás Tu verdad a Jacob, Tu merced a Abraham. Así lo prometiste a nuestros padres en días pretéritos.”
 
 
 ###### Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, The Ten Martyrs 113
@@ -29922,9 +29397,6 @@ Dovid, Your servant, said before You, “Errors—who can comprehend? From hidde
 אַל תִּירָא יַעֲקֹב שֽׁוּבוּ בָנִים שׁוֹבָבִים שׁוּבָה יִשְׂרָאֵל: הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ שֽׁוּבָה יִשְׂרָאֵל עַד יְהֹוָה אֱלֹהֶֽיךָ כִּי כָשַֽׁלְתָּ בַּעֲו‍ֹנֶֽךָ: וְנֶאֱמַר קְחוּ עִמָּכֶם דְּבָרִים וְשֽׁוּבוּ אֶל יְהֹוָה אִמְרוּ אֵלָיו כָּל תִּשָּׂא עָו‍ֹן וְקַח טוֹב וּנְשַׁלְּמָה פָרִים שְׂפָתֵֽינוּ: וְאַתָּה רַחוּם מְקַבֵּל שָׁבִים. וְעַל הַתְּשׁוּבָה מֵרֹאשׁ הִבְטַחְתָּֽנוּ. וְעַל הַתְּשׁוּבָה עֵינֵֽינוּ מְיַחֲלוֹת לָךְ: וּמֵאַהֲבָתְךָ יְהֹוָה אֱלֹהֵֽינוּ שֶׁאָהַֽבְתָּ אֶת יִשְׂרָאֵל עַמֶּֽךָ. וּמֵחֶמְלָתְךָ מַלְכֵּֽנוּ שֶׁחָמַֽלְתָּ עַל בְּנֵי בְרִיתֶֽךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת יוֹם (הַשַּׁבָּת הַזֶּה לִקְדֻשָּׁה וְלִמְנוּחָה וְאֶת יוֹם) צוֹם הַכִּפֻּרִים הַזֶּה. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָו‍ֹן וּלְכַפָּֽרַת פָּֽשַׁע:
 
 
-No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he aquí que no duerme ni dormita el guardián de Israel. Así dijo Tu profeta: Retorna, oh Israel, a Adonai tu Dios, pues has tropezado por tus errores. Proveéos de palabras, y volved a Adonai. Decidle: “Perdona nuestros delitos y acepta el bien. Te ofreceremos las palabras de nuestros labios a modo de ofrenda”. Tú eres clemente, oh Dios, aceptas el arrepentimiento de los que retornan a Ti. Tú nos aseguraste aceptar nuestro arrepentimiento, pues por eso depositamos nuestra esperanza en el arrepentimiento que Tú estableciste. Es por Tu amor Adonai, Dios nuestro, que conferiste a Tu pueblo Israel, y por la compasión que otorgaste a todos Tus hijos, que nos concediste Adonai, Dios nuestro este Día (de Shabat para santidad y quietud y este día) del Perdón, para absolver todos nuestros errores y culpas.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Mincha, Kedushah 118
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/118](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/118)
@@ -29941,18 +29413,12 @@ No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he a
 יוֹם מַנְחִיל דַּת שִׁוַּע בְּעַד דּוֹר. הַיּוֹם נִשָּׂא לוֹ בְּבַקְּשׁוֹ סְלַח נָא: כַּכָּתוּב בְּתוֹרָתֶֽךָ סְלַח נָא לַעֲו‍ֹן הַזֶּה כְּגֹֽדֶל חַסְדֶּֽךָ וְכַאֲשֶׁר נָשָֽׂאתָ לָעָם הַזֶּה מִמִּצְרַֽיִם וְעַד הֵֽנָּה וְשָׁם נֶאֱמַר. וַיֹּֽאמֶר יְהוָֹה סָלַֽחְתִּי כִּדְבָרֶֽךָ: בַּעֲבוּר כְּבוֹד שִׁמְךָ הִמָּֽצֵא לָֽנוּ מוֹחֵל וְסוֹלֵֽחַ. סְלַח נָא לְמַֽעַן שְׁמֶֽךָ:
 
 
-... Hazlo por Tu nombre, oh Dios clemente y misericordioso, oye nuestras oraciones.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Mincha, Kedushah 120
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/120](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/120)
 
 
 יוֹם קוֹרְאֵי בְּשִׁמְךָ יִמָּלֵֽטוּ. הַיּוֹם רַחֵם עָלֵֽינוּ כְּאָז קָרָא בְשֵׁם: כַּכָּתוּב בְּתוֹרָתֶֽךָ. וַיֵּֽרֶד יְהֹוָה בֶּעָנָן וַיִּתְיַצֵּב עִמּוֹ שָׁם וַיִּקְרָא בְשֵׁם יְהֹוָה: יְהֹוָה יְהֹוָה אֵל רַחוּם וְחַנּוּן אֶֽרֶךָּ אַפַּֽיִם וְרַב חֶֽסֶד וֶאֱמֶת. נֹצֵר חֶֽסֶד לָאֲלָפִים נֹשֵׂא עָו‍ֹן וְפֶֽשַׁע וְחַטָּאָה וְנַקֵּה. בַּעֲבוּר כְּבוֹד שִׁמְךָ הִמָּֽצֵא לָֽנוּ חַנּוּן וְרַחוּם. רַחֵם נָא לְמַֽעַן שְׁמֶֽךָ:
-
-
-... Hazlo por Tu nombre, oh Dios clemente y misericordioso, oye nuestras oraciones.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Mincha, Kedushah 121
@@ -29963,18 +29429,12 @@ No temas, oh Jacob, retornad de vuestra rebeldía; retorna, oh Israel. Pues he a
 יוֹם שִׁמְמוֹת הֵיכָלֶֽךָ תַּבִּיט. הַיּוֹם תַּעֲשֶׂה לְמַעַן שִׁמְךָ כְּנָם אִישׁ חֲמוּדוֹת: כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ הַטֵּה אֱלֹהַי אָזְנְךָ וּשְׁמָע פְּקַח עֵינֶֽיךָ וּרְאֵה שׁוֹמְמוֹתֵֽינוּ וְהָעִיר אֲשֶׁר נִקְרָא שִׁמְךָ עָלֶֽיהָ. כִּי לֹא עַל צִדְקוֹתֵֽינוּ אֲנַֽחְנוּ מַפִּילִים תַּחֲנוּנֵֽינוּ לְפָנֶֽיךָ כִּי עַל רַחֲמֶֽיךָ הָרַבִּים: אֲדֹנָי שְׁמָֽעָה אֲדֹנָי סְלָֽחָה אֲדֹנָי הַקְשִֽׁיבָה וַעֲשֵׂה אַל תְּאַחַר לְמַעַנְךָ אֱלֹהַי כִּי שִׁמְךָ נִקְרָא עַל עִירְךָ וְעַל עַמֶּֽךָ: בַּעֲבוּר כְּבוֹד שִׁמְךָ הִמָּֽצֵא לָֽנוּ שׁוֹמֵֽעַ תְּפִלָּה. שְׁמַע בְּקוֹל תְּפִלָּתֵֽנוּ לְמַֽעַן שְׁמֶֽךָ:
 
 
-... Hazlo por Tu nombre, oh Dios clemente y misericordioso, oye nuestras oraciones.
-
-
 ###### Machzor Yom Kippur Ashkenaz, Mincha, Kedushah 122
 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/122](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/122)
 
 
 מִי אֵל כָּמֽוֹךָ: אָדוֹן אַבִּיר. בְּמַעֲשָׂיו כַּבִּיר. מִי אֵל כָּמֽוֹךָ: גּוֹלֶה עֲמוּקוֹת. דּוֹבֵר צְדָקוֹת. מִי אֵל כָּמֽוֹךָ: הַצוּר תָּמִים. וּמָלֵא רַחֲמִים. מִי אֵל כָּמֽוֹךָ: כּוֹבֵשׁ כְּעָסִים. לְהַצְדִּיק עֲמוּסִים. מִי אֵל כָּמֽוֹךָ: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ מִי אֵל כָּמֽוֹךָ נוֹשֵׂא עָו‍ֹן וְעוֹבֵר עַל פֶּֽשַׁע לִשְׁאֵרִית נַחֲלָתוֹ לֹא הֶחֱזִיק לָעַד אַפּוֹ כִּי חָפֵץ חֶֽסֶד הוּא: יָשׁוּב יְרַחֲמֵֽנוּ יִכְבּשׁ עֲו‍ֹנוֹתֵֽינוּ וְתַשְׁלִיךְ בִּמְצוּלוֹת יָם כָּל חַטֹּאתָם: וְכָל חַטֹּאת עַמְּךָ בֵּית יִשְׂרָאֵל תַּשְׁלִיךְ בִּמְקוֹם אֲשֶׁר לֹא יִזָּכְרוּ וְלֹא יִפָּקְדוּ וְלֹא יַעֲלוּ עַל לֵב לְעוֹלָם: וְנֶאֱמַר תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶּֽדֶם:
-
-
-Oh Dios Todopoderoso, Tus obras son magnas. Tú revelaste los profundos pensamientos de Tu Torá, pues Tu palabra es la rectitud. Tus obras, oh Protector, son perfectas, magna es Tu misericordia. Tú eres benévolo con Tu pueblo, Tu justicia siempre nos ampara. Pues así dijo Tu profeta: “¿Quién Te iguala, oh Dios?”. Tú perdonas la iniquidad y omites la rebeldía del remanente de Tu pueblo. Su ira es efímera, pues Él ama la misericordia. Él volverá a tener piedad de nosotros, hollará nuestras iniquidades. Y arrojará a las profundidades del mar todos nuestros pecados. Todos los errores de Tu pueblo Israel, habrás de arrojar a lugar remoto y recóndito para que sean olvidados para siempre. “Concederás Tu verdad a Jacob, Tu merced a Abraham. Asi lo prometiste a nuestros padres en días pretéritos.
 
 
 ###### Machzor Yom Kippur Ashkenaz, Mincha, Kedushah 123

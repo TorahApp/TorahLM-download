@@ -51,7 +51,10 @@ How so, "for [pilgrimage] festivals"? One who vows, one who valuates himself [by
 כיצד לחדשים [אע"פ] שנאמר בחודש הראשון ובחודש השני אין מתחילין [למנות] אלא [מניסן] שנאמר (שמות י״ב:ב׳) החדש הזה לכם ראש חדשים.
 
 
-How so, "for months"? Even though it says, "on the first month" and "on the second month"*, they only begin to [formally] count from Nisan, as it says (Ex. 12:2), "This month shall be for you the first (lit., 'head') of the months."
+How so, "for months"? Even though it says, "on the first month" and "on the second month"¹, they only begin to [formally] count from Nisan, as it says (Ex. 12:2), "This month shall be for you the first (lit., 'head') of the months."
+
+footnotes:
+¹ i.e., in various verses in the Torah (see, e.g., Num. 20:1 ("in the first month"), Gen. 8:14 ("in the second month")), in which the ordinals "first" and "second" do not refer to a specific month of the year, but rather indicate the first or second month after a specific event (see Lieberman)
 
 
 ###### Tosefta Rosh Hashanah 1:4
@@ -106,7 +109,10 @@ Tishrei is the New Year for years and for remissions and for jubilees, for plant
 כיצד לירקות ליקט ירק בערב ראש השנה עד שלא בא השמש וחזר וליקט משבא השמש אין תורמין ומעשרין מזה על זה מפני שזה חדש וזה ישן היתה שניה [ונכנסה] שלישית הראשון מתעשר מעשר שני והשני מתעשר מעשר עני ליקט אתרוג בערב ט"ו בשבט עד שלא בא השמש וחזר וליקט [אחר] משבא השמש אין תורמין [ואין מעשרין] מזה על זה מפני שזה חדש וזה ישן היתה שלישית ונכנסה רביעית הראשון מתעשר מעשר [שני] והשני מתעשר מעשר [עני].
 
 
-How so, "for vegetables"? [As to] one who picks vegetables on the eve of Rosh Hashanah before the sun goes down, and then goes back and picks after the sun goes down, they may not separate terumah and tithes from this one on behalf of that one, because this one is new and that one is old. If it was the second [year in the agricultural cycle] and the third [year] came in, the first [picking] is tithed as second tithe, and the second [picking] is tithed as poor tithe. [Similarly, as to] one who picks an etrog on the eve of Tu B'Shvat before the sun goes down, and then goes back and picks another one after the sun goes down, they may not separate terumah and and they may not separate tithes from this one on behalf of that one, because this one is new and that one is old. If it was the third [year] and the fourth [year] came in, the first [picking] is tithed as poor tithe and the second [picking] is tithed as second tithe*.
+How so, "for vegetables"? [As to] one who picks vegetables on the eve of Rosh Hashanah before the sun goes down, and then goes back and picks after the sun goes down, they may not separate terumah and tithes from this one on behalf of that one, because this one is new and that one is old. If it was the second [year in the agricultural cycle] and the third [year] came in, the first [picking] is tithed as second tithe, and the second [picking] is tithed as poor tithe. [Similarly, as to] one who picks an etrog on the eve of Tu B'Shvat before the sun goes down, and then goes back and picks another one after the sun goes down, they may not separate terumah and and they may not separate tithes from this one on behalf of that one, because this one is new and that one is old. If it was the third [year] and the fourth [year] came in, the first [picking] is tithed as poor tithe and the second [picking] is tithed as second tithe¹.
+
+footnotes:
+¹ הראשון מתעשר מעשר עני, והשני מתעשר מעשר שני (see Lieberman)
 
 
 ###### Tosefta Rosh Hashanah 1:9
@@ -128,7 +134,10 @@ How so, "for vows"? [As to] one who vows [not] to benefit from his fellow "for a
 בראש השנה כל באי עולם עוברים לפניו כבני מרון שנא' (תהילים ל״ג:ט״ו) היוצר יחד לבם וגו' ואומר (תהילים פ״א:ה׳) תקעו בחודש שופר ואומר (שם) כי חק לישראל הוא וגו' קדשוהו ב"ד הדין נכנס לפניו ואם לאו אין הדין נכנס לפניו וכן אתה מוצא בעומר של מן אם בא חדש בזמנו [מיד הוא כלה ואם לאו] מתעכב [הוא] לג' ימים.
 
 
-On Rosh Hashanah, all the people of the world pass before Him like *B'nei Maron**, as it is said (Ps. 33:15), "He who fashions the hearts of them all, etc.," and it says (Ps. 81:5), "Sound on the new month a shofar," and it says (ibid.), "For it is a law for Israel, etc." [If] the Beit Din sanctifies it, the Judge enters before him, and if not, the Judge does not enter before him, and so too you find that with the omer of the manna, if the month came at its [appointed] time, it immediately ceased, and if not, it was delayed for three days.
+On Rosh Hashanah, all the people of the world pass before Him like *B'nei Maron*¹, as it is said (Ps. 33:15), "He who fashions the hearts of them all, etc.," and it says (Ps. 81:5), "Sound on the new month a shofar," and it says (ibid.), "For it is a law for Israel, etc." [If] the Beit Din sanctifies it, the Judge enters before him, and if not, the Judge does not enter before him, and so too you find that with the omer of the manna, if the month came at its [appointed] time, it immediately ceased, and if not, it was delayed for three days.
+
+footnotes:
+¹ בְנֵי מָרוֹן (variously translated as either "sheep" or "foot soldiers")
 
 
 ###### Tosefta Rosh Hashanah 1:11
@@ -183,7 +192,12 @@ In the beginning, they would accept testimony of the new moon from any person. O
 אם [אינן] מכירין אותו משלחין עדיו עמו אפילו בשבת מעשה ברבי נהוראי שבא עם העד [בשבת] לאושא והעיד בו. בראשונה היו משיאין משואות בראשי [ההרים] הגבוהים בהר המשחה בסרטבא [ובצרופנה בתבור בחורן בבית דלתיה] רשב"א אומר אף [בהרי מכמא ותבור] וחברותיה.
 
 
-If they don't know him, they send his witnesses with him*, even on Shabbat. It so happened with Rabbi Nehorai, that he came with his witness on Shabbat to Usha and he testified about him. At first they would light torches on the tops of the highest mountains [to signal the new month], on the Mount of Olives, on Sartaba, and on Tz'rophnah, on Tabor, on Haron, [and] on Beit D'lateha*. Rabbi Shimon ben Elazar says, even on the Mountains of Machma, and Tabor, and her fellows (i.e., the neighboring mountains).*
+If they don't know him, they send his witnesses with him¹, even on Shabbat. It so happened with Rabbi Nehorai, that he came with his witness on Shabbat to Usha and he testified about him. At first they would light torches on the tops of the highest mountains [to signal the new month], on the Mount of Olives, on Sartaba, and on Tz'rophnah, on Tabor, on Haron, [and] on Beit D'lateha². Rabbi Shimon ben Elazar says, even on the Mountains of Machma, and Tabor, and her fellows (i.e., the neighboring mountains).³
+
+footnotes:
+¹ i.e., to testify that the one who saw the new moon is a kosher witness, and not a Boethusian
+² alt., "Beit Bilti" (MS Erfurt)
+³ alt., "Cherim, and Kiyar, Gadur, and her fellows" (MS Erfurt)
 
 
 ###### Tosefta Rosh Hashanah 1:16
@@ -205,7 +219,10 @@ From what time do they light [torches to announce] the new month? From the "or" 
 למה לא נתפרשו שמותן של זקנים שלא יהא כל אחד ואחד אומר הריני בא להקיש את ר' פלוני לאלדד ומידד [הריני בא להקיש את] רבי פלוני לנדב ואביהוא וכן הוא אומר (שמואל א י״ב:ו׳) ה' אשר עשה את משה ואת אהרן ואומר (שם) וישלח ה' את ירובעל ואת בדן ואת יפתח ואת שמואל ירובעל זה גדעון בדן זה שמשון יפתח כמשמעו ואומר (תהילים צ״ט:ו׳) משה ואהרן בכהניו וגו' שקל הכתוב שלשה קלי עולם בין שלשה גדולי עולם ללמדך שבית דינו של ירובעל לפני המקום כבית דינו של משה ובית דינו של יפתח גדול לפני המקום כבית דינו של שמואל להודיעך שכל מי שנתמנה פרנס על הצבור אפילו קל שבקלים שקול כאביר שבאבירים וכן הוא אומר (דברים י״ז:ט׳) ובאת אל הכהנים הלוים ואל השופט אין לך אלא שופט שבדורך ואומר (קוהלת ז) אל תאמר מה היה וגו'.
 
 
-*Why were the names of the 'Elders' not mentioned? So that not each and every person would say, "Behold, I am coming to compare Rabbi So-and-So with Eldad and Medad (Num. 11:26)," or "Behold, I am coming to compare Rabbi So-and-So with Nadav and Avihu (Lev. 10:1-2)." And thus it says (1 Sam. 12:6), "The Lord who appointed (lit., 'made') Moses and Aaron." and it says (1 Sam. 12:11), "And the Lord sent Jerubbaal and Bedan and Jephthah and Samuel." Jerubbaal -- that is Gideon. Bedan -- that is Samson. Jephthah -- as it sounds (i.e., that is his real name). And it says (Ps. 99:6), "Moses and Aaron among His priests[, and Samuel, among those who call His name]." Scripture thus compares three light ones of the world (Jerubbaal, Bedan, and Jephthah), with three great ones of the world (Moses, Aaron, and Samuel), to teach you that the Beit Din of Jerubbaal before the Place is like the Beit Din of Moses, and the Beit Din of Jephthah is as great before the Place as the Beit Din of Samuel, to inform you that anyone who has been appointed as the leader over the community -- even the lightest of the light -- weighs the same as the mightiest of the mighty. And so it says (Deut. 17:9), "You shall come to the priests, the Levites, and the judge [that there shall be in your days]" -- there is no judge other than that of your generation. And it says (Ecc. 7:10), "Do not say, 'How did it come to pass that the earlier days were better than these?'"
+¹Why were the names of the 'Elders' not mentioned? So that not each and every person would say, "Behold, I am coming to compare Rabbi So-and-So with Eldad and Medad (Num. 11:26)," or "Behold, I am coming to compare Rabbi So-and-So with Nadav and Avihu (Lev. 10:1-2)." And thus it says (1 Sam. 12:6), "The Lord who appointed (lit., 'made') Moses and Aaron." and it says (1 Sam. 12:11), "And the Lord sent Jerubbaal and Bedan and Jephthah and Samuel." Jerubbaal -- that is Gideon. Bedan -- that is Samson. Jephthah -- as it sounds (i.e., that is his real name). And it says (Ps. 99:6), "Moses and Aaron among His priests[, and Samuel, among those who call His name]." Scripture thus compares three light ones of the world (Jerubbaal, Bedan, and Jephthah), with three great ones of the world (Moses, Aaron, and Samuel), to teach you that the Beit Din of Jerubbaal before the Place is like the Beit Din of Moses, and the Beit Din of Jephthah is as great before the Place as the Beit Din of Samuel, to inform you that anyone who has been appointed as the leader over the community -- even the lightest of the light -- weighs the same as the mightiest of the mighty. And so it says (Deut. 17:9), "You shall come to the priests, the Levites, and the judge [that there shall be in your days]" -- there is no judge other than that of your generation. And it says (Ecc. 7:10), "Do not say, 'How did it come to pass that the earlier days were better than these?'"
+
+footnotes:
+¹ In connection with the conflict between Rabban Gamaliel and Rabbi Yehoshua as to the reliability of two witnesses who testified regarding the new moon, the Mishnah (R.H. 2:9), quotes Ex. 24:9, which states, "Then Moses and Aaron, Nadava and Avihu, and seventy of the Elders of Israel ascended." The Mishnah then asks, "Why were the names of the 'Elders' not mentioned?" and answers that it is "To teach that each and every set of three [judges] who convened a court of law over Israel, behold, it is like the Beit Din of Moses."  The Tosefta now asks the same same question, but provides a different answer.
 
 
 
@@ -252,7 +269,10 @@ A shofar that they shortened is fit. [If] they scraped out, whether from inside 
 הכל חייבין בתקיעת שופר כהנים לוים וישראלים גרים ועבדים משוחררין חללים נתינים ממזרים חרש שוטה וקטן סריס אדם וסריס חמה פצוע דכה וכרות שפכה כולן חייבין ומוציאין את הרבים ידי חובתן. טומטום ואנדרוגינוס חייבין ואין מוציאין את הרבים ידי חובתן אנדרוגינוס מוציא את מינו ואינו מוציא [לשאינו] מינו טומטום אינו מוציא לא את מינו ולא את שאינו מינו מי שחציו עבד וחציו בן חורין אינו מוציא לא את מינו ולא את שאינו מינו נשים ועבדים וקטנים פטורין ואין מוציאין את הרבים ידי חובתן.
 
 
-Everyone is liable in sounding the shofar: Priests, Levites, and Israelites, converts and freed slaves, halalim, Natinim, mamzerim, a deaf-mute, an imbecile, and a minor, one who was castrated by man, one who was born castrated, one whose [testicles] are crushed or whose member is cut (Deut. 23:2) -- all are liable and may cause others to fulfill their obligation. A tumtum and androgynous are liable, but do not cause others to fulfill their obligation. An androgynous fulfills the obligation of "his" kind*, but does not fulfill the obligation of those who are not of his kind. A tumtum does not fulfill either the obligation of those of his kind or those who are not of his kind. Women and slaves and minors are exempt and do not cause the masses to fulfill their obligation.
+Everyone is liable in sounding the shofar: Priests, Levites, and Israelites, converts and freed slaves, halalim, Natinim, mamzerim, a deaf-mute, an imbecile, and a minor, one who was castrated by man, one who was born castrated, one whose [testicles] are crushed or whose member is cut (Deut. 23:2) -- all are liable and may cause others to fulfill their obligation. A tumtum and androgynous are liable, but do not cause others to fulfill their obligation. An androgynous fulfills the obligation of "his" kind¹, but does not fulfill the obligation of those who are not of his kind. A tumtum does not fulfill either the obligation of those of his kind or those who are not of his kind. Women and slaves and minors are exempt and do not cause the masses to fulfill their obligation.
+
+footnotes:
+¹ the translation follows the Hebrew, which defaults to the masculine
 
 
 ###### Tosefta Rosh Hashanah 2:5
@@ -296,7 +316,10 @@ Rabbi Elazar bar Tzadok says, if [the moon] is not seen at its proper time, they
 רבי יהודה אומר רבי אלעזר (ויקרא כ״ג:ג׳) שבתון זו קדושת היום זכרון אלו זכרונות תרועה אלו שופרות מקרא קודש קדשהו אמר לו רבי עקיבה מפני מה לא נאמר שבתון שבות [שכן הוא פוגע בשביתה ראשון אלא] זכרון אלו זכרונות תרועה אלו שופרות מקרא קדש קדושת היום.
 
 
-Rabbi Yehuda says [in the name of] Rabbi Eliezer: "A Sabbath of complete rest" (Lev. 23:3) -- that is the Sanctification of the Day; "a reminder" (ibid.) -- that is the Remembrances; "trumpet blasts" (ibid.) -- that is the Shofrot; "a holy convocation" -- that means to sanctify it [by abstaining from work]. Said to him Rabbi Akiva, for what reason does the verse not say, a "Shabbaton of rest"? Because it already mentions "rest"*. Rather, "a reminder" -- that is Remembrances; "trumpet blasts" -- that is Shofrot; "a holy convocation" -- that is the Sanctification of the Day.
+Rabbi Yehuda says [in the name of] Rabbi Eliezer: "A Sabbath of complete rest" (Lev. 23:3) -- that is the Sanctification of the Day; "a reminder" (ibid.) -- that is the Remembrances; "trumpet blasts" (ibid.) -- that is the Shofrot; "a holy convocation" -- that means to sanctify it [by abstaining from work]. Said to him Rabbi Akiva, for what reason does the verse not say, a "Shabbaton of rest"? Because it already mentions "rest"¹. Rather, "a reminder" -- that is Remembrances; "trumpet blasts" -- that is Shofrot; "a holy convocation" -- that is the Sanctification of the Day.
+
+footnotes:
+¹ i.e., the root word for "rest" is already contained in "Shabbaton" and need not be midrashically derived
 
 
 ###### Tosefta Rosh Hashanah 2:9

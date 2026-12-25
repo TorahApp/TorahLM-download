@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 6189, License: CC-BY-SA)
 
-Version (En): Artscroll Talmud Bavli Sanhedrin 24b (Segments: 97)
+Version (En): Sefaria Community Translation; Artscroll Talmud Bavli Sanhedrin 24b; Rabbi Yonah Bookstein (Segments: 97)
 
 
 ## Daf 2a

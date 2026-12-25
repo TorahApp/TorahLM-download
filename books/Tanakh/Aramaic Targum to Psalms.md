@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraot Gedolot (Segments: 2527, License: Public Domain)
 
-Version (En): The Psalms Targum: An English Translation (Edward M. Cook) (Segments: 484)
+Version (En): The Psalms Targum: An English Translation (Edward M. Cook); Sefaria Community Translation (Segments: 484)
 
 
 ## Chapter 1
@@ -9449,7 +9449,12 @@ When the house of Israel heard the voice of Your power, their souls flew away; i
 אִין אַתּוּן רַשִׁיעַיָא שָׁכְבִין בֵּינֵי קִלְקְלָתָא כְּנִשְׁתָּא דְיִשְׂרָאֵל דְדַמְיָא לְיוֹנְתָא מְטַלְלָא בַּעֲנָנֵי יְקָרָא מַפְלְגָא בִּזַת מִצְרָאֵי סִימָא דִזְקִיק וְטַסְבַּרְיָהָא מַלְיָן אוֹבְרִיזִין סְנִין:
 
 
-Note 1**If** you are wickedNote 2 **lying down among the middens,** the assembly of Israel which is likened to **a dove** flying among the clouds of glory, dividing the spoils of the Egyptians, **refined silver** and treasuries full of **pure gold**.Alternate Targum
+¹**If** you are wicked² **lying down among the middens,** the assembly of Israel which is likened to **a dove** flying among the clouds of glory, dividing the spoils of the Egyptians, **refined silver** and treasuries full of **pure gold**.³
+
+footnotes:
+¹ Many texts add "Said Israel's God:" here
+² Many texts add "kings" here
+³ Alternate Targum: You wicked kings, if you lie down in the theatre-houses, which are likened to middens, behold, the children of the assembly of Israel who are likened to the wings of a dove, are covered in Torah, which is likened to silver and its students, who are likened to the pinionsof a young dove in pure gold.
 
 
 ###### Aramaic Targum to Psalms 68:15
@@ -9460,7 +9465,10 @@ Note 1**If** you are wickedNote 2 **lying down among the middens,** the assembly
 כַּד פַּרְסַת אַיְדָהָא עַל יַמָא בִצְלוֹ שַׁדַי אַמְאֵךְ מַלְכְּוָן וְאַמְטוּלְתָּהּ עֲנַן גֵיהִנֹם הֵיךְ תַּלְגָא פְּצָא יָתָהּ מִטוּלָא דְמוֹתָא:
 
 
-**When** she **spread** her hands over the sea in prayer, **Shaddai** lowered **king**doms, and **on her** account clouded over Gehinom like **snow**, delivering her from **the shadow** of death.Alternate Targum
+**When** she **spread** her hands over the sea in prayer, **Shaddai** lowered **king**doms, and **on her** account clouded over Gehinom like **snow**, delivering her from **the shadow** of death.¹
+
+footnotes:
+¹ Alternate Targum: On account of this, when the priests spread their hands and bless the people Israel, Shaddai agrees with them and kings are crushed before them, and on account of their merits their sins are made white as snow and Gehinnom is cooled for the wicked among their children who have taken chastisement and repented for their wicked deeds.
 
 
 ###### Aramaic Targum to Psalms 68:16
@@ -9471,7 +9479,11 @@ Note 1**If** you are wickedNote 2 **lying down among the middens,** the assembly
 טוּר מוֹרִיָה אֲתַר דִי פְלַחוּ אֲבָהָת עַלְמָא קֳדָם יְיָ אִתְבְּחַר לְבִנְיַן בֵּית מַקְדְשָׁא וְטוּר סִינַי לְמוֹהֲבִית אוֹרַיְתָא טוּר מַתְנָן טוּר תָּבוֹר וְכַרְמֵל אִתְפְּסִילוּ אִתְעֲבֵד לְהוֹן גִבְבָא הֵיךְ טוּר מַתְנָן:
 
 
-**Mount** Moriah, the place where the eternal forefathers worshiped before the LORD, was chosen for the building of the Temple; Mount Sinai for the giving of Torah, **Mount Matnan**, Mt. Tabor, and Carmel were disqualified; for them **a hump**note was made like **Mount Matnan.**Alternate Targum
+**Mount** Moriah, the place where the eternal forefathers worshiped before the LORD, was chosen for the building of the Temple; Mount Sinai for the giving of Torah, **Mount Matnan**, Mt. Tabor, and Carmel were disqualified; for them **a hump**¹ was made like **Mount Matnan.**²
+
+footnotes:
+¹ Matnan, also known as Butnin and Kutnan, is used to translate Bashan in every Targum. It refers to the area of Batanaea, the area northeast of the Kinneret. In this area was a very well-known city whose ruins are to this day a national park of Israel. This city was known as Gamla, it was one of the only cities in the north to fight against Vespasian, and it was built on a mountain that looks almost exactly like a camel's hump. There's a reason the city is named "the Camel" in Aramaic, and it's the shape of the hill it's based on. The Targum seems aware of the shape of this specific hill, and made a midrash about it to explain why the Mount of Bashan would be called the Mount of Humps!
+² Alternate Targum: Mount Moriah was chosen firstly in the worship of the eternal patriarchs before the LORD, and was chosen secondarily for building there the sanctuary-house; and Mount Sinai was pulled up from there and chosen thirdly for the Torah; Mount Buthnin was moved, taken far away; at Mount Tabor a miracle was performed for Barak and Deborah; at Mount Carmel miracles were performed for Elijah the prophet. And they were running, one against the other, and debating with each other. One said, “On me the Presence will dwell!” and the other would say, “On me the Presence will dwell!” And the Master of the Universe, who sharpens the proud and rebellious with the humble, struck them, and they were rendered inviable. A hump was made for them like Mount Buthnin.
 
 
 ###### Aramaic Targum to Psalms 68:17
@@ -9548,7 +9560,10 @@ Said God: **Why are you leaping, mountains?** It is not My will to give the Tora
 צַדִיקַיָא דְמִיתוּ וְאִתְאֲכַלוּ מִן חֵיוַת בְּרָא אֲמַר יְיָ מִכּוּתְנָן אֲתֵיב אֲתֵיב צַדִיקַיָא דִי יִשְׁתְּנִיקוּ בִּמְצוּלְתֵּיהּ דְיַמָא:
 
 
-The righteous who died and have been eaten by wild beasts—**said the LORD—from Kutnan**Note **I will return; I will return** the righteous who have drowned in **the depths of the sea.**.
+The righteous who died and have been eaten by wild beasts—**said the LORD—from Kutnan**¹ **I will return; I will return** the righteous who have drowned in **the depths of the sea.**.
+
+footnotes:
+¹ The same as Matnan. See note in verse 68:16
 
 
 ###### Aramaic Targum to Psalms 68:24
@@ -9647,7 +9662,10 @@ Among the **assemblies, bless God,** exalt **the LORD** fetuses in their mothers
 יֵיתוּן בְּנוֹי דְחָם חוּסְמָנַיָא מִמִצְרַיִם לְאִתְגַיָרָא בְּנוֹי דְכוּשׁ יִרְהֲטוּן לְמִפְרַשׂ יְדֵיהוֹן בִּצְלוֹ קֳדָם אֳלָהָא:
 
 
-Let the children of Ḥam, the Uthmanitesnote, **come from Egypt** to be converted; the children of **Kush will run** to spread their **hands** in prayer before **God**.
+Let the children of Ḥam, the Uthmanites¹, **come from Egypt** to be converted; the children of **Kush will run** to spread their **hands** in prayer before **God**.
+
+footnotes:
+¹ The word Ḥusmanayya/Usmanayya is a hapax legomenon, otherwise unknown, and spelled differently in several manuscripts. The Uthmanites عُثْمَانيَّة were an early Islamic political movement which was particularly prominent in Egypt, and was eventually absorbed into mainline Sunni Islam. If they are the ones being referred to here, that might suggest a later date for Targum Psalms, with a terminus post quem of 656, the assassination of Caliph Uthman.
 
 
 ###### Aramaic Targum to Psalms 68:33
@@ -17358,7 +17376,10 @@ Who**makes grass grow for beasts, and herbs for the cultivation of**the son of**
 מְיַתֵב כְּנִשְׁתָּא דְיִשְׂרָאֵל דִמְתִילָא לַעֲקָרָא דְיָתְבָא מוֹרִיקָא לֶאֱנָשֵׁי בֵיתָהּ מָלְיָא אוֹכְלוֹסִין הֵיךְ אִמָא דִי עַל בְּנַיָא חָדְיָא הַלְלוּיָהּ:
 
 
-**Making** the assembly of Israel which is likened unto **a barren woman** sitting and observing the men of **her house**Alternate targum **dwell** full of people, like a **mother** who is regarding **children happy, hallelujah!**
+**Making** the assembly of Israel which is likened unto **a barren woman** sitting and observing the men of **her house**¹ **dwell** full of people, like a **mother** who is regarding **children happy, hallelujah!**
+
+footnotes:
+¹ Alternate targum: like a weasel dwelling in the base of the house looking carefully for food from the people and going around Jerusalem
 
 
 
@@ -17394,7 +17415,10 @@ the assembly of the house of **Judah was**taken **for His holiness, Israel for H
 יַמָא אִסְתַּכַּל וְאַפֵּךְ יוֹרְדְנָא חֲזַר לְאָחוֹר:
 
 
-Some texts add **The sea saw and fled, the Jordan turned back,**
+¹ **The sea saw and fled, the Jordan turned back,**
+
+footnotes:
+¹ Some texts add: When the word of the LORD was revealed upon the sea,
 
 
 ###### Aramaic Targum to Psalms 114:4
@@ -17405,7 +17429,10 @@ Some texts add **The sea saw and fled, the Jordan turned back,**
 טוּרַיָא טְפַזוּ הֵיךְ דִכְרִין גַלְמָתָא הֵיךְ בְּנִין דְעָאן:
 
 
-Some texts add **the mountains sprung up like rams, the hills like lambs of the flock.**
+¹ **the mountains sprung up like rams, the hills like lambs of the flock.**
+
+footnotes:
+¹ Some texts add: When the Torah was given to His people,
 
 
 ###### Aramaic Targum to Psalms 114:5
@@ -17416,7 +17443,10 @@ Some texts add **the mountains sprung up like rams, the hills like lambs of the 
 מַה לָךְ יַמָא אֲרוּם תְּאַפֵּךְ יוֹרְדְנָא תַּחֲזוֹר לַאֲחוֹרָא:
 
 
-Some texts add **What's with you, sea, that you flee, Jordan, that you turn back;**
+¹ **What's with you, sea, that you flee, Jordan, that you turn back;**
+
+footnotes:
+¹ Some texts add: God said:
 
 
 ###### Aramaic Targum to Psalms 114:6
@@ -17438,7 +17468,10 @@ Some texts add **What's with you, sea, that you flee, Jordan, that you turn back
 מִן קֳדָם קֵירִיס אִתְחַלְחַלִי אַרְעָא מִן קֳדָם אֱלָהָא דְיַעֲקֹב:
 
 
-**From before the Lord**note **the earth shakes, from before the God of Jacob,**
+**From before the Lord**¹ **the earth shakes, from before the God of Jacob,**
+
+footnotes:
+¹ from the Greek Κύριος
 
 
 ###### Aramaic Targum to Psalms 114:8
@@ -18165,7 +18198,10 @@ The child the architects **rejected** was of the descendants of Jesse, and merit
 בְּבָעוּ מִנָךְ יְיָ כְּדוּן אֲמַרוּ אַרְדִיכְלַיָא בְּבָעוּ מִנָךְ יְיָ אַצְלַח כְּדוּן אֲמַרוּ יִשַׁי וְאִנְתְּתֵיהּ:
 
 
-"If it **please**s You, **LORD, save**note**now!"** said the architects. "If it **please**s You, **LORD, grant success now!"** said Jesse and his wivfe.
+"If it **please**s You, **LORD, save**¹**now!"** said the architects. "If it **please**s You, **LORD, grant success now!"** said Jesse and his wivfe.
+
+footnotes:
+¹ Some texts, including the one here, do not include the word "save."
 
 
 ###### Aramaic Targum to Psalms 118:26

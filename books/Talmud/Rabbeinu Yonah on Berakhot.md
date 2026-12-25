@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 712, License: Public Domain)
 
-Version (En): [fr] (Segments: 11)
+Version (En): Sefaria Community Translation (Segments: 9)
 
 
 ## Daf 1a
@@ -4282,9 +4282,6 @@ Rav Chisda cursed one who searches for water at the time of prayer." The Rif wro
 **גמ' כל שהוא משבעת המינים בתחלה יברך עליה ב"פ העץ ולבסוף ברכה אחת מעין ג'.** ואיכא למידק מאי קמ"ל ריב"ל מתני' היא דקתני בהדיא (אבל) אכל ענבים ותאנים ורמונים חכמים אומרים מברך ברכה אחת מעין שלש וי"ל דאי ממתני' הוה אמינא דבכל מילי קא אמרי רבנן דמברך ברכה אחת מעין שלש ואפי' אינה מז' המינים והיינו יכולין לומר דמדר"ג נשמע לרבנן דכי היכי דחזינן דרבן גמליאל אמר שאם אכל ענבים ותאנים ורמונים שמברך שלש ודאי לרבן גמליאל לאו דוקא ענבים ותאנים ורמונים דהא שמעינן ליה בהדיא דס"ל דעל כל ז' המינים שהוזכרו בפסוק מברך שלש ברכות הה"נ רבנן דאמרי ברכה אחת מעין שלש לאו דוקא בשבעת המינים בלבד אלא בכל מילי סבירא ליה דמברך ברכה אחת מעין שלש לפיכך הוצרך ריב"ל לאשמועינן דבשבעת המינים בלבד אמרו אבל בכל שאר הדברים אינו מברך לבסוף אלא בורא נפשות רבות. מפי מורי הרב נר"ו:
 
 
-Guémara : Tout ce qui fait partie des sept espèces, on récite au début la bénédiction Boré péri ha-etz, et à la fin une bénédiction abrégée (mé’ein chaloch). Il y a lieu de s’interroger : qu’est-ce que Rabbi Yoḥanan bar Livai (Rebbi Yochanan ben Levi) vient nous enseigner ? C’est une Mishna explicite qui enseigne clairement : « Mais s’il a mangé des raisins, des figues ou des grenades, les Sages disent qu’il récite une bénédiction abrégée (mé’ein chaloch). » Et il faut répondre que si nous avions seulement la Mishna, nous aurions pu penser que les Sages affirment que l’on récite une bénédiction mé’ein chaloch pour tout type d’aliment, même s’il ne fait pas partie des sept espèces. Et nous aurions pu dire qu’on déduit l’opinion des Sages de celle de Rabban Gamliel. Car de la même manière qu’on voit que Rabban Gamliel dit que s’il a mangé des raisins, des figues ou des grenades il récite trois bénédictions (comme dans le Birkat HaMazone), il ne faut pas comprendre qu’il parle exclusivement de ces trois fruits-là. En effet, nous savons clairement que Rabban Gamliel pense qu’on récite trois bénédictions pour toutes les sept espèces mentionnées dans le verset. De même, on aurait pu comprendre que les Sages, qui disent qu’on récite une bénédiction abrégée, ne limitent pas cela aux sept espèces, mais pensent que pour tous les aliments, on récite une bénédiction mé’ein chaloch. C’est pourquoi Rabbi Yoḥanan ben Levi a jugé nécessaire de nous enseigner que c’est uniquement pour les sept espèces que les Sages ont institué une bénédiction mé’ein chaloch, mais pour tous les autres aliments, on ne récite à la fin que la bénédiction de Boré Nefachot Rabbot. (Provenant de l’enseignement oral de mon maître, que sa lumière rayonne.)
-
-
 ###### Rabbeinu Yonah on Berakhot 32a:7
 
 [https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Berakhot/r/32a:7](https://torahapp.org/share/book/Rabbeinu%20Yonah%20on%20Berakhot/r/32a:7)
@@ -4481,9 +4478,6 @@ Guémara : Tout ce qui fait partie des sept espèces, on récite au début la b�
 
 
 **שנים שאכלו מצוה ליחלק וכו'.** פירש"י ז"ל דבין לענין המוציא ובין לענין בהמ"ז קאמר והעולם אינם נוהגין כן שאינם סוברים דמצוה ליחלק אלא בברכת המזון אבל בברכת המוציא אחד מברך לחבירו. ואומר רבינו שמואל ז"ל שטעם הדבר משום דברכת המוציא היא מדרבנן ולפיכך הקילו בה יותר והאחד פוטר את חברו אבל ברכת המזון שהיא מן התורה החמירו בה יותר ואמרו שיברך כל אחד ואחד לעצמו. ורבינו יצחק הזקן ז"ל היה אומר טעם אחר כי בברכת המזון מתוך כך אמרו שמצוה ליחלק מפני שסיימו האכילה והם שנים בלבד דכבר סר הקביעות וכמאן דאכיל כל חד וחד לחודיה דיינינן להו אבל בברכת המוציא שבאותה מתחילין לאכול וקובעין עצמן האחד פוטר את חבירו:
-
-
-« "Deux personnes qui ont mangé, c’est une mitsva de se séparer", etc. » — Rachi explique que cela concerne à la fois la bénédiction du hamotsi (sur le pain) et celle du Birkat Hamazon (grâce après le repas). Mais les gens ne suivent pas cette pratique, car ils ne pensent qu’il y a une mitsva de se séparer uniquement pour le Birkat Hamazon ; mais pour la bénédiction du hamotsi, l’un bénit pour l’autre. Et Rabbénou Shmouel explique que la raison en est que la bénédiction du hamotsi est d'ordre rabbinique, et donc on a été plus indulgent à son sujet : l’un peut acquitter l’autre. Mais pour le Birkat Hamazon, qui est d’ordre toranique, on a été plus strict et on a dit que chacun doit faire sa propre bénédiction. Et Rabbénou Yitzḥak Hazaken donnait une autre explication : pour le Birkat Hamazon, on dit qu’il est préférable de se séparer parce que le repas est terminé et qu’ils ne sont que deux — leur cadre commun est donc déjà dissous, et on les considère comme si chacun avait mangé séparément. Tandis que pour le hamotsi, puisqu’on commence à manger et qu’ils s’installent ensemble, l’un peut acquitter l’autre.
 
 
 ###### Rabbeinu Yonah on Berakhot 33a:8

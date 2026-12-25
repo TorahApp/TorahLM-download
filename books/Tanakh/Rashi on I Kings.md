@@ -171,10 +171,10 @@ footnotes:
 **אַחֲרֵי אַבְשָׁלוֹם.** כְּלוֹמַר גִּדְּלַתּוֹ אַחַר תַּרְבּוּת שֶׁגִּדְלָה אִמּוֹ שֶׁל אַבְשָׁלוֹם.
 
 
-**After Avsholom.** I.e., his mother reared him in the same spoiled manner that Avsholom’s mother reared him.¹⁵ Avsholom” because it implies that she bore both Adoniyahu and Avsholom, which is not true, for Avsholom’s mother was Ma’acha, and Adoniyahu’s mother was Chagis.
+**After Avsholom.** I.e., his mother reared him in the same spoiled manner that Avsholom’s mother reared him.¹⁵
 
 footnotes:
-¹⁵ Rashi does not translate “after
+¹⁵ Rashi does not translate “after Avsholom” because it implies that she bore both Adoniyahu and Avsholom, which is not true, for Avsholom’s mother was Ma’acha, and Adoniyahu’s mother was Chagis.
 
 
 
@@ -1536,15 +1536,15 @@ footnotes:
 **וַיְדַבֵּר עַל הָעֵצִים.** מָה רְפוּאַת כָּל אֶחָד, וְעֵץ פְּלוֹנִי יָפֶה לְבִנְיָן פְּלוֹנִי, וְלִטַּע בְּקַרְקַע פְּלוֹנִית וְכֵן עַל הַבְּהֵמָה, מָה רְפוּאָתָהּ, וְעִקַּר גִּדּוּלֶיהָ וּמַאֲכָלָהּ. וּמִדְרַשׁ אַגָּדָה: מָה רָאָה מְצֹרָע לִטָּהֵר בְּגָבוֹהַּ שֶׁבַּגְּבוֹהִים, וּבְנָמוּךְ שֶׁבַּנְּמוּכִים. וְעַל הַבְּהֵמָה וְעַל הָעוֹף, מָה רָאָה זֶה לִהְיוֹת כָּשֵׁר בִּשְׁחִיטָה בְּסִימָן אֶחָד, וְזֶה בִּשְׁנֵי סִימָנִין, וְדָגִים וַחֲגָבִים בְּלֹא כְלוּם.
 
 
-**He spoke of trees.** Which medical remedy is derived from each [tree], and that a particular tree is best suited for that type of building or to be planted in a particular field. And similarly regarding to animals, what is its cure and the vital elements needed for its development and its food. The Midrash Aggadah [expounds]: Why did God see [fit] that a leper becomes ritually clean with the tallest of the tall [trees]⁹ and the lowest of the low [trees]?¹⁰ “And of the animals and the fowl,” why did God see fit that this one¹¹ should become permissible through Shechitah, by severing one organ,¹² the esophagus. and this one,¹³ by [severing] both [organs],¹⁴ the esophagus. and fish and grasshoppers without anything [i.e., slaughtering].
+**He spoke of trees.** Which medical remedy is derived from each [tree], and that a particular tree is best suited for that type of building or to be planted in a particular field. And similarly regarding to animals, what is its cure and the vital elements needed for its development and its food. The Midrash Aggadah [expounds]: Why did God see [fit] that a leper becomes ritually clean with the tallest of the tall [trees]⁹ and the lowest of the low [trees]?¹⁰ “And of the animals and the fowl,” why did God see fit that this one¹¹ should become permissible through Shechitah, by severing one organ,¹² and this one,¹³ by [severing] both [organs],¹⁴ and fish and grasshoppers without anything [i.e., slaughtering].
 
 footnotes:
 ⁹ I.e., cedar tree.
 ¹⁰ I.e., hyssop tree.
 ¹¹ Fowl.
-¹² The trachea or
+¹² The trachea or the esophagus.
 ¹³ E.g., cattle, etc.
-¹⁴ The trachea and
+¹⁴ The trachea and the esophagus.
 
 
 
@@ -1884,10 +1884,10 @@ footnotes:
 **שִׁשִּׁים אַמָּה.** הַהֵיכָל וְהַדְּבִיר יַחַד.
 
 
-**Sixty *amohs*.** The Sanctuary and the Holy of Holies together.³ and the Holy of Holies was 20 *amos*.
+**Sixty *amohs*.** The Sanctuary and the Holy of Holies together.³
 
 footnotes:
-³ The length of the Sanctuary was 40 amos
+³ The length of the Sanctuary was 40 amos and the Holy of Holies was 20 amos.
 
 
 
@@ -1912,11 +1912,11 @@ footnotes:
 **אָרְכּוֹ עַל פְּנֵי רֹחַב הַבָּיִת.** אֹרֶךְ הָאוּלָם לְרָחְבּוֹ שֶׁל הַהֵיכָל מִן הַצָּפוֹן לַדָּרוֹם. כָּל מִדָּה הַיְתֵרָה קְרוּיָה אֹרֶךְ, וְהַפְּחוּתָה קְרוּיָה רֹחַב, לְפִי שֶׁבַּהֵיכָל מִדַּת מִן הַמִּזְרָח לַמַּעֲרָב יְתֵרָה, קְרוּיָה אֹרֶךְ, וּבָאוּלָם שֶׁמִּדַּת מִצָּפוֹן לַדָּרוֹם יְתֵרָה בּוֹ, קְרוּיָה אֹרֶךְ מִן הַצָּפוֹן לַדָּרוֹם, וּמִן הַמִּזְרָח לַמַּעֲרָב קְרוּיָה בּוֹ רֹחַב.
 
 
-**[Twenty *amohs*] long along the front of the width of the Beis Hamikdosh.** The length of the entrance hall was along the width of the Sanctuary, from north to south. All larger measurements are referred to as the length, and the lesser are referred to as the width. Since in the Sanctuary, the measurement from east to west was greater,⁴ versus 20 *amos* from north to south. it was called the length, but since the entrance hall’s measurement from north to south was greater,⁵ versus 10 *amos* from east to west. [that which is] called the length, [is the measurement] from north to south and [the measurement] from east to west was called the width.
+**[Twenty *amohs*] long along the front of the width of the Beis Hamikdosh.** The length of the entrance hall was along the width of the Sanctuary, from north to south. All larger measurements are referred to as the length, and the lesser are referred to as the width. Since in the Sanctuary, the measurement from east to west was greater,⁴ it was called the length, but since the entrance hall’s measurement from north to south was greater,⁵ [that which is] called the length, [is the measurement] from north to south and [the measurement] from east to west was called the width.
 
 footnotes:
-⁴ It measured 40 amos
-⁵ It measured 20 amos
+⁴ It measured 40 amos versus 20 amos from north to south.
+⁵ It measured 20 amos versus 10 amos from east to west.
 
 
 ###### Rashi on I Kings 6:3:3
@@ -1927,10 +1927,10 @@ footnotes:
 **עַל פְּנֵי הַבָּיִת.** לִפְנֵי הַבַּיִת, לְצַד מִזְרָח לְצַד חוּץ.
 
 
-**Along the front of the house.** Was in front of the house on the eastern side, on the outside.⁶ mentioned in v. 2 above.
+**Along the front of the house.** Was in front of the house on the eastern side, on the outside.⁶
 
 footnotes:
-⁶ I.e., it was in addition to the 60 amos
+⁶ I.e., it was in addition to the 60 amos mentioned in v. 2 above.
 
 
 
@@ -2035,10 +2035,10 @@ footnotes:
 **בְּהִבָּנֹתוֹ אֶבֶן שְׁלֵמָה מַסָּע.** כְּמוֹ שֶׁהִסִּיעוּהָ מִן הָהָר עַל יְדֵי הַשָּׁמִיר, כְּמוֹ שֶׁהִיא בָּאָה מִשָּׁם, נְתָנוּהָ בְּחוֹמַת הַבִּנְיָן, וְלֹא סִתְּתוּהָ בִּכְלֵי בַרְזֶל, וְאַבְנֵי גָזִית הָאָמוּר לְמַעְלָה, מַחֲלֹקֶת הִיא בְּסוֹטָה (מח ב).
 
 
-**When [the Beis Hamikdosh] was being constructed it was built of whole stones carried [from the quarry].** As it was removed from the mountain, through the worm [=a שמיר],¹⁵ which was in the Garden of Eden. [i.e.,] as it came from there they set it into the wall of the structure,¹⁶ and they did not chisel it with any metal tools. And the “stone” mentioned above,¹⁷ is a controversy in [Maseches] Sotah.¹⁸
+**When [the Beis Hamikdosh] was being constructed it was built of whole stones carried [from the quarry].** As it was removed from the mountain, through the worm [=a שמיר],¹⁵ [i.e.,] as it came from there they set it into the wall of the structure,¹⁶ and they did not chisel it with any metal tools. And the “stone” mentioned above,¹⁷ is a controversy in [Maseches] Sotah.¹⁸
 
 footnotes:
-¹⁵ See Mishnayos Avos 5:6. Radak indicates that Shlomo sent an eagle to bring him the shamir
+¹⁵ See Mishnayos Avos 5:6. Radak indicates that Shlomo sent an eagle to bring him the shamir which was in the Garden of Eden.
 ¹⁶ That is why it is called אבן שלמה [=whole stones], because they were used exactly as they arrived, without being cut or chiseled.
 ¹⁷ 5:31.
 ¹⁸ 48b.
@@ -2429,10 +2429,10 @@ footnotes:
 **וְעֶשְׂרִים אַמָּה קוֹמָתוֹ.** כְּלוֹמַר, עֲלִיַּת שֶׁל בֵּית קָדְשֵׁי הַקֳּדָשִׁים, נְמוּכָה מִשֶּׁל הֵיכָל.
 
 
-**And twenty *amohs* high.** I.e., the height of the Holy of Holies was lower than that of the Temple.³², and the height of the Temple was stated as thirty *amohs* in v. 2 above.
+**And twenty *amohs* high.** I.e., the height of the Holy of Holies was lower than that of the Temple.³²
 
 footnotes:
-³² The height of the Holy of Holies was twenty amohs
+³² The height of the Holy of Holies was twenty amohs, and the height of the Temple was stated as thirty amohs in v. 2 above.
 
 
 ###### Rashi on I Kings 6:20:3
@@ -3396,10 +3396,10 @@ footnotes:
 **שְׁמֹנֶה עֶשְׂרֵה אַמָּה קוֹמַת וְגוֹ'.** וּבְדִבְרֵי הַיָּמִים הוּא אוֹמֵר: שְׁלשִׁים וְחָמֵשׁ אַמָּה קוֹמָתָן, שֶׁיָּצַק שְׁנֵיהֶם כְּאֶחָד, וְהָאַמָּה הַחֲסֵרָה, אוֹמֵר אֲנִי, חֲצִי אַמָּה הָיְתָה לְכָל אֶחָד בְּרֹאשׁוֹ, שֶׁאֵינָהּ דּוֹמָה לִמְלֶאכֶת שְׁאָר הָעַמּוּד, כְּמוֹ שֶׁאָמוּר לְמַטָּה בְּעִנְיַן: וְעַל רֹאשׁ הָעַמּוּדִים מַעֲשֵׂה שׁוֹשָׁן.
 
 
-**Eighteen *amohs* was the height, etc.** And in Divrei Hayomim it states, “[their height was] thirty-five *amohs*.”²² that is stated in Divrei Hayomim refers to the *length* of the column as it lays on the ground; once it is erected it is called *height.* He cast both as one, and the one *amoh* which was missing,²³, and the 18 *amohs* stated here is an approximation.—Ralbag. Or, the additional *amoh* was a result of hammering the column. I say, that at the top of each column there was a one half *amoh* which was not similar to the work of the rest of the column, as it is further stated regarding this subject, “the top of the columns was designed like lilies.”²⁴
+**Eighteen *amohs* was the height, etc.** And in Divrei Hayomim it states, “[their height was] thirty-five *amohs*.”²² He cast both as one, and the one *amoh* which was missing,²³, and the 18 *amohs* stated here is an approximation.—Ralbag. Or, the additional *amoh* was a result of hammering the column. I say, that at the top of each column there was a one half *amoh* which was not similar to the work of the rest of the column, as it is further stated regarding this subject, “the top of the columns was designed like lilies.”²⁴
 
 footnotes:
-²² II Divrei Hayomim 3:15. Radak further explains that the 35 amohs
+²² II Divrei Hayomim 3:15. Radak further explains that the 35 amohs that is stated in Divrei Hayomim refers to the length of the column as it lays on the ground; once it is erected it is called height.
 ²³ Alternatively, each column was actually 17.5 amohs
 ²⁴ Below v. 22.
 
@@ -3610,10 +3610,10 @@ footnotes:
 **וְקָו שְׁלשִׁים בָּאַמָּה.** זֶהוּ שֶׁאָמְרוּ: כָּל שֶׁיֵּשׁ בְּהֶקֵּפוֹ שְׁלשָׁה טְפָחִים יֵשׁ בּוֹ רֹחַב טֶפַח, הֶקֵּפוֹ שְׁלשִׁים, וְרָחְבּוֹ עֶשֶׂר, וּמִתּוֹכוֹ הוּא מוֹדֵד.
 
 
-**And a line of thirty *amohs* [the circumference].** This is what was mentioned, “All that have three handbreadth in its circumference have one handbreadth in its diameter.” Its circumference was thirty [*amohs*] and its diameter ten [*amohs*],³⁷ is a rounded off number. A diameter of ten *amohs* results in a circumference of approximately 31.4 *amohs*. and he measures from its midst. In [Maseches] Eruvin.³⁸
+**And a line of thirty *amohs* [the circumference].** This is what was mentioned, “All that have three handbreadth in its circumference have one handbreadth in its diameter.” Its circumference was thirty [*amohs*] and its diameter ten [*amohs*],³⁷ and he measures from its midst. In [Maseches] Eruvin.³⁸
 
 footnotes:
-³⁷ The diameter of 10 amohs
+³⁷ The diameter of 10 amohs is a rounded off number. A diameter of ten amohs results in a circumference of approximately 31.4 amohs.
 ³⁸ See Maseches Eruvin 14a.
 
 
@@ -4484,10 +4484,10 @@ footnotes:
 **נְשִׂיאֵי הָאָבוֹת לִבְנֵי יִשְׂרָאֵל.** שֶׁל בְּנֵי יִשְׂרָאֵל.
 
 
-**The leaders of the paternal families of the Bnei Yisroel.** Of the children of Yisroel.¹ the children of Yisroel.”
+**The leaders of the paternal families of the Bnei Yisroel.** Of the children of Yisroel.¹
 
 footnotes:
-¹ The literal translation is, “to
+¹ The literal translation is, “to the children of Yisroel.”
 
 
 ###### Rashi on I Kings 8:1:2
@@ -4595,10 +4595,10 @@ footnotes:
 **וַיֵּרָאוּ רָאשֵׁי הַבַּדִּים.** בַּפָּרֹכֶת שֶׁכְּנֶגֶד הַפֶּתַח בָּאַמָּה טְרַקְסִין, יָכוֹל יִהְיוּ מְקָרְעִין בָּהּ וְיוֹצְאִין, תַּלְמוּד לוֹמַר וְלֹא יֵרָאוּ הַחוּצָה, הָא כֵּיצַד, דּוֹחֲקִין וּבוֹלְטִין כְּעֵין שְׁנֵי דַּדֵּי אִשָּׁה, כְּעִנְיָן שֶׁנֶּאֱמַר: בֵּין שָׁדַי יָלִין.
 
 
-**The ends of the poles were seen.** In the curtain which was at the entrance in the “Amoh Troksin.” One might think they tore through it [i.e., the curtain] and protruded [on the other side], it states, “but they could not be seen from outside.” How is this possible? They were pushing and bulging⁸ long vs. Moshe’s poles which were 10 *amohs* in length. Shlomo made them longer to enable more Kohanim to participate in carrying the Ark.—Ralbag similar to two breasts of a woman, as the matter is stated, “He lies between my breasts.”⁹¹⁰¹¹
+**The ends of the poles were seen.** In the curtain which was at the entrance in the “Amoh Troksin.” One might think they tore through it [i.e., the curtain] and protruded [on the other side], it states, “but they could not be seen from outside.” How is this possible? They were pushing and bulging⁸ similar to two breasts of a woman, as the matter is stated, “He lies between my breasts.”⁹¹⁰¹¹
 
 footnotes:
-⁸ These were new poles made by Shlomo to replace the ones made by Moshe. Shlomo’s poles were 20 amohs
+⁸ These were new poles made by Shlomo to replace the ones made by Moshe. Shlomo’s poles were 20 amohs long vs. Moshe’s poles which were 10 amohs in length. Shlomo made them longer to enable more Kohanim to participate in carrying the Ark.—Ralbag
 ⁹ I.e., “the Divine Presence dwelt between the Holy Ark’s poles.”
 ¹⁰ Shir Hashirim 1:13.
 ¹¹ Maseches Yoma 54a.
@@ -5427,10 +5427,10 @@ footnotes:
 **עָלְתָה מֵעִיר דָּוִד וְגוֹ'.** וּבְדִבְרֵי הַיָּמִים מְפָרֵשׁ: כִּי אָמַר לֹא תֵשֵׁב אִשָּׁה לִי בְּעִיר דָּוִד כִּי קֹדֶשׁ הֵמָּה אֲשֶׁר בָּאָה אֲלֵיהֶם אֲרוֹן ה'.
 
 
-**Came up from the city of Dovid, etc.** In Divrei Hayomim it explains, “for he said, ‘I should not have a wife live with me in [the City of] Dovid because they are holy [places], for the Ark of Adonoy was brought there.’”¹⁹ of Dovid.”
+**Came up from the city of Dovid, etc.** In Divrei Hayomim it explains, “for he said, ‘I should not have a wife live with me in [the City of] Dovid because they are holy [places], for the Ark of Adonoy was brought there.’”¹⁹
 
 footnotes:
-¹⁹ II Divrei Hayomim 8:11. The text there reads, “in the house
+¹⁹ II Divrei Hayomim 8:11. The text there reads, “in the house of Dovid.”
 
 
 ###### Rashi on I Kings 9:24:3
@@ -6009,10 +6009,10 @@ footnotes:
 **לְקַבֵּר אֶת הַחֲלָלִים.** שֶׁקָּבְרוּ לַהֲרוּגִים שֶׁל אֱדוֹם, הוּא שֶׁנֶּאֱמַר שָׁם בְּסֵפֶר שְׁמוּאֵל: וַיַּעַשׂ דָּוִד שֵׁם בְּשׁוּבוֹ מֵהַכּוֹתוֹ אֶת (אֱדוֹם) [אֲרָם], שֶׁהָיוּ הַכֹּל מְקַלְּסִין אוֹתוֹ, אִישׁ חָסִיד שֶׁקּוֹבֵר אֶת הֲרוּגָיו, וְכֵן הוּא אוֹמֵר בְּמִלְחֲמוֹת גּוֹג וּמָגוֹג: וְקָבְרוּ כָּל עַם הָאָרֶץ וְהָיָה לָהֶם לְשֵׁם. וְיוֹנָתָן תִּרְגֵּם לְקַבֵּר אֶת הַחֲלָלִים: לְחַלָּצָא יַת קְטִילַיָּא, לָקַחַת אֶת חֲלִיצָתָם.
 
 
-**To bury the dead.** For they buried the slain of Edom, this is what is stated in the Book of Shmuel, “And Dovid made [for himself] a name when he returned from slaying [those of] Edom,”⁵.” For clarification, see Tehillim 60:2. for all were praising him as a pious person for he buries his slain. And similarly it states concerning the wars of Gog and Magog, “And they will bury all the people of the land, and it will bring them fame.”⁶ However, [Targum] Yonoson rendered לקבר את החללים, “to strip the slain,” [i.e.,] to remove their clothing.
+**To bury the dead.** For they buried the slain of Edom, this is what is stated in the Book of Shmuel, “And Dovid made [for himself] a name when he returned from slaying [those of] Edom,”⁵ for all were praising him as a pious person for he buries his slain. And similarly it states concerning the wars of Gog and Magog, “And they will bury all the people of the land, and it will bring them fame.”⁶ However, [Targum] Yonoson rendered לקבר את החללים, “to strip the slain,” [i.e.,] to remove their clothing.
 
 footnotes:
-⁵ II Shmuel 8:13. Rashi apparently had a different version of the text than ours which reads, “...after returning from slaying [those of] Aram
+⁵ II Shmuel 8:13. Rashi apparently had a different version of the text than ours which reads, “...after returning from slaying [those of] Aram.” For clarification, see Tehillim 60:2.
 ⁶ Yechezkeil 39:13.
 
 
@@ -7126,10 +7126,10 @@ footnotes:
 **אֲשֵׁרָה.** אִילָן הַנֶּעֱבָד.
 
 
-**An *Asheirah*.** A tree that is worshiped.⁶.—Radak
+**An *Asheirah*.** A tree that is worshiped.⁶
 
 footnotes:
-⁶ In addition to the Baal, he also worshiped the Asheirah
+⁶ In addition to the Baal, he also worshiped the Asheirah.—Radak
 
 
 
@@ -7684,12 +7684,12 @@ footnotes:
 **כְּבֵית סָאתַיִם.** רָחְבּוֹ בֵּית סָאתַיִם, מֵאָה עַל חֲמִשִּׁים, כַּחֲצַר הַמִּשְׁכָּן.
 
 
-**Which would contain two *se’ah*.** Its width [i.e., capacity] was as great as to hold two *se’ah*,¹³ [i.e.,] one hundred *amohs* by fifty *amohs*,¹⁴ like [the area of] the Tabernacle’s courtyard.¹⁵ by 50 *amohs*.—Radak
+**Which would contain two *se’ah*.** Its width [i.e., capacity] was as great as to hold two *se’ah*,¹³ [i.e.,] one hundred *amohs* by fifty *amohs*,¹⁴ like [the area of] the Tabernacle’s courtyard.¹⁵
 
 footnotes:
 ¹³ 82:5.
 ¹⁴ An area that accommodates the sowing of two se’ah of seed.
-¹⁵ Alternatively, an area whose dimensions are 50 amohs
+¹⁵ Alternatively, an area whose dimensions are 50 amohs by 50 amohs.—Radak
 
 
 
@@ -8177,13 +8177,13 @@ footnotes:
 **כָּל מַחְמַד עֵינֶיךָ יָשִׂימוּ בְיָדָם וְלָקְחוּ.** וַהֲלֹא כָּל הָרִאשׁוֹנִים דִּבְרֵי חֶמְדָּה הֵם, אֶלָּא מַהוּ מַחְמַד עֵינֶיךָ, חֶמְדָּה מִתּוֹךְ חֶמְדָּה, זֶה סֵפֶר תּוֹרָה, שֶׁנֶּאֱמַר בּוֹ: הַנֶּחֱמָדִים מִזָּהָב וּמִפַּז רַב, אָמַר אַחְאָב בְּלִבּוֹ, דָּבָר גָּדוֹל זֶה מְבַקֵּשׁ, אֵין זֶה שֶׁלִּי לְבַדִּי, שֶׁל זִקְנֵי יִשְׂרָאֵל הִיא, לְפִיכָךְ: וַיִּקְרָא לְכָל זִקְנֵי הָאָרֶץ, אַף עַל פִּי שֶׁהָיוּ עוֹבְדִין עֲבוֹדָה זָרָה, הָיוּ מְכַבְּדִין אֶת הַתּוֹרָה.
 
 
-**Everything you cherish they will put in their hands and take.** Were not the first [things] cherished things? What, then, is the meaning of “[everything] you cherish”? [This means] a treasure within a treasure, referring to the Torah Scroll, about which it is stated, “more desirable than gold, even more than quantities of fine gold.”¹ Achov said to himself, “He demands a great thing, but this is not mine alone; it belongs to the elders of Yisroel.”² Therefore, he “called all the elders of the land,”³ for even though they worshiped idols, they honored the Torah.⁴ with which the Torah is written.
+**Everything you cherish they will put in their hands and take.** Were not the first [things] cherished things? What, then, is the meaning of “[everything] you cherish”? [This means] a treasure within a treasure, referring to the Torah Scroll, about which it is stated, “more desirable than gold, even more than quantities of fine gold.”¹ Achov said to himself, “He demands a great thing, but this is not mine alone; it belongs to the elders of Yisroel.”² Therefore, he “called all the elders of the land,”³ for even though they worshiped idols, they honored the Torah.⁴
 
 footnotes:
 ¹ Tehillim 19:11.
 ² He therefore could not give away the Torah without consulting the elders.
 ³ Below v. 7.
-⁴ See Maseches Sanhedrin 102b. Despite all his sins, Achov believed in the Torah and refused to give it up. He was ready to go to war if necessary, to defend it. God therefore rewarded him with a reign of 22 years corresponding to the 22 letters of the Alef Beis
+⁴ See Maseches Sanhedrin 102b. Despite all his sins, Achov believed in the Torah and refused to give it up. He was ready to go to war if necessary, to defend it. God therefore rewarded him with a reign of 22 years corresponding to the 22 letters of the Alef Beis with which the Torah is written.
 
 
 

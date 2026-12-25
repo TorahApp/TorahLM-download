@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 489, License: Public Domain)
 
-Version (En): [fr] (Segments: 4)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Daf 1a
@@ -29,18 +29,12 @@ Version (En): [fr] (Segments: 4)
 (דף ב.) **מאימתי** קורין את שמע בערבין משעה שהכהנים נכנסין לאכול בתרומתן עד סוף האשמורה הראשונה דברי ר' אליעזר וחכמים אומרים עד חצות רבן גמליאל אומר עד שיעלה עמוד השחר:
 
 
-De kioma horo oni legas la Ŝema-legaĵon en la vesperoj? Ekde la horo kiam la pastroj venas por manĝi sian terumon ĝis la unua deĵoro. Tiel diras Rabeno Eliezero. Kaj la Saĝuloj diras: Ĝis meznokto. Rabeno Gamlielo diras: Ĝis tagiĝo.
-
-
 ###### Rif Berakhot 1a:2
 
 [https://torahapp.org/share/book/Rif%20Berakhot/r/1a:2](https://torahapp.org/share/book/Rif%20Berakhot/r/1a:2)
 
 
 **גמ'** (דף ב:) תנו רבנן מאימתי מתחילין לקרות קריאת שמע בערבין משעה שבני אדם נכנסין לאכול פתן בערבי שבתות דברי ר"מ וחכמים אומרים משעה שהכהנים זכאין לאכול בתרומתן
-
-
-La rabenoj instruis [en barajto]: De kioma horo oni komencas legi la Ŝema-legaĵon en la vesperoj? Ekde la horo kiam homoj venas por manĝi sian panon vendrede. Tiel diras Rabeno Meiro. Kaj la Saĝuloj diras: Ekde la horo kiam la pastroj rajtas manĝi sian terumon.
 
 
 
@@ -2714,9 +2708,6 @@ footnotes:
 
 
 תנו רבנן הביאו לפניהם שמן והדס בית שמאי אומרים מברך על השמן ופוטר את ההדס ובית הלל אומרים מברך על ההדס ופוטר את השמן אמר רבן גמליאל אני אכריע שמן זכינו לריחו וזכינו לסיכתו הדס לריחו זכינו לסיכתו לא זכינו אמר ר' יוחנן הלכה כדברי המכריע רבא אמר הלכה כבית הלל והלכתא כרבא דבתרא הוא:
-
-
-Les Sages ont enseigné : s’ils ont apporté devant eux de l’huile parfumée et un myrte, Beit Shammaï disent : on récite la bénédiction sur l’huile et cela dispense le myrte ; et Beit Hillel disent : on récite la bénédiction sur le myrte et cela dispense l’huile. Rabban Gamliel dit : je vais trancher — pour l’huile, nous avons le mérite de son odeur et aussi de son application sur le corps ; pour le myrte, nous avons seulement le mérite de son odeur, mais pas de son application. Rabbi Yoḥanan dit : la halakha est selon celui qui tranche (c’est-à-dire Rabban Gamliel). Rava dit : la halakha est comme Beit Hillel. Et la halakha est comme Rava, car il est le dernier.
 
 
 ###### Rif Berakhot 31b:5

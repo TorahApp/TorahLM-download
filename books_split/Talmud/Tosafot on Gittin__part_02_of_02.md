@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 947, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 535)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 535)
 
 # Tosafot on Gittin — part 2 of 2
 
@@ -1633,7 +1633,7 @@ footnotes:
 ⁷ The גמרא contradicted רב from the ברייתא of אין הגזברין (and answered that רב תנא ופליג). The גמרא seemingly could have answered that the ברייתא is discussing where he said קדוש לימכר (even though the ברייתא could not answer לדמי [as the גמרא states], nevertheless if it was קדוש לימכר the גזברין are (seemingly) involved in the sale).
 ⁸ Therefore since the master was מקדיש the עבד, he must have meant למיהוי עם קדוש.
 ⁹ If the master would have said דמיו עלי, the עבד would remain enslaved and the master would pay הקדש the value of the slave. See following footnote (in parenthesis).
-¹⁰ An עבד has the potential of becoming an עם קדוש just as a בהמה תמימה has the potential of being a קרבן – קדושת הגוף.Therefore just like by a בהמה if one is מקדיש it for קדושת דמים (בד"ה) it receives קדושת הגוף (לקרבן), similarly if one is מקדיש the עבד for קדושת דמים (קדוש לימכר) he receives קדושת הגוף למיהוי עם קדוש. (However, if he merely said דמיו עלי, there is no קדושה at all on the עבד; it is merely a נדר on part of the master that he will give a certain amount.)
+¹⁰ An עבד has the potential of becoming an עם קדוש just as a בהמה תמימה has the potential of being a קרבן – קדושת הגוף. Therefore just like by a בהמה if one is מקדיש it for קדושת דמים (בד"ה) it receives קדושת הגוף (לקרבן), similarly if one is מקדיש the עבד for קדושת דמים (קדוש לימכר) he receives קדושת הגוף למיהוי עם קדוש. (However, if he merely said דמיו עלי, there is no קדושה at all on the עבד; it is merely a נדר on part of the master that he will give a certain amount.)
 ¹¹ When the master is מקדיש the עבד the עבד is freed, but there is a monetary obligation to redeem the value of the עבד for the obligation to בד"ה (which the master placed upon him). The freed עבד should be required to give this money (the value of the עבד) to the בד"ה as תוספות continues to explain. See following footnote [in the brackets].
 ¹² If ראובן (for instance) was מקדיש a בהמה תמימה for בדק הבית the rule is (as mentioned previously) it must be brought as a קרבן. If שמעון (for instance) wants to bring a קרבן he can redeem this בהמה (which ראובן was מקדיש לבד"ה) by paying the גזבר of בד"ה the value of this בהמה and then bring it as a קרבן. [The עבד is like שמעון in this example.]
 ¹³ The לא תעשה is derived from the פסוק (ויקרא [אמור] כב,כג) in the פרשה of בהמות בעלי מומים where the תורה writes regarding a בעל מום that נדבה תעשה אותו (לבדק הבית) but ולנדר (for a קרבן) it is לא ירצה, from this we derive that only a בעל מום can be given to בד"ה, but not a תמים and from the פסוק (שם כב,יז) in the beginning of that פרשה, which states וידבר ה' וגו' לאמר, we interpret לאמר as לא אמר, meaning there is a לאו if one transgresses these rules..
@@ -2834,7 +2834,7 @@ THINKING IT OVER
 footnotes:
 ¹ This is referred to as an אפותיקי מפורש. In such an אפותיקי, the מלוה can only collect from the אפותיקי, but not from any other assets of the לוה. See (however) רש"י in the משנה (מ,ב) who writes; אפותיקי. אם לא אפרע לך חובך ממקום אחר הרי זה לפניך לגבותה; which would indicate that it is an אפותיקי סתם (where he can collect from other assets as well), not an אפותיקי מפורש.
 ² The גמרא writes that they argue במזיק שיעבדו של חברו and (מ"ס חייב) ומ"ס פטור; indicating that he is completely פטור, but if it is merely an אפותיקי סתם, so even if the אפותיקי סתם is not available (the עבד is freed), nevertheless the לוה is liable to pay with his other assets. However if it an אפותיקי מפורש, if the אפותיקי is gone, the לוה is פטור. See ‘Thinking it over’ # 1.
-³ גרמי (or causing) is where one did damage (somewhat) indirectly, where there is a dispute whether גרמי is חייב or פטור.An example of גרמי is where one burnt his friend’s שטר (that someone owes him money). On one hand he causes him a great loss (it will be difficult for the מלוה to collect the debt), but on the other hand, he merely burnt a piece of paper whose value is negligible. Our case seems to be גרמי, because he merely freed the slave, but through this he causes the מלוה to lose his means of collection. See ‘Thinking it over’ # 2.
+³ גרמי (or causing) is where one did damage (somewhat) indirectly, where there is a dispute whether גרמי is חייב or פטור. An example of גרמי is where one burnt his friend’s שטר (that someone owes him money). On one hand he causes him a great loss (it will be difficult for the מלוה to collect the debt), but on the other hand, he merely burnt a piece of paper whose value is negligible. Our case seems to be גרמי, because he merely freed the slave, but through this he causes the מלוה to lose his means of collection. See ‘Thinking it over’ # 2.
 ⁴ In the case of גרמי (see footnote # 3) the שורף did nothing to the money which the מלוה was owed, and in fact now the לוה still owes him this money (it is only that it will be (very) difficult for the מלוה to collect it); however by מזיק שיעבוד חברו, where he freed the slave who was an אפותיקי מפורש, he is making inaccessible the money (the עבד) from which the מלוה was supposed to collect his debt, and also there is no way which the מלוה can collect his חוב at all, since it is an אפותיקי מפורש (see footnote # 1 & 2).
 ⁵ רב הונא בריה דר"י stated there המזיק שעבודו של חבירו פטור. The גמרא asked we know this already since רבה ruled that השורף שטרותיו של חבירו פטור. The גמרא answered that we cannot compare the two, for by השורף וכו' he can claim that I only burnt a paper, but by מזיק שעבודו he does actual damage, עיי"ש (for the details). In any case we see that even the one who maintains גרמי is פטור may still maintain that מזיק שעבודו may be חייב.
 ⁶ See footnote # 2.
@@ -3974,7 +3974,7 @@ footnotes:
 ³ It is highly unlikely that an ox will kill this עבד.
 ⁴ Where one sells a tree for its fruit (not merely the future fruits of the tree) the רבנן agree that it is a valid sale, since the tree is present; so he is selling a part of something which is already בא לעולם.
 ⁵ Here too the עבד is before us and the oxen are also here, so since he is not selling the קנס but the right to the קנס, which the עבד possesses it may be considered בא לעולם.
-⁶ The fruits come directly from the tree which is here and it is extremely likely that the tree will bear fruit, however by the עבד he does not produce the קנס, so his being here does not necessarily make it that the קנס is בעולם; it is much less בעולם than even the פירות דקל, and additionally the chances of this עבד being killed by an ox are extremely small.See ‘Thinking it over’.
+⁶ The fruits come directly from the tree which is here and it is extremely likely that the tree will bear fruit, however by the עבד he does not produce the קנס, so his being here does not necessarily make it that the קנס is בעולם; it is much less בעולם than even the פירות דקל, and additionally the chances of this עבד being killed by an ox are extremely small. See ‘Thinking it over’.
 ⁷ See footnote # 6.
 
 
@@ -4317,7 +4317,7 @@ SUMMARY
 According to אמימר, if the master has no monetary interest in the עבד (when he is מפקיר him) a שטר שחרור will not be effective; nevertheless it is effective by המוכר עבדו לנכרי, since the owner retains the monetary rights of קנס and וולדות.
 
 THINKING IT OVER
-It is apparent from תוספות that the contradiction to אמימר (who maintains המפקיר עבדו אין לו תקנה) is from the ruling of רשב"ג (regarding כתב עליו אונו);⁶ seemingly the same contradiction is from the חכמים as well, for they too maintain וצריך גט שחרור מרבו ראשון; why ask only from רשב"ג?!¹
+It is apparent from תוספות that the contradiction to אמימר (who maintains המפקיר עבדו אין לו תקנה) is from the ruling of רשב"ג (regarding כתב עליו אונו);⁶ seemingly the same contradiction is from the חכמים as well, for they too maintain וצריך גט שחרור מרבו ראשון; why ask only from רשב"ג?!⁷
 
 footnotes:
 ¹ The הפקר accomplishes that the master had relinquished (to the עבד) the monetary interest which he had in this עבד. However he still is an עבד to this master in the sense that he is still forbidden from marrying a בת חורין. This interest, which the master has in this עבד is considered an interest of איסור, but not an interest of money. אמימר maintains that this right of איסור cannot be granted to the עבד unless the master also has a monetary interest in the עבד.
@@ -4326,7 +4326,7 @@ footnotes:
 ⁴ This means that if an animal killed this עבד (after being sold to the נכרי) the thirty שקלים of קנס will be paid to the ישראל,
 ⁵ See פורת יוסף, who explains this to mean that the master may give this עבד (even after he was sold to the נכרי) a שפחה כנענית to have children with her, which will belong to the master. These two monetary rights (קנס and וולדות) indicate that the master still retains a monetary interest in the עבד. Therefore he can free him with a שטר (אונו) (as opposed to המפקיר עבדו where he relinquishes totally any monetary interest in the עבד, so a שטר שחרור is not effective [according to אמימר]).
 ⁶ See footnote # 2.
-¹ See מהר"ם, מהרש"א.
+⁷ See מהר"ם, מהרש"א.
 
 
 
@@ -5341,7 +5341,7 @@ SUMMARY
 The two לשונות (of קלקולא and פריצותא) are only according to the ת"ק; however ר"י maintains פריצותא and ר"מ ור"א follow קלקולא.
 
 THINKING IT OVER
-תוספות proves that ר"א maintains קלקולא rather than פריצותא, since when he was אוסר in all cases, he was גוזר צריך אטו אינו צריך, but was not גוזר לא ידעו בו רבים אטו ידעו.¹⁹ However how is that sufficient proof; in any event he is אוסר by all נדרים, why should he choose to mention ידעו בו רבים over אין צריך?!¹
+תוספות proves that ר"א maintains קלקולא rather than פריצותא, since when he was אוסר in all cases, he was גוזר צריך אטו אינו צריך, but was not גוזר לא ידעו בו רבים אטו ידעו.¹⁹ However how is that sufficient proof; in any event he is אוסר by all נדרים, why should he choose to mention ידעו בו רבים over אין צריך?!²⁰
 
 footnotes:
 ¹ See ‘Overview’; the two לשונות are either משום קלקול or משום פריצות.
@@ -5363,7 +5363,7 @@ footnotes:
 ¹⁷ ר"א rules that in all cases of צריך (also/even if הודר ברבים) the rule is לא יחזיר; however one should not make the mistake that the reason for לא יחזיר is because אין לו הפרה (and משום פריצות).
 ¹⁸ The fact that ר"א only mentions צריך ואינו צריך (when he states that it is always אסור), but does not mention הודר ברבים or not, proves that ברבים is irrelevant, for every נדר has a הפרה even ברבים, not like ר"י. See ‘Thinking it over’.
 ¹⁹ See footnote # 18.
-¹ See נחלת משה.
+²⁰ See נחלת משה.
 
 
 

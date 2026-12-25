@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Likutey Tefilos, Maleh Vigadish, 2021 (Segments: 8482, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 8474)
+Version (En): The Fiftieth Gate. Breslov Research Institute, Jerusalem, c1992-c2016; Sefaria Community Translation (Segments: 8474)
 
 # Likutei Tefilot — part 2 of 2
 
@@ -2054,10 +2054,10 @@ May I thank You and bless You for all of the kindnesses, favors, miracles and wo
 לֹא יַסְפִּיקוּ כָּל אֵילֵי נְבָיוֹת לְבָאֵר נְקֻדָּה אַחַת כְּטִפָּה מִן הַיָּם, מִכָּל רִבּוּי הַטּוֹבוֹת וְהַנִּסִּים וְהַנִּפְלָאוֹת גְּדוֹלוֹת וְנוֹרָאוֹת שֶׁעָשִׂיתָ עִמָּנוּ, עִם כָּל אֶחָד וְאֶחָד מִיִּשְׂרָאֵל בִּפְרָטִיוּת,
 
 
-All the rams of Nevayot¹⁵ 92b) is based on the verse in Isaiah 60:7. would not suffice to explain a single point, like a drop in the ocean, of the multitude of great and awesome favors, miracles and wonders that You have done for us, for each and every Jew specifically.
+All the rams of Nevayot¹⁵ would not suffice to explain a single point, like a drop in the ocean, of the multitude of great and awesome favors, miracles and wonders that You have done for us, for each and every Jew specifically.
 
 footnotes:
-¹⁵ This Talmudic expression (Bava Kama
+¹⁵ This Talmudic expression (Bava Kama 92b) is based on the verse in Isaiah 60:7.
 
 
 ###### Likutei Tefilot, Volume II 2:7
@@ -5048,7 +5048,7 @@ However, pollution taints converts, and that causes blemishes. The righteous con
 Each Jew must strive to be rescued from the sword of egotism of the false leaders of the generation, who rule over the impoverished nation by usurping rabbinical authority.
 *
 A person must nullify his bad desires — particularly the lust for sexual wrongdoing. He must pray that he will never experience a nocturnal emission. Because such an emission comes as a result of depression and bitterness, he must strive to strengthen himself with joy.
-When judges and rabbis are corrupt and pervert justice, holy types of love fall and inject sexual impropriety into the world. This results in the uncleanness of nocturnal emissions. When a person recites the description of the binding of the Chariot before going to sleep,¹, the Divine Presence of God. It is customary to recite the binding of the Chariot during the Bedtime Shema. he can attain a rectification of judgment.
+When judges and rabbis are corrupt and pervert justice, holy types of love fall and inject sexual impropriety into the world. This results in the uncleanness of nocturnal emissions. When a person recites the description of the binding of the Chariot before going to sleep,¹ he can attain a rectification of judgment.
 One must strive to nullify the lust for sexual impropriety and, more generally, rectify the “seals of purity” in the merit and power of Moses, the Seven Shepherds,² and all true Tzaddikim. That is related to attaining the holiness of tefilin, which constitute the seal of truth.
 As a person waters his heart with holiness, he extinguishes the heat of the heart that burns for evil lusts — particularly the lust for sexual wrongdoing.
 Beyond that, he should not accustom himself to indulge in sexual desire even when it is permitted, and he should sanctify himself when engaging in marital relations. He must guard the moisture and fluids in his body, not expending them through this desire, so that they can rise to strengthen and renew his mind.
@@ -5078,7 +5078,7 @@ A person should draw upon himself the holiness of the lungs from their supernal 
 “From the depths have I called to You, HaShem. HaShem, hear my voice. May Your ears be attentive to my outcry, my entreaty.” Unique and Singular Master of all, You are higher than everything. None is higher than You. “My King and my God, I will pray to You.”
 
 footnotes:
-¹ The binding of the Chariot refers to the “Chariot of God” which is surrounded by four angels — Michael, Gabriel, Uriel and Raphael — and upon which “rests” the Shekhinah
+¹ The binding of the Chariot refers to the “Chariot of God” which is surrounded by four angels — Michael, Gabriel, Uriel and Raphael — and upon which “rests” the Shekhinah, the Divine Presence of God. It is customary to recite the binding of the Chariot during the Bedtime Shema.
 ² The Seven Shepherds are Abraham, Isaac, Jacob, Moses, Aaron, Joseph and David.
 
 
@@ -8877,11 +8877,11 @@ Arouse Your compassion and graciousness for us, Your children. Look at our pover
 רִבּוֹנוֹ שֶׁל עוֹלָם, רֹעֵה יִשְׂרָאֵל הַאֲזִינָה נוֹהֵג כַּצֹּאן יוֹסֵף יוֹשֵׁב הַכְּרוּבִים הוֹפִיעָה.
 
 
-**For the Seventh of Adar, the Hilula**⁴ is the anniversary of the date of death of a great Tzaddik or Chassidic leader. Unlike a *yahrtzeit*, which is marked by a solemn commemoration of the life of the deceased, a *hilula* is marked by joy and feasting, in recognition of the Tzaddik’s ongoing spiritual contribution to the world. **of Moses**
+**For the Seventh of Adar, the Hilula**⁴ **of Moses**
 Master of the world, “Shepherd of Israel, listen! You Who guide Joseph like sheep, You Who dwell between the cherubs, appear!”
 
 footnotes:
-⁴ A hilula
+⁴ A hilula is the anniversary of the date of death of a great Tzaddik or Chassidic leader. Unlike a yahrtzeit, which is marked by a solemn commemoration of the life of the deceased, a hilula is marked by joy and feasting, in recognition of the Tzaddik’s ongoing spiritual contribution to the world.
 
 
 ###### Likutei Tefilot, Volume II 7:7
@@ -14229,10 +14229,10 @@ When a person prays in the field, all of the grasses enter into his prayer and i
 רִבּוֹנוֹ שֶׁל עוֹלָם, זַכֵּנִי לְהַרְבּוֹת בְּהִתְבּוֹדְדוּת תָּמִיד, וְאֶזְכֶּה לִהְיוֹת רָגִיל לָצֵאת בְּכָל יוֹם לַשָּׂדֶה בֵּין אִילָנוֹת וַעֲשָׂבִים וְכֹל שִׂיחַ הַשָּׂדֶה,
 
 
-Master of the world, help me always engage in a great deal of hitbodedut.⁵ (literally, “self-seclusion”) refers to private prayer to God in one’s mother tongue. For a “how-to” guide to *hitbodedut*, see *Where Earth and Heaven Kiss: Rebbe Nachman’s Path of Meditation*, published by the Breslov Research Institute. See also *Outpouring of the Soul*. May I accustom myself to go out every day to the fields, among the trees, grasses and all of the vegetation of the field.
+Master of the world, help me always engage in a great deal of hitbodedut.⁵ May I accustom myself to go out every day to the fields, among the trees, grasses and all of the vegetation of the field.
 
 footnotes:
-⁵ Hitbodedut
+⁵ Hitbodedut (literally, “self-seclusion”) refers to private prayer to God in one’s mother tongue. For a “how-to” guide to hitbodedut, see Where Earth and Heaven Kiss: Rebbe Nachman’s Path of Meditation, published by the Breslov Research Institute. See also Outpouring of the Soul.
 
 
 ###### Likutei Tefilot, Volume II 11:3
@@ -18414,10 +18414,10 @@ Help me follow Your laws and guard Your commandments “in joy and with a goodne
 וְאֶזְכֶּה לִרְאוֹת בְּשִׂמְחַת הַמָּחוֹל שֶׁתַּעֲשֶׂה לַצַּדִּיקִים לֶעָתִיד לָבוֹא, וְכָל אֶחָד יִהְיֶה מַרְאֶה בְּאֶצְבָּעוֹ וְיֹאמַר: זֶה יְהֹוָה,
 
 
-May I eventually see the joy of the circledance that You will make for the righteous at that future time, when everyone will point with his finger and say, “This is our God!”⁶ 31a.
+May I eventually see the joy of the circledance that You will make for the righteous at that future time, when everyone will point with his finger and say, “This is our God!”⁶
 
 footnotes:
-⁶ See Taanit
+⁶ See Taanit 31a.
 
 
 ###### Likutei Tefilot, Volume II 21:49
@@ -19995,10 +19995,10 @@ Many holy books were composed of their Torah insights that they originated as a 
 זְכוֹר וְהַבֵּט וְרַחֵם עַל עַמְּךָ יִשְׂרָאֵל אֲשֶׁר אָהַבְתָּ, שֶׁיַּעַמְדוּ אֵלּוּ הַדְּמָעוֹת הַקְּדוֹשִׁים שֶׁל הַצַּדִּיקִים, כְּנֶגֶד כֹּחַ הַדְּמָעוֹת הָרָעוֹת שֶׁל עֵשָׂו הָרָשָׁע, אֲשֶׁר כְּבָר סָבְלוּ יִשְׂרָאֵל צָרוֹת הַרְבֵּה דַּי וְהוֹתֵר עַל יְדֵי שָׁלֹשׁ דְּמָעוֹת שֶׁלּוֹ.
 
 
-Recall this and gaze upon it, and have compassion on Your nation, the Jewish people, whom You love, so that these holy tears of the Tzaddikim will oppose the power of the evil tears of the wicked Esau, for the Jewish people have already borne much suffering as a result of his three tears.⁷ 80:4).
+Recall this and gaze upon it, and have compassion on Your nation, the Jewish people, whom You love, so that these holy tears of the Tzaddikim will oppose the power of the evil tears of the wicked Esau, for the Jewish people have already borne much suffering as a result of his three tears.⁷
 
 footnotes:
-⁷ According to the Midrash, Esau shed three tears when he begged his father Isaac to bless him as well as Jacob (see Genesis 27:38). Rabbi Abin taught: The Community of Israel says before HaShem, “Because of the three tears that the evil one [Esau] shed, You made him ruler over the whole world and gave him prosperity in this world. How much more, then, will You do for us when You come to see that we are humiliated and that we pour out our very souls in weeping?!” (Midrash Tehillim
+⁷ According to the Midrash, Esau shed three tears when he begged his father Isaac to bless him as well as Jacob (see Genesis 27:38). Rabbi Abin taught: The Community of Israel says before HaShem, “Because of the three tears that the evil one [Esau] shed, You made him ruler over the whole world and gave him prosperity in this world. How much more, then, will You do for us when You come to see that we are humiliated and that we pour out our very souls in weeping?!” (Midrash Tehillim 80:4).
 
 
 ###### Likutei Tefilot, Volume II 25:26
@@ -20146,7 +20146,7 @@ Our Father, our King, nullify all of the harsh and evil decrees against us. Our 
 *The Union of a Holy Couple Brings About a Heavenly Union / Jealousy is a Sign of Love, But in This World It Can be Harmful / God Causes Holy Books to be Destroyed So We May Return to Him*
 When a husband and wife are worthy, their marital union is free of anything unseemly. Their unification in this world is so holy and pure that an upper, Heavenly unification depends on it.
 But even in this relationship, the husband may experience jealousy. That is due to his love for his wife. Theoretically, that is something positive. However, since the union of this couple occurs in this lower world, his jealousy can result in argument and disharmony.
-In the time of the Temple, if a husband discovered his wife secluded with another man and suspected her of infidelity, he could take her to the Temple.⁸, or suspected woman, is detailed in Numbers 5:11-31. There, the Kohen would write verses with God’s Name on a parchment and then immerse the parchment in water, erasing the text. The woman would then drink the water. If she had been unfaithful, she would die. If she had been faithful, the waters would bring her blessings, following which she would be restored to a repaired relationship with her husband.
+In the time of the Temple, if a husband discovered his wife secluded with another man and suspected her of infidelity, he could take her to the Temple.⁸ There, the Kohen would write verses with God’s Name on a parchment and then immerse the parchment in water, erasing the text. The woman would then drink the water. If she had been unfaithful, she would die. If she had been faithful, the waters would bring her blessings, following which she would be restored to a repaired relationship with her husband.
 Similarly, when the Jewish people act in an unseemly manner and God, as it were, suspects us of being unfaithful to Him, He subjects us to the same ceremony of the *sotah*. In this case, the parchment with God’s Name written on it is represented by holy books, and the erasure of God’s Name on the parchment is represented by the loss of those books.
 Sometimes, the loss of such holy books occurs naturally over the course of history. Besides that, there are hidden Tzaddikim who know the inner aspects of the Torah but who do not express their insights at all, or refrain from writing them down, or write them down and then deliberately burn the manuscript.
 When great Tzaddikim hide their teachings by burning and destroying them, that causes the destruction of heretical books — which, had they spread throughout the world, would have prevented people from coming close to God. Although the Tzaddikim’s teachings contain Divine Names, the destruction of these teachings is of great benefit to the world, for it makes it possible for us to come closer to God. It removes God’s spirit of jealousy so that the peace between Him and the Jewish people is restored.
@@ -20154,7 +20154,7 @@ When great Tzaddikim hide their teachings by burning and destroying them, that c
 You chose us from all of the nations. You loved us and desired us. You elevated us above all of the tongues and sanctified us with Your commandments. You brought us close to serve You, our King, and You associated Your great and holy Name with us.
 
 footnotes:
-⁸ The ceremony involving the sotah
+⁸ The ceremony involving the sotah, or suspected woman, is detailed in Numbers 5:11-31.
 
 
 ###### Likutei Tefilot, Volume II 26:2
@@ -23359,8 +23359,8 @@ May this be in accordance with Your will and the will of Your true Tzaddikim who
 
 *The Four Letters of God’s Name Correspond to the Eye / The Power of Sight is a Light That Corresponds to the Shabbat / The Tzaddik Also Corresponds to Sight / When the Tzaddik’s Beauty is Revealed, People’s Eyes are Opened / A Person Who Comes to a Tzaddik Can Analyze His Own Character Traits / The Light of the Shabbat Shines into the Temple / The Bright Lights of Spirituality Overcome the Fiery Lights that Can be Destructive / Weeping Removes the Light of a Person’s Eyes / When an Unworthy Person Gains Fame as a Leader, the Fiery Lights Can Cause Fires / We Must Rise at Midnight to Mourn over the Destruction of the Temple*
 “HaShem is One and His Name is One” (Zekhariah 14:9). God’s Name is a Simple Oneness.
-The four letters of God’s Name¹. may be conceptualized as the sight provided by the eye, which can be seen as having four components: three colors (cornea, rim of the iris, and iris) and the black pupil. Thus, the power of sight is drawn from God’s Name.
-That power of sight is a bright light that corresponds to the Shabbat. The Hebrew word *ShaBbaT* can be remade as the phrase *Shin BaT*. ² (שבת) can be spelled *Shin BaT* (ש-בת). The letter *Shin* has three heads (i.e., legs) corresponding to the (ש) three colors of the eye. The *bat* is short for *bat ayin*, “pupil of the eye” (i.e., the base of the *shin*).
+The four letters of God’s Name¹ may be conceptualized as the sight provided by the eye, which can be seen as having four components: three colors (cornea, rim of the iris, and iris) and the black pupil. Thus, the power of sight is drawn from God’s Name.
+That power of sight is a bright light that corresponds to the Shabbat. The Hebrew word *ShaBbaT* can be remade as the phrase *Shin BaT*. ² The letter *Shin* has three heads (i.e., legs) corresponding to the (ש) three colors of the eye. The *bat* is short for *bat ayin*, “pupil of the eye” (i.e., the base of the *shin*).
 The sight of the eye corresponds to a single primal element from which descend the four principal elements with which this world was created.
 A true Tzaddik corresponds to that primal element. Such a Tzaddik is the beauty of the world. When his beauty is revealed, people’s eyes are opened.
 After that primal element develops into the four basic elements, they go on to develop into a person’s traits. Thus, when a person comes close to such a Tzaddik, he is able to examine his traits because they are drawn from the four elements, which in turn are drawn from the primal element: that Tzaddik.
@@ -23377,15 +23377,15 @@ At that time, “Rachel weeps for her children” (Jeremiah 31:14). “Rachel”
 When there is weeping, there are no bright lights. The beauty of the world is concealed.
 When a person who does not possess the Name of God gains fame, God’s Name is, as it were, diminished. Then unclean names come into the world. The bright lights — the light of the eyes drawn from the Name of God — are distanced and subdued. Then the fiery lights grow stronger, and that causes fires.
 Our Temple was destroyed in fire. Now that God looks forward to returning to us and rebuilding our Temple, we should not delay its building but assist it.
-To that end, a person must rise at midnight and mourn over the destruction of the Temple. Perhaps in a previous incarnation, he caused it to be destroyed. Even if not, he might be delaying its rebuilding now, which is also considered as though he caused its destruction. So a person must be careful to rise at midnight and mourn for the Temple. When he does so, God turns the “ashes” from the fiery lights into “beauty.”³, ashes*)* are rearranged to form the word *Pe’ER (*פאר, beauty*).*
+To that end, a person must rise at midnight and mourn over the destruction of the Temple. Perhaps in a previous incarnation, he caused it to be destroyed. Even if not, he might be delaying its rebuilding now, which is also considered as though he caused its destruction. So a person must be careful to rise at midnight and mourn for the Temple. When he does so, God turns the “ashes” from the fiery lights into “beauty.”³
 **For the Three Weeks**
 **Lamenting the Absence of the Tzaddikim**
 “A voice of lamentation, of bitter weeping, is heard on high. Rachel weeps for her children; she refuses to be consoled for her children, because they are no more.”
 
 footnotes:
-¹ That is, Y-H-V-H
-² That is, ShaBbaT
-³ In Hebrew, the letters of the word AiPheR (אפר
+¹ That is, Y-H-V-H.
+² That is, ShaBbaT (שבת) can be spelled Shin BaT (ש-בת).
+³ In Hebrew, the letters of the word AiPheR (אפר, ashes) are rearranged to form the word Pe’ER (פאר, beauty).
 
 
 ###### Likutei Tefilot, Volume II 33:2
@@ -25244,10 +25244,10 @@ May I engage in all of the actions necessary to make this journey, until I come 
 אֶרֶץ חֶמְדָּה טוֹבָה וּרְחָבָה שֶׁרָצִיתָ וְהִנְחַלְתָּ לַאֲבוֹתֵינוּ, אֶרֶץ אֲשֶׁר אַתָּה דוֹרֵשׁ אוֹתָהּ תָּמִיד, אֶרֶץ אֲשֶׁר מֹשֶׁה רַבֵּנוּ עָלָיו הַשָּׁלוֹם, הִתְפַּלֵּל תקט"ו (חֲמֵשׁ מֵאוֹת וַחֲמֵשׁ עֶשְׂרֵה) תְפִלּוֹת לָבוֹא לְשָׁם.
 
 
-It is the beloved, good and expansive land that You favored and bequeathed to our forefathers, the land that You seek out always, the land that Moses prayed 515 times to reach.⁵ 940.
+It is the beloved, good and expansive land that You favored and bequeathed to our forefathers, the land that You seek out always, the land that Moses prayed 515 times to reach.⁵
 
 footnotes:
-⁵ Yalkut Shimoni, Devarim
+⁵ Yalkut Shimoni, Devarim 940.
 
 
 ###### Likutei Tefilot, Volume II 34:44
@@ -26796,12 +26796,12 @@ One who wishes to repent must accustom himself to recite psalms. There are fifty
 Sometimes a person is not inspired to repent. Even if he is inspired, he may not reach his particular gate of repentance. And even if he does, it might be closed.
 But when a person recites psalms, he is inspired to repent, he reaches his gate and he is able to open it.
 These forty-nine gates of repentance correspond to the forty-nine letters that comprise the names of the twelve tribes. Their principal purification occurred in Egypt. After they were purified, they left and counted forty-nine days — corresponding to the forty-nine gates of repentance — until, on the fiftieth day, God descended to them on Mount Sinai. “I will return to you.” That was the repentance of God Himself, as it were — the fiftieth gate.
-**For the Days of Sefirah**⁶ (counting) refer to the forty-nine-day period of the Counting of the Omer, which extends from the festival of Pesach until the festival of Shavuot. After the Exodus from Egypt on the first day of Pesach, the Jewish people underwent a fortynine- day period of preparation for the giving of the Torah at Mount Sinai, which took place on the fiftieth day. Each year, we, too, count forty-nine days in preparation for our own receiving of the Torah on the fiftieth day, Shavuot.
+**For the Days of Sefirah**⁶
 **When We Recite Psalms, We Attain Repentance**
 “From the outset, You created Your world for the sake of the Jewish people, Your chosen nation.
 
 footnotes:
-⁶ The days of sefirah
+⁶ The days of sefirah (counting) refer to the forty-nine-day period of the Counting of the Omer, which extends from the festival of Pesach until the festival of Shavuot. After the Exodus from Egypt on the first day of Pesach, the Jewish people underwent a fortynine- day period of preparation for the giving of the Torah at Mount Sinai, which took place on the fiftieth day. Each year, we, too, count forty-nine days in preparation for our own receiving of the Torah on the fiftieth day, Shavuot.
 
 
 ###### Likutei Tefilot, Volume II 36:2
@@ -30189,7 +30189,7 @@ Master of the world, compassionately fulfill our requests for the good and help 
 
 *There are Two States of Being: “in Order” and “Not in Order” / When a Person is Egotistical, He Cuts Himself Off from God and His Life is “Not in Order” / When a Person Repents, is Humble and Bonds Himself to God, His Life is “in Order” / The Principal Time for Repentance is in Elul / In Elul, Moses Paved a Road upon which Every Jew Can Walk / A Jew Must Strive Not to be Blinded by God’s Light, but Always Maintain Humility*
 There are two states of being: “in order” and “not in order.”
-“In order” corresponds to Adam, who in turn represents the male manifestation of Divinity, as it were. The word *ADaM* has the numerical value of 45. This corresponds to the Divine Name *YHVH* filled in with the letter *aleph*, so that it has the numerical value of 45 — in Hebrew, *MaH*.⁷ can be “filled in” or “expanded” with the letter *aleph* as follows: יוד הא ואו הא (*YOD HA VAV HA*), which has the numerical value of 45. This is the same numerical value as that of the words אדם (*ADaM*)and מה *(MaH*, what). “In order” is also associated with wisdom and intelligence.
+“In order” corresponds to Adam, who in turn represents the male manifestation of Divinity, as it were. The word *ADaM* has the numerical value of 45. This corresponds to the Divine Name *YHVH* filled in with the letter *aleph*, so that it has the numerical value of 45 — in Hebrew, *MaH*.⁷ “In order” is also associated with wisdom and intelligence.
 “Not in order,” on the other hand, corresponds to Eve, who represents the female manifestation of God — when it is separated from the male manifestation, as it were. That female manifestation is associated with *malkhut* (sovereignty) — in particular, to “the sovereignty of the mouth,” the Oral Torah. Sovereignty is related to speech; since “there is no king without a nation,” the people know the king’s will only when he reveals it in his speech.
 Eve’s life force comes from *mah* — the intellect, wisdom.
 When a person is haughty, he cuts himself off from God. It is as if he is a lifeless limb. Then he experiences opposition to his will, and his life becomes a battle.
@@ -30205,7 +30205,7 @@ The higher Moses went, the more he found God. In the physical realm, a poor pers
 “HaShem is a warrior, HaShem is His Name.” “HaShem is strong and mighty, HaShem is a warrior.” Elevated and holy Master of the world, Master of wars, You bring about mighty matters and perform new deeds.
 
 footnotes:
-⁷ According to the Kabbalah, God’s Holy Name YHVH
+⁷ According to the Kabbalah, God’s Holy Name YHVH can be “filled in” or “expanded” with the letter aleph as follows: יוד הא ואו הא (YOD HA VAV HA), which has the numerical value of 45. This is the same numerical value as that of the words אדם (ADaM)and מה (MaH, what).
 
 
 ###### Likutei Tefilot, Volume II 41:2
@@ -30795,7 +30795,7 @@ Help me truly fulfill Your will, both in what affects me in particular and in wh
 
 
 *When a Jew Rectifies His Covenant, He Perfects His Prayer and Faith / One Who Rectifies His Covenant Attains the Holiness of the Shabbat / The Ultimate Knowledge is that We Know Nothing / On the Shabbat, We Shed Our Plague-Ridden Body and Put on a Holy Body from the Garden of Eden / When One’s Mazal Ascends, He Gains Wealth / Through the “Right Side,” One Can Elevate Those Who Have Fallen into Evil Loves and Fears / Through the “Flames of Love,” a Person’s Heart is Enflamed with Learning Torah / When the Tzaddik Experiences Shame, God Accepts His Mitzvot / Sometimes a Tzaddik Must Experience Bloodshed, Figuratively or Even Literally, to Rectify a Fallen Soul*
-When a person rectifies his covenant, he perfects his prayer and faith. This causes the ray of the Mashiach to shine, since *MaShIaCh* is the speech with which one prays, as in the verse, “He generates speech (*MeiSIaCh*) in the mute” (Shabbat morning liturgy).⁸ (משיח Messiah) and MeiSIaCh (משיח generates speech*)* have the same letters.
+When a person rectifies his covenant, he perfects his prayer and faith. This causes the ray of the Mashiach to shine, since *MaShIaCh* is the speech with which one prays, as in the verse, “He generates speech (*MeiSIaCh*) in the mute” (Shabbat morning liturgy).⁸
 As a result of rectifying his covenant and perfecting his prayer, a person is liberated and attains the holiness of the Shabbat, which encompasses the entire world. The holiness of the Shabbat is the ultimate knowledge: the knowledge that we know nothing.
 On the Shabbat, a person sheds his plague-ridden body, the skin of the Serpent, and puts on Shabbat clothes — a holy body from the Garden of Eden.
 Then his *mazal*, the source of his being, is elevated. He gains wealth and his good inclination is strengthened. Depression and sarcasm, which stem from “black bile,” are eradicated by the *mazal* of wealth and the good inclination, which correspond to the “right side.”
@@ -30810,7 +30810,7 @@ There are many fallen souls that can rise only when a great Jew’s blood is spi
 Master of the world, help me and save me from this moment on. In Your vast compassion and Your great kindness, treat me as You wish with Your hidden wonders and awesome ways. Help me from now on to truly guard the holy covenant.
 
 footnotes:
-⁸ The words MaShIaCh
+⁸ The words MaShIaCh (משיח Messiah) and MeiSIaCh (משיח generates speech) have the same letters.
 
 
 ###### Likutei Tefilot, Volume II 42:2
@@ -32278,10 +32278,10 @@ Have compassion on me for the sake of Your Name. Sanctify me with Your supernal 
 וְאֶזְכֶּה לִהְיוֹת בָּקִי בַּהֲלָכָה, בָּקִי בְּרָצוֹא, בָּקִי בְּשׁוֹב, בָּקִי בְּעַיִל, בָּקִי בְּנָפִיק, וּלְקַיֵּם בֶּאֱמֶת וּבִשְׁלֵמוּת מִקְרָא שֶׁכָּתוּב: אִם אֶסַּק שָׁמַיִם שָׁם אָתָּה וְאַצִּיעָה שְׁאוֹל הִנֶּךָּ,
 
 
-May I be an expert in Jewish law⁹, which literally means “walking.” In *Likutey Moharan* I, 6:4, Rebbe Nachman explains that mastery of Jewish law is essential for one who wishes to return to God, so that whether he is spiritually “rising” or “falling,” nothing will throw him or distance him from his quest. This corresponds to the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are” (Psalms 139:8). — an expert in running [to Heaven] and an expert in returning [to earth]; an expert in entering [Heaven] and an expert in exiting [Heaven]. May I truly and completely fulfill the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are.”
+May I be an expert in Jewish law⁹ — an expert in running [to Heaven] and an expert in returning [to earth]; an expert in entering [Heaven] and an expert in exiting [Heaven]. May I truly and completely fulfill the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are.”
 
 footnotes:
-⁹ In Hebrew, halakhah
+⁹ In Hebrew, halakhah, which literally means “walking.” In Likutey Moharan I, 6:4, Rebbe Nachman explains that mastery of Jewish law is essential for one who wishes to return to God, so that whether he is spiritually “rising” or “falling,” nothing will throw him or distance him from his quest. This corresponds to the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are” (Psalms 139:8).
 
 
 ###### Likutei Tefilot, Volume II 44:27
@@ -32755,10 +32755,10 @@ But because of our many sins, this holy master of awareness is concealed from us
 עַל־כֵּן עֵינֵינוּ תְלוּיוֹת אֵלֶיךָ לְבַד מָלֵא רַחֲמִים יוֹשֵׁב וּמְזַוֵּג זִוּוּגִים, שֶׁתַּחְמֹל עַל כָּל עַמְּךָ יִשְׂרָאֵל הַצְּרִיכִים לִמְצוֹא זִוּוּגָם (וּבִפְרָט וְכוּ'), וְתִשְׁלַח לְכָל אֶחָד מְהֵרָה זִוּוּגוֹ הֶהָגוּן לוֹ מִן הַשָּׁמַיִם בֶּאֱמֶת,
 
 
-Therefore, our eyes are turned to You alone. You are filled with compassion, and You “sit and arrange matches.”¹⁰ 68:4. Have mercy on all those of Your nation, the Jewish people, who need to find their match (and, in particular, [Hebrew name], the son/daughter of [mother’s Hebrew name]). Quickly send each man his marriage partner who is truly fitting for him from Heaven.
+Therefore, our eyes are turned to You alone. You are filled with compassion, and You “sit and arrange matches.”¹⁰ Have mercy on all those of Your nation, the Jewish people, who need to find their match (and, in particular, [Hebrew name], the son/daughter of [mother’s Hebrew name]). Quickly send each man his marriage partner who is truly fitting for him from Heaven.
 
 footnotes:
-¹⁰ Midrash Rabbah
+¹⁰ Midrash Rabbah 68:4.
 
 
 ###### Likutei Tefilot, Volume II 45:9
@@ -33380,10 +33380,10 @@ And now, days have come from which we derive no pleasure. Our exile has grown lo
 וְהִנֵּה בְּתוֹקֶף סוֹף הַגָּלוּת הַמַּר הַזֶּה, וּכְבָר הִתְחִיל לְהִתְנוֹצֵץ הִתְנוֹצְצוּת מָשִׁיחַ מִימֵי הָאֱלָהִי **הָאֲרִ"י** זֵכֶר צַדִּיק לִבְרָכָה, וְעַמְּךָ בֵּית־יִשְׂרָאֵל מִשְׁתּוֹקְקִים וּמִתְגַּעְגְּעִים מְאֹד לְהַשֵּׁם יִתְבָּרַךְ,
 
 
-In the denouement of this bitter exile, the spark of the Mashiach began to shine in the days of the Godly ARI,¹¹, Rabbi Isaac Luria (1534-1572), founder of the modern study of Kabbalah. may the memory of a Tzaddik be for a blessing, and Your nation, the House of Israel, yearn and languish profoundly for HaShem, may He be blessed.
+In the denouement of this bitter exile, the spark of the Mashiach began to shine in the days of the Godly ARI,¹¹ may the memory of a Tzaddik be for a blessing, and Your nation, the House of Israel, yearn and languish profoundly for HaShem, may He be blessed.
 
 footnotes:
-¹¹ Acronym for Adoneinu Rabbeinu Yitzchak
+¹¹ Acronym for Adoneinu Rabbeinu Yitzchak, Rabbi Isaac Luria (1534-1572), founder of the modern study of Kabbalah.
 
 
 ###### Likutei Tefilot, Volume II 47:8
@@ -33786,12 +33786,12 @@ In the realm of the Side of Evil, Edom is the first of the first sins. All subse
 The Jewish people are so holy that it is not fitting for them to commit any sort of sin. But they sin because of the pressure of the exile imposed upon them by the nations with taxes and levies. Because we are in Edom’s exile, our sins derive from Edom. And so God places the responsibility for these sins upon Edom, who must give them life.
 When a person has compassion, he arouses the thirteen traits of compassion. However, the poor — who are associated with the trait of judgment — lack the trait of compassion. Indeed, as we can see, poor people are cruel. They need to petition God to arouse His compassion and remove the first sin first.
 And we ourselves are like these poor, since we lack merit. Therefore, the verse states, “Do not recall our first sins against us. May Your compassion come to us quickly, for we are very poor” (Psalms 79:8). We spread our hands out to God, begging that He Himself awaken the thirteen traits of compassion.
-**For the Day of the Selichah of the Thirteen Traits of Compassion**¹⁴ recited on the eighth day of the Ten Days of Repentance, which mentions the thirteen traits of compassion.
+**For the Day of the Selichah of the Thirteen Traits of Compassion**¹⁴
 **Drawing God’s Kindness onto Ourselves**
 “Do not recall our first sins against us. May Your compassion come to us quickly, for we are very poor.”
 
 footnotes:
-¹⁴ This refers to the selichah
+¹⁴ This refers to the selichah recited on the eighth day of the Ten Days of Repentance, which mentions the thirteen traits of compassion.
 
 
 ###### Likutei Tefilot, Volume II 48:2
@@ -34724,10 +34724,10 @@ And if, indeed, there is no explanation for this, nevertheless, You can find mer
 
 
 **Among the Tzaddikim**
-May I attain the life of the World to Come and be accepted among all of the true Tzaddikim who inherit 310 worlds, as in the verse, “That I may give those who love Me substance (*yesh*), and I will fill their treasuries.”¹⁵ (יש, substance) has the numerical value of 310. These are the 310 worlds. Thus, “That I may give those who love Me 310.”
+May I attain the life of the World to Come and be accepted among all of the true Tzaddikim who inherit 310 worlds, as in the verse, “That I may give those who love Me substance (*yesh*), and I will fill their treasuries.”¹⁵
 
 footnotes:
-¹⁵ In this verse from Proverbs 8:21, the word YeSh
+¹⁵ In this verse from Proverbs 8:21, the word YeSh (יש, substance) has the numerical value of 310. These are the 310 worlds. Thus, “That I may give those who love Me 310.”
 
 
 ###### Likutei Tefilot, Volume II 49:40
@@ -37244,10 +37244,10 @@ May I do all of this with vast and intense love, fear and joy; with truly heartf
 וְאֶזְכֶּה עַל יְדֵי הַנַּעְנוּעִים לְהַמְשִׁיךְ הֶאָרָה מֵהַמֹּחִין שֶׁבָּרֹאשׁ לְתוֹךְ הַשִּׁשָּׁה קְצָווֹת, וּמִשָּׁם יִהְיוּ נִמְשָׁכִין הַמֹּחִין לִבְחִינַת מַלְכוּת, וְיִתְגַּלֶּה מַלְכוּתְךָ לְעֵין כֹּל,
 
 
-Through the waving of the Four Species, may I draw illumination from the awareness in the head to the six points. From there, may awareness be drawn to the level of Malkhut, and may Your sovereignty be revealed to all.¹⁹ — representing the “head” — to the six lower *sefirot* — representing the “torso,” “hands” and “legs” — down to the *sefirah* of Malkhut, from which it devolves to our world.
+Through the waving of the Four Species, may I draw illumination from the awareness in the head to the six points. From there, may awareness be drawn to the level of Malkhut, and may Your sovereignty be revealed to all.¹⁹
 
 footnotes:
-¹⁹ This description alludes to the schema of the Ten Sefirot as it corresponds to the human body. Divine light devolves from the higher sefirot
+¹⁹ This description alludes to the schema of the Ten Sefirot as it corresponds to the human body. Divine light devolves from the higher sefirot — representing the “head” — to the six lower sefirot — representing the “torso,” “hands” and “legs” — down to the sefirah of Malkhut, from which it devolves to our world.
 
 
 ###### Likutei Tefilot, Volume II 57:25
@@ -37739,12 +37739,12 @@ Then these Tzaddikim shield us and speak well on our behalf before God’s thron
 God then nullifies nature and oversees us with His providence for good and for blessing, for life and for peace. All of the rules of Heaven and earth then change for the good on our behalf.
 **A prayer to be said after reciting *Shemot***
 *
-**HaTzaddikim* (Names of the Tzaddikim)**²⁰ (Names of the Tzaddikim) is a small book of remembrance containing the names of all of the Tzaddikim from Adam until the present day, including all of the Tzaddikim mentioned in the Bible, Mishnah, Gemara, Talmudic commentaries, Midrashim, Zohar, and Tikkuney Zohar. It also contains all of the names of the Savoraim, Geonim, and many of the Tzaddikim who came after them. Compiled by Reb Noson, these names can be recited in whole or in part for any particular need, such as *shiddukhim*, children, etc., or just for the sake of saying them. The full Hebrew text of *Shemot HaTzaddikim* can be found in *Rebbe Nachman’s Tikkun*, published by the Breslov Research Institute.
+**HaTzaddikim* (Names of the Tzaddikim)**²⁰
 **May the Light of the Great Tzaddikim Shine upon Us**
 May it be Your will, HaShem our God and God of our fathers, that in the merit of all of these Tzaddikim whom I have mentioned before You — these pious, mighty masters of Torah, these prophets and pious men — in the merit of their holy names, and in the merit of their Torah and good deeds that they performed before You, that You will have compassion on us in Your vast compassion.
 
 footnotes:
-²⁰ Shemot HaTzaddikim
+²⁰ Shemot HaTzaddikim (Names of the Tzaddikim) is a small book of remembrance containing the names of all of the Tzaddikim from Adam until the present day, including all of the Tzaddikim mentioned in the Bible, Mishnah, Gemara, Talmudic commentaries, Midrashim, Zohar, and Tikkuney Zohar. It also contains all of the names of the Savoraim, Geonim, and many of the Tzaddikim who came after them. Compiled by Reb Noson, these names can be recited in whole or in part for any particular need, such as shiddukhim, children, etc., or just for the sake of saying them. The full Hebrew text of Shemot HaTzaddikim can be found in Rebbe Nachman’s Tikkun, published by the Breslov Research Institute.
 
 
 ###### Likutei Tefilot, Volume II 59:2

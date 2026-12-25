@@ -29,17 +29,17 @@ Version (En): Pri Etz Hadar, Aharon N. Varady (transcription) and Miles Krassen 
 יום ט״ו בשבט אף כי הוא מימי השובבים אין בו תענית כי הוא ראש השנה לפירו׳ האילן ובתקון המעשה אשר יעשה היום על הפירות בו נעשה תקון צדיק חי העולמים בסוד הנזכר בזוהר בראשית ביומא תליתאה עבד׳ ארעא איבין מחילא דהאי צדיק דכתיב ויאמר אלהים תדשא הארץ וגו׳ עץ פרי דא עץ הדעת טוב ורע דאיהו עביד איבין ופרין עושה פרי דא צדיק יסוד דעלמא וכו׳. ‏
 
 
-**Explanation for the Tikkun of Fruit**¹ (The Fruit of the Majestic Tree) — can be found in a kabbalistic text, first published as a pamphlet in Venice in 1728. (See Friedberg, *Beyt ‘Eqed Sefarim*, vol. 3, p.851, no.777.) Written by an unknown author, *Pri Ets Hadar* was included in the *Sefer Ḥemdat Yamim* by R’ Yisrael Yakov Ben Yom Tov Algazi (1680-1756) (the Rosh Yeshiva of Beit El in Yerushalayim, a friend of the Ḥida, and father of the Maharit Algazi). One of the great *mekubalim* of his time, R’ Algazi’s name added greatly to the credibility of *Ḥemdat Yamim* despite its attribution by Rabbi Yaakov Emden to Natan Binyamin Ghazzati (1643-1680) the 17th century mystic who greatly encouraged the aspiring messiah, Shabbtai Tzvi. *Sefer Ḥemdat Yamim* remains a major source of kabbalistic *minhagim* (customs) still practiced by followers of the Ari z”l’s school of Jewish mysticism in Jewish communities all over the world.
-Although the 15th of *Shevat* occurs during the “days of the *Shovavim*,”², “wayward,” which alludes to the verse, “Return wayward children.” (Jer. 3:14). it is not a fast day, since it is the New Year’s Day for the fruit of the tree. Through the *tikkun* that is performed on this day with fruit, the *sefirah*,”*Tsaddik*, Life of the Worlds,” is aroused.³, *Yesod*, or “foundation.” The *sefirah* represents the male generative principle within the divine world called *Tsaddik*, or “righteous one.” The *sefirah* is often anthropomorphically represented as a phallus. This mystery is mentioned in the Zohar, *Bereshit*,⁴ “on the third day, the earth made fruit from the potency of that [supernal] *Tsaddik*. As it is written, ‘*And God said, let the earth bring forth… fruit trees that produce fruit…*‘⁵ ‘*Fruit trees*‘ refers to ‘*the tree of the knowledge of good and e**vil*‘ that bears fruit.⁶, *Malkhut*, which is female. ‘*That produce fruit*‘ alludes to *Tsaddik*, the foundation of the world….”⁷, *Yesod*, the male.
+**Explanation for the Tikkun of Fruit**¹
+Although the 15th of *Shevat* occurs during the “days of the *Shovavim*,”² it is not a fast day, since it is the New Year’s Day for the fruit of the tree. Through the *tikkun* that is performed on this day with fruit, the *sefirah*,”*Tsaddik*, Life of the Worlds,” is aroused.³ This mystery is mentioned in the Zohar, *Bereshit*,⁴ “on the third day, the earth made fruit from the potency of that [supernal] *Tsaddik*. As it is written, ‘*And God said, let the earth bring forth… fruit trees that produce fruit…*‘⁵ ‘*Fruit trees*‘ refers to ‘*the tree of the knowledge of good and e**vil*‘ that bears fruit.⁶ ‘*That produce fruit*‘ alludes to *Tsaddik*, the foundation of the world….”⁷
 
 footnotes:
-¹ The first ever published seder for Tu biShvat — Pri Ets Hadar
-² The six weeks during which the first six portions of the book of Exodus are read are considered a period of repentance. This is suggested by the fact that the first letter of the Hebrew name for each of these six portions spells shovavim
-³ According to Zoharic Kabbalah, earthly arts that are performed with theurgic intention may positively affect the ten inner aspects of the Godhead called sefirot. In this case, the religious acts concerning fruit that are performed on the 15th of Shevat are said to effect the ninth sefirah
+¹ The first ever published seder for Tu biShvat — Pri Ets Hadar (The Fruit of the Majestic Tree) — can be found in a kabbalistic text, first published as a pamphlet in Venice in 1728. (See Friedberg, Beyt ‘Eqed Sefarim, vol. 3, p.851, no.777.) Written by an unknown author, Pri Ets Hadar was included in the Sefer Ḥemdat Yamim by R’ Yisrael Yakov Ben Yom Tov Algazi (1680-1756) (the Rosh Yeshiva of Beit El in Yerushalayim, a friend of the Ḥida, and father of the Maharit Algazi). One of the great mekubalim of his time, R’ Algazi’s name added greatly to the credibility of Ḥemdat Yamim despite its attribution by Rabbi Yaakov Emden to Natan Binyamin Ghazzati (1643-1680) the 17th century mystic who greatly encouraged the aspiring messiah, Shabbtai Tzvi. Sefer Ḥemdat Yamim remains a major source of kabbalistic minhagim (customs) still practiced by followers of the Ari z”l’s school of Jewish mysticism in Jewish communities all over the world.
+² The six weeks during which the first six portions of the book of Exodus are read are considered a period of repentance. This is suggested by the fact that the first letter of the Hebrew name for each of these six portions spells shovavim, “wayward,” which alludes to the verse, “Return wayward children.” (Jer. 3:14).
+³ According to Zoharic Kabbalah, earthly arts that are performed with theurgic intention may positively affect the ten inner aspects of the Godhead called sefirot. In this case, the religious acts concerning fruit that are performed on the 15th of Shevat are said to effect the ninth sefirah, Yesod, or “foundation.” The sefirah represents the male generative principle within the divine world called Tsaddik, or “righteous one.” The sefirah is often anthropomorphically represented as a phallus.
 ⁴ Zohar. v. 1. 33a. Also see Zohar v.3. p.87a. The meaning is that the production of fruit depends on the union of both male and female elements. Although the female tree bears the fruit, it depends on the male for fertilization.
 ⁵ Gen 1:11
-⁶ I.e., the tenth sefirah
-⁷ I.e., the ninth sefirah
+⁶ I.e., the tenth sefirah, Malkhut, which is female.
+⁷ I.e., the ninth sefirah, Yesod, the male.
 
 
 ###### Peri Etz Hadar 1:2
@@ -64,12 +64,12 @@ footnotes:
 ועם כי בדברי כתבי הרב זל״הה לא נמצא מנהג זה מ״מ לדעתי תקון נפלא הוא בנגלה ובנסת׳ כי הנה הובא בירושלמי פ׳ י׳ יוחסין ז״ל ישמעו ענוים וישמחו א״ר איבון עתיד אדם לתת דין וחשבון על שראה מיני מגדים ולא אכל רבי אלעזר הוה מצמצם פריטי למיכל בהון מכל מילי חדש ע״כ.
 
 
-Even though this custom is not mentioned in the Lurianic writings, it is nevertheless a wondrous *tikkun*,⁹ has two primary connotations. First, it refers to an act of rectification in which some aspect of the damaged cosmos is restored to its desired state. However, it may also mean an act of preparation in which [a] specific cosmic aspect is made ready for some subsequent development or process. In either case, the implication here is that the custom of celebrating the 15th of Shvat through eating and praising fruit has a powerful theurgic effect. The male and female *sefirot*, *Yesod* and *Malkhut*, that are responsible for releasing divine abundance into the world are positively effected. The ultimate desired result is the production of fine *etrogim*, the *peri eitz hadar*, which are required for the observance of Sukkot, during the following fall.on both exoteric and esoteric levels.¹⁰ above and results in abundance in nature below. For in the Palestinian Talmud, *Asarah Yuhasin*,¹¹. 48b. The text in Pri Eits Hadar is garbled here. the following appears.”‘*Listen, humble ones, and rejoice*‘¹² R. Hizkiyah R. Kohen said in the name of Rav, ‘In the future a person will have to account for everything that his eyes saw and he did not eat. R. Elazar was concerned about this teaching and used to save poor man’s gleanings. He would eat them, each one at its time.'”¹³
+Even though this custom is not mentioned in the Lurianic writings, it is nevertheless a wondrous *tikkun*,⁹on both exoteric and esoteric levels.¹⁰ For in the Palestinian Talmud, *Asarah Yuhasin*,¹¹ the following appears.”‘*Listen, humble ones, and rejoice*‘¹² R. Hizkiyah R. Kohen said in the name of Rav, ‘In the future a person will have to account for everything that his eyes saw and he did not eat. R. Elazar was concerned about this teaching and used to save poor man’s gleanings. He would eat them, each one at its time.'”¹³
 
 footnotes:
-⁹ The term tikkun
-¹⁰ It rectifies and energizes Yesod
-¹¹ J. Kiddushin
+⁹ The term tikkun has two primary connotations. First, it refers to an act of rectification in which some aspect of the damaged cosmos is restored to its desired state. However, it may also mean an act of preparation in which [a] specific cosmic aspect is made ready for some subsequent development or process. In either case, the implication here is that the custom of celebrating the 15th of Shvat through eating and praising fruit has a powerful theurgic effect. The male and female sefirot, Yesod and Malkhut, that are responsible for releasing divine abundance into the world are positively effected. The ultimate desired result is the production of fine etrogim, the peri eitz hadar, which are required for the observance of Sukkot, during the following fall.
+¹⁰ It rectifies and energizes Yesod above and results in abundance in nature below.
+¹¹ J. Kiddushin. 48b. The text in Pri Eits Hadar is garbled here.
 ¹² Psalms 34:3
 ¹³ Each year a special Blessing is said whenever a fruit is eaten for the first time.
 
@@ -96,19 +96,19 @@ footnotes:
 וגם אמר כאילו גוזל אביו ואמו כי האוכל בכוונת הברכה של ברכת הנהנין מתקן ניצוצי נשמתו והנצוצות הנוגעים בנשמת אביו ואמו בסוד והוצאתי את בלעו מפי״ו כטעם חיל בלע ויקיאנו ואם נהנה בלא ברכה הוא כאילו גוזל אביו ואמו מניצוצו׳ השייכו׳ לנשמת׳ והוא חבר לאיש משחי׳ לפי שכל כוונת המשחי׳ לגזול נצוצו׳ ולקולט׳ ולא להחזיר׳ אל הקדוש׳ אשר זהו סוד כי לא על הלחם לבדו יחיה האדם כי על כל מוצא פי ה׳ וכו׳ שהיא סוד הברכה המוציא׳ מהטומא׳ להקדוש׳ ונברר׳ ע״י פי ה׳ בלעיס׳ ל״ב שיני׳ אשר המה לעומ׳ ל״ב פעמים אלהים הנאמרי׳ במעש׳ בראשי׳ כמו שביארנו בארוכה בתקון הסעודה בחלק הקודם ע״ש. ‏
 
 
-He also said that it is as if he robbed from his father and mother.¹⁵ For through the *kavvanah*¹⁶ of the blessing recited when eating fruit, a person who eats rectifies the sparks of his own soul as well as the sparks that pertain to the souls of his parents. This is the esoteric meaning of, “*I will make him disgorge what he has swallowed*,”¹⁷ which is related to [the secret of the verse], “*the riches he swallowed, he vomits*, [God empties it out of his stomach],”¹⁸ So if one enjoys the fruit without a blessing, it is as if he robbed his parents of the divine sparks that pertain to their souls.¹⁹ 35b, the father is identified as the Blessed Holy One and the mother is the Community of Israel. Thus the kabbalistic meaning would seem to allude to sparks pertaining to *Tiferet* and *Malkhut* or to the *partzufim*, *Ze’ir ‘Anpin* and *Nuqba*. “*He is a comrade of the Destroyer.*“²⁰ For the Destroyer’s only intention is to rob the divine sparks and to absorb them [in the realm of evil] and to [prevent them from] returning to [their source] in holiness. That is the esoteric meaning of “*for a person does not live on bread alone, but on all that goes forth from the mouth of YHVH*.”²¹‘. — Aharon Varady] This alludes to the secret of the blessing, which retrieves [the sparks] from impurity to holiness.²² It is brought about through the “mouth of YHVH,” i.e., by means of the chewing of the thirty-two teeth which correspond to the thirty-two times that Elohim is mentioned in the Story of Creation,²³ as we have explained at length in the previous section concerning the *tikkun* of the meal.²⁴. Location of this *tikkun* would aid in identifying the source of *Peri Eitz Hadar*.
+He also said that it is as if he robbed from his father and mother.¹⁵ For through the *kavvanah*¹⁶ of the blessing recited when eating fruit, a person who eats rectifies the sparks of his own soul as well as the sparks that pertain to the souls of his parents. This is the esoteric meaning of, “*I will make him disgorge what he has swallowed*,”¹⁷ which is related to [the secret of the verse], “*the riches he swallowed, he vomits*, [God empties it out of his stomach],”¹⁸ So if one enjoys the fruit without a blessing, it is as if he robbed his parents of the divine sparks that pertain to their souls.¹⁹ “*He is a comrade of the Destroyer.*“²⁰ For the Destroyer’s only intention is to rob the divine sparks and to absorb them [in the realm of evil] and to [prevent them from] returning to [their source] in holiness. That is the esoteric meaning of “*for a person does not live on bread alone, but on all that goes forth from the mouth of YHVH*.”²¹ This alludes to the secret of the blessing, which retrieves [the sparks] from impurity to holiness.²² It is brought about through the “mouth of YHVH,” i.e., by means of the chewing of the thirty-two teeth which correspond to the thirty-two times that Elohim is mentioned in the Story of Creation,²³ as we have explained at length in the previous section concerning the *tikkun* of the meal.²⁴
 
 footnotes:
 ¹⁵ I.e., Rabbi Hanina bar Papa in the passage from Berakhot 35b associates enjoying something from this world without a blessing with robbing one’s father and mother.
 ¹⁶ The mystical or theurgic intention that to contemplated when one uners the blessing.
 ¹⁷ Jer. 51:44.
 ¹⁸ Job 20:15.
-¹⁹ In the teaching cited from B. Berakhot
+¹⁹ In the teaching cited from B. Berakhot 35b, the father is identified as the Blessed Holy One and the mother is the Community of Israel. Thus the kabbalistic meaning would seem to allude to sparks pertaining to Tiferet and Malkhut or to the partzufim, Ze’ir ‘Anpin and Nuqba.
 ²⁰ Pro. 28:24
-²¹ Deut. 8:3. [All use of ‘Lord’ in Rabbi Krassen’s quotations of scripture, have been replaced with ‘YHVH’ unless they translate ‘ADoNaY
+²¹ Deut. 8:3. [All use of ‘Lord’ in Rabbi Krassen’s quotations of scripture, have been replaced with ‘YHVH’ unless they translate ‘ADoNaY‘. — Aharon Varady]
 ²² The blessing prevents the divine sparks in the food from being appropriated by the evil forces and recycles them to the forces of holiness.
 ²³ The divine name Elohim appears thirty-two times in the first section of Genesis that details the stages of Creation. The thirty-two teeth which chew the food that has been blessed and return the divine sparks to holiness correspond to these thirty-two divine names. Thus they are alluded to by the ‘mouth of YHVH,’ mentioned in Deut. 8:3.
-²⁴ This is not found in the previous chapter of Hemdat Yamim
+²⁴ This is not found in the previous chapter of Hemdat Yamim. Location of this tikkun would aid in identifying the source of Peri Eitz Hadar.
 
 
 ###### Peri Etz Hadar 1:6
@@ -141,13 +141,13 @@ In order to effect this tikkun, it is fitting for us to eat all kinds of fruit o
 ובזוהר פרשת שמות דף ט״ו ז״ל אמר ר׳ יהודה מ״ד גם זה לעומת זה עשה האלהים כגוונא דרקיעא עבד קב״ה בארעא וכולהו רמיזא למה דלעילא דכד הוה חמי רבי אבא חד אילנא דאיביה אתעביד עופא דפרח הוה בכי ואמר אי הוו ידעין בני נשא למאי רמיזאן וכו׳ דא״ר יוסי א׳לנין אינון דאתחזי מינהון וחכמתא כגון חרובא דקל פסתוקא וכדומה לון כולהו בחד רתיכא אתרכיבו כל אינון דעבדין פירין ואינון רברבין בר מתפוחים רזא חדא אינון בר משבילין וכו׳ דכל חד מאינון זוטרי בר מאזובא מאימ׳ חדא אתילידו כל עשבין דארעא דאתמני עליהון רברבין תקיפין בשמיא כל חד וחד רזא בלחודיי כגוונא דלעילא וכו׳. ‏
 
 
-According to the Zohar, “R. Yehudah said, why is it written, ‘*even this God made corresponding to that?*‘²⁵God made the earth to correspond to the firmament. Everything [below] alludes to what is above. For when R. Abba would see a certain tree whose fruit would change into a bird that flew from it, he would weep and say, ‘if human beings only knew to what this alludes….’ As R. Yose said, these trees from which wisdom can be learned,²⁶. such as the carob, palm, pistachio, and the like were all borne in one chariot.²⁷ All those [trees] that bear fruit, except the apple tree, allude to one supernal mystery…. And all the small ones, except for the hyssop, are the offspring of one mother. In heaven, powerful intermediaries are placed over each of the earth’s plants, and each has its own mystery, just as above.”²⁸, 15b.
+According to the Zohar, “R. Yehudah said, why is it written, ‘*even this God made corresponding to that?*‘²⁵God made the earth to correspond to the firmament. Everything [below] alludes to what is above. For when R. Abba would see a certain tree whose fruit would change into a bird that flew from it, he would weep and say, ‘if human beings only knew to what this alludes….’ As R. Yose said, these trees from which wisdom can be learned,²⁶ such as the carob, palm, pistachio, and the like were all borne in one chariot.²⁷ All those [trees] that bear fruit, except the apple tree, allude to one supernal mystery…. And all the small ones, except for the hyssop, are the offspring of one mother. In heaven, powerful intermediaries are placed over each of the earth’s plants, and each has its own mystery, just as above.”²⁸
 
 footnotes:
 ²⁵ Eccle. 7:14.
-²⁶ I.e., their nature alludes to some characteristic of the divine world of the sefirot
+²⁶ I.e., their nature alludes to some characteristic of the divine world of the sefirot.
 ²⁷ or, “were all compounded in one compounding.”
-²⁸ Zohar, Shemot
+²⁸ Zohar, Shemot, 15b.
 
 
 ###### Peri Etz Hadar 1:9
@@ -158,13 +158,13 @@ footnotes:
 ‏‎‏‏‎‎‏הנה משם תתבונן כי אף על גב שהבורא ית׳ שם‎‏͏‎‏‎‎‏ משטרו בארץ ועל כל אחד מלאך ממונה עליו מכל מקום העיקר של כל א׳ וא׳ נאחז במדות העליונות ובמ״ש שם בזוהר ז״ל מ״ד אל גינת אגוז ירדתי א״ל ת״ח האי גנתא נפקא מעדן ודא היא שכינתא אגוז דא היא רתיכא קדישא דאינון ארבע רישין דנהרין ומתפרשין מגנתא כהאי אגוזא וכו׳ אשר ממנו נקח כי בכל עשב יהיה מותר מחברו בשורש שלו למעלה. ‏
 
 
-From this you can understand that although the blessed Creator rules over the earth and everything has an angel assigned to it, nevertheless of greatest importance is the fact that everything is connected to the supernal attributes.²⁹ As they said there in the Zohar: “why is it written, ‘*I went down to my walnut garden*‘?³⁰ He said to him, come and see. This is the garden that went forth from Eden and it is the *Shekhinah*.³¹. It is often called *Shekhinah*, the divine presence, ‘Walnut’ refers to the Holy Chariot,³². the four tributaries that spread out from the garden like a nut . . .”³³ From this we can infer that herbs can be distinguished by the pre-eminence of their divine roots above.
+From this you can understand that although the blessed Creator rules over the earth and everything has an angel assigned to it, nevertheless of greatest importance is the fact that everything is connected to the supernal attributes.²⁹ As they said there in the Zohar: “why is it written, ‘*I went down to my walnut garden*‘?³⁰ He said to him, come and see. This is the garden that went forth from Eden and it is the *Shekhinah*.³¹ ‘Walnut’ refers to the Holy Chariot,³² the four tributaries that spread out from the garden like a nut . . .”³³ From this we can infer that herbs can be distinguished by the pre-eminence of their divine roots above.
 
 footnotes:
 ²⁹ I.e., the sefirot.
 ³⁰ Song of Songs, 6:11.
-³¹ The tenth sefirah, Malkhut
-³² The chariot is described in Ezekiel’s vision. It is located under the tenth sefirah
+³¹ The tenth sefirah, Malkhut. It is often called Shekhinah, the divine presence,
+³² The chariot is described in Ezekiel’s vision. It is located under the tenth sefirah.
 ³³ Zohar, ibid.
 
 
@@ -273,13 +273,13 @@ footnotes:
 ואבי ראה גם ראה נועם שיח סוד לשון הזהב אשר בחכמה דברו לאמר ראש השנה לפירות האיל״ן ולא אמרו לפירות האילנות רמזו בחכמה לאילנא קדישא אילנא דחיי וכמו שביארו גורי האר״י שכן אילן בגי׳ יאהדונה״י כמו שבא במכתבם בביאור מאמר הזוהר פרשת אחרי מות ההוא אילנא רבא ותקיפא וכו׳ אילנא דנטע שורשוי באינון חיים ע״ש וכן בכתבי רבינו הקדוש האר״י אילן במלואו גי׳ י״ב צירופי הי״ת רמז על הת״ת אילנא דחיי שכולל בו י״ב צירופי הוי״ה כמ״ש בפרשת בשלח תריסר תחומין וכולי סליקו באילנא קדישא רבא וכן עוד שם במאמר ויבאו אלימה וכו׳ ואת תקף אילנא קדישא בי״ב תחומין וכו׳. ‏
 
 
-My father perceived the esoteric wisdom [alluded to by the] wording of the Mishnah, which says,”New Year’s Day for fruit of the tree,” rather than “for fruit of the trees.” The [sages of the Mishnah] were alluding to the Holy Tree, the Tree of Life,⁴⁴, *Tiferet*, which is symbolized by the “Tree of Life.” as Isaac Luria’s disciples explained. For tree (*ilan*) has the same numerical value as the holy name, *YAHDVNHY*,⁴⁵ have the numerical value of 91. This equals the value of the sum of the two divine names, *YHVH* and *ADoNaY*. The combination of these two names, *YAHD-VNHY* represents the union of the *sefirot*, *Tiferet*, and *Malkhut*, respectively, i.e., the sacred union of the male and female principle within the Godhead. as they wrote in their explanation of the following passage from the Zohar, *Aḥarei Mot*.”That great and mighty tree [which contains nourishment for all is called the Tree of Life], the tree that planted its roots in these living ones.”⁴⁶ Also, the Lurianic writings state that when the word tree (ilan) is spelled out fully, its numerical value is the same as twelve permutations of the name *YHVH*.⁴⁷ is spelled *ALP YVD LMD NVN*, it equals 311 plus one for the word itself, total 312. Twelve permutations of *YHVH* equal 312. Thus [tree] alludes to Tiferet, the Tree of Life, which contains twelve permutations of *YHVH*, as stated in Zohar, *Beshalaḥ*, “twelve [supernal, engraved] regions ascended [in the scale], in the great and powerful holy Tree.”⁴⁸ Also see the passage,”‘*And they came to Elim and there were twelve springs of water there and seventy date palms…*‘⁴⁹ and the Holy Tree grew strong in twelve regions . . .”⁵⁰
+My father perceived the esoteric wisdom [alluded to by the] wording of the Mishnah, which says,”New Year’s Day for fruit of the tree,” rather than “for fruit of the trees.” The [sages of the Mishnah] were alluding to the Holy Tree, the Tree of Life,⁴⁴ as Isaac Luria’s disciples explained. For tree (*ilan*) has the same numerical value as the holy name, *YAHDVNHY*,⁴⁵ as they wrote in their explanation of the following passage from the Zohar, *Aḥarei Mot*.”That great and mighty tree [which contains nourishment for all is called the Tree of Life], the tree that planted its roots in these living ones.”⁴⁶ Also, the Lurianic writings state that when the word tree (ilan) is spelled out fully, its numerical value is the same as twelve permutations of the name *YHVH*.⁴⁷ Thus [tree] alludes to Tiferet, the Tree of Life, which contains twelve permutations of *YHVH*, as stated in Zohar, *Beshalaḥ*, “twelve [supernal, engraved] regions ascended [in the scale], in the great and powerful holy Tree.”⁴⁸ Also see the passage,”‘*And they came to Elim and there were twelve springs of water there and seventy date palms…*‘⁴⁹ and the Holy Tree grew strong in twelve regions . . .”⁵⁰
 
 footnotes:
-⁴⁴ I.e., they were alluding to the sefirah
-⁴⁵ The letters that spell ilan
+⁴⁴ I.e., they were alluding to the sefirah, Tiferet, which is symbolized by the “Tree of Life.”
+⁴⁵ The letters that spell ilan have the numerical value of 91. This equals the value of the sum of the two divine names, YHVH and ADoNaY. The combination of these two names, YAHD-VNHY represents the union of the sefirot, Tiferet, and Malkhut, respectively, i.e., the sacred union of the male and female principle within the Godhead.
 ⁴⁶ Zohar, v. 3, 58a.
-⁴⁷ When ilan
+⁴⁷ When ilan is spelled ALP YVD LMD NVN, it equals 311 plus one for the word itself, total 312. Twelve permutations of YHVH equal 312.
 ⁴⁸ Zohar 2, 66b.
 ⁴⁹ Exod. 15:27.
 ⁵⁰ Zohar 2, 62b.
@@ -318,14 +318,14 @@ footnotes:
 ונוסף גם הוא כי בשפר התקון הלז מעוות לו יוכל לתקון את פגם הברית אשר לא נאמנה בבריתו והיה בעשותו התקון לעץ פרי מחץ מכתו ירפא בפגם הצדיק עושה פרי בצרוף סגולת הימים ההם הנזכרי׳ ונעשים לתקון פגם הברית כמו שנתבאר בפרק א׳. ‏
 
 
-Moreover the person performing the *tikkun* can also be affected. For through the beauty of this tikkun, he can correct what he distorted (*me’uvat lo yukhal litkon*)⁵²).” in damaging the [sign of the] covenant through inchastity.⁵³ would have to be considered an earlier tikkun for shikvat zera le-vatalah than the *Tikkun ha-Kelali* of Rabbi Nahman of Bratzlav. See Yehuda Lieves, “Ha-Tikkun Ha-Kelali of R. Nahman of Bratslav and Its Sabbatian Links,” in Studies in Jewish Myth and Jewish Messianism (SUNY, 1993), pp. 115-50. By virtue of performing this tikkun for the fruit tree, he will heal his part⁵⁴ in the flawing of *Tsaddik* who makes fruit.⁵⁵, *Yesod*, the *Tsaddik*, which represents the divine phallus. Since the 15th of Shvat tikkun affects this sefirah and deals with supernal potency, it can also correct the damage caused in that region by aberrant sexuality. It is interesting to note the implied magical relationship between human sexuality and fecundity of nature. Male irregularities in this area damage the divine quality that is ultimately responsible for the quality of the year’s fruit. There is the added benefit of the penitential period, mentioned above.⁵⁶, above. Thus a *tikkun* for the flaw of the covenant is performed….
+Moreover the person performing the *tikkun* can also be affected. For through the beauty of this tikkun, he can correct what he distorted (*me’uvat lo yukhal litkon*)⁵² in damaging the [sign of the] covenant through inchastity.⁵³ By virtue of performing this tikkun for the fruit tree, he will heal his part⁵⁴ in the flawing of *Tsaddik* who makes fruit.⁵⁵ There is the added benefit of the penitential period, mentioned above.⁵⁶ Thus a *tikkun* for the flaw of the covenant is performed….
 
 footnotes:
-⁵² A pun on Eccle. 1:15: “That which is crooked cannot be made straight (me’uvat lo yukhat litkon
-⁵³ Although various forms of male sexual incontinence may be alluded to here, it is possible that the author has masturbation specifically in mind. The Zohar views ejaculation that does not occur during “normal” intercourse with women as an especially serious sin that cannot be rectified. If this is indeed the meaning, Peri Eitz Hadar
+⁵² A pun on Eccle. 1:15: “That which is crooked cannot be made straight (me’uvat lo yukhat litkon).”
+⁵³ Although various forms of male sexual incontinence may be alluded to here, it is possible that the author has masturbation specifically in mind. The Zohar views ejaculation that does not occur during “normal” intercourse with women as an especially serious sin that cannot be rectified. If this is indeed the meaning, Peri Eitz Hadar would have to be considered an earlier tikkun for shikvat zera le-vatalah than the Tikkun ha-Kelali of Rabbi Nahman of Bratzlav. See Yehuda Lieves, “Ha-Tikkun Ha-Kelali of R. Nahman of Bratslav and Its Sabbatian Links,” in Studies in Jewish Myth and Jewish Messianism (SUNY, 1993), pp. 115-50.
 ⁵⁴ Literally, “his wound.”
-⁵⁵ See above. Sexual irregularities, the “flaw of the covenant,” have a negative effect on the ninth sefirah
-⁵⁶ See note on shovavim
+⁵⁵ See above. Sexual irregularities, the “flaw of the covenant,” have a negative effect on the ninth sefirah, Yesod, the Tsaddik, which represents the divine phallus. Since the 15th of Shvat tikkun affects this sefirah and deals with supernal potency, it can also correct the damage caused in that region by aberrant sexuality. It is interesting to note the implied magical relationship between human sexuality and fecundity of nature. Male irregularities in this area damage the divine quality that is ultimately responsible for the quality of the year’s fruit.
+⁵⁶ See note on shovavim, above.
 
 
 
@@ -597,11 +597,11 @@ After this say the following prayer:
 
 
 **The Tefillah for the Tikkun of Fruit**
-Please, God, who makes, forms, creates, and emanates supernal worlds and created their likeness on the earth below, according to their supernal form and character. “*All of them You made with wisdom*,”⁵⁷supernal [forms] above and lower [forms] below, to join together the tent so as to be one.⁵⁸ (Cambridge 2015), pp.212-213. You caused trees and grass to grow from the earth, according to the structure and character of [the forms] above, so that human beings might gain wisdom and understanding through them, and thus grasp the hidden [forms]. You appointed your holy angels over them as agents to oversee their growing. And you caused *shefa* and the power of your supernal qualities to flow upon them.
+Please, God, who makes, forms, creates, and emanates supernal worlds and created their likeness on the earth below, according to their supernal form and character. “*All of them You made with wisdom*,”⁵⁷supernal [forms] above and lower [forms] below, to join together the tent so as to be one.⁵⁸ You caused trees and grass to grow from the earth, according to the structure and character of [the forms] above, so that human beings might gain wisdom and understanding through them, and thus grasp the hidden [forms]. You appointed your holy angels over them as agents to oversee their growing. And you caused *shefa* and the power of your supernal qualities to flow upon them.
 
 footnotes:
 ⁵⁷ Ps. 104:24.
-⁵⁸ Exodus 36:18, a reference to building the mishkan in the midbar (wilderness), implying that the whole Creation is a mishkan or holy sanctuary for divinity. David Seidenberg, Kabbalah and Ecology: God’s Image in the More-Than-Human World
+⁵⁸ Exodus 36:18, a reference to building the mishkan in the midbar (wilderness), implying that the whole Creation is a mishkan or holy sanctuary for divinity. David Seidenberg, Kabbalah and Ecology: God’s Image in the More-Than-Human World (Cambridge 2015), pp.212-213.
 
 
 ###### Peri Etz Hadar 3:2
@@ -687,10 +687,10 @@ footnotes:
 וְקיֵּים לָנוּ אֶת הַדָּבָר שֶהִבְטַחְתָּנוּ עַל יְדֵי מַלְאָכִי חוֹזָךְ וְגָעֲרְתִּי לָכֶם בָּאוֹכֵל וְלֹא יַשְׁחִית לָכֶם אֶת פְּרִי הָאֲדָמָה וְלֺא תְשַׁכֵּל לָכֶם הַגֶּפֶן בַּשַׂדֶה אָמַר יְיָ צְבָאוֹת הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן הַשָׁמַיִם וּבָרֵךְ עָלֵינוּ אֶת הַשָׁנָה הַזֹּאת לְטוֹבָה וְלִבְרָכָה
 
 
-And fulfill for us the word which you promised us through Malachi, Your seer, “*And I will banish the devourer from among you and he will not destroy the fruit of your earth and the vine of your field will not miscarry, says YHVH Tsevaot.*“⁶⁹‘ here replaces Rabbi Krassen’s translation ‘Lord of Hosts’. — Aharon Varady] Look down from your sacred dwelling place in heaven and bless us this year with bounty and blessing.
+And fulfill for us the word which you promised us through Malachi, Your seer, “*And I will banish the devourer from among you and he will not destroy the fruit of your earth and the vine of your field will not miscarry, says YHVH Tsevaot.*“⁶⁹ Look down from your sacred dwelling place in heaven and bless us this year with bounty and blessing.
 
 footnotes:
-⁶⁹ Mal. 3:11. [‘YHVH Tsevaot
+⁶⁹ Mal. 3:11. [‘YHVH Tsevaot‘ here replaces Rabbi Krassen’s translation ‘Lord of Hosts’. — Aharon Varady]
 
 
 ###### Peri Etz Hadar 3:8
@@ -730,10 +730,10 @@ footnotes:
 וְעוֹז הֲדַר הַבְּרָכוֹת בַּאֲכִילַת הַפֵּירוֹת יִהְיוּ לִמְאוֹרוֹת בְמַעְיַין הַבְּרָכוֹת צַדִּיק חַי הָעוֹלָמִים וְנִרְאֲתָה הַקֶשֶׁת שָׂשׂ וּמִתְפָּאֵר בְּגוָֹונִים שֶׁלּוֹ וּמִשָּׂם יוּשְׁפַּע עָלֵינוּ שֶׁפַע רָצוֹן וְרַחֲמִים לִמְחוֹל וְלִסְלֹחַ מֵעֲוֹנוֹתֵינוּ וְאַשְׁמָתֵנוּ אֲשֶׁר נוֹאַלְנוּ וַאֲשֶר חָטָאנוּ. וְהָיִינוּ מַרְשִׁיעֵי בְרִית וּפגַמְנוּ בִפְרִי צַדִּי״ק חַי הַעוֹלמָיִם וּמַנַעְנוּ רְבִיבֵי הַשְׁפָּעֲתוֹ וְנִשְׁחָתוּ כָּל מְקוֹרוֹת וְיָשׁוּב עַתָּה הַכּל לְאֵיתָנוֹ הָרִאשׁוֹן וְתֵשֵׁב בְּאֵיתָן קַשְׁתּוֹ כִּי אַתָּה תְּבָרֵךְ צַדִּיק ה׳ כַּצִנָּה רָצוֹן תַּעְטְרֵהוּ׃
 
 
-And may the splendid power of the blessings [said] while eating the fruit illuminate the source of blessings, *Tsaddik*, the Life of the Worlds, and let the rainbow appear, proudly rejoicing in its colors.⁷³ — the animals whose skins were used to make the tabernacle/ohel of the mishkan. Here again, the author equates Creation with the mishkan, and the rainbow becomes the covering of the sacred ohel or sanctuary that is the Earth. –Rabbi David Seidenberg From there, may *shefa* , favor, and compassion be bestowed upon us, to pardon and forgive the iniquities and misdeeds that we committed and sinned. We violated the covenant and damaged the fruit of *Tsaddik*, the Life of the Worlds, and caused the rains of its beneficence to be withheld, so that all the sources [of *shefa* ] were harmed. Now let everything return to its original might “*and let His bow remain taut.*“⁷⁴ “*For You, YHVH , bless the Tsaddik, favor crowns him like a shield.*“⁷⁵
+And may the splendid power of the blessings [said] while eating the fruit illuminate the source of blessings, *Tsaddik*, the Life of the Worlds, and let the rainbow appear, proudly rejoicing in its colors.⁷³ From there, may *shefa* , favor, and compassion be bestowed upon us, to pardon and forgive the iniquities and misdeeds that we committed and sinned. We violated the covenant and damaged the fruit of *Tsaddik*, the Life of the Worlds, and caused the rains of its beneficence to be withheld, so that all the sources [of *shefa* ] were harmed. Now let everything return to its original might “*and let His bow remain taut.*“⁷⁴ “*For You, YHVH , bless the Tsaddik, favor crowns him like a shield.*“⁷⁵
 
 footnotes:
-⁷³ Cf. Shabbat 28a, where it describes the tachash
+⁷³ Cf. Shabbat 28a, where it describes the tachash — the animals whose skins were used to make the tabernacle/ohel of the mishkan. Here again, the author equates Creation with the mishkan, and the rainbow becomes the covering of the sacred ohel or sanctuary that is the Earth. –Rabbi David Seidenberg
 ⁷⁴ Gen. 49:24.
 ⁷⁵ Ps. 5:13.
 
@@ -942,10 +942,10 @@ Now, after offering this prayer, one’s word can prosper through the ritual tik
 יהגה בזוהר ויקרא דף י״ו ע״א ר׳ אבא הוה יתיב קמיה דר״ש וכו׳ עד צורי ולא עולתה בו. ויברך עליו אחר מן [המסובין שלא אכל מן הראשו׳ וכן על זה הדרך יעשו בשאר הפירות] כדי לברך ויכוין בצירוף יההו בכולן. ‏
 
 
-**Dates:** Reflect on Zohar 3, 17a. Afterwards, one of those present who did not already eat from the previously blessed fruit says the blessing with the *kavvanah*, YHHV.⁸⁴ for the first twelve fruits that are blessed. Similarly, one person who has yet to partake says the blessing for each of the remaining fruits.
+**Dates:** Reflect on Zohar 3, 17a. Afterwards, one of those present who did not already eat from the previously blessed fruit says the blessing with the *kavvanah*, YHHV.⁸⁴ Similarly, one person who has yet to partake says the blessing for each of the remaining fruits.
 
 footnotes:
-⁸⁴ The twelve permutations of YHVH serve as kavvanot
+⁸⁴ The twelve permutations of YHVH serve as kavvanot for the first twelve fruits that are blessed.
 
 
 ###### Peri Etz Hadar 4:5
@@ -972,10 +972,10 @@ footnotes:
 לא נמצא רמז סודו בזוהר ולמביני מדע נקל להשכיל סודה כי היא במלכת בקבלת׳ ג׳ מילואי אהי״ה גימטריא תנ״ה. וגם הבינה נקרא׳ תאנה נוצר תאנה זה משה שזכה לבינה במ״ש הרב זלה״ה ויכוין צירוף הוה״י ויהגה במשנה פרק ב׳ דמעשרות. ‏
 
 
-**Figs:** Reflect on Mishnah, Ma’asarot, chapter 2. The kavvanah is HVHY.⁸⁶ claims that the secret to which figs allude is not to be found in the Zohar. However, it associates the fig with both *Malkhut* and *Binah*. It also observes that the Hebrew for fig, *te’enah* equals three spellings of the Name, EHYH, plus one lor the word itself. The three spellings (*milu’im*) are ALF HY YVD HY (161), ALF HH YVD HH (151), ALP HA YVD HA (143). For a fuller explanation of the implications, see Ya’qov Zevi Yolles, *Qehilat Ya’aqov*, q.v. *te’enah*.
+**Figs:** Reflect on Mishnah, Ma’asarot, chapter 2. The kavvanah is HVHY.⁸⁶
 
 footnotes:
-⁸⁶ The Hemdat Yamim
+⁸⁶ The Hemdat Yamim claims that the secret to which figs allude is not to be found in the Zohar. However, it associates the fig with both Malkhut and Binah. It also observes that the Hebrew for fig, te’enah equals three spellings of the Name, EHYH, plus one lor the word itself. The three spellings (milu’im) are ALF HY YVD HY (161), ALF HH YVD HH (151), ALP HA YVD HA (143). For a fuller explanation of the implications, see Ya’qov Zevi Yolles, Qehilat Ya’aqov, q.v. te’enah.
 
 
 ###### Peri Etz Hadar 4:7
@@ -1062,10 +1062,10 @@ footnotes:
 יהגה במשנה ראשונה מפרק כיצד מברכין ויכוין בסופי תיבות המוצי״א לח״ם מין גימטריא יאהדונ״הי ובמשנה דף ד׳ פ״א דכלאים וישתו כוס יין חציו לבן וחצי אדום ויכוונו בשם מ״ה יוד ה‎א ואו הא ויכוין צירוף היהו.‏
 
 
-**Pears:** Reflect on the first mishnah of Berakhot, chapter 6.⁸⁸ is the last letters of *ha-motzi’ leheM miN*, which equal 91, the sum of the two Names YHVH and ADNY. Also reflect on the fourth mishnah in *Klayim*, chapter 1. The kavvanah is HYHV. Everyone should now drink a cup of wine that is half white and half red. The kavvanah is the Name of 45.⁸⁹
+**Pears:** Reflect on the first mishnah of Berakhot, chapter 6.⁸⁸ Also reflect on the fourth mishnah in *Klayim*, chapter 1. The kavvanah is HYHV. Everyone should now drink a cup of wine that is half white and half red. The kavvanah is the Name of 45.⁸⁹
 
 footnotes:
-⁸⁸ Here the kavvanah
+⁸⁸ Here the kavvanah is the last letters of ha-motzi’ leheM miN, which equal 91, the sum of the two Names YHVH and ADNY.
 ⁸⁹ The Name of 45 is YHVH spelled YVD HA VAV HA. This Name is associated with the World of Formation.
 
 
@@ -1078,10 +1078,10 @@ footnotes:
 יהגה במשנה ב׳ דפרק כיצד מברכין בירך על פירו׳ האילן בור״א פר״י האדמ״ה ויכוונו בס״ת שם אהיה ומשנה א׳ דפרק א׳ דדמאי ויכוין צירוף היוה.‏ ‏
 
 
-**Medlar:**⁹⁰, a type of crabapple. Reflect on the second mishnah of *Berakhot*. chapter 6 and the first mishnah of *Demai*, chapter 1. The *kavvanah* is HYVH.
+**Medlar:**⁹⁰ Reflect on the second mishnah of *Berakhot*. chapter 6 and the first mishnah of *Demai*, chapter 1. The *kavvanah* is HYVH.
 
 footnotes:
-⁹⁰ The fruit’s name in Hebrew is uzerad
+⁹⁰ The fruit’s name in Hebrew is uzerad, a type of crabapple.
 
 
 ###### Peri Etz Hadar 4:15

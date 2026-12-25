@@ -29,10 +29,10 @@ Version (En): The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncin
 ** פרק ראשון** המקדש את האשה ה״ז אוסר עליו שבע עריות אלו הן אמה ואם אמה ואם אביה בתה בת בנה ובת בתה ואחותה בזמן שהיא קיימת וכולן שנאסרו עליו אין להן היתר לאיסורן חוץ מאחות אשתו שאינה אסורה אלא בחייה ולעולם אינו פוסל את אשתו על אמה ועל בתה ועל אחותה.
 
 
-When a man betroths¹, p. 401, n. 1. a woman, he debars himself from [marrying] seven blood relations, viz.: her mother, her mother’s mother, her father’s mother, her daughter, her son’s daughter, her daughter’s daughter and her sister while she herself is alive.² In all these who are prohibited to him, the interdict is never lifted except in the case of his wife’s sister who is forbidden to him only during her lifetime;³ and never does he disqualify his wife [from cohabitation with him] through [his intercourse] with her mother, her daughter or her sister.⁴
+When a man betroths¹ a woman, he debars himself from [marrying] seven blood relations, viz.: her mother, her mother’s mother, her father’s mother, her daughter, her son’s daughter, her daughter’s daughter and her sister while she herself is alive.² In all these who are prohibited to him, the interdict is never lifted except in the case of his wife’s sister who is forbidden to him only during her lifetime;³ and never does he disqualify his wife [from cohabitation with him] through [his intercourse] with her mother, her daughter or her sister.⁴
 
 footnotes:
-¹ On the terms ‘betrothal’ and ‘marriage’ in Jewish law, cf. Kallah
+¹ On the terms ‘betrothal’ and ‘marriage’ in Jewish law, cf. Kallah, p. 401, n. 1.
 ² Cf. Yeb. 40a, b (Sonc. ed., p. 249).
 ³ Cf. Lev. 18, 18.
 ⁴ The law applies to all the seven relatives. The three are mentioned probably because one might have thought that, on account of their close relationship, his wife would in such a circumstance be forbidden to him. Cf. Yeb. 94b-95a (Sonc. ed., pp. 643ff.).
@@ -46,21 +46,21 @@ footnotes:
 נבעלה באונס מותרת לו ברצון אסורה לו והכהנת בין באונס בין ברצון אסורה לו . נתארסה נתגרשה נבעלה בין באונס בין ברצון אסורה לחזור לו דברי רבי ישמעאל שהיה רבי ישמעאל אומר (דברים כ״ד:ד׳) לא יוכל בעלה הראשון אשר שלחה לשוב לקחתה אחרי אשר הוטמאה. וכי מאין נטמאת זאת אלא זו שאמרו חכמים נבעלה באונס מותרת לו ברצון אסורה לו והכהנת בין באונס בין ברצון אסורה לו.
 
 
-If [after betrothal the woman] was raped, she is permitted to him,⁵ but should she have been a willing party she is forbidden to him. If she is the wife of a *kohen*, she is forbidden to him whether [it happened] under force or with her consent. [For it is stated, *And she be not seized*⁶ The phrase is interpreted by the Rabbis in the sense that she did not act under compulsion but willingly, referring to a married woman who was defiled secretly without witnesses to testify against her.—[only then] is she forbidden; if, however, she was *seized*⁷ she is permitted. There is another class of woman who is forbidden [to her husband] even though she had been *seized;* and who is that? The wife of a *kohen*.⁸ R. Ishmael⁹ and a lay-Israelite in the case of rape. said: *And she be not seized* she is forbidden; consequently if she had been *seized* she is permitted. There is another class of woman who is permitted [to her husband] even if she had not been *seized;* and who is that? A woman whose betrothal was mistaken.¹⁰, and in any subsequent intercourse, whether forced or willing, her status is that of an unmarried woman who had never been previously married. The passage within brackets is added by GRA and is necessary, otherwise R. Ishmael would be contradicting himself. Cf. Yeb. 100b (Sonc. ed., p. 692), Keth. *loc. cit.*]
-If a divorcee who became betrothed was seduced, whether under force or of her free will, she is forbidden to return to her former husband.¹¹ This is the opinion of R. Jose b. Ḳippar in the name of R. Eleazar b. Shammua‘. This is the reasoning by which R. Jose b. Ḳippar expounded his view:¹² [It is written,] *Her former husband, who sent her away, may not take her again to be his wife, after that she is defiled*.¹³ In what circumstances did she become defiled?¹⁴ is inapplicable. It can only be explained by what the Sages have said: If a woman [after betrothal] was forcibly seduced, she is permitted to [her husband]; if she was a willing party she is forbidden to him; but in this case,¹⁵. whether under compulsion or of her free will she is forbidden to return to her former husband.¹⁶
+If [after betrothal the woman] was raped, she is permitted to him,⁵ but should she have been a willing party she is forbidden to him. If she is the wife of a *kohen*, she is forbidden to him whether [it happened] under force or with her consent. [For it is stated, *And she be not seized*⁶—[only then] is she forbidden; if, however, she was *seized*⁷ she is permitted. There is another class of woman who is forbidden [to her husband] even though she had been *seized;* and who is that? The wife of a *kohen*.⁸ R. Ishmael⁹ said: *And she be not seized* she is forbidden; consequently if she had been *seized* she is permitted. There is another class of woman who is permitted [to her husband] even if she had not been *seized;* and who is that? A woman whose betrothal was mistaken.¹⁰]
+If a divorcee who became betrothed was seduced, whether under force or of her free will, she is forbidden to return to her former husband.¹¹ This is the opinion of R. Jose b. Ḳippar in the name of R. Eleazar b. Shammua‘. This is the reasoning by which R. Jose b. Ḳippar expounded his view:¹² [It is written,] *Her former husband, who sent her away, may not take her again to be his wife, after that she is defiled*.¹³ In what circumstances did she become defiled?¹⁴ It can only be explained by what the Sages have said: If a woman [after betrothal] was forcibly seduced, she is permitted to [her husband]; if she was a willing party she is forbidden to him; but in this case,¹⁵ whether under compulsion or of her free will she is forbidden to return to her former husband.¹⁶
 
 footnotes:
 ⁵ Cf. Deut. 22, 23-27.
-⁶ Num. 5, 13, E.V. neither she be taken in the act.
+⁶ Num. 5, 13, E.V. neither she be taken in the act. The phrase is interpreted by the Rabbis in the sense that she did not act under compulsion but willingly, referring to a married woman who was defiled secretly without witnesses to testify against her.
 ⁷ i.e. violated by force.
 ⁸ Cf. Yeb. 56b (Sonc. ed., p. 378), Keth. 51b (Sonc. ed., p. 298).
-⁹ According to R. Ishmael there is no distinction between the wife of a kohen
-¹⁰ If, e.g., a condition were attached to the betrothal that remained unfulfilled. In such a case the woman may leave her husband without a geṭ
+⁹ According to R. Ishmael there is no distinction between the wife of a kohen and a lay-Israelite in the case of rape.
+¹⁰ If, e.g., a condition were attached to the betrothal that remained unfulfilled. In such a case the woman may leave her husband without a geṭ, and in any subsequent intercourse, whether forced or willing, her status is that of an unmarried woman who had never been previously married. The passage within brackets is added by GRA and is necessary, otherwise R. Ishmael would be contradicting himself. Cf. Yeb. 100b (Sonc. ed., p. 692), Keth. loc. cit.
 ¹¹ If her second husband subsequently died or divorced her. She is, however, permitted to remarry her former husband after betrothal alone, where no marriage with the second man took place and he died.
 ¹² This is the reading of GRA as against V and H, who name R. Ishmael as the authority.
 ¹³ Deut. 24, 4.
-¹⁴ If she was legally married to the second husband the term defiled
-¹⁵ Of the divorcee who became betrothed and was then seduced. This is the reading of GRA. V and H have ‘the wife of a kohen’
+¹⁴ If she was legally married to the second husband the term defiled is inapplicable.
+¹⁵ Of the divorcee who became betrothed and was then seduced. This is the reading of GRA. V and H have ‘the wife of a kohen’.
 ¹⁶ So GRA. V and H ‘to him’.
 
 
@@ -72,14 +72,14 @@ footnotes:
 זה מדרש דרש רבי יוסי בן כיפר משום ר״א בן שמוע כל האסורות לו איסור ערוה ובא עליהן אין צריכות ממנו גט חוץ מאחות אשתו ואשת אחיו ואשת איש שיש להן היתר אחר איסורן.
 
 
-¹⁷ None of the women forbidden to him on account of incest requires a *geṭ* from him if he married any of them¹⁸. except his wife’s sister,¹⁹ his brother’s wife²⁰. and a married woman,²¹ who accepted the evidence, and later the husband returned. In such a case the woman requires a divorce from her second husband as a preventive measure against the possibility of assuming that the first had divorced her and the second had married her legally, and consequently a married woman may leave her husband without a *geṭ.* Cf. Yeb. 94b (Sonc. ed., p. 641). because these have a termination to their prohibition.²²
+¹⁷ None of the women forbidden to him on account of incest requires a *geṭ* from him if he married any of them¹⁸ except his wife’s sister,¹⁹ his brother’s wife²⁰ and a married woman,²¹ because these have a termination to their prohibition.²²
 
 footnotes:
 ¹⁷ V and H insert here ‘and this is the reasoning by which R. Jose b. Ḳippar expounded in the name of R. Eleazar b. Shammua‘’.
-¹⁸ Such an unlawful marriage is regarded merely as harlotry, and we do not fear lest people infer that a married woman may leave her husband and remarry without a geṭ
+¹⁸ Such an unlawful marriage is regarded merely as harlotry, and we do not fear lest people infer that a married woman may leave her husband and remarry without a geṭ.
 ¹⁹ Whom he married after he had been told that his wife, who had gone overseas, was dead.
-²⁰ Whom he married on the evidence that his brother (the woman’s husband) was dead but later returned. The requirement of a divorce in these cases is only a preventive measure against the possibility of assuming that the second marriage was legal, and hence inferring that a married woman may leave her husband to marry another without a geṭ
-²¹ Whose husband was reported by one witness to be dead and she remarried with the sanction of a Beth Din
+²⁰ Whom he married on the evidence that his brother (the woman’s husband) was dead but later returned. The requirement of a divorce in these cases is only a preventive measure against the possibility of assuming that the second marriage was legal, and hence inferring that a married woman may leave her husband to marry another without a geṭ.
+²¹ Whose husband was reported by one witness to be dead and she remarried with the sanction of a Beth Din who accepted the evidence, and later the husband returned. In such a case the woman requires a divorce from her second husband as a preventive measure against the possibility of assuming that the first had divorced her and the second had married her legally, and consequently a married woman may leave her husband without a geṭ. Cf. Yeb. 94b (Sonc. ed., p. 641).
 ²² lit. ‘a permission after their prohibition’; e.g. by the death of his wife, by the death of his brother and by being divorced.
 
 
@@ -91,21 +91,21 @@ footnotes:
 זה מדרש דרש רבי חנינא בן אורי לפני חכמים משום רבי נתן כל שהוא בלא יבא הוולד פסול ופוסל בביאה. ואלו הן עמוני מואבי מצרי ואדומי עבד ממזר נתין עובד כוכבים חלל בת חלל כשרה אע״פ שהוא בלא יבא.
 
 
-The following exposition was given by R. Ḥanina b. Uri before [a gathering of] the Sages in the name of R. Nathan: Anyone who is included in the category *Shall not enter* [*into the assembly of the Lord*]²³ disqualifies a woman by his cohabitation²⁴ or from eating *terumah* if she was the daughter of a *kohen.* Cf. Ḳid. 74b (Sonc. ed., pp. 381f.). and disqualifies the child.²⁵ They are: an Ammonite,²⁶ Moabite,²⁷ Egyptian,²⁸ 8f. Idumean,²⁹ slave, bastard, *nathin*,³⁰ Samaritan³¹ (heathen). and a *ḥalal*.³² The daughter of a *ḥalal* is fit³³ although [her father] is within [the category of] *shall not enter*.³⁴ of purification for *ḥalaloth*, so are the daughters a *miḳweh* of purification for *ḥalalim*, so that their issue is eligible for the priesthood. The Mishnah (*ibid.*) states: The daughter of a *ḥalal* is unfit to the priesthood for all time.
+The following exposition was given by R. Ḥanina b. Uri before [a gathering of] the Sages in the name of R. Nathan: Anyone who is included in the category *Shall not enter* [*into the assembly of the Lord*]²³ disqualifies a woman by his cohabitation²⁴ and disqualifies the child.²⁵ They are: an Ammonite,²⁶ Moabite,²⁷ Egyptian,²⁸ Idumean,²⁹ slave, bastard, *nathin*,³⁰ Samaritan³¹ and a *ḥalal*.³² The daughter of a *ḥalal* is fit³³ although [her father] is within [the category of] *shall not enter*.³⁴
 
 footnotes:
 ²³ Deut. 23, 2-4.
-²⁴ From marrying a kohen
+²⁴ From marrying a kohen or from eating terumah if she was the daughter of a kohen. Cf. Ḳid. 74b (Sonc. ed., pp. 381f.).
 ²⁵ From his marriage. Such a child cannot be counted as belonging to the community. The reading of GRA is followed.
 ²⁶ Deut. 23, 4.
 ²⁷ ibid.
-²⁸ ibid.
+²⁸ ibid. 8f.
 ²⁹ ibid.
 ³⁰ A descendant of the Gibeonites; cf. Josh. 9, 27.
-³¹ Cuthean (Samaritan) was probably substituted from fear of the censor for an original goï
+³¹ Cuthean (Samaritan) was probably substituted from fear of the censor for an original goï (heathen).
 ³² One unfit for the priesthood on account of his father’s illegitimacy.
 ³³ To marry even a kohen.
-³⁴ This is in accordance with the opinion of R. Dosethai b. Judah in Ḳid. 77a (Sonc. ed., p. 395), who maintained that as the sons of Israel are a miḳweh
+³⁴ This is in accordance with the opinion of R. Dosethai b. Judah in Ḳid. 77a (Sonc. ed., p. 395), who maintained that as the sons of Israel are a miḳweh of purification for ḥalaloth, so are the daughters a miḳweh of purification for ḥalalim, so that their issue is eligible for the priesthood. The Mishnah (ibid.) states: The daughter of a ḥalal is unfit to the priesthood for all time.
 
 
 ###### Tractate Derekh Eretz Rabbah 1:5
@@ -130,14 +130,14 @@ footnotes:
 זו שאלה שאל רבי יוסי בן תדאי איש טבריא את ר״ג מה אשתי שאני מותר בה אני אסור בבתה אשת איש שאני אסור בה אינו דין שאהיה אסור בבתה. אמר לו צא ופרנס לי כהן גדול. שכתב בו (ויקרא כ״א:י״ד) כי אם בתולה מעמיו וגו׳ ואני אפרנס לך כל ישראל דבר אחר אין דנין דבר לעקור דבר מן התורה ונדהו ר״ג.
 
 
-This is the question which R. Jose b. Taddai of Tiberias put to Rabban Gamaliel: If I, who may cohabit with my wife, am prohibited from marrying her daughter, how much more should I be prohibited from marrying the daughter of a married woman, seeing that I am prohibited from cohabiting with her!³⁶ argument is to point out that one should not be allowed to marry anyone except the daughter of a widow or of a divorcee, because these are no longer a man’s wife. He replied to him: Go and provide me [a wife] for the High Priest of whom it is written, *A virgin of his own people shall he take to wife*,³⁷ and I will provide you [with wives] for Israel.³⁸ Another explanation³⁹ [in refutation of the reasoning is that] we do not use an *a fortiori* argument to abrogate a specific law of Scripture.⁴⁰, but if we adopt R. Jose’s argument, a High Priest could never marry. Rabban Gamaliel excommunicated him.⁴¹
+This is the question which R. Jose b. Taddai of Tiberias put to Rabban Gamaliel: If I, who may cohabit with my wife, am prohibited from marrying her daughter, how much more should I be prohibited from marrying the daughter of a married woman, seeing that I am prohibited from cohabiting with her!³⁶ He replied to him: Go and provide me [a wife] for the High Priest of whom it is written, *A virgin of his own people shall he take to wife*,³⁷ and I will provide you [with wives] for Israel.³⁸ Another explanation³⁹ [in refutation of the reasoning is that] we do not use an *a fortiori* argument to abrogate a specific law of Scripture.⁴⁰ Rabban Gamaliel excommunicated him.⁴¹
 
 footnotes:
-³⁶ The purpose of this a fortiori
+³⁶ The purpose of this a fortiori argument is to point out that one should not be allowed to marry anyone except the daughter of a widow or of a divorcee, because these are no longer a man’s wife.
 ³⁷ Lev. 21, 14.
 ³⁸ Since a High Priest may not marry a widow or a divorcee, their daughters also ought to be prohibited according to R. Jose’s argument, and this would be contrary to the Scriptural text. Hence the reasoning must be fallacious. The premise is false, viz. that he is permitted to cohabit with his wife who was the daughter of a married woman.
 ³⁹ The Yalḳuṭ omits the words ‘another explanation’.
-⁴⁰ It is explicitly stated, He shall take to wife
+⁴⁰ It is explicitly stated, He shall take to wife, but if we adopt R. Jose’s argument, a High Priest could never marry.
 ⁴¹ The Yalḳuṭ omits this sentence.
 
 
@@ -149,18 +149,18 @@ footnotes:
 כל האסורות לו איסור ערוה ובא עליהן (לא) פסלן מן הכהונה. נדה אף על פי שחייב על ביאתה הוולד כשר להיות עומד ומקריב על גבי המזבח. הנבעלת ממי שאינו איש אף על פי שחייבת בהכרת לא פסלה מן הכהונה. א״ר יוסי מעשה בריבה אחת בהיתלי שהיתה מכבדת הבית ובא הקוף ובעלה מאחוריה ובא מעשה לפני חכמים ולא פסלוה מן הכהונה.
 
 
-If a man cohabits with any woman forbidden him as incest, he does not thereby disqualify her from marrying a *kohen*.⁴² forbidden to a *kohen* applies only to one who is in fact a prostitute. GRA omits ‘not’. Higger quotes the suggestion of Prof. L. Ginzberg that there is a scribal error through dittography and the text should read: ‘Not only is the child a bastard but he even disqualifies her from marrying a *kohen’*. [If a *kohen* cohabits with his wife when she is] *niddah*, although he is liable to a penalty for the intercourse,⁴³ the child [who is conceived] is qualified to stand and offer sacrifices upon the altar.⁴⁴ Cf. Yeb. 60a (Sonc. ed., p. 399).
-A woman who had intercourse with that which is not a human being,⁴⁵ 59b (Sonc. ed., p. 397). although she is in consequence subject to the penalty of *kareth*,⁴⁶ she is not disqualified from marrying a *kohen*. R. Jose said: It once happened at Haitali⁴⁷, p. 47. that while a young woman was cleaning the floor⁴⁸ a gorilla⁴⁹, ‘a wild dog’. came and covered her from the rear. When the case came before the Sages, they did not disqualify her from marrying a *kohen*.
+If a man cohabits with any woman forbidden him as incest, he does not thereby disqualify her from marrying a *kohen*.⁴² [If a *kohen* cohabits with his wife when she is] *niddah*, although he is liable to a penalty for the intercourse,⁴³ the child [who is conceived] is qualified to stand and offer sacrifices upon the altar.⁴⁴
+A woman who had intercourse with that which is not a human being,⁴⁵ although she is in consequence subject to the penalty of *kareth*,⁴⁶ she is not disqualified from marrying a *kohen*. R. Jose said: It once happened at Haitali⁴⁷ that while a young woman was cleaning the floor⁴⁸ a gorilla⁴⁹ came and covered her from the rear. When the case came before the Sages, they did not disqualify her from marrying a *kohen*.
 
 footnotes:
-⁴² Cf. Yeb. 61b (Sonc. ed., p. 409) where R. ‘Aḳiba maintains that the term harlot
+⁴² Cf. Yeb. 61b (Sonc. ed., p. 409) where R. ‘Aḳiba maintains that the term harlot forbidden to a kohen applies only to one who is in fact a prostitute. GRA omits ‘not’. Higger quotes the suggestion of Prof. L. Ginzberg that there is a scribal error through dittography and the text should read: ‘Not only is the child a bastard but he even disqualifies her from marrying a kohen’.
 ⁴³ Cf. Lev. 18, 19.
-⁴⁴ The offspring of a forbidden but valid marriage cannot be considered a ḥalal.
-⁴⁵ i.e. an animal; ibid.
+⁴⁴ The offspring of a forbidden but valid marriage cannot be considered a ḥalal. Cf. Yeb. 60a (Sonc. ed., p. 399).
+⁴⁵ i.e. an animal; ibid. 59b (Sonc. ed., p. 397).
 ⁴⁶ If the offence was committed in the presence of witnesses after due warning, the penalty is stoning (Lev. 20, 16); in the absence of witnesses and warning, she is under the penalty of kareth.
-⁴⁷ The Babylonian form of Aitalu, the modern Aiterun, N.W. of Ḳadesh; cf. S. Klein, Beiträge
+⁴⁷ The Babylonian form of Aitalu, the modern Aiterun, N.W. of Ḳadesh; cf. S. Klein, Beiträge, p. 47.
 ⁴⁸ lit. ‘house’; she must have been kneeling.
-⁴⁹ In Yeb. loc. cit.
+⁴⁹ In Yeb. loc. cit., ‘a wild dog’.
 
 
 ###### Tractate Derekh Eretz Rabbah 1:8
@@ -171,18 +171,18 @@ footnotes:
 אלו הן שניות אם אביו ואם אמו ואשת אבי אמו ואשת אבי אביו ואשת בן בנו ואשת בן בתו ואשת אחי אביו מאמו ואשת אחי אמו מן האב. בר קפרא מוסיף אם אבי אביו ואם אבי אמו אשת אחי אביו אסורה לו ובתו מותרת לו ואחי אביו מותר באשתו ובבתו. אשת אחי אמו אסורה לו ובתו מותרת לו ואחי אמו מותר באשתו ובבתו אשת חמיו ואשת חתנו הרי אלו מותרות לו אבל אמרו חכמים אשת חמיו אסורה מפני מראית העין ובתה מותרת לו. בת חורגו אסורה לו ואשתו מותרת לו. וחורגו מותר באשתו ובבתו. נושא אדם אשת בן אחיו ואשת בן אחותו .
 
 
-The following are the forbidden relatives in the second degree: his father’s mother, his mother’s mother,⁵⁰ the wife of his mother’s father, the wife of his father’s father,⁵¹. the wife of his son’s son, the wife of his daughter’s son, the wife of a father’s maternal brother, the wife of a mother’s paternal brother. Bar Ḳappara adds the mother of his father’s father and the mother of his mother’s father. The wife of his father’s brother is forbidden to him⁵² but the daughter [his cousin] is permitted to him; his father’s brother is permitted to marry his⁵³ wife or his daughter; the wife of his mother’s brother is forbidden to him but his daughter is permitted to him. His mother’s brother is permitted to marry [the nephew’s] wife or daughter.
-A man is permitted to marry the wife of his father-in-law⁵⁴ and the wife of his son-in-law, but the Sages said that the wife of his father-in-law is not permitted to him because of appearance’s sake; [the mother-in-law’s] daughter is permitted to him.⁵⁵ A man may not marry the daughter of his stepson,⁵⁶ but [the stepson’s] wife is permitted to him. His stepson is permitted to marry [the stepfather’s] wife and daughter. A man may marry the wife of his brother’s son and the wife of his sister’s son.⁵⁷, Leviticus, pp. 186f., Sonc. ed., p. 559.]
+The following are the forbidden relatives in the second degree: his father’s mother, his mother’s mother,⁵⁰ the wife of his mother’s father, the wife of his father’s father,⁵¹ the wife of his son’s son, the wife of his daughter’s son, the wife of a father’s maternal brother, the wife of a mother’s paternal brother. Bar Ḳappara adds the mother of his father’s father and the mother of his mother’s father. The wife of his father’s brother is forbidden to him⁵² but the daughter [his cousin] is permitted to him; his father’s brother is permitted to marry his⁵³ wife or his daughter; the wife of his mother’s brother is forbidden to him but his daughter is permitted to him. His mother’s brother is permitted to marry [the nephew’s] wife or daughter.
+A man is permitted to marry the wife of his father-in-law⁵⁴ and the wife of his son-in-law, but the Sages said that the wife of his father-in-law is not permitted to him because of appearance’s sake; [the mother-in-law’s] daughter is permitted to him.⁵⁵ A man may not marry the daughter of his stepson,⁵⁶ but [the stepson’s] wife is permitted to him. His stepson is permitted to marry [the stepfather’s] wife and daughter. A man may marry the wife of his brother’s son and the wife of his sister’s son.⁵⁷
 
 footnotes:
 ⁵⁰ The Bible only prohibits a man’s mother and the Rabbis extended the prohibition to his mother’s mother on account of his mother. His father’s mother is likewise prohibited as they are both called ‘grand-mothers’.
-⁵¹ The previous note applies here mutatis mutandis
+⁵¹ The previous note applies here mutatis mutandis.
 ⁵² Lev. 18, 14.
 ⁵³ The nephew’s.
 ⁵⁴ Cf. Yeb. 21a (Sonc. ed., p. 124).
 ⁵⁵ After the death of her sister, his wife.
 ⁵⁶ It is forbidden in Lev. 18, 17, and is not an incest of the second degree. It is only included here on account of the clause that follows. Cf. Yeb. loc. cit.
-⁵⁷ This is a repetition of what is stated above in connection with a nephew’s wife and daughter. [A table of prohibited marriages is provided in Hertz, The Pentateuch and Haftorahs
+⁵⁷ This is a repetition of what is stated above in connection with a nephew’s wife and daughter. [A table of prohibited marriages is provided in Hertz, The Pentateuch and Haftorahs, Leviticus, pp. 186f., Sonc. ed., p. 559.]
 
 
 ###### Tractate Derekh Eretz Rabbah 1:9
@@ -193,7 +193,7 @@ footnotes:
 המחזיר גרושתו משנשאת אסורה לבעלה (וחולצת וצרתה מותרת ליבם. והוא שבא על אחות חלוצתו אסורה לבעלה וחולצת) ואסורה ליבם. אשת כשר ויש לו אח פצוע דכא מותרת לבעלה ואסורה ליבם. צרת סוטה מותרת לבעלה ואסורה ליבם. ואחיו שבא על אחות גרושתו [או אחות] חלוצתו מותרת לבעלה ואסורה ליבם. (בעל) אשתו של פצוע דכא ויש לו אח כשר מותרת ליבם ואסורה לבעל. סוטה אסורה לזה ולזה. חלוצה אסורה לזה ולזה. אשתו של פצוע דכא ויש לו אח פצוע דכא אסורה לזה ולזה.
 
 
-If a man remarried his divorced wife after her marriage [with a second husband who subsequently died or divorced her], he may not cohabit with her, neither may a levir marry her [if her husband died childless].⁵⁸ The wife of a fit man who has a brother who is crushed in his privy parts⁵⁹ is permitted to her husband but is prohibited to the levir.⁶⁰ The rival⁶¹ of a *soṭah* is permitted to her husband but forbidden to the levir.⁶² are exempt from the levirate marriage and *ḥaliẓah*, because a *soṭah* is in the same category as a forbidden relative.
+If a man remarried his divorced wife after her marriage [with a second husband who subsequently died or divorced her], he may not cohabit with her, neither may a levir marry her [if her husband died childless].⁵⁸ The wife of a fit man who has a brother who is crushed in his privy parts⁵⁹ is permitted to her husband but is prohibited to the levir.⁶⁰ The rival⁶¹ of a *soṭah* is permitted to her husband but forbidden to the levir.⁶²
 A man who married a sister of his brother’s divorced wife or a sister of his brother’s *ḥaluẓah*, [though this sister] is permitted to her husband she is forbidden to the levir [if her husband died childless].
 The wife of a man crushed in his privy parts who has a fit brother, though forbidden to her husband,⁶³ is permitted to the levir. A *soṭah* is forbidden both to the husband and to the levir.⁶⁴ A *ḥaluẓah* is likewise forbidden to both. The wife of a man crushed in his privy parts whose brother is similarly maimed is forbidden to both.
 
@@ -202,7 +202,7 @@ footnotes:
 ⁵⁹ Deut. 23, 2.
 ⁶⁰ If her husband died childless.
 ⁶¹ Where a husband has more than one wife, each woman is a ‘rival’ in relation to the other.
-⁶² Both the rival and the soṭah
+⁶² Both the rival and the soṭah are exempt from the levirate marriage and ḥaliẓah, because a soṭah is in the same category as a forbidden relative.
 ⁶³ Cf. Deut. 23, 2.
 ⁶⁴ lit. ‘to this one and to that one’.
 
@@ -231,21 +231,21 @@ footnotes:
 הבא על השפחה חייב עליה משום ארבע עשרה לאוין וכרת בידי שמים משום לא תזרע כרמך כלאים ומשום לא תחרוש ומשום לא תלבש שעטנז (ומשום לא תרצח) ומשום לא תנאף ומשום לא (תגנוב ולא תענה ולא) תחמוד משום אשת אב משום אשת אח משום שפחה משום זונה משום נדה משום עובדת כוכבים . אם היה ישראל וחלל עצמו וזרעו בעובדת כוכבים לא יהיה לו ער בחכמים ועונה בתלמידים. ואם היה כהן לא יהיה לו בן מגיש מנחה לה׳ צבאות:
 
 
-He who cohabits with a maidservant is liable to the penalty for transgressing fourteen negative commands and also to the penalty of *kareth* at the hand of Heaven, viz.: *Thou shalt not let thy cattle gender with a diverse kind;*⁶⁸ *Thou shalt not sow thy field with two kinds of seed;*⁶⁹ *Neither shall there come upon thee a garment of two kinds of stuff mingled together;*⁷⁰ *Thou shalt not sow thy vineyard with two kinds of seed;*⁷¹ *Thou shalt not plough* [*with an ox and an ass together*];⁷² 10. *Thou shalt not wear a mingled stuff;*⁷³ 11. All these laws forbid ‘mixtures’. *Thou shalt not commit adultery;*⁷⁴ *Thou shalt not covet;*⁷⁵ 14. *And thou shalt not lie with any beast;*⁷⁶ *Neither shalt thou profane the name of thy God;*⁷⁷ 21. also one on account of [laws concerning] a non-Jewish maidservant, a harlot, a *niddah* and a heathen woman. And one punishment of *kareth*, as it is stated, *May the Lord cut off to the man that doeth this him that calleth and him that answereth out of the tents of Jacob, and him that offereth an offering unto the Lord of hosts*.⁷⁸ If he was a lay-Israelite and profaned his seed with a maidservant or a heathen woman, he will have no ‘awakening’⁷⁹ and *him that answereth* in Mal. 2, 12. among the Sages and no ‘responding’ among the disciples. If he was a *kohen*, he will not have a son *that offereth an offering unto the Lord of hosts*.
+He who cohabits with a maidservant is liable to the penalty for transgressing fourteen negative commands and also to the penalty of *kareth* at the hand of Heaven, viz.: *Thou shalt not let thy cattle gender with a diverse kind;*⁶⁸ *Thou shalt not sow thy field with two kinds of seed;*⁶⁹ *Neither shall there come upon thee a garment of two kinds of stuff mingled together;*⁷⁰ *Thou shalt not sow thy vineyard with two kinds of seed;*⁷¹ *Thou shalt not plough* [*with an ox and an ass together*];⁷² *Thou shalt not wear a mingled stuff;*⁷³ *Thou shalt not commit adultery;*⁷⁴ *Thou shalt not covet;*⁷⁵ *And thou shalt not lie with any beast;*⁷⁶ *Neither shalt thou profane the name of thy God;*⁷⁷ also one on account of [laws concerning] a non-Jewish maidservant, a harlot, a *niddah* and a heathen woman. And one punishment of *kareth*, as it is stated, *May the Lord cut off to the man that doeth this him that calleth and him that answereth out of the tents of Jacob, and him that offereth an offering unto the Lord of hosts*.⁷⁸ If he was a lay-Israelite and profaned his seed with a maidservant or a heathen woman, he will have no ‘awakening’⁷⁹ among the Sages and no ‘responding’ among the disciples. If he was a *kohen*, he will not have a son *that offereth an offering unto the Lord of hosts*.
 
 footnotes:
 ⁶⁸ Lev. 19, 19. The list given here is according to the text of GRA. Cf. Sanh. 82a (Sonc. ed., pp. 543f.).
 ⁶⁹ ibid.
 ⁷⁰ ibid.
 ⁷¹ Deut. 22, 9.
-⁷² ibid.
-⁷³ ibid.
+⁷² ibid. 10.
+⁷³ ibid. 11. All these laws forbid ‘mixtures’.
 ⁷⁴ Ex. 20, 13.
-⁷⁵ ibid.
+⁷⁵ ibid. 14.
 ⁷⁶ Lev. 18, 23.
-⁷⁷ ibid.
+⁷⁷ ibid. 21.
 ⁷⁸ Mal. 2, 12.
-⁷⁹ i.e. instruction. ‘Awakening’ and ‘responding’ correspond in the Heb. to him that calleth
+⁷⁹ i.e. instruction. ‘Awakening’ and ‘responding’ correspond in the Heb. to him that calleth and him that answereth in Mal. 2, 12.
 
 
 ###### Tractate Derekh Eretz Rabbah 1:12
@@ -273,24 +273,24 @@ footnotes:
 אבא חלפי אומר משום אבא חגרת אביו אל תהי פרוץ בנדרים שלא תמעול בשבועות ואל תתארח אצל כהן עם הארץ שמא יאכילך בקדשי שמים לא תרבה שיחה עם האשה שכל שיחתה של אשה אינה אלא דברי ניאופים. רבי אחי בר יאשיה אומר כל הצופה בנשים סוף שהוא בא לידי עבירה . וחכמים אומרים כל המסתכל בעקיבה של אשה גוזרים עליו שיהו לו בנים בעלי מומין. וכל מי שאין בו בושת פנים במהרה הוא חוטא שנאמר (ישעיהו ג׳:ט׳) הכרת פניהם ענתה בם. וכל מי שיש בו בושת פנים לא במהרה הוא חוטא שנאמר (שמות כ׳:י״ז) ובעבור תהיה יראתו על פניכם לבלתי תחטאו. רבי מייש׳ בר בריה דרבי יהושע בן לוי אומר כל הרואה דבר ערוה ואינו זן את עיניו ממנו זוכה ומקבל פני השכינה שנאמר (ישעיהו ל״ג:ט״ו) ועוצם עיניו מראות ברע מה כתיב בתריה הוא מרומים ישכון וכתיב (שם) מלך ביפיו תחזינה עיניך:
 
 
-Abba Hilfai said in the name of his father Abba Ḥagra: Do not be rash in making vows that you may not trespass in the matter of oaths,⁸⁴ and do not be the guest of a *kohen* who is an *‘am ha-’areẓ* lest he give you consecrated food⁸⁵ According to this reading the exhortation is to a non-*kohen*. R.N. (cf. Ned. *loc. cit.*) reads ‘unclean consecrated food’, which was forbidden even to a *kohen*, in which case the exhortation is addressed to a *kohen*. to eat. Do not converse much with women because every conversation with a woman is only about unchastity.⁸⁶, pp. 163ff. [See also Büchler, *Types of Jewish-Palestinian Piety*, p. 66, n. 2.] The saying is based on Aboth I, 5 (Sonc. ed., p. 4). R. Aḥi of the School⁸⁷ of R. Josiah said: He who gazes at a woman eventually comes to sin, and he who looks upon a woman’s heel will beget degenerate children,⁸⁸ and he who has no shamefacedness⁸⁹ is easily led to sin; as it is stated, *The show of their countenance doth witness against them* [*and they declare their sin as Sodom, they hide it not*].⁹⁰ But he who is shamefaced⁹¹ will not easily sin, as it is stated, [*And Moses said unto the people, fear not; for God is come to prove you*] *that His fear may be before your face that ye sin not*.⁹² is understood as shamefacedness. Cf. Yeb. 79a (Sonc. ed., p. 535) where a sense of shame is said to be one of the characteristics of the Jew.
-R. Measha,⁹³, III, p. 614. Midrash Rabbah, Leviticus, XXIII, 13, Sonc. ed., p. 303, reads ‘Menashyah’.] grandson of R. Joshua b. Levi, said: One who looks at a naked part of the body and does not feed his eyes on it⁹⁴ will merit to receive the Divine Presence; as it is stated, *And* [he that] *shutteth his eyes from looking upon evil*,⁹⁵ and immediately after it is written, *He shall dwell on high*,⁹⁶ 16. and it is written, *Thine eyes shall see the king in his beauty*.⁹⁷ 17. *King* is here understood of God.
+Abba Hilfai said in the name of his father Abba Ḥagra: Do not be rash in making vows that you may not trespass in the matter of oaths,⁸⁴ and do not be the guest of a *kohen* who is an *‘am ha-’areẓ* lest he give you consecrated food⁸⁵ to eat. Do not converse much with women because every conversation with a woman is only about unchastity.⁸⁶ R. Aḥi of the School⁸⁷ of R. Josiah said: He who gazes at a woman eventually comes to sin, and he who looks upon a woman’s heel will beget degenerate children,⁸⁸ and he who has no shamefacedness⁸⁹ is easily led to sin; as it is stated, *The show of their countenance doth witness against them* [*and they declare their sin as Sodom, they hide it not*].⁹⁰ But he who is shamefaced⁹¹ will not easily sin, as it is stated, [*And Moses said unto the people, fear not; for God is come to prove you*] *that His fear may be before your face that ye sin not*.⁹²
+R. Measha,⁹³ grandson of R. Joshua b. Levi, said: One who looks at a naked part of the body and does not feed his eyes on it⁹⁴ will merit to receive the Divine Presence; as it is stated, *And* [he that] *shutteth his eyes from looking upon evil*,⁹⁵ and immediately after it is written, *He shall dwell on high*,⁹⁶ and it is written, *Thine eyes shall see the king in his beauty*.⁹⁷
 
 footnotes:
 ⁸⁴ Which are more stringent; cf. Ned. 20a (Sonc. ed., p. 56), Demai II, 3 (Sonc. ed., p. 58).
-⁸⁵ e.g. terumah.
-⁸⁶ This statement is not meant to be derogatory of women, who were held in high esteem, but was conditioned by the prevailing laxity in morals which characterized many of the ancient peoples. Cf. Herford, Talmud and Apocrypha
+⁸⁵ e.g. terumah. According to this reading the exhortation is to a non-kohen. R.N. (cf. Ned. loc. cit.) reads ‘unclean consecrated food’, which was forbidden even to a kohen, in which case the exhortation is addressed to a kohen.
+⁸⁶ This statement is not meant to be derogatory of women, who were held in high esteem, but was conditioned by the prevailing laxity in morals which characterized many of the ancient peoples. Cf. Herford, Talmud and Apocrypha, pp. 163ff. [See also Büchler, Types of Jewish-Palestinian Piety, p. 66, n. 2.] The saying is based on Aboth I, 5 (Sonc. ed., p. 4).
 ⁸⁷ V and H read ‘son of’.
 ⁸⁸ ‘And he who looks’, etc., is the reading of GRA. V and H have: ‘And the Sages said: It is decreed against one who looks’, etc.
 ⁸⁹ i.e. whoever is impudent.
 ⁹⁰ Isa. 3, 9.
 ⁹¹ i.e. is not callous, but feels humiliated when he does wrong.
-⁹² Ex. 20, 17. Face
-⁹³ [This is the correct form of the name; cf. Bacher, Ag. d. pal. Amoräer
+⁹² Ex. 20, 17. Face is understood as shamefacedness. Cf. Yeb. 79a (Sonc. ed., p. 535) where a sense of shame is said to be one of the characteristics of the Jew.
+⁹³ [This is the correct form of the name; cf. Bacher, Ag. d. pal. Amoräer, III, p. 614. Midrash Rabbah, Leviticus, XXIII, 13, Sonc. ed., p. 303, reads ‘Menashyah’.]
 ⁹⁴ i.e. his gaze is not for the purpose of lustful pleasure.
 ⁹⁵ Isa. 33, 15.
-⁹⁶ ibid.
-⁹⁷ ibid.
+⁹⁶ ibid. 16.
+⁹⁷ ibid. 17. King is here understood of God.
 
 
 
@@ -318,10 +318,10 @@ footnotes:
 האמתנין והגפתנין והזחתנין והזדונין ועזי פנים ובעלי זרועות עליהם הכתוב אומר (תהילים ל״ז:י״ז) כי זרועות רשעים תשברנה וסומך צדיקים ה׳.
 
 
-Concerning the overbearing, haughty, proud, violent, insolent and pugnacious, Scripture declares, *For the arms of the wicked shall be broken; but the Lord upholdeth the righteous*.² XXXVII, 17.
+Concerning the overbearing, haughty, proud, violent, insolent and pugnacious, Scripture declares, *For the arms of the wicked shall be broken; but the Lord upholdeth the righteous*.²
 
 footnotes:
-² ibid.
+² ibid. XXXVII, 17.
 
 
 ###### Tractate Derekh Eretz Rabbah 2:3
@@ -332,11 +332,11 @@ footnotes:
 חורשים רע ומחשיבים דברים ומפטירי שפה ומחליקי לשון עליהם הכתוב אומר (שם לה) יהי דרכם חשך וחלקלקות ומלאך ה׳ רודפם.
 
 
-Concerning designers of evil, schemers of [wicked] plans,³ for *maḥshibë*, ‘who obscure their utterances’. those who spurn with their lips and the smooth-tongued, Scripture declares, *Let their way be dark and slippery, the angel of the Lord pursuing them*.⁴ XXXV, 6.
+Concerning designers of evil, schemers of [wicked] plans,³ those who spurn with their lips and the smooth-tongued, Scripture declares, *Let their way be dark and slippery, the angel of the Lord pursuing them*.⁴
 
 footnotes:
-³ H reads maḥshikë
-⁴ ibid.
+³ H reads maḥshikë for maḥshibë, ‘who obscure their utterances’.
+⁴ ibid. XXXV, 6.
 
 
 ###### Tractate Derekh Eretz Rabbah 2:4
@@ -361,12 +361,12 @@ footnotes:
 עוצרי פירות ומפקיעי שערים ומקטיני איפה ומגדילי השקל ומלוין בריבית עליהם הכתוב אומר (עמוס ח׳:ז׳) נשבע ה׳ בגאון יעקב אם אשכח לנצח (את) כל מעשיהם.
 
 
-Concerning them who hoard fruit,⁶ raise the prices, make the ephah small and the shekel great⁷ and lend money on usury, Scripture declares, *The Lord hath sworn by the pride of Jacob: Surely I will never forget any of their works*.⁸ 7. Cf. B.B. 90b (Sonc. ed., pp. 372f.).
+Concerning them who hoard fruit,⁶ raise the prices, make the ephah small and the shekel great⁷ and lend money on usury, Scripture declares, *The Lord hath sworn by the pride of Jacob: Surely I will never forget any of their works*.⁸
 
 footnotes:
 ⁶ To raise the price.
 ⁷ Cf. Amos 8, 5.
-⁸ ibid.
+⁸ ibid. 7. Cf. B.B. 90b (Sonc. ed., pp. 372f.).
 
 
 ###### Tractate Derekh Eretz Rabbah 2:6
@@ -377,13 +377,13 @@ footnotes:
 ואלו שאין מורישין לבניהם ואם מורישין לבניהם אין מורישין לבני בניהם. המשחק בקוביא (ומלוה בריבית) והמגדל בהמה דקה והנושא ונותן ממעות שביעית והמעות הבאות ממדינת הים וכהן ולוי שלוו על חלקם.
 
 
-The following do not bequeath anything to their children, and if they do bequeath to their children they do not cause their children’s children to inherit: the dice-gambler, the breeder of small cattle,⁹ one who transacts with money derived from the Sabbatical year,¹⁰ one whose money is derived from [transactions] with overseas countries¹¹ and a *kohen* or Levite who borrowed on their portions.¹² and *ma‘aser* respectively. If a *kohen* or Levite borrowed money from a lay-Israelite on the understanding that the loan would be repaid from the tithe due to them, they thereby offer an inducement to that man to give the tithe only to them. Such action is considered unfair and undignified.
+The following do not bequeath anything to their children, and if they do bequeath to their children they do not cause their children’s children to inherit: the dice-gambler, the breeder of small cattle,⁹ one who transacts with money derived from the Sabbatical year,¹⁰ one whose money is derived from [transactions] with overseas countries¹¹ and a *kohen* or Levite who borrowed on their portions.¹²
 
 footnotes:
 ⁹ Sheep, goats, etc. Breeders of small cattle were generally frowned upon because they permitted them to graze in other people’s fields.
 ¹⁰ Trading with the produce of that year is prohibited.
 ¹¹ Danger attended the transport of freights at sea and one might suffer loss.
-¹² i.e. terumah
+¹² i.e. terumah and ma‘aser respectively. If a kohen or Levite borrowed money from a lay-Israelite on the understanding that the loan would be repaid from the tithe due to them, they thereby offer an inducement to that man to give the tithe only to them. Such action is considered unfair and undignified.
 
 
 ###### Tractate Derekh Eretz Rabbah 2:7
@@ -410,11 +410,11 @@ footnotes:
 ההוגים ביונים והמנמין והמפפין בידיהם והבועטין ברגליהם והמהלכין בראש אצבעותיהן עליהן הכתוב אומר (תהילים ל״ו:י״ב) אל תבואני רגל גאוה ויד רשעים אל תנידני.
 
 
-Concerning them who moan like a dove,¹⁶ who make motions with their hands [when talking],¹⁷ I.] click their heels and walk on tip-toe, Scripture declares, *Let not the foot of pride overtake me, and let not the hand of the wicked drive me away*.¹⁸
+Concerning them who moan like a dove,¹⁶ who make motions with their hands [when talking],¹⁷ click their heels and walk on tip-toe, Scripture declares, *Let not the foot of pride overtake me, and let not the hand of the wicked drive me away*.¹⁸
 
 footnotes:
 ¹⁶ Cf. Isa. 38, 14, LIX, 11. Here and in what follows the mannerisms of proud men are alluded to.
-¹⁷ [So Jastrow, s.v. num
+¹⁷ [So Jastrow, s.v. num I.]
 ¹⁸ Ps. 36, 12.
 
 
@@ -471,10 +471,10 @@ footnotes:
 השוקר על שותפו ומי שאין מחזיר אבידה לבעליו והמלוה את חברו על מנת ליטול ממנו ביתו או שדהו והדר בנבלה עם אשתו והמוציא עליה עלילות דברים בשביל לגרשה עליהם הכתוב אומר (ירמיהו י״ז:י׳) אני ה׳ חוקר לב בוחן כליות.
 
 
-Concerning him who deceives his partner, who does not return a lost object to its owner, who lends money to his fellow with the object of foreclosing his house or his field, who indulges in perversion with his wife, and who lays wanton charges against his wife in order to divorce her, Scripture declares, *I the Lord search the heart, I try the reins*.²⁵, p. 401, n. 4, remarks: ‘These are things done in private or planned in the secret of the heart, against which the teachers fought by moral pressure’.]
+Concerning him who deceives his partner, who does not return a lost object to its owner, who lends money to his fellow with the object of foreclosing his house or his field, who indulges in perversion with his wife, and who lays wanton charges against his wife in order to divorce her, Scripture declares, *I the Lord search the heart, I try the reins*.²⁵
 
 footnotes:
-²⁵ Jer. 17, 10. [Büchler, Studies in Sin and Atonement
+²⁵ Jer. 17, 10. [Büchler, Studies in Sin and Atonement, p. 401, n. 4, remarks: ‘These are things done in private or planned in the secret of the heart, against which the teachers fought by moral pressure’.]
 
 
 ###### Tractate Derekh Eretz Rabbah 2:13
@@ -529,11 +529,11 @@ footnotes:
 האוהב את אשתו כנפשו והמכבדה יותר מגופו והמדריך בניו בדרך ישרה והמשיא אשה לבנו סמוך לפרקו קודם שיבא לידי חטא עליהם הכתוב אומר (איוב ה׳:כ״ד-כ״ה) וידעת כי שלום אהלך ופקדת נוך ולא תחטא וידעת כי רב זרעך וצאצאיך כעשב הארץ.
 
 
-Concerning him who loves his wife as himself and honours her more than himself,³¹ who leads his children in the right path and marries his son just before he attains puberty, before he comes within the power of sin, Scripture declares, *And thou shalt know that thy tent is in peace; and thou shalt visit thy habitation, and shalt not sin*.³². *Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth*.³³
+Concerning him who loves his wife as himself and honours her more than himself,³¹ who leads his children in the right path and marries his son just before he attains puberty, before he comes within the power of sin, Scripture declares, *And thou shalt know that thy tent is in peace; and thou shalt visit thy habitation, and shalt not sin*.³² *Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth*.³³
 
 footnotes:
 ³¹ By providing her with adornments (Rashi). Cf. Sanh. 76b (Sonc. ed., p. 517), Yeb. 62b (Sonc. ed., p. 419).
-³² So lit. E.V. and shalt miss nothing
+³² So lit. E.V. and shalt miss nothing.
 ³³ Job 5, 24f.
 
 
@@ -560,11 +560,11 @@ footnotes:
 המנדין בצדק והשבין בצדק והמקבלין את השבין ומלמדין אותן שלא ישובו לסורחנן עליהם הכתוב אומר (שם) אז יבקע כשחר אורך.
 
 
-Concerning them who confess their sins in earnestness,³⁶ repent wholeheartedly, receive penitents and teach them to return from their sinful ways, Scripture declares, *Then shall thy light break forth as the morning*.³⁷ 8.
+Concerning them who confess their sins in earnestness,³⁶ repent wholeheartedly, receive penitents and teach them to return from their sinful ways, Scripture declares, *Then shall thy light break forth as the morning*.³⁷
 
 footnotes:
 ³⁶ So H. GRA reads: ‘who lead [their community] with righteousness’.
-³⁷ ibid.
+³⁷ ibid. 8.
 
 
 ###### Tractate Derekh Eretz Rabbah 2:19
@@ -603,10 +603,10 @@ footnotes:
 הרחמנין ומאכילי רעבים ומשקי צמאים ומלבישי ערומים ומחלקי צדקות עליהם הכתוב אומר (שם ג) אמרו צדיק כי טוב.
 
 
-Concerning them who are merciful, who feed the hungry, give drink to the thirsty, clothe the naked and distribute alms Scripture declares, *Say ye of the righteous, that it shall be well with him*.⁴⁰ III, 10. [*Ẓaddiḳ*, ‘righteous’, is here connected with *ẓedaḳah* which is used in Rabbinic Heb. for ‘charity’.]
+Concerning them who are merciful, who feed the hungry, give drink to the thirsty, clothe the naked and distribute alms Scripture declares, *Say ye of the righteous, that it shall be well with him*.⁴⁰
 
 footnotes:
-⁴⁰ ibid.
+⁴⁰ ibid. III, 10. [Ẓaddiḳ, ‘righteous’, is here connected with ẓedaḳah which is used in Rabbinic Heb. for ‘charity’.]
 
 
 ###### Tractate Derekh Eretz Rabbah 2:22
@@ -617,10 +617,10 @@ footnotes:
 העניים והביישנים ושפלי הרוח ונוחין לתשחורת ובעלי הבטחה עליהם הכתוב אומר (איוב כ״ב:כ״ח) ותגזר אומר ויקם לך ועל דרכיך נגה אור.
 
 
-Concerning the poor, the bashful, the lowly of spirit, those who are gentle to the young⁴¹ Cf. Aboth, Sonc. ed., p. 35, n. 6. and trustworthy men Scripture declares, *Thou shalt also decree a thing, and it shall be established unto thee, and light shall shine upon thy ways*.⁴²
+Concerning the poor, the bashful, the lowly of spirit, those who are gentle to the young⁴¹ and trustworthy men Scripture declares, *Thou shalt also decree a thing, and it shall be established unto thee, and light shall shine upon thy ways*.⁴²
 
 footnotes:
-⁴¹ There are various renderings of the word tishḥoreth.
+⁴¹ There are various renderings of the word tishḥoreth. Cf. Aboth, Sonc. ed., p. 35, n. 6.
 ⁴² Job 22, 28.
 
 
@@ -692,10 +692,10 @@ footnotes:
 בשביל ד' דברים ממון בעלי בתים נמסר למלכות על משהי שטרות פרועים ועל מלוי בריבית ועל מי שיש בידו למחות ולא מיחה ועל פוסקי צדקה ברבים ואינן נותנין.
 
 
-⁵¹, p. 90, n. 1.] On account of four things the wealth of householders is confiscated by the government: on account of those who retain in their possession bills which have been paid;⁵² on account of those who lend money on usury; on account of those who had the power to protest [against wrongdoing] and failed to do so; and on account of those who publicly donate specified sums for charity and do not give them.⁵³
+⁵¹ On account of four things the wealth of householders is confiscated by the government: on account of those who retain in their possession bills which have been paid;⁵² on account of those who lend money on usury; on account of those who had the power to protest [against wrongdoing] and failed to do so; and on account of those who publicly donate specified sums for charity and do not give them.⁵³
 
 footnotes:
-⁵¹ [On this and the next paragraphs, cf. Büchler, op. cit.
+⁵¹ [On this and the next paragraphs, cf. Büchler, op. cit., p. 90, n. 1.]
 ⁵² In the hope of claiming them again.
 ⁵³ Suk. loc. cit.
 
@@ -708,10 +708,10 @@ footnotes:
 בשביל ד' דברים נכסי בעלי בתים יורדין לטמיון על עושקי שכר שכיר ועל כובשי שכר שכיר ועל פורקי עול מעל צואריהם ונותנין על גבי חבריהן וגסות הרוח כנגד כולן.
 
 
-On account of four things is the property of householders appropriated by the State treasury:⁵⁴. on account of those who withhold the hired labourer’s wages; on account of those who delay payment of the labourer’s wages; on account of those who remove the yoke from off their own neck and place it on their fellow-men;⁵⁵ and [the sin of] arrogance is equal to them all.
+On account of four things is the property of householders appropriated by the State treasury:⁵⁴ on account of those who withhold the hired labourer’s wages; on account of those who delay payment of the labourer’s wages; on account of those who remove the yoke from off their own neck and place it on their fellow-men;⁵⁵ and [the sin of] arrogance is equal to them all.
 
 footnotes:
-⁵⁴ For the fiscus
+⁵⁴ For the fiscus.
 ⁵⁵ The reference is to those who evade payment of taxes so that the burden falls more heavily on others.
 
 
@@ -723,12 +723,12 @@ footnotes:
 רבי דוסתאי בר יהודה אומר לעולם היה מתגרה ברשעים (ואל תקנא בעושי עולה) שנאמר (משלי כח) עוזבי תורה יהללו רשע ושומרי תורה יתגרו בם ואם לחשך אדם לומר (תהלים לז) אל תתחר במרעים ואל תקנא בעושי עולה . לעשות כעושי עולה.
 
 
-R. Dosethai b. Judah said: One should always⁵⁶ contend with the wicked, as it is stated, *They that forsake the law praise the wicked; but such as keep the law contend with them*.⁵⁷ Should somebody whisper to you, ‘[But is it not written,] *Contend not with evildoers, neither be thou envious against them that work unrighteousness?*’⁵⁸. answer him, ‘Only he whose conscience pricks him⁵⁹ speaks thus. *Contend not with evildoers* means, to be like them; *be not envious against them that work unrighteousness* means, to emulate them’.
+R. Dosethai b. Judah said: One should always⁵⁶ contend with the wicked, as it is stated, *They that forsake the law praise the wicked; but such as keep the law contend with them*.⁵⁷ Should somebody whisper to you, ‘[But is it not written,] *Contend not with evildoers, neither be thou envious against them that work unrighteousness?*’⁵⁸ answer him, ‘Only he whose conscience pricks him⁵⁹ speaks thus. *Contend not with evildoers* means, to be like them; *be not envious against them that work unrighteousness* means, to emulate them’.
 
 footnotes:
 ⁵⁶ In Ber. 7b (Sonc. ed., p. 36) the text reads ‘it is permitted to’.
 ⁵⁷ Prov. 28, 4.
-⁵⁸ Ps. 37, 1. E.V. fret not thyself because of evildoers
+⁵⁸ Ps. 37, 1. E.V. fret not thyself because of evildoers.
 ⁵⁹ lit. ‘whose heart knocks him’. So GRA in agreement with Ber. loc. cit.
 
 
@@ -838,11 +838,11 @@ footnotes:
 ה׳ דברים למדנו מר״א בשעת מיתתו ושמחנו בהן שמחה גדולה יותר ממה ששמחנו בחייו. ואלו הן הכדור והאימום והקמיע ותפילין וכסת עגולה שמקבלין טומאה ומטבילין אותן במשהן. צאו והזהרו בהן שהלכות גדולות הן שנאמרו לו למשה בסיני:
 
 
-Five things we learnt from R. Eliezer at the time of his death, and we had greater joy over what we then learnt than over what he taught us during his life.¹⁰ They are: a ball, a shoe-last, an amulet, *tefillin* and a cushion can become unclean, and [if unclean] may be immersed just as they are.¹¹, i.e. in a small quantity of water and not the full measure of forty *se’ah.* Go and pay due regard to them, because they are important ordinances which were told to Moses on Mount Sinai.
+Five things we learnt from R. Eliezer at the time of his death, and we had greater joy over what we then learnt than over what he taught us during his life.¹⁰ They are: a ball, a shoe-last, an amulet, *tefillin* and a cushion can become unclean, and [if unclean] may be immersed just as they are.¹¹ Go and pay due regard to them, because they are important ordinances which were told to Moses on Mount Sinai.
 
 footnotes:
 ¹⁰ They rejoiced because his teaching was accepted. The laws which he taught in his lifetime were rejected since he had been excommunicated. After his death the ban was lifted.
-¹¹ For the explanation of this teaching, cf. ARN XIX, p. 108, n. 6. Instead of ‘as they are’ another reading is bemashehu
+¹¹ For the explanation of this teaching, cf. ARN XIX, p. 108, n. 6. Instead of ‘as they are’ another reading is bemashehu, i.e. in a small quantity of water and not the full measure of forty se’ah.
 
 
 
@@ -856,7 +856,7 @@ footnotes:
 לעולם תהא נאה בכניסתך ונאה ביציאתך ותהא ממעט בעסק ועסוק בתורה מעשה ברשב״א שבא ממגדל עדר מבית רבו והיה רוכב על החמור ומטייל על שפת הים ומצאו אדם אחד שהיה מכוער ביותר אמר לו ריקה כמה מכוערין בניו של אברהם אבינו. אמר לו ומה אעשה לך אמור לאומן שעשאני. מיד ירד ר״ש בן אלעזר מן החמור ומשתטח לפניו אמר לו נעניתי לך מחול לי אמר לו אין אני מוחל לך עד שתלך לאומן שעשאני ותאמר לו כמה מכוער כלי זה שעשית. הלך אחריו חצי מיל שמעו בני עירו ויצאו לקראתו אמרו לו שלום עליך רבי. אמר להם למי אתם קורין רבי. אמרו לו לזה שמטייל אחריך. אמר להם אם זה רבי אל ירבה כמותו בישראל. אמרו לו ח״ו ומה עשה לך. אמר להם כל הענין. הפצירו בו מאד שימחול לו. אמר הריני מוחל לו ובלבד שלא יהא רגיל לומר כן. אותו היום ישב ר״ש ודרש בבית המדרש הגדול שלו לעולם הוי רך כקנה ואל תהיה קשה כארז. מה קנה יצאו ארבע רוחות העולם קנה הולך ובא עמהן עמדו הרוחות קנה עומד במקומו מה סופו של קנה זה זכה ליטול ממנו קולמוס לכתוב בו ס״ת אבל ארז זה אינו כן. יצתה רוח צפונית מערבית עוקרתו. מצד דרומית מזרחית עוקרתו והופכתו על פניו. נמצא ארז זה שהיה עומד על שרשיו מושלך. מה סופו של ארז זה באין כותתין ומכתתין אותו ומסבבין בו בתים והשאר מניחין על האור. לכך אמרו חכמים לעולם הוי רך כקנה ואל תהי קשה כארז.
 
 
-You should always be pleasant on entering and leaving [a house]. Spend less time on business and occupy yourself with [the study of] the Torah. It once happened that R. Simeon b. Eleazar¹ was coming from Migdal Eder² from the house of his teacher and was riding leisurely on his ass by the seaside.³ A certain man⁴ chanced to meet him, who was exceedingly ugly. He said to him, ‘Raḳa,⁵ how ugly are the children of Abraham our father!’⁶ The other replied, ‘What can I do for you? Speak to the Craftsman Who made me’. R. Simeon b. Eleazar immediately dismounted from the ass, prostrated himself before him⁷ and said to him, ‘I apologize to you, forgive me’. He replied to him, ‘I will not forgive you until you go to the Craftsman Who made me and say to Him, “How ugly is the vessel which You have made!” ’ R. Simeon walked behind him for three *mil*.⁸. When his fellow-citizens heard [of his arrival] they came out to meet him, greeting him with the words, ‘Peace be upon you, Rabbi’. The man said to them, ‘Whom are you calling Rabbi?’ They answered, ‘He who is walking behind you’. Thereupon he exclaimed, ‘If this man be a Rabbi, may there not be any more like him in Israel!’ He told them the whole story. They earnestly begged him to pardon him, and he replied, ‘I will forgive him, but only on condition that he does not act⁹ in the same manner again’.
+You should always be pleasant on entering and leaving [a house]. Spend less time on business and occupy yourself with [the study of] the Torah. It once happened that R. Simeon b. Eleazar¹ was coming from Migdal Eder² from the house of his teacher and was riding leisurely on his ass by the seaside.³ A certain man⁴ chanced to meet him, who was exceedingly ugly. He said to him, ‘Raḳa,⁵ how ugly are the children of Abraham our father!’⁶ The other replied, ‘What can I do for you? Speak to the Craftsman Who made me’. R. Simeon b. Eleazar immediately dismounted from the ass, prostrated himself before him⁷ and said to him, ‘I apologize to you, forgive me’. He replied to him, ‘I will not forgive you until you go to the Craftsman Who made me and say to Him, “How ugly is the vessel which You have made!” ’ R. Simeon walked behind him for three *mil*.⁸ When his fellow-citizens heard [of his arrival] they came out to meet him, greeting him with the words, ‘Peace be upon you, Rabbi’. The man said to them, ‘Whom are you calling Rabbi?’ They answered, ‘He who is walking behind you’. Thereupon he exclaimed, ‘If this man be a Rabbi, may there not be any more like him in Israel!’ He told them the whole story. They earnestly begged him to pardon him, and he replied, ‘I will forgive him, but only on condition that he does not act⁹ in the same manner again’.
 That same day R. Simeon sat and expounded in his great Academy: Be always pliable like the reed and not unyielding like the cedar. In the case of a reed, though the four winds of the world were to blow upon it, the reed bends with them, and when the winds drop, it remains standing in its place, with the result that one is able to make a pen of it to write a scroll of the Torah. But the cedar is not like that: if the east, north [or] west wind blows upon it, it cannot move it from its place; but as soon as the south wind blows upon it, it uproots it and the result is that people come and cut it up,¹⁰ chop it and use it for building houses, and what is left is used for firewood. Therefore the Sages said: Be always pliable like the reed and not unyielding like the cedar.¹¹
 
 footnotes:
@@ -867,7 +867,7 @@ footnotes:
 ⁵ lit. ‘empty one’, good-for-nothing.
 ⁶ Some versions read: ‘Are all your fellow-citizens as ugly as you?’ Cf. above, p. 295.
 ⁷ R. Simeon realized that he had done wrong.
-⁸ V and H ‘half a mil’
+⁸ V and H ‘half a mil’.
 ⁹ So GRA and H. V has ‘speak’.
 ¹⁰ The translation follows the corrected text of GRA.
 ¹¹ Cf. Ta‘an loc. cit.
@@ -881,17 +881,17 @@ footnotes:
 כיצד מכבד אדם את רבו בזמן ששניהן מהלכין בדרך נותנו לימין ואין נותנו לשמאל. היו ג׳ וחכם והרב ביניהן הרב באמצע והגדול בימינו והקטן בשמאלו. וכן מצינו בג׳ מלאכים שבאו אצל אברהם אבינו ואלו הן גבריאל ומיכאל ורפאל. גבריאל בא להפוך את סדום ואת עמורה. רפאל בא לרפאות את אברהם. מיכאל [בא] לבשר את שרה והיה מיכאל באמצע וגבריאל בימינו ורפאל בשמאלו. וכיון שראה אברהם אבינו את מלאכי השרת באתה שכינה ועמדה למעלה הימנו אמר להם רבותי המתינו לי עד שאפטר משכינה שהיא גדולה מכם שנאמר (בראשית י״ח:ג׳) ויאמר ה׳ אם נא מצאתי חן בעיניך אל נא תעבור מעל עבדך. וכיון שנפטר אברהם אבינו מן השכינה בא והשתחוה להן והכניסן תחת האילן שנאמר (שם) יוקח נא מעט מים ורחצו. ואח״כ ואקחה פת לחם אבל לוט מה אמר (שם יט) ולינו ורחצו רגליכם. אחרים אומרים לא אמר להם לוט אלא חכמת חכמים אמר להן אילו (אין) רואין אותן רוחצין פניהם ידיהם ורגליהם. נמצאו הורגין אותי ואת אשתי ואת בנותיי. אלא יראו אותן באבק שעל רגליהם. ויאמרו לא באו מן הדרך אלא עכשיו .
 
 
-How does one honour his teacher? When they are both walking along the way, he must place himself at his¹² left hand and not at his right. If three [were walking together] and a Sage or a teacher was among them, the teacher is to be in the middle, the more important of the other two on his right and the less important on his left. We find it so in connection with the three angels who came to Abraham our father, viz. Gabriel, Michael and Raphael. Gabriel came to overthrow Sodom and Gomorrah, Raphael came to heal Abraham¹³ and Michael came to announce to Sarah [that she would have a son]. Michael was in the middle, Gabriel on his right and Raphael on his left.¹⁴ When Abraham our father saw the Ministering Angels, the Divine Presence appeared and stood over him. He said to them, ‘Sires, wait until I take leave of the Divine Presence, which is greater than you’, as it is stated, *And he said: My lord, if now I have found favour in thy sight, pass not away, I pray thee, from thy servant*.¹⁵ does not signify God. Others interpret that he spoke to God, praying Him to wait until he had attended to his guests. They therefore cite here *ibid.* XVII, 22, *And He left off talking with him, and God went up from Abraham.*
-When Abraham our father had taken leave of the Divine Presence, he came, bowed to them and led them beneath the tree, as it is stated, *Let now a little water be fetched, and wash your feet*,¹⁶ XVIII, 4. and afterwards [it is written], *And I will fetch a morsel of bread*.¹⁷ 5. But [when the angels came] to Lot, what did he say? *And tarry all night, and wash your feet*.¹⁸ XIX, 2. Abraham had mistaken the angels for Arabs, who worship the dust of their feet and, being anxious not to introduce idolatry in any form into his house, he asked them to wash their feet first. Lot, however, who had no such anxiety, offered them a night’s lodging before asking them to wash their feet. Others, who give the interpretation which follows in the text, maintain that Lot also was anxious that they should first wash their feet, a custom he had learnt from Abraham; but the reason that he told them to stay the night before washing was to deceive the people of Sodom. Others say: Lot spoke to them [in this manner] only as a clever device. He said [to himself], ‘If [the men of Sodom] find them with their faces, hands and feet already washed, the result will be that they will kill me, my wife and my daughters.¹⁹ Let them, therefore, find them with the dust still on their feet, and they will think that they have only just arrived’.
+How does one honour his teacher? When they are both walking along the way, he must place himself at his¹² left hand and not at his right. If three [were walking together] and a Sage or a teacher was among them, the teacher is to be in the middle, the more important of the other two on his right and the less important on his left. We find it so in connection with the three angels who came to Abraham our father, viz. Gabriel, Michael and Raphael. Gabriel came to overthrow Sodom and Gomorrah, Raphael came to heal Abraham¹³ and Michael came to announce to Sarah [that she would have a son]. Michael was in the middle, Gabriel on his right and Raphael on his left.¹⁴ When Abraham our father saw the Ministering Angels, the Divine Presence appeared and stood over him. He said to them, ‘Sires, wait until I take leave of the Divine Presence, which is greater than you’, as it is stated, *And he said: My lord, if now I have found favour in thy sight, pass not away, I pray thee, from thy servant*.¹⁵
+When Abraham our father had taken leave of the Divine Presence, he came, bowed to them and led them beneath the tree, as it is stated, *Let now a little water be fetched, and wash your feet*,¹⁶ and afterwards [it is written], *And I will fetch a morsel of bread*.¹⁷ But [when the angels came] to Lot, what did he say? *And tarry all night, and wash your feet*.¹⁸ Others say: Lot spoke to them [in this manner] only as a clever device. He said [to himself], ‘If [the men of Sodom] find them with their faces, hands and feet already washed, the result will be that they will kill me, my wife and my daughters.¹⁹ Let them, therefore, find them with the dust still on their feet, and they will think that they have only just arrived’.
 
 footnotes:
 ¹² The teacher’s.
 ¹³ Of the effects of his circumcision.
 ¹⁴ Cf. Yoma 37a (Sonc. ed., p. 172).
-¹⁵ Gen. 18, 3. Abraham addressed the chief of them and consequently the word lord
-¹⁶ ibid.
-¹⁷ ibid.
-¹⁸ ibid.
+¹⁵ Gen. 18, 3. Abraham addressed the chief of them and consequently the word lord does not signify God. Others interpret that he spoke to God, praying Him to wait until he had attended to his guests. They therefore cite here ibid. XVII, 22, And He left off talking with him, and God went up from Abraham.
+¹⁶ ibid. XVIII, 4.
+¹⁷ ibid. 5.
+¹⁸ ibid. XIX, 2. Abraham had mistaken the angels for Arabs, who worship the dust of their feet and, being anxious not to introduce idolatry in any form into his house, he asked them to wash their feet first. Lot, however, who had no such anxiety, offered them a night’s lodging before asking them to wash their feet. Others, who give the interpretation which follows in the text, maintain that Lot also was anxious that they should first wash their feet, a custom he had learnt from Abraham; but the reason that he told them to stay the night before washing was to deceive the people of Sodom.
 ¹⁹ For not reporting their arrival earlier.
 
 
@@ -1066,10 +1066,10 @@ footnotes:
 שנים שהיו יושבין על שלחן אחד. הגדול שבהן שולח יד תחלה. ואחר כך הקטן. ואם שלח הרי זה גרגרן.
 
 
-When two sit at one table, the senior of them puts forth his hand first¹, p. 148. and then the junior; if the junior puts forth [his hand first] he is a glutton.
+When two sit at one table, the senior of them puts forth his hand first¹ and then the junior; if the junior puts forth [his hand first] he is a glutton.
 
 footnotes:
-¹ To pick his portion from the dish. On the Oriental mode of dining, cf. Lane, Manners and Customs of the Modern Egyptians
+¹ To pick his portion from the dish. On the Oriental mode of dining, cf. Lane, Manners and Customs of the Modern Egyptians, p. 148.
 
 
 ###### Tractate Derekh Eretz Rabbah 7:2
@@ -1135,13 +1135,13 @@ The following three things are of equal importance, viz. wisdom, fear [of God] a
 הנכנס לבית הכסא לא יחזיר פניו למערבו ולא לאחוריו אלא לצדדין. ולא יפרע עצמו עד שישב. ואל יקנח בימין אלא בשמאל. ומעשה בר״ע שהלך אחר רבי יהושע לראות את מעשיו. ראה שלא נכנס לבית הכסא אלא לצדדין. ולא פרע עצמו עד שישב. ולא קנח אלא בשמאל. ומפני מה אין מקנחין בימין. ר״א אומר מפני שאוכל בה. רבי יהושע אומר מפני ששותה בה. ר״ג אומר מפני שמראה בה טעמי תורה.
 
 
-When entering a privy one should not face west or east⁷ but only the sides.⁸ He should not expose himself until he sits, and should not wipe himself with the right hand but only with the left.⁹, p. 150, n. 2.
+When entering a privy one should not face west or east⁷ but only the sides.⁸ He should not expose himself until he sits, and should not wipe himself with the right hand but only with the left.⁹
 It is related of R. ‘Aḳiba that he went into a privy behind R. Joshua to watch his behaviour. He noticed that he entered the privy only on the side, exposed himself¹⁰ only after he had sat down, and wiped himself only with the left hand. What is the reason that we do not wipe with the right hand? R. Eliezer said: Because one eats with it. R. Joshua said: Because one writes¹¹ with it. Rabban Gamaliel said: Because one points with it to the cantillations of the Torah.¹²
 
 footnotes:
 ⁷ So as not to expose himself towards the Holy of Holies.
 ⁸ i.e. north and south, which are not in line with the Holy of Holies; cf. Ber. 61b (Sonc. ed., p. 387).
-⁹ The Moslems have a similar practice and do not touch food with the left hand; cf. Lane, op. cit.
+⁹ The Moslems have a similar practice and do not touch food with the left hand; cf. Lane, op. cit., p. 150, n. 2.
 ¹⁰ In Ber. 62a (Sonc. ed., p. 388) ‘evacuated’.
 ¹¹ So GRA. V has ‘drinks’.
 ¹² [In a copy of the Heb. Bible when reading it aloud; cf. N.Y.]
@@ -1360,14 +1360,14 @@ footnotes:
 הנכנס למרחץ אינו מתעמל ואינו מתגרגר ואינו משתבר על השיש. ומעשה בר״ג שהיה חלוש חלפו לו שמן השיש ולא קבל. רשב״ג אומר המשתבר על השיש חבירו של חמור. והאוכל בשוק חבירו של כלב וי״א פסול לעדות: בה״כ נותן מקום זה שנכנס וזה שיצא. בית המרחץ נותן מקום זה שנכנס וזה שיצא. ולא יכניס אדם שמן לבית המרחץ בזכוכית מפני הסכנה. ולא ירוק אדם בבית המרחץ מפני הסכנה. ובכ״מ לא ירוק אדם בפני חבירו.
 
 
-Who enters a bath-house should not knead⁹ or scrape¹⁰ or urinate on the marble floor.¹¹ It once happened that they begged Rabban Gamaliel, who was weak, to urinate on the marble floor but he refused.¹², ‘oil’, seems to indicate a corruption of *mashtin*, ‘to urinate’.] Rabban Simeon b. Gamaliel said: He who urinates on the marble floor is the companion of an ass, and he who eats in the street is like a dog; some say that he is unfit to give evidence.¹³
+Who enters a bath-house should not knead⁹ or scrape¹⁰ or urinate on the marble floor.¹¹ It once happened that they begged Rabban Gamaliel, who was weak, to urinate on the marble floor but he refused.¹² Rabban Simeon b. Gamaliel said: He who urinates on the marble floor is the companion of an ass, and he who eats in the street is like a dog; some say that he is unfit to give evidence.¹³
 In the case of a privy he who is inside must give way¹⁴ to him who enters;¹⁵ but in the case of a bath-house he who is about to enter must give way¹⁶ to him who is inside.¹⁷ One may not bring into the bath-house oil in a glass vessel because of danger.¹⁸ One may not spit in a bath-house because of danger.¹⁹ One may not spit anywhere in the presence of others.
 
 footnotes:
 ⁹ i.e. massage strongly.
 ¹⁰ With a strigil to invigorate the circulation. Cf. Shab. 147a (Sonc. ed., p. 747) where this is forbidden only on the Sabbath. Perhaps here it is only forbidden in the presence of many but not in the inner room where few people congregate (so NY). Another reading is ‘or have his limbs broken’, by a very vigorous massage.
 ¹¹ In the presence of others, but he must retire to a corner.
-¹² [The translation is conjectural and suggested by the context. As it stands the text is unintelligible, but shemen
+¹² [The translation is conjectural and suggested by the context. As it stands the text is unintelligible, but shemen, ‘oil’, seems to indicate a corruption of mashtin, ‘to urinate’.]
 ¹³ Lack of self-respect may lead to one testifying falsely. Cf. Ḳid. 40b (Sonc. ed., p. 203).
 ¹⁴ i.e. hurry himself.
 ¹⁵ Because to hold oneself back endangers health.
@@ -1402,11 +1402,11 @@ footnotes:
 ואל יניח אדם רגליו לתוך האמבטי ויהא רבוץ לתוכה מפני שגנאי הוא לו. ואל יאמר אדם לחבירו דרוס ידך עלי בבית המרחץ. והאומר אין יוצא משם כשהוא שלם. א״ר יהודה במה דברים אמורים במים המועטין אבל במים מרובין ה״ז משתבח. והקורא ב׳ פעמים והטובל ב׳ פעמים ה״ז מגונה.
 
 
-A man should not let his feet [dangle] in a bath-tub while he lies stretched out [naked], because it is immodest. A man should not say to his fellow in a bath-house, ‘Rub me in well with your hand’, and he who says so will not depart from there unscathed. R. Judah said: This only applies when there is little water,²⁴ but when there is plenty of water it is all right. It is discreditable for a man to read [the *Shema‘*] twice²⁵ twice. If he repeats the whole sentence he is to be silenced, because it may appear as if he addresses himself to two Powers, similar to the dualism of the Persians, a God of light and a God of darkness. NY suggests a reading ‘to wash himself twice’. or to immerse [in a ritual bath] twice.²⁶
+A man should not let his feet [dangle] in a bath-tub while he lies stretched out [naked], because it is immodest. A man should not say to his fellow in a bath-house, ‘Rub me in well with your hand’, and he who says so will not depart from there unscathed. R. Judah said: This only applies when there is little water,²⁴ but when there is plenty of water it is all right. It is discreditable for a man to read [the *Shema‘*] twice²⁵ or to immerse [in a ritual bath] twice.²⁶
 
 footnotes:
 ²⁴ When the rubbing may arouse unclean thoughts.
-²⁵ Cf. Ber. 33b (Sonc. ed., p. 210, n. 7) where this applies only where he says each word of the Shema‘
+²⁵ Cf. Ber. 33b (Sonc. ed., p. 210, n. 7) where this applies only where he says each word of the Shema‘ twice. If he repeats the whole sentence he is to be silenced, because it may appear as if he addresses himself to two Powers, similar to the dualism of the Persians, a God of light and a God of darkness. NY suggests a reading ‘to wash himself twice’.
 ²⁶ Because people may suspect that he associates too much with women, a ritual bath being required after a seminal emission.
 
 
@@ -1438,13 +1438,13 @@ footnotes:
 היוצא בדרך לבדו קודם קריאת הגבר דמו בראשו. רבי יאשיה אומר לא יפחות משנים. ובאיזה תרנגול אמרו בתרנגול הבינוני שנאמר (איוב ל״ח:ל״ו) מי שת בטוחות חכמה או מי נתן לשכוי בינה:
 
 
-If one starts out on a journey alone before cock-crow his blood is upon his head.¹ R. Josiah said: [He should wait] until [the cock] crowed at least twice.² What kind of cock? The average type,³ as it is stated, *Who hath put wisdom in the inward parts? or who hath given understanding to the coc?*⁴.
+If one starts out on a journey alone before cock-crow his blood is upon his head.¹ R. Josiah said: [He should wait] until [the cock] crowed at least twice.² What kind of cock? The average type,³ as it is stated, *Who hath put wisdom in the inward parts? or who hath given understanding to the coc?*⁴
 
 footnotes:
 ¹ He courts danger. Cf. Yoma 21a (Sonc. ed., pp. 90f.). Pes. 2a (Sonc. ed., pp. 1f.) states, ‘A man should always enter a town by day and set out by day’.
 ² Or, until he has heard at least two crow.
 ³ That crows neither too early nor too late.
-⁴ Job 38, 36. E.V. the mind
+⁴ Job 38, 36. E.V. the mind.
 
 
 ###### Tractate Derekh Eretz Rabbah 11:2
@@ -1542,10 +1542,10 @@ footnotes:
 המשתכר בקנים ובקנקנים אינו רואה סימן ברכה לעולם.
 
 
-He who trades in canes and jars will never see a sign of blessing.¹⁶ (Sonc. ed., p. 245).
+He who trades in canes and jars will never see a sign of blessing.¹⁶
 
 footnotes:
-¹⁶ Their bulk is large and so the evil eye has power over them; Pes. loc. cit.
+¹⁶ Their bulk is large and so the evil eye has power over them; Pes. loc. cit. (Sonc. ed., p. 245).
 
 
 ###### Tractate Derekh Eretz Rabbah 11:9
@@ -1571,12 +1571,12 @@ footnotes:
 אמר ר״ע ות״ח יושבין תחת הזית על שולחנו מפני הסכנה ואחד) קוצצי אילנות ומגדלי בהמה ותגרי סימטא אינו רואה סימן ברכה לעולם:
 
 
-They who cut down [beautiful] trees,¹⁷ breeders of small cattle,¹⁸ and they who trade on market-stands¹⁹, the Sabbatical year when trading with its produce is forbidden. will never see a sign of blessing.
+They who cut down [beautiful] trees,¹⁷ breeders of small cattle,¹⁸ and they who trade on market-stands¹⁹ will never see a sign of blessing.
 
 footnotes:
 ¹⁷ To sell for timber and thereby evokes astonishment.
 ¹⁸ Sheep, goats, etc.
-¹⁹ Market traders are exposed to the public gaze and so to the evil eye. Tosiftha Bek. II reads instead ‘shemiṭṭah’
+¹⁹ Market traders are exposed to the public gaze and so to the evil eye. Tosiftha Bek. II reads instead ‘shemiṭṭah’, the Sabbatical year when trading with its produce is forbidden.
 
 
 ###### Tractate Derekh Eretz Rabbah 11:11
@@ -1598,13 +1598,13 @@ Anyone who sells his scroll [of the Torah] though he does not require it, or sel
 רבי יצחק אומר קורצין ה״ז משופכי דמים שנאמר (ויקרא י״ט:ט״ז) לא תלך רכיל בעמך: ר״א אומר השונא את חבירו ה״ז משופכי דמים שנאמר (דברים י״ט:י״א) וכי יהיה איש שונא לרעהו וארב לו וקם עליו: בן עזאי אומר השונא את אשתו ה״ז משופכי דמים שנאמר (שם כב) ושם לה עלילות דברים. סוף שהוא שוכר עדים. ומקדימה לבית הסקילה. רבי יוסי אומר הנותן את הקץ אין לו חלק לעוה״ב: והשונא חכמים ותלמידיהם ונביא השקר ומספר לשון הרע אין לו חלק לעוה״ב:
 
 
-R. Isaac said: Slanderers are like shedders of blood, as it is stated, *Thou shalt not go up and down as a talebearer among thy people; neither shalt thou stand idly by the blood of thy neighbour*.²² R. Eliezer said: He who hates his fellow belongs to the shedders of blood, as it is stated, *If any man hate his neighbour, and lie in wait for him, and rise up against him, and smite him*, etc.²³ Ben ‘Azzai said: He who hates his wife belongs to the shedders of blood, as it is stated, *And if he lay wanton charges against her*,²⁴ XXII, 14. with the consequence that he hires [false] witnesses and has her hastily brought to the place of stoning.²⁵ 21. R. Jose said: He who calculates the end²⁶ has no portion in the World to Come.²⁷ He who hates Sages and their disciples, a false prophet and he who spreads calumny have no portion in the World to Come.
+R. Isaac said: Slanderers are like shedders of blood, as it is stated, *Thou shalt not go up and down as a talebearer among thy people; neither shalt thou stand idly by the blood of thy neighbour*.²² R. Eliezer said: He who hates his fellow belongs to the shedders of blood, as it is stated, *If any man hate his neighbour, and lie in wait for him, and rise up against him, and smite him*, etc.²³ Ben ‘Azzai said: He who hates his wife belongs to the shedders of blood, as it is stated, *And if he lay wanton charges against her*,²⁴ with the consequence that he hires [false] witnesses and has her hastily brought to the place of stoning.²⁵ R. Jose said: He who calculates the end²⁶ has no portion in the World to Come.²⁷ He who hates Sages and their disciples, a false prophet and he who spreads calumny have no portion in the World to Come.
 
 footnotes:
 ²² Lev. 19, 16.
 ²³ Deut. 19, 11.
-²⁴ ibid.
-²⁵ ibid.
+²⁴ ibid. XXII, 14.
+²⁵ ibid. 21.
 ²⁶ i.e. the advent of the Messiah.
 ²⁷ Because people will say that, since the predetermined time has arrived and the Messiah has not come, he will never come. Cf. Sanh. 97b (Sonc. ed., p. 659).
 
@@ -1667,12 +1667,12 @@ footnotes:
 *הנכנס לבית הכסא אומר התכבדו מכובדים קדושים משרתי עליון תנו כבוד לאלהינו ועמדו במקומכם . והזהרו עזרוני שמרוני המתינו לי עד שאכנס ואצא שזה דרכן של בני אדם. והיוצא מבית הכסא אומר ברוך אשר יצר את האדם בחכמה. רחץ פניו אומר ברוך המעביר שינה מעיני ותנומה מעפעפי.
 
 
-On entering a privy one should say, ‘Be honoured, ye honoured and holy beings who minister to the Most High! Give glory to our God and stay where you are. Help me, guard me, support me and wait for me until I enter and come out, for this is the way of human beings’.³⁹ On leaving a privy one says, ‘Blessed is He Who has formed man in wisdom’.⁴⁰ When he has washed his face he says, ‘Blessed … Who removest the bands of sleep from my eyes and slumber from my eyelids’.⁴¹ p. 6 bot.
+On entering a privy one should say, ‘Be honoured, ye honoured and holy beings who minister to the Most High! Give glory to our God and stay where you are. Help me, guard me, support me and wait for me until I enter and come out, for this is the way of human beings’.³⁹ On leaving a privy one says, ‘Blessed is He Who has formed man in wisdom’.⁴⁰ When he has washed his face he says, ‘Blessed … Who removest the bands of sleep from my eyes and slumber from my eyelids’.⁴¹
 
 footnotes:
 ³⁹ Addressing the angels who are believed to accompany one to the privy, which was regarded as a haunt of evil spirits.
 ⁴⁰ P.B., p. 4.
-⁴¹ ibid.
+⁴¹ ibid. p. 6 bot.
 
 
 ###### Tractate Derekh Eretz Rabbah 11:17

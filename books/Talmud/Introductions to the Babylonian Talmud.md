@@ -31619,7 +31619,10 @@ With regard to cases of capital law, the Gemara concluded that anyone who was se
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Makkot,_Introduction%20to%20Perek%20II/r/3](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Makkot,_Introduction%20to%20Perek%20II/r/3)
 
 
-דיני הרוצח בשגגה וערי המקלט כתובים במקומות אחדים במקרא(״sup)1, ואולם למרות כל אלה נשארו בענין זה דברים הרבה שאינם ברורים כל צרכם, וצריכים לפירוש על פי מסורת התורה שבעל פה ודברי חכמים.
+דיני הרוצח בשגגה וערי המקלט כתובים במקומות אחדים במקרא(״sup)1¹, ואולם למרות כל אלה נשארו בענין זה דברים הרבה שאינם ברורים כל צרכם, וצריכים לפירוש על פי מסורת התורה שבעל פה ודברי חכמים.
+
+footnotes:
+¹ שמות כא, יג. במדבר לה, ו-כט. דברים ד, מא-מג. דברים יט, א-יג. יהושע כ, א-ט.
 
 
 The halakhot of an unintentional murderer and cities of refuge are mentioned in several places (Exodus 21:13; Numbers 35:6-29; Deuteronomy 4:41-43, 19:1-13; Joshua 20:1-9). Despite all those verses, there remain several matters that are not sufficiently clear and require elaboration based on the tradition of the Oral Law and the statements of the Sages.

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chomat Anakh, Jerusalem 1965 (Segments: 620, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 6)
 
 
 ## Genesis
@@ -113,9 +113,6 @@ Version (En): Sefaria Community Translation (Segments: 7)
 
 
 **הנחש השיאני.** פירשו ז״ל דהטיל בה זוהמא והוא לשון נישואין. ועוד רמזו שהפגם היה בשני דלתין ד׳ משדי וד׳ מאדני ונשאר מהשני שמות אותיות שי אני וז״ש הנחש השיאני:
-
-
-A serpente me enganou. Nossos Sábios, de abençoada memória, explicaram que ela injetou nela impureza, e esta é uma linguagem relacionada a casamento. Além disso, há um indício de que o dano ocorreu em duas "portas": as quatro letras de Mishdai [משדי] e as quatro letras de Madani [מאדני], e restaram das duas palavras as letras shin yud [שי], que significam “eu” e “suporte”. E isso é o que está escrito: "A serpente me enganou."
 
 
 ###### Chomat Anakh on Torah, Genesis 3:15:1

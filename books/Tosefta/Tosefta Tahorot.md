@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 7)
 אמר ר"ש מפני מה אמרו אוכל שנטמא באב הטומאה ושנטמא בולד הטומאה מצטרפין זה עם זה מפני שאפשר לשלישי לעשות שני ואפשר לשני לעשות ראשון ומפני מה אמרו אין השרץ והנבלה והמת מצטרפים זה עם זה לפי שא"א לשרץ לעשות נבלה ולא נבלה יכולה לעשות מת.
 
 
-Said Rabbi Shimon: For what reason did they say, "food that is defiled by a father of impurity, and that is defiled by a secondary source of impurity join together" (Mishnah Tahorot 1:5). Because it it is possible for third-degree impurity to be made into second-degree impurity, and it is possible for second-degree impurity to be made into first-degree impurity. And for what reason did they say, "a *sheretz* and an animal carcass and a corpse do not join together"*? Because a *sheretz* cannot be made into an animal carcass, and an animal carcass cannot be made into corpse.
+Said Rabbi Shimon: For what reason did they say, "food that is defiled by a father of impurity, and that is defiled by a secondary source of impurity join together" (Mishnah Tahorot 1:5). Because it it is possible for third-degree impurity to be made into second-degree impurity, and it is possible for second-degree impurity to be made into first-degree impurity. And for what reason did they say, "a *sheretz* and an animal carcass and a corpse do not join together"¹? Because a *sheretz* cannot be made into an animal carcass, and an animal carcass cannot be made into corpse.
+
+footnotes:
+¹ note that unlike the previous citation, this statement does not appear our Mishnah
 
 
 ###### Tosefta Tahorot 1:2
@@ -164,7 +167,13 @@ A child that was holding onto the hand of his father or that was riding on his f
 תינוק שנמצא עומד בצד כופת [של] בצק בצד חבית של משקין ר"מ מטהר וחכמים מטמאין שדרך תינוק לטפח ר' יוסי אומר אם יכול לפשוט ידיו וליגע טמא ואם לאו טהור. יתר על כן א"ר יוסי נמצא רחוק מן העיסה אע"פ שבצק בידו טהור שאני אומר אחר נטל ונתן לו ואם אמר בריא לי שלא בא אדם טמא. ר' אלעאי אמר משום ר' אליעזר בן יוסי בכלב ה"ז טהור שהוא אומר בכל שעה משקין מצויין ואין בכל שעה אוכלין מצויין.
 
 
-An infant that is found standing next to a block of hardened dough*, or next to a jar of liquid, Rabbi Meir renders it pure and the Sages render it impure, for the nature of a child is to slap [his hand at the dough or the jar] (Mishnah Tahorot 3:7). Rabbi Yosei says, if he could reach out his hand and touch it, it is impure, and if not, it is pure. Furthermore, Rabbi Yosei says, [if the infant] is found far from the started dough*, even though the hardened dough is in his hand, it is pure, for I could say, another [person] took [the hardened dough] and gave it to him, but if he said, "It is clear to me that no one came here*," it is impure. Rabbi Ilai said in the name of Rabbi Eliezer ben Yaakov*, in regards to a dog, behold, it is pure, for he can say, liquid is always to be found (i.e., is readily accessible), but food is not always to be found.
+An infant that is found standing next to a block of hardened dough¹, or next to a jar of liquid, Rabbi Meir renders it pure and the Sages render it impure, for the nature of a child is to slap [his hand at the dough or the jar] (Mishnah Tahorot 3:7). Rabbi Yosei says, if he could reach out his hand and touch it, it is impure, and if not, it is pure. Furthermore, Rabbi Yosei says, [if the infant] is found far from the started dough², even though the hardened dough is in his hand, it is pure, for I could say, another [person] took [the hardened dough] and gave it to him, but if he said, "It is clear to me that no one came here³," it is impure. Rabbi Ilai said in the name of Rabbi Eliezer ben Yaakov⁴, in regards to a dog, behold, it is pure, for he can say, liquid is always to be found (i.e., is readily accessible), but food is not always to be found.
+
+footnotes:
+¹ see Jastrow (כופת)
+² עיסה (an earlier stage in the doughmaking process than "hardened (or risen) dough" (בצק))
+³ שלא בא אדם לכאן (MS Vienna; GR"A)
+⁴ not "Rabbi Eliezer ben Yosei" (GR"A)
 
 
 ###### Tosefta Tahorot 3:8

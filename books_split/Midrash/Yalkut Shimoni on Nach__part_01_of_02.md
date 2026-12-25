@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Yalkut Shimoni on Nach (Segments: 5294, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 45)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 45)
 
 # Yalkut Shimoni on Nach — part 1 of 2
 

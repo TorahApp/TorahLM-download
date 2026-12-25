@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Riga, 1927 (Segments: 2748, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 44)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 44)
 
 
 ## Bereshit

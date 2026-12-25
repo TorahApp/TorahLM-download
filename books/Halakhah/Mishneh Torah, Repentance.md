@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource Mishneh Torah (Segments: 70, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 70)
+Version (En): Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007; Sefaria Community Translation (Segments: 70)
 
 
 ## Chapter 1

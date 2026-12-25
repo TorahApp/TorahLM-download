@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): כתובים אחרונים - יצחק זעקיל פרענקיל (Segments: 954, License: Public Domain)
 
-Version (En): Brenton's Septuagint -- updated (Segments: 954)
+Version (En): Brenton's Septuagint; Brenton's Septuagint -- updated (Segments: 954)
 
 
 ## Chapter 1

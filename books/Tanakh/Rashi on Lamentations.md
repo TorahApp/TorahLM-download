@@ -66,10 +66,10 @@ footnotes:
 **רַבָּתִי עָם.** יוּ"ד יְתֵרָה, כְּמוֹ "רַבַּת עָם", שֶׁהָיְתָה עַמָּהּ רַב. יֵשׁ מִדְרְשֵׁי אַגָּדָה הַרְבֵּה, וַאֲנִי בָאתִי לְפָרֵשׁ לְשׁוֹן הַמִּקְרָא כְּמַשְׁמָעוֹ:
 
 
-**Teeming with people.** The *yud* of רַבָּתִי is superfluous;¹¹ is not superfluous because the prophet is speaking in [first person singular] God’s Name, saying, “How can it be that the city that ‘I’ made great and that ‘I’ made important, etc.” [it means the same] as, רַבָּתִי עָם, that her people were many.¹² There are many Aggadic midrashim, but I have come to explain the Scripture according to its literal meaning.
+**Teeming with people.** The *yud* of רַבָּתִי is superfluous;¹¹ [it means the same] as, רַבָּתִי עָם, that her people were many.¹² There are many Aggadic midrashim, but I have come to explain the Scripture according to its literal meaning.
 
 footnotes:
-¹¹ Palgei Mayim explains that the yud
+¹¹ Palgei Mayim explains that the yud is not superfluous because the prophet is speaking in [first person singular] God’s Name, saying, “How can it be that the city that ‘I’ made great and that ‘I’ made important, etc.”
 ¹² Alternatively, ‘the city whose people were so wise’ yet they were unable to prevent its destruction. (Eichah Rabbah); or, ‘the city with great people.’ (Ibn Ezra)
 
 
@@ -310,14 +310,14 @@ footnotes:
 **לִפְנֵי רוֹדֶף.** כָּל "רֹדֵף" שֶׁבַּמִּקְרָא חָסֵר, וְזֶה מָלֵא, שֶׁנִּרְדְּפוּ רְדִיפָה שְׁלֵמָה עַל כֵּן יָסַד הַפַּיָּט, "מָלֵא רֻדַּפְתִּי וְחָסְרָה שְׁנַת גְּאוּלַי". "שְׁנַת גְּאֻלַי בָּאָה" חָסֵר כְּתִיב:
 
 
-**Before the pursuer.** Every רֹדֵף in Scripture is defective,²⁷’. but this one רוֹדֵף is full,²⁸. for they were totally pursued. Therefore the liturgic author composed, “I have been totally pursued, but the year of my redemption has not come.”²⁹ [Also,] “and the year of my redemption has come,”³⁰ is spelled defectively גְּאֻלַי.³¹. In our editions it is spelled full [גאולי]. However, the prophecy in Yeshayahuu 59:20 states, “A redeemer [גואל—spelled full] will come to Tzion,” to indicate a “total redemption.” (Eichah Rabbah 1:33)
+**Before the pursuer.** Every רֹדֵף in Scripture is defective,²⁷ but this one רוֹדֵף is full,²⁸ for they were totally pursued. Therefore the liturgic author composed, “I have been totally pursued, but the year of my redemption has not come.”²⁹ [Also,] “and the year of my redemption has come,”³⁰ is spelled defectively גְּאֻלַי.³¹
 
 footnotes:
-²⁷ I.e., it is spelled without a ‘vav
-²⁸ I.e., it is spelled with a vav
+²⁷ I.e., it is spelled without a ‘vav’.
+²⁸ I.e., it is spelled with a vav.
 ²⁹ Selichos for the second day of Aseres Yemei Teshuvah.
 ³⁰ Yeshayahu 63:4.
-³¹ Without a vav
+³¹ Without a vav. In our editions it is spelled full [גאולי]. However, the prophecy in Yeshayahuu 59:20 states, “A redeemer [גואל—spelled full] will come to Tzion,” to indicate a “total redemption.” (Eichah Rabbah 1:33)
 
 
 
@@ -698,10 +698,10 @@ footnotes:
 **לְנִדָּה.** לְרִחוּק, לָבוּז:
 
 
-**Despicable.** As an outcast, a disgrace.⁶³ [לנדה], meaning derision. (Sifsei Chachomim)
+**Despicable.** As an outcast, a disgrace.⁶³
 
 footnotes:
-⁶³ Although Rashi above in verse 8 translated לנידה as a wanderer, here it is spelled without a yud
+⁶³ Although Rashi above in verse 8 translated לנידה as a wanderer, here it is spelled without a yud [לנדה], meaning derision. (Sifsei Chachomim)
 
 
 
@@ -1029,13 +1029,13 @@ footnotes:
 **וַיֶּרֶב.** נָקוּד יוּ"ד פַּתָּ"ח קָטָן שֶׁהוּא לְשׁוֹן הִרְבָּה אֶת אֲחֵרִים. "וַיִּרֶב הָעָם וַיַּעַצְמוּ מְאֹד" נָקוּד חִירִ"ק שֶׁהוּא לְשׁוֹן רָבָה הוּא אֶת עַצְמוֹ. וְכֵן כָּל תֵּיבָה שֶׁפָּעַל שֶׁלָּהּ בְּהֵ"א, כְּגוֹן, פָּנָה, זָנָה, בָּכָה, כֵּן דַּרְכָּהּ לְשַׁמֵּשׁ כְּשֶׁהוּא מְחַסֵּר מִמֶּנָּה הֵ"א, כְּשֶׁהוּא מְדַבֵּר עַל עַצְמוֹ נָקוּד חִירִ"ק, כְּגוֹן, "וַיִּפֶן פַּרְעֹה". וּכְשֶׁהוּא מְדַבֵּר עַל אֲחֵרִים, נָקוּד פַּתָּ"ח קָטָן, כְּגוֹן, "וַיֶּפֶן זָנָב אֶל זָנָב", "וַיִּגֶל יְהוּדָה מֵעַל אַדְמָתוֹ", "וַיֶּגֶל מֶלֶךְ בָּבֶל אֶת יִשְׂרָאֵל אַשׁוּרָה":
 
 
-**He magnified.** The *yud* is vowelized with a small *patach* [=*segol*], which is an expression of increasing others, [as in,] “And the people increased וַיִּרֶב and were very mighty,”¹² is vowelized [under the *yud*] with a *chirik*, which is an expression meaning that he himself increased. Similarly, every word whose radical ends with a *hei*, e.g., to turn פָּנָה, to go astray זָנָה, to weep בָּכָה, are vowelized in that manner when the *hei* is missing, when it speaks of itself it is vowelized with a *chirik*, e.g., “And Pharaoh turned.”¹³ But when it speaks of others it is vowelized with a small *patach* [=*segol*], e.g., “and he turned [the foxes] tail to tail,”¹⁴ [and] “and Yehudah went into exile from his land,”¹⁵. [and] “and the king of Bavel exiled Yisroel into Assyria.”¹⁶
+**He magnified.** The *yud* is vowelized with a small *patach* [=*segol*], which is an expression of increasing others, [as in,] “And the people increased וַיִּרֶב and were very mighty,”¹² is vowelized [under the *yud*] with a *chirik*, which is an expression meaning that he himself increased. Similarly, every word whose radical ends with a *hei*, e.g., to turn פָּנָה, to go astray זָנָה, to weep בָּכָה, are vowelized in that manner when the *hei* is missing, when it speaks of itself it is vowelized with a *chirik*, e.g., “And Pharaoh turned.”¹³ But when it speaks of others it is vowelized with a small *patach* [=*segol*], e.g., “and he turned [the foxes] tail to tail,”¹⁴ [and] “and Yehudah went into exile from his land,”¹⁵ [and] “and the king of Bavel exiled Yisroel into Assyria.”¹⁶
 
 footnotes:
 ¹² Shemos 1:20. See Rashi there on וייטב.
 ¹³ Shemos 17:23.
 ¹⁴ Shoftim 15:4.
-¹⁵ II Melochim 25:21. Here, ויגל is vowelized with a chirik
+¹⁵ II Melochim 25:21. Here, ויגל is vowelized with a chirik.
 ¹⁶ Ibid., 18:11.
 
 
@@ -1107,11 +1107,11 @@ footnotes:
 **מֶלֶךְ וְכֹהֵן.** צִדְקִיָּהוּ הַמֶּלֶךְ וּשְׂרָיָהוּ כֹּהֵן גָּדוֹל:
 
 
-**The king and the *kohein*.** King Tzidkiyahu²⁴ and Serayahu the *Kohein Gadol*.²⁵ must be two individuals rather than a king who is a *kohein*, because the kings who ruled during the period of the first Beis Hamikdosh were descendants of the non-*kohein* Dovidic dynasty. (Sifsei Chachomim)
+**The king and the *kohein*.** King Tzidkiyahu²⁴ and Serayahu the *Kohein Gadol*.²⁵
 
 footnotes:
 ²⁴ See II Melochim 25:7.
-²⁵ See II Melochim 25:18-21. Rashi explains that the king and the kohein
+²⁵ See II Melochim 25:18-21. Rashi explains that the king and the kohein must be two individuals rather than a king who is a kohein, because the kings who ruled during the period of the first Beis Hamikdosh were descendants of the non-kohein Dovidic dynasty. (Sifsei Chachomim)
 
 
 
@@ -2863,10 +2863,10 @@ footnotes:
 **מֵחַטֹּאת נְבִיאֶיהָ.** שֶׁל שֶׁקֶר, הָיְתָה לָהּ הָרָעָה הַזֹּאת:
 
 
-**For the sins of her false prophets.** [Because of the] false [prophets], this evil has befallen her.¹⁸ who burnt incense for idol worship, this evil has befallen her.’ (Targum)
+**For the sins of her false prophets.** [Because of the] false [prophets], this evil has befallen her.¹⁸
 
 footnotes:
-¹⁸ Alternately, ‘because of the sins committed against the prophets,’ namely the murder of Zecharyah, this evil has befallen her. (Eichah Rabbah 4:16) Or ‘because of the sins committed by her prophets and kohanim
+¹⁸ Alternately, ‘because of the sins committed against the prophets,’ namely the murder of Zecharyah, this evil has befallen her. (Eichah Rabbah 4:16) Or ‘because of the sins committed by her prophets and kohanim who burnt incense for idol worship, this evil has befallen her.’ (Targum)
 
 
 

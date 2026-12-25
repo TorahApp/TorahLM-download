@@ -218,10 +218,10 @@ Instead, they have departmentalized everything - setting the time for Torah and 
 ולזאת הרעה גורמת הפסד גם בזמן התפלה וכהאי גוונא מן התורה כי גבר אויב להגדיל עקבו לצאת ברשות שאינו שלו לטמטם הלב והמוח בשעת הכושר גם כן שלא יאיר בנפשו מהארת דברי אלקים חיים ששומע או מתבונן בשעת התפלה וכהאי גוונא
 
 
-This evil has thus caused lacking even during the time of prayer and Torah study, for through this the enemy⁸-The inclination toward evil. is strengthened to enlarge his foothold and encroach outside of his sphere and to dull the heart and mind even during a time that should be propitious for spiritual arousal, so that one’s soul is not illuminated by the radiance of the words of the Living God that he hears⁹ or that he contemplates during prayer¹⁰ or the like.
+This evil has thus caused lacking even during the time of prayer and Torah study, for through this the enemy⁸ is strengthened to enlarge his foothold and encroach outside of his sphere and to dull the heart and mind even during a time that should be propitious for spiritual arousal, so that one’s soul is not illuminated by the radiance of the words of the Living God that he hears⁹ or that he contemplates during prayer¹⁰ or the like.
 
 footnotes:
-⁸ The enemy is a reference to the Yetzer HaRa
+⁸ The enemy is a reference to the Yetzer HaRa-The inclination toward evil.
 ⁹ The Mittler Rebbe refers to the learning of Chassidus as “hearing” or “listening” throughout this work, because the teachings of Chassidus are primarily transmitted orally by the Rebbe to his followers at Chassidic gatherings or the like. Also, whereas insight (Chochmah) is called “seeing,” contemplation and analysis (Binah) is called “hearing.”
 ¹⁰ According to Chassidus, the primary time for the contemplation of Godliness is during prayer.
 
@@ -350,11 +350,11 @@ Moreover, even those who know how to apply them in practice may err and delude t
 כמו נידון המבוכה שמתפשטות בכל אנשי שלומינו בענין ההתבוננות אם יעמיק דעתו ויצליח במוחו יאסר איסור גמור לנפשו בבחינת ההתפעלות בלב לגמרי וכמו חתיכה דאיסורא ממש
 
 
-We find an example of this in the widespread confusion throughout our Chassidic brotherhood on the subject of Hitbonenut meditation,¹, which is the intellectual examination and analysis associated with the intellectual faculty of Binah. Binah is the innate ability to analyze a subject. For a discourse on the methodology of Hitbonenut contemplation, as well as the explanation of what one is to contemplate upon, see Shaar HaYichud of the Mittler Rebbe, translated and elucidated under the title The Gate of Unity, and also known as a Tract on Contemplation (*Kuntres HaHitbonenut*). so that even if one successfully deepens the focus², which is the intellectual interest, concentration and focus on a subject. This is associated with the intellectual faculty of *Daat*, which is the innate ability to connect the mind to a subject. of his mind upon *HaShem*-יהו"ה, he will absolutely forbid himself from becoming emotionally excited at all. Rather, he will treat it as if it is forbidden meat.
+We find an example of this in the widespread confusion throughout our Chassidic brotherhood on the subject of Hitbonenut meditation,¹ so that even if one successfully deepens the focus² of his mind upon *HaShem*-יהו"ה, he will absolutely forbid himself from becoming emotionally excited at all. Rather, he will treat it as if it is forbidden meat.
 
 footnotes:
-¹ Contemplation is called Hitbonenut
-² Focus of the mind is called Daat
+¹ Contemplation is called Hitbonenut, which is the intellectual examination and analysis associated with the intellectual faculty of Binah. Binah is the innate ability to analyze a subject. For a discourse on the methodology of Hitbonenut contemplation, as well as the explanation of what one is to contemplate upon, see Shaar HaYichud of the Mittler Rebbe, translated and elucidated under the title The Gate of Unity, and also known as a Tract on Contemplation (Kuntres HaHitbonenut).
+² Focus of the mind is called Daat, which is the intellectual interest, concentration and focus on a subject. This is associated with the intellectual faculty of Daat, which is the innate ability to connect the mind to a subject.
 
 
 ###### Kuntres HaHitpa'alut 2:8
@@ -365,10 +365,10 @@ footnotes:
 מצד כמה טעמים כללים שנדמה לו על פי השמועה שההתפעלות תפסיד ההשכלה
 
 
-This, because of some general rationalizations that he has imagined based on hearsay; that excitement thwarts insight.³, which is associated with the intellectual faculty of *Chochmah*. *Chochmah* is the innate ability to have insight into a subject.
+This, because of some general rationalizations that he has imagined based on hearsay; that excitement thwarts insight.³
 
 footnotes:
-³ Insight is called Haskalah
+³ Insight is called Haskalah, which is associated with the intellectual faculty of Chochmah. Chochmah is the innate ability to have insight into a subject.
 
 
 ###### Kuntres HaHitpa'alut 2:9
@@ -482,10 +482,10 @@ In regard to Chassidus this is found in rare individuals whose souls are truly b
 וכן ההתפעלות שבלב שאסרוהו כנבלה מחיים יחשב כי נבלה עשה בישראל להתפעל התפעלות וחמדה בלב עד שיצעק צעקה פתאומית אם בקול מרירות או בקול חדוה
 
 
-Those who err have also prohibited emotional excitement and consider it as if it were a *neveilah*.⁶ is an animal that has either died or has not been slaughtered in the proper fashion and is therefore forbidden to consume. They regard anyone who becomes so emotionally excited during prayer, as to let out a spontaneous cry, whether a cry of bitterness or a cry of joy, as having committed an abomination in Israel!
+Those who err have also prohibited emotional excitement and consider it as if it were a *neveilah*.⁶ They regard anyone who becomes so emotionally excited during prayer, as to let out a spontaneous cry, whether a cry of bitterness or a cry of joy, as having committed an abomination in Israel!
 
 footnotes:
-⁶ A neveilah
+⁶ A neveilah is an animal that has either died or has not been slaughtered in the proper fashion and is therefore forbidden to consume.
 
 
 ###### Kuntres HaHitpa'alut 2:19
@@ -726,11 +726,11 @@ This cry is the very root and foundation of repentance and prayer and is called,
 או אם מחמת שמתבונן גם מעט התבוננות בסובב וממלא כו׳
 
 
-Furthermore, this is so whether it comes about because one contemplates the transcendence of *HaShem*-יהו"ה ⁹ – “The light that encompasses all worlds.” or His immanence,¹⁰ – “The light that fills all worlds.” even for a short while.
+Furthermore, this is so whether it comes about because one contemplates the transcendence of *HaShem*-יהו"ה ⁹ or His immanence,¹⁰ even for a short while.
 
 footnotes:
-⁹ This is called Ohr Sovev
-¹⁰ This is called Ohr Memaleh
+⁹ This is called Ohr Sovev – “The light that encompasses all worlds.”
+¹⁰ This is called Ohr Memaleh – “The light that fills all worlds.”
 
 
 ###### Kuntres HaHitpa'alut 3:20
@@ -3912,10 +3912,10 @@ footnotes:
 וכמו שכתוב בעץ חיים דהנשמה מצד עצמה אין צריך תקון כי היא מעולם התקון שהוא עולם האצילות
 
 
-This is in accordance to the statement in Etz Chaim that the Divine soul, in and of itself, does not need repair because it is from the world of Repair [Olam HaTikun⁴” and “The world of Chaos-*Olam HaTohu*” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity.] that is, from the world of Atzilut.
+This is in accordance to the statement in Etz Chaim that the Divine soul, in and of itself, does not need repair because it is from the world of Repair [Olam HaTikun⁴] that is, from the world of Atzilut.
 
 footnotes:
-⁴ For a full explanation of “The world of Repair-Olam HaTikun
+⁴ For a full explanation of “The world of Repair-Olam HaTikun” and “The world of Chaos-Olam HaTohu” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity.
 
 
 ###### Kuntres HaHitpa'alut 18:7
@@ -4184,11 +4184,11 @@ footnotes:
 ועל דרך דוגמא זו יובן גם בירידת הנשמה האלהית דבריאה או רוח דיצירה כו׳ בלבוש דנפש הטבעית בגוף גשמי שעדיין לא נפסק ממנה כח ומקור חוצבה הנקרא צלם וכן מזלא כידוע בענין אך בצלם כו׳.
 
 
-Through this example we can also understand the matter of the descent of the Godly Neshamah of Briyah or the Ruach of Yetzirah etc., into the garment of the natural soul within the physical body, in that, even in this low state, it is still not cut off from its potential and the source from where it was hewn, which is called the “*Tzelem*”⁵ or the “*Mazla*,”⁶” and “*Mazla*” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity. as in the matter of the verse, “Only in the image of *HaShem*-יהו"ה does a man walk etc.,”⁷ as known.
+Through this example we can also understand the matter of the descent of the Godly Neshamah of Briyah or the Ruach of Yetzirah etc., into the garment of the natural soul within the physical body, in that, even in this low state, it is still not cut off from its potential and the source from where it was hewn, which is called the “*Tzelem*”⁵ or the “*Mazla*,”⁶ as in the matter of the verse, “Only in the image of *HaShem*-יהו"ה does a man walk etc.,”⁷ as known.
 
 footnotes:
 ⁵ Image
-⁶ For a full explanation of “Tzelem
+⁶ For a full explanation of “Tzelem” and “Mazla” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity.
 ⁷ Psalms 39:7
 
 
@@ -4726,10 +4726,10 @@ This is the smallest aspect of the Nefesh, which is the lowest level of the Nefe
 אבל חוש הרגשת אלהות שבהשגה הנזכר לעיל הוא חוש החסידות של אותה ההשגה שהוא בחינת ההיולי שבה (בלשון אידייש אשענצייע)
 
 
-However, the above-mentioned talent to feel the Godliness in the comprehension, is the Chassidic talent of the comprehension, which is aspect of its Heyulie²” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity. (the distilled essence).
+However, the above-mentioned talent to feel the Godliness in the comprehension, is the Chassidic talent of the comprehension, which is aspect of its Heyulie² (the distilled essence).
 
 footnotes:
-² For a fuller explanation of the “Heyulie
+² For a fuller explanation of the “Heyulie” see Shaar HaYichud of the Mittler Rebbe, translated and elucidated as The Gate of Unity.
 
 
 ###### Kuntres HaHitpa'alut 21:24
@@ -4928,10 +4928,10 @@ Since it is literally a “part of God,” therefore, we are literally forced to
 דהיינו רק בדבר הזה שהתפעלותה הוא בחינת התפעלות עצמית אלהות ולא התפעלות נבדלת כמו כל עצמותי כו׳,
 
 
-This is solely due to the fact that its excitement is an aspect of the excitement of the Divine itself, rather than an excitement that is separate from the Divine, similar to the verse, “All my bones declare ‘*HaShem*-יהו"ה, who can be compared to You.’”¹-עצמותי” and shares the same root as the word for “essence-*Atzmoot*-עצמות.” With a slight variation of one vowel from “*atzmotai*” to “*atzmootai*,” the meaning of the verse becomes, “My whole essence declares, ‘HaShem, who can be compared to you.’”
+This is solely due to the fact that its excitement is an aspect of the excitement of the Divine itself, rather than an excitement that is separate from the Divine, similar to the verse, “All my bones declare ‘*HaShem*-יהו"ה, who can be compared to You.’”¹
 
 footnotes:
-¹ The word for “my bones” is “atzmotai
+¹ The word for “my bones” is “atzmotai-עצמותי” and shares the same root as the word for “essence-Atzmoot-עצמות.” With a slight variation of one vowel from “atzmotai” to “atzmootai,” the meaning of the verse becomes, “My whole essence declares, ‘HaShem, who can be compared to you.’”
 
 
 ###### Kuntres HaHitpa'alut 23:5
@@ -8231,10 +8231,10 @@ On the contrary, he would enter the darkness of arrogance and casting off the yo
 ודבר זה שמעתי בפירוש מפי אאמו״ר ז״ל ששמע בזה הלשון מהרב המגיד ז״ל שלא יוכל אדם לבוא לקבלת אמיתית רזין דאורייתא והשגת עמוקות האמיתית באור אין סוף עד שיוקבע בנפשו ממש, בלתי אם יש בו המרה שחורה הטבעית והעצמית שמושרשת בו מנעוריו דוקא,
 
 
-I personally heard this matter from my father, master, teacher and rabbi, of blessed memory, who heard these same words from the Rav, the Maggid of Mezhritch; that a person cannot truly attain receiving the secrets of Torah and true depth of understanding in Ohr Ein Sof¹-יהו"ה as Pirkei Rabbi Eliezer states, “before the creation of the world there was Him and His Name alone.” to the point that it is literally established in his soul, without having a natural and essential melancholy that is rooted in him specifically from his youth.
+I personally heard this matter from my father, master, teacher and rabbi, of blessed memory, who heard these same words from the Rav, the Maggid of Mezhritch; that a person cannot truly attain receiving the secrets of Torah and true depth of understanding in Ohr Ein Sof¹ to the point that it is literally established in his soul, without having a natural and essential melancholy that is rooted in him specifically from his youth.
 
 footnotes:
-¹ The term “Ohr Ein Sof-the Limitless Light” is a euphemism used in Kabbalah for the upper Name HaShem
+¹ The term “Ohr Ein Sof-the Limitless Light” is a euphemism used in Kabbalah for the upper Name HaShem-יהו"ה as Pirkei Rabbi Eliezer states, “before the creation of the world there was Him and His Name alone.”
 
 
 ###### Kuntres HaHitpa'alut 35:15

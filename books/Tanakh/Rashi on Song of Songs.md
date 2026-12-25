@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashi on Shir HaShirim -- Wikisource (Segments: 386, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 386)
+Version (En): The Metsudah Five Megillot, Lakewood, N.J., 2001; Sefaria Community Translation (Segments: 386)
 
 
 ## Chapter 1
@@ -65,10 +65,11 @@ I have seen multiple midrashei aggada (exegetical interpretations): Some organiz
 **שִׁיר הַשִּׁירִים אֲשֶׁר לִשְׁלֹמֹה.** שָׁנוּ רַבּוֹתֵינוּ: "כָּל שְׁלֹמֹה (דְּקָשֶׁה לָהֶם לָמָּה לֹא מְיַחֲסוֹ אַחַר אָבִיו כְּמוֹ בְמִשְׁלֵי וְקֹהֶלֶת) הָאֲמוּרִים בְּשִׁיר הַשִּׁירִים קֹדֶשׁ, מֶלֶךְ שֶׁהַשָּׁלוֹם שֶׁלּוֹ". שִׁיר שֶׁהוּא עַל כָּל הַשִּׁירִים, אֲשֶׁר נֶאֱמַר לְהַקָּדוֹשׁ בָּרוּךְ הוּא מֵאֵת עֲדָתוֹ וְעַמּוֹ, כְּנֶסֶת יִשְׂרָאֵל. אָמַר רַבִּי עֲקִיבָא: "לֹא הָיָה הָעוֹלָם כְּדַאי כַּיּוֹם שֶׁנִּתַּן בּוֹ שִׁיר הַשִּׁירִים לְיִשְׂרָאֵל, שֶׁכָּל הַכְּתוּבִים קֹדֶשׁ וְשִׁיר הַשִּׁירִים קֹדֶשׁ קָדָשִׁים". אָמַר רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה: "לְמָה הַדָּבָר דּוֹמֶה? לְמֶלֶךְ שֶׁנָּטַל סְאָה חִטִּים וּנְתָנָהּ לְנַחְתּוֹם. אָמַר לוֹ: 'הוֹצֵא לִי כָךְ וְכָךְ סֹלֶת, כָּךְ וְכָךְ סֻבִּין, כָּךְ וְכָךְ מֻרְסָן, וְסָלִיתָ לִי מִתּוֹכָהּ גְּלֻסְקִיָּא אַחַת, מְנֻפָּה וּמְעֻלָּה'. כָּךְ, כָּל הַכְּתוּבִים קֹדֶשׁ, וְשִׁיר הַשִּׁירִים קֹדֶשׁ קָדָשִׁים, שֶׁכֻּלּוֹ יִרְאַת שָׁמַיִם וְקִבּוּל עֹל מַלְכוּתוֹ":
 
 
-**The song of songs which is Shlomo’s.** Our Rabbis taught, “Every Shlomo (because they were at a loss to explain why [Scripture] did not mention his father,¹ as it did in Mishlei and Koheles) mentioned in Shir Hashirim is sacred [=refers to God], the King to Whom peace שָׁלוֹם belongs.² It is a song which transcends above all other songs,³ ⁴ which was recited to the Holy One, Blessed Is He, by His assembly and His people, the congregation of Yisroel. Rabbi Akiva said, “The world was never as worthy as on the day that Shir Hashirim was given to Yisroel, for all the Writings are holy, but Shir Hashirim is the holiest of the holies.” Rabbi Elazar son Azaryah said, “To what can this be compared? To a king who took a *se’ah* of wheat and gave it to a baker. He said to him, ‘Extract for me so much fine flour, so much bran, so much coarse bran, and produce enough fine flour from it for one loaf, sifted and superior.’ Similarly, all the Writings are holy, but Shir Hashirim is the holiest of the holies,⁵ for it is all comprised of fear of Heaven and the acceptance of the yoke of His kingdom.”⁶
+**The song of songs which is Shlomo’s.** Our Rabbis taught, “Every Shlomo (because they were at a loss to explain why [Scripture] did not mention his father,¹⁷ as it did in Mishlei and Koheles) mentioned in Shir Hashirim is sacred [=refers to God], the King to Whom peace שָׁלוֹם belongs.² It is a song which transcends above all other songs,³ ⁴ which was recited to the Holy One, Blessed Is He, by His assembly and His people, the congregation of Yisroel. Rabbi Akiva said, “The world was never as worthy as on the day that Shir Hashirim was given to Yisroel, for all the Writings are holy, but Shir Hashirim is the holiest of the holies.” Rabbi Elazar son Azaryah said, “To what can this be compared? To a king who took a *se’ah* of wheat and gave it to a baker. He said to him, ‘Extract for me so much fine flour, so much bran, so much coarse bran, and produce enough fine flour from it for one loaf, sifted and superior.’ Similarly, all the Writings are holy, but Shir Hashirim is the holiest of the holies,⁵ for it is all comprised of fear of Heaven and the acceptance of the yoke of His kingdom.”⁶
 
 footnotes:
 ¹ I.
+⁷ e., King Dovid.
 ² Maseches Shavuos 35b.
 ³ Rashi offers this explanation because he questions why does it not state, “The song which is Shlomo’s,” why is “of songs” necessary? (Sifsei Chachomim)
 ⁴ Alternatively “of songs” refers to the one thousand and five songs attributed to King Shlomo as it is stated, “and his songs were one thousand and five,” in I Melachim 5:12. (Gra)
@@ -87,11 +88,11 @@ footnotes:
 **יִשָּׁקֵנִי מִנְּשִׁיקוֹת פִּיהוּ.** זֶה הַשִּׁיר אוֹמֶרֶת בְּפִיהָ בְּגָלוּתָהּ וּבְאַלְמְנוּתָהּ: "מִי יִתֵּן וְיִשָּׁקֵנִי הַמֶּלֶךְ שְׁלֹמֹה מִנְּשִׁיקוֹת פִּיהוּ כְּמוֹ מֵאָז, לְפִי שֶׁיֵּשׁ מְקוֹמוֹת שֶׁנּוֹשְׁקִין עַל גַּב הַיָּד וְעַל הַכָּתֵף, אַךְ אֲנִי מִתְאַוָּה וְשׁוֹקֶקֶת לִהְיוֹתוֹ נוֹהֵג עִמִּי כַמִּנְהָג הָרִאשׁוֹן, כְּחָתָן אֶל כַּלָּה, פֶּה אֶל פֶּה":
 
 
-**Let him kiss me with the kisses of his mouth.** She recites this song with her mouth in her exile and in her widowhood, “If only King Shlomo would kiss me with the kisses of his mouth as of yore,”⁷ because in some places they kiss on the back of the hand or on the shoulder, “but I desire and wish that he behave with me as his original behavior, like a bridegroom with a bride, mouth to mouth.”⁸ as in Bereishis 27:26 and Ibid. 29:11, and in many other places. (Sifsei Chachomim)
+**Let him kiss me with the kisses of his mouth.** She recites this song with her mouth in her exile and in her widowhood, “If only King Shlomo would kiss me with the kisses of his mouth as of yore,”⁷ because in some places they kiss on the back of the hand or on the shoulder, “but I desire and wish that he behave with me as his original behavior, like a bridegroom with a bride, mouth to mouth.”⁸
 
 footnotes:
 ⁷ “With the kisses of his mouth” is obviously superfluous, therefore Rashi explains that it refers to the days of yore. (Sifsei Chachomim)
-⁸ If it were not mouth to mouth the verb נשק [=kiss] would be followed with a lamed
+⁸ If it were not mouth to mouth the verb נשק [=kiss] would be followed with a lamed as in Bereishis 27:26 and Ibid. 29:11, and in many other places. (Sifsei Chachomim)
 
 
 ###### Rashi on Song of Songs 1:2:2
@@ -121,10 +122,10 @@ footnotes:
 **לְרֵיחַ שְׁמָנֶיךָ טוֹבִים.** שֵׁם טוֹב נִקְרָא עַל שֵׁם 'שֶׁמֶן טוֹב':
 
 
-**Like the fragrance of good oils.** A good name is referred to as, “good oil.”¹² due to their pleasant fragrance. (Sefer Duda’im)
+**Like the fragrance of good oils.** A good name is referred to as, “good oil.”¹²
 
 footnotes:
-¹² Alternatively, “good oils” symbolize Torah and mitzvos
+¹² Alternatively, “good oils” symbolize Torah and mitzvos due to their pleasant fragrance. (Sefer Duda’im)
 
 
 ###### Rashi on Song of Songs 1:3:2
@@ -1307,10 +1308,10 @@ footnotes:
 **קוּמִי לָכְי.** כְּתִיב יו"ד יְתֵרָה, "קוּמִי לָךְ" לְקַבֵּל עֲשֶׂרֶת הַדִּבְּרוֹת.
 
 
-**Arise [my beloved] go forth.** A superfluous *yud* לָכְי is written, meaning, “rise up to receive the Ten²⁸ is ten. Commandments.”
+**Arise [my beloved] go forth.** A superfluous *yud* לָכְי is written, meaning, “rise up to receive the Ten²⁸ Commandments.”
 
 footnotes:
-²⁸ The numerical value of yud
+²⁸ The numerical value of yud is ten.
 
 
 ###### Rashi on Song of Songs 2:13:14
@@ -2031,13 +2032,13 @@ footnotes:
 **מִבַּעַד.** הוּא לְשׁוֹן מִבִּפְנִים, שֶׁרֹב "בְּעַד" שֶׁבַּמִּקְרָא דָבָר הַמֵּסֵךְ וּמֵגֵן נֶגֶד דָּבָר אַחֵר, כְּמוֹ "וּבְעַד כּוֹכָבִים יַחְתּם", "הָאָרֶץ בְּרִיחֶיהָ בַעֲדִי", "הַבְעַד עֲרָפֶל". וּ"מִבַּעַד" הוּא הַדָּבָר שֶׁהוּא מִבִּפְנִים לְאוֹתוֹ "בְּעַד". לְכָךְ הוּא אוֹמֵר "מִבַּעַד":
 
 
-**From within.** This מִבַּעַד is a term meaning “from within,” for the majority of ‘בְּעַד’ in Scripture refers to something that covers and shields against something else, as in, “and He sealed up וּבְעַד the stars,”⁶ [and as in,] “the earth [closed] its bars against me בַּעֲדִי,”⁷ [and as in,] “Can He judge through הַבְעַד the heavy darkness?”⁸ And ‘מִבַּעַד’⁹ as a prefix. is the thing that is within that ‘בְּעַד’[=covering], therefore, it says ‘מִבַּעַד’[=from within].
+**From within.** This מִבַּעַד is a term meaning “from within,” for the majority of ‘בְּעַד’ in Scripture refers to something that covers and shields against something else, as in, “and He sealed up וּבְעַד the stars,”⁶ [and as in,] “the earth [closed] its bars against me בַּעֲדִי,”⁷ [and as in,] “Can He judge through הַבְעַד the heavy darkness?”⁸ And ‘מִבַּעַד’⁹ is the thing that is within that ‘בְּעַד’[=covering], therefore, it says ‘מִבַּעַד’[=from within].
 
 footnotes:
 ⁶ Iyov 9:7.
 ⁷ Yonah 2:7.
 ⁸ Iyov 22:13.
-⁹ The equivalent of ‘בעד’, with the mem
+⁹ The equivalent of ‘בעד’, with the mem as a prefix.
 
 
 ###### Rashi on Song of Songs 4:1:6
@@ -2658,10 +2659,10 @@ footnotes:
 **שְׁתוּ וְשִׁכְרוּ דּוֹדִים.** אֵלּוּ יִשְׂרָאֵל אוֹכְלֵי בְשַׂר זֶבַח הַשְּׁלָמִים שֶׁהִקְרִיבוּ לַחֲנֻכַּת הַמִּזְבֵּחַ:
 
 
-**Drink and become intoxicated [my] beloved ones.** These are the Israelites⁸ because they are forbidden to drink wine or any intoxicating beverage before performing the divine service. who ate the flesh of the peace offerings that they sacrificed for the dedication of the altar.
+**Drink and become intoxicated [my] beloved ones.** These are the Israelites⁸ who ate the flesh of the peace offerings that they sacrificed for the dedication of the altar.
 
 footnotes:
-⁸ It does not refer to the kohanim
+⁸ It does not refer to the kohanim because they are forbidden to drink wine or any intoxicating beverage before performing the divine service.
 
 
 
@@ -3610,10 +3611,10 @@ footnotes:
 **מְמֻלָּאִים בַּתַּרְשִׁישׁ.** שֶׁכָּלַל בַּעֲשֶׂרֶת הַדִּבְּרוֹת תַּרְיַ"ג מִצְוֹת:
 
 
-**Studded with precious gems.** For He included in the Ten Commandments the six hundred and thirteen commandments.⁶⁵ to the Ten Commandments.
+**Studded with precious gems.** For He included in the Ten Commandments the six hundred and thirteen commandments.⁶⁵
 
 footnotes:
-⁶⁵ See Rashi in Shemos 24:12. There he quotes Rav Sa’adia Gaon’s Sefer Hamitzvos wherein he connects the 613 mitzvos
+⁶⁵ See Rashi in Shemos 24:12. There he quotes Rav Sa’adia Gaon’s Sefer Hamitzvos wherein he connects the 613 mitzvos to the Ten Commandments.
 
 
 ###### Rashi on Song of Songs 5:16:20
@@ -4755,11 +4756,11 @@ footnotes:
 **מִי יִתֶּנְךָ כְּאָח לִי.** שֶׁתָּבֹא לְנַחֲמֵנִי כְּדֶרֶךְ שֶׁעָשָׂה יוֹסֵף לְאֶחָיו שֶׁגְּמָלוּהוּ רָעָה, וְנֶאֱמַר בּוֹ "וַיְנַחֵם אוֹתָם":
 
 
-**If only you were a brother to me.** That you would come to comfort me in the manner that Yoseif did to his brothers,¹ who did evil to him, and it is stated concerning him, “and he comforted them.”² incorporated into the Oral Law. Mount Sinai was suspended over Bnei Yisroel’s heads “like an apple” in order to arouse them to accept the Oral Law of the Torah. (Yosef Beor)
+**If only you were a brother to me.** That you would come to comfort me in the manner that Yoseif did to his brothers,¹ who did evil to him, and it is stated concerning him, “and he comforted them.”²
 
 footnotes:
 ¹ Alternatively, if only my desire that my relationship with God, i.e., to be near Him and to pursue His holiness were out of love, as one’s relatioship is with his brother. (Sforno)
-² The Gemara in Bechoros 8a states, that from the time of an apple tree’s blossoming until its fruits are ripened, a period of sixty days elapse. Accordingly, an apple represents the sixty masechtos
+² The Gemara in Bechoros 8a states, that from the time of an apple tree’s blossoming until its fruits are ripened, a period of sixty days elapse. Accordingly, an apple represents the sixty masechtos incorporated into the Oral Law. Mount Sinai was suspended over Bnei Yisroel’s heads “like an apple” in order to arouse them to accept the Oral Law of the Torah. (Yosef Beor)
 
 
 ###### Rashi on Song of Songs 8:1:2

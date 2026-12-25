@@ -29,20 +29,20 @@ Version (En): The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncin
 עבד עברי והנרצע נוהגים ביובל. שדה אחוזה וחרמים נוהגים ביובל אמר רבי ישמעאל לכך נאמר (ויקרא כ״ז:כ״א) כשדה החרם לכהן תהיה אחוזתו מה אחוזה ביובל אף חרמים ביובל: שוה היובל לר״ה לתקיעה ולברכות אלא שהשופר של יובל דוחה את השבת. מאימתי פסקו היובלות משעלה פול מלך אשור ותגלת פלנאסר מלך אשור והגלה לראובני ולגדי ולחצי שבט המנשי:
 
 
-[The regulations regarding] a Hebrew slave¹ to make restitution for a theft or through selling himself for a livelihood. and a slave whose ear is bored [*nirẓa‘*]² are in force only when the Jubilee [is in force].³
-[The regulations regarding] a field of possession⁴ XXVII, 16-21. A ‘field of possession’ is one that has been inherited as distinct from a ‘field of purchase’. and a field which had been devoted [to the Temple]⁵ 28f. are in force only when the Jubilee [is in force]. R. Ishmael said: For that reason it is stated, *As a field devoted; the possession thereof shall be the priest’s*⁶ 21.—as possession [depends] on the Jubilee, so a field which had been devoted [depends] on the Jubilee.⁷ 16. The Jubilee is on the same footing as the New Year in regard to the blowing [of the *shofar*],⁸ XXV, 9. and the benedictions,⁹ as on the New Year; R.H. 26b (Sonc. ed., p. 120, n. 2).] except that [the blowing of] the *shofar* on the Jubilee overrides the Sabbath.¹) [The *shofar* is not blown on the day of the New Year which falls on the Sabbath.] When did the Jubilees cease [to be observed]? From the time when Pul and Tiglath-pileser, kings of Assyria, came up and carried the Reubenites, the Gaddites and half the tribe of Manasseh into captivity.¹⁰
+[The regulations regarding] a Hebrew slave¹ and a slave whose ear is bored [*nirẓa‘*]² are in force only when the Jubilee [is in force].³
+[The regulations regarding] a field of possession⁴ and a field which had been devoted [to the Temple]⁵ are in force only when the Jubilee [is in force]. R. Ishmael said: For that reason it is stated, *As a field devoted; the possession thereof shall be the priest’s*⁶—as possession [depends] on the Jubilee, so a field which had been devoted [depends] on the Jubilee.⁷ The Jubilee is on the same footing as the New Year in regard to the blowing [of the *shofar*],⁸ and the benedictions,⁹ except that [the blowing of] the *shofar* on the Jubilee overrides the Sabbath.¹¹ When did the Jubilees cease [to be observed]? From the time when Pul and Tiglath-pileser, kings of Assyria, came up and carried the Reubenites, the Gaddites and half the tribe of Manasseh into captivity.¹⁰
 
 footnotes:
-¹ An Israelite, according to the Rabbis, could become a slave either through being sold by the Beth Din
+¹ An Israelite, according to the Rabbis, could become a slave either through being sold by the Beth Din to make restitution for a theft or through selling himself for a livelihood.
 ² Because he refused to go free after six years’ service (Ex. 21, 5f.; Deut. 15, 16f.).
 ³ This apparently means, so long as the years from one Jubilee to the next are being officially counted, as laid down in Lev. 25, 8.
-⁴ Cf. ibid.
-⁵ Cf. ibid.
-⁶ ibid.
-⁷ A field of possession which had been dedicated by the owner, then sold by the priests and not redeemed before the Jubilee. Such a field at the Jubilee became the property of the priest. Cf. Rashi on ibid.
-⁸ Cf. ibid.
-⁹ [Nine blessings have to be said over the shofar
-¹ (9a
+⁴ Cf. ibid. XXVII, 16-21. A ‘field of possession’ is one that has been inherited as distinct from a ‘field of purchase’.
+⁵ Cf. ibid. 28f.
+⁶ ibid. 21.
+⁷ A field of possession which had been dedicated by the owner, then sold by the priests and not redeemed before the Jubilee. Such a field at the Jubilee became the property of the priest. Cf. Rashi on ibid. 16.
+⁸ Cf. ibid. XXV, 9.
+⁹ [Nine blessings have to be said over the shofar as on the New Year; R.H. 26b (Sonc. ed., p. 120, n. 2).]
+¹¹ (9a) [The shofar is not blown on the day of the New Year which falls on the Sabbath.]
 ¹⁰ Cf. 2 Kings 15, 19, 29.
 
 
@@ -103,10 +103,10 @@ footnotes:
 המוכר את בתו על מנת שלא ייעדנה האדון מכרו קיים ותנאו בטל [מפני שהתנה על מה שכתוב בתורה וכל המתנה על מה שכתוב בתורה תנאו בטל]:
 
 
-If a man sells his daughter on condition of her not being betrothed by the master, his sale is valid but his condition is void, because he made a condition overriding what is written in the Torah,²⁰ (Ex. 21, 8). The Rabbis took this to mean that he bought her for the purpose of espousing her. and whoever makes a condition which overrides a prescription of the Torah [does something which] is void.
+If a man sells his daughter on condition of her not being betrothed by the master, his sale is valid but his condition is void, because he made a condition overriding what is written in the Torah,²⁰ and whoever makes a condition which overrides a prescription of the Torah [does something which] is void.
 
 footnotes:
-²⁰ Which declares, If she please not her master who hath espoused her to himself
+²⁰ Which declares, If she please not her master who hath espoused her to himself (Ex. 21, 8). The Rabbis took this to mean that he bought her for the purpose of espousing her.
 
 
 ###### Tractate Avadim 1:6
@@ -147,10 +147,10 @@ footnotes:
 ייעדה בסוף השנים אם יש לו רשות עליה מיועדת כדברי רשב״א ואם לאו אינה מיועדת. וחכ״א כל זמן שהיא ברשותו מיועדת שעל מנת כן נתן את הכסף בתחילה:
 
 
-If he betrothed her at the end of the [six] years [of bondage], should she still be in his possession²⁴. she is betrothed, according to the view of R. Simeon b. Eleazar, and if not she is not betrothed. The Sages, however, say that as long as she is in his possession²⁵ she is betrothed, since that was the condition on which he paid the money [for her] at the beginning.²⁶
+If he betrothed her at the end of the [six] years [of bondage], should she still be in his possession²⁴ she is betrothed, according to the view of R. Simeon b. Eleazar, and if not she is not betrothed. The Sages, however, say that as long as she is in his possession²⁵ she is betrothed, since that was the condition on which he paid the money [for her] at the beginning.²⁶
 
 footnotes:
-²⁴ i.e. if there is still time for her to do work for him to the value of a peruṭah
+²⁴ i.e. if there is still time for her to do work for him to the value of a peruṭah.
 ²⁵ Until the setting of the sun.
 ²⁶ viz. that the purchase money should also serve as the money of betrothal.
 
@@ -223,11 +223,11 @@ footnotes:
 השלים את שניו לא ישלחנו ריקם. דכתיב (דברים ט״ו:י״ג-י״ד) וכי תשלחנו חפשי מעמך לא תשלחנו ריקם העניק תעניק לו ראב״ע אומר אם מתברך הוא על רגלו מעניק לו ואם לאו אינו מעניק לו אר״ע בין כך ובין כך לא יפחות (ס"א לו) מחמשים זוז. בכל מעניקים חוץ מעבדים ושטרות וקרקעות. אחד איש ואחד אשה אלא שהאיש קונה עבד עברי ואין האשה קונה עבד עברי:
 
 
-When [the slave] has completed his term of years, he must not be sent away empty-handed, as it is written, *And when thou lettest him go free from thee, thou shalt not let him go empty; thou shalt furnish him liberally*.⁶ R. Eleazar b. Azariah says: If the house is blessed on his account he is furnished liberally, but otherwise not. R. ‘Aḳiba says: In either case [the master] should not give him less than fifty *zuz*. We give him as parting gifts anything except slaves, documents and immovable property.⁷ (Deut. 15, 14). Both a man and woman [owner is under the obligation to give parting gifts] but only a man can acquire a Hebrew slave while a woman cannot acquire a [male] Hebrew slave.
+When [the slave] has completed his term of years, he must not be sent away empty-handed, as it is written, *And when thou lettest him go free from thee, thou shalt not let him go empty; thou shalt furnish him liberally*.⁶ R. Eleazar b. Azariah says: If the house is blessed on his account he is furnished liberally, but otherwise not. R. ‘Aḳiba says: In either case [the master] should not give him less than fifty *zuz*. We give him as parting gifts anything except slaves, documents and immovable property.⁷ Both a man and woman [owner is under the obligation to give parting gifts] but only a man can acquire a Hebrew slave while a woman cannot acquire a [male] Hebrew slave.
 
 footnotes:
 ⁶ Deut. 15, 13f.
-⁷ i.e. things that do not grow from the soil, because Scripture ordained, Thou shalt furnish him liberally out of thy threshing-floor and out of thy wine-press
+⁷ i.e. things that do not grow from the soil, because Scripture ordained, Thou shalt furnish him liberally out of thy threshing-floor and out of thy wine-press (Deut. 15, 14).
 
 
 ###### Tractate Avadim 2:5
@@ -238,10 +238,10 @@ footnotes:
 אין קונין ב׳ עבדים כאחד:
 
 
-Two slaves should not be bought together, [so that a public sale should not be made with two slaves].¹, translated ‘public sale’, is obscure but it seems to indicate that too much publicity attaches to the sale of two slaves at once. [Krauss, *Lehnwörter* reads either טימיתא, ‘price’ (p. 264) or טימוס, ‘tax’ (p. 263).]
+Two slaves should not be bought together, [so that a public sale should not be made with two slaves].¹
 
 footnotes:
-¹ (7a) The words in brackets are added by MS.K. The term ṭumaria
+¹ (7a) The words in brackets are added by MS.K. The term ṭumaria, translated ‘public sale’, is obscure but it seems to indicate that too much publicity attaches to the sale of two slaves at once. [Krauss, Lehnwörter reads either טימיתא, ‘price’ (p. 264) or טימוס, ‘tax’ (p. 263).]
 
 
 ###### Tractate Avadim 2:6
@@ -277,10 +277,10 @@ footnotes:
 המוכר את עצמו לעובד כוכבים קרובין וב״ד מצווין לפדותו. הוא אינו מצווה לפדות את עצמו שנא' (שם) אחד מאחיו יגאלנו או דודו או בן דודו יגאלנו וגו׳ שהיה רבי ישמעאל אומר ומה אחרים מצווים לפדותו הוא אינו מצווה לפדות את עצמו ומה אני מקיים (שם) או השיגה ידו ונגאל אלא מה הוא שיפדה את עצמו אינו חוזר לשיעבוד אף אחרים שפדו אותו אינו חוזר לשיעבוד ר׳ יוסי הגלילי אומר בית דין לשיעבוד וקרובים לחירות ר׳ עקיבא אומר ב״ד לחירות וקרובים לשיעבוד:
 
 
-If [an Israelite] sells himself to Gentiles, his relatives and the *Beth Din* are commanded to redeem him, but he is not commanded to redeem himself, as it is stated, *One of his brethren shall redeem him; or his uncle or his uncle’s son shall redeem him*.⁹ 48f. E.V. *may redeem*. To make sense of this passage we must read ‘he is [also] commanded to redeem himself’ instead of ‘but he is not commanded to redeem himself’. R. Ishmael learns this by *a fortiori* reasoning and uses the verse *or if he be waxen rich*, etc., from which it might be learnt that he need not sell himself again in order to repay those who have redeemed him. For R. Ishmael used to say: Seeing that others are commanded to redeem him must he not be commanded to redeem himself? [And if you ask] what do I make of the words, *Or if he be waxen rich, he shall redeem himself?*¹⁰ [The meaning is,] that just as if he redeems himself he does not return to servitude, so if others redeem him he does not return to servitude.¹¹ R. Jose the Galilean said: If the *Beth Din* [sell him he returns] to servitude,¹² but if relatives [redeem him it is] for his freedom; while R. ‘ Aḳiba said: If the *Beth Din* [redeem him it is] for his freedom but if relatives [redeem him he returns] to servitude.
+If [an Israelite] sells himself to Gentiles, his relatives and the *Beth Din* are commanded to redeem him, but he is not commanded to redeem himself, as it is stated, *One of his brethren shall redeem him; or his uncle or his uncle’s son shall redeem him*.⁹ For R. Ishmael used to say: Seeing that others are commanded to redeem him must he not be commanded to redeem himself? [And if you ask] what do I make of the words, *Or if he be waxen rich, he shall redeem himself?*¹⁰ [The meaning is,] that just as if he redeems himself he does not return to servitude, so if others redeem him he does not return to servitude.¹¹ R. Jose the Galilean said: If the *Beth Din* [sell him he returns] to servitude,¹² but if relatives [redeem him it is] for his freedom; while R. ‘ Aḳiba said: If the *Beth Din* [redeem him it is] for his freedom but if relatives [redeem him he returns] to servitude.
 
 footnotes:
-⁹ ibid.
+⁹ ibid. 48f. E.V. may redeem. To make sense of this passage we must read ‘he is [also] commanded to redeem himself’ instead of ‘but he is not commanded to redeem himself’. R. Ishmael learns this by a fortiori reasoning and uses the verse or if he be waxen rich, etc., from which it might be learnt that he need not sell himself again in order to repay those who have redeemed him.
 ¹⁰ ibid.
 ¹¹ In order to repay them.
 ¹² To refund the money.
@@ -294,14 +294,14 @@ footnotes:
 גנב מאתים ושוה מנה ימכר וחוזר ונמכר גנב מנה ושוה מאתים לא ימכר רא״א לעולם אל ימכר עד שיהא ממכרו וגניבתו שוים אל ימכר וישנה לו בגניבה אתת וחוזר לשררה שהיה בה דר״מ ר׳ יהודה אומר לא היה חוזר לשררה שהיה בה:
 
 
-If he stole two hundred [*zuz*] and his valuation¹³ is only a *maneh*,¹⁴. he is sold and sold again.¹⁵. [The correct reading is probably ‘not sold again’, cf. Ḳid. 18a (Sonc. ed., p. 82, n. 3.)] If he stole a *maneh* and his valuation is two hundred *zuz* he is not to be sold.¹⁶). R. Eliezer said: In no case should he be sold unless his sale price and the amount of his theft are equal. He cannot be sold and sold again for the same theft and he returns [after his servitude] to the rank which he formerly held. This is the view of R. Meir; but R. Judah said: He does not return to the rank which he formerly held.¹⁷ and his valuation is a *maneh*, or [if he stole] two hundred [*zuz*] and his valuation is two hundred [*zuz*], he may be sold; but [if he stole] two hundred [*zuz*] and his valuation is a *maneh* he may not be sold. R. Eliezer said: He is not sold unless his sale price and his theft are equal. [If he stole] a hundred [*zuz*] and his valuation is two hundred [*zuz*], he may not be sold. He may not be sold and resold for another theft or for repayment of double (cf. Ex. 22, 3, 6, 8) or repayment of fourfold and fivefold (cf. *ibid.* XXI, 37). [After his servitude] he returns to the rank’, etc.]
+If he stole two hundred [*zuz*] and his valuation¹³ is only a *maneh*,¹⁴ he is sold and sold again.¹⁵ If he stole a *maneh* and his valuation is two hundred *zuz* he is not to be sold.¹⁶ R. Eliezer said: In no case should he be sold unless his sale price and the amount of his theft are equal. He cannot be sold and sold again for the same theft and he returns [after his servitude] to the rank which he formerly held. This is the view of R. Meir; but R. Judah said: He does not return to the rank which he formerly held.¹⁷
 
 footnotes:
 ¹³ As a slave.
-¹⁴ A hundred zuz
-¹⁵ Each time for his valuation of one hundred zuz
-¹⁶ Since half of him cannot be sold (Ḳid. loc. cit.
-¹⁷ [Cf. the discussion in Mak. 13a (Sonc. ed., p. 89). H has a different version of this paragraph: ‘If one has stolen a maneh
+¹⁴ A hundred zuz.
+¹⁵ Each time for his valuation of one hundred zuz. [The correct reading is probably ‘not sold again’, cf. Ḳid. 18a (Sonc. ed., p. 82, n. 3.)]
+¹⁶ Since half of him cannot be sold (Ḳid. loc. cit.).
+¹⁷ [Cf. the discussion in Mak. 13a (Sonc. ed., p. 89). H has a different version of this paragraph: ‘If one has stolen a maneh and his valuation is a maneh, or [if he stole] two hundred [zuz] and his valuation is two hundred [zuz], he may be sold; but [if he stole] two hundred [zuz] and his valuation is a maneh he may not be sold. R. Eliezer said: He is not sold unless his sale price and his theft are equal. [If he stole] a hundred [zuz] and his valuation is two hundred [zuz], he may not be sold. He may not be sold and resold for another theft or for repayment of double (cf. Ex. 22, 3, 6, 8) or repayment of fourfold and fivefold (cf. ibid. XXI, 37). [After his servitude] he returns to the rank’, etc.]
 
 
 
@@ -316,13 +316,13 @@ footnotes:
 
 
 The *nirẓa‘* should not have his ear pierced until he declares and repeats [his desire to remain in servitude], as it is stated, *But if the servant shall plainly say*.¹ If the slave has a wife and children but the master has no wife and children, or if the master has a wife and children and the slave has no wife and children, he should not have his ear pierced. That is the view of R. Ishmael; R. ‘Aḳiba said: In either case he should have his ear pierced.
-Anything may be used for the piercing, even a scissors,² but [the proper instrument for] the command to pierce is an awl, as it is stated, *And his master shall bore his ear through with an awl*.³ 6. He should only be pierced at the top of the ear according to R. Meir; but R. Judah said: He can be pierced also on the flap. He should be pierced only in the right ear in the presence of the *Beth Din*, as it is stated, *Then his master shall bring him unto the* Elohim.⁴ is understood as ‘judges’. Both *door* and *doorpost* are mentioned [in the verse]; why are they both mentioned? It is to compare the door to the doorpost: as the doorpost is upright, so the door must be upright.
+Anything may be used for the piercing, even a scissors,² but [the proper instrument for] the command to pierce is an awl, as it is stated, *And his master shall bore his ear through with an awl*.³ He should only be pierced at the top of the ear according to R. Meir; but R. Judah said: He can be pierced also on the flap. He should be pierced only in the right ear in the presence of the *Beth Din*, as it is stated, *Then his master shall bring him unto the* Elohim.⁴ Both *door* and *doorpost* are mentioned [in the verse]; why are they both mentioned? It is to compare the door to the doorpost: as the doorpost is upright, so the door must be upright.
 
 footnotes:
 ¹ Ex. 21, 5. The Heb. is lit. ‘saying shall say’, i.e. say and say again.
 ² Another reading is ‘nail’.
-³ ibid.
-⁴ ibid. Elohim
+³ ibid. 6.
+⁴ ibid. Elohim is understood as ‘judges’.
 
 
 ###### Tractate Avadim 3:2
@@ -362,10 +362,10 @@ footnotes:
 הפיל שיניו כאחד סימא ב׳ עיניו כאחד יוצא ואינו נוטל כלום זו אחר זו יוצא לחירות בראשונה ונוטל דמי שניה חתך מבשרו או הפיל שן שעתיד לצאת [אינו יוצא]:
 
 
-If [the master] knocks out two of his teeth together, or blinds his two eyes together, he goes free but receives no compensation; if they were knocked out at different times, he gains his liberty for the first and receives monetary compensation for the second. If [the master] cut off some of his flesh or knocked out a tooth which was about to fall out, he does not go free.⁸ I, pp. 267f., and his *Talmudische Archäologie* II, p. 99) gives a detailed discussion of the reading in MS.K. and quotes the view that it enumerates the Roman methods of manumission and the terms correspond to the Latin *manumissio per vindictam, per censum, per tabulas* and *manumissio in praesentia regis*.]
+If [the master] knocks out two of his teeth together, or blinds his two eyes together, he goes free but receives no compensation; if they were knocked out at different times, he gains his liberty for the first and receives monetary compensation for the second. If [the master] cut off some of his flesh or knocked out a tooth which was about to fall out, he does not go free.⁸
 
 footnotes:
-⁸ Because the flesh would grow again and a slave was liberated only for losses which would not grow again like an ordinary tooth or an eye. MS.K. inserts the sentence: ‘[A slave] can be emancipated by an אנטוקטא or a board or a tablet, but not by a headgear [presented by] kings’. [This addition is a variant of what occurs in Giṭ. 20a (Sonc. ed., p. 77). See there n. 6. Krauss (Lenhwörter
+⁸ Because the flesh would grow again and a slave was liberated only for losses which would not grow again like an ordinary tooth or an eye. MS.K. inserts the sentence: ‘[A slave] can be emancipated by an אנטוקטא or a board or a tablet, but not by a headgear [presented by] kings’. [This addition is a variant of what occurs in Giṭ. 20a (Sonc. ed., p. 77). See there n. 6. Krauss (Lenhwörter I, pp. 267f., and his Talmudische Archäologie II, p. 99) gives a detailed discussion of the reading in MS.K. and quotes the view that it enumerates the Roman methods of manumission and the terms correspond to the Latin manumissio per vindictam, per censum, per tabulas and manumissio in praesentia regis.]
 
 
 ###### Tractate Avadim 3:5

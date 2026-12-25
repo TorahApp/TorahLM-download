@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Perek Shirah (Segments: 103, License: unknown)
 
-Version (En):  Perek Shirah, translation and adaptation by Aharon N. Varady and Rabbi Natan Slifkin (Segments: 103)
+Version (En):  Perek Shirah, translation and adaptation by Aharon N. Varady and Rabbi Natan Slifkin; Sefaria Community Translation (Segments: 103)
 
 
 ## Introductory Text

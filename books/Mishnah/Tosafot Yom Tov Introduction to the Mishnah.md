@@ -29,10 +29,10 @@ Version (En): TYT Intro to Mishna Commentary (Segments: 31)
 אמר יום טוב הנקרא ליפמן בן לא"א הר"ר נתן זלה"ה בן אא"ז האלוף המרומם כמהר"ר משה וולרשטיין זלה"ה לוי העלר.
 
 
-By Yom Tov, who is called Lipmann, son of my father and master the Rabbi Natan, of blessed memory, who was the son of my illustrious master and grandfather ¹, his commentary on the *halachic*work of Rabbeinu Asher, that his father perished at the age of 18, shortly before he was born. He writes that based on his father’s writings, he can tell that he was a wise man considering his young age. Rabbi Yom Tov was raised by his wellknown, scholarly grandfather., our Teacher the Rabbi Moshe Wallerstein, of blessed memory, the Levi, Heller. ².
+By Yom Tov, who is called Lipmann, son of my father and master the Rabbi Natan, of blessed memory, who was the son of my illustrious master and grandfather ¹, our Teacher the Rabbi Moshe Wallerstein, of blessed memory, the Levi, Heller. ².
 
 footnotes:
-¹ Rabbi Yom Tov writes in his introduction to the Ma’adanei Yom Tov
+¹ Rabbi Yom Tov writes in his introduction to the Ma’adanei Yom Tov, his commentary on the halachic work of Rabbeinu Asher, that his father perished at the age of 18, shortly before he was born. He writes that based on his father’s writings, he can tell that he was a wise man considering his young age. Rabbi Yom Tov was raised by his wellknown, scholarly grandfather.
 ² Translated by Moshe Holender based on the print of Wagschal Publishing Ltd., Jerusalem 1999.
 
 
@@ -66,10 +66,10 @@ footnotes:
 כמו כן רבינו הגדול מרנא ורבנא הגאון רבי יהודה ליווא בר בצלאל זלה"ה שנתעסק בישיבה והרביץ תורה לרבים במדה הגדולה היא מדת הגמרא כמפורסם. הדר דרש לרוץ למשנה עד שנתחברו חבורות חבורות כתות כתות מלכי מאן מלכי רבנן. ומתעסקין יום יום פרק מפרקי המשניות וחוזרין חלילה חלילה.
 
 
-Likewise, our great rabbi and master, the *gaon*Rabbi Yehuda Loew son of Betzalel (the MAHARAL)⁶of the MAHARAL, in Prague (then in Bohemia, today in the Czech Republic)., of blessed memory – who famously led a yeshiva and disseminated the “most meritorious” area of Torah to the masses, the Gemara – subsequently instructed his students to “run to study Mishna.” In response, many Torah scholars joined together in various study groups and classes. Each day they studied one chapter of Mishna, and reviewed their studies over and over.
+Likewise, our great rabbi and master, the *gaon*Rabbi Yehuda Loew son of Betzalel (the MAHARAL)⁶, of blessed memory – who famously led a yeshiva and disseminated the “most meritorious” area of Torah to the masses, the Gemara – subsequently instructed his students to “run to study Mishna.” In response, many Torah scholars joined together in various study groups and classes. Each day they studied one chapter of Mishna, and reviewed their studies over and over.
 
 footnotes:
-⁶ At the age of 18, Rabbi Yom Tov was appointed as a rabbinical judge in the beit din
+⁶ At the age of 18, Rabbi Yom Tov was appointed as a rabbinical judge in the beit din of the MAHARAL, in Prague (then in Bohemia, today in the Czech Republic).
 
 
 
@@ -128,13 +128,13 @@ He left their underlying reasons to be taught orally to knowledgeable and wise s
 שכוונת רבינו הקדוש בחבור המשנה לקבוע הלכה בלבד ולפיכך הוא בעצמו שנה משנה זו גמ' אין לך מדה גדולה הימנו. כי גרסת המשנה בלא גמרא לא יגיעהו לתכלית המכוון ללמד חוק ומשפט בישראל. שאם לא ידע טעמי הדבר פעמים ידמה דבר לשאינו דומה. ויורה הוראות טעות. ועל זה אמרו במס' סוטה פ"ג (סוטה כב.). תנאים מבלי עולם הן. וכי מבלי עולם הן והלא מישבי עולם הן. שנאמר הליכות עולם לו. אלא שמורין הלכה מתוך משנתן ע"כ.
 
 
-The intention of our holy Rabbi in composing the Mishna was simply to rule on matters of law, and that is why he himself taught that “there is nothing more meritorious than the study of Gemara” – because studying Mishna without Gemara will not lead to the ultimate purpose, which is being able to teach correct application of the law in Israel. If the scholar does not know the underlying reasons, then he may mistakenly compare two unlike cases and render an incorrect judgment. The following passage of Talmud in tractate Sotah⁸ refers to those who learn only Mishna: *“Tana’im⁹.* wear out the world.” Could this statement really mean that they ‘wear out the world’? Are they not the ‘settlers’ of the world? As it states: “The pathways of the world are his.”¹⁰ Rather, the [critical] statement is referring to those who render legal judgements based on their study of Mishna alone¹¹are actually the teachings of unnamed individual rabbis whose opinion the final law does not follow, and you need to analyze each Mishna in depth to understand whose opinion it represents, and 3) they do not know the principles of how to determine the final law in cases of dispute between two different rabbis..
+The intention of our holy Rabbi in composing the Mishna was simply to rule on matters of law, and that is why he himself taught that “there is nothing more meritorious than the study of Gemara” – because studying Mishna without Gemara will not lead to the ultimate purpose, which is being able to teach correct application of the law in Israel. If the scholar does not know the underlying reasons, then he may mistakenly compare two unlike cases and render an incorrect judgment. The following passage of Talmud in tractate Sotah⁸ refers to those who learn only Mishna: *“Tana’im⁹*wear out the world.” Could this statement really mean that they ‘wear out the world’? Are they not the ‘settlers’ of the world? As it states: “The pathways of the world are his.”¹⁰ Rather, the [critical] statement is referring to those who render legal judgements based on their study of Mishna alone¹¹.
 
 footnotes:
 ⁸ P. 22a.
-⁹ This is a word that the Talmud sometimes uses to refer to people who specialized in memorizing Mishnayot
+⁹ This is a word that the Talmud sometimes uses to refer to people who specialized in memorizing Mishnayot.
 ¹⁰ This verse, from Habbakuk 3:6, is homiletically interpreted as follows: “Pathways” (הליכות) is grammatically similar to “laws” (הלכות). The word “world” (עולם) can be interpreted as hinting to the “World to Come”. So the verse may now be read as “[One who learns] laws, the World to Come is his [i.e. he merits eternal reward].” (השונה הלכות עולם שלו בזכותו – רש"י) The “one who learns laws” is someone who studies Mishna.
-¹¹ Rashi on the passage gives three reasons why someone who studies only Mishna will err in a matter of law: 1) Since he doesn’t always know the reasoning, he will falsely compare one case to another, 2) Many Mishnayot
+¹¹ Rashi on the passage gives three reasons why someone who studies only Mishna will err in a matter of law: 1) Since he doesn’t always know the reasoning, he will falsely compare one case to another, 2) Many Mishnayot are actually the teachings of unnamed individual rabbis whose opinion the final law does not follow, and you need to analyze each Mishna in depth to understand whose opinion it represents, and 3) they do not know the principles of how to determine the final law in cases of dispute between two different rabbis.
 
 
 
@@ -148,10 +148,10 @@ footnotes:
 אבל תועלת חבור המשנה וסיבתה היתה לפי שתורה שבע"פ שמסרה משה ליהושע. ויהושע לזקנים וכו' אע"פ שהיתה ביאור התורה ומצותיה ביאור שלם. אין לך זמן ודור שלא יתחדש בהכרח ויפלא למשפט.
 
 
-Even though the Oral Torah that Moshe transmitted to Yehoshua and Yehoshua to the Elders, etc.¹²1:1 was explained completely in all its details, there is no age and no generation that lacks new situations and novel discoveries within the Torah’s laws.
+Even though the Oral Torah that Moshe transmitted to Yehoshua and Yehoshua to the Elders, etc.¹² was explained completely in all its details, there is no age and no generation that lacks new situations and novel discoveries within the Torah’s laws.
 
 footnotes:
-¹² Pirkei Avot
+¹² Pirkei Avot 1:1
 
 
 
@@ -165,10 +165,10 @@ footnotes:
 ואל תשיבני דבר ממה שאמרו בפ"ב דמגילה (מגילה יט:) מאי ועליהם ככל הדברים וכו'. מלמד שהראהו הקב"ה למשה דקדוקי תורה ודקדוקי סופרים ע"כ. שאני אומר שזה לא היה מוסר משה לאחרים כלל. ודקדוק לשונם כך הוא שאמרו מלמד שהראהו ולא אמר שמסר לו או שלמדו שאילו אמר אחד מאלו הלשונות היה מתחייב מזה שהוא ימסרם ויתנם ג"כ ליהושע שהרי עינו לא היתה צרה. שמצינו שסמך בשתי ידיו אע"פ שלא נצטוה אלא באחת.
 
 
-Do not object to this idea based on the Talmud in tractate Megillah (p. 19b): “*What does the verse ‘…and upon [the tablets, write] all these things that G-d spoke with you on the mountain’ mean? It teaches that the Holy One, blessed be He, showed Moshe subtleties of the Torah¹³.)* and subtle inferences of the Scribes¹⁴.” For I contend that Moshe did not transmit any of these subtleties to others. The wording of the Talmud indicates this, because it says that G-d “showed” Moshe and not that he “transmitted” to him or that he “taught” him. If the Torah had phrased it in one of these ways, then Moshe would certainly have passed on this knowledge to Yehoshua as well, for he would never act miserly [even in spiritual matters]. This was proven when he ordained Yehoshua by placing both hands upon him, even though he was only commanded to do it with one hand.
+Do not object to this idea based on the Talmud in tractate Megillah (p. 19b): “*What does the verse ‘…and upon [the tablets, write] all these things that G-d spoke with you on the mountain’ mean? It teaches that the Holy One, blessed be He, showed Moshe subtleties of the Torah¹³ and subtle inferences of the Scribes¹⁴.*” For I contend that Moshe did not transmit any of these subtleties to others. The wording of the Talmud indicates this, because it says that G-d “showed” Moshe and not that he “transmitted” to him or that he “taught” him. If the Torah had phrased it in one of these ways, then Moshe would certainly have passed on this knowledge to Yehoshua as well, for he would never act miserly [even in spiritual matters]. This was proven when he ordained Yehoshua by placing both hands upon him, even though he was only commanded to do it with one hand.
 
 footnotes:
-¹³ Deductions based on specific key words in the text. (Rashi, ad loc
+¹³ Deductions based on specific key words in the text. (Rashi, ad loc.)
 ¹⁴ Deductions of later generations of scholars based on the subtle wording of earlier generations. (Rashi.)
 
 
@@ -228,10 +228,10 @@ Due to these challenges, our holy Rabbi gathered together all the sages of his g
 וכן דור אחר דור עד שגם הגמרא הוקבע ונסדר כמו שהוא מסור בידינו והסבה הזו בעצמה של רבינו הקדוש היא שגרמה לחכמי דורות האחרונים שאחר גמרא לסדר הלכות הלכות. והוא היוצא מתוך המשא ומתן של הגמ'. שמפני מיעוט הלבבות ורוב הטרדות. קביעות הגמ' לא יועיל לכל. וראו להוציא משפטיו ודיניו. ולסדרם בלשון הלכה כמות שהיא. לא על דרך משא ומתן וסבת וטעם כל דין ודין. כדרך חיבור הנשר הגדול הרמב"ם ודומיו.
 
 
-This process continued for generation after generation, until the text of the Gemara itself was finally codified and passed down to us in the form that we have it today. Rabbi's own reasoning prompted the sages of the generations after the sealing of the Talmud to author codes of law. These codes represent the final *halacha*that results from the debates and discussions of the Gemara. The rabbis¹⁶and *Rishonim*. saw that due to the students' loss of focus and the many constant disturbances [of the Exile], even learning the set text of the Gemara was not beneficial for everyone. Therefore, they extracted every detail of the law and ordered them topically, while leaving out the debates that gave rise to these *halachot*—for example, the Mishneh Torah of the great Maimonides (RAMBAM).
+This process continued for generation after generation, until the text of the Gemara itself was finally codified and passed down to us in the form that we have it today. Rabbi's own reasoning prompted the sages of the generations after the sealing of the Talmud to author codes of law. These codes represent the final *halacha*that results from the debates and discussions of the Gemara. The rabbis¹⁶ saw that due to the students' loss of focus and the many constant disturbances [of the Exile], even learning the set text of the Gemara was not beneficial for everyone. Therefore, they extracted every detail of the law and ordered them topically, while leaving out the debates that gave rise to these *halachot*—for example, the Mishneh Torah of the great Maimonides (RAMBAM).
 
 footnotes:
-¹⁶ Here referring to the Gaonim
+¹⁶ Here referring to the Gaonim and Rishonim.
 
 
 
@@ -245,11 +245,11 @@ footnotes:
 אבל כמו שרבינו הקדוש בעצמו שנה משנה זו. גמ' אין לך מדה גדולה הימנה. כמו כן המחברים הללו כוונתם רצויה לכך. למדת הגמ' שאין גדולה הימנה ושלא לזוז מינה ולבלות ימיו בחבוריהם. כי יהיה בכלל מבלי העולם כאמור. ומי לנו גדול מרבינו משה בר מיימון שהשיב לשואלו איזו דרך שיבור לו בדרכי הלמוד והשיבו חבורו עם חבור הרי"ף כמ"ש בתשובותיו דף כ"ז ועוד עיין מזה בדף ל'.
 
 
-Just as Rabbi taught that there is no study more praiseworthy than Gemara, these later authors wrote their codes with the same intention—that the highest level of learning remained in understanding the reasoning that lay behind the laws. If students spent all their time simply learning *halachic*compendiums, they too would be in the category of those who "wear out the world," as explained. Who could say it better than the RAMBAM himself: When a correspondent asked him the proper path in learning, the RAMBAM replied that he should study the Mishneh Torah along with the works of Rabbi Yitzchak Alfasi (RIF)¹⁷relevant for modern times, interspersed with brief explanations in his own words. ¹⁸).
+Just as Rabbi taught that there is no study more praiseworthy than Gemara, these later authors wrote their codes with the same intention—that the highest level of learning remained in understanding the reasoning that lay behind the laws. If students spent all their time simply learning *halachic*compendiums, they too would be in the category of those who "wear out the world," as explained. Who could say it better than the RAMBAM himself: When a correspondent asked him the proper path in learning, the RAMBAM replied that he should study the Mishneh Torah along with the works of Rabbi Yitzchak Alfasi (RIF)¹⁷ ¹⁸.
 
 footnotes:
-¹⁷ The "RIF" included in his work all the discussions and debates of the Gemara that have bearing upon halacha
-¹⁸ RAMBAM, Responsa, page 27 (see also page 30). (Note in original text.
+¹⁷ The "RIF" included in his work all the discussions and debates of the Gemara that have bearing upon halacha relevant for modern times, interspersed with brief explanations in his own words.
+¹⁸ RAMBAM, Responsa, page 27 (see also page 30). (Note in original text.)
 
 
 
@@ -351,10 +351,10 @@ I made my best effort to understand the Mishna with the commentary of the RAV, b
 וכל זה אינו חסרון בחק המפרש. אבל החסרון מצדינו. שהמפרש ידעה ולא פרשה. שסבור היה שאינה צריכה פירוש. ואשכחן הכי לקמאי דקמאי לראשוני האמוראים כי הא דרב ושמואל בפ"ג דנזיר דף י"ט (נזיר יט.) דשמואל מפרש למשנה יצא ונכנס עולין לו מן המנין. ואמרו ליה רב כהנא ורב אסי לרב מאי טעמא לא מפרשת לן כהלין מילי. אמר להון אמינא דלמא לא צריכיתו. ע"כ. [וכיוצא בזה במגילה פרק הקורא עומד (מגילה דף כ"ג) ובפ"ק דסנהדרין סוף דף י' שאמר כן רב יוסף לאביי].
 
 
-Now, these things are not the fault of the commentator, but rather our own fault. The commentator knew the answers to these questions and did not explain them, thinking that an explanation was not necessary. We find this phenomenon even in the earliest generation of Amoraim, for example, the story of Rav and Shmuel in the third chapter of tractate Nazir, p. 19. The Mishna there states, about a person who was standing in a graveyard and declared he wanted to become a *nazir*, "If he walked out and walked back in, the days count [toward the 30-day time period of *nezirut*]." The Gemara expresses surprise at the Mishna's implication that as soon as the person walks out of the graveyard, he becomes a *nazir*. Someone who is impure (as is one who stood in a graveyard) cannot acquire the status of a *nazir*! Shmuel explained that the Mishna is only referring to someone who left the graveyard and then underwent the full 7-day purification process. At that point, the *nezirut*automatically goes into effect and remains even if the *nazir*later defiles himself by entering a graveyard. Later, Rav Kahana and Rav Asi (who had gained clarity from Shmuel in understanding the Mishna) approached Rav and asked him, "Why didn't you explain the Mishna to us in those words?" He said to them, "I thought perhaps you did not need the explanation."²¹) explains that this way the teachings will be easier to memorize. [We find a similar story in tractate Megillah, chapter "Hakorei omed", p. 23 and in the first chapter of Sanhedrin, p. 10, where Rav Yosef asked Abaye the same question.]
+Now, these things are not the fault of the commentator, but rather our own fault. The commentator knew the answers to these questions and did not explain them, thinking that an explanation was not necessary. We find this phenomenon even in the earliest generation of Amoraim, for example, the story of Rav and Shmuel in the third chapter of tractate Nazir, p. 19. The Mishna there states, about a person who was standing in a graveyard and declared he wanted to become a *nazir*, "If he walked out and walked back in, the days count [toward the 30-day time period of *nezirut*]." The Gemara expresses surprise at the Mishna's implication that as soon as the person walks out of the graveyard, he becomes a *nazir*. Someone who is impure (as is one who stood in a graveyard) cannot acquire the status of a *nazir*! Shmuel explained that the Mishna is only referring to someone who left the graveyard and then underwent the full 7-day purification process. At that point, the *nezirut*automatically goes into effect and remains even if the *nazir*later defiles himself by entering a graveyard. Later, Rav Kahana and Rav Asi (who had gained clarity from Shmuel in understanding the Mishna) approached Rav and asked him, "Why didn't you explain the Mishna to us in those words?" He said to them, "I thought perhaps you did not need the explanation."²¹ [We find a similar story in tractate Megillah, chapter "Hakorei omed", p. 23 and in the first chapter of Sanhedrin, p. 10, where Rav Yosef asked Abaye the same question.]
 
 footnotes:
-²¹ This fits well with Rav’s own principle, laid out in tractate Pesachim 3b, that one should “Always teach his student in a short way.” That is, one should always use the fewest amount of words to get the point across clearly. Rashi (ad loc.
+²¹ This fits well with Rav’s own principle, laid out in tractate Pesachim 3b, that one should “Always teach his student in a short way.” That is, one should always use the fewest amount of words to get the point across clearly. Rashi (ad loc.) explains that this way the teachings will be easier to memorize.
 
 
 
@@ -396,11 +396,11 @@ A person understands his own flaws better than anyone else. Only he can perceive
 ובינותי בספרים לדעת עד היכן ידי מגעת. האם אוכל להשלים חסרונותי. ולמלאות הריקות אשר בידיעתי וכאשר יגעתי ומצאתי. האמנתי כי אדבר וירוח לי. אז ראיתי ואספרה בספר ספר וסיפור. הכינותי חקרתי זאת היא שמענה. ואתה דע לך מאמרם ז"ל (מגילה ו:) יגעתי ומצאתי תאמין:
 
 
-Therefore, I contemplated the works of those who came before me, to the best of my ability, in order to see if I could fill in the gaps in my understanding. When I exerted myself, I found success and I began to have confidence in my abilities²²that Rabbi Yom Tov wrote, and he started as a young man.. I was then able to properly write down the results of my analyses. This proves the statement of *Chazal*, "If someone exerts himself [in Torah learning] and says that he was successful, you should believe him.”²³(Tractate Megillah 6b)
+Therefore, I contemplated the works of those who came before me, to the best of my ability, in order to see if I could fill in the gaps in my understanding. When I exerted myself, I found success and I began to have confidence in my abilities²². I was then able to properly write down the results of my analyses. This proves the statement of *Chazal*, "If someone exerts himself [in Torah learning] and says that he was successful, you should believe him.”²³
 
 footnotes:
-²² It is noteworthy that the Tosafot Yom Tov was the first sefer
-²³ The full passage states: Rabbi Yitzchak said, “If someone tells you ‘I exerted myself [in Torah learning] and did not succeed,’ don’t believe him. ‘I did not exert myself and did succeed,’ don’t believe him. ‘I exerted myself and I succeeded,” believe him.”
+²² It is noteworthy that the Tosafot Yom Tov was the first sefer that Rabbi Yom Tov wrote, and he started as a young man.
+²³ The full passage states: Rabbi Yitzchak said, “If someone tells you ‘I exerted myself [in Torah learning] and did not succeed,’ don’t believe him. ‘I did not exert myself and did succeed,’ don’t believe him. ‘I exerted myself and I succeeded,” believe him.” (Tractate Megillah 6b)
 
 
 
@@ -488,10 +488,10 @@ Some authors named the book after themselves, and some named it according to its
 על כן ראיתי כי נאות לקראו חבור זה בשם **תוספות יום טוב** על שם הפועל והפעול כי זה נושאו שהוסיף ביאור על ביאור הרע"ב ז"ל אם במקום שלא באר הוא אם במקום שדברי עצמו צריכין באור וכן תכונת הדבורים עשוים בצלם ודמות התוס' המחוברים על הגמרא ולהיות זאת תורת האדם דמאן דמוסיף מוסיפין ליה. בסוד חלוקא דרבנן גם מזה הצד יצדק שם תוספות יום טוב. כי זה חלקי אמרה נפשי חלק אלוה ממעל.
 
 
-Therefore, I saw fit to name my work **Tosafot Yom Tov**, based both on the nature of the work and its creator. It contains "*tosafot*" [supplements], because it adds explanations to the RAV, both in *Mishnayot*that lack adequate explanation, or in places where his own commentary needs further clarification. It also parallels the style of the commentaries of Tosafot that were composed on the Talmud. It is also a Torah principle that "one who 'adds' [to Torah learning] is himself 'added to'²⁶ י.ס.פ–(תוספות). from Heaven," based on the mystical explanation of the "rabbinic cloak [*chaluka / חלוקא*]". This is also an appropriate reason to call it Tosafot Yom Tov, for my soul proclaims that this is my portion [*chelek/ חלק*]; a portion from G-d above.
+Therefore, I saw fit to name my work **Tosafot Yom Tov**, based both on the nature of the work and its creator. It contains "*tosafot*" [supplements], because it adds explanations to the RAV, both in *Mishnayot*that lack adequate explanation, or in places where his own commentary needs further clarification. It also parallels the style of the commentaries of Tosafot that were composed on the Talmud. It is also a Torah principle that "one who 'adds' [to Torah learning] is himself 'added to'²⁶ from Heaven," based on the mystical explanation of the "rabbinic cloak [*chaluka / חלוקא*]". This is also an appropriate reason to call it Tosafot Yom Tov, for my soul proclaims that this is my portion [*chelek/ חלק*]; a portion from G-d above.
 
 footnotes:
-²⁶ The verb for “add,” מוסיף, comes from the same root as tosafot
+²⁶ The verb for “add,” מוסיף, comes from the same root as tosafot י.ס.פ–(תוספות).
 
 
 

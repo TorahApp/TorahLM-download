@@ -99466,10 +99466,10 @@ footnotes:
 סְמוּכִים לָעַד לְעוֹלָם
 
 
-they⁶ of the Torah. are strongly supported forever
+they⁶ are strongly supported forever
 
 footnotes:
-⁶ I.e. the mitzvos
+⁶ I.e. the mitzvos of the Torah.
 
 
 ###### Selichot Nusach Lita Linear, Erev Rosh Hashana 11:27
@@ -107067,10 +107067,10 @@ grant the king [Moshiach] Your justice
 וְצִדְקָתְךָ לְבֶן־מֶלֶךְ:
 
 
-and Your righteousness to the king’s son[s].¹¹ (בְּנֵי מְלָכִים).
+and Your righteousness to the king’s son[s].¹¹
 
 footnotes:
-¹¹ The Children of Israel are called the sons of kings
+¹¹ The Children of Israel are called the sons of kings (בְּנֵי מְלָכִים).
 
 
 ###### Selichot Nusach Lita Linear, Erev Rosh Hashana 13:160
@@ -123518,10 +123518,10 @@ Adonoy is one.
 פַּסּוּ עֲבוֹדוֹת־פְּנִימָה
 
 
-The Inside Services have come to an end⁶ in the Holy of Holies can no longer be performed.
+The Inside Services have come to an end⁶
 
 footnotes:
-⁶ I.e. the Service of Yom Kippur
+⁶ I.e. the Service of Yom Kippur in the Holy of Holies can no longer be performed.
 
 
 ###### Selichot Nusach Lita Linear, Erev Rosh Hashana 23:41
@@ -132338,10 +132338,10 @@ who with his thumb and middle finger
 לְשֵׁמַע צִלְצֵל:
 
 
-caused the *tsaltsal*²⁸ was a musical instrument that could be heard at a distance. to be heard.
+caused the *tsaltsal*²⁸ to be heard.
 
 footnotes:
-²⁸ The tsaltsal
+²⁸ The tsaltsal was a musical instrument that could be heard at a distance.
 
 
 ###### Selichot Nusach Lita Linear, Erev Rosh Hashana 30:140
@@ -143894,10 +143894,10 @@ favor her with rebuilt walls,
 כִּי־טוֹב חַסְדְּךָ מֵחַיִּים:
 
 
-for Your kindness¹ to dwell among us. is better than life.
+for Your kindness¹ is better than life.
 
 footnotes:
-¹ In returning Your Shechinah
+¹ In returning Your Shechinah to dwell among us.
 
 
 ###### Selichot Nusach Lita Linear, Fast of Gedaliah 7:28
@@ -147178,10 +147178,10 @@ Our God and God of our fathers!
 אִם אָפֵס רֹבַע הַקֵּן.
 
 
-Though the pigeon offerings have ceased,¹ for his offerings.
+Though the pigeon offerings have ceased,¹
 
 footnotes:
-¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar
+¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar for his offerings.
 
 
 ###### Selichot Nusach Lita Linear, Fast of Gedaliah 9:4
@@ -148032,10 +148032,10 @@ and remember Your flock with compassion,
 אֶל־עָקֹד:
 
 
-look to the merit of the binding.⁷ [binding].
+look to the merit of the binding.⁷
 
 footnotes:
-⁷ Israel hopes that it will be redeemed in the merit of the Akeidah
+⁷ Israel hopes that it will be redeemed in the merit of the Akeidah [binding].
 
 
 ###### Selichot Nusach Lita Linear, Fast of Gedaliah 9:80
@@ -204526,10 +204526,10 @@ footnotes:
 וְטוּבוֹ סוֹחֵר.
 
 
-and with his best let us profit.⁶ sell *them* into slavery for a change.
+and with his best let us profit.⁶
 
 footnotes:
-⁶ I.e Let us
+⁶ I.e Let us sell them into slavery for a change.
 
 
 ###### Selichot Nusach Lita Linear, Fourth Day of the Ten Days of Penitence 5:22
@@ -229452,10 +229452,10 @@ is the wonderful elixir of life
 לְמַלָּנִית.
 
 
-for the dark one;⁴).
+for the dark one;⁴
 
 footnotes:
-⁴ The Jewish People (Song of Songs
+⁴ The Jewish People (Song of Songs).
 
 
 ###### Selichot Nusach Lita Linear, Fifth Day of the Ten Days of Penitence 7:38
@@ -230784,10 +230784,10 @@ as a raise-offering to Adonoy, sanctified.”
 דַּת הַטֶּנֶא
 
 
-“Like the law for the basket,⁴ 26:4.
+“Like the law for the basket,⁴
 
 footnotes:
-⁴ The basket of first fruits; see Devorim
+⁴ The basket of first fruits; see Devorim 26:4.
 
 
 ###### Selichot Nusach Lita Linear, Fifth Day of the Ten Days of Penitence 8:11
@@ -231076,10 +231076,10 @@ and spoil its sanctity.”
 קָפַץ לִבְכּוֹת כֹּפֶר אֶשְׁכּוֹל.
 
 
-Kofer Eshkol⁶ Raba 1:14. burst into tears
+Kofer Eshkol⁶ burst into tears
 
 footnotes:
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Lita Linear, Fifth Day of the Ten Days of Penitence 8:37
@@ -231360,10 +231360,10 @@ I’ve prepared a substitute
 לְאַשְׁכֹּל הַכֹּפֶר.
 
 
-for the Eshkol Hakofer⁶ Raba 1:14.
+for the Eshkol Hakofer⁶
 
 footnotes:
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Lita Linear, Fifth Day of the Ten Days of Penitence 8:62
@@ -233546,10 +233546,10 @@ Blood they shed like water;
 דַּרְכוּ־כְּגַת יְפַת פַּעֲמַיִם.
 
 
-trampled like grapes the beautiful-footed¹ 7:2. one.
+trampled like grapes the beautiful-footed¹ one.
 
 footnotes:
-¹ Jewry. See Song of Songs
+¹ Jewry. See Song of Songs 7:2.
 
 
 ###### Selichot Nusach Lita Linear, Fifth Day of the Ten Days of Penitence 10:18

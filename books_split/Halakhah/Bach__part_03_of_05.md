@@ -16,17 +16,9 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 9)
 
 # Bach — part 3 of 5
-
-###### Bach, Yoreh De'ah 137:4:1
-
-[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1)
-
-
-וכתב הרשב"א שאם נתן בו קיתון של מים וכו' פי' אם נתן דיעבד שרי אבל לכתחלה אסור ליתן דאין מבטלין איסור לכתחלה ועיין במ"ש בסימן קל"ד ס"ג בדין זה:
-
 
 ###### Bach, Yoreh De'ah 137:5:1
 

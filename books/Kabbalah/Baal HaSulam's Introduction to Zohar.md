@@ -337,7 +337,10 @@ Differences in form act spiritually much as the axe acts physically to separate 
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/9:2](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/9:2)
 
 
-אם כן נמצא, שמבחינת אורו ית' שמקבלות תוך הכלי שבהן, שהוא הרצון לקבל, אין הפרש כלל ביניהן לעצמותו ית', שהרי הוא מקובל להן יש מיש ישר מעצמותו ית'. וכל ההפרש שבין הנשמות לעצמותו ית' אינו יותר אלא במה שהנשמות הן חלק מעצמותו ית', דהיינו ששיעור האור שקבלו תוך הכלי שהוא הרצון לקבל כבר הוא חלק נבדל מאלקי1, בהיותו נשוא תוך שינוי הצורה של הרצון לקבל, ששינוי צורה זה עשה אותו לחלק, שעל ידו יצאו מבחי' 'כל' ונעשו לבחינת 'חלק'. הרי שאין ביניהם אלא שזה 'כל' וזה 'חלק', כאבן הנחצבת מההר. והתבונן היטב, כי אי אפשר להאריך יותר במקום גבוה כזה.
+אם כן נמצא, שמבחינת אורו ית' שמקבלות תוך הכלי שבהן, שהוא הרצון לקבל, אין הפרש כלל ביניהן לעצמותו ית', שהרי הוא מקובל להן יש מיש ישר מעצמותו ית'. וכל ההפרש שבין הנשמות לעצמותו ית' אינו יותר אלא במה שהנשמות הן חלק מעצמותו ית', דהיינו ששיעור האור שקבלו תוך הכלי שהוא הרצון לקבל כבר הוא חלק נבדל מאלקי¹, בהיותו נשוא תוך שינוי הצורה של הרצון לקבל, ששינוי צורה זה עשה אותו לחלק, שעל ידו יצאו מבחי' 'כל' ונעשו לבחינת 'חלק'. הרי שאין ביניהם אלא שזה 'כל' וזה 'חלק', כאבן הנחצבת מההר. והתבונן היטב, כי אי אפשר להאריך יותר במקום גבוה כזה.
+
+footnotes:
+¹ אמר העורך, בהיות וראיתי רבים מתבלבלים בהבנת העניין ארשום מה ששמעתי מאבי ז"ל בעל מחבר ספר 'אותיות דליבא' כפי שקיבל מאדמו"ר בעל ברכת שלום זצוק"ל: הנשמה כוללת כלי ואור החיים אשר בו. הכלי הוא הרצון לקבל והוא מחודש יש מאין, א"כ ודאי לא עליו נאמר שהוא נפרד על־ידי גרזן, שהרי מעולם לא היה מחובר. האור כשלעצמו אחדות הפשוטה הוא ואינו נחלק לחלקים, א"כ גם עליו לא נאמר כן. אלא עניין אבן הנחצבת מההר מתייחס לשעור האור המושג תוך הכלי של הנשמה, שהוא נחשב לחלק בהיותו מושג לנו כך. א"כ הכלי של הנשמות הוא נפרד, ומשום כך האור המתלבש בתוכו מושג כחלק.
 
 
 If so, it follows that from the perspective of the divine light received by the vessel – which is the desire to receive – there is absolutely no difference between the soul and God’s essence, as it [the divine light] flows from the pre-existing reality of God’s essence directly to the souls. The entire difference between the soul and God’s essence is that the soul is only a part of God’s essence. The limited amount of divine light received by the vessel, the desire to receive, becomes a separate entity from the Divine due to this change of form. Through it [this change in form], the light transformed from being in the category of “All” to being in the category of “part.” Thus, the only difference between them is that one is “all” and the other is “part,” like a stone that is quarried from the mountain. Study this carefully, since I cannot expound more about such lofty things.
@@ -422,7 +425,10 @@ After age thirteen, a person’s performance of mitzvot – performed with the i
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/11:3](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/11:3)
 
 
-וכן מוסיף והולך לקנות ולהשיג מדרגות דקדושה ממחשבת הבריאה שבא"ס ב"ה (אין סוף ברוך הוא), עד שהן מסייעות לו להאדם להפוך את הרצון לקבל לעצמו שבו, שיהיה כולו בבחינת מקבל על מנת להשפיע נחת רוח ליוצרו ולא כלל לתועלת עצמו. שבזה קונה האדם השוואת הצורה ליוצרו. כי קבלה על מנת להשפיע נחשבת לצורת השפעה טהורה (כמ"ש במסכת קדושין (דף ז,א) שבאדם חשוב, נתנה היא ואמר הוא, הרי זו מקודשת2. כי קבלתו שהיא על מנת לְהַנּוֹת לנותנת לו, נחשבת להשפעה ונתינה גמורה אליה, עש"ה), ואז קונה דבקות גמורה בו ית'. כי דבקות הרוחני אינה אלא השוואת הצורה (כמ"ש חז"ל (ע"פ סוטה יד, א): "ואיך אפשר להדבק בו? אלא הדבק במידותיו", ע"ש). שבזה נעשה האדם ראוי לקבל כל הטוב והנועם והרוך שבמחשבת הבריאה.
+וכן מוסיף והולך לקנות ולהשיג מדרגות דקדושה ממחשבת הבריאה שבא"ס ב"ה (אין סוף ברוך הוא), עד שהן מסייעות לו להאדם להפוך את הרצון לקבל לעצמו שבו, שיהיה כולו בבחינת מקבל על מנת להשפיע נחת רוח ליוצרו ולא כלל לתועלת עצמו. שבזה קונה האדם השוואת הצורה ליוצרו. כי קבלה על מנת להשפיע נחשבת לצורת השפעה טהורה (כמ"ש במסכת קדושין (דף ז,א) שבאדם חשוב, נתנה היא ואמר הוא, הרי זו מקודשת². כי קבלתו שהיא על מנת לְהַנּוֹת לנותנת לו, נחשבת להשפעה ונתינה גמורה אליה, עש"ה), ואז קונה דבקות גמורה בו ית'. כי דבקות הרוחני אינה אלא השוואת הצורה (כמ"ש חז"ל (ע"פ סוטה יד, א): "ואיך אפשר להדבק בו? אלא הדבק במידותיו", ע"ש). שבזה נעשה האדם ראוי לקבל כל הטוב והנועם והרוך שבמחשבת הבריאה.
+
+footnotes:
+² הובא לעיל עמוד קנב מאמר לסיום הזוהר אות יג, עיין שם בהערה.
 
 
 From then on, he continually acquires and reaches levels of sanctity that are part of the plan of creation and are present in the *Ein Sof* [the Infinite]. These [levels of sanctity] assist the person in transforming the selfish desire to receive that is embedded in him into a desire to give, to the point that he becomes one who receives only in order to give satisfaction to his Maker rather than to benefit himself. In this way, a person equates his own form to [that of] his Maker. For receiving for the sake of giving to others is considered the purest form of giving. (This is related to what is stated in Kiddushin 7a: If a woman gives a gift to an important man, she receives benefit from the fact that he consents to accept a gift from her. That benefit is adequate to be considered the exchange that is legally required for them to be married. The fact that he accepts the gift in order for her to benefit from the fact that she gave it to him is considered a complete gift to her.) The person then achieves a complete bond with God. For a spiritual bond is nothing other than an equating of form. To paraphrase a statement of the Sages: “How can one cleave to God? Rather, cleave to His attributes” (based on Sota 14a). That is how a person can become worthy to receive all of the good, pleasantness, and softness that was in the plan of creation.
@@ -564,7 +570,10 @@ In addition, if the first state in the *Ein Sof* already contains all of the per
 
 
 **הבחירה**
-טז. ואין להקשות לפי זה, אם כן נתבטלה מאתנו הבחירה ח"ו, כיון שאנו מוכרחים להשתלם ולקבל המצב הג' בהחלט, מכוח שכבר הוא מצוי במצב הא'. והענין הוא, כי ב' דרכים3 הכין לנו השי"ת במצב הב' כדי להביאנו אל מצב הג': הא' היא דרך קיום התורה ומצוות, על דרך שנתבאר לעיל. ודרך הב' היא דרך יסורין. אשר היסורים בעצמם ממרקין את הגוף, ויכריחו אותנו לבסוף להפך את הרצון לקבל שבנו ולקבל צורת הרצון להשפיע, ולהדבק בו ית'. והוא על דרך שאמרו חז"ל (סנהדרין צז, ב): אם אתם חוזרים למוטב, טוב, ואם לאו אני מעמיד עליכם מלך כהמן ובעל כרחכם הוא יחזיר אתכם למוטב.
+טז. ואין להקשות לפי זה, אם כן נתבטלה מאתנו הבחירה ח"ו, כיון שאנו מוכרחים להשתלם ולקבל המצב הג' בהחלט, מכוח שכבר הוא מצוי במצב הא'. והענין הוא, כי ב' דרכים³ הכין לנו השי"ת במצב הב' כדי להביאנו אל מצב הג': הא' היא דרך קיום התורה ומצוות, על דרך שנתבאר לעיל. ודרך הב' היא דרך יסורין. אשר היסורים בעצמם ממרקין את הגוף, ויכריחו אותנו לבסוף להפך את הרצון לקבל שבנו ולקבל צורת הרצון להשפיע, ולהדבק בו ית'. והוא על דרך שאמרו חז"ל (סנהדרין צז, ב): אם אתם חוזרים למוטב, טוב, ואם לאו אני מעמיד עליכם מלך כהמן ובעל כרחכם הוא יחזיר אתכם למוטב.
+
+footnotes:
+³ ב' דרכים אלו נתבארו לעיל, מאמרים מהות הדת ומטרתה אות ד; השלום אות יג.
 
 
 **FREE WILL**
@@ -690,7 +699,10 @@ It follows that all of the suffering in our world is designed to motivate us to 
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/19:4](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/19:4)
 
 
-ודע שהמצוות שבין אדם לחברו הן קודמות למצוות שבין אדם למקום. כי ההשפעה לחברו מביאתו להשפיע למקום4.
+ודע שהמצוות שבין אדם לחברו הן קודמות למצוות שבין אדם למקום. כי ההשפעה לחברו מביאתו להשפיע למקום⁴.
+
+footnotes:
+⁴ נתבאר באריכות לעיל מאמר מתן תורה אות יד.
 
 
 Know that interpersonal mitzvot [*bein adam leḥavero*] take priority over mitzvot between man and God [*bein adam laMakom*], because causing benefit to one’s fellow leads him to cause benefit to God.
@@ -990,7 +1002,10 @@ Know that our service during the seventy years of our lives is to be divided int
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/29:3](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/29:3)
 
 
-ולפיכך לא די אותו שיעור הרצון לקבל המוטבע בגוף ממקור לידתו לאוויר העולם, אלא עוד שמוכרח להיות מרכבה לקליפות הטמאות לא פחות מי"ג שנים, כלומר שהקליפות תהיינה שולטות עליו ותתנה לו מאורותיהן, שהאורות שלהן הולכים ומגדילים את הרצון לקבל שלו. כי המילואים שהקליפות מספקות לרצון לקבל, אינם אלא מרחיבים והולכים את התביעה של הרצון לקבל. למשל: כשנולד, אין לו תאווה אלא למָנֶה5 ולא יותר. אבל כשהסטרא אחרא ממלאת לו המנה, תכף מתרחב הרצון לקבל והוא רוצה מאתים. ואח"כ כשנותנת לו הסטרא אחרא את המילוי מאתים, מיד מתרחב הרצון ורוצה ד' מאות. ואם אינו מתגבר על ידי תורה ומצוות לטהר את הרצון לקבל ולהפכו להשפעה, הרי הרצון לקבל שלו הולך ומתרחב במשך שנות חייו, עד ש'אין אדם מת וחצי תאוותו בידו'.
+ולפיכך לא די אותו שיעור הרצון לקבל המוטבע בגוף ממקור לידתו לאוויר העולם, אלא עוד שמוכרח להיות מרכבה לקליפות הטמאות לא פחות מי"ג שנים, כלומר שהקליפות תהיינה שולטות עליו ותתנה לו מאורותיהן, שהאורות שלהן הולכים ומגדילים את הרצון לקבל שלו. כי המילואים שהקליפות מספקות לרצון לקבל, אינם אלא מרחיבים והולכים את התביעה של הרצון לקבל. למשל: כשנולד, אין לו תאווה אלא למָנֶה⁵ ולא יותר. אבל כשהסטרא אחרא ממלאת לו המנה, תכף מתרחב הרצון לקבל והוא רוצה מאתים. ואח"כ כשנותנת לו הסטרא אחרא את המילוי מאתים, מיד מתרחב הרצון ורוצה ד' מאות. ואם אינו מתגבר על ידי תורה ומצוות לטהר את הרצון לקבל ולהפכו להשפעה, הרי הרצון לקבל שלו הולך ומתרחב במשך שנות חייו, עד ש'אין אדם מת וחצי תאוותו בידו'.
+
+footnotes:
+⁵ מָנֶה – מטבע שערכו מאה זוז (דינר). המובא להלן הוא ע"פ קהלת רבה פ"א יג: אין אדם מת וחצי תאוותו בידו. יש לו מנה, רוצה מאתים (זוז) וכו'.
 
 
 Therefore, it is not enough to obtain the desire to receive that is inherent in the body of a newborn. We must spend no less than thirteen years to become a chariot to carry the husks of impurity, such that the husks shall rule over us and provide their light for us, since their light encourages the growth of the desire to receive. The husks expand the desire to receive, which grows. For example, a newborn wants only a small amount, but when the Other Side grants him that small amount, the desire to receive expands and he wants a large amount. When the Other Side grants him that large amount, the desire to receive expands further and wants even more. If a person does not overcome this through Torah and mitzvot, which help the person purify the desire to receive and transform it into a desire to give, the desire to receive will continue to expand over the person’s entire life, to the point that “a person dies with only half of what he desired” (*Kohelet Rabba* 1:13).
@@ -1317,7 +1332,10 @@ It is now clear that the five worlds include the entirety of the spiritual reali
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/42:2](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/42:2)
 
 
-ומלבד ה' הספירות כח"ב תו"מ שבכל עולם ועולם, יש [בכל עולם] גם ד' בחינות דצח"מ (דומם צומח חי מדבר) רוחניים. אשר נשמת האדם היא בחינת מְדַבֵּר אשר שם, ובחינת החי היא המלאכים שבאותו עולם, ובחינת הצומח נקראת בשם לבושים, ובחינת הדומם נקראת בשם היכלות. והן נבחנות כמלבישות זו את זו. כי בחינת המדבר, שהיא נשמות בני אדם, מלבישה על ה' ספירות כח"ב תו"מ שהן האלֹקִיוּת שבאותו עולם (וענין י' הספירות שהן אלקיות, יתבאר במבוא לספר הזוהר6). ובחינת החי שהיא המלאכים, מלבישה על הנשמות. ו[בחינת] הצומח שהיא הלבושים, מלבישה על המלאכים. ובחינת הדומם שהיא היכלות, מסבבת על כולם.
+ומלבד ה' הספירות כח"ב תו"מ שבכל עולם ועולם, יש [בכל עולם] גם ד' בחינות דצח"מ (דומם צומח חי מדבר) רוחניים. אשר נשמת האדם היא בחינת מְדַבֵּר אשר שם, ובחינת החי היא המלאכים שבאותו עולם, ובחינת הצומח נקראת בשם לבושים, ובחינת הדומם נקראת בשם היכלות. והן נבחנות כמלבישות זו את זו. כי בחינת המדבר, שהיא נשמות בני אדם, מלבישה על ה' ספירות כח"ב תו"מ שהן האלֹקִיוּת שבאותו עולם (וענין י' הספירות שהן אלקיות, יתבאר במבוא לספר הזוהר⁶). ובחינת החי שהיא המלאכים, מלבישה על הנשמות. ו[בחינת] הצומח שהיא הלבושים, מלבישה על המלאכים. ובחינת הדומם שהיא היכלות, מסבבת על כולם.
+
+footnotes:
+⁶ נדפס בזוהר ע"פ הסולם כרך א', ובספר ההקדמות.
 
 
 In addition to the five *Sefirot* of *KaḤaV TuM* that are present in each world, each world also contains the four spiritual elements: inanimate, plant, animal, and human. The soul of man is the aspect of the human; the animal aspect is the angels in that world; the plant aspect is referred to as the *levushim* [clothing]; and the aspect of the inanimate is referred to as *heikhalot* [chambers]. Their aspects are dressed up in one another. For the human aspect, which is the soul of man, dresses up the five *Sefirot* of *KaḤaV TuM*, which are the divinity in that world. (The matter of the ten *Sefirot* being divine will be clarified in the Preface to the Zohar.) The animal aspect, which is the angels, dresses up the souls. The plant aspect, which are the *levushim*, dresses up the angels. The inanimate aspect, which is *yekholot*, surrounds all of them.
@@ -1343,7 +1361,10 @@ In addition to the five *Sefirot* of *KaḤaV TuM* that are present in each worl
 
 
 **צורך האדם בעולמות מדרגות נרנח"י**
-מג. והנה האדם בעת שנולד יש לו תכף בחינת נפש דקדושה. ולא נפש ממש, אלא בחינת אחוריים של הנפש, שפירושו בחינה אחרונה שלה, המכונה מפאת קטנותה בשם נקודה. והיא מלובשת בלב האדם, כלומר בבחינת רצון לקבל שבו המתגלה בעיקרו בלבו של אדם7.
+מג. והנה האדם בעת שנולד יש לו תכף בחינת נפש דקדושה. ולא נפש ממש, אלא בחינת אחוריים של הנפש, שפירושו בחינה אחרונה שלה, המכונה מפאת קטנותה בשם נקודה. והיא מלובשת בלב האדם, כלומר בבחינת רצון לקבל שבו המתגלה בעיקרו בלבו של אדם⁷.
+
+footnotes:
+⁷ לעיל (אות כט) הביא ד' מדרגות דצח"מ בהתפתחות הרצון לקבל, וכאן מביא כנגדם ד' מדרגות בתיקונו.
 
 
 **MAN’S NEED FOR THE WORLDS AT THE LEVELS OF NARANḤAY**
@@ -1369,7 +1390,11 @@ One should know the following rule: Anything that occurs in all of reality occur
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/44:1](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/44:1)
 
 
-מד. ומטרם י"ג שנה לא יצויר שום גילוי אל הנקודה שבלבו. אלא לאחר י"ג שנה כשמתחיל לעסוק בתורה ומצוות, ואפילו בלי שום כוונה, דהיינו בלי אהבה ויראה כראוי למשמש את המלך, גם אפילו שלא לשמה8 – מתחילה הנקודה שבלבו להתגדל ולהראות פעולתה. כי "מצוות אינן צריכות כוונה", ואפילו המעשים בלי כוונה מסוגלים לטהר את הרצון לקבל שלו, אלא רק בשיעור דרגה הא' שבו המכונה דומם. ובשיעור שמטהר חלק הדומם של הרצון לקבל, בשיעור הזה הוא הולך ובונה את התרי"ג אברים של הנקודה שבלב, שהיא הדומם דנפש דקדושה9.
+מד. ומטרם י"ג שנה לא יצויר שום גילוי אל הנקודה שבלבו. אלא לאחר י"ג שנה כשמתחיל לעסוק בתורה ומצוות, ואפילו בלי שום כוונה, דהיינו בלי אהבה ויראה כראוי למשמש את המלך, גם אפילו שלא לשמה⁸ – מתחילה הנקודה שבלבו להתגדל ולהראות פעולתה. כי "מצוות אינן צריכות כוונה", ואפילו המעשים בלי כוונה מסוגלים לטהר את הרצון לקבל שלו, אלא רק בשיעור דרגה הא' שבו המכונה דומם. ובשיעור שמטהר חלק הדומם של הרצון לקבל, בשיעור הזה הוא הולך ובונה את התרי"ג אברים של הנקודה שבלב, שהיא הדומם דנפש דקדושה⁹.
+
+footnotes:
+⁸ הערת אדמו"ר בעל ברכת שלום: היינו, הוא [רוצה לקיים לשמה, אלא הוא] רואה שאינו יכול לקיים לשמה, משום שהרצון לקבל אינו מרשה לו. לכן הוא מקיים תורה ומצוות כדי שעל ידי כן יטהר הרצון לקבל. אז התורה ומצוות מסוגלים להביא אותו לטהר את הרצון לקבל בבחינה ראשונה שהיא בחינת דומם. משא"כ כשמקיים תורה ומצוות על מנת לקבל תמורה ואינו משתוקק שהקיום יביא לו את טהרת הרצון, זו נקראת פעולה הפוכה. היינו שכן יש לו כוונה בעת קיום תו"מ, שהכוונה שלו היא בעל מנת לקבל תמורה [באופן זה השלא לשמה לא יביאהו לשמה].
+⁹ זו המדרגה מקבילה לחלוקה הב' שנתבארה לעיל אות ל.
 
 
 Before the age of thirteen, there can be no revelation to that “point” in his heart. After age thirteen, once he begins his involvement with Torah and mitzvot, even if he does so without intention, or without proper intentions – that is, without the love and fear appropriate for one who serves the King – still, the point in his heart begins to grow and display its actions. For “mitzvot do not require proper intention.” Therefore, actions done without the proper intention can still purify the desire to receive, if only the first level, referred to as “inanimate.” To the extent that he purifies the inanimate aspect of his desire to receive, he builds the 613 limbs in the “point” in his heart, namely the inanimate aspect of his soul of sanctity.
@@ -1444,7 +1469,10 @@ In that sense, even though there is only one light, we refer to the lights in th
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/47:1](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/47:1)
 
 
-מז. וכאמור, בפרצוף הנפש שקנה האדם בכוח העסק בתורה ומצוות שלא בכוונה, כבר מלובשת שם נקודה מאור הרוח. ובהתחזק האדם לעסוק בתורה ומצוות בכוונה הרצויה, הולך ומטהר את החלק הצומח מבחינת רצון לקבל שבו, ובשיעור הזה הוא הולך ובונה את הנקודה דרוח לבחינת פרצוף. שע"י רמ"ח מצוות עשה בכוונה מתפשטת הנקודה ברמ"ח אבריה הרוחניים, וע"י קיום שס"ה מצוות לא תעשה מתפשטת הנקודה בשס"ה גידיה. וכשנשלמת בתרי"ג האברים כולם, היא עולה ומלבשת את ספירת התפארת שבעולם העשיה הרוחני, המעבירה לו מא"ס ב"ה אור יותר חשוב, הנק' אור הרוח, שהוא מכוון לפי טהרת חלק הצומח שבגוף האדם. וכל פרטי דומם צומח וחי שבעולם עשיה המתייחסים לקומת התפארת, מסייעים לפרצוף הרוח של האדם לקבל האורות מספירת התפארת בכל השלמות, על דרך שנתבאר לעיל באור הנפש, ע"ש10.
+מז. וכאמור, בפרצוף הנפש שקנה האדם בכוח העסק בתורה ומצוות שלא בכוונה, כבר מלובשת שם נקודה מאור הרוח. ובהתחזק האדם לעסוק בתורה ומצוות בכוונה הרצויה, הולך ומטהר את החלק הצומח מבחינת רצון לקבל שבו, ובשיעור הזה הוא הולך ובונה את הנקודה דרוח לבחינת פרצוף. שע"י רמ"ח מצוות עשה בכוונה מתפשטת הנקודה ברמ"ח אבריה הרוחניים, וע"י קיום שס"ה מצוות לא תעשה מתפשטת הנקודה בשס"ה גידיה. וכשנשלמת בתרי"ג האברים כולם, היא עולה ומלבשת את ספירת התפארת שבעולם העשיה הרוחני, המעבירה לו מא"ס ב"ה אור יותר חשוב, הנק' אור הרוח, שהוא מכוון לפי טהרת חלק הצומח שבגוף האדם. וכל פרטי דומם צומח וחי שבעולם עשיה המתייחסים לקומת התפארת, מסייעים לפרצוף הרוח של האדם לקבל האורות מספירת התפארת בכל השלמות, על דרך שנתבאר לעיל באור הנפש, ע"ש¹⁰.
+
+footnotes:
+¹⁰ זו כנגד חלוקה הג' לעיל אות לב.
 
 
 As mentioned, a person acquires a *Partzuf* of *Nefesh* due to his involvement in Torah and mitzvot without proper intention. It is already enclothed there with a point of the light of *Ruaḥ*. As a person becomes stronger in Torah and mitzvot with proper intentions, the plant aspect of his desire to receive becomes purer. He builds the point of *Ruaḥ* into a *Partzuf* to the same extent [that he has become stronger in Torah and mitzvot]. By performing 248 positive commandments with proper intention, the point expands to his 248 spiritual limbs. By keeping the 365 negative commandments, the point expands to his 365 spiritual ligaments. When he perfects himself in all of the 613 limbs, he ascends to enclothe the *Sefira* of *Tiferet* in the spiritual world of *Asiya*, which transfers to him a great light from the *Ein Sof*. That light is called the light of *Ruaḥ*, which is focused on the purity of the vegetative aspect of the person’s body. Every detail of the inanimate, plant, and animal aspects in the world of *Asiya* that are linked to the level of *Tiferet* assist the *Partzuf* of *Ruaḥ* in a person to receive the light from the *Sefira* of *Tiferet*, in all its perfection, as we explained earlier in the discussion of the lights of the soul [chapters 41–42].
@@ -1653,7 +1681,10 @@ The inner meaning and the secrets of Torah are such that it is not possible for 
 
 
 **סיבת היבשות והחשכות בדורנו**
-נז. ומכאן תבין את היבשות והחשכות שמצאונו בדורנו זה, שלא נשמע כמוהן בכל הדורות שקדמו לנו. שהוא משום שאפילו העובדי ה' שמטו ידיהם מהעסק בסודות התורה. וכבר המשיל הרמב"ם11 ז"ל משל אמיתי על זה ואמר, שאם שורה של אלף אנשים סומים הולכים בדרך, ויש להם על כל פנים פיקח אחד בראשם – הרי הם בטוחים כולם שילכו בדרך הישר ולא יפלו בפחים ומכמורות, להיותם נמשכים אחר הפיקח שבראשם. אבל אם חסר להם אותו האחד, בלי ספק שיכשלו בכל דבר המוטל בדרך ויפלו כולם לבור שחת. כן הדבר שלפנינו, אם היו על כל פנים עובדי השי"ת עוסקים בפנימיות התורה, והמשיכו אור שלם מא"ס ב"ה, הרי כל בני הדור היו נמשכים אחריהם וכולם היו בטוחים בדרכם שלא יכשלו. ואם גם עובדי השי"ת סלקו את עצמם מחכמה זו, אין פלא שכל הדור נכשל בגללם. ומגודל צערי לא אוכל להאריך בזה.
+נז. ומכאן תבין את היבשות והחשכות שמצאונו בדורנו זה, שלא נשמע כמוהן בכל הדורות שקדמו לנו. שהוא משום שאפילו העובדי ה' שמטו ידיהם מהעסק בסודות התורה. וכבר המשיל הרמב"ם¹¹ ז"ל משל אמיתי על זה ואמר, שאם שורה של אלף אנשים סומים הולכים בדרך, ויש להם על כל פנים פיקח אחד בראשם – הרי הם בטוחים כולם שילכו בדרך הישר ולא יפלו בפחים ומכמורות, להיותם נמשכים אחר הפיקח שבראשם. אבל אם חסר להם אותו האחד, בלי ספק שיכשלו בכל דבר המוטל בדרך ויפלו כולם לבור שחת. כן הדבר שלפנינו, אם היו על כל פנים עובדי השי"ת עוסקים בפנימיות התורה, והמשיכו אור שלם מא"ס ב"ה, הרי כל בני הדור היו נמשכים אחריהם וכולם היו בטוחים בדרכם שלא יכשלו. ואם גם עובדי השי"ת סלקו את עצמם מחכמה זו, אין פלא שכל הדור נכשל בגללם. ומגודל צערי לא אוכל להאריך בזה.
+
+footnotes:
+¹¹ עיין מורה נבוכים ח"ג פי"א, וע"ע חובות הלבבות שער היחוד פ"ב.
 
 
 **THE REASON FOR THE DROUGHT AND DARKNESS IN OUR GENERATION**
@@ -1760,7 +1791,10 @@ Indeed, the book is so deep and wise that evidence that it was written by one of
 
 
 **גילויו בדורות האחרונים**
-סא. אכן לפי זה נשאלת השאלה, למה לא היה נגלה ספר הזוהר לדורות הראשונים, שבלי ספק היו חשובים במעלה יותר מדורות האחרונים והיו ראויים לו יותר. ויחד עם זה יש לשאול, למה לא נגלה ביאור ספר הזוהר עד האריז"ל, ולא למקובלים שקדמו לו. והתמיהה העולה על כולנה, למה לא נגלו ביאור דברי האריז"ל ודברי הזוהר, מימי האריז"ל עד דורנו זה (ועיין בהקדמתי לספר פנים מסבירות על הע"ח באות ח' ד"ה ואיתא, עש"ה). ונשאלת השאלה, הכי אַכְשַׁר דָּרִי12.
+סא. אכן לפי זה נשאלת השאלה, למה לא היה נגלה ספר הזוהר לדורות הראשונים, שבלי ספק היו חשובים במעלה יותר מדורות האחרונים והיו ראויים לו יותר. ויחד עם זה יש לשאול, למה לא נגלה ביאור ספר הזוהר עד האריז"ל, ולא למקובלים שקדמו לו. והתמיהה העולה על כולנה, למה לא נגלו ביאור דברי האריז"ל ודברי הזוהר, מימי האריז"ל עד דורנו זה (ועיין בהקדמתי לספר פנים מסבירות על הע"ח באות ח' ד"ה ואיתא, עש"ה). ונשאלת השאלה, הכי אַכְשַׁר דָּרִי¹².
+
+footnotes:
+¹² וכי נעשו הדורות כשרים? וכי דורות האחרונים טובים מן הראשונים?!
 
 
 **REVELATION IN RECENT GENERATIONS**
@@ -1819,7 +1853,10 @@ The same is true of each individual *Partzuf*. Regarding the vessels of *ḤaBaD
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/62:2](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/62:2)
 
 
-ועם כל זה, כיון שהכלים האלו עוד לא נשלמו לגמרי (שהוא נפטר בזמן ה' אלפים של"ב כנודע), על כן לא היה העולם עוד ראוי שיתגלו דבריו, ולא היו דבריו הקדושים אלא קניין ליחידי סגולה מועטים, שלא ניתנה להם הרשות לגלותם בעולם. וכעת בדורנו זה, אחר שכבר קרובים אנו לגמר ב' אלפים האחרונים, לפיכך ניתנה עתה הרשות13 לגלות דבריו ז"ל ודברי הזוהר בעולם, בשיעור חשוב מאד. באופן שמדורנו זה ואילך יתחילו להתגלות דברי הזוהר בכל פעם יותר ויותר, עד שיתגלה כל השיעור השלם שבחפץ השי"ת.
+ועם כל זה, כיון שהכלים האלו עוד לא נשלמו לגמרי (שהוא נפטר בזמן ה' אלפים של"ב כנודע), על כן לא היה העולם עוד ראוי שיתגלו דבריו, ולא היו דבריו הקדושים אלא קניין ליחידי סגולה מועטים, שלא ניתנה להם הרשות לגלותם בעולם. וכעת בדורנו זה, אחר שכבר קרובים אנו לגמר ב' אלפים האחרונים, לפיכך ניתנה עתה הרשות¹³ לגלות דבריו ז"ל ודברי הזוהר בעולם, בשיעור חשוב מאד. באופן שמדורנו זה ואילך יתחילו להתגלות דברי הזוהר בכל פעם יותר ויותר, עד שיתגלה כל השיעור השלם שבחפץ השי"ת.
+
+footnotes:
+¹³ ביאור ענין הרשות, ראה לעיל עמ' ח' מאמר גילוי טפח וכיסוי טפחיים.
 
 
 Even with all of that, those vessels were not completely perfected. (The Ari z”l **died in the year 5332 from creation [1572], as is known.) Hence, the world was not yet prepared for the revelation of his words, and his sanctified words could be understood only by a few elite individuals, who were not permitted to publicize them to the world. But in our generation, now that we are nearing the end of the second two thousand years, it is permitted to reveal his [the Ari’s] words and the words of the Zohar to the world. This is very important. From our generation and on, the words of the Zohar will be increasingly revealed, until all that God has planned for the complete revelation will be completed.
@@ -1880,7 +1917,7 @@ The Sages asked this very question (Berakhot 20a):
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/64:2](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/64:2)
 
 
-אמר ליה רב פפא לאביי, מאי שנא ראשונים דאתרחיש להו ניסא, ומאי שנא אנן דלא מתרחיש לן ניסא. אי משום תנויי? בשני דרב יהודה כולי תנויי בנזיקין הווה, ואנן קא מתנינן שיתא סדרי. וכי הווה מטי רב יהודה בעוקצין וכו' אמר, הויות דרב ושמואל קא חזינא הכא, ואנן קא מתנינן בעוקצין תליסר מתיבתא. ואילו רב יהודה כי הווה שליף חד מסאניה אתי מטרא, ואנן קא מצערינן נפשין ומצווח קא צווחינן ולית דמשגח בן. אמר ליה, קמאי הוו קא מסרי נפשייהו אקדושת השם וכו'14ביאור: אמר לו רב פפא לאביי, במה שונים דורות הראשונים שהתרחשו להם נסים, ובמה שונים אנחנו שאין מתרחשים לנו נסים? אם משום מעלתם בלימוד התורה– הרי בשנותיו של רב יהודה לא היו גדולים בכל הגמרא אלא רק בנזיקין (מסכתות בבא קמא בבא מציעא ובבא בתרא - רש"י). ואנחנו, הרי אנו לומדים כל ששת הסדרים. ועוד, כשהיה רב יהודה מגיע ללמוד במסכת עוקצין. היה אומר: "קושיות של רב ושמואל אני רואה כאן" (כלומר, טעם המשניות הללו קשה עלי ככל הקושיות שהיו רבותי רב ושמואל מתקשים בהן בכל הגמרא, רש"י). ואנחנו לומדים מסכת עוקצין בשלש עשרה ישיבות שונות (ע"פ תוס').
+אמר ליה רב פפא לאביי, מאי שנא ראשונים דאתרחיש להו ניסא, ומאי שנא אנן דלא מתרחיש לן ניסא. אי משום תנויי? בשני דרב יהודה כולי תנויי בנזיקין הווה, ואנן קא מתנינן שיתא סדרי. וכי הווה מטי רב יהודה בעוקצין וכו' אמר, הויות דרב ושמואל קא חזינא הכא, ואנן קא מתנינן בעוקצין תליסר מתיבתא. ואילו רב יהודה כי הווה שליף חד מסאניה אתי מטרא, ואנן קא מצערינן נפשין ומצווח קא צווחינן ולית דמשגח בן. אמר ליה, קמאי הוו קא מסרי נפשייהו אקדושת השם וכו'¹⁴ביאור: אמר לו רב פפא לאביי, במה שונים דורות הראשונים שהתרחשו להם נסים, ובמה שונים אנחנו שאין מתרחשים לנו נסים? אם משום מעלתם בלימוד התורה– הרי בשנותיו של רב יהודה לא היו גדולים בכל הגמרא אלא רק בנזיקין (מסכתות בבא קמא בבא מציעא ובבא בתרא - רש"י). ואנחנו, הרי אנו לומדים כל ששת הסדרים. ועוד, כשהיה רב יהודה מגיע ללמוד במסכת עוקצין. היה אומר: "קושיות של רב ושמואל אני רואה כאן" (כלומר, טעם המשניות הללו קשה עלי ככל הקושיות שהיו רבותי רב ושמואל מתקשים בהן בכל הגמרא, רש"י). ואנחנו לומדים מסכת עוקצין בשלש עשרה ישיבות שונות (ע"פ תוס').
 
 
 Rav Pappa said to Abaye: What is different about the earlier generations, for whom miracles occurred, and what is different about us, for whom miracles do not occur? If it is because of Torah study, in the years of Rav Yehuda, all of their learning was confined to the order of Nezikin, while we learn all six orders! Moreover, when Rav Yehuda would reach in tractate Uktzin [which discusses the extent to which the stems of various fruits and vegetables are considered an integral part of the produce in terms of becoming ritually impure, the halakha that a woman who pickles vegetables in a pot (and some say when he would reach the halakha that olives pickled with their leaves are pure, because after pickling, it is no longer possible to lift it by its leaves, so they are no longer considered part of the fruit), he would find it difficult to understand.] He would say: We see the disputes between Rav and Shmuel here. Yet we, in contrast, learn thirteen versions of Uktzin.
@@ -1957,7 +1994,10 @@ A Jewish person may increase and honor his internal aspect – that is, the Isra
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/67:2](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/67:2)
 
 
-ואם ח"ו להיפך, שהאדם הפרטי מישראל מגביר ומחשיב את בחינת חיצוניותו, שהיא בחינת אוה"ע שבו, על בחינת ישראל שבו. וכמ"ש (דברים כח, מג) "הגר אשר בקרבך" דהיינו החיצוניות שבו, "יעלה עליך מעלה מעלה". "ואתה" בעצמך, דהיינו הפנימיות שהיא בחינת ישראל שבך, "תרד מטה מטה". אז גורם במעשיו, שגם החיצוניות שבכללות העולם, שהם אוה"ע, עולים מעלה מעלה, ומתגברים על ישראל ומשפילים אותם עד לעפר, ובני ישראל שהם הפנימיות שבעולם ירדו מטה מטה ח"ו15.
+ואם ח"ו להיפך, שהאדם הפרטי מישראל מגביר ומחשיב את בחינת חיצוניותו, שהיא בחינת אוה"ע שבו, על בחינת ישראל שבו. וכמ"ש (דברים כח, מג) "הגר אשר בקרבך" דהיינו החיצוניות שבו, "יעלה עליך מעלה מעלה". "ואתה" בעצמך, דהיינו הפנימיות שהיא בחינת ישראל שבך, "תרד מטה מטה". אז גורם במעשיו, שגם החיצוניות שבכללות העולם, שהם אוה"ע, עולים מעלה מעלה, ומתגברים על ישראל ומשפילים אותם עד לעפר, ובני ישראל שהם הפנימיות שבעולם ירדו מטה מטה ח"ו¹⁵.
+
+footnotes:
+¹⁵ הרחבה בענין זה ראה ברכת שלום - שמעתי מאמר יג.
 
 
 God forbid, the opposite could also be the case. An individual Jew can increase and honor his external aspect, the “other nations” aspect within himself, above the “Israel” aspect. As the verse in Deuteronomy states: “The stranger within you,” meaning the aspect of “stranger” that is part of or within you, “will rise higher,” while the internal, Israel aspect will “descend even further” (Deut. 28:43). His own actions cause the external aspect of the whole world, i.e., the nations of the world, to rise, and they will overcome Israel and humiliate them, [bringing them] down to the ground; Israel, the internal aspect of the world, will be lowered.
@@ -2020,7 +2060,10 @@ Yet, God forbid, the opposite could occur. A Jewish person could demean the inte
 [https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/69:3](https://torahapp.org/share/book/Baal%20HaSulam%27s%20Introduction%20to%20Zohar/r/69:3)
 
 
-ולא עוד אלא גורמים בזה שאפילו החיצוניות שבאוה"ע מתגברת על פנימיות שלהן עצמן. כי הגרועים שבאוה"ע שהם המזיקים ומחריבי העולם, מתגברים ועולים מעלה מעלה על הפנימיות שלהם שהם חסידי אומה"ע. ואז הם עושים כל החורבנות והשחיטות האיומות שבני דורנו היו עדי ראיה להם16. השם ישמרנו מכאן ואילך. הרי לעיניך, שגאולת ישראל וכל מעלתם תלויות בלימוד הזוהר ובפנימיות התורה. ולהיפך, כל החורבנות וכל ירידתם של בני ישראל הם מחמת שעזבו את פנימיות התורה, והשפילו מעלתה מטה מטה ועשו אותה כמו שהיתה ח"ו דבר שאין צורך בו כלל.
+ולא עוד אלא גורמים בזה שאפילו החיצוניות שבאוה"ע מתגברת על פנימיות שלהן עצמן. כי הגרועים שבאוה"ע שהם המזיקים ומחריבי העולם, מתגברים ועולים מעלה מעלה על הפנימיות שלהם שהם חסידי אומה"ע. ואז הם עושים כל החורבנות והשחיטות האיומות שבני דורנו היו עדי ראיה להם¹⁶. השם ישמרנו מכאן ואילך. הרי לעיניך, שגאולת ישראל וכל מעלתם תלויות בלימוד הזוהר ובפנימיות התורה. ולהיפך, כל החורבנות וכל ירידתם של בני ישראל הם מחמת שעזבו את פנימיות התורה, והשפילו מעלתה מטה מטה ועשו אותה כמו שהיתה ח"ו דבר שאין צורך בו כלל.
+
+footnotes:
+¹⁶ הקדמה זו נכתבה בסמיכות לשואת יהדות אירופה. אדמו"ר בעל הסולם החל כתיבתו של פירוש "הסולם" על הזוהר הק' בשנת תש"ג, ועם סיום כתיבת כרך א' נסתיימה המלחמה.
 
 
 Moreover, that person will cause the external aspect of the nations to overcome their own internal aspect. The worst among the other nations, those who cause damage and destroy the world, may become stronger and ascend above the internal aspect, the righteous among the gentiles, leading to all of the destruction and corruption witnessed by our generation (may God protect us). In that sense, the redemption of Israel and its level depends upon the study of the Zohar and the internal aspect of Torah. And the destruction and the descent of Israel occurs due to the abandonment of the internal aspect of Torah and its regard being brought down, until it was made out to be something that no one had any need for (God forbid).

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): מדרש משלי - שלמה באבער (Segments: 140, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 25)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 25)
 
 
 ## Chapter 1

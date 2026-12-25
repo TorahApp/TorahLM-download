@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1248, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 346)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 346)
 
 
 ## Daf 2a
@@ -1623,8 +1623,7 @@ The גמרא explained the ברייתא (which stated that משעת הסכנה i
 ותירץ רבינו תם דאין⁴ חייבין מיתה על בעילת מצרי⁵ –
 **And the ר״ת answered; that** a married woman is not obligated to sacrifice her life on account of relationships with a(n Egyptian) gentile –
 
-דרחמנא אפקריה לזרעיה⁶ דמצרי דכתיב⁷**. כ וַתַּעְגְּבָה עַל פִּלַגְשֵׁיהֶם אֲשֶׁר בְּשַׂר חֲמוֹרִים בְּשָׂרָם** *וְזִרְמַת סוּסִים זִרְמָתָם***. This may explain why תוספות mentions מצרי, when he really means all the gentiles.**
- (יחזקאל כג) וזרמת⁸ סוסים זרמתם –
+דרחמנא אפקריה לזרעיה⁶ דמצרי דכתיב⁷ (יחזקאל כג) וזרמת⁸ סוסים זרמתם –
 For the Merciful one discarded the seed of a מצרי as it is written, ‘and their flow is the flow of horses’
 
 תוספות offers a proof that יהרג ואל יעבר does not apply to גילוי עריות with gentiles:
@@ -1739,7 +1738,7 @@ footnotes:
 ⁴ In the תוה״ר it reads; דאינה מחוייבת למסור נפשה למיתה על וכו׳. Alternately, a married woman is not מחויב מיתה if she was מזנה willingly with a גוי and therefore it is not considered גילוי עריות where the rule is יהרג ואל יעבר (See פני יהושע).
 ⁵ The rule of יהרג ואל יעבר by גילוי עריות is only with illicit relationships with Jews, but not with gentiles. There the rule remains יעבר ואל יהרג (even though she is an אשת איש).
 ⁶ יבמות צח,א.
-⁷ The two פסוקים in יחזקאל read;יט וַתַּרְבֶּה אֶת תַּזְנוּתֶיהָ לִזְכר אֶת יְמֵי נְעוּרֶיהָ אֲשֶׁר זָנְתָה בְּאֶרֶץ מִצְרָיִם
+⁷ The two פסוקים in יחזקאל read;יט וַתַּרְבֶּה אֶת תַּזְנוּתֶיהָ לִזְכר אֶת יְמֵי נְעוּרֶיהָ אֲשֶׁר זָנְתָה בְּאֶרֶץ מִצְרָיִם. כ וַתַּעְגְּבָה עַל פִּלַגְשֵׁיהֶם אֲשֶׁר בְּשַׂר חֲמוֹרִים בְּשָׂרָם וְזִרְמַת סוּסִים זִרְמָתָם. This may explain why תוספות mentions מצרי, when he really means all the gentiles.
 ⁸ This refers to the flow of their seed. And even though one is מחויב מיתה for relations with an animal; however that is not גילוי עריות for it applies even to an unmarried woman (see רש״ש).
 ⁹ On the עמוד א׳ there, רבין said in the name of ר׳ יוחנן that if the sin is performed in public then even for an עבירה קלה the rule is יהרג ואל יעבר (otherwise it is a חילול ה׳). The גמרא asked, so how was אסתר permitted to be with אחשורוש, for there it was a פרהסיא. The גמרא answered that אסתר is considered קרקע עולם; meaning that she (as a woman) was passive in their relations.
 ¹⁰ However (if not for the fact that she was קרקע עולם) she should have sacrificed herself on account that it was בפרהסיא, since that is a חילול השם and requires מסירת נפש even for (ביאת גוי which is [at least]) an עבירה קלה.
@@ -3082,8 +3081,7 @@ The גמרא asks, now that we have concluded that one may not marry on מוצ״
 תימה אמאי נקט יום כפורים דלא הוי אלא לרבי יוסי הגלילי כדתנן (חולין דף פג,א) –
 **It is astounding! Why mention (**only) **יוכ״פ which is** generally **not considered** a day of excessive eating, except according to ריה״ג, as we learnt in a משנה –
 
-בד׳ פרקים¹ בשנה המוכר בהמה לחבירו צריך להודיעו אמה מכרתי לשחוט²</b> **a mother cow and its offspring on the same day. Since during these פרקים, people make large feasts and if one purchased an animal on these days it is extremely likely that he will** ***schecht*** **it, therefore it is necessary for the seller to inform the buyer that this animal’s mother (or offspring) was already sold today and therefore the buyer should not** ***schecht*** **this animal until the next day.**
- כולי –
+בד׳ פרקים¹ בשנה המוכר בהמה לחבירו צריך להודיעו אמה מכרתי לשחוט² כולי –
 **During four periods of the year, one who sells an animal to his friend is required to inform** the buyer, ‘**I sold the mother** of this animal for slaughter, etc. –
 
 וכדברי רבי יוסי הגלילי³ אף ערב יום הכפורים בגליל –
@@ -3102,8 +3100,7 @@ The גמרא asks, now that we have concluded that one may not marry on מוצ״
 משום דהוי יום סליחה וכפרה –
 **Because** יו״כ **is a day of forgiveness and atonement;** therefore since they would eat much fowl, there is the concern of שמא ישחוט בן עוף –
 
-ובהנהו ד׳ פרקים היו מרבים בבהמות דליכא למגזר⁷</b> **a bird than a cow. Therefore it is possible that one can forget for a moment that it is שבת and** ***shecht*** **a bird. However since** ***shechting*** **a cow is a long and more complicated process, he will remind himself that it is שבת before he actually** ***schechts*** **it.**
- שמא ישחוט:
+ובהנהו ד׳ פרקים היו מרבים בבהמות דליכא למגזר⁷ שמא ישחוט:
 **However in the ד׳ פרקים they would** eat **more animal** meat, where the גזירה of שמא ישחוט is not applicable.
 
 SUMMARY
@@ -3115,12 +3112,12 @@ THINKING IT OVER
 
 footnotes:
 ¹ The four פרקים are; ערב שמע״צ (הושע״ר), ,ערב פסח ערב שבועות, and ערב ר״ה. The actual meals are for יו״ט.
-² There is a prohibition to shecht
+² There is a prohibition to shecht a mother cow and its offspring on the same day. Since during these פרקים, people make large feasts and if one purchased an animal on these days it is extremely likely that he will schecht it, therefore it is necessary for the seller to inform the buyer that this animal’s mother (or offspring) was already sold today and therefore the buyer should not schecht this animal until the next day.
 ³ However according to the ת״ק (it seems) there was not that much excessive eating on עיו״כ. See footnote # 5.
 ⁴ The גמרא should have asked that if שבועות (for instance) occurs on Sunday it should be postponed; since on Sunday (שבועות) there are large feasts there is the concern of שמא ישחוט וכו׳, on the preceding שבת. See ‘Thinking it over’ # 1.
 ⁵ This also explains why the ת״ק did not mention עיו״כ, since by fowl there is no restriction of אותו ואת בנו. See footnote # 3. However, in גליל (according to ריה״ג) they ate animal meat (also) on עיו״כ.
 ⁶ The tailor outbid the minister’s servant for the fish (twelve דינרים) and eventually explained to the minister that he agreed to pay so much for the fish since it was for the עיו״כ meal in which we are thankful to ה׳ for forgiving our sins.
-⁷ It is much easier to shecht
+⁷ It is much easier to shecht a bird than a cow. Therefore it is possible that one can forget for a moment that it is שבת and shecht a bird. However since shechting a cow is a long and more complicated process, he will remind himself that it is שבת before he actually schechts it.
 ⁸ See פנ״י.
 
 
@@ -3444,8 +3441,7 @@ The גמרא poses a query whether it is permitted to have the first ביאה on
 **Or** you may **also** say; that the questioner **knew** of the ברייתא, **but he queried what the הלכה is; for we can say that this is a dispute between ר״י ור״ש** whether it is permitted to be בועל בתחלה בשבת, as the גמרא continues to explain. The ברייתא may be expressing the view of one only of them but not necessarily that the הלכה is like this opinion.
 
 תוספות comments (on the א״נ of רש״י, that they knew of the ברייתות):
-ומיהו על כרחך נראה דלא ידע הברייתא דחיישינן¹⁰</b> **a bird on שבת for מוצ״ש. The גמרא there concluded that this concern of שמא ישחוט בן עוף also explains why לא יבעול בליל שבת. See ‘Thinking it over’ # 2.**
- שמא ישחוט בן עוף –
+ומיהו על כרחך נראה דלא ידע הברייתא דחיישינן¹⁰ שמא ישחוט בן עוף –
 **However, perforce it seems that** the questioner **did not know of the** (second aforementioned) ברייתא, that we are concerned perhaps he will slaughter a young bird –
 
 דאי הוה ידע לה מאי קמיבעיא ליה הא בהא לא פליגי רבי יהודה ורבי שמעון –
@@ -3472,7 +3468,7 @@ footnotes:
 ⁷ בד״ה מהו.
 ⁸ This is תוספות explanation of פירש״י.
 ⁹ ר״י ור״ש argue (see later on this עמוד) whether דבר שאינו מתכוין is forbidden (ר״י), or permitted (ר״ש). It is possible that the ברייתות which prohibit בעילה ראשונה בשבת follow ר״י, however the הלכה may be like ר״ש. See ‘Thinking it over’ # 1.
-¹⁰ See ה,א where ר׳ זירא explained that the reason the ברייתא (of בין כך וכו׳ on ד,א) states לא יבעול וכו׳ במוצ״ש is because we concerned that he will shecht
+¹⁰ See ה,א where ר׳ זירא explained that the reason the ברייתא (of בין כך וכו׳ on ד,א) states לא יבעול וכו׳ במוצ״ש is because we concerned that he will shecht a bird on שבת for מוצ״ש. The גמרא there concluded that this concern of שמא ישחוט בן עוף also explains why לא יבעול בליל שבת. See ‘Thinking it over’ # 2.
 ¹¹ The גמרא concludes on ז,א that והלכתא מותר לבעול בתחלה בשבת. Seemingly the ברייתות indicate otherwise, and even if the questioner did not know of the ברייתות, however the גמרא certainly knew of the ברייתות (and of the concern that שמא ישחוט בן עוף, in which there is no מחלוקת).
 ¹² See ו,ב where there is a ברייתא which states הכונס את הבתולה לא יבעול בתחלה בשבת וחכמים מתירים.
 ¹³ See footnote # 9.
@@ -4935,7 +4931,7 @@ footnotes:
 ¹ A מלאכה שאצל״ג is for instance where one digs a pit (which is אסור משום בונה) but he only needs the dirt and not the pit. Here too by מפיס מורסא he is making a פתח (which is מלאכת בונה) by bursting it; however he does not need the פתח but only to rid himself from the pus. According to ר׳ יהודה who maintains that a משאצל״ג is חייב, one is forbidden מדאורייתא to be מפיס מורסא (just as one is forbidden מדאורייתא to be a חופר בור וא״צ אלא לעפרה). However according to ר״ש it is only אסור מדרבנן to do a משאצל״ג, therefore by a מפיס מורסא where he is alleviating his pain, the חכמים were lenient and permitted it even לכתחלה. In any event since ר״א challenges שמואל from this משנה, which follows the view of ר״ש (by a משאצל״ג), it will be necessary to assume that (according to ר״א) שמואל agrees with ר״ש by a משאצל״ג. See however later in this תוספות (footnote # 12) that שמואל agrees with ר״י by a משאצל״ג that one is חייב.
 ² See ‘Thinking it over’ # 2.
 ³ See ו,א that שמואל agrees with ר״ש.
-⁴ See ה,ב where it seems that if we maintain דם מפקד פקיד and לדם הוא צריך, then it will only be אסור according to ר״י, but not according to ר״ש (since he is אינו מתכוין), עיי״ש. Nevertheless, ר״א who was קים ליה that מפקד פקיד and לדם הוא צריך, was forced to assume that שמואל, who was אוסר to be בעיל בתחלה בשבת, understood that this is a case of משאצל״ג ([since לדם הוא צריך] and not merely אינו מתכוין) and it is אסור even according to ר״ש; for otherwise if it is merely a case of אינו מתכוין, how can שמואל be אוסר, since he agrees with ר״ש that אינו מתכוין is מותר לכתחלה. See footnote # 15.One explanation why it is considered a משאצל״ג (and not אין מתכוין) is because at this point ר״א assumed that it is a פס״ר regarding the פתח, but לא ניחא ליה (see שו״ע אדה״ז סי׳ ר״פ סעיף ג), and according to the ר״י a פס״ר דלא ניח״ל is אסור just like a משאצל״ג. See תוס׳ ה,א ד״ה האי TIE footnote # 29. It is only later in the ׳ועוד׳ ([according to the ר״ת] see footnote # 9) that תוספות maintains that it is not a פס״ר.
+⁴ See ה,ב where it seems that if we maintain דם מפקד פקיד and לדם הוא צריך, then it will only be אסור according to ר״י, but not according to ר״ש (since he is אינו מתכוין), עיי״ש. Nevertheless, ר״א who was קים ליה that מפקד פקיד and לדם הוא צריך, was forced to assume that שמואל, who was אוסר to be בעיל בתחלה בשבת, understood that this is a case of משאצל״ג ([since לדם הוא צריך] and not merely אינו מתכוין) and it is אסור even according to ר״ש; for otherwise if it is merely a case of אינו מתכוין, how can שמואל be אוסר, since he agrees with ר״ש that אינו מתכוין is מותר לכתחלה. See footnote # 15. One explanation why it is considered a משאצל״ג (and not אין מתכוין) is because at this point ר״א assumed that it is a פס״ר regarding the פתח, but לא ניחא ליה (see שו״ע אדה״ז סי׳ ר״פ סעיף ג), and according to the ר״י a פס״ר דלא ניח״ל is אסור just like a משאצל״ג. See תוס׳ ה,א ד״ה האי TIE footnote # 29. It is only later in the ׳ועוד׳ ([according to the ר״ת] see footnote # 9) that תוספות maintains that it is not a פס״ר.
 ⁵ See שבת ג,א.
 ⁶ This view of תוספות maintains that just as we are מתיר a משאצל״ג משום צער we should similarly be מתיר משום מצוה.
 ⁷ ה,ב תוס׳ ד״ה לדם [TIE footnote # 8].
@@ -6899,7 +6895,7 @@ footnotes:
 ² If he is not believed להפסידה כתובתה, why does אביי discuss the difference whether he will or will not come to בי״ד (and אביי states that we do not care that he will pay her the כתובה), when in any event she will always receive her כתובה, since he is not believed. Therefore since (we can infer from אביי that if he comes to בי״ד) he is believed, one may have thought that therefore he should marry on יום ד׳ so he will not forfeit the כתובה, by not coming to בי״ד, and אביי explained that if the husband does not care about the כתובה payment, we certainly do not care.
 ³ אביי is now trying to prove that he is נאמן לאוסרה עליו. He proves it in the following manner, if we will maintain that he is not נאמן לאוסרה עליו, and the reason for יום ד׳ is for כתובה, the משנה is not understood since we do not care if he forfeits his כתובה rights; indicating at this point that we entertain the thought that he is not נאמן לאוסרה עליו and is נאמן (if he so chooses) להפסידה כתובתה (the only problem is that the משנה is not understood).
 ⁴ Before he claimed פתח פתוח she was מותרת to him. It is this חזקת היתר that resolves this ספק and they are מותר to each other. See ‘Thinking it over’ # 1.
-⁵ The תוספות ישנים על הגליון writes: ויש מפרשים דהכא לא חשיב ספק ספיקא דאין יכולין להתהפך ולומר ברישא ספק באונס ספק ברצון ואם תמצא לומר ברצון ספק וכו׳ ולהכי לא חשיב אלא חדא ספיקא. (See תוס׳ ט,א ד״ה ואי TIE footnote # 30.)והכי נמי יש לומר בענין אחר דרוב בקיאין בפתח פתוח והוה ליה לענין כתובה רובא וחזקת ממונא ותו ליכא אלא חדא ספיקא (perhaps it was באונס) אבל לענין לאוסרה איכא למימר סמוך מיעוטא דאין בקיאין לחזקה (חזקת היתרher ) ואתרע רובא והוי ליה פלגא ופלגא והוי ספק ספיקא. ולי נראה דהכי פירושו אי למיתב לה כתובה ואיירי בטענת דמים דלענין כתובה איכא למיחש לאיקרורי דעתיה בטענת דמים.
+⁵ The תוספות ישנים על הגליון writes: ויש מפרשים דהכא לא חשיב ספק ספיקא דאין יכולין להתהפך ולומר ברישא ספק באונס ספק ברצון ואם תמצא לומר ברצון ספק וכו׳ ולהכי לא חשיב אלא חדא ספיקא. (See תוס׳ ט,א ד״ה ואי TIE footnote # 30.) והכי נמי יש לומר בענין אחר דרוב בקיאין בפתח פתוח והוה ליה לענין כתובה רובא וחזקת ממונא ותו ליכא אלא חדא ספיקא (perhaps it was באונס) אבל לענין לאוסרה איכא למימר סמוך מיעוטא דאין בקיאין לחזקה (חזקת היתרher ) ואתרע רובא והוי ליה פלגא ופלגא והוי ספק ספיקא. ולי נראה דהכי פירושו אי למיתב לה כתובה ואיירי בטענת דמים דלענין כתובה איכא למיחש לאיקרורי דעתיה בטענת דמים.
 ⁶ At this point we must assume that ספק אינו בקי is a valid ספק, for otherwise how can we maintain (at this point) that אינו נאמן לאוסרה עליו.
 ⁷ We cannot answer that the משנה is discussing an אשת כהן who is אסורה לבעלה even if נבעלה באונס (תחתיו), because even by אשת כהן she retains her כתובה if נבעלה באונס. See נדרים צא,א.
 ⁸ There is a fifty percent chance that he is not a בקי and she is a בתולה, and even if we assume that she is not a בתולה, it could be she was נבעלה באונס where she still receives her כתובה. There is (sort of) a רוב that she should receive the כתובה and only a חזקת ממון that opposes it. תוספות taught us previously ט,א ד״ה ואי that when רוב וחזקה contradict each other we follow the רוב.
@@ -7356,8 +7352,7 @@ And we have an established rule **that we follow the rulings of** רשב״ג **w
 ועוד אומר רבינו יצחק דלא קיימא לן כרב נחמן⁹ –
 And furthermore says the ר״י; that we do not follow **the ruling** of ר״נ **אמר שמואל (who states that כתובה is a תקנת חכמים) -**
 
-דאשכחנא רב אשי דהוא בתראה¹⁰ דפליג עליה כדמתרץ לקמן ברייתא¹¹ (that he did not hide the דם בתולים) cannot have טענת בתולים, not whoever *did not check* (עיי״ש ברש״י ד״ה כל),
- (דף יב,א) –
+דאשכחנא רב אשי דהוא בתראה¹⁰ דפליג עליה כדמתרץ לקמן ברייתא¹¹ (דף יב,א) –
 For we find רב אשי, who is a later **אמורא,** argues with **ר״נ,** as he reinterprets the ברייתא later that –
 
 תני כל שלא מושמש אינו יכול לטעון טענת בתולים –
@@ -7399,7 +7394,7 @@ footnotes:
 ⁸ See later on עז,א where the גמרא writes: בכל מקום ששנה רשב״ג במשנתנו הלכה כמותו.
 ⁹ See ‘Thinking it over’.
 ¹⁰ Generally (as a rule) when there is a מחלוקת (of אמוראים) we follow the ruling of the later אמוראים (for they have seen the views of their predecessors and decided how to rule).
-¹¹ The ברייתא mentions two (different) מנהגים in יהודה וגליל. 1. In יהודה they secluded the חתן וכלה together before the חופה, but not in גליל. 2. Initially in יהודה they would appoint two chaperons (שושבינין) one for the חתן and one for the כלה when they would enter the חופה (to assure that any claim or rebuttal of טענת בתולים could not be falsified [עיי״ש ברש״י ד״ה למשמש]), but not in גליל. The ברייתא concludes, ‘and whoever did not follow this custom does not have the rights of טענת בתולים’. The גמרא asks if this referring to the first custom (of being מייחד the חתן וכלה), it should state the opposite that whoever follows this custom cannot have טענת בתולים (since they were מתייחד before the חופה); if it is referring to the second custom (regarding the שושבינין) the ברייתא should have rather said whoever was not checked
+¹¹ The ברייתא mentions two (different) מנהגים in יהודה וגליל. 1. In יהודה they secluded the חתן וכלה together before the חופה, but not in גליל. 2. Initially in יהודה they would appoint two chaperons (שושבינין) one for the חתן and one for the כלה when they would enter the חופה (to assure that any claim or rebuttal of טענת בתולים could not be falsified [עיי״ש ברש״י ד״ה למשמש]), but not in גליל. The ברייתא concludes, ‘and whoever did not follow this custom does not have the rights of טענת בתולים’. The גמרא asks if this referring to the first custom (of being מייחד the חתן וכלה), it should state the opposite that whoever follows this custom cannot have טענת בתולים (since they were מתייחד before the חופה); if it is referring to the second custom (regarding the שושבינין) the ברייתא should have rather said whoever was not checked (that he did not hide the דם בתולים) cannot have טענת בתולים, not whoever did not check (עיי״ש ברש״י ד״ה כל),
 ¹² According to ר״נ even if the husband was not checked he should have טענת בתולים, since א״א טורח בסעודה ומפסידה.
 ¹³ See רשב״א who explains that the reason why א״א טורח בסעודה ומפסידה is effective that we believe the husband; is only in combination with the ruling of ר״נ that כתובה is מדרבנן. However if we maintain כתובה דאורייתא then the חזקה of א״א טורח וכו׳ will be ineffective (for perhaps it is not that strong of a חזקה [see end of this footnote]) and the husband will not be believed (even though he is a מוחזק), since there is a חיוב כתובה מדאורייתא. Since רב אשי reads in the ברייתא that if he was not מושמש he is not believed (even though there is the חזקה of א״א טורח וכו׳), this proves that ר״א maintains כתובה דאורייתא. [This is a preferable way of explaining their מחלוקת as opposed to saying that ר״נ ור״א argue whether or not א״א טורח בסעודה וכו׳. See (however) תוס׳ ט,ב ד״ה לא TIE footnote # 17]
 ¹⁴ The ריב״ם and the ר״י are seemingly just answering why we do not rule like ר״נ, but this does not explain why the סתמא דגמרא in יבמות states מ״ט תקינו רבנן כתובה וכו׳, until the ה״פ of תוספות later.
@@ -11049,8 +11044,7 @@ It seems **from that גמרא,** that concerning a person **the rule of** כל �
 And there is no contradiction **between the two גמרות,** for there at the time of the **suspected** transgression, **which means** when this **משלח** has relations with any woman; and we are concerned that perhaps this woman is related to the woman the שליח was מקדש, then at that very same time it is possible that –
 
 הדרא לניחותא האשה שקידש השליח –
-The woman whom the שליח was מקדש returned to her resting place, and she retains her קביעות status. The woman, that was מקודשת ע״י השליח, is the source of the איסור.⁹ were מקודש. See ‘Thinking it over’ # 1.
- Whenever she is קבוע we consider the איסור כמחצה על מחצה like every קבוע. The term הדרא לניחותא is not concerning the woman whom the משלח wishes to marry, but rather the woman who was מקודשת through the שליח. She may be קבוע at the time of the איסור.
+The woman whom the שליח was מקדש returned to her resting place, and she retains her קביעות status. The woman, that was מקודשת ע״י השליח, is the source of the איסור.⁹ Whenever she is קבוע we consider the איסור כמחצה על מחצה like every קבוע. The term הדרא לניחותא is not concerning the woman whom the משלח wishes to marry, but rather the woman who was מקודשת through the שליח. She may be קבוע at the time of the איסור.
 אבל הכא כי אזלי אינהו לגבה בשעה שאסרה הרי הוא נייד:
 However here, **in our גמרא,** when the **unidentified people** go to her he is נייד at the time of the איסור. **There is no קבוע at all. We assume that he was פריש from the (תרי) רובי כשרים.** The defining factor is if there is a קביעות at the time of the (suspected) איסור (regardless whether later the פריש will return to his קבוע status).
 
@@ -11072,7 +11066,7 @@ footnotes:
 ⁶ The concern may be that he himself may find the ‘lost’ bird and use it for a קן of a different obligation, which is also prohibited.
 ⁷ The thrust of the question is that according to ר״י it will be virtually impossible to bring a קן. There is always the concern that it flew away from another previously designated קן.
 ⁸ It would seem from the beginning of תוספות that the question is (also) on the case of אזלא איהי לגבייהו that if she did not go into the house it is not considered קבוע even though he is הדר לניחותיה. However the question is (also) certainly on what the גמרא states that if אזלי אינהו לגבה it is considered פריש. See מהר״ם שי״ף.
-⁹ Let us assume that the משלח wants to marry לאה who has a sister רחל. We are unsure whether the שליח was מקדש רחל. The source of the (possible) איסור is רחל, for לאה on her own would be permitted to the משלח. Ordinarily we would assume that רחל was not מקודש by the שליח, since all the women of the world were not מקודש by the שליח (save one). However since there is a possibility that the שליח was מקדש רחל, and רחל is now at her מקום הקביעות, then the rule of קבוע says that the probability that רחל was מקודש, equals the probability that any of the other women of the world combined
+⁹ Let us assume that the משלח wants to marry לאה who has a sister רחל. We are unsure whether the שליח was מקדש רחל. The source of the (possible) איסור is רחל, for לאה on her own would be permitted to the משלח. Ordinarily we would assume that רחל was not מקודש by the שליח, since all the women of the world were not מקודש by the שליח (save one). However since there is a possibility that the שליח was מקדש רחל, and רחל is now at her מקום הקביעות, then the rule of קבוע says that the probability that רחל was מקודש, equals the probability that any of the other women of the world combined were מקודש. See ‘Thinking it over’ # 1.
 ¹⁰ See footnote # 9.
 ¹¹ See סוכ״ד אות ט (ואילך).
 ¹² See footnote # 2.
@@ -15228,8 +15222,7 @@ We cannot say: ‘place them on their presumption **of כשרות’,** for **th
 And also **in the case where the עדים הפוסלים claim that the עדי השטר** were אנוסים מחמת נפשות, **we also cannot believe the עדי השטר that there was a loan;** it is not possible **to** place them on their חזקת **כשרות and therefore believe them,** for the **עדים הפוסלים** do not disqualify at all the עדי השטר. The reason the עדים המוכחשין are believed to testify in other cases, even though they are contradicted and considered עדים פסולים by the opposing כת is because since there is a ספק if they are פסולים or not. The חזקת כשרות resolves the ספק in their favor. However here the עדים הפוסלים claim that the עדי השטר were אנוסים מחמת נפשות and the אנן סהדי claims that it is a valid שטר; there is therefore a ספק whether or not they were אנוסים מחמת נפשות. There is no חזקת כשרות that can resolve this ספק. The עדים הפסולים are not impinging on the integrity of the עדי השטר.⁸ Since there is no חזקת כשרות that can resolve the issue; therefore the ספק remains a ספק. We cannot accept testimony when there is a ספק if this testimony is true or not.
 
 תוספות offers another explanation why we do not say here אוקמי אחזקתייהו:
-ורבי שמשון בן אברהם אומר דהכא לא מוקמינן להו אחזקה⁹ קרובים (and not necessarily that they were קרובים משנולדו). See footnote # 5.
- –
+ורבי שמשון בן אברהם אומר דהכא לא מוקמינן להו אחזקה⁹ –
 And the רשב״א explained that here we do not place them in a חזקת כשרות because –
 
 כדאמר לעיל משום דאילו הוו קמן דלמא הוו מודה:¹⁰
@@ -15260,7 +15253,7 @@ footnotes:
 ⁶ Even though there is a חזקה that אין עדים חותמין אא״כ נעשה בגדול, nevertheless that is not a חזקת כשרות in these עדים, rather it is a חזקה regarding the הנהגה of writing a שטר (see מהר״ם שי״ף).
 ⁷ See ‘Thinking it over # 3.
 ⁸ It would seem that if the עדים הפוסלים would claim that the עדי השטר were אנוסים מחמת ממון, then we would be able to collect with this שטר on the basis of the חזקת כשרות of these עדים that they would not sign if it was ‘merely’ אנוסים מחמת ממון. See footnote # 5 and ‘Thinking it over’ # 2.
-⁹ According to the answer of the רשב״א, there would not be a חזקה even if they testified that they were רשעים or became
+⁹ According to the answer of the רשב״א, there would not be a חזקה even if they testified that they were רשעים or became קרובים (and not necessarily that they were קרובים משנולדו). See footnote # 5.
 ¹⁰ See ‘Thinking it over’ # 5.
 ¹¹ See הפלאה כב,א תוד״ה תרי.
 ¹² Is there a סברא that, according to רב חסדא who maintains that תו״ת are פסולים להעיד, then the עדים הפוסלים should be פסול להעיד since there is a תו״ת against them on account of the אנן סהדי?! (מפי מו״ח ז״ל).
@@ -18365,8 +18358,7 @@ The גמרא explains the reason the משנה teaches the case of וכן שני 
 **It seems, however, that ר״י does not argue** (with the רבנן) **in** the case of **שתי נשים** שנשבו; **since** the חכמים **were lenient regarding a שבויה,** therefore ר״י agrees with the רבנן that a single woman is believed to testify that חברתי טהורה.
 
 תוספות asks (on this assumption that we are more lenient by a שבויה than by מעלין לכהונה):
-וקשה דלקמן (דף כו,א) אשכחן איפכא דמסיח לפי תומו³</b> **that it is true). In many instances we believe one who is מסיח לפי תומו, even though we would not believe him if he is testifying (for instance – a gentile).**
- נאמן בתרומה אפילו על פי עצמו –
+וקשה דלקמן (דף כו,א) אשכחן איפכא דמסיח לפי תומו³ נאמן בתרומה אפילו על פי עצמו –
 **And there is a difficulty; for later we find the opposite** (that we are stricter with a שבויה than with a מעלין לכהונה); for regarding מסיח לפי תומו one is believed for תרומה even regarding himself –
 
 כדאמר גבי יוחנן אוכל חלות⁴ דהעלהו רבי לכהונה על פיו –
@@ -18409,7 +18401,7 @@ THINKING IT OVER
 footnotes:
 ¹ If ר״י were to maintain that a שבויה also requires two עדים (like by a כהן) then the תנא should not mention the case of כהן altogether, and the מחלוקת between ר״י ורבנן should be mentioned (only) regarding שבויה. [This reasoning is logical if we assume that שבויה is more lenient than כהונה\תרומה.] See ‘Thinking it over’ # 1.
 ² Regarding a שבויה we do not know that she was violated, therefore even if one עד (even a woman) testifies that she is טהורה it is accepted. However regarding accepting someone (whom we do not know at all) to be a כהן requires two עדים.
-³ מסיח לפי תומו means one who is speaking innocently in passing; he is merely relating something without having a specific agenda why he is saying it (he is not testifying
+³ מסיח לפי תומו means one who is speaking innocently in passing; he is merely relating something without having a specific agenda why he is saying it (he is not testifying that it is true). In many instances we believe one who is מסיח לפי תומו, even though we would not believe him if he is testifying (for instance – a gentile).
 ⁴ The case there is where יוחנן related; ‘I remember as a child they would take me out of school and immerse me in a מקוה in order that I should eat תרומה in the evening and my friends would call me יוחנן אוכל חלות’.
 ⁵ The actual גירסא there is חוץ מהימנה ובעלה, meaning except for herself and her husband. The husband is considered as if he is the wife. Here (by שבויה) we see that the husband (who is like the wife) is not believed even מסיח לפי תומו because it is considered that he is testifying on himself, however by תרומה we do believe him even regarding himself if he is מסיח לפי תומו.
 ⁶ כד,ב.

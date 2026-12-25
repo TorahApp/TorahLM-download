@@ -217,10 +217,10 @@ J. S.
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/2](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/2)
 
 
-“The Jewish people today,” writes Daniel Elazar, “are in the process of millennial change, the kind of change that has not taken place since the triumph of Pharisaic Judaism eighteen hundred years ago, or the emergence of the diaspora nine hundred years before that.”¹ (Detroit, MI: Wayne State University Press, 1989), 475. This book is about the responses of Jewish thought to that change. The situation of Jews had been transformed. How has this affected the relationship between Jews and Judaism?
+“The Jewish people today,” writes Daniel Elazar, “are in the process of millennial change, the kind of change that has not taken place since the triumph of Pharisaic Judaism eighteen hundred years ago, or the emergence of the diaspora nine hundred years before that.”¹ This book is about the responses of Jewish thought to that change. The situation of Jews had been transformed. How has this affected the relationship between Jews and Judaism?
 
 footnotes:
-¹ Daniel Elazar, People and Polity
+¹ Daniel Elazar, People and Polity (Detroit, MI: Wayne State University Press, 1989), 475.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 3
@@ -228,11 +228,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/3](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/3)
 
 
-At the core of Jewish faith is the idea of covenant, the mutual commitment between God and the people Israel. But the covenant embodies a specific tension. On the one hand, it is immune to history. Its text, the Torah, and the way of life it commands, are divine, eternal, immutable, unchanging. On the other hand, the covenant is realised *in* history. Indeed, as Yosef Yerushalmi notes, “the fathers of meaning in history were the Jews.”², 2nd ed. (New York: Schocken, 1989), 8. For the Bible, events in time are neither cyclical nor random but the working out, in human society under the sovereignty of God, of destiny, justice and redemption. The twelfth-century poet and philosopher Judah Halevi drew attention to the fact that the Ten Commandments begin with a statement not of metaphysics but of sacred history: not “I am the Lord who created heaven and earth” but “I am the Lord who brought you out of Egypt.”³, 1:25. Judaism is thus a metahistorical and historical faith, peculiarly poised between timelessness and time.
+At the core of Jewish faith is the idea of covenant, the mutual commitment between God and the people Israel. But the covenant embodies a specific tension. On the one hand, it is immune to history. Its text, the Torah, and the way of life it commands, are divine, eternal, immutable, unchanging. On the other hand, the covenant is realised *in* history. Indeed, as Yosef Yerushalmi notes, “the fathers of meaning in history were the Jews.”² For the Bible, events in time are neither cyclical nor random but the working out, in human society under the sovereignty of God, of destiny, justice and redemption. The twelfth-century poet and philosopher Judah Halevi drew attention to the fact that the Ten Commandments begin with a statement not of metaphysics but of sacred history: not “I am the Lord who created heaven and earth” but “I am the Lord who brought you out of Egypt.”³ Judaism is thus a metahistorical and historical faith, peculiarly poised between timelessness and time.
 
 footnotes:
-² Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory
-³ Judah Halevi, Kuzari
+² Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory, 2nd ed. (New York: Schocken, 1989), 8.
+³ Judah Halevi, Kuzari, 1:25.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 4
@@ -248,11 +248,11 @@ For many centuries, between the destruction of the second Temple in 70 CE and th
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/5](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/5)
 
 
-Modernity, however, thrust Jews into the vortex of time. By any standards, the metamorphoses within Jewry in the past two centuries have been monumental. In 1840, some 90 percent of Jews lived in Europe. Today barely 20 percent do so. At the beginning of the nineteenth century, most Jews still belonged to the enclosed, semi-autonomous environments in which they had lived since their dispersion. Today they are fully part of their larger societies. For 1,800 years they had defined their existence in terms of religion. Today, Jews as a group are measurably more secular than Catholics and Protestants.⁴ in 1988, in answer to the question “Which qualities do you consider most important to your Jewish identity?” only 17 percent replied “religious observance”; 59 percent answered, “a commitment to social equality.” See Seymour Martin Lipset (ed.), *American Pluralism and the Jewish Community* (New Brunswick, NJ: Transaction, 1990), 20. Throughout their history they had organised their lives by the edicts of Jewish law. Today perhaps as many as four Jews in five see themselves as Jews without reference to the commands and constraints of religious law.⁵, 153.
+Modernity, however, thrust Jews into the vortex of time. By any standards, the metamorphoses within Jewry in the past two centuries have been monumental. In 1840, some 90 percent of Jews lived in Europe. Today barely 20 percent do so. At the beginning of the nineteenth century, most Jews still belonged to the enclosed, semi-autonomous environments in which they had lived since their dispersion. Today they are fully part of their larger societies. For 1,800 years they had defined their existence in terms of religion. Today, Jews as a group are measurably more secular than Catholics and Protestants.⁴ Throughout their history they had organised their lives by the edicts of Jewish law. Today perhaps as many as four Jews in five see themselves as Jews without reference to the commands and constraints of religious law.⁵
 
 footnotes:
-⁴ Surveys of religious attitudes in America since the 1950s have consistently shown Jews less likely to attribute importance to religion in their lives than have Catholics and Protestants. For example, in a national telephone survey undertaken by the Los Angeles Times
-⁵ Elazar, People and Polity
+⁴ Surveys of religious attitudes in America since the 1950s have consistently shown Jews less likely to attribute importance to religion in their lives than have Catholics and Protestants. For example, in a national telephone survey undertaken by the Los Angeles Times in 1988, in answer to the question “Which qualities do you consider most important to your Jewish identity?” only 17 percent replied “religious observance”; 59 percent answered, “a commitment to social equality.” See Seymour Martin Lipset (ed.), American Pluralism and the Jewish Community (New Brunswick, NJ: Transaction, 1990), 20.
+⁵ Elazar, People and Polity, 153.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 6
@@ -260,11 +260,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/6](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/6)
 
 
-One example highlights the extent of the transformation. Since the days of Ezra – in a sense, since the time of Abraham – Jews had fought against intermarriage. The integrity of the family was Judaism’s vehicle of continuity. That sensibility endured to the twentieth century. To “marry out” was to have left the faith and deserted one’s people. In America in 1920, for example, the intermarriage rate was estimated at no more than 1 percent.⁶ (London: Jews’ College Publications, 1986), 186. But an American‒Jewish survey published in 1991 revealed that more than 50 percent of young married Jews had chosen a non-Jewish spouse.⁷, 22 July 1991, 54–55.
+One example highlights the extent of the transformation. Since the days of Ezra – in a sense, since the time of Abraham – Jews had fought against intermarriage. The integrity of the family was Judaism’s vehicle of continuity. That sensibility endured to the twentieth century. To “marry out” was to have left the faith and deserted one’s people. In America in 1920, for example, the intermarriage rate was estimated at no more than 1 percent.⁶ But an American‒Jewish survey published in 1991 revealed that more than 50 percent of young married Jews had chosen a non-Jewish spouse.⁷
 
 footnotes:
-⁶ Samuel Heilman, “The Jewish Family Today: An Overview,” in Jonathan Sacks (ed.), Tradition and Transition
-⁷ Council of Jewish Federations 1991 National Jewish Population Study, reported in Newsweek
+⁶ Samuel Heilman, “The Jewish Family Today: An Overview,” in Jonathan Sacks (ed.), Tradition and Transition (London: Jews’ College Publications, 1986), 186.
+⁷ Council of Jewish Federations 1991 National Jewish Population Study, reported in Newsweek, 22 July 1991, 54–55.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 7
@@ -305,10 +305,10 @@ Virtually every theorist of modernisation since the Enlightenment had predicted 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/11](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/11)
 
 
-The name given to this Copernican shift was secularisation, meaning the displacement of religion to the margins of society. It signified a transfer of power from the Church to the neutral state on the one hand, the choosing individual on the other. It heralded, too, a revolution in consciousness, beginning with the intellectuals of Enlightenment and eventually reaching all strata of society. Through it, divine command was transformed into personal autonomy. Meanings once held to be external truths came to be seen as internal, subjective constructs. The concept of a single overarching reality, a “common universe of meanings,”⁸ (New York: Doubleday, 1967), 133. was gradually replaced by a pluralism of cultures and lifestyles. Revelation was naturalised into history. Tradition itself was disintegrating. Individuals turned towards the future, not the past, for inspiration. The idea of personal identity as something given by birth was on the wane. In its place came a sense of self as something fluid, revisable, consciously chosen.
+The name given to this Copernican shift was secularisation, meaning the displacement of religion to the margins of society. It signified a transfer of power from the Church to the neutral state on the one hand, the choosing individual on the other. It heralded, too, a revolution in consciousness, beginning with the intellectuals of Enlightenment and eventually reaching all strata of society. Through it, divine command was transformed into personal autonomy. Meanings once held to be external truths came to be seen as internal, subjective constructs. The concept of a single overarching reality, a “common universe of meanings,”⁸ was gradually replaced by a pluralism of cultures and lifestyles. Revelation was naturalised into history. Tradition itself was disintegrating. Individuals turned towards the future, not the past, for inspiration. The idea of personal identity as something given by birth was on the wane. In its place came a sense of self as something fluid, revisable, consciously chosen.
 
 footnotes:
-⁸ Peter Berger, The Sacred Canopy
+⁸ Peter Berger, The Sacred Canopy (New York: Doubleday, 1967), 133.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 12
@@ -316,10 +316,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/12)
 
 
-Jews – at least the Jews of Europe – were thrust precipitately into this process. They were, in John Murray Cuddihy’s phrase, “latecomers to modernity.”⁹ (Boston, MA: Beacon Press, 1987), 165. From the destruction of the second Temple to the late eighteenth century, Jews had lived in dispersion, often as minorities in Christian or Islamic cultures. The period of wanderings and powerlessness was often a tragic history punctuated by persecutions, expulsions, inquisitions and pogroms. But Jews and Judaism survived.
+Jews – at least the Jews of Europe – were thrust precipitately into this process. They were, in John Murray Cuddihy’s phrase, “latecomers to modernity.”⁹ From the destruction of the second Temple to the late eighteenth century, Jews had lived in dispersion, often as minorities in Christian or Islamic cultures. The period of wanderings and powerlessness was often a tragic history punctuated by persecutions, expulsions, inquisitions and pogroms. But Jews and Judaism survived.
 
 footnotes:
-⁹ John Murray Cuddihy, The Ordeal of Civility
+⁹ John Murray Cuddihy, The Ordeal of Civility (Boston, MA: Beacon Press, 1987), 165.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 13
@@ -327,10 +327,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/13](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/13)
 
 
-That survival not infrequently evoked the wonder of observers. Nietzsche, one of Judaism’s severest critics, was struck by the sheer obstinacy of its endurance. “The Jews” he wrote, “are the most remarkable nation of world history because, faced with the question of being or not being, they preferred, with a perfectly uncanny conviction, being at any price.”¹⁰, translated by R. J. Hollingdale (London: Penguin, 1968), 134. Nicholas Berdyaev wrote that
+That survival not infrequently evoked the wonder of observers. Nietzsche, one of Judaism’s severest critics, was struck by the sheer obstinacy of its endurance. “The Jews” he wrote, “are the most remarkable nation of world history because, faced with the question of being or not being, they preferred, with a perfectly uncanny conviction, being at any price.”¹⁰ Nicholas Berdyaev wrote that
 
 footnotes:
-¹⁰ Nietzsche, Twilight of the Idols and The Anti-Christ
+¹⁰ Nietzsche, Twilight of the Idols and The Anti-Christ, translated by R. J. Hollingdale (London: Penguin, 1968), 134.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 14
@@ -338,10 +338,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/14)
 
 
-I remember how the materialist interpretation of history, when I attempted in my youth to verify it by applying it to the destinies of peoples, broke down in the case of the Jews, where destiny seemed absolutely inexplicable from the materialistic standpoint… The survival of the Jews, their resistance to destruction, their endurance under absolutely peculiar conditions and the fateful role played by them in history; all these point to the peculiar and mysterious foundations of their destiny.¹¹, quoted in Isidore Twersky, “Survival, Normalcy, Modernity,” in Moshe Davis (ed.), *Zionism in Transition* (New York: Arno, 1980), 349.
+I remember how the materialist interpretation of history, when I attempted in my youth to verify it by applying it to the destinies of peoples, broke down in the case of the Jews, where destiny seemed absolutely inexplicable from the materialistic standpoint… The survival of the Jews, their resistance to destruction, their endurance under absolutely peculiar conditions and the fateful role played by them in history; all these point to the peculiar and mysterious foundations of their destiny.¹¹
 
 footnotes:
-¹¹ Nicholas Berdyaev, The Meaning of History
+¹¹ Nicholas Berdyaev, The Meaning of History, quoted in Isidore Twersky, “Survival, Normalcy, Modernity,” in Moshe Davis (ed.), Zionism in Transition (New York: Arno, 1980), 349.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 15
@@ -395,10 +395,10 @@ To others, the Jewish insistence on chosenness was a sign of the obstinacy of th
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/20](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/20)
 
 
-Spinoza, the grandfather of Jewish secularism, was the first to see the symbiotic relationship between an inner sense of chosenness and the outward experience of hostility. The survival of Jews in dispersion, he argued, was fully comprehensible since “they so separated themselves from every other nation as to draw down upon themselves universal hate… That they have been preserved in great measure by gentile hatred, experience demonstrates.”¹⁴, translated by R. H. M. Elwes (New York: Dover, 1951), 55. That mutual distance between Jews and their neighbours, however interpreted, was sustained throughout the Middle Ages.
+Spinoza, the grandfather of Jewish secularism, was the first to see the symbiotic relationship between an inner sense of chosenness and the outward experience of hostility. The survival of Jews in dispersion, he argued, was fully comprehensible since “they so separated themselves from every other nation as to draw down upon themselves universal hate… That they have been preserved in great measure by gentile hatred, experience demonstrates.”¹⁴ That mutual distance between Jews and their neighbours, however interpreted, was sustained throughout the Middle Ages.
 
 footnotes:
-¹⁴ Spinoza, A Theologico-Political Treatise
+¹⁴ Spinoza, A Theologico-Political Treatise, translated by R. H. M. Elwes (New York: Dover, 1951), 55.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 21
@@ -524,12 +524,12 @@ But slowly it became clear that if prejudice persisted, a change was nonetheless
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/35](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/35)
 
 
-Already in 1862 Moses Hess was writing of the inevitable failure of emancipation. “The Germans hate the religion of the Jews less than their race. Neither ‘radical’ reform…nor baptism, neither education nor emancipation completely unlocks for the German Jew the portals of social life.”¹⁶, translated by Maurice Bloom (New York: Philosophical Library), 25–26. By the 1870s racial antisemitism was beginning to enter German political life. A wave of pogroms hit Russian Jewry in 1881, eventually sending some two million Jews into flight from Eastern Europe. In 1882, an assimilated Russian Jew, Leon Pinsker, wrote that “Judeophobia is a psychic aberration. As a psychic aberration, it is hereditary; as a disease transmitted for two thousand years, it is incurable.” He added, “For the living, the Jew is a dead man.”¹⁷ (New York: Atheneum, 1981), 185, 188. Pinsker was now convinced that there was no future for Jews in any country but their own. In 1894, another assimilated Jew, Theodor Herzl, was himself radicalised by the antisemitism he discovered in France at the time of the Dreyfus affair. Two years later he wrote, “In vain are we loyal patriots…in vain do we strive to enhance the fame of our native lands in the arts and sciences, or her wealth by trade and commerce. In our native lands where we have lived for centuries we are still decried as aliens.”¹⁸, 209. Jews had become “the Jewish question.” Throughout wide swathes of Europe their existence had become an irritant verging on the intolerable.
+Already in 1862 Moses Hess was writing of the inevitable failure of emancipation. “The Germans hate the religion of the Jews less than their race. Neither ‘radical’ reform…nor baptism, neither education nor emancipation completely unlocks for the German Jew the portals of social life.”¹⁶ By the 1870s racial antisemitism was beginning to enter German political life. A wave of pogroms hit Russian Jewry in 1881, eventually sending some two million Jews into flight from Eastern Europe. In 1882, an assimilated Russian Jew, Leon Pinsker, wrote that “Judeophobia is a psychic aberration. As a psychic aberration, it is hereditary; as a disease transmitted for two thousand years, it is incurable.” He added, “For the living, the Jew is a dead man.”¹⁷ Pinsker was now convinced that there was no future for Jews in any country but their own. In 1894, another assimilated Jew, Theodor Herzl, was himself radicalised by the antisemitism he discovered in France at the time of the Dreyfus affair. Two years later he wrote, “In vain are we loyal patriots…in vain do we strive to enhance the fame of our native lands in the arts and sciences, or her wealth by trade and commerce. In our native lands where we have lived for centuries we are still decried as aliens.”¹⁸ Jews had become “the Jewish question.” Throughout wide swathes of Europe their existence had become an irritant verging on the intolerable.
 
 footnotes:
-¹⁶ Moses Hess, Rome and Jerusalem
-¹⁷ Leon Pinsker, “Auto-Emancipation,” in Arthur Hertzberg (ed.), The Zionist Idea
-¹⁸ Herzl, “The Jewish State,” in Hertzberg, The Zionist Idea
+¹⁶ Moses Hess, Rome and Jerusalem, translated by Maurice Bloom (New York: Philosophical Library), 25–26.
+¹⁷ Leon Pinsker, “Auto-Emancipation,” in Arthur Hertzberg (ed.), The Zionist Idea (New York: Atheneum, 1981), 185, 188.
+¹⁸ Herzl, “The Jewish State,” in Hertzberg, The Zionist Idea, 209.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 36
@@ -537,10 +537,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/36)
 
 
-Nor was this wholly unrelated to the intellectual currents of the time. As early as the 1760s Voltaire, France’s most powerful advocate of free thought and religious liberty, could write of the Jews, “In short, we find in them only an ignorant and barbarous people, who have long united the most sordid avarice with the most detestable superstition and the most invincible hatred for every people by whom they are tolerated and enriched.” In a generous afterthought he added, “Still, we ought not to burn them.”¹⁹ (New York: Oxford University Press), 252–53. Sharply critical caricatures of Judaism are to be found in the writings of Kant, Schleiermacher, Hegel and Nietzsche. Richard Wagner spoke of the “instinctive repugnance against the Jew’s prime essence” and called for “emancipation from the yoke of Judaism.”²⁰ Against nineteenth-century conceptions of the modern state and its single culture, Jews represented a distinctive subgroup, a “nation within a nation.” Against the universalism of Kantian thought, Jews stood out in their inescapable particularism. Against Hegel’s evolutionary view of history, Jews remained firmly tied to a faith which long preceded Christianity. Jews failed to fit the intellectual categories of late eighteenth- and nineteenth-century thought. There was no space for them on the conceptual map.
+Nor was this wholly unrelated to the intellectual currents of the time. As early as the 1760s Voltaire, France’s most powerful advocate of free thought and religious liberty, could write of the Jews, “In short, we find in them only an ignorant and barbarous people, who have long united the most sordid avarice with the most detestable superstition and the most invincible hatred for every people by whom they are tolerated and enriched.” In a generous afterthought he added, “Still, we ought not to burn them.”¹⁹ Sharply critical caricatures of Judaism are to be found in the writings of Kant, Schleiermacher, Hegel and Nietzsche. Richard Wagner spoke of the “instinctive repugnance against the Jew’s prime essence” and called for “emancipation from the yoke of Judaism.”²⁰ Against nineteenth-century conceptions of the modern state and its single culture, Jews represented a distinctive subgroup, a “nation within a nation.” Against the universalism of Kantian thought, Jews stood out in their inescapable particularism. Against Hegel’s evolutionary view of history, Jews remained firmly tied to a faith which long preceded Christianity. Jews failed to fit the intellectual categories of late eighteenth- and nineteenth-century thought. There was no space for them on the conceptual map.
 
 footnotes:
-¹⁹ Cited in Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World
+¹⁹ Cited in Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World (New York: Oxford University Press), 252–53.
 ²⁰ Ibid., 268–71.
 
 
@@ -585,10 +585,10 @@ A recent survey of American attitudes concluded that
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/41)
 
 
-There is a widespread feeling that the promise of the modern era is slipping away from us. A movement of enlightenment and liberation that was to have freed us from superstition and tyranny has led in the twentieth century to a world in which ideological fanaticism and political oppression have reached extremes unknown in previous history. Science, which was to have unlocked the bounties of nature, has given us the power to destroy all life on the earth. Progress, modernity’s master idea, seems less compelling when it appears that it may be progress into the abyss.²² (London: Hutchinson, 1988), 277.
+There is a widespread feeling that the promise of the modern era is slipping away from us. A movement of enlightenment and liberation that was to have freed us from superstition and tyranny has led in the twentieth century to a world in which ideological fanaticism and political oppression have reached extremes unknown in previous history. Science, which was to have unlocked the bounties of nature, has given us the power to destroy all life on the earth. Progress, modernity’s master idea, seems less compelling when it appears that it may be progress into the abyss.²²
 
 footnotes:
-²² Robert Bellah, Richard Madsen, William Sullivan, Ann Swidler and Steven Tipton, Habits of the Heart
+²² Robert Bellah, Richard Madsen, William Sullivan, Ann Swidler and Steven Tipton, Habits of the Heart (London: Hutchinson, 1988), 277.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 42
@@ -612,10 +612,10 @@ The postmodern Jew has had to question what the American Reform Pittsburgh Platf
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/44](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/44)
 
 
-But Auschwitz testified to what Emil Fackenheim terms “the Jewish singled-out condition.”²³ (New York: Schocken, 1978), 21. It represented an assault on all Jews, assimilated and traditionalist, secular and religious, self-hating and self-affirming. Small wonder then that even highly secular Jews today, with little or no connection to the Jewish religious heritage, see themselves inescapably as Jews, for they would have been so regarded by the Final Solution. “Can I deny,” asks the writer Frederic Raphael, “that I am defined more by history than by creed, more by circumstance than by decision?” The prophet Ezekiel had once envisaged such an outcome. “You say, ‘We want to be like the nations, like the peoples of the world…’ But what you have in mind will never happen…” ²⁴ For many, the Holocaust stands as a refutation of assimilation as a coherent Jewish strategy. There is, among Jews today, a new particularism, partly the product of the resurgent ethnicity of the 1960s, but at least in part the result of a determination not to yield to the verdict of Auschwitz, that merely to exist as a Jew is a crime.
+But Auschwitz testified to what Emil Fackenheim terms “the Jewish singled-out condition.”²³ It represented an assault on all Jews, assimilated and traditionalist, secular and religious, self-hating and self-affirming. Small wonder then that even highly secular Jews today, with little or no connection to the Jewish religious heritage, see themselves inescapably as Jews, for they would have been so regarded by the Final Solution. “Can I deny,” asks the writer Frederic Raphael, “that I am defined more by history than by creed, more by circumstance than by decision?” The prophet Ezekiel had once envisaged such an outcome. “You say, ‘We want to be like the nations, like the peoples of the world…’ But what you have in mind will never happen…” ²⁴ For many, the Holocaust stands as a refutation of assimilation as a coherent Jewish strategy. There is, among Jews today, a new particularism, partly the product of the resurgent ethnicity of the 1960s, but at least in part the result of a determination not to yield to the verdict of Auschwitz, that merely to exist as a Jew is a crime.
 
 footnotes:
-²³ Emil Fackenheim, The Jewish Return into History
+²³ Emil Fackenheim, The Jewish Return into History (New York: Schocken, 1978), 21.
 ²⁴ Ezekiel 20:32.
 
 
@@ -632,10 +632,10 @@ Jewish postmodernity is also marked by a new moral vocabulary. Ever since the fa
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/46](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/46)
 
 
-We can date almost to the moment the transformation of Jewish consciousness from the passive to the active mode. It occurred in the Warsaw ghetto in April 1943. Jews within had decided on a policy of armed resistance. The question was, should religious Jews join the struggle or instead go to their deaths with perfect faith as martyrs? A religious leader in the ghetto, Rabbi Yitzchak Nissenbaum, made a momentous speech to his followers. “This is a time for *kiddush ha-chayyim*, the sanctification of life, and not for *kiddush ha-Shem*, the holiness of martyrdom. Previously the Jew’s enemy sought his soul and the Jew sanctified his body in martyrdom. Now the oppressor demands the Jew’s body, and the Jew is obliged therefore to defend it, to preserve his life.”²⁵ ( Jerusalem: Yad Vashem, 1976), 355.
+We can date almost to the moment the transformation of Jewish consciousness from the passive to the active mode. It occurred in the Warsaw ghetto in April 1943. Jews within had decided on a policy of armed resistance. The question was, should religious Jews join the struggle or instead go to their deaths with perfect faith as martyrs? A religious leader in the ghetto, Rabbi Yitzchak Nissenbaum, made a momentous speech to his followers. “This is a time for *kiddush ha-chayyim*, the sanctification of life, and not for *kiddush ha-Shem*, the holiness of martyrdom. Previously the Jew’s enemy sought his soul and the Jew sanctified his body in martyrdom. Now the oppressor demands the Jew’s body, and the Jew is obliged therefore to defend it, to preserve his life.”²⁵
 
 footnotes:
-²⁵ Quoted in Shaul Esh, “The Dignity of the Destroyed,” in Yisrael Gutman and Livia Rothkirchen (eds.), The Catastrophe of European Jewry
+²⁵ Quoted in Shaul Esh, “The Dignity of the Destroyed,” in Yisrael Gutman and Livia Rothkirchen (eds.), The Catastrophe of European Jewry ( Jerusalem: Yad Vashem, 1976), 355.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 47
@@ -711,10 +711,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/55](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%201%3B%20Themes%20of%20Jewish%20Modernity/r/55)
 
 
-Election and holiness are not, for Torah, abstract categories that can be described in theology without reference to time, place and empirical reality. They are embodied, concretely, in the communities and societies that Jews create and the choices they make as they chart their destiny through time. Necessarily then, and especially in periods of seismic change, Jewish thought is responsive to history, sociology and demography. The contemporary philosopher Michael Wyschogrod gives this proposition its most forcible expression when he says that “God appears in history as the God of [the people] Israel and there can therefore be no thought about God that is not also thought about Israel.”²⁷ (Minneapolis, MN: Seabury, 175). That Jews choose to marry other Jews, identify as Jews and have and raise Jewish children is a fact no less significant for the future of the covenant than theological reflection on the principles of the Jewish faith. Nor are these two kinds of fact unconnected.
+Election and holiness are not, for Torah, abstract categories that can be described in theology without reference to time, place and empirical reality. They are embodied, concretely, in the communities and societies that Jews create and the choices they make as they chart their destiny through time. Necessarily then, and especially in periods of seismic change, Jewish thought is responsive to history, sociology and demography. The contemporary philosopher Michael Wyschogrod gives this proposition its most forcible expression when he says that “God appears in history as the God of [the people] Israel and there can therefore be no thought about God that is not also thought about Israel.”²⁷ That Jews choose to marry other Jews, identify as Jews and have and raise Jewish children is a fact no less significant for the future of the covenant than theological reflection on the principles of the Jewish faith. Nor are these two kinds of fact unconnected.
 
 footnotes:
-²⁷ Michael Wyschogrod, The Body of Faith
+²⁷ Michael Wyschogrod, The Body of Faith (Minneapolis, MN: Seabury, 175).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 1; Themes of Jewish Modernity 56
@@ -901,10 +901,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/12)
 
 
-The faith of Israel cannot be summarised in a set of theological statements which might be true whatever happened in space and time. It is peculiarly tied to the physical existence of the people of Israel. Theological propositions normally resist falsification. They are ways of interpreting events; hence they are not given to refutation by events. But the central premiss of Judaism carries with it the risk of refutation. If there were no Jews, Judaism would have proven to be false. The survival of the Jewish people is the promise on which the entire covenant rests. An early rabbinic commentary put the point audaciously: “‘You are My witnesses, says the Lord, and I am God’ (Isaiah 43:12) – that is, if you are My witnesses, I am God, and if you are not My witnesses, I am, as it were, not God.”⁴ Psalms 123:1.
+The faith of Israel cannot be summarised in a set of theological statements which might be true whatever happened in space and time. It is peculiarly tied to the physical existence of the people of Israel. Theological propositions normally resist falsification. They are ways of interpreting events; hence they are not given to refutation by events. But the central premiss of Judaism carries with it the risk of refutation. If there were no Jews, Judaism would have proven to be false. The survival of the Jewish people is the promise on which the entire covenant rests. An early rabbinic commentary put the point audaciously: “‘You are My witnesses, says the Lord, and I am God’ (Isaiah 43:12) – that is, if you are My witnesses, I am God, and if you are not My witnesses, I am, as it were, not God.”⁴
 
 footnotes:
-⁴ Midrash Tehillim to
+⁴ Midrash Tehillim to Psalms 123:1.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 13
@@ -923,10 +923,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/14)
 
 
-The demonic character of the Final Solution was not missed by Jewish thinkers. George Steiner has traced the intellectual progression from Nietzsche’s “death of God” to the planned death of the people of God.⁶ (London: Faber and Faber, 1971), 29–48. Josef Mengele, the doctor of Auschwitz, openly joked that he had replaced God as the judge of “who shall live and who shall die.” Franz Stangl, the Treblinka Kommandant, insisted that pious Jews be made to spit on Torah scrolls, and that when they ran out of spittle more should be supplied by spitting into their mouths. In the ghettoes and camps, Jewish sabbaths and festivals were singled out for special actions of cruelty and extermination.
+The demonic character of the Final Solution was not missed by Jewish thinkers. George Steiner has traced the intellectual progression from Nietzsche’s “death of God” to the planned death of the people of God.⁶ Josef Mengele, the doctor of Auschwitz, openly joked that he had replaced God as the judge of “who shall live and who shall die.” Franz Stangl, the Treblinka Kommandant, insisted that pious Jews be made to spit on Torah scrolls, and that when they ran out of spittle more should be supplied by spitting into their mouths. In the ghettoes and camps, Jewish sabbaths and festivals were singled out for special actions of cruelty and extermination.
 
 footnotes:
-⁶ George Steiner, In Bluebeard’s Castle
+⁶ George Steiner, In Bluebeard’s Castle (London: Faber and Faber, 1971), 29–48.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 15
@@ -942,10 +942,10 @@ Emil Fackenheim has argued convincingly that the Holocaust eclipses all previous
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/16](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/16)
 
 
-The children of Auschwitz were tortured and murdered, not because of their faith nor despite their faith nor for reasons unrelated to the Jewish faith. The Nazis, though racists, did not murder Jews for their “race” but for the Jewish faith of their great-grandparents… At some time in the mid-nineteenth century, European Jews, like Abraham of old, brought a child sacrifice; but unlike Abraham they did not know what they were doing – and there was no reprieve. It is as if Satan himself had plotted for four thousand years to destroy the covenant between God and Israel, and had at last found the way.⁷ (New York: Schocken, 1978), 47.
+The children of Auschwitz were tortured and murdered, not because of their faith nor despite their faith nor for reasons unrelated to the Jewish faith. The Nazis, though racists, did not murder Jews for their “race” but for the Jewish faith of their great-grandparents… At some time in the mid-nineteenth century, European Jews, like Abraham of old, brought a child sacrifice; but unlike Abraham they did not know what they were doing – and there was no reprieve. It is as if Satan himself had plotted for four thousand years to destroy the covenant between God and Israel, and had at last found the way.⁷
 
 footnotes:
-⁷ Emil Fackenheim, The Jewish Return into History
+⁷ Emil Fackenheim, The Jewish Return into History (New York: Schocken, 1978), 47.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 17
@@ -970,11 +970,11 @@ So, for many years after the Shoah, the silence outweighed words. The questions 
 
 
 **The search for explanation**
-Nonetheless there were, even while the events were taking place, attempts to find theological meaning. Rabbi Elchanan Wasserman, one of the greatest representatives of the Eastern European yeshiva world, published a pamphlet setting forth the traditionalist response to catastrophe. Its title, “The Footsteps of the Messiah,” indicated its theme.⁸ (Jerusalem: E. S. Wassermann, 1963), 106–39. Jews were being punished for their sins. In the wake of the Enlightenment they had abandoned their holy destiny and pursued false gods. They had lost faith in providence and were turning instead to secular salvations: socialism, nationalism and Zionism. A momentous day of judgement was approaching, a period the talmudic sages had described as the “footsteps” or “birth pangs” of the Messiah. An early rabbinic teaching had portrayed this as a time when “insolence will increase, respect will diminish…the wisdom of the sages will decay, sin-fearing men will be despised and truth will be concealed.”⁹ 9:15. All these descriptions applied to the present. The suffering of Jews was a call from God to return to faith, the commandments and Torah study.
+Nonetheless there were, even while the events were taking place, attempts to find theological meaning. Rabbi Elchanan Wasserman, one of the greatest representatives of the Eastern European yeshiva world, published a pamphlet setting forth the traditionalist response to catastrophe. Its title, “The Footsteps of the Messiah,” indicated its theme.⁸ Jews were being punished for their sins. In the wake of the Enlightenment they had abandoned their holy destiny and pursued false gods. They had lost faith in providence and were turning instead to secular salvations: socialism, nationalism and Zionism. A momentous day of judgement was approaching, a period the talmudic sages had described as the “footsteps” or “birth pangs” of the Messiah. An early rabbinic teaching had portrayed this as a time when “insolence will increase, respect will diminish…the wisdom of the sages will decay, sin-fearing men will be despised and truth will be concealed.”⁹ All these descriptions applied to the present. The suffering of Jews was a call from God to return to faith, the commandments and Torah study.
 
 footnotes:
-⁸ Reprinted in Rabbi Elchanan Wasserman, Kovetz Maamarim
-⁹ Mishnah, Sotah
+⁸ Reprinted in Rabbi Elchanan Wasserman, Kovetz Maamarim (Jerusalem: E. S. Wassermann, 1963), 106–39.
+⁹ Mishnah, Sotah 9:15.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 20
@@ -990,10 +990,10 @@ Rabbi Wasserman remained true to his belief. Arrested by the Nazis in 1941, he w
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/21](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/21)
 
 
-It seems that in Heaven we are regarded as righteous, for we are being asked to atone with our bodies for the sins of Israel. We must immediately repent, for the time is short… We must bear in mind that in truth we are among those who “sanctify God’s name” [the rabbinic description of martyrdom]. Let us go [to our deaths] with heads held high, and let us not, God forbid, have any improper thoughts, for an improper thought invalidates a sacrifice… The fire which will burn our bodies will be the fire that restores the Jewish people.¹⁰ (Jerusalem: Mossad Harav Kook, 1988), 26–27.
+It seems that in Heaven we are regarded as righteous, for we are being asked to atone with our bodies for the sins of Israel. We must immediately repent, for the time is short… We must bear in mind that in truth we are among those who “sanctify God’s name” [the rabbinic description of martyrdom]. Let us go [to our deaths] with heads held high, and let us not, God forbid, have any improper thoughts, for an improper thought invalidates a sacrifice… The fire which will burn our bodies will be the fire that restores the Jewish people.¹⁰
 
 footnotes:
-¹⁰ Reported by Rabbi Efraim Oshry, in Mordecai Eliav (ed.), Ani Maamin
+¹⁰ Reported by Rabbi Efraim Oshry, in Mordecai Eliav (ed.), Ani Maamin (Jerusalem: Mossad Harav Kook, 1988), 26–27.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 22
@@ -1001,11 +1001,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/22](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/22)
 
 
-But the traditional categories of punishment, sin, sacrifice and atonement came under increasing strain as the full implications of the Final Solution began to dawn on Jews. One writer reports a searing debate that took place in a synagogue in the ghetto on the eve of Yom Kippur, the Day of Atonement. As the cantor pronounced the blessing, “Who has kept us alive, and sustained us and brought us to this time,” a pious Jew began to cry, “Lies, lies, it’s all lies.” A lapsed Jew, a former yeshiva student who had become an atheist, stood up and replied, “Jews, you know that I was a blasphemer, a mocker of Israel, a lost soul. And I tell you, yes, there is a God in Heaven. Here we have seen fulfilled the words of the prophets and their curses, all of which have fallen on us.” He opened the Torah and read: “And it shall come to pass if you will not hearken to the voice of the Lord your God, to take care to fulfil all His commandments and His statutes which I command you this day, that all these curses shall come upon you and overtake you.”¹¹ But the pious Jew replied, “My teachers, you have heard that God destroys His people because of their sins. Isn’t it foolish to believe that? If this were a punishment from heaven because of our sins, why did all the rabbis, the pure and holy righteous ones who were full of Torah and good deeds, why did they die?”¹² (Hoboken, NJ: Ktav, 1986), 3–4.
+But the traditional categories of punishment, sin, sacrifice and atonement came under increasing strain as the full implications of the Final Solution began to dawn on Jews. One writer reports a searing debate that took place in a synagogue in the ghetto on the eve of Yom Kippur, the Day of Atonement. As the cantor pronounced the blessing, “Who has kept us alive, and sustained us and brought us to this time,” a pious Jew began to cry, “Lies, lies, it’s all lies.” A lapsed Jew, a former yeshiva student who had become an atheist, stood up and replied, “Jews, you know that I was a blasphemer, a mocker of Israel, a lost soul. And I tell you, yes, there is a God in Heaven. Here we have seen fulfilled the words of the prophets and their curses, all of which have fallen on us.” He opened the Torah and read: “And it shall come to pass if you will not hearken to the voice of the Lord your God, to take care to fulfil all His commandments and His statutes which I command you this day, that all these curses shall come upon you and overtake you.”¹¹ But the pious Jew replied, “My teachers, you have heard that God destroys His people because of their sins. Isn’t it foolish to believe that? If this were a punishment from heaven because of our sins, why did all the rabbis, the pure and holy righteous ones who were full of Torah and good deeds, why did they die?”¹²
 
 footnotes:
 ¹¹ Deuteronomy 28:15.
-¹² Cited in Bernard Maza, With Fury Poured Out
+¹² Cited in Bernard Maza, With Fury Poured Out (Hoboken, NJ: Ktav, 1986), 3–4.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 23
@@ -1013,10 +1013,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/23](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/23)
 
 
-It was not only that divine punishment failed to explain the deaths of the innocent, the children and the righteous. It also pointed in contradictory directions. For *which* sins was a generation being afflicted? The late Rabbi Joel Teitelbaum, leader of the Chassidic community of Satmar and himself a survivor of Bergen Belsen, declared that the Holocaust was a punishment for Jewish political activism. The Jewish people had, according to the Talmud, taken an oath to wait patiently in exile until God Himself redeemed them. But secular Zionism had broken this promise by forcing the course of Jewish history and bringing a premature ingathering to the holy land. The Shoah was a punishment for Zionism.¹³New York: Jerusalem Publishing Co., 1959); *Al ha-Ge’ulah ve-al ha-Temurah* (New York: Jerusalem Publishing Co., 1967).
+It was not only that divine punishment failed to explain the deaths of the innocent, the children and the righteous. It also pointed in contradictory directions. For *which* sins was a generation being afflicted? The late Rabbi Joel Teitelbaum, leader of the Chassidic community of Satmar and himself a survivor of Bergen Belsen, declared that the Holocaust was a punishment for Jewish political activism. The Jewish people had, according to the Talmud, taken an oath to wait patiently in exile until God Himself redeemed them. But secular Zionism had broken this promise by forcing the course of Jewish history and bringing a premature ingathering to the holy land. The Shoah was a punishment for Zionism.¹³
 
 footnotes:
-¹³ R. Joel Teitelbaum, Vayo’el Moshe (
+¹³ R. Joel Teitelbaum, Vayo’el Moshe (New York: Jerusalem Publishing Co., 1959); Al ha-Ge’ulah ve-al ha-Temurah (New York: Jerusalem Publishing Co., 1967).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 24
@@ -1024,10 +1024,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/24](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/24)
 
 
-An Israeli thinker, Menachem Hartom, pursued the same logic to its opposite conclusion. Throughout its history, he argued, the Jewish people had regarded exile as punishment, as not-being-at-home. That is, until emancipation. Then, for the first time, Jews argued that Europe was where they belonged. Some abandoned the hope for a return to Israel; others deferred it to a metaphysical end of days. For the first time Jews ceased to be Zionists. For this they suffered a devastating retribution. Germany, the country more than any other that Jews had worshipped, became the avenger. The Shoah was a punishment for anti-Zionism.¹⁴ 18 (Winter 5720/1961), 28–31.
+An Israeli thinker, Menachem Hartom, pursued the same logic to its opposite conclusion. Throughout its history, he argued, the Jewish people had regarded exile as punishment, as not-being-at-home. That is, until emancipation. Then, for the first time, Jews argued that Europe was where they belonged. Some abandoned the hope for a return to Israel; others deferred it to a metaphysical end of days. For the first time Jews ceased to be Zionists. For this they suffered a devastating retribution. Germany, the country more than any other that Jews had worshipped, became the avenger. The Shoah was a punishment for anti-Zionism.¹⁴
 
 footnotes:
-¹⁴ Menachem Immanuel Hartom, “Hirhurim al ha-Shoah,” De’ot
+¹⁴ Menachem Immanuel Hartom, “Hirhurim al ha-Shoah,” De’ot 18 (Winter 5720/1961), 28–31.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 25
@@ -1035,11 +1035,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/25](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/25)
 
 
-Worse than this contradiction was the fact that traditional theodicy could be used, in Christian hands, to justify the concentration camps as punishment of Jews for remaining Jews. In 1948, a mere three years after the Shoah, a German Evangelical Conference met at Darmstadt. It proclaimed that Jewish suffering in the Holocaust was the work of God. It issued a call to Jews to cease their rejection and ongoing crucifixion of Jesus. Genocide was the punishment for deicide.¹⁵ (New York: Ktav, 1977), 13 note 10. Nor was this sentiment restricted to Christians who approved of the Final Solution. The great Christian theologian Karl Barth, himself an opponent of the Nazi regime, wrote during the Holocaust that the fate of the Jews was testimony to the stark judgement of God. “This,” he wrote, “is how Israel punishes itself for its sectarian self-assertion.”¹⁶ (New York: Ktav, 1975), 43.
+Worse than this contradiction was the fact that traditional theodicy could be used, in Christian hands, to justify the concentration camps as punishment of Jews for remaining Jews. In 1948, a mere three years after the Shoah, a German Evangelical Conference met at Darmstadt. It proclaimed that Jewish suffering in the Holocaust was the work of God. It issued a call to Jews to cease their rejection and ongoing crucifixion of Jesus. Genocide was the punishment for deicide.¹⁵ Nor was this sentiment restricted to Christians who approved of the Final Solution. The great Christian theologian Karl Barth, himself an opponent of the Nazi regime, wrote during the Holocaust that the fate of the Jews was testimony to the stark judgement of God. “This,” he wrote, “is how Israel punishes itself for its sectarian self-assertion.”¹⁶
 
 footnotes:
-¹⁵ I owe this reference to Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a new Era?
-¹⁶ Karl Barth, “The Judgement and the Mercy of God,” in F. E. Talmage (ed.), Disputation and Dialogue
+¹⁵ I owe this reference to Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a new Era? (New York: Ktav, 1977), 13 note 10.
+¹⁶ Karl Barth, “The Judgement and the Mercy of God,” in F. E. Talmage (ed.), Disputation and Dialogue (New York: Ktav, 1975), 43.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 26
@@ -1056,10 +1056,10 @@ Such theodicy, as the Christian theologian A. Roy Eckardt has pointed out, inver
 
 
 **A broken covenant?**
-Was Jewish faith, then, itself fractured by the Holocaust? There were thinkers who did not shrink from drawing this conclusion. Emil Fackenheim has argued that if the Holocaust is unique – and he has strenuously contended that it is – then it resists understanding through traditional categories. Because Judaism embodies a philosophy of history, it cannot make itself immune to “epoch-making events” which confront faith with experiences that it cannot fully assimilate. If we were to incorporate the Shoah into the narrative of Jewish history, as just one more chapter in the chronicle of exiles, destructions, inquisitions and pogroms of the past, we would be hiding from the singularity that made this experience like no other. The traditional hermeneutic of Jewish self-understanding is “ruptured.” After Auschwitz we can no longer speak of an unbroken continuity between the Jewish past and present.¹⁷ (New York: Schocken, 1982). Michael Morgan’s *The Jewish Thought of Emil Fackenheim* (Detroit, MI: Wayne State University Press, 1987), is a useful anthology of Fackenheim’s writings.
+Was Jewish faith, then, itself fractured by the Holocaust? There were thinkers who did not shrink from drawing this conclusion. Emil Fackenheim has argued that if the Holocaust is unique – and he has strenuously contended that it is – then it resists understanding through traditional categories. Because Judaism embodies a philosophy of history, it cannot make itself immune to “epoch-making events” which confront faith with experiences that it cannot fully assimilate. If we were to incorporate the Shoah into the narrative of Jewish history, as just one more chapter in the chronicle of exiles, destructions, inquisitions and pogroms of the past, we would be hiding from the singularity that made this experience like no other. The traditional hermeneutic of Jewish self-understanding is “ruptured.” After Auschwitz we can no longer speak of an unbroken continuity between the Jewish past and present.¹⁷
 
 footnotes:
-¹⁷ Emil Fackenheim, To Mend the World
+¹⁷ Emil Fackenheim, To Mend the World (New York: Schocken, 1982). Michael Morgan’s The Jewish Thought of Emil Fackenheim (Detroit, MI: Wayne State University Press, 1987), is a useful anthology of Fackenheim’s writings.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 28
@@ -1067,11 +1067,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/28](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/28)
 
 
-Irving Greenberg has drawn similar but more radical conclusions. May we, he asks, morally give voice to the old certainties of faith? “No statement, theological or otherwise should be made that would not be credible in the presence of the burning children.”¹⁸ Believers and unbelievers alike are caught in a dialectical tension. We can no longer believe in God with a simplicity we once had. But having seen the brutalities of a demonic secularism, we can no longer not believe in God. We are condemned to oscillate between moments when the Redeemer is present, and moments when that vision is obliterated by memories of the blood and burning. Most strikingly, he has suggested that the very terms of the covenant have fundamentally changed. The mission to which God called the Jewish people turned out to be a suicide mission. Morally speaking, Heaven can have no further claims on the covenantal people. “If the Jews keep the covenant after the Holocaust, then it can no longer be for the reason that it is commanded or because it is enforced by reward or punishment.” It has become a voluntary covenant.¹⁹ (New York: National Jewish Resource Center, 1982).
+Irving Greenberg has drawn similar but more radical conclusions. May we, he asks, morally give voice to the old certainties of faith? “No statement, theological or otherwise should be made that would not be credible in the presence of the burning children.”¹⁸ Believers and unbelievers alike are caught in a dialectical tension. We can no longer believe in God with a simplicity we once had. But having seen the brutalities of a demonic secularism, we can no longer not believe in God. We are condemned to oscillate between moments when the Redeemer is present, and moments when that vision is obliterated by memories of the blood and burning. Most strikingly, he has suggested that the very terms of the covenant have fundamentally changed. The mission to which God called the Jewish people turned out to be a suicide mission. Morally speaking, Heaven can have no further claims on the covenantal people. “If the Jews keep the covenant after the Holocaust, then it can no longer be for the reason that it is commanded or because it is enforced by reward or punishment.” It has become a voluntary covenant.¹⁹
 
 footnotes:
 ¹⁸ Irving Greenberg, “Cloud of Smoke, Pillar of Fire,” 23.
-¹⁹ Irving Greenberg, Voluntary Covenant
+¹⁹ Irving Greenberg, Voluntary Covenant (New York: National Jewish Resource Center, 1982).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 29
@@ -1079,10 +1079,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/29](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/29)
 
 
-But if faith is ruptured or momentary, why continue to have faith at all? One American Jewish theologian, Richard Rubinstein, drew the ultimate inference. If there is a God of history, he argued, we must see the Shoah as a punishment for sin. But there is no sin that could warrant the deaths of a million children. There can be no vindication of the ways of Providence. Therefore there is no God of history. For Rubinstein, an ancient heresy had been proved true: there is no justice and no judge.²⁰ (Indianapolis, IN: Bobbs-Merrill, 1966).
+But if faith is ruptured or momentary, why continue to have faith at all? One American Jewish theologian, Richard Rubinstein, drew the ultimate inference. If there is a God of history, he argued, we must see the Shoah as a punishment for sin. But there is no sin that could warrant the deaths of a million children. There can be no vindication of the ways of Providence. Therefore there is no God of history. For Rubinstein, an ancient heresy had been proved true: there is no justice and no judge.²⁰
 
 footnotes:
-²⁰ Richard L. Rubinstein, After Auschwitz
+²⁰ Richard L. Rubinstein, After Auschwitz (Indianapolis, IN: Bobbs-Merrill, 1966).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 30
@@ -1109,10 +1109,10 @@ The covenant had not been broken: it had been reconfirmed. To be sure, there wer
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/32)
 
 
-The connection between the Holocaust and the State of Israel could be read in many ways, but that there was a connection seemed to many Jews inescapable. Jacob Neusner has spoken about Shoah *u-gevurah* or “Holocaust and [Israeli] heroism” as the decisive metaphor of contemporary Jewry.²² (Chicago: University of Chicago Press, 1981). This suggests that for the most part Jews have not discovered, in the events of the twentieth century, the meaninglessness of history or the shattering of the covenant. Instead they have found the meaning of the Holocaust in a wider historical context, in a narrative of exile and return.
+The connection between the Holocaust and the State of Israel could be read in many ways, but that there was a connection seemed to many Jews inescapable. Jacob Neusner has spoken about Shoah *u-gevurah* or “Holocaust and [Israeli] heroism” as the decisive metaphor of contemporary Jewry.²² This suggests that for the most part Jews have not discovered, in the events of the twentieth century, the meaninglessness of history or the shattering of the covenant. Instead they have found the meaning of the Holocaust in a wider historical context, in a narrative of exile and return.
 
 footnotes:
-²² See Jacob Neusner, Stranger at Home
+²² See Jacob Neusner, Stranger at Home (Chicago: University of Chicago Press, 1981).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 33
@@ -1120,10 +1120,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/33)
 
 
-More recently, others have discerned another narrative. For the Holocaust was followed not just by the return of Jews to the land of Israel but by a revival of religious observance and the study of Torah. Throughout the Jewish world there has been a renaissance of Jewish learning and of *yeshivot*, the traditional centres of study. Since the 1960s, too, there has been a movement among the young of *teshuvah*, journeying back to religious roots. Bernard Maza²³ (Hoboken, NJ: Ktav, 1986). has suggested that the Holocaust be understood in this context and that the key biblical paradigm lies in the prophecy of Ezekiel: “You say, ‘We want to be like the nations, like the peoples of the world… But what you have in mind will never happen. As surely as I live, declares the Lord God, I will rule over you with a mighty hand and an outstretched arm and with outpoured wrath.’”²⁴
+More recently, others have discerned another narrative. For the Holocaust was followed not just by the return of Jews to the land of Israel but by a revival of religious observance and the study of Torah. Throughout the Jewish world there has been a renaissance of Jewish learning and of *yeshivot*, the traditional centres of study. Since the 1960s, too, there has been a movement among the young of *teshuvah*, journeying back to religious roots. Bernard Maza²³ has suggested that the Holocaust be understood in this context and that the key biblical paradigm lies in the prophecy of Ezekiel: “You say, ‘We want to be like the nations, like the peoples of the world… But what you have in mind will never happen. As surely as I live, declares the Lord God, I will rule over you with a mighty hand and an outstretched arm and with outpoured wrath.’”²⁴
 
 footnotes:
-²³ Bernard Maza, With Fury Poured Out
+²³ Bernard Maza, With Fury Poured Out (Hoboken, NJ: Ktav, 1986).
 ²⁴ Ezekiel 20:32–33.
 
 
@@ -1132,10 +1132,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/34)
 
 
-The Holocaust drew Jews back to their religious destiny as a holy people after the ravages of assimilation. The talmudic sages in a similar vein had argued that the messianic age would be preceded by collective repentance, and if nothing else brought this about, providence would send a “ruler whose decrees will be as harsh as those of Haman” to bring Jews back to God.²⁵ 97b. What joins Maza’s reading to those that trace a connection between the Holocaust and Israel is the insistence that events disclose their meaning only in retrospect. Unlike those who speak of sin and retribution, they attach significance to what followed the Shoah, not what preceded it.
+The Holocaust drew Jews back to their religious destiny as a holy people after the ravages of assimilation. The talmudic sages in a similar vein had argued that the messianic age would be preceded by collective repentance, and if nothing else brought this about, providence would send a “ruler whose decrees will be as harsh as those of Haman” to bring Jews back to God.²⁵ What joins Maza’s reading to those that trace a connection between the Holocaust and Israel is the insistence that events disclose their meaning only in retrospect. Unlike those who speak of sin and retribution, they attach significance to what followed the Shoah, not what preceded it.
 
 footnotes:
-²⁵ Babylonian Talmud, Sanhedrin
+²⁵ Babylonian Talmud, Sanhedrin 97b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 35
@@ -1152,11 +1152,11 @@ These views, ranging from affirmation to qualification or denial, turn upon a re
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/36)
 
 
-One strand within rabbinic thought, for example, maintained that the problem of suffering is intrinsically unfathomable from a human perspective. In the mishnaic period, Rabbi Meir had said that Moses’ request to understand the ways of providence was denied by God.²⁶ 7a. Maimonides argued that the message of the book of Job was that there was an unbridgeable distance between God’s governance of the universe and human understanding.²⁷, 3:23.
+One strand within rabbinic thought, for example, maintained that the problem of suffering is intrinsically unfathomable from a human perspective. In the mishnaic period, Rabbi Meir had said that Moses’ request to understand the ways of providence was denied by God.²⁶ Maimonides argued that the message of the book of Job was that there was an unbridgeable distance between God’s governance of the universe and human understanding.²⁷
 
 footnotes:
-²⁶ Babylonian Talmud, Berakhot
-²⁷ Maimonides, Guide for the Perplexed
+²⁶ Babylonian Talmud, Berakhot 7a.
+²⁷ Maimonides, Guide for the Perplexed, 3:23.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 37
@@ -1164,10 +1164,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/37](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/37)
 
 
-This in itself would not amount to an approach to suffering, but to it was added a deep tenacity of faith. A famous talmudic passage tells of how a group of rabbis, witnessing the devastation of Jerusalem and the ruins of the Temple, started to weep. Rabbi Akiva, however, comforted them, saying that the fact that the prophecies of destruction had come true was itself a guarantee that the prophecies of consolation would also come true.²⁸ 24a–b. To have faith in the midst of tragedy is to see it pointing, however obscurely, toward future redemption.
+This in itself would not amount to an approach to suffering, but to it was added a deep tenacity of faith. A famous talmudic passage tells of how a group of rabbis, witnessing the devastation of Jerusalem and the ruins of the Temple, started to weep. Rabbi Akiva, however, comforted them, saying that the fact that the prophecies of destruction had come true was itself a guarantee that the prophecies of consolation would also come true.²⁸ To have faith in the midst of tragedy is to see it pointing, however obscurely, toward future redemption.
 
 footnotes:
-²⁸ Babylonian Talmud, Makkot
+²⁸ Babylonian Talmud, Makkot 24a–b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 38
@@ -1175,10 +1175,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/38](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/38)
 
 
-In this way, rabbinic Judaism learned to keep its mourning within bounds. The Talmud recalls a dialogue between R. Joshua and those who, grief-stricken at the destruction of the Temple, refused ever again to enjoy life. He said: “My sons, come and listen to me. Not to mourn at all is impossible, because the blow has fallen. To mourn overmuch is also impossible, because we do not impose a hardship on the community which the majority is unable to bear.”²⁹ 60b. We may not deny evil, but neither may we be overpowered by it.
+In this way, rabbinic Judaism learned to keep its mourning within bounds. The Talmud recalls a dialogue between R. Joshua and those who, grief-stricken at the destruction of the Temple, refused ever again to enjoy life. He said: “My sons, come and listen to me. Not to mourn at all is impossible, because the blow has fallen. To mourn overmuch is also impossible, because we do not impose a hardship on the community which the majority is unable to bear.”²⁹ We may not deny evil, but neither may we be overpowered by it.
 
 footnotes:
-²⁹ Babylonian Talmud, Bava Batra
+²⁹ Babylonian Talmud, Bava Batra 60b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 39
@@ -1194,10 +1194,10 @@ These themes are brought together in Michael Wyschogrod’s penetrating critique
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/40](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/40)
 
 
-The God of Israel is a redeeming God: this is the only message we are authorised to proclaim, however much it may not seem so to the eyes of non-belief. Should the Holocaust cease to be peripheral to the faith of Israel, should it enter the Holy of Holies and become the dominant voice that Israel hears, it could not but be a demonic voice that it would be hearing. There is no salvation to be extracted from the Holocaust, no faltering Judaism can be revived by it, no new reason for the continuation of the Jewish people can be found in it. If there is hope after the Holocaust, it is because to those who believe, the voices of the Prophets speak more loudly than did Hitler, and because the divine promise sweeps over the crematoria and silences the voice of Auschwitz.³⁰ 20:3 (Summer 1971), 293–94.
+The God of Israel is a redeeming God: this is the only message we are authorised to proclaim, however much it may not seem so to the eyes of non-belief. Should the Holocaust cease to be peripheral to the faith of Israel, should it enter the Holy of Holies and become the dominant voice that Israel hears, it could not but be a demonic voice that it would be hearing. There is no salvation to be extracted from the Holocaust, no faltering Judaism can be revived by it, no new reason for the continuation of the Jewish people can be found in it. If there is hope after the Holocaust, it is because to those who believe, the voices of the Prophets speak more loudly than did Hitler, and because the divine promise sweeps over the crematoria and silences the voice of Auschwitz.³⁰
 
 footnotes:
-³⁰ Michael Wyschogrod, “Faith and the Holocaust,” Judaism
+³⁰ Michael Wyschogrod, “Faith and the Holocaust,” Judaism 20:3 (Summer 1971), 293–94.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 41
@@ -1205,10 +1205,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/41)
 
 
-A second axis of Jewish thought stressed not the inexplicability of suffering but the centrality of human responsibility and free will. This implied a paradoxical notion of divine power. God, as it were, withdraws from the arena of human action to allow scope for human choice. In giving man the freedom to choose to be good, He necessarily gives him the freedom to do evil. God teaches us what goodness is. But He does not intervene to force us to do one thing or refrain from doing another. As Maimonides put it, God sometimes changes the course of nature, but never of human nature.³¹, 3:32.
+A second axis of Jewish thought stressed not the inexplicability of suffering but the centrality of human responsibility and free will. This implied a paradoxical notion of divine power. God, as it were, withdraws from the arena of human action to allow scope for human choice. In giving man the freedom to choose to be good, He necessarily gives him the freedom to do evil. God teaches us what goodness is. But He does not intervene to force us to do one thing or refrain from doing another. As Maimonides put it, God sometimes changes the course of nature, but never of human nature.³¹
 
 footnotes:
-³¹ Maimonides, Guide for the Perplexed
+³¹ Maimonides, Guide for the Perplexed, 3:32.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 42
@@ -1216,10 +1216,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/42](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/42)
 
 
-This was no abstract principle. It had tragic implications, and these were reflected in a series of remarkable rabbinic interpretations of scripture in the wake of the Roman destruction of the second Temple. The mishnaic teacher Abba Chanan, for example, paraphrased the verse “Who is a Mighty One like You, O Lord?” (Psalms 89:9) to read, “Who is like You, mighty in self-restraint? For You heard the blasphemy and the insults of that wicked man [Titus], but You kept silent!” In the school of R. Ishmael, the verse “Who is like You, O Lord, among the mighty [*elim*]?” (Exodus 15:11) was amended to read, “Who is like You, O Lord, among the silent ones [*illemim*]?”³² 42b; Babylonian Talmud, *Gittin* 56b. God sees the suffering of His children and yet remains mute. Divine might consists precisely in a willingness to leave the stage of history to human freedom. Strength is self-restraint, and true power the renunciation of power. But because of this such tragedies as the destruction of the Temple can take place. Human freedom is conferred at a terrible price, but there is no alternative.
+This was no abstract principle. It had tragic implications, and these were reflected in a series of remarkable rabbinic interpretations of scripture in the wake of the Roman destruction of the second Temple. The mishnaic teacher Abba Chanan, for example, paraphrased the verse “Who is a Mighty One like You, O Lord?” (Psalms 89:9) to read, “Who is like You, mighty in self-restraint? For You heard the blasphemy and the insults of that wicked man [Titus], but You kept silent!” In the school of R. Ishmael, the verse “Who is like You, O Lord, among the mighty [*elim*]?” (Exodus 15:11) was amended to read, “Who is like You, O Lord, among the silent ones [*illemim*]?”³² God sees the suffering of His children and yet remains mute. Divine might consists precisely in a willingness to leave the stage of history to human freedom. Strength is self-restraint, and true power the renunciation of power. But because of this such tragedies as the destruction of the Temple can take place. Human freedom is conferred at a terrible price, but there is no alternative.
 
 footnotes:
-³² Mekhilta
+³² Mekhilta 42b; Babylonian Talmud, Gittin 56b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 43
@@ -1227,11 +1227,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/43](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/43)
 
 
-Eliezer Berkovits chose this line of approach to the Holocaust. Seen in the religious context of freedom and responsibility, it tells us not about God but about man. ³³ (New York: Ktav, 1973); *With God in Hell* (New York: Sanhedrin Press, 1979). For Berkovits, Auschwitz represented the moral disintegration of Western civilisation. It was the culmination of centuries of theologically inspired hatred of Jews as the bearers of God’s word. It disclosed what had always been present as a possibility: that men might choose ultimate evil. But it also revealed, at the same time, that in the face of ultimate evil individuals might choose ultimate good. Those Jews who went to their deaths “sanctifying the name of God” reached the highest possible religious affirmation. He who faces death because of his faith stands alone with God. “If at this moment he is able to accept his radical abandonment by God as a gift from God that enables him to love his God with all his soul, ‘even when He takes his soul from you,’ he has achieved the highest form of *kiddush ha-Shem* [sanctification of God’s name].”³⁴, 81.
+Eliezer Berkovits chose this line of approach to the Holocaust. Seen in the religious context of freedom and responsibility, it tells us not about God but about man. ³³ For Berkovits, Auschwitz represented the moral disintegration of Western civilisation. It was the culmination of centuries of theologically inspired hatred of Jews as the bearers of God’s word. It disclosed what had always been present as a possibility: that men might choose ultimate evil. But it also revealed, at the same time, that in the face of ultimate evil individuals might choose ultimate good. Those Jews who went to their deaths “sanctifying the name of God” reached the highest possible religious affirmation. He who faces death because of his faith stands alone with God. “If at this moment he is able to accept his radical abandonment by God as a gift from God that enables him to love his God with all his soul, ‘even when He takes his soul from you,’ he has achieved the highest form of *kiddush ha-Shem* [sanctification of God’s name].”³⁴
 
 footnotes:
-³³ Eliezer Berkovits, Faith After the Holocaust
-³⁴ Berkovits, Faith after the Holocaust
+³³ Eliezer Berkovits, Faith After the Holocaust (New York: Ktav, 1973); With God in Hell (New York: Sanhedrin Press, 1979).
+³⁴ Berkovits, Faith after the Holocaust, 81.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 44
@@ -1274,10 +1274,10 @@ This had been the fate of the Jewish people. Only when constituted as a nation i
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/48](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/48)
 
 
-Traces of such a view are to be found in the writings of Maimonides, Nachmanides, Gersonides and Abarbanel between the twelfth and sixteenth centuries, and they have been tentatively explored in a post-Holocaust context by Rabbis Joseph Soloveitchik and Norman Lamm.³⁶ (Jerusalem: World Zionist Organisation, 1979), 37. Norman Lamm’s are contained in his *The Face of God: Thoughts on the Holocaust* (New York: Yeshiva University Press, 1986). From this perspective the Shoah was not the acting-out of a possibility of evil always latent in the human situation, but a kind of denouement of exile. The subsequent creation of the State of Israel, though not in any way a compensation for or redemption of the Holocaust, nonetheless marked the beginning of the end of that long chapter of Jewish homelessness. With the recreation of Jewish national life, not only Jews, but as it were God Himself, had re-entered history.
+Traces of such a view are to be found in the writings of Maimonides, Nachmanides, Gersonides and Abarbanel between the twelfth and sixteenth centuries, and they have been tentatively explored in a post-Holocaust context by Rabbis Joseph Soloveitchik and Norman Lamm.³⁶ From this perspective the Shoah was not the acting-out of a possibility of evil always latent in the human situation, but a kind of denouement of exile. The subsequent creation of the State of Israel, though not in any way a compensation for or redemption of the Holocaust, nonetheless marked the beginning of the end of that long chapter of Jewish homelessness. With the recreation of Jewish national life, not only Jews, but as it were God Himself, had re-entered history.
 
 footnotes:
-³⁶ R. Soloveitchik’s views are briefly set out in Abraham Besdin, Reflections of the Rav
+³⁶ R. Soloveitchik’s views are briefly set out in Abraham Besdin, Reflections of the Rav (Jerusalem: World Zionist Organisation, 1979), 37. Norman Lamm’s are contained in his The Face of God: Thoughts on the Holocaust (New York: Yeshiva University Press, 1986).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 49
@@ -1285,10 +1285,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/49)
 
 
-Each of these strands in Jewish thought might be described as rationalist. But there were also profoundly mystical traces in the rabbinic literature. According to one talmudic passage, in the wake of the destruction of the Temple, God Himself wept and lamented, “Woe to Me for I have destroyed My house, burned My temple and exiled My children.”³⁷ 3a. Implicit in the idea of a personal God is the concept of divine pathos. God suffers in the suffering of man. Throughout the prophetic and rabbinic literatures there is a constant tension between God‘s justice and His compassion. Justice may require punishment, but God is with those who are punished and grieves with them. Exile may be decreed, but God’s presence is with His children even in exile.
+Each of these strands in Jewish thought might be described as rationalist. But there were also profoundly mystical traces in the rabbinic literature. According to one talmudic passage, in the wake of the destruction of the Temple, God Himself wept and lamented, “Woe to Me for I have destroyed My house, burned My temple and exiled My children.”³⁷ Implicit in the idea of a personal God is the concept of divine pathos. God suffers in the suffering of man. Throughout the prophetic and rabbinic literatures there is a constant tension between God‘s justice and His compassion. Justice may require punishment, but God is with those who are punished and grieves with them. Exile may be decreed, but God’s presence is with His children even in exile.
 
 footnotes:
-³⁷ Babylonian Talmud, Berakhot
+³⁷ Babylonian Talmud, Berakhot 3a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 50
@@ -1296,10 +1296,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/50](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/50)
 
 
-These sentiments received remarkable expression in mystical writings of Rabbi Kalonymos Shapiro during the Holocaust itself. Imprisoned in the Warsaw ghetto where he died in 1943, Rabbi Shapiro continued to deliver discourses to his disciples which he committed to writing and subsequently buried so that they would not be discovered and destroyed by the Nazis. They were eventually discovered and published under the title *Esh Kodesh*, “The Fire of Holiness.” In them he develops to the full the idea of divine weeping and pain. Because God is infinite, His sufferings are infinite and threaten to overwhelm the world. Drawing on rabbinic texts, Rabbi Shapiro speaks of a hidden place where God retreats to mourn in secret, for were a single tear of divine weeping to enter the world, evil could no longer exist. “This explains why the world remains standing on its foundation and was not destroyed by God’s cry of suffering over the afflictions of His people…because His great suffering never penetrated the world.” But just this fact of divine pathos means that man is not alone in his afflictions. Through the highest mystical striving, he can commune with God in the secret chamber of weeping. In the midst of evil, God mourns the fate of man and man mourns the fate of God.³⁸ 7:3 (October 1987), 253–70.
+These sentiments received remarkable expression in mystical writings of Rabbi Kalonymos Shapiro during the Holocaust itself. Imprisoned in the Warsaw ghetto where he died in 1943, Rabbi Shapiro continued to deliver discourses to his disciples which he committed to writing and subsequently buried so that they would not be discovered and destroyed by the Nazis. They were eventually discovered and published under the title *Esh Kodesh*, “The Fire of Holiness.” In them he develops to the full the idea of divine weeping and pain. Because God is infinite, His sufferings are infinite and threaten to overwhelm the world. Drawing on rabbinic texts, Rabbi Shapiro speaks of a hidden place where God retreats to mourn in secret, for were a single tear of divine weeping to enter the world, evil could no longer exist. “This explains why the world remains standing on its foundation and was not destroyed by God’s cry of suffering over the afflictions of His people…because His great suffering never penetrated the world.” But just this fact of divine pathos means that man is not alone in his afflictions. Through the highest mystical striving, he can commune with God in the secret chamber of weeping. In the midst of evil, God mourns the fate of man and man mourns the fate of God.³⁸
 
 footnotes:
-³⁸ Nehemiah Polen, “Divine Weeping: Rabbi Kalonymos Shapiro’s Theology of Catastrophe in the Warsaw Ghetto,” Modern Judaism
+³⁸ Nehemiah Polen, “Divine Weeping: Rabbi Kalonymos Shapiro’s Theology of Catastrophe in the Warsaw Ghetto,” Modern Judaism 7:3 (October 1987), 253–70.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 51
@@ -1332,10 +1332,10 @@ One writer on the Holocaust records that in his researches he met a rabbi who ha
 
 
 **Holocaust and halakhah**
-But there was a further Jewish response to suffering, different in kind from those we have considered. It was best expressed by Rabbi Joseph Soloveitchik, who discerned two different stances through which evil could be experienced, one passive, the other active. Man suffers: he is an object to whom things happen. But he also acts: he is a subject through whom things happen. As object, he asks “Why has this happened?” As subject, he asks a quite different question: “What then shall I do?” The two stances generate two views of history, as*goral* and *ye’ud*, fate and destiny. The first, in which man-as-object seeks to understand what has happened to him, has its place in Jewish thought as we have seen. But the second, in which man-as-subject seeks to discern how to act, is characteristic of what Soloveitchik sees as the primary mode of Jewish consciousness – *halakhah* or Jewish law. The halakhic personality refuses to be transformed by tragedy from subject to object. Instead it asks: “What shall the sufferer do to live in the midst of his suffering?”³⁹ (Jerusalem: World Zionist Organisation, 1981), 9–16.
+But there was a further Jewish response to suffering, different in kind from those we have considered. It was best expressed by Rabbi Joseph Soloveitchik, who discerned two different stances through which evil could be experienced, one passive, the other active. Man suffers: he is an object to whom things happen. But he also acts: he is a subject through whom things happen. As object, he asks “Why has this happened?” As subject, he asks a quite different question: “What then shall I do?” The two stances generate two views of history, as*goral* and *ye’ud*, fate and destiny. The first, in which man-as-object seeks to understand what has happened to him, has its place in Jewish thought as we have seen. But the second, in which man-as-subject seeks to discern how to act, is characteristic of what Soloveitchik sees as the primary mode of Jewish consciousness – *halakhah* or Jewish law. The halakhic personality refuses to be transformed by tragedy from subject to object. Instead it asks: “What shall the sufferer do to live in the midst of his suffering?”³⁹
 
 footnotes:
-³⁹ Rabbi Joseph Soloveitchik, “Kol Dodi Dofek,” in Divrei Hagut ve-Ha’arakhah
+³⁹ Rabbi Joseph Soloveitchik, “Kol Dodi Dofek,” in Divrei Hagut ve-Ha’arakhah (Jerusalem: World Zionist Organisation, 1981), 9–16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 55
@@ -1343,10 +1343,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/55](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/55)
 
 
-In this context the most striking literature to have emerged from the Holocaust is not theological but halakhic: the considered rulings of Jewish law given by rabbis in the ghettos and concentration camps in response to never-before-imagined questions.⁴⁰, (New York: Ktav, 1976); Robert Kirschner, *Rabbinic Responsa in the Holocaust Era* (New York: Schocken, 1985). May a father purchase his son’s escape from the ovens, knowing that the quotas will be met and another child will die in his place? May a Jew in the Kovno ghetto recite the morning benediction, “Blessed are you, O Lord, Who has not made me a slave”? How should one celebrate Passover, the festival of freedom, in a concentration camp?
+In this context the most striking literature to have emerged from the Holocaust is not theological but halakhic: the considered rulings of Jewish law given by rabbis in the ghettos and concentration camps in response to never-before-imagined questions.⁴⁰ May a father purchase his son’s escape from the ovens, knowing that the quotas will be met and another child will die in his place? May a Jew in the Kovno ghetto recite the morning benediction, “Blessed are you, O Lord, Who has not made me a slave”? How should one celebrate Passover, the festival of freedom, in a concentration camp?
 
 footnotes:
-⁴⁰ See, for example, Irving J. Rosenbaum, The Holocaust and Halakhah
+⁴⁰ See, for example, Irving J. Rosenbaum, The Holocaust and Halakhah, (New York: Ktav, 1976); Robert Kirschner, Rabbinic Responsa in the Holocaust Era (New York: Schocken, 1985).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 56
@@ -1362,10 +1362,10 @@ Over one who uninterruptedly studies God’s word, said the rabbis, even the ang
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/57](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/57)
 
 
-One particular example is worthy of attention. On 29 October 1941, 30,000 Jews assembled from the Kovno ghetto to face selection for death. One of those present, Reb Elya, posed a question to a rabbi among the crowd, Rabbi Ephraim Oshry. What is the correct form of blessing to be said on going to one’s death for the sanctification of God? The rabbi considered two possible textual variants and gave his ruling. Reb Elya then went through the crowd teaching others the correct form of the blessing over martyrdom. In the presence of the Gestapo two Jews, disciple and teacher, were able to stand discussing the Talmud, concerned that the moment of death be dedicated to Heaven by the precise words of blessing.⁴¹, 61–8.
+One particular example is worthy of attention. On 29 October 1941, 30,000 Jews assembled from the Kovno ghetto to face selection for death. One of those present, Reb Elya, posed a question to a rabbi among the crowd, Rabbi Ephraim Oshry. What is the correct form of blessing to be said on going to one’s death for the sanctification of God? The rabbi considered two possible textual variants and gave his ruling. Reb Elya then went through the crowd teaching others the correct form of the blessing over martyrdom. In the presence of the Gestapo two Jews, disciple and teacher, were able to stand discussing the Talmud, concerned that the moment of death be dedicated to Heaven by the precise words of blessing.⁴¹
 
 footnotes:
-⁴¹ Rosenbaum, The Holocaust and Halakhah
+⁴¹ Rosenbaum, The Holocaust and Halakhah, 61–8.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 58
@@ -1406,10 +1406,10 @@ Israel’s sudden victory released a flood of messianic emotion. For some it see
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/62)
 
 
-Its most articulate spokesman was Emil Fackenheim, and he gave the mood of the moment its most famous expression. The Shoah was not to be understood. But it was to be responded to. Auschwitz yielded a command. Fackenheim invoked the traditional concept of the 613 commandments that constituted biblical Judaism. There had now been added a 614th command: “The authentic Jew of today is forbidden to hand Hitler yet another, posthumous victory.”⁴², 22.
+Its most articulate spokesman was Emil Fackenheim, and he gave the mood of the moment its most famous expression. The Shoah was not to be understood. But it was to be responded to. Auschwitz yielded a command. Fackenheim invoked the traditional concept of the 613 commandments that constituted biblical Judaism. There had now been added a 614th command: “The authentic Jew of today is forbidden to hand Hitler yet another, posthumous victory.”⁴²
 
 footnotes:
-⁴² Fackenheim, The Jewish Return into History
+⁴² Fackenheim, The Jewish Return into History, 22.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 63
@@ -1453,10 +1453,10 @@ One group of Jews, though, has obeyed Fackenheim’s command to the letter. They
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/67](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/67)
 
 
-There is a point at which theology has direct bearing on demography. Fackenheim has written poignantly about what it means to have Jewish children after the Holocaust. More than a million children died, not because of who they were but because of who their grandparents were. “Dare we *morally* raise Jewish children,” asks Fackenheim, “exposing our offspring to a possible second Auschwitz decades or centuries hence? And dare we *religiously not* raise Jewish children, completing Satan’s work on his behalf?” He adds, “My soul is aghast at this impossible choice, unprecedented in the annals of faith anywhere.”⁴⁵, 48.
+There is a point at which theology has direct bearing on demography. Fackenheim has written poignantly about what it means to have Jewish children after the Holocaust. More than a million children died, not because of who they were but because of who their grandparents were. “Dare we *morally* raise Jewish children,” asks Fackenheim, “exposing our offspring to a possible second Auschwitz decades or centuries hence? And dare we *religiously not* raise Jewish children, completing Satan’s work on his behalf?” He adds, “My soul is aghast at this impossible choice, unprecedented in the annals of faith anywhere.”⁴⁵
 
 footnotes:
-⁴⁵ Fackenheim, The Jewish Return into History
+⁴⁵ Fackenheim, The Jewish Return into History, 48.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 68
@@ -1464,10 +1464,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/68](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/68)
 
 
-But in this last statement Fackenheim is significantly mistaken. The Talmud records that just such a dilemma was faced by Jews in the second century CE, having experienced the destruction of the Temple, the brutal suppression of the Bar Kochba rebellion and the Hadrianic persecutions. A statement in the name of Rabbi Ishmael reads: “From the day that a government has come to power which issues cruel decrees against us and forbids us to observe the Torah and its commands…we ought by rights to bind ourselves not to marry and beget children, with the result that the seed of Abraham our father [the Jewish people] would come to an end of its own accord.”⁴⁶ 60b. This haunting passage tells us that there were profoundly religious Jews like Rabbi Ishmael who believed that on rational grounds one should not bring Jewish children into a world which had experienced nightmare. But Rabbi Ishmael added that were this to be issued as a ruling it would not be obeyed, for the faith of ordinary Jews transcends logic.
+But in this last statement Fackenheim is significantly mistaken. The Talmud records that just such a dilemma was faced by Jews in the second century CE, having experienced the destruction of the Temple, the brutal suppression of the Bar Kochba rebellion and the Hadrianic persecutions. A statement in the name of Rabbi Ishmael reads: “From the day that a government has come to power which issues cruel decrees against us and forbids us to observe the Torah and its commands…we ought by rights to bind ourselves not to marry and beget children, with the result that the seed of Abraham our father [the Jewish people] would come to an end of its own accord.”⁴⁶ This haunting passage tells us that there were profoundly religious Jews like Rabbi Ishmael who believed that on rational grounds one should not bring Jewish children into a world which had experienced nightmare. But Rabbi Ishmael added that were this to be issued as a ruling it would not be obeyed, for the faith of ordinary Jews transcends logic.
 
 footnotes:
-⁴⁶ Babylonian Talmud, Bava Batra
+⁴⁶ Babylonian Talmud, Bava Batra 60b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 69
@@ -1475,10 +1475,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/69](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/69)
 
 
-Does this mean that it is an irrational faith? The rabbis implicitly posed the question elsewhere in the form of a projected dialogue between two biblical figures, Amram and his daughter Miriam, at the time of Pharaoh’s decree that every male Israelite child should be cast into the river and drowned.⁴⁷ 12a. Amram and the other Israelite men, according to rabbinic tradition, thereupon divorced their wives and refused to have children. Amram’s daughter protested. The decision, she said, was worse than Pharaoh’s decree. It condemned both boys and girls. It deprived them of both this world and the next. Amram relented and he and his wife had a son: Moses. The implication is clear. From faith comes redemption. Trust in the future is neither rational nor irrational. Rather it is, in crisis, the critical test of religious courage.
+Does this mean that it is an irrational faith? The rabbis implicitly posed the question elsewhere in the form of a projected dialogue between two biblical figures, Amram and his daughter Miriam, at the time of Pharaoh’s decree that every male Israelite child should be cast into the river and drowned.⁴⁷ Amram and the other Israelite men, according to rabbinic tradition, thereupon divorced their wives and refused to have children. Amram’s daughter protested. The decision, she said, was worse than Pharaoh’s decree. It condemned both boys and girls. It deprived them of both this world and the next. Amram relented and he and his wife had a son: Moses. The implication is clear. From faith comes redemption. Trust in the future is neither rational nor irrational. Rather it is, in crisis, the critical test of religious courage.
 
 footnotes:
-⁴⁷ Babylonian Talmud, Sotah
+⁴⁷ Babylonian Talmud, Sotah 12a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 70
@@ -1510,11 +1510,11 @@ That is the kind of faith manifest in traditionalist responses to the Holocaust.
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/73](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/73)
 
 
-The word “redeemed” brings us finally to the concept that has lain just beneath the surface of our discussion: the resurrection of the dead. Early rabbinic Judaism did not formulate principles of Jewish faith. Its energies went into the articulation of law, not dogma. Nonetheless a Mishnah rules that one who denies the resurrection of the dead has no share in the world to come.⁴⁸ The Mishnah goes further and rules that one who denies that the resurrection of the dead is *derived from the Torah* has no share in the world to come. This was, for the rabbis, an indispensable requirement of belief. Necessarily so, for Judaism was predicated on the idea of divine justice, yet the sages lived in a world from which it seemed to be absent. Halakhah rejected the mystical idea that evil, stripped of our veil of ignorance, would turn out to be good in disguise. To be sure, this idea is present in Judaism. But Jewish law rules that though one must pronounce a blessing over evil as well as over good, they are not the same blessing.⁴⁹ 9:2, 5. The fact of evil could not be denied. If there was justice, it lay in the future. But the existence of divine justice was the faith on which Judaism staked its very being. Therefore if anything was certain, it was that a time would come – in the form of the messianic age or the resurrection of the dead – in which the moral dislocation of the world would be righted. The past would be redeemed.
+The word “redeemed” brings us finally to the concept that has lain just beneath the surface of our discussion: the resurrection of the dead. Early rabbinic Judaism did not formulate principles of Jewish faith. Its energies went into the articulation of law, not dogma. Nonetheless a Mishnah rules that one who denies the resurrection of the dead has no share in the world to come.⁴⁸ This was, for the rabbis, an indispensable requirement of belief. Necessarily so, for Judaism was predicated on the idea of divine justice, yet the sages lived in a world from which it seemed to be absent. Halakhah rejected the mystical idea that evil, stripped of our veil of ignorance, would turn out to be good in disguise. To be sure, this idea is present in Judaism. But Jewish law rules that though one must pronounce a blessing over evil as well as over good, they are not the same blessing.⁴⁹ The fact of evil could not be denied. If there was justice, it lay in the future. But the existence of divine justice was the faith on which Judaism staked its very being. Therefore if anything was certain, it was that a time would come – in the form of the messianic age or the resurrection of the dead – in which the moral dislocation of the world would be righted. The past would be redeemed.
 
 footnotes:
-⁴⁸ Mishnah, Sanhedrin 10:1.
-⁴⁹ Mishnah, Berakhot
+⁴⁸ Mishnah, Sanhedrin 10:1. The Mishnah goes further and rules that one who denies that the resurrection of the dead is derived from the Torah has no share in the world to come.
+⁴⁹ Mishnah, Berakhot 9:2, 5.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 74
@@ -1522,10 +1522,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/74](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/74)
 
 
-Whether we speak of the individual birth of Jewish children or the collective rebirth of Israel as a nation, the strongest metaphor to emerge in the wake of the Holocaust is that of resurrection. Rabbi Elchanan Wasserman’s dying words have not ceased to reverberate, that “The fire which burns our bodies will be the fire that restores the Jewish people.” Another rabbi, Yissachar Shlomo Teichtal, shortly before his murder in Auschwitz in 1944, wrote in a similar vein. “Now if we shall arise and ascend to Zion we can yet bring about a *tikkun* [‘mending,’ restitution] of the souls of the people Israel who were murdered as martyrs since it is on their account that we are being stimulated to return to our ancestral inheritance… Thus we bring about their rebirth.”⁵⁰, 255.
+Whether we speak of the individual birth of Jewish children or the collective rebirth of Israel as a nation, the strongest metaphor to emerge in the wake of the Holocaust is that of resurrection. Rabbi Elchanan Wasserman’s dying words have not ceased to reverberate, that “The fire which burns our bodies will be the fire that restores the Jewish people.” Another rabbi, Yissachar Shlomo Teichtal, shortly before his murder in Auschwitz in 1944, wrote in a similar vein. “Now if we shall arise and ascend to Zion we can yet bring about a *tikkun* [‘mending,’ restitution] of the souls of the people Israel who were murdered as martyrs since it is on their account that we are being stimulated to return to our ancestral inheritance… Thus we bring about their rebirth.”⁵⁰
 
 footnotes:
-⁵⁰ Quoted in Fackenheim, To Mend the World
+⁵⁰ Quoted in Fackenheim, To Mend the World, 255.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 75
@@ -1569,10 +1569,10 @@ Reflection on the Shoah reveals two significant facts about contemporary Jewish 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/79](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%202%3B%20The%20Valley%20of%20the%20Shadow/r/79)
 
 
-The fundamental divide is between those who see the Holocaust as an unprecedented event which shatters our previous understanding of the covenant, and those who insist that the covenant survives intact even in the valley of the shadow of death. Those who take the first view see *Yom ha-Shoah*, Holocaust Memorial Day, as a seminal addition to the Jewish calendar, a turning point in history. Those who take the second see the Holocaust as a new dimension in an ancient grief, such as that expressed on the ninth of Av, the day of mourning for the destruction of the Temples.⁵² (New York: Summit Books, 1988), 314–72.
+The fundamental divide is between those who see the Holocaust as an unprecedented event which shatters our previous understanding of the covenant, and those who insist that the covenant survives intact even in the valley of the shadow of death. Those who take the first view see *Yom ha-Shoah*, Holocaust Memorial Day, as a seminal addition to the Jewish calendar, a turning point in history. Those who take the second see the Holocaust as a new dimension in an ancient grief, such as that expressed on the ninth of Av, the day of mourning for the destruction of the Temples.⁵²
 
 footnotes:
-⁵² For a discussion of this controversy, see Irving Greenberg, The Jewish Way
+⁵² For a discussion of this controversy, see Irving Greenberg, The Jewish Way (New York: Summit Books, 1988), 314–72.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 2; The Valley of the Shadow 80
@@ -1703,10 +1703,10 @@ Thus the State of Israel raises deep questions about Jewish destiny and the cove
 
 
 **Defining “home”**
-Ironically, the first impact of modernity on the messianic idea was a move away from the traditional concept of a national return to the promised land. In the first half of the nineteenth century, the early Reform congregations in Berlin and Hamburg created new liturgies in which the return to Zion was neutralised and reinterpreted.³ (New York: Oxford University Press, 1988), 43–61. The thinking behind these new prayer books was clear. Emancipation heralded a new era in Jewish history. But it was to take place in Europe, not Palestine.
+Ironically, the first impact of modernity on the messianic idea was a move away from the traditional concept of a national return to the promised land. In the first half of the nineteenth century, the early Reform congregations in Berlin and Hamburg created new liturgies in which the return to Zion was neutralised and reinterpreted.³ The thinking behind these new prayer books was clear. Emancipation heralded a new era in Jewish history. But it was to take place in Europe, not Palestine.
 
 footnotes:
-³ See, for example, Michael M. Meyer, Response to Modernity: History of the Reform Movement in Judaism
+³ See, for example, Michael M. Meyer, Response to Modernity: History of the Reform Movement in Judaism (New York: Oxford University Press, 1988), 43–61.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 12
@@ -1714,10 +1714,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/12)
 
 
-The idea of a return to Zion was proving an embarrassment. It laid Jews open to the charge that they could not be fully loyal citizens of their host countries, for they expected ultimately to leave.⁴ (Cambridge, MA: Harvard University Press, 1973), 80–103. The first Reform thinkers were anxious to insist that Jewish messianic hope had now changed. The prayer for the ingathering of exiles was deleted. The messiah was not a person but an age, and the age itself no longer signified Jewish national restoration but, as a later pronouncement put it, “the establishment of the kingdom of truth, justice and peace among all men.”⁵
+The idea of a return to Zion was proving an embarrassment. It laid Jews open to the charge that they could not be fully loyal citizens of their host countries, for they expected ultimately to leave.⁴ The first Reform thinkers were anxious to insist that Jewish messianic hope had now changed. The prayer for the ingathering of exiles was deleted. The messiah was not a person but an age, and the age itself no longer signified Jewish national restoration but, as a later pronouncement put it, “the establishment of the kingdom of truth, justice and peace among all men.”⁵
 
 footnotes:
-⁴ See Jacob Katz, Out of the Ghetto
+⁴ See Jacob Katz, Out of the Ghetto (Cambridge, MA: Harvard University Press, 1973), 80–103.
 ⁵ The passage is taken from the Pittsburgh Platform of 1885.
 
 
@@ -1726,10 +1726,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/13](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/13)
 
 
-Nineteenth-century Reform remained steadfast in its rejection of any form of Jewish nationalism. In 1885, the American Reform movement in its Pittsburgh Platform declared that “We consider ourselves no longer a nation, but a religious community, and therefore expect neither a return to Palestine…nor the restoration of any of the laws concerning the Jewish state.” In 1897, Reform rabbis protested against the convening of the first Zionist Congress, insisting again that Jews were a religious not a national group, and that with the destruction of the second Temple history had passed its verdict against the idea of a Jewish national destiny.⁶ (New York: Oxford University Press, 1980), 427–28.
+Nineteenth-century Reform remained steadfast in its rejection of any form of Jewish nationalism. In 1885, the American Reform movement in its Pittsburgh Platform declared that “We consider ourselves no longer a nation, but a religious community, and therefore expect neither a return to Palestine…nor the restoration of any of the laws concerning the Jewish state.” In 1897, Reform rabbis protested against the convening of the first Zionist Congress, insisting again that Jews were a religious not a national group, and that with the destruction of the second Temple history had passed its verdict against the idea of a Jewish national destiny.⁶
 
 footnotes:
-⁶ See Paul Mendes-Flohr and Jehuda Reinharz, The Jew in the Modern World: A Documentary History
+⁶ See Paul Mendes-Flohr and Jehuda Reinharz, The Jew in the Modern World: A Documentary History (New York: Oxford University Press, 1980), 427–28.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 14
@@ -1737,12 +1737,12 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/14)
 
 
-These sentiments provoked an immediate condemnation by the Orthodox rabbinate. In 1819, a group of distinguished rabbinical authorities, among them Rabbi Akiva Eger of Posen and Rabbi Moses Sofer of Pressburg, published their responses to the Hamburg liturgical reforms. The denial of the ingathering of exiles and the return to the land was, they argued, tantamount to heresy.⁷ Nonetheless, Orthodox opposition did not express itself in terms of a positive commitment to what subsequently became known as Zionism. To the contrary: the Jewish return to Israel would be brought about by God, not man, and in the meanwhile Jews remained bound, in Jeremiah’s words, to “Seek the peace of the city to which I have exiled you.”⁸ Samson Raphael Hirsch, the great spokesman of Western European Orthodoxy, was forthright in denying messianic activism. We pray, he wrote, for the end of exile, “but actively to accelerate its coming is prohibited to us.” Besides which, “Independent national life in Israel was never the essence or purpose of our existence as a nation, but only a means of fulfilling our spiritual mission.”⁹, translated by Bernard Drachma (New York: Feldheim, 1960), 107–8.
+These sentiments provoked an immediate condemnation by the Orthodox rabbinate. In 1819, a group of distinguished rabbinical authorities, among them Rabbi Akiva Eger of Posen and Rabbi Moses Sofer of Pressburg, published their responses to the Hamburg liturgical reforms. The denial of the ingathering of exiles and the return to the land was, they argued, tantamount to heresy.⁷ Nonetheless, Orthodox opposition did not express itself in terms of a positive commitment to what subsequently became known as Zionism. To the contrary: the Jewish return to Israel would be brought about by God, not man, and in the meanwhile Jews remained bound, in Jeremiah’s words, to “Seek the peace of the city to which I have exiled you.”⁸ Samson Raphael Hirsch, the great spokesman of Western European Orthodoxy, was forthright in denying messianic activism. We pray, he wrote, for the end of exile, “but actively to accelerate its coming is prohibited to us.” Besides which, “Independent national life in Israel was never the essence or purpose of our existence as a nation, but only a means of fulfilling our spiritual mission.”⁹
 
 footnotes:
 ⁷ Ibid., 150–55.
 ⁸ Jeremiah 29:7.
-⁹ Samson Raphael Hirsch, The Nineteen Letters on Judaism
+⁹ Samson Raphael Hirsch, The Nineteen Letters on Judaism, translated by Bernard Drachma (New York: Feldheim, 1960), 107–8.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 15
@@ -1758,10 +1758,10 @@ But the first stirrings of a new approach were not long in coming. The nationali
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/16](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/16)
 
 
-Both wrote within the rabbinic tradition. But they gave it a distinctively naturalistic interpretation. The messianic age would not come suddenly through divine intervention. It would come gradually, through a process set in motion by human initiative. Kalischer was critical of those who removed the messianic hope from history into metahistory. God, he wrote, “will not send the Messiah from heaven in a twinkling of an eye, to sound the great trumpet for the scattered of Israel and gather them into Jerusalem.” Instead “the Redemption will begin by awakening support among the philanthropists and by gaining the consent of the nations to the gathering of some of the scattered of Israel into the Holy Land.”¹⁰New York: Atheneum, 1980), 111.
+Both wrote within the rabbinic tradition. But they gave it a distinctively naturalistic interpretation. The messianic age would not come suddenly through divine intervention. It would come gradually, through a process set in motion by human initiative. Kalischer was critical of those who removed the messianic hope from history into metahistory. God, he wrote, “will not send the Messiah from heaven in a twinkling of an eye, to sound the great trumpet for the scattered of Israel and gather them into Jerusalem.” Instead “the Redemption will begin by awakening support among the philanthropists and by gaining the consent of the nations to the gathering of some of the scattered of Israel into the Holy Land.”¹⁰
 
 footnotes:
-¹⁰ Arthur Hertzberg, The Zionist Idea (
+¹⁰ Arthur Hertzberg, The Zionist Idea (New York: Atheneum, 1980), 111.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 17
@@ -1786,10 +1786,10 @@ It is important to ask why. For at the heart of Zionism, from its beginnings to 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/19](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/19)
 
 
-The reasons are complex, but one above all deserves attention. Biblical Judaism was, as we noted, a religion of history. The Pentateuch and the historical and prophetic books of the Bible trace the relationship between God and humanity through the shifting circumstances of national fate. The great covenantal addresses of Moses, Joshua and Ezra are recitations of the history of Israel seen through the eyes of faith. Yet remarkably, after the close of the biblical canon, the Jewish interest in history ceased. Between the first and fifteenth centuries CE there was virtually no historical writing by Jews.¹¹ (Seattle, WA: University of Washington Press, 1982). The vast literature of the mishnaic and talmudic periods, from the second to the sixth centuries CE, contains little direct historical material. Indeed, early rabbinic thought is marked by an almost wilful rejection of the normal categories of time. Midrash, the rabbinic genre of biblical interpretation, is systematically anachronistic, reading the personalities of the Bible as contemporaries of the sages. Rabbinic Judaism is a turning-away from historical consciousness.
+The reasons are complex, but one above all deserves attention. Biblical Judaism was, as we noted, a religion of history. The Pentateuch and the historical and prophetic books of the Bible trace the relationship between God and humanity through the shifting circumstances of national fate. The great covenantal addresses of Moses, Joshua and Ezra are recitations of the history of Israel seen through the eyes of faith. Yet remarkably, after the close of the biblical canon, the Jewish interest in history ceased. Between the first and fifteenth centuries CE there was virtually no historical writing by Jews.¹¹ The vast literature of the mishnaic and talmudic periods, from the second to the sixth centuries CE, contains little direct historical material. Indeed, early rabbinic thought is marked by an almost wilful rejection of the normal categories of time. Midrash, the rabbinic genre of biblical interpretation, is systematically anachronistic, reading the personalities of the Bible as contemporaries of the sages. Rabbinic Judaism is a turning-away from historical consciousness.
 
 footnotes:
-¹¹ See Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory
+¹¹ See Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory (Seattle, WA: University of Washington Press, 1982).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 20
@@ -1805,10 +1805,10 @@ The reason is not hard to seek. Jewish thought about the transition from past to
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/21](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/21)
 
 
-From then on the religious literature is marked by a growing tendency to political quietism and accommodation, and a move from historical to metahistorical thought. The marriage of religion, politics and military activism had proved catastrophic. Henceforth Judaism and history would be separate domains. Salvation would come from God, not man. The messianic age, and with it the recovery of Jewish national life, belonged to an indefinite future which would be brought about by repentance and prayer, not military action. Rabban Yochanan ben Zakkai, who witnessed the destruction of the Temple, said: “If there is a plant in your hand when they say to you, ‘Behold the Messiah!’ carry on planting, and only then go out and greet him.”¹², version B, chapter 31. Waiting, not acting, became the normative political stance. Speculating on when the end of exile would come was discouraged. The string of false messiahs who punctuated the Jewish Middle Ages only served to reinforce the conviction that human interference with history was uniformly disastrous. Theologically it was a form of presumption known as “forcing the end.”
+From then on the religious literature is marked by a growing tendency to political quietism and accommodation, and a move from historical to metahistorical thought. The marriage of religion, politics and military activism had proved catastrophic. Henceforth Judaism and history would be separate domains. Salvation would come from God, not man. The messianic age, and with it the recovery of Jewish national life, belonged to an indefinite future which would be brought about by repentance and prayer, not military action. Rabban Yochanan ben Zakkai, who witnessed the destruction of the Temple, said: “If there is a plant in your hand when they say to you, ‘Behold the Messiah!’ carry on planting, and only then go out and greet him.”¹² Waiting, not acting, became the normative political stance. Speculating on when the end of exile would come was discouraged. The string of false messiahs who punctuated the Jewish Middle Ages only served to reinforce the conviction that human interference with history was uniformly disastrous. Theologically it was a form of presumption known as “forcing the end.”
 
 footnotes:
-¹² Avot de-Rabbi Natan
+¹² Avot de-Rabbi Natan, version B, chapter 31.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 22
@@ -1816,11 +1816,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/22](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/22)
 
 
-Clearly this marked a transformation of Jewish consciousness, an internalisation of exile. Many of the biblical narratives operate simultaneously on a natural and supernatural plane. Their world is that of empirical events invested with religious meaning. Only occasionally are the laws of nature suspended. Josephus records a debate between three Jewish groups in the late second Temple period on the relationship between history and Divine Providence. The Sadducees, he writes, believe that events are brought about by man. The Essenes, a pietistic sect, believe that events are determined by God. The Pharisees however maintain that there is an interaction between the two. “It was God’s good pleasure that there should be a fusion and that the will of man with his virtue and vice should be admitted to the council chamber of fate.”¹³, 18,1,3. The Pharisaic view allowed for human initiative in the shaping of history without denying the presence of the Divine. But while Pharisaism became the normative voice of Judaism, its political and military activism – dramatised by the Jerusalem Talmud in the person of R. Akiva, supporter of the Bar Kochba rebellion¹⁴ 4:7. – came to be seen as ill-advised, self-destructive and ultimately impious.
+Clearly this marked a transformation of Jewish consciousness, an internalisation of exile. Many of the biblical narratives operate simultaneously on a natural and supernatural plane. Their world is that of empirical events invested with religious meaning. Only occasionally are the laws of nature suspended. Josephus records a debate between three Jewish groups in the late second Temple period on the relationship between history and Divine Providence. The Sadducees, he writes, believe that events are brought about by man. The Essenes, a pietistic sect, believe that events are determined by God. The Pharisees however maintain that there is an interaction between the two. “It was God’s good pleasure that there should be a fusion and that the will of man with his virtue and vice should be admitted to the council chamber of fate.”¹³ The Pharisaic view allowed for human initiative in the shaping of history without denying the presence of the Divine. But while Pharisaism became the normative voice of Judaism, its political and military activism – dramatised by the Jerusalem Talmud in the person of R. Akiva, supporter of the Bar Kochba rebellion¹⁴ – came to be seen as ill-advised, self-destructive and ultimately impious.
 
 footnotes:
-¹³ Josephus, Antiquities
-¹⁴ Jerusalem Talmud, Ta’anit
+¹³ Josephus, Antiquities, 18,1,3.
+¹⁴ Jerusalem Talmud, Ta’anit 4:7.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 23
@@ -1836,10 +1836,10 @@ Thus Orthodoxy by the nineteenth century had been heir to a deeply embedded trad
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/24](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/24)
 
 
-The terms of exile had been set out in a talmudic passage in the tractate of *Ketubot*,¹⁵ 111a. according to which God had imposed three oaths on Israel and the nations. The people of Israel had promised not to rebel against the nations to which they had been exiled, nor to go back to the land of Israel “by a wall” (collectively and by force). In return the nations promised not to oppress Israel “too much.” Exile was thus something which could and should be endured until Heaven itself intervened to bring it to an end. This source was later to become a key text in the Orthodox battle against Zionism.
+The terms of exile had been set out in a talmudic passage in the tractate of *Ketubot*,¹⁵ according to which God had imposed three oaths on Israel and the nations. The people of Israel had promised not to rebel against the nations to which they had been exiled, nor to go back to the land of Israel “by a wall” (collectively and by force). In return the nations promised not to oppress Israel “too much.” Exile was thus something which could and should be endured until Heaven itself intervened to bring it to an end. This source was later to become a key text in the Orthodox battle against Zionism.
 
 footnotes:
-¹⁵ Babylonian Talmud, Ketubot
+¹⁵ Babylonian Talmud, Ketubot 111a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 25
@@ -1905,10 +1905,10 @@ But Orthodox opposition to Zionism could not be unanimous, for two equally press
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/32)
 
 
-The first was a sharp rejection of Zionism and all that it represented. In 1900 a collection of rabbinic reactions was published under the title *Or la-Yesharim* (“Light for the Upright”). It was an impressive marshalling of forces against the movement, bringing together as it did both sides of East European Orthodoxy, Mitnagdim and Chassidim alike. The most systematic denunciation was given by the then leader of the Lubavitch Chassidim, R. Shalom Baer Schneersohn. The Zionists were, he argued, more threatening than previous generations of rebels against tradition. They at least knew that they were sinning, so there was a hope that one day they might repent. But the Zionists, by making nationalism a substitute for Torah, were redefining the terms of Judaism. There was therefore no hope that they would repent. This redefinition – the substitution of “culture” for religion – was essential to Zionism, Herzl’s disclaimers notwithstanding. Religious belief allowed Jews to come to terms with exile. It was an atonement for sins, to be ended only at the will of God. But Zionism needed to create a determination among Jews to end their exile, so it was forced to subvert religious belief. Zionism could not be religiously neutral. Acutely, Rabbi Schneersohn laid bare the secularising implications of Jewish nationalism and political activity.¹⁶ (Philadelphia, PA: Jewish Publication Society, 1988), 203–26.
+The first was a sharp rejection of Zionism and all that it represented. In 1900 a collection of rabbinic reactions was published under the title *Or la-Yesharim* (“Light for the Upright”). It was an impressive marshalling of forces against the movement, bringing together as it did both sides of East European Orthodoxy, Mitnagdim and Chassidim alike. The most systematic denunciation was given by the then leader of the Lubavitch Chassidim, R. Shalom Baer Schneersohn. The Zionists were, he argued, more threatening than previous generations of rebels against tradition. They at least knew that they were sinning, so there was a hope that one day they might repent. But the Zionists, by making nationalism a substitute for Torah, were redefining the terms of Judaism. There was therefore no hope that they would repent. This redefinition – the substitution of “culture” for religion – was essential to Zionism, Herzl’s disclaimers notwithstanding. Religious belief allowed Jews to come to terms with exile. It was an atonement for sins, to be ended only at the will of God. But Zionism needed to create a determination among Jews to end their exile, so it was forced to subvert religious belief. Zionism could not be religiously neutral. Acutely, Rabbi Schneersohn laid bare the secularising implications of Jewish nationalism and political activity.¹⁶
 
 footnotes:
-¹⁶ See Ehud Luz, Parallels Meet
+¹⁶ See Ehud Luz, Parallels Meet (Philadelphia, PA: Jewish Publication Society, 1988), 203–26.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 33
@@ -1916,10 +1916,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/33)
 
 
-It was a view shared by almost all the major rabbinical figures of Eastern Europe. Rabbi Chaim Soloveitchik of Brisk called Zionism “a public sin,” and Rabbi Zadok ha-Cohen of Lublin termed it “the work of Satan.” Rabbi Meir Simcha ha-Cohen of Dvinsk declared that “the Zionist vision is driving Israel to destruction, Heaven forbid.” The saintly Rabbi Israel Meir ha-Cohen invoked the talmudic passage of the three oaths to remind his followers that the Jewish fate was to remain in exile until redeemed by God.¹⁷ (London: Hamadfis, 1958), 179–244.
+It was a view shared by almost all the major rabbinical figures of Eastern Europe. Rabbi Chaim Soloveitchik of Brisk called Zionism “a public sin,” and Rabbi Zadok ha-Cohen of Lublin termed it “the work of Satan.” Rabbi Meir Simcha ha-Cohen of Dvinsk declared that “the Zionist vision is driving Israel to destruction, Heaven forbid.” The saintly Rabbi Israel Meir ha-Cohen invoked the talmudic passage of the three oaths to remind his followers that the Jewish fate was to remain in exile until redeemed by God.¹⁷
 
 footnotes:
-¹⁷ For a collection of these and similar statements, see I. Domb, The Transformation
+¹⁷ For a collection of these and similar statements, see I. Domb, The Transformation (London: Hamadfis, 1958), 179–244.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 34
@@ -1927,10 +1927,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/34)
 
 
-Not all those who saw the dangers of secular Zionism could be termed anti-Zionists. There were those who saw the importance of settlement in Palestine, both as a refuge from persecution and as a less assimilatory environment than Europe. They refused at all costs, however, to work alongside the secularists. And they rejected their interpretation of Jewish destiny and identity. Judaism was a religion, not a nationalism. Nor was there any religious significance to a Jewish state as such. It was the land, not the state, of Israel that was holy. Characteristic of this group, though of a later period, was Isaac Breuer (1883–1946), grandson of Samson Raphael Hirsch.¹⁸, edited by Jacob Levinger (Jerusalem: Israel Universities Press, 1974). For a recent study of Breuer’s thought see Alan Mittelman, *Between Kant and Kabbalah* (Albany, NY: State University of New York Press, 1990). Breuer contrasted Zionism with what he called “Torah nationalism.” The former asserted the sovereignty of the nation, the latter the sovereignty of God. This was the second response, perhaps best termed non-Zionism.
+Not all those who saw the dangers of secular Zionism could be termed anti-Zionists. There were those who saw the importance of settlement in Palestine, both as a refuge from persecution and as a less assimilatory environment than Europe. They refused at all costs, however, to work alongside the secularists. And they rejected their interpretation of Jewish destiny and identity. Judaism was a religion, not a nationalism. Nor was there any religious significance to a Jewish state as such. It was the land, not the state, of Israel that was holy. Characteristic of this group, though of a later period, was Isaac Breuer (1883–1946), grandson of Samson Raphael Hirsch.¹⁸ Breuer contrasted Zionism with what he called “Torah nationalism.” The former asserted the sovereignty of the nation, the latter the sovereignty of God. This was the second response, perhaps best termed non-Zionism.
 
 footnotes:
-¹⁸ For an English anthology of Breuer’s writings, see Isaac Breuer, Concepts of Judaism
+¹⁸ For an English anthology of Breuer’s writings, see Isaac Breuer, Concepts of Judaism, edited by Jacob Levinger (Jerusalem: Israel Universities Press, 1974). For a recent study of Breuer’s thought see Alan Mittelman, Between Kant and Kabbalah (Albany, NY: State University of New York Press, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 35
@@ -1954,10 +1954,10 @@ In the meanwhile, those Orthodox Jews who supported the Zionist enterprise deter
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/37](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/37)
 
 
-Mohilewer, and especially Reines, thus hoped to sidestep both objections voiced by the traditionalist rabbis, that Zionism was a secularisation of the messianic idea, and that in any case it was forbidden to work with the non-religious. In answer to the first, Reines insisted that the traditional idea of redemption had no connection with the practical task of providing a refuge for endangered Jews. So far did he distinguish between the two that he supported Herzl’s proposal in 1903 to settle Jews in Uganda, a plan inconceivable to those who saw an essential connection between Zionism and the biblical promise of return. In answer to the second, both men argued that when it came to saving life, religious differences were of no account. As R. Mohilewer put it in his letter to the first Zionist Congress, “Our attitude toward those among us who do not observe the religious precepts must be, as it were, as if fire had taken hold of our homes, imperilling our persons and our property. Under such circumstances would we not receive anyone gladly and with love who, though irreligious in our eyes, came to rescue us?”¹⁹, 402.
+Mohilewer, and especially Reines, thus hoped to sidestep both objections voiced by the traditionalist rabbis, that Zionism was a secularisation of the messianic idea, and that in any case it was forbidden to work with the non-religious. In answer to the first, Reines insisted that the traditional idea of redemption had no connection with the practical task of providing a refuge for endangered Jews. So far did he distinguish between the two that he supported Herzl’s proposal in 1903 to settle Jews in Uganda, a plan inconceivable to those who saw an essential connection between Zionism and the biblical promise of return. In answer to the second, both men argued that when it came to saving life, religious differences were of no account. As R. Mohilewer put it in his letter to the first Zionist Congress, “Our attitude toward those among us who do not observe the religious precepts must be, as it were, as if fire had taken hold of our homes, imperilling our persons and our property. Under such circumstances would we not receive anyone gladly and with love who, though irreligious in our eyes, came to rescue us?”¹⁹
 
 footnotes:
-¹⁹ Hertzberg, The Zionist Idea
+¹⁹ Hertzberg, The Zionist Idea, 402.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 38
@@ -1973,10 +1973,10 @@ To be sure, Reines and Mohilewer both believed that the physical return of Jews 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/39](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/39)
 
 
-The third response, then, was a pragmatic and non-messianic religious Zionism. But the ingathering of exiles to the biblical land could hardly avoid a messianic interpretation, and it found its most powerful exponent in Rabbi Abraham Isaac Kook (1865–1935), the first Chief Rabbi of pre-state Israel.²⁰, translated by Ben Zion Bokser (London: SPCK, 1979). Rabbi Kook was a mystic, and was thus able to draw on the rich vocabulary of Jewish mysticism to explain the apparent paradox of a redemptive process brought about by non-religious Jews. Appearance and reality are, for the mystic, two quite different things.
+The third response, then, was a pragmatic and non-messianic religious Zionism. But the ingathering of exiles to the biblical land could hardly avoid a messianic interpretation, and it found its most powerful exponent in Rabbi Abraham Isaac Kook (1865–1935), the first Chief Rabbi of pre-state Israel.²⁰ Rabbi Kook was a mystic, and was thus able to draw on the rich vocabulary of Jewish mysticism to explain the apparent paradox of a redemptive process brought about by non-religious Jews. Appearance and reality are, for the mystic, two quite different things.
 
 footnotes:
-²⁰ For a collection of R. Kook’s writings in English, see Abraham Isaac Kook
+²⁰ For a collection of R. Kook’s writings in English, see Abraham Isaac Kook, translated by Ben Zion Bokser (London: SPCK, 1979).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 40
@@ -2017,10 +2017,10 @@ The parameters of the debate were largely fixed by the early twentieth century, 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/44](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/44)
 
 
-At one extreme, represented by Neturei Karta (“Guardians of the City”), is a small but intense group of anti-Zionists who continue the argument that secular nationalism is a form of idolatry, deeply corrupting of the Jewish vocation. The most articulate exponent of this view was Rabbi Joel Teitelbaum (1888–1981), leader of the Satmar Chassidim. As we saw in the last chapter, Rabbi Teitelbaum maintained that Zionism had been responsible for the Holocaust. Jews had broken their oath to wait patiently in exile, and as a result the nations had broken theirs, not to oppress Israel too much. The State of Israel was a demonic creation. Its government is secular and therefore has no religious significance. Religious Zionists compound the offence by seeing in Israel the beginning of redemption. This is a false messianism as dangerous as that of Shabbetai Zevi in the seventeenth century. Israel’s military and political activism constitute a flouting of the necessary religious posture of quietism and trust. Besides which, exile has a divine purpose which Zionism seeks prematurely to end. “By virtue of the exile of Israel among the nations, the glory of God will fill the earth.” The proof of these assertions is that the existence of the state has not, as Zionists predicted, ended hostility toward Jews. It has increased it. The wars Israel has had to fight are evidence of divine displeasure. “If the [Zionists] would only give up their state and government, they would undoubtedly remove thereby the wrath of God and all of these hardships would vanish.”²¹ 31:2 (Spring 1982), 135–52.
+At one extreme, represented by Neturei Karta (“Guardians of the City”), is a small but intense group of anti-Zionists who continue the argument that secular nationalism is a form of idolatry, deeply corrupting of the Jewish vocation. The most articulate exponent of this view was Rabbi Joel Teitelbaum (1888–1981), leader of the Satmar Chassidim. As we saw in the last chapter, Rabbi Teitelbaum maintained that Zionism had been responsible for the Holocaust. Jews had broken their oath to wait patiently in exile, and as a result the nations had broken theirs, not to oppress Israel too much. The State of Israel was a demonic creation. Its government is secular and therefore has no religious significance. Religious Zionists compound the offence by seeing in Israel the beginning of redemption. This is a false messianism as dangerous as that of Shabbetai Zevi in the seventeenth century. Israel’s military and political activism constitute a flouting of the necessary religious posture of quietism and trust. Besides which, exile has a divine purpose which Zionism seeks prematurely to end. “By virtue of the exile of Israel among the nations, the glory of God will fill the earth.” The proof of these assertions is that the existence of the state has not, as Zionists predicted, ended hostility toward Jews. It has increased it. The wars Israel has had to fight are evidence of divine displeasure. “If the [Zionists] would only give up their state and government, they would undoubtedly remove thereby the wrath of God and all of these hardships would vanish.”²¹
 
 footnotes:
-²¹ See Alan Nadler, “Piety and Politics: The Case of the Satmar Rebbe,” Judaism
+²¹ See Alan Nadler, “Piety and Politics: The Case of the Satmar Rebbe,” Judaism 31:2 (Spring 1982), 135–52.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 45
@@ -2028,10 +2028,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/45](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/45)
 
 
-Ironically, these Chassidic views find an echo in the writings of some Jewish secularists who take a diametrically opposed view of the relation between Jewish and religious identity. George Steiner, for example, has argued that the Jewish vocation is to remain in permanent exile until a metaphysical end of days. The Jewish homeland is the text, not a geographical territory. To be sure, the Bible speaks of a homecoming, but “not *now*, not necessarily in secular time.” Jews are destined to be “a pilgrim tribe housed not in place but in time, not rooted but millennially equipped with legs.” Israel, for Steiner, represents a betrayal of the classic values of Judaism: a distrust of nationalism and the value of the state, and a reflection of the military ethic of power.²² (Winter/Spring 1985), 4–25. Steiner’s views, despite their secularism, have a striking similarity to those of Rabbi Teitelbaum.
+Ironically, these Chassidic views find an echo in the writings of some Jewish secularists who take a diametrically opposed view of the relation between Jewish and religious identity. George Steiner, for example, has argued that the Jewish vocation is to remain in permanent exile until a metaphysical end of days. The Jewish homeland is the text, not a geographical territory. To be sure, the Bible speaks of a homecoming, but “not *now*, not necessarily in secular time.” Jews are destined to be “a pilgrim tribe housed not in place but in time, not rooted but millennially equipped with legs.” Israel, for Steiner, represents a betrayal of the classic values of Judaism: a distrust of nationalism and the value of the state, and a reflection of the military ethic of power.²² Steiner’s views, despite their secularism, have a striking similarity to those of Rabbi Teitelbaum.
 
 footnotes:
-²² George Steiner, “Our Homeland, the Text,” Salmagundi
+²² George Steiner, “Our Homeland, the Text,” Salmagundi (Winter/Spring 1985), 4–25.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 46
@@ -2048,10 +2048,10 @@ At the opposite extreme is the philosophy of Gush Emunim, a group inspired by Ra
 
 
 **Non-messianic religious Zionism**
-Both extremes take the messianic perspective as determinative.²³ 6:2 (May 1986), 197–210; Chaim Waxman, “Messianism, Zionism and the State of Israel,” *Modern Judaism* 7:2 (May 1987), 175–92; Shubert Spero, “Does Traditional Jewish Messianism Imply Inevitability?,” *Modern Judaism* 8:3 (October 1988), 271–86. Their view is that the State of Israel represents a massive transformation in the terms of Jewish life, and no change so radical can resist categorisation within the either/or of exile and redemption. For the anti-Zionists a humanly-inspired, secular and partial return cannot be redemption. Therefore it must be a new and deeper dimension of exile. For the messianic Zionists, a return cannot be exile. Therefore it is redemption, and its imperfect character is more apparent and temporary than lasting and real. The difficulty of charting a position between these two extremes is the classic dilemma of moderate religious Zionism. It is a formidable difficulty, for it requires reintroducing a historical perspective within the metahistorical framework of rabbinic thought. Can a religious expression be found for the recovery of Jewish sovereignty, without denying its significance altogether, but without at the same time lifting it to the plane of “the end of days”?
+Both extremes take the messianic perspective as determinative.²³ Their view is that the State of Israel represents a massive transformation in the terms of Jewish life, and no change so radical can resist categorisation within the either/or of exile and redemption. For the anti-Zionists a humanly-inspired, secular and partial return cannot be redemption. Therefore it must be a new and deeper dimension of exile. For the messianic Zionists, a return cannot be exile. Therefore it is redemption, and its imperfect character is more apparent and temporary than lasting and real. The difficulty of charting a position between these two extremes is the classic dilemma of moderate religious Zionism. It is a formidable difficulty, for it requires reintroducing a historical perspective within the metahistorical framework of rabbinic thought. Can a religious expression be found for the recovery of Jewish sovereignty, without denying its significance altogether, but without at the same time lifting it to the plane of “the end of days”?
 
 footnotes:
-²³ See Menachem Kellner, “Messianic Postures in Israel Today,” Modern Judaism
+²³ See Menachem Kellner, “Messianic Postures in Israel Today,” Modern Judaism 6:2 (May 1986), 197–210; Chaim Waxman, “Messianism, Zionism and the State of Israel,” Modern Judaism 7:2 (May 1987), 175–92; Shubert Spero, “Does Traditional Jewish Messianism Imply Inevitability?,” Modern Judaism 8:3 (October 1988), 271–86.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 48
@@ -2059,10 +2059,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/48](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/48)
 
 
-One attempt to do so was given by the influential Orthodox thinker, Rabbi Joseph Soloveitchik, in an essay entitled *Kol Dodi Dofek* (“The Sound of My Lover Knocking”).²⁴ (Jerusalem: World Zionist Organisation, 1981), 9–56. The transition from Holocaust to national sovereignty was, for Rabbi Soloveitchik, a divine summons to respond to history. History is not the bearer of unambiguous messages. Instead, like the relationship between lover and beloved in the Song of Songs, it is a series of intimations that may or may not be recognised and reciprocated. God knocks on the door of human consciousness, and all depends on whether we rush to admit Him, or delay and find that the moment has passed.
+One attempt to do so was given by the influential Orthodox thinker, Rabbi Joseph Soloveitchik, in an essay entitled *Kol Dodi Dofek* (“The Sound of My Lover Knocking”).²⁴ The transition from Holocaust to national sovereignty was, for Rabbi Soloveitchik, a divine summons to respond to history. History is not the bearer of unambiguous messages. Instead, like the relationship between lover and beloved in the Song of Songs, it is a series of intimations that may or may not be recognised and reciprocated. God knocks on the door of human consciousness, and all depends on whether we rush to admit Him, or delay and find that the moment has passed.
 
 footnotes:
-²⁴ R. Joseph Soloveitchik, Divrei Hagut ve-Ha’arakhah
+²⁴ R. Joseph Soloveitchik, Divrei Hagut ve-Ha’arakhah (Jerusalem: World Zionist Organisation, 1981), 9–56.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 49
@@ -2070,10 +2070,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/49)
 
 
-The Holocaust, followed by the creation of the state, was such a moment. It posed for Jews the question of whether they would see the sequence of events as incidents of external fate or as a divine call to inward renewal. Rabbi Soloveitchik implicitly suggested that the messianic character of modern Jewish history depended on how Jews responded to it. Covenantal history is not made by acts of God alone. It is made by the interaction of God and man. At present, Jews were linked in what he called a “covenant of fate.” They had not yet been reunited in a “covenant of destiny.” The State of Israel therefore still lacked religious significance until Jews had internalised its religious imperative, a call to renew the covenant of destiny. “As a secular-historical entity that is not animated by any covenantal goal, the State does not excite me.”²⁵ (Hebrew), (Jerusalem: Orot, 1974), 430. In biblical language, it was Exodus without Sinai. It was an event in secular history that had not yet penetrated to religious consciousness, and would not do so until it became the context of religious revival.
+The Holocaust, followed by the creation of the state, was such a moment. It posed for Jews the question of whether they would see the sequence of events as incidents of external fate or as a divine call to inward renewal. Rabbi Soloveitchik implicitly suggested that the messianic character of modern Jewish history depended on how Jews responded to it. Covenantal history is not made by acts of God alone. It is made by the interaction of God and man. At present, Jews were linked in what he called a “covenant of fate.” They had not yet been reunited in a “covenant of destiny.” The State of Israel therefore still lacked religious significance until Jews had internalised its religious imperative, a call to renew the covenant of destiny. “As a secular-historical entity that is not animated by any covenantal goal, the State does not excite me.”²⁵ In biblical language, it was Exodus without Sinai. It was an event in secular history that had not yet penetrated to religious consciousness, and would not do so until it became the context of religious revival.
 
 footnotes:
-²⁵ R. Joseph Soloveitchik, In Aloneness, In Togetherness
+²⁵ R. Joseph Soloveitchik, In Aloneness, In Togetherness (Hebrew), (Jerusalem: Orot, 1974), 430.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 50
@@ -2081,10 +2081,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/50](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/50)
 
 
-Two significant thinkers influenced by Rabbi Soloveitchik, his son-in-law Aharon Lichtenstein and the more radical David Hartman, have explored the religious possibilities of a non-messianic state. For Lichtenstein, the creation of a Jewish society as such has intrinsic significance. Judaism rejects the idea of religion as a purely private relationship between the individual and God, the “flight of the alone to the Alone.” A “spiritually oriented society” is “an indispensable condition for the fulfillment of the individual Jew.” Society is the vehicle of “personal and collective beatitude.” Israel therefore represents a necessary recovery of Judaism’s public domain.²⁶, edited by Arthur A. Cohen (New York: Harper and Row, 1970), 421–50.
+Two significant thinkers influenced by Rabbi Soloveitchik, his son-in-law Aharon Lichtenstein and the more radical David Hartman, have explored the religious possibilities of a non-messianic state. For Lichtenstein, the creation of a Jewish society as such has intrinsic significance. Judaism rejects the idea of religion as a purely private relationship between the individual and God, the “flight of the alone to the Alone.” A “spiritually oriented society” is “an indispensable condition for the fulfillment of the individual Jew.” Society is the vehicle of “personal and collective beatitude.” Israel therefore represents a necessary recovery of Judaism’s public domain.²⁶
 
 footnotes:
-²⁶ Aharon Lichtenstein, “Religion and State: The Case for Interaction,” in Arguments and Doctrines
+²⁶ Aharon Lichtenstein, “Religion and State: The Case for Interaction,” in Arguments and Doctrines, edited by Arthur A. Cohen (New York: Harper and Row, 1970), 421–50.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 51
@@ -2092,10 +2092,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/51](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/51)
 
 
-This too is the thrust of Hartman’s argument. Judaism, he argues, contains both a “covenant of intimacy” and a “covenant of social and political action.” It contains commands which link the individual to God, and others which bid him to build social, economic and political structures that bring the divine presence into the societal sphere. In the diaspora this second aspect is necessarily attenuated. To live outside Israel is to live in a predominantly non-Jewish society, one in which the public culture and its institutions are governed by other norms. Israel “expands the possible range of halakhic involvement in human affairs beyond the circumscribed borders of home and synagogue to the public domain.”²⁷ 7:3 (October 1987), 229–52; *Conflicting Visions* (New York: Schocken, 1990).
+This too is the thrust of Hartman’s argument. Judaism, he argues, contains both a “covenant of intimacy” and a “covenant of social and political action.” It contains commands which link the individual to God, and others which bid him to build social, economic and political structures that bring the divine presence into the societal sphere. In the diaspora this second aspect is necessarily attenuated. To live outside Israel is to live in a predominantly non-Jewish society, one in which the public culture and its institutions are governed by other norms. Israel “expands the possible range of halakhic involvement in human affairs beyond the circumscribed borders of home and synagogue to the public domain.”²⁷
 
 footnotes:
-²⁷ David Hartman, “The Challenge of Modern Israel to Traditional Judaism,” Modern Judaism
+²⁷ David Hartman, “The Challenge of Modern Israel to Traditional Judaism,” Modern Judaism 7:3 (October 1987), 229–52; Conflicting Visions (New York: Schocken, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 52
@@ -2103,10 +2103,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/52](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/52)
 
 
-These formulations, though, are difficult to translate into the reality of the contemporary state, which remains predominantly secular in orientation. When Judaism enters the public domain it is often in the form of sectarian politics or angry clashes with Israeli secularists. Evidence of Lichtenstein’s “collective beatitude” or Hartman’s expansion of halakhic involvement are hard to find. There is thus a certain logic to the controversial position maintained for close to half a century by the Israeli thinker Yeshayahu Leibowitz.²⁸ (Hebrew) (Jerusalem: Schocken, 1976); *Faith, History and Values* (Hebrew) (Jerusalem: Hebrew University Press, 1982). Leibowitz denies any religious significance to the state. Israel constitutes a single negative proposition: that Jews have refused to carry on being ruled by Gentiles. Beyond that it signifies nothing. The state as such, like all states, is an intrinsically secular entity and of instrumental value only. Leibowitz has been an untiring advocate of the formal separation of religion and state and has argued that their association leads to a variety of offences. It corrupts the religious establishment; it encourages the development of pseudo-messianism; and it results in the religious worship of military force, the very opposite of traditional Jewish values.
+These formulations, though, are difficult to translate into the reality of the contemporary state, which remains predominantly secular in orientation. When Judaism enters the public domain it is often in the form of sectarian politics or angry clashes with Israeli secularists. Evidence of Lichtenstein’s “collective beatitude” or Hartman’s expansion of halakhic involvement are hard to find. There is thus a certain logic to the controversial position maintained for close to half a century by the Israeli thinker Yeshayahu Leibowitz.²⁸ Leibowitz denies any religious significance to the state. Israel constitutes a single negative proposition: that Jews have refused to carry on being ruled by Gentiles. Beyond that it signifies nothing. The state as such, like all states, is an intrinsically secular entity and of instrumental value only. Leibowitz has been an untiring advocate of the formal separation of religion and state and has argued that their association leads to a variety of offences. It corrupts the religious establishment; it encourages the development of pseudo-messianism; and it results in the religious worship of military force, the very opposite of traditional Jewish values.
 
 footnotes:
-²⁸ Leibowitz’s major essays are collected in Judaism, the Jewish People and the State of Israel
+²⁸ Leibowitz’s major essays are collected in Judaism, the Jewish People and the State of Israel (Hebrew) (Jerusalem: Schocken, 1976); Faith, History and Values (Hebrew) (Jerusalem: Hebrew University Press, 1982).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 53
@@ -2122,10 +2122,10 @@ Leibowitz’s position, though, illustrates one dilemma of the religious encount
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/54](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/54)
 
 
-The gradualist position, argued variously by Soloveitchik, Lichtenstein, Hartman and Leibowitz, depends on Israel becoming the context of some form of religious renaissance. In a sense it has, but mainly within the communities of the non- and anti-Zionists and the religious nationalists. Israel, in other words, has not resisted the sectarianising thrust of modernity, in which religion retains a powerful force over sub-communities but fails to provide an overarching framework of shared values. This has lent a certain power to non-Zionist Orthodoxy, represented by majority of the yeshiva community and by political parties such as Agudat Yisrael.²⁹ (New York: Oxford University Press, 1989), 89–125.
+The gradualist position, argued variously by Soloveitchik, Lichtenstein, Hartman and Leibowitz, depends on Israel becoming the context of some form of religious renaissance. In a sense it has, but mainly within the communities of the non- and anti-Zionists and the religious nationalists. Israel, in other words, has not resisted the sectarianising thrust of modernity, in which religion retains a powerful force over sub-communities but fails to provide an overarching framework of shared values. This has lent a certain power to non-Zionist Orthodoxy, represented by majority of the yeshiva community and by political parties such as Agudat Yisrael.²⁹
 
 footnotes:
-²⁹ For the tensions and paradoxes this has created, see Aviezer Ravitzky, “Exile in the Holy Land: The Dilemma of Haredi Jewry,” in Peter Medding (ed.), Israel: State and Society, 1948–1988 [Studies in Contemporary Jewry, V]
+²⁹ For the tensions and paradoxes this has created, see Aviezer Ravitzky, “Exile in the Holy Land: The Dilemma of Haredi Jewry,” in Peter Medding (ed.), Israel: State and Society, 1948–1988 [Studies in Contemporary Jewry, V] (New York: Oxford University Press, 1989), 89–125.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 55
@@ -2141,10 +2141,10 @@ These circles continue the line established by the Central and East European opp
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/56](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/56)
 
 
-Religious non-Zionists tend to take a less optimistic view of the thrust of modern Jewish history than do religious Zionists. While the latter focus on Israel’s role in enhancing a sense of peoplehood and return even among non-religious Jews, the former note its effect in secularising Jewish existence.³⁰, edited by Charles Liebman (Jerusalem: Keter, 1990), 21–44. Undeniably, both are valid perceptions. But as Israel’s internal conflicts have continued, it has been easier to see the interplay between religion and society in terms of confrontation rather than synthesis. This is the non-Zionist position, and it has emerged with considerable force – ideological, demographic and political – in recent years.
+Religious non-Zionists tend to take a less optimistic view of the thrust of modern Jewish history than do religious Zionists. While the latter focus on Israel’s role in enhancing a sense of peoplehood and return even among non-religious Jews, the former note its effect in secularising Jewish existence.³⁰ Undeniably, both are valid perceptions. But as Israel’s internal conflicts have continued, it has been easier to see the interplay between religion and society in terms of confrontation rather than synthesis. This is the non-Zionist position, and it has emerged with considerable force – ideological, demographic and political – in recent years.
 
 footnotes:
-³⁰ See for example, Amnon Levi, “The Haredi Press and Secular Society,” in Religious and Secular: Conflict and Accommodation between Jews in Israel
+³⁰ See for example, Amnon Levi, “The Haredi Press and Secular Society,” in Religious and Secular: Conflict and Accommodation between Jews in Israel, edited by Charles Liebman (Jerusalem: Keter, 1990), 21–44.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 57
@@ -2152,10 +2152,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/57](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/57)
 
 
-Orthodox attitudes to Israel, then, have shown no tendency to converge over time. This applies not only to large philosophical questions but also to fundamental issues of Jewish law as they apply to the state. Four examples epitomise the problem. The first concerns religious expressions of the fact of statehood. Israel’s Chief Rabbinate formulated a prayer for the state which describes it as *reshit tzemichat geulatenu*, the “first flowering of our redemption,” an important theological claim which sets contemporary Israel at least at the beginning of a messianic process. It also recognises *Yom ha-Atzmaut*, Israel’s Independence Day, as a religious festival marked by special prayers, thus seeing it as a phenomenon of the divine involvement in history. Neither of these institutions is recognised in non- and anti-Zionist religious circles.³¹Jerusalem: Torah Shelemah Institute, 1968); Bernard Kasper, “Reshit Zemichat Geulatenu,” in Jonathan Sacks (ed.), *Tradition and Transition* (London: Jews’ College Publications, 1986), 107–16.
+Orthodox attitudes to Israel, then, have shown no tendency to converge over time. This applies not only to large philosophical questions but also to fundamental issues of Jewish law as they apply to the state. Four examples epitomise the problem. The first concerns religious expressions of the fact of statehood. Israel’s Chief Rabbinate formulated a prayer for the state which describes it as *reshit tzemichat geulatenu*, the “first flowering of our redemption,” an important theological claim which sets contemporary Israel at least at the beginning of a messianic process. It also recognises *Yom ha-Atzmaut*, Israel’s Independence Day, as a religious festival marked by special prayers, thus seeing it as a phenomenon of the divine involvement in history. Neither of these institutions is recognised in non- and anti-Zionist religious circles.³¹
 
 footnotes:
-³¹ See, for example, Menachem Kasher, Ha-Tekufah ha-Gedolah (
+³¹ See, for example, Menachem Kasher, Ha-Tekufah ha-Gedolah (Jerusalem: Torah Shelemah Institute, 1968); Bernard Kasper, “Reshit Zemichat Geulatenu,” in Jonathan Sacks (ed.), Tradition and Transition (London: Jews’ College Publications, 1986), 107–16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 58
@@ -2163,10 +2163,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/58](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/58)
 
 
-The second concerns the source of authority of secular legislation in the state. At least three views have been taken. The first sees laws passed by the Knesset, Israel’s parliament, as having the same status as those legislated by a non-Jewish government. They are to be obeyed under the rule of *dina de-malkhuta dina*, “the law of the land is law.” On this view, there is no difference between Israel and elsewhere or between a Jewish and a non-Jewish legislature. Since both are secular, neither has religious significance; their authority derives from other sources. The second sees the Knesset as a continuation of Jewish powers of self-government in exile. It has the status, in Jewish law, of *bnei ha-ir*, the “members of a town,” who have the power, based on mutual agreement, to create and impose local legislation (*takkanot ha-kahal*). On this view, Israel is a recovery of the limited powers of autonomy Jews held from the collapse of monarchy to the beginning of emancipation. The third sees Israel’s parliament as functionally equivalent to biblical *malkhut*, “monarchy,” which has authority in matters of national security and welfare. On this view, Israel is a more fundamental development in Jewish life, a return perhaps to the order established by the early Hasmonean kings.³² 9:3 (October 1989), 289–310; Gerald Blidstein, “The State of Israel in Halakhic Thought,” in Schubert Spero and Yitzchak Pessin (eds.), *Religious Zionism After Forty Years of Statehood* (Jerusalem: World Zionist Organisation, 1989), 254–76.
+The second concerns the source of authority of secular legislation in the state. At least three views have been taken. The first sees laws passed by the Knesset, Israel’s parliament, as having the same status as those legislated by a non-Jewish government. They are to be obeyed under the rule of *dina de-malkhuta dina*, “the law of the land is law.” On this view, there is no difference between Israel and elsewhere or between a Jewish and a non-Jewish legislature. Since both are secular, neither has religious significance; their authority derives from other sources. The second sees the Knesset as a continuation of Jewish powers of self-government in exile. It has the status, in Jewish law, of *bnei ha-ir*, the “members of a town,” who have the power, based on mutual agreement, to create and impose local legislation (*takkanot ha-kahal*). On this view, Israel is a recovery of the limited powers of autonomy Jews held from the collapse of monarchy to the beginning of emancipation. The third sees Israel’s parliament as functionally equivalent to biblical *malkhut*, “monarchy,” which has authority in matters of national security and welfare. On this view, Israel is a more fundamental development in Jewish life, a return perhaps to the order established by the early Hasmonean kings.³²
 
 footnotes:
-³² See Mark Washofsky, “Halakhah and Political Theory: A Study in Jewish Legal Response to Modernity,” Modern Judaism
+³² See Mark Washofsky, “Halakhah and Political Theory: A Study in Jewish Legal Response to Modernity,” Modern Judaism 9:3 (October 1989), 289–310; Gerald Blidstein, “The State of Israel in  Halakhic Thought,” in Schubert Spero and Yitzchak Pessin (eds.), Religious Zionism After Forty Years of Statehood (Jerusalem: World Zionist Organisation, 1989), 254–76.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 59
@@ -2174,10 +2174,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/59](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/59)
 
 
-The third debate concerns the proper means of advancing the Judaic character of Israeli society. One school seeks to do so through legislation passed by the Knesset. Judaism is, after all, a religion of law, and laws are meant to be enforced. Another school of thought, however, argues against this. To be sure, Judaism is a religion of law and recognises the necessity of coercion. But this principle cannot be directly applied to the modern State of Israel. A secular legislature is an inappropriate vehicle for religious law. Moreover, the coercion of individuals presupposes consent on the part of the majority, and this is lacking in present-day Israel, composed as it is of a largely non-religious public. The enforcement of religion would not advance its standing among the general public but instead create a wave of anti-religious protest. In Jewish law, the rightness or wrongness of actions is not judged by their consequences; but the use of sanctions is. An attempt to enforce Jewish law by Knesset legislation which would create widespread resentment and bring religion into disrespect is therefore not to be undertaken. More fundamentally, freedom of the individual is itself a Judaic value to be set against the equal but conflicting value of enforced obedience. Advocates of this second approach argue for a disengagement of religious groups from the party political process and instead propose education rather than legislation as the route to a more religious society.³³, 277–308.
+The third debate concerns the proper means of advancing the Judaic character of Israeli society. One school seeks to do so through legislation passed by the Knesset. Judaism is, after all, a religion of law, and laws are meant to be enforced. Another school of thought, however, argues against this. To be sure, Judaism is a religion of law and recognises the necessity of coercion. But this principle cannot be directly applied to the modern State of Israel. A secular legislature is an inappropriate vehicle for religious law. Moreover, the coercion of individuals presupposes consent on the part of the majority, and this is lacking in present-day Israel, composed as it is of a largely non-religious public. The enforcement of religion would not advance its standing among the general public but instead create a wave of anti-religious protest. In Jewish law, the rightness or wrongness of actions is not judged by their consequences; but the use of sanctions is. An attempt to enforce Jewish law by Knesset legislation which would create widespread resentment and bring religion into disrespect is therefore not to be undertaken. More fundamentally, freedom of the individual is itself a Judaic value to be set against the equal but conflicting value of enforced obedience. Advocates of this second approach argue for a disengagement of religious groups from the party political process and instead propose education rather than legislation as the route to a more religious society.³³
 
 footnotes:
-³³ See Nachum Rabinovitch, “The Torah Way,” in Spero and Pessin (eds.), Religious Zionism After Forty Years of Statehood
+³³ See Nachum Rabinovitch, “The Torah Way,” in Spero and Pessin (eds.), Religious Zionism After Forty Years of Statehood, 277–308.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 60
@@ -2185,10 +2185,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/60](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/60)
 
 
-The fourth issue concerns the religious dimension of a possible political settlement between Israel and its Arab neighbours, the question of “land for peace.” Here, one side sees Israel’s expanded borders, the result of the 1967 and 1973 wars, as a fulfilment of the biblical command to conquer and settle the land. The territories, as part of “biblical” Israel, are non-negotiable. Others, attaching no sanctity to land as such, see the pursuit of peace as taking priority over the retention of territory. Between these there is a variety of intermediary positions, some holding that the ceding of land is intrinsically harmful to security and thus forbidden; others, that Jewish law must in such a case be instructed by military and political assessments of particular proposals; some arguing that Israel’s present position *vis-à-vis* the Palestinians is morally and spiritually untenable; others, that Jewish law is built on the principle of reciprocity and that Israel may not make a unilateral gesture to those who deny its right to exist.³⁴ (London: Office of the Chief Rabbi, 1990).
+The fourth issue concerns the religious dimension of a possible political settlement between Israel and its Arab neighbours, the question of “land for peace.” Here, one side sees Israel’s expanded borders, the result of the 1967 and 1973 wars, as a fulfilment of the biblical command to conquer and settle the land. The territories, as part of “biblical” Israel, are non-negotiable. Others, attaching no sanctity to land as such, see the pursuit of peace as taking priority over the retention of territory. Between these there is a variety of intermediary positions, some holding that the ceding of land is intrinsically harmful to security and thus forbidden; others, that Jewish law must in such a case be instructed by military and political assessments of particular proposals; some arguing that Israel’s present position *vis-à-vis* the Palestinians is morally and spiritually untenable; others, that Jewish law is built on the principle of reciprocity and that Israel may not make a unilateral gesture to those who deny its right to exist.³⁴
 
 footnotes:
-³⁴ See, for example, Immanuel Jakobovits, Territory for Peace?
+³⁴ See, for example, Immanuel Jakobovits, Territory for Peace? (London: Office of the Chief Rabbi, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 61
@@ -2213,10 +2213,10 @@ But the problem of reconciling reality and vision continues to perplex secular n
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/63](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/63)
 
 
-Some, like the writer A. B. Yehoshua, continue to stress the minimalist vision of Jacob Klatzkin. Israel represents no more than the negation of the diaspora. Life in exile, for Yehoshua, is an untenable option for two reasons. Firstly, it is unviable. The Holocaust proved that. It constitutes “the final decisive proof of the failure of diaspora existence.” Secondly, it is psychologically or spiritually self-deceptive. Jews cling to exile, he argues, out of a passion to be set apart, different, “chosen.” But this desire is pathological and can only be maintained by the “neurotic” solution of always living on the brink of danger. Jews are different, but so too are every other people. In principle, there is no such thing as a unique differentness. Israel allows Jews to live a normal existence without constant fear of benign or malign extinction, through assimilation or antisemitism.³⁵ (New York: Doubleday, 1981).
+Some, like the writer A. B. Yehoshua, continue to stress the minimalist vision of Jacob Klatzkin. Israel represents no more than the negation of the diaspora. Life in exile, for Yehoshua, is an untenable option for two reasons. Firstly, it is unviable. The Holocaust proved that. It constitutes “the final decisive proof of the failure of diaspora existence.” Secondly, it is psychologically or spiritually self-deceptive. Jews cling to exile, he argues, out of a passion to be set apart, different, “chosen.” But this desire is pathological and can only be maintained by the “neurotic” solution of always living on the brink of danger. Jews are different, but so too are every other people. In principle, there is no such thing as a unique differentness. Israel allows Jews to live a normal existence without constant fear of benign or malign extinction, through assimilation or antisemitism.³⁵
 
 footnotes:
-³⁵ A.B. Yehoshua, Between Right and Right
+³⁵ A.B. Yehoshua, Between Right and Right (New York: Doubleday, 1981).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 64
@@ -2224,11 +2224,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/64](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/64)
 
 
-A similar view is held by the novelist Amos Oz. Israel for him is the context of a new expression of Judaism as an open-ended civilisation evolving in ways that cannot be constrained in advance by Jewish law or any prescription of Jewish theology. “A living civilisation is a drama of struggle between interpretations, outside influences and emphases, an unrelenting struggle over what is the wheat and what is the chaff, rebellion for the sake of innovation, dismantling for the purpose of reassembling differently.”³⁶ (London: Fontana, 1983), 137. This is strongly reminiscent of Klatzkin’s insistence that “In longing for our land we do not desire to create there a base for the spiritual values of Judaism. To regain our land is for us an end in itself – the attaining of a free national life.”³⁷, 319.
+A similar view is held by the novelist Amos Oz. Israel for him is the context of a new expression of Judaism as an open-ended civilisation evolving in ways that cannot be constrained in advance by Jewish law or any prescription of Jewish theology. “A living civilisation is a drama of struggle between interpretations, outside influences and emphases, an unrelenting struggle over what is the wheat and what is the chaff, rebellion for the sake of innovation, dismantling for the purpose of reassembling differently.”³⁶ This is strongly reminiscent of Klatzkin’s insistence that “In longing for our land we do not desire to create there a base for the spiritual values of Judaism. To regain our land is for us an end in itself – the attaining of a free national life.”³⁷
 
 footnotes:
-³⁶ Amos Oz, In the Land of Israel
-³⁷ Hertzberg, The Zionist Idea
+³⁶ Amos Oz, In the Land of Israel (London: Fontana, 1983), 137.
+³⁷ Hertzberg, The Zionist Idea, 319.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 65
@@ -2244,10 +2244,10 @@ But this fails to address one of the central questions posed by a pluralistic cu
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/66](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%203%3B%20Israel%3B%20Between%20Exile%20and%20Redemption/r/66)
 
 
-Some secularists, most notably the philosopher Eliezer Schweid, have pursued the argument further along lines indicated by Ahad Ha-Am. For the “status quo” concerns only law, not the culture that underlies it. Israel, Schweid argues, can develop a national culture only by appropriating the values of Jewish tradition. Without a distinctive culture, Israel cannot inspire commitment among its population. It would then simply be one place among others where Jews might live. Secularism had failed in Israel because it had attempted the impossible, to create a form of Jewish identity with all religious forms edited out. A religious‒humanist synthesis must be developed in which the law of the land grew out of the classic rabbinic sources, and culture was nourished by a deep grounding in the religious texts. Schweid’s proposal is the point at which secularism comes closest to the kind of religious liberalism espoused by David Hartman.³⁸ (Philadelphia, PA: Jewish Publication Society, 1973); *Judaism and the Solitary Jew* (Hebrew) (Tel Aviv: Am Oved, 1975); *Judaism and Secular Culture* (Hebrew) (Tel Aviv: Kibbutz Hame’uchad, 1981); *The Land of Israel: National Home or Land of Destiny* (London and Toronto: Associated University Presses, 1985).
+Some secularists, most notably the philosopher Eliezer Schweid, have pursued the argument further along lines indicated by Ahad Ha-Am. For the “status quo” concerns only law, not the culture that underlies it. Israel, Schweid argues, can develop a national culture only by appropriating the values of Jewish tradition. Without a distinctive culture, Israel cannot inspire commitment among its population. It would then simply be one place among others where Jews might live. Secularism had failed in Israel because it had attempted the impossible, to create a form of Jewish identity with all religious forms edited out. A religious‒humanist synthesis must be developed in which the law of the land grew out of the classic rabbinic sources, and culture was nourished by a deep grounding in the religious texts. Schweid’s proposal is the point at which secularism comes closest to the kind of religious liberalism espoused by David Hartman.³⁸
 
 footnotes:
-³⁸ See Eliezer Schweid, Israel at the Crossroads
+³⁸ See Eliezer Schweid, Israel at the Crossroads (Philadelphia, PA: Jewish Publication Society, 1973); Judaism and the Solitary Jew (Hebrew) (Tel Aviv: Am Oved, 1975); Judaism and Secular Culture (Hebrew) (Tel Aviv: Kibbutz Hame’uchad, 1981); The Land of Israel: National Home or Land of Destiny (London and Toronto: Associated University Presses, 1985).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 3; Israel; Between Exile and Redemption 67
@@ -2315,10 +2315,10 @@ But on one point most Zionists agreed. The Jewish destiny lay in the land of Isr
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/2](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/2)
 
 
-“Now that the mission of the wandering Jew is completed, he must discard the knapsack and cease to be an accomplice in his own destruction.” Such was the judgement of Arthur Koestler in 1949, writing in the wake of the Holocaust and the founding of the State of Israel.¹ (London: Macmillan, 1949), 335.
+“Now that the mission of the wandering Jew is completed, he must discard the knapsack and cease to be an accomplice in his own destruction.” Such was the judgement of Arthur Koestler in 1949, writing in the wake of the Holocaust and the founding of the State of Israel.¹
 
 footnotes:
-¹ Arthur Koestler, Promise and Fulfillment: Palestine 1917–1949
+¹ Arthur Koestler, Promise and Fulfillment: Palestine 1917–1949 (London: Macmillan, 1949), 335.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 3
@@ -2334,10 +2334,10 @@ Koestler’s analysis was stark. To be a Jew was to be a member of a nation and 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/4](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/4)
 
 
-Since the proclamation of the state, “the attitude of Jews who are unwilling to go there, yet insist on remaining a community in some way apart from their fellow citizens, has become an untenable anachronism.” Koestler himself had been a supporter of Zionism, seeing in Israel a “haven for the homeless in the teeth of prejudice, violence and political treachery.” But now that the goal of the movement had been achieved, he and others who had worked for its realisation “are at last free to do what they could not do before: to wish it good luck and go their own way, with an occasional friendly glance back and a helpful gesture.” Koestler remained firm in his convictions. There was, he wrote in 1976, a single choice facing Jews: “emigration to Israel, or gradual assimilation to their host nations.”² (London: Pan, 1977).
+Since the proclamation of the state, “the attitude of Jews who are unwilling to go there, yet insist on remaining a community in some way apart from their fellow citizens, has become an untenable anachronism.” Koestler himself had been a supporter of Zionism, seeing in Israel a “haven for the homeless in the teeth of prejudice, violence and political treachery.” But now that the goal of the movement had been achieved, he and others who had worked for its realisation “are at last free to do what they could not do before: to wish it good luck and go their own way, with an occasional friendly glance back and a helpful gesture.” Koestler remained firm in his convictions. There was, he wrote in 1976, a single choice facing Jews: “emigration to Israel, or gradual assimilation to their host nations.”²
 
 footnotes:
-² Arthur Koestler, The Thirteenth Tribe: The Khazar Empire and Its Heritage
+² Arthur Koestler, The Thirteenth Tribe: The Khazar Empire and Its Heritage (London: Pan, 1977).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 5
@@ -2361,10 +2361,10 @@ Friends and enemies, liberals and conservatives, agreed on this fundamental axio
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/7](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/7)
 
 
-Jean-Paul Sartre’s book, *Réflexions sur la Question Juive*, is in this respect a classic text. Written in 1946, in the aftermath of the Holocaust, it is an analysis of and a protest against antisemitism. The anti-Semite is, *par excellence*, an inauthentic being, one who projects his guilts upon others. “If the Jew did not exist, the antisemite would invent him.”³, translated by George Becker, (New York: Schocken, 1965), 13. Antisemitism is an evil which must be eliminated. “Not one Frenchman will be free so long as the Jews do not enjoy the fullness of their rights.”⁴ What is more, Jews must have the courage to affirm their identity. “Jewish authenticity consists in choosing oneself as Jew – that is, in realising one’s Jewish condition.”⁵
+Jean-Paul Sartre’s book, *Réflexions sur la Question Juive*, is in this respect a classic text. Written in 1946, in the aftermath of the Holocaust, it is an analysis of and a protest against antisemitism. The anti-Semite is, *par excellence*, an inauthentic being, one who projects his guilts upon others. “If the Jew did not exist, the antisemite would invent him.”³ Antisemitism is an evil which must be eliminated. “Not one Frenchman will be free so long as the Jews do not enjoy the fullness of their rights.”⁴ What is more, Jews must have the courage to affirm their identity. “Jewish authenticity consists in choosing oneself as Jew – that is, in realising one’s Jewish condition.”⁵
 
 footnotes:
-³ Jean-Paul Sartre, Anti-Semite and Jew
+³ Jean-Paul Sartre, Anti-Semite and Jew, translated by George Becker, (New York: Schocken, 1965), 13.
 ⁴ Ibid., 153.
 ⁵ Ibid., 136.
 
@@ -2393,10 +2393,10 @@ This was not simply a view held by others about Jews. It was deeply internalised
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/10](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/10)
 
 
-No one put the case more forcibly than Jacob Klatzkin. The end of the ghetto, he wrote, meant the end of Judaism. “*Galut* [Diaspora] Jewry cannot survive and all our efforts to keep it alive can have only a temporary success.” Besides which, diaspora Judaism was no longer worthy of survival. Jews might remain who wished to assimilate but who, because of antisemitism, found themselves unable to do so. But their connections with any Jewish belief or practice would be tenuous. They would find themselves branded as Jews without any answering commitment from within. They would be “rent and broken human beings…diseased by ambivalence, consumed by contradictions, and spent by relentless inner conflict.”⁷ (New York: Atheneum, 1980), 323–24.
+No one put the case more forcibly than Jacob Klatzkin. The end of the ghetto, he wrote, meant the end of Judaism. “*Galut* [Diaspora] Jewry cannot survive and all our efforts to keep it alive can have only a temporary success.” Besides which, diaspora Judaism was no longer worthy of survival. Jews might remain who wished to assimilate but who, because of antisemitism, found themselves unable to do so. But their connections with any Jewish belief or practice would be tenuous. They would find themselves branded as Jews without any answering commitment from within. They would be “rent and broken human beings…diseased by ambivalence, consumed by contradictions, and spent by relentless inner conflict.”⁷
 
 footnotes:
-⁷ Arthur Hertzberg, The Zionist Idea
+⁷ Arthur Hertzberg, The Zionist Idea (New York: Atheneum, 1980), 323–24.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 11
@@ -2424,10 +2424,10 @@ The Holocaust confirmed these dark forebodings. The birth of Israel as a state f
 
 
 **New diaspora, old problems**
-In 1840 some 90 percent of world Jewry was situated in Europe. By 1982 that figure had become little more than 20 percent. In 1840 only 1 percent of world Jewry lived in America, North and South. By 1982 America was where half of Jewry lived.⁹ (Detroit, MI: Wayne State University Press, 1989), 33. Today’s diaspora is a new phenomenon, no longer European but American. Some three million Jews had fled to America from Eastern Europe in the wake of the Russian pogroms during the years 1880 to 1920. The Holocaust destroyed most of the remaining centres of European Jewish life. The postwar diaspora is not the one Klatzkin and Kook knew. New York and Los Angeles have taken over from Berlin and Vienna. Lakewood and Boston have replaced Volozhyn and Berditchev as centres of Torah. Jewry over the past century has been marked by vast migrations and dislocations. The question at the forefront of Jewish consciousness has been: Would the new diaspora reproduce the patterns of the old?
+In 1840 some 90 percent of world Jewry was situated in Europe. By 1982 that figure had become little more than 20 percent. In 1840 only 1 percent of world Jewry lived in America, North and South. By 1982 America was where half of Jewry lived.⁹ Today’s diaspora is a new phenomenon, no longer European but American. Some three million Jews had fled to America from Eastern Europe in the wake of the Russian pogroms during the years 1880 to 1920. The Holocaust destroyed most of the remaining centres of European Jewish life. The postwar diaspora is not the one Klatzkin and Kook knew. New York and Los Angeles have taken over from Berlin and Vienna. Lakewood and Boston have replaced Volozhyn and Berditchev as centres of Torah. Jewry over the past century has been marked by vast migrations and dislocations. The question at the forefront of Jewish consciousness has been: Would the new diaspora reproduce the patterns of the old?
 
 footnotes:
-⁹ Daniel Elazar, People and Polity
+⁹ Daniel Elazar, People and Polity (Detroit, MI: Wayne State University Press, 1989), 33.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 14
@@ -2435,11 +2435,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/14)
 
 
-The answer seemed to be yes. The warnings were signalled by a series of demographic and sociological studies charting trends in the world’s largest Jewish community, that of the United States. The story they told was a disturbing one, along three axes. The first was mixed marriage. During the 1920s the rate had been estimated as no more than one percent. By the 1950s it had risen to between 10 and 15 percent. During the 1960s it rose sharply again. Precise figures were hard to determine, for the rates varied between one city and another. In large centres where Jews were residentially concentrated and community life was more intense, the figures were lower. In more dispersed areas, they were higher. But estimates converged on the figure of one in three.¹⁰, edited by Jonathan Sacks (London: Jews’ College Publications), 179–208; Sergio DellaPergola and Uziel O. Schmeltz, “Demographic Transformations of American Jewry: Marriage and Mixed Marriage in the 1980s,” in *Studies in Contemporary Jewry, Volume V*, edited by Peter Medding (Oxford: Oxford University Press, 1989), 169–200. By 1991 it was revised upward again to one in two.¹¹, May 1991.
+The answer seemed to be yes. The warnings were signalled by a series of demographic and sociological studies charting trends in the world’s largest Jewish community, that of the United States. The story they told was a disturbing one, along three axes. The first was mixed marriage. During the 1920s the rate had been estimated as no more than one percent. By the 1950s it had risen to between 10 and 15 percent. During the 1960s it rose sharply again. Precise figures were hard to determine, for the rates varied between one city and another. In large centres where Jews were residentially concentrated and community life was more intense, the figures were lower. In more dispersed areas, they were higher. But estimates converged on the figure of one in three.¹⁰ By 1991 it was revised upward again to one in two.¹¹
 
 footnotes:
-¹⁰ Samuel Heilman, “The Jewish Family Today,” in Tradition and Transition
-¹¹ New York Times
+¹⁰ Samuel Heilman, “The Jewish Family Today,” in Tradition and Transition, edited by Jonathan Sacks (London: Jews’ College Publications), 179–208; Sergio DellaPergola and Uziel O. Schmeltz, “Demographic Transformations of American Jewry: Marriage and Mixed Marriage in the 1980s,” in Studies in Contemporary Jewry, Volume V, edited by Peter Medding (Oxford: Oxford University Press, 1989), 169–200.
+¹¹ New York Times, May 1991.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 15
@@ -2447,10 +2447,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/15](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/15)
 
 
-Since the days of Ezra and before, intermarriage has been the critical index of the disintegration of Jews as a distinctive group. Judaism is not a private faith of individuals. It is embodied in communities, above all in the family. The survival of Judaism depends on the decision of Jews to marry other Jews and raise their children as Jews. The high mixed marriage rates of American Jewry suggested to sociologists no less than to rabbis that its survival was becoming increasingly tenuous. The traditional barriers against intermarriage were collapsing. The 1975 Boston survey revealed that while four in ten Jews above the age of sixty held negative views about it, only one in twenty of 18–29 year olds did so.¹² (Bloomington, IN: Indiana University Press, 1986), 19. It was becoming accepted as a normal feature of Jewish life.
+Since the days of Ezra and before, intermarriage has been the critical index of the disintegration of Jews as a distinctive group. Judaism is not a private faith of individuals. It is embodied in communities, above all in the family. The survival of Judaism depends on the decision of Jews to marry other Jews and raise their children as Jews. The high mixed marriage rates of American Jewry suggested to sociologists no less than to rabbis that its survival was becoming increasingly tenuous. The traditional barriers against intermarriage were collapsing. The 1975 Boston survey revealed that while four in ten Jews above the age of sixty held negative views about it, only one in twenty of 18–29 year olds did so.¹² It was becoming accepted as a normal feature of Jewish life.
 
 footnotes:
-¹² Calvin Goldscheider, Jewish Continuity and Change
+¹² Calvin Goldscheider, Jewish Continuity and Change (Bloomington, IN: Indiana University Press, 1986), 19.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 16
@@ -2469,11 +2469,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/17](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/17)
 
 
-The rate of formation of Jewish marriages was one cause for concern. The second was the stability of those marriages themselves. Divorce has always been possible in Jewish law and carries no religious stigma. Nonetheless, in the past it took place against a general backdrop of family stability. Nor was this accidental. Jewish law goes to great extremes to preserve the integrity of marriage through a cluster of provisions ranging from modesty in dress, the regulation of sexual life and the separation of the sexes at public gatherings. Two themes dominate the biblical literature: sexual fidelity, seen as a close counterpart to religious fidelity, and the family as the vehicle of handing on the Jewish tradition. Maimonides, referring to biblical Israel, called the family “the foundation of the state,”¹⁴, 3:41. and among the medieval philosophers, Gersonides, Abarbanel and Joseph Albo all pointed out the inner connection between the strength of the Jewish family and the transmissibility of the values of the Jewish past.¹⁵ to Exodus 20:12; Abarbanel, *Commentary ad loc.*; Albo, *Ikkarim*, III, p. 26. The relationship was reciprocal. Jewish tradition protected the family, and the family preserved the tradition. A rapid acceleration of rates of divorce could thus be expected to be both a symptom and a further cause of collapse in the structures of Jewish life.
+The rate of formation of Jewish marriages was one cause for concern. The second was the stability of those marriages themselves. Divorce has always been possible in Jewish law and carries no religious stigma. Nonetheless, in the past it took place against a general backdrop of family stability. Nor was this accidental. Jewish law goes to great extremes to preserve the integrity of marriage through a cluster of provisions ranging from modesty in dress, the regulation of sexual life and the separation of the sexes at public gatherings. Two themes dominate the biblical literature: sexual fidelity, seen as a close counterpart to religious fidelity, and the family as the vehicle of handing on the Jewish tradition. Maimonides, referring to biblical Israel, called the family “the foundation of the state,”¹⁴ and among the medieval philosophers, Gersonides, Abarbanel and Joseph Albo all pointed out the inner connection between the strength of the Jewish family and the transmissibility of the values of the Jewish past.¹⁵ The relationship was reciprocal. Jewish tradition protected the family, and the family preserved the tradition. A rapid acceleration of rates of divorce could thus be expected to be both a symptom and a further cause of collapse in the structures of Jewish life.
 
 footnotes:
-¹⁴ Maimonides, Guide for the Perplexed
-¹⁵ Gersonides, Commentary
+¹⁴ Maimonides, Guide for the Perplexed, 3:41.
+¹⁵ Gersonides, Commentary to Exodus 20:12; Abarbanel, Commentary ad loc.; Albo, Ikkarim, III, p. 26.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 18
@@ -2481,11 +2481,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/18](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/18)
 
 
-It has occurred. A recent American survey covering the years 1982–1987 showed that one in five Jewish marriages ended in divorce.¹⁶ (North American Jewish Data Bank, 1989). A British survey arrived at the figure of one in six.¹⁷, (London: Board of Deputies, 1986), 14. These remain below the national averages in both countries, but they remain alarmingly high by traditional Jewish standards. The phenomenon poses great problems for the Jewish community. There is the question of divorce itself. Jewish law requires the consent of both husband and wife before a religious divorce can be granted. A legal remedy exists in the case of husbands, but despite various proposals none has yet found general acceptance in the case of wives whose husbands refuse to grant consent. This gives rise to the agonising tragedy of the *agunah*, the woman unable to remarry. Then there is the question of institutional adjustment. Can the synagogue, the locus of Jewish life in the diaspora, move from its traditional family orientation to provide a sense of belonging to the increasing numbers of divorced and single-parent families? Above all, there is the question of continuity. Can Jewish identity be transmitted in the fragile, provisional and temporary structures of the contemporary family?
+It has occurred. A recent American survey covering the years 1982–1987 showed that one in five Jewish marriages ended in divorce.¹⁶ A British survey arrived at the figure of one in six.¹⁷ These remain below the national averages in both countries, but they remain alarmingly high by traditional Jewish standards. The phenomenon poses great problems for the Jewish community. There is the question of divorce itself. Jewish law requires the consent of both husband and wife before a religious divorce can be granted. A legal remedy exists in the case of husbands, but despite various proposals none has yet found general acceptance in the case of wives whose husbands refuse to grant consent. This gives rise to the agonising tragedy of the *agunah*, the woman unable to remarry. Then there is the question of institutional adjustment. Can the synagogue, the locus of Jewish life in the diaspora, move from its traditional family orientation to provide a sense of belonging to the increasing numbers of divorced and single-parent families? Above all, there is the question of continuity. Can Jewish identity be transmitted in the fragile, provisional and temporary structures of the contemporary family?
 
 footnotes:
-¹⁶ Barry Kosmin, Nava Lerer and Egon Mayer, Intermariage, Divorce and Remarriage among American Jews, 1982–1987
-¹⁷ Stanley Waterman and B. Kosmin, British Jewry in the Eighties
+¹⁶ Barry Kosmin, Nava Lerer and Egon Mayer, Intermariage, Divorce and Remarriage among American Jews, 1982–1987 (North American Jewish Data Bank, 1989).
+¹⁷ Stanley Waterman and B. Kosmin, British Jewry in the Eighties, (London: Board of Deputies, 1986), 14.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 19
@@ -2515,10 +2515,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/21](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/21)
 
 
-The theological dimension of demography was, as we saw in our chapter on the Holocaust, taken up by contemporary thinkers like Emil Fackenheim and Irving Greenberg.²⁰ (New York: Schocken, 1978), 43–57; Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), *Auschwitz: Beginning of a New Era?* (Hoboken, NJ: Ktav, 1977), 7–56. To have Jewish children in a world in which Auschwitz is possible is, for them, an ultimate affirmation of faith. Jewish survival is the post-Holocaust imperative. Clearly, then, the failure of Jews in the diaspora to respond to this imperative calls for explanation, whether theologically as a loss of faith, or sociologically as testimony to the continuing effect of secularisation on Jewish life.
+The theological dimension of demography was, as we saw in our chapter on the Holocaust, taken up by contemporary thinkers like Emil Fackenheim and Irving Greenberg.²⁰ To have Jewish children in a world in which Auschwitz is possible is, for them, an ultimate affirmation of faith. Jewish survival is the post-Holocaust imperative. Clearly, then, the failure of Jews in the diaspora to respond to this imperative calls for explanation, whether theologically as a loss of faith, or sociologically as testimony to the continuing effect of secularisation on Jewish life.
 
 footnotes:
-²⁰ Emil Fackenheim, “The People Israel Lives: How My Mind Has Changed,” in The Jewish Return Into History
+²⁰ Emil Fackenheim, “The People Israel Lives: How My Mind Has Changed,” in The Jewish Return Into History (New York: Schocken, 1978), 43–57; Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era? (Hoboken, NJ: Ktav, 1977), 7–56.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 22
@@ -2534,12 +2534,12 @@ The initial indications, then, were that the new diaspora was recapitulating the
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/23](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/23)
 
 
-But this was precisely the argument of *shelilat ha-golah*, negation of the diaspora, translated from pre-war Europe to contemporary America. And so indeed several American Jewish analysts concluded. In 1956, Ben Halpern wrote: “There is a sifting going on in the Jewish world. Broken Jewish communities, or Jewish communities still breaking up, are dividing, as in a centrifuge, into a stream moving to Israel to combine as a new community and immobile individuals who stay behind to face a Jewish future that has become acutely questionable.”²¹, 2nd edition (New York: Schocken, 1983), 125. In 1973 Charles Liebman, in his *The Ambivalent American Jew*, concurred. “The American Jew is torn between two sets of values those of integration and acceptance into American society and those of Jewish group survival. These values appear to me to be incompatible.”²² (Philadelphia, PA: Jewish Publication Society, 1973), vii. In 1981 Arthur Hertzberg arrived at the same conclusion. “In the Diaspora we have taught effectively all the substitutes for the older religion, and the erosion in all the diasporas continues unabated… There is an answer to the question: Is Jewish continuity safe in the open society? The answer is: No.”²³ 1:1 (May 1981), 46–53.
+But this was precisely the argument of *shelilat ha-golah*, negation of the diaspora, translated from pre-war Europe to contemporary America. And so indeed several American Jewish analysts concluded. In 1956, Ben Halpern wrote: “There is a sifting going on in the Jewish world. Broken Jewish communities, or Jewish communities still breaking up, are dividing, as in a centrifuge, into a stream moving to Israel to combine as a new community and immobile individuals who stay behind to face a Jewish future that has become acutely questionable.”²¹ In 1973 Charles Liebman, in his *The Ambivalent American Jew*, concurred. “The American Jew is torn between two sets of values those of integration and acceptance into American society and those of Jewish group survival. These values appear to me to be incompatible.”²² In 1981 Arthur Hertzberg arrived at the same conclusion. “In the Diaspora we have taught effectively all the substitutes for the older religion, and the erosion in all the diasporas continues unabated… There is an answer to the question: Is Jewish continuity safe in the open society? The answer is: No.”²³
 
 footnotes:
-²¹ Ben Halpern, The American Jew: A Zionist Analysis
-²² Charles Liebman, The Ambivalent American Jew
-²³ Arthur Hertzberg, “The Emancipation: A Reassessment After Two Centuries,” Modern Judaism
+²¹ Ben Halpern, The American Jew: A Zionist Analysis, 2nd edition (New York: Schocken, 1983), 125.
+²² Charles Liebman, The Ambivalent American Jew (Philadelphia, PA: Jewish Publication Society, 1973), vii.
+²³ Arthur Hertzberg, “The Emancipation: A Reassessment After Two Centuries,” Modern Judaism 1:1 (May 1981), 46–53.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 24
@@ -2555,10 +2555,10 @@ The case was echoed from Israel itself. In 1977 Hillel Halkin, in his *Letters t
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/25](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/25)
 
 
-In countries where the secular state assumes a liberal, democratic character and antisemitism is institutionally fought or discouraged, assimilation must run rampant, for the Jewish community, stripped of all regulatory or coercive powers and unable to sustain its traditional religious culture or to offer any meaningful substitute in its stead, cannot possibly compete for the allegiance of its members with the lures of society at large.²⁴ (Philadelphia, PA: Jewish Publication Society, 1977).
+In countries where the secular state assumes a liberal, democratic character and antisemitism is institutionally fought or discouraged, assimilation must run rampant, for the Jewish community, stripped of all regulatory or coercive powers and unable to sustain its traditional religious culture or to offer any meaningful substitute in its stead, cannot possibly compete for the allegiance of its members with the lures of society at large.²⁴
 
 footnotes:
-²⁴ Hillel Halkin, Letters to an American Jewish Friend
+²⁴ Hillel Halkin, Letters to an American Jewish Friend (Philadelphia, PA: Jewish Publication Society, 1977).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 26
@@ -2566,10 +2566,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/26](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/26)
 
 
-The diaspora was suffering from acute senilic decline and the future of Jewish history lay entirely with the young state of Israel. His view was taken up and restated a year later by Harold Fisch in *The Zionist Revolution*: “The Jews of the Diaspora are in the position of having carried the burden to this point; and it is with an unconscious sigh of relief that they have discharged it and placed it on younger shoulders.”²⁵ (New York: St. Martin’s Press, 1978), 104.
+The diaspora was suffering from acute senilic decline and the future of Jewish history lay entirely with the young state of Israel. His view was taken up and restated a year later by Harold Fisch in *The Zionist Revolution*: “The Jews of the Diaspora are in the position of having carried the burden to this point; and it is with an unconscious sigh of relief that they have discharged it and placed it on younger shoulders.”²⁵
 
 footnotes:
-²⁵ Harold Fisch, The Zionist Revolution
+²⁵ Harold Fisch, The Zionist Revolution (New York: St. Martin’s Press, 1978), 104.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 27
@@ -2586,11 +2586,11 @@ Koestler and Klatzkin were therefore correct and so was Sartre. Once the ghetto 
 
 
 **Revival or assimilation?**
-However, since the mid-1980s a counter-argument has mounted with considerable force. The debate was initiated by Charles Silberman’s book *A Certain People*, published in 1985,²⁶ (New York: Summit Books, 1985). and was reinforced by a group of sociologists, among them Calvin Goldscheider and Steven M. Cohen.²⁷ (London: Tavistock, 1983); *American Assimilation or Jewish Revival?* (Bloomington, IN: Indiana University Press, 1988); Calvin Goldscheider, *Jewish Continuity and Change* (Bloomington, IN: Indiana University Press, 1986); *The American Jewish Community* (Atlanta, GA: Scholars Press, 1986); Calvin Goldscheider and Alan Zuckerman, *The Transformation of the Jews* (Chicago, IL: University of Chicago Press, 1984). To understand how unusual the counter-argument is, we must recall how overwhelmingly pessimistic the prognosis for Jewish survival had been over the past two centuries. Silberman offered the rarest of all attitudes to the diaspora Jewish future: optimism. Judaism was not threatened by the open society. To the contrary, it was liberated by it.
+However, since the mid-1980s a counter-argument has mounted with considerable force. The debate was initiated by Charles Silberman’s book *A Certain People*, published in 1985,²⁶ and was reinforced by a group of sociologists, among them Calvin Goldscheider and Steven M. Cohen.²⁷ To understand how unusual the counter-argument is, we must recall how overwhelmingly pessimistic the prognosis for Jewish survival had been over the past two centuries. Silberman offered the rarest of all attitudes to the diaspora Jewish future: optimism. Judaism was not threatened by the open society. To the contrary, it was liberated by it.
 
 footnotes:
-²⁶ Charles Silberman, A Certain People: American Jews and Their Lives Today
-²⁷ Steven M. Cohen, American Modernity and Jewish Identity
+²⁶ Charles Silberman, A Certain People: American Jews and Their Lives Today (New York: Summit Books, 1985).
+²⁷ Steven M. Cohen, American Modernity and Jewish Identity (London: Tavistock, 1983); American Assimilation or Jewish Revival? (Bloomington, IN: Indiana University Press, 1988); Calvin Goldscheider, Jewish Continuity and Change (Bloomington, IN: Indiana University Press, 1986); The American Jewish Community (Atlanta, GA: Scholars Press, 1986); Calvin Goldscheider and Alan Zuckerman, The Transformation of the Jews (Chicago, IL: University of Chicago Press, 1984).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 29
@@ -2598,10 +2598,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/29](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/29)
 
 
-Jews, argued Silberman, had prospered in America. To be sure, they had initially encountered forms of antisemitism which had impeded their entry into some areas of employment and which had led, among the second generation, to a widespread abandonment of Judaism and a conscious embrace of Americanisation. But times had changed. Jews were now thoroughly at home in America and were able to be more self-confident in their Jewishness. This had led to a greater openness to tradition and to a more active and high-profile Jewish community. Antisemitism too had declined, so that young Jews could now accept their identity without embarrassment or shame. The significant fact was that Jews had overwhelmingly chosen to remain identified as Jews. America *was* different. “American Jews now live in a freer, more open society than that of any diaspora community in which Jews have ever lived before.”²⁸, 23.
+Jews, argued Silberman, had prospered in America. To be sure, they had initially encountered forms of antisemitism which had impeded their entry into some areas of employment and which had led, among the second generation, to a widespread abandonment of Judaism and a conscious embrace of Americanisation. But times had changed. Jews were now thoroughly at home in America and were able to be more self-confident in their Jewishness. This had led to a greater openness to tradition and to a more active and high-profile Jewish community. Antisemitism too had declined, so that young Jews could now accept their identity without embarrassment or shame. The significant fact was that Jews had overwhelmingly chosen to remain identified as Jews. America *was* different. “American Jews now live in a freer, more open society than that of any diaspora community in which Jews have ever lived before.”²⁸
 
 footnotes:
-²⁸ Silberman, A Certain People
+²⁸ Silberman, A Certain People, 23.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 30
@@ -2609,11 +2609,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/30](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/30)
 
 
-Behind these conclusions lay a series of arguments, some relating to modernisation in general, others relating to the definition of Jewish life, that amounted to a substantive revisionist case. The first was that ethnic identities have turned out to be more tenacious than earlier sociologists had predicted. The process of modernisation, it was once believed, would spell the end of distinctive subcultures. Ethnic and religious minorities would be unable to sustain themselves as their members became progressively integrated into a national culture. It has not happened that way, and since the 1960s the theory has had to be revised. Nathan Glazer and Daniel Moynihan were among the first to note that the melting pot had not eliminated ethnic loyalties.²⁹,*(*Cambridge, MA: MIT Press, 1970). Peter Berger, among others, has noted that the state has now become too remote from the individual to provide the basis of identity.³⁰ (London: Penguin, 1979). Perhaps, too, the very success of immigrant groups in establishing themselves as part of society has enabled them to transform that society into more pluralistic forms. Whatever the theoretical frame, the phenomenon itself is undeniable. Minority religious and ethnic identities have been resurgent since the 1960s.
+Behind these conclusions lay a series of arguments, some relating to modernisation in general, others relating to the definition of Jewish life, that amounted to a substantive revisionist case. The first was that ethnic identities have turned out to be more tenacious than earlier sociologists had predicted. The process of modernisation, it was once believed, would spell the end of distinctive subcultures. Ethnic and religious minorities would be unable to sustain themselves as their members became progressively integrated into a national culture. It has not happened that way, and since the 1960s the theory has had to be revised. Nathan Glazer and Daniel Moynihan were among the first to note that the melting pot had not eliminated ethnic loyalties.²⁹ Peter Berger, among others, has noted that the state has now become too remote from the individual to provide the basis of identity.³⁰ Perhaps, too, the very success of immigrant groups in establishing themselves as part of society has enabled them to transform that society into more pluralistic forms. Whatever the theoretical frame, the phenomenon itself is undeniable. Minority religious and ethnic identities have been resurgent since the 1960s.
 
 footnotes:
-²⁹ Nathan Glazer and Daniel P. Moynihan, Beyond the Melting Pot
-³⁰ Peter L. Berger, Facing Up to Modernity
+²⁹ Nathan Glazer and Daniel P. Moynihan, Beyond the Melting Pot, (Cambridge, MA: MIT Press, 1970).
+³⁰ Peter L. Berger, Facing Up to Modernity (London: Penguin, 1979).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 31
@@ -2621,10 +2621,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/31](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/31)
 
 
-This deeply affected the American Jewish community. The civil rights movement, in which many Jews were involved, led some to apply the lessons they learned from their encounter with American blacks to themselves. If black was beautiful, perhaps Jewishness might be as well. The interest in rediscovering “roots” had its effect on Jews too, and led to a significant number of *baalei* *teshuvah*, religious returnees.³¹ (New Haven, CT: Yale University Press, 1989). The alternative lifestyles explored by the student counter-culture of the 1960s had their Jewish echo in the *chavurah* movement, the flowering of small community groups in which Jewish rituals were explored in fresh ways. The ground was thus prepared for the radicalisation of American Jewish consciousness that took place around the time of Israel’s Six-Day War in 1967. There was a sense, borne of Israel’s isolation and reflections on the Holocaust, that Jews were cast into a singular fate. This new particularism led in turn to a renaissance of Jewish cultural, academic and philanthropic activity. In short, America’s newfound ethnic pluralism created the cultural space in which a more affirmative, particularist approach to Jewish identity was possible.
+This deeply affected the American Jewish community. The civil rights movement, in which many Jews were involved, led some to apply the lessons they learned from their encounter with American blacks to themselves. If black was beautiful, perhaps Jewishness might be as well. The interest in rediscovering “roots” had its effect on Jews too, and led to a significant number of *baalei* *teshuvah*, religious returnees.³¹ The alternative lifestyles explored by the student counter-culture of the 1960s had their Jewish echo in the *chavurah* movement, the flowering of small community groups in which Jewish rituals were explored in fresh ways. The ground was thus prepared for the radicalisation of American Jewish consciousness that took place around the time of Israel’s Six-Day War in 1967. There was a sense, borne of Israel’s isolation and reflections on the Holocaust, that Jews were cast into a singular fate. This new particularism led in turn to a renaissance of Jewish cultural, academic and philanthropic activity. In short, America’s newfound ethnic pluralism created the cultural space in which a more affirmative, particularist approach to Jewish identity was possible.
 
 footnotes:
-³¹ See M. Herbert Danzger, Returning to Tradition: The Contemporary Revival of Orthodox Judaism
+³¹ See M. Herbert Danzger, Returning to Tradition: The Contemporary Revival of Orthodox Judaism (New Haven, CT: Yale University Press, 1989).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 32
@@ -2632,10 +2632,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/32)
 
 
-The second argument, stressed particularly by Goldscheider, was that the rapid educational and occupational strides made by American Jews did not necessarily entail group disintegration. Hitherto it had been assumed that upward mobility on the part of an ethnic group was associated with its assimilation. Goldscheider argued that this had not happened for the simple reason that Jews had remained distinctive in their upward mobility. They were more likely than other ethnic and religious groups in America to have had a college education and to be employed in the professions, management and academic life. The result was that if neither religion nor shared values held them together, social, economic and cultural forces still did. “A detailed examination of family, marriage, childbearing, social class, residence, occupation and education among Jews and non-Jews leads to the unmistakable conclusion that Jews are different.”³², 171.
+The second argument, stressed particularly by Goldscheider, was that the rapid educational and occupational strides made by American Jews did not necessarily entail group disintegration. Hitherto it had been assumed that upward mobility on the part of an ethnic group was associated with its assimilation. Goldscheider argued that this had not happened for the simple reason that Jews had remained distinctive in their upward mobility. They were more likely than other ethnic and religious groups in America to have had a college education and to be employed in the professions, management and academic life. The result was that if neither religion nor shared values held them together, social, economic and cultural forces still did. “A detailed examination of family, marriage, childbearing, social class, residence, occupation and education among Jews and non-Jews leads to the unmistakable conclusion that Jews are different.”³²
 
 footnotes:
-³² Goldscheider, Jewish Continuity and Change
+³² Goldscheider, Jewish Continuity and Change, 171.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 33
@@ -2643,10 +2643,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/33)
 
 
-Most controversial was the argument over the interpretation of intermarriage. Silberman, Goldscheider and Cohen argued that it does not represent the threat to Jewish continuity previously assumed. Jews are now assimilating but they are not assimilationist. They are not acting out a conscious decision to leave the community. Accordingly intermarriage, which had always been seen as a decisive exit from Judaism, is now no longer so. The outmarried neither see themselves nor are seen by others as having left the fold. They retain Jewish links through friends, residential and occupational associations and to some degree institutional affiliation. Silberman drew the simple mathematical inference. “If half the children of intermarriages are raised as Jews, there will be no net reduction in the number of Jews, no matter how high the intermarriage rate is.”³³, 303.
+Most controversial was the argument over the interpretation of intermarriage. Silberman, Goldscheider and Cohen argued that it does not represent the threat to Jewish continuity previously assumed. Jews are now assimilating but they are not assimilationist. They are not acting out a conscious decision to leave the community. Accordingly intermarriage, which had always been seen as a decisive exit from Judaism, is now no longer so. The outmarried neither see themselves nor are seen by others as having left the fold. They retain Jewish links through friends, residential and occupational associations and to some degree institutional affiliation. Silberman drew the simple mathematical inference. “If half the children of intermarriages are raised as Jews, there will be no net reduction in the number of Jews, no matter how high the intermarriage rate is.”³³
 
 footnotes:
-³³ Silberman, A Certain People
+³³ Silberman, A Certain People, 303.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 34
@@ -2654,10 +2654,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/34)
 
 
-But the new optimism is not built solely on sociological observation. It is predicated on a particular form of sociological interpretation. Silberman and Goldscheider have been described as *transformationists*, and the term accurately describes their approach to the description of the contemporary Jewish community. The optimists do not deny the progressive attenuation of the links between Jews and Judaism. Goldscheider has written of “ineffective, inadequate and unsuccessful Jewish education, pervasive ignorance…decline in temple and synagogue participation.”³⁴, 186–87. Religious observance, Jewish knowledge and synagogue affiliation are waning among the majority of American Jews. Judged by traditional indices, the Jewish community is failing to sustain itself.
+But the new optimism is not built solely on sociological observation. It is predicated on a particular form of sociological interpretation. Silberman and Goldscheider have been described as *transformationists*, and the term accurately describes their approach to the description of the contemporary Jewish community. The optimists do not deny the progressive attenuation of the links between Jews and Judaism. Goldscheider has written of “ineffective, inadequate and unsuccessful Jewish education, pervasive ignorance…decline in temple and synagogue participation.”³⁴ Religious observance, Jewish knowledge and synagogue affiliation are waning among the majority of American Jews. Judged by traditional indices, the Jewish community is failing to sustain itself.
 
 footnotes:
-³⁴ Goldscheider and Zuckerman, The Transformation of the Jews
+³⁴ Goldscheider and Zuckerman, The Transformation of the Jews, 186–87.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 35
@@ -2673,10 +2673,10 @@ But these indices, the transformationists argue, embody a mistaken view of Jewis
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/36)
 
 
-Their interpretive point, however, is that change is not to be seen as decline. Instead it is to be seen as transformation. As Jews change, so too does what counts as Jewishness. At one time this might have been adherence to Jewish law. At another it may have been membership of a synagogue. At present it may be no more than working, socialising and living in close proximity to other Jews. For Goldscheider, “The strength of the Jewish community reflects the number and intensity of in-group interactions. The more the bases of interaction and the greater its intensity, the more cohesive is the community.”³⁵, 1. So long, therefore, as Jews regularly meet and mix, it makes no difference what the content and context of these meetings are. Continuity persists through change.
+Their interpretive point, however, is that change is not to be seen as decline. Instead it is to be seen as transformation. As Jews change, so too does what counts as Jewishness. At one time this might have been adherence to Jewish law. At another it may have been membership of a synagogue. At present it may be no more than working, socialising and living in close proximity to other Jews. For Goldscheider, “The strength of the Jewish community reflects the number and intensity of in-group interactions. The more the bases of interaction and the greater its intensity, the more cohesive is the community.”³⁵ So long, therefore, as Jews regularly meet and mix, it makes no difference what the content and context of these meetings are. Continuity persists through change.
 
 footnotes:
-³⁵ Goldscheider, Jewish Continuity and Change
+³⁵ Goldscheider, Jewish Continuity and Change, 1.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 37
@@ -2684,10 +2684,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/37](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/37)
 
 
-Most controversially, it follows from this definition that children of mixed marriages will be regarded as Jews so long as they continue to see themselves as Jews and interact with other Jews. This conflicts radically with the halakhic criterion of Jewish status, according to which one is a Jew only if one was born to a Jewish mother or had undergone conversion. Goldscheider is insistent on this point. “The definition of the Jewishness of the family in terms of biology (or halakhah) is becoming less important for most American Jews than it was in the past and less relevant to Jewish communal continuity than how people define themselves behaviourally, communally and culturally, and how the community defines them.”³⁶, 19.
+Most controversially, it follows from this definition that children of mixed marriages will be regarded as Jews so long as they continue to see themselves as Jews and interact with other Jews. This conflicts radically with the halakhic criterion of Jewish status, according to which one is a Jew only if one was born to a Jewish mother or had undergone conversion. Goldscheider is insistent on this point. “The definition of the Jewishness of the family in terms of biology (or halakhah) is becoming less important for most American Jews than it was in the past and less relevant to Jewish communal continuity than how people define themselves behaviourally, communally and culturally, and how the community defines them.”³⁶
 
 footnotes:
-³⁶ Goldscheider, The American Jewish Community
+³⁶ Goldscheider, The American Jewish Community, 19.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 38
@@ -2706,10 +2706,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/39](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/39)
 
 
-More broadly, Charles Liebman has taken issue with the interpretive assumptions of transformationism. Jewishness, he argues, has an essential connection with Judaism. Not all expressions of Jewish group solidarity are equally significant. “Attending synagogue and eating in Chinese restaurants are both activities that bring Jews into greater propinquity. But I do not believe that they have the same implications for the strength of Jewish life.” The difference between the transformationists and those like himself whom he labels “traditionalists” is not whether Judaism can survive in the diaspora, but “whether there is an essential Jewish (Judaic) quality against which American Jewish life can be measured.” If the answer is yes, then it follows that “there is a point where Judaism or Jewishness might so transform itself that it can no longer be called Judaism.”³⁸ (New Brunswick, NJ: Transaction Books, 1988), 61–73.
+More broadly, Charles Liebman has taken issue with the interpretive assumptions of transformationism. Jewishness, he argues, has an essential connection with Judaism. Not all expressions of Jewish group solidarity are equally significant. “Attending synagogue and eating in Chinese restaurants are both activities that bring Jews into greater propinquity. But I do not believe that they have the same implications for the strength of Jewish life.” The difference between the transformationists and those like himself whom he labels “traditionalists” is not whether Judaism can survive in the diaspora, but “whether there is an essential Jewish (Judaic) quality against which American Jewish life can be measured.” If the answer is yes, then it follows that “there is a point where Judaism or Jewishness might so transform itself that it can no longer be called Judaism.”³⁸
 
 footnotes:
-³⁸ Charles Liebman, Deceptive Images: Toward a Redefinition of American Judaism
+³⁸ Charles Liebman, Deceptive Images: Toward a Redefinition of American Judaism (New Brunswick, NJ: Transaction Books, 1988), 61–73.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 40
@@ -2728,10 +2728,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/41)
 
 
-The heart of the dilemma is this. It is possible to identify a particular form of American Jewishness which is sufficiently different from other modes of American ethnicity to warrant the inference that Jewishness persists. But at the same time this may be so different from the way Jews in the past or Jews outside America have lived that it is inaccurate to call it “Jewishness.” Instead it should be called “American‒Jewishness.” The cogency of Liebman’s argument lies in the fact that the word “Jew” necessarily involves reference to a people and a past, not simply to a section of that people and to the present. Not every sign of American‒Jewish vitality is necessarily a sign of Jewish vitality per se. Liebman here recapitulates the argument of early theorists, among them Will Herberg,⁴⁰ (New York: Anchor Books, 1960). who saw the postwar American religious revival as a sign not of the sanctification of society but of the secularisation of religion.
+The heart of the dilemma is this. It is possible to identify a particular form of American Jewishness which is sufficiently different from other modes of American ethnicity to warrant the inference that Jewishness persists. But at the same time this may be so different from the way Jews in the past or Jews outside America have lived that it is inaccurate to call it “Jewishness.” Instead it should be called “American‒Jewishness.” The cogency of Liebman’s argument lies in the fact that the word “Jew” necessarily involves reference to a people and a past, not simply to a section of that people and to the present. Not every sign of American‒Jewish vitality is necessarily a sign of Jewish vitality per se. Liebman here recapitulates the argument of early theorists, among them Will Herberg,⁴⁰ who saw the postwar American religious revival as a sign not of the sanctification of society but of the secularisation of religion.
 
 footnotes:
-⁴⁰ Will Herberg, Protestant, Catholic, Jew
+⁴⁰ Will Herberg, Protestant, Catholic, Jew (New York: Anchor Books, 1960).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 42
@@ -2772,10 +2772,10 @@ Their inversion of the relationship between religion and society meant that, nec
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/46](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/46)
 
 
-This process is best observed in the phenomenon described by Jonathan Woocher in America, Charles Liebman and Eliezer Don-Yehiya in Israel, as civil religion.⁴¹ (Bloomington, IN: Indiana University Press, 1986); Charles Liebman and Eliezer Don-Yehiya, *Civil Religion in Israel* (Berkeley, CA: University of California Press, 1983). The term, coined by Robert Bellah, refers to the appropriation of religious symbolism by secular agencies. In American Jewish life, especially since Israel’s 1967 war, the most powerful of these agencies have been the Jewish Federations, involved in philanthropic, welfare and political endeavours on behalf of the American‒Jewish community and Israel. As Woocher has demonstrated, the Federations have developed a rhetoric which amounts to a religious system in its own right. Its central theme is the historical drama of the Holocaust and the State of Israel seen as a transition from death to rebirth. Its tenets are the unity of the Jewish people, mutual responsibility, Jewish survival in a threatening world, the centrality of Israel to Jewish existence worldwide, the enduring values of Jewish tradition, philanthropy and social justice, and Americanness as a virtue.
+This process is best observed in the phenomenon described by Jonathan Woocher in America, Charles Liebman and Eliezer Don-Yehiya in Israel, as civil religion.⁴¹ The term, coined by Robert Bellah, refers to the appropriation of religious symbolism by secular agencies. In American Jewish life, especially since Israel’s 1967 war, the most powerful of these agencies have been the Jewish Federations, involved in philanthropic, welfare and political endeavours on behalf of the American‒Jewish community and Israel. As Woocher has demonstrated, the Federations have developed a rhetoric which amounts to a religious system in its own right. Its central theme is the historical drama of the Holocaust and the State of Israel seen as a transition from death to rebirth. Its tenets are the unity of the Jewish people, mutual responsibility, Jewish survival in a threatening world, the centrality of Israel to Jewish existence worldwide, the enduring values of Jewish tradition, philanthropy and social justice, and Americanness as a virtue.
 
 footnotes:
-⁴¹ Jonathan Woocher, Sacred Survival: The Civil Religion of American Jews
+⁴¹ Jonathan Woocher, Sacred Survival: The Civil Religion of American Jews (Bloomington, IN: Indiana University Press, 1986); Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel (Berkeley, CA: University of California Press, 1983).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 47
@@ -2799,11 +2799,11 @@ To a large extent also, American Reform and Reconstructionist Judaisms have foll
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/49)
 
 
-It did more. For the first time it introduced into Judaism the idea that – independently of conversion – there can be *Jews by choice*. Peter Berger has noted that one of the essential features of modern consciousness is its replacement of fate by choice, and has reminded us that literal meaning of the word *haeresis* is “choice.” “In a very real sense, every religious community in the pluralistic situation becomes a ‘heresy,’ with all the social and psychological tenuousness that the term suggests.”⁴² (London: Allen Lane, 1970), 62. This applies with particular poignancy to the situation of Judaism in a secular society. Central to traditional Judaism are three implicit axioms: that one is born a Jew, that the claims of Jewish identity take precedence over all others and that without requiring any further assent one is bound by Jewish law. The terms of Jewishness are thus written in the language of fate, not choice. By contrast, the leading exponent of American Reform Judaism, Eugene Borowitz, argues that autonomy is the central value in contemporary Jewish life.⁴³ (New York: Behrman House, 1983), 243–72. Tradition and modernity are here in radical conflict. Once Judaism is defined by personal choice and becomes a role rather than an identity, the way is open to the possibility, and by now in America the reality, of individuals who see themselves as both Jews and Christians and practise selective rituals of both religions.
+It did more. For the first time it introduced into Judaism the idea that – independently of conversion – there can be *Jews by choice*. Peter Berger has noted that one of the essential features of modern consciousness is its replacement of fate by choice, and has reminded us that literal meaning of the word *haeresis* is “choice.” “In a very real sense, every religious community in the pluralistic situation becomes a ‘heresy,’ with all the social and psychological tenuousness that the term suggests.”⁴² This applies with particular poignancy to the situation of Judaism in a secular society. Central to traditional Judaism are three implicit axioms: that one is born a Jew, that the claims of Jewish identity take precedence over all others and that without requiring any further assent one is bound by Jewish law. The terms of Jewishness are thus written in the language of fate, not choice. By contrast, the leading exponent of American Reform Judaism, Eugene Borowitz, argues that autonomy is the central value in contemporary Jewish life.⁴³ Tradition and modernity are here in radical conflict. Once Judaism is defined by personal choice and becomes a role rather than an identity, the way is open to the possibility, and by now in America the reality, of individuals who see themselves as both Jews and Christians and practise selective rituals of both religions.
 
 footnotes:
-⁴² Peter L. Berger, A Rumour of Angels
-⁴³ Eugene Borowitz, Choices in Modern Jewish Thought
+⁴² Peter L. Berger, A Rumour of Angels (London: Allen Lane, 1970), 62.
+⁴³ Eugene Borowitz, Choices in Modern Jewish Thought (New York: Behrman House, 1983), 243–72.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 50
@@ -2811,10 +2811,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/50](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/50)
 
 
-The sharpest critiques of the secularisation not of Jews but of Judaism have come from two Orthodox thinkers. Yeshayahu Leibowitz and Rabbi Joseph Soloveitchik. Leibowitz has polemicised tirelessly against what he sees as the various idolatries of modern Jewish life. One of these is the shift from heteronomy to autonomy, from a God- to a humanity-centred Judaism. Judaism, he reminds us, is a set of commands, not a system of ethics. Commands are our way of serving God. They are not directed to societal or personal needs. Admittedly, Jewish thinkers from the early rabbinic period onwards have sought “reasons for the commands.” But these, Leibowitz argues, are theological constructs, not facts of religious faith. We pray not as an expression of the spirit but because we are commanded to pray. The paradigm of faith is the biblical story of the binding of Isaac. Here Abraham submits, simply and completely, to the divine command. There are no reasons for this command, nor did it serve any human purpose. Faith means submission to the will of God, concretised in the halakhic system.⁴⁴ (Jerusalem: Schocken, 1979); *Emunah, Historiah ve-Arakhim* (Jerusalem: Akadamon, 1982). For a summation of these views in English, see Yeshayahu Leibowitz, “Commandments,” in Arthur A. Cohen and Paul Mendes-Flohr, *Contemporary Jewish Religious Thought* (New York: Scribner’s, 1987), 67–80.
+The sharpest critiques of the secularisation not of Jews but of Judaism have come from two Orthodox thinkers. Yeshayahu Leibowitz and Rabbi Joseph Soloveitchik. Leibowitz has polemicised tirelessly against what he sees as the various idolatries of modern Jewish life. One of these is the shift from heteronomy to autonomy, from a God- to a humanity-centred Judaism. Judaism, he reminds us, is a set of commands, not a system of ethics. Commands are our way of serving God. They are not directed to societal or personal needs. Admittedly, Jewish thinkers from the early rabbinic period onwards have sought “reasons for the commands.” But these, Leibowitz argues, are theological constructs, not facts of religious faith. We pray not as an expression of the spirit but because we are commanded to pray. The paradigm of faith is the biblical story of the binding of Isaac. Here Abraham submits, simply and completely, to the divine command. There are no reasons for this command, nor did it serve any human purpose. Faith means submission to the will of God, concretised in the halakhic system.⁴⁴
 
 footnotes:
-⁴⁴ Yeshayahu Leibowitz, Yahadut, Am Yehudi u-Medinat Yisrael
+⁴⁴ Yeshayahu Leibowitz, Yahadut, Am Yehudi u-Medinat Yisrael (Jerusalem: Schocken, 1979); Emunah, Historiah ve-Arakhim (Jerusalem: Akadamon, 1982). For a summation of these views in English, see Yeshayahu Leibowitz, “Commandments,” in Arthur A. Cohen and Paul Mendes-Flohr, Contemporary Jewish Religious Thought (New York: Scribner’s, 1987), 67–80.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 51
@@ -2822,10 +2822,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/51](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/51)
 
 
-Peter Berger has described how modernity “subjectivises” religion in a double sense. First, “religion becomes increasingly a matter of free subjective choice.” Second, “religious ‘realities’ are increasingly ‘translated’ from a frame of reference of facticities external to the individual consciousness to a frame of reference that locates them *within* consciousness.”⁴⁵ (New York: Doubleday, 1967), 166. The first subjectivisation – the kind that characterises Reform Judaism in America – would be resisted by all Orthodox thinkers. Normative Jewish conduct is not determined by personal choice. The second is what Leibowitz is concerned to challenge. A subtle secularisation takes place when Jewish law is left intact but interpreted as a means to personal fulfilment or social cohesiveness. Against Durkheim and the appropriation of his theories for religious ends, Leibowitz writes that “There is an absolute opposition between service to God through the Torah and its commands and the service of ‘the God in the heart’ or ‘the conscience’ of humanistic religion, which ultimately can be nothing but service to man.”⁴⁶ This turns God from an end to a means and is nothing short of idolatry.
+Peter Berger has described how modernity “subjectivises” religion in a double sense. First, “religion becomes increasingly a matter of free subjective choice.” Second, “religious ‘realities’ are increasingly ‘translated’ from a frame of reference of facticities external to the individual consciousness to a frame of reference that locates them *within* consciousness.”⁴⁵ The first subjectivisation – the kind that characterises Reform Judaism in America – would be resisted by all Orthodox thinkers. Normative Jewish conduct is not determined by personal choice. The second is what Leibowitz is concerned to challenge. A subtle secularisation takes place when Jewish law is left intact but interpreted as a means to personal fulfilment or social cohesiveness. Against Durkheim and the appropriation of his theories for religious ends, Leibowitz writes that “There is an absolute opposition between service to God through the Torah and its commands and the service of ‘the God in the heart’ or ‘the conscience’ of humanistic religion, which ultimately can be nothing but service to man.”⁴⁶ This turns God from an end to a means and is nothing short of idolatry.
 
 footnotes:
-⁴⁵ Peter Berger, The Sacred Canopy
+⁴⁵ Peter Berger, The Sacred Canopy (New York: Doubleday, 1967), 166.
 ⁴⁶ Leibowitz, “Commandments,” 73.
 
 
@@ -2834,10 +2834,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/52](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/52)
 
 
-Rabbi Soloveitchik’s argument is contained in a searching and subtle essay, “The Lonely Man of Faith.”⁴⁷ 7:2 (Summer 1965), 5–67. Starting with the two accounts of the creation of man in Genesis chapters 1 and 2, Soloveitchik describes two typologies of human existence which he calls *majestic* and *covenantal* man. Majestic man, made in God’s image and commanded to subdue the world and have dominion over the animals, is inquisitive and manipulative, the author of science and technology. Covenantal man, made from the dust of the earth and commanded to “serve and guard” the garden, is passive and receptive, a being of wonder and relationship. Soloveitchik does not describe them as such, but we recognise here an idealisation of the secular and conventionally religious personalities.
+Rabbi Soloveitchik’s argument is contained in a searching and subtle essay, “The Lonely Man of Faith.”⁴⁷ Starting with the two accounts of the creation of man in Genesis chapters 1 and 2, Soloveitchik describes two typologies of human existence which he calls *majestic* and *covenantal* man. Majestic man, made in God’s image and commanded to subdue the world and have dominion over the animals, is inquisitive and manipulative, the author of science and technology. Covenantal man, made from the dust of the earth and commanded to “serve and guard” the garden, is passive and receptive, a being of wonder and relationship. Soloveitchik does not describe them as such, but we recognise here an idealisation of the secular and conventionally religious personalities.
 
 footnotes:
-⁴⁷ Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition
+⁴⁷ Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition 7:2 (Summer 1965), 5–67.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 53
@@ -2873,10 +2873,10 @@ But equally at stake in the argument between traditionalists and transformationi
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/56](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/56)
 
 
-Israeli thinkers tend to agree on two propositions: that the diaspora is *galut*, and that *galut* is at an end.⁴⁹ (Bloomington, IN: Indiana University Press, 1986). Diaspora Jewish survival is threatened equally by the existence and absence of antisemitism. The one leads to persecution, the other to assimilation. What is more, a full Jewish life is impossible outside Israel. Only in Israel is Judaism part of the public domain. Only there is it part of a national culture. Only there can a Jew live free of the ambivalences and equivocations of minority existence. This argument, driven home by such thinkers as Nathan Rotenstreich and Eliezer Schweid, lies beneath the surface of the traditionalists’ critique of the transformationists. American Jewry is not healthy but sick in both quantitative and qualitative terms. One of the symptoms of its sickness is that it fails to recognise its own malaise. Gershom Scholem put it bluntly, citing the Hasidic aphorism that “The greatest exile is to not realise that one is in exile.”⁵⁰ This was the condition of American Jewry.
+Israeli thinkers tend to agree on two propositions: that the diaspora is *galut*, and that *galut* is at an end.⁴⁹ Diaspora Jewish survival is threatened equally by the existence and absence of antisemitism. The one leads to persecution, the other to assimilation. What is more, a full Jewish life is impossible outside Israel. Only in Israel is Judaism part of the public domain. Only there is it part of a national culture. Only there can a Jew live free of the ambivalences and equivocations of minority existence. This argument, driven home by such thinkers as Nathan Rotenstreich and Eliezer Schweid, lies beneath the surface of the traditionalists’ critique of the transformationists. American Jewry is not healthy but sick in both quantitative and qualitative terms. One of the symptoms of its sickness is that it fails to recognise its own malaise. Gershom Scholem put it bluntly, citing the Hasidic aphorism that “The greatest exile is to not realise that one is in exile.”⁵⁰ This was the condition of American Jewry.
 
 footnotes:
-⁴⁹ See Arnold Eisen’s important study, Galut: Modern Jewish Reflection on Homelessness and Homecoming
+⁴⁹ See Arnold Eisen’s important study, Galut: Modern Jewish Reflection on Homelessness and Homecoming (Bloomington, IN: Indiana University Press, 1986).
 ⁵⁰ Cited in ibid., 148.
 
 
@@ -2885,10 +2885,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/57](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/57)
 
 
-American Jewry, for its part, had long lived with a definition of Zionism that did not entail negation of the diaspora. Louis Brandeis, one of the most distinguished figures of American Jewish history had, in 1915, established the classic terms of American Zionism. It did not involve dual loyalties. To the contrary, “loyalty to America demands…that each American Jew becomes a Zionist.”⁵¹ (New York: Atheneum, 1981), 520. American support for a refuge from persecution and a place of Jewish national renaissance fell perfectly within the terms of its concern for social justice and the brotherhood of man. Brandeis’s Zionism was political only, but Solomon Schechter and Mordecai Kaplan looked to the land of Israel to provide spiritual and cultural regeneration to world Jewry as a whole. Far from displacing the diaspora, Israel would revitalise it.
+American Jewry, for its part, had long lived with a definition of Zionism that did not entail negation of the diaspora. Louis Brandeis, one of the most distinguished figures of American Jewish history had, in 1915, established the classic terms of American Zionism. It did not involve dual loyalties. To the contrary, “loyalty to America demands…that each American Jew becomes a Zionist.”⁵¹ American support for a refuge from persecution and a place of Jewish national renaissance fell perfectly within the terms of its concern for social justice and the brotherhood of man. Brandeis’s Zionism was political only, but Solomon Schechter and Mordecai Kaplan looked to the land of Israel to provide spiritual and cultural regeneration to world Jewry as a whole. Far from displacing the diaspora, Israel would revitalise it.
 
 footnotes:
-⁵¹ Arthur Hertzberg (ed.), The Zionist Idea
+⁵¹ Arthur Hertzberg (ed.), The Zionist Idea (New York: Atheneum, 1981), 520.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 58
@@ -2896,11 +2896,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/58](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/58)
 
 
-Since the creation of the state the paradoxes of American Zionism have multiplied. Certainly since 1967, Israel has been at the heart of American Jewish self-definition. Israel, observers have noted, has become *the* religion of American Jews. At the same time, American‒Jewish aliyah – emigration to Israel – is low and falling.⁵² (Detroit, MI: Wayne State University Press, 1989). The “Lakeville” study, a survey of attitudes in a representative Jewish community completed just prior to the Six-Day War, found that while 91 percent of Jews interviewed favoured financial support of Israel, only 1 percent considered living there or encouraging their children to do so. Charles Liebman has suggested that to American Jews, Israel is “home” in the sense that Eastern Europe was to an earlier generation: a place by which one defines oneself precisely by not living there.⁵³, 106.
+Since the creation of the state the paradoxes of American Zionism have multiplied. Certainly since 1967, Israel has been at the heart of American Jewish self-definition. Israel, observers have noted, has become *the* religion of American Jews. At the same time, American‒Jewish aliyah – emigration to Israel – is low and falling.⁵² The “Lakeville” study, a survey of attitudes in a representative Jewish community completed just prior to the Six-Day War, found that while 91 percent of Jews interviewed favoured financial support of Israel, only 1 percent considered living there or encouraging their children to do so. Charles Liebman has suggested that to American Jews, Israel is “home” in the sense that Eastern Europe was to an earlier generation: a place by which one defines oneself precisely by not living there.⁵³
 
 footnotes:
-⁵² See Chaim Waxman, American Aliya
-⁵³ Liebman, The Ambivalent American Jew
+⁵² See Chaim Waxman, American Aliya (Detroit, MI: Wayne State University Press, 1989).
+⁵³ Liebman, The Ambivalent American Jew, 106.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 59
@@ -2924,10 +2924,10 @@ American Jews, for their part, are deeply disinclined to see their situation as 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/61](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/61)
 
 
-These inner tensions have deepened in the past two decades. Many Israelis have emigrated to America: they outnumber the Americans who have chosen to live in Israel.⁵⁴ (Ithaca, NY: Cornell University Press, 1988). Their existence at once refutes and confirms an American Zionism which sees Israel as a place to which one goes, not leaves, but which sees America as a uniquely benign environment for Jews. The same perplexity has been created by the desire of many Russian Jewish emigrants to live in America rather than Israel. Which of the two is the land of refuge? The Yom Kippur War of 1973, the Lebanon campaign of 1982 and the Palestinian *Intifada* raised questions about Israel as the place where Jews can live without fear. Publicised conflicts between secular and religious raised questions about Israel as the locus of Jewish personal freedom. At the same time American Jews are aware that without Israel, their own Jewish life would lack focus and security. The relationship between the two Jewries is one of intense sibling rivalry.
+These inner tensions have deepened in the past two decades. Many Israelis have emigrated to America: they outnumber the Americans who have chosen to live in Israel.⁵⁴ Their existence at once refutes and confirms an American Zionism which sees Israel as a place to which one goes, not leaves, but which sees America as a uniquely benign environment for Jews. The same perplexity has been created by the desire of many Russian Jewish emigrants to live in America rather than Israel. Which of the two is the land of refuge? The Yom Kippur War of 1973, the Lebanon campaign of 1982 and the Palestinian *Intifada* raised questions about Israel as the place where Jews can live without fear. Publicised conflicts between secular and religious raised questions about Israel as the locus of Jewish personal freedom. At the same time American Jews are aware that without Israel, their own Jewish life would lack focus and security. The relationship between the two Jewries is one of intense sibling rivalry.
 
 footnotes:
-⁵⁴ For a study of Israelis in America, see Moshe Shokeid, Children of Circumstances
+⁵⁴ For a study of Israelis in America, see Moshe Shokeid, Children of Circumstances (Ithaca, NY: Cornell University Press, 1988).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 62
@@ -2935,10 +2935,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/62)
 
 
-No one has been more forceful is exposing these ambivalences than the American scholar Jacob Neusner.⁵⁵ (Chicago, IL: University of Chicago Press, 1981); *The Jewish War Against the Jews* (New York: Ktav, 1984); *Israel in America* (Boston, MA: Beacon Press, 1985); *Who, What and Where Is Israel* (Lanham, MD: University Press of America, 1989). Zionism solved a critical problem for American Jews. It allowed a reconstruction of Jewish identity in the face of the disintegration of the religious base of Jewish peoplehood. Jews in America felt that they were different from other Americans and linked to other Jews throughout the world. But they could not articulate how and why. Zionism provided the answer. Jews were united in their concern for the land. For modern American Jews the transition from Holocaust to Israel is not just history but mythology. It explains who Jews are and why. They are the people who experienced *shoah* *u-gevurah*, Holocaust and heroism, threat and survival, destruction and redemption. But the answer, right for Israelis, is wrong for American Jews. It explains what it is to be a Jew in terms of events that happened to someone else, somewhere else. American Jews did not live through the Holocaust. They choose not to live in Israel. Therefore the story by which they explain the Jewish condition is a vicarious one, and fails to provide meaning to and for themselves.
+No one has been more forceful is exposing these ambivalences than the American scholar Jacob Neusner.⁵⁵ Zionism solved a critical problem for American Jews. It allowed a reconstruction of Jewish identity in the face of the disintegration of the religious base of Jewish peoplehood. Jews in America felt that they were different from other Americans and linked to other Jews throughout the world. But they could not articulate how and why. Zionism provided the answer. Jews were united in their concern for the land. For modern American Jews the transition from Holocaust to Israel is not just history but mythology. It explains who Jews are and why. They are the people who experienced *shoah* *u-gevurah*, Holocaust and heroism, threat and survival, destruction and redemption. But the answer, right for Israelis, is wrong for American Jews. It explains what it is to be a Jew in terms of events that happened to someone else, somewhere else. American Jews did not live through the Holocaust. They choose not to live in Israel. Therefore the story by which they explain the Jewish condition is a vicarious one, and fails to provide meaning to and for themselves.
 
 footnotes:
-⁵⁵ The argument is developed through Neusner’s books Stranger at Home
+⁵⁵ The argument is developed through Neusner’s books Stranger at Home (Chicago, IL: University of Chicago Press, 1981); The Jewish War Against the Jews (New York: Ktav, 1984); Israel in America (Boston, MA: Beacon Press, 1985); Who, What and Where Is Israel (Lanham, MD: University Press of America, 1989).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 63
@@ -2946,10 +2946,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/63](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/63)
 
 
-Israel does not negate the diaspora, because Judaism is a matter of holy lives as well as holy places. *Galut* cannot be reduced to a spatial or political category. Exile means “alienation, disintegration, inner strife.” In that sense American Jews are in *galut*, alienated as they are from their own traditions. But that is not a *galut* that can be eliminated by geographical relocation, a trip across the ocean. Israel solves the problem of Jewish national existence, but not the problem of Jewish spiritual existence. “The Jewish people is my homeland. Wherever Jews live, there I am at home. And Zionism is the highest expression of the Jewish people’s will to endure. I am a Zionist because I am a Jew.”⁵⁶, 135.
+Israel does not negate the diaspora, because Judaism is a matter of holy lives as well as holy places. *Galut* cannot be reduced to a spatial or political category. Exile means “alienation, disintegration, inner strife.” In that sense American Jews are in *galut*, alienated as they are from their own traditions. But that is not a *galut* that can be eliminated by geographical relocation, a trip across the ocean. Israel solves the problem of Jewish national existence, but not the problem of Jewish spiritual existence. “The Jewish people is my homeland. Wherever Jews live, there I am at home. And Zionism is the highest expression of the Jewish people’s will to endure. I am a Zionist because I am a Jew.”⁵⁶
 
 footnotes:
-⁵⁶ Neusner, Stranger at Home
+⁵⁶ Neusner, Stranger at Home, 135.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 64
@@ -2966,10 +2966,10 @@ The contradictions in contemporary diaspora self-understanding are, to some exte
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/65](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%204%3B%20Diaspora%20Debates/r/65)
 
 
-The theme of exile and return is written too deeply into Jewish consciousness for it to be easily subverted. Every major figure in the Pentateuch – Adam, Cain, Abraham, Isaac, Jacob, Joseph, Moses and the Israelites – experiences exile. The story of the covenant begins with the command of God to Abraham to leave his land, his birthplace and his father’s house. The festival of Passover is an enactment of exodus. The festival of Tabernacles involves living for eight days in a temporary dwelling. The tantalising question for Jews in a century of unprecedented exoduses and ingatherings is how to feel at home in the land of Israel and homeless in the diaspora, when the one is surrounded by enemies and wars and the other seems marked by freedom and security. Arthur Koestler, in the essay with which we began this chapter, wrote that “if the mystic yearning for the return to Palestine is eliminated from the Jewish faith, its very foundations and essence will have gone.”⁵⁷, 332. That is the proposition which today’s diaspora simultaneously affirms and denies.
+The theme of exile and return is written too deeply into Jewish consciousness for it to be easily subverted. Every major figure in the Pentateuch – Adam, Cain, Abraham, Isaac, Jacob, Joseph, Moses and the Israelites – experiences exile. The story of the covenant begins with the command of God to Abraham to leave his land, his birthplace and his father’s house. The festival of Passover is an enactment of exodus. The festival of Tabernacles involves living for eight days in a temporary dwelling. The tantalising question for Jews in a century of unprecedented exoduses and ingatherings is how to feel at home in the land of Israel and homeless in the diaspora, when the one is surrounded by enemies and wars and the other seems marked by freedom and security. Arthur Koestler, in the essay with which we began this chapter, wrote that “if the mystic yearning for the return to Palestine is eliminated from the Jewish faith, its very foundations and essence will have gone.”⁵⁷ That is the proposition which today’s diaspora simultaneously affirms and denies.
 
 footnotes:
-⁵⁷ Koestler, Promise and Fulfillment
+⁵⁷ Koestler, Promise and Fulfillment, 332.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 4; Diaspora Debates 66
@@ -3020,10 +3020,10 @@ But can these two phenomena coexist? How can there be a single people so divided
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/2](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/2)
 
 
-In the tenth century, Saadia Gaon – the greatest polymath of the geonic period – wrote a simple but memorable sentence: “Our people, the children of Israel, is a people only in virtue of *torateha,* its religious laws.”¹, 3:7. English version, Saadia Gaon, *The Book of Beliefs and Opinions*, translated by Samuel Rosenblatt (New Haven, CT: Yale University Press, 1948), 158. This, for Saadia, was self-evident. The whole of the biblical literature pointed to it. So did the thrust of rabbinic thought. It was one of the few indisputable axioms of Judaism.
+In the tenth century, Saadia Gaon – the greatest polymath of the geonic period – wrote a simple but memorable sentence: “Our people, the children of Israel, is a people only in virtue of *torateha,* its religious laws.”¹ This, for Saadia, was self-evident. The whole of the biblical literature pointed to it. So did the thrust of rabbinic thought. It was one of the few indisputable axioms of Judaism.
 
 footnotes:
-¹ Saadia Gaon, Emunot ve-Deot
+¹ Saadia Gaon, Emunot ve-Deot, 3:7. English version, Saadia Gaon, The Book of Beliefs and Opinions, translated by Samuel Rosenblatt (New Haven, CT: Yale University Press, 1948), 158.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 3
@@ -3074,11 +3074,11 @@ This was no mere abstraction. Throughout most of those seventeen centuries, it m
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/8](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/8)
 
 
-There were, of course, grey areas. Was a Jew who had converted to Christianity or Islam still a Jew? Yes and no. As far as the laws of marriage and divorce were concerned, most authorities said yes. As far as the laws of inheritance and the taking of interest were concerned, most said no.³ 11 (1976), 369–90; Aharon Lichtenstein, “Brother Daniel and the Jewish Fraternity,” *Judaism* 12:3 (Summer 1963), 260–80. More perplexing still were those *conversos* or Marranos who had converted through coercion or political or economic pressure, but who remained secretly loyal to Judaism. Had they, or more especially their descendants, forfeited their status as Jews? Opinions were divided.⁴, 2, 63–65, “*Anusim*.” But these were problems at the margins. The heartlands of Jewish life remained defined by Saadia’s conjunction of peoplehood and law.
+There were, of course, grey areas. Was a Jew who had converted to Christianity or Islam still a Jew? Yes and no. As far as the laws of marriage and divorce were concerned, most authorities said yes. As far as the laws of inheritance and the taking of interest were concerned, most said no.³ More perplexing still were those *conversos* or Marranos who had converted through coercion or political or economic pressure, but who remained secretly loyal to Judaism. Had they, or more especially their descendants, forfeited their status as Jews? Opinions were divided.⁴ But these were problems at the margins. The heartlands of Jewish life remained defined by Saadia’s conjunction of peoplehood and law.
 
 footnotes:
-³ See Gerald Blidstein, “Who Is Not a Jew? – The Medieval Discussion,” Israel Law Review
-⁴ See Encyclopaedia Talmudit
+³ See Gerald Blidstein, “Who Is Not a Jew? – The Medieval Discussion,” Israel Law Review 11 (1976), 369–90; Aharon Lichtenstein, “Brother Daniel and the Jewish Fraternity,” Judaism 12:3 (Summer 1963), 260–80.
+⁴ See Encyclopaedia Talmudit, 2, 63–65, “Anusim.”
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 9
@@ -3103,11 +3103,11 @@ This third phenomenon was a direct consequence of the other two. External and in
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/11](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/11)
 
 
-In the 1950s, Martin Buber drew the harsh conclusion that in the traditional sense the Jewish people no longer existed. *Knesset Yisrael*, “the congregation of Israel,” the covenantal people as a single entity before God, no longer referred to any coherently describable group. There were still Jews, but since the Enlightenment, they had become too fragmented to be described as a people. There was too much disagreement between them on fundamentals.⁵ (Minneapolis, MN: Seabury Press, 1983), 239. In 1967 the French sociologist Georges Friedmann published a book with the arresting title, *The End of the Jewish People?*⁶ (London: Hutchinson, 1967). It argued that Israel and the diaspora were drifting apart and each, in its way, was enacting the end of the Jewish destiny. Israel was too secularised to be called a Jewish state. The diaspora was too little threatened by antisemitism to prevent the widespread disappearance of Jews into their local environments. The choice lay between collective assimilation in the one and individual assimilation in the other. It was the last of a long line of obituaries for the covenantal people.
+In the 1950s, Martin Buber drew the harsh conclusion that in the traditional sense the Jewish people no longer existed. *Knesset Yisrael*, “the congregation of Israel,” the covenantal people as a single entity before God, no longer referred to any coherently describable group. There were still Jews, but since the Enlightenment, they had become too fragmented to be described as a people. There was too much disagreement between them on fundamentals.⁵ In 1967 the French sociologist Georges Friedmann published a book with the arresting title, *The End of the Jewish People?*⁶ It argued that Israel and the diaspora were drifting apart and each, in its way, was enacting the end of the Jewish destiny. Israel was too secularised to be called a Jewish state. The diaspora was too little threatened by antisemitism to prevent the widespread disappearance of Jews into their local environments. The choice lay between collective assimilation in the one and individual assimilation in the other. It was the last of a long line of obituaries for the covenantal people.
 
 footnotes:
-⁵ See Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election
-⁶ Georges Friedmann, The End of the Jewish People?
+⁵ See Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election (Minneapolis, MN: Seabury Press, 1983), 239.
+⁶ Georges Friedmann, The End of the Jewish People? (London: Hutchinson, 1967).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 12
@@ -3124,11 +3124,11 @@ By one of those ironies in which Jewish history is rich, no sooner was the book 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/13](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/13)
 
 
-It was a seminal moment and ever since, the idea of “one people” has been a powerful force in folk imagination. As we have seen, the diaspora has taken Israel as its focus. Israeli society, for its part, has begun to establish connections between itself and the history and present reality of diaspora Jewry. The Holocaust, for example, had long been regarded by Israelis as the shameful closing chapter of exilic Judaism. It now began to be seen as part of an ongoing Jewish isolation which persisted even into the relations between contemporary Israel, the Arab world and the United Nations.⁷, (Berkeley, CA: University of California Press, 1983), 123–66. A new museum, *Bet Hatefutsot* (“The House of the Diaspora”) was opened on the outskirts of Tel Aviv, allowing Israelis to re-establish connections with their past. Israeli novelists turned from their preconception with the new Israeli, the sabra, to searching explorations of their historical roots.⁸ (New York Schocken, 1984), 127–55. In a major and still ongoing cultural transformation, secular Zionists have had their confidence shaken in the idea that Israel is a radical break with the exilic past. Religious voices began to be heard with a confidence and authority they had never before held in the state.
+It was a seminal moment and ever since, the idea of “one people” has been a powerful force in folk imagination. As we have seen, the diaspora has taken Israel as its focus. Israeli society, for its part, has begun to establish connections between itself and the history and present reality of diaspora Jewry. The Holocaust, for example, had long been regarded by Israelis as the shameful closing chapter of exilic Judaism. It now began to be seen as part of an ongoing Jewish isolation which persisted even into the relations between contemporary Israel, the Arab world and the United Nations.⁷ A new museum, *Bet Hatefutsot* (“The House of the Diaspora”) was opened on the outskirts of Tel Aviv, allowing Israelis to re-establish connections with their past. Israeli novelists turned from their preconception with the new Israeli, the sabra, to searching explorations of their historical roots.⁸ In a major and still ongoing cultural transformation, secular Zionists have had their confidence shaken in the idea that Israel is a radical break with the exilic past. Religious voices began to be heard with a confidence and authority they had never before held in the state.
 
 footnotes:
-⁷ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel
-⁸ See Amnon Rubinstein, The Zionist Dream Revisited
+⁷ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel, (Berkeley, CA: University of California Press, 1983), 123–66.
+⁸ See Amnon Rubinstein, The Zionist Dream Revisited (New York Schocken, 1984), 127–55.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 14
@@ -3136,10 +3136,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/14)
 
 
-American Jews, meanwhile, adopted “We are One” as their campaigning platform. Israel’s isolation prior to the Six-Day War convinced many Jews that the diaspora was her only unconditional ally. American Jewry’s secularisation mean that, as its thoughts turned from integration to survival, an Israel-centred ethnicity seemed the most viable axis of its own future development. Once the centre of gravity of diaspora life moves from the synagogue to more secular organisations, a sense of Jewish unity can emerge which seems to transcend the fierce divisions between religious denominations. But as Jonathan Woocher has noted, this is a unity that cannot be explored too closely, for any effort to invest it with religious content would expose its inner contradictions. Concepts like unity, chosenness, tradition and destiny, resonant with religious meaning, are left undefined, for it is precisely over the interpretation of these terms that Jews have been divided for the past two centuries. The resulting belief system, which Woocher terms civil Judaism, is therefore a “religion without theology.”⁹ (Bloomington, IN: Indiana University Press), 63–103.
+American Jews, meanwhile, adopted “We are One” as their campaigning platform. Israel’s isolation prior to the Six-Day War convinced many Jews that the diaspora was her only unconditional ally. American Jewry’s secularisation mean that, as its thoughts turned from integration to survival, an Israel-centred ethnicity seemed the most viable axis of its own future development. Once the centre of gravity of diaspora life moves from the synagogue to more secular organisations, a sense of Jewish unity can emerge which seems to transcend the fierce divisions between religious denominations. But as Jonathan Woocher has noted, this is a unity that cannot be explored too closely, for any effort to invest it with religious content would expose its inner contradictions. Concepts like unity, chosenness, tradition and destiny, resonant with religious meaning, are left undefined, for it is precisely over the interpretation of these terms that Jews have been divided for the past two centuries. The resulting belief system, which Woocher terms civil Judaism, is therefore a “religion without theology.”⁹
 
 footnotes:
-⁹ Jonathan Woocher, Sacred Survival
+⁹ Jonathan Woocher, Sacred Survival (Bloomington, IN: Indiana University Press), 63–103.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 15
@@ -3147,10 +3147,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/15](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/15)
 
 
-And here lies the problem. For what has emerged over the past quarter-century is a fateful evolution in the idea of the Jewish people, a development unprecedented since the contours of rabbinic Judaism were determined in the first century CE. Perhaps the most suggestive analysis of what has occurred is that offered by the political theorist, Daniel Elazar.¹⁰ (Detroit, MI: Wayne State University Press, 1989). Elazar reminds us of the divisions that existed in Jewish life in the Second Commonwealth period. There were Pharisees, Sadducees and Essenes. The Essenes were pietists who lived in small collectivist communities. The Sadducees were Jews whose Jewishness was primarily expressed through the institutions of the state: monarchy, the priesthood and the Temple. The Pharisees, by contrast, emphasised Jewish law as the sanctification of personal as well as public spheres, and valued a life of study as the progressive internalisation of its norms. With the destruction of the second Temple, Pharisaism quickly became the dominant pattern of Jewish existence, and there were few serious contenders for its primacy. Pharisaism became rabbinic Judaism, which in turn became Judaism *tout court*.
+And here lies the problem. For what has emerged over the past quarter-century is a fateful evolution in the idea of the Jewish people, a development unprecedented since the contours of rabbinic Judaism were determined in the first century CE. Perhaps the most suggestive analysis of what has occurred is that offered by the political theorist, Daniel Elazar.¹⁰ Elazar reminds us of the divisions that existed in Jewish life in the Second Commonwealth period. There were Pharisees, Sadducees and Essenes. The Essenes were pietists who lived in small collectivist communities. The Sadducees were Jews whose Jewishness was primarily expressed through the institutions of the state: monarchy, the priesthood and the Temple. The Pharisees, by contrast, emphasised Jewish law as the sanctification of personal as well as public spheres, and valued a life of study as the progressive internalisation of its norms. With the destruction of the second Temple, Pharisaism quickly became the dominant pattern of Jewish existence, and there were few serious contenders for its primacy. Pharisaism became rabbinic Judaism, which in turn became Judaism *tout court*.
 
 footnotes:
-¹⁰ Daniel Elazar, People and Polity
+¹⁰ Daniel Elazar, People and Polity (Detroit, MI: Wayne State University Press, 1989).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 16
@@ -3177,10 +3177,10 @@ To understand how striking a development this is, let us recall how unpredictabl
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/18](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/18)
 
 
-Nor could it have been foreseen by radical Reform as it reached expression in Germany in the 1840s and America in the 1880s. For this had evolved specifically as an attempt to present Judaism as a religion with all elements of peoplehood removed. The aspects of Judaism to which radical Reformers objected – the dietary laws, circumcision, Jewish as opposed to civil divorce, the prohibition of work on the Sabbath and the hope, expressed in the liturgy, for a return to Zion – were precisely those which served to keep Jews a people apart. These must now be abandoned, the radicals argued, for Jews had now become “integral elements of other peoples and states.”¹² (Birmingham, AL: University of Alabama Press, 1985), 122. Radical Reform objected to all expressions of ethnicity and proposed a highly universalised interpretation of Judaism. What has emerged is precisely the opposite: peoplehood without religion in place of religion without peoplehood.
+Nor could it have been foreseen by radical Reform as it reached expression in Germany in the 1840s and America in the 1880s. For this had evolved specifically as an attempt to present Judaism as a religion with all elements of peoplehood removed. The aspects of Judaism to which radical Reformers objected – the dietary laws, circumcision, Jewish as opposed to civil divorce, the prohibition of work on the Sabbath and the hope, expressed in the liturgy, for a return to Zion – were precisely those which served to keep Jews a people apart. These must now be abandoned, the radicals argued, for Jews had now become “integral elements of other peoples and states.”¹² Radical Reform objected to all expressions of ethnicity and proposed a highly universalised interpretation of Judaism. What has emerged is precisely the opposite: peoplehood without religion in place of religion without peoplehood.
 
 footnotes:
-¹² The words are those of the radical reformer, Samuel Holdheim. See Gil Graff, Separation of Church and State
+¹² The words are those of the radical reformer, Samuel Holdheim. See Gil Graff, Separation of Church and State (Birmingham, AL: University of Alabama Press, 1985), 122.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 19
@@ -3188,10 +3188,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/19](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/19)
 
 
-This had been secular Zionism’s contention all along: that nationalism would replace religion as the bond of Jewish life. Nonetheless it too has been confounded by the turn of events. For secular Zionists tended to assume two things that have not occurred, the eclipse of the diaspora and the “normalisation” of Jewish life in Israel. The events of 1967 and their aftermath have refuted both predictions. Jewish life in the diaspora has been resurgent and Israel has become internationally isolated, recapitulating on a national scale what had been the Jewish experience in exile. Far from becoming “normalised,” Israelis since 1967 have found their situation best expressed in the biblical phrase “a people that dwells alone.”¹³ (New York: Sanhedrin Press, 1975). A secular peoplehood embracing both Israel and the diaspora was therefore the one thing that Orthodox, Reform and secular Zionist thinkers were agreed in believing to be impossible. It has come to pass. This, then, is the theological dilemma. Can an account be given of the late twentieth-century survival and revival of the Jewish people which does justice to its religious significance without overlooking the secularity and palpable diversity of its members? Saadia’s definition conflicts with what most Jews perceive to be their present reality: a Jewish people unconstituted by Jewish law. Can any other definition of Jewish peoplehood be found? Four contemporary thinkers stand out by the boldness of their approach to this question: Emil Fackenheim, Irving Greenberg, Michael Wyschogrod and Rabbi Joseph Soloveitchik.
+This had been secular Zionism’s contention all along: that nationalism would replace religion as the bond of Jewish life. Nonetheless it too has been confounded by the turn of events. For secular Zionists tended to assume two things that have not occurred, the eclipse of the diaspora and the “normalisation” of Jewish life in Israel. The events of 1967 and their aftermath have refuted both predictions. Jewish life in the diaspora has been resurgent and Israel has become internationally isolated, recapitulating on a national scale what had been the Jewish experience in exile. Far from becoming “normalised,” Israelis since 1967 have found their situation best expressed in the biblical phrase “a people that dwells alone.”¹³ A secular peoplehood embracing both Israel and the diaspora was therefore the one thing that Orthodox, Reform and secular Zionist thinkers were agreed in believing to be impossible. It has come to pass. This, then, is the theological dilemma. Can an account be given of the late twentieth-century survival and revival of the Jewish people which does justice to its religious significance without overlooking the secularity and palpable diversity of its members? Saadia’s definition conflicts with what most Jews perceive to be their present reality: a Jewish people unconstituted by Jewish law. Can any other definition of Jewish peoplehood be found? Four contemporary thinkers stand out by the boldness of their approach to this question: Emil Fackenheim, Irving Greenberg, Michael Wyschogrod and Rabbi Joseph Soloveitchik.
 
 footnotes:
-¹³ Numbers 23:9. The phrase was particularly associated with the late Yaacov Herzog. See Yaacov Herzog, A People that Dwells Alone
+¹³ Numbers 23:9. The phrase was particularly associated with the late Yaacov Herzog. See Yaacov Herzog, A People that Dwells Alone (New York: Sanhedrin Press, 1975).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 20
@@ -3200,10 +3200,10 @@ footnotes:
 
 
 **Emil Fackenheim**
-Emil Fackenheim is a thinker of great subtlety and depth, primarily concerned with the relationship between Judaism and philosophy in a post-Holocaust age. But he is best known for his thoughts on the Holocaust itself and its implications for Judaism. We recall his remark that Auschwitz had addressed an imperative to those Jews who lived after it, a “614th commandment” over and above the 613 commands of the Torah: “the authentic Jew of today is forbidden to hand Hitler yet another posthumous victory.”¹⁴ (New York: Schocken, 1978), 22. This is the command of Jewish survival as such. Hitler had made it a crime to be a Jew. Therefore simply existing as a Jew became an act of defiance against the force of evil.
+Emil Fackenheim is a thinker of great subtlety and depth, primarily concerned with the relationship between Judaism and philosophy in a post-Holocaust age. But he is best known for his thoughts on the Holocaust itself and its implications for Judaism. We recall his remark that Auschwitz had addressed an imperative to those Jews who lived after it, a “614th commandment” over and above the 613 commands of the Torah: “the authentic Jew of today is forbidden to hand Hitler yet another posthumous victory.”¹⁴ This is the command of Jewish survival as such. Hitler had made it a crime to be a Jew. Therefore simply existing as a Jew became an act of defiance against the force of evil.
 
 footnotes:
-¹⁴ Emil Fackenheim, The Jewish Return into History
+¹⁴ Emil Fackenheim, The Jewish Return into History (New York: Schocken, 1978), 22.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 21
@@ -3257,11 +3257,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/26](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/26)
 
 
-The State of Israel lies at the very centre of these reflections. It represents that which has decisively changed in Jewish consciousness. Israel, if not the end of *galut*, is the end of *galut* Judaism, which Fackenheim defines as “the faith by which the Jew, while lamenting the exile is able to bear it in patience and confidence; he can bear it, for it is meaningful.”¹⁷, edited by Michael L. Morgan (Detroit, MI: Wayne State University Press, 1987), 301. This faith, applied to the Holocaust, is no longer tenable. Instead Israel symbolises the Jewish determination no longer to suffer evil but actively to resist it. Thus for Fackenheim, though the state and the majority of its population are secular, there is something intrinsically sacred in both. Israel is a real, if fragmentary *tikkun*, a “mending” of the “rupture” caused by Auschwitz.¹⁸ (New York: Schocken, 1982). Fackenheim uses the kabbalistic term *tikkun* to attach religious significance to ways in which evil can be partially redeemed by becoming the springboard for a new affirmation of the good.
+The State of Israel lies at the very centre of these reflections. It represents that which has decisively changed in Jewish consciousness. Israel, if not the end of *galut*, is the end of *galut* Judaism, which Fackenheim defines as “the faith by which the Jew, while lamenting the exile is able to bear it in patience and confidence; he can bear it, for it is meaningful.”¹⁷ This faith, applied to the Holocaust, is no longer tenable. Instead Israel symbolises the Jewish determination no longer to suffer evil but actively to resist it. Thus for Fackenheim, though the state and the majority of its population are secular, there is something intrinsically sacred in both. Israel is a real, if fragmentary *tikkun*, a “mending” of the “rupture” caused by Auschwitz.¹⁸ Fackenheim uses the kabbalistic term *tikkun* to attach religious significance to ways in which evil can be partially redeemed by becoming the springboard for a new affirmation of the good.
 
 footnotes:
-¹⁷ The Jewish Thought of Emil Fackenheim: A Reader
-¹⁸ Emil Fackenheim, To Mend the World
+¹⁷ The Jewish Thought of Emil Fackenheim: A Reader, edited by Michael L. Morgan (Detroit, MI: Wayne State University Press, 1987), 301.
+¹⁸ Emil Fackenheim, To Mend the World (New York: Schocken, 1982).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 27
@@ -3280,10 +3280,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/28](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/28)
 
 
-As a description of contemporary Jewry, this is untenable.²⁰ (New York: New York University Press, 1985), 205–47. As we saw in an earlier chapter, Orthodox thinkers have charted many different responses to the Holocaust, but they have one thing in common. They refuse to admit to a “rupture” in traditional faith. Whether the Shoah was, as R. Joel Teitelbaum argued, a punishment for sins, or as others argued, a “hiding of the face of God” or a result of the space left by God for human free will, they approach it in the language of earlier Jewish responses to suffering. Some draw their imagery from the book of Ezekiel, others from Job, others from Lamentations. These are significant differences. But more significant is the fact on which they do not differ: that Auschwitz has eclipsed neither the command nor the Commander. Fackenheim makes a move that no Orthodox thinker would follow in implying that a *novum* in Jewish history is a *novum* in Jewish spirituality. That pious Jews went to their deaths in Auschwitz reciting the words “I believe with perfect faith” is itself a datum with which Jewish theology must come to terms.
+As a description of contemporary Jewry, this is untenable.²⁰ As we saw in an earlier chapter, Orthodox thinkers have charted many different responses to the Holocaust, but they have one thing in common. They refuse to admit to a “rupture” in traditional faith. Whether the Shoah was, as R. Joel Teitelbaum argued, a punishment for sins, or as others argued, a “hiding of the face of God” or a result of the space left by God for human free will, they approach it in the language of earlier Jewish responses to suffering. Some draw their imagery from the book of Ezekiel, others from Job, others from Lamentations. These are significant differences. But more significant is the fact on which they do not differ: that Auschwitz has eclipsed neither the command nor the Commander. Fackenheim makes a move that no Orthodox thinker would follow in implying that a *novum* in Jewish history is a *novum* in Jewish spirituality. That pious Jews went to their deaths in Auschwitz reciting the words “I believe with perfect faith” is itself a datum with which Jewish theology must come to terms.
 
 footnotes:
-²⁰ A critique along similar lines is to be found in Steven Katz, Post-Holocaust Dialogues
+²⁰ A critique along similar lines is to be found in Steven Katz, Post-Holocaust Dialogues (New York: New York University Press, 1985), 205–47.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 29
@@ -3300,10 +3300,10 @@ Secular Jews for their part have responded with equal consistency. The Shoah, th
 
 
 **Irving Greenberg**
-Perhaps the closest modern Jewish thought has come to a full expression of what Daniel Elazar calls neo-Sadduceanism is to be found in the writings of the American thinker Irving Greenberg.²¹ (1980);*The Third Great Cycle in Jewish History* (1981); and *Voluntary Covenant* (1982). See also his *The Jewish Way* (New York: Summit Books, 1988). Greenberg’s thought bears a close resemblance to that of Fackenheim, but it is set against a larger historical backdrop. Instead of invoking images of catastrophe and rupture, Greenberg argues that the Holocaust and Israel have initiated a historical development in Judaism comparable to that which occurred at the time of the destruction of the second Temple. That event marked the transition from biblical to rabbinic Judaism. The last half-century has witnessed the birth of a new phase in the unfolding of the covenant: the third great era in Judaism.
+Perhaps the closest modern Jewish thought has come to a full expression of what Daniel Elazar calls neo-Sadduceanism is to be found in the writings of the American thinker Irving Greenberg.²¹ Greenberg’s thought bears a close resemblance to that of Fackenheim, but it is set against a larger historical backdrop. Instead of invoking images of catastrophe and rupture, Greenberg argues that the Holocaust and Israel have initiated a historical development in Judaism comparable to that which occurred at the time of the destruction of the second Temple. That event marked the transition from biblical to rabbinic Judaism. The last half-century has witnessed the birth of a new phase in the unfolding of the covenant: the third great era in Judaism.
 
 footnotes:
-²¹ Greenberg’s argument is set out in three papers published by the National Jewish Resource Center, New York: On the Third Era in Jewish History: Power and Politics
+²¹ Greenberg’s argument is set out in three papers published by the National Jewish Resource Center, New York: On the Third Era in Jewish History: Power and Politics (1980); The Third Great Cycle in Jewish History (1981); and Voluntary Covenant (1982). See also his The Jewish Way (New York: Summit Books, 1988).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 31
@@ -3319,10 +3319,10 @@ The two transitions have a similar pattern. If we compare biblical and rabbinic 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/32)
 
 
-The second era was initiated by a tragedy, the destruction of the Temple, and so was the third, by the destruction of European Jewry. As a result, God has become more hidden still. “We are entering,” says Greenberg, “a period of silence in theology,”²², 16. for any attempt to use traditional categories like divine providence or punishment in understanding the Holocaust is a blasphemy against the innocent victims. The third era is to the second as the second was to the first: a move towards greater human responsibility and a more universal if more concealed divine presence. For Greenberg as for Fackenheim, the State of Israel is the decisive model of the new “secular” holiness. “The revelation of Israel is a call to secularity; the religious enterprise must focus on the mundane.”²³
+The second era was initiated by a tragedy, the destruction of the Temple, and so was the third, by the destruction of European Jewry. As a result, God has become more hidden still. “We are entering,” says Greenberg, “a period of silence in theology,”²² for any attempt to use traditional categories like divine providence or punishment in understanding the Holocaust is a blasphemy against the innocent victims. The third era is to the second as the second was to the first: a move towards greater human responsibility and a more universal if more concealed divine presence. For Greenberg as for Fackenheim, the State of Israel is the decisive model of the new “secular” holiness. “The revelation of Israel is a call to secularity; the religious enterprise must focus on the mundane.”²³
 
 footnotes:
-²² Greenberg, The Third Great Cycle in Jewish History
+²² Greenberg, The Third Great Cycle in Jewish History, 16.
 ²³ Ibid., 17.
 
 
@@ -3339,10 +3339,10 @@ A new constellation is emerging, of a new Jewish situation (power), a new theolo
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/34)
 
 
-Which brings us to Greenberg’s most controversial claim. The covenant, he says, was *broken* by the Holocaust. If Judaism testifies to the infinite value of human life, the concentration camps were the ultimate devaluation of human life. More specifically, the covenant which had promised redemption instead became a mute witness to destruction. Greenberg quotes Elie Wiesel’s remark that during the Shoah the Jewish mission had become a “suicide mission.” Such a sacrifice cannot be morally commanded. The Jewish vocation had led to a fate too dangerous and cruel to bear. “Morally speaking, then, God can have no claims on the Jews by dint of the covenant.”²⁴, 15.
+Which brings us to Greenberg’s most controversial claim. The covenant, he says, was *broken* by the Holocaust. If Judaism testifies to the infinite value of human life, the concentration camps were the ultimate devaluation of human life. More specifically, the covenant which had promised redemption instead became a mute witness to destruction. Greenberg quotes Elie Wiesel’s remark that during the Shoah the Jewish mission had become a “suicide mission.” Such a sacrifice cannot be morally commanded. The Jewish vocation had led to a fate too dangerous and cruel to bear. “Morally speaking, then, God can have no claims on the Jews by dint of the covenant.”²⁴
 
 footnotes:
-²⁴ Greenberg, Voluntary Covenant
+²⁴ Greenberg, Voluntary Covenant, 15.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 35
@@ -3350,11 +3350,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/35](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/35)
 
 
-Jews today who identify do so *voluntarily*, knowing how much they risk by so doing. “In the age of voluntary covenant, every person who steps forward to live as a Jew can be compared to a convert.”²⁵ One who comes to convert to Judaism, says the Talmud, is told that the Jews are driven, tormented and persecuted.²⁶ 47a. Conversion means a willingness – despite everything – to identify with such a people. Every Jew today, says Greenberg, is in such a position. Whoever chooses to remain Jewish has voluntarily renewed the covenant.
+Jews today who identify do so *voluntarily*, knowing how much they risk by so doing. “In the age of voluntary covenant, every person who steps forward to live as a Jew can be compared to a convert.”²⁵ One who comes to convert to Judaism, says the Talmud, is told that the Jews are driven, tormented and persecuted.²⁶ Conversion means a willingness – despite everything – to identify with such a people. Every Jew today, says Greenberg, is in such a position. Whoever chooses to remain Jewish has voluntarily renewed the covenant.
 
 footnotes:
 ²⁵ Ibid., 21.
-²⁶ Babylonian Talmud, Yevamot
+²⁶ Babylonian Talmud, Yevamot 47a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 36
@@ -3390,10 +3390,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/39](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/39)
 
 
-Greenberg’s significance lies in the fact that, more than any other thinker, he has responded to the shifting centre of gravity of Jewish life. His thought is a conscious attempt to formulate a “post denominational” Judaism, and explicitly reflects the fact that the symbols and contexts of Jewish life have changed. The focus of Jewish experience is no longer the synagogue but, in Israel, the state, and in America, the philanthropic organisation. The public expression of belongingness has replaced the private experience of commandedness. Greenberg notes that this transformation must radically alter our idea of what constitutes religious behaviour. “Every act of social justice, every humane or productive factory, every sport contest in community centres, every act of human socialising and dignity will become a secularised halakhah as Jewish religious insight deepens and the sacred dimensions of the profane are uncovered.”²⁹, 22–23. This is precisely what sociologists call civil religion, and Elazar, neo-Sadducean Judaism.
+Greenberg’s significance lies in the fact that, more than any other thinker, he has responded to the shifting centre of gravity of Jewish life. His thought is a conscious attempt to formulate a “post denominational” Judaism, and explicitly reflects the fact that the symbols and contexts of Jewish life have changed. The focus of Jewish experience is no longer the synagogue but, in Israel, the state, and in America, the philanthropic organisation. The public expression of belongingness has replaced the private experience of commandedness. Greenberg notes that this transformation must radically alter our idea of what constitutes religious behaviour. “Every act of social justice, every humane or productive factory, every sport contest in community centres, every act of human socialising and dignity will become a secularised halakhah as Jewish religious insight deepens and the sacred dimensions of the profane are uncovered.”²⁹ This is precisely what sociologists call civil religion, and Elazar, neo-Sadducean Judaism.
 
 footnotes:
-²⁹ Greenberg, The Third Great Cycle in Jewish History
+²⁹ Greenberg, The Third Great Cycle in Jewish History, 22–23.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 40
@@ -3413,11 +3413,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/41)
 
 
-One of the most perplexing concepts for Jews in modernity has been that of *the chosen people*. The theme of the election of Israel is central to the Bible. It was a definitive component of Jewish consciousness throughout the rabbinic period also, emphasised repeatedly in the liturgy. To be sure, throughout the Middle Ages the situation of Jews hardly accorded with what might be expected of God’s “special treasure,” and Christian theologians made much of the fact. But Jews were unmoved. Judah Halevi reminded them of Amos’s famous prophecy, “You only have I chosen of all the families of the earth; therefore I will punish you for all your sins.”³¹ Israel among the nations, said Halevi, was like the heart among the other limbs of the body. It was more sensitive; therefore it suffered most.³² 2:36–44. Jewish suffering only reinforced the sense of special destiny.
+One of the most perplexing concepts for Jews in modernity has been that of *the chosen people*. The theme of the election of Israel is central to the Bible. It was a definitive component of Jewish consciousness throughout the rabbinic period also, emphasised repeatedly in the liturgy. To be sure, throughout the Middle Ages the situation of Jews hardly accorded with what might be expected of God’s “special treasure,” and Christian theologians made much of the fact. But Jews were unmoved. Judah Halevi reminded them of Amos’s famous prophecy, “You only have I chosen of all the families of the earth; therefore I will punish you for all your sins.”³¹ Israel among the nations, said Halevi, was like the heart among the other limbs of the body. It was more sensitive; therefore it suffered most.³² Jewish suffering only reinforced the sense of special destiny.
 
 footnotes:
 ³¹ Amos 3:2.
-³² Judah Halevi, Kuzari
+³² Judah Halevi, Kuzari 2:36–44.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 42
@@ -3425,10 +3425,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/42](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/42)
 
 
-It was in the modern period that the idea was first called into question. Spinoza was the first iconoclast. Chosenness, he argued, did not signify that Jews had any singular endowments, that they were specially favoured by God, or that they had more than their share of miracles. It referred to nothing more than “temporal physical happiness and freedom, in other words, autonomous government, and to the manner and means by which they obtained it.”³³, translated by R. H. M. Elwes, (New York: Dover, 1951), 48. It followed that with the loss of national autonomy in the first century CE, the Jews had ceased to be chosen.
+It was in the modern period that the idea was first called into question. Spinoza was the first iconoclast. Chosenness, he argued, did not signify that Jews had any singular endowments, that they were specially favoured by God, or that they had more than their share of miracles. It referred to nothing more than “temporal physical happiness and freedom, in other words, autonomous government, and to the manner and means by which they obtained it.”³³ It followed that with the loss of national autonomy in the first century CE, the Jews had ceased to be chosen.
 
 footnotes:
-³³ Spinoza, A Theologico-Political Treatise
+³³ Spinoza, A Theologico-Political Treatise, translated by R. H. M. Elwes, (New York: Dover, 1951), 48.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 43
@@ -3444,13 +3444,13 @@ Spinoza’s *Tractatus Theologico-Politicus* was published in 1670, and caused a
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/44](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/44)
 
 
-In 1844, the Reform congregation in Berlin published a prayer book which eliminated references to chosenness. Its authors explained that “the concept of tribal holiness and of a special vocation arising from this has become entirely foreign to us.” Instead they urged “true humanity and brotherly love.”³⁴ (Bloomington, IN: Indiana University Press, 1983), 19. From then on in Reform circles chosenness was reinterpreted as mission, and mission in turn universalised to relatively contentless ethical ideals. Arnold Eisen has devoted a book-length study to the ways in which the idea of the chosen people was neutralised in twentieth-century American-Jewish thought.³⁵ Mordecai Kaplan, the most radical but most folk-oriented of American rabbis, categorically rejected it. For him the idea was theologically unsound and socially dysfunctional. Instead he called on Jews to “live with a sense of vocation or calling without involving ourselves in any of the invidious distinctions implied in the doctrine of election.”³⁶, 81. In contemporary Israel meanwhile, A. B. Yehoshua has argued that “the demand to be different, singular, unique, set apart from the family of nations” is a neurosis of *galut*, to be cured by Zionism.³⁷ (New York: Doubleday, 1981), 21–74. Once one is a majority, the sense of differentness disappears.
+In 1844, the Reform congregation in Berlin published a prayer book which eliminated references to chosenness. Its authors explained that “the concept of tribal holiness and of a special vocation arising from this has become entirely foreign to us.” Instead they urged “true humanity and brotherly love.”³⁴ From then on in Reform circles chosenness was reinterpreted as mission, and mission in turn universalised to relatively contentless ethical ideals. Arnold Eisen has devoted a book-length study to the ways in which the idea of the chosen people was neutralised in twentieth-century American-Jewish thought.³⁵ Mordecai Kaplan, the most radical but most folk-oriented of American rabbis, categorically rejected it. For him the idea was theologically unsound and socially dysfunctional. Instead he called on Jews to “live with a sense of vocation or calling without involving ourselves in any of the invidious distinctions implied in the doctrine of election.”³⁶ In contemporary Israel meanwhile, A. B. Yehoshua has argued that “the demand to be different, singular, unique, set apart from the family of nations” is a neurosis of *galut*, to be cured by Zionism.³⁷ Once one is a majority, the sense of differentness disappears.
 
 footnotes:
-³⁴ Quoted in Arnold Eisen, The Chosen People in America: A Study in Jewish Religious Ideology
+³⁴ Quoted in Arnold Eisen, The Chosen People in America: A Study in Jewish Religious Ideology (Bloomington, IN: Indiana University Press, 1983), 19.
 ³⁵ See previous note.
-³⁶ Eisen, The Chosen People in America
-³⁷ A.B. Yehoshua, Between Right and Right
+³⁶ Eisen, The Chosen People in America, 81.
+³⁷ A.B. Yehoshua, Between Right and Right (New York: Doubleday, 1981), 21–74.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 45
@@ -3458,10 +3458,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/45](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/45)
 
 
-In reinstating the idea of election, Wyschogrod was thus confronting directly the ambivalence of modern Jewish thought. A brief survey cannot do justice to his subtle and far-reaching work. But it is clear that to reach a full-blooded particularism he was bound to have to reject the classic terms of Jewish philosophy as represented by Moses Maimonides, and to turn directly to the Bible. “Maimonides’ demythologisation of the concept of God,” he writes, “is unbiblical and ultimately dangerous to Jewish faith.” Philosophy searches for the universal. But the God of Israel “enters space by dwelling in the Tabernacle and the Temple in Jerusalem.”³⁸, xiv–xv. He lives in particularities, among them a particular people.
+In reinstating the idea of election, Wyschogrod was thus confronting directly the ambivalence of modern Jewish thought. A brief survey cannot do justice to his subtle and far-reaching work. But it is clear that to reach a full-blooded particularism he was bound to have to reject the classic terms of Jewish philosophy as represented by Moses Maimonides, and to turn directly to the Bible. “Maimonides’ demythologisation of the concept of God,” he writes, “is unbiblical and ultimately dangerous to Jewish faith.” Philosophy searches for the universal. But the God of Israel “enters space by dwelling in the Tabernacle and the Temple in Jerusalem.”³⁸ He lives in particularities, among them a particular people.
 
 footnotes:
-³⁸ Wyschogrod, The Body of Faith
+³⁸ Wyschogrod, The Body of Faith, xiv–xv.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 46
@@ -3499,11 +3499,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/49)
 
 
-In the book’s closing sentences he puts the proposition more strikingly. “Salvation is of the Jews because the flesh of Israel is the abode of the divine presence in the world. It is the carnal anchor that God has sunk into the soil of creation.”⁴¹ This is language altogether unprecedented in Jewish philosophy, an exotic synthesis of influences which include Judah Halevi, Karl Barth and Martin Heidegger. It stands in an obvious dialectical relationship to Christian theology. The intellectual underpinnings of the analysis are important in their own right but will not concern us here. What follows, however, is that Wyschogrod can directly confront the question of how there can be Jewish peoplehood at a time of profound conflicts of belief. Jews are united not theologically, ideologically or culturally but *ontologically*: in their very being. They are members of a family. They are chosen. They are a holy people. This applies even when they rebel against the terms of the covenant. Wyschogrod takes with ultimate seriousness the rabbinic dictum with which he prefaces the book: “Even though they [the Jews] are unclean, the Divine Presence is among them.”⁴² to Leviticus 16:16.
+In the book’s closing sentences he puts the proposition more strikingly. “Salvation is of the Jews because the flesh of Israel is the abode of the divine presence in the world. It is the carnal anchor that God has sunk into the soil of creation.”⁴¹ This is language altogether unprecedented in Jewish philosophy, an exotic synthesis of influences which include Judah Halevi, Karl Barth and Martin Heidegger. It stands in an obvious dialectical relationship to Christian theology. The intellectual underpinnings of the analysis are important in their own right but will not concern us here. What follows, however, is that Wyschogrod can directly confront the question of how there can be Jewish peoplehood at a time of profound conflicts of belief. Jews are united not theologically, ideologically or culturally but *ontologically*: in their very being. They are members of a family. They are chosen. They are a holy people. This applies even when they rebel against the terms of the covenant. Wyschogrod takes with ultimate seriousness the rabbinic dictum with which he prefaces the book: “Even though they [the Jews] are unclean, the Divine Presence is among them.”⁴²
 
 footnotes:
 ⁴¹ Ibid., 256.
-⁴² Sifra
+⁴² Sifra to Leviticus 16:16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 50
@@ -3519,10 +3519,10 @@ Wyschogrod spells out the implications of this sentence for the contemporary Jew
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/51](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/51)
 
 
-God appears in history as the God of Israel and there can therefore be no thought about God that is not also thought about Israel. And if a large portion of the Israel of our day no longer thinks about God, this fact, too, must find its way into the Jewish thought of our day… Each one of us as a Jew is a replica of the consciousness of the whole people. If we are believers, somewhere in us also lurks the nonbelief of our nonbelieving brethren, and if we are non-believers, the belief of the believers is also in us. It is to this complex and fragmented consciousness that the Jewish thought of our time must speak.⁴³, 175.
+God appears in history as the God of Israel and there can therefore be no thought about God that is not also thought about Israel. And if a large portion of the Israel of our day no longer thinks about God, this fact, too, must find its way into the Jewish thought of our day… Each one of us as a Jew is a replica of the consciousness of the whole people. If we are believers, somewhere in us also lurks the nonbelief of our nonbelieving brethren, and if we are non-believers, the belief of the believers is also in us. It is to this complex and fragmented consciousness that the Jewish thought of our time must speak.⁴³
 
 footnotes:
-⁴³ Wsychogrod, The Body of Faith
+⁴³ Wsychogrod, The Body of Faith, 175.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 52
@@ -3530,10 +3530,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/52](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/52)
 
 
-The Holocaust plays no part in Wyschogrod’s argument. Necessarily so, for as a traditionalist thinker he is bound to reject any suggestion that history can alter the terms of the covenant. Elsewhere he has written penetrating critiques of the Holocaust theology of Fackenheim and Greenberg.⁴⁴ 20:3 (Summer 1971), 286–94; “Auschwitz: Beginning of a New Era?,” *Tradition* 16:5 (Fall 1977), 63–78. The Shoah is a crisis for faith, but the promise of redemption survives. “Faith has always clung to a trust that was not warranted by the standards of plausibility and the givens of the observable world… Fundamentally, God is a redeemer. His anger is fleeting. Once it passes, His love which had never gone out of existence but only out of sight reasserts itself and the reality of redemption returns.”⁴⁵ Nonetheless, *The Body of Faith* is a post-Holocaust work and could not have been written earlier. We are reminded of R. Isaac Nissenbaum’s speech at the start of uprising in the Warsaw ghetto. Previously the enemies of the Jew had sought his soul: now they sought his body. Like Fackenheim and Greenberg, Wyschogrod is haunted by the theological resonance of the sheer physical survival of post-Holocaust Jewry. Unlike them, however, he is determined to place this fact in a traditional religious framework. Where Fackenheim has recourse to inclusivism and Greenberg, pluralism, Wyschogrod turns towards mysticism.
+The Holocaust plays no part in Wyschogrod’s argument. Necessarily so, for as a traditionalist thinker he is bound to reject any suggestion that history can alter the terms of the covenant. Elsewhere he has written penetrating critiques of the Holocaust theology of Fackenheim and Greenberg.⁴⁴ The Shoah is a crisis for faith, but the promise of redemption survives. “Faith has always clung to a trust that was not warranted by the standards of plausibility and the givens of the observable world… Fundamentally, God is a redeemer. His anger is fleeting. Once it passes, His love which had never gone out of existence but only out of sight reasserts itself and the reality of redemption returns.”⁴⁵ Nonetheless, *The Body of Faith* is a post-Holocaust work and could not have been written earlier. We are reminded of R. Isaac Nissenbaum’s speech at the start of uprising in the Warsaw ghetto. Previously the enemies of the Jew had sought his soul: now they sought his body. Like Fackenheim and Greenberg, Wyschogrod is haunted by the theological resonance of the sheer physical survival of post-Holocaust Jewry. Unlike them, however, he is determined to place this fact in a traditional religious framework. Where Fackenheim has recourse to inclusivism and Greenberg, pluralism, Wyschogrod turns towards mysticism.
 
 footnotes:
-⁴⁴ Michael Wyschogrod, “Faith and the Holocaust,” Judaism
+⁴⁴ Michael Wyschogrod, “Faith and the Holocaust,” Judaism 20:3 (Summer 1971), 286–94; “Auschwitz: Beginning of a New Era?,” Tradition 16:5 (Fall 1977), 63–78.
 ⁴⁵ Wyschogrod, “Auschwitz: Beginning of a New Era?,” 70–71, 75.
 
 
@@ -3542,10 +3542,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/53](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/53)
 
 
-*The Body of Faith* has not had the attention it deserves, for it is an idiosyncratic work that stands outside the main currents of modern Jewish thought. But it is a book that will challenge liberal and Orthodox Jews alike. Liberals will be disturbed by its fierce particularism and anti-rationalism. Orthodoxy will be troubled by its insistence that peoplehood takes precedence over halakhah. “Separated from the Jewish people, nothing is Judaism,” Wyschogrod insists. “If anything, it is the Jewish people that is Judaism.”⁴⁶, 174. To be sure, the early rabbinic literature had speculated on which of the two terms of the covenant took priority: Torah or the people of Israel. But the halakhic as against the mystical tradition had seen holiness not as a predicate of objects and persons but of acts and intentions. A Jew was holy not in what he was but in what he did. Hence Saadia’s insistence that Jewish law constituted the Jewish people. It did not merely *regulate* a people whose defining characteristics lay elsewhere. Wyschogrod writes within the halakhic tradition, but argues that peoplehood is religiously prior to that tradition. It was left, therefore, to the fourth of our thinkers, Rabbi Joseph Soloveitchik, to articulate the most that could be salvaged of modern Jewish peoplehood within the terms Saadia had laid down.
+*The Body of Faith* has not had the attention it deserves, for it is an idiosyncratic work that stands outside the main currents of modern Jewish thought. But it is a book that will challenge liberal and Orthodox Jews alike. Liberals will be disturbed by its fierce particularism and anti-rationalism. Orthodoxy will be troubled by its insistence that peoplehood takes precedence over halakhah. “Separated from the Jewish people, nothing is Judaism,” Wyschogrod insists. “If anything, it is the Jewish people that is Judaism.”⁴⁶ To be sure, the early rabbinic literature had speculated on which of the two terms of the covenant took priority: Torah or the people of Israel. But the halakhic as against the mystical tradition had seen holiness not as a predicate of objects and persons but of acts and intentions. A Jew was holy not in what he was but in what he did. Hence Saadia’s insistence that Jewish law constituted the Jewish people. It did not merely *regulate* a people whose defining characteristics lay elsewhere. Wyschogrod writes within the halakhic tradition, but argues that peoplehood is religiously prior to that tradition. It was left, therefore, to the fourth of our thinkers, Rabbi Joseph Soloveitchik, to articulate the most that could be salvaged of modern Jewish peoplehood within the terms Saadia had laid down.
 
 footnotes:
-⁴⁶ Wyschogrod, The Body of Faith
+⁴⁶ Wyschogrod, The Body of Faith, 174.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 54
@@ -3554,10 +3554,10 @@ footnotes:
 
 
 **The two covenants**
-Rabbi Soloveitchik’s great essay on the themes of Holocaust, Israel and Jewish peoplehood is *Kol Dodi Dofek* (“The Sound of My Lover Knocking”), written in 1956.⁴⁷ (Jerusalem: World Zionist Organisation, 1981), 9–56. As we saw in an earlier chapter, Soloveitchik draws a distinction between two modes of existence, those of *goral* and *ye’ud*, fate and destiny. Those who experience *goral* live as a passive object of other people’s actions. They see their personal history as a series of things that happen to them. When they search for religious meaning in suffering, they ask, “Why has this happened to me?” This is a question which has no definitive answer. It presupposes a totality of perspectives which human beings cannot attain. Those who live at the level of *ye’ud*, however, see themselves as active subjects. When they search for religious meaning in suffering they ask, “To what does this summon me?” Suffering brings man to religious crisis out of which comes repentance and a determination to right wrongs. This is the halakhic approach to the problem of evil. Halakhic man asks not “Why did this happen?” but “What then shall I do?” Suffering is the last warning which Divine providence gives humanity. Like the beloved in the Song of Songs, we hear the lover knocking at the door. Our task is to respond without delay or we will find, like the beloved, that the moment has passed and the lover has gone.
+Rabbi Soloveitchik’s great essay on the themes of Holocaust, Israel and Jewish peoplehood is *Kol Dodi Dofek* (“The Sound of My Lover Knocking”), written in 1956.⁴⁷ As we saw in an earlier chapter, Soloveitchik draws a distinction between two modes of existence, those of *goral* and *ye’ud*, fate and destiny. Those who experience *goral* live as a passive object of other people’s actions. They see their personal history as a series of things that happen to them. When they search for religious meaning in suffering, they ask, “Why has this happened to me?” This is a question which has no definitive answer. It presupposes a totality of perspectives which human beings cannot attain. Those who live at the level of *ye’ud*, however, see themselves as active subjects. When they search for religious meaning in suffering they ask, “To what does this summon me?” Suffering brings man to religious crisis out of which comes repentance and a determination to right wrongs. This is the halakhic approach to the problem of evil. Halakhic man asks not “Why did this happen?” but “What then shall I do?” Suffering is the last warning which Divine providence gives humanity. Like the beloved in the Song of Songs, we hear the lover knocking at the door. Our task is to respond without delay or we will find, like the beloved, that the moment has passed and the lover has gone.
 
 footnotes:
-⁴⁷ R. Joseph Soloveitchik, Divrei Hagut ve-Ha’arakhah
+⁴⁷ R. Joseph Soloveitchik, Divrei Hagut ve-Ha’arakhah (Jerusalem: World Zionist Organisation, 1981), 9–56.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 55
@@ -3600,10 +3600,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/59](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%205%3B%20In%20Search%20of%20the%20Jewish%20People/r/59)
 
 
-Rabbi Soloveitchik speaks for and from the rabbinic tradition. His analysis is, however, both audacious and characteristically modern. Neither the biblical nor rabbinic literature speak of the exodus as a separate covenant in its own right. The concepts of *brit goral* and *brit ye’ud* are original to Soloveitchik. They are strongly reminiscent of a distinction proposed, for similar reasons, by the equally daring Rabbi Abraham Kook. Kook saw religious significance in the work of secular Zionists. They had a love for their people. They were leading the return. They were settling the land and building a nation. Nonetheless they rejected Judaism and the religious interpretation of Jewish destiny. Religious Jews, for their part, were sustaining the tradition and leading lives of great spirituality. But they were not devoted to the Jewish people as a whole and its national rebirth. Kook therefore distinguished between *nefesh* and *ru’ach*, two words meaning “spirit.” The secularists had a more highly developed *nefesh*, a national and practical spirit, while the religious had a more perfect *ru’ach*, a personal and God-centred sensibility.⁴⁹ (Brooklyn: n.p., 1974), 139.
+Rabbi Soloveitchik speaks for and from the rabbinic tradition. His analysis is, however, both audacious and characteristically modern. Neither the biblical nor rabbinic literature speak of the exodus as a separate covenant in its own right. The concepts of *brit goral* and *brit ye’ud* are original to Soloveitchik. They are strongly reminiscent of a distinction proposed, for similar reasons, by the equally daring Rabbi Abraham Kook. Kook saw religious significance in the work of secular Zionists. They had a love for their people. They were leading the return. They were settling the land and building a nation. Nonetheless they rejected Judaism and the religious interpretation of Jewish destiny. Religious Jews, for their part, were sustaining the tradition and leading lives of great spirituality. But they were not devoted to the Jewish people as a whole and its national rebirth. Kook therefore distinguished between *nefesh* and *ru’ach*, two words meaning “spirit.” The secularists had a more highly developed *nefesh*, a national and practical spirit, while the religious had a more perfect *ru’ach*, a personal and God-centred sensibility.⁴⁹
 
 footnotes:
-⁴⁹ R. Abraham Isaac Kook, Chazon ha-Ge’ulah
+⁴⁹ R. Abraham Isaac Kook, Chazon ha-Ge’ulah (Brooklyn: n.p., 1974), 139.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 5; In Search of the Jewish People 60
@@ -3657,10 +3657,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/3](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/3)
 
 
-With the destruction of the second Temple in 70 CE and the collapse of other bases of Jewish life – land, state, language, prophecy, monarchy and priesthood – the law came to occupy an even more central place. As Jews faced dispersion it was the law that united them into a shared way of life, providing them with a common framework of behaviour. It preserved them against assimilation into other cultures, marking them as a people apart. More than this, it was the one continuing basis of identity and hope. “From the day the Temple was destroyed,” said the rabbis, “the Holy One, blessed be He, has nothing in the world but the four cubits of Jewish law alone.”² 8a. Though the Temple lay in ruins and the people faced dispersion, God had not revoked His covenant. The commandments were still in force. If Jews remained faithful to them, then sooner or later they must be redeemed. Torah – covenant as law – was the single remaining point of contact between the Jewish people and God.
+With the destruction of the second Temple in 70 CE and the collapse of other bases of Jewish life – land, state, language, prophecy, monarchy and priesthood – the law came to occupy an even more central place. As Jews faced dispersion it was the law that united them into a shared way of life, providing them with a common framework of behaviour. It preserved them against assimilation into other cultures, marking them as a people apart. More than this, it was the one continuing basis of identity and hope. “From the day the Temple was destroyed,” said the rabbis, “the Holy One, blessed be He, has nothing in the world but the four cubits of Jewish law alone.”² Though the Temple lay in ruins and the people faced dispersion, God had not revoked His covenant. The commandments were still in force. If Jews remained faithful to them, then sooner or later they must be redeemed. Torah – covenant as law – was the single remaining point of contact between the Jewish people and God.
 
 footnotes:
-² Babylonian Talmud, Berakhot
+² Babylonian Talmud, Berakhot 8a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 4
@@ -3684,10 +3684,10 @@ To be sure, the rabbis were concerned with other matters as well, with the inter
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/6](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/6)
 
 
-There is therefore considerable force to Yeshayahu Leibowitz‘s argument that halakhah constitutes the single axis of Jewish continuity from biblical to modern times.³ (Jerusalem: Schocken, 1979). That is not to say that Judaism did not embrace much else besides. But no other area through the centuries displays consensus, consistency and distinctiveness. In matters of theological speculation, for example, there were often sharp disagreements. Biblical interpretation, too, varied widely through the ages. Even the *reasons* for the commandments reflect the circumstances and religious orientation of their authors rather than any normative body of thought. Only the commands themselves and their detailed elaboration – in short, the halakhah – represent an unbroken continuity and identity over time. If we are to speak not of Judaisms in the plural but of Judaism in the singular then it must be the halakhah to which we refer.
+There is therefore considerable force to Yeshayahu Leibowitz‘s argument that halakhah constitutes the single axis of Jewish continuity from biblical to modern times.³ That is not to say that Judaism did not embrace much else besides. But no other area through the centuries displays consensus, consistency and distinctiveness. In matters of theological speculation, for example, there were often sharp disagreements. Biblical interpretation, too, varied widely through the ages. Even the *reasons* for the commandments reflect the circumstances and religious orientation of their authors rather than any normative body of thought. Only the commands themselves and their detailed elaboration – in short, the halakhah – represent an unbroken continuity and identity over time. If we are to speak not of Judaisms in the plural but of Judaism in the singular then it must be the halakhah to which we refer.
 
 footnotes:
-³ Yeshayahu Leibowitz, Yahadut, Am Yisrael u-Medinat Yisrael
+³ Yeshayahu Leibowitz, Yahadut, Am Yisrael u-Medinat Yisrael (Jerusalem: Schocken, 1979).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 7
@@ -3704,10 +3704,10 @@ The collapse of halakhah was therefore a fateful development in the terms of Jew
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/8](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/8)
 
 
-No one could follow Spinoza and remain a Jew, for the whole thrust of his work argued the dissolution of Judaism. Indeed the first Jewish philosopher of emancipation, Moses Mendelssohn, turned Spinoza’s contention on its head and insisted that Judaism remained in existence precisely because it was revealed legislation. Religious truth was accessible to reason and could therefore be arrived at without reference to any particular revelation or tradition. What was disclosed at Sinai was not truth but law. And to this law Jews remained bound. To be sure, those commandments which depended on the Temple or the land of Israel could no longer be fulfilled. But all others “must, as far as we can see, be observed strictly according to the words of the law until it shall please the Most High to set our conscience at rest and to make their abrogation known in a clear voice and in a public manner.”⁴, translated by Allan Arkush (Waltham, MA: Brandeis University Press, 1983), 134.
+No one could follow Spinoza and remain a Jew, for the whole thrust of his work argued the dissolution of Judaism. Indeed the first Jewish philosopher of emancipation, Moses Mendelssohn, turned Spinoza’s contention on its head and insisted that Judaism remained in existence precisely because it was revealed legislation. Religious truth was accessible to reason and could therefore be arrived at without reference to any particular revelation or tradition. What was disclosed at Sinai was not truth but law. And to this law Jews remained bound. To be sure, those commandments which depended on the Temple or the land of Israel could no longer be fulfilled. But all others “must, as far as we can see, be observed strictly according to the words of the law until it shall please the Most High to set our conscience at rest and to make their abrogation known in a clear voice and in a public manner.”⁴
 
 footnotes:
-⁴ Moses Mendelssohn, Jerusalem
+⁴ Moses Mendelssohn, Jerusalem, translated by Allan Arkush (Waltham, MA: Brandeis University Press, 1983), 134.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 9
@@ -3739,10 +3739,10 @@ The history of Jewish thought between the mid-nineteenth and the mid-twentieth c
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/12)
 
 
-Even the most cautious departure from tradition, known in America as Conservative Judaism, undertook a reconceptualisation of Jewish law. Its founding spirits, Zechariah Frankel in Germany and Solomon Schechter in America, preferred to see halakhah not as revealed law but as tradition sanctified by history. Schechter, in a famous formulation, describe Jewish legal authority as resting in “a living body” which was “not represented by any section of the nation, or any corporate priesthood, or rabbihood, but by the collective conscience of Catholic Israel as embodied in the Universal Synagogue.”⁵, Introduction, 15. Jewish law, in other words, was determined not by what rabbis said but by what Jews did. Law, on this conception, became a species of custom and was therefore open to natural evolution. It was determined less by text, precedent and argumentation than by sociology. Frankel and Schechter were able to speak in these terms because the constituencies they represented were still traditional. It was not until Conservative congregations became significantly less religiously observant that the inadequacy of the formulation became apparent.
+Even the most cautious departure from tradition, known in America as Conservative Judaism, undertook a reconceptualisation of Jewish law. Its founding spirits, Zechariah Frankel in Germany and Solomon Schechter in America, preferred to see halakhah not as revealed law but as tradition sanctified by history. Schechter, in a famous formulation, describe Jewish legal authority as resting in “a living body” which was “not represented by any section of the nation, or any corporate priesthood, or rabbihood, but by the collective conscience of Catholic Israel as embodied in the Universal Synagogue.”⁵ Jewish law, in other words, was determined not by what rabbis said but by what Jews did. Law, on this conception, became a species of custom and was therefore open to natural evolution. It was determined less by text, precedent and argumentation than by sociology. Frankel and Schechter were able to speak in these terms because the constituencies they represented were still traditional. It was not until Conservative congregations became significantly less religiously observant that the inadequacy of the formulation became apparent.
 
 footnotes:
-⁵ Solomon Schechter, Studies in Judaism
+⁵ Solomon Schechter, Studies in Judaism, Introduction, 15.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 13
@@ -3758,10 +3758,10 @@ With the benefit of hindsight we can see why the study and practice of halakhah,
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/14](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/14)
 
 
-Jewry still bears the legacy of that period. Daniel Elazar sums up the present situation as one in which “Perhaps 80 percent of world Jewry today no longer see themselves bound by halakhah, however much they may or may not see themselves as ‘religious’ or ‘good Jews’ and however much they may preserve in their lives Jewish tradition and mores.”⁶ (Detroit, MI: Wayne State University Press, 1989), 153. Nonetheless and surprisingly there has been a considerable surge of interest in Jewish law in the past half-century, and not only within Orthodoxy, the one group not to have abandoned the classic conception of halakhah, but within Reform and Conservative Judaism as well.
+Jewry still bears the legacy of that period. Daniel Elazar sums up the present situation as one in which “Perhaps 80 percent of world Jewry today no longer see themselves bound by halakhah, however much they may or may not see themselves as ‘religious’ or ‘good Jews’ and however much they may preserve in their lives Jewish tradition and mores.”⁶ Nonetheless and surprisingly there has been a considerable surge of interest in Jewish law in the past half-century, and not only within Orthodoxy, the one group not to have abandoned the classic conception of halakhah, but within Reform and Conservative Judaism as well.
 
 footnotes:
-⁶ Daniel Elazar, People and Polity
+⁶ Daniel Elazar, People and Polity (Detroit, MI: Wayne State University Press, 1989), 153.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 15
@@ -3778,10 +3778,10 @@ One reason, undoubtedly, was the sheer intellectual interest generated by the mo
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/16](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/16)
 
 
-Significantly his first – and for twenty years almost his only – published work was entitled *Ish ha-Halakhah*, “Halakhic Man” or “The Halakhic Personality.”⁷, translated by Lawrence Kaplan (Philadelphia, PA: Jewish Publication Society, 1983). It was a dazzling phenomenological study of the personality dedicated to seeing the world through the perspective of halakhah. *Ish ha-Halakhah* lent existential drama and philosophical resonance to what had until then been seen as a dry and juristic discipline. For the first time, halakhah was set forth not just as law but as a complete conceptual orientation, giving rise to a distinctive religious persona. Soloveitchik had mapped the conflicts, creativity and will to freedom of the modern Jew onto the ancient territory of Jewish law.
+Significantly his first – and for twenty years almost his only – published work was entitled *Ish ha-Halakhah*, “Halakhic Man” or “The Halakhic Personality.”⁷ It was a dazzling phenomenological study of the personality dedicated to seeing the world through the perspective of halakhah. *Ish ha-Halakhah* lent existential drama and philosophical resonance to what had until then been seen as a dry and juristic discipline. For the first time, halakhah was set forth not just as law but as a complete conceptual orientation, giving rise to a distinctive religious persona. Soloveitchik had mapped the conflicts, creativity and will to freedom of the modern Jew onto the ancient territory of Jewish law.
 
 footnotes:
-⁷ Joseph B. Soloveitchik, Halakhic Man
+⁷ Joseph B. Soloveitchik, Halakhic Man, translated by Lawrence Kaplan (Philadelphia, PA: Jewish Publication Society, 1983).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 17
@@ -3789,10 +3789,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/17](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/17)
 
 
-He went further. Soloveitchik’s repeated claim in his lectures and in his early but only recently published work, *The Halakhic Mind*,⁸ (New York: Seth Press, 1986). was that Judaism had one unique heritage from which every authentic expression must flow and in reference to which every proposition must be validated: the halakhah itself. It was, as it were, the objective datum out of which Jewish philosophy must be constructed. No one in the history of Jewish thought had advocated this position before. Certainly it had long been part of the task of Jewish philosophy to provide “reasons for the commandments.” Maimonides has done so. In the nineteenth century Samson Raphael Hirsch had developed a systematic ethical symbolism through which the commands could be interpreted. But no one hitherto had placed halakhah so firmly at the heart of Jewish thought. Soloveitchik’s success in marrying talmudic analysis with philosophical existentialism restored halakhah to the Jewish intellectual agenda.
+He went further. Soloveitchik’s repeated claim in his lectures and in his early but only recently published work, *The Halakhic Mind*,⁸ was that Judaism had one unique heritage from which every authentic expression must flow and in reference to which every proposition must be validated: the halakhah itself. It was, as it were, the objective datum out of which Jewish philosophy must be constructed. No one in the history of Jewish thought had advocated this position before. Certainly it had long been part of the task of Jewish philosophy to provide “reasons for the commandments.” Maimonides has done so. In the nineteenth century Samson Raphael Hirsch had developed a systematic ethical symbolism through which the commands could be interpreted. But no one hitherto had placed halakhah so firmly at the heart of Jewish thought. Soloveitchik’s success in marrying talmudic analysis with philosophical existentialism restored halakhah to the Jewish intellectual agenda.
 
 footnotes:
-⁸ Joseph B. Soloveitchik, The Halakhic Mind
+⁸ Joseph B. Soloveitchik, The Halakhic Mind (New York: Seth Press, 1986).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 18
@@ -3800,11 +3800,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/18](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/18)
 
 
-A second impetus, from a quite different direction, was the crisis of legitimacy experienced by both the Reform and Conservative movements in America in the wake of the 1960s. Religious liberalism began increasingly to seem void of content as campus theologians subscribed to the “death of God” and the “moral revolution.” Reform thinkers drew back from the ethical universalism of a century before, which offered little by way of distinctiveness to Jewish life. They began, too, to question the pursuit of individual autonomy when it served as a warrant for moral anarchy and narcissism. Figures like Solomon Freehof and Walter Jacob introduced into American Reform their own version of *responsa*, quasi-halakhic rulings on specific questions. True, however, to the principles of American Reform, the decisions were offered as “guidance not governance.”⁹, 22. See also Walter Jacob, *Contemporary American Reform Responsa* (New York: Central Conference of American Rabbis, 1987). In a marked turn from its earlier stance, the American Reform Rabbinate affirmed in 1976 that “Judaism emphasises action rather than creed as the primary expression of a religious life.”¹⁰ (New York: Behrman House, 1983). This was not a commitment to halakhah, but it was at least a partial re-engagement with it.
+A second impetus, from a quite different direction, was the crisis of legitimacy experienced by both the Reform and Conservative movements in America in the wake of the 1960s. Religious liberalism began increasingly to seem void of content as campus theologians subscribed to the “death of God” and the “moral revolution.” Reform thinkers drew back from the ethical universalism of a century before, which offered little by way of distinctiveness to Jewish life. They began, too, to question the pursuit of individual autonomy when it served as a warrant for moral anarchy and narcissism. Figures like Solomon Freehof and Walter Jacob introduced into American Reform their own version of *responsa*, quasi-halakhic rulings on specific questions. True, however, to the principles of American Reform, the decisions were offered as “guidance not governance.”⁹ In a marked turn from its earlier stance, the American Reform Rabbinate affirmed in 1976 that “Judaism emphasises action rather than creed as the primary expression of a religious life.”¹⁰ This was not a commitment to halakhah, but it was at least a partial re-engagement with it.
 
 footnotes:
-⁹ Solomon Freehof, Reform Responsa
-¹⁰ For analysis of this affirmation, see Eugene Borowitz, Reform Judaism Today
+⁹ Solomon Freehof, Reform Responsa, 22. See also Walter Jacob, Contemporary American Reform Responsa (New York: Central Conference of American Rabbis, 1987).
+¹⁰ For analysis of this affirmation, see Eugene Borowitz, Reform Judaism Today (New York: Behrman House, 1983).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 19
@@ -3812,11 +3812,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/19](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/19)
 
 
-In Conservative Judaism the dynamic was somewhat different. By the mid-1970s, Solomon Schechter’s principle that halakhic authority lay in what Jews did had become woefully inadequate to the needs of the movement. In most American Conservative congregations there was a sharp decline in religious practice. One could no longer base the laws of the Sabbath, for example, on “the collective conscience of Catholic Israel as embodied in the Universal Synagogue” without jettisoning most of their provisions. There was much soul-searching within the movement as to the ideology and logic of the various innovations adopted by synagogues, mostly on a piecemeal basis. One issue in particular galvanised Conservative thinkers into formulating a principled approach to halakhah. This was the question of the ordination of women as rabbis. Here was a controversy that divided the movement. It represented a sharp departure from precedent. History and sociology alone could not dictate an answer. The question was not what Jews did but what they ought to do. Eventually in 1984 the Jewish Theological Seminary of America gave its approval to women rabbis.¹¹ (New York: Jewish Theological Seminary, 1988). The debate set in motion a process of reflection on what a Conservative halakhah might be and gave rise in due course to a series of works on the subject.¹² (Oxford: Littman Library of Jewish Civilisation, 1984); Joel Roth, *The Halakhic Process: A Systemic Analysis* (New York: Jewish Theological Seminary, 1986); Elliot Dorff and Arthur Rosett, *A Living Tree* (Albany, NY: State University of New York Press, 1988).
+In Conservative Judaism the dynamic was somewhat different. By the mid-1970s, Solomon Schechter’s principle that halakhic authority lay in what Jews did had become woefully inadequate to the needs of the movement. In most American Conservative congregations there was a sharp decline in religious practice. One could no longer base the laws of the Sabbath, for example, on “the collective conscience of Catholic Israel as embodied in the Universal Synagogue” without jettisoning most of their provisions. There was much soul-searching within the movement as to the ideology and logic of the various innovations adopted by synagogues, mostly on a piecemeal basis. One issue in particular galvanised Conservative thinkers into formulating a principled approach to halakhah. This was the question of the ordination of women as rabbis. Here was a controversy that divided the movement. It represented a sharp departure from precedent. History and sociology alone could not dictate an answer. The question was not what Jews did but what they ought to do. Eventually in 1984 the Jewish Theological Seminary of America gave its approval to women rabbis.¹¹ The debate set in motion a process of reflection on what a Conservative halakhah might be and gave rise in due course to a series of works on the subject.¹²
 
 footnotes:
-¹¹ For the views that lay behind this decision, see Simon Greenberg (ed.), The Ordination of Women as Rabbis
-¹² See especially Louis Jacobs, A Tree of Life
+¹¹ For the views that lay behind this decision, see Simon Greenberg (ed.), The Ordination of Women as Rabbis (New York: Jewish Theological Seminary, 1988).
+¹² See especially Louis Jacobs, A Tree of Life (Oxford: Littman Library of Jewish Civilisation, 1984); Joel Roth, The Halakhic Process: A Systemic Analysis (New York: Jewish Theological Seminary, 1986); Elliot Dorff and Arthur Rosett, A Living Tree (Albany, NY: State University of New York Press, 1988).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 20
@@ -3865,11 +3865,11 @@ These dilemmas form the core of the recent argument about the nature of halakhah
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/25](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/25)
 
 
-The question touches on fundamentals. At the core of Jewish law are the commands and prohibitions set forth in the Mosaic books. Having been given by God, they can be repealed only by God. Having been accepted by the Israelites as the terms of the covenant, they can be abandoned by Jews only at the cost of forsaking the covenant. To these propositions must be added two others. The first is that only the revelation granted to Moses had the force of divine legislative authority. Subsequent prophets were not authorised to make permanent changes in the law.¹³, *Yesodei ha-Torah*, chapter 9. The second relates to halakhic interpretation. The concept of an Oral Law, of equal authority with the Written Law, implies that the Torah cannot be legitimately interpreted without reference to tradition.¹⁴, *Mamrim*, chapters 1–3.
+The question touches on fundamentals. At the core of Jewish law are the commands and prohibitions set forth in the Mosaic books. Having been given by God, they can be repealed only by God. Having been accepted by the Israelites as the terms of the covenant, they can be abandoned by Jews only at the cost of forsaking the covenant. To these propositions must be added two others. The first is that only the revelation granted to Moses had the force of divine legislative authority. Subsequent prophets were not authorised to make permanent changes in the law.¹³ The second relates to halakhic interpretation. The concept of an Oral Law, of equal authority with the Written Law, implies that the Torah cannot be legitimately interpreted without reference to tradition.¹⁴
 
 footnotes:
-¹³ Maimonides, Mishneh Torah
-¹⁴ Maimonides, Mishneh Torah
+¹³ Maimonides, Mishneh Torah, Yesodei ha-Torah, chapter 9.
+¹⁴ Maimonides, Mishneh Torah, Mamrim, chapters 1–3.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 26
@@ -3893,10 +3893,10 @@ Torah does not change. But in one sense, halakhah *does* change. For halakhah is
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/28](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/28)
 
 
-God knew that the judgements of the Law will always require an extension in some cases and curtailment in others, according to place, event and circumstance. He therefore forbade adding to or subtracting from the Law…but at the same time gave permission to the sages – the Great Sanhedrin – of every generation to make fences around the judgements of the Law for their protection…and similarly they have the power temporarily to dispense with some religious act prescribed in the Law or to allow that which is forbidden if exceptional events and circumstances require it… By this method the Law will remain permanently the same but yet will admit at all times and under all circumstances of such temporary modifications as are indispensable.¹⁵, 3:41.
+God knew that the judgements of the Law will always require an extension in some cases and curtailment in others, according to place, event and circumstance. He therefore forbade adding to or subtracting from the Law…but at the same time gave permission to the sages – the Great Sanhedrin – of every generation to make fences around the judgements of the Law for their protection…and similarly they have the power temporarily to dispense with some religious act prescribed in the Law or to allow that which is forbidden if exceptional events and circumstances require it… By this method the Law will remain permanently the same but yet will admit at all times and under all circumstances of such temporary modifications as are indispensable.¹⁵
 
 footnotes:
-¹⁵ Maimonides, Guide for the Perplexed
+¹⁵ Maimonides, Guide for the Perplexed, 3:41.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 29
@@ -3904,10 +3904,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/29](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/29)
 
 
-So halakhah can and does change, but always to preserve the essential integrity of biblical law. We should note however that Maimonides makes a distinction that substantially tilts the balance of halakhah in the direction of conservatism. A protective decree or enactment created by the sages – a “fence around the law” – is permanent whereas a suspension of the law is always only temporary.¹⁶, *Mamrim* 2:2–3. Rabbinic law, that is to say, has an inbuilt bias toward greater stringency over time.
+So halakhah can and does change, but always to preserve the essential integrity of biblical law. We should note however that Maimonides makes a distinction that substantially tilts the balance of halakhah in the direction of conservatism. A protective decree or enactment created by the sages – a “fence around the law” – is permanent whereas a suspension of the law is always only temporary.¹⁶ Rabbinic law, that is to say, has an inbuilt bias toward greater stringency over time.
 
 footnotes:
-¹⁶ Maimonides, Mishneh Torah
+¹⁶ Maimonides, Mishneh Torah, Mamrim 2:2–3.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 30
@@ -3915,11 +3915,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/30](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/30)
 
 
-This is compounded by the issue of juridical authority, hinted at in Maimonides’s reference to the Great Sanhedrin. This supreme court had considerable powers to create new law. But as its jurisdiction grew more circumscribed under Roman rule and as the centre of Jewish life shifted to Babylon, Jewry was left without a central authority. According to Maimonides, after the closure of the Babylonian Talmud no one had the power to legislate for all Israel.¹⁷, Introduction. At most a court was able to issue rulings for its own immediate locality, although some post-talmudic rulings gained widespread acceptance. The power to create new law had lapsed. The rebirth of the State of Israel led some thinkers, most notably Rabbi Judah Leib Maimon, to advocate the reconstitution of the Sanhedrin.¹⁸, (Jerusalem: Mossad Harav Kook, 1951). But this would have required broad support among Israel’s religious leaders, and it was not forthcoming.
+This is compounded by the issue of juridical authority, hinted at in Maimonides’s reference to the Great Sanhedrin. This supreme court had considerable powers to create new law. But as its jurisdiction grew more circumscribed under Roman rule and as the centre of Jewish life shifted to Babylon, Jewry was left without a central authority. According to Maimonides, after the closure of the Babylonian Talmud no one had the power to legislate for all Israel.¹⁷ At most a court was able to issue rulings for its own immediate locality, although some post-talmudic rulings gained widespread acceptance. The power to create new law had lapsed. The rebirth of the State of Israel led some thinkers, most notably Rabbi Judah Leib Maimon, to advocate the reconstitution of the Sanhedrin.¹⁸ But this would have required broad support among Israel’s religious leaders, and it was not forthcoming.
 
 footnotes:
-¹⁷ Maimonides, Mishneh Torah
-¹⁸ J. L. Maimon, Chiddush Sanhedrin bi-Medinatenu ha-Mechudeshet
+¹⁷ Maimonides, Mishneh Torah, Introduction.
+¹⁸ J. L. Maimon, Chiddush Sanhedrin bi-Medinatenu ha-Mechudeshet, (Jerusalem: Mossad Harav Kook, 1951).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 31
@@ -3935,10 +3935,10 @@ We would be wrong to conclude that there is no scope for development in Jewish l
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/32)
 
 
-But it would certainly be wrong to see change as a *value* in Jewish law. To the contrary, the central underlying proposition of the halakhah is that it articulates, within the limits of human understanding, the will of God as set forth in the Torah. Rabbinic tradition sees all valid Jewish law as inherent in the original revelation at Sinai. It is uncovered rather than made. Neither a prophet nor a sage has the authority to alter the terms of the covenant. The rabbis were emphatic in seeing their interpretations and decisions as strictly continuous with biblical precedent. As the third-century teacher Rabbi Joshua ben Levi put it, “Bible, Mishnah, Talmud and *Haggadah*, even what a senior disciple is due to teach in the presence of his master, were already stated to Moses at Sinai.”¹⁹ 2:6; Leviticus Rabbah 22:1; Exodus Rabbah 47:1. Procedurally, therefore, any new ruling must be rendered consistent with the antecedent sources. Any departure from precedent must be temporary, justified by emergency conditions and undertaken with the express purpose of safeguarding Jewish law as a whole. Developments within the halakhic system are thus *homeostatic* rather than *evolutionary*. They are undertaken to restore equilibrium rather than to transform. Halakhah is the application of an unchanging Torah to a changing world. *Halakhah changes so that the Torah should not change*.
+But it would certainly be wrong to see change as a *value* in Jewish law. To the contrary, the central underlying proposition of the halakhah is that it articulates, within the limits of human understanding, the will of God as set forth in the Torah. Rabbinic tradition sees all valid Jewish law as inherent in the original revelation at Sinai. It is uncovered rather than made. Neither a prophet nor a sage has the authority to alter the terms of the covenant. The rabbis were emphatic in seeing their interpretations and decisions as strictly continuous with biblical precedent. As the third-century teacher Rabbi Joshua ben Levi put it, “Bible, Mishnah, Talmud and *Haggadah*, even what a senior disciple is due to teach in the presence of his master, were already stated to Moses at Sinai.”¹⁹ Procedurally, therefore, any new ruling must be rendered consistent with the antecedent sources. Any departure from precedent must be temporary, justified by emergency conditions and undertaken with the express purpose of safeguarding Jewish law as a whole. Developments within the halakhic system are thus *homeostatic* rather than *evolutionary*. They are undertaken to restore equilibrium rather than to transform. Halakhah is the application of an unchanging Torah to a changing world. *Halakhah changes so that the Torah should not change*.
 
 footnotes:
-¹⁹ Ecclesiastes Rabbah 1; see also Jerusalem Talmud Peah
+¹⁹ Ecclesiastes Rabbah 1; see also Jerusalem Talmud Peah 2:6; Leviticus Rabbah 22:1; Exodus Rabbah 47:1.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 33
@@ -3946,10 +3946,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/33)
 
 
-Behind this proposition lies a distinctive conception of revelation, time and the course of Jewish history. Jewish law cannot be understood in positivist terms as simply the record of what rabbis and judges ruled. It is part of a larger theological system. Revelation discloses a moral order which is intimately connected with the history of Israel. Obedience to divine law creates harmony between the people and its land. Sin creates dislocation which leads to exile which begets repentance, return and harmony restored. Time is not for Judaism, as it was for other ancient civilisations, cyclical repetition or a meaningless sequence of events; nor is it evolution. Instead human history is a series of deviations from an essential and permanent moral order which will eventually be restored. The end of history is already implicit in its beginning. The changelessness of Jewish law is therefore not an accidental feature of rabbinic jurisprudence but is central to biblical theology. As Franz Rosenzweig, one of the most perceptive of twentieth-century Jewish thinkers, put it, “While the peoples of the world live in a cycle of revolutions in which their law sheds its old skin over and over, here the Law is supreme, a law that can be forsaken but never changed.”²⁰, translated by William Hallo (London: Routledge and Kegan Paul, 1971), 303–4.
+Behind this proposition lies a distinctive conception of revelation, time and the course of Jewish history. Jewish law cannot be understood in positivist terms as simply the record of what rabbis and judges ruled. It is part of a larger theological system. Revelation discloses a moral order which is intimately connected with the history of Israel. Obedience to divine law creates harmony between the people and its land. Sin creates dislocation which leads to exile which begets repentance, return and harmony restored. Time is not for Judaism, as it was for other ancient civilisations, cyclical repetition or a meaningless sequence of events; nor is it evolution. Instead human history is a series of deviations from an essential and permanent moral order which will eventually be restored. The end of history is already implicit in its beginning. The changelessness of Jewish law is therefore not an accidental feature of rabbinic jurisprudence but is central to biblical theology. As Franz Rosenzweig, one of the most perceptive of twentieth-century Jewish thinkers, put it, “While the peoples of the world live in a cycle of revolutions in which their law sheds its old skin over and over, here the Law is supreme, a law that can be forsaken but never changed.”²⁰
 
 footnotes:
-²⁰ Franz Rosenzweig, The Star of Redemption
+²⁰ Franz Rosenzweig, The Star of Redemption, translated by William Hallo (London: Routledge and Kegan Paul, 1971), 303–4.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 34
@@ -3957,10 +3957,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/34)
 
 
-The recent arguments about the nature, obligatoriness and mutability of halakhah are thus not merely technical and procedural. They are reflections of a deeper, indeed fundamental, debate about the nature of Judaism. Can the idea of an eternal covenant be sustained in an age in which Jewry has undergone revolutionary transformations? To this question, the various groupings in Jewry give markedly different answers.²¹ 29:1 (Winter 1980). The issue contains Orthodox, Conservative and Reform views on “Halakhah, Authority and the Future of Judaism.”
+The recent arguments about the nature, obligatoriness and mutability of halakhah are thus not merely technical and procedural. They are reflections of a deeper, indeed fundamental, debate about the nature of Judaism. Can the idea of an eternal covenant be sustained in an age in which Jewry has undergone revolutionary transformations? To this question, the various groupings in Jewry give markedly different answers.²¹
 
 footnotes:
-²¹ For a representative survey of views, see Judaism
+²¹ For a representative survey of views, see Judaism 29:1 (Winter 1980). The issue contains Orthodox, Conservative and Reform views on “Halakhah, Authority and the Future of Judaism.”
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 35
@@ -3977,11 +3977,11 @@ Jewish secularists are for the most part convinced that the *concept* of halakha
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/36)
 
 
-Within the Reform movement there is a range of opinions, from a radical wing that finds no value in halakhah to a more traditionalist view that grants halakhah “a vote but not a veto.” The radical position draws its inspiration from Martin Buber, who believed that revelation cannot by its nature disclose a *content*, least of all a content in the form of universally valid laws. For Buber, “Man receives, and he receives not a specific ‘content’ but a Presence.”²² (Edinburgh: T. and T. Clark, 1958), 110. On this view, neither revelation nor the religious life is a matter of law at all.²³ 29:1 (Winter 1980).
+Within the Reform movement there is a range of opinions, from a radical wing that finds no value in halakhah to a more traditionalist view that grants halakhah “a vote but not a veto.” The radical position draws its inspiration from Martin Buber, who believed that revelation cannot by its nature disclose a *content*, least of all a content in the form of universally valid laws. For Buber, “Man receives, and he receives not a specific ‘content’ but a Presence.”²² On this view, neither revelation nor the religious life is a matter of law at all.²³
 
 footnotes:
-²² Martin Buber, I and Thou
-²³ See, for example, Eugene Mihaly, “Halakhah Is Absolute and Passé,” Judaism
+²² Martin Buber, I and Thou (Edinburgh: T. and T. Clark, 1958), 110.
+²³ See, for example, Eugene Mihaly, “Halakhah Is Absolute and Passé,” Judaism 29:1 (Winter 1980).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 37
@@ -3989,10 +3989,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/37](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/37)
 
 
-The traditionalist position is summed up by the British Reform leader, Anthony Bayfield. “There should,” he suggests, “always be a presumption in favour of halakhic tradition… Nevertheless, Progressive Judaism believes that individuals must formulate their own patterns of Jewish practice… We recognise the primacy of individual judgement and conscience, but individuals have to recognise that they exist also as part of a community and a tradition.”²⁴ (Spring 1990). In practice, there is little to distinguish this from American Conservative Judaism, but in principle there is a difference nonetheless. Reform Judaism retains its belief in the Kantian principle of personal autonomy. It is the individual, rather than Sinai, rabbinic tradition or the Jewish community, who must decide on the content of Judaism. The presupposition of halakhah – that independently of our choices there are objective standards of correct conduct – is rejected by Reform even in its traditionalist wing.
+The traditionalist position is summed up by the British Reform leader, Anthony Bayfield. “There should,” he suggests, “always be a presumption in favour of halakhic tradition… Nevertheless, Progressive Judaism believes that individuals must formulate their own patterns of Jewish practice… We recognise the primacy of individual judgement and conscience, but individuals have to recognise that they exist also as part of a community and a tradition.”²⁴ In practice, there is little to distinguish this from American Conservative Judaism, but in principle there is a difference nonetheless. Reform Judaism retains its belief in the Kantian principle of personal autonomy. It is the individual, rather than Sinai, rabbinic tradition or the Jewish community, who must decide on the content of Judaism. The presupposition of halakhah – that independently of our choices there are objective standards of correct conduct – is rejected by Reform even in its traditionalist wing.
 
 footnotes:
-²⁴ Anthony Bayfield, “Progressive Judaism: A Collective Theological Essay and Discussion Paper,” Manna 27
+²⁴ Anthony Bayfield, “Progressive Judaism: A Collective Theological Essay and Discussion Paper,” Manna 27 (Spring 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 38
@@ -4008,10 +4008,10 @@ Secular and Reform Jews are therefore agreed that far from being changeless, som
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/39](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/39)
 
 
-There is no single Conservative theory of halakhah, and the best way of approaching its current state of thought is to consider the views of three of its thinkers, Robert Gordis, Louis Jacobs and Joel Roth. Gordis argues for a “dynamic” halakhah on the grounds that Jewish law has a history of development born out of its interaction with new ages and challenges. At each point Judaism accepts some and rejects other aspects of its changing environment and is thus engaged in ongoing reformulation. “Tradition constitutes the thesis, contemporary life is the antithesis, and the resultant of these two factors becomes the new synthesis.” It is impossible to predict in advance how the law will change. Ultimately, “life is the determining factor and from its decision there is no appeal.” Rabbinic law evolves in response to new social conditions, new “ethical insights and attitudes” and the popular will of Jews. As a result “sociology is not extraneous to halakhah – it is an integral element in it.” Jewish law is not something fixed in advance but the product of a continuous interaction between the tradition of the past and the insights of the present.²⁵ (Summer 1979).
+There is no single Conservative theory of halakhah, and the best way of approaching its current state of thought is to consider the views of three of its thinkers, Robert Gordis, Louis Jacobs and Joel Roth. Gordis argues for a “dynamic” halakhah on the grounds that Jewish law has a history of development born out of its interaction with new ages and challenges. At each point Judaism accepts some and rejects other aspects of its changing environment and is thus engaged in ongoing reformulation. “Tradition constitutes the thesis, contemporary life is the antithesis, and the resultant of these two factors becomes the new synthesis.” It is impossible to predict in advance how the law will change. Ultimately, “life is the determining factor and from its decision there is no appeal.” Rabbinic law evolves in response to new social conditions, new “ethical insights and attitudes” and the popular will of Jews. As a result “sociology is not extraneous to halakhah – it is an integral element in it.” Jewish law is not something fixed in advance but the product of a continuous interaction between the tradition of the past and the insights of the present.²⁵
 
 footnotes:
-²⁵ Robert Gordis, “A Dynamic Halakhah: Principles and Procedures of Jewish Law,” Judaism
+²⁵ Robert Gordis, “A Dynamic Halakhah: Principles and Procedures of Jewish Law,” Judaism (Summer 1979).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 40
@@ -4019,10 +4019,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/40](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/40)
 
 
-Louis Jacobs argues for what he calls a “non-fundamentalist” halakhah. His contention is that Jewish law must liberate itself from “the basic doctrine upon which the halakhic structure is reared, namely, the infallibility of Scripture in its rabbinic interpretation and the infallibility of the talmudic rabbis as the sole and final arbiters of the halakhah.” What this means in practice is nowhere clearly spelled out in Jacobs’s voluminous writings. There are points at which it is taken to imply ultra-conservatism: that what is at stake is not the substance of Jewish law but the reasoning and authority behind it. There are other points at which amendment or abolition of biblical law is advocated. In the case of the law of the *mamzer* (the child born of an adulterous or incestuous union, who is forbidden to marry a legitimate Jew), for example, Jacobs states that “a radical change in the law becomes imperative.” If neither the Bible nor any other document can be taken as a normative guide to the divine will, “the ultimate authority for determining which observances are binding upon the faithful Jew is the historical experience of the people of Israel, since, historically perceived, this is ultimately the sanction of the halakhah itself which…originated and developed as a result of Israel’s experiences.”²⁶, 236–48.
+Louis Jacobs argues for what he calls a “non-fundamentalist” halakhah. His contention is that Jewish law must liberate itself from “the basic doctrine upon which the halakhic structure is reared, namely, the infallibility of Scripture in its rabbinic interpretation and the infallibility of the talmudic rabbis as the sole and final arbiters of the halakhah.” What this means in practice is nowhere clearly spelled out in Jacobs’s voluminous writings. There are points at which it is taken to imply ultra-conservatism: that what is at stake is not the substance of Jewish law but the reasoning and authority behind it. There are other points at which amendment or abolition of biblical law is advocated. In the case of the law of the *mamzer* (the child born of an adulterous or incestuous union, who is forbidden to marry a legitimate Jew), for example, Jacobs states that “a radical change in the law becomes imperative.” If neither the Bible nor any other document can be taken as a normative guide to the divine will, “the ultimate authority for determining which observances are binding upon the faithful Jew is the historical experience of the people of Israel, since, historically perceived, this is ultimately the sanction of the halakhah itself which…originated and developed as a result of Israel’s experiences.”²⁶
 
 footnotes:
-²⁶ Jacobs, A Tree of Life
+²⁶ Jacobs, A Tree of Life, 236–48.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 41
@@ -4030,11 +4030,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/41)
 
 
-Joel Roth, the most sophisticated analyst of the three, prefers not to invoke either Gordis’s ethics or Jacobs’s theology. For him, halakhah is a formal system which confers wide discretionary powers on its interpreters. In particular, he points to the use by halakhists in the past of “extra-legal” facts to justify their decisions, such as changes in the state of scientific knowledge or economic necessity. New sociological realities, he suggests, might enter into the decision-making process on the same basis. So too might newly discovered meanings of biblical verses.²⁷. In the argument over the ordination of women, Roth advocated the use of one rule of discretionary power (the principle that “the sages may abrogate a biblical norm”) to circumvent the biblical prohibition against women serving as witnesses in Jewish law. This was used in the Talmud to allow a woman to testify to the death of her husband. Roth argues that it should now be generalised to cover all testimony on the grounds of “the changed status of women in our society generally and the radical change in our conception of the nature of women.”²⁸, 127–85.
+Joel Roth, the most sophisticated analyst of the three, prefers not to invoke either Gordis’s ethics or Jacobs’s theology. For him, halakhah is a formal system which confers wide discretionary powers on its interpreters. In particular, he points to the use by halakhists in the past of “extra-legal” facts to justify their decisions, such as changes in the state of scientific knowledge or economic necessity. New sociological realities, he suggests, might enter into the decision-making process on the same basis. So too might newly discovered meanings of biblical verses.²⁷ In the argument over the ordination of women, Roth advocated the use of one rule of discretionary power (the principle that “the sages may abrogate a biblical norm”) to circumvent the biblical prohibition against women serving as witnesses in Jewish law. This was used in the Talmud to allow a woman to testify to the death of her husband. Roth argues that it should now be generalised to cover all testimony on the grounds of “the changed status of women in our society generally and the radical change in our conception of the nature of women.”²⁸
 
 footnotes:
-²⁷ Roth, The Halakhic Process
-²⁸ Joel Roth, “On the Ordination of Women as Rabbis,” in Greenberg (ed.), The Ordination of Women as Rabbis
+²⁷ Roth, The Halakhic Process.
+²⁸ Joel Roth, “On the Ordination of Women as Rabbis,” in Greenberg (ed.), The Ordination of Women as Rabbis, 127–85.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 42
@@ -4042,10 +4042,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/42](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/42)
 
 
-It should be clear that none of these thinkers adopts a Reform position. For each, halakhah bears the meaning of law, or at least norm. Judaism is not simply the decision of individuals. It is a set of rules which have collective authority. Where then lies the difference between Conservative Judaism and Orthodoxy? With Gordis and Jacobs the answer is straightforward. Gordis would allow external influences to play an explicit part in the determination of Jewish law. Against this Jacob Neusner has pointed out that, for the sages of the Mishnah, “the law inexorably and ahistorically unfolds as an expression of its own deep structure of logic,”²⁹ 29:1 (Winter 1980). a view with which Orthodox thinkers would agree. Jacobs bases his view of halakhah on the rejection of several fundamental tenets of rabbinic Judaism, including the divine authorship of the Torah and the authority of the Babylonian Talmud.
+It should be clear that none of these thinkers adopts a Reform position. For each, halakhah bears the meaning of law, or at least norm. Judaism is not simply the decision of individuals. It is a set of rules which have collective authority. Where then lies the difference between Conservative Judaism and Orthodoxy? With Gordis and Jacobs the answer is straightforward. Gordis would allow external influences to play an explicit part in the determination of Jewish law. Against this Jacob Neusner has pointed out that, for the sages of the Mishnah, “the law inexorably and ahistorically unfolds as an expression of its own deep structure of logic,”²⁹ a view with which Orthodox thinkers would agree. Jacobs bases his view of halakhah on the rejection of several fundamental tenets of rabbinic Judaism, including the divine authorship of the Torah and the authority of the Babylonian Talmud.
 
 footnotes:
-²⁹ Jacob Neusner, “Halakhah and History,” Judaism
+²⁹ Jacob Neusner, “Halakhah and History,” Judaism 29:1 (Winter 1980).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 43
@@ -4061,10 +4061,10 @@ Indeed neither of these thinkers offers a criterion for determining the paramete
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/44](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/44)
 
 
-The position of Joel Roth is somewhat different. His is a purely formal argument, and is therefore open to formal objection. The most obvious is that any Conservative innovation based on discretionary powers to set aside established law would almost certainly find itself in a minority position when set against the consensus of halakhic authorities; and the law follows the majority. Roth’s answer to this is subtle. There is, he maintains, a difference between an argument *within* the halakhic system and an argument *about* the halakhic system. In the former one must reckon with contrary views; but in the latter one need not. Thus halakhic opinions which ignore contemporary sociology or psychology may simply be disregarded.³⁰, 310. Roth’s formal consistency is in effect purchased at the price of ignoring all but Conservative halakhists. It is also not clear that the power granted to the rabbis to set aside biblical law applies post-talmudically, or that it is mandated by considerations such as the changed status of women in society. Indeed, as Roth himself is aware, his position could be taken to justify the abolition of most of Jewish law on the ground of the “radical change” in conceptions of Jewish existence and identity.
+The position of Joel Roth is somewhat different. His is a purely formal argument, and is therefore open to formal objection. The most obvious is that any Conservative innovation based on discretionary powers to set aside established law would almost certainly find itself in a minority position when set against the consensus of halakhic authorities; and the law follows the majority. Roth’s answer to this is subtle. There is, he maintains, a difference between an argument *within* the halakhic system and an argument *about* the halakhic system. In the former one must reckon with contrary views; but in the latter one need not. Thus halakhic opinions which ignore contemporary sociology or psychology may simply be disregarded.³⁰ Roth’s formal consistency is in effect purchased at the price of ignoring all but Conservative halakhists. It is also not clear that the power granted to the rabbis to set aside biblical law applies post-talmudically, or that it is mandated by considerations such as the changed status of women in society. Indeed, as Roth himself is aware, his position could be taken to justify the abolition of most of Jewish law on the ground of the “radical change” in conceptions of Jewish existence and identity.
 
 footnotes:
-³⁰ This seems to me the substance of Roth’s somewhat opaque remarks in The Halakhic Process
+³⁰ This seems to me the substance of Roth’s somewhat opaque remarks in The Halakhic Process, 310.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 45
@@ -4097,10 +4097,10 @@ But with the birth of the State of Israel the entire basis of Jewish life return
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/48](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/48)
 
 
-Berkovits begins with the proposition that “the classical purpose of halakhah is to shape the Jewish realities of the life of a people.”³¹ (New York: Ktav, 1983), 85–86. Berkovits’s arguments are set out more fully in the Hebrew work *Ha-Halakhah Kokhah ve-Tafkidah* (Jerusalem: Mossad Harav Kook, 1981). Its natural environment is that of a self-governing nation in its land, and its natural form is that of a fluid system of two elements: a fixed Written Torah recorded in the Mosaic books, and a constantly adaptive Oral Torah that adjusts to new situations as they arise. The essence of the Oral Law is that it is not written down. It is situational, directed to specific circumstance. It is the application of universal rules to individual cases. The Oral Torah mediates between the eternity of the divine will and the immediacy of human experience. Its task is to apply the principles of the Written Torah to all elements of national existence, its economics and politics, its social ethos and its culture as well as its narrowly “religious” or ritual domain.
+Berkovits begins with the proposition that “the classical purpose of halakhah is to shape the Jewish realities of the life of a people.”³¹ Its natural environment is that of a self-governing nation in its land, and its natural form is that of a fluid system of two elements: a fixed Written Torah recorded in the Mosaic books, and a constantly adaptive Oral Torah that adjusts to new situations as they arise. The essence of the Oral Law is that it is not written down. It is situational, directed to specific circumstance. It is the application of universal rules to individual cases. The Oral Torah mediates between the eternity of the divine will and the immediacy of human experience. Its task is to apply the principles of the Written Torah to all elements of national existence, its economics and politics, its social ethos and its culture as well as its narrowly “religious” or ritual domain.
 
 footnotes:
-³¹ Eliezer Berkovits, Not in Heaven: The Nature and Function of Halakhah
+³¹ Eliezer Berkovits, Not in Heaven: The Nature and Function of Halakhah (New York: Ktav, 1983), 85–86. Berkovits’s arguments  are set out more fully in the Hebrew work Ha-Halakhah Kokhah ve-Tafkidah (Jerusalem: Mossad Harav Kook, 1981).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 49
@@ -4146,10 +4146,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/53](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/53)
 
 
-Berkovits’s argument is based on a sharp contrast between the Written and the Oral Law, the one universal and unchanging, the other specific and adaptive. A quite different argument, though reaching a similar conclusion, is advanced by Yeshayahu Leibowitz.³⁴. Leibowitz holds halakhah to be constitutive of Judaism. For him, not only is there no such thing as Jewish ethics, but the very phrase is a contradiction in terms. Ethics is the search for rules of conduct based on reason, while halakhah comprises rules of conduct based on revelation. The two systems have little in common. There is, argues Leibowitz, a great difference between the ethical rule, “You shall love your neighbour as yourself,” and the biblical rule, “You shall love your neighbour as yourself; *I am the Lord*.” The latter is based not on rational assent but on obedience. Ethics is answerable to the needs of man, but halakhah is the command of God. For Leibowitz the paradigm of halakhic action is Abraham’s willingness to undergo the trial of the binding of Isaac, an act which runs contrary to all ethical feeling. The word of God is a given, an objective datum. The only choice is whether to obey it or not. Since the divine command emanates from beyond the human situation it cannot be judged from within the human situation. It can only be responded to.³⁵
+Berkovits’s argument is based on a sharp contrast between the Written and the Oral Law, the one universal and unchanging, the other specific and adaptive. A quite different argument, though reaching a similar conclusion, is advanced by Yeshayahu Leibowitz.³⁴ Leibowitz holds halakhah to be constitutive of Judaism. For him, not only is there no such thing as Jewish ethics, but the very phrase is a contradiction in terms. Ethics is the search for rules of conduct based on reason, while halakhah comprises rules of conduct based on revelation. The two systems have little in common. There is, argues Leibowitz, a great difference between the ethical rule, “You shall love your neighbour as yourself,” and the biblical rule, “You shall love your neighbour as yourself; *I am the Lord*.” The latter is based not on rational assent but on obedience. Ethics is answerable to the needs of man, but halakhah is the command of God. For Leibowitz the paradigm of halakhic action is Abraham’s willingness to undergo the trial of the binding of Isaac, an act which runs contrary to all ethical feeling. The word of God is a given, an objective datum. The only choice is whether to obey it or not. Since the divine command emanates from beyond the human situation it cannot be judged from within the human situation. It can only be responded to.³⁵
 
 footnotes:
-³⁴ Yeshayahu Leibowitz, Yahadut, Am Yisrael u-Medinat Yisrael
+³⁴ Yeshayahu Leibowitz, Yahadut, Am Yisrael u-Medinat Yisrael.
 ³⁵ Ibid., 13–36.
 
 
@@ -4158,10 +4158,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/54](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/54)
 
 
-Given this view of Jewish law, we might conclude that Leibowitz’s position is the very opposite of Berkovits’s, with its insistence on the ethical and situational character of halakhah. Nonetheless, for the past half-century Leibowitz has maintained that the founding of a Jewish state radically alters the shape of halakhah. His reason is simple. Jewish law received its detailed elaboration after the demise of the Jewish kings. It contains provisions for the relationships between man and God and between man and man, but not for the relationship between man and state. To be sure, there is a significant body of rabbinic law dealing with government, the conduct of wars and the maintenance of a social order. It is summarised in the section of Maimonides’s code dealing with “The Laws of Kings and their Wars.” But since it developed at a time when Jews lacked governmental power, it is an ideal and theoretical system rather than one which developed out of the realities of political life.³⁶ 2:3 (July 1953), 204–14.
+Given this view of Jewish law, we might conclude that Leibowitz’s position is the very opposite of Berkovits’s, with its insistence on the ethical and situational character of halakhah. Nonetheless, for the past half-century Leibowitz has maintained that the founding of a Jewish state radically alters the shape of halakhah. His reason is simple. Jewish law received its detailed elaboration after the demise of the Jewish kings. It contains provisions for the relationships between man and God and between man and man, but not for the relationship between man and state. To be sure, there is a significant body of rabbinic law dealing with government, the conduct of wars and the maintenance of a social order. It is summarised in the section of Maimonides’s code dealing with “The Laws of Kings and their Wars.” But since it developed at a time when Jews lacked governmental power, it is an ideal and theoretical system rather than one which developed out of the realities of political life.³⁶
 
 footnotes:
-³⁶ Ibid., 98–216. For an English summary of these views, Yeshayahu Leibowitz, “The Crisis of Religion in the State of Israel,” Judaism
+³⁶ Ibid., 98–216. For an English summary of these views, Yeshayahu Leibowitz, “The Crisis of Religion in the State of Israel,” Judaism 2:3 (July 1953), 204–14.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 55
@@ -4169,10 +4169,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/55](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/55)
 
 
-To give one example: the apocryphal First Book of Maccabees describes how a group of Jewish rebels were surrounded by Seleucid troops on the Sabbath. Fearful of breaking the Sabbath, they offered no resistance and were massacred. The remaining rebels then formally decided that it was permitted to wage war on the seventh day.³⁷ 19a; *Mishneh Torah*, *Shabbat* 2:25, *Melakhim* 6:11. It was just this kind of development in the light of circumstance that had not occurred in the case of the Jewish laws of the state. “Halakhah as it has come down to us accepts the absence of Jewish statehood as axiomatic, or one might even say, as a prior condition for the fulfilment of its prescriptions.”³⁸ Jewish law as it developed from the first to the twentieth centuries assumed that social, political, macroeconomic and military decisions lay in non-Jewish hands. Jewish statehood therefore requires a revolutionary development in halakhah.
+To give one example: the apocryphal First Book of Maccabees describes how a group of Jewish rebels were surrounded by Seleucid troops on the Sabbath. Fearful of breaking the Sabbath, they offered no resistance and were massacred. The remaining rebels then formally decided that it was permitted to wage war on the seventh day.³⁷ It was just this kind of development in the light of circumstance that had not occurred in the case of the Jewish laws of the state. “Halakhah as it has come down to us accepts the absence of Jewish statehood as axiomatic, or one might even say, as a prior condition for the fulfilment of its prescriptions.”³⁸ Jewish law as it developed from the first to the twentieth centuries assumed that social, political, macroeconomic and military decisions lay in non-Jewish hands. Jewish statehood therefore requires a revolutionary development in halakhah.
 
 footnotes:
-³⁷ I Maccabees 2:31–41. According to rabbinic tradition, however, the permission to wage war on the Sabbath was based on an exegesis of Deuteronomy 20:20. Maimonides notes that Joshua’s campaign against Jericho was waged on the Sabbath. See Babylonian Talmud Shabbat
+³⁷ I Maccabees 2:31–41. According to rabbinic tradition, however, the permission to wage war on the Sabbath was based on an exegesis of Deuteronomy 20:20. Maimonides notes that Joshua’s campaign against Jericho was waged on the Sabbath. See Babylonian Talmud Shabbat 19a; Mishneh Torah, Shabbat 2:25, Melakhim 6:11.
 ³⁸ Leibowitz, “The Crisis of Religion,” 206.
 
 
@@ -4217,10 +4217,10 @@ The changes advocated by Leibowitz and Berkovits have not come about. But others
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/60](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/60)
 
 
-Perhaps the best point of entry is to consider a realm where there has been perceptible change, most markedly in the twentieth century: the place of women in the realm of Torah study. Study of Judaism’s sacred texts is a fundamental religious duty. Rabbinic Judaism laid great emphasis on education and regarded study as a devotional act no less powerful than prayer. The exclusion of women from this duty had significant implications for their place in the religious life. The Mishnah and Talmud had seen study as a religious obligation for males rather than females. Writing in the twelfth century, Maimonides summarised the law thus: women are not commanded to study Torah, though if they do so they receive reward for their voluntary act. A father should not teach his daughter Torah, and if he taught her the Oral Law it was as if he had taught her folly.⁴⁰, *Talmud Torah* 1:13.
+Perhaps the best point of entry is to consider a realm where there has been perceptible change, most markedly in the twentieth century: the place of women in the realm of Torah study. Study of Judaism’s sacred texts is a fundamental religious duty. Rabbinic Judaism laid great emphasis on education and regarded study as a devotional act no less powerful than prayer. The exclusion of women from this duty had significant implications for their place in the religious life. The Mishnah and Talmud had seen study as a religious obligation for males rather than females. Writing in the twelfth century, Maimonides summarised the law thus: women are not commanded to study Torah, though if they do so they receive reward for their voluntary act. A father should not teach his daughter Torah, and if he taught her the Oral Law it was as if he had taught her folly.⁴⁰
 
 footnotes:
-⁴⁰ Maimonides, Mishneh Torah
+⁴⁰ Maimonides, Mishneh Torah, Talmud Torah 1:13.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 61
@@ -4228,13 +4228,13 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/61](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/61)
 
 
-There is evidence, however, that Jewish life was more complex than these bare principles suggest. The literature of the mishnaic period, for example, makes reference to women’s presence at lectures given by the sages and to at least one woman, Beruriah, who was a halakhic authority in her own right.⁴¹ (New York: Schocken), 257–71. In the Middle Ages, a Christian contemporary of Maimonides could write, “A Jew, however poor, if he has ten sons, will put them all to letters, not for gain as the Christians do, but for the understanding of God’s law – and not only his sons but his daughters too.”⁴² (London: Weidenfeld and Nicolson, 1987), 193. See also the essays of Judith Wegner, Judith Baskin, Renée Levine Melammed, Howard Adelman and Chava Weissler in Judith Baskin (ed.), *Jewish Women in Historical Perspective*, (Detroit, MI: Wayne State University Press, 1991). In the course of time, efforts were made to reconcile principle with practice. In the thirteenth century, the Sefer Chassidim noted that the exemption of women from study must exclude the laws pertaining to them, for if they were not taught the law, how could they observe it?⁴³ In the late sixteenth century, Rabbi Joshua Falk argued that since Maimonides’s ruling only applied to a girl being taught by her father, it was permitted for her to study by herself.⁴⁴ 246:15.
+There is evidence, however, that Jewish life was more complex than these bare principles suggest. The literature of the mishnaic period, for example, makes reference to women’s presence at lectures given by the sages and to at least one woman, Beruriah, who was a halakhic authority in her own right.⁴¹ In the Middle Ages, a Christian contemporary of Maimonides could write, “A Jew, however poor, if he has ten sons, will put them all to letters, not for gain as the Christians do, but for the understanding of God’s law – and not only his sons but his daughters too.”⁴² In the course of time, efforts were made to reconcile principle with practice. In the thirteenth century, the Sefer Chassidim noted that the exemption of women from study must exclude the laws pertaining to them, for if they were not taught the law, how could they observe it?⁴³ In the late sixteenth century, Rabbi Joshua Falk argued that since Maimonides’s ruling only applied to a girl being taught by her father, it was permitted for her to study by herself.⁴⁴
 
 footnotes:
-⁴¹ See Anne Goldfeld, “Women as Sources of Torah in the Rabbinic Tradition” in Elizabeth Koltun (ed.), The Jewish Woman: New Perspectives
-⁴² Quoted in Paul Johnson, A History of the Jews
+⁴¹ See Anne Goldfeld, “Women as Sources of Torah in the Rabbinic Tradition” in Elizabeth Koltun (ed.), The Jewish Woman: New Perspectives (New York: Schocken), 257–71.
+⁴² Quoted in Paul Johnson, A History of the Jews (London: Weidenfeld and Nicolson, 1987), 193. See also the essays of Judith Wegner, Judith Baskin, Renée Levine Melammed, Howard Adelman and Chava Weissler in Judith Baskin (ed.), Jewish Women in Historical Perspective, (Detroit, MI: Wayne State University Press, 1991).
 ⁴³ Sefer Chassidim, 313.
-⁴⁴ Perishah to Tur, Yoreh Deah
+⁴⁴ Perishah to Tur, Yoreh Deah 246:15.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 62
@@ -4242,11 +4242,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/62)
 
 
-Most radically, a foremost twentieth-century halakhic authority, Rabbi Israel Meir ha-Cohen, suggested that the talmudic rulings referred to specific circumstances which no longer obtained. They presupposed an environment where “ancestral traditions were strong,” in which girls learned about Judaism not through formal instruction but simply by observing what was done at home. Nowadays two things had changed. Firstly, Jewish families were in disarray. Some were estranged from religion. Others were separated by the massive migrations from Eastern Europe. Secondly, Jewish girls were receiving a secular education which, if it were not balanced by a Jewish education, would lead them to forsake Judaism altogether. In this new environment it was not forbidden, but on the contrary a religious duty, to give girls Jewish instruction.⁴⁵),*Likutei Halakhot* to *Sotah* 21. The ruling was acted on, and within Eastern Europe a network of Jewish day schools for girls, *Beis Yaakov*, was created by Sarah Schenirer, herself a member of the ultra-Orthodox group of Belzer Chassidim.⁴⁶, 139–48.
+Most radically, a foremost twentieth-century halakhic authority, Rabbi Israel Meir ha-Cohen, suggested that the talmudic rulings referred to specific circumstances which no longer obtained. They presupposed an environment where “ancestral traditions were strong,” in which girls learned about Judaism not through formal instruction but simply by observing what was done at home. Nowadays two things had changed. Firstly, Jewish families were in disarray. Some were estranged from religion. Others were separated by the massive migrations from Eastern Europe. Secondly, Jewish girls were receiving a secular education which, if it were not balanced by a Jewish education, would lead them to forsake Judaism altogether. In this new environment it was not forbidden, but on the contrary a religious duty, to give girls Jewish instruction.⁴⁵ The ruling was acted on, and within Eastern Europe a network of Jewish day schools for girls, *Beis Yaakov*, was created by Sarah Schenirer, herself a member of the ultra-Orthodox group of Belzer Chassidim.⁴⁶
 
 footnotes:
-⁴⁵ R. Israel Meir ha-Cohen (Chafetz Chaim
-⁴⁶ See Deborah Weissman, “Bais Yaakov: A Historical Model for Jewish Feminists,” in Koltun (ed.), The Jewish Woman: New Perspectives
+⁴⁵ R. Israel Meir ha-Cohen (Chafetz Chaim), Likutei Halakhot to Sotah 21.
+⁴⁶ See Deborah Weissman, “Bais Yaakov: A Historical Model for Jewish Feminists,” in Koltun (ed.), The Jewish Woman: New Perspectives, 139–48.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 63
@@ -4254,10 +4254,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/63](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/63)
 
 
-What logic underlay this ruling? Maimonides, writing about the Rabbis’ power to introduce new enactments, added that it may be exercised “to strengthen religion and create a fence so that people will not transgress the Torah’s commands.” They may even temporarily suspend biblical law as emergency measure, “to bring the masses back to religion or save them from being corrupted.” He gave an analogy. “Just as a physician may amputate a man’s hand or foot to save his life, so the court may occasionally instruct people to disobey some of the commandments so that the commandments as a whole may be preserved.”⁴⁷, *Mamrim* 2:4. The same rationale lies behind Rabbi Israel Meir’s reversal of the rule against teaching Torah to girls. If it were not done, he wrote, “they might turn away completely from the way of God and transgress all the fundamentals of religion.”
+What logic underlay this ruling? Maimonides, writing about the Rabbis’ power to introduce new enactments, added that it may be exercised “to strengthen religion and create a fence so that people will not transgress the Torah’s commands.” They may even temporarily suspend biblical law as emergency measure, “to bring the masses back to religion or save them from being corrupted.” He gave an analogy. “Just as a physician may amputate a man’s hand or foot to save his life, so the court may occasionally instruct people to disobey some of the commandments so that the commandments as a whole may be preserved.”⁴⁷ The same rationale lies behind Rabbi Israel Meir’s reversal of the rule against teaching Torah to girls. If it were not done, he wrote, “they might turn away completely from the way of God and transgress all the fundamentals of religion.”
 
 footnotes:
-⁴⁷ Mishneh Torah
+⁴⁷ Mishneh Torah, Mamrim 2:4.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 64
@@ -4273,10 +4273,10 @@ Halakhah responds to preserve the integrity of Torah as the religious constituti
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/65](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/65)
 
 
-There are times, too, when there can be legitimate disagreement as to what counts as preserving the integrity of Torah. Modern conditions have, for example, greatly weakened the position of women in relation to the Jewish laws of divorce. The sanctions courts once had to compel a husband to grant his wife a divorce have greatly diminished with the loss, in the diaspora, of Jewish self-governing powers. How Jewish law responds to this dilemma will depend on how rabbis understand the fundamental thrust of the halakhah. If its purpose is to safeguard the rights of women in marriage, they will advocate new proposals to make it easier for a wife to secure a divorce.⁴⁸,” in J. David Bleich, *Contemporary Halakhic Problems III* (New York: Ktav, 1989), 329–43, and Shlomo Riskin, *Women and Jewish Divorce* (Hoboken, NJ: Ktav, 1989). A history of such attempts is contained in A. Freiman, *Seder Kiddushin ve-Nissuin*, (Jerusalem: Mossad Harav Kook, 1964), 385–97. If it is to protect the sanctity and stability of marriage, they will oppose such innovations. The religious integrity of women and the covenantal character of marriage are both leading themes in biblical and rabbinic thought. It is no surprise, therefore, that halakhic voices have been heard in both directions, advocating and resisting change. Since marriage laws have global consequences, broad consensus is necessary for any change to be effective, and since it is presently unavailable, moves to ameliorate the position of women have thus far been frustrated.
+There are times, too, when there can be legitimate disagreement as to what counts as preserving the integrity of Torah. Modern conditions have, for example, greatly weakened the position of women in relation to the Jewish laws of divorce. The sanctions courts once had to compel a husband to grant his wife a divorce have greatly diminished with the loss, in the diaspora, of Jewish self-governing powers. How Jewish law responds to this dilemma will depend on how rabbis understand the fundamental thrust of the halakhah. If its purpose is to safeguard the rights of women in marriage, they will advocate new proposals to make it easier for a wife to secure a divorce.⁴⁸ If it is to protect the sanctity and stability of marriage, they will oppose such innovations. The religious integrity of women and the covenantal character of marriage are both leading themes in biblical and rabbinic thought. It is no surprise, therefore, that halakhic voices have been heard in both directions, advocating and resisting change. Since marriage laws have global consequences, broad consensus is necessary for any change to be effective, and since it is presently unavailable, moves to ameliorate the position of women have thus far been frustrated.
 
 footnotes:
-⁴⁸ For two recent proposals, both involving a pre-nuptial contract, see “The Device of the ‘Sages of Spain’ as a Solution to the Problem of the Modern-Day Agunah
+⁴⁸ For two recent proposals, both involving a pre-nuptial contract, see “The Device of the ‘Sages of Spain’ as a Solution to the Problem of the Modern-Day Agunah,” in J. David Bleich, Contemporary Halakhic Problems III (New York: Ktav, 1989), 329–43, and Shlomo Riskin, Women and Jewish Divorce (Hoboken, NJ: Ktav, 1989). A history of such attempts is contained in A. Freiman, Seder Kiddushin ve-Nissuin, (Jerusalem: Mossad Harav Kook, 1964), 385–97.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 66
@@ -4285,10 +4285,10 @@ footnotes:
 
 
 **Covenantal constitution**
-Halakhah is the constitution of the covenant, the code of a “holy nation.” The fate of this proposition has formed the drama and dialectic of halakhah in the modern world. As we have seen, significant sections of Jewry, almost certainly a majority, would no longer define Jewish existence in these terms. Halakhah might represent for them a past phase in Jewish life, no longer applicable or necessary in our time. Or it might retain a lingering relevance as custom canonised by time, a personal resource to be selectively appropriated, or a communal convention to be adapted, when necessary, to the mood of the age. Thus secularised, halakhah is cut adrift from its theological moorings. It ceases to be the code binding Jews to God through the structured sanctification of private and public life. It becomes a personal enrichment, an embellishment of ethnicity, an instrument of group survival or a cultural phenomenon. But it no longer is what it was for the sages who defined halakhah as “the word of God.”⁴⁹ 138b. Nor is it a shared code shaping Jews universally into a community of action.
+Halakhah is the constitution of the covenant, the code of a “holy nation.” The fate of this proposition has formed the drama and dialectic of halakhah in the modern world. As we have seen, significant sections of Jewry, almost certainly a majority, would no longer define Jewish existence in these terms. Halakhah might represent for them a past phase in Jewish life, no longer applicable or necessary in our time. Or it might retain a lingering relevance as custom canonised by time, a personal resource to be selectively appropriated, or a communal convention to be adapted, when necessary, to the mood of the age. Thus secularised, halakhah is cut adrift from its theological moorings. It ceases to be the code binding Jews to God through the structured sanctification of private and public life. It becomes a personal enrichment, an embellishment of ethnicity, an instrument of group survival or a cultural phenomenon. But it no longer is what it was for the sages who defined halakhah as “the word of God.”⁴⁹ Nor is it a shared code shaping Jews universally into a community of action.
 
 footnotes:
-⁴⁹ Babylonian Talmud, Shabbat
+⁴⁹ Babylonian Talmud, Shabbat 138b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 67
@@ -4296,10 +4296,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/67](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%206%3B%20Halakhah%20and%20Modernity/r/67)
 
 
-Faced with the growing rift between Torah and Israel, Jewish law and the Jewish people, some Orthodox thinkers like Eliezer Berkovits and Yeshayahu Leibowitz proposed radical adaptations of the halakhah. Their argument was an inversion of Spinoza’s. Spinoza had said that since halakhah was the law of a sovereign nation, now that Jews were in exile it had expired. Berkovits and Leibowitz argue that since Israel has become again a sovereign nation, halakhah has been reborn. Their shared premiss is that the weight Judaism places on law as its primary expression means that for it, religion is a matter of the public as well as the private domain. The Sabbath, for example, is not a day of leisure in which individuals personally decide what they will do to relax. It is a day of collective rest enjoined on everyone, “the common property of all.”⁵⁰ (Oxford: Blackwell, 1983), 184–96. That is why the Sabbath is not an idea, a value or a principle but a halakhic institution governed by an intricate and ever-ramifying network of laws. The shift in twentieth-century society from holy time to leisure time, from public rest to private recreation, signals the predicament of halakhic consciousness in a world of liberal individualism. Only in the context of a Jewish state could halakhah recover its role as the architecture of a public culture.
+Faced with the growing rift between Torah and Israel, Jewish law and the Jewish people, some Orthodox thinkers like Eliezer Berkovits and Yeshayahu Leibowitz proposed radical adaptations of the halakhah. Their argument was an inversion of Spinoza’s. Spinoza had said that since halakhah was the law of a sovereign nation, now that Jews were in exile it had expired. Berkovits and Leibowitz argue that since Israel has become again a sovereign nation, halakhah has been reborn. Their shared premiss is that the weight Judaism places on law as its primary expression means that for it, religion is a matter of the public as well as the private domain. The Sabbath, for example, is not a day of leisure in which individuals personally decide what they will do to relax. It is a day of collective rest enjoined on everyone, “the common property of all.”⁵⁰ That is why the Sabbath is not an idea, a value or a principle but a halakhic institution governed by an intricate and ever-ramifying network of laws. The shift in twentieth-century society from holy time to leisure time, from public rest to private recreation, signals the predicament of halakhic consciousness in a world of liberal individualism. Only in the context of a Jewish state could halakhah recover its role as the architecture of a public culture.
 
 footnotes:
-⁵⁰ A fine analysis of this point is contained in Michael Walzer, Spheres of Justice
+⁵⁰ A fine analysis of this point is contained in Michael Walzer, Spheres of Justice (Oxford: Blackwell, 1983), 184–96.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 6; Halakhah and Modernity 68
@@ -4342,11 +4342,11 @@ The fate of halakhah is central to the fate of Jewry as a covenantal people and 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/2](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/2)
 
 
-If we seek to know Judaism’s ultimate values, we can do no better than to consider its scenes of martyrdom. What the rabbis were prepared to die for tells us eloquently what they sought to live for. In one talmudic passage¹ 18a. a rabbi, Jose ben Kisma, is lying ill. Jose is known elsewhere to have declared that “Were you to give me all the silver and gold and precious stones and pearls in the world I would not live anywhere but in a place of Torah.”² 6:9. Nonetheless, his visitor gives him cause for concern. By his bedside is Rabbi Chanina ben Teradyon who has been defying the Roman decree against teaching Torah in public. Jose warns him that he is risking his life. Besides which, he is flouting history. If God has allowed the Romans to destroy the Temple, then He has for the moment given them sway. Chanina refuses all such calculations. He says, “Heaven will show mercy.” It is the simple reply of a man of faith. But Jose is not convinced. “I,” he says, “am telling you plain facts and you reply, ‘Heaven will show mercy’! I will be surprised if they do not burn you and the Torah scroll with fire.”
+If we seek to know Judaism’s ultimate values, we can do no better than to consider its scenes of martyrdom. What the rabbis were prepared to die for tells us eloquently what they sought to live for. In one talmudic passage¹ a rabbi, Jose ben Kisma, is lying ill. Jose is known elsewhere to have declared that “Were you to give me all the silver and gold and precious stones and pearls in the world I would not live anywhere but in a place of Torah.”² Nonetheless, his visitor gives him cause for concern. By his bedside is Rabbi Chanina ben Teradyon who has been defying the Roman decree against teaching Torah in public. Jose warns him that he is risking his life. Besides which, he is flouting history. If God has allowed the Romans to destroy the Temple, then He has for the moment given them sway. Chanina refuses all such calculations. He says, “Heaven will show mercy.” It is the simple reply of a man of faith. But Jose is not convinced. “I,” he says, “am telling you plain facts and you reply, ‘Heaven will show mercy’! I will be surprised if they do not burn you and the Torah scroll with fire.”
 
 footnotes:
-¹ Babylonian Talmud, Avodah Zarah
-² Mishnah, Avot
+¹ Babylonian Talmud, Avodah Zarah 18a.
+² Mishnah, Avot 6:9.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 3
@@ -4362,10 +4362,10 @@ The Talmud narrates the sequel. Rabbi Jose ben Kisma dies and is buried with hon
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/4](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/4)
 
 
-The Torah – as divine word, as teaching to be taught, even as physical object, a parchment scroll – is Judaism’s holy of holies and its love of loves. Its letters are immortal even when its teachers and texts are burned. Prudence and theology can dictate caution at times of religious persecution. This is the case presented by Rabbi Jose ben Kisma, and it is rational and halakhically normative. There are cases when Judaism demands martyrdom rather than transgression, but none when what is at stake is not an act but an omission, discretion rather than transgression. But Chanina will not listen to such arguments. He may have believed that religious love transcends reason, or that this was a time when defiance was a necessary gesture of faith. Or he may have felt, with another rabbinic martyr, Akiva, that life without the study and teaching of Torah was inconceivable.³ 61b. But the passage reveals not just *a*, but *the*, central Jewish value: Torah as the foundation of Jewish existence.
+The Torah – as divine word, as teaching to be taught, even as physical object, a parchment scroll – is Judaism’s holy of holies and its love of loves. Its letters are immortal even when its teachers and texts are burned. Prudence and theology can dictate caution at times of religious persecution. This is the case presented by Rabbi Jose ben Kisma, and it is rational and halakhically normative. There are cases when Judaism demands martyrdom rather than transgression, but none when what is at stake is not an act but an omission, discretion rather than transgression. But Chanina will not listen to such arguments. He may have believed that religious love transcends reason, or that this was a time when defiance was a necessary gesture of faith. Or he may have felt, with another rabbinic martyr, Akiva, that life without the study and teaching of Torah was inconceivable.³ But the passage reveals not just *a*, but *the*, central Jewish value: Torah as the foundation of Jewish existence.
 
 footnotes:
-³ Babylonian Talmud, Berakhot
+³ Babylonian Talmud, Berakhot 61b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 5
@@ -4373,12 +4373,12 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/5](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/5)
 
 
-For Judaism God is to be found not in a person or a place but in words, the words of the Mosaic books, Torah in its narrow sense. Neither Moses, the greatest of the prophets, nor Sinai, the place of revelation, have intrinsic sanctity. They were the vehicles of revelation, not its embodiment. That description belongs to Torah alone. Maimonides went further. The great miracles that accompanied the Israelites during the exodus and the years in the wilderness were not cruxes of revelation. They occurred because they were necessary, not in order to prove that God exists.⁴, *Yesodei ha-Torah* 7:1. Even the greatest of miracles, the creation of the universe, was for Maimonides secondary to Torah. Creation itself could not be proved or disproved. There were alternatives – Maimonides had in mind Aristotle’s theory of the eternity of matter – that were coherent and consistent. We believe in creation, he argued, because we believe in the Torah and in its opening words, “In the beginning, God created…”⁵, 2:25. Judaism begins not with the power or the presence but with the words of God. God is revealed through language. To seek God does not require the mediation of persons, places or events. It calls for study of the Text, so much so that the Jerusalem Talmud, in a passage of remarkable audacity, presents God as saying, “Would that they would forsake Me and yet occupy themselves in My Torah, for the light it contains will eventually bring them back to Me.”⁶ 1:7. For the sages, Judaism is Torah. The rest is commentary.
+For Judaism God is to be found not in a person or a place but in words, the words of the Mosaic books, Torah in its narrow sense. Neither Moses, the greatest of the prophets, nor Sinai, the place of revelation, have intrinsic sanctity. They were the vehicles of revelation, not its embodiment. That description belongs to Torah alone. Maimonides went further. The great miracles that accompanied the Israelites during the exodus and the years in the wilderness were not cruxes of revelation. They occurred because they were necessary, not in order to prove that God exists.⁴ Even the greatest of miracles, the creation of the universe, was for Maimonides secondary to Torah. Creation itself could not be proved or disproved. There were alternatives – Maimonides had in mind Aristotle’s theory of the eternity of matter – that were coherent and consistent. We believe in creation, he argued, because we believe in the Torah and in its opening words, “In the beginning, God created…”⁵ Judaism begins not with the power or the presence but with the words of God. God is revealed through language. To seek God does not require the mediation of persons, places or events. It calls for study of the Text, so much so that the Jerusalem Talmud, in a passage of remarkable audacity, presents God as saying, “Would that they would forsake Me and yet occupy themselves in My Torah, for the light it contains will eventually bring them back to Me.”⁶ For the sages, Judaism is Torah. The rest is commentary.
 
 footnotes:
-⁴ Mishneh Torah
-⁵ Maimonides, Guide for the Perplexed
-⁶ Jerusalem Talmud, Chagigah
+⁴ Mishneh Torah, Yesodei ha-Torah 7:1.
+⁵ Maimonides, Guide for the Perplexed, 2:25.
+⁶ Jerusalem Talmud, Chagigah 1:7.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 6
@@ -4394,10 +4394,10 @@ In our journey through modern Jewish thought we have reflected on fundamental th
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/7](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/7)
 
 
-Nor could this be an academic issue only. The Koran had called Jews a people of the Book. But within Judaism itself, that is an understatement. Jews were a people only *because* of the Book. The Torah was the constitution of the covenant that turned them from a heterogeneous collection of tribes into a nation with a particular faith, a distinctive way of life and a historical destiny. The fate of the Book and the fate of the people were inseparable. A Jewish mystical text declares that “God, Israel and the Torah are one,”⁷ 73a. and that is a telling metaphor. As a result, the secularisation of the Book *was* the secularisation of the people. The fragmentation of the Book *was* the fragmentation of the people. The two processes are so intimately connected in modern Jewish history that it is difficult to disentangle them and say which was the cause, which the effect. To be sure, only a small part of Jewish thought for the past two centuries has been directly concerned with revelation and the authorship and authority of the Bible. Nonetheless its significance cannot be overestimated, for ultimately it affects every other debate in Jewish life. What then was the traditional view, and how has it fared in modern times?
+Nor could this be an academic issue only. The Koran had called Jews a people of the Book. But within Judaism itself, that is an understatement. Jews were a people only *because* of the Book. The Torah was the constitution of the covenant that turned them from a heterogeneous collection of tribes into a nation with a particular faith, a distinctive way of life and a historical destiny. The fate of the Book and the fate of the people were inseparable. A Jewish mystical text declares that “God, Israel and the Torah are one,”⁷ and that is a telling metaphor. As a result, the secularisation of the Book *was* the secularisation of the people. The fragmentation of the Book *was* the fragmentation of the people. The two processes are so intimately connected in modern Jewish history that it is difficult to disentangle them and say which was the cause, which the effect. To be sure, only a small part of Jewish thought for the past two centuries has been directly concerned with revelation and the authorship and authority of the Bible. Nonetheless its significance cannot be overestimated, for ultimately it affects every other debate in Jewish life. What then was the traditional view, and how has it fared in modern times?
 
 footnotes:
-⁷ See Zohar, Acharei Mot
+⁷ See Zohar, Acharei Mot 73a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 8
@@ -4406,13 +4406,13 @@ footnotes:
 
 
 **Tradition and Torah**
-In *aggadah,* the theological dimension of rabbinic teachings, reverence for the Torah knew no bounds. Its words, for the rabbis, were the structure of reality, the architecture of creation. In the beginning, according to a midrash, God looked into the Torah and created the world.⁸ Without it the heavens and earth could not endure.⁹ 68b. “Be careful in your work,” said Rabbi Ishmael to the scribe Rabbi Meir, “for it is the work of God; if you omit a single letter [in the Torah scroll] or write a letter too many, you will destroy the whole world.”¹⁰ 13a. The Torah, according to Rabbi Simeon ben Lakish, was written in black fire on white fire. It was, for Jewish mystics, not just words and sentences, narratives and laws, but a sequence of esoteric names of God, the code of being.¹¹. Having an infinite Author, it held infinite levels of meaning. This was the reason, according to Rabbi David ibn Abi Zimra [Radbaz], that the Torah scroll is not vocalised. “The scroll of the Torah is not vocalised, because it includes all the senses and all the profound paths. All of these may be expounded in each letter: faces within faces and secrets within secrets. No limits are known to us on this.”¹²
+In *aggadah,* the theological dimension of rabbinic teachings, reverence for the Torah knew no bounds. Its words, for the rabbis, were the structure of reality, the architecture of creation. In the beginning, according to a midrash, God looked into the Torah and created the world.⁸ Without it the heavens and earth could not endure.⁹ “Be careful in your work,” said Rabbi Ishmael to the scribe Rabbi Meir, “for it is the work of God; if you omit a single letter [in the Torah scroll] or write a letter too many, you will destroy the whole world.”¹⁰ The Torah, according to Rabbi Simeon ben Lakish, was written in black fire on white fire. It was, for Jewish mystics, not just words and sentences, narratives and laws, but a sequence of esoteric names of God, the code of being.¹¹ Having an infinite Author, it held infinite levels of meaning. This was the reason, according to Rabbi David ibn Abi Zimra [Radbaz], that the Torah scroll is not vocalised. “The scroll of the Torah is not vocalised, because it includes all the senses and all the profound paths. All of these may be expounded in each letter: faces within faces and secrets within secrets. No limits are known to us on this.”¹²
 
 footnotes:
 ⁸ Genesis Rabbah 1:1.
-⁹ Babylonian Talmud, Pesachim
-¹⁰ Babylonian Talmud, Eiruvin
-¹¹ See Nachmanides, Introduction to Commentary to the Torah
+⁹ Babylonian Talmud, Pesachim 68b.
+¹⁰ Babylonian Talmud, Eiruvin 13a.
+¹¹ See Nachmanides, Introduction to Commentary to the Torah.
 ¹² Responsa Radbaz, 3:643.
 
 
@@ -4421,10 +4421,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/9](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/9)
 
 
-Within halakhah, Jewish law, the Torah (specifically the Pentateuch) was the ultimate source of all authority. Even the prophets had no power to introduce new law except, as with the rabbis, on a temporary or protective basis. After Moses, said the sages, no prophet has the right to innovate. Indeed Maimonides explains that without the Torah there could be no prophetic authority whatsoever. “With regard to every prophet after Moses, we do not believe in him because of the signs he shows…but because of the rule laid down by Moses in the Torah that if a prophet gives a sign, ‘you shall heed him.’”¹³, *Yesodei ha-Torah* 8:2. All laws in Judaism were traceable back to the Sinaitic revelation, for they were explicitly commanded by it or were derived from it by interpretation or were decrees or enactments designed to protect Torah law.
+Within halakhah, Jewish law, the Torah (specifically the Pentateuch) was the ultimate source of all authority. Even the prophets had no power to introduce new law except, as with the rabbis, on a temporary or protective basis. After Moses, said the sages, no prophet has the right to innovate. Indeed Maimonides explains that without the Torah there could be no prophetic authority whatsoever. “With regard to every prophet after Moses, we do not believe in him because of the signs he shows…but because of the rule laid down by Moses in the Torah that if a prophet gives a sign, ‘you shall heed him.’”¹³ All laws in Judaism were traceable back to the Sinaitic revelation, for they were explicitly commanded by it or were derived from it by interpretation or were decrees or enactments designed to protect Torah law.
 
 footnotes:
-¹³ Mishneh Torah
+¹³ Mishneh Torah, Yesodei ha-Torah 8:2.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 10
@@ -4432,11 +4432,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/10](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/10)
 
 
-What then were the beliefs that defined the nature of Torah? A Mishnah rules that a Jew who denies that “Torah is from Heaven” forfeits his share in the world to come.¹⁴ 10:1. This is as near as rabbinic Judaism comes to formulating what Maimonides was later to call a principle of faith, rejection of which constitutes self-exclusion from the community of believers. Maimonides, on the basis of rabbinic sources, ruled that there were three kinds of “deniers of the Torah”: one who says that the Torah is not “from God,” even if he says that it is all divine except for one verse or word which was written by Moses himself; one who denies the authority of the Oral Law and its interpreters; and one who argues that God has revoked or changed the commandments so that “this Torah, although of divine origin, is now obsolete.”¹⁵, *Teshuvah* 3:8. These three principles articulated the difference between Judaism and three of its rivals. The first negated Islam’s claim that the text of the Torah, though divine, had been corrupted by the rabbis. The second excluded the Sadducees and Karaites who repudiated Judaism’s oral traditions. The third was directed against the Christian claim that the “old” covenant had been superseded by the new.
+What then were the beliefs that defined the nature of Torah? A Mishnah rules that a Jew who denies that “Torah is from Heaven” forfeits his share in the world to come.¹⁴ This is as near as rabbinic Judaism comes to formulating what Maimonides was later to call a principle of faith, rejection of which constitutes self-exclusion from the community of believers. Maimonides, on the basis of rabbinic sources, ruled that there were three kinds of “deniers of the Torah”: one who says that the Torah is not “from God,” even if he says that it is all divine except for one verse or word which was written by Moses himself; one who denies the authority of the Oral Law and its interpreters; and one who argues that God has revoked or changed the commandments so that “this Torah, although of divine origin, is now obsolete.”¹⁵ These three principles articulated the difference between Judaism and three of its rivals. The first negated Islam’s claim that the text of the Torah, though divine, had been corrupted by the rabbis. The second excluded the Sadducees and Karaites who repudiated Judaism’s oral traditions. The third was directed against the Christian claim that the “old” covenant had been superseded by the new.
 
 footnotes:
-¹⁴ Mishnah, Sanhedrin
-¹⁵ Mishneh Torah
+¹⁴ Mishnah, Sanhedrin 10:1.
+¹⁵ Mishneh Torah, Teshuvah 3:8.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 11
@@ -4444,13 +4444,13 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/11](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/11)
 
 
-The rabbis made a sharp distinction between the Pentateuch and the other books of the Bible. Only the books of Moses were the unmediated word of God. The others, even the prophetic revelations, contained a human element, and as a result “no two prophets prophesied in the same style.”¹⁶ 89a. This distinction could be found in the book of Numbers: “When a prophet of the Lord is among you, I reveal myself to him in visions, I speak to him in dreams. But this is not true of my servant Moses… With him I speak face to face, clearly and not in riddles.”¹⁷ The rabbis restated it by saying that God appeared to Moses through a clear glass and to the other prophets through a dark glass.¹⁸ 49b. According to Maimonides, Moses was “like a scribe writing from dictation.” The entire Torah “came to him from before God in a manner which is metaphorically called ‘speaking,’ though the real nature of that communication is unknown to everyone except Moses.”¹⁹, Introduction to Sanhedrin chapter 10 (the eighth principle).
+The rabbis made a sharp distinction between the Pentateuch and the other books of the Bible. Only the books of Moses were the unmediated word of God. The others, even the prophetic revelations, contained a human element, and as a result “no two prophets prophesied in the same style.”¹⁶ This distinction could be found in the book of Numbers: “When a prophet of the Lord is among you, I reveal myself to him in visions, I speak to him in dreams. But this is not true of my servant Moses… With him I speak face to face, clearly and not in riddles.”¹⁷ The rabbis restated it by saying that God appeared to Moses through a clear glass and to the other prophets through a dark glass.¹⁸ According to Maimonides, Moses was “like a scribe writing from dictation.” The entire Torah “came to him from before God in a manner which is metaphorically called ‘speaking,’ though the real nature of that communication is unknown to everyone except Moses.”¹⁹
 
 footnotes:
-¹⁶ Babylonian Talmud, Sanhedrin
+¹⁶ Babylonian Talmud, Sanhedrin 89a.
 ¹⁷ Numbers 12:6–8.
-¹⁸ Babylonian Talmud, Yevamot
-¹⁹ Commentary to the Mishnah
+¹⁸ Babylonian Talmud, Yevamot 49b.
+¹⁹ Commentary to the Mishnah, Introduction to Sanhedrin chapter 10 (the eighth principle).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 12
@@ -4459,10 +4459,10 @@ footnotes:
 
 
 **Spinoza’s revolution**
-The questioning of this entire structure of beliefs was the crucial chapter in the Jewish encounter with modernity, and it remains the fundamental divide between Orthodoxy and other modes of Judaism or Jewishness. It was Spinoza who set it in motion by conceiving of an impersonal God for whom verbal revelation, especially to a particular people rather than to humanity in general, was a philosophical impossibility. This led him to consider the Pentateuch as the product of human authorship, and to ascribe it in its final form not to Moses but to Ezra. His conclusion was that “the Word of God is faulty, mutilated, tampered with, and inconsistent; that we possess it only in fragments and that the original of the covenant which God made with the Jews has been lost.”²⁰, translated by R. H. M. Elwes, (New York: Dover, 1951), 165. The history of subsequent biblical scholarship and its evolution through the documentary hypothesis, form criticism and redaction criticism, will not concern us. What is of interest is how Jewish thinkers responded to the formidable challenge it represented.
+The questioning of this entire structure of beliefs was the crucial chapter in the Jewish encounter with modernity, and it remains the fundamental divide between Orthodoxy and other modes of Judaism or Jewishness. It was Spinoza who set it in motion by conceiving of an impersonal God for whom verbal revelation, especially to a particular people rather than to humanity in general, was a philosophical impossibility. This led him to consider the Pentateuch as the product of human authorship, and to ascribe it in its final form not to Moses but to Ezra. His conclusion was that “the Word of God is faulty, mutilated, tampered with, and inconsistent; that we possess it only in fragments and that the original of the covenant which God made with the Jews has been lost.”²⁰ The history of subsequent biblical scholarship and its evolution through the documentary hypothesis, form criticism and redaction criticism, will not concern us. What is of interest is how Jewish thinkers responded to the formidable challenge it represented.
 
 footnotes:
-²⁰ Spinoza, A Theologico-Political Treatise
+²⁰ Spinoza, A Theologico-Political Treatise, translated by R. H. M. Elwes, (New York: Dover, 1951), 165.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 13
@@ -4489,11 +4489,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/15](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/15)
 
 
-Two examples, both used by Spinoza, illustrate the difference between the traditional and “scientific” understanding of texts. The twelfth-century commentator Ibn Ezra had noted several Pentateuchal passages which seemed to point to a date of composition later than Moses, and described this as a “mystery.”²² to Deuteronomy 1:2. The traditional understanding of Ibn Ezra, reaffirmed in the nineteenth century by Samuel David Luzzatto, is that Moses wrote these passages prophetically, anticipating the future. Spinoza’s is that they were written not by Moses but by a later author.²³, 120–27. A second difference arose out of Maimonides’s position, shared by other medieval Jewish philosophers, that where the plain sense of a biblical text conflicted with a proposition established by reason, this was sufficient to prove that the text should not be understood literally. Maimonides went so far as to say that had Aristotle proved the eternity of the universe, he would have reinterpreted the first chapter of Genesis accordingly. Spinoza rejects this kind of harmonisation. The meaning of the text is to be determined according to the rules of biblical syntax and semantics. The Bible means what it says, not what would render it compatible with later scientific discoveries.²⁴
+Two examples, both used by Spinoza, illustrate the difference between the traditional and “scientific” understanding of texts. The twelfth-century commentator Ibn Ezra had noted several Pentateuchal passages which seemed to point to a date of composition later than Moses, and described this as a “mystery.”²² The traditional understanding of Ibn Ezra, reaffirmed in the nineteenth century by Samuel David Luzzatto, is that Moses wrote these passages prophetically, anticipating the future. Spinoza’s is that they were written not by Moses but by a later author.²³ A second difference arose out of Maimonides’s position, shared by other medieval Jewish philosophers, that where the plain sense of a biblical text conflicted with a proposition established by reason, this was sufficient to prove that the text should not be understood literally. Maimonides went so far as to say that had Aristotle proved the eternity of the universe, he would have reinterpreted the first chapter of Genesis accordingly. Spinoza rejects this kind of harmonisation. The meaning of the text is to be determined according to the rules of biblical syntax and semantics. The Bible means what it says, not what would render it compatible with later scientific discoveries.²⁴
 
 footnotes:
-²² Ibn Ezra, Commentary
-²³ Spinoza, A Theologico-Political Treatise
+²² Ibn Ezra, Commentary to Deuteronomy 1:2.
+²³ Spinoza, A Theologico-Political Treatise, 120–27.
 ²⁴ Ibid., 114–19.
 
 
@@ -4527,10 +4527,10 @@ The new approaches to the Bible, still dominant in non-Orthodox sectors of Jewry
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/19](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/19)
 
 
-Hermann Cohen, a leading philosopher of early twentieth-century German Jewry, understood revelation as the creative power of human reason, in particular in so far as it disclosed the categorical imperatives of ethics. God, for Cohen, is not a person but an idea, the idea which gives ethics its foundation.²⁵, (New York: Ungar, 1972).
+Hermann Cohen, a leading philosopher of early twentieth-century German Jewry, understood revelation as the creative power of human reason, in particular in so far as it disclosed the categorical imperatives of ethics. God, for Cohen, is not a person but an idea, the idea which gives ethics its foundation.²⁵
 
 footnotes:
-²⁵ Hermann Cohen, Religion of Reason Out of the Sources of Judaism
+²⁵ Hermann Cohen, Religion of Reason Out of the Sources of Judaism, (New York: Ungar, 1972).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 20
@@ -4538,10 +4538,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/20](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/20)
 
 
-For Solomon Steinheim, an early nineteenth-century thinker, revelation could not be identical with reason, for its essence lay in the fact that it disclosed truth that could not be discovered by man alone. Nonetheless what is divine in the Mosaic revelation is not the Torah’s laws but its theological truths.²⁶ (Philadelphia, PA: Jewish Publication Society, 1990).
+For Solomon Steinheim, an early nineteenth-century thinker, revelation could not be identical with reason, for its essence lay in the fact that it disclosed truth that could not be discovered by man alone. Nonetheless what is divine in the Mosaic revelation is not the Torah’s laws but its theological truths.²⁶
 
 footnotes:
-²⁶ See Joshua Haberman, Philosopher of Revelation: The Life and Thought of S.L. Steinheim
+²⁶ See Joshua Haberman, Philosopher of Revelation: The Life and Thought of S.L. Steinheim (Philadelphia, PA: Jewish Publication Society, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 21
@@ -4549,10 +4549,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/21](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/21)
 
 
-Ahad Ha-Am and later Mordecai Kaplan saw revelation as a human phenomenon. What was important for them, however, was not the individual personalities of the prophets but the collective character of the people who had given birth to the Book. Ahad Ha-Am spoke of a national spirit, Kaplan of an evolving civilisation. But for both, the Bible was a revelation not of God but of the Jewish people.²⁷ (Philadelphia, PA: Jewish Publication Society, 1981).
+Ahad Ha-Am and later Mordecai Kaplan saw revelation as a human phenomenon. What was important for them, however, was not the individual personalities of the prophets but the collective character of the people who had given birth to the Book. Ahad Ha-Am spoke of a national spirit, Kaplan of an evolving civilisation. But for both, the Bible was a revelation not of God but of the Jewish people.²⁷
 
 footnotes:
-²⁷ See Mordecai Kaplan, Judaism as a Civilization
+²⁷ See Mordecai Kaplan, Judaism as a Civilization (Philadelphia, PA: Jewish Publication Society, 1981).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 22
@@ -4560,11 +4560,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/22](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/22)
 
 
-With Martin Buber, Jewish thought turned again to the reality of God.²⁸ (New York: Schocken, 1982). For Buber there was a crucial difference between our knowledge of God and our knowledge of things, the difference he famously expressed in terms of I-Thou and I-It relationship. Man encounters God as a person, never as an object. For this reason, Buber regarded revelation not as a unique historical event, but as a permanent possibility of the human situation. He was opposed to the idea that revelation disclosed law, for law is universal whereas contact with God is always particular and specific. Indeed, for Buber, revelation has no substantive content at all. In it, “Man receives, and he receives not a specific ‘content’ but a Presence, a Presence as power.”²⁹ )Edinburgh: T. and T. Clark, 1959), 110. The Bible itself is a human response to a decisive encounter between Israel and God. But its words are the result of that revelation, not the revelation itself.
+With Martin Buber, Jewish thought turned again to the reality of God.²⁸ For Buber there was a crucial difference between our knowledge of God and our knowledge of things, the difference he famously expressed in terms of I-Thou and I-It relationship. Man encounters God as a person, never as an object. For this reason, Buber regarded revelation not as a unique historical event, but as a permanent possibility of the human situation. He was opposed to the idea that revelation disclosed law, for law is universal whereas contact with God is always particular and specific. Indeed, for Buber, revelation has no substantive content at all. In it, “Man receives, and he receives not a specific ‘content’ but a Presence, a Presence as power.”²⁹ The Bible itself is a human response to a decisive encounter between Israel and God. But its words are the result of that revelation, not the revelation itself.
 
 footnotes:
-²⁸ See Martin Buber, On the Bible
-²⁹ Martin Buber, I and Thou
+²⁸ See Martin Buber, On the Bible (New York: Schocken, 1982).
+²⁹ Martin Buber, I and Thou )Edinburgh: T. and T. Clark, 1959), 110.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 23
@@ -4596,10 +4596,10 @@ The revelation at Sinai and the Hebrew Bible have been the sources from which Ju
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/26](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/26)
 
 
-Its teachings are to be “ever-tested by the ethical insights of each generation” because “revelation is continuous.”³⁰ (Spring 1990).
+Its teachings are to be “ever-tested by the ethical insights of each generation” because “revelation is continuous.”³⁰
 
 footnotes:
-³⁰ Anthony Bayfield, “Progressive Judaism: A Collective Theological Essay and Discussion Paper,” Manna 27
+³⁰ Anthony Bayfield, “Progressive Judaism: A Collective Theological Essay and Discussion Paper,” Manna 27 (Spring 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 27
@@ -4607,11 +4607,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/27](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/27)
 
 
-The Conservative thinker, Abraham Heschel, developed a more theocentric view of revelation. The prophet experiences the divine pathos, God’s concern for man. There is a profound difference between prophetic and philosophical knowledge, between relationship and objectivity. God, for the prophets, “is encountered not as a universal, general, pure Being but always in a particular mode of being, as personal God to a person man, in a specific pathos that comes with a demand in a concrete situation.”³¹ (Philadelphia, PA: Jewish Publication Society, 1962), 486. Nonetheless, in his three-volume work on the concept of *Torah min ha-shamayim*,³² [Hebrew], volumes 1–2 (London: Soncino, 1965); volume 3 (Jerusalem: Jewish Theological Seminary, 1990). Heschel’s own views are stated most clearly in the third volume, published posthumously, 1–22. Heschel intimated that a historical and critical approach to the Pentateuch was consistent with one strand within rabbinic Judaism. There were, he argued, two axes of thought in Judaism, which he traced to the mishnaic period and to the schools of Rabbi Akiva and Rabbi Ishmael. The former was mystical, stressing the supernatural. The latter was rational, emphasising that “the Torah speaks in the language of man.” Evidently Heschel believed that modern scholarship was compatible with the stance of Rabbi Ishmael, perhaps taking only the Ten Commandments as the direct, unmediated word of God.
+The Conservative thinker, Abraham Heschel, developed a more theocentric view of revelation. The prophet experiences the divine pathos, God’s concern for man. There is a profound difference between prophetic and philosophical knowledge, between relationship and objectivity. God, for the prophets, “is encountered not as a universal, general, pure Being but always in a particular mode of being, as personal God to a person man, in a specific pathos that comes with a demand in a concrete situation.”³¹ Nonetheless, in his three-volume work on the concept of *Torah min ha-shamayim*,³² Heschel intimated that a historical and critical approach to the Pentateuch was consistent with one strand within rabbinic Judaism. There were, he argued, two axes of thought in Judaism, which he traced to the mishnaic period and to the schools of Rabbi Akiva and Rabbi Ishmael. The former was mystical, stressing the supernatural. The latter was rational, emphasising that “the Torah speaks in the language of man.” Evidently Heschel believed that modern scholarship was compatible with the stance of Rabbi Ishmael, perhaps taking only the Ten Commandments as the direct, unmediated word of God.
 
 footnotes:
-³¹ Abraham Heschel, The Prophets
-³² Abraham Heschel, Theology of Ancient Judaism
+³¹ Abraham Heschel, The Prophets (Philadelphia, PA: Jewish Publication Society, 1962), 486.
+³² Abraham Heschel, Theology of Ancient Judaism [Hebrew], volumes 1–2 (London: Soncino, 1965); volume 3 (Jerusalem: Jewish Theological Seminary, 1990). Heschel’s own views are stated most clearly in the third volume, published posthumously, 1–22.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 28
@@ -4619,10 +4619,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/28](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/28)
 
 
-The most powerful exponent of the Ahad Ha-Am tradition was not a biblical scholar but Israel’s first prime minister, David Ben Gurion. For Ben Gurion the Bible was Israel’s national literature, produced at a time when it had belonged to the arena of politics and power. The return to Israel was nothing less than a return to biblical Judaism after the apolitical, ahistorical spiritualisation of exile. Ben Gurion encouraged what became an Israeli fascination with archeology through which a new nation discovered its links with the biblical past. The discovery of the Dead Sea Scrolls at the same time as the United Nations vote to bring the State of Israel into existence symbolised the drama of a past reborn. It was as if the Jewish people, like the scrolls, had lain inert for 2,000 years and had now emerged into sunlight and the open air. Ben Gurion epitomised an important feature of the nascent Israeli consciousness, the fact that a culture could be profoundly secular and biblical at the same time.³³,*(*Berkeley, CA: University of California Press, 1983), 81–122.
+The most powerful exponent of the Ahad Ha-Am tradition was not a biblical scholar but Israel’s first prime minister, David Ben Gurion. For Ben Gurion the Bible was Israel’s national literature, produced at a time when it had belonged to the arena of politics and power. The return to Israel was nothing less than a return to biblical Judaism after the apolitical, ahistorical spiritualisation of exile. Ben Gurion encouraged what became an Israeli fascination with archeology through which a new nation discovered its links with the biblical past. The discovery of the Dead Sea Scrolls at the same time as the United Nations vote to bring the State of Israel into existence symbolised the drama of a past reborn. It was as if the Jewish people, like the scrolls, had lain inert for 2,000 years and had now emerged into sunlight and the open air. Ben Gurion epitomised an important feature of the nascent Israeli consciousness, the fact that a culture could be profoundly secular and biblical at the same time.³³
 
 footnotes:
-³³ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel
+³³ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel, (Berkeley, CA: University of California Press, 1983), 81–122.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 29
@@ -4630,10 +4630,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/29](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/29)
 
 
-A different but equally radical dialectic is present in the work of the late Gershom Scholem. Scholem, a historian of mysticism, argued that the Jewish mystical tradition had been the subterranean channel through which mythology had re-entered Judaism, rescuing it from the arid abstractions of philosophy. It had been able to do so without breaking away from Judaism (except in the Sabbatean and Frankist heresies) through its doctrine of the infinite meaningfulness of the divine word. It was thus able to read back its cosmologies into the biblical text. Building on a mystical commentary, Scholem suggests that what the Israelites heard at Sinai was only the first letter of the first of the ten commandments, the *aleph*, not in itself a sound but the beginning of articulation. The revelation at Sinai was thus “pregnant with infinite meaning, but without specific meaning.” It follows that “every statement on which authority is grounded” is “a human interpretation, however valid and exalted, of something that transcends it.”³⁴ (New York: Schocken, 1969), 30–31.
+A different but equally radical dialectic is present in the work of the late Gershom Scholem. Scholem, a historian of mysticism, argued that the Jewish mystical tradition had been the subterranean channel through which mythology had re-entered Judaism, rescuing it from the arid abstractions of philosophy. It had been able to do so without breaking away from Judaism (except in the Sabbatean and Frankist heresies) through its doctrine of the infinite meaningfulness of the divine word. It was thus able to read back its cosmologies into the biblical text. Building on a mystical commentary, Scholem suggests that what the Israelites heard at Sinai was only the first letter of the first of the ten commandments, the *aleph*, not in itself a sound but the beginning of articulation. The revelation at Sinai was thus “pregnant with infinite meaning, but without specific meaning.” It follows that “every statement on which authority is grounded” is “a human interpretation, however valid and exalted, of something that transcends it.”³⁴
 
 footnotes:
-³⁴ Gershom Scholem, On the Kabbalah and Its Symbolism
+³⁴ Gershom Scholem, On the Kabbalah and Its Symbolism (New York: Schocken, 1969), 30–31.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 30
@@ -4641,11 +4641,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/30](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/30)
 
 
-For Scholem, revelation only receives meaning in the constant process of interpretation it receives in a living tradition. It was the infinite fluidity which mysticism gave the divine word that led Scholem to believe that it was the most powerful Judaic resource in a secular age. He believed that “the binding character of the Revelation for a collective has disappeared.”³⁵ Nonetheless, the idea of a tradition unfolding through endless commentary remained valid. Indeed the mystical idea of *tzimtzum*, whereby God contracts Himself to make space for a finite world, gave paradoxical meaning even to secularisation. In the modern age God had contracted Himself “until nothing of Him remained revealed… But perhaps His last contraction is really revelation? Perhaps the disappearance of God into a point of nothingness has a higher purpose, and only in a world which has been totally emptied of Him will be where His kingdom is revealed.”³⁶ (Cambridge, MA: Harvard University Press, 1982), 153.
+For Scholem, revelation only receives meaning in the constant process of interpretation it receives in a living tradition. It was the infinite fluidity which mysticism gave the divine word that led Scholem to believe that it was the most powerful Judaic resource in a secular age. He believed that “the binding character of the Revelation for a collective has disappeared.”³⁵ Nonetheless, the idea of a tradition unfolding through endless commentary remained valid. Indeed the mystical idea of *tzimtzum*, whereby God contracts Himself to make space for a finite world, gave paradoxical meaning even to secularisation. In the modern age God had contracted Himself “until nothing of Him remained revealed… But perhaps His last contraction is really revelation? Perhaps the disappearance of God into a point of nothingness has a higher purpose, and only in a world which has been totally emptied of Him will be where His kingdom is revealed.”³⁶
 
 footnotes:
 ³⁵ Gershom Scholem, On Jews and Judaism in Crisis (New York, Schocken Books, 1976), 274.
-³⁶ Quoted in David Biale, Gershom Scholem: Kabbalah and Counter-History
+³⁶ Quoted in David Biale, Gershom Scholem: Kabbalah and Counter-History (Cambridge, MA: Harvard University Press, 1982), 153.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 31
@@ -4678,10 +4678,10 @@ Clearly these views are incompatible with Orthodoxy. Moses Mendelssohn had argue
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/34](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/34)
 
 
-Samson Raphael Hirsch, the great nineteenth-century defender of Orthodoxy, put the point uncompromisingly: “Let us not deceive ourselves. The whole question is simply this. Is the statement ‘And God spoke to Moses saying,’ with which all the laws of the Jewish Bible commence, true or not true?” The question was not merely one of truth but also of authority. By which standard was a Jew to live his life: by God’s command or by the spirit of the age? If belief in the divinity of Torah was genuine, then “This word of God must be our eternal rule superior to all human judgement, the rule to which all our actions must at all times conform; and instead of complaining that it is no longer suitable to the times, our only complaint must be that the times are no longer suitable to it.”³⁷, translated by Isidore Grunfeld (London: Soncino, 1959), volume 2, 216.
+Samson Raphael Hirsch, the great nineteenth-century defender of Orthodoxy, put the point uncompromisingly: “Let us not deceive ourselves. The whole question is simply this. Is the statement ‘And God spoke to Moses saying,’ with which all the laws of the Jewish Bible commence, true or not true?” The question was not merely one of truth but also of authority. By which standard was a Jew to live his life: by God’s command or by the spirit of the age? If belief in the divinity of Torah was genuine, then “This word of God must be our eternal rule superior to all human judgement, the rule to which all our actions must at all times conform; and instead of complaining that it is no longer suitable to the times, our only complaint must be that the times are no longer suitable to it.”³⁷
 
 footnotes:
-³⁷ Samson Raphael Hirsch, Judaism Eternal
+³⁷ Samson Raphael Hirsch, Judaism Eternal, translated by Isidore Grunfeld (London: Soncino, 1959), volume 2, 216.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 35
@@ -4697,10 +4697,10 @@ How then have twentieth-century Orthodox thinkers understood revelation? All by 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/36)
 
 
-The outstanding example of the first was Rabbi Abraham Kook. For Kook, all of nature, history and civilisation in some way represents a revelation of the will of God. For this reason he is able to accept one of the findings of modern biblical scholarship, namely the parallels between the Bible and other ancient cosmologies and codes, and invert its significance. It is not that the Bible is a human document. Instead, the parallels testify to a religious consciousness already present in man before the giving of the Torah – attested to in the Bible in such figures as Enoch and Shem.³⁸ (Jerusalem: Mossad Harav Kook, 1985), 42. This consciousness is diffused through other cultures and explains their points of contact with the Hebrew Bible.
+The outstanding example of the first was Rabbi Abraham Kook. For Kook, all of nature, history and civilisation in some way represents a revelation of the will of God. For this reason he is able to accept one of the findings of modern biblical scholarship, namely the parallels between the Bible and other ancient cosmologies and codes, and invert its significance. It is not that the Bible is a human document. Instead, the parallels testify to a religious consciousness already present in man before the giving of the Torah – attested to in the Bible in such figures as Enoch and Shem.³⁸ This consciousness is diffused through other cultures and explains their points of contact with the Hebrew Bible.
 
 footnotes:
-³⁸ Abraham Kook, Eder ha-Yakar
+³⁸ Abraham Kook, Eder ha-Yakar (Jerusalem: Mossad Harav Kook, 1985), 42.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 37
@@ -4719,10 +4719,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/38](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/38)
 
 
-Because of Kook’s overriding sense of the unity of existence, and hence of knowledge, he was not opposed in principle to the scholarly study of the Bible, and believed that in the course of time it would vindicate the historicity of biblical narrative. There was no conflict between religion and science because the Torah was primarily concerned with the knowledge of God and the sanctification of life, not with astronomy or geology. When the prophets spoke in prescientific paradigms, they used them only as parables and analogies that would be understood by their generation. All knowledge, seen in its proper perspective, advanced mankind in its natural striving toward God. From this, Kook drew one of his most radical conclusions. Even denial of “Torah from Heaven” could be seen, in one sense, as a paradoxical expression of the desire for a more elevated conception of “heaven” than was contained in conventional theologies. Denial already contains within itself the germinating seed of faith.⁴⁰ [Hebrew] (Tel Aviv: Am Oved, 1990), 98–115.
+Because of Kook’s overriding sense of the unity of existence, and hence of knowledge, he was not opposed in principle to the scholarly study of the Bible, and believed that in the course of time it would vindicate the historicity of biblical narrative. There was no conflict between religion and science because the Torah was primarily concerned with the knowledge of God and the sanctification of life, not with astronomy or geology. When the prophets spoke in prescientific paradigms, they used them only as parables and analogies that would be understood by their generation. All knowledge, seen in its proper perspective, advanced mankind in its natural striving toward God. From this, Kook drew one of his most radical conclusions. Even denial of “Torah from Heaven” could be seen, in one sense, as a paradoxical expression of the desire for a more elevated conception of “heaven” than was contained in conventional theologies. Denial already contains within itself the germinating seed of faith.⁴⁰
 
 footnotes:
-⁴⁰ For a scholarly analysis of Rabbi Kook’s views, see Binyamin Ish Shalom, Rabbi Abraham Isaac Kook: Between Rationalism and Mysticism
+⁴⁰ For a scholarly analysis of Rabbi Kook’s views, see Binyamin Ish Shalom, Rabbi Abraham Isaac Kook: Between Rationalism and Mysticism [Hebrew] (Tel Aviv: Am Oved, 1990), 98–115.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 39
@@ -4741,10 +4741,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/40](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/40)
 
 
-The twentieth-century divorce of religion and science allows us to see both in their full distinctiveness. *What* we know is dependent on *why* we seek to know. The scientist, the sociologist and the poet each bring their different methodologies to bear on reality and as a result they see it in different ways, through different concepts. There may be a single unified absolute being at the heart of reality, but it is inevitably refracted through the several lenses through which we come to know it. Soloveitchik’s axiom is *epistemological pluralism*, namely that “the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontical manifestations.”⁴² (New York: Seth Press, 1986), 16.
+The twentieth-century divorce of religion and science allows us to see both in their full distinctiveness. *What* we know is dependent on *why* we seek to know. The scientist, the sociologist and the poet each bring their different methodologies to bear on reality and as a result they see it in different ways, through different concepts. There may be a single unified absolute being at the heart of reality, but it is inevitably refracted through the several lenses through which we come to know it. Soloveitchik’s axiom is *epistemological pluralism*, namely that “the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontical manifestations.”⁴²
 
 footnotes:
-⁴² Joseph B. Soloveitchik, The Halakhic Mind
+⁴² Joseph B. Soloveitchik, The Halakhic Mind (New York: Seth Press, 1986), 16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 41
@@ -4826,11 +4826,11 @@ Two interpretations of “Torah from Heaven” are therefore possible. The first
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/49)
 
 
-A similar distinction could be made in the case of textual criticism. The eighth principle insists that the text we have now of the Torah is that which was given to Moses. But is this a factual belief or a halakhic proposition? Hirschensohn points to a talmudic passage which says that there were three Torah scrolls in the Temple court which contained slight textual variants. The correct reading in each case was determined on the principle that “we follow the majority.”⁴⁶ 6:3. There is, in other words, a theoretical difference between the historically original and the halakhically normative text. To be sure, the possibility should not be pushed too far.⁴⁷ 18:2 (Summer 1980), 172–80, and Shnayer Leiman’s rejoinder, *Tradition* 19:4 (Winter 1981), 301–10. The painstaking care of successive generations of scribes ensured that variant readings were few. The point suggested by Hirschensohn however is that the emendations suggested by critics, as well as being historically tenuous, are also halakhically irrelevant, Judaism having long established for legal purposes its authoritative text of the Bible.
+A similar distinction could be made in the case of textual criticism. The eighth principle insists that the text we have now of the Torah is that which was given to Moses. But is this a factual belief or a halakhic proposition? Hirschensohn points to a talmudic passage which says that there were three Torah scrolls in the Temple court which contained slight textual variants. The correct reading in each case was determined on the principle that “we follow the majority.”⁴⁶ There is, in other words, a theoretical difference between the historically original and the halakhically normative text. To be sure, the possibility should not be pushed too far.⁴⁷ The painstaking care of successive generations of scribes ensured that variant readings were few. The point suggested by Hirschensohn however is that the emendations suggested by critics, as well as being historically tenuous, are also halakhically irrelevant, Judaism having long established for legal purposes its authoritative text of the Bible.
 
 footnotes:
-⁴⁶ Tractate Soferim
-⁴⁷ See Zvi Yehuda, “Hazon Ish on Textual Criticism and Halakhah,” Tradition
+⁴⁶ Tractate Soferim 6:3.
+⁴⁷ See Zvi Yehuda, “Hazon Ish on Textual Criticism and Halakhah,” Tradition 18:2 (Summer 1980), 172–80, and Shnayer Leiman’s rejoinder, Tradition 19:4 (Winter 1981), 301–10.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 50
@@ -4839,11 +4839,11 @@ footnotes:
 
 
 **Orthodoxy and biblical criticism**
-With these distinctions in mind we can readily understand the three broad lines of Orthodox response to modern biblical scholarship.⁴⁸ (Tel Aviv: Dvir, 1979), 86–119. The first is *reconciliation* between Jewish belief and contemporary scholarship. This had been part of the medieval heritage from Saadia Gaon onwards. During the Middle Ages the challenges had come from Karaism, neo-Aristotelian philosophy and Christian biblical interpretation. Now it came from secular criticism. But the principle seemed essentially the same, namely that the challenge could and should be met on its own ground. This was the view adopted by the great German Orthodox scholar, Rabbi David Zvi Hoffmann. Hoffmann accepted rabbinic beliefs about the Torah as “dogmatic assumptions,” but he was concerned to defend them on scholarly grounds.⁴⁹ 9:4, 91–101.
+With these distinctions in mind we can readily understand the three broad lines of Orthodox response to modern biblical scholarship.⁴⁸ The first is *reconciliation* between Jewish belief and contemporary scholarship. This had been part of the medieval heritage from Saadia Gaon onwards. During the Middle Ages the challenges had come from Karaism, neo-Aristotelian philosophy and Christian biblical interpretation. Now it came from secular criticism. But the principle seemed essentially the same, namely that the challenge could and should be met on its own ground. This was the view adopted by the great German Orthodox scholar, Rabbi David Zvi Hoffmann. Hoffmann accepted rabbinic beliefs about the Torah as “dogmatic assumptions,” but he was concerned to defend them on scholarly grounds.⁴⁹
 
 footnotes:
-⁴⁸ I have been greatly helped in this section by Shalom Rosenberg, “Cheker ha-Mikra be-Machshavah ha-Yehudit ha-Datit he-Chadashah,” in Uriel Simon (ed.), Ha-Mikra va-Anachnu
-⁴⁹ See Jenny Marmorstein, “David Hoffmann: Defender of the Faith,” Tradition
+⁴⁸ I have been greatly helped in this section by Shalom Rosenberg, “Cheker ha-Mikra be-Machshavah ha-Yehudit ha-Datit he-Chadashah,” in Uriel Simon (ed.), Ha-Mikra va-Anachnu (Tel Aviv: Dvir, 1979), 86–119.
+⁴⁹ See Jenny Marmorstein, “David Hoffmann: Defender of the Faith,” Tradition 9:4, 91–101.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 51
@@ -4851,11 +4851,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/51](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/51)
 
 
-In his writings he argued vigorously against the theory that the “Priestly Code” was a separate document, composed after the book of Deuteronomy and indeed after Ezekiel. Martialling textual evidence that conflicted with the documentary hypothesis, Hoffmann argued that Leviticus was an earlier work than Deuteronomy and that Ezekiel was derivative of it rather than the other way around. His own belief, following a talmudic suggestion,⁵⁰ 60a. was that Moses composed the Torah in a series of scrolls during different revelations, and at the end his life redacted them into a single document. Throughout, Hoffmann was concerned not merely to defend traditional belief in the Written Torah, but also to show that the interpretations given by the Oral Torah were not arbitrary or forced but flowed from nuances in the text itself.⁵¹ (Jerusalem: Mossad Harav Kook, 1972). A similar though more overtly apologetic approach is apparent in the work of the British Chief Rabbi Joseph Herman Hertz. See his Pentateuch and Haftorahs (London: Soncino Press, 1962).
+In his writings he argued vigorously against the theory that the “Priestly Code” was a separate document, composed after the book of Deuteronomy and indeed after Ezekiel. Martialling textual evidence that conflicted with the documentary hypothesis, Hoffmann argued that Leviticus was an earlier work than Deuteronomy and that Ezekiel was derivative of it rather than the other way around. His own belief, following a talmudic suggestion,⁵⁰ was that Moses composed the Torah in a series of scrolls during different revelations, and at the end his life redacted them into a single document. Throughout, Hoffmann was concerned not merely to defend traditional belief in the Written Torah, but also to show that the interpretations given by the Oral Torah were not arbitrary or forced but flowed from nuances in the text itself.⁵¹
 
 footnotes:
-⁵⁰ Babylonian Talmud, Gittin
-⁵¹ David Zvi Hoffmann, Sefer Vayikra
+⁵⁰ Babylonian Talmud, Gittin 60a.
+⁵¹ David Zvi Hoffmann, Sefer Vayikra (Jerusalem: Mossad Harav Kook, 1972). A similar though more overtly apologetic approach is apparent in the work of the British Chief Rabbi Joseph Herman Hertz. See his Pentateuch and Haftorahs (London: Soncino Press, 1962).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 52
@@ -4863,11 +4863,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/52](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/52)
 
 
-Hoffmann wrote in the first decade of the twentieth century. He was followed by other Jewish biblical scholars, notably Benno Jacob, Yehezkiel Kaufman and Umberto Cassutto, who while not writing within the Orthodox tradition, nonetheless defended the unity and antiquity of the Pentateuch against its critics. More recently, considerable archaeological evidence has come to light supportive of the Bible’s historicity. The discoveries at Mari, Nuzi and Ebla allow us to place the patriarchal narratives in the context of their time, and scholars would now be far more reticent than they once were in subscribing to the main contentions of Julius Wellhausen’s documentary hypothesis. One recent writer summarises the shift in these terms: “Whereas, fifty years ago, any early passage of the Bible was assumed to be mythical or symbolic, the onus of proof has now shifted: increasingly scholars tend to assume that the text contains at least a germ of truth and see it as their business to cultivate it.”⁵² As a result, one contemporary Orthodox writer suggests that “the believing Jew need have no fear of modern Biblical research… For the history of such research is bringing it inexorably toward some rapprochement with the divine Bible, if for no other reason than that all other avenues have failed.”⁵³ (New York: Ktav, 1986), 103. See also Max Kapustin, “Biblical Criticism: A Traditionalist View,” Tradition 3 (Fall 1960), 25–31; Joseph Grunblatt, “The Great Estrangement: The Rabbi and the Student,” *Tradition* 7 (Summer 1966), 66–73.
+Hoffmann wrote in the first decade of the twentieth century. He was followed by other Jewish biblical scholars, notably Benno Jacob, Yehezkiel Kaufman and Umberto Cassutto, who while not writing within the Orthodox tradition, nonetheless defended the unity and antiquity of the Pentateuch against its critics. More recently, considerable archaeological evidence has come to light supportive of the Bible’s historicity. The discoveries at Mari, Nuzi and Ebla allow us to place the patriarchal narratives in the context of their time, and scholars would now be far more reticent than they once were in subscribing to the main contentions of Julius Wellhausen’s documentary hypothesis. One recent writer summarises the shift in these terms: “Whereas, fifty years ago, any early passage of the Bible was assumed to be mythical or symbolic, the onus of proof has now shifted: increasingly scholars tend to assume that the text contains at least a germ of truth and see it as their business to cultivate it.”⁵² As a result, one contemporary Orthodox writer suggests that “the believing Jew need have no fear of modern Biblical research… For the history of such research is bringing it inexorably toward some rapprochement with the divine Bible, if for no other reason than that all other avenues have failed.”⁵³
 
 footnotes:
 ⁵² Paul Johnson, A History of the Jews (London: Weidenfeld and Nicolson), 7.
-⁵³ Emanuel Feldman, The Biblical Echo
+⁵³ Emanuel Feldman, The Biblical Echo (New York: Ktav, 1986), 103. See also Max Kapustin, “Biblical Criticism: A Traditionalist View,” Tradition 3 (Fall 1960), 25–31; Joseph Grunblatt, “The Great Estrangement: The Rabbi and the Student,” Tradition 7 (Summer 1966), 66–73.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 53
@@ -4883,10 +4883,10 @@ The strength of this approach is that it attempts to preserve a single frame of 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/54](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/54)
 
 
-Franz Rosenzweig’s position was not an Orthodox one. But deeply troubled by Martin Buber’s idea of revelation as encounter without content, Rosenzweig wrestled with the question of whether the modern Jew can find his way back to revelation as experienced by Jewish tradition. His view, like Hirschensohn’s, was that two issues which had been brought together by modern thought were in fact separate: the historical one of the development of the biblical text and the theological one of the text *as revelation*. One might admit that scholarly views were correct on the first point, but that did not necessarily affect the second. In a letter to the orthodox rabbi, Jacob Rosenheim, he made his view clear: “Where we differ from Orthodoxy is in our reluctance to draw from our belief in the holiness or uniqueness of the Torah, and in its character of revelation, any conclusions as to its literary genesis and the philological value of the text as it has come down to us. If all of Wellhausen’s theories were correct…our faith would not be shaken in the least.”⁵⁴ (New York: Schocken, 1970), 158. He is reputed to have said that he was prepared to accept the documentary hypothesis with one proviso, that where Wellhausen postulated a Redactor, he would substitute the word *Rabbenu* (“our teacher”).
+Franz Rosenzweig’s position was not an Orthodox one. But deeply troubled by Martin Buber’s idea of revelation as encounter without content, Rosenzweig wrestled with the question of whether the modern Jew can find his way back to revelation as experienced by Jewish tradition. His view, like Hirschensohn’s, was that two issues which had been brought together by modern thought were in fact separate: the historical one of the development of the biblical text and the theological one of the text *as revelation*. One might admit that scholarly views were correct on the first point, but that did not necessarily affect the second. In a letter to the orthodox rabbi, Jacob Rosenheim, he made his view clear: “Where we differ from Orthodoxy is in our reluctance to draw from our belief in the holiness or uniqueness of the Torah, and in its character of revelation, any conclusions as to its literary genesis and the philological value of the text as it has come down to us. If all of Wellhausen’s theories were correct…our faith would not be shaken in the least.”⁵⁴ He is reputed to have said that he was prepared to accept the documentary hypothesis with one proviso, that where Wellhausen postulated a Redactor, he would substitute the word *Rabbenu* (“our teacher”).
 
 footnotes:
-⁵⁴ Nahum Glatzer, Franz Rosenzweig: His Life and Thought
+⁵⁴ Nahum Glatzer, Franz Rosenzweig: His Life and Thought (New York: Schocken, 1970), 158.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 55
@@ -4894,10 +4894,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/55](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/55)
 
 
-The first distinction suggested by Rosenzweig, then, is between the metaphysical idea of “Torah from Heaven” and the historical assertion of “Torah from Sinai.” But there is another fundamental distinction implicit in his thought. We can best understand his approach as an attempt to understand not the giving but the receiving of the Torah. Though the Torah was given once it is received in every generation. The question was: Can it still be received in the twentieth century, distanced from it as we are by the sophistication of our historical knowledge? Rosenzweig’s answer is that it can, but not in a state of detachment. We “hear” the Torah as revelation only when we are engaged in living it. “One hears differently when one hears in the doing.” There is an experiential difference, in other words, between the secular act of *reading a text* and the religious act of *listening to Torah*.⁵⁵, edited by N. Glatzer (New York: Schocken, 1955).
+The first distinction suggested by Rosenzweig, then, is between the metaphysical idea of “Torah from Heaven” and the historical assertion of “Torah from Sinai.” But there is another fundamental distinction implicit in his thought. We can best understand his approach as an attempt to understand not the giving but the receiving of the Torah. Though the Torah was given once it is received in every generation. The question was: Can it still be received in the twentieth century, distanced from it as we are by the sophistication of our historical knowledge? Rosenzweig’s answer is that it can, but not in a state of detachment. We “hear” the Torah as revelation only when we are engaged in living it. “One hears differently when one hears in the doing.” There is an experiential difference, in other words, between the secular act of *reading a text* and the religious act of *listening to Torah*.⁵⁵
 
 footnotes:
-⁵⁵ Franz Rosenzweig, On Jewish Learning
+⁵⁵ Franz Rosenzweig, On Jewish Learning, edited by N. Glatzer (New York: Schocken, 1955).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 56
@@ -4905,10 +4905,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/56](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/56)
 
 
-For Rosenzweig revelation is not a fact of history but of personal encounter. For Yeshayahu Leibowitz it is neither. Instead it is a fact of halakhah.⁵⁶, (Jerusalem: Schocken, 1979), 13–37, 337–84. In a controversial analysis, Leibowitz turns the conventional relationship between the Written and Oral Laws on its head. We are accustomed to think of the Written Torah as the basis of Judaism and of the Oral Law as secondary and supplementary to it. The primary datum of Judaism is the Pentateuch, but since this needs explication and application, we are commanded to turn to the Oral Law and its guardians, the rabbis. It is this picture that Leibowitz is determined to reverse.
+For Rosenzweig revelation is not a fact of history but of personal encounter. For Yeshayahu Leibowitz it is neither. Instead it is a fact of halakhah.⁵⁶ In a controversial analysis, Leibowitz turns the conventional relationship between the Written and Oral Laws on its head. We are accustomed to think of the Written Torah as the basis of Judaism and of the Oral Law as secondary and supplementary to it. The primary datum of Judaism is the Pentateuch, but since this needs explication and application, we are commanded to turn to the Oral Law and its guardians, the rabbis. It is this picture that Leibowitz is determined to reverse.
 
 footnotes:
-⁵⁶ Yeshayahu Leibowitz, Yahadut, Am Yehudi u-Medinat Yisrael
+⁵⁶ Yeshayahu Leibowitz, Yahadut, Am Yehudi u-Medinat Yisrael, (Jerusalem: Schocken, 1979), 13–37, 337–84.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 57
@@ -4938,12 +4938,12 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/59](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/59)
 
 
-Shalom Rosenberg has described Leibowitz’s approach as “Torah for the sake of Heaven” rather than “Torah from Heaven,”⁵⁹ and it lies at an opposite extreme from that of Mordecai Breuer. Leibowitz dismisses biblical criticism as irrelevant to Judaism. Breuer, alone among Orthodox scholars, accepts its findings as both academically warranted and of religious significance.⁶⁰, “Cheker ha-Mikra be-Machshavah ha-Yehudit ha-Datil he-Chadashah,” 11 (1959), 18–25, and 12 (1960), 13–27. See also Zvi Kurzweil, *The Modern Impulse of Traditional Judaism* (New York: Ktav, 1985), 79–91. In a strange hybrid of neo-Kantianism and Jewish mysticism, Breuer distinguishes between the Bible as phenomenon and noumenon, as perceived and as it exists in itself. There is the Bible as document and as Torah, much as there is the world as nature and as creation.⁶¹ (Albany, NY: State University of New York Press, 1990). In one aspect it is understood through the network of causality, in the other as the direct revelation of God. That is the difference between the Bible as seen by Wellhausen – a palimpsest of documents composed and redacted over centuries – and as seen by Judaism: words written in fire on fire, preceding the creation of the world and representing a chain of mystical names of God.
+Shalom Rosenberg has described Leibowitz’s approach as “Torah for the sake of Heaven” rather than “Torah from Heaven,”⁵⁹ and it lies at an opposite extreme from that of Mordecai Breuer. Leibowitz dismisses biblical criticism as irrelevant to Judaism. Breuer, alone among Orthodox scholars, accepts its findings as both academically warranted and of religious significance.⁶⁰ In a strange hybrid of neo-Kantianism and Jewish mysticism, Breuer distinguishes between the Bible as phenomenon and noumenon, as perceived and as it exists in itself. There is the Bible as document and as Torah, much as there is the world as nature and as creation.⁶¹ In one aspect it is understood through the network of causality, in the other as the direct revelation of God. That is the difference between the Bible as seen by Wellhausen – a palimpsest of documents composed and redacted over centuries – and as seen by Judaism: words written in fire on fire, preceding the creation of the world and representing a chain of mystical names of God.
 
 footnotes:
 ⁵⁹ Rosenberg, 113.
-⁶⁰ Mordecai Breuer, “Emunah u-Madda be-Parshanut ha-Mikra,” Deot
-⁶¹ In this regard, Breuer is influenced by his uncle, Isaac Breuer. For a recent study of Isaac Breuer’s thought, see Alan Mittelman, Between Kant and Kabbalah
+⁶⁰ Mordecai Breuer, “Emunah u-Madda be-Parshanut ha-Mikra,” Deot, “Cheker ha-Mikra be-Machshavah ha-Yehudit ha-Datil he-Chadashah,” 11 (1959), 18–25, and 12 (1960), 13–27. See also Zvi Kurzweil, The Modern Impulse of Traditional Judaism (New York: Ktav, 1985), 79–91.
+⁶¹ In this regard, Breuer is influenced by his uncle, Isaac Breuer. For a recent study of Isaac Breuer’s thought, see Alan Mittelman, Between Kant and Kabbalah (Albany, NY: State University of New York Press, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 60
@@ -4967,10 +4967,10 @@ Rosenzweig, Leibowitz and Breuer stand at the margins of Orthodoxy, and there ar
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/62)
 
 
-Leibowitz is open to the opposite objection. For him the Torah primarily reveals laws; indeed it is law itself, the halakhah, which determines the status of Torah. But can the Bible be so emptied of informational content? How, for example, would Leibowitz respond to the claim of some radical critics that the Pentateuch is mythic rather than actual history and that we cannot be certain that either the exodus or the theophany at Sinai took place? Doubtless he would reply that revelation is ultimately a halakhic, not a historical fact: we are bound to the Torah not because of what happened at Sinai, but because of the collective decision of postbiblical Jewry to accept the Pentateuch as sacred. But if the halakhah is no more than a collective human decision, what then happens to Leibowitz’s insistence on the theocentricity of Judaism? Authority, in his system, seems to rest with Jews, not with God.⁶², (Jerusalem: El ha-Shorashim, 1983), for a collection of critical essays on Leibowitz’s thought. See also Peninah Ilan, “Al Kedushatam shel Kitvei Kodesh,” *Deot* 3; A. Ron, “Al Kitvei Kodesh ve-Informatziah Madait,” *Deot* 25.
+Leibowitz is open to the opposite objection. For him the Torah primarily reveals laws; indeed it is law itself, the halakhah, which determines the status of Torah. But can the Bible be so emptied of informational content? How, for example, would Leibowitz respond to the claim of some radical critics that the Pentateuch is mythic rather than actual history and that we cannot be certain that either the exodus or the theophany at Sinai took place? Doubtless he would reply that revelation is ultimately a halakhic, not a historical fact: we are bound to the Torah not because of what happened at Sinai, but because of the collective decision of postbiblical Jewry to accept the Pentateuch as sacred. But if the halakhah is no more than a collective human decision, what then happens to Leibowitz’s insistence on the theocentricity of Judaism? Authority, in his system, seems to rest with Jews, not with God.⁶²
 
 footnotes:
-⁶² See H. Ben-Yerucham and H. Kolitz (eds.), Shelilah Lishmah
+⁶² See H. Ben-Yerucham and H. Kolitz (eds.), Shelilah Lishmah, (Jerusalem: El ha-Shorashim, 1983), for a collection of critical essays on Leibowitz’s thought. See also Peninah Ilan, “Al Kedushatam shel Kitvei Kodesh,” Deot 3; A. Ron, “Al Kitvei Kodesh ve-Informatziah Madait,” Deot 25.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 63
@@ -4978,10 +4978,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/63](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/63)
 
 
-Breuer’s position, too, is idiosyncratic. Accepting to the full the findings of biblical criticism, he rescues the unity and divinity of Torah only by resorting to Jewish mysticism. But mysticism is not central to, nor of unquestioned authority within, Judaism. What is more, it is a postbiblical development. And, as a number of critics have pointed out, consistency would require Breuer to accept historical criticism of Jewish mysticism as well. It cannot be the one point of faith invulnerable to critical enquiry.⁶³ 13 (1961), 14–23.
+Breuer’s position, too, is idiosyncratic. Accepting to the full the findings of biblical criticism, he rescues the unity and divinity of Torah only by resorting to Jewish mysticism. But mysticism is not central to, nor of unquestioned authority within, Judaism. What is more, it is a postbiblical development. And, as a number of critics have pointed out, consistency would require Breuer to accept historical criticism of Jewish mysticism as well. It cannot be the one point of faith invulnerable to critical enquiry.⁶³
 
 footnotes:
-⁶³ See the responses of Jacob Katz, Uriel Simon, Joseph Heinemann, Meir Weiss, Dr. Halperin and Yaakov Zeidman in Deot
+⁶³ See the responses of Jacob Katz, Uriel Simon, Joseph Heinemann, Meir Weiss, Dr. Halperin and Yaakov Zeidman in Deot 13 (1961), 14–23.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 64
@@ -4989,10 +4989,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/64](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/64)
 
 
-Faced with these difficulties, a third group adopts the approach of *rejection*.⁶⁴, x) the author states bluntly that “No non-Jewish sources have even been consulted, much less quoted. I consider it offensive that the Torah should require authentication from the secular or so-called scientific sources.” For more nuanced views see Louis Rabinowitz, “Torah min ha-Shamayim,” *Tradition* 7:1 (Spring 1965), 34–45, and Steven Shaw, “Orthodox Reactions to the Challenge of Biblical Criticism,” *Tradition* 10:3 (Spring 1969), 61–85. Torah is to be understood from within, not on the basis of external evidence and methodologies. If it is axiomatic to Jewish faith that the Torah is the word of God and that its authoritative interpretation is preserved in the oral tradition, no argument that proceeds from other premisses touches the Jewish understanding of the Bible, either by way of confirmation or refutation. The talmudic sages emphasised the difference between their receptivity to non-Jewish science and their rejection of non-Jewish readings of the Bible: “If you are told, ‘There is wisdom among the nations,’ believe it. If you are told, ‘There is Torah among the nations,’ do not believe it.”⁶⁵ Precisely because the Torah is the text of Jewish singularity, its proper understanding lies within the community of faith and its received teachings. Jews had been long aware, through their rifts with Sadducees, Christians and Karaites, that a single document could be given a variety of meanings. It could authorise not only Jewish tradition but also radical departures from it. Guardianship of the meaning of Torah is therefore as important as belief in its divine origin. It follows that rejection of modern scholarship has ample precedent in the rabbinic sources.
+Faced with these difficulties, a third group adopts the approach of *rejection*.⁶⁴ Torah is to be understood from within, not on the basis of external evidence and methodologies. If it is axiomatic to Jewish faith that the Torah is the word of God and that its authoritative interpretation is preserved in the oral tradition, no argument that proceeds from other premisses touches the Jewish understanding of the Bible, either by way of confirmation or refutation. The talmudic sages emphasised the difference between their receptivity to non-Jewish science and their rejection of non-Jewish readings of the Bible: “If you are told, ‘There is wisdom among the nations,’ believe it. If you are told, ‘There is Torah among the nations,’ do not believe it.”⁶⁵ Precisely because the Torah is the text of Jewish singularity, its proper understanding lies within the community of faith and its received teachings. Jews had been long aware, through their rifts with Sadducees, Christians and Karaites, that a single document could be given a variety of meanings. It could authorise not only Jewish tradition but also radical departures from it. Guardianship of the meaning of Torah is therefore as important as belief in its divine origin. It follows that rejection of modern scholarship has ample precedent in the rabbinic sources.
 
 footnotes:
-⁶⁴ This is the approach of the traditional nineteenth-century exegetes such as Malbim, Samson Raphael Hirsch and Mecklenburg. It is adopted in the recent, popular Artscroll commentaries to biblical texts. In one (The Book of Esther
+⁶⁴ This is the approach of the traditional nineteenth-century exegetes such as Malbim, Samson Raphael Hirsch and Mecklenburg. It is adopted in the recent, popular Artscroll commentaries to biblical texts. In one (The Book of Esther, x) the author states bluntly that “No non-Jewish sources have even been consulted, much less quoted. I consider it offensive that the Torah should require authentication from the secular or so-called scientific sources.” For more nuanced views see Louis Rabinowitz, “Torah min ha-Shamayim,” Tradition 7:1 (Spring 1965), 34–45, and Steven Shaw, “Orthodox Reactions to the Challenge of Biblical Criticism,” Tradition 10:3 (Spring 1969), 61–85.
 ⁶⁵ Lamentations Rabbah 2:17.
 
 
@@ -5018,10 +5018,10 @@ We have charted the various responses to secular biblical scholarship. But we ha
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/67](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/67)
 
 
-our reverence for our own Scriptures. For, although such long ages have now passed, no one has ventured either to add, or to remove, or to alter a syllable; and it is an instinct with every Jew, from the day of his birth, to regard them as the decrees of God, to abide by them, and, if need be, cheerfully to die for them… What Greek would endure as much for the same cause?⁶⁶, in *Works*, volume 1, Loeb, 1926, 179–81.
+our reverence for our own Scriptures. For, although such long ages have now passed, no one has ventured either to add, or to remove, or to alter a syllable; and it is an instinct with every Jew, from the day of his birth, to regard them as the decrees of God, to abide by them, and, if need be, cheerfully to die for them… What Greek would endure as much for the same cause?⁶⁶
 
 footnotes:
-⁶⁶ Josephus, Against Apion
+⁶⁶ Josephus, Against Apion, in Works, volume 1, Loeb, 1926, 179–81.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 68
@@ -5029,11 +5029,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/68](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/68)
 
 
-That passion intensified during the long centuries of exile. Heinrich Heine called the Torah “the portable fatherland of the Jew.” Echoing him, George Steiner has spoken of “Our homeland, the Text.” ⁶⁷ (Winter/Spring 1985), 4–25. Emil Fackenheim recalls “a picture from my childhood… Jews fleeing from a pogrom… The fleeing Jews in the picture are bearded old men, terrified, but not so much as to leave behind what is most precious to them. In the view of antisemitism these Jews would doubtless be clutching bags of gold. In fact each of them carries a Torah scroll.”⁶⁸ (New York: Macmillian, 1987), 60.
+That passion intensified during the long centuries of exile. Heinrich Heine called the Torah “the portable fatherland of the Jew.” Echoing him, George Steiner has spoken of “Our homeland, the Text.” ⁶⁷ Emil Fackenheim recalls “a picture from my childhood… Jews fleeing from a pogrom… The fleeing Jews in the picture are bearded old men, terrified, but not so much as to leave behind what is most precious to them. In the view of antisemitism these Jews would doubtless be clutching bags of gold. In fact each of them carries a Torah scroll.”⁶⁸
 
 footnotes:
-⁶⁷ George Steiner, “Our Homeland, the Text,” Salmagundi
-⁶⁸ Emil Fackenheim, What is Judaism?
+⁶⁷ George Steiner, “Our Homeland, the Text,” Salmagundi (Winter/Spring 1985), 4–25.
+⁶⁸ Emil Fackenheim, What is Judaism? (New York: Macmillian, 1987), 60.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 69
@@ -5041,10 +5041,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/69](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%207%3B%20Judaism%20and%20Its%20Texts/r/69)
 
 
-Judaism was Torah. The rest was endless commentary. Prior to the nineteenth century, Jewish existence or identity without Torah would have sounded a contradiction in terms. Julius Guttman correctly noted that there is no precedent in Jewish history for the modern phenomenon of Jews who define themselves as religious while rejecting the traditional understanding of “Torah from Sinai.”⁶⁹ (Jerusalem: Magnes Press, 1955), 259. Despite the fierce philosophical disputes of the Middle Ages, this was the unshakable grounds on which all Jews stood. That ground was split asunder by the earthquake of the Enlightenment. Since then, Orthodoxy alone has preserved the Torah of tradition into the twentieth century, while other groups have filtered its voice through independent and prior imperatives: ethics, autonomy, history or national culture. The Bible has not ceased to be part of Jewish consciousness. But it has lost its central, seminal authority as the constitutive document of a covenantal people.
+Judaism was Torah. The rest was endless commentary. Prior to the nineteenth century, Jewish existence or identity without Torah would have sounded a contradiction in terms. Julius Guttman correctly noted that there is no precedent in Jewish history for the modern phenomenon of Jews who define themselves as religious while rejecting the traditional understanding of “Torah from Sinai.”⁶⁹ Despite the fierce philosophical disputes of the Middle Ages, this was the unshakable grounds on which all Jews stood. That ground was split asunder by the earthquake of the Enlightenment. Since then, Orthodoxy alone has preserved the Torah of tradition into the twentieth century, while other groups have filtered its voice through independent and prior imperatives: ethics, autonomy, history or national culture. The Bible has not ceased to be part of Jewish consciousness. But it has lost its central, seminal authority as the constitutive document of a covenantal people.
 
 footnotes:
-⁶⁹ Julius Guttmann, Dat u-Madda
+⁶⁹ Julius Guttmann, Dat u-Madda (Jerusalem: Magnes Press, 1955), 259.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 7; Judaism and Its Texts 70
@@ -5071,10 +5071,10 @@ A relatively small part of modern Jewish theology has been devoted to the questi
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/2](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/2)
 
 
-At the beginning of his *A History of the Jews*, Paul Johnson poses a formidable question. “The Jews,” he writes, “created a separate and specific identity earlier than almost any other people which still survives. They have maintained it, amid appalling adversities, right up to the present. Whence came this extraordinary endurance? What was the particular strength of the all-consuming idea which made the Jews different and kept them homogenous?”¹ (London: Weidenfeld and Nicolson, 1987), 1.
+At the beginning of his *A History of the Jews*, Paul Johnson poses a formidable question. “The Jews,” he writes, “created a separate and specific identity earlier than almost any other people which still survives. They have maintained it, amid appalling adversities, right up to the present. Whence came this extraordinary endurance? What was the particular strength of the all-consuming idea which made the Jews different and kept them homogenous?”¹
 
 footnotes:
-¹ Paul Johnson, A History of the Jews
+¹ Paul Johnson, A History of the Jews (London: Weidenfeld and Nicolson, 1987), 1.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 3
@@ -5098,10 +5098,10 @@ Of the content of this idea, there is no mystery. God, creator of the universe, 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/5](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/5)
 
 
-The idea of “Torah from Heaven” was, even before it was explicitly formulated, far more than a belief about the origin of a text. It was a belief about the origin of a destiny. “Torah from Heaven” did more than negate the idea that a people was the author of its own texts. It reversed it. It suggested that *the text was the author of the people*. It went beyond the assertion that the Pentateuch was sacred scripture. It affirmed that the covenant it embodied had brought the people into being and would keep them in being despite their disobediences and exiles. The text was the source of Israel’s separate and specific identity and the secret of its extraordinary endurance. “The script,” notes George Steiner, “is a contract with the inevitable. God has, in the dual sense of utterance and binding affirmation, ‘given His word,’ His *logos* and His bond, to Israel. It cannot be broken or refuted.”² 66 (Winter/Spring 1985), 12.
+The idea of “Torah from Heaven” was, even before it was explicitly formulated, far more than a belief about the origin of a text. It was a belief about the origin of a destiny. “Torah from Heaven” did more than negate the idea that a people was the author of its own texts. It reversed it. It suggested that *the text was the author of the people*. It went beyond the assertion that the Pentateuch was sacred scripture. It affirmed that the covenant it embodied had brought the people into being and would keep them in being despite their disobediences and exiles. The text was the source of Israel’s separate and specific identity and the secret of its extraordinary endurance. “The script,” notes George Steiner, “is a contract with the inevitable. God has, in the dual sense of utterance and binding affirmation, ‘given His word,’ His *logos* and His bond, to Israel. It cannot be broken or refuted.”²
 
 footnotes:
-² George Steiner, “Our Homeland, the Text,” Salmagundi
+² George Steiner, “Our Homeland, the Text,” Salmagundi 66 (Winter/Spring 1985), 12.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 6
@@ -5142,10 +5142,10 @@ Searching for a characterisation of Jewish consciousness, the nineteenth-century
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/10](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/10)
 
 
-To the pagan, the divine appears within nature as something observable to the eye. He becomes conscious of it as something seen. In contrast, to the Jew who knows that the divine exists beyond, outside of, and prior to nature, God reveals Himself through a demonstration of His will, through the medium of the ear. The human subject becomes conscious of the divine through hearing and obeying. Paganism sees its god, Judaism hears Him; that is, it hears the commandments of His will.³, translated by Ismar Schorch (1975), 68.
+To the pagan, the divine appears within nature as something observable to the eye. He becomes conscious of it as something seen. In contrast, to the Jew who knows that the divine exists beyond, outside of, and prior to nature, God reveals Himself through a demonstration of His will, through the medium of the ear. The human subject becomes conscious of the divine through hearing and obeying. Paganism sees its god, Judaism hears Him; that is, it hears the commandments of His will.³
 
 footnotes:
-³ Heinrich Graetz, The Structure of Jewish History
+³ Heinrich Graetz, The Structure of Jewish History, translated by Ismar Schorch (1975), 68.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 11
@@ -5153,10 +5153,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/11](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/11)
 
 
-Subsequent researches into the nature of ancient Near Eastern religions allow us to flesh out this proposition. The differences between mythological cultures notwithstanding, their common feature is “the notion of a cosmic continuum, of a monism of divine life which finds expression or individuation in and through the plenum of nature.”⁴ (Bloomington, IN: Indiana University Press, 1989), 50. There is no clear-cut differentiation between man and nature on the one hand, man and God on the other. Instead there is deep harmony. An iconic insect or animal can represent a cosmic deity, for the gods are present in nature, as is man. Life-and-death, time itself, is a self-germinating, endlessly repeated cycle. Reality constitutes a single unbroken whole.
+Subsequent researches into the nature of ancient Near Eastern religions allow us to flesh out this proposition. The differences between mythological cultures notwithstanding, their common feature is “the notion of a cosmic continuum, of a monism of divine life which finds expression or individuation in and through the plenum of nature.”⁴ There is no clear-cut differentiation between man and nature on the one hand, man and God on the other. Instead there is deep harmony. An iconic insect or animal can represent a cosmic deity, for the gods are present in nature, as is man. Life-and-death, time itself, is a self-germinating, endlessly repeated cycle. Reality constitutes a single unbroken whole.
 
 footnotes:
-⁴ Michael Fishbane, The Garments of Torah
+⁴ Michael Fishbane, The Garments of Torah (Bloomington, IN: Indiana University Press, 1989), 50.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 12
@@ -5164,10 +5164,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/12)
 
 
-This natural harmony is decisively rejected by Israelite monotheism. The world is demythologised or in Max Weber’s term, “disenchanted.” In place of the all-in-all, the opening chapters of Genesis set forth a vision in which God, man and nature are radically distinct. God stands outside the world which He creates. He acts through history, not nature. He acts ethically, which is to say through choice and principle. He is subject, not object. God is, in Peter Berger’s phrase, “fundamentally immune to magical manipulation.”⁵ (New York: Doubleday, 1967), 117. Man too is marked by his ability to confront, name and master nature; by his freedom and responsibility and thus his capacity to be an agent in history.
+This natural harmony is decisively rejected by Israelite monotheism. The world is demythologised or in Max Weber’s term, “disenchanted.” In place of the all-in-all, the opening chapters of Genesis set forth a vision in which God, man and nature are radically distinct. God stands outside the world which He creates. He acts through history, not nature. He acts ethically, which is to say through choice and principle. He is subject, not object. God is, in Peter Berger’s phrase, “fundamentally immune to magical manipulation.”⁵ Man too is marked by his ability to confront, name and master nature; by his freedom and responsibility and thus his capacity to be an agent in history.
 
 footnotes:
-⁵ Peter Berger, The Sacred Canopy
+⁵ Peter Berger, The Sacred Canopy (New York: Doubleday, 1967), 117.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 13
@@ -5225,11 +5225,11 @@ Interpretation was henceforth to bear the burden of prophecy, namely of turning 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/18](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/18)
 
 
-At this stage a doctrine implicit in Judaism since its beginnings took on an immense significance: the idea of an oral Torah, coeval with the Written Torah and of equal authority, the concept of “revelation including within itself as sacred tradition the later commentary concerning its own meaning,”⁹ (New York: Schocken, 1972), 288. No principle could have had more fateful consequences. It meant that the divine word could leap intact over even the abyss of catastrophe. New situations and the responses they called forth were already contained in the original revelation. What Rabbi Akiva was to say in the shadow of the ruins of Jerusalem was no more and no less than a “law spoken to Moses at Sinai.” The rabbis had no doubt as to the critical importance of this idea. Because of it, despite the silence following the end of prophecy, the Word continued unabated. Exegesis replaced inspiration. “Since the destruction of the Temple,” the Talmud noted, “prophecy has been taken from the prophets and given to the sages.”¹⁰ 12a. The chain of transmission and renewal was unbroken, for tradition carried the dignity and authority of revelation.
+At this stage a doctrine implicit in Judaism since its beginnings took on an immense significance: the idea of an oral Torah, coeval with the Written Torah and of equal authority, the concept of “revelation including within itself as sacred tradition the later commentary concerning its own meaning,”⁹ No principle could have had more fateful consequences. It meant that the divine word could leap intact over even the abyss of catastrophe. New situations and the responses they called forth were already contained in the original revelation. What Rabbi Akiva was to say in the shadow of the ruins of Jerusalem was no more and no less than a “law spoken to Moses at Sinai.” The rabbis had no doubt as to the critical importance of this idea. Because of it, despite the silence following the end of prophecy, the Word continued unabated. Exegesis replaced inspiration. “Since the destruction of the Temple,” the Talmud noted, “prophecy has been taken from the prophets and given to the sages.”¹⁰ The chain of transmission and renewal was unbroken, for tradition carried the dignity and authority of revelation.
 
 footnotes:
-⁹ Gershom Scholem, The Messianic Idea in Judaism
-¹⁰ Babylonian Talmud, Bava Batra
+⁹ Gershom Scholem, The Messianic Idea in Judaism (New York: Schocken, 1972), 288.
+¹⁰ Babylonian Talmud, Bava Batra 12a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 19
@@ -5290,13 +5290,13 @@ The second point, equally fundamental, is that we are now in a position to asses
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/25](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/25)
 
 
-Recent researches, however, have allowed us to see how ancient is the history of interpretation in Israel. Focusing on the idea of “inner-biblical exegesis,” scholars have disclosed within the prophetic books themselves a constant reworking of Pentateuchal themes. Applying to the Bible the insight of Gershom Scholem¹³, 282–303; “The Meaning of the Torah in Jewish Mysticism,” in *On the Kabbalah and its Symbolism* (New York: Schocken, 1972), 32–86. and Simon Rawidowicz¹⁴, (Philadelphia: Jewish Publication Society of America, 1974), 45–80. into the importance of interpretation for Jewish consciousness, Michael Fishbane concludes that close textual analysis of the Bible supports “the validity of early Pharisaic claims that their exegetical tradition derives from biblical antiquity.”¹⁵ (Oxford: Clarendon Press, 1985), 527. The “hermeneutical imagination” at work in the prophetic books is marked by its “desire to prolong the divine voice into a present which presupposes the entire Sinaitic revelation, and its willingness to subordinate the human exegetical voice, whose undisguised presence would then underscore a gap in the authority of the revealed law.”¹⁶, 11. Put at its simplest, the relationship between the prophets and the Mosaic books is precisely that suggested by the Judaic concept of oral law. The axioms explicit and implicit in rabbinic Judaism – that oral law is as old as the law itself, that tradition unfolds not through innovation but interpretation, and that this is a continuous process dating back to Israel’s origins – have thus received new scholarly attention and vindication. To be sure, there is inevitably a difference between prophetic and rabbinic exegesis, between modes of interpretation before and after the closing of the canon. Nonetheless literary analysis has provided fresh and independent support for the rabbis’ own contention that they were not innovators but rather continuers of the covenant in a time of cataclysm.
+Recent researches, however, have allowed us to see how ancient is the history of interpretation in Israel. Focusing on the idea of “inner-biblical exegesis,” scholars have disclosed within the prophetic books themselves a constant reworking of Pentateuchal themes. Applying to the Bible the insight of Gershom Scholem¹³ and Simon Rawidowicz¹⁴ into the importance of interpretation for Jewish consciousness, Michael Fishbane concludes that close textual analysis of the Bible supports “the validity of early Pharisaic claims that their exegetical tradition derives from biblical antiquity.”¹⁵ The “hermeneutical imagination” at work in the prophetic books is marked by its “desire to prolong the divine voice into a present which presupposes the entire Sinaitic revelation, and its willingness to subordinate the human exegetical voice, whose undisguised presence would then underscore a gap in the authority of the revealed law.”¹⁶ Put at its simplest, the relationship between the prophets and the Mosaic books is precisely that suggested by the Judaic concept of oral law. The axioms explicit and implicit in rabbinic Judaism – that oral law is as old as the law itself, that tradition unfolds not through innovation but interpretation, and that this is a continuous process dating back to Israel’s origins – have thus received new scholarly attention and vindication. To be sure, there is inevitably a difference between prophetic and rabbinic exegesis, between modes of interpretation before and after the closing of the canon. Nonetheless literary analysis has provided fresh and independent support for the rabbis’ own contention that they were not innovators but rather continuers of the covenant in a time of cataclysm.
 
 footnotes:
-¹³ Gershom Scholem, “Revelation and Tradition as Religious Categories in Judaism,” in The Messianic Idea in Judaism
-¹⁴ “On Interpretation,” in Simon Rawidowicz, Studies in Jewish Thought
-¹⁵ Michael Fishbane, Biblical Interpretation in Ancient Israel
-¹⁶ Fishbane, The Garments of Torah
+¹³ Gershom Scholem, “Revelation and Tradition as Religious Categories in Judaism,” in The Messianic Idea in Judaism, 282–303; “The Meaning of the Torah in Jewish Mysticism,” in On the Kabbalah and its Symbolism (New York: Schocken, 1972), 32–86.
+¹⁴ “On Interpretation,” in Simon Rawidowicz, Studies in Jewish Thought, (Philadelphia: Jewish Publication Society of America, 1974), 45–80.
+¹⁵ Michael Fishbane, Biblical Interpretation in Ancient Israel (Oxford: Clarendon Press, 1985), 527.
+¹⁶ Fishbane, The Garments of Torah, 11.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 26
@@ -5320,11 +5320,11 @@ But the explosive question has been: *When* is the messianic moment? It was this
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/28](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/28)
 
 
-Here we note an extraordinary feature of the canonisation of the Hebrew Bible. At the core of the Bible, bearing the name Torah, is a Pentateuch, not a Hexateuch.¹⁷ (New Haven, CT: Yale University Press, 1988), 47. The Torah does not end at what might seem to be the most logical point, with the book of Joshua and the fulfilment of the promise of the land. Instead it ends a book earlier, at Deuteronomy, with the Israelites still waiting to enter the land and Moses seeing it from afar. The same pattern is evident in Genesis itself and in the Hebrew Bible as a whole. The book of Genesis closes with Jacob’s family in Egypt and Joseph’s vision of return. The book of Chronicles, with which the Hebrew canon ends, closes with Cyrus’s permission for the Babylonian exiles to return. The story of Jewish history might have been structured differently. Genesis might have ended with the Israelites leaving Egypt. The Bible as a whole might have ended with the return of the Babylonian exiles, their covenantal renewal documented in the books of Ezra and Nehemiah, or the glorious vision of the closing chapters of Isaiah heralding an era of justice and peace. Such a division would have produced a natural sense of closure. Instead, the ordering of the biblical texts forces us repeatedly to focus on a promised but unachieved future. The Bible tells of a story not yet completed, a destination not yet reached. Recently, Brevard Childs has alerted us to the importance of the canon for our understanding of the Bible as a whole.¹⁸ (London: SCM Press, 197)9. If so, then the canonisation of the Hebrew Bible suggests precisely what Judaism maintained as its normative belief: that messianic faith is both fundamental and always directed to the future. Judaism, in contradistinction to Christianity, maintains that human existence is redeemable but not yet redeemed. The announcement of the end of history is always premature.
+Here we note an extraordinary feature of the canonisation of the Hebrew Bible. At the core of the Bible, bearing the name Torah, is a Pentateuch, not a Hexateuch.¹⁷ The Torah does not end at what might seem to be the most logical point, with the book of Joshua and the fulfilment of the promise of the land. Instead it ends a book earlier, at Deuteronomy, with the Israelites still waiting to enter the land and Moses seeing it from afar. The same pattern is evident in Genesis itself and in the Hebrew Bible as a whole. The book of Genesis closes with Jacob’s family in Egypt and Joseph’s vision of return. The book of Chronicles, with which the Hebrew canon ends, closes with Cyrus’s permission for the Babylonian exiles to return. The story of Jewish history might have been structured differently. Genesis might have ended with the Israelites leaving Egypt. The Bible as a whole might have ended with the return of the Babylonian exiles, their covenantal renewal documented in the books of Ezra and Nehemiah, or the glorious vision of the closing chapters of Isaiah heralding an era of justice and peace. Such a division would have produced a natural sense of closure. Instead, the ordering of the biblical texts forces us repeatedly to focus on a promised but unachieved future. The Bible tells of a story not yet completed, a destination not yet reached. Recently, Brevard Childs has alerted us to the importance of the canon for our understanding of the Bible as a whole.¹⁸ If so, then the canonisation of the Hebrew Bible suggests precisely what Judaism maintained as its normative belief: that messianic faith is both fundamental and always directed to the future. Judaism, in contradistinction to Christianity, maintains that human existence is redeemable but not yet redeemed. The announcement of the end of history is always premature.
 
 footnotes:
-¹⁷ See, for example, Gabriel Josipovici, The Book of God
-¹⁸ Brevard S. Childs, Introduction to the Old Testament as Scripture
+¹⁷ See, for example, Gabriel Josipovici, The Book of God (New Haven, CT: Yale University Press, 1988), 47.
+¹⁸ Brevard S. Childs, Introduction to the Old Testament as Scripture (London: SCM Press, 197)9.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 29
@@ -5349,11 +5349,11 @@ The means by which Judaism survived the loss of sovereignty, Temple and land was
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/31](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/31)
 
 
-For the rabbis, since all development is already implicit in the sacred text of Torah, change is merely apparent, not real. History as the arena of transformation is negated. Scholars have noted the extraordinary fact that in the Mishnah and the Jerusalem and Babylonian Talmuds we find little reference to the most important events of the ages during which they were compiled. Despite their vast and elaborate detail, it is impossible to reconstruct a contemporary history from these sources. “The Mishnah’s framer’s deepest yearning,” writes one scholar, “is not for historical change but for ahistorical stasis.”¹⁹ (Chicago, IL: University of Chicago Press, 1981), 27. The historian Yosef Hayim Yerushalmi puts the point more forcibly still. One of the most distinctive features of biblical Judaism is its dedication to history as the working out of the covenant. Indeed it was ancient Israel that first conceived of history as the stage of the drama of redemption, the place where God’s will and design were revealed. It is therefore “all the more remarkable that after the close of the biblical canon the Jews virtually stopped writing history.” Between the first century and the nineteenth, with the sole exception of the period following the Spanish expulsion, there were almost no histories and historians. “It is though, abruptly, the impulse to historiography had ceased.”²⁰ (Seattle, WA: University of Washington Press, 1982), 16.
+For the rabbis, since all development is already implicit in the sacred text of Torah, change is merely apparent, not real. History as the arena of transformation is negated. Scholars have noted the extraordinary fact that in the Mishnah and the Jerusalem and Babylonian Talmuds we find little reference to the most important events of the ages during which they were compiled. Despite their vast and elaborate detail, it is impossible to reconstruct a contemporary history from these sources. “The Mishnah’s framer’s deepest yearning,” writes one scholar, “is not for historical change but for ahistorical stasis.”¹⁹ The historian Yosef Hayim Yerushalmi puts the point more forcibly still. One of the most distinctive features of biblical Judaism is its dedication to history as the working out of the covenant. Indeed it was ancient Israel that first conceived of history as the stage of the drama of redemption, the place where God’s will and design were revealed. It is therefore “all the more remarkable that after the close of the biblical canon the Jews virtually stopped writing history.” Between the first century and the nineteenth, with the sole exception of the period following the Spanish expulsion, there were almost no histories and historians. “It is though, abruptly, the impulse to historiography had ceased.”²⁰
 
 footnotes:
-¹⁹ Jacob Neusner, Judaism: The Evidence of the Mishnah
-²⁰ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory
+¹⁹ Jacob Neusner, Judaism: The Evidence of the Mishnah (Chicago, IL: University of Chicago Press, 1981), 27.
+²⁰ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory (Seattle, WA: University of Washington Press, 1982), 16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 32
@@ -5361,13 +5361,13 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/32](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/32)
 
 
-Time, for Judaism, is the vehicle of revelation, and with the shift from revelation to interpretation, a new concept of time took hold, one that dominates both the halakhic and aggadic imagination. All time becomes a simultaneous present. There is no concept of anachronism: “There is no ‘before’ and ‘after’ in Torah.”²¹ 6b. In the rabbinic readings of the Torah, the patriarchs inhabit the world of the sages.²² (Jerusalem: Magnes, 1970), 35–43. Jacob contemplates the Roman conquest.²³ 2. Moses hears a legal exposition by Rabbi Akiva and learns that it is “a law given to Moses at Sinai.”²⁴ 29b. In halakhah the same atemporality applies. A single legal argument extends from a first-century mishnaic teacher to a talmudic interpreter to a medieval commentator to an eighteenth-century codifier with no sense of innovation or discontinuity. Rabbi Joseph Soloveitchik has described the halakhic sense of time in these words:
+Time, for Judaism, is the vehicle of revelation, and with the shift from revelation to interpretation, a new concept of time took hold, one that dominates both the halakhic and aggadic imagination. All time becomes a simultaneous present. There is no concept of anachronism: “There is no ‘before’ and ‘after’ in Torah.”²¹ In the rabbinic readings of the Torah, the patriarchs inhabit the world of the sages.²² Jacob contemplates the Roman conquest.²³ Moses hears a legal exposition by Rabbi Akiva and learns that it is “a law given to Moses at Sinai.”²⁴ In halakhah the same atemporality applies. A single legal argument extends from a first-century mishnaic teacher to a talmudic interpreter to a medieval commentator to an eighteenth-century codifier with no sense of innovation or discontinuity. Rabbi Joseph Soloveitchik has described the halakhic sense of time in these words:
 
 footnotes:
-²¹ Babylonian Talmud, Pesachim
-²² See Yitzchak Heinemann, Darkhei ha-Aggadah
-²³ Midrash Tanchuma, Vayetze,
-²⁴ Babylonian Talmud, Menachot
+²¹ Babylonian Talmud, Pesachim 6b.
+²² See Yitzchak Heinemann, Darkhei ha-Aggadah (Jerusalem: Magnes, 1970), 35–43.
+²³ Midrash Tanchuma, Vayetze, 2.
+²⁴ Babylonian Talmud, Menachot 29b.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 33
@@ -5375,10 +5375,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/33)
 
 
-[T]here is a past that persists in its existence, that does not vanish and disappear but remains firm in its place… The Jewish people’s all-embracing collective consciousness of time – the sages of the tradition, the Second Temple era, the age of classical prophecy, the Exodus from Egypt, the lives of the patriarchs, the creation itself – is an integral part of the “I” awareness of halakhic man… The consciousness of halakhic man, that master of the received tradition, embraces the entire company of the sages of the *masorah.* He lives in their midst, discusses and argues questions of halakhah with them, delves into and analyses fundamental halakhic principles in their company. All of them merge into one time experience.²⁵, translated by Lawrence Kaplan (Philadelphia, PA: Jewish Publication Society, 1983), 117–20.
+[T]here is a past that persists in its existence, that does not vanish and disappear but remains firm in its place… The Jewish people’s all-embracing collective consciousness of time – the sages of the tradition, the Second Temple era, the age of classical prophecy, the Exodus from Egypt, the lives of the patriarchs, the creation itself – is an integral part of the “I” awareness of halakhic man… The consciousness of halakhic man, that master of the received tradition, embraces the entire company of the sages of the *masorah.* He lives in their midst, discusses and argues questions of halakhah with them, delves into and analyses fundamental halakhic principles in their company. All of them merge into one time experience.²⁵
 
 footnotes:
-²⁵ Joseph B. Soloveitchik, Halakhic Man
+²⁵ Joseph B. Soloveitchik, Halakhic Man, translated by Lawrence Kaplan (Philadelphia, PA: Jewish Publication Society, 1983), 117–20.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 34
@@ -5394,14 +5394,14 @@ This entailed a way of reading texts. The definitive rabbinic mode of reading is
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/35](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/35)
 
 
-The modes of classic rabbinic midrash varied from the highly formal, utilising fixed exegetical rules such as those collated by Hillel, Rabbi Akiva and Rabbi Ishmael, to the spontaneous, imaginative and allusive. Midrash was used both to derive laws (*midrash halakhah*) and to interpret scriptural narrative (*midrash aggadah*)*.* In some cases, especially in the domain of law, there were decision procedures for arriving at a correct conclusion. In others such as the fleshing out of biblical narrative and ethical and theological reflection, the rabbis were inclined to let conflicting interpretations stand, reflecting as they did the many-sidedness of truth seen from the human perspective.²⁶ 44*,* 270–74. Of two opinions it could be said that “these and these are the words of the living God,”²⁷ 13b, *Gittin* 6b. or that “one verse yields many meanings,”²⁸ 34a. or, as a later aphorism put it, that “there are seventy faces to the Torah.”²⁹ In the middle ages kabbalists and philosophers used extensions of midrashic methodology to ground their systems in the biblical text. But underlying all these internal variations is the belief that Torah is the repository of all truth, and that truth in turn acquires its validation and authority by being discovered in its words. Its guiding principle was summarised in the dictum of a mishnaic sage: “Turn it [the Torah] over and turn it over again, for it contains everything.”³⁰ 5:25.
+The modes of classic rabbinic midrash varied from the highly formal, utilising fixed exegetical rules such as those collated by Hillel, Rabbi Akiva and Rabbi Ishmael, to the spontaneous, imaginative and allusive. Midrash was used both to derive laws (*midrash halakhah*) and to interpret scriptural narrative (*midrash aggadah*)*.* In some cases, especially in the domain of law, there were decision procedures for arriving at a correct conclusion. In others such as the fleshing out of biblical narrative and ethical and theological reflection, the rabbis were inclined to let conflicting interpretations stand, reflecting as they did the many-sidedness of truth seen from the human perspective.²⁶ Of two opinions it could be said that “these and these are the words of the living God,”²⁷ or that “one verse yields many meanings,”²⁸ or, as a later aphorism put it, that “there are seventy faces to the Torah.”²⁹ In the middle ages kabbalists and philosophers used extensions of midrashic methodology to ground their systems in the biblical text. But underlying all these internal variations is the belief that Torah is the repository of all truth, and that truth in turn acquires its validation and authority by being discovered in its words. Its guiding principle was summarised in the dictum of a mishnaic sage: “Turn it [the Torah] over and turn it over again, for it contains everything.”³⁰
 
 footnotes:
-²⁶ See Gerald Blidstein, “Al Rav-Muvaniut ha-Torah,” Deot
-²⁷ Babylonian Talmud, Eiruvin
-²⁸ Babylonian Talmud, Sanhedrin
+²⁶ See Gerald Blidstein, “Al Rav-Muvaniut ha-Torah,” Deot 44, 270–74.
+²⁷ Babylonian Talmud, Eiruvin 13b, Gittin 6b.
+²⁸ Babylonian Talmud, Sanhedrin 34a.
 ²⁹ See Responsa Radbaz, 643; Numbers Rabbah 13:15.
-³⁰ Mishnah, Avot
+³⁰ Mishnah, Avot 5:25.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 36
@@ -5409,12 +5409,12 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/36)
 
 
-In the Middle Ages, under the influence of rationalism and the polemic with Christian biblical interpretation, a sharp distinction was made between *derash*, the midrashic meaning and *peshat*, the literal, grammatical or historical sense. For the first time commentators such as Abraham Ibn Ezra, Rabbi Shmuel ben Meir (Rashbam) and Rabbi Joseph Kara attached independent dignity to *peshat*, the “plain sense of things.” However, even for such commentators midrash retained its primacy as authoritative reading. Thus Rashbam, in a passage explaining his methods, writes that “the main point of the Torah” is to teach the laws and ethical principles derived by midrash. He confesses that his own concern, which is to seek “the deep plain sense of Scripture,” is of secondary significance.³¹ to Genesis 37:2; see also his comments to Genesis 1:1. Or as we might put it, if Torah yields a multiplicity of meanings, the plain sense is certainly one of them,³² (Cambridge, MA: Harvard University Press, 1986), 105–15. but what is normative for the life of the community is the midrashic tradition. What is more, a clear polarity between *derash* and *peshat* is unknown to the early sages. In a masterly essay, Raphael Loewe has shown that though the term *peshat* was used by the rabbis of the talmudic age, it referred not to the “literal” but rather to the recognised, accepted or authoritative meaning.³³ (Jerusalem: Magnes Press, 1964), volume 1, 141–85.
+In the Middle Ages, under the influence of rationalism and the polemic with Christian biblical interpretation, a sharp distinction was made between *derash*, the midrashic meaning and *peshat*, the literal, grammatical or historical sense. For the first time commentators such as Abraham Ibn Ezra, Rabbi Shmuel ben Meir (Rashbam) and Rabbi Joseph Kara attached independent dignity to *peshat*, the “plain sense of things.” However, even for such commentators midrash retained its primacy as authoritative reading. Thus Rashbam, in a passage explaining his methods, writes that “the main point of the Torah” is to teach the laws and ethical principles derived by midrash. He confesses that his own concern, which is to seek “the deep plain sense of Scripture,” is of secondary significance.³¹ Or as we might put it, if Torah yields a multiplicity of meanings, the plain sense is certainly one of them,³² but what is normative for the life of the community is the midrashic tradition. What is more, a clear polarity between *derash* and *peshat* is unknown to the early sages. In a masterly essay, Raphael Loewe has shown that though the term *peshat* was used by the rabbis of the talmudic age, it referred not to the “literal” but rather to the recognised, accepted or authoritative meaning.³³
 
 footnotes:
-³¹ Rabbi Shmuel ben Meir, Commentary
-³² See the interesting, if speculative, comments of David Weiss Halivni, Midrash, Mishnah and Gemara
-³³ Raphael Loewe, “The ‘Plain’ Meaning of Scripture in Early Jewish Exegesis,” Papers of the Institute of Jewish Studies
+³¹ Rabbi Shmuel ben Meir, Commentary to Genesis 37:2; see also his comments to Genesis 1:1.
+³² See the interesting, if speculative, comments of David Weiss Halivni, Midrash, Mishnah and Gemara (Cambridge, MA: Harvard University Press, 1986), 105–15.
+³³ Raphael Loewe, “The ‘Plain’ Meaning of Scripture in Early Jewish Exegesis,” Papers of the Institute of Jewish Studies (Jerusalem: Magnes Press, 1964), volume 1, 141–85.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 37
@@ -5422,10 +5422,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/37](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/37)
 
 
-Midrash, then, is neither a primitive anticipation of later, more critical methods, nor is it simply one interpretive genre among others such as the independent search for the plain, original meaning. For its early and medieval practitioners, midrash *was* the plain sense of the verse, given the cognitive assumption of reading a text *as Torah*, namely that the meaning it holds for us, here, now is the one it was intended to hold when the words were first spoken.³⁴ 20 (Summer 1960), 13–18. For their author was not Moses but God, and their audience was not the generation of the wilderness but all future generations also.
+Midrash, then, is neither a primitive anticipation of later, more critical methods, nor is it simply one interpretive genre among others such as the independent search for the plain, original meaning. For its early and medieval practitioners, midrash *was* the plain sense of the verse, given the cognitive assumption of reading a text *as Torah*, namely that the meaning it holds for us, here, now is the one it was intended to hold when the words were first spoken.³⁴ For their author was not Moses but God, and their audience was not the generation of the wilderness but all future generations also.
 
 footnotes:
-³⁴ See Adin Steinsaltz, “Peshuto shel Mikra,” Deot
+³⁴ See Adin Steinsaltz, “Peshuto shel Mikra,” Deot 20 (Summer 1960), 13–18.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 38
@@ -5450,10 +5450,10 @@ Midrash as a way of reading the biblical text implies a particular view of what 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/40](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/40)
 
 
-An extreme expression of this is to be found in a midrash cited by Rashi at the beginning of his commentary to the Torah. “Rabbi Yitzchak said: the Torah should have begun with the verse, ‘This month shall be to you the first of months’ [Exodus 12:2] which is the first of the commandments given to Israel.”³⁵ to Genesis 1:1; Midrash Tanchuma [Buber], *Bereishit*, 13. Behind Rabbi Yitzchak’s remark is the assumption that the Torah is essentially *a book of commandments*, and should therefore have begun with the first command addressed to the children of Israel. This implies a remarkable indifference to factual information, for it contemplates a Torah which omitted without loss the narratives of creation, the flood, the patriarchs, the exile and the first stages of exodus. The suggestion is not to be taken at its face value, for Rabbi Yitzchak was aware that the Torah did *not* begin in middle of the book of Exodus. But it reveals an essential characteristic of midrash. When the sages ask, “Why was this written?” or “Why was this passage placed next to that?” their typical answer is not “Because that is how things happened,” but “To teach you that…”
+An extreme expression of this is to be found in a midrash cited by Rashi at the beginning of his commentary to the Torah. “Rabbi Yitzchak said: the Torah should have begun with the verse, ‘This month shall be to you the first of months’ [Exodus 12:2] which is the first of the commandments given to Israel.”³⁵ Behind Rabbi Yitzchak’s remark is the assumption that the Torah is essentially *a book of commandments*, and should therefore have begun with the first command addressed to the children of Israel. This implies a remarkable indifference to factual information, for it contemplates a Torah which omitted without loss the narratives of creation, the flood, the patriarchs, the exile and the first stages of exodus. The suggestion is not to be taken at its face value, for Rabbi Yitzchak was aware that the Torah did *not* begin in middle of the book of Exodus. But it reveals an essential characteristic of midrash. When the sages ask, “Why was this written?” or “Why was this passage placed next to that?” their typical answer is not “Because that is how things happened,” but “To teach you that…”
 
 footnotes:
-³⁵ Rashi, Commentary
+³⁵ Rashi, Commentary to Genesis 1:1; Midrash Tanchuma [Buber], Bereishit, 13.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 41
@@ -5461,11 +5461,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/41](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/41)
 
 
-To be sure, much aggadic midrash is concerned to fill in the lacunae of biblical narrative. What did Cain say to Abel? Who was the “man” who wrestled with Jacob? Who found Joseph wandering in the field? But in answering such questions, midrash does not adopt the naturalism that informs the biblical text itself. Instead, in Yitzchak Heinemann’s phrase, it engages in “creative historiography,” almost invariably with a controlling theological or ethical intent. The Bible’s moral contrasts are heightened;³⁶, translated by Jacob Shachter (London: East and West Library, 1952), chapter 17, 139–47. episodes in the lives of the patriarchs foreshadow later developments in Jewish history; daring theological reflections are placed into the mouths of biblical characters.³⁷, (Northvale, NJ: Jason Aronson, 1990). Every nuance of the text is searched not for its correspondence with empirical actuality but for its halakhic or moral implications. For the sages, Torah is not an assemblage of facts but a series of rules and models of how Israel should live and thereby be sanctified. That is its genre and proper mode of interpretation. Torah is not *information* but *instruction*.
+To be sure, much aggadic midrash is concerned to fill in the lacunae of biblical narrative. What did Cain say to Abel? Who was the “man” who wrestled with Jacob? Who found Joseph wandering in the field? But in answering such questions, midrash does not adopt the naturalism that informs the biblical text itself. Instead, in Yitzchak Heinemann’s phrase, it engages in “creative historiography,” almost invariably with a controlling theological or ethical intent. The Bible’s moral contrasts are heightened;³⁶ episodes in the lives of the patriarchs foreshadow later developments in Jewish history; daring theological reflections are placed into the mouths of biblical characters.³⁷ Every nuance of the text is searched not for its correspondence with empirical actuality but for its halakhic or moral implications. For the sages, Torah is not an assemblage of facts but a series of rules and models of how Israel should live and thereby be sanctified. That is its genre and proper mode of interpretation. Torah is not *information* but *instruction*.
 
 footnotes:
-³⁶ See Zevi Hirsch Chajes, The Student’s Guide through the Talmud
-³⁷ For one strand in this tradition, see Anson Laytner, Arguing with God
+³⁶ See Zevi Hirsch Chajes, The Student’s Guide through the Talmud, translated by Jacob Shachter (London: East and West Library, 1952), chapter 17, 139–47.
+³⁷ For one strand in this tradition, see Anson Laytner, Arguing with God, (Northvale, NJ: Jason Aronson, 1990).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 42
@@ -5473,11 +5473,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/42](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/42)
 
 
-That is not to say that there was no discussion of the correspondence between Torah and reality. That there *was* correspondence was assured by the fact that the Author of the Torah was also the Author of the world. But there was deep debate as to which served as the commentary to the other. A rationalist strand within Judaism argued that what we know of the world must govern our understanding of Torah, while a mystical tendency insisted that what we know of Torah must govern our understanding of the world. Rabbi Ishmael and Rabbi Akiva debated whether the Torah was to be understood through, or independently of, the conventions of human language.³⁸ [Hebrew], volumes 1–2 (London: Soncino, 1962). Maimonides and Nachmanides disagreed as to whether Jacob’s wrestling match with the angel, Balaam’s talking donkey and Jonah’s sojourn in the belly of a whale took place in physical space or in prophetic visions.³⁹, 2:42; Nachmanides, *Commentary* to Genesis 18:1. The medieval philosophers declared that if a verse conflicted with the dictates of reason it was to be understood other than literally, while the medieval mystics assumed that precisely where a verse conflicted with reason it disclosed the structure of a supernatural reality. Similar arguments took place about aggadic statements themselves: Were they meant literally or metaphorically, mystically or philosophically? But these differences, though profound, were marginal to the issue at hand. They concerned the nature of language and reality but not the *point* of the Torah which was, for all, authoritative instruction on how to live and the interpretive key to nature and history.
+That is not to say that there was no discussion of the correspondence between Torah and reality. That there *was* correspondence was assured by the fact that the Author of the Torah was also the Author of the world. But there was deep debate as to which served as the commentary to the other. A rationalist strand within Judaism argued that what we know of the world must govern our understanding of Torah, while a mystical tendency insisted that what we know of Torah must govern our understanding of the world. Rabbi Ishmael and Rabbi Akiva debated whether the Torah was to be understood through, or independently of, the conventions of human language.³⁸ Maimonides and Nachmanides disagreed as to whether Jacob’s wrestling match with the angel, Balaam’s talking donkey and Jonah’s sojourn in the belly of a whale took place in physical space or in prophetic visions.³⁹ The medieval philosophers declared that if a verse conflicted with the dictates of reason it was to be understood other than literally, while the medieval mystics assumed that precisely where a verse conflicted with reason it disclosed the structure of a supernatural reality. Similar arguments took place about aggadic statements themselves: Were they meant literally or metaphorically, mystically or philosophically? But these differences, though profound, were marginal to the issue at hand. They concerned the nature of language and reality but not the *point* of the Torah which was, for all, authoritative instruction on how to live and the interpretive key to nature and history.
 
 footnotes:
-³⁸ See the sources cited in Abraham J. Heschel, Theology of Ancient Judaism
-³⁹ Maimonides, Guide for the Perplexed
+³⁸ See the sources cited in Abraham J. Heschel, Theology of Ancient Judaism [Hebrew], volumes 1–2 (London: Soncino, 1962).
+³⁹ Maimonides, Guide for the Perplexed, 2:42; Nachmanides, Commentary to Genesis 18:1.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 43
@@ -5485,10 +5485,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/43](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/43)
 
 
-We can now attempt a modern restatement of what *Torah min ha-shamayim*, “Torah from Heaven,” meant for rabbinic tradition. Torah is the constitution of the covenant between God and Israel. As such it is a relational concept. It involves One who proposes the covenant and those who accept it as binding; One who commands, and those who are commanded. It embodies two ideas, the *giving* of the Torah and the *receiving* of the Torah. The giving of the Torah is a mysterious and metaphysical idea, though no less and no more so than any other divine activity. “And God said” is a statement of the same logical form as “And God did.” The mystery in both cases lies at the intersection of the infinite with the finite, the supernatural with the empirical. Revelation and miracle both speak of the breakthrough of the transcendent into the world of the senses. By the twelfth century Maimonides was aware that such concepts lay outside the parameters of science. Science was concerned with the regular and repeatable. It could find no point of access to events that were by their nature unique and non-recurring. The revelation at Sinai, he wrote, is “one of the mysteries of the Torah,” adding that “It is very difficult to have a true conception of the events, for there has never been before, nor will there ever be again, anything like it.”⁴⁰, 2:33. The idea of Torah as revelation is therefore inaccessible to scientific research and belongs to a different frame of reference. But this provokes the positivist question: What *difference* does belief in revelation make?
+We can now attempt a modern restatement of what *Torah min ha-shamayim*, “Torah from Heaven,” meant for rabbinic tradition. Torah is the constitution of the covenant between God and Israel. As such it is a relational concept. It involves One who proposes the covenant and those who accept it as binding; One who commands, and those who are commanded. It embodies two ideas, the *giving* of the Torah and the *receiving* of the Torah. The giving of the Torah is a mysterious and metaphysical idea, though no less and no more so than any other divine activity. “And God said” is a statement of the same logical form as “And God did.” The mystery in both cases lies at the intersection of the infinite with the finite, the supernatural with the empirical. Revelation and miracle both speak of the breakthrough of the transcendent into the world of the senses. By the twelfth century Maimonides was aware that such concepts lay outside the parameters of science. Science was concerned with the regular and repeatable. It could find no point of access to events that were by their nature unique and non-recurring. The revelation at Sinai, he wrote, is “one of the mysteries of the Torah,” adding that “It is very difficult to have a true conception of the events, for there has never been before, nor will there ever be again, anything like it.”⁴⁰ The idea of Torah as revelation is therefore inaccessible to scientific research and belongs to a different frame of reference. But this provokes the positivist question: What *difference* does belief in revelation make?
 
 footnotes:
-⁴⁰ Maimonides, Guide for the Perplexed
+⁴⁰ Maimonides, Guide for the Perplexed, 2:33.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 44
@@ -5516,11 +5516,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/46](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/46)
 
 
-Thirdly, since Torah forms the constitution of a covenant never to be revoked, there can be no further revelation; instead there can and must be continuing *commentary* on revelation. The sages were indeed heirs of the prophets, for midrash in its broadest sense is as old as Judaism itself. To be sure, there are marked differences between the prophetic and rabbinic literature, due to the intervening canonisation of Scripture, the difference in their historic context and the rabbinic insistence, after the close of prophecy, on the primacy of “rule-governed imagination”⁴³ (New Haven, CT: Yale University Press, 1986), 179–94. over inspiration. But the centrality of commentary in biblical and postbiblical Judaism exemplifies in both substance and form the working-through of its fundamental assumption, namely the *principled continuity* and “*textuality*” of Jewish history. What happens now and in the future is “prescripted”; its meaning has already been written and merely awaits interpretation. This does not mean that events are predetermined. Man has free will and thus faces an open future. For precisely this reason, midrash is always necessary. The future cannot be foreseen; therefore the meaning of the text cannot be known in advance. It is disclosed, retrospectively, afresh in every generation. But midrash is always possible. For Torah as covenant rules out absolutely one eventuality: a “hermeneutic rupture,” an event so shattering as to render the biblical text inapplicable. To see an unbridgeable gap between the past and the present is, for Judaism, to have declared the covenant broken. ⁴⁴ (Cambridge, MA: Harvard University Press, 1980).
+Thirdly, since Torah forms the constitution of a covenant never to be revoked, there can be no further revelation; instead there can and must be continuing *commentary* on revelation. The sages were indeed heirs of the prophets, for midrash in its broadest sense is as old as Judaism itself. To be sure, there are marked differences between the prophetic and rabbinic literature, due to the intervening canonisation of Scripture, the difference in their historic context and the rabbinic insistence, after the close of prophecy, on the primacy of “rule-governed imagination”⁴³ over inspiration. But the centrality of commentary in biblical and postbiblical Judaism exemplifies in both substance and form the working-through of its fundamental assumption, namely the *principled continuity* and “*textuality*” of Jewish history. What happens now and in the future is “prescripted”; its meaning has already been written and merely awaits interpretation. This does not mean that events are predetermined. Man has free will and thus faces an open future. For precisely this reason, midrash is always necessary. The future cannot be foreseen; therefore the meaning of the text cannot be known in advance. It is disclosed, retrospectively, afresh in every generation. But midrash is always possible. For Torah as covenant rules out absolutely one eventuality: a “hermeneutic rupture,” an event so shattering as to render the biblical text inapplicable. To see an unbridgeable gap between the past and the present is, for Judaism, to have declared the covenant broken. ⁴⁴
 
 footnotes:
-⁴³ The phrase is Frank Kermode’s. See his “The Plain Sense of Things,” in Geoffrey Hartman and Sanford Budick (eds.), Midrash and Literature
-⁴⁴ On the general point, see Stanley Fish, Is There a Text in This Class?: The Authority of Interpretive Communities
+⁴³ The phrase is Frank Kermode’s. See his “The Plain Sense of Things,” in Geoffrey Hartman and Sanford Budick (eds.), Midrash and Literature (New Haven, CT: Yale University Press, 1986), 179–94.
+⁴⁴ On the general point, see Stanley Fish, Is There a Text in This Class?: The Authority of Interpretive Communities (Cambridge, MA: Harvard University Press, 1980).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 47
@@ -5553,10 +5553,10 @@ The illusion that somewhere beneath these conflicts of interpretation there lies
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/50](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/50)
 
 
-In its earliest forms, however, biblical criticism had large ambitions. Source criticism in particular aimed to answer the historical question: What actually happened? If it could do this it would, given the Enlightenment assumptions of its practitioners, have established its own supremacy as a “scientific” discipline as against the “mythic” approach of religion itself. In no respect was it guilty of greater hubris. Summing up the results of two centuries of critical research into the “genesis of the text,” Meir Sternberg writes, “Rarely has there been such a futile expense of spirit in a noble cause; rarely have such grandiose theories of origination been built and revised and pitted against one another on the evidential equivalent of the head of a pin; rarely have so many worked so long and so hard with so little to show for their trouble.”⁴⁵ (Bloomington, IN: Indiana University Press, 1985), 13. Modern archaeological research has tended, if anything, to confirm the historicity of biblical narrative; and, as we shall see, the most recent literary approaches to the Bible have abandoned the fragmentation of the text into “sources” and concentrated instead on reading it as a unity.
+In its earliest forms, however, biblical criticism had large ambitions. Source criticism in particular aimed to answer the historical question: What actually happened? If it could do this it would, given the Enlightenment assumptions of its practitioners, have established its own supremacy as a “scientific” discipline as against the “mythic” approach of religion itself. In no respect was it guilty of greater hubris. Summing up the results of two centuries of critical research into the “genesis of the text,” Meir Sternberg writes, “Rarely has there been such a futile expense of spirit in a noble cause; rarely have such grandiose theories of origination been built and revised and pitted against one another on the evidential equivalent of the head of a pin; rarely have so many worked so long and so hard with so little to show for their trouble.”⁴⁵ Modern archaeological research has tended, if anything, to confirm the historicity of biblical narrative; and, as we shall see, the most recent literary approaches to the Bible have abandoned the fragmentation of the text into “sources” and concentrated instead on reading it as a unity.
 
 footnotes:
-⁴⁵ Meir Sternberg, The Poetics of Biblical Narrative
+⁴⁵ Meir Sternberg, The Poetics of Biblical Narrative (Bloomington, IN: Indiana University Press, 1985), 13.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 51
@@ -5613,10 +5613,10 @@ But though Judaism was immune to the challenge of Enlightenment scholarship, Jew
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/57](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/57)
 
 
-Not only this, but a model of time in which the older a system was, the more primitive, could not but pass savage judgement on Judaism – a judgement explicit in all the great philosophers of the age: Kant, Hegel, Schopenhauer and Nietzsche. The archetypal Jewish experience of modernity was, in John Murray Cuddihy’s phrase, a “consciousness of underdevelopment.”⁴⁶ (Boston, MA: Beacon Press, 1987), 167. Until the nineteenth century Jews had explained their situation in terms of biblical-rabbinic theodicy. They were in exile because of their sins and they would be redeemed by God in the fullness of time. Now, for the first time, that model was challenged by a secular alternative. Jews were outsiders because of their separateness and they would be redeemed by westernisation.
+Not only this, but a model of time in which the older a system was, the more primitive, could not but pass savage judgement on Judaism – a judgement explicit in all the great philosophers of the age: Kant, Hegel, Schopenhauer and Nietzsche. The archetypal Jewish experience of modernity was, in John Murray Cuddihy’s phrase, a “consciousness of underdevelopment.”⁴⁶ Until the nineteenth century Jews had explained their situation in terms of biblical-rabbinic theodicy. They were in exile because of their sins and they would be redeemed by God in the fullness of time. Now, for the first time, that model was challenged by a secular alternative. Jews were outsiders because of their separateness and they would be redeemed by westernisation.
 
 footnotes:
-⁴⁶ John Murray Cuddihy, The Ordeal of Civility
+⁴⁶ John Murray Cuddihy, The Ordeal of Civility (Boston, MA: Beacon Press, 1987), 167.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 58
@@ -5632,10 +5632,10 @@ This was a crisis for tradition no less grave than that which had faced Jews eig
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/59](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/59)
 
 
-It is a fact whose significance cannot be overestimated that the first gesture of Jews in coming to terms with the new European situation was the founding, in Berlin in 1819 of a society for the study of Jewish History. Its project was *Wissenschaft des Judentums* (“the science of Judaism”), but though its overt aim was the objective study of Judaism’s past, its ultimate agenda was otherwise. The society’s statutes declared that it had been founded as part of the movement “to harmonise, by way of educational work, the Jews with the present age and with the states wherever they live.”⁴⁷ (New York: Oxford University Press, 1980), 188. One of its founders, Eduard Gans, calling on Jews to become fully integrated into society, added that this would not necessarily mean their disappearance as Jews: Judaism will live on “as the river lives on in the ocean.”⁴⁸ The irony was unmistakable. One could now objectively study the Jewish past because Judaism was a thing of the past. Leopold Zunz, one of the most distinguished of the new scholars, declared that a historical study of rabbinic literature was now possible because “no new significant development is likely to disturb our survey.”⁴⁹ Moritz Steinschneider is reported to have said that the aim of the movement was “to give the remains of Judaism an honourable burial.”
+It is a fact whose significance cannot be overestimated that the first gesture of Jews in coming to terms with the new European situation was the founding, in Berlin in 1819 of a society for the study of Jewish History. Its project was *Wissenschaft des Judentums* (“the science of Judaism”), but though its overt aim was the objective study of Judaism’s past, its ultimate agenda was otherwise. The society’s statutes declared that it had been founded as part of the movement “to harmonise, by way of educational work, the Jews with the present age and with the states wherever they live.”⁴⁷ One of its founders, Eduard Gans, calling on Jews to become fully integrated into society, added that this would not necessarily mean their disappearance as Jews: Judaism will live on “as the river lives on in the ocean.”⁴⁸ The irony was unmistakable. One could now objectively study the Jewish past because Judaism was a thing of the past. Leopold Zunz, one of the most distinguished of the new scholars, declared that a historical study of rabbinic literature was now possible because “no new significant development is likely to disturb our survey.”⁴⁹ Moritz Steinschneider is reported to have said that the aim of the movement was “to give the remains of Judaism an honourable burial.”
 
 footnotes:
-⁴⁷ Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World
+⁴⁷ Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World (New York: Oxford University Press, 1980), 188.
 ⁴⁸ Ibid., 192.
 ⁴⁹ Ibid., 197.
 
@@ -5653,10 +5653,10 @@ As abruptly as Jewish historiography disappeared with Josephus in the first cent
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/61](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/61)
 
 
-Modern Jewish historiography began precipitously out of that assimilation from without and collapse from within which characterised the sudden emergence of the Jew from the ghetto… The modern effort to reconstruct the Jewish past begins at a time that witnesses a sharp break in the continuity of Jewish living and hence also an ever-growing decay of Jewish group memory. In this sense, if for no other, history becomes what it had never been before – the faith of fallen Jews. For the first time history, not a sacred text, becomes the arbiter of Judaism.⁵⁰, 86. See also Lionel Kochan, *The Jew and His History* (New York: Schocken, 1977).
+Modern Jewish historiography began precipitously out of that assimilation from without and collapse from within which characterised the sudden emergence of the Jew from the ghetto… The modern effort to reconstruct the Jewish past begins at a time that witnesses a sharp break in the continuity of Jewish living and hence also an ever-growing decay of Jewish group memory. In this sense, if for no other, history becomes what it had never been before – the faith of fallen Jews. For the first time history, not a sacred text, becomes the arbiter of Judaism.⁵⁰
 
 footnotes:
-⁵⁰ Yerushalmi, Zakhor: Jewish History and Jewish Memory
+⁵⁰ Yerushalmi, Zakhor: Jewish History and Jewish Memory, 86. See also Lionel Kochan, The Jew and His History (New York: Schocken, 1977).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 62
@@ -5664,10 +5664,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/62)
 
 
-Jewish history was born in alienation, but it added to it an impetus of its own. Whereas midrashic consciousness lay in a sense of the *presentness of the past*, historical consciousness involved a sense of its pastness. Until the nineteenth century, as Yerushalmi has noted, Jews had memory rather than history. Each year, on Passover, Jews remembered the Exodus not as a remote event but as a present reality. The Mishnah had ruled that “One is obliged to see oneself as if one had personally gone out of Egypt.”⁵¹ 10:5. The Jewish calendar was a way not of *recalling* but of *re-enacting* history. The metamorphosis of modern Jewish thought lay in its new conception of time: in its distancing of the past as something that happened long ago and somewhere else to someone else. Time was the vehicle of real, not merely apparent, change. This meant in turn that the covenant was not a fixed, immutable datum. Like everything else, it was subject to evolution and change.
+Jewish history was born in alienation, but it added to it an impetus of its own. Whereas midrashic consciousness lay in a sense of the *presentness of the past*, historical consciousness involved a sense of its pastness. Until the nineteenth century, as Yerushalmi has noted, Jews had memory rather than history. Each year, on Passover, Jews remembered the Exodus not as a remote event but as a present reality. The Mishnah had ruled that “One is obliged to see oneself as if one had personally gone out of Egypt.”⁵¹ The Jewish calendar was a way not of *recalling* but of *re-enacting* history. The metamorphosis of modern Jewish thought lay in its new conception of time: in its distancing of the past as something that happened long ago and somewhere else to someone else. Time was the vehicle of real, not merely apparent, change. This meant in turn that the covenant was not a fixed, immutable datum. Like everything else, it was subject to evolution and change.
 
 footnotes:
-⁵¹ Mishnah, Pesachim
+⁵¹ Mishnah, Pesachim 10:5.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 63
@@ -5683,10 +5683,10 @@ The birth of history was the eclipse of midrash. We can trace precisely the mome
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/64](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/64)
 
 
-The idea of a detached, “scientific” reading of texts was, as we have seen, part of the mythology of the nineteenth century which twentieth-century sociology of knowledge and hermeneutics has effectively challenged. When we read, we do so with presuppositions, within conventions and for purposes. When Jews for the first time began to read the biblical and rabbinic literature historically, though they invoked the legitimation of “science,” their purpose was avowedly revolutionary. No one has described this process more poignantly than the literary critic Harold Bloom. Poets, he argues, create space for themselves within the constraints of the literary canon by deliberately misrepresenting their predecessors. The titles of two of his books, *The Anxiety of Influence* and *A Map of Misreading*, summarise his thesis. A poet coming late to a tradition can only clear the ground for originality by first distorting and thus neutralising the tradition. For the creative artist, all reading is “defensive warfare” and all interpretation misinterpretation.⁵² (New York: Oxford, 1973); *A Map of Misreading* (New York: Oxford University Press, 1975).
+The idea of a detached, “scientific” reading of texts was, as we have seen, part of the mythology of the nineteenth century which twentieth-century sociology of knowledge and hermeneutics has effectively challenged. When we read, we do so with presuppositions, within conventions and for purposes. When Jews for the first time began to read the biblical and rabbinic literature historically, though they invoked the legitimation of “science,” their purpose was avowedly revolutionary. No one has described this process more poignantly than the literary critic Harold Bloom. Poets, he argues, create space for themselves within the constraints of the literary canon by deliberately misrepresenting their predecessors. The titles of two of his books, *The Anxiety of Influence* and *A Map of Misreading*, summarise his thesis. A poet coming late to a tradition can only clear the ground for originality by first distorting and thus neutralising the tradition. For the creative artist, all reading is “defensive warfare” and all interpretation misinterpretation.⁵²
 
 footnotes:
-⁵² Harold Bloom, The Anxiety of Influence
+⁵² Harold Bloom, The Anxiety of Influence (New York: Oxford, 1973); A Map of Misreading (New York: Oxford University Press, 1975).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 65
@@ -5727,10 +5727,10 @@ In 1946, the German literary theorist Erich Auerbach, in his justly famous essay
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/69](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/69)
 
 
-If the text of the biblical narrative, then, is so greatly in need of interpretation on the basis of its own content, its claim to absolute authority forces it still further in the same direction. Far from seeking, like Homer, merely to make us forget our reality for a few hours, it seeks to overcome our reality: we are to fit our own life into its world, feel ourselves to be elements in its structure of universal history.⁵³Princeton, NJ: Princeton University Press, 1971), 15.
+If the text of the biblical narrative, then, is so greatly in need of interpretation on the basis of its own content, its claim to absolute authority forces it still further in the same direction. Far from seeking, like Homer, merely to make us forget our reality for a few hours, it seeks to overcome our reality: we are to fit our own life into its world, feel ourselves to be elements in its structure of universal history.⁵³
 
 footnotes:
-⁵³ Erich Auerbach, Mimesis (
+⁵³ Erich Auerbach, Mimesis (Princeton, NJ: Princeton University Press, 1971), 15.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 70
@@ -5746,12 +5746,12 @@ Auerbach’s essay became the starting point of the massive recent interest in t
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/71](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/71)
 
 
-Lending philosophic weight to this insight were the profound meditations of Martin Buber and Franz Rosenzweig, each determined to break away from the historicism of the nineteenth century and to “hear” again Torah as revelatory word.⁵⁴, 81–111. It was Buber who formulated the modern restatement of Torah as a dialogue between heaven and earth. “Only that man,” wrote Buber, “who wills to do and hear what the mouth of the Unconditioned commands him is a man worthy of the Bible.”⁵⁵New York: Schocken, 1982), 212. Rosenzweig undertook a searching exploration of speech as the medium of human‒divine encounter. Language “awakes to real vitality only in revelation.”⁵⁶, translated by William Hallo (London: Routledge and Kegan Paul, 1971), 111. “That which we hear as a living word in our I and which resounds to us out of our Thou must also be ‘as it is written’ in that great historic testament of revelation whose essentiality we recognise precisely from the presentness of our experience. Once more we seek the word of man in the word of God.”⁵⁷ In their joint translation of the Bible, Buber and Rosenzweig sought to recapture the “immediacy of spokenness” of the word as revelation.
+Lending philosophic weight to this insight were the profound meditations of Martin Buber and Franz Rosenzweig, each determined to break away from the historicism of the nineteenth century and to “hear” again Torah as revelatory word.⁵⁴ It was Buber who formulated the modern restatement of Torah as a dialogue between heaven and earth. “Only that man,” wrote Buber, “who wills to do and hear what the mouth of the Unconditioned commands him is a man worthy of the Bible.”⁵⁵ Rosenzweig undertook a searching exploration of speech as the medium of human‒divine encounter. Language “awakes to real vitality only in revelation.”⁵⁶ “That which we hear as a living word in our I and which resounds to us out of our Thou must also be ‘as it is written’ in that great historic testament of revelation whose essentiality we recognise precisely from the presentness of our experience. Once more we seek the word of man in the word of God.”⁵⁷ In their joint translation of the Bible, Buber and Rosenzweig sought to recapture the “immediacy of spokenness” of the word as revelation.
 
 footnotes:
-⁵⁴ See, recently, the fine essays on Buber and Rosenzweig in Fishbane, The Garments of Torah
-⁵⁵ Martin Buber, On the Bible (
-⁵⁶ Franz Rosenzweig, The Star of Redemption
+⁵⁴ See, recently, the fine essays on Buber and Rosenzweig in Fishbane, The Garments of Torah, 81–111.
+⁵⁵ Martin Buber, On the Bible (New York: Schocken, 1982), 212.
+⁵⁶ Franz Rosenzweig, The Star of Redemption, translated by William Hallo (London: Routledge and Kegan Paul, 1971), 111.
 ⁵⁷ Ibid., 198.
 
 
@@ -5760,14 +5760,14 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/72](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/72)
 
 
-Auerbach’s seminal essay has been developed in a variety of ways by contemporary scholars. Roland Barthes⁵⁸ (London: Fontana, 1977), 125–41. and Harold Fisch⁵⁹ (Bloomington, IN: Indiana University Press, 1984), 155–72. have shown how texts like Jacob’s wrestling match with the angel and the book of Job frustrate the patterns of art and myth. Michael Fishbane’s researches have traced the midrashic process to the beginnings of the biblical literature itself.⁶⁰. Robert Alter has shown how the apparent repetitions in the Pentateuch are in fact finely nuanced variations,⁶¹ (London: George Allen and Unwin, 1981). while a number of writers have traced the way in which the textual tensions and apparent inconsistencies create involvement and interpretation on the part of the reader.⁶² (Berkeley, CA: University of California Press, 1977).
+Auerbach’s seminal essay has been developed in a variety of ways by contemporary scholars. Roland Barthes⁵⁸ and Harold Fisch⁵⁹ have shown how texts like Jacob’s wrestling match with the angel and the book of Job frustrate the patterns of art and myth. Michael Fishbane’s researches have traced the midrashic process to the beginnings of the biblical literature itself.⁶⁰ Robert Alter has shown how the apparent repetitions in the Pentateuch are in fact finely nuanced variations,⁶¹ while a number of writers have traced the way in which the textual tensions and apparent inconsistencies create involvement and interpretation on the part of the reader.⁶²
 
 footnotes:
-⁵⁸ Roland Barthes, Image, Music, Text
-⁵⁹ Harold Fisch, A Remembered Future
-⁶⁰ Fishbane, Biblical Interpretation in Ancient Israel
-⁶¹ Robert Alter, The Art of Biblical Narrative
-⁶² See, for example, Herbert Schneidau, Sacred Discontent
+⁵⁸ Roland Barthes, Image, Music, Text (London: Fontana, 1977), 125–41.
+⁵⁹ Harold Fisch, A Remembered Future (Bloomington, IN: Indiana University Press, 1984), 155–72.
+⁶⁰ Fishbane, Biblical Interpretation in Ancient Israel.
+⁶¹ Robert Alter, The Art of Biblical Narrative (London: George Allen and Unwin, 1981).
+⁶² See, for example, Herbert Schneidau, Sacred Discontent (Berkeley, CA: University of California Press, 1977).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 73
@@ -5775,13 +5775,13 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/73](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%208%3B%20Midrash%20and%20History/r/73)
 
 
-But these are only part of the transformation biblical scholarship has undergone in recent decades. Literary analyses such as those of Meir Weiss and Meir Sternberg have focused on the intricate subtleties of biblical style.⁶³, 1962; Meir Sternberg, *The Poetics of Biblical Narrative* (Bloomington, IN: Indiana University Press, 1985). See also J.P. Fokkelman, *Narrative Art in Genesis* (Assen: van Gorcum, 1975), and Shimon Bar-Efrat, *Narrative Art in the Bible* (Sheffield: Almond Press, 1989). Brevard Childs’s “canonical” approach has reminded us that the Bible is not merely a document but also sacred scripture, to be understood at least in part through the faith traditions it has generated. ⁶⁴. There has been renewed scholarly interest in midrash, both as a branch of rabbinic literature and as a mode of interpretation that has points of contact with modern hermeneutic theory. More importantly from an inner Jewish point of view has been the rediscovery of the immense theological possibilities of midrash. A key figure in this context has been Rabbi Joseph Soloveitchik, whose philosophical work has been largely cast in this mode and whose essay, “The Lonely Man of Faith,” was a virtual reinvention of midrash in the language of modern consciousness.⁶⁵ (Albany, NY: State University of New York Press, 1982); Geoffrey Hartman and Sanford Budick (eds.), *Midrash and Literature* (New Haven, CT: Yale University Press, 1986). Midrash as a response to catastrophe has figured largely, too, in the work of the leading contemporary non-Orthodox theologian, Emil Fackenheim, for whom it is the most potent resource for reflection on the Holocaust.⁶⁶ (New York: Schocken, 1978), 252–72.
+But these are only part of the transformation biblical scholarship has undergone in recent decades. Literary analyses such as those of Meir Weiss and Meir Sternberg have focused on the intricate subtleties of biblical style.⁶³ Brevard Childs’s “canonical” approach has reminded us that the Bible is not merely a document but also sacred scripture, to be understood at least in part through the faith traditions it has generated. ⁶⁴ There has been renewed scholarly interest in midrash, both as a branch of rabbinic literature and as a mode of interpretation that has points of contact with modern hermeneutic theory. More importantly from an inner Jewish point of view has been the rediscovery of the immense theological possibilities of midrash. A key figure in this context has been Rabbi Joseph Soloveitchik, whose philosophical work has been largely cast in this mode and whose essay, “The Lonely Man of Faith,” was a virtual reinvention of midrash in the language of modern consciousness.⁶⁵ Midrash as a response to catastrophe has figured largely, too, in the work of the leading contemporary non-Orthodox theologian, Emil Fackenheim, for whom it is the most potent resource for reflection on the Holocaust.⁶⁶
 
 footnotes:
-⁶³ Meir Weiss, “The Craft of Biblical Narrative” [Hebrew], Molad
-⁶⁴ Childs, Introduction to the Old Testament as Scripture
-⁶⁵ See, for example, Susan Handelman, The Slayers of Moses
-⁶⁶ Emil Fackenheim, The Jewish Return into History
+⁶³ Meir Weiss, “The Craft of Biblical Narrative” [Hebrew], Molad, 1962; Meir Sternberg, The Poetics of Biblical Narrative (Bloomington, IN: Indiana University Press, 1985). See also J.P. Fokkelman, Narrative Art in Genesis (Assen: van Gorcum, 1975), and Shimon Bar-Efrat, Narrative Art in the Bible (Sheffield: Almond Press, 1989).
+⁶⁴ Childs, Introduction to the Old Testament as Scripture.
+⁶⁵ See, for example, Susan Handelman, The Slayers of Moses (Albany, NY: State University of New York Press, 1982); Geoffrey Hartman and Sanford Budick (eds.), Midrash and Literature (New Haven, CT: Yale University Press, 1986).
+⁶⁶ Emil Fackenheim, The Jewish Return into History (New York: Schocken, 1978), 252–72.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 8; Midrash and History 74
@@ -5929,10 +5929,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/12](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/12)
 
 
-Had Israel been a universal faith, again its existence would have been simpler. The world would have been divided into believers and infidels, the saved and the unredeemed. Against this, the Torah insists that God is the *God of all humanity*, not only of the saved elect. Such is the burden of the book of Jonah. Such, more fundamentally, is the message of exile and exodus. Man is called on not only to love his neighbour, the one who is like himself. He is called on to love the stranger, the one who is not like himself. Israel knows this from the core of its being, for it, more than any other people, has suffered the experience of being strangers in a land not its own. A Mishnah comments on the verse, “Let us make mankind in Our image, after Our own likeness,” that when we make many coins from the same mint they are all alike. But when God makes many people in the same image, they are all different.⁵ 4:5. Meaning: we are called on to recognise God’s image in those who are not in our image.
+Had Israel been a universal faith, again its existence would have been simpler. The world would have been divided into believers and infidels, the saved and the unredeemed. Against this, the Torah insists that God is the *God of all humanity*, not only of the saved elect. Such is the burden of the book of Jonah. Such, more fundamentally, is the message of exile and exodus. Man is called on not only to love his neighbour, the one who is like himself. He is called on to love the stranger, the one who is not like himself. Israel knows this from the core of its being, for it, more than any other people, has suffered the experience of being strangers in a land not its own. A Mishnah comments on the verse, “Let us make mankind in Our image, after Our own likeness,” that when we make many coins from the same mint they are all alike. But when God makes many people in the same image, they are all different.⁵ Meaning: we are called on to recognise God’s image in those who are not in our image.
 
 footnotes:
-⁵ Mishnah, Sanhedrin
+⁵ Mishnah, Sanhedrin 4:5.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 13
@@ -6073,11 +6073,11 @@ For Judaism, the search for religious certainty through science or metaphysics i
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/29](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/29)
 
 
-The idea that God might serve as an explanatory hypothesis is sharply parodied in the book of Exodus. The Egyptian magicians, unable to reproduce the plague of lice, declare, “This is the finger of God.”⁷ God here becomes a quasi-scientific hypothesis. Such, so the Bible suggests, is how He appears to a pagan culture. Even Maimonides, who more than anyone else in the history of Judaism saw science and metaphysics as routes to the love and fear of God, explicitly reversed the conventional relationship between philosophy and faith. We philosophise, he wrote, *because we are commanded*.⁸, *Yesodei ha-Torah*, 1–4. See Leo Strauss, *Philosophy and Law* (Philadelphia, PA: Jewish Publication Society, 1987). The first command, for Maimonides, is to know that God exists; therefore we must pursue knowledge, for all truth leads to God. But the command precedes the pursuit. “Hearing” and “obeying” precede philosophical “knowing.” Philosophy for Maimonides is not what it was for Plato or Aristotle: an independent discipline with its own self-sufficient justification. It is a religious duty, a means to an end. Even Maimonides’s conclusion is stunningly minimalist. Philosophy can tell us only what God is not, not what God is.
+The idea that God might serve as an explanatory hypothesis is sharply parodied in the book of Exodus. The Egyptian magicians, unable to reproduce the plague of lice, declare, “This is the finger of God.”⁷ God here becomes a quasi-scientific hypothesis. Such, so the Bible suggests, is how He appears to a pagan culture. Even Maimonides, who more than anyone else in the history of Judaism saw science and metaphysics as routes to the love and fear of God, explicitly reversed the conventional relationship between philosophy and faith. We philosophise, he wrote, *because we are commanded*.⁸ The first command, for Maimonides, is to know that God exists; therefore we must pursue knowledge, for all truth leads to God. But the command precedes the pursuit. “Hearing” and “obeying” precede philosophical “knowing.” Philosophy for Maimonides is not what it was for Plato or Aristotle: an independent discipline with its own self-sufficient justification. It is a religious duty, a means to an end. Even Maimonides’s conclusion is stunningly minimalist. Philosophy can tell us only what God is not, not what God is.
 
 footnotes:
 ⁷ Exodus 8:19.
-⁸ Mishneh Torah
+⁸ Mishneh Torah, Yesodei ha-Torah, 1–4. See Leo Strauss, Philosophy and Law (Philadelphia, PA: Jewish Publication Society, 1987).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 30
@@ -6102,10 +6102,10 @@ As a result, the word “faith” in Judaism does not signify a mode of knowledg
 
 
 **Halakhah and autonomy**
-This was not an idea that made sense in terms of the post-Cartesian philosophy of knowledge. But of yet greater consequence for Judaism was the philosophy of ethics. Here the seminal figure was Immanuel Kant. For it was he who shaped the modern conception of ethics to the extent that, as Alasdair MacIntyre notes, for many “who have never heard of philosophy, let alone of Kant, morality is roughly what Kant said it was.”⁹ (London: Routledge and Kegan Paul, 1967), 190. But Kant was a devastating critic of Judaism. He saw it as an antiquated system of law and ritual which was opposed to religion and ethics as he understood it. It was a criticism that could not be ignored, for many Jews had the same admiration for Kant that Maimonides had for Aristotle. Much of modern Jewish thought is, explicitly or implicitly, an attempted reconciliation between Kantianism and Judaism. Therein lies its tragic failure, for it too cannot be done.
+This was not an idea that made sense in terms of the post-Cartesian philosophy of knowledge. But of yet greater consequence for Judaism was the philosophy of ethics. Here the seminal figure was Immanuel Kant. For it was he who shaped the modern conception of ethics to the extent that, as Alasdair MacIntyre notes, for many “who have never heard of philosophy, let alone of Kant, morality is roughly what Kant said it was.”⁹ But Kant was a devastating critic of Judaism. He saw it as an antiquated system of law and ritual which was opposed to religion and ethics as he understood it. It was a criticism that could not be ignored, for many Jews had the same admiration for Kant that Maimonides had for Aristotle. Much of modern Jewish thought is, explicitly or implicitly, an attempted reconciliation between Kantianism and Judaism. Therein lies its tragic failure, for it too cannot be done.
 
 footnotes:
-⁹ Alasdair MacIntyre, A Short History of Ethics
+⁹ Alasdair MacIntyre, A Short History of Ethics (London: Routledge and Kegan Paul, 1967), 190.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 33
@@ -6113,10 +6113,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/33](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/33)
 
 
-Kant’s most revolutionary idea was that of *autonomy*. In his *Groundwork of the Metaphysics of Morals*, he argues that all previous efforts to discover the “principle of morality” have been mistaken. Morality was seen as a set of laws external to the agent, and the question therefore arose: Why should one be moral? But any answer to this question is self-defeating. For if one has a reason to obey the law – hope of reward or fear of punishment – then one’s action is not moral but pragmatic, a matter not of principle but of self-interest. The fallacy lay in seeing morality as externally imposed (heteronomous) law. Instead it is imposed by the agent himself. Morality is necessarily autonomous. In so far as we are moral, we are each legislators of our own morality. It is this principle which more than any other lies behind liberal arguments on homosexuality, abortion and euthanasia, namely that we have an inalienable right to determine what we will do with our bodies and lives. More specifically, it rules out absolutely a central concept of Judaism, that there can be a revealed morality in the form of commandments and the halakhah. Judaism was, for Kant, a prime example of an externally legislated and thus heteronomous and impure moral system.¹⁰, see H. J. Paton, *The Moral Law* (London: Hutchinson, 1948).
+Kant’s most revolutionary idea was that of *autonomy*. In his *Groundwork of the Metaphysics of Morals*, he argues that all previous efforts to discover the “principle of morality” have been mistaken. Morality was seen as a set of laws external to the agent, and the question therefore arose: Why should one be moral? But any answer to this question is self-defeating. For if one has a reason to obey the law – hope of reward or fear of punishment – then one’s action is not moral but pragmatic, a matter not of principle but of self-interest. The fallacy lay in seeing morality as externally imposed (heteronomous) law. Instead it is imposed by the agent himself. Morality is necessarily autonomous. In so far as we are moral, we are each legislators of our own morality. It is this principle which more than any other lies behind liberal arguments on homosexuality, abortion and euthanasia, namely that we have an inalienable right to determine what we will do with our bodies and lives. More specifically, it rules out absolutely a central concept of Judaism, that there can be a revealed morality in the form of commandments and the halakhah. Judaism was, for Kant, a prime example of an externally legislated and thus heteronomous and impure moral system.¹⁰
 
 footnotes:
-¹⁰ For a translation and exposition of Kant’s Groundwork
+¹⁰ For a translation and exposition of Kant’s Groundwork, see H. J. Paton, The Moral Law (London: Hutchinson, 1948).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 34
@@ -6135,11 +6135,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/35](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/35)
 
 
-Indeed in the absence of *divine* law, it is likely that a civilisation will arrive at the condition of humanity before the Flood: corrupt and full of violence. Eichmann, chief executor of Hitler’s Final Solution, stated at his trial with unmistakable sincerity that he had been guided throughout his life by Kant’s moral precepts.¹² (Harmondsworth: Penguin, 1979), 135–37. Judaism views law as the essential vehicle of righteousness; but it cannot be mere human law. During the Third Reich the greatest German philosopher of his time, Martin Heidegger, declared that “The *Führer* himself and alone is the present and future German reality and law.”¹³ (New York: Schocken, 1980), 217. Against this Judaism insists that human law is always subject to divine law, and that since God desires righteousness, law is His single most important revelation to man. It is divine law which binds commoner and king, which bids the rich to attend the cry of the poor and the powerful to heed the needs of the powerless; a law which must sometimes be enforced, for not all men are moral but morality binds us all.
+Indeed in the absence of *divine* law, it is likely that a civilisation will arrive at the condition of humanity before the Flood: corrupt and full of violence. Eichmann, chief executor of Hitler’s Final Solution, stated at his trial with unmistakable sincerity that he had been guided throughout his life by Kant’s moral precepts.¹² Judaism views law as the essential vehicle of righteousness; but it cannot be mere human law. During the Third Reich the greatest German philosopher of his time, Martin Heidegger, declared that “The *Führer* himself and alone is the present and future German reality and law.”¹³ Against this Judaism insists that human law is always subject to divine law, and that since God desires righteousness, law is His single most important revelation to man. It is divine law which binds commoner and king, which bids the rich to attend the cry of the poor and the powerful to heed the needs of the powerless; a law which must sometimes be enforced, for not all men are moral but morality binds us all.
 
 footnotes:
-¹² Hannah Arendt, Eichmann in Jerusalem
-¹³ See Emil Fackenheim, Encounters Between Judaism and Modern Philosophy
+¹² Hannah Arendt, Eichmann in Jerusalem (Harmondsworth: Penguin, 1979), 135–37.
+¹³ See Emil Fackenheim, Encounters Between Judaism and Modern Philosophy (New York: Schocken, 1980), 217.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 36
@@ -6147,11 +6147,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/36](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/36)
 
 
-To be sure, the rabbis valued autonomy in the sense of moral action as an end in itself. One might perform a command “not for its own sake,” but the ideal was to do so “for its own sake.” Maimonides defined the proper service of God as being “impelled by no external motive, neither by the fear of calamity nor by the desire to obtain benefit.” It is instead to “do what is truly right because it is truly right.”¹⁴, *Teshuvah* 10:3. In one remarkable passage the Talmud suggests that when God gave Israel the commandments, He suspended Mount Sinai over their heads and warned that if they did not accept the covenant, they would die. On this Rabbi Acha bar Yaakov commented, “This constitutes a strong objection to the Torah.”¹⁵ 88a. The heteronomous character of revelation threatened to undermine its binding force. Nonetheless, continues the Talmud, the Israelites later accepted it in the days of Esther and Ahasuerus.
+To be sure, the rabbis valued autonomy in the sense of moral action as an end in itself. One might perform a command “not for its own sake,” but the ideal was to do so “for its own sake.” Maimonides defined the proper service of God as being “impelled by no external motive, neither by the fear of calamity nor by the desire to obtain benefit.” It is instead to “do what is truly right because it is truly right.”¹⁴ In one remarkable passage the Talmud suggests that when God gave Israel the commandments, He suspended Mount Sinai over their heads and warned that if they did not accept the covenant, they would die. On this Rabbi Acha bar Yaakov commented, “This constitutes a strong objection to the Torah.”¹⁵ The heteronomous character of revelation threatened to undermine its binding force. Nonetheless, continues the Talmud, the Israelites later accepted it in the days of Esther and Ahasuerus.
 
 footnotes:
-¹⁴ Mishneh Torah
-¹⁵ Babylonian Talmud, Shabbat
+¹⁴ Mishneh Torah, Teshuvah 10:3.
+¹⁵ Babylonian Talmud, Shabbat 88a.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 37
@@ -6184,11 +6184,11 @@ But there was another. For Kant added a further stipulation to his definition of
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/40](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/40)
 
 
-As with autonomy, the rabbis had long before accepted the thesis of universalisibility. To the rules which applied to man as such, they gave the name of the “seven Noachide commands.” Indeed, according to the eleventh-century sage Rav Nissim Gaon “all commands which are dependent on reason and human understanding have been obligatory for all humanity since the day man was created on earth.”¹⁶. It is possible that Judaism might recognise a distinction on Kantian lines, between commands that are “moral” and thus universal, and those which are, in Saadia Gaon’s term, “traditional” (i.e. dependent on revelation), for which no complete rational explanation could be given and which were binding only on Jews. Moses Mendelssohn seems to have argued along these lines, distinguishing between “revealed legislation” which applied to Jews and “universal propositions of reason” which applied to humanity as such.¹⁷, translated by Allan Arkush (Waltham, MA: Brandeis University Press, 1983).
+As with autonomy, the rabbis had long before accepted the thesis of universalisibility. To the rules which applied to man as such, they gave the name of the “seven Noachide commands.” Indeed, according to the eleventh-century sage Rav Nissim Gaon “all commands which are dependent on reason and human understanding have been obligatory for all humanity since the day man was created on earth.”¹⁶ It is possible that Judaism might recognise a distinction on Kantian lines, between commands that are “moral” and thus universal, and those which are, in Saadia Gaon’s term, “traditional” (i.e. dependent on revelation), for which no complete rational explanation could be given and which were binding only on Jews. Moses Mendelssohn seems to have argued along these lines, distinguishing between “revealed legislation” which applied to Jews and “universal propositions of reason” which applied to humanity as such.¹⁷
 
 footnotes:
-¹⁶ Introduction to commentary to Berakhot
-¹⁷ Moses Mendelssohn, Jerusalem
+¹⁶ Introduction to commentary to Berakhot.
+¹⁷ Moses Mendelssohn, Jerusalem, translated by Allan Arkush (Waltham, MA: Brandeis University Press, 1983).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 41
@@ -6212,10 +6212,10 @@ Kant’s theory is only one, and not necessarily the most plausible, account of 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/43](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/43)
 
 
-In the devastating 1976 earthquake in Communist China there was a report of an incident in which a father insisted on rescuing a local Communist officer rather than his child, whose moans he heard but ignored in order to save the official, whose social value he placed above that of his son. By the time he returned to the wreckage in which his son was buried, he found him dead. The Chinese Communist press pointed to this incident as an example of proper Communist behaviour.¹⁸ (Minneapolis, MN: Seabury, 1983), 215–16.
+In the devastating 1976 earthquake in Communist China there was a report of an incident in which a father insisted on rescuing a local Communist officer rather than his child, whose moans he heard but ignored in order to save the official, whose social value he placed above that of his son. By the time he returned to the wreckage in which his son was buried, he found him dead. The Chinese Communist press pointed to this incident as an example of proper Communist behaviour.¹⁸
 
 footnotes:
-¹⁸ Michael Wyschgrod, The Body of Faith
+¹⁸ Michael Wyschgrod, The Body of Faith (Minneapolis, MN: Seabury, 1983), 215–16.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 44
@@ -6240,10 +6240,10 @@ Judaism suggests a different account of morality, according to which the sense o
 
 
 **Historicism and the modern self**
-One could multiply almost indefinitely the conflicts between Judaism and post-Enlightenment thought, but two in particular are worthy of attention. We touched on one in the previous chapter, namely nineteenth-century historicism: belief in “the uniqueness of all historical phenomena” and the idea that “each age should be interpreted in terms of its own ideas and principles.”¹⁹ (London: Fontana, 1983), 285–86. The essence of historicism is its sense of the pastness of the past. What happened *then* has no necessary authority *now*.
+One could multiply almost indefinitely the conflicts between Judaism and post-Enlightenment thought, but two in particular are worthy of attention. We touched on one in the previous chapter, namely nineteenth-century historicism: belief in “the uniqueness of all historical phenomena” and the idea that “each age should be interpreted in terms of its own ideas and principles.”¹⁹ The essence of historicism is its sense of the pastness of the past. What happened *then* has no necessary authority *now*.
 
 footnotes:
-¹⁹ Alan Bullock and Oliver Stallybrass (eds.), The Fontana Dictionary of Modern Thought
+¹⁹ Alan Bullock and Oliver Stallybrass (eds.), The Fontana Dictionary of Modern Thought (London: Fontana, 1983), 285–86.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 47
@@ -6251,10 +6251,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/47](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/47)
 
 
-Historicism went hand in hand with the Enlightenment assault on tradition. Edward Shils notes that “the time through which we have just lived has been one in which what was inherited from the past was thought of as an irksome burden to be escaped from as soon as possible.” From the French Revolution onwards, “Traditionality became the ubiquitous enemy to every critic of the *ancien régime*.”²⁰ (London: Faber and Faber, 1981), 2, 6.
+Historicism went hand in hand with the Enlightenment assault on tradition. Edward Shils notes that “the time through which we have just lived has been one in which what was inherited from the past was thought of as an irksome burden to be escaped from as soon as possible.” From the French Revolution onwards, “Traditionality became the ubiquitous enemy to every critic of the *ancien régime*.”²⁰
 
 footnotes:
-²⁰ Edward Shils, Tradition
+²⁰ Edward Shils, Tradition (London: Faber and Faber, 1981), 2, 6.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 48
@@ -6270,10 +6270,10 @@ The effect of historical consciousness on Judaism was to erode, indeed disintegr
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/49](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/49)
 
 
-Against this, the concept of covenant implies that we can be obligated by the past. The Israelites’ assent to the words of God at Sinai binds their children for all generations. This is not a mysterious idea. The citizen of a state may be bound by laws enacted many centuries before his birth. A judge may be bound by precedents he had no share in making. The fact that history can be studied descriptively does not imply that it has no prescriptive force, that covenants or laws have no duration over time. To study history is one thing; to conclude that a tradition is nothing over and above its own history is something else, a conscious revolution against the past. Nathan Rotenstreich has rightly noted that “A concept of tradition that testifies to the changes that have taken place within Judaism and opens the way for further changes by denying the norms that provide men with imperatives is, in the end, destructive of tradition as a vital governing force.”²¹ (New York: Random House, 1972), 112.
+Against this, the concept of covenant implies that we can be obligated by the past. The Israelites’ assent to the words of God at Sinai binds their children for all generations. This is not a mysterious idea. The citizen of a state may be bound by laws enacted many centuries before his birth. A judge may be bound by precedents he had no share in making. The fact that history can be studied descriptively does not imply that it has no prescriptive force, that covenants or laws have no duration over time. To study history is one thing; to conclude that a tradition is nothing over and above its own history is something else, a conscious revolution against the past. Nathan Rotenstreich has rightly noted that “A concept of tradition that testifies to the changes that have taken place within Judaism and opens the way for further changes by denying the norms that provide men with imperatives is, in the end, destructive of tradition as a vital governing force.”²¹
 
 footnotes:
-²¹ Nathan Rotenstreich, Tradition and Reality
+²¹ Nathan Rotenstreich, Tradition and Reality (New York: Random House, 1972), 112.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 50
@@ -6371,10 +6371,10 @@ One case is particularly illustrative. Time and again in our analyses of modern 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/61](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/61)
 
 
-Spinoza was the descendant of Marranos, Jews who had been forced to convert to Christianity in the wake of the Spanish inquisition and expulsion. Only recently have scholars given significance to this fact.²² (Princeton, NJ: Princeton University Press, 1989); Michael Wyschogrod, *The Body of Faith*, (Minneapolis, MN: Seabury, 1983), 40–52. Marranos represent a paradigm of conflicting identities. Outwardly Christian but secretly practising Judaism, they were held in suspicion by both communities: by Christians as covert Judaisers and by Jews as public betrayers of the faith. Spinoza’s thought is an extended attempt to construct a world liberated from this double-bind. His hero is Euclid, his model, geometry, and his aspiration is for a metaphysical and political order where there are no traditional and particular identities, only universal reason and the abstract individual.
+Spinoza was the descendant of Marranos, Jews who had been forced to convert to Christianity in the wake of the Spanish inquisition and expulsion. Only recently have scholars given significance to this fact.²² Marranos represent a paradigm of conflicting identities. Outwardly Christian but secretly practising Judaism, they were held in suspicion by both communities: by Christians as covert Judaisers and by Jews as public betrayers of the faith. Spinoza’s thought is an extended attempt to construct a world liberated from this double-bind. His hero is Euclid, his model, geometry, and his aspiration is for a metaphysical and political order where there are no traditional and particular identities, only universal reason and the abstract individual.
 
 footnotes:
-²² Yirmiyahu Yovel, Spinoza and Other Heretics
+²² Yirmiyahu Yovel, Spinoza and Other Heretics (Princeton, NJ: Princeton University Press, 1989); Michael Wyschogrod, The Body of Faith, (Minneapolis, MN: Seabury, 1983), 40–52.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 62
@@ -6382,10 +6382,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/62](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/62)
 
 
-Spinoza, followed in turn by such figures as Marx, Durkheim and Freud, testifies to a fact of fundamental significance: that modernity was experienced by Jewish intellectuals as a *crisis of identity*. As in fifteenth-century Spain, Jews were called on to undergo a kind of conversion, this time not to Christianity but to secular citizenship. But now as then, they found themselves regarded by European society as outsiders. They became secular Marranos, inwardly Jewish, outwardly westernised, viewed by both sides with suspicion, carrying the burden of double alienation.²³ (Harmondsworth: Penguin, 1968). There was one solution. If one could arrive at a world free of the lingering traces of religion, whether by reason (Spinoza), revolution (Marx) or the cure of neurosis (Freud), if one could *stand outside* the givenness of religious meanings, then alienation could be cured. There were Jews therefore who not merely embraced the universalism of modern Western thought, but became its most active shapers.
+Spinoza, followed in turn by such figures as Marx, Durkheim and Freud, testifies to a fact of fundamental significance: that modernity was experienced by Jewish intellectuals as a *crisis of identity*. As in fifteenth-century Spain, Jews were called on to undergo a kind of conversion, this time not to Christianity but to secular citizenship. But now as then, they found themselves regarded by European society as outsiders. They became secular Marranos, inwardly Jewish, outwardly westernised, viewed by both sides with suspicion, carrying the burden of double alienation.²³ There was one solution. If one could arrive at a world free of the lingering traces of religion, whether by reason (Spinoza), revolution (Marx) or the cure of neurosis (Freud), if one could *stand outside* the givenness of religious meanings, then alienation could be cured. There were Jews therefore who not merely embraced the universalism of modern Western thought, but became its most active shapers.
 
 footnotes:
-²³ For a study of this general condition see Erving Goffman, Stigma: Notes on the Management of Spoiled Identity
+²³ For a study of this general condition see Erving Goffman, Stigma: Notes on the Management of Spoiled Identity (Harmondsworth: Penguin, 1968).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 63
@@ -6417,10 +6417,10 @@ That secularism might not end anti-Judaism but instead transform it into racial 
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/66](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/66)
 
 
-Arthur Green has noted that “The period of Jewish history that began in late-eighteenth-century Germany has ended. We whose identities were formed after 1933, 1945, 1948 and 1967 are no longer modern Jews.”²⁴ (London: Routledge and Kegan Paul, 1987), xv. The modern Jew had placed his faith in the universalist thrust of Western civilisation. The postmodern Jew has a more sombre awareness – born of his knowledge of the Holocaust and anti-Zionism – that universalism has its darker side and that Jews are called on to testify to the plurality of faith and to the religious right to differentness. There is no clearer evidence of the recent transformation of Jewish consciousness than the fact that, in the 1960s, Jews began to describe themselves once again as “the people that dwells alone.” Alongside the fragmentation of Jewish thought and life has gone a new awareness of collective fate and what Emil Fackenheim calls the “singled out” Jewish condition. The turning point was the worldwide Jewish response to the threat to Israel in the weeks prior to the Six-Day War. Twice within a quarter-century Jews had faced the threat of genocide. West and East, Christianity and Islam, had left a legacy of hatred that, in Europe and now the Middle East, threatened the covenantal promise with destruction. Jews were agreed on this, that they would survive and in surviving show that they were an eternal people. This is the leitmotiv of Jewish postmodernity.
+Arthur Green has noted that “The period of Jewish history that began in late-eighteenth-century Germany has ended. We whose identities were formed after 1933, 1945, 1948 and 1967 are no longer modern Jews.”²⁴ The modern Jew had placed his faith in the universalist thrust of Western civilisation. The postmodern Jew has a more sombre awareness – born of his knowledge of the Holocaust and anti-Zionism – that universalism has its darker side and that Jews are called on to testify to the plurality of faith and to the religious right to differentness. There is no clearer evidence of the recent transformation of Jewish consciousness than the fact that, in the 1960s, Jews began to describe themselves once again as “the people that dwells alone.” Alongside the fragmentation of Jewish thought and life has gone a new awareness of collective fate and what Emil Fackenheim calls the “singled out” Jewish condition. The turning point was the worldwide Jewish response to the threat to Israel in the weeks prior to the Six-Day War. Twice within a quarter-century Jews had faced the threat of genocide. West and East, Christianity and Islam, had left a legacy of hatred that, in Europe and now the Middle East, threatened the covenantal promise with destruction. Jews were agreed on this, that they would survive and in surviving show that they were an eternal people. This is the leitmotiv of Jewish postmodernity.
 
 footnotes:
-²⁴ Arthur Green (ed.), Jewish Spirituality from the Sixteenth Century to the Present
+²⁴ Arthur Green (ed.), Jewish Spirituality from the Sixteenth Century to the Present (London: Routledge and Kegan Paul, 1987), xv.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 67
@@ -6428,11 +6428,11 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/67](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/67)
 
 
-The “new Jewish stand”²⁵,*(*Bloomington, IN: Indiana University Press, 1986), 37–61. manifests itself in many ways: an understanding of the State of Israel as a response to, though neither an explanation or redemption of, the Holocaust; a resurgent Jewish ethnicity; a return within liberal Judaism to previously discarded forms of particularism such as religious ritual, the Hebrew language, Jewish schooling and even a fresh assessment of halakhah; and the new interest of secular Jews in the Bible. Perhaps the most notable phenomenon has been the renaissance of Orthodoxy as the most vigorous sector of contemporary Jewish life. Since the beginning of the nineteenth century it had been seen as destined for eclipse, but against all predictions, Orthodoxy has risen phoenix-like from the ashes of the Holocaust.²⁶New York: Ktav, 1983). Its newfound strength is evident in its large and relatively stable families, in the growth of intensive Jewish day schools, the proliferation of *yeshivot*, and the many thousands of *ba’alei* *teshuvah*, Jews who have found their way back to traditional styles of study and life. Intellectually too, most of the leading thinkers of recent years have worked broadly within the Orthodox tradition: Soloveitchik, Leibowitz, Wyschogrod, Berkovits, Greenberg and Hartman. Even the most significant current non-Orthodox thinker, Emil Fackenheim, has dedicated his work to an engagement with the rabbinic tradition as did his precursor, Franz Rosenzweig. Collectively this represents a marked turn from the universalist, rationalist and historicist mood of the nineteenth century.
+The “new Jewish stand”²⁵ manifests itself in many ways: an understanding of the State of Israel as a response to, though neither an explanation or redemption of, the Holocaust; a resurgent Jewish ethnicity; a return within liberal Judaism to previously discarded forms of particularism such as religious ritual, the Hebrew language, Jewish schooling and even a fresh assessment of halakhah; and the new interest of secular Jews in the Bible. Perhaps the most notable phenomenon has been the renaissance of Orthodoxy as the most vigorous sector of contemporary Jewish life. Since the beginning of the nineteenth century it had been seen as destined for eclipse, but against all predictions, Orthodoxy has risen phoenix-like from the ashes of the Holocaust.²⁶ Its newfound strength is evident in its large and relatively stable families, in the growth of intensive Jewish day schools, the proliferation of *yeshivot*, and the many thousands of *ba’alei* *teshuvah*, Jews who have found their way back to traditional styles of study and life. Intellectually too, most of the leading thinkers of recent years have worked broadly within the Orthodox tradition: Soloveitchik, Leibowitz, Wyschogrod, Berkovits, Greenberg and Hartman. Even the most significant current non-Orthodox thinker, Emil Fackenheim, has dedicated his work to an engagement with the rabbinic tradition as did his precursor, Franz Rosenzweig. Collectively this represents a marked turn from the universalist, rationalist and historicist mood of the nineteenth century.
 
 footnotes:
-²⁵ A.Roy Eckardt, Jews and Christians: The Contemporary Meeting
-²⁶ See Reuven Bulka, Dimensions of Orthodox Judaism (
+²⁵ A.Roy Eckardt, Jews and Christians: The Contemporary Meeting, (Bloomington, IN: Indiana University Press, 1986), 37–61.
+²⁶ See Reuven Bulka, Dimensions of Orthodox Judaism (New York: Ktav, 1983).
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 68
@@ -6448,10 +6448,10 @@ Does this crisis of identity, from which Jewry is only slowly emerging and of wh
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/69](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/69)
 
 
-Following a suggestion of the eleventh-century exegete Rabbi Shmuel ben Meir,²⁷ to Genesis 32. let us offer this commentary. Jacob had his own crisis of identity. For he had received the blessing not as Jacob but dressed in the clothes of Esau. Now, after a long exile, he is about to confront Esau again. There is no alternative but to be Jacob. Jacob is afraid and tries to run away, but now he finds his way blocked by an angel. He wrestles and wins, but not without facing the risk of death and the actuality of injury. But he is now Israel: he who knows the inescapability of his identity, though it involves struggling with God and man.
+Following a suggestion of the eleventh-century exegete Rabbi Shmuel ben Meir,²⁷ let us offer this commentary. Jacob had his own crisis of identity. For he had received the blessing not as Jacob but dressed in the clothes of Esau. Now, after a long exile, he is about to confront Esau again. There is no alternative but to be Jacob. Jacob is afraid and tries to run away, but now he finds his way blocked by an angel. He wrestles and wins, but not without facing the risk of death and the actuality of injury. But he is now Israel: he who knows the inescapability of his identity, though it involves struggling with God and man.
 
 footnotes:
-²⁷ Commentary
+²⁷ Commentary to Genesis 32.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 70
@@ -6476,10 +6476,10 @@ The historian Barbara Tuchman, reflecting on the course of Jewish fate, writes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/72](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/72)
 
 
-The history of the Jews is…intensely peculiar in the fact of having given the Western world its concept of origins and monotheism, its ethical traditions, and the founder of its prevailing religion, yet suffering dispersion, statelessness and ceaseless persecution, and finally in our times nearly successful genocide, dramatically followed by fulfilment of the never-relinquished dream of return to the homeland. Viewing this strange and singular history one cannot escape the impression that it must contain some special significance for the history of mankind, that in some way, whether one believes in divine purpose or inscrutable circumstance, the Jews have been singled out to carry the tale of human fate.²⁸ (New York: Ballantine, 1984), ix–x.
+The history of the Jews is…intensely peculiar in the fact of having given the Western world its concept of origins and monotheism, its ethical traditions, and the founder of its prevailing religion, yet suffering dispersion, statelessness and ceaseless persecution, and finally in our times nearly successful genocide, dramatically followed by fulfilment of the never-relinquished dream of return to the homeland. Viewing this strange and singular history one cannot escape the impression that it must contain some special significance for the history of mankind, that in some way, whether one believes in divine purpose or inscrutable circumstance, the Jews have been singled out to carry the tale of human fate.²⁸
 
 footnotes:
-²⁸ Barbara Tuchman, Bible and Sword
+²⁸ Barbara Tuchman, Bible and Sword (New York: Ballantine, 1984), ix–x.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 73
@@ -6487,10 +6487,10 @@ footnotes:
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/73](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/73)
 
 
-Paul Johnson, at the end of his *A History of the Jews*, comes to a strikingly similar conclusion. Jews were, he writes, “exemplars and epitomisers of the human condition. They seemed to present all the inescapable dilemmas of mankind in a heightened and clarified form… It seems to be the role of the Jews to focus and dramatise these common experiences of mankind, and to turn their particular fate into a universal moral.”²⁹ (London: Weidenfeld and Nicolson, 1987), 586.
+Paul Johnson, at the end of his *A History of the Jews*, comes to a strikingly similar conclusion. Jews were, he writes, “exemplars and epitomisers of the human condition. They seemed to present all the inescapable dilemmas of mankind in a heightened and clarified form… It seems to be the role of the Jews to focus and dramatise these common experiences of mankind, and to turn their particular fate into a universal moral.”²⁹
 
 footnotes:
-²⁹ Paul Johnson, A History of the Jews
+²⁹ Paul Johnson, A History of the Jews (London: Weidenfeld and Nicolson, 1987), 586.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 74
@@ -6522,10 +6522,10 @@ The dilemma faced by the great religious and philosophical attempts to understan
 [https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/77](https://torahapp.org/share/book/Crisis%20and%20Covenant%3B%20Jewish%20Thought%20after%20the%20Holocaust/s/Chapter%209%3B%20The%20Tower%20of%20Babel/r/77)
 
 
-One belief, more than any other, is responsible for the slaughter of individuals on the altars of the great historical ideals… This is the belief that somewhere…there is a final solution. This ancient faith rests on the conviction that all the positive values in which men have believed must, in the end, be compatible, and perhaps even entail one another.³⁰ (Oxford: Blackwell, 1984), 29–30.
+One belief, more than any other, is responsible for the slaughter of individuals on the altars of the great historical ideals… This is the belief that somewhere…there is a final solution. This ancient faith rests on the conviction that all the positive values in which men have believed must, in the end, be compatible, and perhaps even entail one another.³⁰
 
 footnotes:
-³⁰ Isaiah Berlin, “Two Concepts of Liberty,” in Michael Sandel (ed.), Liberalism and Its Critics
+³⁰ Isaiah Berlin, “Two Concepts of Liberty,” in Michael Sandel (ed.), Liberalism and Its Critics (Oxford: Blackwell, 1984), 29–30.
 
 
 ###### Crisis and Covenant; Jewish Thought after the Holocaust, Chapter 9; The Tower of Babel 78

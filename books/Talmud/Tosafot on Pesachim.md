@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1060, License: Public Domain)
 
-Version (En): [fr] (Segments: 11)
+Version (En): Sefaria Community Translation (Segments: 10)
 
 
 ## Daf 2a
@@ -11280,9 +11280,6 @@ Rabbi Yehuda says: From sunset to dusk one can walk four mil - Rabbeinu Tam find
 
 
 שראה בו דבר ערוה - ואם תאמר דבאלו מציאות (ב"מ דף לב: ושם) אמרינן אוהב לפרוק ושונא לטעון מצוה בשונא כדי לכוף את יצרו והשתא מה כפיית יצר שייך כיון דמצוה לשנאתו וי"ל כיון שהוא שונאו גם חבירו שונא אותו דכתיב (משלי כ״ז:י״ט) כמים הפנים לפנים כן לב האדם לאדם ובאין מתוך כך לידי שנאה גמורה ושייך כפיית יצר:
-
-
-Il a vu en lui une chose indécente — Et si tu dis que dans le passage "Élou Métsiot" (Baba Metsia 32b), il est dit : "celui qui aime (l'autre) doit (l’aider à) décharger, et celui qui hait doit (l’aider à) charger, [et la mitsva est de] s’occuper de celui qu’il hait, afin de soumettre son mauvais penchant", et ici, quelle soumission du penchant peut-il y avoir, puisqu’il est une mitsva de le haïr ? Il faut répondre que puisque lui le hait, son camarade aussi le hait, comme il est écrit : "Comme l’eau reflète le visage, ainsi le cœur de l’homme reflète celui de l’autre" (Proverbes 27,19), et de là ils en viennent à une haine totale, et c’est là qu’intervient la soumission du penchant.
 
 
 

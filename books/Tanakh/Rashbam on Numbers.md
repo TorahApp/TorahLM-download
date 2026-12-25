@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Numbers -- Daat (Segments: 291, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 288)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 288)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Hamesorah Publishers, Jerusalem 2005 (Segments: 5011, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation (Segments: 204)
+Version (En): Sefaria Community Translation (Segments: 203)
 
 
 ## Introduction
@@ -14364,9 +14364,6 @@ And one finds that they said that holiness brings one to humility, and this is r
 
 
 **בר** ההיא דמארה אתרעי בתיובתא דגופא, כדין כתיב והפדה, כמה דאת אמר (איוב לג, כח) פדה נפשו מעבור בשחת. והפדה, האי איהו בר נש דעיטא דיליה דיפרוק לה ויתוב בתיובתא, ולתרין סטרין קאמר קודשא בריך הוא והפדה בתיובתא, לבתר דתב בתיובתא פדה לה מארחא דגיהנם.
-
-
-Hoeveel dat zei (Job LG, 20) hebben, afgezien van dat damara atrei in tivata dagofa, volgens de wet van schrijven en verlossen, zijn ziel verlost van het oversteken van het gras. En de verlossing, het eiland Iho Bar Nesh Deita Dilia Diprok la Vitov in Tivata, en voor Tarin Strin Kamer Kudsha Brich hij en de verlossing in Tivata, voor Bater Datev in Tivata Feda la Marha Dagihanam.
 
 
 ###### Reshit Chokhmah, Gate of Repentance 1:10

@@ -856,11 +856,10 @@ The subject of study inscribe on thy heart, and repeat it twice and thrice until
 מספר חרוזיה מנה, יעלו לך במספר ל נ ס.
 
 
-Choose Wisdom as thy portion, so that it may be *for a standard*¹"=140, the number of lines in this section.]
-[EXPLANATION. As each letter in Hebrew has a numerical value, the letters farming the Hebrew word '*for a standard*' amount to 140; and so *mutatis mutandis* with the italicised expression at the end of each chapter. But they do not stand the test throughout as giving the number of rhyming lines. *See* p. 1., para. 4.] o'er thy head.
+Choose Wisdom as thy portion, so that it may be *for a standard*¹ o'er thy head.
 
 footnotes:
-¹ ["For a standard
+¹ ["For a standard"=140, the number of lines in this section.] [EXPLANATION. As each letter in Hebrew has a numerical value, the letters farming the Hebrew word 'for a standard' amount to 140; and so mutatis mutandis with the italicised expression at the end of each chapter. But they do not stand the test throughout as giving the number of rhyming lines. See p. 1., para. 4.]
 
 
 
@@ -1104,10 +1103,10 @@ When a man discerneth in others some advantage which he hath not, then is the ti
 בשער זה חרוזיה / ומספרם ספר ל ב י.
 
 
-To the way of humility I incline, and thus *my heart*¹"=42, the number of lines in this section.] will understanding gain.
+To the way of humility I incline, and thus *my heart*¹ will understanding gain.
 
 footnotes:
-¹ ["My heart
+¹ ["My heart"=42, the number of lines in this section.]
 
 
 
@@ -1580,10 +1579,10 @@ Let man but establish his secret things, and his Creator will regulate the thing
 זה השער ליי' / מספר בתיו כספר ל י ל ו.
 
 
-He who would preserve his life should call to mind the hour of death; and while he be yet in his day, let him fear the coming of *his night.*¹"=76, the number of lines in this section.]
+He who would preserve his life should call to mind the hour of death; and while he be yet in his day, let him fear the coming of *his night.*¹
 
 footnotes:
-¹ ["His night
+¹ ["His night"=76, the number of lines in this section.]
 
 
 
@@ -1711,10 +1710,10 @@ Faithfulness and Modesty are two sisters, one bearing witness to the other; at a
 יקרו חרזיו לאנוש ישב ותם למאד ומספרם אתה ח ז ה.
 
 
-Conduct thyself always with Modesty and Shame in passing through the years of thy pilgrimage here, and *see thou*¹"=20, the number of lines in this section.] the upright way.
+Conduct thyself always with Modesty and Shame in passing through the years of thy pilgrimage here, and *see thou*¹ the upright way.
 
 footnotes:
-¹ ["See thou
+¹ ["See thou"=20, the number of lines in this section.]
 
 
 
@@ -1988,10 +1987,10 @@ What a fool is he who God's judgment and ruling contemneth! There is no cure for
 חרוזיה אמנה / במספר ב ל ב ב י.
 
 
-I will place God before me, that my hope be not lost. I will resolve *in my heart*¹"=46, the number of lines in this section.] to make my way firm.
+I will place God before me, that my hope be not lost. I will resolve *in my heart*¹ to make my way firm.
 
 footnotes:
-¹ ["In my heart
+¹ ["In my heart"=46, the number of lines in this section.]
 
 
 
@@ -2132,10 +2131,10 @@ When thou wouldst act, above thee look, and thine own failings learning, raise t
 בשער זה דבק וספור חרוזיו ותמצא למספרם ב א י ד ו.
 
 
-He who in the Rock, his Maker, trusteth, will be lifted on high; he will not look *on his calamity;*¹"=23, the number of lines in this section.] from ills safe delivered he will be.
+He who in the Rock, his Maker, trusteth, will be lifted on high; he will not look *on his calamity;*¹ from ills safe delivered he will be.
 
 footnotes:
-¹ ["On his calamity
+¹ ["On his calamity"=23, the number of lines in this section.]
 
 
 
@@ -2321,10 +2320,10 @@ Understand, there is no nobler thing, and nothing more discreet, than to acknowl
 אם יתבונן על שער זה, / ימנה בתיו מניין י ו ד ה.
 
 
-*Let*¹"—25, the number of lines in this section.] every man of sense *confess* that all things come from God.
+*Let*¹ every man of sense *confess* that all things come from God.
 
 footnotes:
-¹ ["Let confess
+¹ ["Let confess"—25, the number of lines in this section.]
 
 
 
@@ -2544,10 +2543,10 @@ There is no sin greater than greed without measure; be girded, and bridle thy so
 והסתפק בפת לחם,/חרוזיה במניין א ל.
 
 
-Ever rejoice in thy portion, be content with a morsel of food, and with trembling cling to *God*¹"=31, the number of lines in this section.] and His fear.
+Ever rejoice in thy portion, be content with a morsel of food, and with trembling cling to *God*¹ and His fear.
 
 footnotes:
-¹ ["God
+¹ ["God"=31, the number of lines in this section.]
 
 
 
@@ -2738,10 +2737,10 @@ When thou has said "Yes," to a thing bear it, and fulfil thy word; for having sa
 והתבונן חרוזיו תמצאם כ ה.
 
 
-Deal kindly while the breath of life is within thee, ere *hither*¹"=25, the number of lines in this section.] and thither thou flittest, and thy righteousness goeth before thee.
+Deal kindly while the breath of life is within thee, ere *hither*¹ and thither thou flittest, and thy righteousness goeth before thee.
 
 footnotes:
-¹ ["Hither
+¹ ["Hither"=25, the number of lines in this section.]
 
 
 
@@ -2997,10 +2996,10 @@ And like to myrrh are waters pure which run along the ground; the freshness, aye
 ויקרתך והודך אל תנבל, / והעת תספרה תיו מנה ד ל.
 
 
-Tis in the hour when thy worldly goods are few, that thou must beware that thou be not *poor*¹ =34, the number of lines in this section.] in spirit and soul.
+Tis in the hour when thy worldly goods are few, that thou must beware that thou be not *poor*¹ in spirit and soul.
 
 footnotes:
-¹ ["Poor"
+¹ ["Poor" =34, the number of lines in this section.]
 
 
 
@@ -3314,10 +3313,10 @@ To speak what is folly, yet know how to get clear by thy speech, is better by fa
 ושתיקה לך טוב מדבר, / וחרוזיה מניין מ י ד.
 
 
-Before all things guard thy mouth, and then as the hart *from the hand*¹ =54, the number of lines in this section.] of the huntsman thou shalt be delivered.
+Before all things guard thy mouth, and then as the hart *from the hand*¹ of the huntsman thou shalt be delivered.
 
 footnotes:
-¹ ["From the hand"
+¹ ["From the hand" =54, the number of lines in this section.]
 
 
 
@@ -3412,10 +3411,10 @@ To me it seems strange that men should expend such marvellous wealth and fabulou
 ואמת דבר, שים דברתך, חרוזיה תמנה לך י ד.
 
 
-The wealth that's gained from vain pursuits decreaseth; whilst he who setteth his *hand*¹ =14, the number of lines in this section.] to save, gradually increaseth. To speak the truth be thy resolution bold.
+The wealth that's gained from vain pursuits decreaseth; whilst he who setteth his *hand*¹ to save, gradually increaseth. To speak the truth be thy resolution bold.
 
 footnotes:
-¹ ["Hand"
+¹ ["Hand" =14, the number of lines in this section.]
 
 
 
@@ -4064,10 +4063,10 @@ Change not the charms which grace thy wife for another woman's charms; for, lead
 תמצאם / חק.
 
 
-Of all choice things a friend do choose; seek his wishes to fulfil, however great *the task,*¹ = 108, the number of lines in this section.] and thus his friendship set upon thy heart.
+Of all choice things a friend do choose; seek his wishes to fulfil, however great *the task,*¹ and thus his friendship set upon thy heart.
 
 footnotes:
-¹ ["The task"
+¹ ["The task" = 108, the number of lines in this section.]
 
 
 
@@ -4339,10 +4338,10 @@ If, in the multitude of words, thou speakest against thy friends, let it not see
 ושער זה בעת תמנה חרוזיו, / במספריו תהי מונה ספר ל ח.
 
 
-Pardon the man who hath sinned and confessed, pardon him in full, and *forgive*¹ =38, the number of lines in this section.] him completely.
+Pardon the man who hath sinned and confessed, pardon him in full, and *forgive*¹ him completely.
 
 footnotes:
-¹ [Part of the word "Forgive"
+¹ [Part of the word "Forgive" =38, the number of lines in this section.]
 
 
 
@@ -4466,10 +4465,10 @@ As long as thou rulest with decency and ease, thou wilt sway the good folk, the 
 ולהתנהג עמם בטוב, אמנה בתיו מניין ג ו י.
 
 
-Before I can gauge another man's worth, it behoves me to know *my* own *back-bone*¹ =19, the number of lines in this section.] and strength, and to conduct myself towards men with a kindness that alone is able to win.
+Before I can gauge another man's worth, it behoves me to know *my* own *back-bone*¹ and strength, and to conduct myself towards men with a kindness that alone is able to win.
 
 footnotes:
-¹ ["My back"
+¹ ["My back" =19, the number of lines in this section.]
 
 
 
@@ -4604,10 +4603,10 @@ Why blame a man for unfolding thy secret, if thine own heart was distressed in k
 שמרה אל פיך במחסום, וספר התיו י ט.
 
 
-Of him who from a friend a secret doth bear to a third, it may be said that from the right path *he hath turned;*¹ =19, the number of lines in this section.] keep, therefore, thy mouth as with a bridle.
+Of him who from a friend a secret doth bear to a third, it may be said that from the right path *he hath turned;*¹ keep, therefore, thy mouth as with a bridle.
 
 footnotes:
-¹ ["He hath turned"
+¹ ["He hath turned" =19, the number of lines in this section.]
 
 
 
@@ -4767,10 +4766,10 @@ If the Regent doth hate thee, and sorely oppress thee, then trust not the love o
 על דברת שבועת אלהים / לחולק אשקה רגלו וידו,לבל אומרה כבד פיהו / בהתבונן ספר בתיו ו י ד ו.
 
 
-Keep God's command, obey the King's word, and then *in safety*¹ =26, the number of lines in this section.] shalt thou go on thy way.
+Keep God's command, obey the King's word, and then *in safety*¹ shalt thou go on thy way.
 
 footnotes:
-¹ ["In safety"
+¹ ["In safety" =26, the number of lines in this section.]
 
 
 
@@ -4952,10 +4951,10 @@ The man, in senseless pride bedecked, deems his own soul too dear; boasting his 
 ועת תאבה לספור מספר חרוזיה תמצא במניין ג ל.
 
 
-Be not led by a fool to tread into the *heap*¹ =33, the number of lines in this section.] (and so bespatter thyself).
+Be not led by a fool to tread into the *heap*¹ (and so bespatter thyself).
 
 footnotes:
-¹ ["Heap"
+¹ ["Heap" =33, the number of lines in this section.]
 
 
 
@@ -5068,10 +5067,10 @@ How foolish the spite, the ill-will how petty! Three classes there are whom men 
 תגל ותצליח, / בתיו כמניין ה ו ד.
 
 
-Be thou not envious, and thou shalt rise, and *honour*¹ =15, the number of lines in this section.] gain; thou shalt rejoice and prosper.
+Be thou not envious, and thou shalt rise, and *honour*¹ gain; thou shalt rejoice and prosper.
 
 footnotes:
-¹ ["Honour"
+¹ ["Honour" =15, the number of lines in this section.]
 
 
 
@@ -5233,10 +5232,10 @@ Beware, and treat no man with scorn, nor let him feel thy slight; a tiny fly may
 לא יירא מלשון הרע, מספר בתיו תמצאם ח ז.
 
 
-Who from an evil companion his distance shall keep, his Rock of Salvation is sure to *behold*¹ =15, the number of lines in this section.] and so the tongue of the slanderer he need never fear.
+Who from an evil companion his distance shall keep, his Rock of Salvation is sure to *behold*¹ and so the tongue of the slanderer he need never fear.
 
 footnotes:
-¹ ["Behold"
+¹ ["Behold" =15, the number of lines in this section.]
 
 
 
@@ -5427,10 +5426,10 @@ When a dull man visiteth thee at one time or another, and, stupidly chatting on 
 אם תתבונן בחרוזיהם, תמצאם מניין ה כ ב ד.
 
 
-Visit a friend, visit the sick; but, pray, cease thou from visiting at all, if thou must needs be *heavy*¹ =31, the number of lines in this section.] and dull.
+Visit a friend, visit the sick; but, pray, cease thou from visiting at all, if thou must needs be *heavy*¹ and dull.
 
 footnotes:
-¹ ["Heavy"
+¹ ["Heavy" =31, the number of lines in this section.]
 
 
 
@@ -5631,10 +5630,10 @@ When kindly fortune waiteth on man, the very stones on the road shall yield him 
 בצרור החיים מושבה, מניין בנין בתיו תמצאם ל ה.
 
 
-If thou listen to counsel, thou'lt shine forth bright, and thy soul shall be at ease *with herself,*¹ =35, the number of lines in this section.] finding favour with all.
+If thou listen to counsel, thou'lt shine forth bright, and thy soul shall be at ease *with herself,*¹ finding favour with all.
 
 footnotes:
-¹ ["With herself"
+¹ ["With herself" =35, the number of lines in this section.]
 
 
 ###### Shekel HaKodesh, Last Chapter of the Book; Collection of Maxims 18

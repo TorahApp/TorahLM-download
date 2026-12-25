@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Orchot Tzadikim -- Vocalized (Segments: 909, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 883)
+Version (En): Orchot Tzaddikim, trans. Seymour J. Cohen, Ktav Pub House, 1982; Sefaria Community Translation (Segments: 883)
 
 
 ## Introduction
@@ -5517,10 +5517,10 @@ Memory is a very lofty quality and it is an instrument that strengthens all the 
 וְכֵיוָן שֶׁהַכֹּל תָּלוּי בַּזְּכִירָה, יֵשׁ לִי לִכְתֹּב שְׁלוֹשִׁים דְּבָרִים שֶׁתִּזְכּוֹר בְּכָל יוֹם שְׁתֵּי פְּעָמִים, וְתַכְנִיסֵם בְּעִמְקֵי הַלֵּב וּבְמַחְשְׁבוֹתֶיךָ. לֹא תִּזְכְּרֵם בְּפִיךָ בִּלְבַד, אַךְ תִּכְתְּבֵם עַל לוּחַ לִבֶּךָ; וְאָז תִּהְיֶה עֲבוֹדָתְךָ מְקֻבֶּלֶת לִפְנֵי הַמָּקוֹם בָּרוּךְ הוּא, וְתִשָּׂא חֵן וָחֶסֶד לְפָנָיו.
 
 
-And since everything depends upon memory, I must list *thirty* ¹ of Proverbs 22:20. things that you ought to remember twice a day. And you should place them in the depths of your heart, and in your thoughts. Do not remember them with your mouth alone, but write them on the tablet of your heart. Then your service will be well received by God, Blessed be He, and you will obtain favor and kindnesses before Him.
+And since everything depends upon memory, I must list *thirty* ¹ things that you ought to remember twice a day. And you should place them in the depths of your heart, and in your thoughts. Do not remember them with your mouth alone, but write them on the tablet of your heart. Then your service will be well received by God, Blessed be He, and you will obtain favor and kindnesses before Him.
 
 footnotes:
-¹ * The idea of organizing one’s wisdom into thirty precepts is based upon the kere
+¹ * The idea of organizing one’s wisdom into thirty precepts is based upon the kere of Proverbs 22:20.
 
 
 ###### Orchot Tzadikim 19:6
@@ -6401,11 +6401,11 @@ Chapter Twenty Three: ON TRUTH
 הָאֱמֶת. הַנְּשָׁמָה נִבְרֵאת מִמְּקוֹם רוּחַ הַקֹּדֶשׁ, שֶׁנֶּאֱמַר (בראשית ב ד): ״וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים״; וְנֶחְצְבָה מִמְּקוֹם טָהֳרָה, וְנִבְרֵאת מִזֹּהַר הָעֶלְיוֹן מִכִּסֵּא הַכָּבוֹד. וְאֵין לְמַעְלָה בִּמְקוֹם קָדְשֵׁי הַקֳּדָשִׁים שֶׁקֶר, אֶלָּא הַכֹּל אֱמֶת, שֶׁנֶּאֱמַר (ירמיהו י י): ״וַיְיָ אֱלֹהִים אֱמֶת״. וּמָצָאתִי כִּי כְּתִיב: ״אֶהְיֶה אֲשֶׁר אֶהְיֶה״ (שמות ג יד), וּכְתִיב: ״וַיְיָ אֱלֹהִים אֱמֶת, הוּא אֱלֹהִים חַיִּים וּמֶלֶךְ עוֹלָם״ (ירמיהו שם).
 
 
-The soul is created from the place of the Holy Spirit, as it is said, "And breathed into his nostrils the breath of life" (Gen. 2:7). And it is hewn out from a place of purity, and it is created from the supernal radiance, from the Throne of Glory. And in the realm above, in the place of the Holy of Holies, there is no falsehood. There everything is truth, as it is said, "But the Lord God is the true God" (Jer. 10:10). I have found written, "I am that I am" ¹. (Ex. 3:14). And it is also written, "And the Lord God is the true ². God, He is the living God and everlasting king" (Jer. 10:10).
+The soul is created from the place of the Holy Spirit, as it is said, "And breathed into his nostrils the breath of life" (Gen. 2:7). And it is hewn out from a place of purity, and it is created from the supernal radiance, from the Throne of Glory. And in the realm above, in the place of the Holy of Holies, there is no falsehood. There everything is truth, as it is said, "But the Lord God is the true God" (Jer. 10:10). I have found written, "I am that I am" ¹ (Ex. 3:14). And it is also written, "And the Lord God is the true ² God, He is the living God and everlasting king" (Jer. 10:10).
 
 footnotes:
-¹ * Hebrew: Eheyeh asher Eheyeh
-² ** Hebrew: emet
+¹ * Hebrew: Eheyeh asher Eheyeh.
+² ** Hebrew: emet.
 
 
 ###### Orchot Tzadikim 23:3
@@ -9069,10 +9069,10 @@ And they said, in the chapter entitled "The hiring of workers" (Baba Mezi'a 85a 
 וּבְפֶרֶק ״הָאִישׁ מְקַדֵּשׁ״ (קידושין נב ב) אָמְרִינַן: כְּשֶׁמֵּת רַבִּי מֵאִיר, אָמַר רַבִּי יְהוּדָה: אַל יִכָּנְסוּ תַּלְמִידֵי רַבִּי מֵאִיר לְכָאן, שֶׁקַּנְתְּרָנִים הֵם. וְכָל זֶה שֶׁלֹּא הָיָה רוֹצֶה לְהִתְבַּטֵּל מִגִּרְסָתוֹ, כִּי רַבִּי מֵאִיר הָיָה חָרִיף וְלֹא עָמְדוּ חֲבֵרָיו עַל סוֹף דַּעְתּוֹ (ערובין נג א). וְעוֹד הָתָם אָמַר רַבִּי יוֹחָנָן: לִבָּן שֶׁל רִאשׁוֹנִים כְּפִתְחוֹ שֶׁל אוּלָם, וְשֶׁל אַחֲרוֹנִים כְּפִתְחוֹ שֶׁל הֵיכָל, וְאָנוּ כִּמְלֹא נֶקֶב מַחַט סִדְקִית. וְאָמַר אַבַּיֵּי: וַאֲנַן כִּי סִכְּתָא בְּגֻדָּא לִגְמָרָא. וְאָמַר רָבָא: וַאֲנַן כְּאֶצְבַּע בְּקִירָא לִסְבָרָא. וְאָמַר רַב אַשֵּׁי: וַאֲנַן כִּי אֶצְבַּעְתָּא בְּבֵירָא לְשִׁכְחָה.
 
 
-And in the chapter entitled "Man Takes Unto Him a Wife" they said that when Rabbi Meir died, Rabbi Judah said, "Let not the pupils of Rabbi Meir enter here for they are argumentative" (Kiddushin 52b). All this he said because he did not want to pause in his studying. For Rabbi Meir was very sharp and his companions could not successfully debate with him (Erubin 13b and 53a). Moreover, R. Johanan said, "The hearts of the ancients were like the door of the *Ulam*, but those of the last generations were like the door of the Hekhal, but ours are like the eye of a fine needle." ¹ and the *Hekhal* were two of the chambers in the Temple. The door of the *Ulam* was 20 cubits wide while that of the *Hekhal* was only ten. And Abaye said, "We are like a peg in a wall in respect of Gemara." And Raba said, "We are like a finger in wax as regards logical argument." "We," said R. Ashi, "are like a finger in a pit as regards forgetfulness" (Erubin 53a).
+And in the chapter entitled "Man Takes Unto Him a Wife" they said that when Rabbi Meir died, Rabbi Judah said, "Let not the pupils of Rabbi Meir enter here for they are argumentative" (Kiddushin 52b). All this he said because he did not want to pause in his studying. For Rabbi Meir was very sharp and his companions could not successfully debate with him (Erubin 13b and 53a). Moreover, R. Johanan said, "The hearts of the ancients were like the door of the *Ulam*, but those of the last generations were like the door of the Hekhal, but ours are like the eye of a fine needle." ¹ And Abaye said, "We are like a peg in a wall in respect of Gemara." And Raba said, "We are like a finger in wax as regards logical argument." "We," said R. Ashi, "are like a finger in a pit as regards forgetfulness" (Erubin 53a).
 
 footnotes:
-¹ * The Ulam
+¹ * The Ulam and the Hekhal were two of the chambers in the Temple. The door of the Ulam was 20 cubits wide while that of the Hekhal was only ten.
 
 
 ###### Orchot Tzadikim 27:37

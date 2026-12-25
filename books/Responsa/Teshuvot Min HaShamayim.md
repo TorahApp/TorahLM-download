@@ -1650,11 +1650,11 @@ They responded [in my dream]: *"You are not wise to ask such a question," (Kohel
 ועוד נסתפקנו במים אחרונים, כי יש מהחכמים האומרים שאין בינינו מצוי שמן ערב ואין לחוש למים אחרונים וע"ז שאלתי אם יש ממש בדבריהם או לאו:
 
 
-We are also unsure regarding *'mayim acharonim'*, the hand-washing at the end of the meal. There are some sages who hold that since we no longer use fine oils¹, we thus do not need to meticulous about the final hand-washing. I asked [in my dream] regarding this, whether they had anything to rely on in saying so or not.¹
+We are also unsure regarding *'mayim acharonim'*, the hand-washing at the end of the meal. There are some sages who hold that since we no longer use fine oils¹, we thus do not need to meticulous about the final hand-washing. I asked [in my dream] regarding this, whether they had anything to rely on in saying so or not.²
 
 footnotes:
 ¹ to anoint hands during the meal, see Berachot 53b:31
-¹ Some contemporary sources use similar language but cite the lack of dangerous 'Salt of Sodom' [and not the lack of oil] as the reason not to be meticulous about washing hands (Tosafot on Berakhot 53b:32). See also Rosh on Berakhot 8:6 for a similar argument regarding lack of oils.
+² Some contemporary sources use similar language but cite the lack of dangerous 'Salt of Sodom' [and not the lack of oil] as the reason not to be meticulous about washing hands (Tosafot on Berakhot 53b:32). See also Rosh on Berakhot 8:6 for a similar argument regarding lack of oils.
 
 
 ###### Teshuvot Min HaShamayim 56:2
@@ -1872,11 +1872,11 @@ footnotes:
 על הפולין הלחים ואין בהם תולעים אם הם מותרים, כי יש אוסרים בעבור מה שנמצא בהם מתנועע בעוד שהן לחים וע"ז שאלתי אם יש לחוש לדברי האוסרין או אם נאמר שמותר כי כשמתייבשין (הפרש יש בין נמצא ל)לא נמצא:
 
 
-Regarding the permissibility of soaked beans that don't contain worms. Some forbid these because there is a part that seems to move when they are wet. I asked [in my dream] whether in this case we should be concerned for the opinion of those who forbid¹, or should we say that they are permitted, since when they are dried nothing is to be found.² are permitted by all'. This is also the opinion of a responsum of Rashi cited in Beit Yosef Yoreh Deah 84.
+Regarding the permissibility of soaked beans that don't contain worms. Some forbid these because there is a part that seems to move when they are wet. I asked [in my dream] whether in this case we should be concerned for the opinion of those who forbid¹, or should we say that they are permitted, since when they are dried nothing is to be found.²
 
 footnotes:
 ¹ This is the opinion of Rabbeinu Yerucham 15:27,
-² The question discussed in Chullin 67a:15 is whether insects that grow inside detached fruit are forbidden under the category of 'those that swarm upon the earth" (Leviticus 11:41). See Tosafot on Chullin 67b:5, where Rabbeinu Tam and Rabbeinu Netanel reject this distinction, and cite Halakhot Gedolot 62 and Sheiltot of Rav Achai as supporting it. Nonetheless, the source in Tosafot add that 'beans known as pois
+² The question discussed in Chullin 67a:15 is whether insects that grow inside detached fruit are forbidden under the category of 'those that swarm upon the earth" (Leviticus 11:41). See Tosafot on Chullin 67b:5, where Rabbeinu Tam and Rabbeinu Netanel reject this distinction, and cite Halakhot Gedolot 62 and Sheiltot of Rav Achai as supporting it. Nonetheless, the source in Tosafot add that 'beans known as pois are permitted by all'. This is also the opinion of a responsum of Rashi cited in Beit Yosef Yoreh Deah 84.
 
 
 ###### Teshuvot Min HaShamayim 65:2
@@ -1901,10 +1901,10 @@ They responded: *"Are you any better than those who came before you?" (cf. Judge
 ועוד שאלתי על הפולין ומיני קטניות המחזיקים תולעים נקראים קניטונ"ס אם הם אסורים שיש לחוש שמא עודם מחוברים התליעו ויש בהם השרץ השורץ על הארץ או אם נאמר אחרי שנתלשו התליעו ולא פירשו מחיים והם מותרין:
 
 
-I also asked [in my dream] regarding beans and other legumes that contain insects known as *kanetons*¹, the insect or larvae of Melolontha beetles. Cf. Rashi on Avodah Zarah 28b:5 . Mishnah Machshirin 6:1 refers to an insect called כנימה, which Rashi on Chullin 13a:4 explains as 'the *coçons* (cocoons) that grow in beans and lentils'. They may be forbidden, since we might assume that the insects developed while the food was attached to the plant, and the insects are therefore classified as the forbidden "things that swarm upon the earth."(Leviticus 11:29). We might also assume that the insects developed after they were picked, and therefore do not fall into this category and are permitted.²
+I also asked [in my dream] regarding beans and other legumes that contain insects known as *kanetons*¹. They may be forbidden, since we might assume that the insects developed while the food was attached to the plant, and the insects are therefore classified as the forbidden "things that swarm upon the earth."(Leviticus 11:29). We might also assume that the insects developed after they were picked, and therefore do not fall into this category and are permitted.²
 
 footnotes:
-¹ possibly referring to the French hanneton
+¹ possibly referring to the French hanneton, the insect or larvae of  Melolontha beetles. Cf. Rashi on Avodah Zarah 28b:5 . Mishnah Machshirin 6:1 refers to an insect called כנימה, which Rashi on Chullin 13a:4 explains as 'the coçons (cocoons) that grow in beans and lentils'
 ² See previous question for the discussion of whether the insects were created while the fruit was attached to the ground renders them as 'swarming on the earth' and thus forbidden. Rashba (Torat Habayit Hakatzar III:3) describes two kinds of insects that may be present in beans, one that develops while the bean is attached and the second once detached, and thus recommends soaking the beans before cooking.
 
 
@@ -2000,11 +2000,11 @@ footnotes:
 ועוד שאלתי על המשחיתים פאת זקנם ומניחין חוט אחד על פני הפיאות ואח"כ מעבירין המספרים על אותו חוט שהשאירו ונעשה כאלו השחיתו הכל בתער, ושאלתי אם יש עבירה גדולה בדבר וצריך למחות להם בכל דבר שיוכל למחות או אם אין עבירה גדולה בדבר ואין צריך לריב עמהם:
 
 
-I also asked [in my dream] regarding those who destroy their beards while leaving one hair on each of the corners¹. Afterwards, they cut those remaining hairs with scissors, and it seems as if they had shaved their whole face with a razor², who permits scissors unconditionally, and Tosafot on Shevuot 2b:12. I asked whether this was a grave transgression, in which case I should protest as much as possible, or whether it is not so grave, and not worth fighting over³.
+I also asked [in my dream] regarding those who destroy their beards while leaving one hair on each of the corners¹. Afterwards, they cut those remaining hairs with scissors, and it seems as if they had shaved their whole face with a razor². I asked whether this was a grave transgression, in which case I should protest as much as possible, or whether it is not so grave, and not worth fighting over³.
 
 footnotes:
 ¹ i.e, the five parts of the beard that are not allowed to be shaved with a razor, see Makkot 20a.10 . See Siman 50, and notes there. Perhaps the style of cutting in this question is the same as the one referred to there, with a single line of hair remaining on the edge of the beard. Maimonides requires forty hairs to remain on each of the corners (Mishneh Torah, Foreign Worship 12:6), but see Beit Yosef Yoreh Deah 181 for discussion of manuscripts that have 'four' instead of 'forty', and compare Rashi on Makkot 20a:10 where the minimal amount is much greater.
-² On the issue of using the blade of scissors in place of a razor, see Mishneh Torah, ibid.
+² On the issue of using the blade of scissors in place of a razor, see Mishneh Torah, ibid., who permits scissors unconditionally, and Tosafot on Shevuot 2b:12
 ³ Compare Hagahot Rabbeinu Peretz on Sefer Mitzvot Katan 70, who calls those who leave one hair on their beards 'destructive infants' (בנים משחיתים)
 
 

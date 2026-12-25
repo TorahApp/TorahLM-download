@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (Segments: 1988)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 1961)
+Version (En): Sefaria Community Translation; Hilchot Kidushin, trans. by Steven H. Garten. HUC, 1975; Wikisource English Shulchan Aruch; Wikisource Shulchan Aruch; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 1961)
 
 
 ## Siman 1
@@ -4426,56 +4426,13 @@ The one who marries a woman with sex, his intention [is fulfilled] upon finishin
 
 
 **The Blessings of the Betrothal and if it Requires Ten**¹ • 4 paragraphs
-All who betroth a woman whether in person or through an agent recites a blessing (he or his agent) (Tur) [and there are those who say that another (R. Moses of Coucy and an anonymous commentator on the Mishnah) should recite a blessing and so it is customary]: “who sanctified us by his commandments and commanded us concerning *Arayot*² for which the punishment was death, the form depending upon the kind of incest. There is no literal translation of *Arayot*. It may be defined as any sexual act which is not considered moral and therefore is forbidden. There are certain relationships which have been prohibited either by Biblical or Rabbinic injunctions. They are:
-BIBLICAL PROHIBITIONS | TALMUDIC EXTENSIONS
-
-**A. CONSANGUINITY**
-
-a. In the Ascending Line
-
-1. Mother | Grandmother (paternal as well as maternal). 
-
-b. In the Descending Line
-
-2. Daughter (implied in granddaughter). 
-
-3. Granddaughter (son’s or daughter’s daughter). | Son’s or daughter’s granddaughter. 
-
-c. Collateral Consanguinity
-
-4. Sister and half-sister (either born in wedlock or not). 
-
-5. Father’s sister. | Grandfather’s sister. 
-
-6. Mother’s sister. | Grandmother’s sister. 
-
-**B. AFFINITY**
-
-a. Through One’s Own Marriage
-
-7. Wife’s mother. Wife’s Grandmother. | Wife’s stepmother not strictly prohibited, but objectionable. 
-
-8. Wife’s daughter (stepdaughter). 
-
-9. Wife’s granddaughter. 
-
-10. Wife’s sister (during the life time of the divorced wife). 
-
-b. Through Marriage of Near Blood Relation
-
-11. Father’s wife (stepmother). | Father’s or mother’s stepmother. 
-
-12. Father’s brother’s wife. | Mother’s brother’s wife; father’s uterine brother’s wife. 
-
-13. Son’s wife. | Grandson’s or great grandson’s wife. 
-
-14. Brother’s wife (except in the case of levirate). and prohibited to us relations with betrothed women,³ permitted to us women married under the *Ḥuppah*⁴ -- the term originally referred to the bridal canopy or bridal chamber and sometimes the wedding itself. In ancient times the *Ḥuppah* was the tent or room of the groom into which, at the end of the betrothal period, the bride was brought for the consummation of the marriage. In later times it became simply a canopy which was erected out of four sticks and a piece of cloth. There is still debate as to the legal consequences of a *Ḥuppah*. One view is that the *Ḥuppah* represents the groom’s home and this fulfills the need for the bride to be brought to the groom’s home for *Nissuin*. Another view is that the *Ḥuppah* embraces a private meeting for the consummation of the marriage proper. Today we use the *Ḥuppah* in the ceremony and have the marriage consummated at a later time. and by the betrothal ceremony: “Blessed are you Lord who blesses Israel.” [There are those who say the text of the blessing in different words by saying “and permitted to us marriage by means of *Ḥuppah* and *Kidushin*” (Tur) and concludes⁵ it with “Blessed are Thou who sanctifies his people Israel through *Ḥuppah* and *Kidushin*” (Thus wrote R. Asher Ben Yechiel) and thus it is customary in these lands] and after he finishes the blessing he shall betroth her.
+All who betroth a woman whether in person or through an agent recites a blessing (he or his agent) (Tur) [and there are those who say that another (R. Moses of Coucy and an anonymous commentator on the Mishnah) should recite a blessing and so it is customary]: “who sanctified us by his commandments and commanded us concerning *Arayot*² and prohibited to us relations with betrothed women,³ permitted to us women married under the *Ḥuppah*⁴ and by the betrothal ceremony: “Blessed are you Lord who blesses Israel.” [There are those who say the text of the blessing in different words by saying “and permitted to us marriage by means of *Ḥuppah* and *Kidushin*” (Tur) and concludes⁵ it with “Blessed are Thou who sanctifies his people Israel through *Ḥuppah* and *Kidushin*” (Thus wrote R. Asher Ben Yechiel) and thus it is customary in these lands] and after he finishes the blessing he shall betroth her.
 
 footnotes:
 ¹ The number ten refers to the number of male adults, ages 13 years or over, necessary for public synagogue service and certain other religious ceremonies. The Talmud derives this number from the term “edah” (community) which in the Torah is applied to the ten spies (Num. 14:27). Thus ten men constitute a congregation.
-² In Hebrew, the concept of incest is expressed in the word Arayot
+² In Hebrew, the concept of incest is expressed in the word Arayot for which the punishment was death, the form depending upon the kind of incest. There is no literal translation of Arayot. It may be defined as any sexual act which is not considered moral and therefore is forbidden. There are certain relationships which have been prohibited either by Biblical or Rabbinic injunctions. They are: BIBLICAL PROHIBITIONS | TALMUDIC EXTENSIONS  A. CONSANGUINITY  a. In the Ascending Line  1. Mother | Grandmother (paternal as well as maternal).  b. In the Descending Line  2. Daughter (implied in granddaughter).  3. Granddaughter (son’s or daughter’s daughter). | Son’s or daughter’s granddaughter.  c. Collateral Consanguinity  4. Sister and half-sister (either born in wedlock or not).  5. Father’s sister. | Grandfather’s sister.  6. Mother’s sister. | Grandmother’s sister.  B. AFFINITY  a. Through One’s Own Marriage  7. Wife’s mother. Wife’s Grandmother. | Wife’s stepmother not strictly prohibited, but objectionable.  8. Wife’s daughter (stepdaughter).  9. Wife’s granddaughter.  10. Wife’s sister (during the life time of the divorced wife).  b. Through Marriage of Near Blood Relation  11. Father’s wife (stepmother). | Father’s or mother’s stepmother.  12. Father’s brother’s wife. | Mother’s brother’s wife; father’s uterine brother’s wife.  13. Son’s wife. | Grandson’s or great grandson’s wife.  14. Brother’s wife (except in the case of levirate).
 ³ (but).
-⁴ Ḥuppah
+⁴ Ḥuppah -- the term originally referred to the bridal canopy or bridal chamber and sometimes the wedding itself. In ancient times the Ḥuppah was the tent or room of the groom into which, at the end of the betrothal period, the bride was brought for the consummation of the marriage. In later times it became simply a canopy which was erected out of four sticks and a piece of cloth. There is still debate as to the legal consequences of a Ḥuppah. One view is that the Ḥuppah represents the groom’s home and this fulfills the need for the bride to be brought to the groom’s home for Nissuin. Another view is that the Ḥuppah embraces a private meeting for the consummation of the marriage proper. Today we use the Ḥuppah in the ceremony and have the marriage consummated at a later time.
 ⁵ When a prayer begins with “Blessed art thou …” and concludes with “Blessed art thou …” it is called a long blessing. The words “Blessed art thou …” acts as the conclusion for the total blessing.
 
 
@@ -4487,12 +4444,12 @@ footnotes:
 נהגו להסדיר ברכה זו על כוס של יין ומברך עליו תחלה ואח"כ מברך ברכה זו ואם אין שם יין או שכר מברך אותה בפני עצמה:
 
 
-It is customary to arrange this blessing over a cup of wine and bless upon it first⁶ and afterwards make this blessing,⁷ and if there is no wine or any intoxicating drink, he blesses it⁸. by itself.
+It is customary to arrange this blessing over a cup of wine and bless upon it first⁶ and afterwards make this blessing,⁷ and if there is no wine or any intoxicating drink, he blesses it⁸ by itself.
 
 footnotes:
 ⁶ the wine.
 ⁷ See above, “by means of Ḥuppah and Kidushin.”
-⁸ Ibid
+⁸ Ibid.
 
 
 ###### Shulchan Arukh, Even HaEzer 34:3
@@ -4503,10 +4460,10 @@ footnotes:
 אם לא בירך ברכת אירוסין בשעה שקידש לא יברך אותה בשעת נשואין: הגה וי"א דמברכין אותה בשעת הנשואין (מרדכי פ"ק דכתובות) וכן נוהגין אפי' קידש אשה מזמן ארוך מברכין ברכת אירוסין תחת החופה וי"א דחוזר ומקדש אותה תחת החופה כדי שיהיו הקידושין סמוכין לברכה (ריב"ש סי' פ"ב) וע"ל סי' ל"ו ואם בירך כבר ברכת ארוסין בשעת קידושין הראשונים י"א דחוזרים ומברכין תחת החופה בלא הזכרת שם משום הרואים (שם בריב"ש לענין המקדש ע"י שליח) וכן נ"ל:
 
 
-If the man did not make the blessing of betrothal at the time of the betrothal he should not say it⁹. at the time of the marriage ceremony. [Note: There are those who say that one makes this blessing at the time of the marriage¹⁰ (Mordechai, Chapter 1, *Ketubot*), and thus it is customary (even if he had long since betrothed the woman) he should pronounce the blessing of betrothal under the *Ḥuppah*. And there are those who say that he should again betroth her under the *Ḥuppah*, in order that the betrothal should take place near the time of the blessing (R. Isaac Ben Sheshet #82; see below #36) and if the blessing of betrothal had already been pronounced at the time of the first betrothal there are those who say that one repeats the blessing under the *Ḥuppah* without mentioning the name of God because of the onlookers (*Ibid*., “concerning the matter of betrothal through an agent” and so it appears to me correct.)]
+If the man did not make the blessing of betrothal at the time of the betrothal he should not say it⁹ at the time of the marriage ceremony. [Note: There are those who say that one makes this blessing at the time of the marriage¹⁰ (Mordechai, Chapter 1, *Ketubot*), and thus it is customary (even if he had long since betrothed the woman) he should pronounce the blessing of betrothal under the *Ḥuppah*. And there are those who say that he should again betroth her under the *Ḥuppah*, in order that the betrothal should take place near the time of the blessing (R. Isaac Ben Sheshet #82; see below #36) and if the blessing of betrothal had already been pronounced at the time of the first betrothal there are those who say that one repeats the blessing under the *Ḥuppah* without mentioning the name of God because of the onlookers (*Ibid*., “concerning the matter of betrothal through an agent” and so it appears to me correct.)]
 
 footnotes:
-⁹ Ibid
+⁹ Ibid.
 ¹⁰ (ceremony).
 
 
@@ -4549,12 +4506,12 @@ footnotes:
 השליח נעשה עד לפיכך אם עשה שני שלוחים לקדש לו אשה א"צ עדים אחרים בד"א כשאין שם כפירת ממון כגון שקידשה בשטר או אפילו בכסף והיא מודה שקבלתו אלא שאומרת שלא קבלתו לשם קדושין אלא לשם פקדון אבל אם יש שם כפירת ממון שאומרת שלא קבלה מהם כסף (או שטר שיש בו שוה פרוטה) (המגיד משנה פ"ג) הרי זו ספק מקודשת:
 
 
-The agent¹³ becomes a witness, therefore if he appointed two agents to betroth for him a woman no other witnesses are necessary: To what does this refer? When there is no denial of money, as for example he betrothes her with a *Shetar*¹⁴, meaning writing. In the presence of two competent witnesses, the bridegroom hands over to the bride a deed in which is written, besides the names of the parties and the other particulars required for *Kidushin* by *Shetar*, “Behold you are consecrated unto me with this deed according to the law of Moses and of Israel.” Delivery to the bride and her acceptance constitute a legal marriage. or even with money and she acknowledges that she received it from him, but if she says that she did not receive it for the sake of betrothal, but instead for the sake of a deposit. However, if there is a denial of money, and she does say that she did not receive money from them (or a writ worth the equivalent of a *perutah*)¹⁵ had an average weight of 2 grams and an average size of 15 mm. The relation between *Perutah* and silver coinage is mentioned in the Talmud (*Kidushin* 2a,12a). (*Magid* *Mishnah*, Chapter 3) behold this is a doubtful betrothal.
+The agent¹³ becomes a witness, therefore if he appointed two agents to betroth for him a woman no other witnesses are necessary: To what does this refer? When there is no denial of money, as for example he betrothes her with a *Shetar*¹⁴ or even with money and she acknowledges that she received it from him, but if she says that she did not receive it for the sake of betrothal, but instead for the sake of a deposit. However, if there is a denial of money, and she does say that she did not receive money from them (or a writ worth the equivalent of a *perutah*)¹⁵ (*Magid* *Mishnah*, Chapter 3) behold this is a doubtful betrothal.
 
 footnotes:
 ¹³ (automatically).
-¹⁴ Formal legal document or deed, derived from the Akkadian sataru
-¹⁵ One of the Jewish coin denominations mentioned in Jewish sources. It is identified with the Hasmonean and Early Herodian coinage. The Hasmonian perutah
+¹⁴ Formal legal document or deed, derived from the Akkadian sataru, meaning writing. In the presence of two competent witnesses, the bridegroom hands over to the bride a deed in which is written, besides the names of the parties and the other particulars required for Kidushin by Shetar, “Behold you are consecrated unto me with this deed according to the law of Moses and of Israel.” Delivery to the bride and her acceptance constitute a legal marriage.
+¹⁵ One of the Jewish coin denominations mentioned in Jewish sources. It is identified with the Hasmonean and Early Herodian coinage. The Hasmonian perutah had an average weight of 2 grams and an average size of 15 mm. The relation between Perutah and silver coinage is mentioned in the Talmud (Kidushin 2a,12a).
 
 
 ###### Shulchan Arukh, Even HaEzer 35:3
@@ -4565,12 +4522,12 @@ footnotes:
 א"צ עדים במינוי האיש שליח לקדש לו אשה רק שהשליח והמשלח מודים בדבר ולא מקרי הודה רק אם הודה בפני עדים כדרך הודאה (ריב"ש סי' קצ"ג) אבל בשליחות האשה שהיא עושה שליח לקבל קדושין צריך שיהי' בעדים וי"א שגם בשליחות האיש צריך עדים: הגה וי"א דאף בשליחות האשה בלא עדים יש להחמיר (טור בשם הרא"ש) ואם לא היו עדים אצל הקדושין והאשה והשליח אומרים שנתקדשה כראוי ובא אחר וקדשה צריכה גט (ריב"ש סי' פ"ב) ואם אין עדים בדבר והמשלח כופר שעשאו שליח י"א דהוי ספק מקודשת (מרדכי פרק האיש מקדש) וי"א דאינה מקודשת כלל (ראבי"ה ור"י מינץ) וכן נראה עיקר:
 
 
-It is not necessary that witnesses be present when the man appoints an agent to betroth him a woman, only that the agent and the sender acknowledge this (this is not considered acknowledgement unless he acknowledges in the presence of witnesses as is the rule for an admission) (R. Isaac Ben Sheshet, paragraph 193). However,¹⁶ an agent of a woman, where she appoints an agent to accept betrothal, it is necessary that there be witnesses and there are those who say that also when a man appoints an agent you need witnesses. [Note: There are those who say even if a woman appoints an agent without witnesses we must be stringent¹⁷ (Tur in the name of R. Jacob Ben Asher) and if there are no witnesses to the betrothal and the woman and the agent say that she was betrothed properly, if another comes and betrothes her, she needs a bill of divorce¹⁸. The exact origin is unknown. In Mishnaic times it was a relatively simple document but later the document was expanded. The important features are the date, the place, the names of the parties, the signatures of the witnesses and the phrases which express separation. One of the most essential parts of the *Get* is the expression, “Thou art permitted to any man.” (R. Isaac Ben Sheshet, Chapter 83). And if there are no witnesses to the matter and the sender denies that he appointed him as an agent there are those who say this is a doubtful betrothal (R. Mordechai Ben Hillel, *Halachot*, Chapter “*Haish* *Mekadesh*”) and there are those who say that she is not betrothed at all (R. Eliezer B. Joel Halevi and R. Judah Mintz) and this appears to be correct.]
+It is not necessary that witnesses be present when the man appoints an agent to betroth him a woman, only that the agent and the sender acknowledge this (this is not considered acknowledgement unless he acknowledges in the presence of witnesses as is the rule for an admission) (R. Isaac Ben Sheshet, paragraph 193). However,¹⁶ an agent of a woman, where she appoints an agent to accept betrothal, it is necessary that there be witnesses and there are those who say that also when a man appoints an agent you need witnesses. [Note: There are those who say even if a woman appoints an agent without witnesses we must be stringent¹⁷ (Tur in the name of R. Jacob Ben Asher) and if there are no witnesses to the betrothal and the woman and the agent say that she was betrothed properly, if another comes and betrothes her, she needs a bill of divorce¹⁸ (R. Isaac Ben Sheshet, Chapter 83). And if there are no witnesses to the matter and the sender denies that he appointed him as an agent there are those who say this is a doubtful betrothal (R. Mordechai Ben Hillel, *Halachot*, Chapter “*Haish* *Mekadesh*”) and there are those who say that she is not betrothed at all (R. Eliezer B. Joel Halevi and R. Judah Mintz) and this appears to be correct.]
 
 footnotes:
 ¹⁶ (in the case of).
 ¹⁷ i.e., the betrothal is valid.
-¹⁸ Known in Hebrew as Get
+¹⁸ Known in Hebrew as Get. The exact origin is unknown. In Mishnaic times it was a relatively simple document but later the document was expanded. The important features are the date, the place, the names of the parties, the signatures of the witnesses and the phrases which express separation. One of the most essential parts of the Get is the expression, “Thou art permitted to any man.”
 
 
 ###### Shulchan Arukh, Even HaEzer 35:4
@@ -4904,13 +4861,13 @@ A woman cannot appoint an agent to accept betrothal from the agent of her husban
 
 
 **All the Laws Concerning Betrothal of a Minor** • 27 Paragraphs
-The father may betroth his daughter without her consent, all the time she is a minor. Likewise when she is a *na’arah*⁴⁷. *cit*., note 36. the father has control over her and the betrothal money belongs to him. Likewise he is entitled to her finds, to the production of her hands, and to her wedding contract.⁴⁸ in Hebrew. A document recording the financial obligations which the husband undertakes toward his wife in respect of, and consequent to, their obligations, which are imposed upon him by law. The main component is the amount determined by law as the minimum that the wife is entitled to receive from her husband or his estate on dissolution of the marriage. The liability of payment is pentateuchal. Exodus 22:15-16 but the halakhah is that the *Ketubah* is rabbinical law. If she be widowed or divorced from the betrothal, he is entitled to everything until she comes of age. Therefore the father accepts the betrothal money, etc. of his daughter from the day she is born until she comes of age. Even if she was a deaf-mute or insane and the father betrothed her, behold she is a fully married woman. If she were three years old and one day she may be betrothed by means of *Bi’ah*⁴⁹, she will upon completion of the act be betrothed. with the consent of her father. If she is younger than this, if her father hands her over for intercourse, she is not betrothed. [Note: There are those who say that there is no binding betrothal with a non-viable infant,⁵⁰. The term refers to an infant which has not survived a minimum of thirty days after birth. This concept developed so that all children could be considered to have had a full nine month gestation period. if his father accepted for her a betrothal and the one who betrothes her later betrothes her sister, she needs a bill of divorce.] (*Or Zarua*)
+The father may betroth his daughter without her consent, all the time she is a minor. Likewise when she is a *na’arah*⁴⁷ the father has control over her and the betrothal money belongs to him. Likewise he is entitled to her finds, to the production of her hands, and to her wedding contract.⁴⁸ If she be widowed or divorced from the betrothal, he is entitled to everything until she comes of age. Therefore the father accepts the betrothal money, etc. of his daughter from the day she is born until she comes of age. Even if she was a deaf-mute or insane and the father betrothed her, behold she is a fully married woman. If she were three years old and one day she may be betrothed by means of *Bi’ah*⁴⁹ with the consent of her father. If she is younger than this, if her father hands her over for intercourse, she is not betrothed. [Note: There are those who say that there is no binding betrothal with a non-viable infant,⁵⁰ if his father accepted for her a betrothal and the one who betrothes her later betrothes her sister, she needs a bill of divorce.] (*Or Zarua*)
 
 footnotes:
-⁴⁷ op
-⁴⁸ Ketubah
-⁴⁹ If a man in the presence of two competent witnesses, says to a woman. “Behold you are consecrated to me with this act of sexual intercourse according to the law of Moses and of Israel,” and in their presence the groom takes the bride into a private place for the purpose of Kidushin
-⁵⁰ In Hebrew Nephel
+⁴⁷ op. cit., note 36.
+⁴⁸ Ketubah in Hebrew. A document recording the financial obligations which the husband undertakes toward his wife in respect of, and consequent to, their obligations, which are imposed upon him by law. The main component is the amount determined by law as the minimum that the wife is entitled to receive from her husband or his estate on dissolution of the marriage. The liability of payment is pentateuchal. Exodus 22:15-16 but the halakhah is that the Ketubah is rabbinical law.
+⁴⁹ If a man in the presence of two competent witnesses, says to a woman. “Behold you are consecrated to me with this act of sexual intercourse according to the law of Moses and of Israel,” and in their presence the groom takes the bride into a private place for the purpose of Kidushin, she will upon completion of the act be betrothed.
+⁵⁰ In Hebrew Nephel. The term refers to an infant which has not survived a minimum of thirty days after birth. This concept developed so that all children could be considered to have had a full nine month gestation period.
 
 
 ###### Shulchan Arukh, Even HaEzer 37:2
@@ -5034,11 +4991,11 @@ If you appoint another agent and do not cancel the agency of the first explicitl
 קטנה או נערה שקידשה עצמה בלא דעת אביה או נשאת אינו כלום ואפי' מיאון אינה צריכה ואפי' שדכה אביה תחילה ואפי' נתרצה האב בפירוש אחר הקדושין וי"א שאם נתרצה האב כששמע הוי קדושין משעת שמיעה אפי' אם לא שידך ואפי' אם לא נתרצה מיד כששמע אלא שתק ולא מיחה ואח"כ נתרצה הוכיח סופו על תחילתו והוו קידושין משעת שמיעה אפילו נתאכלו המעות קודם שמיעה: הגה וי"א דאם נתאכלו המעות קודם לא הוי קידושין (מרדכי פרק האיש מקדש בשם רשב"ם וראבי"ה וראב"ן) בד"א כשלא מיחתה היא או אביה קודם שנתרצה אבל אם מיחתה היא או אביה קודם שנתרצה לא הוו קדושין אפילו נתרצה האב אח"כ: הגה וי"א דאם שמע האב ושתק ולא מיחה מיד הוי כאלו נתרצה (שם) ואם לא שמע האב או שהלך למדינת הים ונתגדלה הבת ושתקה ולא מיחתה גדלו הקידושין עמה וצריכה גט (ריב"ש סי' תע"ט) וי"א דבעינן שבעל אחר שנתגדלה (רשב"א סי' אלף רי"ט) ויש להחמיר כסברא הראשונה:
 
 
-A minor or a *na’arah* that betrothes herself without the knowledge of her father or marries herself, this has no validity at all and even a *mi’un*⁵⁷. is not needed. This is the case even if the father originally made the match and even if the father explicitly consented after the betrothal. There are those who say that if the father consented when he heard, there is a betrothal from the exact moment of hearing even if he did not make the match. Even if he did not consent immediately upon hearing but rather was quiet and did not object and afterward was satisfied, “the end of the matter proves the beginning” and there is betrothal from the moment of hearing even if the money was spent before hearing. [Note: There are those who say that if the money is spent before⁵⁸ there is no betrothal, Mordecai Chapter *Haish* *Mekadesh* in the name of R. Samuel b. Meir and R. Eleizer b. Joel Halevi and R. Eliezer b. Nathan.]
+A minor or a *na’arah* that betrothes herself without the knowledge of her father or marries herself, this has no validity at all and even a *mi’un*⁵⁷ is not needed. This is the case even if the father originally made the match and even if the father explicitly consented after the betrothal. There are those who say that if the father consented when he heard, there is a betrothal from the exact moment of hearing even if he did not make the match. Even if he did not consent immediately upon hearing but rather was quiet and did not object and afterward was satisfied, “the end of the matter proves the beginning” and there is betrothal from the moment of hearing even if the money was spent before hearing. [Note: There are those who say that if the money is spent before⁵⁸ there is no betrothal, Mordecai Chapter *Haish* *Mekadesh* in the name of R. Samuel b. Meir and R. Eleizer b. Joel Halevi and R. Eliezer b. Nathan.]
 To what does this refer: when she or her father did not object before he consented. However if she objected or her father objected before he consented there is no betrothal even if the father consents afterwards. [Note: There are those who say that if the father heard and was silent and did not object immediately it is as if he had consented, but if the father did not hear or if he went away on a trip and the daughter grew and she was quiet and did not object, then the betrothal grew with her and she needs a bill of divorce (R. Isaac Ben Sheshet Chapter 479). And there are those who say that he must have intercourse with her after she has grown⁵⁹ (R. Solomon Ben Adret Chapter 1 #1219). There are those who are strict according to the first opinion.
 
 footnotes:
-⁵⁷ When a minor daughter who has no father is married by her mother or brother it is not fully valid. She may renounce the marriage upon reaching majority. The process of renunciation is called mi’un
+⁵⁷ When a minor daughter who has no father is married by her mother or brother it is not fully valid. She may renounce the marriage upon reaching majority. The process of renunciation is called mi’un.
 ⁵⁸ (his hearing).
 ⁵⁹ Reached the age of maturity.
 
@@ -5168,13 +5125,13 @@ footnotes:
 מי שיש לו ה' בנים ועשו כולם את אביהם שליח לקדש להם ואמר אבי הבנים למי שיש לו ה' בנות אחת מבנותיך מקודשת לאחד מבני וקיבל האב הקדושין כל אחת צריכה גט מכל האחים מת אחד מהם כל אחת צריכה ארבעה גיטין וחליצה מאחד מהם:
 
 
-If one has five sons and they appoint their father as an agent to betroth for them⁸⁶ and the father of the sons says to one who has five daughters “One of your daughters is betrothed to one of my sons,” and the father accepts the betrothal,⁸⁷ each one requires a bill of divorce from each brother. If one brother dies, all of them⁸⁸ require four bills of divorce and *Halizah*⁸⁹ does not marry the *yevamah* (see note 30) the ceremony of *Ḥalizah* takes place, whereby the woman becomes released from the levirate tie and free to marry someone else. The ceremony is described in and originates from Deut. 25:7-10. The *Ḥalizah* ceremony is designed to shame the *levin* for not building up his brother’s house. The ceremony is completely described in *Halchot Yevamot*. (See article in the *Encyclopedia Judaica* vol. 13.) from one of them.
+If one has five sons and they appoint their father as an agent to betroth for them⁸⁶ and the father of the sons says to one who has five daughters “One of your daughters is betrothed to one of my sons,” and the father accepts the betrothal,⁸⁷ each one requires a bill of divorce from each brother. If one brother dies, all of them⁸⁸ require four bills of divorce and *Halizah*⁸⁹ from one of them.
 
 footnotes:
 ⁸⁶ (a woman).
 ⁸⁷ i.e., betrothal money.
 ⁸⁸ i.e., the daughters.
-⁸⁹ When the levin
+⁸⁹ When the levin does not marry the yevamah (see note 30) the ceremony of Ḥalizah takes place, whereby the woman becomes released from the levirate tie and free to marry someone else. The ceremony is described in and originates from Deut. 25:7-10. The Ḥalizah ceremony is designed to shame the levin for not building up his brother’s house. The ceremony is completely described in Halchot Yevamot. (See article in the Encyclopedia Judaica vol. 13.)
 
 
 ###### Shulchan Arukh, Even HaEzer 37:20
@@ -5284,10 +5241,10 @@ If after she came of age he said “I betrothed her and I divorced her while she
 אב שאמר שקידש בתו ואח"כ קדשה לאחר ואמר קדושי ראשון היו בפסולי עדות דאורייתא ואינם כלום נאמן (ול"נ דוקא תוך כדי דיבור נאמן וכמו שנתבאר בסמוך סעיף כ"ה):
 
 
-A father that said that he betrothed his daughter, and afterward betrothed her to another, and he said the first betrothal was done in the presence of witnesses disqualified by the Torah, and had no validity whatever, then he is believed. (It appears to me that only if he said this within a very brief time¹⁰². *cit*., note 81. is he believed, as was explained close by in paragraph 25.)
+A father that said that he betrothed his daughter, and afterward betrothed her to another, and he said the first betrothal was done in the presence of witnesses disqualified by the Torah, and had no validity whatever, then he is believed. (It appears to me that only if he said this within a very brief time¹⁰² is he believed, as was explained close by in paragraph 25.)
 
 footnotes:
-¹⁰² op
+¹⁰² op. cit., note 81.
 
 
 
@@ -5379,10 +5336,10 @@ footnotes:
 נתן לה פרוטה ואמר לה התקדשי לי בזה על מנת שאתן ליך מנה כשיתקיים התנאי יחולו הקדושין למפרע אע"פ שלא אמר מעכשיו שכל האומר על מנת כאומר מעכשיו דמי ואם קבלה קדושין מאחר קודם שיתקיים התנאי ואחר כך נתקיים התנאי אין קדושי השני כלום ואם אמר לה על מנת שאתן ליך מנה תוך ל' יום אם נתן לה תוך ל' יום הוי קידושין למפרע ואם לא נתן תוך ל' יום אינה מקודשת ואם קבלה קידושין מאחר תוך ל' יום מקודשת ואינה מקודשת עד ל' יום וכי שלמו ל' יום אם לא קיים ראשון תנאו פקעו קידושי קמא וגמרו קידושי בתרא ואינה צריכה גט מראשון ואם קיים ראשון תנאו אינה צריכ' גט משני:
 
 
-If he gave her a *Prutah* and said to her “Be betrothed to me with this on the condition that I will give you a *maneh*.”¹¹². When this system of coinage was introduced into Israel the *maneh* generally consisted of only 50 shekels. The shekel as a unit of weight for gold is first mentioned in Jewish sources in Genesis 24:22 and Joshua 7:21. In Genesis 23:16 one finds mention of the shekel as a unit of weight for silver. When the condition is fulfilled the betrothal will take effect retroactively even if he did not say “from now.” For anyone who says *al* *menath* it is as if he had said “from now.” Yet if she accepts betrothal from another before the conditions are fulfilled and afterwards the conditions were fulfilled, the betrothal of the second man is void. But if he said to her “on the condition that I will give to you a *maneh* within 30 days,” if he gave it to her within the thirty days behold it is a betrothal retroactively; if he did not give it within thirty days she is not betrothed, and if she accepts betrothal from another man during the thirty days she is betrothed but she is not betrothed¹¹³ until thirty days. When the thirty days are completed if the conditions of the first man are not fulfilled the betrothal of the first man is cancelled and the betrothal of the latter is complete and she does not require a bill of divorce from the former. If the former fulfills his condition she does not require a bill of divorce from the latter.
+If he gave her a *Prutah* and said to her “Be betrothed to me with this on the condition that I will give you a *maneh*.”¹¹² When the condition is fulfilled the betrothal will take effect retroactively even if he did not say “from now.” For anyone who says *al* *menath* it is as if he had said “from now.” Yet if she accepts betrothal from another before the conditions are fulfilled and afterwards the conditions were fulfilled, the betrothal of the second man is void. But if he said to her “on the condition that I will give to you a *maneh* within 30 days,” if he gave it to her within the thirty days behold it is a betrothal retroactively; if he did not give it within thirty days she is not betrothed, and if she accepts betrothal from another man during the thirty days she is betrothed but she is not betrothed¹¹³ until thirty days. When the thirty days are completed if the conditions of the first man are not fulfilled the betrothal of the first man is cancelled and the betrothal of the latter is complete and she does not require a bill of divorce from the former. If the former fulfills his condition she does not require a bill of divorce from the latter.
 
 footnotes:
-¹¹² Originally the shekel was a unit of weight for means of payment in gold and silver. In the third millenium BCE one finds this unit of weight in Babylonia. Sixty Babylonian shekels were a maneh
+¹¹² Originally the shekel was a unit of weight for means of payment in gold and silver. In the third millenium BCE one finds this unit of weight in Babylonia. Sixty Babylonian shekels were a maneh. When this system of coinage was introduced into Israel the maneh generally consisted of only 50 shekels. The shekel as a unit of weight for gold is first mentioned in Jewish sources in Genesis 24:22 and Joshua 7:21. In Genesis 23:16 one finds mention of the shekel as a unit of weight for silver.
 ¹¹³ i.e., this is a pending situation.
 
 
@@ -5419,11 +5376,11 @@ He who says to a woman “Behold you are betrothed to me on the condition that m
 על מנת שלא ימחה אבי ושמע ומיחה אינה מקודשת לא מיחה או שמת הרי זו מקודשת (וע' בסמוך ס"ס י') מת הבן ואח"כ שמע האב מלמדין את האב שיאמר איני רוצה כדי שלא יהיו קידושין ולא תפול לפני היבם וי"א דאומר ע"מ שירצה דינו כאומר ע"מ שלא ימחה ויש מי שאומר שדינו כאומר ע"מ שישתוק:
 
 
-“On the condition that my father will not protest,” if he hears and protests she is not betrothed. If he does not protest or dies behold she is betrothed (see close to here end of paragraph 10), if the son dies and afterward the father hears,¹¹⁵ we instruct the father that he should say “I do not approve,” in order that there will be no betrothal and that she will not be subjected to the position of *Yibbum*.¹¹⁶) and the brother of the deceased (the *yavam* or *levir*) which is prescribed in Deuteronomy 25:5-6. There are those who say that one who says “on condition that he¹¹⁷ approves” has the same ruling as one who says that he will not protest. There is one that says that the ruling is the same as one who says: “on condition that he be silent.”
+“On the condition that my father will not protest,” if he hears and protests she is not betrothed. If he does not protest or dies behold she is betrothed (see close to here end of paragraph 10), if the son dies and afterward the father hears,¹¹⁵ we instruct the father that he should say “I do not approve,” in order that there will be no betrothal and that she will not be subjected to the position of *Yibbum*.¹¹⁶ There are those who say that one who says “on condition that he¹¹⁷ approves” has the same ruling as one who says that he will not protest. There is one that says that the ruling is the same as one who says: “on condition that he be silent.”
 
 footnotes:
 ¹¹⁵ of the proposed betrothal.
-¹¹⁶ This refers to the marriage between a widow whose husband died without offspring (the yevamah
+¹¹⁶ This refers to the marriage between a widow whose husband died without offspring (the yevamah) and the brother of the deceased (the yavam or levir) which is prescribed in Deuteronomy 25:5-6.
 ¹¹⁷ i.e., the father.
 
 
@@ -5551,10 +5508,10 @@ On condition that I have a *maneh* in a specific place, if he has it in that sam
 ע"מ שיש לי בית כור עפר אם יש עדים שיש לו הרי זו מקודשת ואם לאו הרי זו מקודשת מספק שמא יש לו והוא אומר אין לי כדי לקלקלה:
 
 
-On condition that I have a *bet* *khor* *of* *land*¹²⁶ of grain. if there are witnesses that he has, behold she is betrothed, and if not, then she is betrothed out of doubt, lest he has it and says “I do not” in order to harm her.
+On condition that I have a *bet* *khor* *of* *land*¹²⁶ if there are witnesses that he has, behold she is betrothed, and if not, then she is betrothed out of doubt, lest he has it and says “I do not” in order to harm her.
 
 footnotes:
-¹²⁶ A piece of land large enough to plant a khor
+¹²⁶ A piece of land large enough to plant a khor of grain.
 
 
 ###### Shulchan Arukh, Even HaEzer 38:20
@@ -5590,10 +5547,10 @@ footnotes:
 היה לו בית כור עפר והיו בו בקעים עמוקים י' טפחים או סלעים גבוהים י' טפחים אם היו הבקעים מלאים מים הרי הן כסלעים ואין נמדדין עמו מפני שאינם ראויים לזריעה ואם אינם מלאים מים נמדדין עמו מפני שהן ראוים לזריעה ובור מלא מים אע"פ שאינו בר זריעה נמדד עמו:
 
 
-If he has a *bet khor of land* and there are ravines ten fists deep or boulders ten fists high; or gullies full of water, they are like boulders. They are not to be counted with it¹²⁸. since they are not suitable to plant.¹²⁹ If they are not filled with water they are measured with it since they are suitable for planting. And a cistern filled with water, even though it is not sowable it is measured with it.
+If he has a *bet khor of land* and there are ravines ten fists deep or boulders ten fists high; or gullies full of water, they are like boulders. They are not to be counted with it¹²⁸ since they are not suitable to plant.¹²⁹ If they are not filled with water they are measured with it since they are suitable for planting. And a cistern filled with water, even though it is not sowable it is measured with it.
 
 footnotes:
-¹²⁸ Ibid
+¹²⁸ Ibid.
 ¹²⁹ They cannot be adequately watered.
 
 
@@ -5619,17 +5576,13 @@ footnotes:
 ע"מ שאני עשיר ונמצא עני או עני ונמצא עשיר על מנת שאני כהן ונמצא לוי או לוי ונמצא כהן נתין ונמצא ממזר או ממזר ונמצא נתין בן עיר ונמצא בן כרך בן כרך ונמצא בן עיר ע"מ שביתי קרוב למרחץ ונמצא רחוק רחוק ונמצא קרוב ע"מ שיש לי שפחה או בת גדולה או אופה ואין לו ע"מ שאין לו ויש לו ע"מ שיש לו אשה ובנים ואין לו ע"מ שאין לו ויש לו בכל אלו או שאמר התקדשי לי בכוס זה של יין ונמצא של דבש או דבש ונמצא מים כגון שהיה מכוסה ולא הכירה בו עד אחר כך בכל אלו והדומה להם אפילו אמרה בלבי היה להתקדש לו אפילו לא יתקיים התנאי אינה מקודשת לא שנא אם קיבלה היא הקידושין לא שנא אמרה לשליח לקבלם בתנאי ושינה השליח וכן אם היא הטעתו אפילו אמר בלבי היה לקדשה אף על פי שהטעני אינה מקודשת: הגה אא"כ אמרה כן בפירוש בשעת הקדושין ושמע הבעל ושתק (טור) וכן אם היא הטעתו (ואמר בפירוש ואע"פ שלא יהיה כן) קידושיו קידושין אבל אם כנסה סתם ואמר כסבור הייתי שהיא כהנת והיא לויה או לויה והיא כהנת עשירה והיא עניה עניה והיא עשירה הרי זו מקודשת:
 
 
-“On condition that I am rich, and found to be poor or poor and found to be rich”; “On condition that I am a Priest¹³¹-*reshut* *Kohen* (with the permission of the Kohen) added to the Grace after Meals.
-c) the laws prohibiting contact with the dead except for close relatives and *met* *mitsva* are in full force.
-d) the laws prohibiting marriage to a *Zonah*, a *halalah*, a proselyte, a divorcee, a widow who has received *ḥalizah* are still in effect.
-e) he is entitled to the priest’s position at the ceremony of the redemption of the first born male.
-Reform Judaism does not follow all the traditional laws applying to a Kohen. and found to be a Levite¹³² or a Levite and found to be a Priest;” *Netin*¹³³ and found to be a *Mamzer*¹³⁴. A *mamzer* is the issue of a couple whose sexual relationship is forbidden according to the Torah and is punishable by excommunication or death. A *mamzer* is also the descendant of a *mamzer*. According to Deut. 23:3: “A *mamzer* shall not enter the congregation of the Lord” and may not marry a legitimate Jew or Jewess. Legally the status of a *mamzer* is no different than any other Jew except with regard to marriage. The *mamzer* is eligible to hold any public office and he or she maintains their appropriate inheritance rights. or *Mamzer* and found to be *Netin*; a town dweller and found to be a city dweller or a city dweller and found to be a town dweller; “on condition that my house is close to a bath” and it is found to be far, far and it is found close; “on condition that I have a slave girl” or “grown daughter or a baker” and he does not have, on condition that he does not have and he has; “on condition that he has a wife and sons”¹³⁵ and he does not, on condition that he does not have and he does have; in all of these, or if he said I betrothed you to me with this cup of wine and it is found to be honey or honey and it was found to be water, for example that it was covered and she did not recognize it until afterwards, in all these and similar events even if she said “in my heart I intended to be betrothed to him,” even if the condition is not fulfilled she is not betrothed. It makes no difference if she accepts the betrothal; it makes no difference if she told the agent to accept for her with conditions and the agent changed it, and the same holds true if she deceived him, even if he said¹³⁶ “In my heart I intended to betroth her” even though she fooled me, she is not betrothed. [Note: Except if afterwards she explicitly said so at the time of betrothal and the husband heard and was silent (Tur) and similarly if she deceived him (and he said explicitly, even if it was not the case) the betrothal is betrothal.] However if he married her¹³⁷ and he said “I thought that she was a Kohenet and she is a Levitess,” or¹³⁸ a Levitess and she is a Kohenet, rich¹³⁹ and she is poor, poor¹⁴⁰ and she is rich behold she is betrothed.
+“On condition that I am rich, and found to be poor or poor and found to be rich”; “On condition that I am a Priest¹³¹ and found to be a Levite¹³² or a Levite and found to be a Priest;” *Netin*¹³³ and found to be a *Mamzer*¹³⁴ or *Mamzer* and found to be *Netin*; a town dweller and found to be a city dweller or a city dweller and found to be a town dweller; “on condition that my house is close to a bath” and it is found to be far, far and it is found close; “on condition that I have a slave girl” or “grown daughter or a baker” and he does not have, on condition that he does not have and he has; “on condition that he has a wife and sons”¹³⁵ and he does not, on condition that he does not have and he does have; in all of these, or if he said I betrothed you to me with this cup of wine and it is found to be honey or honey and it was found to be water, for example that it was covered and she did not recognize it until afterwards, in all these and similar events even if she said “in my heart I intended to be betrothed to him,” even if the condition is not fulfilled she is not betrothed. It makes no difference if she accepts the betrothal; it makes no difference if she told the agent to accept for her with conditions and the agent changed it, and the same holds true if she deceived him, even if he said¹³⁶ “In my heart I intended to betroth her” even though she fooled me, she is not betrothed. [Note: Except if afterwards she explicitly said so at the time of betrothal and the husband heard and was silent (Tur) and similarly if she deceived him (and he said explicitly, even if it was not the case) the betrothal is betrothal.] However if he married her¹³⁷ and he said “I thought that she was a Kohenet and she is a Levitess,” or¹³⁸ a Levitess and she is a Kohenet, rich¹³⁹ and she is poor, poor¹⁴⁰ and she is rich behold she is betrothed.
 
 footnotes:
-¹³¹ The priest is the principle functionary in the divine services. They engage in cultic ceremonies which are conducted mainly in the Temple (in Jerusalem prior to 70 A.D.). In general the priest’s post is authorized by hereditary right and they constitute a distinct class separate from the rest of the people. The Hebrew term used to designate a priest is Kohen. According to sections of the Torah the right or priesthood is maintained exclusively for one family of the levite tribe, the family of Aaron.In modern times the priest has the following privileges:a) the right to be called first to the reading of the Torah.b) the privilege of having the phrase, bi
+¹³¹ The priest is the principle functionary in the divine services. They engage in cultic ceremonies which are conducted mainly in the Temple (in Jerusalem prior to 70 A.D.). In general the priest’s post is authorized by hereditary right and they constitute a distinct class separate from the rest of the people. The Hebrew term used to designate a priest is Kohen. According to sections of the Torah the right or priesthood is maintained exclusively for one family of the levite tribe, the family of Aaron. In modern times the priest has the following privileges: a) the right to be called first to the reading of the Torah. b) the privilege of having the phrase, bi-reshut Kohen (with the permission of the Kohen) added to the Grace after Meals. c) the laws prohibiting contact with the dead except for close relatives and met mitsva are in full force. d) the laws prohibiting marriage to a Zonah, a halalah, a proselyte, a divorcee, a widow who has received ḥalizah are still in effect. e) he is entitled to the priest’s position at the ceremony of the redemption of the first born male. Reform Judaism does not follow all the traditional laws applying to a Kohen.
 ¹³² The tribe of Levi was singled out as the servants of God in the Temple. They were chosen “in place of all the first born among the Israelite people” (Num. 3:40-43). Though priests came from one family of the tribe of Levi all Levites served as attendants to the Priesthood. The superiority of the family of Aaron over the Levites is clearly stressed in Exodus, Leviticus and Numbers. Since the destruction of the Temple the Levite has no special privileges except being called second after the Kohen to Torah, and washing the hands of the Kohen before the latter blesses the people. Their first born sons need not be redeemed.
 ¹³³ Usually non-Jewish temple slaves. Traditionally they were considered descendants of the Gibeonites. This group was considered a second type of those in the prohibited category.
-¹³⁴ Usually translated as “bastard” but the true definition is found in Kidushin 3:12 “If she cannot contract a legally valid marriage to this man, but can contract a legally valid marriage to others, her offspring [from the former] is a mamzer
+¹³⁴ Usually translated as “bastard” but the true definition is found in Kidushin 3:12 “If she cannot contract a legally valid marriage to this man, but can contract a legally valid marriage to others, her offspring [from the former] is a mamzer. A mamzer is the issue of a couple whose sexual relationship is forbidden according to the Torah and is punishable by excommunication or death. A mamzer is also the descendant of a mamzer. According to Deut. 23:3: “A mamzer shall not enter the congregation of the Lord” and may not marry a legitimate Jew or Jewess. Legally the status of a mamzer is no different than any other Jew except with regard to marriage. The mamzer is eligible to hold any public office and he or she maintains their appropriate inheritance rights.
 ¹³⁵ (children).
 ¹³⁶ (afterwards).
 ¹³⁷ (without conditions).
@@ -5646,13 +5599,13 @@ footnotes:
 ע"מ שאני יודע לקרות צריך שיקרא התורה ויתרגם אותה תרגום אונקלוס הגר (וי"א דאם יודע לקרות ולתרגם ג' פסוקים סגי) ואם אמר לה ע"מ שאני קראה צריך להיות יודע תורה נביאים וכתובים בדקדוק יפה:
 
 
-“On condition that I know to read”:¹⁴¹ it is necessary that he read the Torah and he translate according to the Targum of Onkelos the Proselyte.¹⁴² *Onkelos*. This translation takes its name from Hebrew *tirgem* to translate and the name of the translator. It is considered so authoritative that the weekly portion of Torah is enjoined to be read privately “twice in the original and once in the Targum” (Berachot 8a). (There are those who say that if he knows to read and to translate three verses it is enough), yet if he said to her on condition that I am an expert in scriptural reading he needs to know Torah, Prophets¹⁴³ and Writings¹⁴⁴ accurately.
+“On condition that I know to read”:¹⁴¹ it is necessary that he read the Torah and he translate according to the Targum of Onkelos the Proselyte.¹⁴² (There are those who say that if he knows to read and to translate three verses it is enough), yet if he said to her on condition that I am an expert in scriptural reading he needs to know Torah, Prophets¹⁴³ and Writings¹⁴⁴ accurately.
 
 footnotes:
 ¹⁴¹ (Torah).
-¹⁴² The Aramaic translation of the Torah which is usually considered most authoritative, is Targum
-¹⁴³ The second section of the Hebrew Bible. This section is divided into Early Prophets and Later Prophets. The fomer includes the following books:JoshuaJudgesSamuel I & IIKings I & IIThe latter includes:IsaiahJeremiahEzekial andThe twelve minor prophetsHoseaJoelAmosObadiahJonahMicahNahumHabakkukZephaniahHaggaiZechariahMalachiUnlike the Torah, which is traditionally considered to be a divine writing, these books are ascribed to the man for whom they are named. While they do not have the authority of Pentateuchal books they are revered by most because their authors are considered to have repeated God’s words.
-¹⁴⁴ The third section of the Hebrew Bible. The books of this section are:1These books are believed to be the result of human inspiration. They were not considered part of the Prophets because they did not conform to the special ideological content or historical-philosophical framework of that body.
+¹⁴² The Aramaic translation of the Torah which is usually considered most authoritative, is Targum Onkelos. This translation takes its name from Hebrew tirgem to translate and the name of the translator. It is considered so authoritative that the weekly portion of Torah is enjoined to be read privately “twice in the original and once in the Targum” (Berachot 8a).
+¹⁴³ The second section of the Hebrew Bible. This section is divided into Early Prophets and Later Prophets. The fomer includes the following books: Joshua Judges Samuel I & II Kings I & II The latter includes: Isaiah Jeremiah Ezekial and The twelve minor prophets Hosea Joel Amos Obadiah Jonah Micah Nahum Habakkuk Zephaniah Haggai Zechariah Malachi Unlike the Torah, which is traditionally considered to be a divine writing, these books are ascribed to the man for whom they are named. While they do not have the authority of Pentateuchal books they are revered by most because their authors are considered to have repeated God’s words.
+¹⁴⁴ The third section of the Hebrew Bible. The books of this section are:1 These books are believed to be the result of human inspiration. They were not considered part of the Prophets because they did not conform to the special ideological content or historical-philosophical framework of that body.
 
 
 ###### Shulchan Arukh, Even HaEzer 38:26
@@ -5663,10 +5616,10 @@ footnotes:
 ע"מ שאני יודע לשנות צריך להיות יודע המשנה (וי"א דאם יודע מדרשי התלמוד מקודשת) (טור בשם הרא"ש) ואם אמר ע"מ שאני תנאה צריך להיות יודע לקרות המשנה וספרא וספרי ותוספתא של רבי חייא:
 
 
-“On condition that I know to study *Mishnah*,”¹⁴⁵ means to (a) repeat (b) to study something handed down. In this text its meaning is the collection of oral lore made by Judah Ha Nasi (200 A.D.). Here the word is used to connote Tannaitic Literature in general. it is necessary that he know the *Mishnah* (There are those who say that if he knows the talmudic midrashim she is betrothed) (Tur in the name of the Rabenu Asher) if he said on condition that I am an expert in Tannaitic Literature it is necessary that he know to read the *Mishnah*, *Siphra*,¹⁴⁶ *Siphray*¹⁴⁷ and the *Tosephta* of Rabbi Hiyah.
+“On condition that I know to study *Mishnah*,”¹⁴⁵ it is necessary that he know the *Mishnah* (There are those who say that if he knows the talmudic midrashim she is betrothed) (Tur in the name of the Rabenu Asher) if he said on condition that I am an expert in Tannaitic Literature it is necessary that he know to read the *Mishnah*, *Siphra*,¹⁴⁶ *Siphray*¹⁴⁷ and the *Tosephta* of Rabbi Hiyah.
 
 footnotes:
-¹⁴⁵ The verb shaneh
+¹⁴⁵ The verb shaneh means to (a) repeat (b) to study something handed down. In this text its meaning is the collection of oral lore made by Judah Ha Nasi (200 A.D.). Here the word is used to connote Tannaitic Literature in general.
 ¹⁴⁶ “The Book” on Leviticus contains almost all legal material. The name Siphra, lit., “the book,” is due to the fact that children began their study with the third book of the Torah, not the first. This book reflects the exegesis of Akiba who found scope in all sorts of linguistic peculiarities, the duplication of expressions, even particles and letters for arriving at new ordinances and deductions.
 ¹⁴⁷ Also of the school of Akiba. It is an exegetic work on the strictly legal part of Deuteronomy, 12-26.
 
@@ -5679,12 +5632,12 @@ footnotes:
 על מנת שאני תלמיד כל ששואלים אותו דבר אחד בתלמודו ואומרו ואפילו בהלכות החג שמלמדים אותן ברבים מדברים הקלים סמוך לחג כדי שיהיו כל העם בקיאים בהם:
 
 
-“On condition that I am a student,”: they¹⁴⁸ ask him one thing that he studied and he says it¹⁴⁹ even of the laws of Hag,¹⁵⁰ Holiday. Shavuot is, traditionally, held in the spring season and the reception of the Ten Commandments by Moses is celebrated. that they are taught in public from the easier subjects, close to *Hag* in order that all the people will be knowledgeable in them.
+“On condition that I am a student,”: they¹⁴⁸ ask him one thing that he studied and he says it¹⁴⁹ even of the laws of Hag,¹⁵⁰ that they are taught in public from the easier subjects, close to *Hag* in order that all the people will be knowledgeable in them.
 
 footnotes:
 ¹⁴⁸ (he is betrothed whenever).
 ¹⁴⁹ (correctly).
-¹⁵⁰ This is the rabbinic term for the holiday of Sahvuot. Translated it means The
+¹⁵⁰ This is the rabbinic term for the holiday of Sahvuot. Translated it means The Holiday. Shavuot is, traditionally, held in the spring season and the reception of the Ten Commandments by Moses is celebrated.
 
 
 ###### Shulchan Arukh, Even HaEzer 38:28
@@ -5695,12 +5648,12 @@ footnotes:
 ע"מ שאני חכם כל ששואלים אותו דבר חכמה דהיינו דבר התלוי בסברא בכל מקום ואומרה:
 
 
-“On condition that I am a scholar”: they¹⁵¹. *cit*., 148. ask a matter of wisdom that is dependant on thinking in any place¹⁵² and he said it.¹⁵³. *cit*., 149.
+“On condition that I am a scholar”: they¹⁵¹ ask a matter of wisdom that is dependant on thinking in any place¹⁵² and he said it.¹⁵³
 
 footnotes:
-¹⁵¹ op
+¹⁵¹ op. cit., 148.
 ¹⁵² (in the holy texts).
-¹⁵³ op
+¹⁵³ op. cit., 149.
 
 
 ###### Shulchan Arukh, Even HaEzer 38:29
@@ -6794,20 +6747,20 @@ One who ordered that [his executor] give his daughter some sum of money for her 
 
 **Betrothal Law in the Matters of Sustenance, Burial and Inheritance; Whether or not there is a “Ketubah”** (7 paragraphs)
 A betrothed woman is prohibited (to have intercourse with) her (future) husband, according to the rabbis (lit. the Sofrim²), as long as she is in her father’s house (i.e. if she is not yet married). One who has intercourse with his betrothed (before they are married), while she is still in her father’s house, must receive the “rabbinic lashes”³.
-*HAGAH*:⁴ (Table Cloth), supplementary notes from the Ashkenzai (Eastern European) point of view to the Sfardi-oriented *Shulḥan Arukh* of Josef Caro. They are even prohibited from “yiḥud”⁵; therefore, one who is with his betrothed in any house (i.e. in private) must recite the seven benedictions⁶, because they might have intercourse (Mordecai⁷, Chapter 1 of Ketubot). There are those who say that they should not dwell together (before they are married) so that they will not grow tired of each other (*Kol Bo*⁸). They should be cautious (and not dwell together in the same house) after only preliminary arrangements for betrothal have been made (but before the betrothal) (*Ḥidushe Agudah*⁹, first chapter of Ketubot).
+*HAGAH*:⁴ They are even prohibited from “yiḥud”⁵; therefore, one who is with his betrothed in any house (i.e. in private) must recite the seven benedictions⁶, because they might have intercourse (Mordecai⁷, Chapter 1 of Ketubot). There are those who say that they should not dwell together (before they are married) so that they will not grow tired of each other (*Kol Bo*⁸). They should be cautious (and not dwell together in the same house) after only preliminary arrangements for betrothal have been made (but before the betrothal) (*Ḥidushe Agudah*⁹, first chapter of Ketubot).
 *TEXT*: Even if he has betrothed her by intercourse¹⁰, he is prohibited from having intercourse with her a second time (while she is still) in her father’s house, until he brings her into his house and (there) has “yiḥud” with her, thereby formally “setting her aside” (dedicating) for him. This “yiḥud” is called taking her into the “ḥupah”¹¹, and this is universally considered as marriage.
 (In the case of) one who has intercourse with his betrothed for the sake of marriage - after he has betrothed her, she is considered married from the (moment of) first genital contact; she is then his wife in all matters.
 One must say the groom’s benedictions¹² in the groom’s house before the marriage (i.e. before intercourse for the sake of marriage).
-*HAGAH*: There are those who say that the “ḥupah” is not (the) “yiḥud” (itself), rather it is only when the groom brings her to his house for the sake of marriage (so wrote the Rin¹³ on the first chapter of Ketubot). And there are those who say that the “ḥupah” is (only) when they spread a cloth over their heads at the time of the benediction (the *Bet Josef*¹⁴ (cf. footnote 17). mentions this).
+*HAGAH*: There are those who say that the “ḥupah” is not (the) “yiḥud” (itself), rather it is only when the groom brings her to his house for the sake of marriage (so wrote the Rin¹³ on the first chapter of Ketubot). And there are those who say that the “ḥupah” is (only) when they spread a cloth over their heads at the time of the benediction (the *Bet Josef*¹⁴ mentions this).
 There are those who say that the “ḥupah” of a virgin is from the moment that she is carried in the “marriage litter”¹⁵ (or hymn procession); and that of a widow, when she has “yiḥud” (Tosafot¹⁶ to Chapter 1 of Yoma).
 The custom is widespread now: to call the “ḥupah” that place where a spread curtain is brought in (held high by poles), under which the bride and groom are led in public and he betrothes her there, and the benedictions of betrothal and marriage are pronounced; after which they are led to their house and they eat together in a private place. This is the customary “ḥupah” nowadays. See below, Chapter 62 paragraph 9, and Chapter 60.
 
 footnotes:
 ² Lit. “scribes”. Since the return from the Babylonian Exile (dated approximately with the time of Ezra in the 5th century B.C.E.), the sofer functioned originally as the teacher or sage, but, in later times, as the professional copyist of the Torah and other religious articles.
 ³ Lit. “beating for rebellion”. This penalty was imposed for specific crimes against the rabbinic law, or to compel the performance of a specific law of the Torah. It could be imposed without the judicial formalities which surrounded the infliction of the forty Biblical stripes.
-⁴ Introductory word signifying comments by Moses Ben Israel Isserles (cf. footnote 35) as contained in the Mapah
+⁴ Introductory word signifying comments by Moses Ben Israel Isserles (cf. footnote 35) as contained in the Mapah (Table Cloth), supplementary notes from the Ashkenzai (Eastern European) point of view to the Sefardi-oriented Shulḥan Arukh of Josef Caro.
 ⁵ From the Hebrew root meaning “together” or “unity”. The couple stays alone in a private room. This is considered evidence that co-habitation has taken place.
-⁶ The blessings recited at the wedding ceremony and at every meal during the subsequent week, when a new guest eats with the couple and a “minyan” (ten men) is at the meal.The first blessing is over the wine, the second honoring the creation of Adam and Eve, the intermediate blessings are specific to the couple, while the last is an invocation for all Israel.
+⁶ The blessings recited at the wedding ceremony and at every meal during the subsequent week, when a new guest eats with the couple and a “minyan” (ten men) is at the meal. The first blessing is over the wine, the second honoring the creation of Adam and Eve, the intermediate blessings are specific to the couple, while the last is an invocation for all Israel.
 ⁷ Kordecai ben Hillel HaCohen (1240-1298). German commentator to the Talmud and other rabbinic material.
 ⁸ Anonymous author. 14th century collection of laws.
 ⁹ Rabbi Alexander HaCohen Zoslin (14th century), Frankfort. Condensation of Talmudic laws and decisions.
@@ -6815,7 +6768,7 @@ footnotes:
 ¹¹ Generally accepted to refer to a bridal canopy consisting of a “tallit” (prayer shawl) or a piece of other cloth, stretched over four sticks. It is often placed in the synagogue, but frequently in an outside location.
 ¹² The seven benedictions (cf. footnote 6).
 ¹³ Rabbi Nisim ben Reuven Gerundi (1340 - 1380), Barcelona. Commentary on Alfasi (cf footnote 32).
-¹⁴ Rabbi Josef Caro (1488 - 1575), Safad. Commentary on the Tur
+¹⁴ Rabbi Josef Caro (1488 - 1575), Safad. Commentary on the Tur (cf. footnote 17).
 ¹⁵ Not to be confused with the “ḥupah”. As is evident from the text, certain customs were prevelant in the bringing of a bride to the marriage ceremony, of which the procession in the case of a virgin bride is an example. (Cf. viz. the etymology of the term in Chapter 2.).
 ¹⁶ Commentary and notes to the Talmud and the commentary of Rashi (cf. footnote 36). First among the Tosafists were Rashi’s grandsons.
 
@@ -6852,11 +6805,11 @@ One must write the “Ketubah” before entrance into the “ḥupah”; only af
 
 
 One is responsible for the sustenance of his betrothed (before they are married) only if she had been receiving support from her brothers (if their father had died), for she only receives support from her brothers until she is betrothed or reaches the age of maturity (majority); before this she is not expected to support herself.
-*HAGAH*: There are those who say that he is not responsible for her sustenance at all (the *Tur*¹⁷ (“The Four Rows”). Compendium by Jacob ben Asher (14th century), Spain. quoting the Rosh¹⁸ Commentary on Talmud.).
+*HAGAH*: There are those who say that he is not responsible for her sustenance at all (the *Tur*¹⁷ quoting the Rosh¹⁸).
 
 footnotes:
-¹⁷ Arba’ah Turim
-¹⁸ Asher ben Jeḥiel (1250 - 1328), Germany, Southern France and Toledo. Author of Rabbenu Asher
+¹⁷ Arba’ah Turim (“The Four Rows”). Compendium by Jacob ben Asher (14th century), Spain.
+¹⁸ Asher ben Jeḥiel (1250 - 1328), Germany, Southern France and Toledo. Author of Rabbenu Asher Commentary on Talmud.
 
 
 ###### Shulchan Arukh, Even HaEzer 55:5

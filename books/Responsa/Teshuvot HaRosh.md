@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): She'elot u'Teshuvot haRosh, Vilna, 1881 (Segments: 2033, License: Public Domain)
 
-Version (En): [fr] (Segments: 40)
+Version (En): Sefaria Responsa Anthology; Sefaria Community Translation (Segments: 38)
 
 
 ## Klal 1
@@ -8916,18 +8916,12 @@ Asher b. R. Yehiel of blessed memory
 מורינו נהגו כאן פחותים וגרועים מבעלי מלאכות לישא היום אשה במקום זה ונותן עיניו באחרת והולך למקום אחר ונושא אותה וחוזר למקומו בעזות מצח ובאים לידי קטטות ותרעומות וגירושין לא כדת ועתה אנו מחלים פני מורינו לדקדק בדבר ולכתוב לנו הסכמה וגידרות הפירצה הזאת בראיות נכוחות להיות לנו לפה ולמליץ בהכרחת אלו השוטים ונוסרו כל הנשים.
 
 
-« Notre maître a constaté ici que des hommes de basse condition et déqualifiés, comparés aux artisans, épousent une femme dans cette localité, portent leurs regards sur une autre, partent ailleurs et en épousent une autre, puis reviennent chez eux avec audace. Cela entraîne des disputes, des rancœurs, et des divorces non conformes à la loi. « Maintenant, nous implorons notre maître de prêter attention à cette question, de nous rédiger une approbation et des clôtures (gederot) contre cette brèche, en fournissant des arguments solides pour servir de bouche et de défense afin de contraindre ces imprudents, et que toutes les femmes soient averties. »
-
-
 ###### Teshuvot HaRosh 43:7:2
 
 [https://torahapp.org/share/book/Teshuvot%20HaRosh/r/43:7:2](https://torahapp.org/share/book/Teshuvot%20HaRosh/r/43:7:2)
 
 
 **תשובה**ואת אשר כתבת על הפחותים שנושאין אשה במקומכם ונותנין עיניהם באשה אחרת והולכין למקום אחר ונושאין אשה ראוי לעשות גדר וסייג בדבר הזה כי אמרו רבותינו ע"ה (יומא י"ח) ומלאה הארץ זמה זה הנושא אשה במקום זה והולך למקום אחר ונושא אחרת נמצא אח נושא את אחותו וגם מעגן אשת נעורים לכן טוב הוא שיסכימו הקהל לעשות תקנה לדבר חרמות ונדויין וקנסות על מי שישא אשה אחרת על אשתו במקום אחר ואם תשלחו לי התקנה אשר תסכימו מיותר אני מסכים עמכם ואחתום עליה.
-
-
-Et concernant ce que tu as écrit au sujet des hommes de basse condition qui épousent une femme dans votre localité, puis portent leurs regards sur une autre femme et partent ailleurs pour en épouser une autre — il convient d’ériger une clôture (geder) et une barrière (siyag) à ce sujet. Car nos Sages, de mémoire bénie, ont dit (Yoma 18b) : « Et la terre fut remplie de débauche » — cela fait référence à celui qui épouse une femme en un lieu, puis va dans un autre lieu et en épouse une autre. Il en résulte qu’un homme peut finir par épouser sa propre sœur (sans le savoir), et cela crée aussi des situations où la femme de sa jeunesse reste enchaînée (agouna). C’est pourquoi il serait bon que la communauté s’accorde à instituer un décret en la matière : excommunications, malédictions et amendes contre celui qui épouserait une autre femme par ailleurs alors qu’il est encore marié à la première. Et si vous m’envoyez le texte du décret que vous aurez adopté, je m’y associerai volontiers et j’y apposerai ma signature.
 
 
 

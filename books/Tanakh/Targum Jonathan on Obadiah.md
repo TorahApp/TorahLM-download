@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraot Gedolot (Segments: 21, License: Public Domain)
 
-Version (En): Targum Obadiah, translated by Thomas Lenihan (Segments: 21)
+Version (En): Targum Obadiah, translated by Thomas Lenihan; Sefaria Community Translation (Segments: 21)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 947, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 535)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 535)
 
 # Tosafot on Gittin — part 1 of 2
 
@@ -193,7 +193,7 @@ OVERVIEW
 **אומר רבינו יצחק שהזכיר לוד לאשמועינן אף על פי שהיתה נקראת כפר לודים –
 The ר"י says that** the reason the משנה **mentions לוד,** even though it is seemingly superfluous, for it really makes no difference to where in ארץ ישראל the גט is being brought; nevertheless the תנא mentions לוד **to teach us that even though** the reason **it was called כפר לודים –
 על שם בני לודים שהיו מצוים בה תמיד –
-Was on account of the inhabitants of לוד who were constantly there** in כפר לודים, and therefore the city of כפר לודים should be considered as part of לוד, which is in א"י, and would therefore not have to say ¹בפ"נ ובפ"נ –
+Was on account of the inhabitants of לוד who were constantly there** in כפר לודים, and therefore the city of כפר לודים should be considered as part of לוד, which is in א"י, and would therefore not have to say ⁴בפ"נ ובפ"נ –
 **אפילו הכי צריך לומר בני נכתב ובפני נחתם ולא חשיב כלוד עצמה –
 Nevertheless** when a גט is brought from כפר לודים to לוד (א"י), **it is necessary to say בפ"נ ובפ"נ, and** כפר לודים **is not considered as** part of **לוד itself,** but it is rather considered as part of חו"ל.
 תוספות offers another explanation why the תנא mentions לוד
@@ -217,7 +217,7 @@ THINKING IT OVER
 Did תוספות mean in the הו"א² that: a) one would not have to say בפ"נ if one brought a גט from כפר לודים to לוד only, or b) that one would not need to say בפ"נ, if one brought a גט from כפר לודים to anywhere in א"י³?
 
 footnotes:
-¹ For according to either of the reasons the גמרא gives for the requirement to say בפ"נ, which are אין בקיאין לשמה or אין עדים מצוים לקיימו, they seem not to apply to כפר לודים. See ‘Thinking it over’.
+⁴ For according to either of the reasons the גמרא gives for the requirement to say בפ"נ, which are אין בקיאין לשמה or אין עדים מצוים לקיימו, they seem not to apply to כפר לודים. See ‘Thinking it over’.
 ¹ The גמרא there is expounding the verse צדק צדק תרדוף that one should seek a just בי"ד, and gives examples where they can be found, one of them being ר"א in לוד.
 ² See footnote # 1.
 ³ See נחלת משה.
@@ -255,7 +255,7 @@ The ר"ת says that the** בנ"י **who went up** to א"י **from בבל** to bu
 הרבה כרכים כבשוה עולי מצרים ולא כבשום עולי בבל –
 There are many cities which the** בנ"י, **who came up from מצרים** to א"י in the time of יהושע, **conquered, but the עולי בבל did not conquer** (some of) these very same cities –
 **ולכך⁷ אין תלמידי חכמים מצויין שם ואין בתי דינים קבועין שם –
-And therefore⁸** since they were not conquered and settled by the עולי בבל, so in the time of the משנה, **it is not frequented by ⁹תלמידי חכמים and there are no established בתי דינים** in these cities¹.
+And therefore⁸** since they were not conquered and settled by the עולי בבל, so in the time of the משנה, **it is not frequented by ⁹תלמידי חכמים and there are no established בתי דינים** in these cities¹⁰.
 תוספות has another question:
 **אבל קשה דרקם וחגר משמע הכא דהוו חוצה לארץ –
 However, there is** another **difficulty, for it seems here** in the משנה **that רקם וחגר are** part of **חו"ל¹¹**
@@ -408,7 +408,7 @@ footnotes:
 ⁷ Since the עולי בבל did not conquer אשקלון, it does not have the קדושה of א"י (for the first קדושה of כיבוש יהושע ceased), therefore the ת"ח chose not to live there because it is considered חו"ל and one should not leave א"י to go to חו"ל.
 ⁸ It would seem that by adding this phrase, תוספות is insinuating that (even) according to שיטת ר"ת, a place in חו"ל (that לא כבשוה עולי בבל) that is שכיחי וגמירי need not say בפ"נ, וצ"ע.
 ⁹ This necessitates saying בפ"נ according to the reason of אין בקיאין לשמה.
-¹ This necessitates saying בפ"נ according to the reason of אין עדים מצויין לקיימו.
+¹⁰ This necessitates saying בפ"נ according to the reason of אין עדים מצויין לקיימו.
 ¹¹ This can be deduced from the fact that ר"ג requires to say בפ"נ from רקם וחגר and ר' יהודה states that ורקם כמזרח.
 ¹² As רש"י in the משנה ד"ה רקם points out that the תרגום of רקם (וחגר) is קדש (וברד).
 ¹³ The פסוק in יהושע (כ,ז) reads: וַיַּקְדִּשׁוּ אֶת קֶדֶשׁ בַּגָּלִיל בְּהַר נַפְתָּלִי.
@@ -6683,7 +6683,7 @@ THINKING IT OVER
 Does the גמרא (and תוספות) mean when it says: 'סמוך אהני', that she is a ודאי א"א or a ספק א"א?
 
 footnotes:
-¹ In a case of two conflicting sets of עדים – 'תרי ותרי', there are two opinions. One is that תרי ותרי is a ספק דאורייתא and no חזקה can resolve the issue. In our case she would be a ספק אשת איש and thereby אסורה להנשא מספק. The other opinion is that by תרי ותרי then מן התורה we follow the חזקה; however מדרבנן it remains a ספק מדרבנן. In our case, she would seemingly be אסורה because of the חזקת אשת איש. [The ספק מדרבנן would be irrelevant in face of the חזקת איסור.] It would seem that תוספות is following the opinion that תרי ותרי is a ספק מדרבנן (לקולא); it is only because there is a חזקת א"א that she is אסורה. According to the שיטה that תרי ותרי is a ספיקא דאורייתא, there seems to be no need to resort to the חזקת א"א.  See מהרש"א (הארוך) וכו'.Alternately one may say that תוספות is saying that even if תרי ותרי is a ספק דרבנן, nevertheless she is אסורה לינשא since there is a חזקת א"א. One may think that the תרי ותרי, the עדי קיום and the עדי זיוף cancel out each other; leaving the עדי חתימה as עדים כשרים, since עדים החתומים על השטר נעשה כמי שנחקרה עדותן בבי"ד. Therefore she should be בחזקת מגורשת. Nevertheless we say that she is בחזקת א"א; the עדי זיוף do not only contradict the עדי קיום, they also contradict the עדי חתימה. There is no ודאי גט. There is only the חזקת א"א. See פנ"י וכו'.
+¹ In a case of two conflicting sets of עדים – 'תרי ותרי', there are two opinions. One is that תרי ותרי is a ספק דאורייתא and no חזקה can resolve the issue. In our case she would be a ספק אשת איש and thereby אסורה להנשא מספק. The other opinion is that by תרי ותרי then מן התורה we follow the חזקה; however מדרבנן it remains a ספק מדרבנן. In our case, she would seemingly be אסורה because of the חזקת אשת איש. [The ספק מדרבנן would be irrelevant in face of the חזקת איסור.] It would seem that תוספות is following the opinion that תרי ותרי is a ספק מדרבנן (לקולא); it is only because there is a חזקת א"א that she is אסורה. According to the שיטה that תרי ותרי is a ספיקא דאורייתא, there seems to be no need to resort to the חזקת א"א.  See מהרש"א (הארוך) וכו'. Alternately one may say that תוספות is saying that even if תרי ותרי is a ספק דרבנן, nevertheless she is אסורה לינשא since there is a חזקת א"א. One may think that the תרי ותרי, the עדי קיום and the עדי זיוף cancel out each other; leaving the עדי חתימה as עדים כשרים, since עדים החתומים על השטר נעשה כמי שנחקרה עדותן בבי"ד. Therefore she should be בחזקת מגורשת. Nevertheless we say that she is בחזקת א"א; the עדי זיוף do not only contradict the עדי קיום, they also contradict the עדי חתימה. There is no ודאי גט. There is only the חזקת א"א. See פנ"י וכו'.
 
 
 ###### Tosafot on Gittin 9a:7:2
@@ -8701,7 +8701,7 @@ THINKING IT OVER
 1. תוספות asks if תן כזכי then why is מעמד שלשתן necessary; he could say תן.²⁹ Seemingly the same question applies even if we do not say תן כזכי, that the מפקיד could say זכי!³⁰
 2. תוספות differentiates between מלוה (where we say תן כזכי) and מתנה (where תן לאו כזכי), and that שחרור is like a מלוה because he would not be משחרר the עבד unless עביד ליה נייח נפשיה.³¹ However, we find the same by מתנה as the גמרא writes later³², 'אי לאו דאית ליה הנאה מיניה לא יהיב ליה מתנה'. Why is there a difference between שחרור עבד and מתנה regarding תן כזכי?!³³
 3. תוספות rules that by מתנה we do not say תן כזכי (only by מלוה ופקדון).³⁴ Our משנה states that if he said תנו גט לאשתי he can be חוזר since it is a חוב for her. However, according to תוספות that we only say תן כזכי by מלוה ופקדון, then even if it would be a זכות for her he can still retract, since we only say תן כזכי by מלוה ופקדון but not by מתנה (and similarly not by גט which is not a מלוה)!³⁵
-4. תוספות initially explained that תן כזכי is only where דעת אחרת מקנה אותו, but not by מציאה.³⁶ Why then does the גמרא answer that by מציאה he did not say זכה לי (but rather תנה לי), when the גמרא could have answered that in the משנה there is a דעת אחרת מקנה אותו (and therefore he cannot be חוזר), however by מציאה there is no דעת אחרת מקנה אותו and therefore he is not קונה?!¹
+4. תוספות initially explained that תן כזכי is only where דעת אחרת מקנה אותו, but not by מציאה.³⁶ Why then does the גמרא answer that by מציאה he did not say זכה לי (but rather תנה לי), when the גמרא could have answered that in the משנה there is a דעת אחרת מקנה אותו (and therefore he cannot be חוזר), however by מציאה there is no דעת אחרת מקנה אותו and therefore he is not קונה?!³⁷
 
 footnotes:
 ¹ See previous תוס' ד"ה התופס (footnote # 9).
@@ -8740,7 +8740,7 @@ footnotes:
 ³⁴ See footnote # 20.
 ³⁵ See בל"י אות רסג.
 ³⁶ See footnote # 5.
-¹ See אמ"ה # 212.
+³⁷ See אמ"ה # 212.
 
 
 
@@ -12188,7 +12188,7 @@ SUMMARY
 There is no חשש of איחלופי (according to ר"י) if the one who says בפנ"ח is a שליח and the two who say בפנ"כ are not שלוחים; however if the one saying בפנ"כ is also a שליח then there is the חשש of איחלופי even according to ר"י.
 
 THINKING IT OVER
-It appears from תוספות answer that it is the בפנ"כ which prevents the חשש of איחלופי (according to ר"י).⁶ However in a regular case where the שליח states בפנו"נ it is not the בפנ"כ which prevents the חשש of איחלופי, for בפנ"כ is necessary for לשמה⁷, rather it is the fact that ידענו לא מהני. Why does תוספות maintain (here) that it is the בפנ"כ which decides whether there is a חשש of איחלופי or not?¹
+It appears from תוספות answer that it is the בפנ"כ which prevents the חשש of איחלופי (according to ר"י).⁶ However in a regular case where the שליח states בפנו"נ it is not the בפנ"כ which prevents the חשש of איחלופי, for בפנ"כ is necessary for לשמה⁷, rather it is the fact that ידענו לא מהני. Why does תוספות maintain (here) that it is the בפנ"כ which decides whether there is a חשש of איחלופי or not?⁸
 
 footnotes:
 ¹ See previous תוס' ד"ה הא, that אביי maintained in this second לשון that the proper explanation of the מחלוקת should preferable be regarding איחלופי (and not regarding רבה ורבא); why indeed cannot we say that this is the סברת המחלוקת. See TIE there, footnote # 3 and ‘Thinking it over’.
@@ -12198,7 +12198,7 @@ footnotes:
 ⁵ There are two people (who are not שלוחים) that testify בפנ"כ and one שליח who testifies בפנ"ח. No one will mistakenly assume that since here one עד is sufficient for קיום, therefore by שטרות also one עד will be sufficient for קיום; everyone will see that this one עד is special for he is a שליח, for when there is no שליח, two עדים are required (to say בפנ"כ [or בפנ"ח]). See ‘Thinking it over’.
 ⁶ See footnote # 5.
 ⁷ See [bracketed end of] footnote # 2.
-¹ See אמ"ה # 64-66.
+⁸ See אמ"ה # 64-66.
 
 
 ###### Tosafot on Gittin 16b:7:2
@@ -12541,7 +12541,7 @@ SUMMARY
 
 THINKING IT OVER
 1. תוספות asks that we should be concerned for a קנוניא.⁸ Does תוספות mean that the גט should be פסול, or that one cannot collect from לקוחות unless we know when it was written?⁹
-2. Why, in תוספות question, would we assume that עדים will sign a גט מוקדם?!¹
+2. Why, in תוספות question, would we assume that עדים will sign a גט מוקדם?!¹⁰
 
 footnotes:
 ¹ On the עמוד ב' the גמרא states that ר"י admits that ר"ש does not agree with the reason of שמא יחפה (because זנות לא שכיחא).
@@ -12553,7 +12553,7 @@ footnotes:
 ⁷ In our case when they are presented with the גט at night and the date is of the (previous) day, they will first ascertain that it was actually written by day. Therefore there is no concern of קנוניא, for since it was written by day, the husband forfeited his rights to the פירות.
 ⁸ See footnote # 4.
 ⁹ See נח"מ.
-¹ See בל"י אות שפד.
+¹⁰ See בל"י אות שפד.
 
 
 
@@ -16177,7 +16177,7 @@ SUMMARY
 A woman must bring ע"מ (according to ר"א), only if it is a כתב שיכול להזדייף, otherwise we can rely on the ע"ח. According to ר"מ even if she brings עדים that nothing was changed it is not effective since it is not מוכח מתוכו (רש"י seems to disagree).
 
 THINKING IT OVER
-According to (תוספות understanding of) רש"י that if the ע"ח come before us it will be כשר even according to ר"מ;¹³ what is the difference between ר"מ who is פוסל on a כתב שיכול להזדייף and ר"א who is מכשיר, since both agree (and require) that if the עדים come before us (the ע"ח according to ר"מ, or the ע"מ according to ר"א), it will be valid?!¹
+According to (תוספות understanding of) רש"י that if the ע"ח come before us it will be כשר even according to ר"מ;¹³ what is the difference between ר"מ who is פוסל on a כתב שיכול להזדייף and ר"א who is מכשיר, since both agree (and require) that if the עדים come before us (the ע"ח according to ר"מ, or the ע"מ according to ר"א), it will be valid?!¹⁴
 
 footnotes:
 ¹ כא,ב.
@@ -16193,7 +16193,7 @@ footnotes:
 ¹¹ The משנה there rules that if a man has two wives with the same name and he wrote a גט to divorce the older of the two (and changed his mind), he cannot use it to divorce the younger one. The גמרא inferred that he can however divorce the older one, and the גמרא concluded that this is only according to ר"א (who maintains ע"מ כרתי), however according to ר"מ (who maintains ע"ח כרתי) he cannot use it even to divorce the older one. The reasoning is that according to ר"מ when the תורה writes וכתב לה ספר כריתות the word וכתב refer to the חתימת העדים (the ע"ח) [we know that he wrote this גט (the וכתב), since the signature of the עדים attest to it]; meaning that in this גט which the עדים sign we are told the entire story of this גירושין. This is the meaning of מוכח מתוכו it needs to be evident from the signed document what actually took place. Any information which we receive from an outside source (other than the גט) even if it is from the oral testimony of the ע"ח, is not acceptable for it is not מוכח מתוכו. [According to ר"א that וכתב refers to the writing of the גט and no עדים are required to sign; we only need עדי מסירה, there is therefore no rule of מוכח מתוכו, we rely on the testimony of the עדי מסירה (and occasionally [when it is a דבר שאין יכול להזדייף] on the ע"ח.]
 ¹² When we look at this גט we do not know whether it was altered or not, so even though the ע"ח/ע"מ testify that it was not altered; we do not know it from the גט itself, therefore it is not כשר. That is why ר"מ rules that a גט may never be written on a דבר שיכול להזדייף for we will never ascertain from the גט whether it was changed or not.
 ¹³ See footnote # 9.
-¹ See תפארת יעקב and נחלת משה.
+¹⁴ See תפארת יעקב and נחלת משה.
 
 
 

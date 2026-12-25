@@ -29,10 +29,10 @@ Version (En): The Third Beis HaMikdash, trans. by Rabbi Eliyahu Touger, Moznaim 
 **אָמַר** הַשֵּׁם בָּרוּךְ הוּא אֶל הַנָּבִיא יְחֶזְקֵאל:
 
 
-God told the prophet Yechez­kel:¹ 43:10-11.
+God told the prophet Yechez­kel:¹
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 43:10-11.
 
 
 ###### The Third Beit HaMikdash, Introduction 2
@@ -54,10 +54,10 @@ You, son of man, describe the House to the House of Israel so that they be asham
 צִוָּה הַשֵּׁם ב"ה אֶל הַנָּבִיא, שֶׁיַּגִּיד לְיִשְׂרָאֵל שֶׁיִּמְדְּדוּ כָּל תֹּכֶן חֶשְׁבּוֹן הַבִּנְיָן, וְשֶׁיִּשְׁמְרוּ הַצּוּרוֹת בִּלְבָבָם, שֶׁמָּא הַיּוֹם יָבוֹא מָשִׁיחַ וְאֵין כָּאן בּוֹנֶה פּוֹנֶה לְבִנְיַן בֵּית הַמִּקְדָּשׁ. וְכָךְ פֵּרֵשׁ רַשִׁ"י (שם) וְיִשְׁמְרוּ יִלְמְדוּ עִנְיְנֵי הַמִּדּוֹת מִפִּיךָ שֶׁיֵּדְעוּ לַעֲשׂוֹתָם לְעֵת קֵץ, ע"כ.
 
 
-God commanded the prophet to tell the Jewish people to measure out the entire plan and reckoning for the building of the *Beis HaMikdash* so that they would remember its design in their hearts lest *Mashiach* come on this day and there will be no one to build it – no one aware of the dimensions and details of how to build the *Beis HaMikdash*. *Rashi*², *ibid.:*11. interprets the charge in the same manner, commenting on the words, “they will preserve”: “They should study the details of the measures so they will know how to apply them in the Ultimate Future.”
+God commanded the prophet to tell the Jewish people to measure out the entire plan and reckoning for the building of the *Beis HaMikdash* so that they would remember its design in their hearts lest *Mashiach* come on this day and there will be no one to build it – no one aware of the dimensions and details of how to build the *Beis HaMikdash*. *Rashi*² interprets the charge in the same manner, commenting on the words, “they will preserve”: “They should study the details of the measures so they will know how to apply them in the Ultimate Future.”
 
 footnotes:
-² Rashi
+² Rashi, ibid.:11.
 
 
 ###### The Third Beit HaMikdash, Introduction 4
@@ -79,10 +79,10 @@ The verse repeats the phrase, וכל צורתיו, “its entire design.” The 
 גַּם מִדִּבְרֵי הר"ר יִצְחָק אַבַּרְבַנְאֵל ז"ל (שם) נִרְאֶה, שֶׁהַצִּוּוּי הָיָה אֶל הַנָּבִיא לַעֲשׂוֹת צוּרָה מוּחֶשֶׁת, שֶׁהֲרֵי פֵּרֵשׁ מַה שֶּׁכָּתוּב 'צוּרַת הַבַּיִת וּתְכוּנָתוֹ וּמוֹצָאָיו וּמוֹבָאָיו' בְּאַרְבַּע לְשׁוֹנוֹת הַלָּלוּ, כְּנֶגֶד ד' אוֹפְנֵי הַהַשָּׂגָה שֶׁיֵּשׁ לְכָל הַדְּבָרִים הַמֻּשָּׂגִים אֶצְלֵנוּ, וְהָאֹפֶן הָאֶחָד מֵהֶם הוּא הַהַשָּׂגָה בַּמּוּחָשׁ. וְעָלָיו אָמַר הַכָּתוּב 'צוּרַת הַבַּיִת'. וְכֵן פֵּרֵשׁ עוֹד (שם) 'וְכָל צוּרוֹתָיו' הַנִּזְכָּר בַּכָּתוּב שְׁנֵי פְעָמִים, שֶׁהָאֶחָד רֹמֵז עַל הַמּוּחֶשֶׁת וְהַשֵּׁנִי עַל הַמֻּשְׂכָּל הָרִאשׁוֹן, כִּי שְׁנֵיהֶם צוּרוֹת מֻשָּׂגוֹת לָאָדָם בְּלִי עִיּוּן. הֲרֵי יָצָא לָנוּ מִכְּלַל דְּבָרָיו, שֶׁהַנָּבִיא נִצְטַוָּה לְהַרְאוֹת הַדְּבָרִים בְּחוּשׁ.
 
 
-Similarly, Rav Yitzchak Abarbanel³11. appears to say that the prophet was commanded to make a clearly apparent design. Abarbanel explaines that the verse relates that the prophet was commanded to describe four aspects of the *Beis HaMikdash*: “the design of the House, and its form, its exits, and its entrances.” These four features parallel four ways that all concepts can be understood. The first approach he mentions is to understand the subject matter in a manner that is almost tangible. This mode of understanding it alluded to with the words, “the design of the House.” Abarbanel also explains that the phrase, “its entire design,” is stated twice to reflect two different ways of understanding. The first time the phrase is used refers to comprehension in an apparent manner, and the second time refers to the basic understanding of the material. Both are forms that are easily comprehensible without deep analysis. From his words as a whole, it can be understood that the prophet was commanded to explain the *Beis HaMikdash’s* layout in a way that can be visualized.
+Similarly, Rav Yitzchak Abarbanel³ appears to say that the prophet was commanded to make a clearly apparent design. Abarbanel explaines that the verse relates that the prophet was commanded to describe four aspects of the *Beis HaMikdash*: “the design of the House, and its form, its exits, and its entrances.” These four features parallel four ways that all concepts can be understood. The first approach he mentions is to understand the subject matter in a manner that is almost tangible. This mode of understanding it alluded to with the words, “the design of the House.” Abarbanel also explains that the phrase, “its entire design,” is stated twice to reflect two different ways of understanding. The first time the phrase is used refers to comprehension in an apparent manner, and the second time refers to the basic understanding of the material. Both are forms that are easily comprehensible without deep analysis. From his words as a whole, it can be understood that the prophet was commanded to explain the *Beis HaMikdash’s* layout in a way that can be visualized.
 
 footnotes:
-³ Abarbanel, ibid.:
+³ Abarbanel, ibid.:11.
 
 
 ###### The Third Beit HaMikdash, Introduction 6
@@ -93,12 +93,12 @@ footnotes:
 וְכַיּוֹצֵא בָּזֶה פֵּרֵשׁ הָרַדַ"ק (שם מג, י ד"ה ומדדו) בְּמִלַּת 'תָּכְנִית', 'צוּרַת הַבַּיִת', שֶׁתַּרְאֶה לָהֶם יִמְדְּדוּ וְיָכִינוּ אוֹתוֹ, לְסִימָן כִּי עוֹד יַעֲשׂוּ כֵן לֶעָתִיד בְּבֹא הַגּוֹאֵל וְיִחְיוּ הַמֵּתִים, יָכִינוּ אוֹתוֹ לְסִימָן, שֶׁהָרוֹאִים זֹאת הַצּוּרָה יִחְיוּ בְּבִנְיַן הַבַּיִת לֶעָתִיד, ע"כ. וְהִנֵּה, נוֹסָף עַל מַה שֶּׁבִּקַּשְׁנוּ בִּדְבָרָיו, לָמַדְנוּ עוֹד כִּי הִבְטִיחַ הַשֵּׁם ב"ה שֶׁעַל יְדֵי הַבָנַת תְּמוּנַת צוּרַת הַבַּיִת יִזְכּוּ לִתְחִיָּה לֶעָתִיד. וְכֵן כָּתַב בְּפֵרוּשוֹ (שם) לִ'וְעָשׂוּ אוֹתָם', (שם יא ד"ה וישמרו) שֶׁהוּא רְאָיָה גְּדוֹלָה לִתְחִיַּת הַמֵּתִים.
 
 
-*Radak* offers a similar explanation on the words “the design of the House,”⁴. stating: “They should measure the design of the form of the House, preparing it as a sign, for it will be constructed in this manner in the Ultimate Future at the time of the coming of the Redeemer⁵ and the Resurrection of the Dead. It should be prepared as a sign, for those who visualize this design will live in this House in the Ultimate Future.” And in his commentary on the words,⁶ 43:11. “and carry them out,” *Radak* writes that this vision is “a great proof of the Resurrection of the Dead.”
+*Radak* offers a similar explanation on the words “the design of the House,”⁴ stating: “They should measure the design of the form of the House, preparing it as a sign, for it will be constructed in this manner in the Ultimate Future at the time of the coming of the Redeemer⁵ and the Resurrection of the Dead. It should be prepared as a sign, for those who visualize this design will live in this House in the Ultimate Future.” And in his commentary on the words,⁶ “and carry them out,” *Radak* writes that this vision is “a great proof of the Resurrection of the Dead.”
 
 footnotes:
-⁴ Radak, ibid.:10
+⁴ Radak, ibid.:10.
 ⁵ Mashiach.
-⁶ Radak, Yechezkel
+⁶ Radak, Yechezkel 43:11.
 
 
 ###### The Third Beit HaMikdash, Introduction 7
@@ -112,10 +112,10 @@ footnotes:
 ¹ ראה פרש”י שמות טו, א ד”ה אז ישיר, וכנ”ל ירמיה ו, יט סד”ה ותורתי: “ודרך המקראות לדבר כן”. ולהעיר מרבינו בחיי דברים לד, א וז”ל: שכל הנביאים נוהגים המנהג הזה בדבריהם לדבר עבר במקום עתיד עכ”ל. וכן הוא ברד”ק בהרבה מקומות ובעוד כמה מפרשים.
 
 
-This promise was not only given to Yechez­kel’s generation. After all, why should we of the future generations be denied? Rather, it is a promise of a general nature to anyone who preserves and measures the design as detailed, and who does not live to see the *Beis HaMikdash* rebuilt, that he will merit to be resurrected and to apply his studies in practice in the Ultimate Future. For even though the prophets’ promises were addressed to the people of their time, their messages were also intended for all the future generations who would follow them and who would continue to relate the message until the final generation. This prophecy was stated in the present tense, to promise God’s goodness at an earlier time, thus hastening its realization were the people to merit. Moreover, that tense is appropriate because it is as if God’s words and His promise were already realized and applied from the time they were uttered. *Rashi* explains this in several places,⁷ 15:1, *Yirmeyahu* 6:19. when commenting on the fact that prophets often use the past tense rather than the future when relating their prophecies.
+This promise was not only given to Yechez­kel’s generation. After all, why should we of the future generations be denied? Rather, it is a promise of a general nature to anyone who preserves and measures the design as detailed, and who does not live to see the *Beis HaMikdash* rebuilt, that he will merit to be resurrected and to apply his studies in practice in the Ultimate Future. For even though the prophets’ promises were addressed to the people of their time, their messages were also intended for all the future generations who would follow them and who would continue to relate the message until the final generation. This prophecy was stated in the present tense, to promise God’s goodness at an earlier time, thus hastening its realization were the people to merit. Moreover, that tense is appropriate because it is as if God’s words and His promise were already realized and applied from the time they were uttered. *Rashi* explains this in several places,⁷ when commenting on the fact that prophets often use the past tense rather than the future when relating their prophecies.
 
 footnotes:
-⁷ See Rashi, Shmos
+⁷ See Rashi, Shmos 15:1, Yirmeyahu 6:19.
 
 
 ###### The Third Beit HaMikdash, Introduction 8
@@ -129,10 +129,10 @@ footnotes:
 ¹ במדרש תנחומא, פרשת צו יד בשינוי לשון.
 
 
-Similarly, the *Midrash Yilamdeinu*⁸ A teaching similar to that cited above is found in *Midrash Tanchuma, Parshas Tzav,* sec. 14 and also in *Yalkut Shimoni, Yechezkel,* sec. 382. comments on the verse, “Son of man, describe the House to the House of Israel,” saying: When the Holy One, blessed be He, revealed the vision to Yechez­kel and showed him the design of the House, its form, and its exits, He commanded him to relate this vision to the House of Israel.
+Similarly, the *Midrash Yilamdeinu*⁸ comments on the verse, “Son of man, describe the House to the House of Israel,” saying: When the Holy One, blessed be He, revealed the vision to Yechez­kel and showed him the design of the House, its form, and its exits, He commanded him to relate this vision to the House of Israel.
 
 footnotes:
-⁸ Another name for Midrash Tanchuma.
+⁸ Another name for Midrash Tanchuma. A teaching similar to that cited above is found in Midrash Tanchuma, Parshas Tzav, sec. 14 and also in Yalkut Shimoni, Yechezkel, sec. 382.
 
 
 ###### The Third Beit HaMikdash, Introduction 9
@@ -165,10 +165,10 @@ God answered him, “No, [they cannot build it at present]. Nevertheless, even t
 וּבִפְסִיקְתָּא (פס"ר פט"ז, הובא ביל"ש שם) שְׁמוּאֵל אוֹמֵר, 'וְאִם נִכְלְמוּ מִכֹּל אֲשֶׁר עָשׂוּ צוּרַת הַבַּיִת' וְכוּ'. וְכִי יֵשׁ צוּרַת הַבַּיִת? אֶלָּא אָמַר הַקָּבָּ"ה, הוֹאִיל וְאַתֶּם מִתְעַסְּקִים בּוֹ כְּאִלּוּ אַתֶּם בּוֹנִים בּוֹ, ע"כ.
 
 
-And the *Pesikta* states:⁹ sec. 16. “Shmuel¹⁰ comments on the verse: ‘If they are ashamed of all that they have done, make known to them the design of the House’: Is there a design of the House at present? The intent is that the Holy One, blessed be He, said, ‘since you are involved in the study of its construction, it is as if you are involved in its construction.’ ”
+And the *Pesikta* states:⁹ “Shmuel¹⁰ comments on the verse: ‘If they are ashamed of all that they have done, make known to them the design of the House’: Is there a design of the House at present? The intent is that the Holy One, blessed be He, said, ‘since you are involved in the study of its construction, it is as if you are involved in its construction.’ ”
 
 footnotes:
-⁹ Pesikta Rabesi,
+⁹ Pesikta Rabesi, sec. 16.
 ¹⁰ One of the leading Sages of the Talmud.
 
 
@@ -184,11 +184,11 @@ footnotes:
 ² תוקן עפ”י דפוס ראשון.
 
 
-The expression, “you are involved in its construction,” warrants an explanation. God did not say, “You are building it,”¹¹ states, “you are building it.” Nevertheless, the word cited by the *Tosafos Yom Tov* is found in *Yalkut Shimoni, loc. cit.* See *Likkutei Sichos,* Vol. 18, pp. 412, 419 which discusses this point. because that would imply building the structure in its entirety. “Involved in its construction,” by contrast, implies building a portion of it, for there are aspects of this building that are enigmatic, and not explicitly explained. Thus *Radak,*¹² 40:13. when describing the measure of the cells around the gate and the chambers of the Sanctuary, quotes our Sages’ statement, “Certain aspects of this prophecy will be interpreted by the prophet Eliyahu in the future,” implying that we are unable to interpret these details at present.
+The expression, “you are involved in its construction,” warrants an explanation. God did not say, “You are building it,”¹¹ because that would imply building the structure in its entirety. “Involved in its construction,” by contrast, implies building a portion of it, for there are aspects of this building that are enigmatic, and not explicitly explained. Thus *Radak,*¹² when describing the measure of the cells around the gate and the chambers of the Sanctuary, quotes our Sages’ statement, “Certain aspects of this prophecy will be interpreted by the prophet Eliyahu in the future,” implying that we are unable to interpret these details at present.
 
 footnotes:
-¹¹ Significantly, the standard published text of the Pesikta
-¹² Radak, Yechezkel
+¹¹ Significantly, the standard published text of the Pesikta states, “you are building it.” Nevertheless, the word cited by the Tosafos Yom Tov is found in Yalkut Shimoni, loc. cit. See Likkutei Sichos, Vol. 18, pp. 412, 419 which discusses this point.
+¹² Radak, Yechezkel 40:13.
 
 
 ###### The Third Beit HaMikdash, Introduction 13
@@ -199,10 +199,10 @@ footnotes:
 וְעִם הֱיוֹת שֶׁזֶּה הַמַּאֲמָר אֲמָרוּהוּ בְּפֶרֶק הַתְּכֵלֶת (מנחות מה.) עַל פָּרָשַׁת הַקָּרְבָּנוֹת שֶׁבְּדִבְרֵי יְחֶזְקֵאל (מה יח), עִם כָּל זֶה הִקִּיש הָרַדַ"ק מִמֶּנָּה לְפָרָשׁוֹת אֲחֵרוֹת הַסְּתוּמִים גַּם כֵּן, אַחֲרֵי שֶׁאֵינָם מְפֹרָשִׁים וְיִסְבְּלוּ פֵּרוּשִׁים שׁוֹנִים, עַל כָּרְחֵנוּ נֹאמַר עֲלֵיהֶם גַּם כֵּן שֶׁאֵלִיָּהוּ עָתִיד לְפָרְשָׁם.
 
 
-It is true that this quote was stated in the Talmud¹³ 45a. regarding the sacrifices mentioned in Yechez­kel’s prophecies, and was not made regarding the structure of the *Beis HaMikdash*. Nevertheless, *Radak* associated this statement with other enigmatic passages in Yechez­kel’s prophecies because they too are not explicit and could be interpreted in several ways. We are thus forced to say that Eliyahu will also explain these passages in the future.
+It is true that this quote was stated in the Talmud¹³ regarding the sacrifices mentioned in Yechez­kel’s prophecies, and was not made regarding the structure of the *Beis HaMikdash*. Nevertheless, *Radak* associated this statement with other enigmatic passages in Yechez­kel’s prophecies because they too are not explicit and could be interpreted in several ways. We are thus forced to say that Eliyahu will also explain these passages in the future.
 
 footnotes:
-¹³ Menachos
+¹³ Menachos 45a.
 
 
 ###### The Third Beit HaMikdash, Introduction 14
@@ -213,10 +213,10 @@ footnotes:
 גַּם הָרַמְבַּ"ם בָּרִאשׁוֹן מֵהִלְכוֹת בֵּית הַבְּחִירָה (ה"ד) כָּתַב וְזֶה לְשׁוֹנוֹ: בִּנְיַן הֶעָתִיד לְהִבָּנוֹת אַף עַל פִּי שֶׁהוּא כָּתוּב בִּיחֶזְקֵאל אֵינוֹ מְפוֹרָשׁ וּמְבוֹאָר, ע"כ. וְעַל פִּי הַדְּבָרִים הָאֵלֶּה אָמַר שְׁמוּאֵל, 'כְּאִלּוּ אַתֶּם בּוֹנִים בּוֹ', כְּלוֹמַר קְצָת מִמֶּנּוּ. אַחֲרֵי שֶׁאִי אֶפְשָׁר שֶׁיָּבִין כֻּלּוֹ, שֶׁיִּהְיֶה אָז הָעֵסֶק כְּאִלּוּ בָּנָה כֻּלּוֹ רַק בְּמִקְצָת שֶׁיָּבִינוּ, אוֹתוֹ הַמִּקְצָת יִהְיֶה כְּאִלּוּ בְּנָאוֹ.
 
 
-Similarly, *Rambam* in the first chapter of his *Hilchos Beis HaBechirah* writes:¹⁴ 1:4. “[The design of] the building that will be constructed in the Future, though mentioned in *Yechez­kel*, is not explicit or explained.” Based on these ideas, in the passage cited above Shmuel used the expression, “are involved in its construction,” i.e., building parts of the structure, for it is impossible to understand the entire design. However, by studying Yechez­kel’s prophecy, and understanding those aspects of the structure of the *Beis HaMikdash* that are clear, it will be considered as if the *Beis HaMikdash* was constructed in its entirety.
+Similarly, *Rambam* in the first chapter of his *Hilchos Beis HaBechirah* writes:¹⁴ “[The design of] the building that will be constructed in the Future, though mentioned in *Yechez­kel*, is not explicit or explained.” Based on these ideas, in the passage cited above Shmuel used the expression, “are involved in its construction,” i.e., building parts of the structure, for it is impossible to understand the entire design. However, by studying Yechez­kel’s prophecy, and understanding those aspects of the structure of the *Beis HaMikdash* that are clear, it will be considered as if the *Beis HaMikdash* was constructed in its entirety.
 
 footnotes:
-¹⁴ Mishhneh Torah, Hilchos Beis HaBechirah
+¹⁴ Mishhneh Torah, Hilchos Beis HaBechirah 1:4.
 
 
 ###### The Third Beit HaMikdash, Introduction 15
@@ -252,10 +252,10 @@ footnotes:
 ¹ עיין ב”ח, אורח חיים מז ג ובט”ז שם סק”א
 
 
-This can also be understood from the term, “involved in its study,” used in the *Pesikta* cited above. Shmuel does not say that his listeners should “read about it,” i.e. peruse Yechez­kel’s prophecy regarding the structure of the Future *Beis HaMikdash*. Rather, Shmuel states that his listeners should be “involved in its study,” implying that they should make a laborious effort to understand the details of the Future structure. This same message is implied by the wording of the blessing recited before Torah study.¹⁵ 47:3. Such precise understanding is also implied by the prophet’s words, who speaks of “measuring.”
+This can also be understood from the term, “involved in its study,” used in the *Pesikta* cited above. Shmuel does not say that his listeners should “read about it,” i.e. peruse Yechez­kel’s prophecy regarding the structure of the Future *Beis HaMikdash*. Rather, Shmuel states that his listeners should be “involved in its study,” implying that they should make a laborious effort to understand the details of the Future structure. This same message is implied by the wording of the blessing recited before Torah study.¹⁵ Such precise understanding is also implied by the prophet’s words, who speaks of “measuring.”
 
 footnotes:
-¹⁵ See Bach, Orach Chayim
+¹⁵ See Bach, Orach Chayim 47:3.
 
 
 ###### The Third Beit HaMikdash, Introduction 18
@@ -271,13 +271,13 @@ footnotes:
 ³ עפ”י ירמיהו לב, יד.
 
 
-After these words of truth I, who am young of years, and who laps up the words of the wise, after reading the call which God sounded in the ears of the prophet to “describe the House to the House of Israel so that they be ashamed of their sins [and] let them measure its outline” took this call to heart. Perhaps I have the potential to understand some aspect of the vision. Conscious that “the task is not ours to complete, nor may we neglect it,”¹⁶ 2:16. and after reviewing twice and a third time, the words of *Rashi,* the most prominent of commentators, I realized that it would be very valuable to make a design with an encompassing picture, that would be “a remembrance between my eyes,”¹⁷ 13:9. as we were commanded, as explained above. When some of my noble contemporaries saw my picture, they implored me to engrave it with a pen of iron and lead¹⁸ 19:24; i.e., to commit the work to print. so that it will endure for an extended time,¹⁹ 32:14. until the end of time, acquiring for me the merit of the many. For when ten enter the House of Study, none turn to Yechez­kel’s vision of the House, because of the difficulty of understanding his prophecies.
+After these words of truth I, who am young of years, and who laps up the words of the wise, after reading the call which God sounded in the ears of the prophet to “describe the House to the House of Israel so that they be ashamed of their sins [and] let them measure its outline” took this call to heart. Perhaps I have the potential to understand some aspect of the vision. Conscious that “the task is not ours to complete, nor may we neglect it,”¹⁶ and after reviewing twice and a third time, the words of *Rashi,* the most prominent of commentators, I realized that it would be very valuable to make a design with an encompassing picture, that would be “a remembrance between my eyes,”¹⁷ as we were commanded, as explained above. When some of my noble contemporaries saw my picture, they implored me to engrave it with a pen of iron and lead¹⁸ so that it will endure for an extended time,¹⁹ until the end of time, acquiring for me the merit of the many. For when ten enter the House of Study, none turn to Yechez­kel’s vision of the House, because of the difficulty of understanding his prophecies.
 
 footnotes:
-¹⁶ Avos
-¹⁷ Cf. Shmos
-¹⁸ Cf. Iyov
-¹⁹ Cf. Yirmeyahu
+¹⁶ Avos 2:16.
+¹⁷ Cf. Shmos 13:9.
+¹⁸ Cf. Iyov 19:24; i.e., to commit the work to print.
+¹⁹ Cf. Yirmeyahu 32:14.
 
 
 ###### The Third Beit HaMikdash, Introduction 19
@@ -295,16 +295,16 @@ footnotes:
 ⁵ לשון הרמב”ם בהקדמתו לשמונה פרקים, ובמגן אבות להרשב”ץ פ”ד מ”כ כתב וכבר אמרו קבל כו’.
 
 
-I said to myself, I will not withhold good from its owners.²⁰ 3:27. Nor have I entered beyond my limits and positioned myself among the great,²¹ 2:7. for I have not taken upon myself to develop new concepts. I have only attempted to explain the words of the commentaries, since their intent was not to obscure, but to explain. My intent was to communicate their interpretation in a manner that is easy to comprehend. Thus no one can protest that I have sought a place to buttress²² 7a. This expression is often used in Rabbinic works to imply the development of a *chidush,* a novel insight. beyond my capacity.²³ 12:10). Everything is clearly open before you. I know that there is no necessity for what I have done here, my handiwork was only for the youth of the Jewish people. No reader should think that I [undertook this project] for my honor or for the honor of my father’s house.²⁴ 20a. I only undertook this project in response to the sincere requests of the friends who listen²⁵ 8:13. to the reader’s voice asking to accept the truth from the one who utters it.²⁶ Commentary on the *Mishnah,* Introduction to Tractate *Avos.*
+I said to myself, I will not withhold good from its owners.²⁰ Nor have I entered beyond my limits and positioned myself among the great,²¹ for I have not taken upon myself to develop new concepts. I have only attempted to explain the words of the commentaries, since their intent was not to obscure, but to explain. My intent was to communicate their interpretation in a manner that is easy to comprehend. Thus no one can protest that I have sought a place to buttress²² beyond my capacity.²³ Everything is clearly open before you. I know that there is no necessity for what I have done here, my handiwork was only for the youth of the Jewish people. No reader should think that I [undertook this project] for my honor or for the honor of my father’s house.²⁴ I only undertook this project in response to the sincere requests of the friends who listen²⁵ to the reader’s voice asking to accept the truth from the one who utters it.²⁶
 
 footnotes:
-²⁰ Cf. Mishlei
-²¹ Cf. Devarim Rabbah
-²² Cf. Chulin
-²³ The literal meaning of the words is “the finger of one [who could do such a task] is thicker than my loins” (cf. I Melachim
-²⁴ Cf. Taanis
-²⁵ Cf. Shir HaShirim
-²⁶ Rambam, Shemoneh Perakim,
+²⁰ Cf. Mishlei 3:27.
+²¹ Cf. Devarim Rabbah 2:7.
+²² Cf. Chulin 7a. This expression is often used in Rabbinic works to imply the development of a chidush, a novel insight.
+²³ The literal meaning of the words is “the finger of one [who could do such a task] is thicker than my loins” (cf. I Melachim 12:10).
+²⁴ Cf. Taanis 20a.
+²⁵ Cf. Shir HaShirim 8:13.
+²⁶ Rambam, Shemoneh Perakim, Commentary on the Mishnah, Introduction to Tractate Avos.
 
 
 ###### The Third Beit HaMikdash, Introduction 20
@@ -329,14 +329,14 @@ footnotes:
 ¹ לשון מליצי, והכונה שבשלשה מקומות אלו בנו בבית שני עפ”י צורת בית העתיד. ועיין מ”ש רבינו בפתיחה על משניות מדות ושם בתחילת פ”ג.
 
 
-We have found in the works of our Sages three instances where Yechez­kel’s vision was preserved:²⁷, Introduction to Tractate *Middos.* the wicket entrances at the sides of the Gate of the Sanctuary,²⁸ 4:2; *Tamid* 3:7. the measurements of the Altar,²⁹ 3:1. and the unroofed courtyards.³⁰ 2:5. We find a similar concept in the works of *Radak,*³¹ 40:5. with regard to the eastern wall of the Courtyard of the *Beis HaMikdash,* as we will explain in our description of that structure, with God’s help.
+We have found in the works of our Sages three instances where Yechez­kel’s vision was preserved:²⁷ the wicket entrances at the sides of the Gate of the Sanctuary,²⁸ the measurements of the Altar,²⁹ and the unroofed courtyards.³⁰ We find a similar concept in the works of *Radak,*³¹ with regard to the eastern wall of the Courtyard of the *Beis HaMikdash,* as we will explain in our description of that structure, with God’s help.
 
 footnotes:
-²⁷ See Tosafos Yom Tov
-²⁸ Middos
-²⁹ Middos
-³⁰ Ibid.
-³¹ See Radak, Yechezkel
+²⁷ See Tosafos Yom Tov, Introduction to Tractate Middos.
+²⁸ Middos 4:2; Tamid 3:7.
+²⁹ Middos 3:1.
+³⁰ Ibid. 2:5.
+³¹ See Radak, Yechezkel 40:5.
 
 
 ###### The Third Beit HaMikdash, Introduction 22
@@ -347,13 +347,13 @@ footnotes:
 גַּם הָרַמְבַּ"ם ז"ל כָּתַב בְּפ"א מִבֵּית הַבְּחִירָה (ה"ד): אַנְשֵׁי בַּיִת שֵׁנִי [וְגוֹ'] בִּימֵי עֶזְרָא בְּנָאוּהוּ כְּבִנְיַן שְׁלֹמֹה וּמֵעֵין הַמְּפֹרָשׁ בִּיחֶזְקֵאל כוּ', עכ"ל. וְלֹא בְּנָאוּהוּ כֻּלּוֹ כְּכָל תַּבְנִית בִּנְיַן יְחֶזְקֵאל, לְפִי שֶׁיָּדְעוּ עַל פִּי הַנְּבִיאִים שְבֵּינֵיהֶם שֶׁאֵין עַתָּה עֵת הַבִּנְיָן הַהוּא. וְזֶהוּ שֶׁנִּמְצָא בְּפֵרוּשׁ רַשִׁ"י ז"ל בְּקַפִּיטָל מ"ג (יא ד"ה וישמרו) רְאוּיָה הָיְתָה בִּיאָה שְׁנִיָּה שֶׁל עֶזְרָא כְּבִיאָה רִאשׁוֹנָה שֶׁל יְהוֹשֻׁעַ לָבוֹא בִּזְרוֹעַ וּבְנֵס כִּדְדָרְשִׁינַן (ברכות ד.) "עַד יַעֲבֹר" (שמות טו, טז). וּבִנְיָן זֶה מֵאָז הָיָה רָאוּי לָהֶם כְּשֶׁעָלוּ מִן הַגּוֹלָה לִגְאֻלַּת עוֹלָם, אֶלָּא שֶׁגָּרַם הַחֵטְא שֶׁלֹּא הָיְתָה תְּשׁוּבָתָם הוֹגֶנֶת כוּ'.
 
 
-Similarly, *Rambam* writes in the first chapter of *Hilchos Beis HaBechirah*³² 1:4. that the people who built the Second *Beis HaMikdash* built it “like the structure of Shlomoh and similar to what was explicit in Yechez­kel’s vision.” They did not build the Second *Beis HaMikdash* entirely according to Yechez­kel’s vision, because – based on prophetic vision – they knew that this was not the time for that structure to be built. Similar concepts are found in *Rashi’s* commentary:³³ 43:11. It was intended that the second entry into *Eretz Yisrael* led by Ezra resemble the first entry led by Yehoshua. The Jews should have come with power and with miracles, as our Sages commented³⁴ 4a. on the verse,³⁵ 15:16. “Until Your nation crosses over.” Yechez­kel’s structure was destined for them when they ascended from the exile and their redemption was intended to be eternal, except that sin had an effect. Their repentance was not befitting.
+Similarly, *Rambam* writes in the first chapter of *Hilchos Beis HaBechirah*³² that the people who built the Second *Beis HaMikdash* built it “like the structure of Shlomoh and similar to what was explicit in Yechez­kel’s vision.” They did not build the Second *Beis HaMikdash* entirely according to Yechez­kel’s vision, because – based on prophetic vision – they knew that this was not the time for that structure to be built. Similar concepts are found in *Rashi’s* commentary:³³ It was intended that the second entry into *Eretz Yisrael* led by Ezra resemble the first entry led by Yehoshua. The Jews should have come with power and with miracles, as our Sages commented³⁴ on the verse,³⁵ “Until Your nation crosses over.” Yechez­kel’s structure was destined for them when they ascended from the exile and their redemption was intended to be eternal, except that sin had an effect. Their repentance was not befitting.
 
 footnotes:
-³² Hilchos Beis HaBechirah
-³³ See Rashi, Yechezkel
-³⁴ Berachos
-³⁵ Shmos
+³² Hilchos Beis HaBechirah 1:4.
+³³ See Rashi, Yechezkel 43:11.
+³⁴ Berachos 4a.
+³⁵ Shmos 15:16.
 
 
 ###### The Third Beit HaMikdash, Introduction 23
@@ -375,10 +375,10 @@ Thus, God intended for the Second *Beis HaMikdash* to be built according to Yech
 וְזֶהוּ שֶׁאָמַר בְּעִנְיַן הַבִּנְיָן (יחזקאל מג, ט) וְשָׁכַנְתִּי בְתוֹכָם לְעוֹלָם. וּלְכָךְ כְּשֶׁלֹּא הָיוּ רְאוּיִים שֶׁתִּשְׁרֶה הַשְּׁכִינָה בֵּינֵיהֶם בְּבַיִת שֵׁנִי לֹא הָיוּ רַשָּׁאִים לִבְנוֹתוֹ בְּדוֹמֶה לוֹ לְגַמְרֵי, אֲבָל בְּנָאוּהוּ דּוֹמֶה בְּמִקְצָת מִמֶּנּוּ, אַחֲרֵי שֶׁנְּבוּאָתוֹ הָיְתָה רְאוּיָה לִהְיוֹת בָּעֵת הַהִיא, וְשֶׁיִּהְיֶה לָהֶם הֲכָנָה בְּמִקְצָת בְּאִם הָיוּ זוֹכִים לַעֲשׂוֹת תְּשׁוּבָה הוֹגֶנֶת.
 
 
-Accordingly, in his description of the structure of the *Beis HaMikdash*, Yechez­kel relates the prophecy,³⁶ 43:9. “I will dwell among them forever.” And when the Jewish people did not merit having the Divine presence dwell among them during the era of the Second *Beis HaMikdash*, they did not have the license to build it entirely according to Yechez­kel’s vision. Nevertheless, they included certain aspects of Yechez­kel’s vision in the Second *Beis HaMikdash*, since his vision could have been actualized at that time. Furthermore, this enabled them to prepare somewhat for the entire building to be realized, were they to merit to turn to God in proper *teshuvah*.
+Accordingly, in his description of the structure of the *Beis HaMikdash*, Yechez­kel relates the prophecy,³⁶ “I will dwell among them forever.” And when the Jewish people did not merit having the Divine presence dwell among them during the era of the Second *Beis HaMikdash*, they did not have the license to build it entirely according to Yechez­kel’s vision. Nevertheless, they included certain aspects of Yechez­kel’s vision in the Second *Beis HaMikdash*, since his vision could have been actualized at that time. Furthermore, this enabled them to prepare somewhat for the entire building to be realized, were they to merit to turn to God in proper *teshuvah*.
 
 footnotes:
-³⁶ Yechezkel
+³⁶ Yechezkel 43:9.
 
 
 ###### The Third Beit HaMikdash, Introduction 25
@@ -392,11 +392,11 @@ footnotes:
 ¹ עפ”י איוב מא, ח.
 
 
-For this reason, our Sages mentioned three instances in which the building of the Second *Beis HaMikdash* reflected *Yechez­kel’s* vision. Significantly, these three instances were each in a separate section of the *Beis HaMikdash*: the Outer Courtyard,³⁷ in the Second *Beis HaMikdash*. the Inner Courtyard, and the building of the Sanctuary. These three areas parallel three sections of the Spiritual Cosmos: what is below the sphere of the moon, the *galgalim* (the heavenly spheres), and the chariot of the Throne of His Glory. The Final *Beis HaMikdash* will seamlessly connect our world with the spiritual realms so that “one will draw close to another and no [foreign and impure] spirit will pass between them.”³⁸ 41:8. The bracketed words “foreign and impure” are additions not found in that verse. This is not the place to elaborate on this concept. Nevertheless, we see that when they built the Second *Beis HaMikdash*, they incorporated one element that resembles the ultimate and eternal *Beis HaMikdash* into each of its sections.
+For this reason, our Sages mentioned three instances in which the building of the Second *Beis HaMikdash* reflected *Yechez­kel’s* vision. Significantly, these three instances were each in a separate section of the *Beis HaMikdash*: the Outer Courtyard,³⁷ the Inner Courtyard, and the building of the Sanctuary. These three areas parallel three sections of the Spiritual Cosmos: what is below the sphere of the moon, the *galgalim* (the heavenly spheres), and the chariot of the Throne of His Glory. The Final *Beis HaMikdash* will seamlessly connect our world with the spiritual realms so that “one will draw close to another and no [foreign and impure] spirit will pass between them.”³⁸ This is not the place to elaborate on this concept. Nevertheless, we see that when they built the Second *Beis HaMikdash*, they incorporated one element that resembles the ultimate and eternal *Beis HaMikdash* into each of its sections.
 
 footnotes:
-³⁷ This area was known as the Ezras Nashim
-³⁸ The wording is borrowed from Iyov
+³⁷ This area was known as the Ezras Nashim in the Second Beis HaMikdash.
+³⁸ The wording is borrowed from Iyov 41:8. The bracketed words “foreign and impure” are additions not found in that verse.
 
 
 ###### The Third Beit HaMikdash, Introduction 26
@@ -418,10 +418,10 @@ In the Outer Courtyard, they built unroofed chambers. In the Inner Courtyard, th
 וּלְכָךְ שַׂמְנוּ לְנֹכַח פָּנֵינוּ וּלְנֶגֶד עֵינֵינוּ, אֶת פֵּרוּשׁ רַשִׁ"י הַמַּסְכִּים הַמִּקְרָא עִם הַמִּשְׁנָה בְּכָל מַה דְּאֶפְשָׁר. וּמֵאֲשֶׁר רָאִיתִי כִּי קוֹשִׁי הֲבָנַת הַבִּנְיָן הוּא מִמַּה שֶּׁאֵינוֹ לְסֵדֶר הַבִּנְיָן, אַךְ הַנָּבִיא מְדַלֵּג מֵעִנְיָן לְעִנְיָן, לְכָךְ כָּתַבְתִּי וְהָלַכְתִּי מִשַּׁעַר אֶל שַׁעַר, וּמִפִּנָּה לְפִנָּה, וּמֵעִנְיָן לְעִנְיָן, כְּפִי סֵדֶר הַבִּנְיָן וּמִמֶּנּוּ וּמִתּוֹכוֹ יוּבְנוּ הַמִּקְרָאוֹת בְּנָקֵל. עַל דֶּרֶךְ שֶׁכָּתַב רַשִׁ"י ז"ל בְּפָרָשַׁת וְאַתָּה תְּצַוֶּה בְּפָסוּק וְעָשׂוּ אֶת הָאֵפֹד (שמות כח ו), אִם בָּאתִי לְפָרֵשׁ מַעֲשֵׂה הָאֵפֹד וְהַחֹשֶׁן עַל סֵדֶר הַמִּקְרָאוֹת הֲרֵי פֵּרוּשָׁן פְּרָקִים וְיִשְׁגֶּה הַקּוֹרֵא בְּצֵירוּפָן, לְכָךְ אֲנִי כּוֹתֵב מַעֲשֵׂיהֶם כְּמוֹת שֶׁהוּא, לְמַעַן יָרוּץ הַקּוֹרֵא בּוֹ, ואח"כ אֲפָרֵשׁ עַל סֵדֶר הַמִּקְרָאוֹת, עכ"ל.
 
 
-We have focused on *Rashi’s* commentary because it reconciles the text in *Yechez­kel* with the *Mishnah’s* description of the Second *Beis HaMikdash* to the greatest degree possible. For the [fundamental] difficulty in understanding Yechezkel's description of the structure does not stem from the structure itself, but from the fact that the prophet skips from one matter to another. Therefore, in my description, I go from gate to gate, from corner to corner, and from concept to concept according to the structure of the building. This will allow the verses to be easily understood. To cite a parallel, in his commentary to the *parshah, VeAtah Tetzaveh,* in his explanation of the charge,³⁹ 28:6. “And they shall make the *ephod,” Rashi* writes: “Were I to explain the manner in which the *ephod* and the *choshen* were fashioned according to the order of the verses, the explanation would be fragmented…. Therefore, I will describe the manner in which they were fashioned in a way that a reader can proceed quickly, and afterwards, I will explain the verses in the order they appear in the text.”
+We have focused on *Rashi’s* commentary because it reconciles the text in *Yechez­kel* with the *Mishnah’s* description of the Second *Beis HaMikdash* to the greatest degree possible. For the [fundamental] difficulty in understanding Yechezkel's description of the structure does not stem from the structure itself, but from the fact that the prophet skips from one matter to another. Therefore, in my description, I go from gate to gate, from corner to corner, and from concept to concept according to the structure of the building. This will allow the verses to be easily understood. To cite a parallel, in his commentary to the *parshah, VeAtah Tetzaveh,* in his explanation of the charge,³⁹ “And they shall make the *ephod,” Rashi* writes: “Were I to explain the manner in which the *ephod* and the *choshen* were fashioned according to the order of the verses, the explanation would be fragmented…. Therefore, I will describe the manner in which they were fashioned in a way that a reader can proceed quickly, and afterwards, I will explain the verses in the order they appear in the text.”
 
 footnotes:
-³⁹ Shmos
+³⁹ Shmos 28:6.
 
 
 ###### The Third Beit HaMikdash, Introduction 28
@@ -446,11 +446,11 @@ footnotes:
 ¹ מפאת חוסר האפשרויות בזמן ההוא, התמונה שצייר רבינו לא נדפסה בתוך הספר אלא כנספח לו. היא מופיעה בסוף מהדורא זה כמוסף מקופל.
 
 
-I structured this text with alphanumerical markers in order.⁴⁰ correspond to these markers. Those markers appear in the illustration of the entire structure that we composed.⁴¹ made a drawing of the Future *Beis HaMikdash* with the numbers he mentioned here. As mentioned, that design was not published in the original text of *Tzuras HaBayis*, but rather printed separately and included as an insert to the book. It is reproduced as a foldout at the end of the bookץ Thus, the explanations after the section marker *alef* in this text will correspond to the marker *alef* in the illustration. The same is true with regard to the other letters.
+I structured this text with alphanumerical markers in order.⁴⁰ Those markers appear in the illustration of the entire structure that we composed.⁴¹ Thus, the explanations after the section marker *alef* in this text will correspond to the marker *alef* in the illustration. The same is true with regard to the other letters.
 
 footnotes:
-⁴⁰ In Hebrew, each of the letters has a numerical value. The sections of the text composed by Tosafos Yom Tov
-⁴¹ Tosafos Yom Tov
+⁴⁰ In Hebrew, each of the letters has a numerical value. The sections of the text composed by Tosafos Yom Tov correspond to these markers.
+⁴¹ Tosafos Yom Tov made a drawing of the Future Beis HaMikdash with the numbers he mentioned here. As mentioned, that design was not published in the original text of Tzuras HaBayis, but rather printed separately and included as an insert to the book. It is reproduced as a foldout at the end of the bookץ
 
 
 ###### The Third Beit HaMikdash, Introduction 30
@@ -461,11 +461,11 @@ footnotes:
 גַּם נִכְתֹּב מַה שֶּׁצָּרִיךְ תִּקּוּן בְּפֵרוּשׁ רַשִׁ"י ז"ל מֵהַטָּעֻיּוֹת הַנִּמְצָאִים בּוֹ. זֹאת וְעוֹד אַחֶרֶת, נְדַלֵּג מֵעִנְיַן בִּנְיָן זֶה הֶעָתִיד, לְעִנְיַן בִּנְיַן שְׁלֹמֹה עָלָיו הַשָּׁלוֹם, וְנִכְתֹּב גַּם כֵּן תִּקּוּנֵי הַטָּעֻיּוֹת שֶׁלְּשָׁם, וּלְפִי שֶׁרָאִינוּ בַּבִּנְיַן הַהֹוֶה הֱיוֹת "בֵּית יַעַר הַלְּבָנוֹן" (מל"א ז ב) "וְהַמְּכוֹנוֹת", (מל"א ז כז) קֹשִׁי הַהֲבָנָה בָּהֶם, נִכְתֹּב גַּם פֵּרוּשֵׁיהֶם בִּקְצָרָה.
 
 
-I have also recorded whatever corrections have to be made regarding the errors in *Rashi’s* commentary. I have also shifted from the description of the Future *Beis HaMikdash* to the clarification of certain errors found in the description of the buildings constructed by King Shlomoh. For I have seen elements in the building of the House of the Forest of Lebanon⁴² 7:2 and commentaries there, which discuss this building which was constructed by King Shlomoh. and the bases⁴³27. which are difficult to understand, I will write their explanations in short.
+I have also recorded whatever corrections have to be made regarding the errors in *Rashi’s* commentary. I have also shifted from the description of the Future *Beis HaMikdash* to the clarification of certain errors found in the description of the buildings constructed by King Shlomoh. For I have seen elements in the building of the House of the Forest of Lebanon⁴² and the bases⁴³ which are difficult to understand, I will write their explanations in short.
 
 footnotes:
-⁴² See I Melachim
-⁴³ Ibid.:
+⁴² See I Melachim 7:2 and commentaries there, which discuss this building which was constructed by King Shlomoh.
+⁴³ Ibid.:27.
 
 
 ###### The Third Beit HaMikdash, Introduction 31
@@ -479,11 +479,11 @@ footnotes:
 ¹ עפ”י תהלים קד, ב.
 
 
-And⁴⁴ He who wraps Himself in light like a garment,⁴⁵ 104:2.
+And⁴⁴ He who wraps Himself in light like a garment,⁴⁵
 
 footnotes:
 ⁴⁴ The following lines were written in verse in the original text.
-⁴⁵ Cf. Tehillim
+⁴⁵ Cf. Tehillim 104:2.
 
 
 ###### The Third Beit HaMikdash, Introduction 32
@@ -508,10 +508,10 @@ footnotes:
 ¹ עפ”י שמ”ב כג, ה.
 
 
-Ordered in its entirety and preserved.⁴⁶ 23:5.
+Ordered in its entirety and preserved.⁴⁶
 
 footnotes:
-⁴⁶ Cf. II Shmuel
+⁴⁶ Cf. II Shmuel 23:5.
 
 
 ###### The Third Beit HaMikdash, Introduction 34
@@ -525,10 +525,10 @@ footnotes:
 ¹ עפ”י תהלים כה, ח
 
 
-May He who instructs sinners in the path [of repentance]⁴⁷ 25:8.
+May He who instructs sinners in the path [of repentance]⁴⁷
 
 footnotes:
-⁴⁷ Cf. Tehillim
+⁴⁷ Cf. Tehillim 25:8.
 
 
 ###### The Third Beit HaMikdash, Introduction 35
@@ -628,13 +628,13 @@ footnotes:
 ² בדרך כלל מפרשים שהים הגדול בתורה לגבי גבולות הארץ הוא הים הסמוך לארץ ישראל שהוא נקרא הים התיכון. ועיין גיטין (ח.) דעת רבי יהודה שא”י נמשך עד ים אוקינוס וברש”י ותוס’ שם, ועיין רש”י יחזקאל (מח א) הביא מה שייסד ר”א הקליר בפייט (כי אקח מועד סילוק ב’ דחג הסוכות) שהחלוקה כאן הוא עד ים אוקיינוס, ותמה עליו כנ”ל. ועיין ברש”י (שם ח) כתב בפשיטות דגבול מערב הוא עד ים אוקיינוס ובהקדמתו כתב רבינו שבנה פירושו על פרש”י.
 
 
-“So says God, the Lord, ‘This is the boundary for which you shall divide the land as an inheritance…. You shall divide it as an inheritance, for each [tribe] like his brother.’ ”¹ 47:13-14. These verses imply that the future division of the land will not resemble the original division,² in which each tribe was given a portion according to its population. In the future time, all the tribes will be given equal portions. The division of the tribes’ portions will resemble the rows of a vineyard,³ uses is borrowed from *Rashi*, *Yechezkel* 47:14. with each portion spanning from the eastern border of *Eretz Yisrael* to the Sea⁴ 48:1. Generally, the Mediterranean Sea is recognized as the western border of *Eretz Yisrael*. Nevertheless, the term *Tosafos Yom Tov* uses quoted from *Rashi, op. cit., okianus* usually refers to the ocean. However, in Greek and Roman thought, *okianus* is also used to refer to the Mediterranean Sea. on the west, as explained in the narrative. No two tribes will be given a portion in the same strip of land.
+“So says God, the Lord, ‘This is the boundary for which you shall divide the land as an inheritance…. You shall divide it as an inheritance, for each [tribe] like his brother.’ ”¹ These verses imply that the future division of the land will not resemble the original division,² in which each tribe was given a portion according to its population. In the future time, all the tribes will be given equal portions. The division of the tribes’ portions will resemble the rows of a vineyard,³ with each portion spanning from the eastern border of *Eretz Yisrael* to the Sea⁴ on the west, as explained in the narrative. No two tribes will be given a portion in the same strip of land.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 47:13-14.
 ² At the time of the entry into the Land after the Exodus.
-³ The wording Tosafos Yom Tov
-⁴ See Rashi, Yechezkel
+³ The wording Tosafos Yom Tov uses is borrowed from Rashi, Yechezkel 47:14.
+⁴ See Rashi, Yechezkel 48:1. Generally, the Mediterranean Sea is recognized as the western border of Eretz Yisrael. Nevertheless, the term Tosafos Yom Tov uses quoted from Rashi, op. cit., okianus usually refers to the ocean. However, in Greek and Roman thought, okianus is also used to refer to the Mediterranean Sea.
 
 
 ###### The Third Beit HaMikdash, Preface 2
@@ -645,10 +645,10 @@ footnotes:
 וְכָתַב הָרִי"א [אברבנאל] שֶׁאָמַר הַכָּתוּב (שם יד) "וּנְחַלְתֶּם אוֹתָהּ אִישׁ כְּאָחִיו אֲשֶׁר נָשָׂאתִי אֶת יָדִי לְתִתָּהּ לַאֲבוֹתֵיכֶם", רָצָה בָּזֶה; שֶׁלֹּא יִתְלוֹנְנוּ מִזֶּה מִפְּנֵי הַחֲלֻקָּה הָרִאשׁוֹנָה. כִּי הוּא יִתְבָּרֵךְ לֹא נִשְׁבַּע לָתֵת אֶת הָאָרֶץ לְאוֹתָם שֶׁנְּחָלוּהָ בָּרִאשׁוֹנָה, אֲבָל נָשָׂא אֶת יָדוֹ לָתֵת לַאֲבוֹתֵיהֶם, רוֹצֶה לוֹמַר אַבְרָהָם יִצְחָק וְיַעֲקֹב, וְיַחַס אֶחָד יֵשׁ לְכָל שֵׁבֶט וְשֵׁבֶט עִם הָאָבוֹת הָהֵם, ע"כ.
 
 
-The verse states “You shall divide it as an inheritance, each one like his brother, as I swore to give it to their fathers.”⁵ 47:14. The literal meaning of the words in the verse is “that I raised My hand,” i.e., raised My hand in an oath. Rav Yitzchak Abarbanel explains that this verse is teaching that the tribes should not complain that the land is being divided in a different manner from how it was divided originally. With the words, “as I swore to give it to their fathers,” Yechezkel is explaining that God did not swear to give the land to those who originally inherited it. Rather, God swore to give the land to the “fathers,” i.e., the Patriarchs, Avraham, Yitzchak, and Yaakov. Hence, all the tribes have an equal share in their heritage, and all the tribes will receive an equal share in the Land.
+The verse states “You shall divide it as an inheritance, each one like his brother, as I swore to give it to their fathers.”⁵ Rav Yitzchak Abarbanel explains that this verse is teaching that the tribes should not complain that the land is being divided in a different manner from how it was divided originally. With the words, “as I swore to give it to their fathers,” Yechezkel is explaining that God did not swear to give the land to those who originally inherited it. Rather, God swore to give the land to the “fathers,” i.e., the Patriarchs, Avraham, Yitzchak, and Yaakov. Hence, all the tribes have an equal share in their heritage, and all the tribes will receive an equal share in the Land.
 
 footnotes:
-⁵ Yechezkel
+⁵ Yechezkel 47:14. The literal meaning of the words in the verse is “that I raised My hand,” i.e., raised My hand in an oath.
 
 
 ###### The Third Beit HaMikdash, Preface 3
@@ -659,15 +659,15 @@ footnotes:
 **וְרוֹחַב** כָּל רְצוּעָה, שָׁנִינוּ בְּסִפְרִי פָּרָשַׁת הַאֲזִינוּ (על הפסוק דברים לב, יב) מַה תַּלְמוּד לוֹמַר "יְהוּדָה אֶחָד" (יחזקאל מח, ז), "דָּן אֶחָד" (שם א), "אָשֵׁר אֶחָד" (שם, ב) מְלַמֵּד שֶׁעֲתִידִים יִשְׂרָאֵל לִטּוֹל אֹרֶךְ מִן מִזְרָח לְמַעֲרָב בְּרֹחַב כ"ה אֶלֶף קָנִים שֶׁהֵם ע"ה מִילִין. וּמֵהֵיכָן לָמְדוּ הַשִּׁעוּר הַזֶּה? מִן הַתְּרוּמָה שֶׁהִיא כְּאַחַד הַחֲלָקִים הַלָּלוּ, שֶׁנֶּאֱמַר בַּתְּרוּמָה (יחזקאל מח, ח) "כְּאַחַד הַחֲלָקִים". וְהַתְּרוּמָה הִיא בְּרֹחַב כ"ה אֶלֶף קָנִים כְּמוֹ שֶׁמְּפֹרָשׁ בָּעִנְיָן (שם) וְהַקָּנֶה הוּא שֵׁשׁ אַמּוֹת בְּאַמָּה שֶׁהִיא אַמָּה וָטֹפַח.
 
 
-With regard to the length of each strip of land, the *Sifri, Parshas Haazinu,*⁶ states: “What is the intent of the statements,⁷ ch. 48. ‘Yehudah, one,’ ‘Asher, one,’ ‘Dan, one’? They teach that in the Future, *Eretz Yisrael* will occupy a span from the east to the west. The strip to be given to each tribe being 25,000 rods⁸ 40:5. wide – this is 75 *mil.*”⁹ ** From where did they derive this measure? From the portion of land to be offered as a *terumah.* It was equal to one of these tribal portions, as it is written with regard to the *terumah,*¹⁰ 48:8. “as one of the portions.” The portion set aside as *terumah* was 25,000 rods wide, as explicitly stated in the narrative.¹¹ in this future era will thus be 975 km, encompassing an area extending from a point near the border between contemporary Turkey and Syria to below Eilat, as depicted on the map on the preceding page. There is a slight difficulty with this explanation, however, because the borders of the land will extend beyond those mentioned in *Yechezkel*, ch. 48.
+With regard to the length of each strip of land, the *Sifri, Parshas Haazinu,*⁶ states: “What is the intent of the statements,⁷ ‘Yehudah, one,’ ‘Asher, one,’ ‘Dan, one’? They teach that in the Future, *Eretz Yisrael* will occupy a span from the east to the west. The strip to be given to each tribe being 25,000 rods⁸ wide – this is 75 *mil.*”⁹ ** From where did they derive this measure? From the portion of land to be offered as a *terumah.* It was equal to one of these tribal portions, as it is written with regard to the *terumah,*¹⁰ “as one of the portions.” The portion set aside as *terumah* was 25,000 rods wide, as explicitly stated in the narrative.¹¹
 
 footnotes:
 ⁶ Sec. 10.
-⁷ Yechezkel,
-⁸ I.e., the length of the span will run from east to west and its width from north to south will be equal to 25,000 of the measuring rod held by the angel, as stated in Yechezkel
+⁷ Yechezkel, ch. 48.
+⁸ I.e., the length of the span will run from east to west and its width from north to south will be equal to 25,000 of the measuring rod held by the angel, as stated in Yechezkel 40:5.
 ⁹ A Talmudic measure equivalent to a kilometer.
-¹⁰ Yechezkel
-¹¹ The total length of Eretz Yisrael
+¹⁰ Yechezkel 48:8.
+¹¹ The total length of Eretz Yisrael in this future era will thus be 975 km, encompassing an area extending from a point near the border between contemporary Turkey and Syria to below Eilat, as depicted on the map on the preceding page. There is a slight difficulty with this explanation, however, because the borders of the land will extend beyond those mentioned in Yechezkel, ch. 48.
 
 
 ###### The Third Beit HaMikdash, Preface 4
@@ -678,11 +678,11 @@ footnotes:
 כְּלוֹמַר, שֶׁהִיא אַמָּה קְטַנָּה בַּת חֲמִשָּׁה טְפָחִים וְעוֹד טֶפַח. בֵּין הַכֹּל שִׁשָּׁה טְפָחִים, כְּמוֹ שֶׁכָּתוּב (יחזקאל מ, ה) "וּבְיַד הָאִישׁ קְנֵה הַמִּדָּה שֵׁשׁ אַמּוֹת בָּאַמָּה וָטֹפַח". נִמְצֵאתָ לָמֵד כ"ה אֶלֶף קָנִים הוּא ק"נ אֲלָפִים אַמּוֹת, וְכָל ב' אֲלָפִים אַמָּה הוּא מִיל, הֲרֵי רוֹחַב כָּל רְצוּעָה ע"ה מִילִין וְעַיֵּן בְּסִימָן פ'.
 
 
-To explain: The measuring rod of the angel in Yechezkel’s vision was six oversized cubits long, as evident from the verse,¹². 40:5. “In the man’s hand, there was a measuring rod six cubits long, each [cubit] a cubit and a handbreadth.” An ordinary cubit is five handbreadths long. Each of the measuring rod’s cubits was an ordinary cubit and an additional handbreadth. Thus, each of the measuring rod’s cubits was six handbreadths long. Thus, a length of 25,000 rods is 150,000 oversized cubits. A *mil* is 2000 cubits. Thus, the width of every strip of land is 75 *mil.*¹³ are oversized *mil.* To explain: The length of 25,000 rods is 180,000 ordinary cubits, because the measuring rod was six oversized cubits, i.e., 7.2 ordinary cubits and 7.2x25,000=180,000 ordinary cubits, or 90 ordinary *mil.* See *Rashi*’s commentary to *Yechezkel* 48:1 which also states that these *mil* will be larger than ordinary *mil.* See sec. 80.
+To explain: The measuring rod of the angel in Yechezkel’s vision was six oversized cubits long, as evident from the verse,¹² “In the man’s hand, there was a measuring rod six cubits long, each [cubit] a cubit and a handbreadth.” An ordinary cubit is five handbreadths long. Each of the measuring rod’s cubits was an ordinary cubit and an additional handbreadth. Thus, each of the measuring rod’s cubits was six handbreadths long. Thus, a length of 25,000 rods is 150,000 oversized cubits. A *mil* is 2000 cubits. Thus, the width of every strip of land is 75 *mil.*¹³ See sec. 80.
 
 footnotes:
-¹² Ibid
-¹³ We are forced to say that these mil
+¹² Ibid. 40:5.
+¹³ We are forced to say that these mil are oversized mil. To explain: The length of 25,000 rods is 180,000 ordinary cubits, because the measuring rod was six oversized cubits, i.e., 7.2 ordinary cubits and 7.2x25,000=180,000 ordinary cubits, or 90 ordinary mil. See Rashi’s commentary to Yechezkel 48:1 which also states that these mil will be larger than ordinary mil.
 
 
 ###### The Third Beit HaMikdash, Preface 5
@@ -696,17 +696,17 @@ footnotes:
 ¹ צ”ע מה הכוונה בזה. האם הכוונה שהר הבית והמקדש הם בדיוק במרכז בין מזרח למערב? שהרי לפי זה יתכן שמקום המקדש דלעתיד לא יהיה במקום הנבחר בהר הבית? ועיין ברמב”ם הלכות בה”ב פ”א ה”ג שכתב וז”ל: ואין שם בית לדורי הדורות אלא בירושלים ובהר המוריה וכו’. ועיין פרש”י פמ”ח ח, ליישב האיך תהיה ירושלים במקומה עפ”י מה שנ”ל דהחלוקה הוא עד ים אוקיינוס, ומה שהעיר ע”ז ברש”ש, ב”ב קכ”ב ע”א ד”ה ואגב.
 
 
-“These are the names of the tribes. In the northernmost corner….”¹⁴ 48:1. The portions of the tribes the *Tosafos Yom Tov* proceeds to list are mentioned in verses 2-8. Dan, Asher, Naftali, Menashe, Ephraim, Reuven, Yehudah.¹⁵ commentary to *Yechezkel* 48:8 which explains the future division of the land among the tribes and how it is possible that five tribes will be granted a portion in what was originally the heritage of the tribe of Yehudah. “On the border of Yehudah, from the eastern edge to the western edge shall be the portion that is *terumah* that you shall offer twenty-five thousand rods in width, and in length as one of the other parts, from the eastern edge to the western edge. The *[Beis Ha]Mikdash* shall be in the midst of it.”¹⁶. 48:8. The narrative continues, stating¹⁷ 48:9. that “the portion to be offered as *terumah* to God,” i.e., for God’s Sanctuary, will be in this strip that is located near the tribal portion of Yehudah. This portion, as a whole, is called the *terumah,* as will be explained at the end of this treatise.¹⁸ In the midst¹⁹ of the *terumah,* as one proceeds from east to west, in its northern portion, there will be a strip the length of 25,000 measuring rods with a width of 10,000 measuring rods from the north to the south.²⁰ 45:1. This strip is not at the exact center of the *terumah*, but is located towards the center, away from the edges. “The *[Beis Ha-]Mikdash*, the Holy of Holies, will be located within [this area].”²¹ 43:3
+“These are the names of the tribes. In the northernmost corner….”¹⁴ Dan, Asher, Naftali, Menashe, Ephraim, Reuven, Yehudah.¹⁵ “On the border of Yehudah, from the eastern edge to the western edge shall be the portion that is *terumah* that you shall offer twenty-five thousand rods in width, and in length as one of the other parts, from the eastern edge to the western edge. The *[Beis Ha]Mikdash* shall be in the midst of it.”¹⁶ The narrative continues, stating¹⁷ that “the portion to be offered as *terumah* to God,” i.e., for God’s Sanctuary, will be in this strip that is located near the tribal portion of Yehudah. This portion, as a whole, is called the *terumah,* as will be explained at the end of this treatise.¹⁸ In the midst¹⁹ of the *terumah,* as one proceeds from east to west, in its northern portion, there will be a strip the length of 25,000 measuring rods with a width of 10,000 measuring rods from the north to the south.²⁰ “The *[Beis Ha-]Mikdash*, the Holy of Holies, will be located within [this area].”²¹
 
 footnotes:
-¹⁴ Ibid.
-¹⁵ See Rashi’s
-¹⁶ Ibid
-¹⁷ Ibid.
+¹⁴ Ibid. 48:1. The portions of the tribes the Tosafos Yom Tov proceeds to list are mentioned in verses 2-8.
+¹⁵ See Rashi’s commentary to Yechezkel 48:8 which explains the future division of the land among the tribes and how it is possible that five tribes will be granted a portion in what was originally the heritage of the tribe of Yehudah.
+¹⁶ Ibid. 48:8.
+¹⁷ Ibid. 48:9.
 ¹⁸ Sec. 80.
 ¹⁹ But not in its exact center.
-²⁰ Yechezkel
-²¹ Ibid.
+²⁰ Yechezkel 45:1. This strip is not at the exact center of the terumah, but is located towards the center, away from the edges.
+²¹ Ibid. 43:3
 
 
 ###### The Third Beit HaMikdash, Preface 6
@@ -717,10 +717,10 @@ footnotes:
 **"חֲמֵשׁ** מֵאוֹת בַּחֲמֵשׁ מֵאוֹת מְרֻבַּע סָבִיב" (יחזקאל מה, ב) בִּקְנֵה הַמִּדָּה סָבִיב, וְהוּא הֶקֵּף הַר הַבַּיִת הַמַּקִּיף כָּל הַמִּקְדָּשׁ כְּמוֹ שֶׁיְּבֹאָר בע"ה. וְהַנּוֹתָר עַל זֶה הַהֶקֵּף מִזֶּה וּמִזֶּה, יִתְבָּאֵר בְּסוֹף הַחִבּוּר (סימן ע"ז) בְּעֶזְרַת הַצּוּר וִישׁוּעָתוֹ.
 
 
-“Five hundred by five hundred; its perimeter will be square,”²² 45:2. as measured by the measuring rod. This verse describes the area enclosed by the wall surrounding the Temple Mount, which encompasses the Sanctuary, as will be explained below. The additional space beyond this area on either side will be explained at the end of the treatise,²³ with the help of the Rock [of Israel].
+“Five hundred by five hundred; its perimeter will be square,”²² as measured by the measuring rod. This verse describes the area enclosed by the wall surrounding the Temple Mount, which encompasses the Sanctuary, as will be explained below. The additional space beyond this area on either side will be explained at the end of the treatise,²³ with the help of the Rock [of Israel].
 
 footnotes:
-²² Ibid.
+²² Ibid. 45:2.
 ²³ Sections 76-83.
 
 
@@ -732,11 +732,11 @@ footnotes:
 **"וְעַתָּה** רְאֵה בְעֵינֶיךָ וּבְאָזְנֶיךָ שְׁמָע וְשִׂים לִבְּךָ לְכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתָךְ [וְגוֹ']. וְהִנֵּה חוֹמָה [וְגוֹ'] סָבִיב סָבִיב" (יחזקאל מ, ד-ה) אֵלּוּ הַחֲמֵשׁ מֵאוֹת קָנִים עַל חֲמֵשׁ מֵאוֹת קָנִים שֶׁזָּכַרְנוּ, וְהוּא חוֹמַת הַר הַבַּיִת.
 
 
-Now “Behold with your eyes, listen with your ears, and focus your heart, on all that I am showing you.”²⁴ 40:4. “Behold a wall outside the House all around.”²⁵ 40:5. This wall encompasses the area 500 measuring rods by 500 measuring rods that was mentioned; this is the wall around the Temple Mount.
+Now “Behold with your eyes, listen with your ears, and focus your heart, on all that I am showing you.”²⁴ “Behold a wall outside the House all around.”²⁵ This wall encompasses the area 500 measuring rods by 500 measuring rods that was mentioned; this is the wall around the Temple Mount.
 
 footnotes:
-²⁴ Yechezkel
-²⁵ Ibid.
+²⁴ Yechezkel 40:4.
+²⁵ Ibid. 40:5.
 
 
 ###### The Third Beit HaMikdash, Preface 8
@@ -747,11 +747,11 @@ footnotes:
 "וַיָּמָד אֶת רֹחַב הַבִּנְיָן" (שם ה) כְּלוֹמַר עוֹבִי הַחוֹמָה, "קָנֶה אֶחָד, וְקוֹמָה קָנֶה אֶחָד" (שם) שֶׁחוֹמָה זוֹ הָיְתָה נְמוּכָה, [כְּמוֹ] שֶׁשָּׁנִינוּ (מידות פ"ב מ"ד) כָּל הַכְּתָלִים שֶׁהָיוּ שָׁם הָיוּ גְּבוֹהִים חוּץ מִכֹּתֶל מִזְרָחִי, שֶׁהַכֹּהֵן הַשֹּׂרֵף אֶת הַפָּרָה עוֹמֵד בְּהַר הַמִּשְׁחָה [וְ]רוֹאֶה פֶּתַח הַהֵיכָל כוּ'. כֵּן כָּתַב רַשִׁ"י ז"ל. אַף עַל פִּי שֶׁיֵּשׁ לְהָבִין מִפְּשַׁט הַכָּתוּב שֶׁסְּבִיב כָּל הַר הַבַּיִת חוֹמָה זוֹ נְמוּכָה, לֹא בִּלְבַד לַמִּזְרָח. אָכֵן, מֵאַחַר שֶׁבְּנֵי בַּיִת שֵׁנִי בְּנָאוּהוּ בְּמִקְצָת דּוֹמֶה לְזֶה הַבִּנְיָן, כְּמוֹ שֶׁהֶאֱרַכְנוּ בַּהַקְדָּמָה, לָכֵן הֵבִיא רַשִׁ"י זוֹ הַמִּשְׁנָה כְּצוּרָתָהּ, וְלֹא חִלֵּק בֵּין בִּנְיָן לְבִנְיָן, [מֵ]אַחַר שֶׁאֶפְשָׁר לְפָרֵשׁ הַכָּתוּב מַסְכִּים לַבִּנְיָן הַהוּא, שֶׁהֲרֵי בַּמִּזְרָח הָיָה עוֹמֵד שֶׁנִּלְמַד מֵעִנְיָנוֹ.
 
 
-“He measured the width of the structure,” i.e., the thickness of the wall. “It was one measuring rod and its height was one measuring rod.” Thus, this was a low wall, as the *Mishnah* states with regard to the Second *Beis HaMikdash*:²⁶ 2:4. “All the walls that were there were tall with the exception of the eastern wall [to enable] the *kohen* who would burn the red heifer standing on the Mount of Olives to see the entrance to the Sanctuary.” *Rashi* also interprets the above verse in this manner. True, from the simple meaning of the above verse, it is possible to understand that the wall around the entire Temple Mount was low, not only the eastern wall. Nevertheless, since the builders of the Second *Beis HaMikdash* built their structure to correspond – at least partially – to this Future Building, as we explained at length in the introduction, it is possible to say that this verse refers only to the eastern wall. Therefore, when explaining the above verse, *Rashi* quotes this *mishnah* without making a distinction between one structure and another since it is possible to interpret the verse as corresponding to the building of the Second Temple. And indeed, the angel describing the structure to Yechezkel was standing in the east, as can be derived from the context.²⁷ 40:6 describes the angel ascending through the Eastern Gate. Thus, he would be describing the eastern wall.
+“He measured the width of the structure,” i.e., the thickness of the wall. “It was one measuring rod and its height was one measuring rod.” Thus, this was a low wall, as the *Mishnah* states with regard to the Second *Beis HaMikdash*:²⁶ “All the walls that were there were tall with the exception of the eastern wall [to enable] the *kohen* who would burn the red heifer standing on the Mount of Olives to see the entrance to the Sanctuary.” *Rashi* also interprets the above verse in this manner. True, from the simple meaning of the above verse, it is possible to understand that the wall around the entire Temple Mount was low, not only the eastern wall. Nevertheless, since the builders of the Second *Beis HaMikdash* built their structure to correspond – at least partially – to this Future Building, as we explained at length in the introduction, it is possible to say that this verse refers only to the eastern wall. Therefore, when explaining the above verse, *Rashi* quotes this *mishnah* without making a distinction between one structure and another since it is possible to interpret the verse as corresponding to the building of the Second Temple. And indeed, the angel describing the structure to Yechezkel was standing in the east, as can be derived from the context.²⁷
 
 footnotes:
-²⁶ Middos
-²⁷ Yechezkel
+²⁶ Middos 2:4.
+²⁷ Yechezkel 40:6 describes the angel ascending through the Eastern Gate. Thus, he would be describing the eastern wall.
 
 
 ###### The Third Beit HaMikdash, Preface 9
@@ -762,10 +762,10 @@ footnotes:
 **וְכֵן** כָּתַב הָרַדַ"ק ז"ל, (סד"ה וקומה) וְזֶה לְשׁוֹנוֹ: וְזֶה שֶׁהוּא אוֹמֵר חוּץ מִכֹּתֶל מִזְרָחִי, אוֹמֵר בְּחוֹמַת הַר הַבַּיִת שֶׁהִיא חִיצוֹנָה, וְעוֹלֵי גוֹלָה עָשׂוּ הַבִּנְיָן בַּדְּמוּת שֶׁהֶרְאָהוּ בְּבִנְיַן יְחֶזְקֵאל הֶעָתִיד בִּקְצָת הַדְּבָרִים. וְאַף עַל פִּי שֶׁמַּשְׁמָעוּת הַכָּתוּב כִּי כָּל הַחוֹמָה הָיְתָה שְׁפָלָה סָבִיב, שֶׁלֹּא יִיחֵד כֹּתֶל מִזְרָחִי, אֶלָּא אָמַר בִּסְתָם וְקוֹמָה קָנֶה אֶחָד, עכ"ל.
 
 
-*Radak* interprets the verse in the same manner, stating:²⁸ 40:5. The *mishnah*’s statement, “with the exception of the eastern wall,” refers to the wall around the Temple Mount. Those who ascended from exile built the structure like the vision of the structure that will be built in the Future and that was shown to Yechezkel in certain ways. True, the simple meaning of the verse is that the entire wall was low, for it did not specifically mention the eastern wall, but said simply “Its height was one measuring rod.”
+*Radak* interprets the verse in the same manner, stating:²⁸ The *mishnah*’s statement, “with the exception of the eastern wall,” refers to the wall around the Temple Mount. Those who ascended from exile built the structure like the vision of the structure that will be built in the Future and that was shown to Yechezkel in certain ways. True, the simple meaning of the verse is that the entire wall was low, for it did not specifically mention the eastern wall, but said simply “Its height was one measuring rod.”
 
 footnotes:
-²⁸ Radak, Yechezkel
+²⁸ Radak, Yechezkel 40:5.
 
 
 ###### The Third Beit HaMikdash, Preface 10
@@ -776,11 +776,11 @@ footnotes:
 **וּלְדַעַת** הָרִ"י אַבַּרְבַּנְאֵל הָיְתָה הַחוֹמָה שֶׁבַּכָּתוּב סָבִיב סָבִיב נְמוּכָה, שֶׁכָּתַב וְז"ל: וְהָיָה זֶה לְיוֹפִי וְנוֹי, שֶׁמִּחוּץ יֵרָאֶה כָּל בִּנְיַן בֵּית הַמִּקְדָּשׁ וְלֹא יַעֲלִימֵהוּ הַחֹמָה הַהִיא, עכ"ל. וְיָכוֹל לִהְיוֹת כָּךְ, דְּזִיל בָּתַר טַעֲמָא, דִּבְמַתְנִיתִין הַטַּעַם שֶׁהָיוּ הַכְּתָלִים נְמוּכִין מִשּׁוּם הַכֹּהֵן הַשֹּׂרֵף אֶת הַפָּרָה וְכוּ'. וְהָא לֵיתָא בְּשֶׁל עָתִיד, דְּאִלּוּ הָתָם שָׁנִינוּ (מידות פ"ב מ"ג) י"ב מַעֲלוֹת (בְּעֶזְרַת) [לְעֶזְרַת] נָשִׁים, וְכָל הַמַּעֲלוֹת שֶׁהָיוּ שָׁם רוּם מַעֲלָה חֲצִי אַמָּה (שם) הֲרֵי ו' אַמּוֹת גּוֹבַהּ עֶזְרַת נָשִׁים מֵהַר הַבַּיִת. וְט"ו מַעֲלוֹת [לְעֶזְרַת] יִשְׂרָאֵל (שם מ"ה) הֲרֵי י"ג וּמֶחֱצָה, וְהַדּוּכָן [עִם הַמַּעֲלָה] ב' אַמּוֹת וּמֶחֱצָה (שם מ"ו) וְי"ב מַעֲלוֹת הָאוּלָם (שם פ"ג מ"ו). הֲרֵי בֵּין הַכֹּל כ"ב אַמָּה, וְגוֹבַהּ חֲלַל כָּל שַׁעֲרֵי הַר הַבַּיִת רַק כ' אַמָה (שם פ"ב מ"ג) וַעֲלֵיהֶם כְּמִין חוֹמָה (שם). הֲרֵי שֶׁלֹּא יוּכַל לִרְאוֹת מִפֶּתַח הַר הַבַּיִת אֶת פֶּתַח הַהֵיכָל לְפִי שֶׁפֶּתַח הָהֵיכָל מִפְּנֵי גָּבְהוֹ יָבֹא כְּנֶגֶד הַבִּנְיָן שֶׁעַל הַשַּׁעַר שֶׁל הַר הַבַּיִת. וּלְפִיכָךְ עֲשָׂאוּ בְּנֵי בַּיִת שֵׁנִי אוֹתָהּ [חוֹמָה] שֶׁל מִזְרָח נְמוּכָה.
 
 
-Rav Yitzchak Abarbanel, by contrast, maintains that the entire surrounding wall was low, stating:²⁹ “This was for beauty and for attractiveness so that from the outside one could see the entire building without being blocked by that wall.” It is also possible to explain this interpretation based on the rationale given by the *Mishnah* that the reason the eastern wall was low in the Second *Beis HaMikdash* was so that the *kohen* who burnt the red heifer could see that entrance to the Sanctuary. This rationale is not relevant in the Future *Beis HaMikdash*. To explain: Regarding the Second *Beis HaMikdash,* the *Mishnah* states:³⁰ 2:3. “There were 12 steps leading to the Women’s Courtyard,” and the height of each of the steps was half a cubit. Thus, the Women’s Courtyard was 6 cubits higher than the entrance to the Temple Mount. There were 15 cubits to the Courtyard of the Israelites, which was above the Women’s Courtyard. Thus the Courtyard of the Israelites was 7 1/2 cubits above the Women’s Courtyard, and 13½ cubits higher than the entrance to the Temple Mount. The *Duchan* was 2½ cubits higher than the Courtyard of the Israelites. Thus, the *Duchan* was 16 cubits above the entrance to the Temple Mount. There were 12 steps from the Temple Courtyard to the *Ulam.*³¹ Thus the *Ulam* was 6 cubits higher than the *Duchan* and 22 cubits higher than the entrance to the Temple Mount. Now, the gates to the Temple Mount were only 20 cubits high, and there was a rampart built above them. As mentioned above, the entrance to the Sanctuary was 22 cubits higher than the entrance to the Temple Mount. Thus, it was impossible to see the entrance to the *Ulam* from the east because it was blocked by the ramparts on top of the gate to the Temple Mount. Therefore the builders of the Second *Beis HaMikdash* made the eastern wall lower.
+Rav Yitzchak Abarbanel, by contrast, maintains that the entire surrounding wall was low, stating:²⁹ “This was for beauty and for attractiveness so that from the outside one could see the entire building without being blocked by that wall.” It is also possible to explain this interpretation based on the rationale given by the *Mishnah* that the reason the eastern wall was low in the Second *Beis HaMikdash* was so that the *kohen* who burnt the red heifer could see that entrance to the Sanctuary. This rationale is not relevant in the Future *Beis HaMikdash*. To explain: Regarding the Second *Beis HaMikdash,* the *Mishnah* states:³⁰ “There were 12 steps leading to the Women’s Courtyard,” and the height of each of the steps was half a cubit. Thus, the Women’s Courtyard was 6 cubits higher than the entrance to the Temple Mount. There were 15 cubits to the Courtyard of the Israelites, which was above the Women’s Courtyard. Thus the Courtyard of the Israelites was 7 1/2 cubits above the Women’s Courtyard, and 13½ cubits higher than the entrance to the Temple Mount. The *Duchan* was 2½ cubits higher than the Courtyard of the Israelites. Thus, the *Duchan* was 16 cubits above the entrance to the Temple Mount. There were 12 steps from the Temple Courtyard to the *Ulam.*³¹ Thus the *Ulam* was 6 cubits higher than the *Duchan* and 22 cubits higher than the entrance to the Temple Mount. Now, the gates to the Temple Mount were only 20 cubits high, and there was a rampart built above them. As mentioned above, the entrance to the Sanctuary was 22 cubits higher than the entrance to the Temple Mount. Thus, it was impossible to see the entrance to the *Ulam* from the east because it was blocked by the ramparts on top of the gate to the Temple Mount. Therefore the builders of the Second *Beis HaMikdash* made the eastern wall lower.
 
 footnotes:
 ²⁹ Rav Yitzchak Abarbanel, Yechezkel, loc. cit.
-³⁰ Middos
+³⁰ Middos 2:3.
 ³¹ The Entrance Hall to the Sanctuary.
 
 
@@ -792,10 +792,10 @@ footnotes:
 אֲבָל בְּהַךְ דִּלֶעָתִיד כְּתִיב (יחזקאל מ, לד) בְּעֶזְרַת יִשְׂרָאֵל שְׁמֹנֶה מַעֲלוֹת, חָסֵר אִם כֵּן ז' מַעֲלוֹת שֶׁהוּא ג' אַמּוֹת וּמֶחֱצָה. וְאִם כֵּן הָא דַּהֲוָה הָכָא נְמוּכָה לֹא מִשּׁוּם כֹּהֵן הַשֹּׂרֵף הוּא, אֶלָּא דְּטַעֲמָא אַחֲרִינָא כְּמוֹ שֶׁכָּתַב הָרִי"א ז"ל, וְלָא פְּלוּג בֵּין מִזְרָח לְרוּחוֹת אֲחֵרוֹת.
 
 
-The Future *Beis HaMikdash* will have 8 steps leading to the Courtyard of the Israelites instead of 15 steps. This means that the Courtyard of the Israelites will only be 10 cubits above the Temple Mount, and the *Ulam* will only be 18 1/2 cubits above the Temple Mount. Thus, the entire structure will be 3 1/2 cubits lower, making it unnecessary to reduce the height of the eastern wall of the Future *Beis HaMikdash*.³² would burn the red heifer on the Mount of Olives (see the accompanying diagram). He is required to see the entrance to the Sanctuary when doing so. *Tosafos Yom Tov* is discussing whether it is necessary to lower the wall around the Outer Courtyard to enable him to do so. Hence, we can posit that the wall around the Temple Mount was not low to enable the *kohen* burning the red heifer to see the entrance to the Sanctuary, but for another reason, as explained by Rav Yitzchak Abarbanel. According to this approach, there is no difference between the eastern wall and the walls on the other sides.
+The Future *Beis HaMikdash* will have 8 steps leading to the Courtyard of the Israelites instead of 15 steps. This means that the Courtyard of the Israelites will only be 10 cubits above the Temple Mount, and the *Ulam* will only be 18 1/2 cubits above the Temple Mount. Thus, the entire structure will be 3 1/2 cubits lower, making it unnecessary to reduce the height of the eastern wall of the Future *Beis HaMikdash*.³² Hence, we can posit that the wall around the Temple Mount was not low to enable the *kohen* burning the red heifer to see the entrance to the Sanctuary, but for another reason, as explained by Rav Yitzchak Abarbanel. According to this approach, there is no difference between the eastern wall and the walls on the other sides.
 
 footnotes:
-³² The Kohen Gadol
+³² The Kohen Gadol would burn the red heifer on the Mount of Olives (see the accompanying diagram). He is required to see the entrance to the Sanctuary when doing so. Tosafos Yom Tov is discussing whether it is necessary to lower the wall around the Outer Courtyard to enable him to do so.
 
 
 ###### The Third Beit HaMikdash, Preface 12
@@ -812,11 +812,11 @@ footnotes:
 ⁴ היינו משער המזרחי. שהרי בשער הצפוני כתב רבינו, לקמן בסוף סימן ט, שעליו דיבר הכתוב ובמעלות שבע יעלו בו (מ, כב).
 
 
-Nevertheless, this interpretation has certain drawbacks. Firstly, the Altar was positioned entirely before the Sanctuary as will be explained in sec. 43. The Altar was – and will be – 9 cubits high without its horns. As we mentioned above, the *Ulam* was 6 cubits higher than the *Duchan*. Thus, the Altar will be 3 cubits higher than the steps of the *Ulam,*³³ 54a. and will be 21 ½ cubits above the ground at the base of the Temple Mount.³⁴ from seeing the entrance to the Sanctuary. Furthermore, the description of Yechezkel’s vision does not describe how many steps there were leading to the Women’s Courtyard and the *Ulam.* It is possible that the reduction of the height of the stairs to the Courtyard of the Israelites was made up by an increase in the height of the stairs to the Women’s Courtyard and the *Ulam* respectively*.* Thus the rationale mentioned by the *Mishnah* could also apply, as stated above. Therefore, the opinion of *Rashi* and *Radak* – that the verse agrees with the *Mishnah* – remains the most desirable.
+Nevertheless, this interpretation has certain drawbacks. Firstly, the Altar was positioned entirely before the Sanctuary as will be explained in sec. 43. The Altar was – and will be – 9 cubits high without its horns. As we mentioned above, the *Ulam* was 6 cubits higher than the *Duchan*. Thus, the Altar will be 3 cubits higher than the steps of the *Ulam,*³³ and will be 21 ½ cubits above the ground at the base of the Temple Mount.³⁴ Furthermore, the description of Yechezkel’s vision does not describe how many steps there were leading to the Women’s Courtyard and the *Ulam.* It is possible that the reduction of the height of the stairs to the Courtyard of the Israelites was made up by an increase in the height of the stairs to the Women’s Courtyard and the *Ulam* respectively*.* Thus the rationale mentioned by the *Mishnah* could also apply, as stated above. Therefore, the opinion of *Rashi* and *Radak* – that the verse agrees with the *Mishnah* – remains the most desirable.
 
 footnotes:
-³³ Zevachim
-³⁴ Thus, the Altar will prevent the kohen
+³³ Zevachim 54a.
+³⁴ Thus, the Altar will prevent the kohen from seeing the entrance to the Sanctuary.
 
 
 ###### The Third Beit HaMikdash, Preface 13
@@ -830,12 +830,12 @@ footnotes:
 ¹ בפרק מב, טו-כ, מבואר מדות הר הבית לעתיד חמש מאות “קנים” לכל צד, וכל קנה המדה בבנינא דיחזקאל הוא שש אמות, והר הבית בבית שני היה חמש מאות אמה כנ”ל.
 
 
-It was stated above that in the Future, the perimeter of the Temple Mount, may it be built speedily in our days, will be greater than it was during the Second *Beis HaMikdash*. The *mishnah* states that during the era of the Second *Beis HaMikdash,* “The Temple Mount was 500 cubits by 500 cubits.”³⁵ 2:1. In contrast, the Future *Beis HaMikdash* will be six times as large.³⁶ Thus, the Future *Beis HaMikdash* will be 3000 cubits by 3000 cubits. Elazar HaKalir³⁷ The phrase cited is from a *piyut* recited on the second day of *Sukkos.* alluded to this, writing, “The Beloved One extended a line; 3000 measured cubits.” Indeed, *Rashi* quotes this *piyut,* liturgical hymn, in his commentary to *Yechezkel* 42:20.
+It was stated above that in the Future, the perimeter of the Temple Mount, may it be built speedily in our days, will be greater than it was during the Second *Beis HaMikdash*. The *mishnah* states that during the era of the Second *Beis HaMikdash,* “The Temple Mount was 500 cubits by 500 cubits.”³⁵ In contrast, the Future *Beis HaMikdash* will be six times as large.³⁶ Thus, the Future *Beis HaMikdash* will be 3000 cubits by 3000 cubits. Elazar HaKalir³⁷ alluded to this, writing, “The Beloved One extended a line; 3000 measured cubits.” Indeed, *Rashi* quotes this *piyut,* liturgical hymn, in his commentary to *Yechezkel* 42:20.
 
 footnotes:
-³⁵ Middos
+³⁵ Middos 2:1.
 ³⁶ Although 3000 equals 6 x 500, 3000 square is 36 times 500 square. Accordingly, we have omitted some lines from the translation and made a bracketed addition to the Hebrew text.
-³⁷ A renowned composer of piyutim.
+³⁷ A renowned composer of piyutim. The phrase cited is from a piyut recited on the second day of Sukkos.
 
 
 ###### The Third Beit HaMikdash, Preface 14
@@ -846,11 +846,11 @@ footnotes:
 וְהִנֵּה הוֹדִיעַ הַשֵּׁם ב"ה וְגִלָּה סוֹדוֹ אֶל נְבִיאוֹ, מַה טַּעַם יִתְרַחֵב גְּבוּל מִקְדָּשׁוֹ לֶעָתִיד, בְּאָמְרוֹ (יחזקאל מג, ז-ט) "וְלֹא יְטַמְּאוּ עוֹד בֵּית יִשְׂרָאֵל אֶת שֵׁם קָדְשִׁי הֵמָּה וּמַלְכֵיהֶם בִּזְנוּתָם וּבְפִגְרֵי מַלְכֵיהֶם בָּמוֹתָם. בְּתִתָּם סִפָּם אֶת סִפִּי וּמְזוּזָתָם אֵצֶל מְזוּזָתִי וְגוֹ' עַתָּה יְרַחֲקוּ וְגוֹ' וְשָׁכַנְתִּי בְתוֹכָם לְעוֹלָם". וּלְפִי שֶׁלֹּא הָיְתָה רְאוּיָה שְׁכִינַת עוֹלָם בְּמִקְדָּשׁ שֵׁנִי, לְפִיכָךְ לֹא הִרְחִיבוּ גְּבוּל הַקֹּדֶשׁ, וְהִנִּיחוּהוּ לֶעָתִיד כְּמוֹ שֶׁנִּזְכַּר בַּהַקְדָּמָה, תִּרְאֶנּוּ מִשָּׁם.
 
 
-God revealed His secret to His prophet, explaining to him why the area of the *Beis HaMikdash* will be expanded, as it is written:³⁸ 43:7-9. “The House of Israel will no longer defile My Holy name, they and their kings, by their harlotry, nor by the carcasses of their kings in their high places, by placing their threshold by My thresholds, and their doorpost by My doorposts,…³⁹ the kings’ palace was located next to the *Beis HaMikdash.* Now, they will distance their harlotry and the corpses of their kings from Me and I will dwell in their midst forever.”⁴⁰ These verses teach us that the moral level of the people during the Second *Beis HaMikdash* era was not fit for the Divine presence to dwell within it for eternity. Therefore the boundaries of the *Beis HaMikdash* were not expanded. Instead, that prophecy was left to be fulfilled in the Ultimate Future, as is explained in the introduction.⁴¹
+God revealed His secret to His prophet, explaining to him why the area of the *Beis HaMikdash* will be expanded, as it is written:³⁸ “The House of Israel will no longer defile My Holy name, they and their kings, by their harlotry, nor by the carcasses of their kings in their high places, by placing their threshold by My thresholds, and their doorpost by My doorposts,…³⁹ Now, they will distance their harlotry and the corpses of their kings from Me and I will dwell in their midst forever.”⁴⁰ These verses teach us that the moral level of the people during the Second *Beis HaMikdash* era was not fit for the Divine presence to dwell within it for eternity. Therefore the boundaries of the *Beis HaMikdash* were not expanded. Instead, that prophecy was left to be fulfilled in the Ultimate Future, as is explained in the introduction.⁴¹
 
 footnotes:
-³⁸ Yechezkel
-³⁹ During the era of the First Beis HaMikdash,
+³⁸ Yechezkel 43:7-9.
+³⁹ During the era of the First Beis HaMikdash, the kings’ palace was located next to the Beis HaMikdash.
 ⁴⁰ This verse is implying that the people will have to reach an elevated plane of moral behavior for the prophecy to be fulfilled.
 ⁴¹ p. 12ff.
 
@@ -863,12 +863,12 @@ footnotes:
 **"לְאַרְבַּע** רוּחוֹת מְדָדוֹ חוֹמָה לוֹ סָבִיב סָבִיב, אֹרֶךְ חֲמֵשׁ מֵאוֹת וְרֹחַב חֲמֵשׁ מֵאוֹת לְהַבְדִּיל בֵּין הַקֹּדֶשׁ לְחֹל (יחזקאל מב, כ), וַיָּבוֹא אֶל שַׁעַר אֲשֶׁר פָּנָיו דֶּרֶךְ הַקָּדִימָה" (יחזקאל מ, ו). נִכְנָס לְתוֹךְ הַהֶקֵּף, וּבָא לוֹ לְשַׁעַר עֶזְרַת הַנָּשִׁים הַמִּזְרָחִי, הִיא נִקְרֵאת חָצֵר הַחִיצוֹנָה בְּכָל הָעִנְיָן הַזֶּה לְפִי שֶׁהִיא לִפְנֵי עֶזְרַת יִשְׂרָאֵל, וּמַקֶּפֶת וְסוֹבֶבֶת כָּל הַבִּנְיָן כֻּלּוֹ כְּמוֹ שֶׁיִּתְבָּאֵר.
 
 
-“On [all] four sides, he measured it. It had a wall all around, 500 measuring rods long and 500 measuring rods wide to separate between the holy and the mundane.”⁴² 42:20. “And he came to the gateway that faces toward the east.”⁴³ 40:6. This verse describes how the angel entered the enclosed area of the Temple Mount and came to the eastern gateway leading to the Women’s Courtyard. That courtyard is called “the outer courtyard” throughout the narrative because it is located before the Courtyard of the Israelites. The Women’s Courtyard surrounds and encompasses the entire complex, as will be explained.⁴⁴, by contrast, the Women’s Courtyard was located only to the east.
+“On [all] four sides, he measured it. It had a wall all around, 500 measuring rods long and 500 measuring rods wide to separate between the holy and the mundane.”⁴² “And he came to the gateway that faces toward the east.”⁴³ This verse describes how the angel entered the enclosed area of the Temple Mount and came to the eastern gateway leading to the Women’s Courtyard. That courtyard is called “the outer courtyard” throughout the narrative because it is located before the Courtyard of the Israelites. The Women’s Courtyard surrounds and encompasses the entire complex, as will be explained.⁴⁴
 
 footnotes:
-⁴² Yechezkel
-⁴³ Ibid.
-⁴⁴ See sections 2, 17, and 28. In the Second Beis HaMikdash
+⁴² Yechezkel 42:20.
+⁴³ Ibid. 40:6.
+⁴⁴ See sections 2, 17, and 28. In the Second Beis HaMikdash, by contrast, the Women’s Courtyard was located only to the east.
 
 
 ###### The Third Beit HaMikdash, Preface 16
@@ -882,11 +882,11 @@ footnotes:
 ¹ ובטעם הדבר כתב רבינו בתוי”ט שם שהוא כיון שהעיר בדרום על כן היתה שם כניסת כל אדם. וקצת צ”ע ממה שכתב רבינו לקמן סימן ב מפרש”י שעיקר כניסה ויציאה הוא בשער המזרחי ועיי”ש בהערה.
 
 
-It important to emphasize that this enclosure (i.e., the Women’s Courtyard) is not located precisely in the center of the Temple Mount. Indeed, the *mishnah*⁴⁵ 2:1. teaches, “The majority of its area⁴⁶ and its courtyards were located. As explained at the conclusion of the text, in the future, the city of Jerusalem will also be located to the south of the *Beis HaMikdash*. was in the south. The second largest area was in the east, then in the north, and the smallest area was the west. In the area where there was the most space, there more of its functions were carried out.”
+It important to emphasize that this enclosure (i.e., the Women’s Courtyard) is not located precisely in the center of the Temple Mount. Indeed, the *mishnah*⁴⁵ teaches, “The majority of its area⁴⁶ was in the south. The second largest area was in the east, then in the north, and the smallest area was the west. In the area where there was the most space, there more of its functions were carried out.”
 
 footnotes:
-⁴⁵ Middos
-⁴⁶ I.e., the free space of the Temple Mount in which the Beis HaMikdash
+⁴⁵ Middos 2:1.
+⁴⁶ I.e., the free space of the Temple Mount in which the Beis HaMikdash and its courtyards were located. As explained at the conclusion of the text, in the future, the city of Jerusalem will also be located to the south of the Beis HaMikdash.
 
 
 
@@ -904,13 +904,13 @@ footnotes:
 ² בבית שני עזרת נשים היתה רק ממזרח לעזרה, בשונה מבית העתיד שתקיף כל שטח העזרה והבית מכל צדדיו.
 
 
-The wall of the Outer Courtyard wall was¹ 6:19; *Rabbenu Bachaye, Devarim* 34:1. 6 cubits thick, as explained with regard to the threshold of the gateway in sec. 3. The length of the wall surrounding the Outer Courtyard on its northern side,² as it ran from east to west, was 317 cubits.³ We refer to this side as the length, because that is the manner of referring to the longer side of a rectangle, as *Rashi* explains in several places in his commentary.⁴ 40:11; *I Melachim* 6:3; 7:6. The width of the Outer Courtyard, as it runs from north to south, was 312 cubits. This will be explained in sections 28 and 74 below, with God’s help. The size of the Women’s Courtyard differs substantially from that of the Women’s Courtyard in the Second *Beis HaMikdash,* because during the Second *Beis HaMikdash,* the Women’s Courtyard did not surround the entire building, as we will explain further on.⁵
+The wall of the Outer Courtyard wall was¹ 6 cubits thick, as explained with regard to the threshold of the gateway in sec. 3. The length of the wall surrounding the Outer Courtyard on its northern side,² as it ran from east to west, was 317 cubits.³ We refer to this side as the length, because that is the manner of referring to the longer side of a rectangle, as *Rashi* explains in several places in his commentary.⁴ The width of the Outer Courtyard, as it runs from north to south, was 312 cubits. This will be explained in sections 28 and 74 below, with God’s help. The size of the Women’s Courtyard differs substantially from that of the Women’s Courtyard in the Second *Beis HaMikdash,* because during the Second *Beis HaMikdash,* the Women’s Courtyard did not surround the entire building, as we will explain further on.⁵
 
 footnotes:
-¹ The past tense is used because the vision was already shown to Yechezkel, although the prophecy will not be fulfilled until the future. See Rashi, Yirmeyahu
+¹ The past tense is used because the vision was already shown to Yechezkel, although the prophecy will not be fulfilled until the future. See Rashi, Yirmeyahu 6:19; Rabbenu Bachaye, Devarim 34:1.
 ² We have amended the text according to sec. 8. The original edition reads differently.
 ³ See sec. 8 below.
-⁴ E.g., Yechezkel
+⁴ E.g., Yechezkel 40:11; I Melachim 6:3; 7:6.
 ⁵ See sec. 17.
 
 
@@ -928,11 +928,11 @@ footnotes:
 ¹ לעיל בסוף הפתיחה כתב רבינו שבדרום היה שטח גדול יותר מכל צדדי העזרה וכן יהיה לעתיד, ועיי”ש בהערה מ”ש רבינו בתוי”ט הטעם שכן עיקר כניסה ויציאה הוא מהדרום שהעיר בדרום, וכמו שכתוב ביחזקאל (מ ב), וקצת נראה סתירה וצ”ע. ועיין שו”ת חת”ס שהוכיח מקרא דיחזקאל (מו, ט) שעיקר כניסה ויציאה הוא מהצדדים ולא משער המזרח וצ”ע.
 
 
-There was a gateway in the middle of the eastern side of the wall surrounding the Women’s Courtyard, which is called *Shaar HaEisun,* “the Gateway of the Entrance.”¹ 40:15. The term “e*isun*” has the same root as the phrase, “*asa boker,*” “the morning came.”² 21:12. This gate was called “the Gateway of the Entrance” because it was the primary gateway for entering and departing the *Beis HaMikdash*. One who entered through this gateway would prostrate himself directly opposite the Holy of Holies.
+There was a gateway in the middle of the eastern side of the wall surrounding the Women’s Courtyard, which is called *Shaar HaEisun,* “the Gateway of the Entrance.”¹ The term “e*isun*” has the same root as the phrase, “*asa boker,*” “the morning came.”² This gate was called “the Gateway of the Entrance” because it was the primary gateway for entering and departing the *Beis HaMikdash*. One who entered through this gateway would prostrate himself directly opposite the Holy of Holies.
 
 footnotes:
-¹ Yechezkel
-² Yeshayahu
+¹ Yechezkel 40:15.
+² Yeshayahu 21:12.
 
 
 ###### The Third Beit HaMikdash 2:2
@@ -947,11 +947,11 @@ footnotes:
 ² בהלכות בה”ב פ”ו ה”ד כתב הרמב”ם על מעלות האולם שלחה חצי אמה, והקשה בכס”מ דהוא דלא כמשנה (פ”ג מ”ו) שמעלות האולם שלחה אמה, וכן הוא במשנתנו שהגירסא הוא כל מעלות וכו’ חוץ משל אולם ונשאר בצ”ע. וע”ז כתב רבינו שמשמע שהרמב”ם גירסא אחרת היתה לו ולא גרס חוץ משל אולם ובפ”ג גרס שלחה אמה. וכ”כ המאירי דלא גרסינן לה, וביומא ט”ז ע”א ג”כ גרסינן במעלות האולם שלחה חצי אמה.
 
 
-The narrative in *Yechezkel*³ 40:6. mentions that the angel “ascended its steps.” In his commentary, *Rashi* refers to the *mishnah* in *Middos,*⁴ 2:3. which relates that there were twelve steps leading to the Women’s Courtyard. Each step was half a cubit high and half a cubit wide. Indeed, all of the steps in the *Beis HaMikdash* had these dimensions. The only exception was the steps leading to the *Ulam.* This is *Rashi’s* version of the *mishnah.* However, it seems that *Rambam’s* version of the text did not include the words “except the steps to the *Ulam.*”⁵
+The narrative in *Yechezkel*³ mentions that the angel “ascended its steps.” In his commentary, *Rashi* refers to the *mishnah* in *Middos,*⁴ which relates that there were twelve steps leading to the Women’s Courtyard. Each step was half a cubit high and half a cubit wide. Indeed, all of the steps in the *Beis HaMikdash* had these dimensions. The only exception was the steps leading to the *Ulam.* This is *Rashi’s* version of the *mishnah.* However, it seems that *Rambam’s* version of the text did not include the words “except the steps to the *Ulam.*”⁵
 
 footnotes:
-³ Yechezkel
-⁴ Middos
+³ Yechezkel 40:6.
+⁴ Middos 2:3.
 ⁵ See his commentary to the Mishnah.
 
 
@@ -966,10 +966,10 @@ footnotes:
 ¹ רבינו מחדש בזה שרש”י ורד”ק אינם חולקים למעשה אלא רק בפירוש הפסוק, אבל לפועל מודה הרד”ק שגם בשער הר הבית וגם בשער החצר ישנם הפרטים הכתובים בפסוקים. ולפ”ז יוצא לכאורה שגם בהר הבית יש שער צפוני ודרומי. ואם כן צריך ביאור לפי זה האם לדעת רש”י היו שערי הר הבית כמו שערי החצרות, שהרי לא הוזכרו כלל.
 
 
-*Radak* explains that all of the references to the Eastern Gateway refer to the gateway to the Temple Mount, and not to the gateway to the Outer Courtyard. Nevertheless, it is logical to assume that even according to his understanding, the gateway to the Women’s Courtyard was built in this manner. By studying the description of the gateways on the northern and southern sides, we can infer what the gateway on the eastern side was like. *Radak* explains that the verse mentions the eastern gateway to the Temple Mount, and the northern and southern gateway to the Outer Courtyard. The description of one should be applied to the other and vice versa.⁶ and *Radak* differ regarding the interpretation of the verse, they agree with regard to the dimensions of the gate in the Future *Beis HaMikdash*.
+*Radak* explains that all of the references to the Eastern Gateway refer to the gateway to the Temple Mount, and not to the gateway to the Outer Courtyard. Nevertheless, it is logical to assume that even according to his understanding, the gateway to the Women’s Courtyard was built in this manner. By studying the description of the gateways on the northern and southern sides, we can infer what the gateway on the eastern side was like. *Radak* explains that the verse mentions the eastern gateway to the Temple Mount, and the northern and southern gateway to the Outer Courtyard. The description of one should be applied to the other and vice versa.⁶
 
 footnotes:
-⁶ Thus, although Rashi
+⁶ Thus, although Rashi and Radak differ regarding the interpretation of the verse, they agree with regard to the dimensions of the gate in the Future Beis HaMikdash.
 
 
 
@@ -983,11 +983,11 @@ footnotes:
 **"וַיָּמָד** אֶת סַף הַשַּׁעַר", פֵּרוּשׁ מְזוּזַת הַשַּׁעַר הַמְכַסָּה עֹבִי הַחוֹמָה, קָנֶה אֶחָד רֹחַב, וְאֵת סַף אֶחָד, קָנֶה אֶחָד רֹחַב (מ, ו). "וַיָּמָד אֶת רֹחַב פֶּתַח הַשַּׁעַר עֶשֶׂר אַמּוֹת" (מ, יא).
 
 
-The narrative in *Yechezkel* continues,¹ 40:6. “And he measured the threshold of the gateway,” i.e., the width of the doorposts that cover the thickness of the wall. “It was one measuring rod wide and the [other] threshold was one measuring rod wide.” “And he measured the width of the entrance to the gateway; it was 10 cubits.”²11.
+The narrative in *Yechezkel* continues,¹ “And he measured the threshold of the gateway,” i.e., the width of the doorposts that cover the thickness of the wall. “It was one measuring rod wide and the [other] threshold was one measuring rod wide.” “And he measured the width of the entrance to the gateway; it was 10 cubits.”²
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:6.
+² Ibid.:11.
 
 
 ###### The Third Beit HaMikdash 3:2
@@ -1001,10 +1001,10 @@ footnotes:
 ¹ הכוונה שרש”י מפרש שם על פניהם – גובה.
 
 
-The narrative continues:³15. *V’al pnei HaShaar HaEisun…chamishim amah. Rashi* explains that the words *v’al pnei* mean “and the height”. Thus, the verse should be translated as, “And the height of the Entrance Gate was 50 cubits.” He states: “From the fact that the other gateways mentioned in the narrative were 50 cubits high, I derived that the words *al pnei* here refer to a height of 50 cubits.” *Rashi* also interprets the term *al* as referring to height in *I Melachim* 7:6, וְאוּלָם עַל פְּנֵיהֶם, which he understands as meaning, “He made a high vestibule above the entire building.”
+The narrative continues:³ *V’al pnei HaShaar HaEisun…chamishim amah. Rashi* explains that the words *v’al pnei* mean “and the height”. Thus, the verse should be translated as, “And the height of the Entrance Gate was 50 cubits.” He states: “From the fact that the other gateways mentioned in the narrative were 50 cubits high, I derived that the words *al pnei* here refer to a height of 50 cubits.” *Rashi* also interprets the term *al* as referring to height in *I Melachim* 7:6, וְאוּלָם עַל פְּנֵיהֶם, which he understands as meaning, “He made a high vestibule above the entire building.”
 
 footnotes:
-³ Ibid.:
+³ Ibid.:15.
 
 
 ###### The Third Beit HaMikdash 3:3
@@ -1018,12 +1018,12 @@ footnotes:
 ¹ השגת הרד”ק למעיין שם הוא על מה שפרש”י (מ, לו) על אורך השער חמשים אמה שהכוונה הוא לגובה השער.
 
 
-Concerning the height of this gateway, *Radak* writes:⁴ 40:15. I am amazed at [*Rashi’s*] interpretation, for nowhere in the narrative is a measure for the height of the gateways mentioned. Similarly, in the Second *Beis HaMikdash*, there was no gateway that was 50 cubits high. All of the gateways were 10 cubits wide and 20 cubits high, except for the gateway to the *Ulam* (the Entrance Hall),⁵ 2:3. which was 40 cubits high. [Moreover,] where [in Scripture] is the term *orech* used to refer to height?⁶ 40:36, *Rashi* interprets the words *orech chamishim amah* as referring to a height of 50 cubits. *Orech* always refers to one of the coordinates of area. The term *govah,* by contrast, refers to height or depth.
+Concerning the height of this gateway, *Radak* writes:⁴ I am amazed at [*Rashi’s*] interpretation, for nowhere in the narrative is a measure for the height of the gateways mentioned. Similarly, in the Second *Beis HaMikdash*, there was no gateway that was 50 cubits high. All of the gateways were 10 cubits wide and 20 cubits high, except for the gateway to the *Ulam* (the Entrance Hall),⁵ which was 40 cubits high. [Moreover,] where [in Scripture] is the term *orech* used to refer to height?⁶ *Orech* always refers to one of the coordinates of area. The term *govah,* by contrast, refers to height or depth.
 
 footnotes:
-⁴ In his commentary to Yechezkel
-⁵ Middos
-⁶ Further in the narrative, in his commentary to Yechezkel
+⁴ In his commentary to Yechezkel 40:15.
+⁵ Middos 2:3.
+⁶ Further in the narrative, in his commentary to Yechezkel 40:36, Rashi interprets the words orech chamishim amah as referring to a height of 50 cubits.
 
 
 ###### The Third Beit HaMikdash 3:4
@@ -1034,11 +1034,11 @@ footnotes:
 וּמַה שֶּׁאָמַר בְּמִדַּת הָעַמּוּדִים בְּבִנְיַן שְׁלֹמֹה, שֶׁאָמַר בְּסֵפֶר מְלָכִים א (ז,טו) קוֹמָה, וּבְדִבְרֵי הַיָּמִים ב' (ג, טו) אֹרֶךְ, כְּבָר פֵּרַשְׁנוּ שָׁם כִּי בְּדִבְרֵי הַיָּמִים סָפַר מִדָּתָן בְּעֵת יְצִיקָתָן בַּקַּרְקַע שֶׁהִיא מִדַּת הַשֶּׁטַח, לְפִיכָךְ אָמַר אֹרֶךְ. וּבָעֵת שֶׁהֶעֱמִידָן וְסָפַר מִדָּתָן אָמַר קוֹמָה כִּי כֵן הָיָה, עכ"ל.
 
 
-The fact that the measure of the pillars used in the *Beis HaMikdash* built by King Shlomoh is referred to as *komah* in the book of *Melachim,*⁷ 7:15. but as *orech* in *Divrei HaYamim*⁸ 3:15. does not contradict the above. In *Divrei HaYamim,* the pillars were measured as they lay on the ground [before being erected in the building]. Therefore, they are described by the term *orech,* “length.” [In contrast, in *Melachim,*] the pillars are described as they stood, therefore, the term *komah,* “stature,” is used.
+The fact that the measure of the pillars used in the *Beis HaMikdash* built by King Shlomoh is referred to as *komah* in the book of *Melachim,*⁷ but as *orech* in *Divrei HaYamim*⁸ does not contradict the above. In *Divrei HaYamim,* the pillars were measured as they lay on the ground [before being erected in the building]. Therefore, they are described by the term *orech,* “length.” [In contrast, in *Melachim,*] the pillars are described as they stood, therefore, the term *komah,* “stature,” is used.
 
 footnotes:
-⁷ I Melachim
-⁸ II Divrei HaYamim
+⁷ I Melachim 7:15.
+⁸ II Divrei HaYamim 3:15.
 
 
 ###### The Third Beit HaMikdash 3:5
@@ -1063,10 +1063,10 @@ footnotes:
 ¹ בספר השרשים להרד”ק (שרש פנה) כתב שפנה היינו זוית. וכתב שם וז”ל: ולפי שחוזק הבית הפנות אמר על המגדלים החזקים פנות: על הערים הבצורות ועל הפנות הגבוהות (צפניה א, טו). ולפי שפנות הבית מן האבנים הגדולות כנה האנשים הגדולים והאצילים בפנות: גשו הלום כל פנות העם (שמ”א יד לח), ויתיצבו פנות כל העם (שופטים כ ב) עכ”ל.
 
 
-Alternatively, the word *pnei* can be derived from the term *pinah,* “corner.” Thus the prophet Tzephania⁹ 1:16. speaks of *pinos hagevohos,* which *Radak* interprets as meaning, “the high towers.” In his *Shorashim,*¹⁰ *Radak* justifies his interpretation by explaining that towers are built with tall stones.
+Alternatively, the word *pnei* can be derived from the term *pinah,* “corner.” Thus the prophet Tzephania⁹ speaks of *pinos hagevohos,* which *Radak* interprets as meaning, “the high towers.” In his *Shorashim,*¹⁰ *Radak* justifies his interpretation by explaining that towers are built with tall stones.
 
 footnotes:
-⁹ Tzephania
+⁹ Tzephania 1:16.
 ¹⁰ Sefer HaShorashim, shoresh pen.
 
 
@@ -1078,12 +1078,12 @@ footnotes:
 **וּמַה** שֶּׁאָמַר הַכָּתוּב בְּכֻלָּן אָרְכּוֹ חֲמִשִּׁים אַמָּה (מ, כה כט לג לו), וַהֲרֵי הָאֹרֶךְ הוּא מִדַּת הַשֶּׁטַח כְּדִבְרֵי הָרַדַ"ק, אֲנִי אוֹמֵר שֶׁלְּכָךְ אָמַר אָרְכּוֹ לְפִי שֶׁהַמְּדִידָה שֶׁל הַגֹּבַהּ הָיְתָה נִמְדֶּדֶת בְּשֶׁטַח הָאָרֶץ. וְזֶהוּ שֶׁהָיָה "פְּתִיל פִּשְׁתִּים בְּיָדוֹ וּקְנֵה הַמִּדָּה" (מ, ג) וּפֵרֵשׁ הָרַדַ"ק שֶׁבַּפְּתִיל מָדַד מִדָּה מְרֻבָּה בַּקַּרְקַע.
 
 
-Based on *Radak*’s explanation that *orech* refers to length, the recurring statement that the *orech* of the structure’s different elements was 50 cubits¹¹ 40:25, 29, 33, 36. can be explained as follows: As I understand it, the height of all the structures was measured when they were lying on the ground.¹² is reconciling *Radak’s* interpretation with that of *Rashi.* Ultimately, both commentaries are discussing the height of the structures. *Radak* uses the term “length,” however, because the height of the structures were measured when they were lying on the ground, as *Tosafos Yom Tov* proceeds to explain. Thus, when explaining the statement that the angel speaking to Yechez­kel held “a linen cord in his hand and a measuring rod,”¹³ 40:3. *Radak* comments that the cord was used to measure large measures of length on the ground.
+Based on *Radak*’s explanation that *orech* refers to length, the recurring statement that the *orech* of the structure’s different elements was 50 cubits¹¹ can be explained as follows: As I understand it, the height of all the structures was measured when they were lying on the ground.¹² Thus, when explaining the statement that the angel speaking to Yechez­kel held “a linen cord in his hand and a measuring rod,”¹³ *Radak* comments that the cord was used to measure large measures of length on the ground.
 
 footnotes:
-¹¹ Yechezkel
-¹² With this paragraph, Tosafos Yom Tov
-¹³ Yechezkel
+¹¹ Yechezkel 40:25, 29, 33, 36.
+¹² With this paragraph, Tosafos Yom Tov is reconciling Radak’s interpretation with that of Rashi. Ultimately, both commentaries are discussing the height of the structures. Radak uses the term “length,” however, because the height of the structures were measured when they were lying on the ground, as Tosafos Yom Tov proceeds to explain.
+¹³ Yechezkel 40:3.
 
 
 ###### The Third Beit HaMikdash 3:8
@@ -1138,10 +1138,10 @@ Rav Yitzchak Abarbanel justifies the questions raised by *Radak*, but ultimately
 **וּתְנַן** (פ"ב מ"ג) שֶׁלְּכָל הַשְּׁעָרִים דְּלָתוֹת חוּץ מִשֶּׁל אוּלָם.
 
 
-It was taught:¹⁴ 2:3. “All the gateways had gates except the gateway to the *Ulam.*”
+It was taught:¹⁴ “All the gateways had gates except the gateway to the *Ulam.*”
 
 footnotes:
-¹⁴ Middos
+¹⁴ Middos 2:3.
 
 
 
@@ -1155,11 +1155,11 @@ footnotes:
 **"וְתָאֵי** הַשַּׁעַר דֶּרֶךְ הַקָּדִים" מִבַּחוּץ סְמוּכִין לְכֹתֶל הָעֲזָרָה, "שְׁלֹשָׁה מִפֹּה וּשְׁלֹשָׁה מִפֹּה מִדָּה אַחַת לִשְׁלָשְׁתָּם" (מ, י). וּמְשׁוּכִין הָיוּ מֵחֲלַל רֹחַב הַפֶּתַח, שְׁתֵּי אַמּוֹת וּמֶחֱצָה מִכָּאן וּשְׁתֵּי אַמּוֹת וּמֶחֱצָה מִכָּאן. וְזֶה שֶׁכָּתוּב "וּגְבוּל לִפְנֵי הַתָּאוֹת אַמָּה אֶחָת וְגוֹ'" (מ, יב), הוּא מִלְּבַד אַמָּה וּמֶחֱצָה שֶׁהָאוּלָם מָשׁוּךְ מֵחֲלַל הַשַּׁעַר כְּמוֹ שֶׁמְּבֹאָר בַּסִּימָן הַסָּמוּךְ. וְאוֹתָן אַמָּה וּמֶחֱצָה הָיוּ גַּם כֵּן גְּבוּל לִפְנֵי הַתָּא, שֶׁפֵּרֵשׁ רַשִׁ"י מָקוֹם פָּנוּי. וְיָתֵר עַל אוֹתָן אַמָּה וּמֶחֱצָה, אָמַר הַכָּתוּב בְּכָאן, וּגְבוּל לִפְנֵי הַתָּא אַמָּה. הֲרֵי שֶׁהָיוּ [הַתָּאִים] מְשׁוּכִין מֵחֲלַל הַשַּׁעַר שְׁתֵּי אַמּוֹת וּמֶחֱצָה.
 
 
-“There were three cells of the eastern gateway on one of its sides, and three on the other. All three were of the same measure.”¹ 40:10. These cells were located outside the gateway, close to the wall around the courtyard, 2 1/2 cubits away from the inner space of the gateway on either side. This is indicated by the verse²12. that states *U’g’vul lifnei ha’ta’os amah echas v’amah echas*, “There was a space of one cubit by one cubit before the cells.” In addition, the vestibule would extend 1 1/2 cubits beyond its gateway, as will be explained shortly.³ We translated the word *g’vul* as “space,” based on *Rashi* who interprets it as meaning “empty space.” The 1 1/2 cubits where the vestibule would extend is also part of the empty space before the cell. Thus, in addition to the 1 1/2 cubits of the vestibule’s frame, there was, as the verse states, “a space of one cubit before the cells.” Thus the cells were located 2 1/2 cubits from the inner space of the gateway.
+“There were three cells of the eastern gateway on one of its sides, and three on the other. All three were of the same measure.”¹ These cells were located outside the gateway, close to the wall around the courtyard, 2 1/2 cubits away from the inner space of the gateway on either side. This is indicated by the verse² that states *U’g’vul lifnei ha’ta’os amah echas v’amah echas*, “There was a space of one cubit by one cubit before the cells.” In addition, the vestibule would extend 1 1/2 cubits beyond its gateway, as will be explained shortly.³ We translated the word *g’vul* as “space,” based on *Rashi* who interprets it as meaning “empty space.” The 1 1/2 cubits where the vestibule would extend is also part of the empty space before the cell. Thus, in addition to the 1 1/2 cubits of the vestibule’s frame, there was, as the verse states, “a space of one cubit before the cells.” Thus the cells were located 2 1/2 cubits from the inner space of the gateway.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:10.
+² Ibid.:12.
 ³ Sec. 5-6.
 
 
@@ -1174,11 +1174,11 @@ footnotes:
 ¹ היינו מצד צפון לשער לצד דרום השער .
 
 
-The wall of the cell was 5 cubits, as it is written: “The cell was one measuring rod long and one measuring rod wide, between the cells” – i.e., the wall between the cells – “was 5 cubits.”⁴ 40:7. Thus the space from the edge of the roof of the cell on one side of the gateway to the edge of the roof on the other side was 25 cubits. This sum is derived as follows: The thickness of the wall on either side was 5 cubits, for a total of 10 cubits. The walls are included in our calculation of the space between the edges of the roofs, because the roof did not cover the wall. Rather, it only covered the empty space called “the cell.” Adding the 2 1/2 cubits on either side that we discussed above, brings the total to 15 cubits. The inner space of the gateway was 10 cubits. Thus there were 25 cubits between the edge of the cell’s roof on one side of the gateway to the edge of the roof on the other side of the gateway. This is the meaning of the verse:⁵13. “He measured the gateway from the roof of the cell to the roof [of the opposite cell] as 25 cubits.”
+The wall of the cell was 5 cubits, as it is written: “The cell was one measuring rod long and one measuring rod wide, between the cells” – i.e., the wall between the cells – “was 5 cubits.”⁴ Thus the space from the edge of the roof of the cell on one side of the gateway to the edge of the roof on the other side was 25 cubits. This sum is derived as follows: The thickness of the wall on either side was 5 cubits, for a total of 10 cubits. The walls are included in our calculation of the space between the edges of the roofs, because the roof did not cover the wall. Rather, it only covered the empty space called “the cell.” Adding the 2 1/2 cubits on either side that we discussed above, brings the total to 15 cubits. The inner space of the gateway was 10 cubits. Thus there were 25 cubits between the edge of the cell’s roof on one side of the gateway to the edge of the roof on the other side of the gateway. This is the meaning of the verse:⁵ “He measured the gateway from the roof of the cell to the roof [of the opposite cell] as 25 cubits.”
 
 footnotes:
-⁴ Yechezkel
-⁵ Ibid.:
+⁴ Yechezkel 40:7.
+⁵ Ibid.:13.
 
 
 ###### The Third Beit HaMikdash 4:3
@@ -1218,11 +1218,11 @@ footnotes:
 ² המשך הפסוק שם וחלונות וגו’ ואל אליהמה לפנימה לשער וגו’ ופירש”י ואל אליהמה היינו כתפות פתחיהם של התאים. והכוונה בזה עפ”י המתבאר לקמן סימן ז בפירוש מילת “איל” שהוא כמו שני מזוזות הפתח משני צידיו. וכ”כ אל אליהמה היינו איליו של פתח התא לכיון החלל שמול השער, ואל כתפות אלו יעשו חלונות.
 
 
-“There were narrowing windows to the cells”⁷16. and to their sidewalls towards the inside of the gateway. The term “sidewalls” refers to the structures at the sides of the two entrances to the chain of cells that opened to the gateway. The verse continues, stating that the windows were “all around facing the inside,” i.e., to the wall, to the inside of the Women’s Courtyard.”⁸ commentary to *Yechezkel* 40:15).
+“There were narrowing windows to the cells”⁷ and to their sidewalls towards the inside of the gateway. The term “sidewalls” refers to the structures at the sides of the two entrances to the chain of cells that opened to the gateway. The verse continues, stating that the windows were “all around facing the inside,” i.e., to the wall, to the inside of the Women’s Courtyard.”⁸
 
 footnotes:
-⁷ Ibid.:
-⁸ I.e., they extended through the wall that surrounded the courtyard and opened to its inside (see Rashi’s
+⁷ Ibid.:16.
+⁸ I.e., they extended through the wall that surrounded the courtyard and opened to its inside (see Rashi’s commentary to Yechezkel 40:15).
 
 
 ###### The Third Beit HaMikdash 4:6
@@ -1233,11 +1233,11 @@ footnotes:
 *כָּתַב רַשִׁ"י בַּפָּסוּק "וְחַלּוֹנוֹת אֶל הַתָּאִים", שֶׁלֹּא הָיוּ [תָאִים] בְּנוּיִים עַל גַּבֵּיהֶם. וְהָרַשְׁבָּ"ם כָּתַב בְּרֵישׁ פֶּרֶק הַמּוֹכֵר אֶת הַבַּיִת (ב"ב סא) וְזוֹ לְשׁוֹנוֹ: וְהַתָּא קָנֶה אֶחָד אֹרֶךְ וְגוֹ' הַיְנוּ שֵׁשׁ אַמּוֹת וְכוּ' וְאַיָּצִיעַ הַתִּיכוֹנָה קָאִי דְּהַוְיָא שֵׁשׁ אַמּוֹת, ע"כ. דַּעְתּוֹ כִּי הָיוּ אֵלּוּ הַתָּאִים דֻּגְמַת הַצְּלָעוֹת שֶׁסְּבִיב הַהֵיכָל, שֶׁיֵּשׁ עֲלֵיהֶם עוֹד צְלָעוֹת כְּמוֹ שֶׁכָּתַבְנוּ סִימָן ס"ד וְכוּ'. וְכֵן הָיוּ אֵלּוּ תָּאֵי הַשַּׁעַר דֻּגְמָתָן, אַחֲרֵי שֶׁהוּא צֶלַע הוּא תָּא כַּנִּזְכַּר שָׁם בַּגְּמָרָא, וּמִסְּבָרָא דְּנַפְשֵׁיהּ קָאָמַר.
 
 
-In his commentary to the verse, “There were… windows to the cells,” *Rashi* writes that these sets of three cells did not have cells built on top of them. In his commentary to the Talmud*,*⁹ 61a. *Rashbam* writes: “The cell was one measuring rod, i.e., 6 cubits, long. This refers to the middle level.” Thus, *Rashbam* understood that the cells resembled the *tzelaos,*¹⁰ 41:6-9. the side-chambers that surrounded the Sanctuary. The *tzelaos* had other side-chambers built upon them, as will be stated in sec. 64. *Rashbam* maintains that the same pattern applied with regard to the cells at the gateway, since it seems from that Talmudic passage that the side-chambers and the cells are identical.
+In his commentary to the verse, “There were… windows to the cells,” *Rashi* writes that these sets of three cells did not have cells built on top of them. In his commentary to the Talmud*,*⁹ *Rashbam* writes: “The cell was one measuring rod, i.e., 6 cubits, long. This refers to the middle level.” Thus, *Rashbam* understood that the cells resembled the *tzelaos,*¹⁰ the side-chambers that surrounded the Sanctuary. The *tzelaos* had other side-chambers built upon them, as will be stated in sec. 64. *Rashbam* maintains that the same pattern applied with regard to the cells at the gateway, since it seems from that Talmudic passage that the side-chambers and the cells are identical.
 
 footnotes:
-⁹ Bava Basra
-¹⁰ See Yechez­kel
+⁹ Bava Basra 61a.
+¹⁰ See Yechez­kel 41:6-9.
 
 
 ###### The Third Beit HaMikdash 4:7
@@ -1248,12 +1248,12 @@ footnotes:
 אֲבָל פְּשַׁט הַכְּתוּבִים אֵינָם מוֹכִיחִין כֵּן, דְּאִלּוּ הָיוּ בְּכָאן עוֹד תָּאִים עֲלֵיהֶם, הָיָה הַנָּבִיא חוֹשֵׁב אוֹתָם, כְּמוֹ שֶׁחָשַׁב הַצְּלָעוֹת תַּחְתִּיִּים שְׁנִיִּים וּשְׁלִשִׁים כֻּלָּם בְּיַחַד. וּבְכָאן לֹא אָמַר כִּי אִם (יחזקאל מ, י) "וְתָאֵי הַשַּׁעַר [וְגוֹ'] שְׁלֹשָׁה מִפֹּה וּשְׁלֹשָׁה מִפֹּה". וְאָמַר לְמַעְלָה (שם ז) "וּבֵין הַתָּאִים חָמֵשׁ אַמּוֹת", וּרְצוֹנוֹ לוֹמַר הַחוֹמָה שֶׁבֵּין תָּא לַשֵּׁנִי, וּמִשֵּׁנִי לַשְּׁלִישִׁי, וּמִכֵּיוָן שֶׁהָיוּ תָּאִים זֶה אֵצֶל זֶה, אִם כֵּן מַה שֶּׁאָמַר שְׁלֹשָׁה מִפֹּה וְגוֹ', הָרָצוֹן בּוֹ שְׁלֹשָׁה זֶה אֵצֶל זֶה. וְלֹא זָכַר תָּאִים עֲלֵיהֶם כְּמוֹ שֶׁעָשָׂה לְקַמָּן גַּבֵּי הַצְּלָעוֹת. שְׁמַע מִנָּהּ שֶׁלֹּא הָיוּ לָאֵלּוּ תָּאִים עַל גַּבֵּיהֶם, וְהַיְנוּ כְּדַעַת רַשִׁ"י ז"ל. (מהדורא בתרא).
 
 
-The simple interpretation of the verses does not appear to support *Rashbam*’s interpretation. For were there to have been other levels of cells, the prophet would have mentioned them, as he mentioned the three levels of the side-chambers. With regard to the cells, by contrast, the prophet only states: “There were three cells of the eastern gateway on one of its sides, and three on the other,”¹¹10 and “There were 5 cubits between the cells.”¹²7. The intent of the latter verse is that the wall separating the first cell from the second cell, and the second cell from the third cell, was 5 cubits thick. Since we know that the cells were next to each other, why does the verse state, “There were three cells… on one of its sides”? To teach that there was a line of three adjacent cells and no others. Thus, the narrative does not mention other cells built upon these cells as it does regarding the side-chambers, indicating that there were no such cells, as *Rashi* states (*Mahadura Basra*).¹³ means “later edition.” Before this text was printed, *Tosafos Yom Tov* reviewed the galleys. When doing so, new insights came to mind which he added at the back of the text, marking where they should be inserted, In the present printing, we have incorporated them in those designated places.
+The simple interpretation of the verses does not appear to support *Rashbam*’s interpretation. For were there to have been other levels of cells, the prophet would have mentioned them, as he mentioned the three levels of the side-chambers. With regard to the cells, by contrast, the prophet only states: “There were three cells of the eastern gateway on one of its sides, and three on the other,”¹¹ and “There were 5 cubits between the cells.”¹² The intent of the latter verse is that the wall separating the first cell from the second cell, and the second cell from the third cell, was 5 cubits thick. Since we know that the cells were next to each other, why does the verse state, “There were three cells… on one of its sides”? To teach that there was a line of three adjacent cells and no others. Thus, the narrative does not mention other cells built upon these cells as it does regarding the side-chambers, indicating that there were no such cells, as *Rashi* states (*Mahadura Basra*).¹³
 
 footnotes:
-¹¹ Ibid.:
-¹² Ibid.:
-¹³ Mahadura basra
+¹¹ Ibid.:10
+¹² Ibid.:7.
+¹³ Mahadura basra means “later edition.” Before this text was printed, Tosafos Yom Tov reviewed the galleys. When doing so, new insights came to mind which he added at the back of the text, marking where they should be inserted, In the present printing, we have incorporated them in those designated places.
 
 
 ###### The Third Beit HaMikdash 4:8
@@ -1292,11 +1292,11 @@ None of the cells in the entrance to the courtyards is mentioned in the descript
 **"וַיָּמָד** אֶת אֻלָם הַשַּׁעַר מֵהַבַּיִת" (מ, ח), אָמַר שֶׁזֶּה הָאוּלָם הוּא מִבִּפְנִים לַשַּׁעַר, לֹא מִבַּחוּץ כִּשְׁאָר אוּלָם שֶׁהוּא כְּמוֹ בֵּית שַׁעַר שֶׁהוּא מִבַּחוּץ, כְּמוֹ הָאוּלָם שֶׁלִּפְנֵי הַהֵיכָל, וְכֵן אוּלַמֵּי עֶזְרַת יִשְׂרָאֵל. אֲבָל זֶה הָאוּלָם וְכֵן כָּל אוּלַמֵּי שְׁאָר שַׁעֲרֵי עֶזְרַת נָשִׁים הֵם מֵהַבַּיִת, כְּלוֹמַר מִבִּפְנִים. "וַיָּמָד עֹבִי" חוֹמַת הַיָּמִין וְהַשְּׂמֹאל שֶׁהָאוּלָם נָכוֹן עֲלֵיהֶם, "קָנֶה אֶחָד" (שם). וּבְרֹאשָׁן דְּלָתוֹת וּמְזוּזוֹת, זֶהוּ שֶׁאָמַר (מ, ז) "וְסַף הַשַּׁעַר מֵאֵצֶל אֻלָם הַשַּׁעַר מֵהַבַּיִת קָנֶה אֶחָד".
 
 
-“He measured the vestibule (*ulam*) of the gateway from the inside.”¹ 40:8. This verse is teaching that this vestibule is located inside the gateway, unlike the other vestibules which were like anterooms on the outside, e.g., the *Ulam* before the Sanctuary, or the vestibules before the Chamber of the Israelites. This vestibule, and similarly all the other vestibules of the gates to the Women’s Courtyard, were inside the gateway. The angel measured the thickness of the walls on the right and the left of this vestibule, and they were “one measuring rod” thick. The vestibules had doors and doorposts at their edge, as the verse states,²7. “The doorpost of the gateway on the inside of the vestibule of the gateway was one measuring rod” wide.
+“He measured the vestibule (*ulam*) of the gateway from the inside.”¹ This verse is teaching that this vestibule is located inside the gateway, unlike the other vestibules which were like anterooms on the outside, e.g., the *Ulam* before the Sanctuary, or the vestibules before the Chamber of the Israelites. This vestibule, and similarly all the other vestibules of the gates to the Women’s Courtyard, were inside the gateway. The angel measured the thickness of the walls on the right and the left of this vestibule, and they were “one measuring rod” thick. The vestibules had doors and doorposts at their edge, as the verse states,² “The doorpost of the gateway on the inside of the vestibule of the gateway was one measuring rod” wide.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:8.
+² Ibid.:7.
 
 
 ###### The Third Beit HaMikdash 5:3
@@ -1307,11 +1307,11 @@ footnotes:
 וְאֵלּוּ הַכְּתָלִים הֵם מְשׁוּכִין מִשְּׁנֵי צִדֵּי חֲלַל הַשַּׁעַר אַמָּה וּמֶחֱצָה מִכָּאן וְכֵן מִכָּאן, נִמְצָא מֶרְחַב הָאוּלָם מִצָּפוֹן לְדָרוֹם י"ג אַמּוֹת: י' אַמּוֹת נֶגֶד חֲלַל הַשַּׁעַר, וְאַמָּה וּמֶחֱצָה מִכָּאן וְאַמָּה וּמֶחֱצָה מִכָּאן. זֶהוּ שֶׁאָמַר (יחזקאל מ, יא) "אֹרֶךְ הַשַּׁעַר שְׁלֹשׁ עֶשְׂרֵה אַמּוֹת".
 
 
-The walls of the vestibules were positioned a cubit-and-a-half from either side of the inner space of the gateway.³ Thus, the measure of the expanse of the vestibule from north to south was 13 cubits: There were 10 cubits inside the gateway, and 1 1/2 cubits between the wall of the vestibule and opening of the gateway on either side. This is implied by the verse,⁴ 40:11. “The length of the gateway was 13 cubits.”
+The walls of the vestibules were positioned a cubit-and-a-half from either side of the inner space of the gateway.³ Thus, the measure of the expanse of the vestibule from north to south was 13 cubits: There were 10 cubits inside the gateway, and 1 1/2 cubits between the wall of the vestibule and opening of the gateway on either side. This is implied by the verse,⁴ “The length of the gateway was 13 cubits.”
 
 footnotes:
 ³ I.e., the walls of the vestibule were 1 1/2 cubits away from the inner space of the gateway. Thus, the inner space of the vestibule was 13 cubits wide.
-⁴ Yechezkel
+⁴ Yechezkel 40:11.
 
 
 ###### The Third Beit HaMikdash 5:4
@@ -1325,12 +1325,12 @@ footnotes:
 ¹ והיינו מעבר לחומה שהתאים הם ממזרח (חוץ) לחומה והאולם הוא במערב (בפנים), מ”מ אינם בקו שוה שהרי עובי כותל התא חמש ועובי חומת האולם שש נמצא שיש הפרש אמה ביניהם.
 
 
-The wall of the vestibule was 6 cubits thick, and it was positioned 1 1/2 cubits from the inner space of the gateway. The wall of the cell was 5 cubits thick, and it was positioned 2 1/2 cubits from the inner space of the gateway. Thus the inner space of the cell was positioned 6 cubits from the inner space of the vestibule. This is the meaning of the verse,⁵12. “The cell,⁶ six cubits on one side and six cubits on the other side.” Even though the narrative mentioned the dimensions of the cell previously,⁷7. here, the verse is saying that both the southern and the northern cells were positioned 6 cubits from the inner space of the vestibule. *Radak* offers a similar interpretation.
+The wall of the vestibule was 6 cubits thick, and it was positioned 1 1/2 cubits from the inner space of the gateway. The wall of the cell was 5 cubits thick, and it was positioned 2 1/2 cubits from the inner space of the gateway. Thus the inner space of the cell was positioned 6 cubits from the inner space of the vestibule. This is the meaning of the verse,⁵ “The cell,⁶ six cubits on one side and six cubits on the other side.” Even though the narrative mentioned the dimensions of the cell previously,⁷ here, the verse is saying that both the southern and the northern cells were positioned 6 cubits from the inner space of the vestibule. *Radak* offers a similar interpretation.
 
 footnotes:
-⁵ Ibid.:
+⁵ Ibid.:12.
 ⁶ Even though the cells and the vestibule were on different sides of the gate, the prophet mentions one in connection with the other.
-⁷ Ibid.:
+⁷ Ibid.:7.
 
 
 ###### The Third Beit HaMikdash 5:5
@@ -1344,13 +1344,13 @@ footnotes:
 ¹ הכוונה שלאולם היו חלונות וכמו שכתוב (מ, טז) וכן לאלמות ופרש”י וז”ל : וכן היו חלונות לאילמות של כל שער ושער ע”כ.
 
 
-“He measured the width of the vestibule of the gateway as 8 cubits.”⁸9. This refers to the extent that vestibule juts out from east to west. The passage states:⁹15. *Al lifnei ulam hashaar…chamishim amah* – “The height of the vestibule of the gateway was 50 cubits.” In this verse, the word *al* means “height.”¹⁰ The vestibule had narrowing windows.¹¹16.
+“He measured the width of the vestibule of the gateway as 8 cubits.”⁸ This refers to the extent that vestibule juts out from east to west. The passage states:⁹ *Al lifnei ulam hashaar…chamishim amah* – “The height of the vestibule of the gateway was 50 cubits.” In this verse, the word *al* means “height.”¹⁰ The vestibule had narrowing windows.¹¹
 
 footnotes:
-⁸ Ibid.:
-⁹ Ibid.:
+⁸ Ibid.:9.
+⁹ Ibid.:15.
 ¹⁰ See sec. 3 above.
-¹¹ Ibid.:
+¹¹ Ibid.:16.
 
 
 
@@ -1367,11 +1367,11 @@ footnotes:
 ¹ ז”ל רש”י שם : כל אילים האמורים בענין הם כמין אילנות עגולים עשויים מאבני גזית, ועומדים בפתח אחד מימין ואחד משמאל, במקום סיפין, במקום מזוזות, וכן תרגם יונתן (ישעי’ ו) וינועו אמות הסיפים – אילנות סיפיא, וקרואין אילים על שם עיגולן כאֵלָה וכאלון עכ”ל.
 
 
-“Its pillars were 2 cubits.” The pillars were round, treelike structures made from hewn stone. They stood at the end of the vestibule, with one attached to the right wall and the other attached to the left wall. These pillars took the place of doorposts. The diameter of each one was 2 cubits. Thus, including the pillars, the vestibule jutted out 10 cubits from east to west. Each of the pillars was 60 cubits high.¹ 40:14. At the top of each pillar, was a coronet resembling a palm tree, as stated in the verse,²16. “On each pillar, a palm-like coronet.”
+“Its pillars were 2 cubits.” The pillars were round, treelike structures made from hewn stone. They stood at the end of the vestibule, with one attached to the right wall and the other attached to the left wall. These pillars took the place of doorposts. The diameter of each one was 2 cubits. Thus, including the pillars, the vestibule jutted out 10 cubits from east to west. Each of the pillars was 60 cubits high.¹ At the top of each pillar, was a coronet resembling a palm tree, as stated in the verse,² “On each pillar, a palm-like coronet.”
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:14.
+² Ibid.:16.
 
 
 
@@ -1385,10 +1385,10 @@ footnotes:
 **כְּבָר** כָּתַבְתִּי לְמַעְלָה (סימן א) שֶׁחוֹמַת חָצֵר הַחִיצוֹנָה לַצָּפוֹן וְלַדָּרוֹם אָרְכָּהּ שי"ז אַמָּה, וְיִתְבָּרֵר בְּסִימָן ע"ד בְּסַיְעַתָּא דִשְׁמַיָּא. וְעָבְיָהּ מִסְתַּבְּרָא קְנֵה הַמִּדָּה, שֶׁהֲרֵי מִדַּת הַשַּׁעַר הַזֶּה כְּמִדַּת הַשַּׁעַר הָרִאשׁוֹן, וְשָׁם נִמְדַּד סַף הַשַּׁעַר הַמְכַסֶּה אֶת עֹבִי הַחוֹמָה שֵׁשׁ אַמּוֹת.
 
 
-I¹ 40:20), the angel proceeded from the eastern gate to the northern gate. Hence, *Tosafos Yom Tov* follows that pattern in this text. already wrote above² that the northern and southern walls of the outer courtyard were 317 cubits long. More details concerning these walls are discussed in sec. 74. It is logical to assume that these walls were a measuring rod (i.e. 6 cubits) thick, because the dimensions of this gateway are the same as the dimensions of the first gateway. The text relates that the first gateway’s threshold covered the thickness of the wall, and was 6 cubits thick.
+I¹ already wrote above² that the northern and southern walls of the outer courtyard were 317 cubits long. More details concerning these walls are discussed in sec. 74. It is logical to assume that these walls were a measuring rod (i.e. 6 cubits) thick, because the dimensions of this gateway are the same as the dimensions of the first gateway. The text relates that the first gateway’s threshold covered the thickness of the wall, and was 6 cubits thick.
 
 footnotes:
-¹ In Yechezkel’s vision (see Yechezkel
+¹ In Yechezkel’s vision (see Yechezkel 40:20), the angel proceeded from the eastern gate to the northern gate. Hence, Tosafos Yom Tov follows that pattern in this text.
 ² Sec. 1.
 
 
@@ -1417,10 +1417,10 @@ footnotes:
 וְהַשַּׁעַר אֲשֶׁר פָּנָיו דֶּרֶךְ הַצָּפוֹן . . מָדַד אָרְכּוֹ וְרָחְבּוֹ, וְתָאָיו שְׁלֹשָׁה מִפּוֹ וּשְׁלֹשָׁה מִפּוֹ . . וְאֵילָיו וְאֵלַמָּיו כְּמִדַּת הַשַּׁעַר הָרִאשׁוֹן חֲמִשִּׁים אַמָּה אָרְכּוֹ – פֵּרוּשׁ גָּבְהוֹ. וְרֹחַב – מִגַּג הַתָּא לְגַג תָּא הַשֵּׁנִי חָמֵשׁ וְעֶשְֹרִים בָּאַמָּה. וְחַלּוֹנָיו וְאֵילַמָּיו וְתִימֹרָיו כְּמִדַּת הַשַּׁעַר אֲשֶׁר פָּנָיו דֶּרֶךְ הַקָּדִים (יחזקאל מ, כ-כב).
 
 
-All the above is summarized by the verses,² 40:20-22. “He measured the length and the width of the gateway that faced north…. It had three cells on one side and three on the other…. Its vestibule was the same measure of the first gateway, 50 cubits high. The width [from the edge of the roof of the cell to the edge of the roof of the second cell] was 25 cubits. Its windows, its vestibule, and its palm-like coronets were the same as those of the gate that faced east.”
+All the above is summarized by the verses,² “He measured the length and the width of the gateway that faced north…. It had three cells on one side and three on the other…. Its vestibule was the same measure of the first gateway, 50 cubits high. The width [from the edge of the roof of the cell to the edge of the roof of the second cell] was 25 cubits. Its windows, its vestibule, and its palm-like coronets were the same as those of the gate that faced east.”
 
 footnotes:
-² Yechezkel
+² Yechezkel 40:20-22.
 
 
 ###### The Third Beit HaMikdash 9:3
@@ -1431,10 +1431,10 @@ footnotes:
 **"וּבְמַעֲלוֹת** שֶׁבַע יַעֲלוּ בוֹ" (יחזקאל מ, כב). הָרַדַ"ק וְהָרִי"א פֵּרְשׁוּ שֶׁאֵלּוּ הַמַּעֲלוֹת נֶאֶמְרוּ עַל גּוֹבַהּ עֶזְרַת יִשְׂרָאֵל מֵהָעֲזָרָה הַזֹּאת, וּכְאִלּוּ אָמַר שֶׁמֵּחָצֵר הַזֶּה יַעֲלוּ שֶׁבַע מַעֲלוֹת אֶל עֶזְרַת יִשְׂרָאֵל.
 
 
-“They would ascend to it by seven steps.”³ 22. *Radak* and Rav Yitzchak Abarbanel explain that the steps mentioned here were necessary to accommodate the difference in height between this courtyard and the Courtyard of the Israelites. It is as if the verse is saying that people leaving this courtyard would ascend seven steps to the Courtyard of the Israelites.
+“They would ascend to it by seven steps.”³ *Radak* and Rav Yitzchak Abarbanel explain that the steps mentioned here were necessary to accommodate the difference in height between this courtyard and the Courtyard of the Israelites. It is as if the verse is saying that people leaving this courtyard would ascend seven steps to the Courtyard of the Israelites.
 
 footnotes:
-³ Ibid.,
+³ Ibid., 22.
 
 
 ###### The Third Beit HaMikdash 9:4
@@ -1451,11 +1451,11 @@ footnotes:
 ⁴ וכמ”ש בפסוק כו, ומעלות שבעה עולותיו וגו’.
 
 
-*Rashi*, however, explains that the steps mentioned in this verse refer to steps outside the gateways, and were built to accommodate the difference in height between the Women’s Courtyard and the outer area of the Temple Mount. In my opinion, this verse should be understood according to *Rashi’s* commentary: that the steps are outside these gateways. Although the narrative does not mention the number⁴ here. Nevertheless, it was included in a later version of the text that *Tosafos Yom Tov* wrote as a commentary to the Yechezkel's vision. We are forced to say that this is the intent, because the steps to the Eastern Gate are mentioned in *Yechezkel* 40:6, as stated in sec. 2. of steps to the Eastern Gate, based on the *mishnah,* we stated that there were twelve steps.⁵ 2:3. It is, however, possible that there were only seven steps on the northern and southern sides, because the mountain could have had a greater incline on its eastern side.
+*Rashi*, however, explains that the steps mentioned in this verse refer to steps outside the gateways, and were built to accommodate the difference in height between the Women’s Courtyard and the outer area of the Temple Mount. In my opinion, this verse should be understood according to *Rashi’s* commentary: that the steps are outside these gateways. Although the narrative does not mention the number⁴ of steps to the Eastern Gate, based on the *mishnah,* we stated that there were twelve steps.⁵ It is, however, possible that there were only seven steps on the northern and southern sides, because the mountain could have had a greater incline on its eastern side.
 
 footnotes:
-⁴ The word number is missing in the text of the Tzuras HaBayis
-⁵ See sec. 2, which refers to Middos
+⁴ The word number is missing in the text of the Tzuras HaBayis here. Nevertheless, it was included in a later version of the text that Tosafos Yom Tov wrote as a commentary to the Yechezkel's vision. We are forced to say that this is the intent, because the steps to the Eastern Gate are mentioned in Yechezkel 40:6, as stated in sec. 2.
+⁵ See sec. 2, which refers to Middos 2:3.
 
 
 ###### The Third Beit HaMikdash 9:5
@@ -1501,15 +1501,15 @@ footnotes:
 **וּכְמוֹ כֵן** לְסוֹף קנ"א אַמָּה כְּפִי הַחֶשְׁבּוֹן שֶׁלְּמַעְלָה (סימן ט) רָאָה בַּנְּבוּאָה שַׁעַר, כְּמוֹ שֶׁכָּתוּב (יחזקאל מ, כד-כו) "וַיּוֹלִיכֵנִי [ה'] דֶּרֶךְ הַדָּרוֹם, וְהִנֵּה שַׁעַר דֶּרֶךְ הַדָּרוֹם, וּמָדַד אֵילָיו וְאֵילַמָּיו כַּמִּדּוֹת הָאֵלֶּה, וְחַלּוֹנִים לוֹ וּלְאֵילַמָּיו סָבִיב סָבִיב כְּהַחַלֹּנוֹת הָאֵלֶּה, חֲמִשִּׁים אַמָּה אוֹרֶךְ" – פֵּרוּשׁ גָּבְהוֹ. "וְרֹחַב" - מַה שֶּׁבֵּין גַּג תָּא לְגַג [הַ]תָּא שֶׁכְּנֶגְדּוֹ – "חָמֵשׁ וְעֶשְׂרִים אַמָּה, וּמַעֲלוֹת שִׁבְעָה עוֹלוֹתָיו, וְאֵילַמָּיו לִפְנֵיהֶם, וְתִמוֹרִים לוֹ, אֶחָד מִפּוֹ וְאֶחָד מִפּוֹ אֶל אֵילָיו".
 
 
-Similarly, after proceeding 151 cubits along the wall on the southern side,¹ the prophet saw a gateway, as it is written:² 40:24-26. “[God]³ may be trying to emphasize that it was God, and not the angel, Who led Yechezkel through the vision of the Third *Beis HaMikdash*. took me towards the south. Behold, there was the Southern Gate. He⁴ measured its pillars and its vestibules, and they were the same as these measures.⁵ It had windows and vestibules around it like these windows. Its height⁶ see sec. 3 above. was 50 cubits. The width [from the edge of the roof of the cell to the edge of the roof of the second cell] was 25 cubits. Its stairway had seven steps. Its vestibule was further inside than them. It had palm-like coronets, one on one side and one on the other, on its pillars.”
+Similarly, after proceeding 151 cubits along the wall on the southern side,¹ the prophet saw a gateway, as it is written:² “[God]³ took me towards the south. Behold, there was the Southern Gate. He⁴ measured its pillars and its vestibules, and they were the same as these measures.⁵ It had windows and vestibules around it like these windows. Its height⁶ was 50 cubits. The width [from the edge of the roof of the cell to the edge of the roof of the second cell] was 25 cubits. Its stairway had seven steps. Its vestibule was further inside than them. It had palm-like coronets, one on one side and one on the other, on its pillars.”
 
 footnotes:
 ¹ Sec. 9.
-² Yechezkel
-³ The Scripture does not mention God’s name. By mentioning God's name, Tosafos Yom Tov
+² Yechezkel 40:24-26.
+³ The Scripture does not mention God’s name. By mentioning God's name, Tosafos Yom Tov may be trying to emphasize that it was God, and not the angel, Who led Yechezkel through the vision of the Third Beis HaMikdash.
 ⁴ The angel.
 ⁵ I.e., those of the Northern Gate.
-⁶ The verse uses the term orech,
+⁶ The verse uses the term orech, see sec. 3 above.
 
 
 
@@ -1554,14 +1554,14 @@ footnotes:
 ³ במשנה בשקלים שם איתא שי”ג השחוויות כנגד י”ג שערים וע”ז אומר הירושלמי וז”ל: מתנית’ אבא יוסי וכו’ ברם כרבנן שבעה שערים היו בעזרה עכ”ל, ומשמע מרבינו דהכי קיי”ל כרבנן, (ועיין פיה”מ להרמב”ם מ”א שכתב “והוא דעת רבים”) ולפיכך הקשה על הכפו”פ דלרבנן לא היה שער במערב כלל.
 
 
-The sixth chapter of *Kaftor Va­Ferach*,¹, written by Ishtori Haparchi. (5040-5115; 1280-1355 CE). which focuses on the special *mitzvos* practiced in *Eretz Yisrael*, mentions a gate on the western wall that was called *Parbar.* I do not know the source for these statements. Our text of the *mishnah*² 1:4. follows the approach of the Sages,³ 6:2. who do not mention any such gate. Moreover, our Sages interpreted the Scriptural term *ulaparbar*,⁴ 26:18. which could be understood as meaning, “and to the *Parbar,*” as meaning *k’lapei bar,* “and on the outside.” Thus, according to the *mishnah*, the word *ulaparbar* is teaching that the Levites stood guard outside of the walls of the courtyard of the *Beis HaMikdash*, as stated in Tractate *Tamid*.⁵ 27a.
+The sixth chapter of *Kaftor Va­Ferach*,¹ which focuses on the special *mitzvos* practiced in *Eretz Yisrael*, mentions a gate on the western wall that was called *Parbar.* I do not know the source for these statements. Our text of the *mishnah*² follows the approach of the Sages,³ who do not mention any such gate. Moreover, our Sages interpreted the Scriptural term *ulaparbar*,⁴ which could be understood as meaning, “and to the *Parbar,*” as meaning *k’lapei bar,* “and on the outside.” Thus, according to the *mishnah*, the word *ulaparbar* is teaching that the Levites stood guard outside of the walls of the courtyard of the *Beis HaMikdash*, as stated in Tractate *Tamid*.⁵
 
 footnotes:
-¹ The first Hebrew book focusing on the geography and historical background of Eretz Yisrael
-² Middos
-³ Jerusalem Talmud, Shekalim
-⁴ I Divrei HaYamim
-⁵ Tamid
+¹ The first Hebrew book focusing on the geography and historical background of Eretz Yisrael, written by Ishtori Haparchi. (5040-5115; 1280-1355 CE).
+² Middos 1:4.
+³ Jerusalem Talmud, Shekalim 6:2.
+⁴ I Divrei HaYamim 26:18.
+⁵ Tamid 27a.
 
 
 ###### The Third Beit HaMikdash 12:4
@@ -1595,11 +1595,11 @@ footnotes:
 ³ קצ”ע שהרי בהר הבית היה שער למערבו, שער קיפונוס מן המערב (פ”א מ”ג), ועיין באברבנאל (מ, ה) שהרגיש קצת בזה.
 
 
-The Levites would stand guard outside a gate so they would easily be able to enter the place they were guarding. Indeed, guards normally stand at entrances. The Levites stood guard outside the gates, rather than inside them, so they would be able sit down, rather than stand the entire night. (Only kings from the House of David were allowed to sit inside the gates of the Courtyard.) The Levites were, however, permitted to walk inside the gates at night, as they were during the day.⁷ beyond the *Duchan.* True, the gates to the Courtyard were locked every night. It is, however, possible that the gates had smaller wicket entrances at their sides, or that the Levites had keys to each gate. The fact that the Levites also stood watch at the corners of the Courtyard and the corners of the wall around the Temple Mount, and yet there were no gates there, does not contradict the above explanation, for there were gates on each side of the wall. For this reason, *Kaftor VaFerach* maintains that there was also a gate on the western side for the Levites guarding outside that wall. According to his logic, the *mishnah* does not mention this gate in its reckoning, because it was not used as a doorway, since, as the *mishnah* states,⁸ 2:1. little use was made of the western area of the Temple Mount. It can be said that the narrative in *Yechezkel* does not mention this gate for the same reason.
+The Levites would stand guard outside a gate so they would easily be able to enter the place they were guarding. Indeed, guards normally stand at entrances. The Levites stood guard outside the gates, rather than inside them, so they would be able sit down, rather than stand the entire night. (Only kings from the House of David were allowed to sit inside the gates of the Courtyard.) The Levites were, however, permitted to walk inside the gates at night, as they were during the day.⁷ True, the gates to the Courtyard were locked every night. It is, however, possible that the gates had smaller wicket entrances at their sides, or that the Levites had keys to each gate. The fact that the Levites also stood watch at the corners of the Courtyard and the corners of the wall around the Temple Mount, and yet there were no gates there, does not contradict the above explanation, for there were gates on each side of the wall. For this reason, *Kaftor VaFerach* maintains that there was also a gate on the western side for the Levites guarding outside that wall. According to his logic, the *mishnah* does not mention this gate in its reckoning, because it was not used as a doorway, since, as the *mishnah* states,⁸ little use was made of the western area of the Temple Mount. It can be said that the narrative in *Yechezkel* does not mention this gate for the same reason.
 
 footnotes:
-⁷ I.e., if necessary. Under ordinary circumstances, Levites were not permitted to enter the Courtyard of the Beis HaMikdash
-⁸ Middos
+⁷ I.e., if necessary. Under ordinary circumstances, Levites were not permitted to enter the Courtyard of the Beis HaMikdash beyond the Duchan.
+⁸ Middos 2:1.
 
 
 ###### The Third Beit HaMikdash 12:6
@@ -1610,11 +1610,11 @@ footnotes:
 וְהַאי טַעֲמָא אִכָּא לְמֵימַר נַמִּי לְהַךְ תַּנָּא (פ"ב מ"ו) דִּסְבִירָא לֵיהּ י"ג שְׁעָרִים הָווּ בָּעֲזָרָה, וְקָחָשִׁיב שְׁנַיִם בַּמַּעֲרָב וְשֶׁאֵין לָהֶם שֵׁם. וְהַיְנוּ טַעֲמָא דִּלְפִי שֶׁלֹּא שִׁמְשׁוּ כְּנִיסָה וִיצִיאָה, לֹא הָיָה לָהֶם שֵׁם. וְכַפְתּוֹר וָפֶרַח דָּחַק עַצְמוֹ לִמְצוֹא שְׁנֵי שְׁעָרִים בַּמַּעֲרָב, כִּי לֹא מָצָא רַק הַפַּרְבָר, וְלוֹ יֵשׁ שֵׁם, וְאָמַר שֶׁהֵם שַׁעַר אוּלָם וְשַׁעַר הֵיכָל שֶׁאֵין לָהֶם שֵׁם מְיֻחָד.
 
 
-This rationale could also explain a later *mishnah*,⁹6. which states that there were thirteen gates to the Courtyard. When enumerating the gates, the *mishnah* includes two gates on the western side that are nameless. These gates were nameless because they were not used to enter or exit the compound. When explaining that *mishnah,* *Kaftor VaFerach* felt the need to cite two other gates in the western wall because otherwise, according to the conception in that text, there was only the *Parbar* Gate on this side – and it had a name. That text, therefore, counts the Gate of the *Ulam* and the Gate of the *Heichal*¹⁰, and not in the wall around the Courtyard, *Kaftor VaFerach* counts them among the 13 gates. among those 13 gates, stating that they did not have a specific name.
+This rationale could also explain a later *mishnah*,⁹ which states that there were thirteen gates to the Courtyard. When enumerating the gates, the *mishnah* includes two gates on the western side that are nameless. These gates were nameless because they were not used to enter or exit the compound. When explaining that *mishnah,* *Kaftor VaFerach* felt the need to cite two other gates in the western wall because otherwise, according to the conception in that text, there was only the *Parbar* Gate on this side – and it had a name. That text, therefore, counts the Gate of the *Ulam* and the Gate of the *Heichal*¹⁰ among those 13 gates, stating that they did not have a specific name.
 
 footnotes:
-⁹ Ibid.:
-¹⁰ Even though these gates were in the building of the Beis HaMikdash
+⁹ Ibid.:6.
+¹⁰ Even though these gates were in the building of the Beis HaMikdash, and not in the wall around the Courtyard, Kaftor VaFerach counts them among the 13 gates.
 
 
 ###### The Third Beit HaMikdash 12:7
@@ -1645,11 +1645,11 @@ footnotes:
 ¹ צ”ב וכי חוזר רבינו כאן ממה שיישב דברי הכפו”פ? ובחנוכת הבית לרמ”א (סכ”ח) אחר שהביא דברי הכפו”פ ותמיהת רבינו עליו כתב וז”ל: הרי שמצא קצת התנצלות על סברת בעל כפו”פ עכ”ל. אכן לפי מ”ש לעיל שאפשר להבין סברת רבינו שהמחלוקת אינה במציאות (עפ”י הלקו”ש) יובנו מאד דברי רבינו כפשוטן, וכן משמע מדברי רבינו בתוי”ט בשקלים (פ”ו מ”ג) עיי”ש. וע”ע שם שהביא דברי יוסיפון שלא היה שום פתח בכותל מערבי ושהיה סתום לגמרי וסיים וז”ל: ומכיון שבבנינא דיחזקאל לא היו שערים במערב, ובהרבה דברים בנו בבית שני מעין בנין של יחזקאל וכמ”ש הרמב”ם וכו’, היה קרוב לשמוע להיוסיפון, אלא שאין לנו לזוז מקבלת חכמי המשנה עכ”ל.
 
 
-Although with the *Parbar* Gate, there are fourteen gates, this is not a problem. The same question could be raised according to the Sages who maintain that there are seven gates, for with the *Parbar* Gate, there are eight. We see that the *Parbar* Gate is never included in the reckoning. Rabbeinu Shemayah’s commentary to the *Mishnah*¹² 2:6. supports this interpretation. When explaining the opinion that there were thirteen gates, Rabbeinu Shemayah states that there were two gates to the west, behind the *Kapores.* Nevertheless it is logical to assume that since the prevailing opinion in the *Mishnah* counts only seven gates and does not count any gates in the west, there were no gates there. The reason why there were no gates in the western wall is that little use was made of that portion of the Temple Mount.¹³:6. Hence, there was no need to enter or depart from that direction.
+Although with the *Parbar* Gate, there are fourteen gates, this is not a problem. The same question could be raised according to the Sages who maintain that there are seven gates, for with the *Parbar* Gate, there are eight. We see that the *Parbar* Gate is never included in the reckoning. Rabbeinu Shemayah’s commentary to the *Mishnah*¹² supports this interpretation. When explaining the opinion that there were thirteen gates, Rabbeinu Shemayah states that there were two gates to the west, behind the *Kapores.* Nevertheless it is logical to assume that since the prevailing opinion in the *Mishnah* counts only seven gates and does not count any gates in the west, there were no gates there. The reason why there were no gates in the western wall is that little use was made of that portion of the Temple Mount.¹³ Hence, there was no need to enter or depart from that direction.
 
 footnotes:
-¹² Middos
-¹³ Ibid.
+¹² Middos 2:6.
+¹³ Ibid.:6.
 
 
 ###### The Third Beit HaMikdash 12:9
@@ -1685,10 +1685,10 @@ This explains why, in his vision of the Future *Beis HaMikdash*, Yechezkel did n
 **"וַיְבִיאֵנִי** אֶל הֶחָצֵר הַחִיצוֹנָה" (יחזקאל מ, יז) אֶל תּוֹכָהּ. כִּי עֲדַיִן הָיָה מַקִּיף מִבַּחוּץ לִרְאוֹת בִּנְיְנֵי תָּאֵי הַשַּׁעַר שֶׁבַּחוּץ.
 
 
-“And He brought me into the outer courtyard.”¹⁴ 40:17. Until this point, the prophet was walking around the Temple Mount to see the cells on the outside of the gate. At this point, he entered the courtyard.
+“And He brought me into the outer courtyard.”¹⁴ Until this point, the prophet was walking around the Temple Mount to see the cells on the outside of the gate. At this point, he entered the courtyard.
 
 footnotes:
-¹⁴ Yechezkel
+¹⁴ Yechezkel 40:17.
 
 
 ###### The Third Beit HaMikdash 12:12
@@ -1714,11 +1714,11 @@ footnotes:
 וְזוֹ הָרִצְפָּה הִקִּיפָה כָּל הֶחָצֵר הַחִיצוֹנָה, כַּמְּפֹרָשׁ בְּקַפִּיטָל מ"ב (ג) שֶׁהַלְּשָׁכוֹת שֶׁאֵצֶל הַתָּאִים שֶׁיִּתְבָּאֲרוּ בִּדְבָרֵינוּ סִימָן ע"א הָיוּ כְּנֶגֶד הָרִצְפָּה. וְהֵן הֵנָּה הָיוּ בְּמַעֲרָבִית צְפוֹנִית וּמַעֲרָבִית דְּרוֹמִית, וְהַתְחָלַת הָרִצְפָּה הִזְכִּירוֹ הַנָּבִיא ע"ה בַּשַּׁעַר הַמִּזְרָחִי, הָא קַמָּן דְּעַל כָּל פָּנִים לְשָׁלֹשׁ רוּחוֹת הִקִּיפָה הָרִצְפָּה. וְכֵן נַמִּי לָשׁוֹן "סָבִיב סָבִיב" (יחזקאל מ, יז). וְכֵן דִּבְרֵי הַרַ"ר שְמַעְיָה ז"ל שֶׁנַּעְתִּיק בְּסָמוּךְ. וְהַסְּבָרָא נוֹתֶנֶת שֶׁאַף בַּמַּעֲרָב הָיְתָה מַקֶּפֶת.
 
 
-This balcony surrounded the entire outer courtyard, as stated in ch. 42.¹⁵ 42:3. The chambers that were near the cells (which will be explained in sec. 71) were positioned opposite the balcony, in the northwest and the southwest sides of the complex. Since the prophet mentions that the balcony began at the eastern gate,¹⁶ 40:18. it can be concluded that the balcony ran along these 3 sides at least. This can also be inferred from the phrase, “all around.” This is also reflected in the commentary of Rabbeinu Shemayah cited below. It is logical to assume that the balcony also encompassed the west side.
+This balcony surrounded the entire outer courtyard, as stated in ch. 42.¹⁵ The chambers that were near the cells (which will be explained in sec. 71) were positioned opposite the balcony, in the northwest and the southwest sides of the complex. Since the prophet mentions that the balcony began at the eastern gate,¹⁶ it can be concluded that the balcony ran along these 3 sides at least. This can also be inferred from the phrase, “all around.” This is also reflected in the commentary of Rabbeinu Shemayah cited below. It is logical to assume that the balcony also encompassed the west side.
 
 footnotes:
-¹⁵ Ibid.
-¹⁶ See ibid.
+¹⁵ Ibid. 42:3.
+¹⁶ See ibid. 40:18.
 
 
 ###### The Third Beit HaMikdash 12:14
@@ -1745,11 +1745,11 @@ footnotes:
 וְהַלְּשָׁכוֹת שֶׁעָלֶיהָ הֵם שְׁלֹשִׁים, כְּדִכְתִיב (יחזקאל מ, יז) "שְׁלֹשִׁים לְשָׁכוֹת אֶל הָרִצְפָה". וּבְבַיִת שֵׁנִי לֹא הָיְתָה רִצְפָה זוֹ עִם הַלְּשָׁכוֹת שֶׁעָלֶיהָ, וְאֶפְשָׁר שֶׁמֵּעֵין אוֹתָהּ (בְּנָאוּ) [בָּנוּ] בְּבַיִת שְׁנֵי הַגְּזֻזְטְרָא דִּתְנַן בְּמִדּוֹת (פ"ב מ"ה). שֶׁהָעֲזָרָה הָיְתָה חֲלָקָה בָּרִאשׁוֹנָה וְהִקִּיפוּהָ כְּזֻזְטְרָא, שֶׁהַנָּשִׁים רוֹאוֹת מִלְּמַעְלָה וְהָאֲנָשִׁים מִלְּמַטָּה כְּדֵי שֶׁלֹּא יְהוּ מְעֹרָבִין.
 
 
-The verse relates,²⁰ 40:17. “There were thirty chambers on the balcony.” In contrast, the Second *Beis HaMikdash* did not have a balcony with chambers on top of its walls. It is possible to say, however, that there was something similar, as the *mishnah* in Tractate *Middos* describes:²¹ 2:5. “Originally, [the walls of] the courtyard were even. Afterwards, they built a balcony around them so that the women could observe from above and the men from below. Thus, they would not be intermingled.”
+The verse relates,²⁰ “There were thirty chambers on the balcony.” In contrast, the Second *Beis HaMikdash* did not have a balcony with chambers on top of its walls. It is possible to say, however, that there was something similar, as the *mishnah* in Tractate *Middos* describes:²¹ “Originally, [the walls of] the courtyard were even. Afterwards, they built a balcony around them so that the women could observe from above and the men from below. Thus, they would not be intermingled.”
 
 footnotes:
-²⁰ Yechezkel
-²¹ Middos
+²⁰ Yechezkel 40:17.
+²¹ Middos 2:5.
 
 
 ###### The Third Beit HaMikdash 12:16
@@ -1763,12 +1763,12 @@ footnotes:
 ¹ באברבנאל הנדפס וז”ל: מקום היותר חיצוני והיותר מרוחק וכו’. אולם רבינו כתב והדפיס כמ”ש בפנים, וכן נראה יותר מתאים שהרי עז”נ אינה המקום “היותר” חיצוני שהרי יש החיל והסורג וכו’.
 
 
-Rav Yitzchak Abarbanel writes:²² 40:5. **The first outer courtyard:** Our Sages said that during the Second *Beis HaMikdash*, this courtyard was called “The Women’s Courtyard,” and they built a balcony for it. I saw in Christian sources that this first courtyard was designated for non-Jews who come to pray in the House of God, as Shlomoh said in his prayer,²³ 8:41; this prayer was recited at the dedication of the *Beis HaMikdash*. “And also a foreigner who is not of Your people will come….” There are grounds for those concepts in our sources, because our prophets have foretold that in the Future, many people shall go up to the mountain of God, to the House of the God of Yaakov²⁴ 2:3; *Michah* 4:1. to receive His Torah. Therefore, it is appropriate that there be an outer place dedicated for them, one that is furthest removed from holiness. Perhaps, this courtyard will also have a balcony for women, as our Sages taught. The women will then observe from above and the non-Jews will be in the courtyard below.
+Rav Yitzchak Abarbanel writes:²² **The first outer courtyard:** Our Sages said that during the Second *Beis HaMikdash*, this courtyard was called “The Women’s Courtyard,” and they built a balcony for it. I saw in Christian sources that this first courtyard was designated for non-Jews who come to pray in the House of God, as Shlomoh said in his prayer,²³ “And also a foreigner who is not of Your people will come….” There are grounds for those concepts in our sources, because our prophets have foretold that in the Future, many people shall go up to the mountain of God, to the House of the God of Yaakov²⁴ to receive His Torah. Therefore, it is appropriate that there be an outer place dedicated for them, one that is furthest removed from holiness. Perhaps, this courtyard will also have a balcony for women, as our Sages taught. The women will then observe from above and the non-Jews will be in the courtyard below.
 
 footnotes:
-²² Rav Yitzchak Abarbanel, Yechezkel
-²³ I Melachim
-²⁴ Cf. Yeshayahu
+²² Rav Yitzchak Abarbanel, Yechezkel 40:5.
+²³ I Melachim 8:41; this prayer was recited at the dedication of the Beis HaMikdash.
+²⁴ Cf. Yeshayahu 2:3; Michah 4:1.
 
 
 ###### The Third Beit HaMikdash 12:17
@@ -1787,15 +1787,15 @@ footnotes:
 ⁶ שהרי משנה מפורשת (כלים שם) שאסור לגויים ליכנס בחיל ואיך שיהיה הפירוש בחיל א) השטח מן הסורג ולפנים ב) השטח מן החומה קטנה שנקרא חיל (רמב”ם פיה”מ) ג) חומת עזרת נשים. עכ”פ דברי הנוצרים שהיה מקום לנוצרים בתוך עזרת נשים לא יתכנו.
 
 
-This sage forgot the teaching in the first chapter of Tractate *Keilim*:²⁵ 1:8. “The *chayl* is holier than it (the Temple Mount), for non-Jews and those impure due to contact with a human corpse may not enter there.” Thus, non-Jews were not allowed to enter the entire area of the Temple Mount, merely parts of it. Now, the *chayl* was positioned after the *soreg*,²⁶ but before the Women’s Courtyard. This holds true according to both interpretations of the *chayl:* that advanced by *Rashi*²⁷ 16a. and of Rav Ovadiah of Bartenura, and that advanced by *Rambam*. Rav Ovadiah of Bartenura comments on the *Mishnah’s* statement²⁸ 2:3. that the *chayl* was 10 cubits, and explains that it was an area 10 cubits wide, positioned before the Women’s Courtyard. *Rambam*²⁹ 5:3. interprets the *chayl* as being the wall around the Women’s Courtyard, which was 10 cubits wide, stating: “Concerning it, *Lamentations* states:³⁰ 2:8. ‘The wall and the rampart mourned.’ ” According to *Rambam,* “The rampart” refers to the wall of the Women’s Courtyard, which was a low wall, and “the wall” refers to the wall around the Courtyard of the Israelites, which was a high wall. Thus all these authorities maintain that the *chayl* was before the Women’s Courtyard, and that non-Jews were forbidden to enter there.
+This sage forgot the teaching in the first chapter of Tractate *Keilim*:²⁵ “The *chayl* is holier than it (the Temple Mount), for non-Jews and those impure due to contact with a human corpse may not enter there.” Thus, non-Jews were not allowed to enter the entire area of the Temple Mount, merely parts of it. Now, the *chayl* was positioned after the *soreg*,²⁶ but before the Women’s Courtyard. This holds true according to both interpretations of the *chayl:* that advanced by *Rashi*²⁷ and of Rav Ovadiah of Bartenura, and that advanced by *Rambam*. Rav Ovadiah of Bartenura comments on the *Mishnah’s* statement²⁸ that the *chayl* was 10 cubits, and explains that it was an area 10 cubits wide, positioned before the Women’s Courtyard. *Rambam*²⁹ interprets the *chayl* as being the wall around the Women’s Courtyard, which was 10 cubits wide, stating: “Concerning it, *Lamentations* states:³⁰ ‘The wall and the rampart mourned.’ ” According to *Rambam,* “The rampart” refers to the wall of the Women’s Courtyard, which was a low wall, and “the wall” refers to the wall around the Courtyard of the Israelites, which was a high wall. Thus all these authorities maintain that the *chayl* was before the Women’s Courtyard, and that non-Jews were forbidden to enter there.
 
 footnotes:
-²⁵ Keilim
+²⁵ Keilim 1:8.
 ²⁶ A low partition that served as a line of demarcation, marking off the inner portion of the Temple Mount. See the diagram on the following page
-²⁷ Yoma
-²⁸ Middos
-²⁹ Hilchos Beis HaBechirah
-³⁰ Eichah
+²⁷ Yoma 16a.
+²⁸ Middos 2:3.
+²⁹ Hilchos Beis HaBechirah 5:3.
+³⁰ Eichah 2:8.
 
 
 ###### The Third Beit HaMikdash 12:18
@@ -1806,10 +1806,10 @@ footnotes:
 אָמְנָם לְהַסְכִּים לְדִבְרֵיהֶם עִם מַה שֶּׁאָמַר שְׁלֹמֹה ע"ה (מל"א ח, מא) "וְגַם אֶל הַנָכְרִי [וְגוֹ'] וּבָא וְגוֹ' ", נֹאמַר שֶׁהַמָּקוֹם הַמְיוּחָד לָהֶם הוּא בְּהַר הַבַּיִת וְעַד הַסּוֹרֵג בִּלְבַד.
 
 
-Nevertheless, the above concepts are not in contradiction with King’s Shlomoh’s prayer, “And also a foreigner who is not of Your people will come…,” since it can be explained that there was a place for non-Jews on the Temple Mount. That place, however, was before the *Soreg.*³¹) with an inscription forbidding non-Jews to enter beyond it. The stone is presently located in the Istanbul Archaeology Museums. Such an inscription is also mentioned in Josephus’ *Wars of the Jews.*
+Nevertheless, the above concepts are not in contradiction with King’s Shlomoh’s prayer, “And also a foreigner who is not of Your people will come…,” since it can be explained that there was a place for non-Jews on the Temple Mount. That place, however, was before the *Soreg.*³¹
 
 footnotes:
-³¹ Significantly, in 5632 (1871), an archeological expedition led by Charles Simon Clermont-Ganneau found a stone (seemingly from the Soreg
+³¹ Significantly, in 5632 (1871), an archeological expedition led by Charles Simon Clermont-Ganneau found a stone (seemingly from the Soreg) with an inscription forbidding non-Jews to enter beyond it. The stone is presently located in the Istanbul Archaeology Museums. Such an inscription is also mentioned in Josephus’ Wars of the Jews.
 
 
 ###### The Third Beit HaMikdash 12:19
@@ -1873,12 +1873,12 @@ footnotes:
 ¹ החצרות צריכות להיות בלתי מקורות – “קטורות”. על כן צריך לאמר שבבית שלעתיד יש מרפסת (כצוצטרא) סביבות חומת החצר החיצונה מבפנים, והיא נמשכת רק בין החצרות ולא מעליהן, שלא יהוו להן תקרה.
 
 
-“In the four corners of the courtyard, there were roofless courtyards.”¹ 46:22. They were roofless to allow smoke and steam² to rise from them. In his commentary to the *Mishnah,*³ 2:5. Rabbeinu Shemayah writes that in Yechezkel’s vision, the balcony that surrounded the courtyard on its walls was interrupted by these courtyards.
+“In the four corners of the courtyard, there were roofless courtyards.”¹ They were roofless to allow smoke and steam² to rise from them. In his commentary to the *Mishnah,*³ Rabbeinu Shemayah writes that in Yechezkel’s vision, the balcony that surrounded the courtyard on its walls was interrupted by these courtyards.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 46:22.
 ² I.e., from the sacrificial foods cooked within.
-³ Middos
+³ Middos 2:5.
 
 
 ###### The Third Beit HaMikdash 13:3
@@ -1889,10 +1889,10 @@ footnotes:
 אַרְבָּעִים אֹרֶךְ וּשְׁלֹשִׁים רֹחַב מִדָּה אַחַת לְאַרְבַּעְתָּם ... וְטוּר סָבִיב בָּהֶם סָבִיב לְאַרְבַּעְתָּם וּמְבַשְּׁלוֹת עָשֹוּי מִתַּחַת וְגוֹ'  (יחזקאל מו, כב - כג). וְשׁוּרַת נִדְבָּךְ חוֹמַת אֲבָנִים בּוֹלֵט מִן הַחוֹמָה סָמוּךְ לָאָרֶץ, וּבָהּ נְקָבִים נְקָבִים מְקוֹם שְׁפִיתַת קְדֵרוֹת. וּמִתַּחַת הַטּוּר חָלָל לְהַסִּיק בּוֹ אוּר מִתַּחְתָּיו, וְהַקְּדֵרוֹת מִלְּמַעְלָה.
 
 
-“They were forty [cubits] long and thirty [cubits] wide. The four [courtyards] were of the one measure…. There was a row of inlaid stones around all four of them and cooking places were made under these rows,”⁴ 46:2-23. i.e., a row of inlaid stones jutted out from the wall around the earth. There were holes on top of the stones, with places to put pots. There was empty space below this row of stones where a fire could be kindled beneath the pots placed on top of the stones.⁵
+“They were forty [cubits] long and thirty [cubits] wide. The four [courtyards] were of the one measure…. There was a row of inlaid stones around all four of them and cooking places were made under these rows,”⁴ i.e., a row of inlaid stones jutted out from the wall around the earth. There were holes on top of the stones, with places to put pots. There was empty space below this row of stones where a fire could be kindled beneath the pots placed on top of the stones.⁵
 
 footnotes:
-⁴ Yechezkel
+⁴ Yechezkel 46:2-23.
 ⁵ I.e., there was a series of cooking hearths around the inner walls of these courtyards.
 
 
@@ -1907,10 +1907,10 @@ footnotes:
 ¹ שהרי קדשי קדשים אסור להוציאם חוץ מהקלעים, שהוא עזרת ישראל (החצר הפנימית).
 
 
-“And he said to me, ‘These are the cooking places where those who serve in the House will cook the sacrifices of the people.’ ”⁶24. The sacrifices mentioned in this verse are the breast and the lower leg of peace-offerings, which would not be disqualified by being taken out of the Courtyard of the Israelites. In contrast, this would disqualify the sin-offerings and the guilt-offerings. Hence, a special place was set aside to cook them within the Inner Courtyard, as will be explained in sec. 71.
+“And he said to me, ‘These are the cooking places where those who serve in the House will cook the sacrifices of the people.’ ”⁶ The sacrifices mentioned in this verse are the breast and the lower leg of peace-offerings, which would not be disqualified by being taken out of the Courtyard of the Israelites. In contrast, this would disqualify the sin-offerings and the guilt-offerings. Hence, a special place was set aside to cook them within the Inner Courtyard, as will be explained in sec. 71.
 
 footnotes:
-⁶ Ibid.:
+⁶ Ibid.:24.
 
 
 ###### The Third Beit HaMikdash 13:5
@@ -1921,10 +1921,10 @@ footnotes:
 וּבְמִדּוֹת (פ"ב מ"ה) שָׁנִינוּ, וּמֶה הָיוּ מְשַׁמְּשׁוֹת? דְּרוֹמִית מִזְרָחִית, הִיא הָיְתָה לִשְׁכַּת הַנְּזִירִים שֶׁשָּׁם מְבַשְּׁלִין שַׁלְמֵיהֶן וּמְגַלְּחִין אֶת שַׂעֲרָם וּמַשְׁלִיכִים תַּחַת הַדּוּד. מִזְרָחִית צְפוֹנִית, הִיא הָיְתָה לִשְׁכַּת דִּיר הָעֵצִים שֶׁשָּׁם הַכֹּהֲנִים בַּעֲלֵי מוּמִין מַתְלִיעִים בָּעֵצִים. כָּל עֵץ שֶׁנִּמְצָא בּוֹ תוֹלַעַת, פָּסוּל מֵעַל גַּבֵּי הַמִּזְבֵּחַ. צְפוֹנִית מַעֲרָבִית, הִיא הָיְתָה לִשְׁכַּת הַמְּצֹרָעִים. מַעֲרָבִית דְּרוֹמִית, אָמַר ר' אֱלִיעֶזֶר בֶּן יַעֲקֹב שָׁכַחְתִּי מֶה הָיְתָה מְשַׁמֶּשֶׁת. אַבָּא שָׁאוּל אוֹמֵר, שָׁם הָיוּ נוֹתְנִין יַיִן וְשֶׁמֶן, וְהִיא הָיְתָה נִקְרֵאת לִשְׁכַּת בֵּית שְׁמַנְיָא.
 
 
-Tractate *Middos,* states: [In the Women’s Courtyard,] there were four chambers, [one in each] of the four corners. [Each chamber measured] forty cubits by forty cubits. They were not roofed, nor will they be so in the Future…. What purpose did they serve? In the southeast corner was the Chamber of the Nazirites. There, they would cook their peace offerings and shave their hair, casting it under the cooking urn. In the northeast corner was the Wood Storage Bin. There the *kohanim* who were physically blemished would check the wood for worms. Any wood that was worm-ridden was disqualified for the Altar. In the northwest corner was the Chamber of Those Stricken with *Tzaraas.*⁷ is a malady similar to leprosy, whose cause is spiritual, not physical (see *Rambam,* the end of *Hilchos Tumas Tzaraas*). [The chamber in] the southwest corner: Rabbi Eliezer ben Yaakov said: “I forgot which purpose it served.” Abba Shaul said: “Wine and oil were stored there and it was called the Oil Storage Chamber.”
+Tractate *Middos,* states: [In the Women’s Courtyard,] there were four chambers, [one in each] of the four corners. [Each chamber measured] forty cubits by forty cubits. They were not roofed, nor will they be so in the Future…. What purpose did they serve? In the southeast corner was the Chamber of the Nazirites. There, they would cook their peace offerings and shave their hair, casting it under the cooking urn. In the northeast corner was the Wood Storage Bin. There the *kohanim* who were physically blemished would check the wood for worms. Any wood that was worm-ridden was disqualified for the Altar. In the northwest corner was the Chamber of Those Stricken with *Tzaraas.*⁷ [The chamber in] the southwest corner: Rabbi Eliezer ben Yaakov said: “I forgot which purpose it served.” Abba Shaul said: “Wine and oil were stored there and it was called the Oil Storage Chamber.”
 
 footnotes:
-⁷ Tzaraas
+⁷ Tzaraas is a malady similar to leprosy, whose cause is spiritual, not physical (see Rambam, the end of Hilchos Tumas Tzaraas).
 
 
 ###### The Third Beit HaMikdash 13:6
@@ -1950,10 +1950,10 @@ footnotes:
 ² עיין בסימן הבא.
 
 
-Section 71 also explains that the statement here, that these courtyards were in the corners of the Women’s Courtyard, refers to the courtyard’s inner corners. These courtyards were not on the courtyard’s exterior corners, as depicted by the composer of the picture of the Second *Beis HaMikdash* printed in Manitoba.⁸ is referring to the Manitoba edition of the *Mishnah* from 5322 (1562 CE). The illustration accompanies Tractate *Middos* and was prepared by Rav Moshe Kazis, one of the leading sages of Italian Jewry in that era. This drawing is inaccurate, as explained later on in detail. Therefore in the picture of the Future *Beis HaMikdash*, may it be built speedily in our days, that we have printed,⁹ we depicted these courtyards in the inner space of the Women’s Courtyard, two courtyards in the two eastern corners and two courtyards in the two western corners. The location of the courtyards in the western corners differs from their location in the Second *Beis HaMikdash* because, unlike the courtyard in the Second *Beis HaMikdash*, in the Future *Beis HaMikdash*, this courtyard will surround the entire complex and the Sanctuary.
+Section 71 also explains that the statement here, that these courtyards were in the corners of the Women’s Courtyard, refers to the courtyard’s inner corners. These courtyards were not on the courtyard’s exterior corners, as depicted by the composer of the picture of the Second *Beis HaMikdash* printed in Manitoba.⁸ This drawing is inaccurate, as explained later on in detail. Therefore in the picture of the Future *Beis HaMikdash*, may it be built speedily in our days, that we have printed,⁹ we depicted these courtyards in the inner space of the Women’s Courtyard, two courtyards in the two eastern corners and two courtyards in the two western corners. The location of the courtyards in the western corners differs from their location in the Second *Beis HaMikdash* because, unlike the courtyard in the Second *Beis HaMikdash*, in the Future *Beis HaMikdash*, this courtyard will surround the entire complex and the Sanctuary.
 
 footnotes:
-⁸ Tosafos Yom Tov
+⁸ Tosafos Yom Tov is referring to the Manitoba edition of the Mishnah from 5322 (1562 CE). The illustration accompanies Tractate Middos and was prepared by Rav Moshe Kazis, one of the leading sages of Italian Jewry in that era.
 ⁹ As mentioned, that design is reproduced as a foldout at the end of this printing.
 
 
@@ -1974,12 +1974,12 @@ footnotes:
 ⁴ לכאורה צע”ק דביאתו דרך הדרום נזכר רק בפסוק שלאחריו (מ, כד). ואולי מפרש רבינו שסוף פסוק כג נמשך כבר למטה, וזו היתה מדידה ראשונה של הדרום. או שכוונת רבינו אינו לפרש הפסוק, אלא לציין שזו היתה המדידה הראשונה וכו’.
 
 
-“And he measured from the [lower] gate…”¹ 40:27. of the Outer Courtyard, which was positioned at the bottom of the mountain, “…to the [upper] gate” of the Inner Courtyard, which was positioned at the top of the mountain. The difference in height resulted from the fact that “the Temple complex was not [built] on flat land, but on the incline of the mountain.”² 6:1. Therefore, it was necessary to have steps between one gate and the other, as explained in the relevant places. The first measurement was made in the south,³ 40:23-24, it might appear that the northern portion of the courtyard was measured first. measuring the empty space in the southern portion of the Outer Courtyard until the southern [wall of] the Inner Courtyard. “And he measured… one hundred cubits.” See sec. 22.
+“And he measured from the [lower] gate…”¹ of the Outer Courtyard, which was positioned at the bottom of the mountain, “…to the [upper] gate” of the Inner Courtyard, which was positioned at the top of the mountain. The difference in height resulted from the fact that “the Temple complex was not [built] on flat land, but on the incline of the mountain.”² Therefore, it was necessary to have steps between one gate and the other, as explained in the relevant places. The first measurement was made in the south,³ measuring the empty space in the southern portion of the Outer Courtyard until the southern [wall of] the Inner Courtyard. “And he measured… one hundred cubits.” See sec. 22.
 
 footnotes:
-¹ Yechezkel
-² Rambam, Hilchos Beis HaBechirah
-³ From the narrative in Yechezkel
+¹ Yechezkel 40:27.
+² Rambam, Hilchos Beis HaBechirah 6:1.
+³ From the narrative in Yechezkel 40:23-24, it might appear that the northern portion of the courtyard was measured first.
 
 
 ###### The Third Beit HaMikdash 17:2
@@ -2010,12 +2010,12 @@ footnotes:
 ¹ לכאורה צ”ל ל”ו.
 
 
-The southern wall of the Inner Courtyard was one measuring rod thick, as explained in sec. 8 above. *Rashi* also states this in his commentary to the phrase, “and before the chambers;”¹ 42:4. consult that source. Both the southern wall and the space it surrounded were 100 cubits long.² The inner space of the Inner Courtyard was a square, measuring 100 cubits by 100 cubits, as will be explained in section 36,³ states sec. 35. with God’s help.
+The southern wall of the Inner Courtyard was one measuring rod thick, as explained in sec. 8 above. *Rashi* also states this in his commentary to the phrase, “and before the chambers;”¹ consult that source. Both the southern wall and the space it surrounded were 100 cubits long.² The inner space of the Inner Courtyard was a square, measuring 100 cubits by 100 cubits, as will be explained in section 36,³ with God’s help.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 42:4.
 ² Explanation is necessary because a wall that surrounds a space on all four sides must be larger than its inner space.
-³ The original printing of Tzuras HaBayis,
+³ The original printing of Tzuras HaBayis, states sec. 35.
 
 
 
@@ -2033,12 +2033,12 @@ footnotes:
 ² לעיל בתחילת ס”ג האריך רבינו בזה ש”אורך” כאן פירושו גובה עיי”ש.
 
 
-The gate to the southern portion of the Inner Courtyard was in the center of its wall, opposite the gate of the Outer Courtyard. This is derived from the verse,¹ 40:28-29. “And he brought me to the Inner Courtyard through the southern gate. He measured the southern gate according to those measures” – i.e., the angel used the same measures here as he used when measuring the first gate (i.e., that of the Outer Courtyard). “Its cells, its pillars, and its vestibules were of those measures. There were windows in it and in its vestibule all around. It was fifty cubits high² and twenty-five cubits wide,” i.e., there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “There were palm-like coronets on its pillars and its stairway had eight steps.”³ 40:31.
+The gate to the southern portion of the Inner Courtyard was in the center of its wall, opposite the gate of the Outer Courtyard. This is derived from the verse,¹ “And he brought me to the Inner Courtyard through the southern gate. He measured the southern gate according to those measures” – i.e., the angel used the same measures here as he used when measuring the first gate (i.e., that of the Outer Courtyard). “Its cells, its pillars, and its vestibules were of those measures. There were windows in it and in its vestibule all around. It was fifty cubits high² and twenty-five cubits wide,” i.e., there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “There were palm-like coronets on its pillars and its stairway had eight steps.”³
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel  40:28-29.
 ² As mentioned in sec. 3 above, although the term ארך usually means, “long,” here it means “high.”
-³ Yechezkel
+³ Yechezkel 40:31.
 
 
 
@@ -2052,10 +2052,10 @@ footnotes:
 **וּבְאַחַת** נִשְׁתַּנּוּ בִּנְיְנֵי שַׁעֲרֵי הַפְּנִימִית מִשַּׁעֲרֵי הַחִיצוֹנָה, וְהוּא בָּאוּלָמוֹת שֶׁלָּהֶם. שֶׁבַּחִיצוֹנָה, הָאוּלָמוֹת לִפְנִים מִן הַשַּׁעַר, וּבַפְּנִימִית, בּוֹלְטִין מִחוּץ לַשַּׁעַר אֶל חָצֵר הַחִיצוֹנָה, כְּדֵי שֶׁיִּהְיוּ הָאוּלָמוֹת מְכֻוָּנוֹת זֶה כְּנֶגֶד זֶה שֶׁהוּא דֶּרֶך נוֹי. וְזֶהוּ שֶׁאָמַר (מ, לא) "וְאֵילַמָּו אֶל חָצֵר הַחִצוֹנָה".
 
 
-There was one difference between the structure of the inner gate and that of the outer gate: the vestibules. The vestibules of the outer gate were inside the gate, while the vestibules of the inner gate projected out from the gate into the outer courtyard. The gates were built in this manner so that the vestibules would be opposite each other, and would be attractive. This is implied by the verse,¹ 40:31. “Its vestibules were toward the Outer Courtyard.”
+There was one difference between the structure of the inner gate and that of the outer gate: the vestibules. The vestibules of the outer gate were inside the gate, while the vestibules of the inner gate projected out from the gate into the outer courtyard. The gates were built in this manner so that the vestibules would be opposite each other, and would be attractive. This is implied by the verse,¹ “Its vestibules were toward the Outer Courtyard.”
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:31.
 
 
 ###### The Third Beit HaMikdash 20:2
@@ -2098,12 +2098,12 @@ footnotes:
 ¹ עיין בדברי רבינו לעיל סימן ה ו. אדרבא, בדרך כלל עושים האולם לפני השער מבחוץ ורק בשער החיצר החיצונה נשתנו. וכן מצינו שהאולם בפתח ההיכל הוא מבחוץ. ונמצא לפי זה שהנוי הוא טעם לזה שאולמי החיצונה הם בפנים. ועצ”ע.
 
 
-The vestibules would be positioned one opposite the other, making the structure very attractive [see the diagram below]. These vestibules would also have the same dimensions as the vestibules of the outer gate. This is derived from the verse,⁴ 40:29. “Its vestibules were of those dimensions.” Regarding the vestibules of the outer gate, the verse states:⁵11. “The length of the inner space of the vestibule of the gate was thirteen cubits.” This explanation corresponds with *Radak*’s interpretation of the verse,⁶12. “The cell was six cubits on one side,” as explained in sec. 6 above.⁷
+The vestibules would be positioned one opposite the other, making the structure very attractive [see the diagram below]. These vestibules would also have the same dimensions as the vestibules of the outer gate. This is derived from the verse,⁴ “Its vestibules were of those dimensions.” Regarding the vestibules of the outer gate, the verse states:⁵ “The length of the inner space of the vestibule of the gate was thirteen cubits.” This explanation corresponds with *Radak*’s interpretation of the verse,⁶ “The cell was six cubits on one side,” as explained in sec. 6 above.⁷
 
 footnotes:
-⁴ Yechezkel
-⁵ Ibid.:
-⁶ Ibid.:
+⁴ Yechezkel 40:29.
+⁵ Ibid.:11.
+⁶ Ibid.:12.
 ⁷ I.e., that both the southern and the northern cells were positioned 6 cubits from the inner space of the vestibule.
 
 
@@ -2121,13 +2121,13 @@ footnotes:
 ¹ פירוש, שאין בכל שטח זה מקום להעמיד שני אולמות.
 
 
-“There were vestibules all around, twenty-five cubits long and five cubits wide.”¹ 40:30. These vestibules were inside the gate to the Inner Courtyard. We are forced to say this, because outside there were six chambers, whose length, the length of their walls, and the 15 cubits of the width of the gate between the three cells on either side equal 91 cubits.² Now, the entire inner courtyard was only 100 cubits by 100 cubits, as will be stated in sec. 36 and mentioned several times.³ Instead, these vestibules were located inside the Inner Courtyard around – and indeed, extended into the thickness of – its wall. *Rashi* also mentions this.⁴ 40:30. Since each vestibule was 25 cubits long, it appears that the prophet saw all these vestibules with one glance, seeing the north, east, and south sides of the courtyard at once. This is alluded to by the words, “all around.” For if the vestibules were located only on the southern side of the wall, the words “all around” would not be appropriate. Furthermore, if the prophet had only seen one side of the courtyard with this glance, he would have only seen two vestibules, one on either side of the gate. Moreover, the part of the wall on each side of the gate was less than 50 cubits long, and it was not long enough to contain two vestibules.
+“There were vestibules all around, twenty-five cubits long and five cubits wide.”¹ These vestibules were inside the gate to the Inner Courtyard. We are forced to say this, because outside there were six chambers, whose length, the length of their walls, and the 15 cubits of the width of the gate between the three cells on either side equal 91 cubits.² Now, the entire inner courtyard was only 100 cubits by 100 cubits, as will be stated in sec. 36 and mentioned several times.³ Instead, these vestibules were located inside the Inner Courtyard around – and indeed, extended into the thickness of – its wall. *Rashi* also mentions this.⁴ Since each vestibule was 25 cubits long, it appears that the prophet saw all these vestibules with one glance, seeing the north, east, and south sides of the courtyard at once. This is alluded to by the words, “all around.” For if the vestibules were located only on the southern side of the wall, the words “all around” would not be appropriate. Furthermore, if the prophet had only seen one side of the courtyard with this glance, he would have only seen two vestibules, one on either side of the gate. Moreover, the part of the wall on each side of the gate was less than 50 cubits long, and it was not long enough to contain two vestibules.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:30.
 ² On each side of the gate, 3 cells and 4 cell walls, totaling 38 cubits. In addition, there were 15 cubits between these two sets of cells. Thus, there were a total of 91 cubits (38+15+38).
 ³ Thus, there would not be room for these chambers on the outside of the wall.
-⁴ Rashi, Yechezkel
+⁴ Rashi, Yechezkel 40:30.
 
 
 ###### The Third Beit HaMikdash 21:2
@@ -2141,12 +2141,12 @@ footnotes:
 ¹ לקמן שם פרש”י שסביב סביב אין הפירוש כפשוטו דהיינו מכל הצדדים אלא משני צדדים עיי”ש. וע”ז כתב רבינו שרק שם צריכים לדחוק פירוש זה, משא”כ בכל המקומות אין לזוז מפשוטו כנ”ל.
 
 
-True, in his description of the empty space (*hamunach*) near the chambers,⁵ *Rashi* explains⁶ 41:9. that the term “all around,” can be interpreted as “on either side,” as stated in sec. 64. Thus, with regard to these vestibules, one might infer that the prophet’s intent is to say “on either side of the gate.” That, interpretation, however, is not appropriate here. With regard to the open space, there is no alternative but to interpret the verse in this manner even though the interpretation is somewhat forced.⁷ implies a circle. With regard to these vestibules, by contrast, there is no need to accept such an interpretation and the term can be interpreted according to its simple meaning.
+True, in his description of the empty space (*hamunach*) near the chambers,⁵ *Rashi* explains⁶ that the term “all around,” can be interpreted as “on either side,” as stated in sec. 64. Thus, with regard to these vestibules, one might infer that the prophet’s intent is to say “on either side of the gate.” That, interpretation, however, is not appropriate here. With regard to the open space, there is no alternative but to interpret the verse in this manner even though the interpretation is somewhat forced.⁷ With regard to these vestibules, by contrast, there is no need to accept such an interpretation and the term can be interpreted according to its simple meaning.
 
 footnotes:
 ⁵ See secs. 64-69 below, where this open space is described.
-⁶ Rashi, Yechez­kel
-⁷ For the Hebrew term soviv
+⁶ Rashi, Yechez­kel 41:9.
+⁷ For the Hebrew term soviv implies a circle.
 
 
 ###### The Third Beit HaMikdash 21:3
@@ -2161,10 +2161,10 @@ footnotes:
 ² היינו שלפי הרד”ק “סביב סביב” מתייחס אל הקיר, שהיו כמה אולמות סביבו ובין כולם כ”ה אמה. ועפ”ז מדבר הנביא רק על קיר אחד וכדלהלן.
 
 
-*Radak* explains that the combined length of all the vestibules along the wall was 25 cubits. On the phrase, “the width was five cubits,” he explains that the width of each one was five cubits. In this vein, he interprets the phrase “all around” as meaning the vestibules were built “around the wall” or “in its inner space.”⁸ refers to the wall, either the vestibules were around the wall or the wall was around the vestibules. Thus, according to *Radak’s* interpretation, the prophet may have only seen vestibules along the southern wall. Following *Radak,* we do not know how the vestibules were built along the northern and eastern walls.
+*Radak* explains that the combined length of all the vestibules along the wall was 25 cubits. On the phrase, “the width was five cubits,” he explains that the width of each one was five cubits. In this vein, he interprets the phrase “all around” as meaning the vestibules were built “around the wall” or “in its inner space.”⁸ Thus, according to *Radak’s* interpretation, the prophet may have only seen vestibules along the southern wall. Following *Radak,* we do not know how the vestibules were built along the northern and eastern walls.
 
 footnotes:
-⁸ I.e., soviv
+⁸ I.e., soviv refers to the wall, either the vestibules were around the wall or the wall was around the vestibules.
 
 
 ###### The Third Beit HaMikdash 21:4
@@ -2178,10 +2178,10 @@ footnotes:
 ¹ והכוונה בזה שבאולמות אלו יש ספים, (מזוזות) וחלונות, ואתיקים (עמודים לחיזוק – פרש”י שם).
 
 
-*Rashi* explains the phrase,⁹ 41:15-16. “the vestibules of the courtyard. Its doorposts, its windows,” as follows: “This refers to the vestibules of the courtyard mentioned above, as it is written: ‘There were vestibules all around.’ ” The phrases “Its doorposts” and the words “its windows” refer to these vestibules. The fact that the verse mentions “the courtyard,” and not “the courtyards,” teaches that this verse is only referring to one courtyard. Thus, this verse is referring to the vestibules located within the Inner Courtyard and not those outside its walls, in the Outer Courtyard.
+*Rashi* explains the phrase,⁹ “the vestibules of the courtyard. Its doorposts, its windows,” as follows: “This refers to the vestibules of the courtyard mentioned above, as it is written: ‘There were vestibules all around.’ ” The phrases “Its doorposts” and the words “its windows” refer to these vestibules. The fact that the verse mentions “the courtyard,” and not “the courtyards,” teaches that this verse is only referring to one courtyard. Thus, this verse is referring to the vestibules located within the Inner Courtyard and not those outside its walls, in the Outer Courtyard.
 
 footnotes:
-⁹ Yechezkel
+⁹ Yechezkel 41:15-16.
 
 
 ###### The Third Beit HaMikdash 21:5
@@ -2192,13 +2192,13 @@ footnotes:
 **נֶגֶד** הַסַּף שְׂחִיף עֵץ (יחזקאל מא, טז) כָּתַב רש"י וְכָל זֶה מִבִּפְנִים. לְפִי שֶׁהָיוּ טָחִין עָלָיו צִפּוּי זָהָב שֶׁכָּל הַבַּיִת טוּחַ בְּזָהָב וְאֵין יְכוֹלִין לָטוּחַ בְּזָהָב עַל גַּבֵּי אֲבָנִים, ע"כ, מַשְׁמָע דְּבָא לְמַעֵט שֶׁלֹּא הָיָה שְׂחִיף עֵץ בְּאֻלַמֵּי הֶחָצֵר אֶלָּא בַּהֵיכָל הַפְּנִימִי בִּלְבַד הַנִּזְכָּר בַּכָּתוּב קֹדֶם הָאֻלַמּוֹת. וְטַעֲמוֹ דְּאִי אֶפְשָׁר לוֹמַר שֶהַשְּׂחִיף עֵץ הָיָה כָּךְ גָּלוּי מִבְּלִי טוּחַ עָלָיו מִשּׁוּם (דברים טז, כא) "לֹא תִטַּע [לְךָ] אֲשֵׁרָה כָּל עֵץ אֵצֶל מִזְבַּח ה' " כִּדְאִיתָא בְּפֶרֶק קַמָּא דִּגְמָרָא תָּמִיד (כח:), וְלֹא אַשְׁכְּחָן לֹא בְּמִשְׁכַּן ה' וְלֹא בְּבִנְיַן שְׁלֹמֹה וְלֹא בַּתַּלְמוּד שֶׁהָיָה טוּחַ זָהָב כִּי אִם בִּפְנִים, וּלְפִיכָך פֵּרֵשׁ שֶׁזֶּה שֶׁאָמַר נֶגֶד הַסַּף שְׂחִיף עֵץ אַפְּנִימִי קָאֵי, וְלֹא אַאֻלַמּוֹת הֶחָצֵר, כֵּיוָן שֶׁלֹּא הָיָה שָׁם טוּחַ זָהָב אִי אֶפְשָׁר שֶׁיִּהְיֶה שָׁם כָּל עֵץ.
 
 
-“Outside the doorpost was wood paneling.”¹⁰ 41:16. *Rashi* writes: “All this [paneling] was inside [the Sanctuary]. They would cover it with gold plate, for the entire *Beis HaMikdash* was coated with gold plate and it is impossible to attach gold plate to stone.” *Rashi’s* comment implies that there was no wood paneling in the vestibules of the courtyard, only in the inner Sanctuary which was described in the verses preceding mention of the vestibules.¹¹ 41:1-4. The rationale for *Rashi’s* statement is that it is impossible to say that there was any exposed wood paneling in the complex of the *Beis HaMikdash*. This was a safeguard instituted by our Sages against the transgression of the prohibition:¹² 16:21. “Do not plant an *asherah,* any tree near the altar” of the *Beis HaMikdash*. Thus, there was no exposed wood in the *Beis HaMikdash*, as stated in the first chapter of Tractate *Tamid.*¹³ 28b; see *Rambam, Hilchos Beis HaBechirah* 1:9. The Torah’s descriptions of the Sanctuary built in the desert, Scripture’s description of the *Beis HaMikdash* built by King Shlomoh, and the Talmud’s description of the Second *Beis HaMikdash* only mention walls coated with gold inside the Sanctuary. Therefore, *Rashi* explains that, “the paneling outside the doorpost,” refers to the walls outside the inner Sanctuary, and not to the walls of the vestibules of the courtyard. Since these walls were not coated with gold, it is impossible for there to be wood paneling there.
+“Outside the doorpost was wood paneling.”¹⁰ *Rashi* writes: “All this [paneling] was inside [the Sanctuary]. They would cover it with gold plate, for the entire *Beis HaMikdash* was coated with gold plate and it is impossible to attach gold plate to stone.” *Rashi’s* comment implies that there was no wood paneling in the vestibules of the courtyard, only in the inner Sanctuary which was described in the verses preceding mention of the vestibules.¹¹ The rationale for *Rashi’s* statement is that it is impossible to say that there was any exposed wood paneling in the complex of the *Beis HaMikdash*. This was a safeguard instituted by our Sages against the transgression of the prohibition:¹² “Do not plant an *asherah,* any tree near the altar” of the *Beis HaMikdash*. Thus, there was no exposed wood in the *Beis HaMikdash*, as stated in the first chapter of Tractate *Tamid.*¹³ The Torah’s descriptions of the Sanctuary built in the desert, Scripture’s description of the *Beis HaMikdash* built by King Shlomoh, and the Talmud’s description of the Second *Beis HaMikdash* only mention walls coated with gold inside the Sanctuary. Therefore, *Rashi* explains that, “the paneling outside the doorpost,” refers to the walls outside the inner Sanctuary, and not to the walls of the vestibules of the courtyard. Since these walls were not coated with gold, it is impossible for there to be wood paneling there.
 
 footnotes:
-¹⁰ Ibid.
-¹¹ I.e., in ibid.
-¹² Devarim
-¹³ Tamid
+¹⁰ Ibid. 41:16.
+¹¹ I.e., in ibid. 41:1-4.
+¹² Devarim 16:21.
+¹³ Tamid 28b; see Rambam, Hilchos Beis HaBechirah 1:9.
 
 
 ###### The Third Beit HaMikdash 21:6
@@ -2213,10 +2213,10 @@ footnotes:
 ² עיין במפרש תמיד שם ע”א בד”ה אלו הולכין וז”ל: כל סביב העזרה מארבע רוחותיה עשו אכסדראות ע”ג עמודים לעמוד תחתיהם ולהצניע כלים וכו’, ושם ע”ב ד”ה א”ר חסדא כתב וז”ל: עמודים של אבן היו בעזרה סביב חומת העזרה ועל העמודים נתונים כמין תקראות.
 
 
-There was no parallel to these vestibules in the Second *Beis HaMikdash*. However, the *mishnah* in the first chapter of *Tamid*¹⁴ 28a. relates that when building the Second *Beis HaMikdash,* they built an exedra¹⁵ in the Courtyard of the Israelites. The exedra may have been built as a semblance to the vestibules. This exedra surrounded the courtyard on all sides, as according to our conception of these vestibules in the Future *Beis HaMikdash*.
+There was no parallel to these vestibules in the Second *Beis HaMikdash*. However, the *mishnah* in the first chapter of *Tamid*¹⁴ relates that when building the Second *Beis HaMikdash,* they built an exedra¹⁵ in the Courtyard of the Israelites. The exedra may have been built as a semblance to the vestibules. This exedra surrounded the courtyard on all sides, as according to our conception of these vestibules in the Future *Beis HaMikdash*.
 
 footnotes:
-¹⁴ Tamid
+¹⁴ Tamid 28a.
 ¹⁵ A structure with a roof and two or three walls.
 
 
@@ -2231,11 +2231,11 @@ footnotes:
 **"וַיְבִיאֵנִי** אֶל הֶחָצֵר הַפְּנִימִי דֶּרֶךְ הַקָּדִים" (יחזקאל מ, לב), וַיָּמָד מִשַּׁעַר הַתַּחְתּוֹן עַד הָעֶלְיוֹן מֵאָה אַמָּה (שם יט), הוּא מֵרֹחַב הֶחָצֵר הַחִצוֹנָה, מִמִּזְרָחָה עַד מִזְרָח הַפְּנִימִית. וְכָתַב הָרִי"א וְאָמַר (שָם) "לִפְנֵי הֶחָצֵר הַפְּנִימִי מִחוּץ", לְהַגִּיד שֶׁהָיְתָה הַמִּדָּה מִחוּץ, לֹא עִם הַשַּׁעַר הַפְּנִימִית, ע"כ. וְהוּא הַדִּין לַדָּרוֹם, אַף עַל פִּי שֶׁזֶּה הַכָּתוּב כְּתִיב בַּקָּדִים וּבַצָּפוֹן.
 
 
-“And He brought me to the Inner Courtyard via the east.”¹ 40:32. “And he measured from the lower gate…” to the upper [gate]; “it was 100 cubits.”²19. Thus, the width of the Outer Courtyard from its eastern side to the eastern wall of the Inner Courtyard was 100 cubits. Rav Yitzchak Abarbanel writes that the phrase, “Before the Inner Courtyard from the outside,” implies that the measurement was made from the outside and did not include the gate to the Inner Courtyard. The same applies to the southern side, even though Scripture mentions only the east and the north.
+“And He brought me to the Inner Courtyard via the east.”¹ “And he measured from the lower gate…” to the upper [gate]; “it was 100 cubits.”² Thus, the width of the Outer Courtyard from its eastern side to the eastern wall of the Inner Courtyard was 100 cubits. Rav Yitzchak Abarbanel writes that the phrase, “Before the Inner Courtyard from the outside,” implies that the measurement was made from the outside and did not include the gate to the Inner Courtyard. The same applies to the southern side, even though Scripture mentions only the east and the north.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:32.
+² Ibid.:19.
 
 
 
@@ -2266,13 +2266,13 @@ footnotes:
 ¹ כנ”ל סימן ג באריכות.
 
 
-“And he measured the gate according to those measures.¹ Its cells, its pillars, and its vestibules were of those measures. There were windows in it and in its vestibules all around. It was fifty cubits high,² and twenty-five cubits wide.”³ 40:32-33. This means there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “Its vestibules were toward the outer courtyard. There were palm-like coronets on its pillars, and its stairway had eight steps.”⁴:34.
+“And he measured the gate according to those measures.¹ Its cells, its pillars, and its vestibules were of those measures. There were windows in it and in its vestibules all around. It was fifty cubits high,² and twenty-five cubits wide.”³ This means there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “Its vestibules were toward the outer courtyard. There were palm-like coronets on its pillars, and its stairway had eight steps.”⁴
 
 footnotes:
 ¹ I.e., with the same measures used for measuring the gate of the Outer Courtyard.
 ² As mentioned above in sec. 3, although the term ארך usually means “long,” here it means “high.”
-³ Yechez­kel
-⁴ Ibid.
+³ Yechez­kel 40:32-33.
+⁴ Ibid.:34.
 
 
 ###### The Third Beit HaMikdash 24:2
@@ -2287,10 +2287,10 @@ footnotes:
 ² עיין סוכה נא: במשנה ושם בפרש”י שבשמחת בית השואבה הלויים עומדים על מעלות אלו לשיר. משא”כ בזמן הקרבת הקרבן עומדים בפנים העזרה בדוכן המיוחד לכך וכמ”ש לקמן סימן כו כז.
 
 
-Tractate *Middos* states⁵ 2:5. that the Second *Beis HaMikdash* had “fifteen steps leading from [the Women’s Courtyard] to the Courtyard of the Israelites, corresponding to the fifteen “Songs of Ascent” in *Tehillim.* The Levites would stand on these steps and sing songs. [The steps] were not rectangular, but semi-circular instead.”
+Tractate *Middos* states⁵ that the Second *Beis HaMikdash* had “fifteen steps leading from [the Women’s Courtyard] to the Courtyard of the Israelites, corresponding to the fifteen “Songs of Ascent” in *Tehillim.* The Levites would stand on these steps and sing songs. [The steps] were not rectangular, but semi-circular instead.”
 
 footnotes:
-⁵ Middos
+⁵ Middos 2:5.
 
 
 
@@ -2304,11 +2304,11 @@ footnotes:
 **וְלִשְׁכָּה** "... אַחַת אֶל כֶּתֶף שַׁעַר הַקָּדִים" וּפִתְחָהּ אֶל "פְּנֵי דֶּרֶךְ הַצָּפֹן", (יחזקאל מ, מד), "לַכֹּהֲנִים שֹׁמְרֵי מִשְׁמֶרֶת הַמִּזְבֵּחַ הֵמָּה בְנֵי צָדוֹק הַקְּרֵבִים מִבְּנֵי לֵוִי אֶל ה' לְשָׁרְתוֹ" (יחזקאל מ, מו).
 
 
-There was a chamber … “on the flank of the eastern gate”, its entrance “facing northward”.¹ 40:44. They were “for the *kohanim,* the keepers of the watch of the altar: they are the descendants of Tzadok, the ones [chosen] from the descendants of Levi to draw close to God and serve Him.”²46.
+There was a chamber … “on the flank of the eastern gate”, its entrance “facing northward”.¹ They were “for the *kohanim,* the keepers of the watch of the altar: they are the descendants of Tzadok, the ones [chosen] from the descendants of Levi to draw close to God and serve Him.”²
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:44.
+² Ibid.:46.
 
 
 ###### The Third Beit HaMikdash 25:2
@@ -2322,10 +2322,10 @@ footnotes:
 ¹ נראה כוונת רבינו שמעין מה שבבית העתיד יש שני לשכות אחת מצפון ואחת מדרום, כן עשו בבית שני דוגמתן אע”פ שבתשמישן היו שונין בלעתיד.
 
 
-In the first chapter of *Middos,* it was taught:³ 1:4. “In the east was located the Gate of Nicanor. It had two chambers, one on the right and one on the left. One was the Chamber of Pinchas, the Clothes Butler and one was the Chamber of the Bakers of the *Chavitin.*” The Clothes Butler would dress the *kohanim* before their service in the *Beis HaMikdash,* and undress them afterwards.
+In the first chapter of *Middos,* it was taught:³ “In the east was located the Gate of Nicanor. It had two chambers, one on the right and one on the left. One was the Chamber of Pinchas, the Clothes Butler and one was the Chamber of the Bakers of the *Chavitin.*” The Clothes Butler would dress the *kohanim* before their service in the *Beis HaMikdash,* and undress them afterwards.
 
 footnotes:
-³ Middos
+³ Middos 1:4.
 
 
 
@@ -2354,11 +2354,11 @@ footnotes:
 ² מתחלת הסימן עד כאן הוא העתק לשון רש”י שם.
 
 
-*Targum Yonason* interprets the *hagederes haginah*¹ 42:12. as “the platform (*duchan*) of the Levites.” The term *gederes* implies a structure, a *geder* (“partition”), of stones on which the Levites would play their instruments and sing. This platform was “on the eastern way,” for the *duchan* was in the eastern portion of the Courtyard, as stated in the passage in *Chronicles* that describes the completion of the building of the First *Beis HaMikdash:*² 5:12. “The Levites of whom all were singers, of Asaf… stood at the east of the Altar.”
+*Targum Yonason* interprets the *hagederes haginah*¹ as “the platform (*duchan*) of the Levites.” The term *gederes* implies a structure, a *geder* (“partition”), of stones on which the Levites would play their instruments and sing. This platform was “on the eastern way,” for the *duchan* was in the eastern portion of the Courtyard, as stated in the passage in *Chronicles* that describes the completion of the building of the First *Beis HaMikdash:*² “The Levites of whom all were singers, of Asaf… stood at the east of the Altar.”
 
 footnotes:
-¹ Yechezkel
-² II Divrei HaYamim
+¹ Yechezkel 42:12.
+² II Divrei HaYamim 5:12.
 
 
 ###### The Third Beit HaMikdash 26:3
@@ -2372,11 +2372,11 @@ footnotes:
 ¹ היינו מרחק י”א אמה ממזרח העזרה, בסוף עזרת ישראל ובתחלת עזרת כהנים וכדלהלן.
 
 
-The second chapter of Tractate *Middos*³ 2:6. quotes Rabbi Eliezer ben Yaakov, “whose teachings were precise and pure,”⁴ 67a. Our translation follows the interpretation of *Rambam* in the Introduction to his Commentary to the *Mishnah*. as stating that in the Second *Beis HaMikdash:* “There was a step there, a cubit high. [The platform called] the *duchan* which had three steps, each half a cubit high, was positioned on this step.” That source also states that the Courtyard of the Israelites was 11 cubits from east to west. Afterwards it states that the step that was 1 cubit high spanned the length of the Temple Courtyard from north to south.
+The second chapter of Tractate *Middos*³ quotes Rabbi Eliezer ben Yaakov, “whose teachings were precise and pure,”⁴ as stating that in the Second *Beis HaMikdash:* “There was a step there, a cubit high. [The platform called] the *duchan* which had three steps, each half a cubit high, was positioned on this step.” That source also states that the Courtyard of the Israelites was 11 cubits from east to west. Afterwards it states that the step that was 1 cubit high spanned the length of the Temple Courtyard from north to south.
 
 footnotes:
-³ Middos
-⁴ Gittin
+³ Middos 2:6.
+⁴ Gittin 67a. Our translation follows the interpretation of Rambam in the Introduction to his Commentary to the Mishnah.
 
 
 ###### The Third Beit HaMikdash 26:4
@@ -2387,11 +2387,11 @@ footnotes:
 **וְאֵלּוּ** הי"א אַמּוֹת נִקְרְאוּ מְקוֹם דְּרִיסַת רַגְלֵי יִשְׂרָאֵל, וּמִכָּאן וּלְהַלָּן עַד הַמִּזְבֵּחַ נִקְרְאוּ מְקוֹם דְּרִיסַת רַגְלֵי הַכֹּהֲנִים (פ"ה מ"א) וְהוּא גַּם כֵּן י"א אַמּוֹת כְּדִתְנַן הָתָם (שָם), נִמְצָא בֵּין הַכֹּל מִמִּזְרַח הָעֲזָרָה עַד הַמִּזְבֵּחַ כ"ב אַמָּה. וּתְנַן נַמִּי (פ"ג מ"ו) מִבֵּין הָאוּלָם וְלַמִּזְבֵּחַ כ"ב אַמָּה. לְפִי שֶׁכָּל הָעֲזָרָה הַהִיא שֶׁבְּבַיִת שֵׁנִי מִשַּׁעַר הַמִּזְרָחִי עַד הָאוּלָם רַק ע"ו אַמָּה, וּבְאֶמְצָעָהּ ל"ב אַמָּה לַמִּזְבֵּחַ, יִשָּׁאֵר לְךָ לְכָל צַד כ"ב אַמָּה.
 
 
-The 11 cubits mentioned immediately above was designated as the Courtyard of the Israelites. The portion of the Courtyard beyond those 11 cubits, in front of the Altar, was designated as the Courtyard of the *Kohanim*. That area was also 11 cubits wide.⁵ 5:1. Thus, the entire eastern portion of the Courtyard until the Altar was 22 cubits wide. Similarly, there were 22 cubits between the *Ulam* and the Altar.⁶ 3:6. In the Second *Beis HaMikdash*, the entire portion of the Courtyard until the *Ulam* was only 76 cubits. The Altar stood in the center of that area, and occupied 32 cubits. That left 44 cubits, i.e., 22 cubits on either side.
+The 11 cubits mentioned immediately above was designated as the Courtyard of the Israelites. The portion of the Courtyard beyond those 11 cubits, in front of the Altar, was designated as the Courtyard of the *Kohanim*. That area was also 11 cubits wide.⁵ Thus, the entire eastern portion of the Courtyard until the Altar was 22 cubits wide. Similarly, there were 22 cubits between the *Ulam* and the Altar.⁶ In the Second *Beis HaMikdash*, the entire portion of the Courtyard until the *Ulam* was only 76 cubits. The Altar stood in the center of that area, and occupied 32 cubits. That left 44 cubits, i.e., 22 cubits on either side.
 
 footnotes:
-⁵ Middos
-⁶ Ibid.
+⁵ Middos 5:1.
+⁶ Ibid. 3:6.
 
 
 ###### The Third Beit HaMikdash 26:5
@@ -2433,10 +2433,10 @@ footnotes:
 ¹ וכן משמע דעת הרד”ק שם.
 
 
-Rav Yitzchak Abarbanel writes:⁹ 40:27. “In the Second *Beis HaMikdash*, the Courtyard of the Israelites was 135 cubits 1ong and 11 cubits wide. While here (in the Future *Beis HaMikdash*), it will be a square of 100 cubits x 100 cubits, a decisively larger figure.” I find his words difficult to understand, for the area of 100 cubits by 100 cubits in the Future *Beis HaMikdash* will also include the Courtyard of the *Kohanim,* the Altar, and the space between the Altar and the *Ulam.* In the Second *Beis HaMikdash*, those areas were included in a total space of 135 cubits x 76 cubits, as mentioned.
+Rav Yitzchak Abarbanel writes:⁹ “In the Second *Beis HaMikdash*, the Courtyard of the Israelites was 135 cubits 1ong and 11 cubits wide. While here (in the Future *Beis HaMikdash*), it will be a square of 100 cubits x 100 cubits, a decisively larger figure.” I find his words difficult to understand, for the area of 100 cubits by 100 cubits in the Future *Beis HaMikdash* will also include the Courtyard of the *Kohanim,* the Altar, and the space between the Altar and the *Ulam.* In the Second *Beis HaMikdash*, those areas were included in a total space of 135 cubits x 76 cubits, as mentioned.
 
 footnotes:
-⁹ Abarbanel, Yechezkel
+⁹ Abarbanel, Yechezkel 40:27.
 
 
 ###### The Third Beit HaMikdash 26:8
@@ -2451,13 +2451,13 @@ footnotes:
 ² סיכום דעת הרי”א (והרד”ק): א) עזרת ישראל היא ממזרח חצר הפנימית במשך מאה אמה על מאה אמה. ב) עזרת כהנים אחרי שמונה מעלות מעזרת ישראל. ג) פירוש המקראות (מג יד יז) הוא שעזרת כהנים מתחלקת לשתי עזרות, המזרחית לפני המזבח, והמערבית בין האולם למזבח שהיא נקראת עזרה גדולה.
 
 
-It appears that Rav Yitzchak Abarbanel maintains that the Courtyard of the *Kohanim* and the Altar were located beyond the area described here as the Courtyard of the Israelites. According to his understanding, the area measuring 100 cubits by 100 cubits will be solely the Courtyard of the Israelites. The Courtyard of the *Kohanim* will be in another area. The courtyard (*azarah*) described in the passage concerning the Altar¹⁰ 43:13. will be an actual courtyard – not as *Rashi* explains in his commentary to that passage.¹¹ and others interpret the term *azarah* – usually, translated as “courtyard” – as referring to portions of the Altar. As mentioned in the main text, Rav Yitzchak Abarbanel and others maintain that its usual meaning also applies here. Rav Yitzchak Abarbanel explains this in his commentary to the verse:¹² 40:14. “From the center of the ground until the lower courtyard were two cubits with a width of one cubit, and from the small courtyard to the larger one were four cubits with a width of one cubit.” He refers to the courtyard as the place where the *kohanim* would stand, and interprets the phrase, “the lower courtyard” as the area to the east of the Altar.¹³. The lower courtyard was also the smaller courtyard. The larger courtyard was the area between the Altar and the *Ulam.* This courtyard was also the upper courtyard because it was higher up the slope of the mountain. The Altar was positioned between these 2 courtyards.
+It appears that Rav Yitzchak Abarbanel maintains that the Courtyard of the *Kohanim* and the Altar were located beyond the area described here as the Courtyard of the Israelites. According to his understanding, the area measuring 100 cubits by 100 cubits will be solely the Courtyard of the Israelites. The Courtyard of the *Kohanim* will be in another area. The courtyard (*azarah*) described in the passage concerning the Altar¹⁰ will be an actual courtyard – not as *Rashi* explains in his commentary to that passage.¹¹ Rav Yitzchak Abarbanel explains this in his commentary to the verse:¹² “From the center of the ground until the lower courtyard were two cubits with a width of one cubit, and from the small courtyard to the larger one were four cubits with a width of one cubit.” He refers to the courtyard as the place where the *kohanim* would stand, and interprets the phrase, “the lower courtyard” as the area to the east of the Altar.¹³ The lower courtyard was also the smaller courtyard. The larger courtyard was the area between the Altar and the *Ulam.* This courtyard was also the upper courtyard because it was higher up the slope of the mountain. The Altar was positioned between these 2 courtyards.
 
 footnotes:
-¹⁰ Yechezkel
-¹¹ In that passage, Rashi
-¹² Yechezkel
-¹³ Because it was lower on the mountain of the Beis HaMikdash
+¹⁰ Yechezkel 43:13.
+¹¹ In that passage, Rashi and others interpret the term azarah – usually, translated as “courtyard” – as referring to portions of the Altar. As mentioned in the main text, Rav Yitzchak Abarbanel and others maintain that its usual meaning also applies here.
+¹² Yechezkel 40:14.
+¹³ Because it was lower on the mountain of the Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash 26:9
@@ -2468,11 +2468,11 @@ footnotes:
 וְכֵן פֵּרֵשׁ (שם יז) "וְהָעֲזָרָה אַרְבַּע עֶשְׂרֵה אֹרֶךְ" וְאַרְבַּע עֶשְׂרֵה רֹחַב, שֶׁהוּא נֶאֱמַר עַל עֶזְרַת כֹּהֲנִים, וְאָמַר שֶׁלֹּא פֵּרֵשׁ הַכָּתוּב עַל אֵיזוֹ עֲזָרָה אוֹמֵר כָּךְ, אִם עַל הַגְּדוֹלָה אוֹ עַל הַקְּטַנָּה. הִנֵּה שֶׁלְּפִי דַּרְכּוֹ יַזְכִּיר הַכָּתוּב בְּכָאן מְקוֹם דְּרִיסַת רַגְלֵי הַכֹּהֲנִים בִּפְנֵי עַצְמוֹ, וּלְפִיכָךְ סוֹבֵר שֶׁהֶחָצֵר שֶׁהוּא ק' עַל ק' הוּא לִדְרִיסַת רַגְלֵי יִשְׂרָאֵל בִּלְבַד.
 
 
-Similarly, Rav Yitzchak Abarbanel interprets the verse,¹⁴17. “The courtyard was fourteen [cubits] long by fourteen [cubits] wide,” as referring to the Courtyard of the *Kohanim.* He states that the verse does not explicitly say to which courtyard – the larger or the smaller one – it refers. Since Scripture mentions the area in which the *kohanim* can proceed independently,¹⁵ 43:13-14. Rav Yitzchak Abarbanel therefore maintains that the courtyard that was 100 cubits x 100 cubits was solely for the Israelites.
+Similarly, Rav Yitzchak Abarbanel interprets the verse,¹⁴ “The courtyard was fourteen [cubits] long by fourteen [cubits] wide,” as referring to the Courtyard of the *Kohanim.* He states that the verse does not explicitly say to which courtyard – the larger or the smaller one – it refers. Since Scripture mentions the area in which the *kohanim* can proceed independently,¹⁵ Rav Yitzchak Abarbanel therefore maintains that the courtyard that was 100 cubits x 100 cubits was solely for the Israelites.
 
 footnotes:
-¹⁴ Ibid.:
-¹⁵ Ibid.
+¹⁴ Ibid.:17.
+¹⁵ Ibid. 43:13-14.
 
 
 ###### The Third Beit HaMikdash 26:10
@@ -2504,10 +2504,10 @@ footnotes:
 **"וְשַׁעַר** לֶחָצֵר הַפְּנִימִי נֶגֶד הַשַּׁעַר לַצָּפוֹן ... וַיָּמָד מִשַּׁעַר אֶל שַׁעַר מֵאָה אַמָּה" (יחזקאל מ, כג). וּמֵעַתָּה נִמְצֵאתָ לָמֵד שֶׁרֹחַב עֶזְרַת נָשִׁים מִצָּפוֹן לַדָּרוֹם לִפְנֵי מִזְרָח הַפְּנִימִית, שי"ב אַמָּה וְכֵן הוֹלֶכֶת וּמְסַבֶּבֶת כָּל הַבִּנְיָן עַד שֶׁמִּכֹּתֶל צְפוֹנִית שֶׁלָּהּ עַד כֹּתֶל דְּרוֹמִית הֵם שי"ב אַמָּה. שֶׁמִּצְּפוֹן חִיצוֹנָה עַד צְפוֹן הַפְּנִימִית מֵאָה אַמָּה וְכֵן מִדְּרוֹמָהּ לִדְרוֹמָהּ שֶׁל פְּנִימִית גַּם כֵּן מֵאָה אַמָּה. וְהַפְּנִימִית בְּתוֹכָהּ מֵאָה, וּשְׁתֵּי כְּתָלִים הַמַּפְסִיקִים לַצָּפוֹן וְלַדָּרוֹם בֵּינָהּ לַחִיצוֹנָה כָּל אַחַת שֵׁשׁ אַמָּה, הֲרֵי שי"ב אַמָּה. וְהוּא הַדָּבָר אֲשֶׁר דִּבַּרְתִּי וְיָעַדְתִּי לְבָרְרוֹ בִּתְחִלַּת הַסִּימָנִים (ראה סימן א').
 
 
-“There was a gate to the Inner Courtyard opposite the gate from the north.… He measured one hundred cubits from one gate to another.”¹ 40:23. From this, it can be derived that the width of the Women’s Courtyard from the north to the south in front of the eastern wall of the Inner Courtyard was 312 cubits. The Women’s Courtyard was further extended, surrounding the building of the *Beis HaMikdash* on all sides. There were 312 cubits from its northern wall to its southern wall. To explain how that number is reached: a) there were 100 cubits from the northern wall of the Outer Courtyard to the northern wall of the Inner Courtyard; b) there were 100 cubits from the southern wall of the Outer Courtyard to the southern wall of the Inner Courtyard; c) the area comprising the open space of the Inner Courtyard measured 100 cubits; d) the two walls separating the Inner Courtyard on the north and the south were each 6 cubits wide, totaling 312 cubits. At the beginning of this composition,² I promised to explain this.
+“There was a gate to the Inner Courtyard opposite the gate from the north.… He measured one hundred cubits from one gate to another.”¹ From this, it can be derived that the width of the Women’s Courtyard from the north to the south in front of the eastern wall of the Inner Courtyard was 312 cubits. The Women’s Courtyard was further extended, surrounding the building of the *Beis HaMikdash* on all sides. There were 312 cubits from its northern wall to its southern wall. To explain how that number is reached: a) there were 100 cubits from the northern wall of the Outer Courtyard to the northern wall of the Inner Courtyard; b) there were 100 cubits from the southern wall of the Outer Courtyard to the southern wall of the Inner Courtyard; c) the area comprising the open space of the Inner Courtyard measured 100 cubits; d) the two walls separating the Inner Courtyard on the north and the south were each 6 cubits wide, totaling 312 cubits. At the beginning of this composition,² I promised to explain this.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:23.
 ² See sec. 1.
 
 
@@ -2542,13 +2542,13 @@ footnotes:
 ¹ נת”ל סימן ג.
 
 
-“And He brought me to the Northern Gate. He measured [the gate] according to those measures.¹ It had cells, pillars, and vestibules, and there were windows in it all around. It was 50 cubits high² and 25 cubits wide.”³ 40:35-36. These verses teach us that there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “Its vestibules were toward” – i.e., projected into – “the Outer Courtyard. There were palm-like coronets on its pillars, and its stairway had eight steps.”⁴:37.
+“And He brought me to the Northern Gate. He measured [the gate] according to those measures.¹ It had cells, pillars, and vestibules, and there were windows in it all around. It was 50 cubits high² and 25 cubits wide.”³ These verses teach us that there were 25 cubits between the edge of the cell on one side and the edge of the cell opposite it. “Its vestibules were toward” – i.e., projected into – “the Outer Courtyard. There were palm-like coronets on its pillars, and its stairway had eight steps.”⁴
 
 footnotes:
 ¹ I.e., the gate was the same size of the Outer Courtyard gate.
 ² As mentioned above (sec. 3), although the term ארך usually means “long,” here it means “high.”
-³ Yechezkel
-⁴ Ibid.
+³ Yechezkel 40:35-36.
+⁴ Ibid.:37.
 
 
 
@@ -2565,12 +2565,12 @@ footnotes:
 ¹ במצודת ציון ד”ה אליהם פירוש אצלם בסמוך להם. ואולי אין נפק”מ בין הפירושים ושניהם כוונתם סמוך. או אפ”ל שהשחיטה הוא סמוך, וצרכי השחיטה הוא עליהן ממש. וצ”ע.
 
 
-“In the vestibule of [this] gate, there were two tables on the one side and two tables on the other side to slaughter near them the burnt-offering, the sin-offering, and the guilt-offering.”¹ 40:39. The verse mentions offerings that are of the highest order of sanctity, קדשי קדשים, which must be slaughtered in the northern part of the courtyard. This verse should be understood as follows:
-**“In the vestibule of [this] gate, there were two tables on the one side**” on the east **“and two tables on the other side”** on the west **“to slaughter near them**² explains the word אליהם in the verse as meaning עליהם, as *Radak* states in his commentary. Although עליהם is usually translated as “on them”, it is difficult to imagine sacrificial animals being slaughtered on the tables. *Metzudos* explains that in this context the word אליהם appears to mean, “next to them,” i.e., the sacrificial animals were slaughtered next to the tables mentioned in the verse. See the interpretation of ועליו in *Bamidbar* 2:20 by *Rashi* and others.**the burnt-offering, the sin-offering, and the guilt-offering.”**
+“In the vestibule of [this] gate, there were two tables on the one side and two tables on the other side to slaughter near them the burnt-offering, the sin-offering, and the guilt-offering.”¹ This verse should be understood as follows:
+**“In the vestibule of [this] gate, there were two tables on the one side**” on the east **“and two tables on the other side”** on the west **“to slaughter near them**²**the burnt-offering, the sin-offering, and the guilt-offering.”**
 
 footnotes:
-¹ Yechezkel
-² Tosafos Yom Tov
+¹ Yechezkel 40:39. The verse mentions offerings that are of the highest order of sanctity, קדשי קדשים, which must be slaughtered in the northern part of the courtyard.
+² Tosafos Yom Tov explains the word אליהם in the verse as meaning עליהם, as Radak states in his commentary. Although עליהם is usually translated as “on them”, it is difficult to imagine sacrificial animals being slaughtered on the tables. Metzudos explains that in this context the word אליהם appears to mean, “next to them,” i.e., the sacrificial animals were slaughtered next to the tables mentioned in the verse. See the interpretation of ועליו in Bamidbar 2:20 by Rashi and others.
 
 
 ###### The Third Beit HaMikdash 31:2
@@ -2596,11 +2596,11 @@ footnotes:
 ² לשון זה העתיק רבינו מפרש”י, ולכאורה משמע מזה שמעלות העזרה היו בתוך חלל השער ממש, וכן משמע לעיל סוף סימן ט. אמנם בפרש”י (מ’ טז) בד”ה ואל כתב בא”ד וז”ל: הפסק רוחב השער שהיה מפסיק בין התאים, ואותו אויר קורא לפנימה לשער. שמי שנכנס לבין אויר בליטת התאים שמכאן ומכאן נראה שהוא נכנס לשער עכ”ל. ועפ”ז אפשר לפרש שהכוונה בחלל השער הוא מתחיל בין התאים ושם היו המעלות והשלחנות הנ”ל. וגם נשווה דעת רש”י ורבינו למצו”ד ולבו”ש שבהערה הקודמת.
 
 
-“On the flank on the outside on the ascent of the entrance to the northern gate there were two tables and on the other flank, [to the west], there were two tables. Four tables on one side and four tables on the other side near which [the sacrifices] were slaughtered.”³:40-41. This verse should be understood as follows:
+“On the flank on the outside on the ascent of the entrance to the northern gate there were two tables and on the other flank, [to the west], there were two tables. Four tables on one side and four tables on the other side near which [the sacrifices] were slaughtered.”³ This verse should be understood as follows:
 **“On the flank”** towards the opening of this vestibule on the east. **“on the outside”** of the inner space of the inner entrance to the vestibule, which is positioned towards the Courtyard of the Israelites **“on the ascent of the entrance to the northern gate”** as one entered the gate and ascended the steps to the entrance to the courtyard, on the eastern flank of the entrance **“There were two tables and on the other flank, [to the west], there were two tables.”** Thus, there were a total of **“four tables on one side and four tables on the other side near which [the sacrifices] were slaughtered.”**
 
 footnotes:
-³ Ibid.
+³ Ibid.:40-41.
 
 
 
@@ -2614,10 +2614,10 @@ footnotes:
 **"וְלִשְׁכָּה "** בְּתוֹךְ הָעֲזָרָה הַפְּנִימִית אֵצֶל הַשַּׁעַר הַזֶּה, "וּפִתְחָהּ" שֶׁל לִשְׁכָּה זוֹ אֶל כִּתְפוֹת הַשַּׁעַר, לְצַד הַשַּׁעַר, "שָׁם יָדִיחוּ אֶת הָעֹלָה" (יחזקאל מ, לח). וְיֵרָאֶה שֶׁזּוֹ הַלִּשְׁכָּה הִיא בֵּית הַמִּטְבָּחַיִם.
 
 
-“There was a chamber” – within the inner courtyard, near this gate – “its entrance”¹38. was at the side of this gate, facing the gate. “There, they would wash the burnt-offering.” It appears that this chamber was the butchering area.²
+“There was a chamber” – within the inner courtyard, near this gate – “its entrance”¹ was at the side of this gate, facing the gate. “There, they would wash the burnt-offering.” It appears that this chamber was the butchering area.²
 
 footnotes:
-¹ Ibid.:
+¹ Ibid.:38.
 ² I.e., the place where the sacrificial animals were skinned and cut into pieces.
 
 
@@ -2632,13 +2632,13 @@ footnotes:
 ¹ בדפו”ר אינו, אולם מוכח להמעיין שהוא ט”ס. שהרי כל עיקר כוונת הרד”ק ורי”א ז”ל לפרש טעם שצוותה תורה במקום אשר תשחט החטאת תשחט העולה, שהוא כדי שלא יהא ניכר מי הם החוטאים עיי”ש.
 
 
-It is possible to explain that this chamber opened toward the gate and not to the main area of the courtyard, where the Altar was to prevent the *kohanim* and the people standing in the courtyard from seeing into it, for there were times when the chamber was soiled with the wastes and blood of the sacrificial animals that were slaughtered and skinned. Alternatively, this chamber may have opened toward the gate so that no one would hear the confessions of the sinners who would bring sin-offerings and guilt-offerings there. A person who brought a sin-offering or a guilt-offering was required to perform *semichah,* to lean on the sacrificial animal before it was offered as a sacrifice and confess his sins while doing so*.*³ 10:3. Directly after *semichah,* the animal would be slaughtered.⁴ 93a, b. Thus, the animals were slaughtered near the tables at this gate. *Radak* and Rav Yitzchak Abarbanel⁵ 40:39. explain that one side of the courtyard was designated solely for slaughtering the burnt-offerings,⁶ on an animal was a repentant sinner; he could have been bringing a burnt-offering. the sin-offerings and the guilt-offerings so that the sinners’ identities would not become publicized.
+It is possible to explain that this chamber opened toward the gate and not to the main area of the courtyard, where the Altar was to prevent the *kohanim* and the people standing in the courtyard from seeing into it, for there were times when the chamber was soiled with the wastes and blood of the sacrificial animals that were slaughtered and skinned. Alternatively, this chamber may have opened toward the gate so that no one would hear the confessions of the sinners who would bring sin-offerings and guilt-offerings there. A person who brought a sin-offering or a guilt-offering was required to perform *semichah,* to lean on the sacrificial animal before it was offered as a sacrifice and confess his sins while doing so*.*³ Directly after *semichah,* the animal would be slaughtered.⁴ Thus, the animals were slaughtered near the tables at this gate. *Radak* and Rav Yitzchak Abarbanel⁵ explain that one side of the courtyard was designated solely for slaughtering the burnt-offerings,⁶ the sin-offerings and the guilt-offerings so that the sinners’ identities would not become publicized.
 
 footnotes:
-³ Tosefta, Menachos
-⁴ Menachos
-⁵ Radak, Abarbanel, Yechezkel
-⁶ The burnt-offerings are not mentioned in the original text. Nevertheless, the omission appears to be a printing error. Precisely because the burnt-offerings were also slaughtered in this area, the identity of the sinners could be protected. An onlooker would not necessarily assume that a person performing semichah
+³ Tosefta, Menachos 10:3.
+⁴ Menachos 93a, b.
+⁵ Radak, Abarbanel, Yechezkel 40:39.
+⁶ The burnt-offerings are not mentioned in the original text. Nevertheless, the omission appears to be a printing error. Precisely because the burnt-offerings were also slaughtered in this area, the identity of the sinners could be protected. An onlooker would not necessarily assume that a person performing semichah on an animal was a repentant sinner; he could have been bringing a burnt-offering.
 
 
 
@@ -2652,10 +2652,10 @@ footnotes:
 **וּבְלִשְׁכָּה** זוֹ "אַרְבָּעָה שֻׁלְחָנוֹת לָעוֹלָה, אַבְנֵי גָזִית, אֹרֶךְ אַמָּה אַחַת וָחֵצִי, וְרֹחַב אַמָּה אַחַת וָחֵצִי, וְגֹבַהּ אַמָּה אַחַת" (יחזקאל מ, מב), עֲלֵיהֶם מַנִּיחִין הַסַּכִּינִים וְהַמִּזְרָקוֹת שֶׁמְּקַבְּלִין בָּהֶן אֶת הַדָּם, שֶׁיִּהְיוּ מוּכָנִים אֶל הַשּׁוֹחֲטִים שָׁם אֶת קָדְשֵׁי קָדָשִׁים בַּצָּפוֹן.
 
 
-In this chamber, “there were four tables [made] of hewn stone for the burnt-offering, one-and-a-half cubits long, one-and-a-half cubits wide, and one cubit high.”¹ 40:42. The knives for slaughtering the sacrificial animals and the basins in which the blood from the slaughtered animals would be collected, were placed on these tables so that these utensils would be prepared for the *kohanim* who would slaughter the sacrifices of the highest degree of sanctity in the northern portion of the courtyard.
+In this chamber, “there were four tables [made] of hewn stone for the burnt-offering, one-and-a-half cubits long, one-and-a-half cubits wide, and one cubit high.”¹ The knives for slaughtering the sacrificial animals and the basins in which the blood from the slaughtered animals would be collected, were placed on these tables so that these utensils would be prepared for the *kohanim* who would slaughter the sacrifices of the highest degree of sanctity in the northern portion of the courtyard.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:42.
 
 
 ###### The Third Beit HaMikdash 33:2
@@ -2669,12 +2669,12 @@ footnotes:
 ¹ כן דעת רש”י ורוב המפרשים שהם שולחנות הנ”ל דלא כפירוש המלבי”ם שלהניח הבשר היו עוד שולחנות.
 
 
-The verse states:²43. The bracketed phrase was added based on the gloss of *Metzudos.* “And the tables on which the meat of the sacrifices [would be placed].” It appears that the phrase “There they would rinse the burnt-offering”³38. refers to this chamber, i.e., the meat of the sacrifices was rinsed on the tables inside this chamber. Therefore, the tables were made of hewn stone. Similarly, *Middos,* ch. 3,⁴ 3:5. states that there were marble tables between the pillars in the butchering area. Rav Ovadiah of Bartenura states that the entrails of the sacrifices were washed on these tables because marble cools the meat and protects it from spoiling.
+The verse states:² “And the tables on which the meat of the sacrifices [would be placed].” It appears that the phrase “There they would rinse the burnt-offering”³ refers to this chamber, i.e., the meat of the sacrifices was rinsed on the tables inside this chamber. Therefore, the tables were made of hewn stone. Similarly, *Middos,* ch. 3,⁴ states that there were marble tables between the pillars in the butchering area. Rav Ovadiah of Bartenura states that the entrails of the sacrifices were washed on these tables because marble cools the meat and protects it from spoiling.
 
 footnotes:
-² Ibid.:
-³ Ibid.:
-⁴ Middos
+² Ibid.:43. The bracketed phrase was added based on the gloss of Metzudos.
+³ Ibid.:38.
+⁴ Middos 3:5.
 
 
 ###### The Third Beit HaMikdash 33:3
@@ -2685,10 +2685,10 @@ footnotes:
 וּבְבֵית שֵׁנִי הָיוּ שְׁמוֹנָה, כְּדִתְנַן בְּפֶרֶק שִׁשִּׁי מִמַּסֶּכֶת שְׁקָלִים (מ"ד) שְׁמֹנָה שֻׁלְחָנוֹת שֶׁל שַׁיִשׁ בְּבֵית הַמִּטְבְּחַיִים שֶׁעֲלֵיהֶן מְדִיחִין אֶת הַקְּרָבַיִים.
 
 
-In the Second *Beis HaMikdash* there were 8 such tables, as stated by the *Mishnah* in *Shekalim,* ch. 6,⁵ 6:4. “Eight marble tables in the butchering area; the entrails would be rinsed on them.”
+In the Second *Beis HaMikdash* there were 8 such tables, as stated by the *Mishnah* in *Shekalim,* ch. 6,⁵ “Eight marble tables in the butchering area; the entrails would be rinsed on them.”
 
 footnotes:
-⁵ Shekalim
+⁵ Shekalim 6:4.
 
 
 
@@ -2706,12 +2706,12 @@ footnotes:
 ² שהוויים הנ”ל היו קבועין גם על שמונה עמודים הנ”ל וכן על כתלי בית המטבחיים.
 
 
-“The hooks, one handbreadth [long].”¹ 40:43. In his commentary to this phrase, *Rashi* explains that these were iron hooks that were embedded in the short pillars², *Rashi* understands that there will also be pillars with hooks in the Future *Beis HaMikdash*. that were located in the butchering area in the northern portion of the courtyard. The sacrificial animals were hung on these hooks when they were being skinned. Similarly, the fifth chapter of Tractate *Pesachim*³ 64a. teaches that there were iron hooks embedded in the pillars and the walls of the courtyard. The sacrificial animals were hung from and skinned on these hooks.
+“The hooks, one handbreadth [long].”¹ In his commentary to this phrase, *Rashi* explains that these were iron hooks that were embedded in the short pillars² that were located in the butchering area in the northern portion of the courtyard. The sacrificial animals were hung on these hooks when they were being skinned. Similarly, the fifth chapter of Tractate *Pesachim*³ teaches that there were iron hooks embedded in the pillars and the walls of the courtyard. The sacrificial animals were hung from and skinned on these hooks.
 
 footnotes:
-¹ Yechezkel
-² Even though the verse does not mention pillars with hooks – only hooks on the “House,” i.e., the walls of the Courtyard – based on our Sages’ account of the Second Beis HaMikdash
-³ Pesachim
+¹ Yechezkel 40:43.
+² Even though the verse does not mention pillars with hooks – only hooks on the “House,” i.e., the walls of the Courtyard – based on our Sages’ account of the Second Beis HaMikdash, Rashi understands that there will also be pillars with hooks in the Future Beis HaMikdash.
+³ Pesachim 64a.
 
 
 ###### The Third Beit HaMikdash 34:2
@@ -2725,11 +2725,11 @@ footnotes:
 ¹ ועיין מ”ש רבינו במדות (שם ד”ה ושלושה) בשם הראבי”ה, שעל כל עמוד היה שלשה אונקליות מג’ צדדים, למזרח לצפון ולדרום, אבל לא לצד מערב, שלא יעמדו המפשיטים ואחוריהם אל הקודש.
 
 
-It is also taught in the third chapter both of *Tamid* and *Middos:*⁴ 3:5; *Middos* 3:5. The butchering area was located to the north of the Altar. In it were 8 dwarf-like – i.e., short – pillars of stone. A square block of cedar wood was affixed to the top of the pillars. And hooks – i.e., iron fork-like spikes – were embedded in the wooden blocks. There were three sets⁵ explains that there were no hooks on the western side of the pillars so that the *kohanim* skinning the sacrificial animals would not stand with their backs to the building of the *Beis HaMikdash*. of hooks in each wooden block, one above the other. Rabbeinu Shemayah⁶ explains that the lowest hook was for a sheep to be hung on, the middle one was for a ram, and the upper one was for a bull.
+It is also taught in the third chapter both of *Tamid* and *Middos:*⁴ The butchering area was located to the north of the Altar. In it were 8 dwarf-like – i.e., short – pillars of stone. A square block of cedar wood was affixed to the top of the pillars. And hooks – i.e., iron fork-like spikes – were embedded in the wooden blocks. There were three sets⁵ of hooks in each wooden block, one above the other. Rabbeinu Shemayah⁶ explains that the lowest hook was for a sheep to be hung on, the middle one was for a ram, and the upper one was for a bull.
 
 footnotes:
-⁴ Tamid
-⁵ In his commentary to Middos, loc. cit., Tosafos Yom Tov
+⁴ Tamid 3:5; Middos 3:5.
+⁵ In his commentary to Middos, loc. cit., Tosafos Yom Tov explains that there were no hooks on the western side of the pillars so that the kohanim skinning the sacrificial animals would not stand with their backs to the building of the Beis HaMikdash.
 ⁶ In Rabbeinu Shemayah’s gloss to Middos, loc. cit.
 
 
@@ -2748,11 +2748,11 @@ footnotes:
 ² כלומר זה ברור שפרוש הפסוק לשכות שרים הכונה ללויים המשוררים וכמו שתרגם יונתן ולכן צריך ביאור למה קורא נביא אותם כהנים וע”ז ביאר הרי”א שהכוונה משרת. ויש להעיר ממה שכתוב בליקו”ת להאריז”ל בתחילת יחזקאל והובא בתניא (פ”נ) טעם עפ”י הקבלה לקריאת יחזקאל הלויים בשם כהנים מפני שלעתיד הלויים של עכשיו יהיו כהנים עיי”ש באריכות ואכ”מ.
 
 
-“Outside the inner gate, there were chambers for the singers, inside the Inner Courtyard, on the flank of the Northern Gate, facing southward.”¹ 40:44. This verse implies that the Chambers of the Levites who would sing were outside the inner space of the gate’s vestibule, within the Inner Courtyard, on the side of the gate – i.e., behind the gate, as *Radak* explains. The entrance to these chambers was to the south. This is the meaning of the verse,²45. “This chamber that faces south is for the *kohanim,* the guardians of the watch of the House.” Although the verse uses the term *kohanim, Rashi* comments: “It appears to refer to the Levites who were singers.” Rav Yitzchak Abarbanel explains that the Levites are called *kohanim* in this verse because a *kohen* is one who serves, and the Levites served through song.
+“Outside the inner gate, there were chambers for the singers, inside the Inner Courtyard, on the flank of the Northern Gate, facing southward.”¹ This verse implies that the Chambers of the Levites who would sing were outside the inner space of the gate’s vestibule, within the Inner Courtyard, on the side of the gate – i.e., behind the gate, as *Radak* explains. The entrance to these chambers was to the south. This is the meaning of the verse,² “This chamber that faces south is for the *kohanim,* the guardians of the watch of the House.” Although the verse uses the term *kohanim, Rashi* comments: “It appears to refer to the Levites who were singers.” Rav Yitzchak Abarbanel explains that the Levites are called *kohanim* in this verse because a *kohen* is one who serves, and the Levites served through song.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:44.
+² Ibid.:45.
 
 
 ###### The Third Beit HaMikdash 35:2
@@ -2774,10 +2774,10 @@ footnotes:
 וּבְבַיִת שֵׁנִי מָצָאנוּ רָאִינוּ לִשְׁכוֹת הַלְוִיִּם מְסֻדָּרִים תַּחַת עֶזְרַת יִשְׂרָאֵל לַמִּזְרָח, וּפְתוּחוֹת לְעֶזְרַת נָשִׁים, דִּתְנַן (פ"ב מ"ו) גַּבֵּי שַׁעַר הַמִּזְרָחִי וּלְשָׁכוֹת הָיוּ תַּחַת עֶזְרַת יִשְׂרָאֵל וּפְתוּחוֹת לְעֶזְרַת הַנָּשִׁים שֶׁשָּׁם הַלְוִיִּם נוֹתְנִים כִּנּוֹרוֹת וּנְבָלִים וּמְצִלְתַּיִם וְכָל כְּלֵי שִׁיר.
 
 
-In the Second *Beis HaMikdash*, the Chamber of the Levites was located under the Courtyard to the Israelites to the east, and opened to the Women’s Courtyard, as the *Mishnah* teaches with regard to the eastern gate:³ 2:6. “There were chambers under the Courtyard of the Israelites, opening to the Women’s Courtyard, where the Levites would store their harps, lyres, cymbals, and other musical instruments.”
+In the Second *Beis HaMikdash*, the Chamber of the Levites was located under the Courtyard to the Israelites to the east, and opened to the Women’s Courtyard, as the *Mishnah* teaches with regard to the eastern gate:³ “There were chambers under the Courtyard of the Israelites, opening to the Women’s Courtyard, where the Levites would store their harps, lyres, cymbals, and other musical instruments.”
 
 footnotes:
-³ Middos
+³ Middos 2:6.
 
 
 
@@ -2791,12 +2791,12 @@ footnotes:
 **"וַיָּמָד** אֶת הֶחָצֵר אֹרֶךְ מֵאָה אַמָּה וְרֹחַב מֵאָה אַמָּה מְרֻבָּעַת"(יחזקאל מ, מז). וּכְבָר זָכַרְנוּ פְּעָמִים רַבּוֹת (סי' א, סי' כ"ו כ"ז סק"ב וג') שֶׁבְּבַיִת שֵׁנִי הָיְתָה זֹאת הָעֲזָרָה רֹחַב קל"ה אַמָּה כְּנֶגֶד כָּל עֶזְרַת נָשִׁים, שֶׁגַּם הִיא לֹא הָיְתָה שָׁם רַק קל"ה, וְשֶׁזּוֹ הָעֲזָרָה עַד לִפְנֵי הָאוּלָם ע"ו אַמָּה כְּמוֹ שֶׁכָּתַבְנוּ סִימָן כ"ו (סק"ב).
 
 
-“And he measured the courtyard. It was square, one hundred cubits long and one hundred cubits wide.”¹ 40:47. As mentioned many times,² in the Second *Beis HaMikdash*, this courtyard was 135 cubits wide, the same width as the Women’s Courtyard, which was also only 135 cubits wide. This verse is referring to the Courtyard before the *Ulam,*that was 76 cubits in length,³ and the eastern wall of the courtyard. as mentioned in sec. 26.
+“And he measured the courtyard. It was square, one hundred cubits long and one hundred cubits wide.”¹ As mentioned many times,² in the Second *Beis HaMikdash*, this courtyard was 135 cubits wide, the same width as the Women’s Courtyard, which was also only 135 cubits wide. This verse is referring to the Courtyard before the *Ulam,*that was 76 cubits in length,³ as mentioned in sec. 26.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:47.
 ² See sections 1 and 26-27.
-³ I.e., there were 76 cubits between the Ulam
+³ I.e., there were 76 cubits between the Ulam and the eastern wall of the courtyard.
 
 
 ###### The Third Beit HaMikdash 36:2
@@ -2810,11 +2810,11 @@ footnotes:
 ¹ במשנה (שם) כל העזרה היתה אורך קפ”ז על רוחב קל”ה וכו’, וכן צ”ל כוונת רבינו כאן, שקוראו עזרת ישראל הכוונה מעזרת ישראל עד אחרי י”א אמה אחורי הכפורת.
 
 
-In the Second *Beis HaMikdash*, this courtyard surrounded the entire building of the *Beis HaMikdash*, as the *Mishnah* teaches in *Middos,* ch. 5:⁴ 5:1. “The Courtyard⁵ states “the Courtyard of the Israelites.” The translation follows the wording of the *Mishnah*. was 135 cubits wide and 187 cubits long.” The 187 cubits are divided as follows: a) the 76 cubits mentioned above, b) the 100 cubits of the building of the *Beis HaMikdash*, and c) 11 cubits behind the *kapores* (i.e., behind the building of the *Beis HaMikdash*).
+In the Second *Beis HaMikdash*, this courtyard surrounded the entire building of the *Beis HaMikdash*, as the *Mishnah* teaches in *Middos,* ch. 5:⁴ “The Courtyard⁵ was 135 cubits wide and 187 cubits long.” The 187 cubits are divided as follows: a) the 76 cubits mentioned above, b) the 100 cubits of the building of the *Beis HaMikdash*, and c) 11 cubits behind the *kapores* (i.e., behind the building of the *Beis HaMikdash*).
 
 footnotes:
-⁴ Middos
-⁵ The original text of Tosafos Yom Tov
+⁴ Middos 5:1.
+⁵ The original text of Tosafos Yom Tov states “the Courtyard of the Israelites.” The translation follows the wording of the Mishnah.
 
 
 ###### The Third Beit HaMikdash 36:3
@@ -2839,10 +2839,10 @@ The Courtyard was 35 cubits wider than the building of the *Beis HaMikdash*. The
 **"וְהַמִּזְבֵּחַ** לִפְנֵי הַבָּיִת" (יחזקאל מ, מז) - כְּבַר בֵּאַרְנוּ בְּסִימָן כ"ו שֶׁהַמִּזְבֵּחַ שֶׁבְּמַרְאָה זוֹ, לְפִי הַנִּרְאֶה הוּא עוֹמֵד ל"ד אַמָּה מִמִּזְרַח הָעֲזָרָה, וְשֶׁמִּמֶּנּוּ וְלָאוּלָם גַּם כֵּן ל"ד אַמָּה. וְאָמְנָם אִם נַעֲמִידֵהוּ בִּצְפוֹן הָעֲזָרָה, אוֹ בִּדְרוֹמָהּ, אוֹ מְמֻצָּע, יִתְבָּרֵר בעז"ה יִתְבָּרֵךְ בְּסִימָן מ"ג.
 
 
-“The Altar was before the building [of the *Beis HaMikdash*].”¹ 40:47. In sec. 26, it was explained that it appears that in this vision, the Altar stood 34 cubits from the eastern wall of the courtyard and there were 34 cubits between it and the *Ulam,* the vestibule of the building of the *Beis HaMikdash*. Whether in fact it will be positioned there, in the northern portion of the courtyard, the southern portion or in the middle will be explained in sec. 43, with God’s help.
+“The Altar was before the building [of the *Beis HaMikdash*].”¹ In sec. 26, it was explained that it appears that in this vision, the Altar stood 34 cubits from the eastern wall of the courtyard and there were 34 cubits between it and the *Ulam,* the vestibule of the building of the *Beis HaMikdash*. Whether in fact it will be positioned there, in the northern portion of the courtyard, the southern portion or in the middle will be explained in sec. 43, with God’s help.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:47.
 
 
 ###### The Third Beit HaMikdash 37:2
@@ -2853,10 +2853,10 @@ footnotes:
 וְאֵלֶּה מִדּוֹת הַמִּזְבֵּחַ בְּאַמּוֹת, שֶׁהִיא אַמָּה וָטֹפַח (יחזקאל מג, יג) כִּדְפִרַשְׁתִּי בִּתְחִלַּת הַחִבּוּר (פתיחה), מִלְּבַד מִדַּת הַחֵיק שֶׁהוּא הַיְסוֹד. וְכֵן מִדַּת הַסּוֹבֵב, גַּם מִדּוֹת הַקְּרָנוֹת, הֵן הֵנָּה הָיוּ בְּאַמָּה קְטַנָּה, שֶׁהִיא ה' טְפָחִים וּכְּמוֹ שֶׁיִּתְבָּאֵר (בסימן ל"ח וסימן מ"ב).
 
 
-“These are the dimensions of the Altar in cubits, each cubit [measuring] a cubit and a handbreadth.”² 43:13. I.e., ordinarily a cubit equals 5 handbreadths in measure. These cubits were 6 handbreadths. As I explained in the beginning of this work,³ this applied with the exception of the measures of the foundation, the upper portion of the *sovev,* and the horns. These were smaller cubits, i.e., each comprising 5 handbreadths, as will be explained.⁴
+“These are the dimensions of the Altar in cubits, each cubit [measuring] a cubit and a handbreadth.”² As I explained in the beginning of this work,³ this applied with the exception of the measures of the foundation, the upper portion of the *sovev,* and the horns. These were smaller cubits, i.e., each comprising 5 handbreadths, as will be explained.⁴
 
 footnotes:
-² Yechezkel
+² Yechezkel 43:13. I.e., ordinarily a cubit equals 5 handbreadths in measure. These cubits were 6 handbreadths.
 ³ In the Preface.
 ⁴ See sections 38 and 42.
 
@@ -2869,11 +2869,11 @@ footnotes:
 **"וּמֵחֵיק** הָאָרֶץ" - פֵּרוּשׁ מִיסוֹד קַרְקַע הָאָרֶץ. "עַד הָעֲזָרָה הַתַּחְתּוֹנָה" - פֵּרוּשׁ עַד גַּג מַלְבֵּן הָרִאשׁוֹן, "שְׁתַּיִם אַמּוֹת, וְרֹחַב אַמָּה אֶחָת" (יחזקאל מ, יד).
 
 
-“From the center of the ground” – i.e., from the ground – “until the lower *azarah*⁵ – i.e., until the upper surface of the first level, the foundation of the Altar, “were two cubits with a width of one cubit.”⁶ 43:14.
+“From the center of the ground” – i.e., from the ground – “until the lower *azarah*⁵ – i.e., until the upper surface of the first level, the foundation of the Altar, “were two cubits with a width of one cubit.”⁶
 
 footnotes:
 ⁵ See the end of sections 26-27.
-⁶ Yechezkel
+⁶ Yechezkel 43:14.
 
 
 ###### The Third Beit HaMikdash 37:4
@@ -2887,12 +2887,12 @@ footnotes:
 ¹ פירוש שע”י החומרים הנ”ל מתהווה גוש אחד שהוא גוף מבנה המזבח, וכמו שכתב רש”י שם וז”ל בד”ה וממחה ושופך בתוך המלבן על האבנים ונדבקין יחד על ידי אלו וכו’ עכ”ל.
 
 
-How was the Altar built?⁷ 54a. They would bring a square mold made from four beams. Each beam was 32 cubits long and 2 cubits wide. This was the height of the mold.⁸ They would fill it with stones, lime, tar and molten lead. It would form into a solid block, 32 cubits by 32 cubits and 2 cubits – small cubits – high.⁹ 3:1.
+How was the Altar built?⁷ They would bring a square mold made from four beams. Each beam was 32 cubits long and 2 cubits wide. This was the height of the mold.⁸ They would fill it with stones, lime, tar and molten lead. It would form into a solid block, 32 cubits by 32 cubits and 2 cubits – small cubits – high.⁹
 
 footnotes:
-⁷ Zevachim
+⁷ Zevachim 54a.
 ⁸ More specifically, the mold was slightly larger so that it would produce a surface of that size.
-⁹ Middos
+⁹ Middos 3:1.
 
 
 ###### The Third Beit HaMikdash 37:5
@@ -2921,10 +2921,10 @@ footnotes:
 ⁵ כוונת רבינו שציור זה טעות המדפיסים ואינו מהרמב”ם ז”ל, כנ”ל.
 
 
-I elaborated in the description of the design of the foundation because the printers erred in the picture of the Altar that accompanies *Rambam’s* Commentary to the *Mishnah,* and depicted the foundation as running along the southern and eastern sides, leaving only one square cubit of open space in the southeast corner. This is an error on their part.¹⁰ himself (printed in Rav Kapach’s text of the *Mishnah*), the foundation is depicted as not running along the southern and eastern sides of the Altar, fitting the conception shared by *Tosafos Yom Tov* above. Nevertheless, the early printers did not have those illustrations and produced their own, making the error described above.
+I elaborated in the description of the design of the foundation because the printers erred in the picture of the Altar that accompanies *Rambam’s* Commentary to the *Mishnah,* and depicted the foundation as running along the southern and eastern sides, leaving only one square cubit of open space in the southeast corner. This is an error on their part.¹⁰
 
 footnotes:
-¹⁰ In the illustrations drawn by Rambam
+¹⁰ In the illustrations drawn by Rambam himself (printed in Rav Kapach’s text of the Mishnah), the foundation is depicted as not running along the southern and eastern sides of the Altar, fitting the conception shared by Tosafos Yom Tov above. Nevertheless, the early printers did not have those illustrations and produced their own, making the error described above.
 
 
 
@@ -2941,12 +2941,12 @@ footnotes:
 ¹ להבנת הענין כדאי לתת סיכום הענין בקצרה, הנה מבנה המזבח בנוי בשלוש מפלסים כשהתחתון מתפשט יותר על עליונו א) מפלס ראשון נקרא בלשון חז”ל “יסוד”, ב) מפלס שני נקרא “סובב”, ג) מפלס שלישי נקרא גג המזבח, וצורת בנייתם היה ע”י יציקת כל מפלס בנפרד, קודם כל יצקו את היסוד, וע”ז יציקה על שטח קטן יותר על גביו שזהו הסובב, ועל גביו יצקו עוד יציקה בשטח מצומצם יותר את עליונו של המזבח עד הגג, ועליו בנו ארבע קרנות.
 
 
-Afterwards, another mold is brought. According to *Rashi’s* commentary,¹ 97b. this second mold measured precisely 30 cubits by 30 cubits. The Talmud states in the first chapter of Tractate *Eruvin,*² 4a. that the cubit of the Altar’s foundation was small.³ was also built in a similar manner. *Rashi* explains in his summation of the matter there, that the Talmud is referring to the cubits used to measure the height of the mold, i.e., the mold’s height was measured using a cubit that equaled 5 handbreadths rather than a cubit equaling 6 handbreadths. However, the width of this mold was measured using a cubit equaling 6 handbreadths. This mold was used to reduce the width of the next level of the Altar, which was one cubit narrower on each side than the 32-cubit wide foundation. Thus, the mold placed on the foundation measured exactly 30 cubits by 30 cubits.
+Afterwards, another mold is brought. According to *Rashi’s* commentary,¹ this second mold measured precisely 30 cubits by 30 cubits. The Talmud states in the first chapter of Tractate *Eruvin,*² that the cubit of the Altar’s foundation was small.³ *Rashi* explains in his summation of the matter there, that the Talmud is referring to the cubits used to measure the height of the mold, i.e., the mold’s height was measured using a cubit that equaled 5 handbreadths rather than a cubit equaling 6 handbreadths. However, the width of this mold was measured using a cubit equaling 6 handbreadths. This mold was used to reduce the width of the next level of the Altar, which was one cubit narrower on each side than the 32-cubit wide foundation. Thus, the mold placed on the foundation measured exactly 30 cubits by 30 cubits.
 
 footnotes:
-¹ Rashi, Menachos
-² See Rashi, Eruvin
-³ As mentioned previously, in Yechezkel’s vision, a “cubit” usually means a measure equaling 6 handbreadths. However in other contexts, the term “cubit” means a measure equaling 5 handbreadths. In the construction of the Altar, however, some of the “cubits” contained 6 handbreadths and some were “small,” and contained only 5 handbreadths. The Altar in the Second Beis HaMikdash
+¹ Rashi, Menachos 97b.
+² See Rashi, Eruvin 4a.
+³ As mentioned previously, in Yechezkel’s vision, a “cubit” usually means a measure equaling 6 handbreadths. However in other contexts, the term “cubit” means a measure equaling 5 handbreadths. In the construction of the Altar, however, some of the “cubits” contained 6 handbreadths and some were “small,” and contained only 5 handbreadths. The Altar in the Second Beis HaMikdash was also built in a similar manner.
 
 
 ###### The Third Beit HaMikdash 38:2
@@ -2960,11 +2960,11 @@ footnotes:
 ¹ כפי שהזכיר רבינו לעיל בסוף סימן כז עפ”י שיטת רש”י שמידות המזבח נלמדו מקרא דיחזקאל (מג יד – יז) וביאור הכתובים ברש”י (שם), א) המפלס הראשון (יסוד) נקרא בכתוב העזרה הקטנה, או העזרה התחתונה, ב) המפלס השני (סובב) נקרא בכתוב העזרה הגדולה, ג) מפלס שלישי (גג המזבח) נקרא בכתוב אריאל או הראל.
 
 
-*Rambam,*⁴ Commentary to the *Mishnah,* introduction to *Middos,* ch. 3; see also *Hilchos Beis HaBechirah* 2:6-7. by contrast, explains that both the height and the width of the mold used to reduce the width of the next level of the Altar was measured in 5-handbreadth cubits. Therefore, *Rambam* explains that the mold was intended to produce a mass measuring 30 cubits and 2 handbreadths by 30 cubits and 2 handbreadths. Since the width of the mold was only 5 handbreadths, there would remain 30 cubits and 2 handbreadths by 30 cubits and 2 handbreadths inside the mold. Together with the mold, there would be 32 cubits to fill up the space of the foundation. *Rambam* writes that the *mishnah* states that the mold measured 30 cubits by 30 cubits because it did not want to detail the handbreadths. The height of this mold was 4 cubits. This is alluded to by the phrase,⁵ 43:14. The *azarah,* usually meaning “courtyard,” is used to refer to the two lower levels of the Altar. The lower *azarah* (or “the smaller *azarah*” as mentioned in *Yechezkel* 43:13) refers to the foundation and “the larger *azarah*” to the *sovev. See the end of sec. 27 above.* “From the smaller *azarah,*” i.e., from the upper surface of the lower level, “until the larger *azarah,*” i.e., the upper surface of the block on it, “were 4 cubits.” This formed the *sovev.*
+*Rambam,*⁴ by contrast, explains that both the height and the width of the mold used to reduce the width of the next level of the Altar was measured in 5-handbreadth cubits. Therefore, *Rambam* explains that the mold was intended to produce a mass measuring 30 cubits and 2 handbreadths by 30 cubits and 2 handbreadths. Since the width of the mold was only 5 handbreadths, there would remain 30 cubits and 2 handbreadths by 30 cubits and 2 handbreadths inside the mold. Together with the mold, there would be 32 cubits to fill up the space of the foundation. *Rambam* writes that the *mishnah* states that the mold measured 30 cubits by 30 cubits because it did not want to detail the handbreadths. The height of this mold was 4 cubits. This is alluded to by the phrase,⁵ “From the smaller *azarah,*” i.e., from the upper surface of the lower level, “until the larger *azarah,*” i.e., the upper surface of the block on it, “were 4 cubits.” This formed the *sovev.*
 
 footnotes:
-⁴ Rambam’s
-⁵ Yechezkel
+⁴ Rambam’s Commentary to the Mishnah, introduction to Middos, ch. 3; see also Hilchos Beis HaBechirah 2:6-7.
+⁵ Yechezkel 43:14. The azarah, usually meaning “courtyard,” is used to refer to the two lower levels of the Altar. The lower azarah (or “the smaller azarah” as mentioned in Yechezkel 43:13) refers to the foundation and “the larger azarah” to the sovev. See the end of sec. 27 above.
 
 
 ###### The Third Beit HaMikdash 38:3
@@ -2975,10 +2975,10 @@ footnotes:
 וְהִנֵּה הַיְסוֹד וְהַסּוֹבֵב בֵּין שְׁנֵיהֶם שֵׁשׁ אַמּוֹת גְּבוֹהִין מֵהָאָרֶץ. וּבְבַיִת שְׁנֵי כְּמוֹ כֵן שְׁנֵיהֶם יַחַד שֵׁשׁ אַמּוֹת, אֶלָּא דְּהָתָם תְּנַן (פ"ג מ"א) בַּיְסוֹד עָלָה אַמָּה אַחַת, וְסוֹבֵב עָלָה חָמֵשׁ, ע"כ.
 
 
-Together, the foundation and the *sovev* were 6 cubits high. Similarly, in the Second *Beis HaMikdash,* the foundation and the *sovev* were 6 cubits high. Their individual dimensions were, however, slightly different from the future dimensions of the foundation and the *sovev* for the *mishnah* states⁶ 3:1. that the foundation was one cubit high and the *sovev,* five.
+Together, the foundation and the *sovev* were 6 cubits high. Similarly, in the Second *Beis HaMikdash,* the foundation and the *sovev* were 6 cubits high. Their individual dimensions were, however, slightly different from the future dimensions of the foundation and the *sovev* for the *mishnah* states⁶ that the foundation was one cubit high and the *sovev,* five.
 
 footnotes:
-⁶ Middos
+⁶ Middos 3:1.
 
 
 ###### The Third Beit HaMikdash 38:4
@@ -3003,10 +3003,10 @@ footnotes:
 וְנִמְצָא שֶׁהַיְסוֹד בַּאֲשֶׁר הוּא שָׁם, הוּא מִתְרַחֵב מִכָּל צַד אַמָּה אַחַת חוּץ מִן הַסּוֹבֵב. לְרַשִׁ"י אַמָּה בַּת ו', וְלָרַמְבַּ"ם בַּת ה'. וְזֶהוּ פֵּרוּשׁ מַה שֶּׁאָמַר הֲכָּתוּב (שם) וְרֹחַב הָאַמָּה, כְּלוֹמַר רוֹחַב הַיְּסוֹד וּכְנִיסָה שֶׁלּוֹ אַמָּה.
 
 
-Thus, the foundation would extend a cubit beyond the *sovev* on all sides*. Rashi* maintains that this was an oversized cubit, measuring 6 handbreadths, while *Rambam* maintains it was an ordinary cubit, measuring 5 handbreadths. This is the meaning of the phrase,⁸ 43:14. “its width, a cubit,” i.e., the width of the foundation was one cubit and it was set in one cubit.
+Thus, the foundation would extend a cubit beyond the *sovev* on all sides*. Rashi* maintains that this was an oversized cubit, measuring 6 handbreadths, while *Rambam* maintains it was an ordinary cubit, measuring 5 handbreadths. This is the meaning of the phrase,⁸ “its width, a cubit,” i.e., the width of the foundation was one cubit and it was set in one cubit.
 
 footnotes:
-⁸ Yechezkel
+⁸ Yechezkel 43:14.
 
 
 
@@ -3020,11 +3020,11 @@ footnotes:
 **חָזַר** וְהֵבִיא דְּפוּס שְׁלִישִׁי, שֶׁהוּא כ"ח אַמָּה וּטְפָחַיִם עַל כ"ח אַמָּה וּטְפָחַיִם. דִּכְנִיסַת הַסּוֹבֵב הוּא לְכֻלֵּי עָלְמָא בְּאַמָּה בַּת ה', אֶלָּא דְּתַנָּא לֹא קָחָשִׁיב לַטְּפָחַיִם וְתַנָּא כ"ח עַל כ"ח. וְכֵן הַכָּתוּב הוּא אוֹמֵר (יחזקאל מג, יז) "וְהָעֲזָרָה אַרְבַּע עֶשְׂרֵה אֹרֶךְ בְּאַרְבַּע עֶשְׂרֵה רֹחַב", כְּלוֹמַר שֶׁהַמַּלְבֵּן שֶׁעַל הַסּוֹבֵב, רָחְבּוֹ כְּשֶׁתִּמְדּוֹד מֵאֶמְצָעוֹ הוּא אַרְבַּע עֶשְׂרֵה אַמָּה לְכָל צַד, דְּהַיְנוּ כ"ח עַל כ"ח, וְלָא קָחָשִׁיב לַטְּפָחִים. וְרֹחַב זֶה הַדְּפוּס דְּהַיְנוּ גָּבְהוֹ, ג' אַמּוֹת, וְהוּא גַּג הַמִּזְבֵּחַ.
 
 
-Afterwards, when fashioning the Altar, they would bring a third mold, which measured 28 cubits and 2 handbreadths by 28 cubits and 2 handbreadths. All authorities agree that the 1-cubit reduction in width made by the *sovev* was a 5-handbreadth cubit. The *mishnah,*¹ 3:1. however, did not detail the number of handbreadths, and only mentions, “28 cubits by 28 cubits.” Similarly, the verse states,² 43:17. “The *azarah*” – the [next] level – “was 14 in length and 14 in width.” This verse should be understood as meaning that the level above the *sovev* measured 14 cubits in all directions from its center, a total of 28 cubits by 28 cubits. The handbreadths were not counted. This mold was 3 cubits high. Thus, the upper surface of the Altar was 3 cubits high.
+Afterwards, when fashioning the Altar, they would bring a third mold, which measured 28 cubits and 2 handbreadths by 28 cubits and 2 handbreadths. All authorities agree that the 1-cubit reduction in width made by the *sovev* was a 5-handbreadth cubit. The *mishnah,*¹ however, did not detail the number of handbreadths, and only mentions, “28 cubits by 28 cubits.” Similarly, the verse states,² “The *azarah*” – the [next] level – “was 14 in length and 14 in width.” This verse should be understood as meaning that the level above the *sovev* measured 14 cubits in all directions from its center, a total of 28 cubits by 28 cubits. The handbreadths were not counted. This mold was 3 cubits high. Thus, the upper surface of the Altar was 3 cubits high.
 
 footnotes:
-¹ Middos
-² Yechezkel
+¹ Middos 3:1.
+² Yechezkel 43:17.
 
 
 ###### The Third Beit HaMikdash 39:2
@@ -3038,14 +3038,14 @@ footnotes:
 ¹ בגמ’ הקשו שם על מקרא זה, שכתוב וההראל ארבע אמות ומהאריאל ולמעלה הקרנות וגו’, שמשמע מזה שהמפלס העליון שנקרא אריאל גובהו ארבע ועליו הקרנות, וזה אינו נכון שהרי גובהו שלש עד האריאל, והקרנות אמה נוספת, ויחדיו יהיו ארבע, ומסקנת הגמ’ שכוונת הכתוב הוא שכל משך ארבע מן הסובב ולמעלה, הוא “רשות” קרנות, דהיינו שהוא כמו הקרנות לגבי נתינת דמים העליונים בחלק העליון של מזבח, כדלהלן בדברי רבינו.
 
 
-Concerning it, the verse states,³15. “The *Harel*⁴ defines the term *Harel* as referring to the height of the Altar above the *sovev.* was 4 cubits.” The Talmud⁵ 53a. explains that the word “*Harel*” is referring to the “domain of the horns,” i.e., the place for the blood that is to be presented on the corners of the Altar was from the *Ariel,* i.e., from the upper surface of the Altar,⁶ definition of the Hebrew term in the verse. Often, Yechezkel uses the term *Ariel* as referring to the Altar as a whole. downward 4 cubits. Wherever the blood was presented within these 4 cubits, it was considered as having been presented on the upper portion of the Altar. The *chut hasikra* was located in the center of the Altar to make a distinction between the blood to be presented on the lower portion of the Altar and the blood to be presented on the upper portion of the Altar.⁷ The blood of a sin-offering has to be presented on the upper portion of the Altar while the blood of a burnt-offering has to be presented on the lower portion of the Altar.
+Concerning it, the verse states,³ “The *Harel*⁴ was 4 cubits.” The Talmud⁵ explains that the word “*Harel*” is referring to the “domain of the horns,” i.e., the place for the blood that is to be presented on the corners of the Altar was from the *Ariel,* i.e., from the upper surface of the Altar,⁶ downward 4 cubits. Wherever the blood was presented within these 4 cubits, it was considered as having been presented on the upper portion of the Altar. The *chut hasikra* was located in the center of the Altar to make a distinction between the blood to be presented on the lower portion of the Altar and the blood to be presented on the upper portion of the Altar.⁷
 
 footnotes:
-³ Ibid.:
-⁴ Rashi
-⁵ Zevachim
-⁶ Rashi’s
-⁷ See Middos, loc. cit.
+³ Ibid.:15.
+⁴ Rashi defines the term Harel as referring to the height of the Altar above the sovev.
+⁵ Zevachim 53a.
+⁶ Rashi’s definition of the Hebrew term in the verse. Often, Yechezkel uses the term Ariel as referring to the Altar as a whole.
+⁷ See Middos, loc. cit. The blood of a sin-offering has to be presented on the upper portion of the Altar while the blood of a burnt-offering has to be presented on the lower portion of the Altar.
 
 
 ###### The Third Beit HaMikdash 39:3
@@ -3062,14 +3062,14 @@ footnotes:
 ⁴ הגמ’ (שם) מחשבת את גבהו הכולל של המזבח כדי לדעת היכן עבר חוט הסיקרא, שהרי מקום חוט הסקרא צריך להיות באמצעו בדיוק, כדי לחלק בין מקום נתינת דמים העליונים למקום נתינת דמים התחתונים, ואמרינן שם דכיון שהמזבח גבהו עשר אמות, ושמונה אמות מהן הן בנות ששה טפחים, ושתי אמות מהן בנות חמשה טפחים, (אמת היסוד ואמת הקרן), נמצא שכל גובה המזבח הוא נ”ח טפחים, וחצי גבהו בכ”ט טפחים, שהוא אמה אחת מתחת הסובב, שהרי אמת היסוד הוא ה”ט, ועוד ארבע אמות של ו”ט הם כ”ט טפחים, וכן למעלה מהחוט גם יש ארבע אמות עד הקרן של ו”ט, ואמה בת ה”ט של הקרן.
 
 
-It was already explained⁸ that together, the foundation and the *sovev* were 6 cubits high. The Altar was 10 cubits high in its entirety, as will be explained.⁹ If so, the *chut hasikra* – which marked the midpoint of the Altar – was positioned at the last cubit of the *sovev.*¹⁰ down, as described immediately previously, and one cubit of the horns as described later on. *Rambam* explains¹¹, *Middos* 3:1; see also *Hilchos Beis HaBechirah* 2:9. that in the Second *Beis HaMikdash*, this cubit – i.e., the highest cubit of the *sovev* – comprised 6 handbreadths. To explain: In the Second *Beis HaMikdash*, the Altar’s foundation was one cubit high. However, this was a 5-handbreadth cubit. The *sovev* was 5 cubits high, but its cubits were 6-handbreadths cubits. Thus, the foundation and four cubits of the *sovev* comprised 29 handbreadths. Similarly, the remaining portion – i.e. the final cubit of the *sovev,* the 3 cubits of the upper surface of the Altar, and the 1 cubit of its horns – also comprised 29 handbreadths. This is because the *sovev* and the upper surface of the Altar were measured in cubits comprised of 6 handbreadths, and horns were measured in a cubit that was comprised of 5 handbreadths.¹² was in the center of the Altar, both when its height was measured in handbreadths and when it was measured in cubits.
+It was already explained⁸ that together, the foundation and the *sovev* were 6 cubits high. The Altar was 10 cubits high in its entirety, as will be explained.⁹ If so, the *chut hasikra* – which marked the midpoint of the Altar – was positioned at the last cubit of the *sovev.*¹⁰ *Rambam* explains¹¹ that in the Second *Beis HaMikdash*, this cubit – i.e., the highest cubit of the *sovev* – comprised 6 handbreadths. To explain: In the Second *Beis HaMikdash*, the Altar’s foundation was one cubit high. However, this was a 5-handbreadth cubit. The *sovev* was 5 cubits high, but its cubits were 6-handbreadths cubits. Thus, the foundation and four cubits of the *sovev* comprised 29 handbreadths. Similarly, the remaining portion – i.e. the final cubit of the *sovev,* the 3 cubits of the upper surface of the Altar, and the 1 cubit of its horns – also comprised 29 handbreadths. This is because the *sovev* and the upper surface of the Altar were measured in cubits comprised of 6 handbreadths, and horns were measured in a cubit that was comprised of 5 handbreadths.¹²
 
 footnotes:
 ⁸ See sec. 38.
 ⁹ See sec. 42 below.
-¹⁰ Thus, there would be 5 cubits below it and 5 cubits above it; the upper 5 cubits included the 4 cubits from the Ariel
-¹¹ Rambam
-¹² Thus, the chut hasikra
+¹⁰ Thus, there would be 5 cubits below it and 5 cubits above it; the upper 5 cubits included the 4 cubits from the Ariel down, as described immediately previously, and one cubit of the horns as described later on.
+¹¹ Rambam, Middos 3:1; see also Hilchos Beis HaBechirah 2:9.
+¹² Thus, the chut hasikra was in the center of the Altar, both when its height was measured in handbreadths and when it was measured in cubits.
 
 
 ###### The Third Beit HaMikdash 39:4
@@ -3083,11 +3083,11 @@ footnotes:
 ¹ שהרי אם נאמר ששניהן בנות ה”ט, נמצא גבהו של מזבח הוא נ”ז טפחים, ויצטרכו להזיז את חוט הסיקרא בחצי טפח וכנ”ל.
 
 
-There is, however, a difficulty according to *Rashi’s* understanding. *Rashi* agrees that the cubit used to measure the foundation’s height in the Second *Beis HaMikdash* was equal to 5 handbreadths. The foundation of the Altar in the Future *Beis HaMikdash*, however, will be 2 cubits high. Thus, the placement of the *chut hasikra* would change.¹³ would have to be lowered a half a cubit to be in the center of the Altar in handbreadths. It is, however, possible that although the foundation in the Future *Beis HaMikdash* will be 2 cubits high, only one of these cubits will comprise 5 handbreadths. This can be derived from the phrase,¹⁴ 43:13. “the foundation, a cubit,” that one of the foundation’s cubits will be an ordinary 5-handbreadth cubit.
+There is, however, a difficulty according to *Rashi’s* understanding. *Rashi* agrees that the cubit used to measure the foundation’s height in the Second *Beis HaMikdash* was equal to 5 handbreadths. The foundation of the Altar in the Future *Beis HaMikdash*, however, will be 2 cubits high. Thus, the placement of the *chut hasikra* would change.¹³ It is, however, possible that although the foundation in the Future *Beis HaMikdash* will be 2 cubits high, only one of these cubits will comprise 5 handbreadths. This can be derived from the phrase,¹⁴ “the foundation, a cubit,” that one of the foundation’s cubits will be an ordinary 5-handbreadth cubit.
 
 footnotes:
-¹³ I.e., the chut hasikra
-¹⁴ Yechezkel
+¹³ I.e., the chut hasikra would have to be lowered a half a cubit to be in the center of the Altar in handbreadths.
+¹⁴ Yechezkel 43:13.
 
 
 
@@ -3101,11 +3101,11 @@ footnotes:
 **וְגַג** הַמִּזְבֵּחַ שֶׁהוּא רָחָב כ"ח עַל כ"ח מִתְחַלֵּק בְּאוֹפֶן זֶה: שֶׁתִּמְדּוֹד מְאֶמְצָעִיתוֹ שְׁתֵּים עֶשְׂרֵה אַמָּה לְכָל צַד, שֶׁהוּא כ"ד עַל כ"ד, וְהוּא מְקוֹם הַמַּעֲרָכָה (פ"ג מ"א). זֶהוּ שֶׁנֶּאֱמַר (מג, טז) "וְהָהֲרִאֵיל שְׁתֵּים עֶשְׂרֵה אֹרֶךְ בִּשְׁתֵּים עֶשְׂרֵה רֹחַב".
 
 
-The upper surface of the Altar was a square, measuring 28 cubits by 28 cubits. It was divided by measuring 12 cubits from its center to each side, producing a square 24 cubits by 24 cubits. This was the area where the Altar’s pyres were arranged.¹ 3:1. This is alluded to by the verse,² 43:16. “The *Ariel* was 12 [cubits] in length and 12 [cubits] in width.”
+The upper surface of the Altar was a square, measuring 28 cubits by 28 cubits. It was divided by measuring 12 cubits from its center to each side, producing a square 24 cubits by 24 cubits. This was the area where the Altar’s pyres were arranged.¹ This is alluded to by the verse,² “The *Ariel* was 12 [cubits] in length and 12 [cubits] in width.”
 
 footnotes:
-¹ Middos
-² Yechezkel
+¹ Middos 3:1.
+² Yechezkel 43:16.
 
 
 
@@ -3139,12 +3139,12 @@ footnotes:
 **פּרְנַסְתָּ** כ"ו אַמָּה עַל כ"ו אַמָּה, וְנִשְׁאָר לְךָ עוֹד אַמָּה סָבִיב, גַּם כֵּן מָקוֹם לְהִלּוּךְ רַגְלֵי הַכֹּהֲנִים. אֶלָּא שֶׁבְּזָוִיּוֹת הַמִּזְבֵּחַ בְּאַרְבַּע פִּנּוֹתָיו נוֹתְנִין דְּפוּס אַמָּה עַל אַמָּה בְּרוּם אַמָּה, לְרַשִׁ"י (יחזקאל מג, יג, עירובין ד). בֵּין גָּבְהָן בֵּין רָחְבָּן בַּת ה', וְלָרַמְבַּ"ם דְּכָנַס הַיְסוֹד בְּבַת ה' סְבִירָא לֵיהּ (לעיל סי' ל"ח) הָכָא דַּוְקָא גָּבְהָן [בַּת ה'], אֲבָל רִבּוּעָן בְּאַמַּת ו' (פ"ב מבה"ב ה"ו). וּמְמַלְּאוֹ כוּ' כְּדִלְעֵיל (סי' ל"ז). וְהֵן נִקְרָאִין קְרָנוֹת, וְהֵם מַשְׁלִימִים גּוֹבַהּ הַמִּזְבֵּחַ שֶׁיִּהְיֶה עֶשֶׂר אַמָּה.
 
 
-We now have a square measuring 26 cubits by 26 cubits, comprising the Altar’s upper surface. Thus, there was one more cubit of space remaining on each side of the Altar’s surface. The *kohanim* used this remaining cubit on each side when walking atop the Altar, except that some of this outer perimeter was occupied by the Altar’s “horns,” which were at the 4 corners of the Altar. Each “horn,” measured 1 cubit by 1 cubit. The horns were fashioned by placing a mold, measuring 1 cubit by 1 cubit, and 1 cubit high at each of the corners, and filling it with a mixture of stones, lime, and molten lead.¹ There is a difference of opinion among the Rabbis regarding the dimensions of these horns. According to *Rashi,*², *Yechezkel* 43:13 and *Eruvin* 4a. both the cubits of the horns’ height and width comprised 5 handbreadths. *Rambam,*³ 2:6. by contrast, maintained that the only reduction in the width of the Altar’s base was 5 handbreadths.⁴ Accordingly, though the cubit used to measure of the horns’ height comprised only 5 handbreadths, the cubit used to measure their width and length comprised 6 handbreadths. Including the height of the horns, the Altar was 10 cubits high.
+We now have a square measuring 26 cubits by 26 cubits, comprising the Altar’s upper surface. Thus, there was one more cubit of space remaining on each side of the Altar’s surface. The *kohanim* used this remaining cubit on each side when walking atop the Altar, except that some of this outer perimeter was occupied by the Altar’s “horns,” which were at the 4 corners of the Altar. Each “horn,” measured 1 cubit by 1 cubit. The horns were fashioned by placing a mold, measuring 1 cubit by 1 cubit, and 1 cubit high at each of the corners, and filling it with a mixture of stones, lime, and molten lead.¹ There is a difference of opinion among the Rabbis regarding the dimensions of these horns. According to *Rashi,*² both the cubits of the horns’ height and width comprised 5 handbreadths. *Rambam,*³ by contrast, maintained that the only reduction in the width of the Altar’s base was 5 handbreadths.⁴ Accordingly, though the cubit used to measure of the horns’ height comprised only 5 handbreadths, the cubit used to measure their width and length comprised 6 handbreadths. Including the height of the horns, the Altar was 10 cubits high.
 
 footnotes:
 ¹ See sec. 37 above.
-² Rashi
-³ Hilchos Beis HaBechirah
+² Rashi, Yechezkel 43:13 and Eruvin 4a.
+³ Hilchos Beis HaBechirah 2:6.
 ⁴ See sec. 38 above.
 
 
@@ -3156,10 +3156,10 @@ footnotes:
 וּלְפִי שֶׁהַקְּרָנוֹת הַלָּלוּ מַפְסִיקִין סְבִיב הַמִּזְבֵּחַ בָּאַמָּה הַחִיצוֹנָה, לְפִיכָךְ הֻצְרְכוּ הַכֹּהֲנִים לָתֵת לָהֶם עוֹד אַמָּה אַחַת סָבִיב לְהִלּוּכָן, שֶׁיּוּכְלוּ לְסַבֵּב הַמִּזְבֵּחַ *מִבְּלִי עִכּוּב. וַהֲכִי אָמְרִינַן בְּפֶרֶק קָדְשֵׁי קָדָשִׁים (זבחים סב), אַטּוּ הַכֹּהֲנִים בֵּין קֶרֶן לְקֶרֶן הֲווֹ אָזְלִי אֶלָּא אֵימָא וּמְקוֹם הִלּוּךְ רַגְלֵי הַכֹּהֲנִים אַמָּה. וּפֵרֵשׁ רַשִׁ"י, בֵּין קֶרֶן כוּ' וַהֲלֹא כְּשֶׁיַּגִּיעוּ לַקֶּרֶן הַקֶּרֶן מְעַכְּבָן מֵהַקִּיף (מהדורא בתרא). וְהִיא הָאַמָּה שֶׁכָּתַבְנוּ סִימָן מ"א, וְלֹא נִתְפָּרְשָׁה בַּכָּתוּב.
 
 
-Since the horns obstructed the *kohanim’s* passage around the outer edge of the upper surface of the Altar, it was necessary to provide them with another cubit of space on that surface, on which they could walk freely. Indeed, Tractate *Zevachim* states:⁵ 62a. “Did the *kohanim* walk between the horns? Instead, say that a cubit was designated where the feet of the *kohanim* would walk.” On that statement, *Rashi* comments that it is impossible to say that the *kohanim* walked between the horns because the horns would prevent them from making the circuit.⁶ The cubit where the *kohanim* would walk is described in sec. 41, although it is not mentioned in Yechezkel’s narrative.
+Since the horns obstructed the *kohanim’s* passage around the outer edge of the upper surface of the Altar, it was necessary to provide them with another cubit of space on that surface, on which they could walk freely. Indeed, Tractate *Zevachim* states:⁵ “Did the *kohanim* walk between the horns? Instead, say that a cubit was designated where the feet of the *kohanim* would walk.” On that statement, *Rashi* comments that it is impossible to say that the *kohanim* walked between the horns because the horns would prevent them from making the circuit.⁶ The cubit where the *kohanim* would walk is described in sec. 41, although it is not mentioned in Yechezkel’s narrative.
 
 footnotes:
-⁵ Zevachim
+⁵ Zevachim 62a.
 ⁶ Mahadura Basra.
 
 
@@ -3171,11 +3171,11 @@ footnotes:
 אֲבָל הַקְּרָנוֹת מְפוֹרָשִׁים בְּאָמְרוֹ (יחזקאל מג, טו) "וּמֵהָאֲרִאֵיל וּלְמַעְלָה הַקְּרָנוֹת אַרְבַּע", וְנֶאֱמַר (שם יז) "וְהַגְּבוּל סָבִיב אוֹתָהּ חֲצִי הָאַמָּה" - כְּלוֹמַר מַה שֶּׁנָּתוּן בִּגְבוּלֵי הַמִּזְבֵּחַ בְּזָוִיּוֹת מָדַד מֵאֶמְצָעִיתוֹ, וְהָיָה חֲצִי אַמָּה לְכָל צַד שֶׁהוּא אַמָּה עַל אַמָּה.
 
 
-The horns by contrast, are mentioned, as it is written,⁷ 43:15. “From the *Ariel* upward, there were four horns,” and it is written:⁸17. “And the edge (*g’vul*) around it was half a cubit.” The latter phrase refers to the horns. This verse should be understood as meaning, when the area at the edge of the Altar is measured from the center of a horn, it is half a cubit to each side. Thus, each horn measured 1 cubit by 1 cubit in total.
+The horns by contrast, are mentioned, as it is written,⁷ “From the *Ariel* upward, there were four horns,” and it is written:⁸ “And the edge (*g’vul*) around it was half a cubit.” The latter phrase refers to the horns. This verse should be understood as meaning, when the area at the edge of the Altar is measured from the center of a horn, it is half a cubit to each side. Thus, each horn measured 1 cubit by 1 cubit in total.
 
 footnotes:
-⁷ Yechezkel
-⁸ Ibid.:
+⁷ Yechezkel 43:15.
+⁸ Ibid.:17.
 
 
 ###### The Third Beit HaMikdash 42:4
@@ -3189,15 +3189,15 @@ footnotes:
 ¹ כ”ה בדפו”ר, ולכאורה פירושו מילת יסוד, דהיינו ששמו של הקרן הוא גבול, לאפוקי אם הפירוש הוא גבולו של המזבח, וכמ”ש רבינו לקמן בשם התרגום שתרגם גבול שם דבר (גדנפא) ולא תחום דבר, (ואולי יש לתקן ולכתוב קרן במקום יסוד).
 
 
-One might object to interpreting the term *g’vul* as referring to the horns,⁹ because of the verse referring to the placement of the sacrificial blood on the Altar,¹⁰20. “And you shall place it on the corners (*karnosav*)… and on the edge (*g’vul*) all around.” The word *karnosav* is referring to the horns. However, if this is so, then what is the word *g’vul* referring to? It is possible to explain that when the term *keren* is not mentioned, and *g’vul* is mentioned, *g’vul* refers to the horns. When, however, Scripture mentions *g’vul* and *keren* together, *g’vul* has another meaning. To cite a parallel, see *Rashi’s* interpretation of the terms *garav* and *yalefes.*¹¹ 21:20. There, he explains that the meaning of *garav* depends on the context where it is used. In *Vayikra, loc. cit.,* since it is used in connection with *yalefes,* it has one meaning, and in *Devarim* 28:27 when it is used in connection with *cheres,* it has a different meaning. Thus, when the term *g’vul* is mentioned together with the term *keren,* it refers to the area where the *kohanim* walk, or the space between the horns, or both of these spaces. Indeed, the *Mishnah* uses the term *g’vul* in this manner in Tractate *Kilayim,*¹² 3:1. when discussing the *g’vul ha’arugah,* the area used to walk around a row of produce. Similarly, the *Targum Yonason* translates the term *g’vul* as *gedanfa,* “frame,” when it is used alone,¹³ 43:17. but when that term is used together with the word *keren,*¹⁴ 43:20. it is translated as *techuma,* its “area.”
+One might object to interpreting the term *g’vul* as referring to the horns,⁹ because of the verse referring to the placement of the sacrificial blood on the Altar,¹⁰ “And you shall place it on the corners (*karnosav*)… and on the edge (*g’vul*) all around.” The word *karnosav* is referring to the horns. However, if this is so, then what is the word *g’vul* referring to? It is possible to explain that when the term *keren* is not mentioned, and *g’vul* is mentioned, *g’vul* refers to the horns. When, however, Scripture mentions *g’vul* and *keren* together, *g’vul* has another meaning. To cite a parallel, see *Rashi’s* interpretation of the terms *garav* and *yalefes.*¹¹ Thus, when the term *g’vul* is mentioned together with the term *keren,* it refers to the area where the *kohanim* walk, or the space between the horns, or both of these spaces. Indeed, the *Mishnah* uses the term *g’vul* in this manner in Tractate *Kilayim,*¹² when discussing the *g’vul ha’arugah,* the area used to walk around a row of produce. Similarly, the *Targum Yonason* translates the term *g’vul* as *gedanfa,* “frame,” when it is used alone,¹³ but when that term is used together with the word *keren,*¹⁴ it is translated as *techuma,* its “area.”
 
 footnotes:
 ⁹ This reflects a correction of the Hebrew text which states יסוד, “foundation.”
-¹⁰ Ibid.:
-¹¹ See Rashi, Vayikra
-¹² Kilayim
-¹³ Targum Yonason, Yechezkel
-¹⁴ Targum Yonason, Yechezkel
+¹⁰ Ibid.:20.
+¹¹ See Rashi, Vayikra 21:20. There, he explains that the meaning of garav depends on the context where it is used. In Vayikra, loc. cit., since it is used in connection with yalefes, it has one meaning, and in Devarim 28:27 when it is used in connection with cheres, it has a different meaning.
+¹² Kilayim 3:1.
+¹³ Targum Yonason, Yechezkel 43:17.
+¹⁴ Targum Yonason, Yechezkel 43:20.
 
 
 
@@ -3215,11 +3215,11 @@ footnotes:
 ² כ”ה בדפו”ר. ונראה כוונת רבינו, שחז”ל דרשו מפסוק זה, פנות לשון “פונה” (פונות = פניות), שצריך לפנות תמיד דרך ימין. שלכן היה הכבש בדרום שכשעולה בכבש פונה לקדים (למזרח).
 
 
-“[One who ascends] its ramps would turn to the east.”¹ 43:17. On this verse, *Rashi* comments: “The ramp via which one would ascend [to the Altar] was in the south, so that one who ascends on it would be facing east. For whenever one would turn, he would turn to the right. When the ramp is placed to the south, one who ascends on it and turns to the right, would thus turn to the east.” His words are reflected by our Sages’ statements in Tractate *Zevachim*.² 62b.
+“[One who ascends] its ramps would turn to the east.”¹ On this verse, *Rashi* comments: “The ramp via which one would ascend [to the Altar] was in the south, so that one who ascends on it would be facing east. For whenever one would turn, he would turn to the right. When the ramp is placed to the south, one who ascends on it and turns to the right, would thus turn to the east.” His words are reflected by our Sages’ statements in Tractate *Zevachim*.²
 
 footnotes:
-¹ Yechezkel
-² Zevachim
+¹ Yechezkel 43:17.
+² Zevachim 62b.
 
 
 ###### The Third Beit HaMikdash 43:2
@@ -3230,15 +3230,15 @@ footnotes:
 וּתְנַן בְּמִדּוֹת (פ"ג מ"ג): וְכֶבֶשׁ הָיָה לִדְרוֹמוֹ שֶׁל מִזְבֵּחַ ל"ב אַמָּה עַל רֹחַב ט"ז אַמּוֹת מִמִּזְרָח לְמַעֲרָב. פֵּרוּשׁ: גֶּשֶׁר מְשֻׁפָּע וְעָשׂוּי מִדְרוֹן שֶׁבּוֹ עוֹלִין וְיוֹרְדִין מִן הַמִּזְבֵּחַ, שֶׁלֹּא הָיָה אֶפְשָׁר לַעֲלוֹת בּוֹ בְּמַעֲלוֹת, מִשּׁוּם שֶׁנֶּאֱמַר (שמות כ, כג): "וְלֹא תַעֲלֶה בְמַעֲלֹת עַל מִזְבְּחִי". וְאָרְכּוֹ מִדָּרוֹם לְצָפוֹן הוּא ל"ב. כְּלוֹמַר, אֹרֶךְ שִׁפּוּעוֹ. לְפִי שֶׁהָיָה פּוֹרֵחַ אַמָּה עַל הַיְסוֹד וְאַמָּה עַל הַסּוֹבֵב (זבחים סב:). אֲבָל מִתַּחְתִּית הַמִּזְבֵּחַ, מֵהַתְחָלַת הַיְסוֹד עַל הָאָרֶץ, לֹא הָיָה מֶשֶׁךְ שִׁטְחוֹ רַק ל' אַמָּה. וְהַיְנוּ הָא דִתְנַן בְּסוֹף מִדּוֹת (פ"ה מ"ב) הַכֶּבֶשׁ וְהַמִּזְבֵּחַ ס"ב. דְּקָחָשִׁיב אֹרֶךְ הָעֲזָרָה וְרָחְבָּהּ, וְקָאָמַר שֶׁמְּקוֹם הַכֶּבֶשׁ עִם הַמִּזְבֵּחַ אוֹכֵל בָּעֲזָרָה ס"ב אַמָּה, וְהַיְנוּ הַמִּזְבֵּחַ ל"ב אַמָּה, וְהַכֶּבֶשׁ ל', וְכִדְפָרֵישִׁית.
 
 
-In Tractate *Middos,* the *mishnah* states:³ 3:3. “The ramp was positioned to the south of the Altar. It was 32 cubits long and 16 cubits wide from east to west.” The ramp was a slanted walkway, and was inclined at an angle. The *kohanim* used it to ascend to and descend from the Altar. The *kohanim* could not ascend to the Altar by steps, because of the prohibition,⁴ 20:23. “Do not ascend My Altar with steps.” The ramp was 32 cubits long from the south to the north, i.e., this was the length of its incline,⁵ for it extended a cubit over the foundation and a cubit over the *sovev.*⁶ 62b. On the ground, however, the ramp only extended 30 cubits.⁷ Thus, when the length and width of the Courtyard of the *Beis HaMikdash* is described in Tractate *Middos*, the *mishnah* states,⁸ 5:2. “The ramp and the Altar comprised 62 cubits,” i.e., the Altar took up 32, and the ramp took up 30 cubits, as explained.
+In Tractate *Middos,* the *mishnah* states:³ “The ramp was positioned to the south of the Altar. It was 32 cubits long and 16 cubits wide from east to west.” The ramp was a slanted walkway, and was inclined at an angle. The *kohanim* used it to ascend to and descend from the Altar. The *kohanim* could not ascend to the Altar by steps, because of the prohibition,⁴ “Do not ascend My Altar with steps.” The ramp was 32 cubits long from the south to the north, i.e., this was the length of its incline,⁵ for it extended a cubit over the foundation and a cubit over the *sovev.*⁶ On the ground, however, the ramp only extended 30 cubits.⁷ Thus, when the length and width of the Courtyard of the *Beis HaMikdash* is described in Tractate *Middos*, the *mishnah* states,⁸ “The ramp and the Altar comprised 62 cubits,” i.e., the Altar took up 32, and the ramp took up 30 cubits, as explained.
 
 footnotes:
-³ Middos
-⁴ Shmos
+³ Middos 3:3.
+⁴ Shmos 20:23.
 ⁵ I.e., the length of its incline as measured on the ground. The length of the ramp itself (i.e., the hypotenuse of the triangle) was slightly longer, a drop more than 33 cubits.
-⁶ Zevachim
+⁶ Zevachim 62b.
 ⁷ I.e., the vertex of its angle was slightly obtuse.
-⁸ Middos
+⁸ Middos 5:2.
 
 
 ###### The Third Beit HaMikdash 43:3
@@ -3252,10 +3252,10 @@ footnotes:
 ¹ בגמ’ (שם) ארמב”ח כל כבשי כבשים ג’ אמות לאמה חוץ מכבשו של מזבח וכו’, ובפרש”י שם וז”ל: כל כבשים גדולים וקטנים שהיו שם היה להן שיפוע שלש אמות לאמה גובה, חוץ מכבש הגדול של מזבח, שעולין בו במשא איברים כבדים, והוא חלק, היה צריך להיות משופע ביותר, לכך האריכוהו וכו’, עכ”ל.
 
 
-There was a hairsbreadth of space between the ramp and the Altar, as stated in Tractate *Zevachim.* The Talmud also states⁹ 63a. that the gradient of the Altar’s large ramp was 3 ½ cubits and 1 1/3 fingerbreadths for each cubit of height. This figure is derived as follows: The Altar (not counting its horns) was 9 cubits high. The length of the ramp’s incline was 32 cubits. 9 times 3 cubits equals 27 cubits. 9 times half a cubit equals 4 ½ cubits. Adding the 27 cubits and the 4 1/2 cubits produces a sum of 31 ½ cubits, which is still half a cubit short of the length of the ramp. Since these cubits are equal to 6 handbreadths, half a cubit equals 3 handbreadths. Each handbreadth equals 4 fingerbreadths, so 3 handbreadths equal 12 fingerbreadths. Thus for each of the nine cubits of the Altar’s height, there is an additional fingerbreadth and 1/3. Thus the gradient of the Altar was 3 ½ cubits and 1 1/3 fingerbreadths for each cubit of height.
+There was a hairsbreadth of space between the ramp and the Altar, as stated in Tractate *Zevachim.* The Talmud also states⁹ that the gradient of the Altar’s large ramp was 3 ½ cubits and 1 1/3 fingerbreadths for each cubit of height. This figure is derived as follows: The Altar (not counting its horns) was 9 cubits high. The length of the ramp’s incline was 32 cubits. 9 times 3 cubits equals 27 cubits. 9 times half a cubit equals 4 ½ cubits. Adding the 27 cubits and the 4 1/2 cubits produces a sum of 31 ½ cubits, which is still half a cubit short of the length of the ramp. Since these cubits are equal to 6 handbreadths, half a cubit equals 3 handbreadths. Each handbreadth equals 4 fingerbreadths, so 3 handbreadths equal 12 fingerbreadths. Thus for each of the nine cubits of the Altar’s height, there is an additional fingerbreadth and 1/3. Thus the gradient of the Altar was 3 ½ cubits and 1 1/3 fingerbreadths for each cubit of height.
 
 footnotes:
-⁹ Zevachim
+⁹ Zevachim 63a.
 
 
 ###### The Third Beit HaMikdash 43:4
@@ -3266,11 +3266,11 @@ footnotes:
 וְכָל זֶה הַמִּשּׁוֹר הַגָּדוֹל בַּעֲבוּר הַכֹּהֲנִים הַנֹּשְׂאִין אֵבְרֵי הַקָּרְבָּנוֹת הַכְּבֵדִים (רש"י שם), שֶׁיֵּלְכוּ שֶׁלֹּא עַל יְדֵי הַדְּחָק. דְּהָא אֲפִלּוּ מִתְלַקֵּט עֲשָׂרָה מִתּוֹךְ אַרְבַּע הֲוָה הִלּוּךְ עַל יְדֵי הַדְּחָק, כְּמוֹ שֶׁהוֹכִיחוּ הַתּוֹסָפוֹת (שם ד"ה כל) מִשַּׁבָּת (ק.) וְעֵרוּבִין (נח:).
 
 
-The ramp was built with such a gentle incline to enable the *kohanim* to ascend while carrying the heavy limbs of the sacrificial animals.¹⁰ A rise of 10 cubits within 4 cubits of length is considered as difficult walking, as *Tosafos* explains.¹¹ based on *Shabbos* 100a and *Eruvin* 58b. Hence, the ramp was built in a manner that allowed for a far gentler rise.
+The ramp was built with such a gentle incline to enable the *kohanim* to ascend while carrying the heavy limbs of the sacrificial animals.¹⁰ A rise of 10 cubits within 4 cubits of length is considered as difficult walking, as *Tosafos* explains.¹¹ Hence, the ramp was built in a manner that allowed for a far gentler rise.
 
 footnotes:
 ¹⁰ Rashi, Zevachim, loc. cit.
-¹¹ Zevachim, loc. cit.,
+¹¹ Zevachim, loc. cit., based on Shabbos 100a and Eruvin 58b.
 
 
 ###### The Third Beit HaMikdash 43:5
@@ -3285,13 +3285,13 @@ footnotes:
 ² כוונת רבינו, נראה שאע”פ שמקום המזבח מכוון ביותר ולא ישתנה, הרי מדות הבית והחצרות ודאי ישתנו כמפורש בכתוב, וע”כ ביחס למקדש עצמו (מול הפתח ומקומו בתוך החצר וכדו’) יש להסתפק האיך יהיה מקומו, וכמו שמפרש לקמן.
 
 
-Based on the above concepts, it is necessary to contemplate where the Altar will be located in the Future *Beis HaMikdash*; may it be built speedily, in our days. There is no doubt that its place on Mount Moriah will not change from where it was in the past. As the Talmud states,¹² 62a. “It was taught, ‘Rabbi Eliezer ben Yaakov relates: Three prophets ascended with [the Jewish people] from the exile: one gave testimony concerning the Altar and its location.’ ” The Sages required this testimony to ensure that the Altar’s location would not be changed. *Rambam*¹³ 2:1-3. and *Sefer Mitzvos Gadol*¹⁴ also rule in this manner. The question, however, is whether the design of the structure around the Altar will change, while the Altar will remain in its original location.¹⁵, there is no requirement that the Holy of Holies be located in the same place as it was in the Second *Beis HaMikdash.* It is obvious from the narrative in *Yechezkel* that the dimensions of the Courtyard and the building of the *Beis HaMikdash* in the Future will differ from their dimensions in the Second *Beis HaMikdash*. Hence, it is possible that the position of the Altar with regard to the Holy of Holies will also be different. After all, as explained above,¹⁶ the Courtyard in the Future *Beis HaMikdash* will not resemble the Courtyard in the previous *Batei HaMikdash* (see secs. 36-37)*.*
+Based on the above concepts, it is necessary to contemplate where the Altar will be located in the Future *Beis HaMikdash*; may it be built speedily, in our days. There is no doubt that its place on Mount Moriah will not change from where it was in the past. As the Talmud states,¹² “It was taught, ‘Rabbi Eliezer ben Yaakov relates: Three prophets ascended with [the Jewish people] from the exile: one gave testimony concerning the Altar and its location.’ ” The Sages required this testimony to ensure that the Altar’s location would not be changed. *Rambam*¹³ and *Sefer Mitzvos Gadol*¹⁴ also rule in this manner. The question, however, is whether the design of the structure around the Altar will change, while the Altar will remain in its original location.¹⁵ After all, as explained above,¹⁶ the Courtyard in the Future *Beis HaMikdash* will not resemble the Courtyard in the previous *Batei HaMikdash* (see secs. 36-37)*.*
 
 footnotes:
-¹² Ibid.
-¹³ Hilchos Beis HaBechirah
+¹² Ibid. 62a.
+¹³ Hilchos Beis HaBechirah 2:1-3.
 ¹⁴ Positive commandment 163.
-¹⁵ In contrast to the Altar and its location, in the Future Beis HaMikdash
+¹⁵ In contrast to the Altar and its location, in the Future Beis HaMikdash, there is no requirement that the Holy of Holies be located in the same place as it was in the Second Beis HaMikdash.  It is obvious from the narrative in Yechezkel that the dimensions of the Courtyard and the building of the Beis HaMikdash in the Future will differ from their dimensions in the Second Beis HaMikdash. Hence, it is possible that the position of the Altar with regard to the Holy of Holies will also be different.
 ¹⁶ See sections 36-37.
 
 
@@ -3308,10 +3308,10 @@ footnotes:
 ³ ל”ב של מזבח ושלושים של כבש. וכמ”ש רבינו לעיל בסמוך.
 
 
-In Tractate *Yoma,*¹⁷ 16a. Rabbi Yehudah states that the Altar was situated in the center of the Courtyard. Ten cubits of the Altar’s space were opposite the 10 cubits of the entrance to the Sanctuary, and there were 11 cubits on the north side of the Altar and 11 cubits on the south side of the Altar.¹⁸ Thus the Altar was positioned in front of the Sanctuary and its walls. According to this opinion, it can be postulated that, in the Future, the Sanctuary will be built so that its entrance will be opposite the center of the Altar, as it was in the First *Beis HaMikdash*. This layout will provide for ample space for the Altar and its ramp. To explain: The Courtyard is 100 cubits from north to south and the Altar is 32 cubits wide. If the Altar is placed in the exact center, it will extend 16 cubits to the north. Thus, there will be 66 cubits¹⁹ from the Altar’s northern side to the Courtyard’s southern wall. As mentioned, the Altar and its ramp will cover only 62 cubits. Thus, there will be an additional 4 cubits between the ramp and the Courtyard’s southern wall.
+In Tractate *Yoma,*¹⁷ Rabbi Yehudah states that the Altar was situated in the center of the Courtyard. Ten cubits of the Altar’s space were opposite the 10 cubits of the entrance to the Sanctuary, and there were 11 cubits on the north side of the Altar and 11 cubits on the south side of the Altar.¹⁸ Thus the Altar was positioned in front of the Sanctuary and its walls. According to this opinion, it can be postulated that, in the Future, the Sanctuary will be built so that its entrance will be opposite the center of the Altar, as it was in the First *Beis HaMikdash*. This layout will provide for ample space for the Altar and its ramp. To explain: The Courtyard is 100 cubits from north to south and the Altar is 32 cubits wide. If the Altar is placed in the exact center, it will extend 16 cubits to the north. Thus, there will be 66 cubits¹⁹ from the Altar’s northern side to the Courtyard’s southern wall. As mentioned, the Altar and its ramp will cover only 62 cubits. Thus, there will be an additional 4 cubits between the ramp and the Courtyard’s southern wall.
 
 footnotes:
-¹⁷ Yoma
+¹⁷ Yoma 16a.
 ¹⁸ I.e., the Altar was 32 cubits wide. In relation to the entrance to the Sanctuary, there were 10 cubits opposite the entrance and 11 cubits on either side.
 ¹⁹ I.e., 50 (half the width of Courtyard) + 16 (half the width of the Altar).
 
@@ -3324,12 +3324,12 @@ footnotes:
 וְכֵן נַמִּי לְר' שִׁמְעוֹן בֶּן יוֹחָאי, דְּאָמַר בְּפֶרֶק אֵיזֶהוּ מְקוֹמָן (זבחים נג) דְּכֻלֵּיהּ מִזְבֵּחַ בַּצָּפוֹן קָאֵי, חוּץ מִיסוֹד דְּרוֹמִי דְּבֵיהּ מְקַיְּמִינַן לִפְנֵי ה'. לְדִידֵיהּ נַמִּי לָא קַשְׁיָא, דְּהָא לְעוֹלָם הַכֶּבֶשׁ בַּדָּרוֹם, לְקַיֵּם פְּנוֹת קָדִים (יחזקאל מג, יז), וְכֵיוָן שֶׁכָּל הַמִּזְבֵּחַ לַצָּפוֹן, הִנֵּה לְךָ מָקוֹם מְרֻוָּח לַכֶּבֶשׁ בַּדָּרוֹם, יוֹתֵר מִדִּלְרַבִּי יְהוּדָה.
 
 
-Similarly, there is no difficulty according to Rabbi Shimon bar Yochai, who maintains²⁰ 53a. that the entire Altar was positioned on the northern side of the Sanctuary with exception of its southern foundation. Even according to this opinion, it could still be said that the Altar was positioned “before God,”²¹ 4:18, 16:18. i.e., opposite the entrance to the Sanctuary. According to Rabbi Shimon bar Yochai, the Altar’s ramp was located on the south side, so that the *kohanim* ascending the Altar could fulfill the charge that one who turns should turn to the east.²² 43:17; see sec. 43, above. Since Rabbi Shimon maintains that the entire Altar was positioned in the north, according to his approach there was even more space between the ramp and the southern wall than according to Rabbi Yehudah’s approach.
+Similarly, there is no difficulty according to Rabbi Shimon bar Yochai, who maintains²⁰ that the entire Altar was positioned on the northern side of the Sanctuary with exception of its southern foundation. Even according to this opinion, it could still be said that the Altar was positioned “before God,”²¹ i.e., opposite the entrance to the Sanctuary. According to Rabbi Shimon bar Yochai, the Altar’s ramp was located on the south side, so that the *kohanim* ascending the Altar could fulfill the charge that one who turns should turn to the east.²² Since Rabbi Shimon maintains that the entire Altar was positioned in the north, according to his approach there was even more space between the ramp and the southern wall than according to Rabbi Yehudah’s approach.
 
 footnotes:
-²⁰ Zevachim
-²¹ Vayikra
-²² Yechezkel
+²⁰ Zevachim 53a.
+²¹ Vayikra 4:18, 16:18.
+²² Yechezkel 43:17; see sec. 43, above.
 
 
 ###### The Third Beit HaMikdash 43:8
@@ -3340,12 +3340,12 @@ footnotes:
 אֲבָל לְרַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב דְּתַנָּא הָתָם (זבחים נט) וּבְיוֹמָא (טז) וּבְכַמָּה דּוּכְתֵי (שם לז), דְּכֻלֵּיהּ מִזְבֵּחַ בַּדָּרוֹם קָאֵי, דְּתָנֵי "צָפֹנָה לִפְנֵי ה'" שֶׁיְּהֵא צָפוֹן פָּנוּי מִכְּלוּם וַאֲפִלּוּ מִן הַמִּזְבֵּחַ. וּבְתוֹרַת כֹּהֲנִים תַּנְיָא בְּהֶדְיָא בפ"ז (ויקרא א, יא) צָפֹנָה לִפְנֵי ה' שֶׁהַצָּפוֹן פָּנוּי, דִּבְרֵי ר' אֱלִיעֶזֶר בֶּן יַעֲקֹב: הַמִּזְבֵּחַ מְכֻוָּן כְּנֶגֶד חֲצִי פִּתְחוֹ שֶׁל הֵיכַל, וּכְּנֶגֶד אֶחָד מִן הַדְּלָתוֹת מָשׁוּךְ כְּלַפֵּי הַדָּרוֹם, עכ"ל.
 
 
-There is, however, a difficulty according to Rabbi Eliezer ben Yaakov’s approach. In Tractates *Zevachim* and *Yoma,*²³ 59a; *Yoma* 16a, 37a. *et al.,* he maintains that the entire Altar was in the south. As stated in those sources, it is written that the sacrifices of the most sacred order must be slaughtered “in the north, before God.”²⁴ 1:11. Rabbi Eliezer ben Yaakov understands the verse as intimating that the northern portion of the Courtyard must be empty, containing neither sacred vessels, nor the Altar. *Toras Kohanim*²⁵ sec. 67. explicitly states: “ ‘In the north, before God,’ the northern portion of the Courtyard must be empty,” these are the words of Rabbi Eliezer ben Yaakov. [According to him,] the Altar was positioned in front of half the entrance to the Sanctuary, in front of one of the doors, and extended to the south.
+There is, however, a difficulty according to Rabbi Eliezer ben Yaakov’s approach. In Tractates *Zevachim* and *Yoma,*²³ *et al.,* he maintains that the entire Altar was in the south. As stated in those sources, it is written that the sacrifices of the most sacred order must be slaughtered “in the north, before God.”²⁴ Rabbi Eliezer ben Yaakov understands the verse as intimating that the northern portion of the Courtyard must be empty, containing neither sacred vessels, nor the Altar. *Toras Kohanim*²⁵ explicitly states: “ ‘In the north, before God,’ the northern portion of the Courtyard must be empty,” these are the words of Rabbi Eliezer ben Yaakov. [According to him,] the Altar was positioned in front of half the entrance to the Sanctuary, in front of one of the doors, and extended to the south.
 
 footnotes:
-²³ Zevachim
-²⁴ Vayikra
-²⁵ Toras Kohanim,
+²³ Zevachim 59a; Yoma 16a, 37a.
+²⁴ Vayikra 1:11.
+²⁵ Toras Kohanim, sec. 67.
 
 
 ###### The Third Beit HaMikdash 43:9
@@ -3367,13 +3367,13 @@ Thus, according to Rabbi Eliezer ben Yaakov, there is a difficulty, for in the F
 וּמַה גַּם שֶׁמִּשְׁנַת ר' אֱלִיעֶזֶר בֶּן יַעֲקֹב קַב וְנָקִי (גיטין סז.). וְתוּ, סָתַם רַבֵּנוּ הַקָּדוֹשׁ כַּוָּתֵיהּ בפ"ג דְּיוֹמָא (לז.), דִּתְנַן הָתָם לִצְפוֹן הַמִּזְבֵּחַ. וְדִיֵּק תַּלְמוּדָא, מִדְּקָאָמַר לִצְפוֹן הַמִּזְבֵּחַ, מִכְּלַל דְּמִזְבֵּחַ לָאו בַּצָּפוֹן קָאֵי. מַנִּי ר' אֱלִיעֶזֶר בֶּן יַעֲקֹב הִיא; דְּתַנְיָא צָפֹנָה לִפְנֵי ה' שֶׁיְּהֵא צָפוֹן כֻּלּוֹ פָּנוּי, דִּבְרֵי ר' אֱלִיעֶזֶר בֶּן יַעֲקֹב.
 
 
-It is desirable to resolve the issue according to Rabbi Eliezer ben Yaakov’s understanding, for our Sages²⁶ 67a. describe his teachings as, “precise and pure.” Moreover, in his redaction of the *Mishnah, Rabbeinu* *HaKadosh, Yoma,* ch. 3,²⁷ 3:9. states a teaching regarding the Altar based on Rabbi Eliezer ben Yaakov’s understanding, without mentioning him by name.²⁸ Thus, on the *mishnah’s* words, “to the north of the Altar,” the Talmud comments:²⁹ 37a. “To the north of the Altar”: From this, one can conclude that the Altar is not located in the north. Whose approach does this follow: Rabbi Eliezer ben Yaakov’s, as it is taught, “ ‘In the north, before God,’ ‘i.e., the northern portion of the Courtyard must be entirely empty,’ these are the words of Rabbi Eliezer ben Yaakov.”
+It is desirable to resolve the issue according to Rabbi Eliezer ben Yaakov’s understanding, for our Sages²⁶ describe his teachings as, “precise and pure.” Moreover, in his redaction of the *Mishnah, Rabbeinu* *HaKadosh, Yoma,* ch. 3,²⁷ states a teaching regarding the Altar based on Rabbi Eliezer ben Yaakov’s understanding, without mentioning him by name.²⁸ Thus, on the *mishnah’s* words, “to the north of the Altar,” the Talmud comments:²⁹ “To the north of the Altar”: From this, one can conclude that the Altar is not located in the north. Whose approach does this follow: Rabbi Eliezer ben Yaakov’s, as it is taught, “ ‘In the north, before God,’ ‘i.e., the northern portion of the Courtyard must be entirely empty,’ these are the words of Rabbi Eliezer ben Yaakov.”
 
 footnotes:
-²⁶ Gittin
-²⁷ Yoma
+²⁶ Gittin 67a.
+²⁷ Yoma 3:9.
 ²⁸ Usually, that is a sign that the opinion cited is accepted by the majority of Sages.
-²⁹ Yoma
+²⁹ Yoma 37a.
 
 
 ###### The Third Beit HaMikdash 43:11
@@ -3387,10 +3387,10 @@ footnotes:
 ¹ רבינו מביא דברי הכס”מ (שם) שלומד בשיטת הרמב”ם שפוסק כראב”י, אולם רבינו מאריך להוכיח מכמה ראיות שאין שיטת הרמב”ם כראב”י, ורבינו הניף ידו שנית בתוי”ט (יומא פ”ג מ”ט) להוכיח כן דלא ככ”מ. ומציין שם לדבריו כאן.
 
 
-Similarly, *Rambam* rules in this manner in the third chapter of *Hilchos Avodas Yom HaKippurim,*³⁰ 3:2, see below in the text where this ruling is discussed. as explained by the *Kessef Mishneh.* Hence, there is a great difficulty regarding his understanding of the Altar’s position in the Future *Beis HaMikdash*.
+Similarly, *Rambam* rules in this manner in the third chapter of *Hilchos Avodas Yom HaKippurim,*³⁰ as explained by the *Kessef Mishneh.* Hence, there is a great difficulty regarding his understanding of the Altar’s position in the Future *Beis HaMikdash*.
 
 footnotes:
-³⁰ Hilchos Avodas Yom HaKippurim
+³⁰ Hilchos Avodas Yom HaKippurim 3:2, see below in the text where this ruling is discussed.
 
 
 ###### The Third Beit HaMikdash 43:12
@@ -3401,12 +3401,12 @@ footnotes:
 וְאַשְׁכַּחְנָא בַּתּוֹסָפוֹת פֶּרֶק קָדְשֵׁי קָדָשִׁים (זבחים סג. ד"ה כל) שֶׁתָּמְהוּ לְמַאן דְּאָמַר כֻּלֵּיהּ מִזְבֵּחַ בַּדָּרוֹם קָאֵי. אִם כֵּן, מִזְבֵּחַ שֶׁל מֹשֶׁה, לְמַאן דְּאָמַר שֶׁגָּבְהוֹ עֶשֶׂר, לֹא מַשְׁכַּחַת לְכָל הַיּוֹתֵר גֹּבַהּ שִׁפּוּעַ הַכֶּבֶשׁ כִּי אִם עֶשְׂרִים וְכוּ'. וַהֲוָה לֵיהּ הִלּוּךְ עַל יְדֵי הַדְּחָק וְכוּ', כִּדְמוּכָח בְּשַׁבָּת (ק.) וְעֵרוּבִין (נח:) בְּמִתְלַקֵּט עֲשָׂרָה מִתּוֹךְ אַרְבַּע דְּהָוֵה רְשׁוּת הַיָּחִיד, עכ"ל.
 
 
-*Tosafos,* in their gloss to *Zevachim,*³¹ 63a, *s.v. kol.* mentions a further difficulty according to the opinion that the Altar was located entirely in the southern portion of the Courtyard: In the Sanctuary that accompanied the Jews through the desert, the width of the Courtyard from north to south was 50 cubits. Thus, the southern portion of the Courtyard measured 25 cubits. The Altar was 5 cubits wide. This leaves a maximum of 20 cubits for the length of the ramp. Now, according to Rabbi Yossi,³² 59b. the Altar was 10 cubits high. Thus, according to his view, one would have to ascend 10 cubits using a ramp that spanned a maximum length of 20 cubits. This would be a steep incline, which would be considered walking with difficulty. Indeed, our Sages³³ 100a; *Eruvin* 58b. categorize a mound with an even smaller gradient as a private domain for that reason.
+*Tosafos,* in their gloss to *Zevachim,*³¹ mentions a further difficulty according to the opinion that the Altar was located entirely in the southern portion of the Courtyard: In the Sanctuary that accompanied the Jews through the desert, the width of the Courtyard from north to south was 50 cubits. Thus, the southern portion of the Courtyard measured 25 cubits. The Altar was 5 cubits wide. This leaves a maximum of 20 cubits for the length of the ramp. Now, according to Rabbi Yossi,³² the Altar was 10 cubits high. Thus, according to his view, one would have to ascend 10 cubits using a ramp that spanned a maximum length of 20 cubits. This would be a steep incline, which would be considered walking with difficulty. Indeed, our Sages³³ categorize a mound with an even smaller gradient as a private domain for that reason.
 
 footnotes:
-³¹ Zevachim,
-³² Ibid.
-³³ Shabbos
+³¹ Zevachim, 63a, s.v. kol.
+³² Ibid. 59b.
+³³ Shabbos 100a; Eruvin 58b.
 
 
 ###### The Third Beit HaMikdash 43:13
@@ -3420,13 +3420,13 @@ footnotes:
 ¹ ס”ב אַמּוֹת הַמִּזְבֵּחַ וְהַכֶּבֶשׁ, וְי”ב אַמּוֹת וּמֶחֱצָה מֵהַכֶּבֶשׁ עַד כֹּתֶל דְּרוֹמִי.
 
 
-Furthermore, an explanation is also necessary regarding the Altar’s position in the Second *Beis HaMikdash*, according to the opinion that the Altar was located entirely in the southern portion of the Courtyard. The *Mishnah* in Tractate *Middos*³⁴ 5:1-2. delineates the 135 cubits of the width of the Courtyard as follows: “The Altar and the ramp occupied 62 cubits. There were 8 cubits between the Altar and the rings (used for slaughter), the area of the rings comprised 24 cubits. There were 4 cubits between the rings and the tables and 4 cubits between the tables and the pillars.³⁵ to this *mishnah,* which explains different interpretations regarding the space the tables themselves comprised, and why that space was not included in this calculation. There were 8 cubits between the pillars and the [northern] wall of the Courtyard. The remainder comprised the space between the ramp and the [southern] wall and the space of the pillars.” Now when the remainder, 25 cubits, is divided in 2 – which is logical, even though it is not explicitly stated – there will be 12 ½ cubits for the pillars and 12 ½ cubits between the southern wall and the ramp. Thus, the space from the southern wall until the end of the Altar will be 74 ½ cubits – 62 cubits for the ramp and the Altar and 12 ½ cubits between the southern wall and the ramp. Now, the southern half of the Courtyard only measured 67 ½ cubits (i.e., 135 ½ cubits divided by 2). Thus, *Tosafos*³⁶ 59b, *s.v. sheyihe.* states that one must carefully interpret the *mishnah* in *Middos* so that it will not present a difficulty to Rabbi Eliezer ben Yaakov, who maintains that the entire Altar was located in the southern portion of the Courtyard, for in Tractate *Yoma,*³⁷ 16a. our Sages explain that the *mishnah* in *Middos* follows Rabbi Eliezer ben Yaakov’s approach.
+Furthermore, an explanation is also necessary regarding the Altar’s position in the Second *Beis HaMikdash*, according to the opinion that the Altar was located entirely in the southern portion of the Courtyard. The *Mishnah* in Tractate *Middos*³⁴ delineates the 135 cubits of the width of the Courtyard as follows: “The Altar and the ramp occupied 62 cubits. There were 8 cubits between the Altar and the rings (used for slaughter), the area of the rings comprised 24 cubits. There were 4 cubits between the rings and the tables and 4 cubits between the tables and the pillars.³⁵ There were 8 cubits between the pillars and the [northern] wall of the Courtyard. The remainder comprised the space between the ramp and the [southern] wall and the space of the pillars.” Now when the remainder, 25 cubits, is divided in 2 – which is logical, even though it is not explicitly stated – there will be 12 ½ cubits for the pillars and 12 ½ cubits between the southern wall and the ramp. Thus, the space from the southern wall until the end of the Altar will be 74 ½ cubits – 62 cubits for the ramp and the Altar and 12 ½ cubits between the southern wall and the ramp. Now, the southern half of the Courtyard only measured 67 ½ cubits (i.e., 135 ½ cubits divided by 2). Thus, *Tosafos*³⁶ states that one must carefully interpret the *mishnah* in *Middos* so that it will not present a difficulty to Rabbi Eliezer ben Yaakov, who maintains that the entire Altar was located in the southern portion of the Courtyard, for in Tractate *Yoma,*³⁷ our Sages explain that the *mishnah* in *Middos* follows Rabbi Eliezer ben Yaakov’s approach.
 
 footnotes:
-³⁴ Middos
-³⁵ See Tosafos Yom Tov
-³⁶ Zevachim
-³⁷ Yoma
+³⁴ Middos 5:1-2.
+³⁵ See Tosafos Yom Tov to this mishnah, which explains different interpretations regarding the space the tables themselves comprised, and why that space was not included in this calculation.
+³⁶ Zevachim 59b, s.v. sheyihe.
+³⁷ Yoma 16a.
 
 
 ###### The Third Beit HaMikdash 43:14
@@ -3437,10 +3437,10 @@ footnotes:
 וְרַשִׁ"י ז"ל בְּפֶרֶק קַמָּא דְּיוֹמָא (יז.) מוֹקִי הַךְ מַתְנִיתִין, שֶׁאֵין בֵּין הַכֶּבֶשׁ וְלַכֹּתֶל כִּי אִם חָמֵשׁ אַמּוֹת וּמֶחֱצָה, וְהַכֶּבֶשׁ וְהַמִּזְבֵּחַ שִׁשִּׁים וּשְׁתַּיִם. הֲרֵי הַמִּזְבֵּחַ כֻּלּוֹ בַּדָּרוֹם שֶׁהוּא ס"ז אַמָּה וּמֶחֱצָה. וְכָלָה הַמִּזְבֵּחַ בְּסוֹף דָּרוֹם בְּאֶמְצַע הָעֲזָרָה, וְהַנּוֹתָר כֻּלּוֹ לִמְקוֹם הַנַּנָּסִין, וְלֹא דִּקְדֵּק הַתַּנָּא לְחַלְּקוֹ לַחֲצָאִין. כֵּן כָּתַב רַשִׁ"י ז"ל.
 
 
-In his commentary to *Yoma,*³⁸ 17a, see *Rashi* there. *Rashi* explains the above *mishnah* as teaching that there were only 5 ½ cubits between the ramp and the southern wall. *Rashi* bases his statement on the following calculation: As mentioned above, the Altar and the ramp occupied 62 cubits. Thus the entire Altar was situated in the southern portion of the Courtyard, which measured 67 ½ cubits. The Altar marked the end of that area. Thus, there were 5 ½ cubits between the ramp and the southern wall. The remainder of the 25 cubits alluded to by the *mishnah* in *Middos* were allocated to the pillars. Thus, these 25 cubits were not divided equally.
+In his commentary to *Yoma,*³⁸ *Rashi* explains the above *mishnah* as teaching that there were only 5 ½ cubits between the ramp and the southern wall. *Rashi* bases his statement on the following calculation: As mentioned above, the Altar and the ramp occupied 62 cubits. Thus the entire Altar was situated in the southern portion of the Courtyard, which measured 67 ½ cubits. The Altar marked the end of that area. Thus, there were 5 ½ cubits between the ramp and the southern wall. The remainder of the 25 cubits alluded to by the *mishnah* in *Middos* were allocated to the pillars. Thus, these 25 cubits were not divided equally.
 
 footnotes:
-³⁸ Ibid.
+³⁸ Ibid. 17a, see Rashi there.
 
 
 ###### The Third Beit HaMikdash 43:15
@@ -3454,11 +3454,11 @@ footnotes:
 ¹ נראה כוונת רבינו א) דעת ר”י הנ”ל שמזבח מכוון ממש לאמצע. ב) דעת רשב”י שמזבח לגמרי בצפון. ג) דעת ראב”י שמזבח לגמרי בדרום. והדעה ברמב”ם הנ”ל שהמזבח בדרום, אלא שנמשך עוד שבע אמות לצד צפון עיי”ש, וע”ז כתב רבינו שי”ל שהוא שיטה רביעית דלא כשלש שיטות הנ”ל.
 
 
-*Rambam* follows a different approach. In his *Hilchos Beis HaBechirah,* ch. 5,³⁹ 5:15. *Rambam* clearly states that the 25 cubits, were divided equally, half on either side of the Courtyard. Thus, according to *Rambam,* there were only 60 ½ cubits from the northern wall of the Courtyard until the Altar. It cannot be argued that the opinion presented in this *mishnah* in *Middos* presents a fourth opinion, differing with Rabbi Eliezer ben Yaakov and differing with the other Sages mentioned above, following the conclusion of *Rashi* in *Yoma.* For even were one to say that the *mishnah* in *Middos* presents another opinion, *Rambam’s* rulings reflect a contradiction: In *Hilchos Beis HaBechirah, Rambam* follows the opinion of the *mishnah* in *Middos.* However, in *Hilchos Avodas Yom HaKippurim,*⁴⁰ 3:2. *Rambam* rules according to Rabbi Eliezer ben Yaakov, quoting the *mishnah,* which states, “to the north of the Altar,” as *Kessef Mishneh* explains in his gloss to the latter teaching.
+*Rambam* follows a different approach. In his *Hilchos Beis HaBechirah,* ch. 5,³⁹ *Rambam* clearly states that the 25 cubits, were divided equally, half on either side of the Courtyard. Thus, according to *Rambam,* there were only 60 ½ cubits from the northern wall of the Courtyard until the Altar. It cannot be argued that the opinion presented in this *mishnah* in *Middos* presents a fourth opinion, differing with Rabbi Eliezer ben Yaakov and differing with the other Sages mentioned above, following the conclusion of *Rashi* in *Yoma.* For even were one to say that the *mishnah* in *Middos* presents another opinion, *Rambam’s* rulings reflect a contradiction: In *Hilchos Beis HaBechirah, Rambam* follows the opinion of the *mishnah* in *Middos.* However, in *Hilchos Avodas Yom HaKippurim,*⁴⁰ *Rambam* rules according to Rabbi Eliezer ben Yaakov, quoting the *mishnah,* which states, “to the north of the Altar,” as *Kessef Mishneh* explains in his gloss to the latter teaching.
 
 footnotes:
-³⁹ Hilchos Beis HaBechirah
-⁴⁰ Hilchos Avodas Yom Kippurim
+³⁹ Hilchos Beis HaBechirah 5:15.
+⁴⁰ Hilchos Avodas Yom Kippurim 3:2.
 
 
 ###### The Third Beit HaMikdash 43:16
@@ -3469,11 +3469,11 @@ footnotes:
 וְהוּא ז"ל (בכס"מ פ"ג מעבודת יוה"כ ה"ב) הִגִּיהַּ מִשּׁוּם כָּךְ בְּפֶרֶק ד' מֵהִלְכוֹת עֲבוֹדַת יוֹם הַכִּפּוּרִים בְּמַה שֶּׁכָּתוּב 'וּפָרוֹ הָיָה עוֹמֵד בֵּין הָאוּלָם וְלַמִּזְבֵּחַ', שֶׁצָּרִיךְ לוֹמַר כְּבֵין הָאוּלָם וְלַמִּזְבֵּחַ דְּהָכִי הוּא לְר' אֱלִיעֶזֶר בֶּן יַעֲקֹב, וְלֹא הִרְגִּישׁ בְּהַךְ דפ"ה מֵהִלְכוֹת בֵּית הַבְּחִירָה.
 
 
-For this reason, *Kessef Mishneh* maintains that an emendation should be made to *Rambam’s* text in ch. 4 of *Hilchos Avodas Yom HaKippurim,* which states:⁴¹ 4:1. “His bull would stand between the *Ulam* and the Altar,” maintaining the text should read, “would stand opposite the place of the *Ulam* and the Altar,”⁴² but rather in a place opposite that area. without taking into account *Rambam’s* statements in ch. 5 of *Hilchos Beis HaBechirah.*
+For this reason, *Kessef Mishneh* maintains that an emendation should be made to *Rambam’s* text in ch. 4 of *Hilchos Avodas Yom HaKippurim,* which states:⁴¹ “His bull would stand between the *Ulam* and the Altar,” maintaining the text should read, “would stand opposite the place of the *Ulam* and the Altar,”⁴² without taking into account *Rambam’s* statements in ch. 5 of *Hilchos Beis HaBechirah.*
 
 footnotes:
-⁴¹ Ibid.
-⁴² I.e., the bull would be standing in the northern part of the Courtyard. Since, according to Rabbi Eliezer ben Yaakov, the Altar did not extend into the northern part of the Courtyard, it cannot be said that it was standing between the Altar and the Ulam,
+⁴¹ Ibid. 4:1.
+⁴² I.e., the bull would be standing in the northern part of the Courtyard. Since, according to Rabbi Eliezer ben Yaakov, the Altar did not extend into the northern part of the Courtyard, it cannot be said that it was standing between the Altar and the Ulam, but rather in a place opposite that area.
 
 
 ###### The Third Beit HaMikdash 43:17
@@ -3484,15 +3484,15 @@ footnotes:
 וְתוּ קַשְׁיָא לָן, בְּהָא דְּכָתַב הָרַמְבָּ"ם ז"ל (פ"ה מבית הבחירה הט"ז) דְּרִבּוּעַ מְקוֹם הַשְּׁחִיטָה הוּא, אֵלּוּ ס' אַמָּה וּמֶחֱצָה עַל ע"ו אַמָּה שֶׁמֵּהַתְחָלַת עֲזָרָה זוֹ לְמִזְרָחָהּ עַד לִפְנֵי הָאוּלָם. וְכֵן הִסְכִּים שֵׁנִית לִדְבָרִים אֵלּוּ בְּרֵישׁ פ"ה מֵהִלְכוֹת מַעֲשֵׂה הַקָּרְבָּנוֹת. וְקַשְׁיָא, אַמַּאי לֹא מְרַבְּעוֹ עַל רֹחַב חֲצִי הֶחָצֵר כֻּלָּהּ שֶׁהִיא ס"ז אַמָּה וּמֶחֱצָה, דְּהָא הַךְ דְּפָסַק הָתָם, הוּא אַלִּבָּא דְּרַבִּי דְּפֶרֶק ב' דִּזְבָחִים (כ.) וּפֶרֶק ג' דְּיוֹמָא (לו.) דִּסְבִירָא לֵיהּ, דְּאַף לַצָּפוֹן מְקוֹם דְּרִיסַת רַגְלֵי הַכֹּהֲנִים וְיִשְׂרָאֵל מְקוֹם שְׁחִיטָה הוּא. וּשָׁקִיל וְטָרִי הָתָם תַּלְמוּדָא, דְּרַבִּי מוֹסִיף אַדְּרַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן דִּסְבִירָא לֵיהּ שֶׁבֵּין הָאוּלָם וְלַמִּזְבֵּחַ כָּשֵׁר כָּל רוּחַ צְפוֹנִית. וְאִם כֵּן, רַבִּי דְּמוֹסִיף, סְבִירָא לֵיהּ שֶׁכָּל רוּחַ צְפוֹנִית כָּשֵׁר, וְיַעֲלֶה הָרִבּוּעַ לס"ז וּמֶחֱצָה עַל ע"ו, וְהָכִי הֲוָה לֵיהּ לְהָרַמְבָּ"ם לְרַבֵּעַ כֵּיוָן דְּפָסַק כְּרַבִּי.
 
 
-There is a further difficulty in *Rambam’s* rulings: *Rambam* rules⁴³ 5:16. that the rectangle in the northern portion of the Courtyard, where sacrifices of the highest degree of sanctity were slaughtered, measured 60 ½ cubits⁴⁴ by 76 cubits (the length from the eastern wall until the *Ulam*). He reiterates this concept at the beginning of *Hilchos Maaseh HaKorbanos,* ch. 5.⁴⁵ 5:2. A question arises: Why wasn’t the entire 67 ½ cubits of the northern portion of the Courtyard included in this measure? For *Rambam* follows the ruling of Rabbi Yehudah *HaNasi* who maintains⁴⁶ 20a; *Yoma* 36a. that even the northern portion of the Courtyard that is in the Courtyard of the Israelites and the Courtyard of the *Kohanim,*⁴⁷ is an acceptable place for the slaughter of these sacrifices. Similarly, in those sources, the Talmud discusses and concludes that Rabbi Yehudah *HaNasi* adds further space in addition to that mentioned by Rabbi Eliezer ben Shimon, who maintains that it is even acceptable to slaughter these sacrifices in the area between the *Ulam* and the Altar. Thus, according to Rabbi Yehudah *HaNasi,* it is acceptable to slaughter these sacrificial animals in the entire rectangle of 67 ½ by 76⁴⁸ has explained, there is an even greater portion that the Altar does not cover. cubits. Seemingly, this is problematic: Since *Rambam* accepts Rabbi Yehudah *HaNasi’s* opinion, he should have mentioned this entire area.
+There is a further difficulty in *Rambam’s* rulings: *Rambam* rules⁴³ that the rectangle in the northern portion of the Courtyard, where sacrifices of the highest degree of sanctity were slaughtered, measured 60 ½ cubits⁴⁴ by 76 cubits (the length from the eastern wall until the *Ulam*). He reiterates this concept at the beginning of *Hilchos Maaseh HaKorbanos,* ch. 5.⁴⁵ A question arises: Why wasn’t the entire 67 ½ cubits of the northern portion of the Courtyard included in this measure? For *Rambam* follows the ruling of Rabbi Yehudah *HaNasi* who maintains⁴⁶ that even the northern portion of the Courtyard that is in the Courtyard of the Israelites and the Courtyard of the *Kohanim,*⁴⁷ is an acceptable place for the slaughter of these sacrifices. Similarly, in those sources, the Talmud discusses and concludes that Rabbi Yehudah *HaNasi* adds further space in addition to that mentioned by Rabbi Eliezer ben Shimon, who maintains that it is even acceptable to slaughter these sacrifices in the area between the *Ulam* and the Altar. Thus, according to Rabbi Yehudah *HaNasi,* it is acceptable to slaughter these sacrificial animals in the entire rectangle of 67 ½ by 76⁴⁸ cubits. Seemingly, this is problematic: Since *Rambam* accepts Rabbi Yehudah *HaNasi’s* opinion, he should have mentioned this entire area.
 
 footnotes:
-⁴³ Hilchos Beis HaBechirah
+⁴³ Hilchos Beis HaBechirah 5:16.
 ⁴⁴ I.e., the 60 cubits remaining from the edge of the Altar to the northern wall of the Courtyard.
-⁴⁵ Hilchos Maaseh HaKorbanos
-⁴⁶ Zevachim
+⁴⁵ Hilchos Maaseh HaKorbanos 5:2.
+⁴⁶ Zevachim 20a; Yoma 36a.
 ⁴⁷ I.e., the first 22 cubits of the Courtyard.
-⁴⁸ I.e., it’s true that a certain portion of the extra 7 ½ cubits of space is taken up by the Altar, but as Tosafos Yom Tov
+⁴⁸ I.e., it’s true that a certain portion of the extra 7 ½ cubits of space is taken up by the Altar, but as Tosafos Yom Tov has explained, there is an even greater portion that the Altar does not cover.
 
 
 ###### The Third Beit HaMikdash 43:18
@@ -3503,11 +3503,11 @@ footnotes:
 הִלְכָּךְ נִרְאֶה דְּהָרַמְבָּ"ם פּוֹסֵק כְּהַךְ תַּנָּא דְּסוֹף מִדּוֹת, וּסְבִירָא לֵיהּ דְּאִיהוּ דַּעַת רְבִיעִית, וּלְפִיכָךְ אֵינוֹ מְרַבֵּעַ כָּל חֲצִי הָעֲזָרָה. וּדְכָתַב לִצְפוֹן הַמִּזְבֵּחַ לֹא בָּעֵי, דְּתֵידוּק מִנֵּיהּ כִּדְדַיֵּק תַּלְמוּדָא אַמַּתְנִיתִין, אֶלָּא דְּנָקַט לְשׁוֹן הַמִּשְׁנָה, וּכְבָר יָדָעְנוּ דְּאֵין לְדַקְדֵּק כָּל כָּךְ בִּלְשׁוֹן הַפּוֹסְקִים כְּמוֹ בִּלְשׁוֹן הַמִּשְׁנָה.
 
 
-Therefore, in conclusion, it appears that *Rambam* is ruling according to the *mishnah* at the end of Tractate *Middos,* and that he views that *mishnah* as a fourth approach.⁴⁹ 5:2, which explains that *Rambam* understands that *mishnah* as differing with the perspective of Rabbi Eliezer ben Yaakov. Therefore, he does not include the entire northern half of the Courtyard in the rectangle defined as “the north.” The difficulty mentioned above – that *Rambam* quotes the wording of the *mishnah,* “to the north of the Altar,” in *Hilchos Avodas Yom HaKippurim* – should not be understood as proof that he rules according to Rabbi Eliezer ben Yaakov. True, the *Talmud* makes such a deduction from an analysis of the wording of the *Mishnah.* Nevertheless, different principles apply when analyzing the words of the *halachists* from those which apply when analyzing the wording of the *Mishnah.* Instead, it can be assumed that *Rambam* was simply quoting the wording of the *mishnah.*⁵⁰ began the latter portion of this section in an attempt to explain the perspective of Rabbi Eliezer ben Yaakov with regard to the position of the Altar in the Future *Beis HaMikdash*. He posed several questions concerning that approach, and left them unresolved, leading to the conclusion that in that future time, the Altar’s position will not be in accord with Rabbi Eliezer ben Yaakov’s approach.
+Therefore, in conclusion, it appears that *Rambam* is ruling according to the *mishnah* at the end of Tractate *Middos,* and that he views that *mishnah* as a fourth approach.⁴⁹ Therefore, he does not include the entire northern half of the Courtyard in the rectangle defined as “the north.” The difficulty mentioned above – that *Rambam* quotes the wording of the *mishnah,* “to the north of the Altar,” in *Hilchos Avodas Yom HaKippurim* – should not be understood as proof that he rules according to Rabbi Eliezer ben Yaakov. True, the *Talmud* makes such a deduction from an analysis of the wording of the *Mishnah.* Nevertheless, different principles apply when analyzing the words of the *halachists* from those which apply when analyzing the wording of the *Mishnah.* Instead, it can be assumed that *Rambam* was simply quoting the wording of the *mishnah.*⁵⁰
 
 footnotes:
-⁴⁹ See also Tosafos Yom Tov, Middos
-⁵⁰ Tosafos Yom Tov
+⁴⁹ See also Tosafos Yom Tov, Middos 5:2, which explains that Rambam understands that mishnah as differing with the perspective of Rabbi Eliezer ben Yaakov.
+⁵⁰ Tosafos Yom Tov began the latter portion of this section in an attempt to explain the perspective of Rabbi Eliezer ben Yaakov with regard to the position of the Altar in the Future Beis HaMikdash. He posed several questions concerning that approach, and left them unresolved, leading to the conclusion that in that future time, the Altar’s position will not be in accord with Rabbi Eliezer ben Yaakov’s approach.
 
 
 
@@ -3521,13 +3521,13 @@ footnotes:
 **יֵשׁ** לְדַקְדֵּק אַחֲרֵי שֶׁאֵין הַכֶּבֶשׁ עָשׂוּי מַעֲלוֹת מַעֲלוֹת מִשּׁוּם ו"ְלֹא תַעֲלֶה בְמַעֲלֹת" כִּדְפֵרַשְׁתִּי לְעֵיל (סימן מ"ג), אִם כֵּן הֲוָה לֵיהּ לוֹמַר (יחזקאל מג, יז) "וּמַעֲלָתוֹ פְּנוֹת קָדִים", וּמַהוּ "וּמַעֲלֹתֵהוּ"?
 
 
-As mentioned above,¹ it was forbidden to ascend the Altar by steps because of the prohibition,² 20:23. “Do not ascend My Altar with steps.” If so, the term ומעלתיהו in the verse,³ 43:17. “Its ramps [would allow one to] turn to the east,” should have been singular. Why is it plural?⁴ introduces this question by mentioning steps because the word ומעלתיהו could also be translated as “and its steps,” in which instance, the use of the plural would have been understandable. This concept is also mentioned in his commentary to *Zevachim* 5:3.
+As mentioned above,¹ it was forbidden to ascend the Altar by steps because of the prohibition,² “Do not ascend My Altar with steps.” If so, the term ומעלתיהו in the verse,³ “Its ramps [would allow one to] turn to the east,” should have been singular. Why is it plural?⁴
 
 footnotes:
 ¹ See sec. 43.
-² Shmos
-³ Yechezkel
-⁴ Tosafos Yom Tov
+² Shmos 20:23.
+³ Yechezkel 43:17.
+⁴ Tosafos Yom Tov introduces this question by mentioning steps because the word ומעלתיהו could also be translated as “and its steps,” in which instance, the use of the plural would have been understandable. This concept is also mentioned in his commentary to Zevachim 5:3.
 
 
 ###### The Third Beit HaMikdash 44:2
@@ -3543,12 +3543,12 @@ footnotes:
 ³ מכללות דברי רש”י אלו משמע, שהכבש הקטן במערב המזבח שונה מזה שבמזרחו. שהמזרחי תפקידו לאפשר עליה מהעזרה אל הסובב, שכל עליה לסובב הוא דרך ימין, משא”כ הכבש הקטן במערבו, תפקידו לאפשר ירידה מן הסובב אל היסוד. שהרי אחרי שסבב את המזבח כולו מגיע למערבו של כבש, ויורד לכיוון דרום מן הסובב על כבש קטן זה. ועיין במ”ש רבינו בתוי”ט (זבחים פ”ו מ”ג) בביאור דברי רש”י, ומה שהבינו בדבריו המפרשים (נז”ל בהערה הקודמת), שכבש זה היו לו שני מפלסים. דהיינו שבצד מערב הכבש, ירד כבש קטן מן הסובב לכיוון דרום, כמו הכבש הגדול, אלא שבאמצע מהלכו סבב השיפוע לצד צפון לכיוון המזבח. ועפ”ז אתי שפיר שיסוד דרומי היה “לשמאל” היורד מהכבש הקטן, ודו”ק. ועיין עוד בהערה 5.
 
 
-A resolution can be offered based on our Sages’ statement:⁵ 62b. “Rav Yehudah said: There were two small ramps that emerged from the [main] ramp. On them, [the *kohanim*] would turn to the foundation and the *sovev.* [These ramps] were separated from the Altar by a hairs-breadth, because it is written:⁶ 1:11, 3:2, *et al.*) speak of casting blood “all around” the Altar. ‘All around.’ ” In his commentary to the Talmud, *Rashi* states: **“There were two small ramps”** – The one which led to the *sovev* emerged from the east [side] of the [main] ramp to its right. It began its ascent in the midst of the incline of the ramp, continuing to ascend at an angle until it reached the *sovev.* The one which led to the foundation emerged to the west [side of the main ramp] so that the remainder of the blood of a sin-offering could be taken [to the southern corner of the foundation]⁷ (*Zevachim* 5:3) relates, the blood of a sin-offering would be presented on the four corners of the Altar. A *kohen* would ascend this small ramp and turn to the *sovev.* He would first present the blood on the southeastern corner and then circle the Altar on the *sovev*, presenting the blood on each of the corners. *Zevachim* 6:3 states: “All those who ascend to the Altar would ascend to the right, circle it, and descend to the left.” In his commentary to *Zevachim* 6:3, *Tosafos Yom Tov* emphasizes that after ascending to the *sovev* and presenting the blood of the sin-offering on the 4 corners of the Altar, the *kohen* would not retrace his steps, but would descend to the foundation using a second ramp on the left. *Tosafos Yom Tov* maintains that this ramp was v-shaped, running from the corner towards the main ramp and then from the main ramp to the foundation. Afterwards, as stated towards the end of this section, there was a third level descending from the foundation to the ground. (It must, however, be noted that in his gloss to the *mishnah, Tosafos Yom Tov* mentions only two levels. The concept of three levels is derived from joining his statements here with those in his commentary to the *Mishnah. For technical reasons, a depiction of this three-leveled ramp was not included in the pictures of the Altar presented in this text.*) where it would be poured out. When he descended from the Altar, he would descend the ramp, before he reached the ground, he would turn to the left on a small ramp. This ramp began from a low portion of the ramp, far from the Altar so that the descent to the foundation would be gentle.
+A resolution can be offered based on our Sages’ statement:⁵ “Rav Yehudah said: There were two small ramps that emerged from the [main] ramp. On them, [the *kohanim*] would turn to the foundation and the *sovev.* [These ramps] were separated from the Altar by a hairs-breadth, because it is written:⁶ ‘All around.’ ” In his commentary to the Talmud, *Rashi* states: **“There were two small ramps”** – The one which led to the *sovev* emerged from the east [side] of the [main] ramp to its right. It began its ascent in the midst of the incline of the ramp, continuing to ascend at an angle until it reached the *sovev.* The one which led to the foundation emerged to the west [side of the main ramp] so that the remainder of the blood of a sin-offering could be taken [to the southern corner of the foundation]⁷ where it would be poured out. When he descended from the Altar, he would descend the ramp, before he reached the ground, he would turn to the left on a small ramp. This ramp began from a low portion of the ramp, far from the Altar so that the descent to the foundation would be gentle.
 
 footnotes:
-⁵ Zevachim
-⁶ Many verses (Vayikra
-⁷ As the Mishnah
+⁵ Zevachim 62b.
+⁶ Many verses (Vayikra 1:11, 3:2, et al.) speak of casting blood “all around” the Altar.
+⁷ As the Mishnah (Zevachim 5:3) relates, the blood of a sin-offering would be presented on the four corners of the Altar. A kohen would ascend this small ramp and turn to the sovev. He would first present the blood on the southeastern corner and then circle the Altar on the sovev, presenting the blood on each of the corners. Zevachim 6:3 states: “All those who ascend to the Altar would ascend to the right, circle it, and descend to the left.” In his commentary to Zevachim 6:3, Tosafos Yom Tov emphasizes that after ascending to the sovev and presenting the blood of the sin-offering on the 4 corners of the Altar, the kohen would not retrace his steps, but would descend to the foundation using a second ramp on the left. Tosafos Yom Tov maintains that this ramp was v-shaped, running from the corner towards the main ramp and then from the main ramp to the foundation. Afterwards, as stated towards the end of this section, there was a third level descending from the foundation to the ground. (It must, however, be noted that in his gloss to the mishnah, Tosafos Yom Tov mentions only two levels. The concept of three levels is derived from joining his statements here with those in his commentary to the Mishnah. For technical reasons, a depiction of this three-leveled ramp was not included in the pictures of the Altar presented in this text.)
 
 
 ###### The Third Beit HaMikdash 44:3
@@ -3576,13 +3576,13 @@ footnotes:
 ¹ עיין לעיל בהערה, מה שנתבאר בשיטת רבינו בצורת זה כבש המערבי, שהוא בעל שני מפלסים וכו’. והנה מדברי רבינו כאן מוכח שהכבש מן האמה יסוד בצד דרום מערב המזבח, היה מן הארץ עד ליסוד, ולא רק מהסובב אל היסוד, אשר על כן צריך לומר בהכרח דרבינו לומד שהכבש המערבי היה כבש בעל שלשה מפלסים. דהיינו תשע אמות שיפוע לכיוון דרום, ועוד תשע אמות לכיוון צפון מערב, דהיינו עד היסוד, ומן היסוד עוד שש אמות עד לארץ.
 
 
-In that source, the Talmud states⁸ 63a. that the gradient of all the smaller ramps was one cubit over the length of 3 cubits. If so, in the Future *Beis HaMikdash*, when the foundation will be 2 cubits high, the incline of the smaller ramps will extend over the length of 6 cubits. In contrast, in the Second *Beis HaMikdash*, the Altar’s foundation was only one cubit high and hence, its ramp extended only 3 cubits.⁹ states in his gloss to the above-mentioned *mishnah*, the three activities performed at the northwest corner of the Altar were performed while the *kohen* was standing on the ground. At present, this writer does not know how to resolve that question. The ramp to the *sovev* will be the same in the Future *Beis HaMikdash* as it was in the Second *Beis HaMikdash,* for the *sovev* will be 6 cubits high in the Future *Beis HaMikdash*, just as it was in the Second *Beis HaMikdash*., as explained in its place.¹⁰ If so, its ramp will extend over a length of 18 cubits.¹¹ understood that there were – and will be – separate ramps leading to the *sovev* and the foundation. These ramps did not and will not extend out from the main ramp, for were they to extend from the main ramp, their length or their gradient would be different.
+In that source, the Talmud states⁸ that the gradient of all the smaller ramps was one cubit over the length of 3 cubits. If so, in the Future *Beis HaMikdash*, when the foundation will be 2 cubits high, the incline of the smaller ramps will extend over the length of 6 cubits. In contrast, in the Second *Beis HaMikdash*, the Altar’s foundation was only one cubit high and hence, its ramp extended only 3 cubits.⁹ The ramp to the *sovev* will be the same in the Future *Beis HaMikdash* as it was in the Second *Beis HaMikdash,* for the *sovev* will be 6 cubits high in the Future *Beis HaMikdash*, just as it was in the Second *Beis HaMikdash*., as explained in its place.¹⁰ If so, its ramp will extend over a length of 18 cubits.¹¹
 
 footnotes:
-⁸ Zevachim
-⁹ One might ask: Why was there a ramp to the foundation? As Tosafos Yom Tov
+⁸ Zevachim 63a.
+⁹ One might ask: Why was there a ramp to the foundation? As Tosafos Yom Tov states in his gloss to the above-mentioned mishnah, the three activities performed at the northwest corner of the Altar were performed while the kohen was standing on the ground. At present, this writer does not know how to resolve that question.
 ¹⁰ See sec. 38.
-¹¹ From the statements here, it appears that Tosafos Yom Tov
+¹¹ From the statements here, it appears that Tosafos Yom Tov understood that there were – and will be – separate ramps leading to the sovev and the foundation. These ramps did not and will not extend out from the main ramp, for were they to extend from the main ramp, their length or their gradient would be different.
 
 
 
@@ -3596,11 +3596,11 @@ footnotes:
 **תְּנַן** הָתָם בְּפ"ג דְּמִדּוֹת (מ"ו): הַכִּיּוֹר, בֵּין הָאוּלָם וְלַמִּזְבֵּחַ, מָשׁוּךְ כְּלַפֵּי הַדָּרוֹם. וְאַף כִּי לֹא הֻזְכַּר [הַכִּיּוֹר] בְּמַרְאוֹת הַנְּבוּאָה הַזֹּאת, הֲלֹא הוּא כָּתוּב עַל סֵפֶר תּוֹרַת מֹשֶׁה (שמות ל, יח; לא, ט; לח, ח). וְאֵין דִּבְרֵי יְחֶזְקֵאל סוֹתְרִין דְּבָרָיו, חָלִילָה.
 
 
-The *Mishnah* states:¹ 3:6. “The basin was situated between the *Ulam* and the Altar, positioned towards the south.” True, the basin is not mentioned in Yechezkel’s vision. Nevertheless, it is frequently mentioned² 30:18, 31:9, 38:8. in the Torah conveyed to us by Moshe, and the words of Yechezkel do not, heaven forbid, contradict Moshe Rabbeinu’s words.
+The *Mishnah* states:¹ “The basin was situated between the *Ulam* and the Altar, positioned towards the south.” True, the basin is not mentioned in Yechezkel’s vision. Nevertheless, it is frequently mentioned² in the Torah conveyed to us by Moshe, and the words of Yechezkel do not, heaven forbid, contradict Moshe Rabbeinu’s words.
 
 footnotes:
-¹ Middos
-² See Shmos
+¹ Middos 3:6.
+² See Shmos 30:18, 31:9, 38:8.
 
 
 ###### The Third Beit HaMikdash 45:2
@@ -3615,13 +3615,13 @@ footnotes:
 ² בגמ’ (יומא כה:) הקשו שהרי יש שלשה עשר כהנים שעוסקים בקרבן התמיד. ומתרצין שכיון ששחיטה כשרה בזר, ע”כ אף אם הכהן שוחט, אינו מחויב בקידוש יו”ר.
 
 
-Originally, the basin had only two faucets. Afterwards, one of the *Kohanim Gedolim,* ben Katin, upgraded the basin so that it had 12 faucets, as stated in the *Mishnah* in Tractate *Yoma.*³ 3:10. This improvement enabled all the *kohanim* who would be involved in offering the daily sacrifice to sanctify themselves at the same time.⁴ 25b. There were twelve *kohanim* – in addition to the slaughterer. The slaughterer was counted separately, since he did not have to be a *kohen.*⁵ 27a. As *Tosafos Yom Tov* notes, the passage states that in fact thirteen *kohanim* were involved in the offering of the daily offering and explains that since it was permitted for the slaughterer to be an Israelite, even when – as was usually the case – he was a *kohen,* it was not absolute obligatory for him to sanctify his hands and feet. Hence, a faucet was not fashioned for him. The 12 are enumerated in the *Mishnah* in Tractate *Tamid.*⁶ 3:1.
+Originally, the basin had only two faucets. Afterwards, one of the *Kohanim Gedolim,* ben Katin, upgraded the basin so that it had 12 faucets, as stated in the *Mishnah* in Tractate *Yoma.*³ This improvement enabled all the *kohanim* who would be involved in offering the daily sacrifice to sanctify themselves at the same time.⁴ There were twelve *kohanim* – in addition to the slaughterer. The slaughterer was counted separately, since he did not have to be a *kohen.*⁵ The 12 are enumerated in the *Mishnah* in Tractate *Tamid.*⁶
 
 footnotes:
-³ Yoma
-⁴ Yoma
-⁵ Ibid.
-⁶ Tamid
+³ Yoma 3:10.
+⁴ Yoma 25b.
+⁵ Ibid. 27a. As Tosafos Yom Tov notes, the passage states that in fact thirteen kohanim were involved in the offering of the daily offering and explains that since it was permitted for the slaughterer to be an Israelite, even when – as was usually the case – he was a kohen, it was not absolute obligatory for him to sanctify his hands and feet. Hence, a faucet was not fashioned for him.
+⁶ Tamid 3:1.
 
 
 
@@ -3635,11 +3635,11 @@ footnotes:
 **"וַיְבִאֵנִי** אֶל אֻלָם הַבַּיִת וְגוֹ' וּבַמַּעֲלוֹת אֲשֶׁר יַעֲלוּ אֵלָיו" (יחזקאל מ, מח-מט). שָׁנִינוּ גַּבֵּי בַּיִת שֵׁנִי (מדות פ"ג מ"ו): בֵּין הָאוּלָם וְלַמִּזְבֵּחַ כ"ב אַמָּה, וּשְׁתֵּים עֶשְׂרֵה מַעֲלוֹת הָיוּ שָׁם, רוּם מַעֲלָה חֲצִי אַמָּה וְשִׁלְּחָהּ אַמָּה וְכוּ'. וְלָרַמְבַּ"ם גָּרְסִינַן חֲצִי אַמָּה כְּמוֹ שֶׁכָּתַבְנוּ סִימָן ב'. וְהִתְבָּאֵר בְּסִימָן כ"ו-כ"ז, כִּי בְּבֵית שֶׁלֶּעָתִיד מִן הַנִּרְאֶה שֶׁיֵּשׁ בֵּין הָאוּלָם לַמִּזְבֵּחַ ל"ד אַמָּה, עַיֵּן עָלָיו.
 
 
-“And He brought me to the Vestibule (the *Ulam*) of the House…. There were steps by which one ascended to it.”¹ 40:48-49. With regard to the Second *Beis HaMikdash*, the *Mishnah* teaches:² 3:6. “There were 22 cubits between the *Ulam* and the Altar and there were twelve steps there. Each step was 1/2 a cubit high and one cubit wide.” *Rambam* had a different version of the text which stated that the steps were also 1/2 a cubit wide, as stated in sec. 2. As explained in sec. 26-27, it appears that in the Future *Beis HaMikdash* there will be 34 cubits between the *Ulam* and the Altar. Consult that section.
+“And He brought me to the Vestibule (the *Ulam*) of the House…. There were steps by which one ascended to it.”¹ With regard to the Second *Beis HaMikdash*, the *Mishnah* teaches:² “There were 22 cubits between the *Ulam* and the Altar and there were twelve steps there. Each step was 1/2 a cubit high and one cubit wide.” *Rambam* had a different version of the text which stated that the steps were also 1/2 a cubit wide, as stated in sec. 2. As explained in sec. 26-27, it appears that in the Future *Beis HaMikdash* there will be 34 cubits between the *Ulam* and the Altar. Consult that section.
 
 footnotes:
-¹ Yechezkel
-² Middos
+¹ Yechezkel 40:48-49.
+² Middos 3:6.
 
 
 
@@ -3653,11 +3653,11 @@ footnotes:
 **"אֹרֶךְ** הָאֻלָם" מִצָּפוֹן לַדָּרוֹם "עֶשְׂרִים אַמָּה" (יחזקאל מ, מט). "וְרֹחַב הַשַּׁעַר שָׁלֹשׁ אַמּוֹת מִפּוֹ וְשָׁלֹשׁ אַמּוֹת מִפּוֹ" (יחזקאל מ, מח). פֵּרוּשׁ: שָׁלֹשׁ אַמּוֹת סוֹתְמִין חֲלַל הַפֶּתַח מִכָּאן וְשָׁלֹשׁ אַמּוֹת מִכָּאן, נִשְׁאָר לְךָ י"ד אַמּוֹת חֲלַל הַפֶּתַח.
 
 
-“The length of the *Ulam” –* from north to south – “was 20 cubits.”¹ 40:49. “The width of the gate was 3 cubits on one side and 3 cubits on the other side.”²48. The intent is that the entire entrance to the *Ulam* in the Future *Beis HaMikdash* will be 20 cubits wide. There will be 3 cubits at each end that will be closed, leaving 14 cubits of open space.
+“The length of the *Ulam” –* from north to south – “was 20 cubits.”¹ “The width of the gate was 3 cubits on one side and 3 cubits on the other side.”² The intent is that the entire entrance to the *Ulam* in the Future *Beis HaMikdash* will be 20 cubits wide. There will be 3 cubits at each end that will be closed, leaving 14 cubits of open space.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 40:49.
+² Ibid.:48.
 
 
 ###### The Third Beit HaMikdash 47:2
@@ -3672,15 +3672,15 @@ footnotes:
 ² ועיין לקמן סימן נ, הביא רבינו קושית התוס’, דהלא היו ד’ מחיצות באולם.
 
 
-In the Second *Beis HaMikdash*, by contrast, the entire 20 cubits of the *Ulam* was open across its full length in front of the Sanctuary. Thus, when explaining our Sages’ prohibition against building an exedra that matches the dimensions of the *Ulam*,³ 43a. *Tosafos* states that the *Ulam* was open entirely on its eastern side. This conception is reinforced by our Sages’ statement:⁴ 25a. “[Our] world resembles an exedra; its northern side is not enclosed.”⁵ – is open. It is, nevertheless, referred to as, “the opening⁶ “opening,” implies a structure with a gate or door. of the *Ulam*,” in many places in the *Talmud.*⁷ 67a, 77a, *et al.* See also sec. 50 below which continues the discussion of the *Ulam.* This resembles the expression, “the opening to the Sanctuary,” found in the Torah,⁸ 40:6. and which describes the eastern side of the Sanctuary that was also open entirely. See the explanations in sec. 50 below.
+In the Second *Beis HaMikdash*, by contrast, the entire 20 cubits of the *Ulam* was open across its full length in front of the Sanctuary. Thus, when explaining our Sages’ prohibition against building an exedra that matches the dimensions of the *Ulam*,³ *Tosafos* states that the *Ulam* was open entirely on its eastern side. This conception is reinforced by our Sages’ statement:⁴ “[Our] world resembles an exedra; its northern side is not enclosed.”⁵ It is, nevertheless, referred to as, “the opening⁶ of the *Ulam*,” in many places in the *Talmud.*⁷ This resembles the expression, “the opening to the Sanctuary,” found in the Torah,⁸ and which describes the eastern side of the Sanctuary that was also open entirely. See the explanations in sec. 50 below.
 
 footnotes:
-³ See Avodah Zarah
-⁴ Bava Basra
-⁵ I.e., from this statement, we see that the fourth side of an exedra – and by extension, the Ulam
-⁶ I.e., the term petach,
-⁷ See Yoma
-⁸ Shmos
+³ See Avodah Zarah 43a.
+⁴ Bava Basra 25a.
+⁵ I.e., from this statement, we see that the fourth side of an exedra – and by extension, the Ulam – is open.
+⁶ I.e., the term petach, “opening,” implies a structure with a gate or door.
+⁷ See Yoma 67a, 77a, et al. See also sec. 50 below which continues the discussion of the Ulam.
+⁸ Shmos 40:6.
 
 
 ###### The Third Beit HaMikdash 47:3
@@ -3691,10 +3691,10 @@ footnotes:
 וְעֹבִי חוֹמַת הָאוּלָם חָמֵשׁ אַמּוֹת, זֶהוּ שֶׁאָמַר (יחזקאל מ, מח) "וַיָּמָד אֵל אֻלָם" פֵּרוּשׁ: מְזֻזוֹת הַחוֹפִים עֹבִי הַכֹּתֶל, "חָמֵשׁ אַמּוֹת מִפֹּה וְחָמֵשׁ אַמּוֹת מִפֹּה".
 
 
-The wall of the *Ulam* was 5 cubits thick. This is reflected by the phrase,⁹ 40:48 “He measured the doorpost of the *Ulam,*” which covered the wall. “It was 5 cubits on this side and 5 cubits on the other side.”
+The wall of the *Ulam* was 5 cubits thick. This is reflected by the phrase,⁹ “He measured the doorpost of the *Ulam,*” which covered the wall. “It was 5 cubits on this side and 5 cubits on the other side.”
 
 footnotes:
-⁹ Yechezkel
+⁹ Yechezkel 40:48
 
 
 
@@ -3711,11 +3711,11 @@ footnotes:
 ¹ הנה מידות העמודים של אולם בית השלישי לא נתפרשה מידתם. וצ”ע האם מידתם היא כמו האילים של שערי החצר, שנתפרשו בסימן ז, שגבהם שישים ורחבם שנים, או אפשר שיהיו כמו יכין ובועז שבבית ראשון, שגבהם שלושים ושש ורחבם ארבע אמות, כמ”ש במלכים (א ז טז).
 
 
-“There were pillars near the doorposts, one on this side,” i.e. on the right, “and one on the other side,”¹49. i.e. on the left. These paralleled the Yachin and Boaz pillars that were present in the First *Beis HaMikdash*.² 7:21.
+“There were pillars near the doorposts, one on this side,” i.e. on the right, “and one on the other side,”¹ i.e. on the left. These paralleled the Yachin and Boaz pillars that were present in the First *Beis HaMikdash*.²
 
 footnotes:
-¹ Ibid.:
-² See I Melachim
+¹ Ibid.:49.
+² See I Melachim 7:21.
 
 
 
@@ -3729,10 +3729,10 @@ footnotes:
 **"וְרֹחַב** הָאֻלָם" מִמִּזְרָח לְמַעֲרָב "עַשְׁתֵּי עֶשְׂרֵה אַמָּה" (יחזקאל מ, מט).
 
 
-“The width of the *Ulam*” – from east to west – “was 11 cubits.”¹ 40:49.
+“The width of the *Ulam*” – from east to west – “was 11 cubits.”¹
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 40:49.
 
 
 ###### The Third Beit HaMikdash 49:2
@@ -3743,11 +3743,11 @@ footnotes:
 וְחַלּוֹנִים אֲטֻמוֹת וְתִמֹרִים מִפּוֹ וּמִפּוֹ אֶל כִּתְפוֹת הָאוּלָם (יחזקאל מא, כו), פֵּרוּשׁ לִשְׁנֵי עֶבְרֵי הַפֶּתַח.
 
 
-“There were narrowing windows and date palm designs on either side on the flanks² of the *Ulam,*” ³ 41:26 i.e., at each side of the entrance.
+“There were narrowing windows and date palm designs on either side on the flanks² of the *Ulam,*” ³ i.e., at each side of the entrance.
 
 footnotes:
 ² The verse uses the word כתפות, which literally means “shoulders.”
-³ Yechezkel
+³ Yechezkel 41:26
 
 
 
@@ -3765,11 +3765,11 @@ footnotes:
 ² שהרי מידת רוחב הבית (ההיכל) מן הצפון לדרום הוא רק שבעים אמות, נמצא שהמבנה הקדמי בולט לצפון ולדרום ט”ו אמות לכל צד.
 
 
-“He measured the length of the building at the front of the structure,… [including] its projections on either side as one hundred cubits.”¹ 41:15. The verse uses the word אתיקיהא, which *Targum Yonason* translates as, “its projections.” Thus, the verse is teaching us that when the angel measured the length of the building, he included the projections on the corners. The projections refer to the structure which the *Mishnah* in Tractate *Middos* refers to as the *Beis HaChalifos,* “the Chamber of the Knives,”² 4:7. This chamber was given this name because the slaughterers’ knives were stored there (Rav Ovadiah of Bartenura). as it states:³ “The *Ulam* was fifteen cubits longer than [the building of the *Beis HaMikdash*] on either side. [That area] was called *Beis HaChalifos.*”
+“He measured the length of the building at the front of the structure,… [including] its projections on either side as one hundred cubits.”¹ The verse uses the word אתיקיהא, which *Targum Yonason* translates as, “its projections.” Thus, the verse is teaching us that when the angel measured the length of the building, he included the projections on the corners. The projections refer to the structure which the *Mishnah* in Tractate *Middos* refers to as the *Beis HaChalifos,* “the Chamber of the Knives,”² as it states:³ “The *Ulam* was fifteen cubits longer than [the building of the *Beis HaMikdash*] on either side. [That area] was called *Beis HaChalifos.*”
 
 footnotes:
-¹ Yechezkel
-² Middos
+¹ Yechezkel 41:15.
+² Middos 4:7. This chamber was given this name because the slaughterers’ knives were stored there (Rav Ovadiah of Bartenura).
 ³ Ibid.
 
 
@@ -3784,10 +3784,10 @@ footnotes:
 ¹ דהיינו עוד עשרים וחמש אמה לכל צד. שהרי מדות ההיכל הוא שבעים אמה מן הצפון לדרום.
 
 
-This wording implies that only the 15 cubit area projecting on each side was called *Beis HaChalifos.* The entire area in front of the Sanctuary and its walls was called the *Ulam,* “vestibule.” The statement⁴ 40:49. “The length of the *Ulam* was twenty [cubits]” refers to the area in front of the entrance to the Sanctuary, which served as a vestibule to the Sanctuary. Nevertheless, the *Ulam* itself was wider, extending over the entire area including the walls of the Sanctuary. Rabbeinu Shemayah gives a similar explanation in his commentary to the above *mishnah,* stating, “In addition to [*Beis*] *HaChalifos,* the walls of the *Ulam* should be extended to the north and the south, opposite the cells.”
+This wording implies that only the 15 cubit area projecting on each side was called *Beis HaChalifos.* The entire area in front of the Sanctuary and its walls was called the *Ulam,* “vestibule.” The statement⁴ “The length of the *Ulam* was twenty [cubits]” refers to the area in front of the entrance to the Sanctuary, which served as a vestibule to the Sanctuary. Nevertheless, the *Ulam* itself was wider, extending over the entire area including the walls of the Sanctuary. Rabbeinu Shemayah gives a similar explanation in his commentary to the above *mishnah,* stating, “In addition to [*Beis*] *HaChalifos,* the walls of the *Ulam* should be extended to the north and the south, opposite the cells.”
 
 footnotes:
-⁴ Yechezkel
+⁴ Yechezkel 40:49.
 
 
 ###### The Third Beit HaMikdash 50:3
@@ -3802,10 +3802,10 @@ footnotes:
 ² לעיל סימן מ”ז הביא רבינו דברי התוס’ במסכת ע”ז, שאע”פ שהאולם הוא אכסדרה מ”מ אפשר לקרותו גם בשם פתח האולם שכן מצינו בגמ’ עיי”ש, וכאן מביא רבינו בשם התוס’ במנחות שאע”פ שהאולם אינו פרוץ לגמרי אפילו מרוח אחת (רוח מזרחית) אעפ”כ נקרא בשם אכסדרה, אולם בתוספות אינו מבואר מדוע באמת נקרא האולם אכסדרה, הרי אכסדרה פירושו מקום מקורה בלא מחיצות, או לפחות פרוץ מרוח אחד. וזאת מבאר רבינו בשתי אפשרויות.
 
 
-Although, even in the Second *Beis HaMikdash*, the entire east side of the *Ulam* was not open, *Tosafos* still refers to the *Ulam* as an exedra,⁵ 43a. As explained in sec. 47, the term exedra implies a structure that is open entirely on one side. because it was referred to as “the Sanctuary’s vestibule,” and the area in front of the entrance to the Sanctuary was totally open. Alternately, it can be said that *Tosafos* maintains that the *Ulam* was not extended opposite the walls of the Sanctuary, for the entire area opposite the Sanctuary was called *Beis HaChalifos.* When the *Mishnah* states that the *Beis HaChalifos* was 15 cubits on each side, it was not saying that only this area comprised the *Beis HaChalifos.* Instead, it was merely saying that this portion is included in the area called *Beis HaChalifos.* Nevertheless, there were also other areas that were called *Beis HaChalifos,* e.g., the areas opposite the walls of the Sanctuary.
+Although, even in the Second *Beis HaMikdash*, the entire east side of the *Ulam* was not open, *Tosafos* still refers to the *Ulam* as an exedra,⁵ because it was referred to as “the Sanctuary’s vestibule,” and the area in front of the entrance to the Sanctuary was totally open. Alternately, it can be said that *Tosafos* maintains that the *Ulam* was not extended opposite the walls of the Sanctuary, for the entire area opposite the Sanctuary was called *Beis HaChalifos.* When the *Mishnah* states that the *Beis HaChalifos* was 15 cubits on each side, it was not saying that only this area comprised the *Beis HaChalifos.* Instead, it was merely saying that this portion is included in the area called *Beis HaChalifos.* Nevertheless, there were also other areas that were called *Beis HaChalifos,* e.g., the areas opposite the walls of the Sanctuary.
 
 footnotes:
-⁵ See Avodah Zarah
+⁵ See Avodah Zarah 43a. As explained in sec. 47, the term exedra implies a structure that is open entirely on one side.
 
 
 ###### The Third Beit HaMikdash 50:4
@@ -3833,11 +3833,11 @@ footnotes:
 מֶשֶׁךְ אֵלּוּ הַט"ו אַמּוֹת שֶׁמִּכָּאן וּמִכָּאן מִמִּזְרָח לְמַעֲרָב אֵינָם רַק עֶשֶׂר אַמּוֹת, שֶׁכֵּן הוּא אוֹמֵר (יחזקאל מא, יב) "וְאָרְכּוֹ תִּשְׁעִים אַמָּה". כְּלוֹמַר, אֹרֶךְ הַבַּיִת מִמַּעֲרָב לְמִזְרָח עַד בִּנְיַן בֵּית הַחֲלִפוֹת תִּשְׁעִים אַמָּה, וְכָל הַבַּיִת עִם הָאַתִּיקִים שֶׁהֵם בֵּית הַחֲלִפוֹת מֵאָה אַמָּה, כְּמוֹ שֶׁיִּתְבָּאֵר סִימָן ס"ה. הֲרֵי שֶׁבֵּית הַחֲלִפוֹת מִמִּזְרָח לַמַּעֲרָב עֶשֶׂר אַמּוֹת בִּלְבַד. וְכֵן פֵּרֵשׁ רַשִׁ"י בְּפָסוּק (יחזקאל מב, ד) "וְלִפְנֵי הַלְּשָׁכוֹת מַהֲלַךְ עֶשֶׂר אַמּוֹת וְכוּ'".
 
 
-The 15 cubit projections on either side of the building extended only 10 cubits. This is evident from the statement concerning the building of the *Beis HaMikdash*,⁷ 41:12. “Its length was one hundred cubits.” This verse is teaching us that the length of the building from west to east, until the *Beis HaChalifos*, is 90 cubits. The entire building including the projections, i.e., *Beis HaChalifos,* is 100 cubits, as will be explained in sec. 65. Thus from east to west, *Beis HaChalifos* is only 10 cubits. *Rashi* offers a similar explanation in his commentary to the verse,⁸ 42:4. “In front of the chambers, there was a passageway of ten cubits.”
+The 15 cubit projections on either side of the building extended only 10 cubits. This is evident from the statement concerning the building of the *Beis HaMikdash*,⁷ “Its length was one hundred cubits.” This verse is teaching us that the length of the building from west to east, until the *Beis HaChalifos*, is 90 cubits. The entire building including the projections, i.e., *Beis HaChalifos,* is 100 cubits, as will be explained in sec. 65. Thus from east to west, *Beis HaChalifos* is only 10 cubits. *Rashi* offers a similar explanation in his commentary to the verse,⁸ “In front of the chambers, there was a passageway of ten cubits.”
 
 footnotes:
-⁷ Yechezkel
-⁸ Yechezkel
+⁷ Yechezkel 41:12.
+⁸ Yechezkel 42:4.
 
 
 ###### The Third Beit HaMikdash 50:6
@@ -3853,11 +3853,11 @@ footnotes:
 ³ עיין בהערה לעיל דברי רש”י, שכתב שהיו בצפונו של היכל. דמשמע שכל החלונות היו בצד צפוני של בית החליפות. ועיין בספר הבית השני בתפארתו (עמוד תג ואילך), שהביא כמה דעות בזה ולא זכר את דברי רבינו הנפלאים כאן.
 
 
-Of these 10 cubits, 5 were taken by the eastern wall of the *Ulam,* which was 5 cubits wide, as stated in sec. 47. Therefore this area’s empty space did not even measure 5 cubits, because some of the remaining 5 cubits was taken up by the western wall. It is possible that the statement that the width of the *Ulam’s* wall was 5 cubits only applies to the portion in front of the *Ulam,* and not to the portion in front of *Beis HaChalifos.* There, the *Ulam* was not as wide. Alternatively, it is possible to say that the 24 lockers of the 24 priestly watches were embedded into the 5 cubits of the eastern wall, with 12 lockers on either side of the building, as stated in Tractate *Sukkah.*⁹ 56a. This appears to be the correct interpretation, and I depicted it in this manner.¹⁰ prepared a diagram of the Future *Beis HaMikdash*. A copy of that diagram is included as a foldout at the end of this volume.
+Of these 10 cubits, 5 were taken by the eastern wall of the *Ulam,* which was 5 cubits wide, as stated in sec. 47. Therefore this area’s empty space did not even measure 5 cubits, because some of the remaining 5 cubits was taken up by the western wall. It is possible that the statement that the width of the *Ulam’s* wall was 5 cubits only applies to the portion in front of the *Ulam,* and not to the portion in front of *Beis HaChalifos.* There, the *Ulam* was not as wide. Alternatively, it is possible to say that the 24 lockers of the 24 priestly watches were embedded into the 5 cubits of the eastern wall, with 12 lockers on either side of the building, as stated in Tractate *Sukkah.*⁹ This appears to be the correct interpretation, and I depicted it in this manner.¹⁰
 
 footnotes:
-⁹ See Sukkah
-¹⁰ As mentioned, Tosafos Yom Tov
+⁹ See Sukkah 56a.
+¹⁰ As mentioned, Tosafos Yom Tov prepared a diagram of the Future Beis HaMikdash. A copy of that diagram is included as a foldout at the end of this volume.
 
 
 ###### The Third Beit HaMikdash 50:7
@@ -3871,10 +3871,10 @@ footnotes:
 ¹ כוונת רבינו ודאי אינה שלא נתפרשה מדת ההיכל מן האולם עד המערב, שהרי דבר זה מפורש במשנה (פ”ד מ”ז), ושם מבואר שמכותל מזרח של האולם עד כותל מזרח של היכל היה י”א אמות. וכוונת רבינו כאן היא לחמש עשרה אמה העודפות מן הצפון ומן הדרום, אם היו נמשכין למערב. ונמצא חללן הרבה מי”א, וכפי שממשיך להלן ומביא כמה שיטות בזה.
 
 
-The above applies to the Future *Beis HaMikdash.* However, in the Second *Beis HaMikdash*, the inner space of *Beis HaChalifos* may not have been so small because it is possible that the width of this area was more than 10 cubits, for the length of the building from the west until *Beis HaChalifos* is not explicitly stated in the *Mishnah,* as it is explicitly stated in Yechezkel’s prophecy. Nevertheless, it appears that *Beis HaChalifos* did not extend over the entire length of the building on both sides. For if it did extend the entire length of the Sanctuary on both sides of the building, how would one explain the *mishnah’s* statement:¹¹ 4:7. “The Sanctuary building was broad in its front and narrow in its rear”?
+The above applies to the Future *Beis HaMikdash.* However, in the Second *Beis HaMikdash*, the inner space of *Beis HaChalifos* may not have been so small because it is possible that the width of this area was more than 10 cubits, for the length of the building from the west until *Beis HaChalifos* is not explicitly stated in the *Mishnah,* as it is explicitly stated in Yechezkel’s prophecy. Nevertheless, it appears that *Beis HaChalifos* did not extend over the entire length of the building on both sides. For if it did extend the entire length of the Sanctuary on both sides of the building, how would one explain the *mishnah’s* statement:¹¹ “The Sanctuary building was broad in its front and narrow in its rear”?
 
 footnotes:
-¹¹ Middos
+¹¹ Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 50:8
@@ -3885,12 +3885,12 @@ footnotes:
 אֶפֶס, דִּבְרֵי הָרַמְבָּ"ם ז"ל אֵינָם כֵּן, שֶׁכָּתַב בְּפֶרֶק ד' (ה"ה) מֵהִלְכוֹת בֵּית הַבְּחִירָה, מִן הַצָּפוֹן וְלַדָּרוֹם מֵאָה אַמָּה, עֹבִי כֹּתֶל הָאוּלָם חָמֵשׁ, וּמִכֹּתֶל אוּלָם עַד כֹּתֶל הַקֹּדֶשׁ עֶשֶׂר אַמּוֹת. וְכֵן פֵּרֵשׁ הרע"ב (שם): הָאוּלָם עוֹדֵף עָלָיו ט"ו אַמּוֹת מִן הַצָּפוֹן, שֶׁכֹּתֶל הָאוּלָם עָבְיוֹ חָמֵשׁ אַמָּה, וְהָאוּלָם עֶשֶׂר אַמּוֹת, לַצָּפוֹן, וְכֵן לַדָּרוֹם.
 
 
-*Rambam* does not rule in this manner. In *Hilchos Beis HaBechirah,*¹² 4:5. he writes that the Sanctuary building measured 100 cubits from north to south. The *Ulam’s* walls were 5 cubits thick, and there were 10 cubits from the wall of the *Ulam* until the wall of the Sanctuary.¹³ is emphasizing that according to *Rambam,* the width of the entire Sanctuary building, and not only its front façade, was 100 cubits. Rav Ovadiah of Bartenura offers a similar interpretation stating¹⁴ 4:7. that the *Ulam* added 15 cubits to the north of the Sanctuary’s building. Rav Ovadiah of Bartenura arrives at this figure because the *Ulam’s* walls were 5 cubits thick, and the *Ulam* itself measured 10 cubits. The same calculation applies on the south side.
+*Rambam* does not rule in this manner. In *Hilchos Beis HaBechirah,*¹² he writes that the Sanctuary building measured 100 cubits from north to south. The *Ulam’s* walls were 5 cubits thick, and there were 10 cubits from the wall of the *Ulam* until the wall of the Sanctuary.¹³ Rav Ovadiah of Bartenura offers a similar interpretation stating¹⁴ that the *Ulam* added 15 cubits to the north of the Sanctuary’s building. Rav Ovadiah of Bartenura arrives at this figure because the *Ulam’s* walls were 5 cubits thick, and the *Ulam* itself measured 10 cubits. The same calculation applies on the south side.
 
 footnotes:
-¹² See Rambam, Hilchos Beis HaBechirah
-¹³ There were a series of walls and chambers that encompassed 25 cubits on each side of the Sanctuary, and the Sanctuary itself was 20 cubits wide. If we add the 15 cubits on each side mentioned above, we arrive at a total of 100 cubits (15+25+20+25+15=100). Tosafos Yom Tov
-¹⁴ See Rav Ovadiah of Bartenura, Middos
+¹² See Rambam, Hilchos Beis HaBechirah 4:5.
+¹³ There were a series of walls and chambers that encompassed 25 cubits on each side of the Sanctuary, and the Sanctuary itself was 20 cubits wide. If we add the 15 cubits on each side mentioned above, we arrive at a total of 100 cubits (15+25+20+25+15=100). Tosafos Yom Tov is emphasizing that according to Rambam, the width of the entire Sanctuary building, and not only its front façade, was 100 cubits.
+¹⁴ See Rav Ovadiah of Bartenura, Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 50:9
@@ -3956,10 +3956,10 @@ Now, it is true that *Rambam* does not interpret this *mishnah* as referring to 
 גַּם הרע"ב ז"ל אֲשֶׁר דָּרַךְ בְּדֶרֶךְ הָרַמְבָּ"ם ז"ל, וּפֵרֵשׁ כְּפֵרוּשׁוֹ גַּבֵּי אוּלָם וְגַבֵּי הַהֵיכָל רָחָב כוּ', בְּצֵאתוֹ מֵאֵת פְּנֵי הַפֶּרֶק (מדות סוף פ"ד) הַהוּא צֹוֵחַ וְאוֹמֵר בְּזֶה הַלָּשׁוֹן: לֹא אִתְפָּרֵשׁ לִי הֵיאַךְ, שֶׁהֲרֵי מֵאָה עַל מֵאָה הָיָה בְּשָׁוֶה, עכ"ל. לְכָךְ הַמִּסְתַּבֵּר כְּפֵרוּשׁ הָרַאֲבָ"ד, אַחֲרֵי שֶׁהוּא מַסְכִּים גַּם כֵּן לַבַּיִת הֶעָתִיד.
 
 
-For this reason Rav Ovadiah of Bartenura, who follows *Rambam’s* approach regarding the *Ulam* and the broadening of the building of the *Beis HaMikdash,* concludes his discussion of the issue by saying:¹⁵ 4:7. “It has not been explained to me how it is possible for [the building] to be an even 100 cubits on all sides.”
+For this reason Rav Ovadiah of Bartenura, who follows *Rambam’s* approach regarding the *Ulam* and the broadening of the building of the *Beis HaMikdash,* concludes his discussion of the issue by saying:¹⁵ “It has not been explained to me how it is possible for [the building] to be an even 100 cubits on all sides.”
 
 footnotes:
-¹⁵ Rav Ovadiah of Bartenura, Middos
+¹⁵ Rav Ovadiah of Bartenura, Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 50:15
@@ -3970,10 +3970,10 @@ footnotes:
 וְלֹא נְכַחֵד מִלְּיַשֵּׁב דִּבְרֵי הָרַמְבָּ"ם וְנֹאמַר שֶׁאֶפְשָׁר שֶׁהָיָה ק' עַל ק' בִּיסוֹד הַבִּנְיָן, וְהָיוּ מַטִּין הַבִּנְיָן שֶׁעַל הַיְסוֹד לַמַּעֲרָב, וְהִנֵּה הוּא מֵאָה עַל מֵאָה בַּיְסוֹד שֶׁלּוֹ. וְיֵשׁ לָנוּ רְאָיָה מִן הַמִּקְרָא (יחזקאל מא, ח), "שֵׁשׁ אַמּוֹת אַצִּילָה" כְּפֵרוּשׁ רַשִׁ"י, שֶׁחוֹשֵׁב הַמִּקְרָא אֶת הַיְסוֹד בְּמִנְיַן הַק' אַמָּה אַף עַל פִּי שֶׁלְּמַעְלָה נִגְרַע הַבִּנְיָן בְּאַמָּה, וּכְמוֹ שֶׁנַּאֲרִיךְ בְּסִימַן ס"ד בְּעֵזֶר ה', תִּרְאֶנּוּ מִשָּׁם.
 
 
-I will not withhold a possible resolution of *Rambam’s* approach – that the figure 100 by 100 refers to the foundation of the *Beis HaMikdash*, i.e., although the walls of the building would narrow, the building’s foundation was 100 cubits by 100 cubits. Support for this interpretation can be drawn from the description of the foundation in the verse,¹⁶ 41:8. “Its size was 6 cubits.” In his interpretation of that verse, *Rashi* states that the foundation was 6 cubits high, including the portion embedded in the ground. The portion above the ground, however, was only 5 cubits high. See sec. 64, where this concept is explained. A similar statement can be made regarding the width of the building of the *Beis HaMikdash*. Below the ground, the building was a 100–cubit square; above the ground, the walls would taper.
+I will not withhold a possible resolution of *Rambam’s* approach – that the figure 100 by 100 refers to the foundation of the *Beis HaMikdash*, i.e., although the walls of the building would narrow, the building’s foundation was 100 cubits by 100 cubits. Support for this interpretation can be drawn from the description of the foundation in the verse,¹⁶ “Its size was 6 cubits.” In his interpretation of that verse, *Rashi* states that the foundation was 6 cubits high, including the portion embedded in the ground. The portion above the ground, however, was only 5 cubits high. See sec. 64, where this concept is explained. A similar statement can be made regarding the width of the building of the *Beis HaMikdash*. Below the ground, the building was a 100–cubit square; above the ground, the walls would taper.
 
 footnotes:
-¹⁶ Yechezkel
+¹⁶ Yechezkel 41:8.
 
 
 ###### The Third Beit HaMikdash 50:16
@@ -3984,10 +3984,10 @@ footnotes:
 וְעִם כָּל זֶה, בִּנְיָן הֶעָתִיד אֵין לְפָרֵשׁ כְּפֵרוּשׁ הָרַמְבָּ"ם אַף לְפִי זֶה הַיִּשּׁוּב, כְּמוֹ שֶׁיִּתְבָּאֵר לְקַמָּן סִימָן ע' בְּפֵרוּשֵׁנוּ לְפָסוּק (יחזקאל מא, י) "וּבֵין הַלְּשָׁכוֹת רֹחַב עֶשְׂרִים".
 
 
-Although *Rambam’s* statements can be explained regarding the Second *Beis HaMikdash,* such an explanation will not be valid regarding the Future *Beis HaMikdash*, as we will explain in sec. 70, when interpreting the verse,¹⁷10. “Between the chambers [and the building of the *Beis HaMikdash*], there was a 20-cubit space.”
+Although *Rambam’s* statements can be explained regarding the Second *Beis HaMikdash,* such an explanation will not be valid regarding the Future *Beis HaMikdash*, as we will explain in sec. 70, when interpreting the verse,¹⁷ “Between the chambers [and the building of the *Beis HaMikdash*], there was a 20-cubit space.”
 
 footnotes:
-¹⁷ Ibid.:
+¹⁷ Ibid.:10.
 
 
 
@@ -4001,10 +4001,10 @@ footnotes:
 **"וַיְבִיאֵנִי** אֶל הַהֵיכָל וַיָּמָד אֶת..." מְזוּזוֹת הַמְכַסִּים עֹבִי הַכֹּתֶל הַמַּפְסִיק בֵּין הָאוּלָם וְלַהֵיכָל, וְהִנֵּה הִנָּם "שֵׁשׁ אַמּוֹת" (יחזקאל מא, א).
 
 
-“And he brought me into the Sanctuary and he measured the doorposts”¹ 41:1. “Doorposts” is the translation of the Hebrew, .אילים See *Metzudos David* there. that covered the wall that intervened between the *Ulam* and the Sanctuary. “They were six cubits wide.”²
+“And he brought me into the Sanctuary and he measured the doorposts”¹ that covered the wall that intervened between the *Ulam* and the Sanctuary. “They were six cubits wide.”²
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 41:1. “Doorposts” is the translation of the Hebrew, .אילים See Metzudos David there.
 ² Yechezkel, loc. cit.
 
 
@@ -4016,12 +4016,12 @@ footnotes:
 וְרָאִיתִי לַבַּיִת גֹּבַהּ סָבִיב סָבִיב (שם, ח), וְלֹא פֵּרֵשׁ שִׁעוּרוֹ. וּבְמִדּוֹת (פ"ד מ"ו) שָׁנִינוּ עַל רוּם מֵאָה. וְשָׁם מְפֹרָשׁ הַחֶשְׁבּוֹן בַּמֶּה הָיָה גָּדוֹל בְּגֹבַהּ כָּל כָּךְ.
 
 
-“I saw the height of the House, all around.”³8. The exact height is not stated in the verse. Tractate *Middos* states⁴ 4:6. that the Second *Beis HaMikdash* was 100 cubits high and delineates the details of this height. Nevertheless, the Future *Beis HaMikdash* may not be this height, for the *Beis HaMikdash* built by King Shlomoh was 20 cubits taller than the Second *Beis HaMikdash*, as Scripture states:⁵ 3:4. “It was 120 cubits high.”
+“I saw the height of the House, all around.”³ The exact height is not stated in the verse. Tractate *Middos* states⁴ that the Second *Beis HaMikdash* was 100 cubits high and delineates the details of this height. Nevertheless, the Future *Beis HaMikdash* may not be this height, for the *Beis HaMikdash* built by King Shlomoh was 20 cubits taller than the Second *Beis HaMikdash*, as Scripture states:⁵ “It was 120 cubits high.”
 
 footnotes:
-³ Ibid.:
-⁴ See Middos
-⁵ II Chronicles
+³ Ibid.:8.
+⁴ See Middos 4:6.
+⁵ II Chronicles 3:4.
 
 
 ###### The Third Beit HaMikdash 51:3
@@ -4032,11 +4032,11 @@ footnotes:
 אָמְנָם אֵין אָנוּ יְכוֹלִין לְחַיֵּב שֶׁיִּהְיֶה מְכֻוָּן הַגֹּבַהּ שֶׁל בֵּית הֶעָתִיד לְגֹבַהּ בַּיִת שֵׁנִי, אַחֲרֵי שֶׁמָּצָאנוּ בִּנְיַן שְׁלֹמֹה ע"ה גָּבוֹהַּ מִמֶּנּוּ עֶשְׂרִים אַמָּה, כַּכָּתוּב בְּדִבְרֵי הַיָּמִים (ב, ג-ד) "וְהַגֹּבַהּ מֵאָה וְעֶשְׂרִים". *וּמִזֶּה קָשֶׁה לִי עַל רַשִׁ"י ז"ל דִּבְרֵישׁ פֶּרֶק הַשֻּׁתָּפִים (ב"ב ג. ד"ה בבנין) אַדְּאַמְרִינָן גָּדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הָאַחֲרוֹן מִן הָרִאשׁוֹן (חגי ב, ט). חַד אָמַר: בְּבִנְיָן. פֵּרֵשׁ רַשִׁ"י שֶׁהָיָה גָּבְהוֹ מֵאָה אַמּוֹת כְּדִתְנַן בְּמִדּוֹת, ע"כ. וְקָשֶׁה, וַהֲרֵי בַּיִת רִאשׁוֹן כָּתוּב עָלָיו (שם) "וְהַגֹּבַהּ מֵאָה וְעֶשְׂרִים". לָכֵן נִרְאֶה לְפָרֵשׁ הָתָם שֶׁהַהֵיכָל עַצְמוֹ הָיָה גָּבְהוֹ בְּבַיִת שֵׁנִי אַרְבָּעִים כְּדִתְנַן בְּמִדּוֹת פ"ד (מ"ו), וְהֵיכָל שֶׁל שְׁלֹמֹה רַק שְׁלֹשִׁים כְּמוֹ שֶׁיִּתְבָּאֵר. (מהדורא בתרא).
 
 
-This raises a question on *Rashi’s* commentary*.* One of our Sages’ interpretation⁶ 3a. of the verse,⁷ 2:9. “The honor of this later House will be greater than that of the First,” is that the Second *Beis HaMikdash* will be larger than the First *Beis HaMikdash*. *Rashi* states that this means that the Second *Beis HaMikdash* will be taller than the First *Beis HaMikdash.* Now, the Second *Beis HaMikdash* was 100 cubits high, as stated in Tractate *Middos.* However, the First *Beis HaMikdash* was 120 cubits high, as stated above. It is possible to resolve this difficulty if we explain that the Sanctuary of the Second *Beis HaMikdash* was higher than that of the First *Beis HaMikdash*. For, as will be explained, in the First *Beis HaMikdash*, the Sanctuary was only 30 cubits high, while in the Second *Beis HaMikdash*, it was 40 cubits high.⁸
+This raises a question on *Rashi’s* commentary*.* One of our Sages’ interpretation⁶ of the verse,⁷ “The honor of this later House will be greater than that of the First,” is that the Second *Beis HaMikdash* will be larger than the First *Beis HaMikdash*. *Rashi* states that this means that the Second *Beis HaMikdash* will be taller than the First *Beis HaMikdash.* Now, the Second *Beis HaMikdash* was 100 cubits high, as stated in Tractate *Middos.* However, the First *Beis HaMikdash* was 120 cubits high, as stated above. It is possible to resolve this difficulty if we explain that the Sanctuary of the Second *Beis HaMikdash* was higher than that of the First *Beis HaMikdash*. For, as will be explained, in the First *Beis HaMikdash*, the Sanctuary was only 30 cubits high, while in the Second *Beis HaMikdash*, it was 40 cubits high.⁸
 
 footnotes:
-⁶ See Bava Basra
-⁷ Chaggai
+⁶ See Bava Basra 3a.
+⁷ Chaggai 2:9.
 ⁸ Mahadura Basra.
 
 
@@ -4048,10 +4048,10 @@ footnotes:
 וְכֵן בְּגֹבַהּ הַהֵיכָל מִלְּבַד מַה שֶּׁעָלָיו, מְחֻלָּקִים בִּנְיַן שְׁלֹמֹה וּבַיִת שֵׁנִי. שֶׁבְּבַיִת שֵׁנִי קָחָשִׁיב לֵיהּ אַרְבָּעִים (פ"ד מ"ו), וּבְשֶׁל שְׁלֹמֹה רַק שְׁלֹשִׁים (מל"א ו, ב), כְּמוֹ שֶׁפֵּרֵשׁ רַשִׁ"י בְּדִבְרֵי הַיָּמִים ב' ג' (ד), וְכֵן הָרַדַ"ק מְלָכִים (שם). וּלְפִיכָךְ אֵין לָנוּ הֶכְרַח עַד כַּמָּה גֹּבַהּ הַהֵיכָל בְּעַצְמוֹ, גַּם הַבִּנְיָן שֶׁעָלָיו כַּמָּה גָּבְהוֹ, וּבָרוּךְ הַיּוֹדֵעַ.
 
 
-Thus, the height of the Sanctuary itself – not including the other levels above it – differed in the First and Second *Batei HaMikdash.* In the Second *Beis HaMikdash*, the Sanctuary was 40 cubits high, while in the *Beis HaMikdash* built by King Shlomoh, it was 30 cubits high, as *Rashi* states in his commentary to *II Chronicles,* and *Radak* states in his commentary to *I Melachim*.⁹ 6:2. Therefore, we have no way to determine how high the Sanctuary – or the levels above it – will be in the Third *Beis HaMikdash*. Fortunate is the one who knows!
+Thus, the height of the Sanctuary itself – not including the other levels above it – differed in the First and Second *Batei HaMikdash.* In the Second *Beis HaMikdash*, the Sanctuary was 40 cubits high, while in the *Beis HaMikdash* built by King Shlomoh, it was 30 cubits high, as *Rashi* states in his commentary to *II Chronicles,* and *Radak* states in his commentary to *I Melachim*.⁹ Therefore, we have no way to determine how high the Sanctuary – or the levels above it – will be in the Third *Beis HaMikdash*. Fortunate is the one who knows!
 
 footnotes:
-⁹ See I Melachim
+⁹ See I Melachim 6:2.
 
 
 ###### The Third Beit HaMikdash 51:5
@@ -4065,11 +4065,11 @@ footnotes:
 ¹ פי’ כדי שלא יטה הכותל באמצע לרוב גבהו (פיה”מ שם).
 
 
-Since, as indicated by the verse, the Sanctuary building will be high, thick beams will be placed between the wall of the Sanctuary and the wall of the *Ulam* to stabilize them. Thus, it is written,¹⁰ 41:25. “There was a thick wooden beam (וְעָב עֵץ) projecting toward the front of the *Ulam* from the outside.” On that verse, *Rashi* comments, “Cedar beams were fixed between the wall of the Sanctuary and the wall of the *Ulam* so that it will not buckle, as stated in Tractate *Middos.*”¹¹ 3:8 and *Rambam’s* commentary.
+Since, as indicated by the verse, the Sanctuary building will be high, thick beams will be placed between the wall of the Sanctuary and the wall of the *Ulam* to stabilize them. Thus, it is written,¹⁰ “There was a thick wooden beam (וְעָב עֵץ) projecting toward the front of the *Ulam* from the outside.” On that verse, *Rashi* comments, “Cedar beams were fixed between the wall of the Sanctuary and the wall of the *Ulam* so that it will not buckle, as stated in Tractate *Middos.*”¹¹
 
 footnotes:
-¹⁰ Yechezkel
-¹¹ See Middos
+¹⁰ Yechezkel 41:25.
+¹¹ See Middos 3:8 and Rambam’s commentary.
 
 
 ###### The Third Beit HaMikdash 51:6
@@ -4080,11 +4080,11 @@ footnotes:
 וְהָרַב בַּעַל כֶּסֶף מִשְׁנֶה בְּפֶרֶק א' מִבֵּית הַבְּחִירָה (ה"ט) תָּמַהּ עַל זוֹ הַמִּשְׁנָה. שֶׁהֲרֵי אֵין בּוֹנִין עֵץ בּוֹלֵט מִשּׁוּם "לֹא תִטַּע לְךָ אֲשֵׁרָה כָּל עֵץ אֵצֶל מִזְבַּח" וְכוּ' (דברים טז, כא). וּמְפָרֵק לַהּ שֶׁלֹּא קְבוּעִין מַמָּשׁ בַּבִּנְיָן קָאָמַר, אֶלָּא קְבוּעִים בְּעָלְמָא בְּלֹא בִּנְיָן.
 
 
-In his *Kessef Mishneh* to *Hilchos Beis HaBechirah*,¹² 1:9. Rav Yosef Caro questions this *mishnah,* for as *Rambam* states in that source, no protruding wooden beams were found in the *Beis HaMikdash* as a safeguard against the prohibition,¹³ 16:21. “Do not plant an *ashera,* any tree, near the altar.” Rav Yosef Caro attempts to resolve the issue, explaining that the beams were not permanent parts of the structure. Instead, they were held in place by the pressure of the walls, without being permanently affixed to the structure.
+In his *Kessef Mishneh* to *Hilchos Beis HaBechirah*,¹² Rav Yosef Caro questions this *mishnah,* for as *Rambam* states in that source, no protruding wooden beams were found in the *Beis HaMikdash* as a safeguard against the prohibition,¹³ “Do not plant an *ashera,* any tree, near the altar.” Rav Yosef Caro attempts to resolve the issue, explaining that the beams were not permanent parts of the structure. Instead, they were held in place by the pressure of the walls, without being permanently affixed to the structure.
 
 footnotes:
-¹² See Kessef Mishneh, Hilchos Beis HaBechirah
-¹³ Devarim
+¹² See Kessef Mishneh, Hilchos Beis HaBechirah 1:9.
+¹³ Devarim 16:21.
 
 
 ###### The Third Beit HaMikdash 51:7
@@ -4098,12 +4098,12 @@ footnotes:
 ¹ וחמש אמלתראות (קורות מצוירות ומכוירות (רע”ב)) של מילת היו על גביו (של פתח האולם).
 
 
-*Radak,* by contrast, interprets וְעָב עֵץ as referring to a beam, similar to the lintel of a doorframe that was embedded in the outer façade of the *Ulam’s* wall*.* Our Sages refer to this beam as a *morish.*¹⁴ 67a. In the *Beis HaMikdash* built by King Shlomoh, such beams are referred to as¹⁵ 6:36. “cedar beams.” It appears to me that the parallel in the Second *Beis HaMikdash* were the five cedar beams embedded in the façade of the *Ulam’s* wall*.*¹⁶ 3:7.
+*Radak,* by contrast, interprets וְעָב עֵץ as referring to a beam, similar to the lintel of a doorframe that was embedded in the outer façade of the *Ulam’s* wall*.* Our Sages refer to this beam as a *morish.*¹⁴ In the *Beis HaMikdash* built by King Shlomoh, such beams are referred to as¹⁵ “cedar beams.” It appears to me that the parallel in the Second *Beis HaMikdash* were the five cedar beams embedded in the façade of the *Ulam’s* wall*.*¹⁶
 
 footnotes:
-¹⁴ See Bava Kama
-¹⁵ See I Melachim
-¹⁶ See Middos
+¹⁴ See Bava Kama 67a.
+¹⁵ See I Melachim 6:36.
+¹⁶ See Middos 3:7.
 
 
 ###### The Third Beit HaMikdash 51:8
@@ -4117,11 +4117,11 @@ footnotes:
 ¹ שהיתה המזוזה מרובעת (רש”י ומצודות).
 
 
-The width of the Sanctuary from north to south was 20 cubits.¹⁷ 41:2. In the center of its eastern wall, there was an entrance that was 10 cubits wide. This is derived from the verse, “On the flanks of the entrance, there were 5 cubits on one side and 5 cubits on the other.” “Its doorpost was rectangular.”¹⁸21.
+The width of the Sanctuary from north to south was 20 cubits.¹⁷ In the center of its eastern wall, there was an entrance that was 10 cubits wide. This is derived from the verse, “On the flanks of the entrance, there were 5 cubits on one side and 5 cubits on the other.” “Its doorpost was rectangular.”¹⁸
 
 footnotes:
-¹⁷ Yechezkel
-¹⁸ Ibid.:
+¹⁷ Yechezkel 41:2.
+¹⁸ Ibid.:21.
 
 
 ###### The Third Beit HaMikdash 51:9
@@ -4135,11 +4135,11 @@ footnotes:
 ¹ ז”ל רש”י: (כד) ושתים דלתות לדלתות - לפתח ההיכל היו שתי זוגות דלתות כמו ששנינו במסכת מדות: ד’ דלתות היו לו, ב’ מבפנים וב’ מבחוץ. החיצונות נפתחות לתוך הפתח לכסות עוביו של כותל שהיה שש אמה והדלת רחבו חמש כשיעור חצי רוחב הפתח וכנוס אמה לפנים מן המזוזה. נמצא עובי הכותל ה’ אמות מגולה וכשהדלת החיצון בפתח לפנים היה מכסה אותה. והפנימיות נפתחות לתוך הבית לכסות אחר הדלתות, שכל הבית היה טוח בזהב חוץ מאחר הדלתות. רבי יהודה אומר, אף הפנימיות היו עומדות בתוך הפתח. וכמין איסטרמיטא היו נקפלות לאחוריהן אלו ב’ אמות ומחצה ואלו ב’ אמות ומחצה, וחצי אמה מזוזה מכאן וחצי אמה מזוזה מכאן שנאמר ושתים דלתות לדלתות שתים מוסבות דלתות וגו’. וזהו פירושו בין פנימיות בין חיצונות עומדות בתוך עובי הכותל ואלו ואלו כנוסות חצי אמה לפנים מן המזוזה הפנימיות נפתחות לצד החיצוניות וחיצוניות לצד הפנימיות. וכיצד, ב’ דלתות של חמש חמש אמות נפתחות זו כנגד זו בתוך ה”א (=ה’ אמות) רחב של עובי הכותל. של חוליות היו וכנגד חציין היו נקפלות לאחוריהן כשפותחין אותן כמין פנקסאות של עץ שכותבין עליהם בעט ברזל שנקפלות זו אחורי זו. נמצא כשנקפלות עמדו על שתי אמות ומחצה, וכשנפתחות זו לעומת זו מכסות חמש אמות של עובי הכותל עכ”ל.
 
 
-“There were two [sets of] doors to the Sanctuary and to the Holy [of Holies]. The [sets of] doors [each] comprised two doors; these two doors would revolve [on a hinge]. The door [on] one [side] comprised two doors and the other door comprised two doors.”¹⁹23-24. Similarly, it was taught in Tractate *Middos:*²⁰ 4:1. “The entrance to the Sanctuary… had four doors, two on the inside and two on the outside.” *Rashi* explains this *mishnah* in depth in his commentary.
+“There were two [sets of] doors to the Sanctuary and to the Holy [of Holies]. The [sets of] doors [each] comprised two doors; these two doors would revolve [on a hinge]. The door [on] one [side] comprised two doors and the other door comprised two doors.”¹⁹ Similarly, it was taught in Tractate *Middos:*²⁰ “The entrance to the Sanctuary… had four doors, two on the inside and two on the outside.” *Rashi* explains this *mishnah* in depth in his commentary.
 
 footnotes:
-¹⁹ Ibid.:
-²⁰ Middos
+¹⁹ Ibid.:23-24.
+²⁰ Middos 4:1.
 
 
 ###### The Third Beit HaMikdash 51:10
@@ -4150,10 +4150,10 @@ footnotes:
 "וַעֲשׂוּיָה אֲלֵיהֶן, אֶל דַּלְתוֹת הַהֵיכָל, כְּרוּבִים וְתִמֹרִים כַּאֲשֶׁר עֲשׂוּיִם לַקִּירוֹת" (יחזקאל מא, כה) שֶׁיִּתְבָּאֵר בְּסִימָן נ"ד.
 
 
-“Engraved on them, on the doors of the Sanctuary, were cherubs and date-palms as they were engraved on the walls,”²¹ 41:25. as will be explained in depth in sec. 54.
+“Engraved on them, on the doors of the Sanctuary, were cherubs and date-palms as they were engraved on the walls,”²¹ as will be explained in depth in sec. 54.
 
 footnotes:
-²¹ Yechezkel
+²¹ Yechezkel 41:25.
 
 
 
@@ -4167,13 +4167,13 @@ footnotes:
 **"וַיָּשֶׁב** אֹתִי דֶּרֶךְ שַׁעַר הַמִּקְדָּשׁ הַחִיצוֹן הַפֹּנֶה קָדִים" שֶׁהוּא שַׁעַר הַהֵיכָל הַחִיצוֹן לְקֹדֶשׁ הַקֳּדָשִׁים, "וְהוּא סָגוּר". "וַיֹּאמֶר אֵלַי ה', הַשַּׁעַר הַזֶּה סָגוּר יִהְיֶה, לֹא יִפָּתֵחַ. וְאִישׁ לֹא יָבֹא בוֹ, כִּי ה' אֱלֹקֵי יִשְׂרָאֵל בָּא בוֹ, וְהָיָה סָגוּר" (יחזקאל מד, א-ב). רַבּוֹתֵינוּ הֶעֱמִידוּ הַמִּקְרָא הַזֶּה בַּפִּשְׁפָּשׁ הַדְּרוֹמִי שֶׁיִּהְיֶה לְשַׁעַר הַהֵיכָל, וְכָךְ שָׁנִינוּ בְּתָמִיד (פ"ג מ"ז) וּבְמִדּוֹת (פ"ד מ"ב): שְׁנֵי פִּשְׁפָּשִׁין הָיוּ לוֹ לַשַּׁעַר הַגָּדוֹל אֶחָד בַּדָּרוֹם וְאֶחָד בַּצָּפוֹן, שֶׁבַּדָּרוֹם לֹא נִכְנַס בּוֹ אָדָם מֵעוֹלָם, וְעָלָיו מְפֹרָשׁ עַל יְדֵי יְחֶזְקֵאל "הַשַּׁעַר הַזֶּה סָגוּר יִהְיֶה [וְכוּ' וְהָיָה סָגוּר]". וּפֵרֵשׁ הרע"ב ז"ל שֶׁהָיוּ שְׁנֵי פְּתָחִים קְטַנִּים רְחוֹקִים קְצָת מִן הַשַּׁעַר.
 
 
-“Then he returned me in the direction of the outer gate of the Sanctuary which faces the east.”¹ 44:1. This verse refers to the gate of Sanctuary which was before the Holy of Holies. The narrative continues, describing the wicket entrance next to this gate, “It was closed. God said to me, ‘This gate shall be closed. It will not be opened. Man shall not enter through it, because God, the Lord of Israel, has entered it. It has been closed.’ ”²1-2. Our Sages understood this verse as referring to the wicket entrance at the southern side of the gate to the Sanctuary. Thus, the *Mishnah* states in both Tractate *Tamid*³ 3:7. and Tractate *Middos:*⁴ 4:2. “The Great Gate⁵ had two wicket entrances [at its sides], one in the south and one in the north. No one ever entered the one in the south. The [prophet] Yechez­kel speaks explicitly concerning it: ‘This gate shall be closed.’ ” In his commentary, Rav Ovadiah of Bartenura states that the *mishnah* is referring to two small entrances that were slightly removed from the gate.
+“Then he returned me in the direction of the outer gate of the Sanctuary which faces the east.”¹ This verse refers to the gate of Sanctuary which was before the Holy of Holies. The narrative continues, describing the wicket entrance next to this gate, “It was closed. God said to me, ‘This gate shall be closed. It will not be opened. Man shall not enter through it, because God, the Lord of Israel, has entered it. It has been closed.’ ”² Our Sages understood this verse as referring to the wicket entrance at the southern side of the gate to the Sanctuary. Thus, the *Mishnah* states in both Tractate *Tamid*³ and Tractate *Middos:*⁴ “The Great Gate⁵ had two wicket entrances [at its sides], one in the south and one in the north. No one ever entered the one in the south. The [prophet] Yechez­kel speaks explicitly concerning it: ‘This gate shall be closed.’ ” In his commentary, Rav Ovadiah of Bartenura states that the *mishnah* is referring to two small entrances that were slightly removed from the gate.
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
-³ See Tamid
-⁴ See Middos
+¹ Yechezkel 44:1.
+² Ibid.:1-2.
+³ See Tamid 3:7.
+⁴ See Middos 4:2.
 ⁵ I.e., the gate to the Sanctuary.
 
 
@@ -4189,11 +4189,11 @@ footnotes:
 ² בבית ראשון מצינו (מל”א ח, י – יא). “ויהי בצאת הכהנים מן הקדש והענן מלא את בית ה’, ולא יכלו הכהנים לעמד לשרת מפני הענן כי מלא כבוד ה’ את בית ה’”. אבל בבית שני לא מצינו שבא כבוד כמ”ש חז”ל (יומא כא:) חמשה דברים שחסרו בבית שני ואחד מהם שלא שרתה שכינה.
 
 
-Rav Yitzchak Abarbanel comments on this *mishnah:*⁶ 44:3. [The Sages’] conception was that the prophet’s vision here was identical with [the structure] that was made in the Second *Beis HaMikdash*. My mind cannot accept this. In the Second *Beis HaMikdash*, [God’s] Glory did not enter via the eastern gate.⁷, it is written (*I Melachim* 8:10-11): “And it came to pass, when the *kohanim* departed from the Sanctuary, the cloud filled the House of God and the *kohanim* could not stand to minister because of the cloud; for the glory of God filled the House of God.” In the Second *Beis HaMikdash*, by contrast, there was not such a manifestation of Divine Glory, for as our Sages said (*Yoma* 21b), the Divine presence did not rest in the Second *Beis HaMikdash*. If that [prophecy] was not yet fulfilled, how can it be said, “This gate shall be closed… because God, the Lord of Israel, has entered it”? The implication is that the closing of the gate will come after [God’s] Glory enters the House.
+Rav Yitzchak Abarbanel comments on this *mishnah:*⁶ [The Sages’] conception was that the prophet’s vision here was identical with [the structure] that was made in the Second *Beis HaMikdash*. My mind cannot accept this. In the Second *Beis HaMikdash*, [God’s] Glory did not enter via the eastern gate.⁷ If that [prophecy] was not yet fulfilled, how can it be said, “This gate shall be closed… because God, the Lord of Israel, has entered it”? The implication is that the closing of the gate will come after [God’s] Glory enters the House.
 
 footnotes:
-⁶ Abarbanel, Yechezkel
-⁷ I.e., with regard to the First Beis HaMikdash
+⁶ Abarbanel, Yechezkel 44:3.
+⁷ I.e., with regard to the First Beis HaMikdash, it is written (I Melachim 8:10-11): “And it came to pass, when the kohanim departed from the Sanctuary, the cloud filled the House of God and the kohanim could not stand to minister because of the cloud; for the glory of God filled the House of God.” In the Second Beis HaMikdash, by contrast, there was not such a manifestation of Divine Glory, for as our Sages said (Yoma 21b), the Divine presence did not rest in the Second Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash 52:3
@@ -4207,10 +4207,10 @@ footnotes:
 ¹ וכפי מה שרבינו מפרש לקמן בעניננו, כוונת המשנה במלת “ועליו” שעל שער (הפשפש הדרומי) זה ממש מפורש בכתוב. שכיון שהכבוד עתיד לבא בו לעתיד על כן “יהיה” סגור אחר ביאתו “והיה” סגור לפני ביאתו כלומר בבית שני.
 
 
-In resolution: We must precisely analyze the words of the *mishnah,* “The [prophet] Yechezkel speaks explicitly concerning it.” The *mishnah* does not conclude: “And so it will be in the Future,” as it does in the *mishnah* which discusses the unroofed courtyards.⁸ 2:5. With this choice of wording, the Sages prevent the question raised by Rav Yitzchak Abarbanel from arising. Were the *mishnah* to have said, “And so it will be in the Future,” thus equating the wicket entrances in the two *Batei HaMikdash,* the question could have arisen: How can one say they were similar? In the Future *Beis HaMikdash*, the wicket will be closed after God’s Glory enters, while in the Second *Beis HaMikdash*, His Glory had not yet entered. For that reason, the *mishnah* states, “The [prophet] Yechezkel speaks explicitly concerning it,” i.e., in this instance, the wicket was closed in anticipation of the fulfillment of the prophecy to Yechezkel. Thus, the intent is not that the situation will be the same in both *Batei HaMikdash,* because the motivating rationale is different in each instance. Although the wicket will be closed in both *Batei HaMikdah,* the reason it will be closed is not the same.
+In resolution: We must precisely analyze the words of the *mishnah,* “The [prophet] Yechezkel speaks explicitly concerning it.” The *mishnah* does not conclude: “And so it will be in the Future,” as it does in the *mishnah* which discusses the unroofed courtyards.⁸ With this choice of wording, the Sages prevent the question raised by Rav Yitzchak Abarbanel from arising. Were the *mishnah* to have said, “And so it will be in the Future,” thus equating the wicket entrances in the two *Batei HaMikdash,* the question could have arisen: How can one say they were similar? In the Future *Beis HaMikdash*, the wicket will be closed after God’s Glory enters, while in the Second *Beis HaMikdash*, His Glory had not yet entered. For that reason, the *mishnah* states, “The [prophet] Yechezkel speaks explicitly concerning it,” i.e., in this instance, the wicket was closed in anticipation of the fulfillment of the prophecy to Yechezkel. Thus, the intent is not that the situation will be the same in both *Batei HaMikdash,* because the motivating rationale is different in each instance. Although the wicket will be closed in both *Batei HaMikdah,* the reason it will be closed is not the same.
 
 footnotes:
-⁸ See Middos
+⁸ See Middos 2:5.
 
 
 ###### The Third Beit HaMikdash 52:4
@@ -4246,10 +4246,10 @@ footnotes:
 ¹ בסימן הבא. שיש מפרשים שהנשיא הכוונה למלך.
 
 
-The passage continues, stating:⁹ 44:3. “The *nasi* will sit within it to partake of food in God’s presence.” Here, the term *nasi,* literally, “the uplifted one,” refers to the *kohen gadol,* the High Priest. Since the *kohen gadol* is more prestigious than the other *kohanim*, he would not usually eat together with the other *kohanim* in the various chambers. Instead, he would partake of his portion of the sacrificial offerings while sitting in the entranceway of this wicket.
+The passage continues, stating:⁹ “The *nasi* will sit within it to partake of food in God’s presence.” Here, the term *nasi,* literally, “the uplifted one,” refers to the *kohen gadol,* the High Priest. Since the *kohen gadol* is more prestigious than the other *kohanim*, he would not usually eat together with the other *kohanim* in the various chambers. Instead, he would partake of his portion of the sacrificial offerings while sitting in the entranceway of this wicket.
 
 footnotes:
-⁹ Yechezkel
+⁹ Yechezkel 44:3.
 
 
 
@@ -4263,11 +4263,11 @@ footnotes:
 **"כֹּה** אָמַר ה' אֱלֹקִים שַׁעַר הֶחָצֵר הַפְּנִימִית הַפֹּנֶה קָדִים", פֵּרוּשׁ פִּשְׁפָּשׁ הַצְּפוֹנִי שֶׁבְּשַׁעַר הַהֵיכָל, "יִהְיֶה סָגוּר שֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה וּבְיוֹם הַשַּׁבָּת יִפָּתֵחַ וּבְיוֹם הַחֹדֶשׁ יִפָּתֵחַ" (יחזקאל מו, א). וְקָרָא לַהֵיכָל בְּשֵׁם חָצֵר פְּנִימִית, כְּמוֹ שֶׁפֵּרֵשׁ רַשִׁ"י גַּבֵּי (יחזקאל מד, יז) "וְהָיָה בְּבוֹאָם אֶל שַׁעֲרֵי הֶחָצֵר הַפְּנִימִית" עַיֵּן שָׁם.
 
 
-“So declares God, the Lord: ‘The gate to the Inner Courtyard facing east”¹ 46:1. – this refers to the wicket at the northern side of the gate to the Sanctuary – “shall be closed during the six days of work; it shall be opened on the *Shabbos* day and it shall be opened on the day of the New Moon.” The Sanctuary is referred to as “the Inner Courtyard,” as reflected in *Rashi’s* commentary to the verse, “And it will come to pass when they enter the gates of the Inner Courtyard.”² 44:17. Consult that source.
+“So declares God, the Lord: ‘The gate to the Inner Courtyard facing east”¹ – this refers to the wicket at the northern side of the gate to the Sanctuary – “shall be closed during the six days of work; it shall be opened on the *Shabbos* day and it shall be opened on the day of the New Moon.” The Sanctuary is referred to as “the Inner Courtyard,” as reflected in *Rashi’s* commentary to the verse, “And it will come to pass when they enter the gates of the Inner Courtyard.”² Consult that source.
 
 footnotes:
-¹ Yechezkel
-² Rashi, Yechezkel
+¹ Yechezkel 46:1.
+² Rashi, Yechezkel 44:17.
 
 
 ###### The Third Beit HaMikdash 53:2
@@ -4278,13 +4278,13 @@ footnotes:
 וּבָא הַנָּשִׂיא דֶּרֶךְ אוּלָם הַשַּׁעַר שֶׁל עֲזָרָה "מִחוּץ, וְעָמַד עַל מְזוּזַת" אוֹתוֹ "הַשַּׁעַר" הַקָּטָן הוּא הַפִּשְׁפָּשׁ. "וְעָשׂוּ הַכֹּהֲנִים אֶת עוֹלָתוֹ וְאֶת שְׁלָמָיו וְהִשְׁתַּחֲוָה עַל מִפְתַּן הַשַּׁעַר וְיָצָא וְהַשַּׁעַר לֹא יִסָּגֵר עַד הָעָרֶב, וְהִשְׁתַּחֲווּ עַם הָאָרֶץ פֶּתַח הַשַּׁעַר הַהוּא בַּשַּׁבָּתוֹת וּבֶחֳדָשִׁים לִפְנֵי ה' " (יחזקאל מו, ב-ג). וְכִי יַעֲשֶׂה הַנָּשִׂיא נְדָבָה ... וּפָתַח לוֹ אֶת הַשַּׁעַר וגו'  (יחזקאל מו, יב). וּבְּפֶרָשָה מ"ה (יז) כָּתוּב בְּפֵרוּשׁ רַשִׁ"י ז"ל שֶׁהַנָּשִׂיא הַזֶּה בְּכֹהֵן גָּדוֹל מְדַבֵּר, וְכֵן כָּל הַנָּשִׂיא שֶׁבָּעִנְיָן. וְשָׁמַעְתִּי מִשְּׁמוֹ שֶׁל מְנַחֵם שֶׁבַּמֶּלֶךְ מְדַבֵּר, עכ"ל.
 
 
-“And the *Nasi* will enter the courtyard from the outside via the vestibule of the gate. He will stand at the doorpost of that gate,”³ 46:2. i.e., at the northern wicket. “The *kohanim* will prepare his burnt-offering and his peace-offering. He will prostrate himself on the threshold of the gate and depart, but the gate will not close until the evening. The people of the land will prostrate themselves at the entrance to that gate on *Shabbasos* and the days of the New Moon before God.”⁴2-3. “When the *Nasi* will offer a freewill-offering… they shall open the gate.”⁵12. Previously, in his commentary,⁶, *Yechezkel* 45:17. *Rashi* states, “Here, the term *Nasi* refers to the *kohen gadol.* This applies whenever the term is mentioned in the passage. [However,] I heard in the name of Rabbi Menachem that it refers to the king.”
+“And the *Nasi* will enter the courtyard from the outside via the vestibule of the gate. He will stand at the doorpost of that gate,”³ i.e., at the northern wicket. “The *kohanim* will prepare his burnt-offering and his peace-offering. He will prostrate himself on the threshold of the gate and depart, but the gate will not close until the evening. The people of the land will prostrate themselves at the entrance to that gate on *Shabbasos* and the days of the New Moon before God.”⁴ “When the *Nasi* will offer a freewill-offering… they shall open the gate.”⁵ Previously, in his commentary,⁶ *Rashi* states, “Here, the term *Nasi* refers to the *kohen gadol.* This applies whenever the term is mentioned in the passage. [However,] I heard in the name of Rabbi Menachem that it refers to the king.”
 
 footnotes:
-³ Yechezkel
-⁴ Ibid.:
-⁵ Ibid.:
-⁶ Rashi
+³ Yechezkel 46:2.
+⁴ Ibid.:2-3.
+⁵ Ibid.:12.
+⁶ Rashi, Yechezkel 45:17.
 
 
 ###### The Third Beit HaMikdash 53:3
@@ -4300,11 +4300,11 @@ footnotes:
 ³ כתל התא וכתל ההיכל.
 
 
-Concerning this wicket, the *mishnah* teaches:⁷ 4:2, regarding opening the Sanctuary in the morning. See sections 64-69 where this concept is explained at length. “He would take the key, open the wicket, and enter the cell. From the cell, he would enter the Sanctuary.” *Rambam* explains⁸ 4:6. that after entering the wicket, “he would proceed between the two walls⁹ until he reached a place that opened to the left side of the Sanctuary.¹⁰ He would enter the Sanctuary through it, proceed to the Great Gate, and open it.”
+Concerning this wicket, the *mishnah* teaches:⁷ “He would take the key, open the wicket, and enter the cell. From the cell, he would enter the Sanctuary.” *Rambam* explains⁸ that after entering the wicket, “he would proceed between the two walls⁹ until he reached a place that opened to the left side of the Sanctuary.¹⁰ He would enter the Sanctuary through it, proceed to the Great Gate, and open it.”
 
 footnotes:
-⁷ Middos
-⁸ See Hilchos Beis HaBechirah
+⁷ Middos 4:2, regarding opening the Sanctuary in the morning. See sections 64-69 where this concept is explained at length.
+⁸ See Hilchos Beis HaBechirah 4:6.
 ⁹ The wall of the cell and the wall of the Sanctuary.
 ¹⁰ I.e., when looking to the east, the north is to the left.
 
@@ -4320,10 +4320,10 @@ footnotes:
 **"וַיָּמָד** אָרְכּוֹ" אֹרֶךְ הַהֵיכָל מִמִּזְרָח לְמַעֲרָב "אַרְבָּעִים אַמָּה" (יחזקאל מא, ב).
 
 
-“He measured its length,”¹ 41:2. i.e., the length of the Sanctuary from east to west, “as 40 cubits.”
+“He measured its length,”¹ i.e., the length of the Sanctuary from east to west, “as 40 cubits.”
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 41:2.
 
 
 ###### The Third Beit HaMikdash 54:2
@@ -4337,12 +4337,12 @@ footnotes:
 ¹ מכל המפרשים משמע, הכוונה בזה שמסגרות החלונות היו מכוסות בשחיף עץ כדי שיוכלו לצפותו בזהב. ומה שיש גירסא ברש”י שמשמע שהחלונות היו סתומות, כבר כתב הלבו”ש ועוד, שהוא גירסא מוטעית. ועוד, שהרי הוא נגד דברי רש”י לעיל שהחלונות אטומות הכוונה צר מבפנים ורחב מבחוץ.
 
 
-“There were doorposts… and the windows were covered,”²16. i.e. wooden frames were made for the windows and the frames “were covered,” plated with gold, for the entire Sanctuary was plated with gold, and gold plate cannot be applied to stone. There were large boards that would cover, “to the space above the height of the entrance… on the entire wall, all around,”³17. i.e., on all the walls of the Sanctuary, “in the inner [chamber],” i.e., the Holy of Holies, “and in the outer [chamber],” i.e., the Sanctuary. The boards were “carefully measured.” Designs were carved on these boards, including “cherubs and date palms; there was a date palm between one cherub and another. Each cherub had two faces, and there was a human face.”⁴18-19.
+“There were doorposts… and the windows were covered,”² i.e. wooden frames were made for the windows and the frames “were covered,” plated with gold, for the entire Sanctuary was plated with gold, and gold plate cannot be applied to stone. There were large boards that would cover, “to the space above the height of the entrance… on the entire wall, all around,”³ i.e., on all the walls of the Sanctuary, “in the inner [chamber],” i.e., the Holy of Holies, “and in the outer [chamber],” i.e., the Sanctuary. The boards were “carefully measured.” Designs were carved on these boards, including “cherubs and date palms; there was a date palm between one cherub and another. Each cherub had two faces, and there was a human face.”⁴
 
 footnotes:
-² Ibid,:
-³ Ibid.:
-⁴ Ibid.:
+² Ibid,:16.
+³ Ibid.:17.
+⁴ Ibid.:18-19.
 
 
 
@@ -4356,10 +4356,10 @@ footnotes:
 **"זֶרֶת** הָאֶחָד וְזֶה גַּב הַמִּזְבֵּחַ" (יחזקאל מג, יג) פֵּרֵשׁ רַשִׁ"י בְּאַמָּה שֶׁל חֹל, שֶׁהִיא בַת חֲמִשָּׁה, הָיָה נִמְדָּד גַּב מִזְבַּח הַזָּהָב, אַמָּה אָרְכּוֹ וְאַמָּה רָחְבּוֹ. וּמֵאֶמְצָעִיתוֹ מוֹדְדוֹ זֶרֶת לְכָל רוּחַ, שֶׁכֵּן הָיוּ הַמְּדִידוֹת שֶׁבַּמִּזְבֵּחַ הַחִיצוֹן גַּם כֵּן מֵאֶמְצָעִיתוֹ, כְּמוֹ שֶׁכָּתַבְנוּ בִּמְקוֹמוֹ לְמַעְלָה (ריש סימן ל"ט וסימן מ').
 
 
-“One span;¹ in Hebrew, a measure equal to the size of an outstretched hand, defined as a 1/2 cubit. this was the upper surface of the Altar.” *Rashi* explains that the upper surface of the Golden Altar was measured with an ordinary cubit, i.e., one that equaled 5 handbreadths. The Golden Altar was one cubit long and one cubit wide. Thus, there was a span, i.e., half a cubit, from the center of the Altar to the edge in any direction. With regard to the Outer Altar as well, the measures were made from its center, as stated above.²
+“One span;¹ this was the upper surface of the Altar.” *Rashi* explains that the upper surface of the Golden Altar was measured with an ordinary cubit, i.e., one that equaled 5 handbreadths. The Golden Altar was one cubit long and one cubit wide. Thus, there was a span, i.e., half a cubit, from the center of the Altar to the edge in any direction. With regard to the Outer Altar as well, the measures were made from its center, as stated above.²
 
 footnotes:
-¹ Zeres,
+¹ Zeres, in Hebrew, a measure equal to the size of an outstretched hand, defined as a 1/2 cubit.
 ² See sections 39-40.
 
 
@@ -4374,11 +4374,11 @@ footnotes:
 ¹ ז”ל רש”י: (לה) ושמת את השלחן - שלחן בצפון, משוך מן הכותל הצפוני שתי אמות ומחצה. ומנורה בדרום משוכה מן הכותל הדרומי שתי אמות ומחצה. ומזבח הזהב נתון כנגד אויר שבין שלחן למנורה, משוך קמעא כלפי המזרח, וכולם נתונים מן חצי המשכן ולפנים. כיצד? אורך המשכן מן הפתח לפרכת עשרים אמה, המזבח והשלחן והמנורה משוכים מן הפתח לצד מערב עשר אמות.
 
 
-In *Parshas VeAtah Tetzaveh,* the Golden Altar is described: “Its height will be two cubits…. It will have four horns and a gold border.”³ 30:2-3. The Golden Altar was placed in the Sanctuary exactly halfway between the Table and the *Menorah,* positioned slightly to the east, as *Rashi* states in *Parshas Terumah.*⁴ 26:35. There, *Rashi* states that all three were placed within the inner half of the Sanctuary.
+In *Parshas VeAtah Tetzaveh,* the Golden Altar is described: “Its height will be two cubits…. It will have four horns and a gold border.”³ The Golden Altar was placed in the Sanctuary exactly halfway between the Table and the *Menorah,* positioned slightly to the east, as *Rashi* states in *Parshas Terumah.*⁴ There, *Rashi* states that all three were placed within the inner half of the Sanctuary.
 
 footnotes:
-³ Shmos
-⁴ See Rashi, Shmos
+³ Shmos 30:2-3.
+⁴ See Rashi, Shmos 26:35.
 
 
 
@@ -4396,12 +4396,12 @@ footnotes:
 ² בענין זה ישנה שאלה ידועה האיך ישתנו המדות אשר נתנו למשה מסיני, וכן תעשו (שמות כה, ט)? ופרש”י לדורות, הלא ידוע שאין נביא רשאי לחדש דבר נגד מה שנצטוה משה רבינו והוא אחד מי”ג עקרי האמונה (ועיי”ש ברמב”ן ובאוה”ח ועוד). ובאמת קושיא זו הוא גם לגבי השינויים שהיו בבית שני ועיין שו”ת חת”ס יו”ד (סימן רלו ובכ”מ) וז”ל: יש לתמוה על כמה שינוים בכלים ובבנין ממשכן ומזבח של מרע”ה, וגם בנין בית שני שנויים מהראשון, ובנין שעתיד בנבואת יחזקאל שנוי מכל הנ”ל. אף על גב הכל בכתב מיד ה’ השכיל על פי נביא מ”מ הא אין נביא רשאי לחדש דבר אלא לשעה לא לקיום. והיה נראה לי דהיינו דכתיב: ככל אשר אני מראה אותך תבנית המשכן תבנית כל כליו וכן תעשו, פירש”י: לדורות, והוא מהש”ס פ”ב דשבועות. ועיין רמב”ן שהקשה. ולפענ”ד דקאי אהתחלת הקרא ככל אשר אני מראה אותך עתה כן תעשו לדורות – על פי אשר אני מראה בכל בנין ובנין אראה איך יעשה זה משונה מזה. א”כ הרי העיד הקדוש ברוך הוא מתחלה שישכיל בכתב מידו לנביאיו ואין כאן דבר שחידשו נביאיו נגד דין תורה, ע”כ.
 
 
-“The Altar was made of wood.”¹ 41:22. Here, the term “Altar” refers to the Table for the Showbread,² explains that, in this way, the verse teaches that in the present age, a person’s table – i.e., when he shows hospitality to guests – can bring atonement for him like the Altar (*Menachos* 97a). as the verse states later: “And he said to me, ‘This is the Table that is before God.’ ” “It was three cubits high.” Thus, the Table in the *Batei HaMikdash* was twice the height of the Table made in Moshe’s time.³ 25:23. In his responsa, *Chasam Sofer* (*Yoreh Deah* 236) asks: How is it possible that changes were made from the design of the vessels of the Sanctuary made by Moshe? Fashioning the vessels is a *mitzvah* and one of the cardinal principles of faith (see *Rambam’s* Thirteen Principles of Faith listed in his Commentary to the *Mishnah,* Introduction to *Sanhedrin,* ch. 10, principles 8-9) is that the Torah and its *mitzvos* will never change. True, the *Beis HaMikdash* was built according to prophetic vision, as reflected in our Sages’ interpretation (*Zevachim* 62a, *Chulin* 83b, *et al.*) of the verse (*I Divrei HaYamim* 28:19): “Everything is written down [transmitted] by the hand of God, according to the understanding granted.” Even so, a prophet is forbidden against deviating from the commands given to Moshe (*Rambam, Hilchos Yesodei HaTorah* 9:1). *Chasam Sofer* resolves that question explaining that our Sages (*Shevuous* 15a) interpreted the words “and so you shall do” in the verse (*Shmos* 25:9), “According to the entire vision I will show you…, so shall you do,” as meaning “ ‘so shall you do’ in future generations.” That statement can be understood as teaching that in the future, you should also do “as I will show you,” i.e., God’s original command implies that visions will be shown to prophets in the future and they will build the Sanctuary and its vessels according to those visions. The Table was “two cubits long”; the narrative does not mention the Table’s width. In Moshe’s time, “its length was two cubits and its width, one cubit.”
+“The Altar was made of wood.”¹ Here, the term “Altar” refers to the Table for the Showbread,² as the verse states later: “And he said to me, ‘This is the Table that is before God.’ ” “It was three cubits high.” Thus, the Table in the *Batei HaMikdash* was twice the height of the Table made in Moshe’s time.³ The Table was “two cubits long”; the narrative does not mention the Table’s width. In Moshe’s time, “its length was two cubits and its width, one cubit.”
 
 footnotes:
-¹ Yechezkel
-² Although the verse describes the Table for the Showbread, it refers to it as “the Altar.” Rashi
-³ See Shmos
+¹ Yechezkel 41:22.
+² Although the verse describes the Table for the Showbread, it refers to it as “the Altar.” Rashi explains that, in this way, the verse teaches that in the present age, a person’s table – i.e., when he shows hospitality to guests – can bring atonement for him like the Altar (Menachos 97a).
+³ See Shmos 25:23. In his responsa, Chasam Sofer (Yoreh Deah 236) asks: How is it possible that changes were made from the design of the vessels of the Sanctuary made by Moshe? Fashioning the vessels is a mitzvah and one of the cardinal principles of faith (see Rambam’s Thirteen Principles of Faith listed in his Commentary to the Mishnah, Introduction to Sanhedrin, ch. 10, principles 8-9) is that the Torah and its mitzvos will never change. True, the Beis HaMikdash was built according to prophetic vision, as reflected in our Sages’ interpretation (Zevachim 62a, Chulin 83b, et al.) of the verse (I Divrei HaYamim 28:19): “Everything is written down [transmitted] by the hand of God, according to the understanding granted.” Even so, a prophet is forbidden against deviating from the commands given to Moshe (Rambam, Hilchos Yesodei HaTorah 9:1). Chasam Sofer resolves that question explaining that our Sages (Shevuous 15a) interpreted the words “and so you shall do” in the verse (Shmos 25:9), “According to the entire vision I will show you…, so shall you do,” as meaning “ ‘so shall you do’ in future generations.” That statement can be understood as teaching that in the future, you should also do “as I will show you,” i.e., God’s original command implies that visions will be shown to prophets in the future and they will build the Sanctuary and its vessels according to those visions.
 
 
 ###### The Third Beit HaMikdash 56:2
@@ -4412,10 +4412,10 @@ footnotes:
 וְיֶתֶר פְּרָטֵי הַשֻּׁלְחָן עִם כֵּלָיו יֶאֱרַךְ הַסִּפּוּר בָּהֶם לְלֹא צֹרֶךְ לְעִנְיָנֵנוּ, וּמְפֹרָשׁ תִּמְצָא בַּתַּלְמוּד מְנָחוֹת פֶּרֶק י"א (צ"ז-צ"ט).
 
 
-Describing the other particulars of the Table will merely lengthen the narrative without contributing to our purpose. Details can be found in the *Talmud,* in Tractate *Menachos,* ch. 11.⁴ 97a-99b.
+Describing the other particulars of the Table will merely lengthen the narrative without contributing to our purpose. Details can be found in the *Talmud,* in Tractate *Menachos,* ch. 11.⁴
 
 footnotes:
-⁴ See Menachos
+⁴ See Menachos 97a-99b.
 
 
 ###### The Third Beit HaMikdash 56:3
@@ -4429,11 +4429,11 @@ footnotes:
 ¹ צ”ע ממנחות צט. ותוספות שם שגם בבית עולמים רחוק שתי אמות ומחצה.
 
 
-In his commentary to the Torah,⁵ 26:35. *Rashi* states that the Table was positioned 2 1/2 cubits from the northern wall. The Sanctuary of that era was 10 cubits wide. Hence, in the *Beis HaMikdash*, where the Sanctuary was 20 cubits wide, it would seem appropriate for the Table to be positioned 5 cubits from the wall were the same proportions to be maintained.⁶ 99a.
+In his commentary to the Torah,⁵ *Rashi* states that the Table was positioned 2 1/2 cubits from the northern wall. The Sanctuary of that era was 10 cubits wide. Hence, in the *Beis HaMikdash*, where the Sanctuary was 20 cubits wide, it would seem appropriate for the Table to be positioned 5 cubits from the wall were the same proportions to be maintained.⁶
 
 footnotes:
-⁵ See Rashi, Shmos
-⁶ See, however, Menachos
+⁵ See Rashi, Shmos 26:35.
+⁶ See, however, Menachos 99a.
 
 
 
@@ -4447,11 +4447,11 @@ footnotes:
 **אַף** כִּי לֹא אָמַר הַנָּבִיא אִם רָאָה מְנוֹרָה אִם לֹא, אֵין סָפֵק לָנוּ כִּי לֹא יִגָּרַע מֵהַכֵּלִים הַכְּתוּבִים עַל פִּי ה' בְּיַד מֹשֶׁה. וּמַה גַּם לְפֵרוּשׁ הרי"א ז"ל שֶׁמְּפָרֵשׁ (יחזקאל מא, כא) "וּפְנֵי הַקֹּדֶשׁ הַמַּרְאֶה כַּמַּרְאֶה", יֹאמַר מִבִּפְנִים שֶׁבְּתוֹךְ הַהֵיכָל הַנִּקְרָא קֹדֶשׁ הָיָה הַמַּרְאֶה כַּמַּרְאֶה. כְּלוֹמַר מְנוֹרַת הַמָּאוֹר שֶׁהִיא הַמַּרְאֶה וְחוֹלֶקֶת אוֹר לְכָל הַבַּיִת. וְלָכֵן אָמַר כַּמַּרְאֶה רְצוֹנוֹ לוֹמַר כִּמְנוֹרַת הַמָּאוֹר שֶׁל כָּל אָדָם קָרוֹב לְשֻׁלְחָנוֹ, וּכְמוֹ שֶׁאָמַר (מל"ב ד, י) "וְנָשִׂים לוֹ שָׁם מִטָּה וְשֻׁלְחָן וְכִסֵּא וּמְנוֹרָה". עכ"ד.
 
 
-Although the prophet does not say explicitly whether or not he saw a *Menorah,* there is no doubt that it will be present in the Future *Beis HaMikdash*, for the Future *Beis HaMikdash* will not lack any of the vessels described in the narrative God communicated to Moshe. Furthermore, Rav Yitzchak Abarbanel interprets the phrase,¹ 41:21. The phrase is translated here according to Rav Yitzchak Abarbanel’s interpretation. According to *Rashi* and others*,* it would be translated differently. “Within the holy place, there was a light like a light” as meaning “Inside the Sanctuary (‘within the holy place’), the *Menorah* radiated light” (“there was a light”) throughout the entire *Beis HaMikdash* (“that was like a light”, i.e. like the light every person has at home near his table). [This interpretation can be derived from] the Shunamite woman, who says with regard to the prophet Elisha,² 4:10. “Let us place there a bed, a table, a chair, and a lamp for him.” The word the Shunamite woman uses for lamp, is “*menorah*.”
+Although the prophet does not say explicitly whether or not he saw a *Menorah,* there is no doubt that it will be present in the Future *Beis HaMikdash*, for the Future *Beis HaMikdash* will not lack any of the vessels described in the narrative God communicated to Moshe. Furthermore, Rav Yitzchak Abarbanel interprets the phrase,¹ “Within the holy place, there was a light like a light” as meaning “Inside the Sanctuary (‘within the holy place’), the *Menorah* radiated light” (“there was a light”) throughout the entire *Beis HaMikdash* (“that was like a light”, i.e. like the light every person has at home near his table). [This interpretation can be derived from] the Shunamite woman, who says with regard to the prophet Elisha,² “Let us place there a bed, a table, a chair, and a lamp for him.” The word the Shunamite woman uses for lamp, is “*menorah*.”
 
 footnotes:
-¹ Yechezkel
-² II Melachim
+¹ Yechezkel 41:21. The phrase is translated here according to Rav Yitzchak Abarbanel’s interpretation. According to Rashi and others, it would be translated differently.
+² II Melachim 4:10.
 
 
 ###### The Third Beit HaMikdash 57:2
@@ -4465,11 +4465,11 @@ footnotes:
 ¹ ועיי”ש בהערה.
 
 
-Therefore, in our depiction of the Sanctuary, we placed the *Menorah* opposite the Table on the southern side of the Sanctuary, 5 cubits from the wall. As explained above with regard to the Table,³ this measure is derived from *Rashi’s* commentary regarding the Sanctuary,⁴ 26:35. which states that the Table was positioned 2 1/2 cubits from the wall.
+Therefore, in our depiction of the Sanctuary, we placed the *Menorah* opposite the Table on the southern side of the Sanctuary, 5 cubits from the wall. As explained above with regard to the Table,³ this measure is derived from *Rashi’s* commentary regarding the Sanctuary,⁴ which states that the Table was positioned 2 1/2 cubits from the wall.
 
 footnotes:
 ³ See sec. 56.
-⁴ See Rashi, Shmos
+⁴ See Rashi, Shmos 26:35.
 
 
 ###### The Third Beit HaMikdash 57:3
@@ -4480,11 +4480,11 @@ footnotes:
 וְהָרוֹצֶה לֵידַע תַּבְנִית הַמְּנוֹרָה בִּכְלָל וּבִפְרָט, יְעַיֵּן בפ"ג דִּמְנָחוֹת (מ"ז) בְּפֵרוּשׁ הָרַמְבָּ"ם זלה"ה.
 
 
-One who desires to know the design of the *Menorah* as a whole and in detail should study the *mishnah* in Tractate *Menachos,*⁵ 3:7. as explained by *Rambam.*⁶ conception of the *Menorah* as reflected in the drawings that accompany the manuscript copies of his Commentary to the *Mishnah* and the popular illustrations. The most well-known is that *Rambam* maintains that the branches of the *Menorah* extended diagonally, not in a rounded form. *Tosafos Yom Tov* is emphasizing that *Rambam’s* conception should be adhered to.
+One who desires to know the design of the *Menorah* as a whole and in detail should study the *mishnah* in Tractate *Menachos,*⁵ as explained by *Rambam.*⁶
 
 footnotes:
-⁵ Menachos
-⁶ There are several differences between Rambam’s
+⁵ Menachos 3:7.
+⁶ There are several differences between Rambam’s conception of the Menorah as reflected in the drawings that accompany the manuscript copies of his Commentary to the Mishnah and the popular illustrations. The most well-known is that Rambam maintains that the branches of the Menorah extended diagonally, not in a rounded form. Tosafos Yom Tov is emphasizing that Rambam’s conception should be adhered to.
 
 
 
@@ -4498,10 +4498,10 @@ footnotes:
 **"וּבָא** לִפְנִימָה" אֶל הַמְּחִצָּה הַמַּפְסֶקֶת בֵּין הַהֵיכָל לְקֹדֶשׁ הַקֳּדָשִׁים, "וַיָּמָד אֵיל הַפֶּתַח" פֵּרוּשׁ מְזוּזַת הַפֶּתַח, עֹבִי הַמְּכַסֶּה הַכֹּתֶל, "שְׁתַּיִם אַמּוֹת" (יחזקאל מא, ג).
 
 
-“Then he entered before the inner [Sanctuary],”¹ 41:3. i.e., to the wall that separated between the Sanctuary and the Holy of Holies. “He measured the doorpost² of the entrance,” i.e., the width of the frame that covered the wall, “it was two cubits.”
+“Then he entered before the inner [Sanctuary],”¹ i.e., to the wall that separated between the Sanctuary and the Holy of Holies. “He measured the doorpost² of the entrance,” i.e., the width of the frame that covered the wall, “it was two cubits.”
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 41:3.
 ² This is the meaning of the Hebrew word איל.
 
 
@@ -4518,14 +4518,14 @@ footnotes:
 ³ לכאורה משמע מזה שלא יהיה פרוכת , וא”א לומר כן, שהרי הוא ציווי מן התורה: ועשית פרוכת וגו’. מן ההכרח לומר שכוונת רבינו הוא שבמשכן ובבית שני היה רק פרוכת, ובבית ראשון ובבית שלישי יש חוץ מן הפרוכת גם דלתות, ודלתות אלו פתוחות לעולם וראשי הבדין בולטין בפרוכת לחוץ (ילקו”ש).
 
 
-In the Second *Beis HaMikdash,* this place was occupied by the *amah traksin,*³ (*Yoma* 52a), the term means “the cubit that is inside and outside,” i.e., the Sages were unsure whether its measure should be part of the Sanctuary or part of the Holy of Holies. in which there were two curtains, not a wall, as stated in Tractate *Yoma.*⁴ 51b-52a; see also *Middos* 4:7. *Bava Basra* 3a, b explains that they did not build a wall because the Second Temple was higher than the First. In the First Temple, the Sanctuary was only 30 cubits high, while in the Second Temple, it was 40 cubits high. A wall only a cubit thick would not be sturdy if built to such a height. Nevertheless, the width of the wall was not increased, because its original width was established by Divine revelation. Thus, they returned to the pattern established in the Sanctuary of Moses and utilized curtains as dividers. Similarly, in the *Mishkan* in the desert, there was a curtain separating the Sanctuary from the Holy of Holies.⁵ 26:33. In the Future *Beis HaMikdash*, there will be a wall⁶ 26:31): “You shall make a curtain.” with a doorway between the Sanctuary and the Holy of Holies, as it is written:⁷ 41:23. “There were two doors between the Sanctuary and the Holy Chamber.”
+In the Second *Beis HaMikdash,* this place was occupied by the *amah traksin,*³ in which there were two curtains, not a wall, as stated in Tractate *Yoma.*⁴ Similarly, in the *Mishkan* in the desert, there was a curtain separating the Sanctuary from the Holy of Holies.⁵ In the Future *Beis HaMikdash*, there will be a wall⁶ with a doorway between the Sanctuary and the Holy of Holies, as it is written:⁷ “There were two doors between the Sanctuary and the Holy Chamber.”
 
 footnotes:
-³ According to Rashi
-⁴ See Yoma
-⁵ See Shmos
-⁶ I.e., in addition to the curtain. The curtain is required, for we are commanded (Shmos
-⁷ Yechezkel
+³ According to Rashi (Yoma 52a), the term means “the cubit that is inside and outside,” i.e., the Sages were unsure whether its measure should be part of the Sanctuary or part of the Holy of Holies.
+⁴ See Yoma 51b-52a; see also Middos 4:7. Bava Basra 3a, b explains that they did not build a wall because the Second Temple was higher than the First. In the First Temple, the Sanctuary was only 30 cubits high, while in the Second Temple, it was 40 cubits high. A wall only a cubit thick would not be sturdy if built to such a height. Nevertheless, the width of the wall was not increased, because its original width was established by Divine revelation. Thus, they returned to the pattern established in the Sanctuary of Moses and utilized curtains as dividers.
+⁵ See Shmos 26:33.
+⁶ I.e., in addition to the curtain. The curtain is required, for we are commanded (Shmos 26:31): “You shall make a curtain.”
+⁷ Yechezkel 41:23.
 
 
 ###### The Third Beit HaMikdash 58:3
@@ -4536,11 +4536,11 @@ footnotes:
 וְהַפֶּתַח שֵׁשׁ אַמּוֹת פֵּרוּשׁ בְּגֹבַהּ, "וְרֹחַב הַפֶּתַח שֶׁבַע אַמּוֹת" (יחזקאל מא, ג). "מְזוּזַת רְבֻעָה, וּשְׁתַּיִם דְּלָתוֹת" (יחזקאל מא, כא-כג) סוֹגְרִים זֶה לְעֻמַּת זֶה, אַחַת בִּמְזוּזָה צְפוֹנִית וְאַחַת בִּמְזוּזָה דְּרוֹמִית.
 
 
-“The entrance was six cubits” high. “The width of the entrance was seven cubits.” “Its doorposts were rectangular”⁸21. and “it had two doors”⁹23. that would close one opposite the other, one attached to the northern doorpost, and one to the southern one.
+“The entrance was six cubits” high. “The width of the entrance was seven cubits.” “Its doorposts were rectangular”⁸ and “it had two doors”⁹ that would close one opposite the other, one attached to the northern doorpost, and one to the southern one.
 
 footnotes:
-⁸ Ibid.:
-⁹ Ibid.:
+⁸ Ibid.:21.
+⁹ Ibid.:23.
 
 
 
@@ -4554,11 +4554,11 @@ footnotes:
 **"וַיָּמָד** אֶת אָרְכּוֹ עֶשְׂרִים אַמָּה וְרֹחַב עֶשְׂרִים אַמָּה [וְגוֹ’] וַיֹּאמֶר אֵלַי זֶה קֹדֶשׁ הַקֳּדָשִׁים" (מא ד). הַסִּפִּים וְהַחַלּוֹנִים הָאֲטֻמוֹת וְהָאַתִּיקִים נֶגֶד הַסַּף שְׂחִיף עֵץ סָבִיב סָבִיב וְהָאָרֶץ עַד הַחַלּוֹנוֹת וְהַחַלֹּנוֹת מְכֻסּוֹת, עַל מֵעַל הַפֶּתַח וְעַד הַבַּיִת הַפְּנִימִי וְגוֹ' סָבִיב סָבִיב כַּכָּתוּב (יחזקאל מא, טז-יט).
 
 
-“He measured its length as 20 cubits and its width as 20 cubits…. He said to me, ‘This is the Holy of Holies.’ ”¹ 41:4. “There were doorposts, covered windows, and corner structures… Opposite the doorpost, there were wooden boards all around, [from] the earth to the windows – and the windows were covered; to above the entrance, until the inner chamber, all around.”²16-17. The same description is found with regard to the walls of the Sanctuary in sec. 54, because, as the verse states, these features were common to all three of the areas mentioned.
+“He measured its length as 20 cubits and its width as 20 cubits…. He said to me, ‘This is the Holy of Holies.’ ”¹ “There were doorposts, covered windows, and corner structures… Opposite the doorpost, there were wooden boards all around, [from] the earth to the windows – and the windows were covered; to above the entrance, until the inner chamber, all around.”²
 
 footnotes:
-¹ Yechezkel
-² Ibid.:
+¹ Yechezkel 41:4.
+² Ibid.:16-17. The same description is found with regard to the walls of the Sanctuary in sec. 54, because, as the verse states, these features were common to all three of the areas mentioned.
 
 
 
@@ -4572,10 +4572,10 @@ footnotes:
 **עִם** הֱיוֹת שֶׁלֹּא הִזְכִּיר הַנָּבִיא ע"ה אֶת אֲרוֹן ה' צְבָאוֹת, אֵין צֹרֶךְ רְאָיָה שֶׁיָּשׁוּב בָּאַחֲרוֹן, כִּי כָּל תִּקְוָתֵנוּ וּמִבְטָחֵנוּ שֶׁתָּשוּב הַכָּבוֹד לְקַדְמוּתָהּ, וְגָדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הָאַחֲרוֹן בַּחֲמִשָּׁה דְּבָרִים שֶׁנֶּחְסְרוּ בְּבַיִת שֵׁנִי (יומא כא:), וְהָאָרוֹן אֶחָד מֵהֶם.
 
 
-Although the prophet does not mention the Ark of God, Commander of legions, there is no need to prove that the Ark will return and be present in the Future *Beis HaMikdash*. For our entire hope and trust is that the *Beis HaMikdash* will return to its initial eminence. Indeed, “the glory of this later House will surpass”¹ 2:9. that of the Second *Beis HaMikdash* in the five matters that were lacking in it, one of them being the Ark.
+Although the prophet does not mention the Ark of God, Commander of legions, there is no need to prove that the Ark will return and be present in the Future *Beis HaMikdash*. For our entire hope and trust is that the *Beis HaMikdash* will return to its initial eminence. Indeed, “the glory of this later House will surpass”¹ that of the Second *Beis HaMikdash* in the five matters that were lacking in it, one of them being the Ark.
 
 footnotes:
-¹ Cf. Chaggai
+¹ Cf. Chaggai 2:9.
 
 
 ###### The Third Beit HaMikdash 60:2
@@ -4589,12 +4589,12 @@ footnotes:
 ¹ וברמב”ם כתב שכל סיבת המקום שעשה שלמה הוא שידע שיחרב וז”ל: הלכה א. אבן היתה בקדש הקדשים במערבו שעליה היה הארון מונח, ולפניו צנצנת המן ומטה אהרן. ובעת שבנה שלמה את הבית וידע שסופו ליחרב, בנה בו מקום לגנוז בו הארון למטה במטמוניות עמוקות ועקלקלות. ויאשיהו המלך צוה וגנזו במקום שבנה שלמה, שנאמר: ויאמר ללוים המבינים לכל ישראל הקדושים לה’ תנו את ארון הקדש בבית אשר בנה שלמה בן דויד מלך ישראל, אין לכם משא בכתף עתה עבדו את ה’ אלקיכם וגו’. ונגנז עמו מטה אהרן והצנצנת ושמן המשחה וכל אלו לא חזרו בבית שני, עכ”ל.
 
 
-The Ark was entombed prior to the destruction of the First *Beis HaMikdash,* because King Yoshiyahu had a prophetic vision that the *Beis HaMikdash* would be destroyed. The Ark was not present in the Second *Beis HaMikdash*, because it too was destined to be destroyed because of our sins.² 12a; *Rambam, Hilchos Beis HaBechirah* 4:1. There are other Sages who maintain that the Ark was not entombed, but taken in captivity to Babylon. This opinion is based on the prophecy,³ 20:17; this verse communicates God’s warning to King Chizkiyahu that all the treasures of the *Beis HaMikdash* would be taken to Babylon. “Nothing shall remain,” i.e., not even the Tablets, as stated in Tractate *Yoma.*⁴ 53b, which explains the prophet’s words, לא יותר דבר. Our Sages explain that the word *davar,* which means “nothing” alludes to the *dibros,* the “commandments,” i.e. the Tablets into which the Ten Commandments were hewn. Nevertheless, the Ark was not present in the Second *Beis HaMikdash* for the same reason stated above. Since the Second *Beis HaMikdash* would ultimately be destroyed, God did not want His Ark and the Tablets to be exiled again.
+The Ark was entombed prior to the destruction of the First *Beis HaMikdash,* because King Yoshiyahu had a prophetic vision that the *Beis HaMikdash* would be destroyed. The Ark was not present in the Second *Beis HaMikdash*, because it too was destined to be destroyed because of our sins.² There are other Sages who maintain that the Ark was not entombed, but taken in captivity to Babylon. This opinion is based on the prophecy,³ “Nothing shall remain,” i.e., not even the Tablets, as stated in Tractate *Yoma.*⁴ Nevertheless, the Ark was not present in the Second *Beis HaMikdash* for the same reason stated above. Since the Second *Beis HaMikdash* would ultimately be destroyed, God did not want His Ark and the Tablets to be exiled again.
 
 footnotes:
-² Horios
-³ II Melachim
-⁴ This statement is taken from Yoma
+² Horios 12a; Rambam, Hilchos Beis HaBechirah 4:1.
+³ II Melachim 20:17; this verse communicates God’s warning to King Chizkiyahu that all the treasures of the Beis HaMikdash would be taken to Babylon.
+⁴ This statement is taken from Yoma 53b, which explains the prophet’s words, לא יותר דבר. Our Sages explain that the word davar, which means “nothing” alludes to the dibros, the “commandments,” i.e. the Tablets into which the Ten Commandments were hewn.
 
 
 ###### The Third Beit HaMikdash 60:3
@@ -4605,10 +4605,10 @@ footnotes:
 וּתְמוּנַת הָאָרוֹן, עִם בַּדָּיו לֹא יָסֻרוּ מִמֶּנּוּ, וְכַפֹּרֶת הַזָּהָב עִם הַכְּרוּבִים שֶׁעָלָיו, הֲלֹא הֵם כְּתוּבִים בְּסֵדֶר תְּרוּמָה (שמות כה, י-כב).
 
 
-The design of the Ark, its staves that will not be removed from it, and its golden cover with the cherubs on it are described in *Parshas Terumah.*⁵ 25:10-22.
+The design of the Ark, its staves that will not be removed from it, and its golden cover with the cherubs on it are described in *Parshas Terumah.*⁵
 
 footnotes:
-⁵ Shmos
+⁵ Shmos 25:10-22.
 
 
 
@@ -4622,11 +4622,11 @@ footnotes:
 **"וַיָּמָד** קִיר הַבַּיִת" הוּא כֹּתֶל מַעֲרָבִי שֶׁל קָדְשֵׁי קָדָשִׁים "שֵׁשׁ אַמּוֹת" (יחזקאל מא, ה). וּבְבַיִת שֵׁנִי לְפֵרוּשׁ הָרַמְבָּ"ם (פ"ד מ"ג, ובפ"ד מבית הבחירה ה"ד) לֹא הָיָה זֶה הַכֹּתֶל עֹבִי שֵׁשׁ, אֶלָּא הָיָה בּוֹ חָלָל, וְעִם הֶחָלָל שֶׁבּוֹ עָבְיוֹ שֵׁשׁ.
 
 
-“He measured the wall of the House,”¹ 41:5. i.e., the thickness of the western wall of the Holy of Holies, “it was six cubits.” According to *Rambam,*², *Middos* 4:3; *Hilchos Beis HaBechirah* 4:4. in the Second *Beis Hamikdash* the wall was not a solid 6 cubits. Instead, there were two walls with open space between them.³ The width of the walls and the open space added up to 6 cubits.
+“He measured the wall of the House,”¹ i.e., the thickness of the western wall of the Holy of Holies, “it was six cubits.” According to *Rambam,*² in the Second *Beis Hamikdash* the wall was not a solid 6 cubits. Instead, there were two walls with open space between them.³ The width of the walls and the open space added up to 6 cubits.
 
 footnotes:
-¹ Yechezkel
-² See Rambam
+¹ Yechezkel 41:5.
+² See Rambam, Middos 4:3; Hilchos Beis HaBechirah 4:4.
 ³ The open space is sometimes referred to as a תא, “cell.”
 
 
@@ -4655,11 +4655,11 @@ footnotes:
 **"וְרֹחַב** הַצֵּלָע אַרְבַּע אַמּוֹת" (יחזקאל מא, ה). וּבְבַיִת שֵׁנִי שֵׁשׁ אַמּוֹת.
 
 
-The verse cited previously¹ 41:5, cited at the beginning of sec. 61. continues, “The width of the side-chamber (צלע) was 4 cubits.” In the Second *Beis HaMikdash*, the parallel structure was 6 cubits wide.² 4:7 states: “The cell was six.”
+The verse cited previously¹ continues, “The width of the side-chamber (צלע) was 4 cubits.” In the Second *Beis HaMikdash*, the parallel structure was 6 cubits wide.²
 
 footnotes:
-¹ Yechezkel
-² As Middos
+¹ Yechezkel 41:5, cited at the beginning of sec. 61.
+² As Middos 4:7 states: “The cell was six.”
 
 
 ###### The Third Beit HaMikdash 62:2
@@ -4701,11 +4701,11 @@ footnotes:
 ¹ ז”ל רש”י: מוסדות הצלעות מלו הקנה - יסוד הצלעות היה מלא כקנה. שש אמות אצילה - ת”י ריוח יסוד מחיצת הצלע בתוך הארץ היה רחב שש אמות אבל למעלה מן הארץ היה רחבו חמש אמות כמו שמפורש בענין במקרא של אחריו.
 
 
-“The foundations of the side-chambers were a full measuring-rod wide, a space of 6 cubits.”¹ 41:8. The verse uses the word אצילה, which *Targum Yonason* explains means “space”. *Radak* offers a similar interpretation, stating that אצילה reflects “size” or “greatness,” as in the phrase,² 23:11. “Against the great ones (אצילי) of the Children of Israel.” *Rashi* explains that the verse in Yechezkel’s prophecy refers to the foundation of the wall of the side-chamber which was embedded in the ground. Above the ground, however, the wall was 5 cubits wide, as reflected by the following verse:
+“The foundations of the side-chambers were a full measuring-rod wide, a space of 6 cubits.”¹ The verse uses the word אצילה, which *Targum Yonason* explains means “space”. *Radak* offers a similar interpretation, stating that אצילה reflects “size” or “greatness,” as in the phrase,² “Against the great ones (אצילי) of the Children of Israel.” *Rashi* explains that the verse in Yechezkel’s prophecy refers to the foundation of the wall of the side-chamber which was embedded in the ground. Above the ground, however, the wall was 5 cubits wide, as reflected by the following verse:
 
 footnotes:
-¹ Yechezkel
-² Shmos
+¹ Yechezkel 41:8.
+² Shmos 23:11.
 
 
 ###### The Third Beit HaMikdash 63:2
@@ -4716,11 +4716,11 @@ footnotes:
 רֹחַב הַקִּיר אֲשֶׁר לַצֵּלָע אֶל הַחוּץ חָמֵשׁ אַמּוֹת (יחזקאל מא, ט). וּכְמוֹ שֶׁכָּתַבְנוּ בְּסִי' ס"א שֶׁבְּבַיִת שֵׁנִי הָיְתָה הַכֹּתֶל הַהִיא חֲלוּלָה וּבָהּ תָּא, כְּמוֹ כֵּן זוֹ הַכֹּתֶל הַחִיצוֹנָה גַּם כֵּן בְּבַיִת שֵׁנִי הָיְתָה חֲלוּלָה וּבָהּ תָּא. אֲבָל בַּבַּיִת הַזֶּה שֶׁלֶּעָתִיד לֹא צִיַּרְנוּהוּ כֵּן אַף לְפֵרוּשׁ הָרַמְבָּ"ם, לְפִי שֶׁאֲנַחְנוּ מַסְכִּימִין הָרַמְבָּ"ם עִם הַמְּתַרְגֵּם, כְּמוֹ שֶׁתִּרְאֶה בְּסִימָן ס"ד וְכוּ'.
 
 
-“The width of the wall of the side-chamber toward the outside was 5 cubits.”³ 41:9. As mentioned in sec. 61, in the Second *Beis HaMikdash*, the western wall of the Holy of Holies was comprised of two parallel walls, with a hollow space between them. There was a cell inside the hollow space. Similarly, in the Second *Beis HaMikdash* this outer wall was constructed in a similar manner, with a cell inside its hollow space.⁴ 4:7. However, we did not depict the Future *Beis HaMikdash* according to this interpretation, even according to *Rambam’s* explanation, because we wanted *Rambam’s* interpretation to agree with that of *Targum Yonason,* as will be explained in sec. 64.
+“The width of the wall of the side-chamber toward the outside was 5 cubits.”³ As mentioned in sec. 61, in the Second *Beis HaMikdash*, the western wall of the Holy of Holies was comprised of two parallel walls, with a hollow space between them. There was a cell inside the hollow space. Similarly, in the Second *Beis HaMikdash* this outer wall was constructed in a similar manner, with a cell inside its hollow space.⁴ However, we did not depict the Future *Beis HaMikdash* according to this interpretation, even according to *Rambam’s* explanation, because we wanted *Rambam’s* interpretation to agree with that of *Targum Yonason,* as will be explained in sec. 64.
 
 footnotes:
-³ Yechezkel
-⁴ See Middos
+³ Yechezkel 41:9.
+⁴ See Middos 4:7.
 
 
 
@@ -4745,12 +4745,12 @@ footnotes:
 **"וְהַצְּלָעוֹת** צֵלָע אֶל צֵלָע שָׁלֹשׁ וּשְׁלֹשִׁים פְּעָמִים" (יחזקאל מא, ו). הַשְּׁלֹשָׁה כְּבָר הוֹדַעֲנוּם לְפָנֶיךָ (בסימן ס"ב), וְאֶל הַשְּׁלֹשִׁים נָבֹא אֶל בֵּאוּרָם מִדִּכְתִיב (יחזקאל מא, ז) "וְרָחֲבָה וְנָסְבָה וְגוֹ' וּמִן הַתַּחְתּוֹנָה יַעֲלֶה אֶל הָעֶלְיוֹנָה לַתִּיכוֹנָה", שֶׁהַמּוּבָן מִזֶּה הַכָּתוּב, שֶׁהָיוּ אֵלּוּ הַצְּלָעוֹת תַּחְתִּיִּם שְׁנִיִּם וּשְׁלִשִׁים.
 
 
-“There were side-chambers, one side-chamber on top of another, 33 in number.”¹ 41:6. We have described three of these side-chambers previously.² Here, we will explain the thirty others. Since the verse states,³ 41:7. “[The side-chambers] became progressively wider. There was a spiral [stairwell]…. From the lowest level, one would ascend to the highest level, via the middle level,” it is apparent that there will be three levels of side-chambers.
+“There were side-chambers, one side-chamber on top of another, 33 in number.”¹ We have described three of these side-chambers previously.² Here, we will explain the thirty others. Since the verse states,³ “[The side-chambers] became progressively wider. There was a spiral [stairwell]…. From the lowest level, one would ascend to the highest level, via the middle level,” it is apparent that there will be three levels of side-chambers.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 41:6.
 ² See sec. 62. I.e., the side-chambers on the western side.
-³ Yechezkel
+³ Yechezkel 41:7.
 
 
 ###### The Third Beit HaMikdash 64:3
@@ -4765,11 +4765,11 @@ footnotes:
 ² להבנת נושא זה, יש להקדים מה שמפורש במשנה (פ”ד מ”ז) שרוחב מבנה ההיכל כולל את חלל ההיכל עצמו, שהיה רק עשרים אמה, ומן הצפון והדורום נוספו כתלים וחדרים (תאים) בעוד עשרים וחמש אמות לכל צד. וז”ל המשנה: מן הצפון לדרום שבעים אמה: כותל המסבה חמש והמסבה שלש, כותל התא חמש והתא שש, כותל ההיכל שש ותוכו עשרים אמה, כותל ההיכל שש והתא שש, וכותל התא חמש ובית הורדת המים שלש אמות והכותל חמש אמות. ע”כ. וקודם לזה באותו פרק (מ”ג) כתוב וז”ל: ושלשים ושמונה תאים היו שם חמשה עשר בצפון, חמשה עשר בדרום ושמונה במערב. שבצפון ושבדרום חמשה על גבי חמשה וחמשה על גביהם, ושבמערב שלשה על גבי שלשה ושנים על גביהם עכ”ל. בצורת תכנית זו של הכתלים והתאים, ישנן שתי דעות כלליות שנחלקו בזה: הרמב”ם וסיעתו, ולעומתם, רש”י וסיעתו. לדעת הרמב”ם וסיעתו הכתלים לא היו מלאים והיה להם חלל בתוך עביין. נמצא שלרוחב המבנה מן הצפון אל הדרום יש חמשה חללים שהם א) כותל ההיכל ב) התא ג) כותל התא ד) בית הורדת המים (בדרום) והמסבה (בצפון) ה) הכותל החיצון. אורך חללים אלו היה כאורך כל המבנה מהמזרח למערב. נמצא שמה שאמרה המשנה ל”ח תאים - אלו חמשה חללים כפול שלש, שכן היו שלש קומות מהצפון לדרום. ובמערב ג”כ היו שלשה תאים (חללים) מן המזרח למערב, וארכם מן הצפון לדרום כרוחב המבנה. ובקומה השלישית היה רק שני תאים (חללים). דעת רש”י וסיעתו היא שדברי המשנה (מ”ג) מתייחסים רק למה שנקרא לקמן במשנה תא. אלא שהתאים הנ”ל היו לכל אורך המבנה מהמזרח למערב - חמשה תאים בני י”א אמה, אורך כל תא כפול שלש קומות. וכן במערב לרוחב המבנה היו שלש על שלוש (מהצפון לדרום) ושנים על גביהן. רבינו כאן האריך לבאר הענין בתחילה עפ”י פירוש הרמב”ם וסיעתו, ובהמשך מבאר עפ”י דעת רש”י. ומדבריו לקמן משמע שאינו מכריע בזה. וכן כתב רבינו ג”כ לאחר זמן בתוי”ט (פ”ד) וציין לדבריו כאן.
 
 
-Similarly, Tractate *Middos* teaches:⁴ 4:3. There were 38 cells there, 15 on the northern side, 15 on the southern side and 8 on the western side. On the northern and southern sides, there were 5 [cells] on top of 5 [cells], and 5 [cells] on top of them. On the western side, there were 3 [cells] on top of 3 [cells], and 2 [cells] on top of them.⁵ proceeds to explain, there are two approaches to the understanding of the 15 cells on the northern and southern sides: a) that of *Rambam* and the Rabbis who follow his conception: according to this view, there were three levels of five cells proceeding from the inner wall of *Beis HaChalifos* to the wall of the Sanctuary on both sides, running from north to south and from south to north, each of the cells parallel to the entire length of the Sanctuary. b) that of *Rashi* and the Rabbis who follow his conception: according to this view, there were three levels of five cells proceeding from *Beis HaChalifos* to the western wall of the *Beis HaMikdash* on both sides of the Sanctuary running from east to west so that the total length of all five cells and their walls was equal to the length of the Sanctuary. *Tosafos Yom Tov* first explains *Rambam’s* approach and then that of *Rashi*.
+Similarly, Tractate *Middos* teaches:⁴ There were 38 cells there, 15 on the northern side, 15 on the southern side and 8 on the western side. On the northern and southern sides, there were 5 [cells] on top of 5 [cells], and 5 [cells] on top of them. On the western side, there were 3 [cells] on top of 3 [cells], and 2 [cells] on top of them.⁵
 
 footnotes:
-⁴ Middos
-⁵ As Tosafos Yom Tov
+⁴ Middos 4:3.
+⁵ As Tosafos Yom Tov proceeds to explain, there are two approaches to the understanding of the 15 cells on the northern and southern sides: a) that of Rambam and the Rabbis who follow his conception: according to this view, there were three levels of five cells proceeding from the inner wall of Beis HaChalifos to the wall of the Sanctuary on both sides, running from north to south and from south to north, each of the cells parallel to the entire length of the Sanctuary. b) that of Rashi and the Rabbis who follow his conception: according to this view, there were three levels of five cells proceeding from Beis HaChalifos to the western wall of the Beis HaMikdash on both sides of the Sanctuary running from east to west so that the total length of all five cells and their walls was equal to the length of the Sanctuary. Tosafos Yom Tov first explains Rambam’s approach and then that of Rashi.
 
 
 ###### The Third Beit HaMikdash 64:4
@@ -4780,12 +4780,12 @@ footnotes:
 וּפֵרֵשׁ הרע"ב וְזֶה לְשׁוֹנוֹ, לְקַמָּן בְּפִרְקִין (מ"ז): כִּי חָשִׁיב מִצָּפוֹן לַדָּרוֹם ע' אַמָּה, קַתָּנֵי כֹּתֶל הַמְּסִבָּה חָמֵשׁ וְהַמְּסִבָּה שָׁלֹשׁ, כֹּתֶל הַתָּא חָמֵשׁ וְהַתָּא שֵׁשׁ וְכֹתֶל הַהֵיכָל שֵׁשׁ, וּכְנֶגְדָּן קָחָשִׁיב בַּדָּרוֹם. וְלָאו לְמֵימְרָא דְּעֹבִי כֹּתֶל הַמְּסִבָּה וְעֹבִי כֹּתֶל הַתָּא וְכֹתֶל הַהֵיכָל שֶׁלְּצַד צָפוֹן הָיוּ כָּךְ, אֶלָּא עֹבִי כֹּתֶל הַהֵיכָל עִם הֶחָלָל שֶׁבֵּינוֹ וּבֵין הַכֹּתֶל הַשֵּׁנִי הוּא מוֹנֶה, וּבֶחָמֵשׁ שֶׁל כֹּתֶל הַמְּסִבָּה וְג' שֶׁל מְסִבָּה וְה' שֶׁל כֹּתֶל תָּא וְשֵׁשׁ שֶׁל תָּא וְשֵׁשׁ שֶׁל כֹּתֶל הֵיכָל, בְּכָל אֶחָד מֵאֵלּוּ הַה' הָיְתָה לִשְׁכָּה, דְּהַיְנוּ תָּא. הֲרֵי ה' תָּאִים לַצָּפוֹן וּכְנֶגְדָּן בַּדָּרוֹם. וְעַל אֵלּוּ עוֹד ה' הֲרֵי ט"ו לַצָּפוֹן וְכֵן לַדָּרוֹם, וְכֵן בַּמַּעֲרָב קָחָשִׁיב לְקַמָּן בְּפִרְקִין (שם): כֹּתֶל הַהֵיכָל ו' וְהַתָּא ו' וְכֹתֶל הַתָּא ה', וּבְכָל אֶחָד מֵהֶם הָיְתָה לִשְׁכָּה, שֶׁלֹּא הָיָה כֹּתֶל עָב שֵׁשׁ, אֶלָּא הַכֹּתֶל עִם הַתָּא שֶׁבּוֹ שֵׁשׁ, וְהַתָּא הָאֶחָד שֶׁחוּצָה לוֹ הָיָה שֵׁשׁ. וְכֹתֶל הַתָּא הָאַחֵר שֶׁחוּץ לָהֶם עִם הַתָּא שֶׁבּוֹ, הָיָה ה', הֲרֵי ג' לְשָׁכוֹת. וְג' לְשָׁכוֹת אֲחֵרוֹת בְּנוּיוֹת עַל גַּבֵּי אֵלּוּ הַשְּׁלֹשָׁה, וּשְׁתַּיִם עַל גַּבֵּיהֶן, הֲרֵי ח' תָּאִים לַמַּעֲרָב, עכ"ל.
 
 
-Rav Ovadiah of Bartenura explains this *mishnah* as follows: Later in the chapter,⁶7. when [the *mishnah*] details the 70 cubits [of the width of the *Beis HaMikdash*]⁷ does not count the 15 cubits of *Beis HaChalifos* on either side. from north to south, it states: “The wall of the winding stairwell was 5 [cubits wide], the winding stairwell was 3 [cubits wide], the wall of the cell, 5, the cell, 6, and the wall of the Sanctuary, 6.” It also makes a similar reckoning regarding the southern [side of the *Beis HaMikdash*]. The intent is not that the wall of the winding stairwell, the wall of the cell, and the wall of the Sanctuary were that [thick. Instead, these “walls” had empty space and the *mishnah*] is reckoning [for example,] the thickness of the wall of the Sanctuary, and the space between it and the next wall. Thus, the 5 cubits of the wall of the winding stairwell, the 3 of the winding stairwell, the 5 of the wall of the cell, the 6 of the cell, and the 6 of the wall of the Sanctuary, all contained a [small] chamber, i.e., a cell [and a wall]. Thus, there were five cells on the northern [side of the Sanctuary], and an equal number on the southern [side]. Above these five, there were another five [cells], and five more on top of them,⁸ found in Rav Ovadiah of Bartenura’s text. The Hebrew text here reads slightly differently. a total of 15 in the north and the same number in the south. Similarly, in the west, later on in the chapter, [the *mishnah*] states: “The wall of the Sanctuary was 6 [cubits] wide, the cell, 6, and the wall of the cell 5.” There was a chamber inside each of these [three]. The wall of the cell was not 6 cubits thick. Instead, the wall together with the cell it contained were 6 [cubits wide]. Similarly, the other cell outside of it [together with its wall] was 6 [cubits wide], and the wall of the other cell outside of them with the cell it contained was 5 [cubits wide]. Thus, there were three chambers. On top of these three were built three other chambers, and two [were built] on top of them. Thus, there were eight chambers in the west.
+Rav Ovadiah of Bartenura explains this *mishnah* as follows: Later in the chapter,⁶ when [the *mishnah*] details the 70 cubits [of the width of the *Beis HaMikdash*]⁷ from north to south, it states: “The wall of the winding stairwell was 5 [cubits wide], the winding stairwell was 3 [cubits wide], the wall of the cell, 5, the cell, 6, and the wall of the Sanctuary, 6.” It also makes a similar reckoning regarding the southern [side of the *Beis HaMikdash*]. The intent is not that the wall of the winding stairwell, the wall of the cell, and the wall of the Sanctuary were that [thick. Instead, these “walls” had empty space and the *mishnah*] is reckoning [for example,] the thickness of the wall of the Sanctuary, and the space between it and the next wall. Thus, the 5 cubits of the wall of the winding stairwell, the 3 of the winding stairwell, the 5 of the wall of the cell, the 6 of the cell, and the 6 of the wall of the Sanctuary, all contained a [small] chamber, i.e., a cell [and a wall]. Thus, there were five cells on the northern [side of the Sanctuary], and an equal number on the southern [side]. Above these five, there were another five [cells], and five more on top of them,⁸ a total of 15 in the north and the same number in the south. Similarly, in the west, later on in the chapter, [the *mishnah*] states: “The wall of the Sanctuary was 6 [cubits] wide, the cell, 6, and the wall of the cell 5.” There was a chamber inside each of these [three]. The wall of the cell was not 6 cubits thick. Instead, the wall together with the cell it contained were 6 [cubits wide]. Similarly, the other cell outside of it [together with its wall] was 6 [cubits wide], and the wall of the other cell outside of them with the cell it contained was 5 [cubits wide]. Thus, there were three chambers. On top of these three were built three other chambers, and two [were built] on top of them. Thus, there were eight chambers in the west.
 
 footnotes:
-⁶ Ibid.:
-⁷ That mishnah
-⁸ This translation reflects the version of the mishnah
+⁶ Ibid.:7.
+⁷ That mishnah does not count the 15 cubits of Beis HaChalifos on either side.
+⁸ This translation reflects the version of the mishnah found in Rav Ovadiah of Bartenura’s text. The Hebrew text here reads slightly differently.
 
 
 ###### The Third Beit HaMikdash 64:5
@@ -4796,10 +4796,10 @@ footnotes:
 וְכֵן כָּתַב הָרַמְבָּ"ם (בפירוש המשניות למדות שם), וְזוֹ לְשׁוֹנוֹ: וְאַל יַטְעֲךָ שֶׁקָּרָא אוֹתָם כֹּתֶל מְסִבָּה, וּמְסִבָּה, וְכֹתֶל תָּא, וְהַתָּא, וְכֹתֶל הֵיכָל, וְאַחַר כָּךְ חָזַר וּקְרָאָם כֻּלָּם תָּאִים. לְפִי שֶׁהַהַרְחָקָה שֶׁיֵּשׁ בֵּין ב' הַכְּתָלִים הוּא הַתָּא, וְכֻלָּם תָּאִים, אֲבָל כֹּתֶל הַמְּסִבָּה וְכֹתֶל הַתָּא וְכֹתֶל הַהֵיכָל לֹא הָיָה כֹּתֶל סָתוּם אֶלָּא שְׁנֵי כְּתָלִים וּבֵינֵיהֶם הַרְחָקָה. וְלִקְצָת הַתָּאִים הָיוּ שֵׁמוֹת כְּגוֹן שֶׁקָּרָא הַשּׁוּרָה הַתַּחְתּוֹנָה מֵהֶם מְסִבָּה וּבֵית הוֹרָדַת הַמַּיִם וְזוּלָתָם, ע"כ.
 
 
-*Rambam*’s conception is the same, as he writes:⁹ 4:3. Do not err [and think that there is a difficulty] because first, [the *mishnah*] calls them [by individual names]: the wall of the winding stairwell, the winding stairwell, the wall of the cell, the cell, and the wall of the Sanctuary, and afterwards, calls them all cells, because the space left between the two walls is a cell. Thus, they are all cells. The wall of the winding stairwell, the wall of the cell, and the wall of the Sanctuary were not solid walls. Instead, there were two walls, and there was space between them. Some of these chambers had names. For example, on the lowest level of [these cells], there was the winding stairwell, the chamber for water to descend, and others.
+*Rambam*’s conception is the same, as he writes:⁹ Do not err [and think that there is a difficulty] because first, [the *mishnah*] calls them [by individual names]: the wall of the winding stairwell, the winding stairwell, the wall of the cell, the cell, and the wall of the Sanctuary, and afterwards, calls them all cells, because the space left between the two walls is a cell. Thus, they are all cells. The wall of the winding stairwell, the wall of the cell, and the wall of the Sanctuary were not solid walls. Instead, there were two walls, and there was space between them. Some of these chambers had names. For example, on the lowest level of [these cells], there was the winding stairwell, the chamber for water to descend, and others.
 
 footnotes:
-⁹ See Rambam, Middos
+⁹ See Rambam, Middos 4:3.
 
 
 ###### The Third Beit HaMikdash 64:6
@@ -4821,10 +4821,10 @@ The Future *Beis HaMikdash* will be built in a similar manner. The lowest level 
 וְלָרַדַ"ק וְהָרי"א (יחזקאל מא, ז) נִזְכֶּרֶת הַמְּסִבָּה בְּפֵרוּשׁ בַּכָּתוּב, שֶׁפֵּרְשׁוּ "וְנָסְבָה" שֶׁהוּא הַמְּסִבָּה, לֹא סֻלַּם הָעֲלִיָּה כְּפֵרוּשׁ רַשִׁ"י וְהַתַּרְגּוּם, שֶׁנְּפָרֵשׁ לְקַמָּן.
 
 
-According to *Radak* and Rav Yitzchak Abarbanel, the winding stairwell is mentioned explicitly in Scripture. These commentaries interpret the word ונסבה,¹⁰ 41:7. as referring to a winding stairwell. In contrast to this, *Rashi* and the *Targum* interpret the word ונסבה as meaning a ladder that was used to ascend to the upper levels, as will be explained.
+According to *Radak* and Rav Yitzchak Abarbanel, the winding stairwell is mentioned explicitly in Scripture. These commentaries interpret the word ונסבה,¹⁰ as referring to a winding stairwell. In contrast to this, *Rashi* and the *Targum* interpret the word ונסבה as meaning a ladder that was used to ascend to the upper levels, as will be explained.
 
 footnotes:
-¹⁰ Yechezkel
+¹⁰ Yechezkel 41:7.
 
 
 ###### The Third Beit HaMikdash 64:8
@@ -4835,10 +4835,10 @@ footnotes:
 וְאַף שֶׁמַּשְׁוִים אֲנַחְנוּ סֵדֶר הַצְּלָעוֹת שֶׁבַּכָּתוּב כְּסֵדֶר הַתָּאִים שֶׁבַּמִּשְׁנָה, עִם כָּל זֶה בְּמִנְיַן, רֹחַב כָּל אֶחָד אֵינָם שָׁוִים לְדַעְתֵּנוּ, כְּמוֹ שֶׁיִּתְבָּאֵר בְּפֵרוּשֵׁנוּ לְפָסוּק פְּאַת רֹחַב דֶּרֶךְ הַיָּם.
 
 
-Even though we equate the order of the side-chambers mentioned in the narrative here with the order of the cells mentioned in the *mishnah,* their width will not be the same, as will be explained later on with regard to the phrase,¹¹12. “the width of the western side.”
+Even though we equate the order of the side-chambers mentioned in the narrative here with the order of the cells mentioned in the *mishnah,* their width will not be the same, as will be explained later on with regard to the phrase,¹¹ “the width of the western side.”
 
 footnotes:
-¹¹ Ibid.:
+¹¹ Ibid.:12.
 
 
 ###### The Third Beit HaMikdash 64:9
@@ -4863,10 +4863,10 @@ footnotes:
 וְלֹא רָאִינוּ לְסַדְּרָם זֶה אֵצֶל זֶה, וְשֶׁשְּׁנַיִם מֵהֶם בְּתוֹךְ הַכֹּתֶל, וְשֶׁלֹּא הָיְתָה עָבָה כָּל כָּךְ - כְּמוֹ שֶׁפֵּרַשְׁנוּ בְּבַיִת שֵׁנִי, וּכְמוֹ שֶׁפֵּרַשְׁנוּ גַּם כֵּן בְּזֶה הַבַּיִת בַּצָּפוֹן וְדָרוֹם לְפִי שֶׁיּוֹנָתָן תִּרְגֵּם (יחזקאל מא, ו) חֲדָא עֶסְרֵי בַּסִּידְרָא. וּכְשֶׁהָיוּ בְּנוּיִין זֶה עַל זֶה בַּמַּעֲרָב, הִנֵּה כְּשֶׁתַּעֲרִיךְ ה' צְפוֹנִיִּים וְה' דְּרוֹמִיִּים הַתַּחְתּוֹנִים עִם הַתַּחְתּוֹן שֶׁבַּמַּעֲרָב, הֲרֵי י"א בְּסֵדֶר אֶחָד. וְהַעֲרֵךְ תַּעֲרִיךְ הַשְּׁנִיִּים כְּמוֹ כֵן בְּסֵדֶר שֵׁנִי, וְכֵן הַשְּׁלִישִׁים. וְאִלּוּ הָיוּ שְׁלֹשָׁה שֶׁבַּמַּעֲרָב זֶה בְּצַד זֶה לֹא תִּמְצָא חַד עֶסְרֵא בַּסִּדְרָא.
 
 
-We did not think that the side-chambers might be located next to each other, with two side-chambers being situated between two additional walls that were not that thick, as we explained with regard to the Second *Beis HaMikdash* and with regard to the northern and southern sides of the Future *Beis HaMikdash*. The reason for our choice is that *Targum Yonason*¹³ 41:6. states that there will be “eleven [side-chambers] in a row.” This can be understood as follows. On the western side, the side-chambers were built one on top of other. When the five lowest side-chambers in the north, the five side-chambers in the south, and the lowest side-chamber in the west are viewed as a whole, there will be “eleven [side-chambers] in a row.” This concept will also apply regarding the second and third levels. However, if the three levels of chambers in the west are interpreted as being next to each other, there will be 13 side-chambers in a row, not “eleven [side-chambers] in a row.”
+We did not think that the side-chambers might be located next to each other, with two side-chambers being situated between two additional walls that were not that thick, as we explained with regard to the Second *Beis HaMikdash* and with regard to the northern and southern sides of the Future *Beis HaMikdash*. The reason for our choice is that *Targum Yonason*¹³ states that there will be “eleven [side-chambers] in a row.” This can be understood as follows. On the western side, the side-chambers were built one on top of other. When the five lowest side-chambers in the north, the five side-chambers in the south, and the lowest side-chamber in the west are viewed as a whole, there will be “eleven [side-chambers] in a row.” This concept will also apply regarding the second and third levels. However, if the three levels of chambers in the west are interpreted as being next to each other, there will be 13 side-chambers in a row, not “eleven [side-chambers] in a row.”
 
 footnotes:
-¹³ See Targum Yonason, Yechezkel
+¹³ See Targum Yonason, Yechezkel 41:6.
 
 
 ###### The Third Beit HaMikdash 64:11
@@ -4895,12 +4895,12 @@ footnotes:
 ² רבינו הביא לקמן את פרש”י. ולהבנת הענין כאן צריך להבין תוכן שיטתו שהוא גם שיטת הרד”ק ומסקנת ר”י בתוס’ שם. שהרי לשיטתם היה רק חלל אחד לתאים לאורך ההיכל בין כותל ההיכל בפנים וכותל התא מבחוץ, וע”כ פירשו שבכותל התא היו נקבים בתוך הכותל שבהם היו תוחבים קורות תקרת התאים בשלש קומותיהן. אבל בכותל ההיכל מבחוץ שצד זה פונה לתא, לא היו מנקבין רק שהיו בנוי בצורה מדורגת שנתמעט הכותל אמה לכל תקרה ועליו היה מונח התקרה [תבדוק – אולי צריך להכתב: היתה מונחת הקורה?]. ובתוס’ שם הביא בשם ר”י שזה כוונת הכתוב ולא יהיו אחוזים “בקיר הבית”. דהיינו, שדווקא בקיר של הבית (ההיכל) לא היו אחוזים רק מונחין על הכניסה [המדריגה?] שבקיר.
 
 
-“They would be held fast, but they were not held fast inside the walls of the House,” i.e., the beams were supported by the wall’s indentation, but not by the wall itself, for holes were not made in the wall into which the beams would be inserted. Instead, they were supported by the wall’s indentations.¹⁵ in his commentary to *I Melachim* 6:6 explains that this was done because it is more attractive. *Radak* in his commentary to *ibid.* 6:7 gives another reason. Metal tools were not allowed to be used while building the *Beis HaMikdash*. *Radak*¹⁶ 41:6. and *Ri*¹⁷ 52a, *s.v." kosel".* offer similar explanations, except according to their opinions, this indentation only existed on the side of the wall adjoining the Sanctuary, and not on the outer side. Their opinion is based on their interpretation of the structure, which accords with that of *Rashi*, as will be explained shortly.
+“They would be held fast, but they were not held fast inside the walls of the House,” i.e., the beams were supported by the wall’s indentation, but not by the wall itself, for holes were not made in the wall into which the beams would be inserted. Instead, they were supported by the wall’s indentations.¹⁵ *Radak*¹⁶ and *Ri*¹⁷ offer similar explanations, except according to their opinions, this indentation only existed on the side of the wall adjoining the Sanctuary, and not on the outer side. Their opinion is based on their interpretation of the structure, which accords with that of *Rashi*, as will be explained shortly.
 
 footnotes:
-¹⁵ Rashi
-¹⁶ See Radak, Yechezkel
-¹⁷ See Ri, Tosafos, Yoma
+¹⁵ Rashi in his commentary to I Melachim 6:6 explains that this was done because it is more attractive. Radak in his commentary to ibid. 6:7 gives another reason. Metal tools were not allowed to be used while building the Beis HaMikdash.
+¹⁶ See Radak, Yechezkel 41:6.
+¹⁷ See Ri, Tosafos, Yoma 52a, s.v." kosel".
 
 
 ###### The Third Beit HaMikdash 64:13
@@ -4928,10 +4928,10 @@ footnotes:
 ¹ לפי רש”י הכתוב מתייחס לשני דברים אחרים: א) שהצלעות, היינו התאים, שהוא חלל בין שתי כתלים ככל שהוא עולה למעלה הוא נעשה רחב יותר. וז”ל: ורחבה - והצלעות היו הולכין ומרחיבין למעלה כמו שפירשתי, האמצעית רחבה מן התחתונה אמה, וכן העליונה מן האמצעית, ע”כ. ב) שהיו שם מדרגות מסובבות (מסיבה) שדרכם היו עולים למעלה מקומה לקומה. וז”ל: ונסבה למעלה למעלה - ומוסבה מסיבה שקורין וי”ץ בלע”ז, של בנין אבנים הוא כמין עמוד ומעלות עולות בו והעולה בהם דומה לו כהולך ומקיף סביבות עמוד אבנים. ובלשון אשכנז קרוי שווינד”ל שטיין, הוא שאמור בבנין שלמה: ובלולים יעלו על התיכונה. אף הוא מתורגם: ובמסיבת, כמו ונסבה למעלה למעלה. וכן מסיבה עולה למעלה עד גג התא העליון כמו שהוא מפרש והולך, שהמסיבה עולה מן התחתון לאמצעי, ומן האמצעי לעליון. ע”כ. ולקמן הביא רבינו פירוש התרגום שכוונת הכתוב ב’ורחבה ונסבה’ לדבר אחד, דהיינו לרוחב המסיבה.
 
 
-“[The side-chambers] became wider and the spiral stairwell ascended higher and higher to [the higher level of] the side-chambers, for the House was surrounded by [side-chambers] on higher and higher levels, all around the House; therefore, the widest level of the structure was the highest.”¹⁸ 41:7. The prophet’s use of the words וְרָחֲבָה and וְנָסְבָה, imply separate concepts. As *Rashi* explains, the *vav* preceding each word distinguishes between the two concepts. Accordingly, וְרָחֲבָה can be explained as *Rashi* does, that the side-chambers would progressively widen on their higher levels. Therefore, the walls would become narrower as a result of the indentation made to support the side-chambers. Indeed, this is the way high walls are built, somewhat narrower on top, to reduce the weight on the lower levels.
+“[The side-chambers] became wider and the spiral stairwell ascended higher and higher to [the higher level of] the side-chambers, for the House was surrounded by [side-chambers] on higher and higher levels, all around the House; therefore, the widest level of the structure was the highest.”¹⁸ The prophet’s use of the words וְרָחֲבָה and וְנָסְבָה, imply separate concepts. As *Rashi* explains, the *vav* preceding each word distinguishes between the two concepts. Accordingly, וְרָחֲבָה can be explained as *Rashi* does, that the side-chambers would progressively widen on their higher levels. Therefore, the walls would become narrower as a result of the indentation made to support the side-chambers. Indeed, this is the way high walls are built, somewhat narrower on top, to reduce the weight on the lower levels.
 
 footnotes:
-¹⁸ Yechezkel
+¹⁸ Yechezkel 41:7.
 
 
 ###### The Third Beit HaMikdash 64:15
@@ -4956,12 +4956,12 @@ footnotes:
 ¹ ז”ל הגמ’ (ב”ב סא.): תאני רב יוסף, שלש שמות יש לו: יציע, צלע, תא. יציע, דכתיב: היציע התחתונה חמש באמה רחבה. צלע, דכתיב: והצלעות צלע אל צלע שלש ושלשים פעמים. תא, דכתיב: והתא קנה אחד אורך וקנה אחד רחב ובין התאים חמש אמות. ואי בעית אימא, מהכא: כותל ההיכל שש, והתא שש, כותל התא חמש, ע”כ. והנה רש”י וסיעתו פירשו כפשוטו ששלש שמות אלו נקראו במקרא. וכן בחז”ל לאותם חללים (תאים) סביבות כותל ההיכל, ולשיטתם פירוש המשנה (מ”ד) שהביא רבינו כאן הוא המשך למשנה הקודמת (מ”ג) שהובא לעיל כלומר שהמשנה מפרשת מידתן של הל”ח תאים הנ”ל. אכן לדעת הרמב”ם וסיעתו היציעים הם ענין אחר ואינו המשך למשנה הקודמת. והכוונה, שמסביב לבנין על כותל החיצון היו גזוזטראות (יציעים = מרפסות), וז”ל הרמב”ם (פ”ד ה”ט): ההיכל היה בניינו רחב מלפניו וצר מאחוריו כמו ארי, ויציעים היו מקיפין לבית כולו מסביב חוץ לכותל המסיבה. ויציע התחתונה חמש, ורובד על גבה שש, ויציע אמצעית שש, ורובד על גבה ז’, והעליונה ז’ שנאמר היציע התחתונה וגו’. וכן היו השלש יציעים מקיפים לבית משלשה רוחותיו וכן סביב לכתלי האולם מלמטה עד למעלה כך היו: אמה אחת חלק ורובד שלש אמות, ואמה חלק ורובד שלש אמות עד למעלה. ונמצאו הרובדין מוקפין לכתלים, רוחב כל רובד שלש אמות עד למעלה, ובין כל רובד ורובד, אמה. ורובד העליון היה רוחבו ארבע אמות. ומה שאמר רב יוסף שג' שמות נקרא שמשמע מזה ששלשתן דבר אחד הוא, כתב במרכבת המשנה (שם) וז"ל: וכיון שכתב רבנו בפי' המשנה שיציע חוץ לכותל המסבה, אלמא שאין היציע מכלל ל"ח תאין. שהרי ט"ו תאין היו חמשה ע"ג חמשה בתוך השבעים אמה, והיציע חוצה להן. אלא ודאי הכי קאמר רב יוסף, שגם היציע היה כדמות תא, ור"ל שבלשון הקודש נקרא תא ג”כ יציע אבל אין היציע התא עצמו כמ”ש.ע”כ.
 
 
-The *mishnah* states:¹⁹ 4:4. “The lowest level was five [cubits] wide, the surface above it was six, as indicated by the verse,²⁰ 6:6. ‘for he made recesses in the House all around.’ ” *Rambam* and Rav Ovadiah of Bartenura interpret this as meaning that an indentation measuring one cubit was made on all three levels. However, they maintain that this *mishnah* and this verse are referring to a structure outside the wall of the winding stairwell. On the outside of that wall, there were three balconies, one on top of the other. This structure was called a *yetzia* in the *Beis HaMikdash* built by King Shlomoh.²¹ 6:5, 10.
+The *mishnah* states:¹⁹ “The lowest level was five [cubits] wide, the surface above it was six, as indicated by the verse,²⁰ ‘for he made recesses in the House all around.’ ” *Rambam* and Rav Ovadiah of Bartenura interpret this as meaning that an indentation measuring one cubit was made on all three levels. However, they maintain that this *mishnah* and this verse are referring to a structure outside the wall of the winding stairwell. On the outside of that wall, there were three balconies, one on top of the other. This structure was called a *yetzia* in the *Beis HaMikdash* built by King Shlomoh.²¹
 
 footnotes:
-¹⁹ Middos
-²⁰ I Melachim
-²¹ See I Melachim
+¹⁹ Middos 4:4.
+²⁰ I Melachim 6:6.
+²¹ See I Melachim 6:5, 10.
 
 
 ###### The Third Beit HaMikdash 64:17
@@ -5019,12 +5019,12 @@ footnotes:
 ¹ דעת רש”י לעיל שמילת ורחבה, מדבר על הצלעות ומילת ונסבה, מדבר על מסיבה. ודעת התרגום שמילות ורחבה ונסבה פירושם ענין אחד והוא “רוחב המסיבה”.
 
 
-A related understanding is reflected in *Targum Yonason,* which understands the words וְרָחֲבָה וְנָסְבָה as a single concept. According to this explanation, the *vav* in וְנָסְבָה is extraneous. This is similar to the *vav* in the verse,²² 8:13. Although there is a *vav* before וקֹדֶשׁ, “the holy one,” it appears superfluous, since that word does not seem to be connected to the preceding word, the verbתת . תֵּת וְקֹדֶשׁ וְצָבָא מִרְמָס “enabling the holy place²³ commentary. *Metzudos* understands וקדש as referring to “the holy nation,” i.e., Israel. and the host to be crushed,” where the *vav* in the word וקדש seems to be unnecessary. Similarly, in the verse, נִרְדָּם וְרֶכֶב וָסוּס,²⁴ 76:7. In this verse as well, although there is a *vav* before וְרֶכֶב, that word is not connected to the preceding word, the verb נרדם. “the chariot and the horse slumbered,” the *vav* in the word ורכב seems to be unnecessary, as *Rashi* explains in his commentary to those verses. Thus, *Targum Yonason* translates the verse as, “The spiral stairwell became wider and ascended upward.”
+A related understanding is reflected in *Targum Yonason,* which understands the words וְרָחֲבָה וְנָסְבָה as a single concept. According to this explanation, the *vav* in וְנָסְבָה is extraneous. This is similar to the *vav* in the verse,²² תֵּת וְקֹדֶשׁ וְצָבָא מִרְמָס “enabling the holy place²³ and the host to be crushed,” where the *vav* in the word וקדש seems to be unnecessary. Similarly, in the verse, נִרְדָּם וְרֶכֶב וָסוּס,²⁴ “the chariot and the horse slumbered,” the *vav* in the word ורכב seems to be unnecessary, as *Rashi* explains in his commentary to those verses. Thus, *Targum Yonason* translates the verse as, “The spiral stairwell became wider and ascended upward.”
 
 footnotes:
-²² Daniel
-²³ The translation follows Rashi’s
-²⁴ Tehilim
+²² Daniel 8:13. Although there is a vav before וקֹדֶשׁ, “the holy one,” it appears superfluous, since that word does not seem to be connected to the preceding word, the verbתת .
+²³ The translation follows Rashi’s commentary. Metzudos understands וקדש as referring to “the holy nation,” i.e., Israel.
+²⁴ Tehilim 76:7. In this verse as well, although there is a vav before וְרֶכֶב, that word is not connected to the preceding word, the verb נרדם.
 
 
 ###### The Third Beit HaMikdash 64:22
@@ -5049,10 +5049,10 @@ According to this interpretation, this phrase is not referring to the later phra
 עִם כָּל זֶה אַף לְזֶה הַפֵּרוּשׁ מַה שֶּׁאָמַר (יחזקאל מא, ז) "עַל כֵּן רֹחַב לַבַּיִת לְמָעְלָה", צְרִיכִין לְפָרֵשׁ דְּקָאֵי אַצְּלָעוֹת שֶׁהָיוּ מִתְרַחֲבִין לְמַעְלָה לְמַעְלָה, הַתִּיכוֹנָה רְחָבָה מֵהַתַּחְתּוֹנָה, וְהָעֶלְיוֹנָה רְחָבָה מִכֻּלָּן, וְיִהְיֶה עַל כֵּן נִמְשָׁךְ לְמַעְלָה (יחזקאל מא, ו) אֶל "לִהְיוֹת אֲחוּזִים".
 
 
-Nevertheless, the following phrase, עַל כֵּן רֹחַב לַבַּיִת לְמָעְלָה, must be interpreted as referring to the structure of the side-chambers. It should be interpreted – as *Rashi* does – as meaning “therefore, the widest level of the structure was the highest.” This phrase teaches us that the side-chambers became wider from level to level. The middle level was wider than the lowest level and the highest level was wider than the middle level. The word therefore refers to the phrase,²⁵ 41:6. לִהְיוֹת אֲחוּזִים, “to be held fast,” in the preceding verse.
+Nevertheless, the following phrase, עַל כֵּן רֹחַב לַבַּיִת לְמָעְלָה, must be interpreted as referring to the structure of the side-chambers. It should be interpreted – as *Rashi* does – as meaning “therefore, the widest level of the structure was the highest.” This phrase teaches us that the side-chambers became wider from level to level. The middle level was wider than the lowest level and the highest level was wider than the middle level. The word therefore refers to the phrase,²⁵ לִהְיוֹת אֲחוּזִים, “to be held fast,” in the preceding verse.
 
 footnotes:
-²⁵ Yechezkel
+²⁵ Yechezkel 41:6.
 
 
 ###### The Third Beit HaMikdash 64:24
@@ -5094,11 +5094,11 @@ footnotes:
 ² כל זה לשון רש”י. ולקמן בסמוך, מפרש רבינו מה נקרא בנין ובית ומה נקרא גזרה.
 
 
-*Rashi* equates the side-chambers described here with the balconies that existed in the *Beis HaMikdash* built by King Shlomoh, as will be explained below. Concerning the balconies, it is written:²⁶ 6:10. “And he built the balcony… it was five cubits high.” Similarly, *Rashi* comments on the term הגזרה,²⁷ 41:12. “*Targum Yonason* translates it as בְּצוּרְתָא, ‘the tall structure.’ I say that this term refers to the tall edifice of the structure. The low cells around it are called בנין, ‘the building.’ ” Thus, it is obvious that *Rashi* does not think that the side-chambers were the same height as the main structure of the *Beis HaMikdash*.
+*Rashi* equates the side-chambers described here with the balconies that existed in the *Beis HaMikdash* built by King Shlomoh, as will be explained below. Concerning the balconies, it is written:²⁶ “And he built the balcony… it was five cubits high.” Similarly, *Rashi* comments on the term הגזרה,²⁷ “*Targum Yonason* translates it as בְּצוּרְתָא, ‘the tall structure.’ I say that this term refers to the tall edifice of the structure. The low cells around it are called בנין, ‘the building.’ ” Thus, it is obvious that *Rashi* does not think that the side-chambers were the same height as the main structure of the *Beis HaMikdash*.
 
 footnotes:
-²⁶ I Melachim
-²⁷ Yechezkel
+²⁶ I Melachim 6:10.
+²⁷ Yechezkel 41:12.
 
 
 ###### The Third Beit HaMikdash 64:27
@@ -5109,12 +5109,12 @@ footnotes:
 **"וְהַבִּנְיָן** אֲשֶׁר אֶל פְּנֵי הַגִּזְרָה פְּאַת דֶּרֶךְ הַיָּם" (יחזקאל מא, יב), פֵּרֵשׁ רַשִׁ"י הַגִּזְרָה הוּא הַבַּיִת. וְהִקְשָׁה הָרַדַ"ק וְכֵן הָרִי"א (שם יד): אִם כֵּן מַה שֶּׁאוֹמֵר אַחַר כָּךְ (יחזקאל מא, יד) "וְרֹחַב פְּנֵי הַבַּיִת וְהַגִּזְרָה לַקָּדִים", הֲרֵי הוּא הַבַּיִת הוּא הַגִּזְרָה.
 
 
-“The building that was on the outer side of the edifice on its western side.” *Rashi* interprets הגזרה as the main edifice of the *Beis HaMikdash*. *Radak*²⁸ 41:12. – and similarly, Rav Yitzchak Abarbanel,²⁹ 41:14. questions this interpretation, noting that shortly thereafter, the narrative states,³⁰ 41:14*.* “the width of the outer side of the House and the גזרה on the east.” According to *Rashi*, the verse is redundant, because the גזרה and “the House” are identical.
+“The building that was on the outer side of the edifice on its western side.” *Rashi* interprets הגזרה as the main edifice of the *Beis HaMikdash*. *Radak*²⁸ – and similarly, Rav Yitzchak Abarbanel,²⁹ questions this interpretation, noting that shortly thereafter, the narrative states,³⁰ “the width of the outer side of the House and the גזרה on the east.” According to *Rashi*, the verse is redundant, because the גזרה and “the House” are identical.
 
 footnotes:
-²⁸ See Radak, Yechezkel
-²⁹ See Abarbanel, Yechezkel
-³⁰ Yechezkel
+²⁸ See Radak, Yechezkel 41:12.
+²⁹ See Abarbanel, Yechezkel 41:14.
+³⁰ Yechezkel 41:14.
 
 
 ###### The Third Beit HaMikdash 64:28
@@ -5139,10 +5139,10 @@ footnotes:
 ¹ דהיינו שהתוספות פירשו שמילת: לבית - בתוספת ל בפת”ח, כוונתו הסמוך והנטפל לבית. כמו כן מפרש רבינו פני הבית - מה שבנוי על פני הבית כלומר לפניו.
 
 
-A similar usage is found in a gloss of *Tosafos* to tractate *Yoma.*³¹ 52a, s.v. “*kosel*”*.* *Tosafos* cite the verse, “For he made recesses in the House all around,” and explain that although the recesses were made in the wall of the cells which were positioned around the main building of the *Beis HaMikdash*, it is still appropriate to say that they were made, “in the House.” In our instance as well, the “outer side of the House” includes what was built on its outer side, i.e., the side-chambers. Afterwards, the verse mentions the גזרה, i.e., the main edifice of the *Beis HaMikdash*. It is as if the verse stated that the angel measured what was on the outer side of the House and the House itself, i.e., he measured the width of the side-chambers and the width of the main edifice.
+A similar usage is found in a gloss of *Tosafos* to tractate *Yoma.*³¹ *Tosafos* cite the verse, “For he made recesses in the House all around,” and explain that although the recesses were made in the wall of the cells which were positioned around the main building of the *Beis HaMikdash*, it is still appropriate to say that they were made, “in the House.” In our instance as well, the “outer side of the House” includes what was built on its outer side, i.e., the side-chambers. Afterwards, the verse mentions the גזרה, i.e., the main edifice of the *Beis HaMikdash*. It is as if the verse stated that the angel measured what was on the outer side of the House and the House itself, i.e., he measured the width of the side-chambers and the width of the main edifice.
 
 footnotes:
-³¹ Yoma
+³¹ Yoma 52a, s.v. “kosel”.
 
 
 ###### The Third Beit HaMikdash 64:30
@@ -5178,10 +5178,10 @@ As a stylistic technique, the verse varied the terms, using both the term “Hou
 **"פְּאַת** דֶּרֶךְ הַיָּם רֹחַב שִׁבְעִים אַמָּה" (יחזקאל מא, יב), כִּי הָא דִּתְנַן (מדות פ"ד מ"ז) מִן הַצָּפוֹן לַדָּרוֹם שִׁבְעִים אַמָּה, כֹּתֶל הַמְּסִבָּה חָמֵשׁ וְהַמְּסִבָּה שָׁלֹשׁ, כֹּתֶל הַתָּא חָמֵשׁ וְהַתָּא שֵׁשׁ, כֹּתֶל הַהֵיכָל שֵׁשׁ וְתוֹכוֹ עֶשְׂרִים אַמָּה, כֹּתֶל הַהֵיכָל שֵׁשׁ, וְהַתָּא שֵׁשׁ וְכֹתֶל הַתָּא חָמֵשׁ, וּבֵית הוֹרָדַת הַמַּיִם שָׁלֹשׁ אַמּוֹת, וְהַכֹּתֶל חָמֵשׁ אַמּוֹת.
 
 
-“On its western side, the width [of the building] was 70 cubits.” The *Mishnah* states:³² 4:7. There were 70 cubits from the north to the south. The wall of the winding stairwell was 5 cubits, the winding stairwell was three [cubits wide], the wall of the cell - five, the cell - six, and the wall of the Sanctuary - six, its inner space - twenty, the wall of the Sanctuary - six, the cell - six, the wall of the cell - five, the chamber for water to descend - 3 cubits, and [its] wall - 5 cubits.
+“On its western side, the width [of the building] was 70 cubits.” The *Mishnah* states:³² There were 70 cubits from the north to the south. The wall of the winding stairwell was 5 cubits, the winding stairwell was three [cubits wide], the wall of the cell - five, the cell - six, and the wall of the Sanctuary - six, its inner space - twenty, the wall of the Sanctuary - six, the cell - six, the wall of the cell - five, the chamber for water to descend - 3 cubits, and [its] wall - 5 cubits.
 
 footnotes:
-³² Middos
+³² Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 64:33
@@ -5206,11 +5206,11 @@ footnotes:
 ¹ לקמן מביא רבינו לשון רש”י בפירוש “המונח” לפי לשון ראשון (וכן עיקר, עיי”ש). המונח הוא מרחב פנוי של חמש אמות בין בית החליפות לתחילת התאים במקצוע מזרחית דרומית וכן במזרחית צפונית, ותו לא. ויש לשון אחר ברש”י שם (ועיין לקמן שאינו עיקר) שהמונח הוא חלל פנוי מסביבות כל הבית בין ההיכל לתאים (וכעין שיטת הרמב”ם שכותל ההיכל חלול עיי”ש לקמן). וע”ז כותב רבינו כאן שגם לפי לשון זה היו הצלעות מחוברות סביב סביב לכתלי הבית צפון ממערב ודרום, אע”פ שלשון זה אינו ענין לכאן.
 
 
-In general, the Second *Beis HaMikdash* and the Future *Beis HaMikdash* will parallel each other. In particular, however, the width of the side-chambers in the Future *Beis HaMikdash* will not be the same as the width of the cells – or the other structures – in the Second *Beis HaMikdash*. Thus, it is written:³³ 41:5. “The width of the side-chamber was 4 cubits, surrounding the House all around.” This verse is referring to the side-chamber on the west, saying that it was 4 cubits wide, and that this side-chamber would extend on the north and south sides of the *Beis HaMikdash* as well. Thus, in the Future *Beis HaMikdash*, the side-chambers which the *mishnah* refers to as cells, will be 4 cubits wide. This conception is followed by Rav Yitzchak Abarbanel, who comments on the above verse: “Every side-chamber was 4 cubits wide. The side-chambers were connected on the outer side of the three walls of the Sanctuary, [i.e.,] on the west, the north, and the south. This is reflected by the phrase, ‘surrounding the House all around.’ ” Similarly, the alternate interpretation presented by *Rashi*³⁴ 41:9 with regard to the *munach*. supports Rav Abarbanel’s interpretation, even though it is not entirely germane to this subject.
+In general, the Second *Beis HaMikdash* and the Future *Beis HaMikdash* will parallel each other. In particular, however, the width of the side-chambers in the Future *Beis HaMikdash* will not be the same as the width of the cells – or the other structures – in the Second *Beis HaMikdash*. Thus, it is written:³³ “The width of the side-chamber was 4 cubits, surrounding the House all around.” This verse is referring to the side-chamber on the west, saying that it was 4 cubits wide, and that this side-chamber would extend on the north and south sides of the *Beis HaMikdash* as well. Thus, in the Future *Beis HaMikdash*, the side-chambers which the *mishnah* refers to as cells, will be 4 cubits wide. This conception is followed by Rav Yitzchak Abarbanel, who comments on the above verse: “Every side-chamber was 4 cubits wide. The side-chambers were connected on the outer side of the three walls of the Sanctuary, [i.e.,] on the west, the north, and the south. This is reflected by the phrase, ‘surrounding the House all around.’ ” Similarly, the alternate interpretation presented by *Rashi*³⁴ supports Rav Abarbanel’s interpretation, even though it is not entirely germane to this subject.
 
 footnotes:
-³³ Yechezkel
-³⁴ See Rashi, Yechezkel
+³³ Yechezkel 41:5.
+³⁴ See Rashi, Yechezkel 41:9 with regard to the munach.
 
 
 ###### The Third Beit HaMikdash 64:35
@@ -5239,11 +5239,11 @@ footnotes:
 אַף עַל פִּי שֶׁמַּשְׁמָעוּת הַכָּתוּב שֶׁקִּיר הַמְּסִבָּה רַק חָמֵשׁ וּכְדִתְנַן בְּמַתְנִיתִין (שם) שֶׁכֵּן כְּתִיב (יחזקאל מא, יב) "וְקִיר הַבִּנְיָן חָמֵשׁ אַמּוֹת רֹחַב סָבִיב סָבִיב", יֹאמַר שֶׁכֹּתֶל הַחִיצוֹן שֶׁל הַבִּנְיָן שֶׁהוּא כֹּתֶל הַמְּסִבָּה, הוּא חָמֵשׁ אַמּוֹת רֹחַב סָבִיב סָבִיב לַצָּפוֹן וְלַדָּרוֹם. לְפִי שֶׁהוּא נִמְשָׁךְ מִקִּיר שֶׁל הַבִּנְיָן שֶׁאֶל הַמַּעֲרָב שֶׁהוּא גַּם כֵּן חָמֵשׁ כַּכָּתוּב (יחזקאל מא, ט) "רֹחַב הַקִּיר אֲשֶׁר לַצֵּלָע אֶל הַחוּץ חָמֵשׁ אַמּוֹת", הַיְנוּ בְּבִנְיָנוֹ לְמַעְלָה עַל הַיְסוֹד.
 
 
-True, the implication of the verse is that the wall of the winding stairwell will be only 5 cubits wide, as the *mishnah* states, for it is written:³⁶ 41:12. “The wall of the building was five cubits wide all around.” The implication is that the outer wall of the building, i.e. the wall of the winding stairwell, will be 5 cubits wide “all around,” i.e., on the north and the south. The rationale is that the wall of the winding stairwell is a continuation of the outer wall of the building on the western side, which was also 5 cubits wide, as it is written:³⁷9. “The width of the outer wall of the side-chamber was five cubits.” Nevertheless, the verse can be interpreted as referring to the portion above the foundation. The foundation, by contrast, was 6 cubits wide.
+True, the implication of the verse is that the wall of the winding stairwell will be only 5 cubits wide, as the *mishnah* states, for it is written:³⁶ “The wall of the building was five cubits wide all around.” The implication is that the outer wall of the building, i.e. the wall of the winding stairwell, will be 5 cubits wide “all around,” i.e., on the north and the south. The rationale is that the wall of the winding stairwell is a continuation of the outer wall of the building on the western side, which was also 5 cubits wide, as it is written:³⁷ “The width of the outer wall of the side-chamber was five cubits.” Nevertheless, the verse can be interpreted as referring to the portion above the foundation. The foundation, by contrast, was 6 cubits wide.
 
 footnotes:
-³⁶ Yechez­kel
-³⁷ Ibid.:
+³⁶ Yechez­kel 41:12.
+³⁷ Ibid.:9.
 
 
 ###### The Third Beit HaMikdash 64:37
@@ -5254,10 +5254,10 @@ footnotes:
 אֲבָל יְסוֹדוֹ הוּא שֵׁשׁ, כְּמוֹ שֶׁאוֹתוֹ הַקִּיר שֶׁל מַעֲרָב מְפֹרָשׁ בּוֹ שֶׁיְּסוֹדוֹ שֵׁשׁ אַמּוֹת שֶׁנֶּאֱמַר (יחזקאל מא, ח) "מוּסְדוֹת הַצְּלָעוֹת מְלוֹ הַקָּנֶה שֵׁשׁ אַמּוֹת". וּפֵרֵשׁ רַשִׁ"י שֶׁעַל יְסוֹד מְחִיצַת הַצֵּלָע שֶׁאֶל הַחוּץ נֶאֱמַר, כַּאֲשֶׁר הִתְבָּאֵר בְּסִימָן ס"ג, גַּם יִתְבָּאֵר לְקַמָּן בְּפֵרוּשֵׁנוּ לַפָּסוּק (יחזקאל מא, יב) "וְאָרְכּוֹ תִּשְׁעִים אַמָּה" וְגוֹ' שֶׁהַיְסוֹד שֶׁלּוֹ נֶחְשָׁב לְמִנְיַן אֹרֶךְ הַבַּיִת.
 
 
-Similarly, with regard to the western wall, the narrative explicitly states that the foundation was 6 cubits wide, as it is written:³⁸8. “The foundations of the side-chambers were a full measuring rod wide, a space of six cubits.” *Rashi* explains that this verse is referring to the foundation of the outer wall of the side-chambers, as explained in sec. 63. It is also explained later in this section that the phrase, “Its length was ninety cubits,” includes the 6 cubits of the foundation as part of the length of the House.
+Similarly, with regard to the western wall, the narrative explicitly states that the foundation was 6 cubits wide, as it is written:³⁸ “The foundations of the side-chambers were a full measuring rod wide, a space of six cubits.” *Rashi* explains that this verse is referring to the foundation of the outer wall of the side-chambers, as explained in sec. 63. It is also explained later in this section that the phrase, “Its length was ninety cubits,” includes the 6 cubits of the foundation as part of the length of the House.
 
 footnotes:
-³⁸ Ibid.:
+³⁸ Ibid.:8.
 
 
 ###### The Third Beit HaMikdash 64:38
@@ -5293,11 +5293,11 @@ Moreover, it appears that using a singular form in that verse would have been ap
 **"וְאָרְכּוֹ** תִּשְׁעִים אַמָּה, וּמָדַד אֶת הַבַּיִת אֹרֶךְ מֵאָה אַמָּה" (יחזקאל מא, יב-יג). עָשָׂה הַכָּתוּב שְׁנֵי חֶשְׁבּוֹנוֹת מֵהָאֹרֶךְ.
 
 
-“Its length was 90 cubits. He measured the House as 100 cubits in length.”³⁹12-13. Although the narrative mentions two different measures of length, they are not contradictory. As *Rashi* states in his commentary to the verse, the measure of 100 cubits refers to the entire building, as detailed by the *mishnah* in Tractate *Middos:*⁴⁰ 4:7.
+“Its length was 90 cubits. He measured the House as 100 cubits in length.”³⁹ Although the narrative mentions two different measures of length, they are not contradictory. As *Rashi* states in his commentary to the verse, the measure of 100 cubits refers to the entire building, as detailed by the *mishnah* in Tractate *Middos:*⁴⁰
 
 footnotes:
-³⁹ Ibid.:
-⁴⁰ Middos
+³⁹ Ibid.:12-13.
+⁴⁰ Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 64:41
@@ -5344,12 +5344,12 @@ footnotes:
 **בְּאֹרֶךְ** הַתִּשְׁעִים אַמָּה, הֶחָמֵשׁ אַמּוֹת שֶׁבְּסוֹפָן הַסְּמוּכִין לְבֵית הַחֲלִפוֹת פְּנוּיִין, וְרֶוַח בֵּין הַתָּאִים וּבֵין בֵּית הַחֲלִפוֹת לִהְיוֹת הַתָּאִים פְּתוּחִים לְשָׁם. וְזֶהוּ שֶׁאָמַר (יחזקאל מא, ט) "וַאֲשֶׁר מֻנָּח בֵּית צְלָעוֹת אֲשֶׁר לַבָּיִת" וְתִרְגֵּם יוֹנָתָן: וַאֲתַר שָׁבִיק. כְּלוֹמַר, מָקוֹם פָּנוּי מִבְּלִי בִּנְיָן נֶגֶד אֲוִיר רֹחַב הַצְּלָעוֹת בְּקֶרֶן זָוִיּוֹת, כְּדִכְתִיב (יחזקאל מא, יא) "וְרֹחַב מְקוֹם הַמֻּנָּח חָמֵשׁ אַמּוֹת סָבִיב סָבִיב". וּפֵרֵשׁ רַשִׁ"י (יחזקאל מא, ט): סָבִיב סָבִיב שֶׁכָּתוּב בַּמָּקוֹם הַמֻּנָּח אֵינוֹ בְּד' פִּנּוֹת כְּמַשְׁמָעוֹ, אֶלָּא כְּלוֹמַר מִכָּאן וּמִכָּאן דָּרוֹם וְצָפוֹן, זָוִית דְּרוֹמִית מִזְרָחִית וְזָוִית צְפוֹנִית מִזְרָחִית.
 
 
-In the edifice that was 90 cubits long, the 5 cubits at the end closest to *Beis HaChalifos* were left empty. There was space between the side-chambers and *Beis HaChalifos,* to which the cells opened. This space is alluded to by the phrase,⁴² 41:9. “[There was] an [open space] that was *munach* [before] the structure of the side-chambers of the House.” *Targum Yonason* also speaks of, “space that was left,” i.e., space that was without a structure, which was the same width as the side-chambers, which was left in the corners of the edifice. Thus, it is written:⁴³11. “The width of the place left open (*munach*) was five cubits all around.” *Rashi*⁴⁴ 41:9. explains that, “the phrase ‘all around’ stated with regard to the *munach* should not be interpreted according to its simple meaning, at all four corners. Instead, it means ‘at either side,’ on the south and on the north, i.e., at the southeast corner and at the northeast corner.”
+In the edifice that was 90 cubits long, the 5 cubits at the end closest to *Beis HaChalifos* were left empty. There was space between the side-chambers and *Beis HaChalifos,* to which the cells opened. This space is alluded to by the phrase,⁴² “[There was] an [open space] that was *munach* [before] the structure of the side-chambers of the House.” *Targum Yonason* also speaks of, “space that was left,” i.e., space that was without a structure, which was the same width as the side-chambers, which was left in the corners of the edifice. Thus, it is written:⁴³ “The width of the place left open (*munach*) was five cubits all around.” *Rashi*⁴⁴ explains that, “the phrase ‘all around’ stated with regard to the *munach* should not be interpreted according to its simple meaning, at all four corners. Instead, it means ‘at either side,’ on the south and on the north, i.e., at the southeast corner and at the northeast corner.”
 
 footnotes:
-⁴² Yechezkel
-⁴³ Ibid.:
-⁴⁴ Rashi, Yechezkel
+⁴² Yechezkel 41:9.
+⁴³ Ibid.:11.
+⁴⁴ Rashi, Yechezkel 41:9.
 
 
 ###### The Third Beit HaMikdash 64:45
@@ -5374,10 +5374,10 @@ footnotes:
 ¹ עיין מה שביאר רבינו ענין זה לקמן באריכות.
 
 
-Similarly, Rabbeinu Shemayah, *Rashi’s* student, writes in his commentary to Tractate *Middos:*⁴⁶ 4:3. “Also in the building described by Yechezkel, there were 5 cubits left open before the final cell whose space was positioned opposite the thickness of the wall of the Sanctuary, according to the reckoning.” With God’s help, his words will be cited below at length.
+Similarly, Rabbeinu Shemayah, *Rashi’s* student, writes in his commentary to Tractate *Middos:*⁴⁶ “Also in the building described by Yechezkel, there were 5 cubits left open before the final cell whose space was positioned opposite the thickness of the wall of the Sanctuary, according to the reckoning.” With God’s help, his words will be cited below at length.
 
 footnotes:
-⁴⁶ Middos
+⁴⁶ Middos 4:3.
 
 
 ###### The Third Beit HaMikdash 64:47
@@ -5399,15 +5399,15 @@ footnotes:
 וּמַה שֶּׁמַּכְרִיחֵנִי לְפָרֵשׁ כָּךְ, הוּא הָא דִּתְנַן (פ"ד מ"ג) וּבְקֶרֶן מִזְרָחִית צְפוֹנִית הָיוּ חֲמִשָּׁה פְּתָחִים, אֶחָד לְהַתָּא מִן הַיָּמִין, וְאֶחָד לַתָּא שֶׁעַל גַּבָּיו, וְאֶחָד לַמְּסִבָּה, וְאֶחָד לַפִּשְׁפָּשׁ, וְאֶחָד לַהֵיכָל. וְכָתַב הָרַמְבָּ"ם בְּהִלְכוֹת בֵּית הַבְּחִירָה (פ"ד הי"א) וּבְקֶרֶן מִזְרָחִית צְפוֹנִית בַּתָּא שֶׁבַּדְּיוֹטָא הָאֶמְצָעִית הָיוּ חֲמִשָּׁה פְּתָחִים, אֶחָד לַתָּא מִן הַיָּמִין, וְאֶחָד לַתָּא שֶׁעַל גַּבָּיו, וְאֶחָד לַמְּסִבָּה, וְאֶחָד לַתָּא שֶׁיֵּשׁ בּוֹ הַפִּשְׁפָּשׁ, וְאֶחָד לַהֵיכָל, עכ"ל.
 
 
-What compelled me to such an interpretation is that the *mishnah* states:⁴⁵ 4:2. “[The cell] in the northeast corner had five openings: one to the cell on its right, one to the cell above it, one to the winding stairwell, one towards the wicket,⁴⁷ and one to the Sanctuary.” *Rambam* in his *Hilchos Beis HaBechirah,* explains:⁴⁸ 4:11. “The cell⁴⁹ interprets the five cells, not as being positioned from the east to the west, but from the north to the south, each one parallel to the entire length of the Sanctuary. in the northeast corner on the second level⁵⁰ had five entrances: one to the cell on its right,⁵¹ uses the expressions right and left assuming one is facing the Holy of Holies, i.e., north and south respectively. one to the cell above it, one to the winding stairwell, one towards the cell with the wicket, and one to the Sanctuary.”
+What compelled me to such an interpretation is that the *mishnah* states:⁴⁵ “[The cell] in the northeast corner had five openings: one to the cell on its right, one to the cell above it, one to the winding stairwell, one towards the wicket,⁴⁷ and one to the Sanctuary.” *Rambam* in his *Hilchos Beis HaBechirah,* explains:⁴⁸ “The cell⁴⁹ in the northeast corner on the second level⁵⁰ had five entrances: one to the cell on its right,⁵¹ one to the cell above it, one to the winding stairwell, one towards the cell with the wicket, and one to the Sanctuary.”
 
 footnotes:
-⁴⁵ See Rabbeinu Shemayah's commentary on Middos
+⁴⁵ See Rabbeinu Shemayah's commentary on Middos 4:2.
 ⁴⁷ See sec. 52 above.
-⁴⁸ Hilchos Beis HaBechirah
-⁴⁹ As mentioned previously, Rambam
+⁴⁸ Hilchos Beis HaBechirah 4:11.
+⁴⁹ As mentioned previously, Rambam interprets the five cells, not as being positioned from the east to the west, but from the north to the south, each one parallel to the entire length of the Sanctuary.
 ⁵⁰ As mentioned previously in this section, there were three levels of cells.
-⁵¹ Rambam
+⁵¹ Rambam uses the expressions right and left assuming one is facing the Holy of Holies, i.e., north and south respectively.
 
 
 ###### The Third Beit HaMikdash 64:49
@@ -5418,11 +5418,11 @@ footnotes:
 דְּבָרָיו מְבֹאָרִין עִם מַה שֶּׁכָּתַב בְּפֵרוּשׁ הַמִּשְׁנָה (שם), וְזֶה לְשׁוֹנוֹ: וְהַתָּא הַזֶּה הָיָה בְּשׁוּרָה אֶמְצָעִית מֵהַתָּאִים וְהוּא שֶׁעַל גַּבֵּי הַמְּסִבָּה, עַד כָּאן. וְאִם כֵּן יֵשׁ לוֹ ה' פְּתָחִים: הָאֶחָד לַתָּא מִן הַיָּמִין, שֶׁהוּא כֹּתֶל הַמְּסִבָּה, שֶׁיֵּשׁ בּוֹ חָלָל הַנִּקְרָא תָּא. וְאֶחָד אֶל הַתָּא שֶׁעַל גַּבָּיו, שֶׁהֲרֵי זֶה הוּא בַּדְּיוֹטָא הָאֶמְצָעִית, וְיֵשׁ עוֹד דְּיוֹטָא שְׁלִישִׁית עָלֶיהָ. וְאֶחָד לַמְּסִבָּה שֶׁתַּחְתָּהּ, שֶׁמִּשָּׁם עוֹלִין אֵלָיו. וְאֶחָד לַתָּא שֶׁיֵּשׁ בּוֹ הַפִּשְׁפָּשׁ. וְזֶה לְשׁוֹנוֹ בְּפֵרוּשׁ הַמִּשְׁנָה (שם): רְצוֹנוֹ לוֹמַר, לַתָּא שֶׁיֵּשׁ בּוֹ הַפִּשְׁפָּשׁ הַצְּפוֹנִי שֶׁבּוֹ נִכְנָסִין לַהֵיכָל, וְזֶהוּ הַפֶּתַח שֶׁהָיָה בִּצְפוֹנוֹ שֶׁל תָּא שֶׁהָיָה לוֹ חֲמִשָּׁה פְּתָחִים, עכ"ל.
 
 
-*Rambam*’s intent can be understood based on his commentary to the above *mishnah:* “This cell was on the middle level of the cells. It was above the winding stairwell.” Thus, it had five openings: a) one to the cell on its right, which was the wall of the winding stairwell⁵², *Rambam* understands the term “the wall of the winding stairwell” as being the name of one of the cells. which had empty space in its midst that was called a cell, b) one to the cell above it, because it was on the second level and there was a third level above it, c) one to the winding stairwell below it that enabled one to ascend to it, and d) one to the cell that has the wicket entrance.⁵³ will explain the fifth opening to the cell below. With regard to the latter opening, in his commentary to the above *mishnah, Rambam* writes: “The intent is [to refer] to the cell within which was located the northern wicket through which one would enter the Sanctuary. This is the opening that existed on the northern side of the cell that had five openings.”
+*Rambam*’s intent can be understood based on his commentary to the above *mishnah:* “This cell was on the middle level of the cells. It was above the winding stairwell.” Thus, it had five openings: a) one to the cell on its right, which was the wall of the winding stairwell⁵² which had empty space in its midst that was called a cell, b) one to the cell above it, because it was on the second level and there was a third level above it, c) one to the winding stairwell below it that enabled one to ascend to it, and d) one to the cell that has the wicket entrance.⁵³ With regard to the latter opening, in his commentary to the above *mishnah, Rambam* writes: “The intent is [to refer] to the cell within which was located the northern wicket through which one would enter the Sanctuary. This is the opening that existed on the northern side of the cell that had five openings.”
 
 footnotes:
-⁵² As mentioned previously, in his commentary to this mishnah
-⁵³ Tosafos Yom Tov
+⁵² As mentioned previously, in his commentary to this mishnah, Rambam understands the term “the wall of the winding stairwell” as being the name of one of the cells.
+⁵³ Tosafos Yom Tov will explain the fifth opening to the cell below.
 
 
 ###### The Third Beit HaMikdash 64:50
@@ -5436,10 +5436,10 @@ footnotes:
 ¹ עיין בתרגומו של הרב קפאח למשנה זו.
 
 
-To explain *Rambam’s* words: *Rambam* confronted a conceptual difficulty because the wicket entrance was near the Sanctuary, i.e., in the wall of the Sanctuary itself. According to *Rambam,* who understands the cells as being positioned from north to south, a question arises: How is it possible that the cell above the winding stairwell will have an opening to the wicket entrance? There are two other cells – named “the cell” and “the wall of the cell” – between this cell and the wicket entrance. Therefore, *Rambam* explains that the *mishnah’s* words, “one to the wicket entrance,” do not mean to the wicket entrance itself, but to the cell that was next to the wicket entrance, i.e., to the cell that was named “the cell.” It appears to me that the words, “in the northern side of the cell,” in *Rambam’s* commentary are an error, and the text should read, “to the southern side.”⁵⁴ Commentary to the *Mishnah* states: “to the cell on the left,” which, when facing the Holy of Holies, refers to the south.
+To explain *Rambam’s* words: *Rambam* confronted a conceptual difficulty because the wicket entrance was near the Sanctuary, i.e., in the wall of the Sanctuary itself. According to *Rambam,* who understands the cells as being positioned from north to south, a question arises: How is it possible that the cell above the winding stairwell will have an opening to the wicket entrance? There are two other cells – named “the cell” and “the wall of the cell” – between this cell and the wicket entrance. Therefore, *Rambam* explains that the *mishnah’s* words, “one to the wicket entrance,” do not mean to the wicket entrance itself, but to the cell that was next to the wicket entrance, i.e., to the cell that was named “the cell.” It appears to me that the words, “in the northern side of the cell,” in *Rambam’s* commentary are an error, and the text should read, “to the southern side.”⁵⁴
 
 footnotes:
-⁵⁴ Indeed, Rav Kapach’s translation of Rambam’s
+⁵⁴ Indeed, Rav Kapach’s translation of Rambam’s Commentary to the Mishnah states: “to the cell on the left,” which, when facing the Holy of Holies, refers to the south.
 
 
 ###### The Third Beit HaMikdash 64:51
@@ -5461,10 +5461,10 @@ The *mishnah’s* statement that the fifth opening was “to the Sanctuary” do
 אָמְנָם בַּמִּשְׁנָה עַצְמָהּ (פ"ד מ"ג) נִרְאֶה בְּעֵינַי לְפָרֵשׁ פֵּרוּשׁ אַחֵר. וְהוּא שֶׁבַּשּׁוּרָה הַתַּחְתּוֹנָה, בַּתָּא הַמְּיֻחָד בְּשֵׁם תָּא, הוּא אוֹמֵר שֶׁהָיָה לוֹ חֲמִשָּׁה פְּתָחִים. וְאָמַר בְּקֶרֶן מִזְרָחִית צְפוֹנִית, לְאַפּוֹקֵי שֶׁבַּדְרוֹמִית, שֶׁשָּׁם הַשַּׁעַר סָגוּר יִהְיֶה לֹא יִפָּתֵחַ לָא קָא מִדְכָּר פִּתְחֵי הַפִּשְׁפָּשׁ וְהַהֵיכָל שֶׁלְּשָׁם. וְזֶה הַטַּעַם הוּא נָכוֹן גַּם לְפֵרוּשׁ הָרַמְבָּ"ם ז"ל. וְאָמַר (שָׁם) אֶחָד לַתָּא מִן הַיָּמִין, הוּא הַתָּא שֶׁבְּכֹתֶל תָּא זֶה. וְאֶחָד לַתָּא שֶׁעַל גַּבָּיו. וְאֶחָד לַמְּסִבָּה, דֶּרֶךְ כָּתְלוֹ. וְאֶחָד לַתָּא שֶׁיֵּשׁ בּוֹ הַפִּשְׁפָּשׁ, הוּא הַתָּא שֶׁבְּכֹתֶל הֵיכָל. וְאֶחָד לַהֵיכָל עַצְמוֹ, דֶּרֶךְ הַפִּשְׁפָּשׁ הַזֶּה.
 
 
-Nevertheless, it appears to me that the *mishnah* should be interpreted differently. The *mishnah* is referring to the lowest level of cells and the cell referred to as “the cell.” The cell referred to as “the cell” had five openings. The *mishnah* mentions the northeast corner, i.e., in contrast to the southeast corner, for regarding the wicket on the southeast, it is written:⁵⁵ 44:2. “This gate shall be closed. It will not be opened.” Hence, it is not appropriate to mention the opening to the wicket and the opening to the Sanctuary from that side. This interpretation also fits according to *Rambam.* The statement in the *mishnah* can thus be interpreted: “one to the cell on the right,” i.e., to the cell in the wall of this cell, “one to the cell above it, one to the winding stairwell,” i.e., via its wall, “one to the cell that has the wicket,” i.e., to the cell in the wall of the Sanctuary, “and one to the Sanctuary,” i.e., via this wicket.
+Nevertheless, it appears to me that the *mishnah* should be interpreted differently. The *mishnah* is referring to the lowest level of cells and the cell referred to as “the cell.” The cell referred to as “the cell” had five openings. The *mishnah* mentions the northeast corner, i.e., in contrast to the southeast corner, for regarding the wicket on the southeast, it is written:⁵⁵ “This gate shall be closed. It will not be opened.” Hence, it is not appropriate to mention the opening to the wicket and the opening to the Sanctuary from that side. This interpretation also fits according to *Rambam.* The statement in the *mishnah* can thus be interpreted: “one to the cell on the right,” i.e., to the cell in the wall of this cell, “one to the cell above it, one to the winding stairwell,” i.e., via its wall, “one to the cell that has the wicket,” i.e., to the cell in the wall of the Sanctuary, “and one to the Sanctuary,” i.e., via this wicket.
 
 footnotes:
-⁵⁵ Yechezkel
+⁵⁵ Yechezkel 44:2.
 
 
 ###### The Third Beit HaMikdash 64:53
@@ -5518,12 +5518,12 @@ footnotes:
 יִהְיֶה אֵיךְ שֶׁיִּהְיֶה, הַדָּבָר מְבֹאָר שֶׁהָיוּ יְכוֹלִין לַהֲלֹךְ דֶּרֶךְ הֵיכָל אֶל הַתָּאִים, אַחֲרֵי שֶׁהֵם פְּתוּחִים אֶל הַהֵיכָל. הוּא הַדָּבָר שֶׁמַּכְרִיחֵנִי לְפָרֵשׁ שֶׁמַּה שֶּׁכָּתַב רַשִׁ"י ז"ל שֶׁלֹּא הָיוּ פְּתוּחִין לַהֵיכָל, הַיְנוּ בַּפֶּתַח הַמְשַׁמֵּשׁ כְּנִיסָה וִיצִיאָה, לְפִי שֶׁהוּא גְּנַאי גָּדוֹל אִם לֹא יִהְיוּ הוֹלְכִים אֶל הַתָּאִים כִּי אִם דֶּרֶךְ הֵיכַל מֶלֶךְ בָּרוּךְ הוּא, וּכְקַפַּנְדַּרְיָא דָּמֵי. וְעוֹד, דְּהַנִּכְנָס לַהֵיכָל שֶׁלֹּא בִּשְׁעַת עֲבוֹדָה הוּא לוֹקֶה כִּדְאִיתָא בְּפֶרֶק הַקּוֹמֵץ רַבָּה (מנחות כז:). וְאַף לְהִשְׁתַּחֲוָיָה שֶׁלֹּא בִּגְמַר הָעֲבוֹדָה מְחַיֵּב הַסְּמַ"ג (לא תעשה ש"ג).
 
 
-Whatever the explanation is, it is obvious that it is possible to go from the Sanctuary to the cells, for the cells have openings to the Sanctuary. What compelled me to interpret *Rashi’s* statement that they did not open to the Sanctuary as meaning “they did not have an opening used for entering and departing” is that it would be very denigrating if one would not walk to the cells directly, but instead passed through the Sanctuary of the King, blessed be He, using the Sanctuary as a shortcut.⁶⁰ 6b. Furthermore, one who enters the Sanctuary while not performing an act of service is deserving of lashes, as stated in Tractate *Menachos.*⁶¹ 27b. Entering the Sanctuary while not involved in the service of the *Beis HaMikdash* violates the prohibition (*Vayikra* 16:2): “Do not enter into the holy place at all times.” Indeed, *Sefer Mitzvos Gadol*⁶² negative commandment 303. states that this applies even when one enters to prostrate himself⁶³ at a time other than after completing an act of sacrificial service.
+Whatever the explanation is, it is obvious that it is possible to go from the Sanctuary to the cells, for the cells have openings to the Sanctuary. What compelled me to interpret *Rashi’s* statement that they did not open to the Sanctuary as meaning “they did not have an opening used for entering and departing” is that it would be very denigrating if one would not walk to the cells directly, but instead passed through the Sanctuary of the King, blessed be He, using the Sanctuary as a shortcut.⁶⁰ Furthermore, one who enters the Sanctuary while not performing an act of service is deserving of lashes, as stated in Tractate *Menachos.*⁶¹ Indeed, *Sefer Mitzvos Gadol*⁶² states that this applies even when one enters to prostrate himself⁶³ at a time other than after completing an act of sacrificial service.
 
 footnotes:
-⁶⁰ See Yevamos
-⁶¹ See Menachos
-⁶² See Sefer Mitzvos Gadol,
+⁶⁰ See Yevamos 6b.
+⁶¹ See Menachos 27b. Entering the Sanctuary while not involved in the service of the Beis HaMikdash violates the prohibition (Vayikra 16:2): “Do not enter into the holy place at all times.”
+⁶² See Sefer Mitzvos Gadol, negative commandment 303.
 ⁶³ This is noteworthy since prostration is an act of homage permitted to the kohanim.
 
 
@@ -5535,10 +5535,10 @@ footnotes:
 וְאַף עַל פִּי שֶׁפֵּרוּשׁ הָרַמְבָּ"ם בְּפֵרוּשׁ מִשְׁנָה זוֹ, גַּם פֵּרוּשֵׁנוּ זֶה, אֵינָם עִנְיָן כְּלָל לְפֵרוּשׁ רַשִׁ"י בְּמִשְׁנָה זוֹ כְּמוֹ שֶׁיָּבֹא לְקַמָּן. עִם כָּל זֶה אַף רַשִׁ"י ז"ל סְבִירָא לֵיהּ דִּפְתוּחִין לַהֵיכָל, כִּדְתָנָא תוּנָא (פ"ד מ"ג) וְאֶחָד לַהֵיכָל.
 
 
-Although *Rambam’s* interpretation of this *mishnah* – and our interpretation – does not fit with *Rashi’s* understanding of the *mishnah* as will be explained, even *Rashi* would agree that the cells have an opening to the Sanctuary. Indeed, the aforementioned *mishnah*⁶⁴ 4:3. explicitly states: “one to the Sanctuary.”
+Although *Rambam’s* interpretation of this *mishnah* – and our interpretation – does not fit with *Rashi’s* understanding of the *mishnah* as will be explained, even *Rashi* would agree that the cells have an opening to the Sanctuary. Indeed, the aforementioned *mishnah*⁶⁴ explicitly states: “one to the Sanctuary.”
 
 footnotes:
-⁶⁴ Middos
+⁶⁴ Middos 4:3.
 
 
 ###### The Third Beit HaMikdash 64:58
@@ -5574,10 +5574,10 @@ footnotes:
 **"וְרֹחַב** פְּנֵי הַבַּיִת וְהַגִּזְרָה לַקָּדִים מֵאָה אַמָּה" (יחזקאל מא, יד). כְּבָר פֵּרַשְׁתִּי שֶׁפְּנֵי הַבַּיִת הֵם הַתָּאִים הַבְּנוּיִם לִפְנֵי הַבַּיִת, וְהַגִּזְרָה הוּא הַבַּיִת עַצְמוֹ, שֶׁבֵּין הַכֹּל, הָרֹחַב לַקָּדִים הוּא מֵאָה אַמָּה. וְאַף עַל פִּי שֶׁלַּמַּעֲרָב הוּא רַק שִׁבְעִים, הָיָה לַמִּזְרָח מֵאָה, לְפִי שֶׁהָאוּלָם עוֹדֵף עָלָיו ט"ו אַמָּה מִכָּאן וְט"ו אַמָּה מִכָּאן, דְּהַיְנוּ שְׁלֹשִׁים נוֹסָף עַל הַשִּׁבְעִים, שֶׁהוּא [סַךְ הַכֹּל] מֵאָה, וְכִדְפֵרַשְׁנוּ בַּאֲרֻכָּה בְּסִימָן נ', תִּרְאֶנּוּ מִשָּׁם, דְּאַפּוּכֵי מַטַּרְתָּא לָמָּה לִי.
 
 
-“The width of the outer side of the House and the edifice on the east was one hundred cubits.”⁶⁶ 41:14. I have already explained that the term, “the outer side of the House” refers to the side-chambers built on the outer side of the main structure of the *Beis HaMikdash,* and that the term, “the edifice” refers to the main building of the *Beis HaMikdash*. The total width on the eastern side was 100 cubits. Even though the width of the western side was 70 cubits, the width of the eastern side was 100, because the *Ulam,* the vestibule, extended an additional 15 cubits on each side. Adding these 30 cubits to the 70 cubits of the main structure produces a total of 100 cubits, as explained at length in sec. 50. Consult that source.
+“The width of the outer side of the House and the edifice on the east was one hundred cubits.”⁶⁶ I have already explained that the term, “the outer side of the House” refers to the side-chambers built on the outer side of the main structure of the *Beis HaMikdash,* and that the term, “the edifice” refers to the main building of the *Beis HaMikdash*. The total width on the eastern side was 100 cubits. Even though the width of the western side was 70 cubits, the width of the eastern side was 100, because the *Ulam,* the vestibule, extended an additional 15 cubits on each side. Adding these 30 cubits to the 70 cubits of the main structure produces a total of 100 cubits, as explained at length in sec. 50. Consult that source.
 
 footnotes:
-⁶⁶ Yechezkel
+⁶⁶ Yechezkel 41:14.
 
 
 ###### The Third Beit HaMikdash 64:61
@@ -5588,11 +5588,11 @@ footnotes:
 **נִמְצֵאתָ** לָמֵד מִתּוֹךְ דְּבָרֵינוּ אֵלֶּה, שֶׁהַשְּׁלֹשִׁים צְלָעוֹת הֵם ט"ו לַצָּפוֹן, בְּנוּיִין בַּסֵּדֶר הַזֶּה: שֶׁכֹּתֶל הַהֵיכָל שֵׁשׁ, וְהוּא חָלוּל, וּבוֹ תָּא. וְחוֹצֶה לוֹ הַתָּא, רֹחַב אַרְבַּע אַמּוֹת. וְכֹתֶל הַתָּא, יְסוֹדוֹ שֵׁשׁ וּלְמַעְלָה חָמֵשׁ, עִם הֶחָלָל שֶׁבּוֹ, הוּא תָּא שְׁלִישִׁי. וְאֶצְלוֹ חוּצָה לוֹ עוֹד תָּא, רֹחַב שָׁלֹשׁ, וְהוּא נִקְרָא בִּלְשׁוֹן הַמִּשְׁנָה (פ"ד מ"ג ומ"ז) בְּשֵׁם לְוַי שֶׁלּוֹ מְסִבָּה. וְכָתְלָהּ, יְסוֹדוֹ שֵׁשׁ וּלְמַעְלָה חָמֵשׁ, עִם הֶחָלָל שֶׁבּוֹ, הוּא תָּא הֲחַמִישִׁי. וְעַל גַּבָּן עוֹד חֲמִשָּׁה וַחֲמִשָּׁה עַל גַּבֵּיהֶן, הֲרֵי ט"ו לַצָּפוֹן מַחֲזִיקִים עִם יְסוֹדָם כ"ה אַמּוֹת. וּכְנֶגְדָּן לַדָּרוֹם כַּסֵּדֶר הַזֶּה, זוּלַת שֵׁם לְוַי הַמְּסִבָּה, נִשְׁתַּנָּה וְנִקְרָא בַּדָּרוֹם בֵּית הוֹרָדַת הַמַּיִם בְּמַתְנִיתִין (שם), הֲרֵי גַּם כֵּן לַדָּרוֹם כ"ה אַמּוֹת. וְהֵיכַל הַקֹּדֶשׁ מְכֻוָּן בָּאֶמְצַע, רָחְבּוֹ עֶשְׂרִים, הֲרֵי שִׁבְעִים אַמָּה, זוּלַת עֶשֶׂר אַמּוֹת הַמִּזְרָחִיִּים, עוֹדְפִים ט"ו אַמָּה מִכָּאן וְט"ו אַמָּה מִכָּאן, וְהוּא נִקְרָא בֵּית הַחֲלִפוֹת.
 
 
-Based on these explanations, the 30 side-chambers were divided, with 15 on the north side of the *Beis HaMikdash* and 15 on the south side of the *Beis HaMikdash*. The 15 side-chambers on the north side were built as follows: The wall of the Sanctuary measured 6 cubits, and was hollow, containing a cell. On its (northern) side was the cell called “the cell,” which was 4 cubits wide. Next to the cell was the cell called “the wall of the cell.” Its foundation was 6 cubits wide, but it was only 5 cubits wide above the ground, i.e., the wall and the cell it contained were 5 cubits wide. That cell was the third of the five cells on the lowest level of the northern side. To its north was another cell, which measured 3 cubits wide, and which the *Mishnah*⁶⁷ 4:3,7. refers to as, “the winding stairwell.” The foundation of the wall of the winding stairwell⁶⁸. was 6 cubits wide. However above the ground, the wall and the cell contained in this wall were only 5 cubits wide. This cell which is referred to as “the winding stairwell” was the fifth cell on the lowest level of the northern side.
+Based on these explanations, the 30 side-chambers were divided, with 15 on the north side of the *Beis HaMikdash* and 15 on the south side of the *Beis HaMikdash*. The 15 side-chambers on the north side were built as follows: The wall of the Sanctuary measured 6 cubits, and was hollow, containing a cell. On its (northern) side was the cell called “the cell,” which was 4 cubits wide. Next to the cell was the cell called “the wall of the cell.” Its foundation was 6 cubits wide, but it was only 5 cubits wide above the ground, i.e., the wall and the cell it contained were 5 cubits wide. That cell was the third of the five cells on the lowest level of the northern side. To its north was another cell, which measured 3 cubits wide, and which the *Mishnah*⁶⁷ refers to as, “the winding stairwell.” The foundation of the wall of the winding stairwell⁶⁸ was 6 cubits wide. However above the ground, the wall and the cell contained in this wall were only 5 cubits wide. This cell which is referred to as “the winding stairwell” was the fifth cell on the lowest level of the northern side.
 
 footnotes:
-⁶⁷ See Middos
-⁶⁸ This wall was the outer wall of the main structure of the Beis HaMikdash
+⁶⁷ See Middos 4:3,7.
+⁶⁸ This wall was the outer wall of the main structure of the Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash 64:62
@@ -5614,10 +5614,10 @@ There was a second story on top of these cells, which also contained five cells.
 וְאֵלּוּ הַתִּשְׁעִים אַמָּה אֹרֶךְ, קְצָת מֵהֶם פָּנוּי וּמְרֻוָּח מִלְּבַד בִּנְיָן, וְהוּא נִקְרָא מֻנָּח בַּכָּתוּב (יחזקאל מא, יא). וְהֵם הַחֲמִשָּׁה אַמּוֹת הַסְּמוּכִין לְבֵית הַחֲלִפוֹת. שֶׁשָּׁם כָּלוּ הָאַרְבַּע תָּאִים הַחִיצוֹנִיִּים שֶׁלַּצָּפוֹן, שֶהֵם - כֹּתֶל הַמְּסִבָּה וְהַמְּסִבָּה, וְכֹתֶל הַתָּא וְהַתָּא, וְכֵן לַדָּרוֹם - כֹּתֶל בֵּית הוֹרָדַת הַמַּיִם וּבֵית הוֹרָדַת הַמַּיִם, וְכֹתֶל הַתָּא וְהַתָּא.
 
 
-There was a parallel structure made up of 15 cells on the southern side. However, the fourth cell on the southern side was not called “the winding stairwell” in the *mishnah*⁶⁹ 4:7. but rather, “the chamber for water to descend.”⁷⁰ Thus, the south side of the *Beis HaMikdash* was also 25 cubits long.⁷¹ In the center was the Holy Sanctuary that was 20 cubits wide and the total width of the *Beis HaMikdash* was 70 cubits. This was true with the exception of the easternmost 10 cubits. Those 10 cubits included an additional 15 cubits in width on each side. That area was called *Beis HaChalifos* – the Chamber of the Knives.
+There was a parallel structure made up of 15 cells on the southern side. However, the fourth cell on the southern side was not called “the winding stairwell” in the *mishnah*⁶⁹ but rather, “the chamber for water to descend.”⁷⁰ Thus, the south side of the *Beis HaMikdash* was also 25 cubits long.⁷¹ In the center was the Holy Sanctuary that was 20 cubits wide and the total width of the *Beis HaMikdash* was 70 cubits. This was true with the exception of the easternmost 10 cubits. Those 10 cubits included an additional 15 cubits in width on each side. That area was called *Beis HaChalifos* – the Chamber of the Knives.
 
 footnotes:
-⁶⁹ Middos
+⁶⁹ Middos 4:7.
 ⁷⁰ Similarly, the wall to the cell's south was called, “the wall of the chamber for water to descend.”
 ⁷¹ This including the additional width of a cubit for the foundation, as explained above.
 
@@ -5630,11 +5630,11 @@ footnotes:
 וְאוֹתוֹ מָקוֹם פָּנוּי הַנִּקְרָא מֻנָּח, שָׁם הַתָּא הָאֶחָד פָּתוּחַ, וּמִמֶּנּוּ נִכְנָסִין לַאֲחֵרִים שֶׁאֶצְלוֹ וְשֶׁעַל גַּבּוֹ, שֶׁכֵּן כְּתִיב (יחזקאל מא, יא) "וּפֶתַח הַצֵּלָע לַמֻּנָּח פֶּתַח אֶחָד דֶּרֶךְ הַצָּפוֹן וּפֶתַח אֶחָד לַדָּרוֹם".
 
 
-Thus, only the easternmost 10 cubits in the length of the *Beis HaMikdash* were 100 cubits wide. The portion of the *Beis HaMikdash* that was 90 cubits long was only 70 cubits wide. Within this 90-cubit area, there was 5 cubits of open space, which did not have any structure built on it. This open area was called “the *munach.*”⁷² 41:11. It comprised these five cubits and adjoined⁷³ was to the west of *Beis HaChalifos.* *Beis HaChalifos.* All four outer side-chambers (the wall of the winding stairwell, the winding stairwell, the wall of the cell, and the cell, on the north side; and the four on the south, the wall of the chamber for water to descend, the chamber for water to descend, the wall of the cell, and the cell) end at the beginning of the *munach*. The opening to “the cell” was within this space. From it, one would enter the other cells adjoining “the cell” and above “the cell”. Thus, it is written: “The entrance to the side-chamber was from the empty space that was left. There was one entrance on the north and one on the south.”
+Thus, only the easternmost 10 cubits in the length of the *Beis HaMikdash* were 100 cubits wide. The portion of the *Beis HaMikdash* that was 90 cubits long was only 70 cubits wide. Within this 90-cubit area, there was 5 cubits of open space, which did not have any structure built on it. This open area was called “the *munach.*”⁷² It comprised these five cubits and adjoined⁷³ *Beis HaChalifos.* All four outer side-chambers (the wall of the winding stairwell, the winding stairwell, the wall of the cell, and the cell, on the north side; and the four on the south, the wall of the chamber for water to descend, the chamber for water to descend, the wall of the cell, and the cell) end at the beginning of the *munach*. The opening to “the cell” was within this space. From it, one would enter the other cells adjoining “the cell” and above “the cell”. Thus, it is written: “The entrance to the side-chamber was from the empty space that was left. There was one entrance on the north and one on the south.”
 
 footnotes:
-⁷² See Yechezkel
-⁷³ The munach
+⁷² See Yechezkel 41:11.
+⁷³ The munach was to the west of Beis HaChalifos.
 
 
 ###### The Third Beit HaMikdash 64:65
@@ -5645,12 +5645,12 @@ footnotes:
 כָּל אֵלֶּה הַדְּבָרִים נֶאֱמָרִים בְּכָל לָשׁוֹן שֶׁל זְכוּת וְיִפּוּי כֹּחוֹ שֶׁל הָרַב הַגָּדוֹל הָרַמְבָּ"ם ז"ל (פ"ד מבית הבחירה ה"ה), והרע"ב (פ"ד מ"ז) הַדּוֹרֵךְ עַל בָּמֳתֵי פֵּרוּשׁוֹ. וְנוֹטֶה מִפֵּרוּשׁ הר"ש תַּלְמִיד רַשִׁ"י ז"ל, אַף כִּי רָאָה אֶת דְּבָרָיו עוֹמְדִים לְפָנָיו כַּנִּרְאֶה מִתּוֹךְ פֵּרוּשׁוֹ בִּמְקוֹמוֹת הַרְבֵּה מִמַּסֶּכֶת הַזֹּאת וְזוּלַת. וְגַם דִּבְרֵי הָרַאֲבָ"ד (פ"ד מבית הבחירה ה"ט וי"א) בְּסֵדֶר הַתָּאִים נִרְאִין כֵּן.
 
 
-All the above explanations are based on *Rambam’s* statements,⁷⁴ 4:5; see *Rambam, Middos* 4:3, 7. and those of Rav Ovadiah of Bartenura,⁷⁵ who follows *Rambam’s* interpretation. *Rambam* and Rav Ovadiah of Bartenura’s opinions diverge from that of Rabbeinu Shemayah, *Rashi’s* disciple. It should be noted that this is so even though Rav Ovadiah saw Rabbeinu Shemayah’s work, as is evident from his commentary in many places in this tractate and in others. From *Ra’avad’s* comments⁷⁶ comments on *Rambam’s Hilchos Beis HaBechirah* 4:9,11. regarding the order of the cells, it appears that he too accepts the basis of *Rambam’s* approach.
+All the above explanations are based on *Rambam’s* statements,⁷⁴ and those of Rav Ovadiah of Bartenura,⁷⁵ who follows *Rambam’s* interpretation. *Rambam* and Rav Ovadiah of Bartenura’s opinions diverge from that of Rabbeinu Shemayah, *Rashi’s* disciple. It should be noted that this is so even though Rav Ovadiah saw Rabbeinu Shemayah’s work, as is evident from his commentary in many places in this tractate and in others. From *Ra’avad’s* comments⁷⁶ regarding the order of the cells, it appears that he too accepts the basis of *Rambam’s* approach.
 
 footnotes:
-⁷⁴ See Hilchos Beis HaBechirah
+⁷⁴ See Hilchos Beis HaBechirah 4:5; see Rambam, Middos 4:3, 7.
 ⁷⁵ See Bartenura, Middos, op. cit.
-⁷⁶ See Ra'avad's
+⁷⁶ See Ra'avad's comments on Rambam’s Hilchos Beis HaBechirah 4:9,11.
 
 
 ###### The Third Beit HaMikdash 64:66
@@ -5661,10 +5661,10 @@ footnotes:
 **אֲבָל** דִּבְרֵי רַשִׁ"י בְּפֵרוּשׁ הַמִּקְרָא אֵינָם כֵּן, לְפִי שֶׁבַּמִּשְׁנָה גַּם כֵּן מְפָרֵשׁ פֵּרוּשׁ אַחֵר, וְזֶה לְשׁוֹן רַשִׁ"י בַּפָּסוּק "וְהַצְּלָעוֹת" (יחזקאל מא, ו): וְאוֹמֵר אֲנִי שֶׁהַתָּאִים שֶׁבַּצָּפוֹן וְשֶׁבַּדָּרוֹם כָּךְ סִדְרָן, שֶׁכָּל אֶחָד וְאֶחָד אָרְכּוֹ י"ב אַמָּה, הֲרֵי ס' אַמָּה לְחָמֵשׁ תָּאִים. וְה' כְּתָלִים שֶׁל ה', ה' אַמָּה הֲרֵי פ"ה. וְרֹחַב ה' אַמּוֹת שֶׁל הַמֻּנָּח, פִּרְנַסְתָּ צ' אַמָּה שֶׁל אֹרֶךְ הַכֹּתֶל [לַצָּפוֹן] וְכֵן לַדָּרוֹם. וְשֶׁבַּמַּעֲרָב, א' עַל גַּבֵּי א' וּשְׁלִישִׁי עַל גַּבֵּיהֶן, וְאָרְכָּן כ' אַמָּה כְּנֶגֶד רֹחַב בֵּית קֹדֶשׁ הַקֳּדָשִׁים, הֲרֵי י"א בְּכָל סֵדֶר, וְכֵן תִּרְגֵּם יוֹנָתָן חַד עֶסְרֵי בַּסִּדְרָא, עכ"ל.
 
 
-*Rashi,* in his commentary to *Yechezkel* and, hence, in his understanding of the *mishnah,* follows a different conception. *Rashi* comments on the term, *hatzlaos,* “the side-chambers”:⁷⁷ 41:6. The Hebrew word *tzelaos,* translated as “side-chambers,” literally means “ribs.” These chambers resembled ribs, because they surrounded the Sanctuary the same way the ribs surround the chest. Occasionally, the side-chambers are referred to as תאים, “cells.” I say that the cells in the north and the south were arranged in the following manner: Each one was 12 cubits long. Thus the five cells comprised 60 cubits. There were five walls, each 5 cubits thick, bringing the total to 85 [cubits]. Together with the 5 cubits of the *munach,* the 90 cubits of the northern wall have thus been encompassed. The same applies to the south. On the west, there was one cell on top of another, and a third on top of it. They were 20 cubits long, parallel to the Holy of Holies. Thus, there were eleven [cells] in each row. Similarly, *Targum Yonason* speaks of there being “eleven in a row.”
+*Rashi,* in his commentary to *Yechezkel* and, hence, in his understanding of the *mishnah,* follows a different conception. *Rashi* comments on the term, *hatzlaos,* “the side-chambers”:⁷⁷ I say that the cells in the north and the south were arranged in the following manner: Each one was 12 cubits long. Thus the five cells comprised 60 cubits. There were five walls, each 5 cubits thick, bringing the total to 85 [cubits]. Together with the 5 cubits of the *munach,* the 90 cubits of the northern wall have thus been encompassed. The same applies to the south. On the west, there was one cell on top of another, and a third on top of it. They were 20 cubits long, parallel to the Holy of Holies. Thus, there were eleven [cells] in each row. Similarly, *Targum Yonason* speaks of there being “eleven in a row.”
 
 footnotes:
-⁷⁷ Rashi, Yechezkel
+⁷⁷ Rashi, Yechezkel 41:6. The Hebrew word tzelaos, translated as “side-chambers,” literally means “ribs.” These chambers resembled ribs, because they surrounded the Sanctuary the same way the ribs surround the chest. Occasionally, the side-chambers are referred to as תאים, “cells.”
 
 
 ###### The Third Beit HaMikdash 64:67
@@ -5686,10 +5686,10 @@ Thus, *Rashi* understands that the five cells ran along the length of the *Beis 
 וְלוֹמַר שֶׁהַמְּאֻחָר שֶׁבְּכֻלָּם, רוֹצֶה לוֹמַר אוֹתוֹ שֶׁבִּדְרוֹם מַעֲרָב וּבִצְפוֹן מַעֲרָב, הוּא סָתוּם בְּכֹתֶל הֶחָצֵר, גַּם הוּא דֹּחַק לְלֹא צֹרֶךְ כָּאָמוּר. וְעוֹד שֶׁבְּבַיִת שֵׁנִי אֲחוֹרֵי בֵּית הַכַּפֹּרֶת י"א אַמָּה (פ"ה מ"א), וּבְכָאן (י') הָיָה סָתוּם. וְעוֹד שֶׁהַתָּא שֶׁבַּמַּעֲרָב יֵשׁ לוֹ קִיר חִיצוֹן לוֹ, שֶׁהֲרֵי הַקִּיר הַהוּא מְמַלֵּא אֹרֶךְ הַמֵּאָה לַבַּיִת, וְאִם כֹּתֶל הֶחָצֵר דָּבֵק לוֹ יִהְיֶה לַתָּא הַמַּעֲרָבִי שְׁנֵי כְּתָלִים דְּבוּקִים זֶה אֵצֶל זֶה, וְהוּא דָּבָר אֵין הַדַּעַת סוֹבַלְתּוֹ.
 
 
-It is difficult to say that in the Second *Beis HaMikdash* the last cell in the row, i.e., the southwest and the northwest cells, was closed because it was flush with the wall of the courtyard, for we know that in the Second *Beis HaMikdash*, there were 11 cubits of open space between the Holy of Holies and the wall of the courtyard of the *Beis HaMikdash*.⁷⁸ 5:1. Furthermore, it is difficult to conceive that in the Third *Beis HaMikdash*, this space will be eliminated. Moreover, the cell in the west has an outer wall, for that wall is included in the calculation of the 100 cubits that make up the length of the *Beis HaMikdash*. Thus, if the wall of the courtyard will be flush with the building of the *Beis HaMikdash*, there would be two walls, one after the other. That is not logical.
+It is difficult to say that in the Second *Beis HaMikdash* the last cell in the row, i.e., the southwest and the northwest cells, was closed because it was flush with the wall of the courtyard, for we know that in the Second *Beis HaMikdash*, there were 11 cubits of open space between the Holy of Holies and the wall of the courtyard of the *Beis HaMikdash*.⁷⁸ Furthermore, it is difficult to conceive that in the Third *Beis HaMikdash*, this space will be eliminated. Moreover, the cell in the west has an outer wall, for that wall is included in the calculation of the 100 cubits that make up the length of the *Beis HaMikdash*. Thus, if the wall of the courtyard will be flush with the building of the *Beis HaMikdash*, there would be two walls, one after the other. That is not logical.
 
 footnotes:
-⁷⁸ See Middos
+⁷⁸ See Middos 5:1.
 
 
 ###### The Third Beit HaMikdash 64:69
@@ -5700,12 +5700,12 @@ footnotes:
 אֲבָל דִּבְרֵי הר"ר שְׁמַעְיָה תַּלְמִידוֹ אֵינָם כֵּן, וּלְדִידֵיהּ לָא קַשְׁיָא, וְזוֹ לְשׁוֹנוֹ (פ"ד מ"ג): רֹחַב הַתָּא מְפֹרָשׁ לְפָנֵינוּ הַתָּא שֵׁשׁ וְכוּ' אֲבָל לְאָרְכּוֹ לֹא נִתָּן בּוֹ שִׁעוּר לֹא בַּמִּשְׁנָה וְלֹא בַּמִּקְרָא. וּלְפִי חֶשְׁבּוֹן הַנָּבִיא צָרִיךְ רַבֵּינוּ מְנוּחָתוֹ כָּבוֹד לִתֵּן ט"ז אַמָּה בֵּין אֹרֶךְ הַתָּא וְכָּתְלוֹ, וְאֵין בַּמִּקְרָא אֶלָּא שְׁלֹשָׁה וּשְׁלֹשִׁים תָּאִים, אֶחָד תֵּן לַמַּעֲרָב עַל פְּנֵי כָּל הַבַּיִת, וַחֲמִשָּׁה לַדָּרוֹם וַחֲמִשָּׁה לַצָּפוֹן. וְיוֹנָתָן כָּךְ תִּרְגֵּם - חַד עֶסְרֵי בַּסִּדְרָא, וְי"א, וְי"א חָלָל בָּזֶה עַל גַּב זֶה, כֵּן הִגִּיהַּ רַבִּי, עכ"ל.
 
 
-The interpretation of Rabbenu Shemayah, *Rashi’s* student, does not present such difficulties. He states:⁷⁹ 4:3. The width of the cell is explicitly stated, “the cell, six.” A measure for its length, by contrast, was not stated, neither by the *mishnah,* nor by Scripture. According to the reckoning in the prophet’s words,⁸⁰ our revered teacher of blessed memory must allocate 16 cubits for the combined length of each cell and its wall. According to Scripture, there are only 33 cells. One on the west, across the entire span of the *Beis HaMikdash*, and five on the north and the south. *Targum Yonason* thus states that there will be “eleven [side-chambers] in a row.” There were another eleven [side-chambers] on top of them, and eleven [more] on top of them. My teacher also edited [his commentary] in this manner.⁸¹ commentary.
+The interpretation of Rabbenu Shemayah, *Rashi’s* student, does not present such difficulties. He states:⁷⁹ The width of the cell is explicitly stated, “the cell, six.” A measure for its length, by contrast, was not stated, neither by the *mishnah,* nor by Scripture. According to the reckoning in the prophet’s words,⁸⁰ our revered teacher of blessed memory must allocate 16 cubits for the combined length of each cell and its wall. According to Scripture, there are only 33 cells. One on the west, across the entire span of the *Beis HaMikdash*, and five on the north and the south. *Targum Yonason* thus states that there will be “eleven [side-chambers] in a row.” There were another eleven [side-chambers] on top of them, and eleven [more] on top of them. My teacher also edited [his commentary] in this manner.⁸¹
 
 footnotes:
-⁷⁹ See Rabbeinu Shemayah, Middos
+⁷⁹ See Rabbeinu Shemayah, Middos 4:3.
 ⁸⁰ I.e., the narrative in Yechezkel.
-⁸¹ This change is not, however, found in the standard editions of Rashi’s
+⁸¹ This change is not, however, found in the standard editions of Rashi’s commentary.
 
 
 ###### The Third Beit HaMikdash 64:70
@@ -5734,11 +5734,11 @@ footnotes:
 ² וז”ל: ובאות בקיר אשר לבית לצלעות - קורות עליות היציעים היו ראשיהם שלצד מחיצת התאים החיצונה באות ונוקבות בקיר בצדו הפנימי. וזהו אשר לבית לצלעות בצדו אשר לתוך התאים. וזהו להיות אחוזים בקיר הבית קבועים בחזקה, פופרי”ש בלע”ז. ולא יהיו אחוזים בקיר הבית - ראשיהם של צד קיר ההיכל היו באות ונוקבות על כניסות. שהיה קיר ההיכל בולט לתוך התאים כמו שאמור בבנין שלמה (מלכים א ו, ו): כי מגרעות נתן לבית סביב חוצה. היציע התחתונה חמש באמה רוחב, חללה ועלייתה שש. שהיה כותל ההיכל כנוס מלמעלה אמה לפיכך חלל התיכונה ו’ אמה רחבה. והשלישית שבע באמה רחבה, והיא היתה עלייה של תיכונה, שהיה כותל ההיכל כנוס לתוכה אמה מלמעלה. ואף אלו היו כמותן. וזהו שאמר: ולא יהיו אחוזים בקיר הבית. לא היו נוקבים בקיר ההיכל כשאר ראשי הקורות נמוכים הקבועים בכותל גבוה שנוקבים הכותל ותוקעים ראשי הקורות בנקבים.
 
 
-According to these Rabbis,⁸² and Rabbeinu Shemayah. the wall of the Sanctuary was actually six cubits thick and the wall of the cell, five cubits. They did not have a hollow of open space. This is reflected in *Rashi’s* interpretation of the verse,⁸³ 41:6. See also the explanation of this verse above, towards the beginning of this section. “They approached the wall of the House [near] the side-chambers all around so that they would be held fast, but they were not attached inside the walls of the House”:
+According to these Rabbis,⁸² the wall of the Sanctuary was actually six cubits thick and the wall of the cell, five cubits. They did not have a hollow of open space. This is reflected in *Rashi’s* interpretation of the verse,⁸³ “They approached the wall of the House [near] the side-chambers all around so that they would be held fast, but they were not attached inside the walls of the House”:
 
 footnotes:
-⁸² I.e., Rashi
-⁸³ Yechezkel
+⁸² I.e., Rashi and Rabbeinu Shemayah.
+⁸³ Yechezkel 41:6. See also the explanation of this verse above, towards the beginning of this section.
 
 
 ###### The Third Beit HaMikdash 64:72
@@ -5752,11 +5752,11 @@ footnotes:
 ¹ לא היו נוקבות “בתוך” הקיר, רק מונחות על הכניסות שבקיר.
 
 
-The beams of the higher stories of the extension: their ends that were on the side of the outer partitions of the side-chambers would approach and be inserted within the inner side of the [outer] wall [of the *Beis HaMikdash.* This is reflected in the phrase,] “the wall of the House [near] the side-chambers,” i.e., [it refers to] the side [of the wall] that was inside the side-chambers. Thus, the verse states, “they would be held fast,” in the wall of the House, i.e., strongly affixed. [The words] “they were not attached inside the walls of the House” teaches that the ends of the beams that were on the side of the wall of the Sanctuary did [not]⁸⁴ commentary to *Yechezkel* or in the original text produced by *Tosafos Yom Tov*. penetrate into the wall. Instead, they would rest on the indentation of the wall of the Sanctuary that would jut into the side-chambers, similar to the description of the *Beis HaMikdash* built by Shlomoh:⁸⁵ 6:6. “For he made recesses in the outer part of the House all around.” “The lowest story of the extension was 5 cubits wide.” Its ceiling was 6 cubits, for the wall of the Sanctuary was recessed for a cubit. Thus, the width of the open space in the lowest cell was 5 cubits. “The middle story was 6 cubits wide and the upper story, 7 cubits wide.” [The side-chambers in Yechezkel’s vision] also followed this pattern.
+The beams of the higher stories of the extension: their ends that were on the side of the outer partitions of the side-chambers would approach and be inserted within the inner side of the [outer] wall [of the *Beis HaMikdash.* This is reflected in the phrase,] “the wall of the House [near] the side-chambers,” i.e., [it refers to] the side [of the wall] that was inside the side-chambers. Thus, the verse states, “they would be held fast,” in the wall of the House, i.e., strongly affixed. [The words] “they were not attached inside the walls of the House” teaches that the ends of the beams that were on the side of the wall of the Sanctuary did [not]⁸⁴ penetrate into the wall. Instead, they would rest on the indentation of the wall of the Sanctuary that would jut into the side-chambers, similar to the description of the *Beis HaMikdash* built by Shlomoh:⁸⁵ “For he made recesses in the outer part of the House all around.” “The lowest story of the extension was 5 cubits wide.” Its ceiling was 6 cubits, for the wall of the Sanctuary was recessed for a cubit. Thus, the width of the open space in the lowest cell was 5 cubits. “The middle story was 6 cubits wide and the upper story, 7 cubits wide.” [The side-chambers in Yechezkel’s vision] also followed this pattern.
 
 footnotes:
-⁸⁴ The word “not” is a translator’s addition that follows from the context, but is not found either in the text of Rashi’s
-⁸⁵ See I Melachim
+⁸⁴ The word “not” is a translator’s addition that follows from the context, but is not found either in the text of Rashi’s commentary to Yechezkel or in the original text produced by Tosafos Yom Tov.
+⁸⁵ See I Melachim 6:6.
 
 
 ###### The Third Beit HaMikdash 64:73
@@ -5778,10 +5778,10 @@ By saying “they were not attached inside the walls of the House,” the verse 
 **"וְרָחֲבָה ",** וְהַצְּלָעוֹת הָיוּ הוֹלְכִין וּמַרְחִיבִין לְמַעְלָה [וְכוּ'], הָאֶמְצָעִית רְחָבָה מִן הַתַּחְתּוֹנָה אַמָּה, וְכֵן הָעֶלְיוֹנָה מִן הָאֶמְצָעִיּוֹת אַמָּה, עכ"ל.
 
 
-*Rashi’s* commentary continues on the beginning of the following verse:⁸⁶ 41:7. “They became wider”: The side-chambers became progressively wider as they ascended. The middle story was a cubit wider than the first, and the third story was a cubit wider than the second.
+*Rashi’s* commentary continues on the beginning of the following verse:⁸⁶ “They became wider”: The side-chambers became progressively wider as they ascended. The middle story was a cubit wider than the first, and the third story was a cubit wider than the second.
 
 footnotes:
-⁸⁶ Rashi, Yechezkel
+⁸⁶ Rashi, Yechezkel 41:7.
 
 
 ###### The Third Beit HaMikdash 64:75
@@ -5806,12 +5806,12 @@ footnotes:
 ¹ כן הוא בדפוס ראשון וכן הוא בדפוסים הישנים בפרוש רבינו שמעיה, והכוונה עשרים בין שני הצדדים יחד עשרה לצפון ועשרה לדרום. ובדפוסים החדשים תקנו וכתבו “עשרה”.
 
 
-Regarding the 70 cubits of the width of the main edifice of the *Beis HaMikdash,* Rabbeinu Shemayah writes:⁸⁷, *Middos* 4:6. The winding stairwell and its wall were 8 cubits wide. The chamber for water to descend and its wall were 8 cubits in width. This was the measure [for the Second *Beis HaMikdash* recorded in] the *Mishnah.* However, with regard to [Yechezkel’s account in] Scripture, these measures must be made 20 cubits wide⁸⁸ because the width of the cell on both sides is reduced, for it is written:⁸⁹ 41:5. “The width of the side-chamber was 4 cubits.” Thus, he reduced the width of the cells [a total of] 4 cubits, [2 cubits on] either side. To compensate, the winding stairwell and [the chamber for water] to descend were expanded [a total of] 4 cubits to fill the 70 cubits of the width of the Sanctuary at its rear. Our teacher⁹⁰ resolved [the matter] in this way to me and my colleagues.
+Regarding the 70 cubits of the width of the main edifice of the *Beis HaMikdash,* Rabbeinu Shemayah writes:⁸⁷ The winding stairwell and its wall were 8 cubits wide. The chamber for water to descend and its wall were 8 cubits in width. This was the measure [for the Second *Beis HaMikdash* recorded in] the *Mishnah.* However, with regard to [Yechezkel’s account in] Scripture, these measures must be made 20 cubits wide⁸⁸ because the width of the cell on both sides is reduced, for it is written:⁸⁹ “The width of the side-chamber was 4 cubits.” Thus, he reduced the width of the cells [a total of] 4 cubits, [2 cubits on] either side. To compensate, the winding stairwell and [the chamber for water] to descend were expanded [a total of] 4 cubits to fill the 70 cubits of the width of the Sanctuary at its rear. Our teacher⁹⁰ resolved [the matter] in this way to me and my colleagues.
 
 footnotes:
-⁸⁷ Rabbeinu Shemayah
+⁸⁷ Rabbeinu Shemayah, Middos 4:6.
 ⁸⁸ I.e., ten cubits on each side.
-⁸⁹ Yechez­kel
+⁸⁹ Yechez­kel 41:5.
 ⁹⁰ I.e., Rashi.
 
 
@@ -5827,13 +5827,13 @@ footnotes:
 ² הכוונה למסיבה הנזכרת במשנה שהיא סביבות הבית כולו, שהרי לפרש”י מילת ונסבה קאי על הלולים שהיו מקומה תחתונה של התאים אל הקומות העליונות וכמ”ש (שם), וז”ל: ונסבה למעלה למעלה - ומוסבה מסיבה שקורין וי”ץ בלע”ז של בנין אבנים הוא. כמין עמוד ומעלות עולות בו והעולה בהם דומה לו כהולך ומקיף סביבות עמוד אבנים ובלשון אשכנז קרוי שווינד”ל שטיין. הוא שאמור בבנין שלמה: ובלולים יעלו אל התיכונה, אף הוא מתורגם: ובמסיבת, כמו ונסבה למעלה למעלה וכן מסיבה עולה למעלה עד גג התא העליון כמו שהוא מפרש והולך. שהמסיבה עולה מן התחתון לאמצעי ומן האמצעי לעליון, עכ”ל, ועיין בהערה הבאה.
 
 
-We, however, calculated a width of 70 cubits by proving from the narrative that the foundation of the wall of the cell and the foundation of the wall of the winding stairwell were each 6 cubits thick. This explanation also agrees with *Rashi*’s commentary. For this reason, in his commentary to *Yechezkel,*⁹¹ 41:12. *Rashi* cited the *mishnah*⁹² 4:7. without any explanation. Thus, *Rashi* was able to derive the width of the Future *Beis HaMikdash* from the *mishnah*, making the necessary increases or reductions either in the manner explained by his student Rabbeinu Shemayah, or as we explained it according to the verses of the narrative. According to *Rashi’s* understanding, the winding stairwell⁹³ was not mentioned at all in Yechezkel’s narrative, for he does not include the winding stairwell as one of the 30 side-chambers. Nevertheless, the verse:⁹⁴ 41:12. “On the western side, it was 70 cubits wide,” compels one to calculate how to reach that width. It appears that it should be reached in the manner described.
+We, however, calculated a width of 70 cubits by proving from the narrative that the foundation of the wall of the cell and the foundation of the wall of the winding stairwell were each 6 cubits thick. This explanation also agrees with *Rashi*’s commentary. For this reason, in his commentary to *Yechezkel,*⁹¹ *Rashi* cited the *mishnah*⁹² without any explanation. Thus, *Rashi* was able to derive the width of the Future *Beis HaMikdash* from the *mishnah*, making the necessary increases or reductions either in the manner explained by his student Rabbeinu Shemayah, or as we explained it according to the verses of the narrative. According to *Rashi’s* understanding, the winding stairwell⁹³ was not mentioned at all in Yechezkel’s narrative, for he does not include the winding stairwell as one of the 30 side-chambers. Nevertheless, the verse:⁹⁴ “On the western side, it was 70 cubits wide,” compels one to calculate how to reach that width. It appears that it should be reached in the manner described.
 
 footnotes:
-⁹¹ See Rashi, Yechezkel
-⁹² Middos
+⁹¹ See Rashi, Yechezkel 41:12.
+⁹² Middos 4:7.
 ⁹³ Here, the intent is not the cell named “the winding stairwell,” but the actual stairwell that allowed access to the higher levels of the structure.
-⁹⁴ Yechez­kel
+⁹⁴ Yechez­kel 41:12.
 
 
 ###### The Third Beit HaMikdash 64:78
@@ -5847,11 +5847,11 @@ footnotes:
 ¹ וז”ל: ומה שאמר ונסבה, רוצה לומר, כי במסיבה היו עולים למעלה לצלעות כמ”ש במלכים: ובלולים יעלו אל התיכונה ומן התיכונה אל השלישית. ובלול או הלול הוא בנין כמין עמוד חלול עשוי כמו מעלות סביב סביב והעולה בו עולה דרך היקף. וכן שנינו במסכת מדות: ומסיבה היתה מקרן מזרחית צפונית לקרן צפונית מערבית שבה היו עולים לגגות התאים. היה עולה במסיבה ופניו למערב והלך על פני כל הצפון עד שהוא מגיע למערב. הגיע למערב והפך פניו לדרום הלך כל פני המערב עד שהוא מגיע לדרום והפך פניו למזרח. היה מהלך בדרום עד שהוא מגיע לפתחה של עליה פתוח כלפי דרום. כי מוסב הבית למעלה הלול או בלול קורא אותו מוסב והיה עולה למעלה למעלה עד העליונה, עכ”ל. ולכאורה נראה מדבריו שישנם שני דברים הנקראים מסיבה, א) לולים שבו יעלו מתא תחתון לעליון, ב) המסבה שמסביבות הבית. ואולי זה כוונת רבינו שאין סתירה בין דברי רש”י לרד”ק. וזה מ”ש שנוכל לסתום הדברים בחדא כרש”י ובחדא כהרד”ק, ועיין בהערה הקודמת.
 
 
-Remember that *Radak* and Rav Yitzchak Abarbanel interpreted the term ⁹⁵ 41:7.וְנָסְבָה as referring to the winding stairwell.⁹⁶ 6:8: “They went up with winding stairs to the middle chamber, and from the middle chamber to the third.” True, *Rashi* did not, instead saying that it refers to the steps leading from the lower level to the middle level and the upper level. Nevertheless, we can accept *Rashi*’s interpretation in one place and that of *Radak* in another.
+Remember that *Radak* and Rav Yitzchak Abarbanel interpreted the term ⁹⁵וְנָסְבָה as referring to the winding stairwell.⁹⁶ True, *Rashi* did not, instead saying that it refers to the steps leading from the lower level to the middle level and the upper level. Nevertheless, we can accept *Rashi*’s interpretation in one place and that of *Radak* in another.
 
 footnotes:
-⁹⁵ Yechezkel
-⁹⁶ See I Melachim
+⁹⁵ Yechezkel 41:7.
+⁹⁶ See I Melachim 6:8: “They went up with winding stairs to the middle chamber, and from the middle chamber to the third.”
 
 
 ###### The Third Beit HaMikdash 64:79
@@ -5862,10 +5862,10 @@ footnotes:
 **וְהוֹאִיל** וּלְעֵיל אֲתָא לְיָדָן הַךְ מַתְנִיתִין (פ"ד מ"ג) דִּבְקֶרֶן מִזְרָחִית צְפוֹנִית הָיָה לוֹ חֲמִשָּׁה פְּתָחִים, וּפֵרַשְׁנוּהָ שָׁם עַל פִּי דֶּרֶךְ הָרַמְבָּ"ם ז”ל כַּנִּרְאֶה מִלְּשׁוֹנוֹ, וּמַה שֶּׁנִּרְאֶה לָנוּ גַּם כֵּן עַל פִּי דַּרְכּוֹ, נֵימָא בֵּיהּ מִילְּתָא נַמִּי בְּדֶרֶךְ רַשִׁ"י ז"ל, אַף עַל פִּי שֶׁאֵינוֹ מֵעִנְיַן הַצֹּרֶךְ לָנוּ בּוֹ.
 
 
-Since we discussed the *mishnah’s*⁹⁷ 4:3. statement that the cell in the northeast corner had five openings according to our understanding of *Rambam’s* perspective, it is appropriate to offer an explanation according to *Rashi’s* understanding, even though it is not of immediate relevance to the matter at hand.
+Since we discussed the *mishnah’s*⁹⁷ statement that the cell in the northeast corner had five openings according to our understanding of *Rambam’s* perspective, it is appropriate to offer an explanation according to *Rashi’s* understanding, even though it is not of immediate relevance to the matter at hand.
 
 footnotes:
-⁹⁷ See Middos
+⁹⁷ See Middos 4:3.
 
 
 ###### The Third Beit HaMikdash 64:80
@@ -5876,10 +5876,10 @@ footnotes:
 וְזוֹ לְשׁוֹן הר"ר שְׁמַעְיָה ז”ל (פ"ד מ"ב): וּפָתַח אֶת הַפִּשְׁפָּשׁ שֶׁבִּצְפוֹן הַשַּׁעַר הַגָּדוֹל וְנִכְנַס לְהַתָּא, לְאֶחָד מִן הַתָּאִים שֶׁבְּזָוִית צְפוֹנִית מִזְרָחִית שֶׁל הֵיכָל הוּא הָאַחֲרוֹן שֶׁבַּשּׁוּרָה. וְהָיָה מִקְצָת חֲלָלוֹ כְּנֶגֶד עֹבִי כֹּתֶל הֵיכָל שֶׁבַּמִּזְרָח, חָקְקוּ כָּתְלוֹ שֶׁל הֵיכָל כְּנֶגֶד הַתָּא וְעָשׂוּ פֶּתַח בַּתָּא שֶׁיִּכָּנֵס מִמֶּנּוּ לְעֹבִי כֹּתֶל הַהֵיכָל, עַד שֶׁמַּגִּיעַ לַפִּשְׁפָּשׁ הַצְּפוֹנִי שֶׁאֵצֶל שַׁעַר הַגָּדוֹל. הֲרֵי שֶׁיָּכוֹל לִכָּנֵס מִפִּשְׁפָּשׁ לְהַתָּא, וְעוֹד עָשׂוּ לוֹ פֶּתַח לְאוֹתוֹ הַתָּא כְּנֶגֶד חֲלַל הַהֵיכָל, וְנִכְנַס מֵהַתָּא לַהֵיכָל, וּפוֹתֵחַ שָׁם דְּלָתוֹת פְּנִימִיּוֹת שֶׁל הֵיכָל וְכוּ'.
 
 
-Rabbeinu Shemayah comments on the *mishnah’s* statements,⁹⁸2. “He opened the wicket”: **He opened the wicket** on the northern side of the Great Gate, **and entered the cell**, one of the cells in the northeastern corner of the Sanctuary, the last one in the row. Part of its empty space was parallel to the thickness of the eastern wall of the Sanctuary. They hollowed out the portion of the wall of the Sanctuary that was parallel to the cell and made an opening in the cell through which he could enter the middle of the Sanctuary’s wall. There, he could proceed until he reached the northern wicket near the Great Gate. Thus, he could enter the cell from the wicket. In addition, they made an opening from that cell toward the inner space of the Sanctuary. He would enter the Sanctuary from the cell and open the inner gates of the Sanctuary.
+Rabbeinu Shemayah comments on the *mishnah’s* statements,⁹⁸ “He opened the wicket”: **He opened the wicket** on the northern side of the Great Gate, **and entered the cell**, one of the cells in the northeastern corner of the Sanctuary, the last one in the row. Part of its empty space was parallel to the thickness of the eastern wall of the Sanctuary. They hollowed out the portion of the wall of the Sanctuary that was parallel to the cell and made an opening in the cell through which he could enter the middle of the Sanctuary’s wall. There, he could proceed until he reached the northern wicket near the Great Gate. Thus, he could enter the cell from the wicket. In addition, they made an opening from that cell toward the inner space of the Sanctuary. He would enter the Sanctuary from the cell and open the inner gates of the Sanctuary.
 
 footnotes:
-⁹⁸ Ibid.:
+⁹⁸ Ibid.:2.
 
 
 ###### The Third Beit HaMikdash 64:81
@@ -5890,12 +5890,12 @@ footnotes:
 וּלְהַלָּן (שם מ"ג) כָּתַב וּבְקֶרֶן מִזְרָחִית צְפוֹנִית, כְּלוֹמַר בַּתָּא שֶׁבְּקֶרֶן מִזְרָחִית צְפוֹנִית שֶׁל הֵיכָל, הָיוּ חֲמִשָּׁה פְּתָחִים. אָתָאן לְרַבָּנָן, אֶחָד לַפִּשְׁפָּשׁ וְאֶחָד לַהֵיכָל כְּבָר פֵּרַשְׁנוּ לְדִבְרֵיהֶם, וְאֶחָד לַמְּסִבָּה. תַּנָּא לְקַמָּן, מְסִבָּה הָיְתָה עוֹלָה מִקֶּרֶן מִזְרָחִית צְפוֹנִית לְקֶרֶן צְפוֹנִית מַעֲרָבִית, שֶׁבָּהּ הָיוּ עוֹלִין לְגַגּוֹת הַתָּאִים. וּבַמִּקְרָא כְּתִיב (יחזקאל מא, יא): "וּפֶתַח הַצֵּלָע לַמֻּנָּח, פֶּתַח אֶחָד דֶּרֶךְ הַצָּפוֹן וּפֶתַח אֶחָד לַדָּרוֹם", וְאוֹמֵר אֲנִי בְּקֶרֶן זָוִית שֶׁל צֵלָע זֶה הָאַחֲרוֹן בַּצְּפוֹנִית מִזְרָחִית שֶׁלּוֹ, עָשׂוּ לוֹ פֶּתַח בְּמוּרְשָׁא דְּקַרְנָתָא. הֲרֵי הַתָּא (הוּא) [ה]פָּתוּחַ לַמֻּנָּח שֶׁלְּפָנָיו בַּמִּזְרָח פּוֹנֶה דֶּרֶךְ הַצָּפוֹן, שֶׁהַקֶּרֶן זָוִית מְשַׁמֵּשׁ שְׁנֵי צְדָדִין. וְרֶגֶל הַמְּסִבָּה שָׁם הוּא בְּקֶרֶן הַצָּפוֹן, שֶׁמְּהַלֶּכֶת בְּצִדֵּי הַתָּאִים כֻּלָּם, וְרַגְלֶיהָ כָּלִין בְּקֶרֶן הַתָּא הַזֶּה. נִמְצָא פֶּתַח (הַקֶּרֶן) [בַּקֶּרֶן], מִמֶּנּוּ עוֹלִין לַמְּסִבָּה. הֲרֵי הַמִּשְׁנָה וְהַמִּקְרָא מְכֻוָּנִים, וְאִם לֹא הָיָה מֻנָּח בְּבַיִת שֵׁנִי, תֵּן הַפֶּתַח כֻּלּוֹ לִצְפוֹן הַתָּא, וְהַיְנוּ אֶחָד לַמְּסִבָּה דְּמַתְנִיתִין, עכ"ל.
 
 
-On the following *mishnah,* Rabbeinu Shemayah states: **In the northeast corner**, i.e., the cell that was in the northeast corner of the Sanctuary, **had five openings.** This follows the Sages’ understanding. One of the openings led to the wicket, and one [opening led] to the Sanctuary, as explained.⁹⁹ One [opening] led to the winding stairwell, as the *mishnah* states later on,¹⁰⁰ 4:5. **the winding stairwell would ascend from the northeast corner to the northwest corner.** Via it, one would ascend to the roofs of the cells. And in Scripture it is written:¹⁰¹ 41:11. **The side-chamber opened to the *munach*. It had one entrance to the north and one entrance to the south.** I maintain that in the northeast corner of this last side-chamber, they made an opening at the corner’s edge. For this side-chamber, which opened to the *munach* in its front at the east, is slanted to the north, since this corner relates to two dimensions. At its northern side was the bottom of the winding stairwell that proceeded at the side of all the cells, and its bottom ended in the corner of this cell. Thus, they would ascend to the winding stairwell from the opening in the corner. [According to this explanation,] the words of the *mishnah* and Scripture agree. If there was no *munach* in the Second *Beis HaMikdash*, the entire opening can be relegated to the north, i.e., this is**the one to the winding stairwell** mentioned by the *mishnah.*
+On the following *mishnah,* Rabbeinu Shemayah states: **In the northeast corner**, i.e., the cell that was in the northeast corner of the Sanctuary, **had five openings.** This follows the Sages’ understanding. One of the openings led to the wicket, and one [opening led] to the Sanctuary, as explained.⁹⁹ One [opening] led to the winding stairwell, as the *mishnah* states later on,¹⁰⁰ **the winding stairwell would ascend from the northeast corner to the northwest corner.** Via it, one would ascend to the roofs of the cells. And in Scripture it is written:¹⁰¹ **The side-chamber opened to the *munach*. It had one entrance to the north and one entrance to the south.** I maintain that in the northeast corner of this last side-chamber, they made an opening at the corner’s edge. For this side-chamber, which opened to the *munach* in its front at the east, is slanted to the north, since this corner relates to two dimensions. At its northern side was the bottom of the winding stairwell that proceeded at the side of all the cells, and its bottom ended in the corner of this cell. Thus, they would ascend to the winding stairwell from the opening in the corner. [According to this explanation,] the words of the *mishnah* and Scripture agree. If there was no *munach* in the Second *Beis HaMikdash*, the entire opening can be relegated to the north, i.e., this is**the one to the winding stairwell** mentioned by the *mishnah.*
 
 footnotes:
 ⁹⁹ This is referring to the commentary cited immediately beforehand.
-¹⁰⁰ Middos
-¹⁰¹ Yechezkel
+¹⁰⁰ Middos 4:5.
+¹⁰¹ Yechezkel 41:11.
 
 
 ###### The Third Beit HaMikdash 64:82
@@ -5922,11 +5922,11 @@ footnotes:
 ³ שהרי כותל החיצון (המזרחי) של התאים מתחילים אמה אחת למזרח יותר מכותל מזרח ההיכל. שכותל התא מתחיל חמש אמות למערב בית החליפות שהוא המונח, וכותל מזרח ההיכל מתחיל אמה אחת למערב להשלים י”א אמות רוחב האולם.
 
 
-His statement that, “part of its empty space was opposite the thickness of the eastern wall of the Sanctuary,”¹⁰² is also easily explained: *Beis HaChalifos* was opposite the 5 cubits on the eastern side of the *Ulam,* as stated in sec. 50. Behind it, were the 5 cubits of the *munach.* Thus, there is still another cubit of the width of the *Ulam* remaining, for the *Ulam* was 11 cubits wide.¹⁰³ 4:7. That cubit was opposite the cell’s outer wall, which was 5 cubits thick like all the other cell walls. Thus, 4 cubits of the cell’s wall are opposite the eastern wall of the Sanctuary, which is 6 cubits thick, as explained in sec. 51. It follows that there are 2 cubits from the open space of the cell that are opposite the width of the Sanctuary’s eastern wall.
+His statement that, “part of its empty space was opposite the thickness of the eastern wall of the Sanctuary,”¹⁰² is also easily explained: *Beis HaChalifos* was opposite the 5 cubits on the eastern side of the *Ulam,* as stated in sec. 50. Behind it, were the 5 cubits of the *munach.* Thus, there is still another cubit of the width of the *Ulam* remaining, for the *Ulam* was 11 cubits wide.¹⁰³ That cubit was opposite the cell’s outer wall, which was 5 cubits thick like all the other cell walls. Thus, 4 cubits of the cell’s wall are opposite the eastern wall of the Sanctuary, which is 6 cubits thick, as explained in sec. 51. It follows that there are 2 cubits from the open space of the cell that are opposite the width of the Sanctuary’s eastern wall.
 
 footnotes:
 ¹⁰² See p. 211 above which mentions the munach.
-¹⁰³ See Middos
+¹⁰³ See Middos 4:7.
 
 
 ###### The Third Beit HaMikdash 64:84
@@ -5962,11 +5962,11 @@ footnotes:
 ¹ לא מצאתי מקורו, ואולי מזה שהגיה במדת התאים (שם מ”ג) למד רבינו כך. וצ”ע.
 
 
-This reflects the *Rashi’s* primary interpretation in his commentary to *Yechezkel* 41:9, as explained by his student Rabbeinu Shemayah. The alternate explanation offered there by *Rashi* is self-evident and need not be cited, with the exception of his interpretation of the words, “[The side-chambers] entered the wall… and became progressively wider,”¹⁰⁴ 41:6-7. which must be understood as we explained these phrases according to *Rambam.* We did not cite *Rashi’s* second explanation here, because Rabbeinu Shemayah stated that *Rashi*, his teacher, edited his text to reflect the primary interpretation.¹⁰⁵ commentary is this explicitly stated. Similarly, Rav Yitzchak Abarbanel explains *Rashi’s* perspective according to the primary interpretation. Also, a manuscript copy of *Rashi’s* commentary does not include the second interpretation. Maybe it was added from comments a student might have written on the margin.
+This reflects the *Rashi’s* primary interpretation in his commentary to *Yechezkel* 41:9, as explained by his student Rabbeinu Shemayah. The alternate explanation offered there by *Rashi* is self-evident and need not be cited, with the exception of his interpretation of the words, “[The side-chambers] entered the wall… and became progressively wider,”¹⁰⁴ which must be understood as we explained these phrases according to *Rambam.* We did not cite *Rashi’s* second explanation here, because Rabbeinu Shemayah stated that *Rashi*, his teacher, edited his text to reflect the primary interpretation.¹⁰⁵ Similarly, Rav Yitzchak Abarbanel explains *Rashi’s* perspective according to the primary interpretation. Also, a manuscript copy of *Rashi’s* commentary does not include the second interpretation. Maybe it was added from comments a student might have written on the margin.
 
 footnotes:
-¹⁰⁴ Yechezkel
-¹⁰⁵ Nowhere in the existing printings of Rashi’s
+¹⁰⁴ Yechezkel 41:6-7.
+¹⁰⁵ Nowhere in the existing printings of Rashi’s commentary is this explicitly stated.
 
 
 ###### The Third Beit HaMikdash 64:87
@@ -5977,13 +5977,13 @@ footnotes:
 וְאַף עַל פִּי שֶׁפֵּרוּשׁ רַשִׁ"י עוֹלֶה יָפֶה בְּפֵרוּשׁ הַמִּקְרָא וְהַמִּשְׁנָה, עִם כָּל זֶה עָשִׂינוּ הַתְּמוּנָה הַכְּלָלִית שֶׁהִדְפַּסְנוּהָ, עַל פִּי פֵּרוּשׁ הָרַמְבָּ"ם. הוֹאִיל וְסוּגְיָן דְּעָלְמָא אָזְלָא כְּוָתֵיהּ בְּפֵרוּשׁ הַמִּשְׁנָה, שֶׁהֲרֵי הרע"ב דְּבָתְרָאָה הוּא, וְרָאָה לְפָנָיו פֵּרוּשׁ הָרַ"שׁ עַל דֶּרֶךְ רַשִׁ"י, וְעִם כָּל זֶה כָּתַב פֵּרוּשׁ הָרַמְבָּ"ם. אַף כִּי הַתּוֹסְפוֹת בְּיוֹמָא (נב. ד"ה כותל) וּבְבָבָא בַּתְרָא פֶּרֶק ד' (סא. ד"ה והתא) פֵּרְשׁוּ כְּפֵרוּשׁ רַשִׁ"י, אוּלַי לֹא רָאוּ הֵם דִּבְרֵי הָרַמְבָּ"ם, שֶׁעֲדַיִן בִּימֵיהֶם לֹא נִתְפַּשְּׁטוּ חִבּוּרָיו, בִּפְרָט פֵּרוּשׁ הַמִּשְׁנָה שֶׁלּוֹ, שֶׁהָעְתַּק אֶל לְשׁוֹן הַקֹּדֶשׁ בִּימֵי הָרַשְׁבָּ"א ז"ל.
 
 
-Even though *Rashi’s* commentary accords with both Scripture and the *Mishnah,* nevertheless, we designed the sketch of the Future *Beis HaMikdash* that we produced¹⁰⁶, but rather printed separately and included as an insert to the book. It is reproduced as a foldout in the back of this printing. according to *Rambam’s* understanding because the treatment of the subject at large follows his interpretation in his Commentary to the *Mishnah*. This is reflected in the fact that Rav Ovadiah of Bartenura, who was the last authority who wrote on the subject, saw Rabbeinu Shemayah’s interpretation which follows *Rashi’s* understanding and, nevertheless, chose to follow *Rambam’s* perspective. True, *Tosafos,* in Tractate *Yoma*¹⁰⁷ 52a, *s.v. kosel.* and *Bava Basra*¹⁰⁸ 61a, *s.v. vehatei.* follow *Rashi’s* understanding, but it is possible that they did not see *Rambam’s* words, for his writings had not been widely publicized at that time. In particular, this is true of *Rambam’s* Commentary to the *Mishnah,* which was translated into the Holy Tongue¹⁰⁹ wrote his commentary to the *Mishnah* in Arabic. only in the days of *Rashba.*
+Even though *Rashi’s* commentary accords with both Scripture and the *Mishnah,* nevertheless, we designed the sketch of the Future *Beis HaMikdash* that we produced¹⁰⁶ according to *Rambam’s* understanding because the treatment of the subject at large follows his interpretation in his Commentary to the *Mishnah*. This is reflected in the fact that Rav Ovadiah of Bartenura, who was the last authority who wrote on the subject, saw Rabbeinu Shemayah’s interpretation which follows *Rashi’s* understanding and, nevertheless, chose to follow *Rambam’s* perspective. True, *Tosafos,* in Tractate *Yoma*¹⁰⁷ and *Bava Basra*¹⁰⁸ follow *Rashi’s* understanding, but it is possible that they did not see *Rambam’s* words, for his writings had not been widely publicized at that time. In particular, this is true of *Rambam’s* Commentary to the *Mishnah,* which was translated into the Holy Tongue¹⁰⁹ only in the days of *Rashba.*
 
 footnotes:
-¹⁰⁶ As mentioned, that design was not published in the original text of Tzuras HaBayis
-¹⁰⁷ See Yoma
-¹⁰⁸ See Bava Basra
-¹⁰⁹ Rambam
+¹⁰⁶ As mentioned, that design was not published in the original text of Tzuras HaBayis, but rather printed separately and included as an insert to the book. It is reproduced as a foldout in the back of this printing.
+¹⁰⁷ See Yoma 52a, s.v. kosel.
+¹⁰⁸ See Bava Basra 61a, s.v. vehatei.
+¹⁰⁹ Rambam wrote his commentary to the Mishnah in Arabic.
 
 
 ###### The Third Beit HaMikdash 64:88
@@ -6014,11 +6014,11 @@ footnotes:
 **"וּבֵין** הַלְּשָׁכוֹת רֹחַב עֶשְׂרִים אַמָּה סָבִיב לַבַּיִת סָבִיב סָבִיב" (יחזקאל מא, י). שֶׁהָיוּ לְשָׁכוֹת בְּנוּיִים בֶּחָצֵר הַחִיצוֹנָה לִצְפוֹן הַתָּאִים וְלִדְרוֹם הַתָּאִים, כְּמוֹ שֶׁיִּתְבָּאֲרוּ בְּסִימָן ע"א. וְאָמַר הַכָּתוּב בְּכָאן שֶׁהָיָה הֶפְסֵק בֵּין אוֹתָם הַלְּשָׁכוֹת אֶל הַתָּאִים עֶשְׂרִים אַמָּה. סָבִיב לַבַּיִת סָבִיב, כְּלוֹמַר מִכָּאן וּמִכָּאן, כִּדְפֵרַשְׁתִּי לְעֵיל גַּבֵּי מֻנָּח (בסימן ס"ד-ס"ט) דְּ"סָבִיב סָבִיב" הַיְנוּ לַצָּפוֹן וְלַדָּרוֹם.
 
 
-“Between the chambers [and the House], there was [a space] twenty cubits around the House to either side.”¹ 41:10. There were chambers built in the outer courtyard² but to the portion of the courtyard that is separated from the Altar. The area directly around the Altar was surrounded by a wall and called “the inner courtyard.” Although the Twenty Cubit Space described here is outside that wall, it is fit to have sacrifices of the most sacred order cooked and eaten within it. Therefore, it is also referred to (*Yechezkel* 42:3) as “the inner courtyard” in certain contexts. to the north and the south of the cells, as will be explained in sec. 71. This verse explains that there was a space of 20 cubits between the cells and those chambers. The words סָבִיב סָבִיב, which literally mean, “all around,” is translated as, “to either side,” i.e., to the north and to the south, as explained above³ with regard to the *munach.*
+“Between the chambers [and the House], there was [a space] twenty cubits around the House to either side.”¹ There were chambers built in the outer courtyard² to the north and the south of the cells, as will be explained in sec. 71. This verse explains that there was a space of 20 cubits between the cells and those chambers. The words סָבִיב סָבִיב, which literally mean, “all around,” is translated as, “to either side,” i.e., to the north and to the south, as explained above³ with regard to the *munach.*
 
 footnotes:
-¹ Yechezkel
-² Here, the phrase “the outer courtyard” does not apply to “the Women’s Courtyard” that surrounded the entire inner courtyard of the Beis HaMikdash,
+¹ Yechezkel 41:10.
+² Here, the phrase “the outer courtyard” does not apply to “the Women’s Courtyard” that surrounded the entire inner courtyard of the Beis HaMikdash, but to the portion of the courtyard that is separated from the Altar. The area directly around the Altar was surrounded by a wall and called “the inner courtyard.” Although the Twenty Cubit Space described here is outside that wall, it is fit to have sacrifices of the most sacred order cooked and eaten within it. Therefore, it is also referred to (Yechezkel 42:3) as “the inner courtyard” in certain contexts.
 ³ See sec. 64-69.
 
 
@@ -6044,10 +6044,10 @@ footnotes:
 ¹ אע”פ שלשכות אלו והרווח בין הבית אל הלשכות הן בשטח החצר החיצונה (עיין לעיל סל”ו ולקמן סע”א) שהוא מחוץ לכותל חצר הפנימית’ נקרא אויר העשרים בשם חצר הפנימי בכתוב.
 
 
-The 20 cubits between the cells and the chambers on each side include: a) 15 cubits equal to the length that the *Beis HaChalifos* protruded beyond the Sanctuary on the northern and southern sides and b) an additional 5 cubits. This entire space is referred to as “the inner courtyard,” as it is written:⁴ 42:3. “Opposite the twenty [cubits] of the inner courtyard.”
+The 20 cubits between the cells and the chambers on each side include: a) 15 cubits equal to the length that the *Beis HaChalifos* protruded beyond the Sanctuary on the northern and southern sides and b) an additional 5 cubits. This entire space is referred to as “the inner courtyard,” as it is written:⁴ “Opposite the twenty [cubits] of the inner courtyard.”
 
 footnotes:
-⁴ Yechezkel
+⁴ Yechezkel 42:3.
 
 
 ###### The Third Beit HaMikdash 70:4
@@ -6061,10 +6061,10 @@ footnotes:
 ¹ פירוש הפסוק, שאויר העשרים יש לו דין חצר הפנימי וע”כ שם הוא מקום אכילת ובישול קדשי קדשים, וגם נפק”מ מזה לענין איסור הוצאת קדשי-קדשים חוץ למחיצתן.
 
 
-“And He brought me through the entranceway… to the Holy Chambers… that faced northward. Behold, there was a place at its western flanks. And he said to me, ‘This is the place where the *kohanim* will cook the guilt-offering and the sin-offerings, where they will bake the meal-offering, so as not to bring them out to the Outer Courtyard, [lest] they mingle with the people.”⁵ 46:19-20, translated according to *Targum Yonason* and *Rashi.* Although the verse only mentions the northern side, it is logical to assume that the Twenty Cubit Space on the southern side was consecrated for the same purpose. After all, why should one side be different from the other?
+“And He brought me through the entranceway… to the Holy Chambers… that faced northward. Behold, there was a place at its western flanks. And he said to me, ‘This is the place where the *kohanim* will cook the guilt-offering and the sin-offerings, where they will bake the meal-offering, so as not to bring them out to the Outer Courtyard, [lest] they mingle with the people.”⁵ Although the verse only mentions the northern side, it is logical to assume that the Twenty Cubit Space on the southern side was consecrated for the same purpose. After all, why should one side be different from the other?
 
 footnotes:
-⁵ Yechezkel
+⁵ Yechezkel 46:19-20, translated according to Targum Yonason and Rashi.
 
 
 ###### The Third Beit HaMikdash 70:5
@@ -6078,11 +6078,11 @@ footnotes:
 ¹ דברי רבינו צריכים ביאור שהרי מקרא מפורש בפרק מב פסוק יג: ויאמר אלי לשכות הצפון לשכות הדרום אשר אל־פני הגזרה הנה ׀ לשכות הקדש אשר יאכלו־שם הכהנים אשר־קרובים לה’ קדשי הקדשים שם יניחו קדשי הקדשים והמנחה והחטאת והאשם כי המקום קדש. וכן כתב רבינו במפורש לקמן (סע”א סק”ט) שאויר העשרים והלשכות בצפון ובדרום כולם קדושים ומביא פסוק זה, וצ”ע.
 
 
-It is, however, possible to explain that meat from the sacrifices of the most sacred order is more often found in the north because these sacrifices must be slaughtered there.⁶ 47a. It is even possible to say that just as for all time, the north was designated as the place where these sacrifices must be slaughtered, in the Ultimate Future, it will also be designated as the place where they must be eaten.⁷ 42:13 specifically states that these sacrifices can be eaten in the Twenty Cubit Space on the south.
+It is, however, possible to explain that meat from the sacrifices of the most sacred order is more often found in the north because these sacrifices must be slaughtered there.⁶ It is even possible to say that just as for all time, the north was designated as the place where these sacrifices must be slaughtered, in the Ultimate Future, it will also be designated as the place where they must be eaten.⁷
 
 footnotes:
-⁶ See Zevachim
-⁷ This hypothesis requires explanation for Yechezkel
+⁶ See Zevachim 47a.
+⁷ This hypothesis requires explanation for Yechezkel 42:13 specifically states that these sacrifices can be eaten in the Twenty Cubit Space on the south.
 
 
 
@@ -6099,13 +6099,13 @@ footnotes:
 ¹ מדובר כאן במבנה המחולק לשכות לשכות, ולכן נקרא בפסוק לפעמים בלשון יחיד ע”ש המבנה, ולפעמים לשכות כיון שהוא מכיל לשכות רבות. וכן פירש במצודת דוד וז”ל: אל הלשכה - ר”ל אל קבוצת הלשכות אשר עמדו מול הגזרה ומול הבנין אל אותן הלשכות שעמדו בפאת צפון רחוקים עשרים אמה מיסוד כותל המסיבה, עכ”ל.
 
 
-“He brought me to the chamber¹ that was opposite the edifice,”² 42:1. i.e., the Sanctuary, “and opposite the structure,” i.e., the cells, “on the north.” These chambers did not exist in the Second *Beis HaMikdash*. It is possible that to parallel them, they built the Chamber of the Hearth and the four chambers that it contained. Nevertheless, the Chamber of the Hearth was situated in a different place, and was not opposite the Sanctuary. Nor was it on both sides of the Courtyard, only on the north, as stated in Tractates *Tamid*³ 3:3. and *Middos.*⁴ 1:6.
+“He brought me to the chamber¹ that was opposite the edifice,”² i.e., the Sanctuary, “and opposite the structure,” i.e., the cells, “on the north.” These chambers did not exist in the Second *Beis HaMikdash*. It is possible that to parallel them, they built the Chamber of the Hearth and the four chambers that it contained. Nevertheless, the Chamber of the Hearth was situated in a different place, and was not opposite the Sanctuary. Nor was it on both sides of the Courtyard, only on the north, as stated in Tractates *Tamid*³ and *Middos.*⁴
 
 footnotes:
 ¹ The term לשכה, “chamber,” sometimes appears in the singular and sometimes in the plural, for the two chambers themselves consisted of many smaller chambers.
-² Yechezkel
-³ See Tamid
-⁴ See Middos
+² Yechezkel 42:1.
+³ See Tamid 3:3.
+⁴ See Middos 1:6.
 
 
 ###### The Third Beit HaMikdash 71:2
@@ -6116,10 +6116,10 @@ footnotes:
 **וְהַמָּקוֹם** שֶׁבּוֹ בְּנוּיִין אֵלּוּ הַלְּשָׁכוֹת נִקְרָא חָצֵר חִיצוֹנָה, שֶׁנֶּאֱמַר (יחזקאל מב, א): "וַיּוֹצִאֵנִי אֶל הֶחָצֵר הַחִיצוֹנָה הַדֶּרֶךְ דֶּרֶךְ הַצָּפֹן וַיְבִאֵנִי אֶל הַלִּשְׁכָּה וְגוֹ'".
 
 
-The place where these chambers were built is called, “the Outer Courtyard,” as it is written:⁵ 42:1. “And he led me out to the Outer Courtyard in the direction leading north, and he brought me into the chamber.”
+The place where these chambers were built is called, “the Outer Courtyard,” as it is written:⁵ “And he led me out to the Outer Courtyard in the direction leading north, and he brought me into the chamber.”
 
 footnotes:
-⁵ Yechezkel
+⁵ Yechezkel 42:1.
 
 
 ###### The Third Beit HaMikdash 71:3
@@ -6133,10 +6133,10 @@ footnotes:
 ¹ נראה לפרש כוונת רבינו שמילת “אורך” קאי על החצר שעל פני הבית. שמהבית עד לחומת החצר החיצונה ישנו לצפון ולדרום מאה ועשרים, ומחומת החצר הפנימית עד לחיצונה ממזרח למערב יש רק מאה אמה. וכוונת הכתוב הוא שלאורך החצר שעל פני הבית היה משך הלשכות חמשים.
 
 
-“The length,”⁶8. The term length here refers to the distance from north to south, i.e., the distance from the Temple building to the wall of the Outer Courtyard. It was 120 cubits long, while the portion of the courtyard that ran from east to west was only 100 cubits wide. i.e., the measure from north to south, “of the chambers located in the Outer Courtyard was fifty cubits.” In this verse, the term “length” refers to the width of the chambers, because the end of the verse discusses the chambers’ length: “Behold, in front of the Sanctuary,” i.e., the entire span of the *Beis HaMikdash* from east to west, including the *Ulam,* the Sanctuary, the Holy of Holies, and the cell behind it “was 100 cubits [long].”
+“The length,”⁶ i.e., the measure from north to south, “of the chambers located in the Outer Courtyard was fifty cubits.” In this verse, the term “length” refers to the width of the chambers, because the end of the verse discusses the chambers’ length: “Behold, in front of the Sanctuary,” i.e., the entire span of the *Beis HaMikdash* from east to west, including the *Ulam,* the Sanctuary, the Holy of Holies, and the cell behind it “was 100 cubits [long].”
 
 footnotes:
-⁶ Ibid.:
+⁶ Ibid.:8. The term length here refers to the distance from north to south, i.e., the distance from the Temple building to the wall of the Outer Courtyard. It was 120 cubits long, while the portion of the courtyard that ran from east to west was only 100 cubits wide.
 
 
 ###### The Third Beit HaMikdash 71:4
@@ -6147,11 +6147,11 @@ footnotes:
 וְלִפְנֵי הַלְּשָׁכוֹת הַלָּלוּ הֶחָצֵר בְּרֹחַב חֲמִשִּׁים, זֶהוּ שֶׁאָמַר (שם ב) "אֶל פְּנֵי אֹרֶךְ אַמּוֹת הַמֵּאָה פֶּתַח הַצָּפוֹן וְהָרֹחַב חֲמִשִּׁים אַמּוֹת". וּפֵרֵשׁ רַשִׁ"י, אֶל פֶּתַח הַלִּשְׁכָּה, שֶׁהוּא פּוֹנֶה לַצָּפוֹן לֶחָצֵר הַחִיצוֹנָה וְרוֹאֶה כְּנֶגְדּוֹ חֲמִשִּׁים אַמָּה רֹחַב עַד הַכֹּתֶל צְפוֹנִי שֶׁל חָצֵר הַחִיצוֹנָה, וְאֹרֶךְ מֵאָה אַמָּה. שֶׁהֲרֵי הַלְּשָׁכוֹת מַחֲזִיקוֹת מִן הַמִּזְרָח לַמַּעֲרָב מֵאָה אַמָּה, וְרָחְבּוֹ מִן הַצָּפוֹן לַדָּרוֹם חֲמִשִּׁים אַמָּה, כְּמוֹ שֶׁאָמוּר לְמַטָּה בָּעִנְיָן (שם ח). וַחֲלַל הֶחָצֵר הַחִיצוֹנָה מֵאָה אַמָּה רֹחַב כְּמוֹ שֶׁאָמוּר לְמַעְלָה (יחזקאל מ, כג) "וַיָּמָד מִשַּׁעַר אֶל שַׁעַר מֵאָה אַמָּה". נִמְצָא לִפְנֵי הַלְּשָׁכוֹת חֲלַל אֲוִיר, אֹרֶךְ מֵאָה אַמָּה, וְרֹחַב חֲמִשִּׁים, ע"כ.
 
 
-In front of these chambers was a courtyard 50 cubits wide, as indicated by the verse,⁷2. “Facing the 100 cubit length at the northern entrance was [a space] 50 cubits wide.” *Rashi* comments: Opposite the entrance to the chamber that faces the north, to the Outer Courtyard, there is a span 50 cubits wide until the northern wall of the Outer Courtyard. **The 100 cubit length**, i.e., the chambers comprised a length of 100 cubits from the east to the west. Their width from the north to the south was 50 cubits, as stated below. The open space of the Outer Courtyard was 100 cubits in length, as was stated previously,⁸ 40:23. “He measured 100 cubits from one gate to another.” Thus, there was an empty space 100 cubits long and 50 cubits wide in front of these chambers.
+In front of these chambers was a courtyard 50 cubits wide, as indicated by the verse,⁷ “Facing the 100 cubit length at the northern entrance was [a space] 50 cubits wide.” *Rashi* comments: Opposite the entrance to the chamber that faces the north, to the Outer Courtyard, there is a span 50 cubits wide until the northern wall of the Outer Courtyard. **The 100 cubit length**, i.e., the chambers comprised a length of 100 cubits from the east to the west. Their width from the north to the south was 50 cubits, as stated below. The open space of the Outer Courtyard was 100 cubits in length, as was stated previously,⁸ “He measured 100 cubits from one gate to another.” Thus, there was an empty space 100 cubits long and 50 cubits wide in front of these chambers.
 
 footnotes:
-⁷ Ibid.:
-⁸ Ibid.
+⁷ Ibid.:2.
+⁸ Ibid. 40:23.
 
 
 ###### The Third Beit HaMikdash 71:5
@@ -6166,12 +6166,12 @@ footnotes:
 ² וז”ל ברטנורא שם: והיו הולכים באכסדראות העשויות לצד רוח צפונית. אלו מהלכים בה בחציה של צד מזרח ואלו מהלכים בה בחציה של צד מערב, עד שפוגעים זה בזה במקום שעושים מנחת חביתין של כהן גדול. שהיה מביא בכל יום מחציתה בבוקר ומחציתה בערב, והיא היתה סמוך לשער ניקנור. ושם היו אומרים זה לזה שלום, הכל שלום, כלומר מצאנו כל הכלים בשלום ולא נפקד מהם כלי.
 
 
-The verse’s statement that the length of the courtyard in front of the chambers measured 100 cubits, only refers to the portion of the courtyard that faced the chambers. The length of the courtyard itself extended far further eastward, continuing past the building of the *Beis HaMikdash*, the Courtyard of the Israelites, and even further. Similarly, the courtyard extended further to the west, as the *Mishnah* states in the last chapter of Tractate *Middos,*⁹ 5:1. See sec. 74 where *Tosafos Yom Tov* elaborates concerning this subject. “11 cubits behind the Holy of Holies.” Similarly, *Rashi* explains at the end of *Parshas Terumah,* that in the Sanctuary built by Moshe, 20 cubits of the area encompassed by the lace hangings were to the west, behind the Tent of the Sanctuary.¹⁰ 27:18. It is befitting to leave this empty space, because it enabled the watchmen to walk around the *Beis HaMikdash* inside the courtyard. Indeed, Tractate *Tamid* relates¹¹ 1:3. that each morning the *kohanim* would walk around the courtyard and inspect the sacrificial vessels located there.
+The verse’s statement that the length of the courtyard in front of the chambers measured 100 cubits, only refers to the portion of the courtyard that faced the chambers. The length of the courtyard itself extended far further eastward, continuing past the building of the *Beis HaMikdash*, the Courtyard of the Israelites, and even further. Similarly, the courtyard extended further to the west, as the *Mishnah* states in the last chapter of Tractate *Middos,*⁹ “11 cubits behind the Holy of Holies.” Similarly, *Rashi* explains at the end of *Parshas Terumah,* that in the Sanctuary built by Moshe, 20 cubits of the area encompassed by the lace hangings were to the west, behind the Tent of the Sanctuary.¹⁰ It is befitting to leave this empty space, because it enabled the watchmen to walk around the *Beis HaMikdash* inside the courtyard. Indeed, Tractate *Tamid* relates¹¹ that each morning the *kohanim* would walk around the courtyard and inspect the sacrificial vessels located there.
 
 footnotes:
-⁹ Middos
-¹⁰ See Rashi, Shmos
-¹¹ See Tamid
+⁹ Middos 5:1. See sec. 74 where Tosafos Yom Tov elaborates concerning this subject.
+¹⁰ See Rashi, Shmos 27:18.
+¹¹ See Tamid 1:3.
 
 
 ###### The Third Beit HaMikdash 71:6
@@ -6185,10 +6185,10 @@ footnotes:
 ¹ וגדר – כותל (מצודת ציון).
 
 
-“The wall facing the outside, [the space] opposite the chambers, leading to the Outer Courtyard before the chambers, was 50 cubits long.”¹² 42:7. *Rashi* comments: “The wall facing the outside: [The wall of the chamber] that separated between the chambers and the Outer Courtyard on the eastern side was 50 cubits long from north to south.” One may conclude that the corresponding wall of the chamber on the western side was also 50 cubits long. *Rashi* only mentions the eastern side because the verse only speaks of one wall, and *Rashi* thinks that it is referring to the wall that faced the larger portion of the courtyard.
+“The wall facing the outside, [the space] opposite the chambers, leading to the Outer Courtyard before the chambers, was 50 cubits long.”¹² *Rashi* comments: “The wall facing the outside: [The wall of the chamber] that separated between the chambers and the Outer Courtyard on the eastern side was 50 cubits long from north to south.” One may conclude that the corresponding wall of the chamber on the western side was also 50 cubits long. *Rashi* only mentions the eastern side because the verse only speaks of one wall, and *Rashi* thinks that it is referring to the wall that faced the larger portion of the courtyard.
 
 footnotes:
-¹² Yechezkel
+¹² Yechezkel 42:7.
 
 
 ###### The Third Beit HaMikdash 71:7
@@ -6199,11 +6199,11 @@ footnotes:
 אִי נַמִּי [לְכָךְ נָקַט שֶׁל צַד מִזְרָח], לְפִי שֶׁהוּא מְכֻוָּן חֲמִשִּׁים אַמָּה, מַה שֶּׁאֵין כֵּן בַּמַּעֲרָב שֶׁלְּשָׁם עַל כָּרְחִין הוּא אַמָּה אַחַת יוֹתֵר. שֶׁהֲרֵי נִתְבָּאֵר לְמַעְלָה סִימָן ע' שֶׁהַתְחָלַת הַלְּשָׁכוֹת חֲמִשָּׁה אַמּוֹת מִבֵּית הַחֲלִפוֹת. וְאוֹתָן חָמֵשׁ אַמּוֹת בְּסוֹפָן לַמִּזְרָח בָּנוּי כֹּתֶל חָצֵר פְּנִימִי הַמַּפְסִיק בֵּינָהּ לַחִיצוֹנָה בְּרֹחַב שֵׁשׁ אַמּוֹת. חָמֵשׁ מֵהֶן כְּנֶגֶד אֵלּוּ חָמֵשׁ, וְאַמָּה אַחַת יְתֵרָה. וּמֵהַכֹּתֶל הַזֹּאת וּלְהַלָּן הֶחָצֵר הַחִיצוֹנָה מֵאָה אַמָּה כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן כ"ב.
 
 
-Alternatively, *Rashi* may have mentioned the wall of the chamber on the eastern side because it was exactly 50 cubits. In contrast, the wall of the chamber on the western side was one cubit longer. To explain: Above, in sec. 70, it was stated that the chambers began 5 cubits from *Beis HaChalifos.* The wall of the Inner Courtyard was built at the end of those 5 cubits on the east side. This wall separated between the Inner Courtyard and the Outer Courtyard, and was 6 cubits thick. Five of those cubits were opposite the 5 cubits mentioned immediately beforehand, and there was an additional cubit. From this wall outward, the Outer Courtyard extends 100 cubits, as explained in sec. 22. This creates an apparent contradiction between two verses: One verse states¹³ 42:8. As mentioned above, although the verse uses the term length, it is describing the chambers' width. that the chambers were 50 cubits wide, while another verse¹⁴ 42:2. speaks of “[a space] 50 cubits wide.” This refers to the width of the courtyard in front of the chambers, as we explained above. According to the reckoning above, which calculated that the chambers included 1 cubit that adjoins the wall of the Inner Courtyard, that cubit is not included in the measure mentioned in either verse. Where will it be?
+Alternatively, *Rashi* may have mentioned the wall of the chamber on the eastern side because it was exactly 50 cubits. In contrast, the wall of the chamber on the western side was one cubit longer. To explain: Above, in sec. 70, it was stated that the chambers began 5 cubits from *Beis HaChalifos.* The wall of the Inner Courtyard was built at the end of those 5 cubits on the east side. This wall separated between the Inner Courtyard and the Outer Courtyard, and was 6 cubits thick. Five of those cubits were opposite the 5 cubits mentioned immediately beforehand, and there was an additional cubit. From this wall outward, the Outer Courtyard extends 100 cubits, as explained in sec. 22. This creates an apparent contradiction between two verses: One verse states¹³ that the chambers were 50 cubits wide, while another verse¹⁴ speaks of “[a space] 50 cubits wide.” This refers to the width of the courtyard in front of the chambers, as we explained above. According to the reckoning above, which calculated that the chambers included 1 cubit that adjoins the wall of the Inner Courtyard, that cubit is not included in the measure mentioned in either verse. Where will it be?
 
 footnotes:
-¹³ See Yechezkel
-¹⁴ Yechezkel
+¹³ See Yechezkel 42:8. As mentioned above, although the verse uses the term length, it is describing the chambers' width.
+¹⁴ Yechezkel 42:2.
 
 
 ###### The Third Beit HaMikdash 71:8
@@ -6217,11 +6217,11 @@ footnotes:
 ¹ כלומר; הלשכות המערביות לצפון ולדרום, הכותל המזרחי שלהן דבוק אמה אחת אל תוך הפינה המערבית של עובי כותל החצר הפנימי מבחוץ, ולכן רק שם הוא חמשים אמה. אבל כתל מערבי שלהן הוא רוחב חמשים ואחת אמות. ולענין כמה משך החפיפה בין כותל הפנימי במערבו למזרח לשכות המערביות, עיין מ”ש רבינו לקמן סימן ע”ד.
 
 
-Thus, the verses seem to contradict each other. It is a third verse that resolves this contradiction.¹⁵ refers to the last of Rabbi Yishmael’s *Thirteen Principles of Biblical Exegesis*. By stating,¹⁶ 42:7. “The wall facing the outside…,” it resolved that apparent contradiction. As *Rashi* explains, this verse is only referring to the wall on the east. That wall was 50 cubits long, and faced the Outer Courtyard. The chambers themselves were 51 cubits wide. On the eastern side, however, the extra cubit did not require a wall, because it was enclosed by the wall of the Inner Courtyard. For that reason, *Rashi* understands that the verse only mentions one wall, the wall of the eastern chamber. The wall of the western chamber, by contrast, was 51 cubits long, because there was nothing else enclosing it.
+Thus, the verses seem to contradict each other. It is a third verse that resolves this contradiction.¹⁵ By stating,¹⁶ “The wall facing the outside…,” it resolved that apparent contradiction. As *Rashi* explains, this verse is only referring to the wall on the east. That wall was 50 cubits long, and faced the Outer Courtyard. The chambers themselves were 51 cubits wide. On the eastern side, however, the extra cubit did not require a wall, because it was enclosed by the wall of the Inner Courtyard. For that reason, *Rashi* understands that the verse only mentions one wall, the wall of the eastern chamber. The wall of the western chamber, by contrast, was 51 cubits long, because there was nothing else enclosing it.
 
 footnotes:
-¹⁵ In the original, Tosafos Yom Tov
-¹⁶ Yechezkel
+¹⁵ In the original, Tosafos Yom Tov refers to the last of Rabbi Yishmael’s Thirteen Principles of Biblical Exegesis.
+¹⁶ Yechezkel 42:7.
 
 
 ###### The Third Beit HaMikdash 71:9
@@ -6232,11 +6232,11 @@ footnotes:
 **"וּפִתְחֵיהֶם** לַצָּפוֹן" (יחזקאל מב, ד) לְצַד הֶחָצֵר הַחִיצוֹנָה, דַּהֲרֵי בְּאוֹתָן שֶׁבַּצָּפוֹן מִשְׁתָּעִי. וְרַשִׁ"י ז”ל פֵּרֵשׁ בַּפָּסוּק "וַיְבִיאֵנִי בַמָּבוֹא" (יחזקאל מו, יט), שֶׁהָיוּ לָהֶם גַּם כֵּן פְּתָחִים אֶל אֲוִיר הָעֶשְׂרִים. וְאֶפְשָׁר שֶׁדִּקְדֵּק כֵּן מִמַּה שֶּׁאָמַר (שם) "וַיְבִיאֵנִי בַמָּבוֹא וְגוֹ' אֶל הַלִּשְׁכוֹת וְגוֹ'". דְּמַשְׁמַע שֶׁמֵהַמָּבוֹא שֶׁאֶל אֲוִיר הָעֶשְׂרִים מִשָּׁם הֱבִיאוֹ אֶל הַלִּשְׁכוֹת, הִנֵּה מְבֹאָר שֶׁהָיוּ הַלְּשָׁכוֹת פְּתוּחִים לְשָׁם. וּבַסִּימָן ע"ג מוּכָח גַּם כֵּן שֶׁהָיָה לָהֶם פְּתָחִים לְהַמָּבוֹא, עַיֵּן שָׁם בְּסוֹפוֹ.
 
 
-“Their entrances [opened] to the north.”¹⁷:4. Thus, the chambers opened toward the Outer Courtyard. This is evident from the fact that the verse specifically mentions the entrances in the north. In his commentary to the verse,¹⁸ 46:19. “And he brought me through the entranceway.” *Rashi* states that these chambers also had entrances to the Twenty Cubit Space between them and the main edifice of the *Beis HaMikdash.* This can be concluded from the above verse, that states: “And he brought me through the entranceway… to the chambers,” implying that Yechezkel was brought through the entranceway leading to the Twenty Cubit Space, and from there to the chambers. Similarly, in sec. 73, it will be demonstrated that there were entrances to the chambers from the entranceway. See the end of that section.
+“Their entrances [opened] to the north.”¹⁷ Thus, the chambers opened toward the Outer Courtyard. This is evident from the fact that the verse specifically mentions the entrances in the north. In his commentary to the verse,¹⁸ “And he brought me through the entranceway.” *Rashi* states that these chambers also had entrances to the Twenty Cubit Space between them and the main edifice of the *Beis HaMikdash.* This can be concluded from the above verse, that states: “And he brought me through the entranceway… to the chambers,” implying that Yechezkel was brought through the entranceway leading to the Twenty Cubit Space, and from there to the chambers. Similarly, in sec. 73, it will be demonstrated that there were entrances to the chambers from the entranceway. See the end of that section.
 
 footnotes:
-¹⁷ Ibid.
-¹⁸ Ibid.
+¹⁷ Ibid.:4.
+¹⁸ Ibid. 46:19.
 
 
 ###### The Third Beit HaMikdash 71:10
@@ -6250,10 +6250,10 @@ footnotes:
 ¹ להבין קטע זה של האתיקים מן הראוי להעתיק לשון רש”י בפסוקים אלו, ומה שנוסף בפרש”י תוספת בשם “אשל גדול” (כמ”ש רבינו), וז”ל: ( מב, ג) נגד העשרים אשר לחצר הפנימי - כל זה סימן מקום הלשכות אצל העשרים רוחב אויר אשר לחצר הפנימי סביב סביב לבית, כמו שאמור למעלה ובנין הלשכות רוחב כ’ אמה. ונגד רצפה אשר לחצר החיצונה - שאמרנו למעלה שעליה היתה החצר (סביב) מוקפת סביב לה. אתיק אל פני אתיק - לא ידעתי מהו, (תוספות) אתיק אל פני אתיק. אתיק הוא עמוד כמו שפי’ רש”י נמי (לעיל טז) והאתיקים סביב לשלשתם, שהם עמודים. והלשכות העליונות, היינו הני לשכות עצמם שמדבר מהם וקורא אותם עליונות לפי שהם בגובהו של הר כמו שפירש”י גבי ומתחת הלשכות האלה. והכי פירש על הסדר. והלשכות העליונות שהם בגובהו של הר, ב’ מהם היו קצרות כלומר אינם רווחות, לפי שהאתיקים היו ממעטים בהם שכן דרך הבנאים לחזק מלאכת בניינם לעשות עמודים עד שני שליש החומה ומשם ואילך כלים ומשפיעים. ולכך השלישית אינה קצרה, והיינו דקאמר: כי משולשות הנה ואין להם עמודים, לפי שאין צריך חיזוק כמו מלמטה. ואין להם עמודים כעמודי החצרות, כלומר, עמודי לשכות אלו אינם כשאר עמודים. ששאר עמודים מיושבים אצל החומה לחיזוק אבל הני בעובי החומה בולטין לחוץ ולפנים לכך אוכלים מן הבנין. על כן נאצל - כתרגומו דחיקן. לפי שהם בעובי החומה בולטים לחוץ ולפנים מחזקים הלשכות. מהתחתונות ומהתיכונות מהארץ - לצד הארץ כך מצאתי בשם אשל גדול (סא”א): בשלישים - ת”י: מתלתין, משמע שהיו אותן לשכות משולשות שלש זו למעלה מזו. וגם המקראות מוכיחין כן שהוא אומר והלשכות העליונות קצרות מהתחתונות ומהתיכונות. ואני לא יכולתי להבין בשלשת המקראות הללו כלל מהו, כי יוכלו אתיקים. מה הם אותם אתיקים? והיאך אוכלות מן העליונות ואינם אוכלות מן התחתונות ומן התיכונות? וטעם שהוא נותן לדבר, כי משולשות הנה ואין להם עמודים, לא ידעתי להבין בו. (ואני לא היה לי לא רב ולא עוזר בכל הבנין הזה אלא כמו שהראוני מן השמים):
 
 
-“The upper chambers were narrowed, because the pillars reduced the structure of these, on their lower and middle stories. For they had three stories; they did not have pillars like the pillars of the courtyards. Therefore, the lower and the middle stories had their floor space reduced.”¹⁹ 42:5-6. The explanations that follow are quoted, with only slight variations, from *Rashi*’s commentary to these verses. These chambers are described as, “the upper chambers,” because they are located on the upper portion of Mount Moriah, opposite the main edifice of the *Beis HaMikdash.* In contrast, as will be explained in sec. 73, there were other chambers located on the lower portion of the mountain.
+“The upper chambers were narrowed, because the pillars reduced the structure of these, on their lower and middle stories. For they had three stories; they did not have pillars like the pillars of the courtyards. Therefore, the lower and the middle stories had their floor space reduced.”¹⁹ These chambers are described as, “the upper chambers,” because they are located on the upper portion of Mount Moriah, opposite the main edifice of the *Beis HaMikdash.* In contrast, as will be explained in sec. 73, there were other chambers located on the lower portion of the mountain.
 
 footnotes:
-¹⁹ Ibid.
+¹⁹ Ibid. 42:5-6. The explanations that follow are quoted, with only slight variations, from Rashi’s commentary to these verses.
 
 
 ###### The Third Beit HaMikdash 71:11
@@ -6264,10 +6264,10 @@ footnotes:
 כִּי יוֹכְלוּ כְּמוֹ יֹאכַל, שֶׁהַוָּא"ו בִּמְקוֹם אָלֶ"ף, וּכְלוֹמַר מְמַעֲטִין. וְאָמַר שֶׁהָאַתִּיקִים פֵּרוּשׁ - הָעַמּוּדִים הֵם מְמַעֲטִים "מֵהֵנָּה", פֵּרוּשׁ מֵהֵנָּה - "מֵהַתַּחְתֹּנוֹת וּמֵהַתִּיכוֹנוֹת". וּמַה שֶּׁכָּתוּב "בִּנְיָן" מוּסָב אֶל "יוֹכְלוּ", כְּלוֹמַר שֶׁאוֹכְלִין וּמְמַעֲטִין אֶת הַבִּנְיָן. וְאָמַר הַטַּעַם "כִּי מְשֻׁלָּשׁוֹת" וְגוֹ' לְפִי שֶׁהָיוּ מְשֻׁלָּשׁוֹת בְּתַחְתִּיִּים שְׁנִיִּים שְׁלִישִׁים, וַהֲרֵי הֵם גְּבוֹהִים, "וְאֵין לָהֶן עַמּוּדִים כְּעַמּוּדֵי הַחֲצֵרוֹת" הַבּוֹלְטִין לַחוּץ וְאֵינָם אוֹכְלִים בִּפְנִים. אֶלָּא הָיָה לָהֶם אַתִּיקִים הָאוֹכְלִים בַּחוּץ וּבִפְנִים. "עַל כֵּן נֶאֱצַל" כְּלוֹמַר - נִדְחָה "מֵהַתַּחְתֹּנוֹת" וְגוֹ'. אֲבָל לֹא עָלוּ הָאַתִּיקִים בָּעֶלְיוֹנוֹת, לְפִי שֶׁשּׁוּב לֹא הָיָה צָרִיךְ חִזּוּק. כָּךְ נִמְצָא בְּשֵׁם אֵשֶׁל גָּדוֹל.
 
 
-The verse emphasizes that some of these chambers were narrowed. *Rashi* explains that the word יוֹכְלו in that verse should be understood as similar to the word יֹאכַל, “consume,” with the [first] *vav* replacing the *alef* [of יֹאכַל]*,* the intent being that the chambers’ space was reduced. The verse explains the reason: It was הָאַתִּיקִים, “**the pillars,**” that reduced their space. The word מֵהֵנָה, “**of these,**” refers to the middle and lower stories. The word בִּנְיָן, “**the structure,**” is the object of the verb “**reduced,**” i.e., the pillars reduced the floor space of the structure. The verse also explains why the reduction was made: Because “**they had three stories,**” and thus, they were high. “**They did not have pillars**” to support the upper stories “**like the pillars of the courtyards,**” which projected outward and did not take up any floor space inside. Instead, these pillars took up space both inside and outside. “**Therefore, the lower and the middle stories had their floor space reduced.**” There were no pillars for the third story, because its roof did not require support. This interpretation was found in the works of a great sage.²⁰ words is, “a large tree,” borrowing the simile used in *Pesachim* 112a.
+The verse emphasizes that some of these chambers were narrowed. *Rashi* explains that the word יוֹכְלו in that verse should be understood as similar to the word יֹאכַל, “consume,” with the [first] *vav* replacing the *alef* [of יֹאכַל]*,* the intent being that the chambers’ space was reduced. The verse explains the reason: It was הָאַתִּיקִים, “**the pillars,**” that reduced their space. The word מֵהֵנָה, “**of these,**” refers to the middle and lower stories. The word בִּנְיָן, “**the structure,**” is the object of the verb “**reduced,**” i.e., the pillars reduced the floor space of the structure. The verse also explains why the reduction was made: Because “**they had three stories,**” and thus, they were high. “**They did not have pillars**” to support the upper stories “**like the pillars of the courtyards,**” which projected outward and did not take up any floor space inside. Instead, these pillars took up space both inside and outside. “**Therefore, the lower and the middle stories had their floor space reduced.**” There were no pillars for the third story, because its roof did not require support. This interpretation was found in the works of a great sage.²⁰
 
 footnotes:
-²⁰ The literal translation of Rashi's
+²⁰ The literal translation of Rashi's words is, “a large tree,” borrowing the simile used in Pesachim 112a.
 
 
 ###### The Third Beit HaMikdash 71:12
@@ -6278,11 +6278,11 @@ footnotes:
 וְהָרִי"א (שם ב-ו) פֵּרֵשׁ בְּהַפָּרָשָׁה שֶׁהָעֶלְיוֹנוֹת הַיְינוּ הַשְּׁלִישִׁים, וְהֵם קְצֻרוֹת. וּפֵרֵשׁ אַתִּיקִים לְשָׁכוֹת, שֶׁכֵּן כָּתוּב גַּם כֵּן (שם ג) "אַתִּיק אֶל פְּנֵי אַתִּיק בַּשְּׁלִשִׁים". רוֹצֶה לוֹמַר, לִשְׁכָּה עַל פְּנֵי לִשְׁכָּה, שְׁלֹשָׁה זוֹ עַל גַּב זוֹ, עֶלְיוֹנָה וְתִיכוֹנָה וְתַחְתּוֹנָה, וְהוּא אָמְרוֹ "בַּשְּׁלִשִׁים". וְאָמַר "וְהַלְּשָׁכוֹת הָעֶלְיוֹנֹת קְצֻרוֹת", לְפִי שֶׁכְּבָר זָכַר שֶׁהָיוּ לְשָׁכוֹת שָׁלֹשׁ זוֹ עַל זוֹ, אָמַר עַתָּה שֶׁהָעֶלְיוֹנוֹת הָיוּ קְצָרוֹת מֵאֲחֵרוֹת. וְהָיוּ אֵלֶּה הֵפֶךְ אוֹתָם הַתָּאִים שֶׁזָּכַר לְמַעְלָה, כִּי אוֹתָם הָיוּ רְחָבוֹת הָעֶלְיוֹנוֹת מֵאֲשֶׁר תַּחְתֵּיהֶן כְּפִי מַה שֶּׁפֵּרַשְׁתִּי, אֲבָל בְּאֵלֶּה הַלְּשָׁכוֹת הָיוּ "הָעֶלְיוֹנֹת קְצֻרוֹת". וְנָתַן הַטַּעַם בָּזֶה בְּאָמְרוֹ "כִּי יוֹכְלוּ אַתִּיקִים מֵהֵנָּה מֵהַתַּחְתֹּנוֹת", וְעוֹד נָתַן טַעַם אַחֵר "כִּי מְשֻׁלָּשׁוֹת הֵנָּה וְאֵין לָהֶן עַמּוּדִים".
 
 
-Rav Yitzchak Abarbanel offers a different explanation of this passage, stating that the term עליונות refers to the highest story, i.e., the third story. It was narrower than the others. Rav Yitzchak Abarbanel interprets the term אַתִּיקִים as “chambers,” for he understands the verse,²¹ 42:3. אַתִּיק אֶל פְּנֵי אַתִּיק בַּשְּׁלִשִׁים as meaning, “There was one chamber on top of another chamber, three, one on top of each other.” The meaning of the word בשלשים in that verse means that there were three stories of chambers. Therefore, when the narrative states,²²5. “The upper chambers were narrowed,” it is indicating that the highest story was the narrowest of the three. This is the direct opposite of the side-chambers built around the Sanctuary. In that instance, the upper chambers were wider than the lower ones. In this instance, by contrast, the upper ones were narrower than the lower ones. The narrative gives the reason for this, כִּי יוֹכְלוּ אַתִּיקִים מֵהֵנָּה מֵהַתַּחְתֹּנוֹת. Rav Yitzchak Abarbanel interprets this as meaning that the inner space of the lower and middle stories took up more of the structure because it was wider below. The narrative gives a further rationale: “**For they had three stories; they did not have pillars.**”
+Rav Yitzchak Abarbanel offers a different explanation of this passage, stating that the term עליונות refers to the highest story, i.e., the third story. It was narrower than the others. Rav Yitzchak Abarbanel interprets the term אַתִּיקִים as “chambers,” for he understands the verse,²¹ אַתִּיק אֶל פְּנֵי אַתִּיק בַּשְּׁלִשִׁים as meaning, “There was one chamber on top of another chamber, three, one on top of each other.” The meaning of the word בשלשים in that verse means that there were three stories of chambers. Therefore, when the narrative states,²² “The upper chambers were narrowed,” it is indicating that the highest story was the narrowest of the three. This is the direct opposite of the side-chambers built around the Sanctuary. In that instance, the upper chambers were wider than the lower ones. In this instance, by contrast, the upper ones were narrower than the lower ones. The narrative gives the reason for this, כִּי יוֹכְלוּ אַתִּיקִים מֵהֵנָּה מֵהַתַּחְתֹּנוֹת. Rav Yitzchak Abarbanel interprets this as meaning that the inner space of the lower and middle stories took up more of the structure because it was wider below. The narrative gives a further rationale: “**For they had three stories; they did not have pillars.**”
 
 footnotes:
-²¹ Yechezkel
-²² Ibid.:
+²¹ Yechezkel 42:3.
+²² Ibid.:5.
 
 
 ###### The Third Beit HaMikdash 71:13
@@ -6293,10 +6293,10 @@ footnotes:
 רוֹצֶה לוֹמַר בַּטַּעַם הָרִאשׁוֹן כִּי יוֹכְלוּ אַתִּיקִים מֵהֵנָּה, שֶׁיִּתְפְּשׂוּ אֲוִירֵי הַלְּשָׁכוֹת מֵהַתַּחְתּוֹנוֹת וּמֵהַתִּכוֹנוֹת. [כְּלוֹמַר שֶׁהַתַּחְתּוֹנוֹת וְהַתִּכוֹנוֹת] יִתְפְּשׂוּ מֵהַבִּנְיָן יוֹתֵר, לְפִי שֶׁהָיָה רָחָב יוֹתֵר מִלְּמַטָּה. וְאָמַר "מֵהֵנָּה", וְאַחַר כָּךְ פֵּרֵשׁ "מֵהַתַּחְתֹּנוֹת וּמֵהַתִּכוֹנוֹת". וְיוֹכְלוּ כָּתוּב בְּוָא"ו בִּמְקוֹם אָלֶ"ף, וְהוּא עִנְיַן תְּפִישָׂה. וְהַלָּשׁוֹן הַזֶּה מָצִינוּ בְּדִבְרֵי חַזַ"ל (ב"ב יד.) כַּמָּה לוּחוֹת אוֹכְלוֹת בָּאָרוֹן שִׁשָּׁה. וְהָרַדַ"ק כָּתַב שֶׁלֹּא יוּכַל לְהָבִין בְּבִנְיַן הַלְּשָׁכוֹת הָאֵלֶּה אֵיךְ הָיוּ הַתַּחְתּוֹנוֹת רְחָבוֹת מֵהָעֶלְיוֹנוֹת, וְגַם רַשִׁ"י לֹא פֵּרֵשׁ בּוֹ דָּבָר, וְלֹא יוֹנָתָן גַּם כֵּן, וְעַל זֶה אָמַר הָרַדַ"ק שֶׁפָּרָשָׁה זוֹ עָתִיד אֵלִיָּהוּ לְפָרְשָׁהּ.
 
 
-The narrative states “of these” and specifies that it is referring to the lower and middle stories. Like *Rashi,* Rav Yitzchak Abarbanel explains that in the word יוֹכְלוּ, the first *vav* takes the place of an *alef,* and the intent is, “to take up space,” as found in the words of our Sages,²³ 14a. “How much space did the Tablets take up (אוכלות) in the Ark? Six [handbreadths]. Rav Yitzchak Abarbanel continues: *Radak* states that he is unable to understand the structure of these chambers, how the lower stories will be wider than the upper ones. Similarly, neither *Rashi* nor *[Targum] Yonason* explained anything about it. Concerning this, *Radak* states, the prophet Eliyahu will explain this passage.
+The narrative states “of these” and specifies that it is referring to the lower and middle stories. Like *Rashi,* Rav Yitzchak Abarbanel explains that in the word יוֹכְלוּ, the first *vav* takes the place of an *alef,* and the intent is, “to take up space,” as found in the words of our Sages,²³ “How much space did the Tablets take up (אוכלות) in the Ark? Six [handbreadths]. Rav Yitzchak Abarbanel continues: *Radak* states that he is unable to understand the structure of these chambers, how the lower stories will be wider than the upper ones. Similarly, neither *Rashi* nor *[Targum] Yonason* explained anything about it. Concerning this, *Radak* states, the prophet Eliyahu will explain this passage.
 
 footnotes:
-²³ Bava Basra
+²³ Bava Basra 14a.
 
 
 ###### The Third Beit HaMikdash 71:14
@@ -6310,12 +6310,12 @@ footnotes:
 ¹ כאן מחדש רבינו פירוש שונה מדברי ה”אשל גדול”, שלומד שהקומה השלישית יותר רחבה מהאמצעית והאמצעית מהתחתונה. ורבינו לומד, שבניגוד לתאים שכמבואר בסימן סד-סט, התחתון צר והאמצעי רחב והעליון יותר רחב, כאן באתיקים של הלשכות, למטה רחב ומיצר והולך כלפי מעלה. והסיבה היא שבתאים, החומה מתמעטת והולכת (שכן הדרך לעשות הכותל מיצר והולך כלפי מעלה שלא יתמוטט) ולכן בעליונים יש יותר מקום להניח הקורות על מגרעות הכותל כדלעיל. משא”כ בלשכות שנבנה ע”י אתיקים, דהיינו שהיה כמו שלשה מבנים המונחים זה על גבי זה, ולכן העליונים צרים יותר מהתחתונים.
 
 
-It is possible to explain that the upper side-chambers [built around the Sanctuary] mentioned earlier, were wider than the lower ones because the wall that supported them was wide at its bottom and narrow at its top. Therefore, the upper chambers took up more space than the lower ones, because the wall was not as thick at that height as it was below. They were also supported by pillars. Therefore, the upper stories could be as wide as possible. There was no fear that they would fall because they were supported by pillars. These chambers, by contrast, were built in three stories, one on top of the other, and thus the wall on one side was not narrower than on the other side, and they did not have pillars. Therefore, it was necessary that the upper chamber be narrower than the lower [ones] out of fear that the upper stories would fall if they would be as wide as the lower stories. No such fear existed with regard to the lower stories, because they were supported by the earth or were close to it. This is intimated by the phrase,²⁴ 42:6. עַל כֵּן נֶאֱצַל מֵהַתַּחְתֹּנוֹת וּמֵהַתִּיכֹנוֹת מֵהָאָרֶץ, which means, “for this reason, the upper stories were made shorter (נֶּאֶצְלוּ) than those below them.” The same root as found in the word נֶאֱצַל is used in the verse:²⁵ 11:17. “I will separate (וְאָצַלְתִּי) from the spirit that rests on you…,” and “I did not remove (אָצַלְתִּי) from them….”²⁶ 2:10. Similarly, *Targum Yonason* renders the verse in *Yechezkel,* “For this reason, they were constricted.”
+It is possible to explain that the upper side-chambers [built around the Sanctuary] mentioned earlier, were wider than the lower ones because the wall that supported them was wide at its bottom and narrow at its top. Therefore, the upper chambers took up more space than the lower ones, because the wall was not as thick at that height as it was below. They were also supported by pillars. Therefore, the upper stories could be as wide as possible. There was no fear that they would fall because they were supported by pillars. These chambers, by contrast, were built in three stories, one on top of the other, and thus the wall on one side was not narrower than on the other side, and they did not have pillars. Therefore, it was necessary that the upper chamber be narrower than the lower [ones] out of fear that the upper stories would fall if they would be as wide as the lower stories. No such fear existed with regard to the lower stories, because they were supported by the earth or were close to it. This is intimated by the phrase,²⁴ עַל כֵּן נֶאֱצַל מֵהַתַּחְתֹּנוֹת וּמֵהַתִּיכֹנוֹת מֵהָאָרֶץ, which means, “for this reason, the upper stories were made shorter (נֶּאֶצְלוּ) than those below them.” The same root as found in the word נֶאֱצַל is used in the verse:²⁵ “I will separate (וְאָצַלְתִּי) from the spirit that rests on you…,” and “I did not remove (אָצַלְתִּי) from them….”²⁶ Similarly, *Targum Yonason* renders the verse in *Yechezkel,* “For this reason, they were constricted.”
 
 footnotes:
-²⁴ Yechezkel
-²⁵ Bamidbar
-²⁶ Koheles
+²⁴ Yechezkel 42:6.
+²⁵ Bamidbar 11:17.
+²⁶ Koheles 2:10.
 
 
 ###### The Third Beit HaMikdash 71:15
@@ -6326,11 +6326,11 @@ footnotes:
 **וּלְעֻמַּת** אֵלּוּ הַלְּשָׁכוֹת שֶׁל צְפוֹן הַהֵיכָל, לְעֻמָּתָן בִּדְרוֹם הַהֵיכָל גַּם כֵּן לְשָׁכוֹת, כָּאֵלּוּ כֵּן אֵלּוּ, כְּאָרְכָּן כֵּן רָחְבָּן וְכָל מוֹצָאֵיהֶן, וּכְמִשְׁפְּטֵיהֶן וּכְפִתְחֵיהֶן. שֶׁכֵּן כָּתוּב (יחזקאל מא, י) "וּבֵין הַלְּשָׁכוֹת רֹחַב עֶשְׂרִים סָבִיב לַבַּיִת סָבִיב סָבִיב". הֲרֵי שֶׁסְּבִיב הַבַּיִת הָיָה רֹחַב עֶשְׂרִים בֵּין הַלְּשָׁכוֹת, אִם כֵּן סְבִיב הַבַּיִת הָיוּ לְשָׁכוֹת, וְהַיְנוּ בַּצָּפוֹן וּבַדָּרוֹם וְכִדְפֵרַשְׁתִּי סִימָן ע'. וְכֵן כָּתוּב (יחזקאל מב, יג): "וַיֹּאמֶר אֵלַי לִשְׁכוֹת הַצָּפוֹן לִשְׁכוֹת הַדָּרוֹם אֲשֶׁר אֶל פְּנֵי הַגִּזְרָה הֵנָּה לִשְׁכוֹת הַקֹּדֶשׁ אֲשֶׁר יֹאכְלוּ שָׁם הַכֹּהֲנִים אֲשֶׁר קְרוֹבִים לַה' קָדְשֵׁי הַקָּדָשִׁים [וְגוֹ'] וְהַמִּנְחָה וְהַחַטָּאת וְהָאָשָׁם כִּי הַמָּקוֹם קָדֹשׁ".
 
 
-There were also chambers on the southern side of the main edifice of the *Beis HaMikdash,* opposite to and resembling those on the northern side. Their length, their width, their openings, their dimensions, and their entrances are the same as the others’. Thus, it is written:²⁷ 41:10. “Between the chambers [and the House], there was [a space of] 20 cubits around the House to either side.” By saying, “there was [a space of] 20 cubits around the House to either side,” the verse implies that there were chambers on either side of the House, i.e., on the north and the south, as explained in sec. 70. Similarly, it is written:²⁸ 43:13. “And he said to me, ‘The chambers on the north and the chambers on the south facing the edifice, they are the holy chambers where the *kohanim* who draw close to God will eat the sacrifices of the most sacred order… the meal-offerings, the sin-offerings, and the guilt-offerings, because the place is holy.’”
+There were also chambers on the southern side of the main edifice of the *Beis HaMikdash,* opposite to and resembling those on the northern side. Their length, their width, their openings, their dimensions, and their entrances are the same as the others’. Thus, it is written:²⁷ “Between the chambers [and the House], there was [a space of] 20 cubits around the House to either side.” By saying, “there was [a space of] 20 cubits around the House to either side,” the verse implies that there were chambers on either side of the House, i.e., on the north and the south, as explained in sec. 70. Similarly, it is written:²⁸ “And he said to me, ‘The chambers on the north and the chambers on the south facing the edifice, they are the holy chambers where the *kohanim* who draw close to God will eat the sacrifices of the most sacred order… the meal-offerings, the sin-offerings, and the guilt-offerings, because the place is holy.’”
 
 footnotes:
-²⁷ Yechezkel
-²⁸ Ibid.
+²⁷ Yechezkel 41:10.
+²⁸ Ibid. 43:13.
 
 
 ###### The Third Beit HaMikdash 71:16
@@ -6345,11 +6345,11 @@ footnotes:
 ² וכמ”ש בתחלת הענין מו (יט) ויביאני במבוא אשר על כתף השער אל הלשכות הקדש אל הכהנים הפנות צפונה והנה שם מקום בירכתים ימה: (כ) ויאמר אלי זה המקום אשר יבשלו־שם וגו’ (כא) ויוציאני אל־החצר החיצנה ויעבירני אל־ארבעת מקצועי החצר והנה חצר במקצע החצר חצר במקצוע החצר: ובסימן ע”ב יפרש רבינו שה”מבוא” הוא הדרך לבוא לתוך אויר העשרים.
 
 
-In sections 13 and 14 above, we said that in this section, we would describe the roofless courtyards that are mentioned there. The roofless courtyards were located in interior corners of the courtyard, and not on its exterior corners, as depicted by the composer of the picture of the Second *Beis HaMikdash* printed in Manitoba.²⁹ is referring to the Manitoba edition of the *Mishnah* from 5382 (1622 CE). The illustration accompanies Tractate *Middos* and was prepared by Rav Moshe Kazis, one of the leading sages of Italian Jewry in that era. This is implied by the verse,³⁰ 46:21. “And He took me out to the Outer Courtyard and caused me to pass by the four corners of the courtyard. Behold there was an enclosure³¹ in the corner of the courtyard.” This verse was recited after the prophet had proceeded into the Twenty Cubit Space mentioned above. Thus it is explained that he had proceeded into the Outer Courtyard, and found these four smaller courtyards.
+In sections 13 and 14 above, we said that in this section, we would describe the roofless courtyards that are mentioned there. The roofless courtyards were located in interior corners of the courtyard, and not on its exterior corners, as depicted by the composer of the picture of the Second *Beis HaMikdash* printed in Manitoba.²⁹ This is implied by the verse,³⁰ “And He took me out to the Outer Courtyard and caused me to pass by the four corners of the courtyard. Behold there was an enclosure³¹ in the corner of the courtyard.” This verse was recited after the prophet had proceeded into the Twenty Cubit Space mentioned above. Thus it is explained that he had proceeded into the Outer Courtyard, and found these four smaller courtyards.
 
 footnotes:
-²⁹ Tosafos Yom Tov
-³⁰ Yechezkel
+²⁹ Tosafos Yom Tov is referring to the Manitoba edition of the Mishnah from 5382 (1622 CE). The illustration accompanies Tractate Middos and was prepared by Rav Moshe Kazis, one of the leading sages of Italian Jewry in that era.
+³⁰ Yechezkel 46:21.
 ³¹ A literal translation of the verse would be, “a courtyard in the corner of the courtyard.”
 
 
@@ -6364,12 +6364,12 @@ footnotes:
 ¹ וז”ל: ולפני העזרה במזרח היתה עזרת הנשים, והיא היתה אורך ק’ אמה ול”ה על רוחב קל”ה. וארבע לשכות היו בארבע מקצעותיה של ארבעים ארבעים אמה ולא היו מקורות וכן עתידין להיות. עכ”ל. וכן הוא מפורש בציורו של הרמב”ם בפירוש המשניות מכתב יד (קאפח), עי”ש בסוף מסכת מדות.
 
 
-This conception is also reflected in the words of *Rambam* in his text.³² 5:7 where *Rambam* writes: “The Women’s Courtyard was in front of the Temple Courtyard on the east, and was 135 cubits long and 135 cubits wide. It had four chambers, each 40 cubits [by 40 cubits, one] in [each of] its four corners.” Rabbeinu Shemayah also offers a similar interpretation, stating:³³ 2:5. “The Women’s Courtyard³⁴ was equivalent to the Outer Courtyard in the Future *Beis HaMikdash*. was…135 cubits by 135 cubits. It was all empty space except for the four corners.”
+This conception is also reflected in the words of *Rambam* in his text.³² Rabbeinu Shemayah also offers a similar interpretation, stating:³³ “The Women’s Courtyard³⁴ was…135 cubits by 135 cubits. It was all empty space except for the four corners.”
 
 footnotes:
-³² See Hilchos Beis HaBechirah
-³³ In his commentary to Middos
-³⁴ The Women's Courtyard in the Second Beis HaMikdash
+³² See Hilchos Beis HaBechirah 5:7 where Rambam writes: “The Women’s Courtyard was in front of the Temple Courtyard on the east, and was 135 cubits long and 135 cubits wide. It had four chambers, each 40 cubits [by 40 cubits, one] in [each of] its four corners.”
+³³ In his commentary to Middos 2:5.
+³⁴ The Women's Courtyard in the Second Beis HaMikdash was equivalent to the Outer Courtyard in the Future Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash 71:18
@@ -6384,12 +6384,12 @@ footnotes:
 ² מצורע בשביעי שלו טובל ומעריב שמשו והוא טהור, אלא שהוא מחוסר כפרה ואסור להכנס למקדש ולעזרה עד שיביא קרבנותיו. לכן למחרתו שהוא ביום השמיני מביא קרבנותיו לבית המקדש ורק אחר הבאת הקרבנות מותר ליכנס. והסדר בזה הוא: שבשעת ההקרבה עומד המצורע בשער ניקנור, ומכניס ראשו ובהונותיו כדי שיתן הכהן עליו דם הקרבן והשמן כמפורש בתורה. אכן כדי שיהיה מותר להכניס ראשו לשער צריך טבילה, כמו שכל אדם, אפילו טהור, חייב לטבול לפני כניסתו לעזרה. וע”ז כתב רבינו שמעיה, שכיון שהמצורע אסור עדיין ליכנס לעזרה לפני שסיים הקרבת קרבנותיו עד אחרי נתינת הדם על ראשו והבהונות, הרי איך יבוא לעזרת נשים? ולכן מפרש שהשאירו את מקום לשכת המצורעים ללא קדושת עזרת נשים.
 
 
-In that commentary, Rabbeinu Shemayah makes a statement that requires explanation. Rabbeinu Shemayah states that the northwest chamber was not sanctified because those afflicted by *tzaraas* would immerse there³⁵ 14:8. on the eighth day of their purification process, when they would come to insert their thumbs into the Courtyard of the *Beis HaMikdash* so that the sacrificial blood and oil could be placed on them.³⁶ ch. 14; *Rambam, Hilchos Mechusrei Kapparah,* chs. 4-5, which explain that, as part of the purification process that a person afflicted by *tzaraas* must undergo, sacrificial blood and oil would be placed on the middle lobe of his right ear, his right thumb, and the large toe of his right foot. The afflicted person is forbidden to enter the Courtyard of the *Beis HaMikdash*. Nevertheless, it is forbidden to take the blood of the guilt-offering out of the Courtyard. Hence, the afflicted person must stand outside the Courtyard at the gate and insert his head, hand, and foot, one at a time for the *kohen* to place the blood and the oil on these limbs. This immersion was required even though one afflicted by *tzaraas* had immersed himself on the previous evening, for everyone who entered the Courtyard of the *Beis HaMikdash* was required to immerse himself.³⁷ 30a. As stated in that passage, this even applies to a person who is deemed ritually pure. Therefore,³⁸ Rabbeinu She­mayah maintains that the Chamber of those Afflicted with *Tzaraas* was not sanctified.
+In that commentary, Rabbeinu Shemayah makes a statement that requires explanation. Rabbeinu Shemayah states that the northwest chamber was not sanctified because those afflicted by *tzaraas* would immerse there³⁵ on the eighth day of their purification process, when they would come to insert their thumbs into the Courtyard of the *Beis HaMikdash* so that the sacrificial blood and oil could be placed on them.³⁶ This immersion was required even though one afflicted by *tzaraas* had immersed himself on the previous evening, for everyone who entered the Courtyard of the *Beis HaMikdash* was required to immerse himself.³⁷ Therefore,³⁸ Rabbeinu She­mayah maintains that the Chamber of those Afflicted with *Tzaraas* was not sanctified.
 
 footnotes:
-³⁵ Negayim
-³⁶ See Vayikra,
-³⁷ See Yoma
+³⁵ Negayim 14:8.
+³⁶ See Vayikra, ch. 14; Rambam, Hilchos Mechusrei Kapparah, chs. 4-5, which explain that, as part of the purification process that a person afflicted by tzaraas must undergo, sacrificial blood and oil would be placed on the middle lobe of his right ear, his right thumb, and the large toe of his right foot. The afflicted person is forbidden to enter the Courtyard of the Beis HaMikdash. Nevertheless, it is forbidden to take the blood of the guilt-offering out of the Courtyard. Hence, the afflicted person must stand outside the Courtyard at the gate and insert his head, hand, and foot, one at a time for the kohen to place the blood and the oil on these limbs.
+³⁷ See Yoma 30a. As stated in that passage, this even applies to a person who is deemed ritually pure.
 ³⁸ I.e., since the afflicted persons would enter before they immersed themselves.
 
 
@@ -6415,10 +6415,10 @@ These statements appear unclear to me. The statement that a person may not enter
 דֶּלְבֶן זוֹמָא (שם) דְּיָלִיף לֵיהּ מִקַּל וָחֹמֶר מִכֹּהֵן גָּדוֹל, פְּשִׁיטָא דְּלֵיתָא אֶלָּא לַנִּכְנָס בְּעֶזְרַת יִשְׂרָאֵל, דְּדַיּוֹ לַבָּא מִן הַדִּין לִהְיוֹת כַּנִּדּוֹן.
 
 
-To explain: Ben Zoma derives the obligation to immerse through the following *kal vechomer,* a comparison of a more lenient ruling to a more stringent one: Just as the *Kohen* *Gadol* was required to immerse himself when proceeding from one aspect of sacrificial service to another,³⁹ would immerse himself five times on Yom Kippur. (*Yoma,* 30a*.*). so too, any person seeking to enter the Courtyard of the *Beis HaMikdash* from an ordinary place is obligated to immerse himself. Now, the obligation for the *Kohen Gadol* to immerse himself only applied in the Courtyard of the *Beis HaMikdash*, where the sacrificial service took place. So too, the obligation for an ordinary person to immerse himself did not apply until he entered that courtyard.
+To explain: Ben Zoma derives the obligation to immerse through the following *kal vechomer,* a comparison of a more lenient ruling to a more stringent one: Just as the *Kohen* *Gadol* was required to immerse himself when proceeding from one aspect of sacrificial service to another,³⁹ so too, any person seeking to enter the Courtyard of the *Beis HaMikdash* from an ordinary place is obligated to immerse himself. Now, the obligation for the *Kohen Gadol* to immerse himself only applied in the Courtyard of the *Beis HaMikdash*, where the sacrificial service took place. So too, the obligation for an ordinary person to immerse himself did not apply until he entered that courtyard.
 
 footnotes:
-³⁹ Thus, the Kohen Gadol
+³⁹ Thus, the Kohen Gadol would immerse himself five times on Yom Kippur. (Yoma, 30a.).
 
 
 ###### The Third Beit HaMikdash 71:21
@@ -6429,10 +6429,10 @@ footnotes:
 וּלְרַבִּי יְהוּדָה (שם) נַמִּי דִּסְבִירָא לֵיהּ דְּרַבָּנָן הִיא מִשּׁוּם סְרָךְ טְבִילָה כְּדֵי שֶׁיִּזְכֹּר טֻמְאָה יְשָׁנָה שֶׁבְּיָדוֹ וְיִפְרֹשׁ. הֲרֵי אֵין טְמֵא [מֵת] אָסוּר מִן הַתּוֹרָה אֶלָּא בְּעֶזְרַת יִשְׂרָאֵל וְלִפְנִים, כִּדְאִיתָא בְּפֶרֶק אֵיזֶהוּ מְקוֹמָן (זבחים נה:) אָמַר שְׁמוּאֵל: אֵין חַיָּבִין מִשּׁוּם טֻמְאָה אֶלָּא עַל אֹרֶךְ מֵאָה וּשְׁמוֹנִים וְשֶׁבַע עַל רֹחַב מֵאָה וּשְׁלֹשִׁים וְחָמֵשׁ. וְהַיְנוּ הֶקֵּף עֶזְרַת יִשְׂרָאֵל שֶׁהוּא כָּךְ בְּבַיִת שֵׁנִי, אִם כֵּן הַטְּבִילָה נַמִּי לֵיתָא אֶלָּא בְּנִכְנָס לְמָקוֹם זֶה.
 
 
-Rabbi Yehudah offers a different rationale for why a person must immerse himself before entering “the Courtyard.” Rabbi Yehudah explains that this immersion is, “an extension of [the obligation to] immerse,” i.e., it is not a Scriptural obligation, but a Rabbinic safeguard so that, if necessary, a person would recall a long-forgotten impurity and purify himself. Such a safeguard is only necessary in a place where a ritually impure person is forbidden to enter according to Scriptural Law, i.e., from the Courtyard of the Israelites and further inward, as the Talmud states in another source:⁴⁰ 55b. “Shmuel stated: ‘One is liable for [entering the *Beis HaMikdash* in a state of] ritual impurity only in the area that is 187 cubits long and 135 cubits wide,” i.e., the enclosure of the Courtyard of the *Beis HaMikdash* in the Second *Beis HaMikdash*. If so, the obligation to immerse applies only when one enters this place.
+Rabbi Yehudah offers a different rationale for why a person must immerse himself before entering “the Courtyard.” Rabbi Yehudah explains that this immersion is, “an extension of [the obligation to] immerse,” i.e., it is not a Scriptural obligation, but a Rabbinic safeguard so that, if necessary, a person would recall a long-forgotten impurity and purify himself. Such a safeguard is only necessary in a place where a ritually impure person is forbidden to enter according to Scriptural Law, i.e., from the Courtyard of the Israelites and further inward, as the Talmud states in another source:⁴⁰ “Shmuel stated: ‘One is liable for [entering the *Beis HaMikdash* in a state of] ritual impurity only in the area that is 187 cubits long and 135 cubits wide,” i.e., the enclosure of the Courtyard of the *Beis HaMikdash* in the Second *Beis HaMikdash*. If so, the obligation to immerse applies only when one enters this place.
 
 footnotes:
-⁴⁰ Zevachim
+⁴⁰ Zevachim 55b.
 
 
 ###### The Third Beit HaMikdash 71:22
@@ -6443,14 +6443,14 @@ footnotes:
 וְלוֹמַר דְּמִכָּל מָקוֹם מִדְּרַבָּנָן אָסוּר לִטְמֵא מֵת לִכְנוֹס לְעֶזְרַת נָשִׁים, וְעָבְדֵי רַבָּנָן דְּלִטְבֹּל קֹדֶם שֶׁיִּכָּנֵס אֲפִלּוּ לַעֲזָרָה זוֹ, הָא לֵיתָא. חֲדָא, דְּתַקַּנְתָּא לְתַקַּנְתָּא לָא עָבְדִי (שבועות מא.). וְעוֹד, דְּאִי אִיתָא דְּתִקְּנוּ תַּקָּנָה לְתַקָּנָתָם, אִם כֵּן אַף בַּחֵיל שָׁיָכָא תַּקָּנָה זוֹ, שֶׁהֲרֵי אַף לְשָׁם אָסוּר טְמֵא מֵת לִכָּנֵס כְּדִתְנַן בְּפֶרֶק קַמָּא דְּכֵלִים (מ"ח). וְהַשְׁתָּא, אֲפִלּוּ כִּי תֵּימָא דְּלָא נִתְקַדְּשָׁה הַלִּשְׁכָּה הַזֹּאת כִּי הֵיכָא דְּלִטְבֹּל קֹדֶם שֶׁיִּכְנֹס לִקְדֻשָּׁה דְּרַבָּנָן, אַכָּתִי קַשְׁיָא - הֵיאַךְ הָיָה יָכוֹל לִכְנוֹס אֶל הַלִּשְׁכָּה הַזֹּאת, שֶׁעַל כָּל פָּנִים דֶּרֶךְ הַחֵיל יֵשׁ לוֹ לִכָּנֵס. וְתִצְטָרֵךְ לִדְחֹק וְלוֹמַר שֶׁהַדֶּרֶךְ שֶׁאֶל הַלִּשְׁכָּה הַזֹּאת מֵהַחֵיל נַמִּי אֵינוֹ מְקֻדָּשׁ בְּקִדּוּשׁ רַבָּנָן.
 
 
-It is not appropriate to say that since there is a Rabbinic decree forbidding a person who is ritually impure because of contact with a human corpse from entering the Women’s Courtyard, our Sages required everyone to immerse before entering this courtyard. Among the explanations for this: Firstly, there is a Talmudic principle:⁴¹ 41a. A Rabbinic safeguard⁴² is not instituted to protect a Rabbinic safeguard.⁴³ Furthermore, if there was a need to institute such a safeguard, it should have also been instituted for the *chayl,*⁴⁴ the area outside the Women’s Courtyard, for a person who contracted the impurity stemming from a human corpse is forbidden to enter there, as stated in Tractate *Keilim.*⁴⁵ 1:8. Even were one to postulate that this chamber was not consecrated so that a person could immerse himself there before entering an area sanctified by Rabbinic decree, he would still be unable to enter this chamber, for he would have to pass through the *chayl!* Therefore, it would be necessary to say that the path to this chamber from the *chayl* was also not consecrated according to Rabbinic Law.
+It is not appropriate to say that since there is a Rabbinic decree forbidding a person who is ritually impure because of contact with a human corpse from entering the Women’s Courtyard, our Sages required everyone to immerse before entering this courtyard. Among the explanations for this: Firstly, there is a Talmudic principle:⁴¹ A Rabbinic safeguard⁴² is not instituted to protect a Rabbinic safeguard.⁴³ Furthermore, if there was a need to institute such a safeguard, it should have also been instituted for the *chayl,*⁴⁴ the area outside the Women’s Courtyard, for a person who contracted the impurity stemming from a human corpse is forbidden to enter there, as stated in Tractate *Keilim.*⁴⁵ Even were one to postulate that this chamber was not consecrated so that a person could immerse himself there before entering an area sanctified by Rabbinic decree, he would still be unable to enter this chamber, for he would have to pass through the *chayl!* Therefore, it would be necessary to say that the path to this chamber from the *chayl* was also not consecrated according to Rabbinic Law.
 
 footnotes:
-⁴¹ See Shavous
+⁴¹ See Shavous 41a.
 ⁴² I.e., this immersion, which is only a Rabbinic safeguard.
 ⁴³ The original Rabbinic safeguard is the prohibition against one who incurred ritual impurity because of contact with a corpse from entering this courtyard.
 ⁴⁴ See the end of sec. 12 for a discussion of the chayl.
-⁴⁵ See Keilim
+⁴⁵ See Keilim 1:8.
 
 
 ###### The Third Beit HaMikdash 71:23
@@ -6464,11 +6464,11 @@ footnotes:
 ¹ וכן פסק הרמב”ם (עבודת יוה”כ פ”ב ה”ג) כרבי יהודה.
 
 
-Furthermore, according to Rabbeinu Shemayah’s understanding, why does the *mishnah*⁴⁶ 30a. state, “one who enters the Courtyard”? Seemingly, a person who has not immersed himself should also refrain from entering the *chayl.* In that place as well, this would be desirable so that he might recall any impurity of Rabbinic origin that he contracted, and purify himself from it. One might say that the *mishnah* does not mention such an immersion because it follows ben Zoma’s reasoning. If so, and ben Zoma’s reasoning is the opinion mentioned by Rabbi Yehudah HaNasi in the *mishnah* without associating it with his name, that is a sign that it is accepted as *halachah.* Why then does the *halachah* follow the other approach?⁴⁷ 2:3.
+Furthermore, according to Rabbeinu Shemayah’s understanding, why does the *mishnah*⁴⁶ state, “one who enters the Courtyard”? Seemingly, a person who has not immersed himself should also refrain from entering the *chayl.* In that place as well, this would be desirable so that he might recall any impurity of Rabbinic origin that he contracted, and purify himself from it. One might say that the *mishnah* does not mention such an immersion because it follows ben Zoma’s reasoning. If so, and ben Zoma’s reasoning is the opinion mentioned by Rabbi Yehudah HaNasi in the *mishnah* without associating it with his name, that is a sign that it is accepted as *halachah.* Why then does the *halachah* follow the other approach?⁴⁷
 
 footnotes:
-⁴⁶ Yoma
-⁴⁷ See Rambam, Hilchos Avodas Yom HaKippurim
+⁴⁶ Yoma 30a.
+⁴⁷ See Rambam, Hilchos Avodas Yom HaKippurim 2:3.
 
 
 ###### The Third Beit HaMikdash 71:24
@@ -6482,10 +6482,10 @@ footnotes:
 ¹ דהיינו שלשכת המצורעים קדושתה שוה לכל שטח עזרת נשים וחיוב טבילה אינו רק כדי ליכנס לעזרת ישראל.
 
 
-Instead, it is preferable to explain that even Rabbi Yehudah would not maintain that this chamber is not sanctified for the reason posited by ben Zoma. Rather, Rabbi Yehudah also maintains that it is not necessary to immerse unless one is entering a place that is consecrated by Scriptural Law. Therefore, all four of these chambers possess all the sanctity associated with the Women’s Courtyard. Nevertheless, a person who had been afflicted with *tzaraas* may immerse there as others may, since he already immersed on the previous evening, as Rabbeinu She­mayah himself said.⁴⁸ should immerse on the preceding night. Perhaps because of Rabbeinu Shemayah’s opinion that this chamber was not sanctified, the illustration of the *Beis HaMikdash* that accompanied the Manitoba edition of the *Mishnah* placed these chambers outside the courtyard. This is not correct, as demonstrated above.
+Instead, it is preferable to explain that even Rabbi Yehudah would not maintain that this chamber is not sanctified for the reason posited by ben Zoma. Rather, Rabbi Yehudah also maintains that it is not necessary to immerse unless one is entering a place that is consecrated by Scriptural Law. Therefore, all four of these chambers possess all the sanctity associated with the Women’s Courtyard. Nevertheless, a person who had been afflicted with *tzaraas* may immerse there as others may, since he already immersed on the previous evening, as Rabbeinu She­mayah himself said.⁴⁸ Perhaps because of Rabbeinu Shemayah’s opinion that this chamber was not sanctified, the illustration of the *Beis HaMikdash* that accompanied the Manitoba edition of the *Mishnah* placed these chambers outside the courtyard. This is not correct, as demonstrated above.
 
 footnotes:
-⁴⁸ I.e., Rabbeinu Shemayah himself agrees that a person who had been afflicted by tzaraas
+⁴⁸ I.e., Rabbeinu Shemayah himself agrees that a person who had been afflicted by tzaraas should immerse on the preceding night.
 
 
 ###### The Third Beit HaMikdash 71:25
@@ -6496,11 +6496,11 @@ footnotes:
 גַּם הַתּוֹסְפוֹת כָּתְבוּ בְּיוֹמָא פֶּרֶק ג' (ל:) בְּדִבּוּר הַמַּתְחִיל אִי דְּלָא טָבִיל כוּ' וּבְפֶרֶק קַמָּא דְּכֵלִים (מ"ח) תְּנַן עֶזְרַת נָשִׁים מְקֻדֶּשֶׁת מִמֶּנּוּ שֶׁאֵין שׁוּם טְבוּל יוֹם נִכְנָס לְשָׁם, וְלִשְׁכַּת מְצֹרָעִים הָיְתָה עוֹמֶדֶת בְּעֶזְרַת נָשִׁים כוּ', עַד כָּאן.
 
 
-Similarly, *Tosafos*⁴⁹ 30b, *s.v. e lo tavil.* object to diminishing the status of this courtyard, stating: “In Tractate *Keilim,* it is stated:⁵⁰ 1:8. ‘The Women’s Courtyard was holier than it, as evidenced by the fact that a person who had immersed that day may not enter there.’ Now, the Chamber of those Afflicted by *Tzaraas* was located in the Women’s Courtyard.” The status of this chamber will, however, only be that of the Outer Courtyard. Even though this chamber will be positioned opposite the Sanctuary in the Future *Beis HaMikdash*, it will not be consecrated with the holiness of the *Beis HaMikdash* itself. This is reflected in its name, “the Outer Courtyard.”
+Similarly, *Tosafos*⁴⁹ object to diminishing the status of this courtyard, stating: “In Tractate *Keilim,* it is stated:⁵⁰ ‘The Women’s Courtyard was holier than it, as evidenced by the fact that a person who had immersed that day may not enter there.’ Now, the Chamber of those Afflicted by *Tzaraas* was located in the Women’s Courtyard.” The status of this chamber will, however, only be that of the Outer Courtyard. Even though this chamber will be positioned opposite the Sanctuary in the Future *Beis HaMikdash*, it will not be consecrated with the holiness of the *Beis HaMikdash* itself. This is reflected in its name, “the Outer Courtyard.”
 
 footnotes:
-⁴⁹ Yoma
-⁵⁰ Keilim
+⁴⁹ Yoma 30b, s.v. e lo tavil.
+⁵⁰ Keilim 1:8.
 
 
 ###### The Third Beit HaMikdash 71:26
@@ -6511,10 +6511,10 @@ footnotes:
 וְאַף בְּבֵית הֶעָתִיד שֶׁעוֹמֶדֶת הַלִּשְׁכָּה הַזֹּאת כְּנֶגֶד הַהֵיכָל, מִכָּל מָקוֹם הֶחָצֵר הַהוּא לֹא נִתְקַדֵּשׁ, שֶׁהֲרֵי נִקְרָא כָּל זֶה חָצֵר חִיצוֹנָה.
 
 
-There remains a matter that requires analysis: Since all the space included in the Outer Courtyard will not be consecrated with the holiness of the *Beis HaMikdash* itself, how will the Future *Beis HaMikdash* contain a consecrated space measuring 187 cubits by 135 cubits, the area of the consecrated space in the Second *Beis HaMikdash*?⁵¹ that will, on the surface, lack the holiness it had in the Second *Beis HaMikdash*. This presents a difficulty, as *Tosafos Yom Tov* proceeds to explain. True, the Outer Courtyard’s length will exceed 187 cubits, for the Inner Courtyard will be 100 cubits long and the building of the *Beis HaMikdash* itself will be 100 cubits long. However, the Outer Courtyard’s width will, in some places, be less than 135 cubits.
+There remains a matter that requires analysis: Since all the space included in the Outer Courtyard will not be consecrated with the holiness of the *Beis HaMikdash* itself, how will the Future *Beis HaMikdash* contain a consecrated space measuring 187 cubits by 135 cubits, the area of the consecrated space in the Second *Beis HaMikdash*?⁵¹ True, the Outer Courtyard’s length will exceed 187 cubits, for the Inner Courtyard will be 100 cubits long and the building of the *Beis HaMikdash* itself will be 100 cubits long. However, the Outer Courtyard’s width will, in some places, be less than 135 cubits.
 
 footnotes:
-⁵¹ Thus there will be a portion of the Courtyard of the Future Beis HaMikdash
+⁵¹ Thus there will be a portion of the Courtyard of the Future Beis HaMikdash that will, on the surface, lack the holiness it had in the Second Beis HaMikdash. This presents a difficulty, as Tosafos Yom Tov proceeds to explain.
 
 
 ###### The Third Beit HaMikdash 71:27
@@ -6529,13 +6529,13 @@ footnotes:
 ² נקט לישנא דקרא, שהלא ביאר רבינו לעיל שרוחב הלשכות הם באמת חמשים ואחת אמה.
 
 
-There is no difficulty regarding the area opposite the building of the *Beis HaMikdash* on either side. As explicitly stated,⁵² 42:3. there were 20 cubits between the building of the *Beis HaMikdash* and the chambers on the complex’s north and the south. The chambers themselves were 50 cubits wide.⁵³ 42:8. Their entire area was consecrated, and the *kohanim* would eat the sacrifices of the highest order of holiness inside them.⁵⁴ 42:13. Thus, the accumulated width of the consecrated area was divided as follows: 100 cubits for the holy chambers, evenly distributed with 50 cubits on each side; 40 cubits between the chambers and the building of the *Beis HaMikdash*, evenly distributed with 20 cubits on each side; and the width of the Sanctuary and its side-chambers, which measured a total of 70 cubits. This adds up to a total of 210 cubits. Thus it is wider than the 135 cubits of the Second *Beis HaMikdash*. Nevertheless, the Inner Courtyard, which comprised the space in front of the building of the *Beis HaMikdash* only measured 100 cubits.⁵⁵ 40:23.
+There is no difficulty regarding the area opposite the building of the *Beis HaMikdash* on either side. As explicitly stated,⁵² there were 20 cubits between the building of the *Beis HaMikdash* and the chambers on the complex’s north and the south. The chambers themselves were 50 cubits wide.⁵³ Their entire area was consecrated, and the *kohanim* would eat the sacrifices of the highest order of holiness inside them.⁵⁴ Thus, the accumulated width of the consecrated area was divided as follows: 100 cubits for the holy chambers, evenly distributed with 50 cubits on each side; 40 cubits between the chambers and the building of the *Beis HaMikdash*, evenly distributed with 20 cubits on each side; and the width of the Sanctuary and its side-chambers, which measured a total of 70 cubits. This adds up to a total of 210 cubits. Thus it is wider than the 135 cubits of the Second *Beis HaMikdash*. Nevertheless, the Inner Courtyard, which comprised the space in front of the building of the *Beis HaMikdash* only measured 100 cubits.⁵⁵
 
 footnotes:
-⁵² See Yechezkel
-⁵³ Ibid.
-⁵⁴ Ibid.
-⁵⁵ Ibid.
+⁵² See Yechezkel 42:3.
+⁵³ Ibid. 42:8.
+⁵⁴ Ibid. 42:13.
+⁵⁵ Ibid. 40:23.
 
 
 ###### The Third Beit HaMikdash 71:28
@@ -6546,13 +6546,13 @@ footnotes:
 וְאִי הָכִי לֵימָא מְסַיֵּעַ לֵיהּ לְהָרַאֲבָ"ד בְּהַשָּׂגוֹתָיו פ"ו מֵהִלְכוֹת בֵּית הַבְּחִירָה (הי"ד) בְּאָמְרוֹ: וְלֹא עוֹד אֶלָּא שֶׁאֲנִי אוֹמֵר שֶׁאֲפִלּוּ לְר' יוֹסִי דְּאָמַר קְדֻשָּׁה שְׁנִיָּה קִדְּשָׁהּ לֶעָתִיד לָבוֹא, לֹא אָמַר אֶלָּא לִשְׁאָר אֶרֶץ יִשְׂרָאֵל, אֲבָל לִירוּשָׁלַיִם וְלַמִּקְדָּשׁ לֹא אָמַר. לְפִי שֶׁהָיָה יוֹדֵעַ עֶזְרָא שֶׁהַמִּקְדָּשׁ וִירוּשָׁלַיִם עֲתִידִים לְהִשְׁתַּנּוֹת וּלְהִתְקַדֵּשׁ קִדּוּשׁ אַחֵר עוֹלָמִי [כוּ']. כָּךְ נִגְלָה לִי מִסּוֹד ה' לִירֵאָיו, לְפִיכָךְ הַנִּכְנָס עַתָּה שָׁם אֵין בּוֹ כָּרֵת, עכ"ל. וְקַשְׁיָא לְהָרַמְבָּ"ם שֶׁכָּתַב שָׁם דְּקִדְּשָׁהּ לְעוֹלָם וְהַנִּכְנָס לְשָׁם חַיָּב כָּרֵת.
 
 
-If so, these concepts appear to support the approach of *Ra’avad,* who objects to *Rambam’s* ruling that the holiness of the *Beis HaMikdash* and Jerusalem remain in the present age and indeed, will continue in the Ultimate Future.⁵⁶ 6:14. *Ra’avad* continues: Furthermore, I maintain that even the statement of Rabbi Yossi, “The second consecration⁵⁷ is referring to the consecration at the time of Ezra, when the Jews returned from Babylon. sanctified it for the Ultimate Future,” applies only to *Eretz Yisrael* as a whole, but not to Jerusalem and the *Beis HaMikdash*. For Ezra knew that [the dimensions of] the *Beis HaMikdash* and Jerusalem would change in the Ultimate Future, and [would] be sanctified again for all time…. This was revealed to me [as] the secrets of God are revealed to those who fear Him.⁵⁸ 25:14. Therefore, one who enters the site of the *Beis HaMikdash* at present is not liable for *kerais.*⁵⁹ opinion is respected, it is not accepted as *halachah.* Hence, no leniency may be taken to ascend the Mount of the *Beis HaMikdash* in our present state of ritual impurity. Indeed, even *Ra'avad* did not say that it is permitted to ascend the Mount, only that one is not liable for *kereis* for doing so. *Tosafos Yom Tov* is stating that the fact that the Inner Courtyard will not encompass the full 135 cubits of width of the Courtyard in the Second *Beis HaMikdash* appears to support *Ra'avad’s* assertion that the boundaries of the sacred portions of the *Beis HaMikdash* will be redefined in the Ultimate Future.
+If so, these concepts appear to support the approach of *Ra’avad,* who objects to *Rambam’s* ruling that the holiness of the *Beis HaMikdash* and Jerusalem remain in the present age and indeed, will continue in the Ultimate Future.⁵⁶ *Ra’avad* continues: Furthermore, I maintain that even the statement of Rabbi Yossi, “The second consecration⁵⁷ sanctified it for the Ultimate Future,” applies only to *Eretz Yisrael* as a whole, but not to Jerusalem and the *Beis HaMikdash*. For Ezra knew that [the dimensions of] the *Beis HaMikdash* and Jerusalem would change in the Ultimate Future, and [would] be sanctified again for all time…. This was revealed to me [as] the secrets of God are revealed to those who fear Him.⁵⁸ Therefore, one who enters the site of the *Beis HaMikdash* at present is not liable for *kerais.*⁵⁹
 
 footnotes:
-⁵⁶ See Hilchos Beis HaBechirah
-⁵⁷ Ra'avad
-⁵⁸ See Tehillim
-⁵⁹ It must be emphasized that although Ra'avad’s
+⁵⁶ See Hilchos Beis HaBechirah 6:14.
+⁵⁷ Ra'avad is referring to the consecration at the time of Ezra, when the Jews returned from Babylon.
+⁵⁸ See Tehillim 25:14.
+⁵⁹ It must be emphasized that although Ra'avad’s opinion is respected, it is not accepted as halachah. Hence, no leniency may be taken to ascend the Mount of the Beis HaMikdash in our present state of ritual impurity. Indeed, even Ra'avad did not say that it is permitted to ascend the Mount, only that one is not liable for kereis for doing so. Tosafos Yom Tov is stating that the fact that the Inner Courtyard will not encompass the full 135 cubits of width of the Courtyard in the Second Beis HaMikdash appears to support Ra'avad’s assertion that the boundaries of the sacred portions of the Beis HaMikdash will be redefined in the Ultimate Future.
 
 
 ###### The Third Beit HaMikdash 71:29
@@ -6566,13 +6566,13 @@ footnotes:
 ¹ דברי רבינו נפלאים מאד. וצ”ע, שהלא בכל המקומות פירוש אמה בינונית הוא אמה בת ששה ואמה קטנה היא בת חמשה. ור”י פליג רק שהכלים הם מאמה בת חמשה. וצ”ע.
 
 
-It appears that the difficulty with *Rambam’s* approach can be resolved as follows: In the Ultimate Future, the cells located near the Southern Gate of the Inner Courtyard⁶⁰ will be consecrated with the holiness of the Inner Courtyard. When the 6 cubits of the thickness of the wall of the courtyard, the 6 cubits of the cell, and the 5 cubits of the cell on both the northern and southern sides of the courtyard are added together, a total of 34 cubits will be reached.⁶¹ When we add these 34 cubits to the 100 cubits occupied by the structure of the *Beis HaMikdash,* there is only one cubit lacking from the 135 mentioned above. This one cubit distance will be made up – and indeed, exceeded – in the following manner: The *halachah* follows Rabbi Meir, who states:⁶² 17:10. “All of the cubits [mentioned in the measurements] of the Second *Beis HaMikdash* were [cubits of] average size.”⁶³ is understanding that *mishnah* as implying that these cubits were 5 handbreadths in measure. Others (Rav Ovadiah of Bartenura, *et al.* to *Keilim, loc. cit.*) interpret those cubits as also equaling 6 handbreadths. In the Future *Beis HaMikdash*, by contrast, the measurements will be made with the angel’s measuring rod, and will thus be oversized cubits, a handbreadth larger than the average-sized cubits.⁶⁴ Thus, there will be 134 extra handbreadths for the 134 cubits in the Second *Beis HaMikdash*. This equals 26 ordinary cubits and 4 handbreadths.
+It appears that the difficulty with *Rambam’s* approach can be resolved as follows: In the Ultimate Future, the cells located near the Southern Gate of the Inner Courtyard⁶⁰ will be consecrated with the holiness of the Inner Courtyard. When the 6 cubits of the thickness of the wall of the courtyard, the 6 cubits of the cell, and the 5 cubits of the cell on both the northern and southern sides of the courtyard are added together, a total of 34 cubits will be reached.⁶¹ When we add these 34 cubits to the 100 cubits occupied by the structure of the *Beis HaMikdash,* there is only one cubit lacking from the 135 mentioned above. This one cubit distance will be made up – and indeed, exceeded – in the following manner: The *halachah* follows Rabbi Meir, who states:⁶² “All of the cubits [mentioned in the measurements] of the Second *Beis HaMikdash* were [cubits of] average size.”⁶³ In the Future *Beis HaMikdash*, by contrast, the measurements will be made with the angel’s measuring rod, and will thus be oversized cubits, a handbreadth larger than the average-sized cubits.⁶⁴ Thus, there will be 134 extra handbreadths for the 134 cubits in the Second *Beis HaMikdash*. This equals 26 ordinary cubits and 4 handbreadths.
 
 footnotes:
 ⁶⁰ See sections 19-21 for a description of the cells and the structures near them.
 ⁶¹ I.e., on each side of the Courtyard, there was 6+6+5 cubits, a total of 17. When the total of the two sides are added, the sum of 34 is reached.
-⁶² Keilim
-⁶³ It appears that Tosafos Yom Tov
+⁶² Keilim 17:10.
+⁶³ It appears that Tosafos Yom Tov is understanding that mishnah as implying that these cubits were 5 handbreadths in measure. Others (Rav Ovadiah of Bartenura, et al. to Keilim, loc. cit.) interpret those cubits as also equaling 6 handbreadths.
 ⁶⁴ See the Introduction at the beginning of the text, which explains that ordinary cubits equal 5 handbreadths and these oversized cubits will equal 6 handbreadths.
 
 
@@ -6584,13 +6584,13 @@ footnotes:
 וּלְפִי זֶה לֹא הָיָה לָנוּ לְהַרְבּוֹת וּלְהַכְנִיס כָּל הַתָּאִים וְכָתְלֵיהֶם בִּקְדֻשַּׁת הָעֲזָרָה, שֶׁהֲרֵי הָעֲזָרָה בְּעַצְמָהּ הִיא ק' [אַמּוֹת, שֶׁהֵם ת"ר] טְפָחִים, שֶׁהֵם עֶשְׂרִים אַמּוֹת בֵּינוֹנִית יְתֵרִים עַל ק' אַמָּה שֶׁבְּבַיִת שֵׁנִי. וְלֹא נֶחְסָר הַמְקֻדָּשׁ כִּי אִם ט"ו אַמּוֹת, וְחֶלְקָם מִכָּאן וּמִכָּאן לֹא יַגִּיעוּ כִּי אִם עַד אַמָּה וּמֶחֱצָה לְתוֹךְ הַתָּאִים. אֶלָּא שֶׁבְּמַה שֶּׁפֵּרַשְׁנוּ יֵשׁ לָנוּ דָּבָר מְסֻמָּן אֶל הַקֹּדֶשׁ. וּמִשּׁוּם כָּךְ לֹא רָצִינוּ לְהוֹצִיא אֲפִלּוּ כָּתְלֵי הַתָּאִים, לְפִי שֶׁעַל כָּל פָּנִים בִּכְלוֹת הַתָּאִים שֶׁבְּכֶתֶף הַשַּׁעַר לַמַּעֲרָב, הוּא ד' אַמּוֹת וּמֶחֱצָה חוֹמָה מִבְּלִי תָּאִים כִּדְפֵרַשְׁתִּי סִימָן כ"א. וְהוּא מֵהָאֹרֶךְ שֶׁל הַקפ"ז, וְשָׁם יוֹצֵא הַקְּדֻשָּׁה אַמָּה וּמֶחֱצָה, וְאֵין שָׁם דָּבָר נִסְמָן אֶל הַקְּדֻשָּׁה. לְפִיכָךְ אָמַרְנוּ שֶׁהַקְּדֻשָּׁה שֶׁלֶּעָתִיד תִּהְיֶה אַף בְּכָתְלֵי הַתָּאִים. וְהִנֵּה יֵשׁ מָקוֹם מְסֻמָּן מִבַּחוּץ דְּהַיְנוּ עַד כְּנֶגֶד כְּלוֹת כָּתְלֵי הַתָּאִים. וְאַף עַל פִּי שֶׁהוֹסַפְנוּ הַרְבֵּה אֵין בְּכָךְ כְּלוּם, כְּמוֹ שֶׁבָּאֹרֶךְ גַּם כֵּן נִתּוֹסֵף עַל כָּל פָּנִים. וְכֵן בָּרֹחַב מַה שֶּׁכְּנֶגֶד הַהֵיכָל, שֶׁרַשָּׁאִין לְהוֹסִיף עַל הָעֲזָרָה כְּדִתְנַן בְּפֶרֶק קַמָּא דְּסַנְהֶדְרִין (ב.) וּבְפֶרֶק ב' דִּשְׁבוּעוֹת (יד.).
 
 
-Indeed, according to this reckoning, it would not have been necessary to include the entire area of the cells and their walls in the holiness of the Inner Courtyard. To explain: The Inner Courtyard was itself 100 cubits. In the Future *Beis HaMikdash,* this area will be measured with oversized cubits. Thus, the Inner Courtyard will measure 600 handbreadths. When that figure is calculated in ordinary 5-handbreadth cubits, it equals 120 cubits. Thus only 15 cubits are missing from the 135 cubits of the Second *Beis HaMikdash*. When they are divided in half, that measure will extend only a cubit and a half into the cells.⁶⁵ deducted the width of the cell walls, which was 6 cubits each. Nevertheless, there is an advantage to the previous explanation, because it provides a clear line of demarcation for the end of the consecrated portion. Therefore, we did not desire to exclude even the walls of the cells. To clarify the reason for that: At the end of the cells on the western flank of the gate, there is a four-and-a-half cubit length of wall without cells, as we explained in sec. 21. This area is included in 187 cubits of the courtyard’s length. Thus, there is another cubit and a half that the consecrated portion of the Courtyard encompassed. Without including the cells, there would be no clear demarcation for the end of the consecrated portion. Therefore, we stated that the consecrated portion would also include the walls of the cells. Thus, the consecrated area has a clearly marked border, i.e. the outer edge of the walls of the cells. Even though we have added a large portion, there is no difficulty. Indeed, additions have been made in the length and in the width of the area opposite the Sanctuary. This is possible because it is permitted to add to the dimensions of the courtyard,⁶⁶ as stated in Tractate *Sanhedrin*⁶⁷ 2a. and Tractate *Shevuos.*⁶⁸ 14a.
+Indeed, according to this reckoning, it would not have been necessary to include the entire area of the cells and their walls in the holiness of the Inner Courtyard. To explain: The Inner Courtyard was itself 100 cubits. In the Future *Beis HaMikdash,* this area will be measured with oversized cubits. Thus, the Inner Courtyard will measure 600 handbreadths. When that figure is calculated in ordinary 5-handbreadth cubits, it equals 120 cubits. Thus only 15 cubits are missing from the 135 cubits of the Second *Beis HaMikdash*. When they are divided in half, that measure will extend only a cubit and a half into the cells.⁶⁵ Nevertheless, there is an advantage to the previous explanation, because it provides a clear line of demarcation for the end of the consecrated portion. Therefore, we did not desire to exclude even the walls of the cells. To clarify the reason for that: At the end of the cells on the western flank of the gate, there is a four-and-a-half cubit length of wall without cells, as we explained in sec. 21. This area is included in 187 cubits of the courtyard’s length. Thus, there is another cubit and a half that the consecrated portion of the Courtyard encompassed. Without including the cells, there would be no clear demarcation for the end of the consecrated portion. Therefore, we stated that the consecrated portion would also include the walls of the cells. Thus, the consecrated area has a clearly marked border, i.e. the outer edge of the walls of the cells. Even though we have added a large portion, there is no difficulty. Indeed, additions have been made in the length and in the width of the area opposite the Sanctuary. This is possible because it is permitted to add to the dimensions of the courtyard,⁶⁶ as stated in Tractate *Sanhedrin*⁶⁷ and Tractate *Shevuos.*⁶⁸
 
 footnotes:
-⁶⁵ Tosafos Yom Tov
+⁶⁵ Tosafos Yom Tov deducted the width of the cell walls, which was 6 cubits each.
 ⁶⁶ However, it is not permitted to subtract from the courtyard's dimensions.
-⁶⁷ See Sanhedrin
-⁶⁸ See Shevuos
+⁶⁷ See Sanhedrin 2a.
+⁶⁸ See Shevuos 14a.
 
 
 ###### The Third Beit HaMikdash 71:31
@@ -6601,13 +6601,13 @@ footnotes:
 אַךְ לְר' יְהוּדָה דְּפָלִיג בְּמַסֶּכֶת כֵּלִים (שם) אַר' מֵאִיר, וּסְבִירָא לֵיהּ דִּבְבַיִת שֵׁנִי נַמִּי כָּל אַמָּה שֶׁל בִּנְיָן בְּבַת שִׁשָּׁה, קַשְׁיָא הָאַמָּה הַחֲסֵרָה לָנוּ מֵהַקְּדֻשָּׁה לֶעָתִיד, אִם לֹא שֶׁנֹּאמַר דְּרַבִּי יְהוּדָה סְבִירָא לֵיהּ כְּר' אֱלִיעֶזֶר (שבועות טז. ועי"ש) דְּלֹא קִדְּשָׁהּ לֶעָתִיד. אִי נַמִּי, יוּכַל לִהְיוֹת שֶׁיִּהְיוּ שָׁם רָאשֵׁי פְּסֵפָסִין מַבְדִּילִין לְהֶכֵּר, כְּהַהִיא דִּתְנַן בְּרֵישׁ מִדּוֹת (מ"ו) בְּרָאשֵׁי פְּסֵפָסִין שֶׁמַּבְדִּילִין בְּלִשְכוֹת בֵּית הַמּוֹקֵד בֵּין מְקוֹם קֹדֶשׁ לְחֹל. וּכְדִתְנַן נַמִּי בְּמִדּוֹת פ"ד (מ"ה) בַּעֲלִיַּת קָדְשֵׁי קֳדָשִׁים שֶׁהִיא מֻבְדֶּלֶת בִּפְסֵפָסִין. וּבְדִבְרֵי תַּנָּא קַמָּא דְּרַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב בְּפֶרֶק ב' (מ"ו) שֶׁהָיוּ פְּסֵפָסִין לְהַבְדִּיל בֵּין עֶזְרַת כֹּהֲנִים לְעֶזְרַת יִשְׂרָאֵל.
 
 
-Nevertheless, Rabbi Yehudah differs with Rabbi Meir in Tractate *Keilim,* and maintains that even in the Second *Beis HaMikdash* all of the cubits were equal to six handbreadths. Thus according to Rabbi Yehudah, the lack of a cubit in the Future *Beis HaMikdash* presents a question. It is possible to say that Rabbi Yehudah follows the perspective of Rabbi Eliezer,⁶⁹ 16a. who maintains that when Ezra consecrated the Second *Beis HaMikdash* he did not intend to include the Future *Beis HaMikdash*. Alternatively, it is possible to say that there will be marking posts in the Future *Beis HaMikdash* compound to make a distinction, as the *Mishnah* teaches in Tractate *Middos*⁷⁰ 1:6. with regard to the Chamber of the Hearth: “There were marking posts that separated the consecrated [chambers] from those which were not consecrated.” Similarly, later in that tractate,⁷¹ 4:5. it mentions that there were marking posts in the second story of the building of the *Beis HaMikdash* to differentiate between the portion above the Sanctuary and that above the Holy of Holies. And the Sage who differs with Rabbi Eliezer ben Yaakov states⁷² 2:6. that there were marking posts in the Courtyard of the *Beis HaMikdash* to distinguish between the Courtyard of the *Kohanim* and the Courtyard of the Israelites.
+Nevertheless, Rabbi Yehudah differs with Rabbi Meir in Tractate *Keilim,* and maintains that even in the Second *Beis HaMikdash* all of the cubits were equal to six handbreadths. Thus according to Rabbi Yehudah, the lack of a cubit in the Future *Beis HaMikdash* presents a question. It is possible to say that Rabbi Yehudah follows the perspective of Rabbi Eliezer,⁶⁹ who maintains that when Ezra consecrated the Second *Beis HaMikdash* he did not intend to include the Future *Beis HaMikdash*. Alternatively, it is possible to say that there will be marking posts in the Future *Beis HaMikdash* compound to make a distinction, as the *Mishnah* teaches in Tractate *Middos*⁷⁰ with regard to the Chamber of the Hearth: “There were marking posts that separated the consecrated [chambers] from those which were not consecrated.” Similarly, later in that tractate,⁷¹ it mentions that there were marking posts in the second story of the building of the *Beis HaMikdash* to differentiate between the portion above the Sanctuary and that above the Holy of Holies. And the Sage who differs with Rabbi Eliezer ben Yaakov states⁷² that there were marking posts in the Courtyard of the *Beis HaMikdash* to distinguish between the Courtyard of the *Kohanim* and the Courtyard of the Israelites.
 
 footnotes:
-⁶⁹ See Shevuos
-⁷⁰ Middos
-⁷¹ Ibid.
-⁷² Ibid.
+⁶⁹ See Shevuos 16a.
+⁷⁰ Middos 1:6.
+⁷¹ Ibid. 4:5.
+⁷² Ibid. 2:6.
 
 
 ###### The Third Beit HaMikdash 71:32
@@ -6636,15 +6636,15 @@ footnotes:
 ² כדאמרינן (סוכה ז:) גברא באמתא יתיב.
 
 
-“In front of the chambers, there was a passageway ten cubits wide leading to the inner area¹ via a space of one cubit.”² 42:4. To explain: it was impossible to enter the Twenty Cubit Space between the chambers and the cells, via the Inner Courtyard or via the Outer Courtyard. The Inner Courtyard measured 100 cubits by 100 cubits in front of the building of the *Beis HaMikdash* to the east.³ 40:47. Now, it is written:⁴ 21:14. “The width of the House to the east was 100 cubits.” Thus, the width of the building matches the width of the Courtyard. The 5 cubits of the Twenty Cubit Space which extended beyond the fifteen cubits of *Beis HaChalifos* on either side were closed off by the width of the wall – 6 cubits wide – that separated between the Outer Courtyard and the Inner Courtyard when coming from the east to the west. If so, there would not be an entrance to that Twenty Cubit Space unless there was a space for a slanted⁵ passageway that entered the wall. This slanted passageway would be located where the wall between the Inner and the Outer Courtyard ended. The passageway would be located in the thickness of the wall, and would be a cubit wide, of sufficient width to enable a person to enter.⁶ 7b states, an ordinary person is a cubit wide. One would enter the 5-cubit space between the wall of *Beis HaChalifos* and the chambers, and proceed westward 10 cubits within that space. After 10 cubits, *Beis HaChalifos* ended. This is the meaning of the phrase, “a passageway 10 cubits wide.” From that point on, there was a twenty-cubit space between the chambers and the side-chambers adjacent to the Sanctuary. Why was this passageway described as 10 cubits wide? Seemingly, it would have been more proper to say, “ten cubits long.” Nevertheless, the term “wide” was used because the passageway ran from east to west, adjacent to *Beis HaChalifos. Beis HaChalifos* measured 15 cubits from north to south. Since the distance from north to south was longer than the distance from east to west, the 10 cubits that *Beis HaChalifos* ran from east to west is described as its width. Similarly, the distance 15-cubit distance from north to south is described as the length because it is a larger distance. This is *Rashi’s* understanding of the verse.
+“In front of the chambers, there was a passageway ten cubits wide leading to the inner area¹ via a space of one cubit.”² To explain: it was impossible to enter the Twenty Cubit Space between the chambers and the cells, via the Inner Courtyard or via the Outer Courtyard. The Inner Courtyard measured 100 cubits by 100 cubits in front of the building of the *Beis HaMikdash* to the east.³ Now, it is written:⁴ “The width of the House to the east was 100 cubits.” Thus, the width of the building matches the width of the Courtyard. The 5 cubits of the Twenty Cubit Space which extended beyond the fifteen cubits of *Beis HaChalifos* on either side were closed off by the width of the wall – 6 cubits wide – that separated between the Outer Courtyard and the Inner Courtyard when coming from the east to the west. If so, there would not be an entrance to that Twenty Cubit Space unless there was a space for a slanted⁵ passageway that entered the wall. This slanted passageway would be located where the wall between the Inner and the Outer Courtyard ended. The passageway would be located in the thickness of the wall, and would be a cubit wide, of sufficient width to enable a person to enter.⁶ One would enter the 5-cubit space between the wall of *Beis HaChalifos* and the chambers, and proceed westward 10 cubits within that space. After 10 cubits, *Beis HaChalifos* ended. This is the meaning of the phrase, “a passageway 10 cubits wide.” From that point on, there was a twenty-cubit space between the chambers and the side-chambers adjacent to the Sanctuary. Why was this passageway described as 10 cubits wide? Seemingly, it would have been more proper to say, “ten cubits long.” Nevertheless, the term “wide” was used because the passageway ran from east to west, adjacent to *Beis HaChalifos. Beis HaChalifos* measured 15 cubits from north to south. Since the distance from north to south was longer than the distance from east to west, the 10 cubits that *Beis HaChalifos* ran from east to west is described as its width. Similarly, the distance 15-cubit distance from north to south is described as the length because it is a larger distance. This is *Rashi’s* understanding of the verse.
 
 footnotes:
 ¹ This is referring to the Twenty Cubit Space between the building of the Sanctuary and the chambers mentioned in sec. 70.
-² Yechezkel
-³ Ibid.
-⁴ Ibid.
+² Yechezkel 42:4.
+³ Ibid. 40:47.
+⁴ Ibid. 21:14.
 ⁵ Here, the term מְשַׁפֵּעַ, translated as “slanted,” implies not only a slanted at an angle, but also inclined upward because the Twenty Cubit Space was on a higher portion of the Temple Mount.
-⁶ As Sukkah
+⁶ As Sukkah 7b states, an ordinary person is a cubit wide.
 
 
 ###### The Third Beit HaMikdash 72:2
@@ -6683,10 +6683,10 @@ For this reason, the entrances from the chambers to the courtyard and to the Twe
 **"וּמִתַּחַת** הַלְּשָׁכוֹת הָאֵלֶּה הַמֵּבִוא מֵהַקָּדִים בְּבֹאוֹ לָהֵנָּה מֵהֶחָצֵר הַחִצֹנָה בְּרֹחַב גֶּדֶר הֶחָצֵר דֶּרֶךְ הַקָּדִים אֶל פְּנֵי הַגִּזְרָה וְאֶל פְּנֵי הַבִּנְיָן, לְשָׁכוֹת. וְדֶרֶךְ לִפְנֵיהֶם כְּמַרְאֵה הַלְּשָׁכוֹת אֲשֶׁר דֶּרֶךְ הַצָּפוֹן, כְּאָרְכָּן כֵּן רָחְבָּן. וְכֹל מוֹצָאֵיהֶן וּכְמִשְׁפְּטֵיהֶן וּכְפִתְחֵיהֶן, וּכְפִתְחֵי הַלְּשָׁכוֹת אֲשֶׁר דֶּרֶךְ הַדָּרוֹם, פֶּתַח בְּרֹאשׁ דָּרֶךְ, דֶּרֶךְ בִּפְנֵי הַגְּדֶרֶת הֲגִינָה דֶּרֶךְ הַקָּדִים בְּבוֹאָן" (יחזקאל מב, ט-יב).
 
 
-Lower [on the mountain] than these chambers, as one comes from the east, approaching from the Outer Courtyard, along the width of the eastern wall of the courtyard, facing the edifice and the building, there were chambers. There was a passageway before them whose appearance was like the appearance of the chambers on the north, resembling their length, their width, all their exits, their dimensions, and their entrances resembling the entrances of the chambers to the south. There was an entrance at the beginning of the passageway, the passageway before the platform of the musicians, on the east, as one approaches.¹ 42:9-12.
+Lower [on the mountain] than these chambers, as one comes from the east, approaching from the Outer Courtyard, along the width of the eastern wall of the courtyard, facing the edifice and the building, there were chambers. There was a passageway before them whose appearance was like the appearance of the chambers on the north, resembling their length, their width, all their exits, their dimensions, and their entrances resembling the entrances of the chambers to the south. There was an entrance at the beginning of the passageway, the passageway before the platform of the musicians, on the east, as one approaches.¹
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 42:9-12.
 
 
 ###### The Third Beit HaMikdash 73:2
@@ -6816,10 +6816,10 @@ footnotes:
 **וְהַשְׁתָּא** אָתִי שַׁפִּיר מַה שֶּׁכָּתַב רַשִׁ"י ז"ל כְּנֶגֶד הַגִּזְרָה וְהַבִּנְיָן שֶׁבַּפְּנִימִית. לְפִי שֶׁנִּתְבָּאֵר, שֶׁהָיוּ בְּנוּיִין כְּנֶגֶד הַחוֹמָה שֶׁל הַפְּנִימִית וְלֹא שֶׁהִתְחִילוּ בְּמִקְצוֹעַ מַמָּשׁ. וְשָׁם בְּנוּיִין אוּלָמוֹת בִּפְנִים כִּדְפֵרַשְׁתִּי סִימָן כ"א, וְהִנֵּה הַלְּשָׁכוֹת בְּעַצְמָן בְּנוּיִין כְּנֶגְדָּן. אֲבָל כְּשֶׁיִּהְיוּ הַלְּשָׁכוֹת מַתְחִילִין בַּמִּקְצוֹעַ אוֹ מִלִּפְנֵי כֹּתֶל הֶחָצֵר הַמִּזְרָחִית כִּדְסָלְקָא אַדַעְתִּין, אַף עַל פִּי שֶׁגַּם לְשָׁם אוּלָמוֹת כִּדְפֵרַשְׁתִּי הָתָם, עִם כָּל זֶה אֵין מֵהַלְּשָׁכוֹת כְּנֶגְדָּן, כִּי אִם כֹּתֶל שֶׁלָּהֶם בְּסוֹפָן. אֲבָל עַכְשָׁו הֵם בְּנוּיִין בְּמִקְצָתָן כְּנֶגְדָּן, כְּמוֹ שֶׁאוֹתָן שֶׁלְּמַעְלָה בְּנוּיִין כְּנֶגֶד הַבַּיִת בְּאֹפֶן זֶה.
 
 
-On this basis, we can understand *Rashi’s* explanation of the phrase, “facing the edifice and the building.”⁷ 42:10. As explained, these chambers are built alongside the wall of the Inner Courtyard, and do not begin at the corner of the courtyard. Instead, the chambers are positioned slightly northward. As stated in sec. 21, there are vestibules built there, on the inside, alongside that wall. Thus, the chambers are built opposite these vestibules. If, however, the chambers began at the corners or before the eastern wall of the Inner Courtyard as was supposed, even though vestibules are also situated there, as explained in that section, the chambers themselves would not be facing the vestibules, only the end of their walls.
+On this basis, we can understand *Rashi’s* explanation of the phrase, “facing the edifice and the building.”⁷ As explained, these chambers are built alongside the wall of the Inner Courtyard, and do not begin at the corner of the courtyard. Instead, the chambers are positioned slightly northward. As stated in sec. 21, there are vestibules built there, on the inside, alongside that wall. Thus, the chambers are built opposite these vestibules. If, however, the chambers began at the corners or before the eastern wall of the Inner Courtyard as was supposed, even though vestibules are also situated there, as explained in that section, the chambers themselves would not be facing the vestibules, only the end of their walls.
 
 footnotes:
-⁷ Yechezkel
+⁷ Yechezkel 42:10.
 
 
 ###### The Third Beit HaMikdash 73:12
@@ -6844,11 +6844,11 @@ footnotes:
 ¹ כוונת רבינו נראה שלפי פרש”י הכוונה במ”ש אל פני הגזרה וגו’ הבנין וגו’, פירושו שלשכות אלו אינם למזרח ממש אלא שחופפים אל הגזרה והבנין. ולפי”ז צ”ל שהגזרה הוא החצר והבנין קאי על אולמות שנמצאים בחלל חומת החצר הפנימית (או על התאים) ותחילת הלשכות מחוץ לחומה חופפין להם. אולם רבינו ממאן לפרש כן שהרי מצינו בכתוב (נתפרש לעיל סימן ס”ד-ס”ט) שהגזרה הכוונה לבנין הבית עצמו והבנין הכוונה על התאים מסביבות הגזרה. לכן מפרש רבינו שפירוש הכתוב כאן אל הגזרה וגו’ - לא שחופפין להם, אלא שמשוכין הלשכות כלפי מערב לכיוון הגזרה והבנין שהוא אותו בנין וגזרה הנ”ל, מבנה ההיכל והתאים.
 
 
-Nevertheless, according to my humble understanding, it appears that the phrase, “facing the edifice and the building,” is intended to highlight the concept stated above: that these chambers are positioned westward, behind the eastern wall. Their length of 100 cubits does not run entirely parallel to the 100 cubit length of the courtyard in front of the eastern wall. True, they are introduced with the phrase, “as one comes from east.”⁸:9. Nevertheless, they do not begin at the easternmost point of that courtyard, occupying the entire length of that courtyard, but rather are set back a bit. Thus, they are positioned toward “the edifice,” i.e., the building of the *Beis HaMikdash,* and “the structure,” i.e. the side-chambers that surround that building, as *Rashi* explains in his interpretation of the phrase,⁹. 41:12. “the building that was on the outer side of the edifice,” as cited in sec. 64. Thus, the intent of the phrase here is that these chambers are positioned westward, toward the outer side of the edifice.
+Nevertheless, according to my humble understanding, it appears that the phrase, “facing the edifice and the building,” is intended to highlight the concept stated above: that these chambers are positioned westward, behind the eastern wall. Their length of 100 cubits does not run entirely parallel to the 100 cubit length of the courtyard in front of the eastern wall. True, they are introduced with the phrase, “as one comes from east.”⁸ Nevertheless, they do not begin at the easternmost point of that courtyard, occupying the entire length of that courtyard, but rather are set back a bit. Thus, they are positioned toward “the edifice,” i.e., the building of the *Beis HaMikdash,* and “the structure,” i.e. the side-chambers that surround that building, as *Rashi* explains in his interpretation of the phrase,⁹ “the building that was on the outer side of the edifice,” as cited in sec. 64. Thus, the intent of the phrase here is that these chambers are positioned westward, toward the outer side of the edifice.
 
 footnotes:
-⁸ Ibid.
-⁹ Ibid
+⁸ Ibid.:9.
+⁹ Ibid. 41:12.
 
 
 ###### The Third Beit HaMikdash 73:14
@@ -6873,10 +6873,10 @@ footnotes:
 ¹ מדברי רבינו משמע שהדרך להיכנס מלשכות אלו לעזרה היה בראש לשכות אלו. דהיינו שהיה פתח מחומת הלשכות ובחומת החצר הפנימית, המוליך אל תוך שטח העזרה, מרחק ארבע אמות ומחצה למערב ממזרח העזרה. משם הדרך מובילה לעזרת כהנים, שתחילת גבולו הוא בדוכן שנקרא בכתוב “גדרת הגינה”. וכנראה פתחים אלו משמשים לכניסת ישראל לעזרה.
 
 
-The above also enables one to understand the phrase,¹⁰ 42:12. “There was an entrance at the beginning of the pathway, the pathway before the platform of the musicians.” *Rashi* interprets this phrase as meaning that these chambers had an entrance at the beginning of the pathway before the *Duchan,* the musicians’ platform. The place where the chambers begin is at the place where the cells end. This place is parallel to a point 4½ cubits from the beginning of the Inner Courtyard, as will be explained in sec. 74. The entrance leading from the chamber to the Inner Courtyard opens up at, “the pathway before the platform of the musicians,” i.e., the *Duchan.* The entire area through which the Israelites were allowed to enter leads to the *Duchan,* which is positioned beyond this area. As explained in sec. 26, there were 17 cubits from the entrance to the Inner Courtyard until the *Duchan.* Thus, the entrance that was within the first 4½ cubits was, “at the beginning of the pathway” leading to the *Duchan.*
+The above also enables one to understand the phrase,¹⁰ “There was an entrance at the beginning of the pathway, the pathway before the platform of the musicians.” *Rashi* interprets this phrase as meaning that these chambers had an entrance at the beginning of the pathway before the *Duchan,* the musicians’ platform. The place where the chambers begin is at the place where the cells end. This place is parallel to a point 4½ cubits from the beginning of the Inner Courtyard, as will be explained in sec. 74. The entrance leading from the chamber to the Inner Courtyard opens up at, “the pathway before the platform of the musicians,” i.e., the *Duchan.* The entire area through which the Israelites were allowed to enter leads to the *Duchan,* which is positioned beyond this area. As explained in sec. 26, there were 17 cubits from the entrance to the Inner Courtyard until the *Duchan.* Thus, the entrance that was within the first 4½ cubits was, “at the beginning of the pathway” leading to the *Duchan.*
 
 footnotes:
-¹⁰ Ibid.
+¹⁰ Ibid. 42:12.
 
 
 ###### The Third Beit HaMikdash 73:16
@@ -6898,13 +6898,13 @@ Nevertheless, there is a difficulty regarding *Rashi’s* interpretation of the 
 קַשְׁיָא לְפֵרוּשׁוֹ זֶה, לָמָּה תְּלָאָן הַכָּתוּב [לְ]פִּתְחֵי לְשָׁכוֹת אֵלּוּ בְּפִתְחֵי לִשְׁכוֹת הַדָּרוֹם. וְהִנֵּה אוֹתָן הַלְּשָׁכוֹת סְתוּמִין בַּכָּתוּב בִּלְתִּי מְפֹרָשִׁין בְּהֶדְיָא, כְּמוֹ אוֹתָן שֶׁבַּצָּפוֹן, כְּמוֹ שֶׁהֻצְרַכְנוּ לְהוֹכִיחַ בְּסוֹף סִימָן ע"א שֶׁיֵּשׁ לְשָׁכוֹת אֶל הַדָּרוֹם. וְעוֹד שֶׁאַף אֵלּוּ הַתַּחְתּוֹנִים דִּבְהוּ מִשְׁתָּעִי קְרָא, מַיְרִי נַמִּי בַּצְּפוֹנִית כְּמוֹ שֶׁכָּתוּב (יחזקאל מב, ט) "וּמִתַּחַת לְשָׁכוֹת הָאֵלֶּה", וּלְפָנָיו לֹא נִזְכְּרוּ וְלֹא נִרְמְזוּ הַדְּרוֹמִית עַד אַחַר כָּךְ, שֶׁאָמַר (יחזקאל מב, יג) "לִשְׁכוֹת הַצָּפוֹן לִשְׁכוֹת הַדָּרוֹם". וְעוֹד שֶׁהַדֶּרֶךְ חֲמִשִּׁים חָצֵר שֶׁלִּפְנֵיהֶם תְּלָאוֹ הַכָּתוּב בְּלִשְכוֹת צְפוֹנִיּוֹת שֶׁלְּמַעְלָה, כְּמוֹ שֶׁכָּתוּב (יחזקאל מב, יא) "וְדֶרֶךְ לִפְנֵיהֶם כְּמַרְאֵה הַלְּשָׁכוֹת אֲשֶׁר דֶּרֶךְ הַצָּפוֹן". וְלָמָּה לֹא יַעֲשֶׂה כֵּן בְּפִתְחֵיהֶן, לִתְלוֹתָן בַּצְּפוֹנִית גַּם כֵּן.
 
 
-Why did Scripture describe the entrance to these chambers by comparing them to the chambers on south[west], which, unlike those in the north[west], were not discussed previously in the narrative? Indeed, in sec. 71, it was necessary to bring proofs that there were such chambers in the south[west].¹¹ Moreover, even when describing these lower chambers, the narrative refers to the northern chambers, stating,¹² 42:9. “Lower [on the mountain] than these chambers.” The southern chambers were not mentioned or even alluded to until this verse. Only in the following verse¹³ 42:13. does the narrative mention these chambers, speaking of “the northern chambers and the southern chambers.” Moreover, the fact that there is a courtyard 50 cubits long in front of this chamber is derived from the fact that there was such a space in the north, as the verse states,¹⁴ 42:11. “There was a passageway before them whose appearance was resembled that of the chambers on the north.” Why, then, weren’t the entrances also associated with those of the northern chambers?
+Why did Scripture describe the entrance to these chambers by comparing them to the chambers on south[west], which, unlike those in the north[west], were not discussed previously in the narrative? Indeed, in sec. 71, it was necessary to bring proofs that there were such chambers in the south[west].¹¹ Moreover, even when describing these lower chambers, the narrative refers to the northern chambers, stating,¹² “Lower [on the mountain] than these chambers.” The southern chambers were not mentioned or even alluded to until this verse. Only in the following verse¹³ does the narrative mention these chambers, speaking of “the northern chambers and the southern chambers.” Moreover, the fact that there is a courtyard 50 cubits long in front of this chamber is derived from the fact that there was such a space in the north, as the verse states,¹⁴ “There was a passageway before them whose appearance was resembled that of the chambers on the north.” Why, then, weren’t the entrances also associated with those of the northern chambers?
 
 footnotes:
 ¹¹ See pp. 235-236.
-¹² Yechezkel
-¹³ Ibid.
-¹⁴ Ibid.
+¹² Yechezkel 42:9.
+¹³ Ibid. 42:13.
+¹⁴ Ibid. 42:11.
 
 
 ###### The Third Beit HaMikdash 73:18
@@ -6915,10 +6915,10 @@ footnotes:
 לָכֵן נִרְאֶה כְּפֵרוּשׁ הַמְּתַרְגֵּם שֶׁתִּרְגֵּם (יחזקאל מב, יב) וּכְתַרְעֵי לִשְׁכָּתָא דִּפְתִיחַ לְאֹרַח דָּרוֹמָא. רָצָה בָּזֶה שֶׁמַּה שֶּׁאָמַר הַכָּתוּב אֲשֶׁר דֶּרֶךְ הַדָּרוֹם אֵינוֹ מוּסָב עַל תֵּבַת הַלְּשָׁכוֹת, אֶלָּא עַל תֵּבַת וּכְפִתְחֵי. לוֹמַר שֶׁכְּפִתְחֵי הַלְּשָׁכוֹת הַפְּתוּחִים לַדָּרוֹם, וּלְעוֹלָם בַּלְּשָׁכוֹת הַצְּפוֹנִיּוֹת מַיְרִי, וְלָהֶם פְּתָחִים אֶל אֲוִיר הָעֶשְׂרִים שֶׁבֵּינֵיהֶם לְבֵין הַתָּאִים כִּדְפֵרַשְׁתִּי בְּסִימָן ע"א, וְהוּא דָּרוֹם שֶׁלָּהֶן. וְאָמַר שֶׁאַף אֵלּוּ הֵן פְּתוּחִים לְאוֹתוֹ הָרוּחַ, וְשָׁם יֵשׁ לָהֶן "פֶּתַח בְּרֹאשׁ דָרֶךְ וְגוֹ'". וּלְפִיכָךְ לָא סַגִּי לֵיהּ בְּמַה שֶּׁאָמַר קֹדֶם זֶה הַכָּתוּב וּכְפִתְחֵיהֶן, לְפִי שֶׁבָּא עַכְשָׁיו לְבָאֵר פֶּתַח יְתֵירָה שֶׁהָיָה לָהֶם "בְּרֹאשׁ דָּרֶךְ".
 
 
-Therefore, it appears that the verse should be understood according to *Targum Yonason’s* interpretation:¹⁵ 42:12. “**Resembling the gates of the chambers that opened to the pathway on the south.**” The words “**on the south**” do not refer to the chambers but to the entrances. The intent is that the chamber’s entrances open to the south. Therefore, the chamber to which reference is being made is the northern chamber. It has entrances leading to the Twenty Cubit Space between it and the cells which are to its south, as explained in sec. 71. Similarly, the verse is teaching that the lower chambers also opened to the south. In that direction, they had “**an entrance at the beginning of the pathway**,” leading to the Inner Courtyard. Therefore, the previous mention of the entrances in the narrative is not sufficient, for the phrase in this verse is teaching that the chamber had an additional entrance at the beginning of the pathway. Thus, the verse is teaching that just as the upper northern chambers had an entrance to the south leading to the Twenty Cubit Space, as we explained, so too, the lower chambers had an entrance to the south. In addition, the lower chambers had another entrance “**at the beginning of the pathway**.”
+Therefore, it appears that the verse should be understood according to *Targum Yonason’s* interpretation:¹⁵ “**Resembling the gates of the chambers that opened to the pathway on the south.**” The words “**on the south**” do not refer to the chambers but to the entrances. The intent is that the chamber’s entrances open to the south. Therefore, the chamber to which reference is being made is the northern chamber. It has entrances leading to the Twenty Cubit Space between it and the cells which are to its south, as explained in sec. 71. Similarly, the verse is teaching that the lower chambers also opened to the south. In that direction, they had “**an entrance at the beginning of the pathway**,” leading to the Inner Courtyard. Therefore, the previous mention of the entrances in the narrative is not sufficient, for the phrase in this verse is teaching that the chamber had an additional entrance at the beginning of the pathway. Thus, the verse is teaching that just as the upper northern chambers had an entrance to the south leading to the Twenty Cubit Space, as we explained, so too, the lower chambers had an entrance to the south. In addition, the lower chambers had another entrance “**at the beginning of the pathway**.”
 
 footnotes:
-¹⁵ Ibid,
+¹⁵ Ibid, 42:12.
 
 
 ###### The Third Beit HaMikdash 73:19
@@ -6968,12 +6968,12 @@ footnotes:
 ³ שהרי חומות החצר הפנימית מסתיימות במזרח הבית ובמערב הבית יש רק החומה המערבית של התצר החיצונה, כמו שהולך ומבאר בסמוך.
 
 
-In sec. 71, we stated that the Future *Beis HaMikdash* will also have empty space behind the Holy of Holies. Tractate *Middos* states,¹ 5:1. “There were 11 cubits behind the Holy of Holies.” It is possible to say that these 11 cubits correspond to the 11 cubits of the Courtyard of the Israelites, since according to *Rambam,* Israelites were also permitted to proceed behind the Holy of Holies.² work has not been located. See *Yoma* 21a. Following that logic, one can postulate that in the Future *Beis HaMikdash*, there will be 17 cubits of empty space behind the Holy of Holies. This will correspond to the 17 cubits of space where Israelites will be allowed to proceed in the future structure’s Courtyard, as explained in sec. 26. It is true that the area behind the Holy of Holies in the Future *Beis HaMikdash* will be much longer than the corresponding area in the Second *Beis HaMikdash*.³, the courtyard was 135 cubits wide, while in the Future *Beis HaMikdash*, it will be 312 cubits wide. The rationale is because the area behind the future structure’s Holy of Holies will extend across the entire length of the Outer Courtyard. Nevertheless, that is not problematic, because the part of this area that is on the northern and southern sides of the Outer Courtyard will be set off, and is thus not included when calculating the area where Israelites will be able to walk.
+In sec. 71, we stated that the Future *Beis HaMikdash* will also have empty space behind the Holy of Holies. Tractate *Middos* states,¹ “There were 11 cubits behind the Holy of Holies.” It is possible to say that these 11 cubits correspond to the 11 cubits of the Courtyard of the Israelites, since according to *Rambam,* Israelites were also permitted to proceed behind the Holy of Holies.² Following that logic, one can postulate that in the Future *Beis HaMikdash*, there will be 17 cubits of empty space behind the Holy of Holies. This will correspond to the 17 cubits of space where Israelites will be allowed to proceed in the future structure’s Courtyard, as explained in sec. 26. It is true that the area behind the Holy of Holies in the Future *Beis HaMikdash* will be much longer than the corresponding area in the Second *Beis HaMikdash*.³ The rationale is because the area behind the future structure’s Holy of Holies will extend across the entire length of the Outer Courtyard. Nevertheless, that is not problematic, because the part of this area that is on the northern and southern sides of the Outer Courtyard will be set off, and is thus not included when calculating the area where Israelites will be able to walk.
 
 footnotes:
-¹ Middos
-² The source in Rambam’s
-³ I.e., in the second Beis HaMikdash
+¹ Middos 5:1.
+² The source in Rambam’s work has not been located. See Yoma 21a.
+³ I.e., in the second Beis HaMikdash, the courtyard was 135 cubits wide, while in the Future Beis HaMikdash, it will be 312 cubits wide.
 
 
 ###### The Third Beit HaMikdash 74:2
@@ -7035,10 +7035,10 @@ Based on the above, it is possible to explain the calculation made in sec. 1, th
 עַד כֹּה עֲזָרָנִי הַאֵל יִתְבָּרֵךְ בְּחַסְדּוֹ וּבְטוּבוֹ הַגָּדוֹל לְבָאֵר תְּמוּנַת הַבַּיִת בְּחַצְרוֹתָיו וְלִשְׁכוֹתָיו בִּנְיָנָיו וְתָאָיו מוֹצָאָיו וּמוֹבָאָיו, הַכֹּל בָּאֵר הֵיטֵב כְּיַד ה' הַטּוֹבָה עָלֵינוּ.
 
 
-In His great kindness and goodness until now, God has helped me explain the layout of the Future *Beis HaMikdash*, its chambers, its structures, its cells, its exits, and its entrances. Everything is thoroughly explained, inspired by the generous hand of God.⁶ 28:19.
+In His great kindness and goodness until now, God has helped me explain the layout of the Future *Beis HaMikdash*, its chambers, its structures, its cells, its exits, and its entrances. Everything is thoroughly explained, inspired by the generous hand of God.⁶
 
 footnotes:
-⁶ Cf. I Divrei HaYamim
+⁶ Cf. I Divrei HaYamim 28:19.
 
 
 ###### The Third Beit HaMikdash 74:7
@@ -7084,12 +7084,12 @@ footnotes:
 ² בפסוק זה לא מופיע שהמדה הוא בקנים אולם בסוף פרק מב מפורש שמידות של הר הבית הם חמש מאות על חמש מאות קנים. זה פי שש ממידת שטח הר הבית בבית שני, שהיה חמש מאות על חמש מאות אמה, וכמ”ש רבינו לעיל כמה פעמים.
 
 
-“This is the instruction regarding the House: On top of the mountain, its entire border all around shall be most holy. This is the instruction regarding the House.”¹ 43:12. “It was 500 [measuring rods]² 42:16-20, it is obvious that this is the intent here. by 500 [measuring rods], a square all around.”³ 45:2. We already discussed the circumference of the Temple Mount and its wall in the preface.
+“This is the instruction regarding the House: On top of the mountain, its entire border all around shall be most holy. This is the instruction regarding the House.”¹ “It was 500 [measuring rods]² by 500 [measuring rods], a square all around.”³ We already discussed the circumference of the Temple Mount and its wall in the preface.
 
 footnotes:
-¹ Yechezkel
-² This verse does not mention measuring rods explicitly. Nevertheless, from ibid.
-³ Ibid.
+¹ Yechezkel 43:12.
+² This verse does not mention measuring rods explicitly. Nevertheless, from ibid. 42:16-20, it is obvious that this is the intent here.
+³ Ibid. 45:2.
 
 
 ###### The Third Beit HaMikdash 75:2
@@ -7103,10 +7103,10 @@ footnotes:
 ¹ בפשטות אין כוונת רבינו לומר שלעתיד יהיו אלו החמשה שערים, שלא הוזכר כן בשום מקום. אלא מסתבר לומר שיהיו עוד שערים שהרי שטחו יגדל פי שש, רק שרבינו הזכיר איך היו בבית שני. אבל בציור שצייר רבינו מחלוקת התרומה הגדולה כתב שיהיו להר הבית חמשה שערים וצ”ע.
 
 
-Tractate *Middos* teaches:⁴ 1:3. There were five gates to the Temple Mount: To the south were the two Chuldah Gates; they were used to enter and to depart. To the west was the Kaiphonus Gate; it was used to enter and to depart. The Tadi Gate was to the south; it was not used for any purpose. On the Eastern Gate was the emblem of the capital Shushan. Through it, the *kohen* who would burn the red heifer, the red heifer, and all those who help in its burning depart to the Mount of Olives.
+Tractate *Middos* teaches:⁴ There were five gates to the Temple Mount: To the south were the two Chuldah Gates; they were used to enter and to depart. To the west was the Kaiphonus Gate; it was used to enter and to depart. The Tadi Gate was to the south; it was not used for any purpose. On the Eastern Gate was the emblem of the capital Shushan. Through it, the *kohen* who would burn the red heifer, the red heifer, and all those who help in its burning depart to the Mount of Olives.
 
 footnotes:
-⁴ Middos
+⁴ Middos 1:3.
 
 
 
@@ -7123,10 +7123,10 @@ footnotes:
 ¹ מגרש לו סביב - בכל ארבעת הרוחות יהיה מגרש חמשים אמה: (מצ”ד) מגרש - ענינו מקום פנוי מבלי זריעה ואילנות וכן ומגרש לערים (במדבר ל”ה): (מצ”צ)
 
 
-“There were 50 cubits of open space around it.”¹ 43:12*.* I.e., there were 50 cubits of empty space around the enclosure of the Temple Mount. The gloss of *Metzudos Tziyon* emphasizes that this land should not be planted with crops or trees.
+“There were 50 cubits of open space around it.”¹
 
 footnotes:
-¹ Yechezkel,
+¹ Yechezkel, 43:12. I.e., there were 50 cubits of empty space around the enclosure of the Temple Mount. The gloss of Metzudos Tziyon emphasizes that this land should not be planted with crops or trees.
 
 
 
@@ -7140,10 +7140,10 @@ footnotes:
 **וּמוֹתַר** הַקֹּדֶשׁ, עַד אֹרֶךְ כ"ה אֶלֶף קָנִים בְּרֹחַב עֲשֶׂרֶת אֲלָפִים שֶׁל הָרְצוּעָה הַזֹּאת שֶׁבַּצְּפוֹנִית, הַתְּרוּמָה הַגְּדוֹלָה שֶׁהִיא קֹדֶשׁ קָדָשִׁים, כְּמוֹ שֶׁזָּכַרְנוּ כָּל זֶה בִּפְתִיחַת דְּבָרֵינוּ, וְשֶׁבְּתוֹךְ רְצוּעָה זוֹ הוּא הַר הַבַּיִת בְּאֶמְצָעָהּ. וּפֵרֵשׁ הַכָּתוּב עַכְשָׁיו (יחזקאל מה, ד) מַה שֶּׁהוּא סְבִיב הַר הַבַּיִת, הַיְנוּ י"ב אֶלֶף וּמָאתַיִם וַחֲמִשִּׁים קָנִים לַמִּזְרָח, וּכְנֶגְדָּן לַמַּעֲרָב, וְהַר הַבַּיִת ה' מֵאוֹת קָנִים בָּאֶמְצַע, הֲרֵי כ"ה אֶלֶף קָנִים אֹרֶךְ. וְאַרְבַּעַת אֲלָפִים וּשְׁבַע מֵאוֹת וַחֲמִשִּׁים קָנִים לַצָּפוֹן, וּכְנֶגְדָּן לַדָּרוֹם, וְהַר הַבַּיִת חֲמֵשׁ מֵאוֹת קָנִים בָּאֶמְצַע, הֲרֵי רֹחַב עֲשֶׂרֶת אֲלָפִים קָנִים, כָּךְ הֶעֱלָה רַשִׁ"י (שם) הַחֶשְׁבּוֹן.
 
 
-The remainder of the sanctified area was the strip in the northern part of the Great *Terumah*. This strip was 25,000 measuring rods long and 10,000 measuring rods wide,¹ 45:1. and was sanctified as most holy, as we mentioned in the preface to this work. The Temple Mount was located in the center of this portion. The narrative goes on to state that the portion around the Temple Mount will be 12,250 measuring rods to the east, and that same measure to the west. The length of the Temple Mount will be 500 measuring rods. Thus, the entire area will be 25,000 measuring rods long. The area to the north will be 4,750 measuring rods wide, and there will be the same measure to the south. The Temple Mount complex will be 500 measuring rods wide, and will be located in the center of this area. Thus, the area will be 10,000 measuring rods wide. This is *Rashi’s* calculation.
+The remainder of the sanctified area was the strip in the northern part of the Great *Terumah*. This strip was 25,000 measuring rods long and 10,000 measuring rods wide,¹ and was sanctified as most holy, as we mentioned in the preface to this work. The Temple Mount was located in the center of this portion. The narrative goes on to state that the portion around the Temple Mount will be 12,250 measuring rods to the east, and that same measure to the west. The length of the Temple Mount will be 500 measuring rods. Thus, the entire area will be 25,000 measuring rods long. The area to the north will be 4,750 measuring rods wide, and there will be the same measure to the south. The Temple Mount complex will be 500 measuring rods wide, and will be located in the center of this area. Thus, the area will be 10,000 measuring rods wide. This is *Rashi’s* calculation.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 45:1.
 
 
 ###### The Third Beit HaMikdash 77:2
@@ -7157,11 +7157,11 @@ footnotes:
 ¹ לקמן בסימן פא, כשמדבר במגרש העיר, מפרש בכתוב מדות המגרש ומדת העיר והשטח לעובדי העיר. וכאן במגרש הר הבית כתוב שמדת המגרש הוא חמשים אמה, ומשמע ליה לאברבנאל שבדומה למגרש העיר, שהוא בנוסף למדות השטח סביבו, כן הוא במגרש הר הבית. ורבינו מוכיח כפירוש הרד”ק, ששטח מגרש הר הבית כלול בשטח שנים עשר אלף ומאתיים וחמשים הקנים שבמזרח ומערב, ובארבע אלף שבע מאת וחמשים הקנים שבצפון והדרום. ומה שלא מפורט כן בכתוב, הוא כיון שחשבון המגרש הוא באמות ולעומת חשבון השטח בקנים, הוא דבר מועט.
 
 
-Rav Yitzchak Abarbanel writes, “In addition to all the above, there will be the 50 cubits of the empty space around the city.” This does not appear accurate, for if it were so, the three strips of land to be separated from the Great *Terumah* will not be the same size. Instead, the strip of land designated for the *kohanim,* in which the *Beis HaMikdash* is located, will be 50 cubits longer on each of its four sides because of the extra empty space around the *Beis HaMikdash*. This is problematic because Scripture always describes the three strips as being equal, i.e., the strip for the *kohanim* and the Levites are of the same width and length,² 48:13. and the strip of the city has the same length as the other two.³ 48:10. Similarly, the narrative later combines all three strips, and describes them as a square when discussing, “the entire *Terumah*,” as will be explained in sec. 83.
+Rav Yitzchak Abarbanel writes, “In addition to all the above, there will be the 50 cubits of the empty space around the city.” This does not appear accurate, for if it were so, the three strips of land to be separated from the Great *Terumah* will not be the same size. Instead, the strip of land designated for the *kohanim,* in which the *Beis HaMikdash* is located, will be 50 cubits longer on each of its four sides because of the extra empty space around the *Beis HaMikdash*. This is problematic because Scripture always describes the three strips as being equal, i.e., the strip for the *kohanim* and the Levites are of the same width and length,² and the strip of the city has the same length as the other two.³ Similarly, the narrative later combines all three strips, and describes them as a square when discussing, “the entire *Terumah*,” as will be explained in sec. 83.
 
 footnotes:
-² See Yechezkel
-³ See Yechezkel
+² See Yechezkel 48:13.
+³ See Yechezkel 48:10.
 
 
 ###### The Third Beit HaMikdash 77:3
@@ -7172,10 +7172,10 @@ footnotes:
 אָמְנָם מַה שֶּׁלֹּא פִּחֵת רַשִׁ"י ז"ל אֵלּוּ הַחֲמִשִּׁים שֶׁל הַמִּגְרָשׁ, לְפִי שֶׁלֹּא הָיוּ רַק בָּאַמָּה כַּכָּתוּב, וְאֵינָם עוֹלִים בְּמִדַּת הַקָּנֶה, כִּי אִם ח' קָנִים וָחֵצִי בְּקֵרוּב. וְהוֹאִיל וְאֵינָם עוֹלִים לְמִנְיַן י' קָנִים, לְכָךְ לֹא רָצָה לִפְחֹת מֵהַחֶשְׁבּוֹן בְּפָחוֹת מֵעֶשֶׂר. וְכֵן הֵם דִּבְרֵי הָרַדַ"ק ז"ל (יחזקאל מה, ד) שֶׁהַחֲמִשִּׁים מִגְרָשׁ הֵם בִּכְלַל הַחֶשְׁבּוֹן הַזֶּה הַנִּשְׁאָר חוּץ לְהַר הַבַּיִת, כְּמוֹ שֶׁזְּכַרְנוּהוּ שָׁם. וְאָמַר שֶׁזֶּה הַנּוֹתָר כֻּלּוֹ יִהְיֶה לַכֹּהֲנִים מְשָׁרְתֵי הַמִּקְדָּשׁ הַקְּרֵבִים לְשָׁרֵת אֶת ה', וְהָיָה לָהֶם מָקוֹם לַבָּתִּים.
 
 
-The reason *Rashi* did not subtract these 50 cubits of open space is because they were measured in cubits as stated in the narrative and not with the measuring rod. Indeed, they do not add up to an even number of rods, their total being approximately 8 ½ measuring rods. Since they do not reach a sum of 10 measuring rods, the narrative did not desire to subtract less than ten rods from the reckoning. This understanding is reflected in the commentary of *Radak*⁴ to *ibid*. 45:4. who writes that the 50 cubits of empty space are included in the area that remains outside the Temple Mount, as we explained in the preface. The remaining area was given to the *kohanim*, the servants of the Sanctuary, who draw close to serve God, providing them with a place for homes.
+The reason *Rashi* did not subtract these 50 cubits of open space is because they were measured in cubits as stated in the narrative and not with the measuring rod. Indeed, they do not add up to an even number of rods, their total being approximately 8 ½ measuring rods. Since they do not reach a sum of 10 measuring rods, the narrative did not desire to subtract less than ten rods from the reckoning. This understanding is reflected in the commentary of *Radak*⁴ who writes that the 50 cubits of empty space are included in the area that remains outside the Temple Mount, as we explained in the preface. The remaining area was given to the *kohanim*, the servants of the Sanctuary, who draw close to serve God, providing them with a place for homes.
 
 footnotes:
-⁴ Radak
+⁴ Radak to ibid. 45:4.
 
 
 
@@ -7203,11 +7203,11 @@ footnotes:
 ¹ כמו שאמרו המפרשים, שפירוש “ועליו” היינו, בסמוך. כמו: ועליו מטה מנשה. יחזקאל ראה בצד דרום את העיר מנגד, וראה הבית בחלקו הצפוני של התרומה. ובמראה הנבואה ראה מצפון לדרום המקדש והכהנים ומדרומו הלויים ובדרומו העיר.
 
 
-“Opposite the border of the *kohanim,*”¹ 48:13. to the south, was the portion granted to the Levites. Their portion was between the *Beis HaMikdash* and the city. The city will be to the south, as the verse states,² 40:2. “Near it, there were building[s] resembling a city.”
+“Opposite the border of the *kohanim,*”¹ to the south, was the portion granted to the Levites. Their portion was between the *Beis HaMikdash* and the city. The city will be to the south, as the verse states,² “Near it, there were building[s] resembling a city.”
 
 footnotes:
-¹ Yechezkel
-² Ibid.
+¹ Yechezkel 48:13.
+² Ibid. 40:2.
 
 
 ###### The Third Beit HaMikdash 78:3
@@ -7218,10 +7218,10 @@ footnotes:
 וַחֲמִשָּׁה וְעֶשְׂרִים אֶלֶף אֹרֶךְ וַעֲשֶׂרֶת אֲלָפִים רֹחַב וְהָיָה לַלְוִיִּם מְשָׁרְתֵי הַבַּיִת לָהֶם לַאֲחֻזָּה עֶשְׂרִים לְשָׁכוֹת" (יחזקאל מה, ה). פֵּרֵשׁ הָרַדַ"ק שֶׁיַּעֲשׂוּ בְחֶלְקָם סָמוּךְ לַאֲחֻזַּת הַכֹּהֲנִים עֶשְׂרִים לְשָׁכוֹת לָשֶׁבֶת בָּהֶם הַשּׁוֹעֲרִים, כְּדֵי שֶׁיְּהוּ קְרוֹבִים אֶל הַבַּיִת, וְהַשְּׁאָר יִהְיֶה לְצָרְכֵיהֶם וּלְבָתֵּיהֶם. וְכֵן פֵּרֵשׁ הָרִי"א ז"ל (שם), וְכֵן נִמְצָא בְּפֵרוּשׁ רַשִׁ"י ז"ל (שם).
 
 
-“[An area] 25,000 [measuring rods] long and 10,000 wide was granted to the Levites, the servants of the House, as a heritage; it had twenty chambers.”³ 45:5. *Radak* interprets the words, “it had twenty chambers,” as meaning that the Levites should make twenty chambers in their portion close to the portion of the *kohanim.* According to *Radak,* these chambers would serve as dwellings for the gatekeepers of the *Beis HaMikdash*, so that they will be close to the *Beis HaMikdash*. The Levites will use remainder of the area for their needs and private homes. Rav Yitzchak Abarbanel and *Rashi* also interpret the verse in that manner.
+“[An area] 25,000 [measuring rods] long and 10,000 wide was granted to the Levites, the servants of the House, as a heritage; it had twenty chambers.”³ *Radak* interprets the words, “it had twenty chambers,” as meaning that the Levites should make twenty chambers in their portion close to the portion of the *kohanim.* According to *Radak,* these chambers would serve as dwellings for the gatekeepers of the *Beis HaMikdash*, so that they will be close to the *Beis HaMikdash*. The Levites will use remainder of the area for their needs and private homes. Rav Yitzchak Abarbanel and *Rashi* also interpret the verse in that manner.
 
 footnotes:
-³ Ibid.
+³ Ibid. 45:5.
 
 
 
@@ -7235,12 +7235,12 @@ footnotes:
 **"וַחֲמֵשֶׁת** אֲלָפִים הַנּוֹתָר בָּרֹחַב עַל פְּנֵי חֲמִשָּׁה וְעֶשְׂרִים אָלֶף" (מח’ טו). שֶׁהֲרֵי הַתְּרוּמָה הַגְּדוֹלָה הָיְתָה כ"ה אֶלֶף, וְאֹרֶךְ כְּאַחַד הַחֲלָקִים, וּמִמֶּנָּה חָזַר וְתָרַם מֵאֶמְצָעָהּ. שֶׁמִּמִּזְרָח לְמַעֲרָב שְׁתֵּי רְצוּעוֹת כָּל אַחַת רֹחַב עֲשֶׂרֶת אֲלָפִים וְאֹרֶךְ כ"ה אֶלֶף, וְהֵם בַּצָּפוֹן שֶׁלָּהּ זוֹ אֵצֶל זוֹ, עֲדַיִן נִשְׁאָר בְּאֹרֶךְ אֵלּוּ שְׁתֵּי הָרְצוּעוֹת רֹחַב חֲמֵשֶׁת אֲלָפִים בִּדְרוֹם הַתְּרוּמָה הַגְּדוֹלָה. עַל זֶה אָמַר הַכָּתוּב שֶׁאוֹתָן חֲמֵשֶׁת אֲלָפִים הַנּוֹתָר וְגוֹ' "חֹל הוּא לָעִיר לְמוֹשָׁב וּלְמִגְרָשׁ" (שם).
 
 
-“The width of 5000 [measuring rods] that remains over a length of 25,000 [measuring rods shall be… for the city].”¹ 48:15. The Great *Terumah* was 25,000 measuring rods long and 25,000 measuring rods wide. From it, on its northern side, two strips, each 10,000 measuring rods wide (from north to south) and 25,000 measuring rods long (from east to west), were given to the *kohanim* and the Levites respectively. Thus, there remained a strip 5000 measuring rods wide on the southern portion of the Great *Terumah*. The verse states that this portion “will be ordinary,² for a city,³ will not change, the location and dimensions of Jerusalem of the Future will not correspond exactly to those of present-day Jerusalem. for dwellings, and for open space.”
+“The width of 5000 [measuring rods] that remains over a length of 25,000 [measuring rods shall be… for the city].”¹ The Great *Terumah* was 25,000 measuring rods long and 25,000 measuring rods wide. From it, on its northern side, two strips, each 10,000 measuring rods wide (from north to south) and 25,000 measuring rods long (from east to west), were given to the *kohanim* and the Levites respectively. Thus, there remained a strip 5000 measuring rods wide on the southern portion of the Great *Terumah*. The verse states that this portion “will be ordinary,² for a city,³ for dwellings, and for open space.”
 
 footnotes:
-¹ Ibid.
+¹ Ibid. 48:15.
 ² I.e., not consecrated.
-³ This is referring to Jerusalem of the Future. Although the site of the Beis HaMikdash
+³ This is referring to Jerusalem of the Future. Although the site of the Beis HaMikdash will not change, the location and dimensions of Jerusalem of the Future will not correspond exactly to those of present-day Jerusalem.
 
 
 ###### The Third Beit HaMikdash 80:2
@@ -7251,10 +7251,10 @@ footnotes:
 ְעִיר וּמִגְרָשׁ, כְּמַשְׁמָעָן. וּמוֹשָׁב, רָצָה בּוֹ מַה שֶּׁיֵּשְׁבוּ בּוֹ עוֹבְדֵי הָעִיר. וּמְבָאֵר וְהוֹלֵךְ כָּל אֶחָד כַּמָּה הוּא. וּלְמַעְלָה כָּלַל הַכָּתוּב שְׁלָשְׁתָּן בְּשֵׁם עִיר, לְפִי שֶׁכֻּלָּן צֹרֶךְ הָעִיר. הֵם שֶׁאָמַר (יחזקאל מה, ו) "וַאֲחֻזַּת הָעִיר תִּתְּנוּ חֲמֵשֶׁת אֲלָפִים רֹחַב וְאֹרֶךְ חֲמִשָּׁה וְעֶשְׂרִים אָלֶף לְעֻמַּת תְּרוּמַת הַקֹּדֶשׁ לְכָל בֵּית יִשְׂרָאֵל יִהְיֶה".
 
 
-The meaning of the phrases, “for a city” and, “for open space” should be understood simply. The phrase, “for dwellings” refers to the dwellings of the city’s workers. The narrative proceeds to explain the size of each of these three areas. Since all three are necessary for the city’s existence, all three are included in the collective term “city,” as in a previous verse,⁴ 45:6. “For the heritage of the city set aside [an area], 5,000 measuring rods wide and 25,000 measuring rods long, facing the sacred portion. It will be for the entire House of Israel.”
+The meaning of the phrases, “for a city” and, “for open space” should be understood simply. The phrase, “for dwellings” refers to the dwellings of the city’s workers. The narrative proceeds to explain the size of each of these three areas. Since all three are necessary for the city’s existence, all three are included in the collective term “city,” as in a previous verse,⁴ “For the heritage of the city set aside [an area], 5,000 measuring rods wide and 25,000 measuring rods long, facing the sacred portion. It will be for the entire House of Israel.”
 
 footnotes:
-⁴ Yechezkel
+⁴ Yechezkel 45:6.
 
 
 ###### The Third Beit HaMikdash 80:3
@@ -7268,11 +7268,11 @@ footnotes:
 ¹ וז”ל רד”ק: בתוכה - כתיב וקרי בתוכו. וטעם הכתוב בתוכה, התרומה. וטעם בתוכו, אל החלק והכל מבואר למעלה.
 
 
-It is stated, “the city shall be in its midst,” i.e., in the center of this strip. “These are its measures: the northern side, 4500 [measuring rods], the southern side, 4500 [measuring rods], the eastern side, 4500 [measuring rods], and the western side, 4500 [measuring rods].”⁵ 48:16. “The perimeter [of the city] will be 18,000 measuring rods. And the name of the city from that day will be ‘God is there.’ ”⁶ 48:35.
+It is stated, “the city shall be in its midst,” i.e., in the center of this strip. “These are its measures: the northern side, 4500 [measuring rods], the southern side, 4500 [measuring rods], the eastern side, 4500 [measuring rods], and the western side, 4500 [measuring rods].”⁵ “The perimeter [of the city] will be 18,000 measuring rods. And the name of the city from that day will be ‘God is there.’ ”⁶
 
 footnotes:
-⁵ Ibid.
-⁶ Ibid.
+⁵ Ibid. 48:16.
+⁶ Ibid. 48:35.
 
 
 ###### The Third Beit HaMikdash 80:4
@@ -7288,11 +7288,11 @@ footnotes:
 ³ אלא שאינן - ב’ אלפים חסירין מריבותים. (רש”י)
 
 
-Explanation is seemingly required regarding the following point: Scripture specifies the city’s dimensions on all four sides, and also mentions the sum of its perimeter. We do not find this type of redundancy for the other measurements mentioned in the narrative. Similarly, there is no such redundancy for the dimensions of the Great *Terumah,* nor for any of its sections, nor for the Temple Mount, nor for any other areas of the *Beis HaMikdash.* To offer a resolution: The text is informing the inhabitants of the exile that the city’s perimeter will be 18,000 measuring rods, which is equivalent to the number of worlds through which the Holy One, blessed be He, glides at night. As stated in Tractate *Avodah Zarah:*⁷ 3b. “What does He do by night?... It may be said that He rides a light cherub, and glides in 18,000 worlds, as intimated by the verse,⁸ 68:18. ‘The chariot of God is twice (שִׁנְאָן) 10,000 times 2,000 angels.’ Do not read *shin’an,* ‘twice,’ [rather] read [it] *she’einan,* ‘that are not’ [i.e., twice 10,000 minus 2,000].” Thus, by mentioning the dimension 18,000, the verse is alluding to these worlds.
+Explanation is seemingly required regarding the following point: Scripture specifies the city’s dimensions on all four sides, and also mentions the sum of its perimeter. We do not find this type of redundancy for the other measurements mentioned in the narrative. Similarly, there is no such redundancy for the dimensions of the Great *Terumah,* nor for any of its sections, nor for the Temple Mount, nor for any other areas of the *Beis HaMikdash.* To offer a resolution: The text is informing the inhabitants of the exile that the city’s perimeter will be 18,000 measuring rods, which is equivalent to the number of worlds through which the Holy One, blessed be He, glides at night. As stated in Tractate *Avodah Zarah:*⁷ “What does He do by night?... It may be said that He rides a light cherub, and glides in 18,000 worlds, as intimated by the verse,⁸ ‘The chariot of God is twice (שִׁנְאָן) 10,000 times 2,000 angels.’ Do not read *shin’an,* ‘twice,’ [rather] read [it] *she’einan,* ‘that are not’ [i.e., twice 10,000 minus 2,000].” Thus, by mentioning the dimension 18,000, the verse is alluding to these worlds.
 
 footnotes:
-⁷ Avodah Zarah
-⁸ Tehillim
+⁷ Avodah Zarah 3b.
+⁸ Tehillim 68:18.
 
 
 ###### The Third Beit HaMikdash 80:5
@@ -7318,10 +7318,10 @@ footnotes:
 **וּבְאַגָּדַת** חֵלֶק (סנהדרין צז:) פֵּרְשׁוּ לְהַךְ קְרָא (יחזקאל מח, לה) עַל שׁוּרוֹת הַצַּדִּיקִים שֶׁסְּבִיב הַשְּׁכִינָה. דְּאָמַר רָבָא דָּרָא דְּקַמֵּי קֻדְשָׁא בְּרִיךְ הוּא תַּמְנֵי סְרֵי אַלְפֵי פַּרְסֵי הֲוַאי שֶׁנֶּאֱמַר (שם): "סָבִיב שְׁמֹנָה עָשָׂר אֶלֶף". וּפֵרֵשׁ רַשִׁ"י וְזֶה לְשׁוֹנוֹ: בִּירוּשָׁלַיִם שֶׁל מַעְלָה מִשְׁתָּעִי קְרָא בְּסוֹף יְחֶזְקֵאל, עכ"ל.
 
 
-In the *Aggadah* in Tractate *Sanhedrin,*¹¹ 97b. this concluding verse is interpreted as referring to the rows of righteous men surrounding the Divine presence, as Ravva states, “[The rows of the righteous] who abide before the Holy One, blessed be He, equal 18,000 *parsaos*, as intimated by the verse, ‘The perimeter… will be 18,000.’ ” *Rashi* comments on that passage: “The verse at the end of the Book of *Yechezkel* is referring to Jerusalem in the spiritual realms.”
+In the *Aggadah* in Tractate *Sanhedrin,*¹¹ this concluding verse is interpreted as referring to the rows of righteous men surrounding the Divine presence, as Ravva states, “[The rows of the righteous] who abide before the Holy One, blessed be He, equal 18,000 *parsaos*, as intimated by the verse, ‘The perimeter… will be 18,000.’ ” *Rashi* comments on that passage: “The verse at the end of the Book of *Yechezkel* is referring to Jerusalem in the spiritual realms.”
 
 footnotes:
-¹¹ See Sanhedrin
+¹¹ See Sanhedrin 97b.
 
 
 ###### The Third Beit HaMikdash 80:7
@@ -7335,10 +7335,10 @@ footnotes:
 ¹ בפסוק ט”ז מפרט הכתוב את כל צדדי העיר בנפרד, וכפי שכתב רבינו לעיל בסמוך שבין הכל יש ח”י אלפים קנים. ובפסוק ל”ה חוזר הכתוב לומר שכלל ההיקף הוא ח”י אלף קנים, ורבינו מבאר שהחזרה באה לדרוש: ירושלים של מעלה.
 
 
-It must be emphasized that when *Rashi* states that the verse refers to Jerusalem in the spiritual realms, he is not implying that the verse does not refer to the earthly city of Jerusalem. Heaven forbid that *Rashi’s* holy mouth would make such a statement, for a verse should never be taken entirely beyond its simple meaning.¹² 63a. Instead, certainly, Yechezkel’s prophecy must be understood according to its simple meaning. Indeed, *Rashi* comments on the above verse in *Yechezkel*: “**The perimeter of the city will be 18,000 measuring rods.**This total can be reached by adding the lengths of its sides.” Thus, *Rashi* interprets the verse as referring to the earthly city of Jerusalem in accordance with the simple meaning of the verse. However, the Sages of the Talmud felt the verse had a deeper meaning because the city’s perimeter could be reached by adding together the lengths of its sides, which are clearly stated in the text. Furthermore, it is seemingly unnecessary to know the entire perimeter of the city. Therefore, the Sages explained that the text is teaching us that the city’s perimeter is equal in number to the rows of the righteous who abide in God’s presence. The term פַּרְסֵי used in that passage will be discussed below.
+It must be emphasized that when *Rashi* states that the verse refers to Jerusalem in the spiritual realms, he is not implying that the verse does not refer to the earthly city of Jerusalem. Heaven forbid that *Rashi’s* holy mouth would make such a statement, for a verse should never be taken entirely beyond its simple meaning.¹² Instead, certainly, Yechezkel’s prophecy must be understood according to its simple meaning. Indeed, *Rashi* comments on the above verse in *Yechezkel*: “**The perimeter of the city will be 18,000 measuring rods.**This total can be reached by adding the lengths of its sides.” Thus, *Rashi* interprets the verse as referring to the earthly city of Jerusalem in accordance with the simple meaning of the verse. However, the Sages of the Talmud felt the verse had a deeper meaning because the city’s perimeter could be reached by adding together the lengths of its sides, which are clearly stated in the text. Furthermore, it is seemingly unnecessary to know the entire perimeter of the city. Therefore, the Sages explained that the text is teaching us that the city’s perimeter is equal in number to the rows of the righteous who abide in God’s presence. The term פַּרְסֵי used in that passage will be discussed below.
 
 footnotes:
-¹² See Rashi, Shabbos
+¹² See Rashi, Shabbos 63a.
 
 
 ###### The Third Beit HaMikdash 80:8
@@ -7349,14 +7349,14 @@ footnotes:
 וּבֹא וּרְאֵה שֶׁאַף עַל פִּי שֶׁלֹּא נִשְׁמַר מִזֶּה רַשִׁ”י ז”ל בְּפֵרוּשׁוֹ זֶה שֶׁבְּחֵלֶק, אָמְנָם בְּסֻכָּה בְּפֶרֶק לוּלָב וַעֲרָבָה (מה:) מַיְתִי נַמִּי תַּלְמוּדָא לְהַךְ דְּרָבָא. וְשָׁם כָּתַב רַשִׁ"י בְּזֶה הַלָּשׁוֹן: "סָבִיב שְׁמֹנָה עָשָׂר אָלֶף" סֵיפֵיהּ דִּקְרָא "ה’ שָׁמָּה", דְּאַף עַל גַּב דְּבִירוּשָׁלַיִם שֶׁלֶּעָתִיד לָבֹא כְּתִיב קְרָא, דַּרְשִׁינַן לֵיהּ נַמִּי לְהָכִי, דְּמָקוֹם שֶׁשְּׁכִינָה שָׁמָּה, סוֹבְבִין אוֹתוֹ י”ח אֶלֶף, וְהֵם הַצַּדִּיקִים הַנְּתוּנִים לִפְנִים מִמַּלְאֲכֵי הַשָּׁרֵת, שֶׁנֶּאֱמַר (במדבר כג, כג): "כָּעֵת יֵאָמֵר לְיַעֲקֹב וּלְיִשְׂרָאֵל מַה פָּעַל אֵל". וְאוֹמֵר (ישעיה כג, יח) "לַיֹּשְׁבִים לִפְנֵי ה’ יִהְיֶה סַחְרָהּ", וְאוֹמֵר (ישעיה ל, כ) "וְהָיוּ עֵינֶיךָ רֹאוֹת אֶת מוֹרֶיךָ", עכ”ל.
 
 
-Although *Rashi* did not clarify the difference between the literal meaning and the *Aggadic* reading in his commentary to Tractate *Sanhedrin,* the same teaching of Ravva is cited in Tractate *Sukkah.*¹³ 45b. In his commentary to that source, *Rashi* focuses on this matter, stating: “The perimeter… will be 18,000.” The end of the verse is “God is there.”¹⁴ Although the verse is speaking of Jerusalem of the Ultimate Future, it is also understood as teaching that in the abode of the Divine presence, there will be 18,000 rows surrounding the Divine presence. This [i.e. the 18,000 rows] refers to the righteous who are located closer to Him than the ministering angels, as implied by the verses, “At that time, it will be asked of Yaakov and of Israel, ‘What has God wrought?’,”¹⁵ 23:23. Note *Rashi’s* commentary to that verse, which explains that the angels will ask this question of the Jews, because at that time, i.e., in the Ultimate Future, the Jews will be showered with greater Divine love. “Her merchandise will be for those who sit before God,”¹⁶ 23:18. and “Your eyes will behold your Master.”¹⁷ 30:20.
+Although *Rashi* did not clarify the difference between the literal meaning and the *Aggadic* reading in his commentary to Tractate *Sanhedrin,* the same teaching of Ravva is cited in Tractate *Sukkah.*¹³ In his commentary to that source, *Rashi* focuses on this matter, stating: “The perimeter… will be 18,000.” The end of the verse is “God is there.”¹⁴ Although the verse is speaking of Jerusalem of the Ultimate Future, it is also understood as teaching that in the abode of the Divine presence, there will be 18,000 rows surrounding the Divine presence. This [i.e. the 18,000 rows] refers to the righteous who are located closer to Him than the ministering angels, as implied by the verses, “At that time, it will be asked of Yaakov and of Israel, ‘What has God wrought?’,”¹⁵ “Her merchandise will be for those who sit before God,”¹⁶ and “Your eyes will behold your Master.”¹⁷
 
 footnotes:
-¹³ See Sukkah
+¹³ See Sukkah 45b.
 ¹⁴ It is because of these words that our Sages inferred that the verse could also refer to the rows of the righteous who abide in God’s presence.
-¹⁵ Bamidbar
-¹⁶ Yeshayahu
-¹⁷ Ibid.
+¹⁵ Bamidbar 23:23. Note Rashi’s commentary to that verse, which explains that the angels will ask this question of the Jews, because at that time, i.e., in the Ultimate Future, the Jews will be showered with greater Divine love.
+¹⁶ Yeshayahu 23:18.
+¹⁷ Ibid. 30:20.
 
 
 ###### The Third Beit HaMikdash 80:9
@@ -7370,11 +7370,11 @@ footnotes:
 ¹ מדברי רבינו אפשר ללמוד כלל בפרש”י על הש”ס - רש”י סומך על מה שפירש לפני זה לפי הסדר. וכמו שמובא כלל זה על הרמב”ם בספרו היד החזקה (יד מלאכי כללי הרמב”ם ו) ועל פירש”י על התורה (ליקוטי שיחות חלק ה ע’ 251 הע’ 4 ובשוה”ג. ועיין כללי רש”י פרק ז).
 
 
-Thus, *Rashi* clarifies the matter, noting that although the verse is describing Jerusalem of the Future, it also teaches this concept. It is possible that *Rashi* did not mention this concept in his commentary to *Sanhedrin,* because he relied on what he had written in his commentary to *Sukkah. Sukkah* is part of the Order of *Moed* and thus precedes the Order of *Nezikin* in which *Sanhedrin* appears. To explain: Our Sages teach¹⁸ 31a. that the Orders of the *Mishnah* follow the pattern alluded to in the verse,¹⁹ 33:6. “The faith of your times will provide the strength of your salvation….” In this verse, the phrase “your times” refers to the Order of *Moed,* and the word, “salvation,” refers to the Order of *Nezikin.* Since the phrase, “your times,” precedes the word, “salvation,” we know that the Order of *Moed* precedes the Order of *Nezikin*. Support for the concept that *Rashi* relied on his commentary to *Sukkah* when composing his commentary to *Sanhedrin* can be drawn from the fact that, in *Sanhedrin,* he did not cite the verses he cited in *Sukkah* as prooftexts in *Sanhedrin,* when explaining that there are righteous men who abide near the Divine presence. Rather than repeating himself, *Rashi* relied on his previous statements. Similarly, in *Sanhedrin,* he only mentioned the idea that the verse refers to the Jerusalem Above. Obviously, however, *Rashi* accepts the general principle that a verse should never be taken entirely beyond its simple meaning.
+Thus, *Rashi* clarifies the matter, noting that although the verse is describing Jerusalem of the Future, it also teaches this concept. It is possible that *Rashi* did not mention this concept in his commentary to *Sanhedrin,* because he relied on what he had written in his commentary to *Sukkah. Sukkah* is part of the Order of *Moed* and thus precedes the Order of *Nezikin* in which *Sanhedrin* appears. To explain: Our Sages teach¹⁸ that the Orders of the *Mishnah* follow the pattern alluded to in the verse,¹⁹ “The faith of your times will provide the strength of your salvation….” In this verse, the phrase “your times” refers to the Order of *Moed,* and the word, “salvation,” refers to the Order of *Nezikin.* Since the phrase, “your times,” precedes the word, “salvation,” we know that the Order of *Moed* precedes the Order of *Nezikin*. Support for the concept that *Rashi* relied on his commentary to *Sukkah* when composing his commentary to *Sanhedrin* can be drawn from the fact that, in *Sanhedrin,* he did not cite the verses he cited in *Sukkah* as prooftexts in *Sanhedrin,* when explaining that there are righteous men who abide near the Divine presence. Rather than repeating himself, *Rashi* relied on his previous statements. Similarly, in *Sanhedrin,* he only mentioned the idea that the verse refers to the Jerusalem Above. Obviously, however, *Rashi* accepts the general principle that a verse should never be taken entirely beyond its simple meaning.
 
 footnotes:
-¹⁸ See Shabbos
-¹⁹ Yeshayahu
+¹⁸ See Shabbos 31a.
+¹⁹ Yeshayahu 33:6.
 
 
 ###### The Third Beit HaMikdash 80:10
@@ -7396,11 +7396,11 @@ Moreover, it is possible to say that in *Sanhedrin,* it is not necessary for *Ra
 דְּקַשְׁיָא בְּמַאי דְּאָמַר י"ח אֶלֶף פַּרְסֵי, וַהֲרֵי קְרָא בְּקָנִים מַיְרִי, וְאִם כֵּן הֲוָה לֵיהּ י"ח אֶלֶף קָנִים. אֶלָּא דִּקְרָא כִּפְשָׁטֵיהּ מַיְרִי בְּמִדַּת הָעִיר וּסְבִיבָהּ, שֶׁהִיא י"ח אֶלֶף קָנִים, אֲבָל הַכָּתוּב לֹא אָמַר הַקָּנִים בְּזֶה הַמִּקְרָא (לְפִי) [כְּדֵי] שֶׁתִּדָּרֵשׁ מִנֵּיהּ זוֹ הַדְּרָשָׁה, שֶׁהָעִיר הִיא כְּנֶגֶד שׁוּרוֹת הַצַּדִּיקִים שֶׁל מַעְלָה שֶׁהֵם י"ח אֶלֶף. וְלֹא בְּקָנִים הַמִּדָּה הַהִיא, כִּי אִם בְּפַרְסָאוֹת, שֶׁכֵּן הַמִּדּוֹת שֶׁל מַעְלָה נִמְדָּדוֹת כָּךְ בְּפַרְסָאוֹת, כִּדְאַשְׁכְּחָן בְּפִרְקֵי הֵיכָלוֹת לְרַבִּי יִשְׁמָעֵאל כֹּהֵן גָּדוֹל (פרק טז). וְהַטַּעַם, לְפִי שֶׁהִיא הַמִּדָּה הַמְרֻבָּה שֶׁבַּמִּדּוֹת. וּלְפִיכָךְ הַפַּיְטָן בְּפָרָשַׁת שְׁקָלִים (פיוט המתחיל אז ראית) כְּשֶׁמּוֹדֵד הַמִּדּוֹת וּמְחַלְּקָן, הוּא מַתְחִיל בְּפַרְסָה, וּמְחַלְּקָהּ עַד לַקְּטַנָּה שֶׁבַּמִּדּוֹת. לְפִי שֶׁהִיא הַגְּדוֹלָה, כֵּיוָן שֶׁנִתְּנוּ הַשִּׁעוּרִין שֶׁלְּמַעְלָה לִמְדֹּד בָּהּ.
 
 
-To explain: The fact that Ravva mentions 18,000 *parsaos* represents a difficulty, for the verse uses measuring rods as a measure of length, not *parsaos.* Therefore, Ravva should have mentioned measuring rods, not *parsaos.* This discrepancy can be resolved by explaining that the wording of the verse alludes to its twofold meaning: According to its literal meaning, the verse is discussing the city’s perimeter, stating that it will measure 18,000 measuring rods. Nevertheless, the verse does not explicitly mention measuring rods, enabling its meaning to be expanded to include its *Aggadic* interpretation: that the city will have a parallel in the spiritual realms, where the 18,000 rows of righteous men surround the Divine presence. These rows are measured in *parsaos,* and not in measuring rods, for in the spiritual realms, measurements are taken in *parsaos,* as is obvious from *Sefer Heichalos.*²⁰ ch. 12. *Sefer Heichalos* is an early Kabbalistic text, dating from the Mishnaic period. Measurements are taken in *parsaos* in the spiritual realms because they are the largest measure of length referred to in Talmudic literature. Thus, when the liturgical hymn for *Parshas Shekalim*²¹ is referring to *Az Rayisi,* a hymn composed by Rav Elazar HaKalir. mentions the different measures of length, it begins with *parsaos,* for they are the largest measure.
+To explain: The fact that Ravva mentions 18,000 *parsaos* represents a difficulty, for the verse uses measuring rods as a measure of length, not *parsaos.* Therefore, Ravva should have mentioned measuring rods, not *parsaos.* This discrepancy can be resolved by explaining that the wording of the verse alludes to its twofold meaning: According to its literal meaning, the verse is discussing the city’s perimeter, stating that it will measure 18,000 measuring rods. Nevertheless, the verse does not explicitly mention measuring rods, enabling its meaning to be expanded to include its *Aggadic* interpretation: that the city will have a parallel in the spiritual realms, where the 18,000 rows of righteous men surround the Divine presence. These rows are measured in *parsaos,* and not in measuring rods, for in the spiritual realms, measurements are taken in *parsaos,* as is obvious from *Sefer Heichalos.*²⁰ Measurements are taken in *parsaos* in the spiritual realms because they are the largest measure of length referred to in Talmudic literature. Thus, when the liturgical hymn for *Parshas Shekalim*²¹ mentions the different measures of length, it begins with *parsaos,* for they are the largest measure.
 
 footnotes:
-²⁰ See Sefer Heichalos,
-²¹ Tosafos Yom Tov
+²⁰ See Sefer Heichalos, ch. 12. Sefer Heichalos is an early Kabbalistic text, dating from the Mishnaic period.
+²¹ Tosafos Yom Tov is referring to Az Rayisi, a hymn composed by Rav Elazar HaKalir.
 
 
 ###### The Third Beit HaMikdash 80:12
@@ -7422,10 +7422,10 @@ On this basis, it can be said that Ravva’s statement itself indicates that a d
 **וּמֵעַתָּה** מַה שֶּׁכָּתְבוּ הַתּוֹסָפוֹת בְּסֻכָּה (מה: ד”ה סביב) דְּלָא גָּרְסִינַן פַּרְסֵי, דְּאַטּוּ פַּרְסֵי מִי כְּתִיב בַּקְּרָא וְכוּ'. וְאִם כֵּן, בְּפֶרֶק חֵלֶק נַמִּי לָא גָּרְסִינָן, אֶלָּא שֶׁלֹּא נִתְחַבְּרוּ שָׁם הַתּוֹסָפוֹת. לְדִידַן לֵיתָא, אֶלָּא דְּרָבָא וַדַּאי פַּרְסֵי קָאָמַר, אַף עַל גַּב דִּקְרָא בְּקָנִים מַיְרִי, דְּלָא אֲתָא אֶלָּא לְמִדְרַשׁ מִקְּרָא, דְּיֵשׁ לְמַעְלָה שׁוּרוֹת הַצַּדִּיקִים כָּל כָּךְ בְּמִסְפַּר י"ח אֶלֶף, וְדוּן מִנָּהּ וְאוּקִי בְאַתְרָהּ, דְּרַבָּנָן קִים לְהוּ הָכִי בְּפֶרֶק ד' דִּשְׁבוּעוֹת (לא.). וְהִלְכָּךְ אוּקְמִי בְּאַתְרָהּ, דְּהָתָם הַמִּדּוֹת בְּפַרְסָאוֹת, כִּדְפֵרַשְׁתִּי. אֶלָּא דְּלָא גָּרְסִינַן בְּסֻכָּה [פַּרְסֵי, לְפִי] שֶׁנִּשְׁמַט מִבַּעַל הַלָּשׁוֹן, כֵּיוָן שֶׁאֵין לוֹ צֹרֶךְ [בְּכָךְ] בְּקֻשְׁיָתוֹ שֶׁמַּקְשֶׁה מִמֶּנּוּ, וּבְחֵלֶק, דְּהוּא פִּרְקָא דְּאַגַּדְתָּא, חָשׁ לַהֲבִיאוֹ כֻּלּוֹ.
 
 
-On this basis, *Tosafos’* commentary to the passage in *Sukkah* should be discussed. *Tosafos* emphasizes that *parsaos* should not be mentioned in Ravva’s teaching, since *parsaos* are not mentioned in the verse. It would appear that *Tosafos’* intent is that the term *parsaos* should not be mentioned in *San­hedrin* either. *Tosafos* does not mention this point in *Sanhedrin.* However, this is not unusual, because there are few glosses from *Tosafos* for that chapter in *Sanhedrin.* According to our understanding, however, *parsaos* should be mentioned in Ravva’s teaching even though the verse mentions measuring rods. For Ravva is interpreting the verse in an *Aggadic* sense, as referring to the rows of the righteous surrounding the Divine presence. As such, we should follow the guidance in Tractate *Shevuos,* which instructs us to,²² 31a. “Derive insight from one source and apply it in another context.” In our context, the insight from the verse can be applied to the rows of angels, where the wording *parsaos* is appropriate. In Tractate *Sukkah,* the term *parsaos* is not appropriate. Accordingly, it is not mentioned there. However, the term *parsaos* is mentioned in Tractate *Sanhedrin*, because that tractate is of an *Aggadic* nature.
+On this basis, *Tosafos’* commentary to the passage in *Sukkah* should be discussed. *Tosafos* emphasizes that *parsaos* should not be mentioned in Ravva’s teaching, since *parsaos* are not mentioned in the verse. It would appear that *Tosafos’* intent is that the term *parsaos* should not be mentioned in *San­hedrin* either. *Tosafos* does not mention this point in *Sanhedrin.* However, this is not unusual, because there are few glosses from *Tosafos* for that chapter in *Sanhedrin.* According to our understanding, however, *parsaos* should be mentioned in Ravva’s teaching even though the verse mentions measuring rods. For Ravva is interpreting the verse in an *Aggadic* sense, as referring to the rows of the righteous surrounding the Divine presence. As such, we should follow the guidance in Tractate *Shevuos,* which instructs us to,²² “Derive insight from one source and apply it in another context.” In our context, the insight from the verse can be applied to the rows of angels, where the wording *parsaos* is appropriate. In Tractate *Sukkah,* the term *parsaos* is not appropriate. Accordingly, it is not mentioned there. However, the term *parsaos* is mentioned in Tractate *Sanhedrin*, because that tractate is of an *Aggadic* nature.
 
 footnotes:
-²² Shevuos
+²² Shevuos 31a.
 
 
 ###### The Third Beit HaMikdash 80:14
@@ -7436,10 +7436,10 @@ footnotes:
 וְאִם נְפָרֵשׁ כַּפֵּרוּשׁ הָרִאשׁוֹן שֶׁכָּתַבְנוּ בְּיִשּׁוּב רַשִׁ”י ז”ל, וְלֹא נִתְלֶה הַדָּבָר בְּחִלּוּף גִּרְסָאוֹת, נִרְאֶה בְּעֵינַי דְּאַף בְּסֻכָּה גָּרְסִינַן פַּרְסֵי מִטַּעַם דְּפָרִישְׁנָא, דְּהַמִּדּוֹת שֶׁלְּמַעְלָה הֵם בְּפַרְסָאוֹת. וּמַה שֶּׁלֹּא נִכְתַּב בַּסֵּפֶר, הוּא מֵהַסּוֹפֵר שֶׁרָאָה לְפָנָיו דִּבְרֵי הַתּוֹסָפוֹת, לְפִיכָךְ מְחָקוֹ. וּבְחֵלֶק, שֶׁלֹּא רָאָה דִּבְרֵיהֶם לֹא מְחָקוֹ. אֲבָל הָיָה כָּתוּב בִּשְׁנֵי הַמְּקוֹמוֹת כְּמוֹ שֶׁהֵם דִּבְרֵי הַתּוֹסָפוֹת, וְגָרְסִינָן לֵיהּ שַׁפִּיר.
 
 
-According to our first explanation of why *Rashi* did not mention the simple meaning of the verse in his commentary to *Sanhedrin,*²³ relied on his commentary to the passage in *Sukkah.* it seems that the text in *Sukkah* should also mention *parsaos.* The rationale is that measurements in the spiritual realms are made in *parsaos*, as mentioned above. The reason this version is not found in the text of the Talmud, is that the scribe who composed the standard version saw *Tosafos’* statements and therefore omitted the word *parsaos.* In *Sanhedrin,* by contrast, there is no commentary by *Tosafos* on this passage. Hence, the word was not omitted. In truth, as *Tosafos* mentioned, the word *par­saos* was originally found in both passages, and – according to our understanding – belongs in both.
+According to our first explanation of why *Rashi* did not mention the simple meaning of the verse in his commentary to *Sanhedrin,*²³ it seems that the text in *Sukkah* should also mention *parsaos.* The rationale is that measurements in the spiritual realms are made in *parsaos*, as mentioned above. The reason this version is not found in the text of the Talmud, is that the scribe who composed the standard version saw *Tosafos’* statements and therefore omitted the word *parsaos.* In *Sanhedrin,* by contrast, there is no commentary by *Tosafos* on this passage. Hence, the word was not omitted. In truth, as *Tosafos* mentioned, the word *par­saos* was originally found in both passages, and – according to our understanding – belongs in both.
 
 footnotes:
-²³ I.e., that Rashi
+²³ I.e., that Rashi relied on his commentary to the passage in Sukkah.
 
 
 ###### The Third Beit HaMikdash 80:15
@@ -7453,10 +7453,10 @@ footnotes:
 ¹ בהפריכו את טענות הנוצרים שכאילו הנבואה הזאת כבר התקיימה, ומה שלא ראינו בגשמיות את דברי הנבואה, הוא בגלל שלטענתם, הנבואה הזאת מכוונת רק לענינים רוחניים, עיי”ש שהאריך בזה.
 
 
-With the above interpretations, we have merited to explain that one should not err when studying *Rashi’s* words, as did some who wished to claim that Yechezkel’s prophecy should not be interpreted according to its simple meaning and sought to support their assertion by citing *Rashi’s* commentary in *Sanhedrin,* as stated by Rav Yitzchak Abarbanel.²⁴ 45:1. Rav Yitzchak Abarbanel, however, refutes their claim, citing *Rashi’s* commentary to *Sukkah.* We elaborated, and also explained *Rashi’s* use of the term *parsaos,* and the difference between his commentary in *Sanhedrin* and in *Sukkah.* Nevertheless, fundamentally, we both shared the same intent: to emphasize that Yechezkel’s prophecy should be interpreted according to its simple meaning, as we explained in great detail. As a reader can see, the verse can be understood according to our interpretation, which is based on the words of the commentaries.
+With the above interpretations, we have merited to explain that one should not err when studying *Rashi’s* words, as did some who wished to claim that Yechezkel’s prophecy should not be interpreted according to its simple meaning and sought to support their assertion by citing *Rashi’s* commentary in *Sanhedrin,* as stated by Rav Yitzchak Abarbanel.²⁴ Rav Yitzchak Abarbanel, however, refutes their claim, citing *Rashi’s* commentary to *Sukkah.* We elaborated, and also explained *Rashi’s* use of the term *parsaos,* and the difference between his commentary in *Sanhedrin* and in *Sukkah.* Nevertheless, fundamentally, we both shared the same intent: to emphasize that Yechezkel’s prophecy should be interpreted according to its simple meaning, as we explained in great detail. As a reader can see, the verse can be understood according to our interpretation, which is based on the words of the commentaries.
 
 footnotes:
-²⁴ Abarbanel, Yechezkel
+²⁴ Abarbanel, Yechezkel 45:1.
 
 
 ###### The Third Beit HaMikdash 80:16
@@ -7478,10 +7478,10 @@ I do not assert that it is necessary to accept my entire explanation. Who knows 
 אָמְנָם נִרְאֶה מִזֶּה, שֶׁהַנְּבוּאָה כִּפְשׁוּטָהּ וּכְמַשְׁמָעָהּ, אַחֲרֵי שֶׁסּוֹבֵל זֶה הַפֵּרוּשׁ. וְלָמָּה זֶּה נִדְחֵהוּ וְנֹאמַר כִּי אֵינוֹ, וַהֲרֵי יוּכָל לִהְיוֹת שֶׁיִּהְיֶה כָּךְ וְכָךְ. וְאִם תְּפָרֵשׁ בִּפְשָׁטָן שֶׁל הַדְּבָרִים פֵּרוּשׁ אַחֵר הַיּוֹתֵר מְרֻוָּח כְּפִי לְשׁוֹן וְסֵדֶר הַכְּתוּבִים, אֲנַעְנַע לְךָ רֹאשִׁי וִיהִי כֵן. אֲבָל לִדְחוֹת הַכְּתוּבִים מִפְּשָׁטָן וּמִמַּשְׁמָעָן, כֵּיוָן שֶׁיֵּשׁ בָּהֶן פְּשׁוּטוֹ וּמַשְׁמָע נִגְלֶה, זֶה אִי אֶפְשָׁר כְּלָל וּכְלָל.
 
 
-Nevertheless, since the commentary given does enable us to understand Yechezkel’s prophecy according to its simple meaning, there is no reason to reject it. It is possible that it is true. If, however, someone else will offer a different explanation of the verses that presents their simple meaning more effectively, I will happily bow my head in acceptance of it. However, it is impossible to say that the verses can be understood only in an abstract, metaphoric sense, when there is a way to understand them according to their simple meaning.²⁵ 45:1, portions of which are cited below), it is possible to surmise why *Tosafos Yom Tov* elaborates at such great length regarding the necessity to understand Yechezkel’s prophecy according to its simple meaning. In that source, Rav Yitzchak Abarbanel rebuts the argument advanced by Christian scholars who maintained that the prophecy should only be interpreted in a metaphoric, spiritual context, but that it was never meant to be understood in physical terms. Seemingly, *Tosafos Yom Tov* also felt it necessary to negate that interpretation.
+Nevertheless, since the commentary given does enable us to understand Yechezkel’s prophecy according to its simple meaning, there is no reason to reject it. It is possible that it is true. If, however, someone else will offer a different explanation of the verses that presents their simple meaning more effectively, I will happily bow my head in acceptance of it. However, it is impossible to say that the verses can be understood only in an abstract, metaphoric sense, when there is a way to understand them according to their simple meaning.²⁵
 
 footnotes:
-²⁵ From the words of Rav Yitzchak Abarbanel (in his commentary to Yechezkel
+²⁵ From the words of Rav Yitzchak Abarbanel (in his commentary to Yechezkel 45:1, portions of which are cited below), it is possible to surmise why Tosafos Yom Tov elaborates at such great length regarding the necessity to understand Yechezkel’s prophecy according to its simple meaning. In that source, Rav Yitzchak Abarbanel rebuts the argument advanced by Christian scholars who maintained that the prophecy should only be interpreted in a metaphoric, spiritual context, but that it was never meant to be understood in physical terms. Seemingly, Tosafos Yom Tov also felt it necessary to negate that interpretation.
 
 
 ###### The Third Beit HaMikdash 80:18
@@ -7492,12 +7492,12 @@ footnotes:
 **וְאַף** בְּבוֹאֲךָ לְחֶשְׁבּוֹן שְׁלֹשֶׁת חֶלְקֵי הַתְּרוּמָה הַגְּדוֹלָה, שֶׁהֵם תְּרוּמַת הַכֹּהֲנִים שֶׁבָּהּ הַמִּקְדָּשׁ, וּתְרוּמַת לְוִיִּים וּתְרוּמַת הָעִיר יְרוּשָׁלַיִם, שְׁלָשְׁתָּן כ"ה אֶלֶף קָנִים אֹרֶךְ בְּרֹחַב כ"ה אֶלֶף קָנִים מְרֻבָּע, וְנִתְבָּאֵר (בפתיחה) שֶׁהַקָּנֶה שֵׁשׁ בָּאַמָּה - הִנֵּה לֹא יַעֲלוּ כִּי אִם ק"נ אֶלֶף אַמָּה אֹרֶךְ בְּרֹחַב ק"נ אֶלֶף אַמָּה. וְיָדַעְתָּ שֶׁכָּל אַלְפַּיִם אַמָּה הוּא מִיל, הֲרֵי שֶׁבֵּין הַכֹּל רַק ע"ה מִילִין עַל ע"ה מִילִין כְּמוֹ שֶּׁכָּתַבְנוּ בִּפְתִיחַת דְּבָרֵינוּ, וַעֲדַיִן לֹא הִגַּעְנוּ לְי"ט פַּרְסָאוֹת עַל י"ט פַּרְסָאוֹת, כִּי אַרְבַּעַת מִיל הִיא כָּל פַּרְסָה כְּמוֹ שֶׁיִּסֵּד הַפַּיְטָן (לפרשת שקלים פיוט המתחיל אז ראית).
 
 
-There will be three portions of the *Terumah Gedolah:* a) *terumas hakohanim,* in which the *Beis HaMikdash* will be located, b) *terumas haleviim,* and c) the *terumah* of the city of Jerusalem. Each area will be a square, measuring 25,000 measuring rods by 25,000 measuring rods. As explained in the preface,²⁶ the angel’s measuring rod was 6 cubits long. Thus, the area of each of these sections will only measure 150,000 cubits by 150,000 cubits. Now, a *mil* equals 2000 cubits. Thus, these areas will measure 75 *mil* by 75 *mil,* as we stated at the outset. Thus, since a *parsa* is equal to 4 *mil,*²⁷ composed by Rav Elazar HaKalir. each of the three parts of the *Terumah Gedolah* will be a square, which is just a bit less than 19 *parsaos,*²⁸ to be precise. as stated in the *piyyutim.*
+There will be three portions of the *Terumah Gedolah:* a) *terumas hakohanim,* in which the *Beis HaMikdash* will be located, b) *terumas haleviim,* and c) the *terumah* of the city of Jerusalem. Each area will be a square, measuring 25,000 measuring rods by 25,000 measuring rods. As explained in the preface,²⁶ the angel’s measuring rod was 6 cubits long. Thus, the area of each of these sections will only measure 150,000 cubits by 150,000 cubits. Now, a *mil* equals 2000 cubits. Thus, these areas will measure 75 *mil* by 75 *mil,* as we stated at the outset. Thus, since a *parsa* is equal to 4 *mil,*²⁷ each of the three parts of the *Terumah Gedolah* will be a square, which is just a bit less than 19 *parsaos,*²⁸ as stated in the *piyyutim.*
 
 footnotes:
 ²⁶ P. 20.
-²⁷ The hymn entitled Az Rayisi
-²⁸ 18.75 parsaos
+²⁷ The hymn entitled Az Rayisi composed by Rav Elazar HaKalir.
+²⁸ 18.75 parsaos to be precise.
 
 
 ###### The Third Beit HaMikdash 80:19
@@ -7511,15 +7511,15 @@ footnotes:
 ¹ ובתוי”ט (תענית א, ג), הביא רבינו את כל דבריו כאן, אלא שהוסיף בסופו הגהה וז”ל: [ואל תתמה על השבתות שבתוך אלו הט”ו יום, שהרי אפשר שילך ע”י בורגנים. כדאיתא פרק שואל במסכת שבת דף ק”ן ע”ב. וגם ע”י עיבורי עיר. כמ”ש בטור סימן שצ”ח. והואיל ואפשר להיות כן, שיערו חכמים בכך ימים, כיון שאפשר שאין השבתות מעכבות]:
 
 
-This reckoning concurs precisely with the *mishnah* in *Taanis*, ch. 1,²⁹ 10a. which states that the prayers for rain were delayed 15 days after the conclusion of the Sukkos festival, to enable the last of the pilgrims to reach his home on the Euphrates River. The Euphrates is in the north of *Eretz Yisrael*, and serves as a border between *Eretz Yisrael* and Babylonia, as stated in *Kiddushin,*³⁰ 71b. and as stated by *Rashi* in his commentary to the verse in the beginning of *Yehoshua:*³¹ 1:4. “From the desert… until the great river, the Euphrates.” There are seven tribes whose portions are north of the Great *Terumah.* Thus, a festive pilgrim who sojourns in the city,³² above. which is in the southern portion of the Great *Terumah,* will have to pass through eight portions of land on his journey home. Each of these portions is 75 *mil* wide. If we round up the amount of *parsaos* in each area, the pilgrim will have to travel through 8 * 19 *parsaos,* or 152 *parsaos,* on his way home. However, as we explained above, each *mil* only equals 18.75 *parsaos.* Therefore, we now have to deduct the extra .25 *parsaos* we added to each *mil.* If we multiply .25 *parsaos* by the 8 *mil* the pilgrim is traveling through, we see that we have to deduct 2 *parsaos* from the 152 *parsaos* arrived at above, leaving us with a total of 150 *parsaos*. Our Sages calculated that a person walks 40 *mil,* i.e., 10 *parsaos,* a day.³³ 94a. Thus, it will be a 15 day journey from Jerusalem to the Euphrates.³⁴ elaborates on this concept in his commentary to *Taanis* 1:3. In that source, he also explains that there are *halachic* rationales that would allow a person to continue walking on *Shabbos.* Thus, the *Mishnah’s* words “a fifteen-day journey” could be understood literally.
+This reckoning concurs precisely with the *mishnah* in *Taanis*, ch. 1,²⁹ which states that the prayers for rain were delayed 15 days after the conclusion of the Sukkos festival, to enable the last of the pilgrims to reach his home on the Euphrates River. The Euphrates is in the north of *Eretz Yisrael*, and serves as a border between *Eretz Yisrael* and Babylonia, as stated in *Kiddushin,*³⁰ and as stated by *Rashi* in his commentary to the verse in the beginning of *Yehoshua:*³¹ “From the desert… until the great river, the Euphrates.” There are seven tribes whose portions are north of the Great *Terumah.* Thus, a festive pilgrim who sojourns in the city,³² which is in the southern portion of the Great *Terumah,* will have to pass through eight portions of land on his journey home. Each of these portions is 75 *mil* wide. If we round up the amount of *parsaos* in each area, the pilgrim will have to travel through 8 * 19 *parsaos,* or 152 *parsaos,* on his way home. However, as we explained above, each *mil* only equals 18.75 *parsaos.* Therefore, we now have to deduct the extra .25 *parsaos* we added to each *mil.* If we multiply .25 *parsaos* by the 8 *mil* the pilgrim is traveling through, we see that we have to deduct 2 *parsaos* from the 152 *parsaos* arrived at above, leaving us with a total of 150 *parsaos*. Our Sages calculated that a person walks 40 *mil,* i.e., 10 *parsaos,* a day.³³ Thus, it will be a 15 day journey from Jerusalem to the Euphrates.³⁴
 
 footnotes:
-²⁹ Taanis
-³⁰ See Kiddushin
-³¹ Yehoshua
-³² I.e., Jerusalem of the Future. See the map of the future division of Eretz Yisrael
-³³ See Pesachim
-³⁴ Mahadura Basra. Tosafos Yom Tov
+²⁹ Taanis 10a.
+³⁰ See Kiddushin 71b.
+³¹ Yehoshua 1:4.
+³² I.e., Jerusalem of the Future. See the map of the future division of Eretz Yisrael above.
+³³ See Pesachim 94a.
+³⁴ Mahadura Basra. Tosafos Yom Tov elaborates on this concept in his commentary to Taanis 1:3. In that source, he also explains that there are halachic rationales that would allow a person to continue walking on Shabbos. Thus, the Mishnah’s words “a fifteen-day journey” could be understood literally.
 
 
 ###### The Third Beit HaMikdash 80:20
@@ -7530,11 +7530,11 @@ footnotes:
 וְהַכָּתוּב מְבָאֵר עוֹד, שֶׁמֶּרְחַב יְרוּשָׁלַיִם רַק אַרְבַּעַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת קָנִים עַל אַרְבַּעַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת קָנִים, שֶׁהֵן כ"ז אֶלֶף אַמָּה עַל כ"ז אֶלֶף אַמָּה - עוֹלִים לְי”ג מִיל וּמֶחֱצָה, שֶׁהוּא מַהֲלַךְ אָדָם בֵּינוֹנִי בִּשְׁלִישׁ אֶחָד מִן הַיּוֹם בְּקֵרוּב. כִּי הָא דְּאָמַר רַבָּה בַּר בַּר חָנָה, כַּמָּה מַהֲלַךְ אָדָם בֵּינוֹנִי בְּיוֹם עֲשָׂרָה פַּרְסָאוֹת וְכֻלֵּי, בִּפְסָחִים בְּפֶרֶק מִי שֶׁהָיָה טָמֵא (צד.). וְהִנֵּה אֵין זֶה רָחוֹק שֶׁיִּהְיֶה מֶרְחַב הָעִיר כָּל כָּךְ, אֲבָל קָרוֹב הַדָּבָר אֵלֵינוּ. שֶׁהֲרֵי נִינְוֵה הָיְתָה עִיר גְּדוֹלָה לֵאלֹקִים מַהֲלַךְ שְׁלֹשֶׁת יָמִים (יונה ג, ג), כָּל שֶׁכֵּן שֶׁיְּרוּשָׁלַיִם, בְּעֵת הַגְּאֻלָּה שֶׁיִּנְהֲרוּ אֵלֶיהָ גּוֹיִם רַבִּים, שֶׁיִּהְיֶה מֶרְחָבָהּ הַתְּשִׁיעִית מִמֶּנָּה. וְהֵעִיד הָרִי"א ז"ל (יחזקאל מה, א) שֶּׁגַּם מִצְרַיִם הַיּוֹם גְּדוֹלָה מֵהַמִּדָּה הַזֹּאת.
 
 
-The narrative in *Yechezkel* states that Jerusalem will occupy a square measuring 4500 measuring rods by 4500 measuring rods (i.e. 27,000 cubits by 27,000 cubits, or 13 ½ *mil* by 13 ½ *mil*), a distance that a person could walk in about a third of a day. It is not at all far-fetched to say that the city will be that large. Indeed, Nineveh was,³⁵ 3:3. “a three-day walk [wide].” How much more so can this be said of Jerusalem in the time of the Redemption, when many nations will stream to her. Certainly, it could be a ninth of that size. Indeed, Rav Yitzchak Abarbanel³⁶ 45:1. states that the city of Egypt was larger than that in his day.
+The narrative in *Yechezkel* states that Jerusalem will occupy a square measuring 4500 measuring rods by 4500 measuring rods (i.e. 27,000 cubits by 27,000 cubits, or 13 ½ *mil* by 13 ½ *mil*), a distance that a person could walk in about a third of a day. It is not at all far-fetched to say that the city will be that large. Indeed, Nineveh was,³⁵ “a three-day walk [wide].” How much more so can this be said of Jerusalem in the time of the Redemption, when many nations will stream to her. Certainly, it could be a ninth of that size. Indeed, Rav Yitzchak Abarbanel³⁶ states that the city of Egypt was larger than that in his day.
 
 footnotes:
-³⁵ Yonah
-³⁶ See Abarbanal, Yechezkel
+³⁵ Yonah 3:3.
+³⁶ See Abarbanal, Yechezkel 45:1.
 
 
 ###### The Third Beit HaMikdash 80:21
@@ -7545,10 +7545,10 @@ footnotes:
 וְכָתַב עוֹד הָרִי”א (שם) הִנֵּה יִרְמְיָה אָמַר בְּפֵרוּשׁ (ירמיה לא, לז-לט) ""הִנֵּה יָמִים בָּאִים נְאֻם ה’ וְנִבְנְתָה הָעִיר מִמִּגְדַּל חֲנַנְאֵל (עַד) שַׁעַר הַפִּנָּה וְגוֹ’ וְכָל הָעֵמֶק הַפְּגָרִים וְגוֹ’ עַד נַחַל קִדְרוֹן עַד פִּנַּת שַׁעַר הַסּוּסִים מִזְרָחָה קֹדֶשׁ לַה’" וְכוּ’. הַאִם יִסְבְּלוּ שְׁמוֹת הַמְּקוֹמוֹת הַלָּלוּ, הַמְּפֻרְסָמִים סְבִיב יְרוּשָׁלַיִם, פֵּרוּשׁ אַחֵר מִמַּשְׁמָעָן וּפְשָׁטָן שֶׁל הַדְּבָרִים.
 
 
-To emphasize that the prophecies should be understood according to their simple meaning, Rav Yitzchak Abarbanel also cites Yirmeyahu’s prophecy concerning Jerusalem in the Ultimate Future, saying:³⁷ 31:37-39. “ ‘Behold, days are coming,’ says God, ‘when the city shall be built… from the Tower of Chananel to the Corner Gate… and the entire Valley of the Corpses… as far as the brook of Kidron, to the corner of the Horse Gate toward the east, it shall be consecrated to God.’ ” Rav Yitzchak Abarbanel asks: The names of these places are well-known landmarks in the surroundings of Jerusalem. Can it be said that the names of these landmarks should be understood in any way other than their simple meaning?
+To emphasize that the prophecies should be understood according to their simple meaning, Rav Yitzchak Abarbanel also cites Yirmeyahu’s prophecy concerning Jerusalem in the Ultimate Future, saying:³⁷ “ ‘Behold, days are coming,’ says God, ‘when the city shall be built… from the Tower of Chananel to the Corner Gate… and the entire Valley of the Corpses… as far as the brook of Kidron, to the corner of the Horse Gate toward the east, it shall be consecrated to God.’ ” Rav Yitzchak Abarbanel asks: The names of these places are well-known landmarks in the surroundings of Jerusalem. Can it be said that the names of these landmarks should be understood in any way other than their simple meaning?
 
 footnotes:
-³⁷ Yirmeyahu
+³⁷ Yirmeyahu 31:37-39.
 
 
 ###### The Third Beit HaMikdash 80:22
@@ -7559,10 +7559,10 @@ footnotes:
 וּמִלְּבַד מַה שֶּׁבְּדִבְרֵי יְחֶזְקֵאל בַּנְּבוּאָה הַזֹּאת, מֵעִנְיַן סֵדֶר הַקָּרְבָּנוֹת וְהַקְרָבָתָם, וַחֲנֻכַּת הַמִּזְבֵּחַ, וַעֲבוֹדוֹת הַכֹּהֲנִים וְהַלְוִיִּם, וְחֵלֶק הַנָּשִׂיא וְהַקְרָבַת קָרְבְּנוֹתָיו וַאֲשֶׁר יִתֵּן לְבָנָיו וְלַעֲבָדָיו, וַחֲלֻקַּת הָאָרֶץ בִּשְׁמוֹת הַשְּׁבָטִים וְשַׁעֲרֵי יְרוּשָׁלַיִם עַל שְׁמוֹתָן - שֶׁאֵלּוּ הַדְּבָרִים מוֹרִין בָּאֶצְבַּע עַל פְּשָׁטָן שֶׁל עִנְיָנִים כֻּלָּם. וְעוֹד שֶׁאַחֲרֵי שֶׁרַבִּים מֵהַדְּבָרִים הָאֵלֶּה אֲשֶׁר זָכַר הַנָּבִיא פֹּה, הָיָה בְּבִנְיַן בֵּית ה' שֶׁעָשָׂה שְׁלֹמֹה, וּבְבִנְיַן בַּיִת שֵׁנִי גַּם כֵּן. וְאִם הָיוּ שָׁם בְּפֹעַל וֶאֱמֶת, לָמָּה לֹא נְקַבֵּל בַּמָּקוֹם הַזֶּה כָּכָה, וּנְפָרְשָׁהּ בְּדֶרֶךְ צוּרָה וְדִמְיוֹנוֹת וְחֶזְיוֹנוֹת. עַל כֵּן, אֲנַחְנוּ נֵלֵךְ בְּשֵׁם ה' אֱלֹקֵינוּ, לְקַיֵּם וּלְהַאֲמִין שֶׁכָּל הַנְּבוּאָה הַזֹּאת הִיא כִּפְשׁוּטָהּ, וְשֶׁנִּבֵּא אוֹתָהּ יְחֶזְקֵאל לֶעָתִיד לָבֹא וְכוּ', עַד כָּאן דִּבְרֵי פִּי חָכָם חֵן. וְעוֹד הֶאֱרִיךְ לְהָבִיא פְּרָטֵי הַדְּבָרִים שֶׁבִּנְבוּאָה זוֹ שֶׁאֵינָן סוֹבְלִין כִּי אִם פְּשׁוּטָן שֶׁל הַדְּבָרִים, וַאֲנַחְנוּ קִצַּרְנוּ.
 
 
-Moreover, in this prophecy, Yechezkel speaks of the order of the sacrifices and how they will be offered, the dedication of the Altar, the service of the *kohanim* and the Levites, the portion to be given to the *Nasi,* his offering of his sacrifices, the presents he will give to his sons and servants, the division of the land into tribal portions and the gates of Jerusalem, mentioning them by name. All this clearly indicates that the prophecies are meant to be understood literally. Moreover, many of the matters described here by the prophet existed in the First and Second *Batei HaMikdash.* If then, those matters existed in a physical sense, why not say that the same applies to the Ultimate Future as well? Why say, that the prophecies must be understood only abstractly and metaphorically? Instead, “we will go forth in the name of God, our Lord,”³⁸ 4:5. maintaining the faith that this prophecy is to be understood simply, and that Yechezkel delivered it in anticipation of the Ultimate Future. The above are the words of Rav Yitzchak Abarbanel, who elaborated at even greater length to demonstrate that this prophecy should be understood in simple, physical terms. We have condensed his words.
+Moreover, in this prophecy, Yechezkel speaks of the order of the sacrifices and how they will be offered, the dedication of the Altar, the service of the *kohanim* and the Levites, the portion to be given to the *Nasi,* his offering of his sacrifices, the presents he will give to his sons and servants, the division of the land into tribal portions and the gates of Jerusalem, mentioning them by name. All this clearly indicates that the prophecies are meant to be understood literally. Moreover, many of the matters described here by the prophet existed in the First and Second *Batei HaMikdash.* If then, those matters existed in a physical sense, why not say that the same applies to the Ultimate Future as well? Why say, that the prophecies must be understood only abstractly and metaphorically? Instead, “we will go forth in the name of God, our Lord,”³⁸ maintaining the faith that this prophecy is to be understood simply, and that Yechezkel delivered it in anticipation of the Ultimate Future. The above are the words of Rav Yitzchak Abarbanel, who elaborated at even greater length to demonstrate that this prophecy should be understood in simple, physical terms. We have condensed his words.
 
 footnotes:
-³⁸ Cf. Michah
+³⁸ Cf. Michah 4:5.
 
 
 ###### The Third Beit HaMikdash 80:23
@@ -7573,10 +7573,10 @@ footnotes:
 **וְאַחֲרֵי** שֶׁהַדְּבָרִים יִסְבְּלוּ פֵּרוּשׁ הַפְּשָׁט, וְלָאֹה יִלְאֶה הַמְבַקֵּשׁ לַחְתֹּר אַחַר פֵּרוּשׁ הַדְּבָרִים לַהֲוָיוֹת וְרוּחָנִית, אִם כֵּן יֵשׁ לָנוּ לְהַאֲמִין בַּפֵּרוּשׁ הַפָּשׁוּט. וְאִם יֵשׁ בּוֹ פְּנִימִית וְרוּחָנִית, הֲלֹא קָרֹה יִקְרֶה לַנְּבוּאָה הַזֹּאת כְּמוֹ שֶׁקָּרָה לְכָל הַנְּבוּאוֹת וְהַמַּעֲשִׂים שֶׁנַּעֲשׂוּ בְּפֹעַל מִיּוֹם בְּרֹא אֱלֹקִים הָאָדָם אֶל הָאָרֶץ. שֶׁיֵּשׁ לְכֻלָּם רֶמֶז וְצוּרָה פְּנִימִית אַף עַל פִּי שֶׁנַּעֲשָׂה בְּגַשְׁמִיּוּת, כַּנִּזְכַּר בַּזֹּהַר פָּרָשַׁת בְּהַעֲלֹתְךָ (קנב א על הפסוק במדבר ט, א) עַיֵּן שָׁם. אֲבָל לְעוֹלָם הַדְּבָרִים הַמּוֹרִין בִּפְשָׁטָן הֵן רִאשׁוֹנָה יִסָּעוּ לְדִגְלֵיהֶם, וְאַחֲרֵיהֶם בִּפְנִימִיּוּתָם יָרֻצוּ סֶלָה.
 
 
-Since the prophecy can be understood in a simple way, there is no need to seek abstract, spiritual interpretations. Instead, we should believe in its simple meaning. Certainly, the prophecy contains a deeper, spiritual interpretation. Nevertheless, it will unquestionably be fulfilled in a physical sense, like all the other prophecies that were delivered since the beginning of human history. All of these matters have a deeper, spiritual meaning, even though they were also actualized in a physical sense, as the *Zohar,* states in *Parshas Behaaloscha;*³⁹ Vol. III, p. 152a. consult that source. First and foremost, we must understand a verse simply; afterwards, we may contemplate its inner, spiritual meaning.
+Since the prophecy can be understood in a simple way, there is no need to seek abstract, spiritual interpretations. Instead, we should believe in its simple meaning. Certainly, the prophecy contains a deeper, spiritual interpretation. Nevertheless, it will unquestionably be fulfilled in a physical sense, like all the other prophecies that were delivered since the beginning of human history. All of these matters have a deeper, spiritual meaning, even though they were also actualized in a physical sense, as the *Zohar,* states in *Parshas Behaaloscha;*³⁹ consult that source. First and foremost, we must understand a verse simply; afterwards, we may contemplate its inner, spiritual meaning.
 
 footnotes:
-³⁹ See Zohar,
+³⁹ See Zohar, Vol. III, p. 152a.
 
 
 ###### The Third Beit HaMikdash 80:24
@@ -7587,11 +7587,11 @@ footnotes:
 וְהַבֵּט נָא; מִשְׁכַּן ה' בַּמִּדְבָּר שֶׁעָשָׂה מֹשֶׁה וּמִקְדַּשׁ ה' שֶׁבָּנָה שְׁלֹמֹה - הַאִם אֵין לָהֶם פְּנִימִיּוּת, וְדֻגְמָתָן כְּעֵין שֶׁל מַעְלָה, כְּמוֹ שֶׁדָּרְשׁוּ מִפָּסוּק (תהלים קכב, ג) "כְּעִיר שֶׁחֻבְּרָה לָהּ יַחְדָּו", בְּמַסֶּכֶת תַּעֲנִית (ה.). וְעַל כָּל זֶה, נַעֲשָׂה מַה שֶּׁדִּבְּרוּ בָּהֶם הַתּוֹרָה וְהַנְּבִיאִים בְּפֹעַל וּבְמַצָּב גַּשְׁמִי. וְכֵן הִיא הַנְּבוּאָה הַזֹּאת, עוֹד יָבֹא עִתָּהּ שֶׁתִּתְקַיֵּם בִּפְשָׁטָהּ וּמַשְׁמָעָהּ בְּמַצָּב גַּשְׁמִי, כֵּיוָן שֶׁלֹּא נִתְקַיְּמָה עֲדַיִן בְּמַצָּב גַּשְׁמִי, כַּאֲשֶׁר הוֹכַחְנוּ בְּכָל פְּרָט וּפְרָט מִבִּנְיָן זֶה, בַּמֶּה נִשְׁתַּנָּה מִבִּנְיַן בַּיִת שֵׁנִי, וְעוֹלִין הַחִלּוּפִין הַרְבֵּה עַד כִּי יֶחְדַּל לִסְפֹּר, מִפְּנֵי שֶׁכִּמְעַט בְּכָל פְּרָט וּפְרָט יֵשׁ בּוֹ שִׁנּוּי מָה. וְאִם כֵּן, אִי אֶפְשָׁר שֶׁתִּהְיֶה הַנְּבוּאָה הַהִיא עַל בַּיִת שֵׁנִי כֵּיוָן שֶׁלֹּא הָיָה מַמָּשׁ הַבִּנְיָן כִּנְבוּאַת הַנָּבִיא.
 
 
-Look at God’s Sanctuary which Moshe fashioned in the desert, and God’s *Beis HaMikdash* which Shlomoh built. Did they not have an inner dimension that paralleled the Sanctuary in the spiritual realms? Our Sages’ interpret⁴⁰ 5a. the verse,⁴¹ 122:3. “Like a city in which all joined hands,” as meaning that Jerusalem is a joined city. Jerusalem above, in the spiritual realms, is linked to its material counterpart, the earthly city of Jerusalem. Nevertheless, when the Torah and the prophets described the city and the *Beis HaMikdash*, they were focusing on its existence in actual fact, in this material world. The same applies to Yechezkel’s prophecy. There will come a time when this prophecy will be fulfilled on the material plane. Since it has not yet happened, we must conclude that it is a prophecy for the future. It cannot be said that Yechezkel’s prophecy was fulfilled with the building of the Second *Beis HaMikdash*, because as we have demonstrated, this prophecy differs from that structure in almost every aspect. Because of those differences, it cannot be said that this prophecy is describing the Second *Beis HaMikdash*.
+Look at God’s Sanctuary which Moshe fashioned in the desert, and God’s *Beis HaMikdash* which Shlomoh built. Did they not have an inner dimension that paralleled the Sanctuary in the spiritual realms? Our Sages’ interpret⁴⁰ the verse,⁴¹ “Like a city in which all joined hands,” as meaning that Jerusalem is a joined city. Jerusalem above, in the spiritual realms, is linked to its material counterpart, the earthly city of Jerusalem. Nevertheless, when the Torah and the prophets described the city and the *Beis HaMikdash*, they were focusing on its existence in actual fact, in this material world. The same applies to Yechezkel’s prophecy. There will come a time when this prophecy will be fulfilled on the material plane. Since it has not yet happened, we must conclude that it is a prophecy for the future. It cannot be said that Yechezkel’s prophecy was fulfilled with the building of the Second *Beis HaMikdash*, because as we have demonstrated, this prophecy differs from that structure in almost every aspect. Because of those differences, it cannot be said that this prophecy is describing the Second *Beis HaMikdash*.
 
 footnotes:
-⁴⁰ See Taanis
-⁴¹ Tehillim
+⁴⁰ See Taanis 5a.
+⁴¹ Tehillim 122:3.
 
 
 ###### The Third Beit HaMikdash 80:25
@@ -7602,12 +7602,12 @@ footnotes:
 וּמִכֵּיוָן שֶׁלֹּא נִתְקַיְּמָה עֲדַיִן הַנְּבוּאָה הַזֹּאת, שֶׁהִיא נְבוּאָה נִתְנַבְּאָה עַל דְּבָרִים גַּשְׁמִיִּים כְּכָל חֶזְיוֹן הַנְּבִיאִים ע"ה, לְפִיכָךְ אֲנַחְנוּ חַיָּבִים עַל כָּל הַנִּסִּים וְהַנִּפְלָאוֹת שֶׁעָשָׂה לַאֲבוֹתֵינוּ וְלָנוּ, לְהוֹדוֹת (חבקוק ב, ג) "כִּי עוֹד חָזוֹן לַמּוֹעֵד, וְיָפֵחַ לַקֵּץ וְלֹא יְכַזֵּב, אִם יִתְמַהְמַהּ חַכֵּה לוֹ, כִּי בֹא יָבֹא" וְיִבְנֶה עִירֵנוּ וִישַׁכְלֵל הֵיכָלֵנוּ, וְיַשְׁכִּין שְׁכִינָתוֹ בְּתוֹכֵנוּ לְעוֹלָם. כְּמוֹ שֶׁאָמוּר בָּעִנְיָן (יחזקאל מב, טו) בְּצֵאתוֹ מֵאֵת פְּנֵי הַקֹּדֶשׁ וּמָדַד מִחוּץ אֶת הַר הַבַּיִת, אָמַר (יחזקאל מג, א-ט):
 
 
-Since this prophecy has not yet been fulfilled, and like all the other prophecies, the intent is that it will be fulfilled on the material plane, we are therefore obligated to thank God for the miracles and wonders He wrought for us and our ancestors and trust that, “the vision is yet [intended] for an appointed time; it speaks concerning the end and will not fail to come true; though its [fulfillment] delays, wait for it; because it will surely come.”⁴² 2:3. Our city will be rebuilt, our Temple will be constructed, and God will cause His presence to dwell among us eternally. Yechezkel relates in his prophecy, that after the angel departed the Holy Chamber, he measured the Temple Mount from the outside.⁴³ 42:15. The prophecy continues:⁴⁴ 43:1-9.
+Since this prophecy has not yet been fulfilled, and like all the other prophecies, the intent is that it will be fulfilled on the material plane, we are therefore obligated to thank God for the miracles and wonders He wrought for us and our ancestors and trust that, “the vision is yet [intended] for an appointed time; it speaks concerning the end and will not fail to come true; though its [fulfillment] delays, wait for it; because it will surely come.”⁴² Our city will be rebuilt, our Temple will be constructed, and God will cause His presence to dwell among us eternally. Yechezkel relates in his prophecy, that after the angel departed the Holy Chamber, he measured the Temple Mount from the outside.⁴³ The prophecy continues:⁴⁴
 
 footnotes:
-⁴² Chabakuk
-⁴³ See Yechezkel
-⁴⁴ Ibid,
+⁴² Chabakuk 2:3.
+⁴³ See Yechezkel 42:15.
+⁴⁴ Ibid, 43:1-9.
 
 
 ###### The Third Beit HaMikdash 80:26
@@ -7629,10 +7629,10 @@ He led me to the gate that looks towards the east. Behold, the glory of the God 
 הִנֵּה שֶׁעַל הַבַּיִת הַזֶּה שֶׁמְּדָדוֹ, וְרָאָה תְּכוּנָתוֹ מוֹצָאָיו וּמְבוֹאָיו אָמַר שֶׁבָּא אֵלָיו כְּבוֹד ה’, וְשֶׁבָּא קוֹל לוֹ שֶׁזֶּהוּ מְקוֹם כִּסְאִי וּמְקוֹם כַּפּוֹת רַגְלַי. כִּי מִלַּת אֶת, כְּמוֹ: זֶה. וְכֵן תִּרְגֵּם יוֹנָתָן (יחזקאל מג, ז) דֵּין אֲתַר בֵּית כּוּרְסֵי יְקָרִי וְדֵין אֲתַר בֵּית אַשְׁרָיוּת שְׁכִינָתִי. וְרָצָה בּוֹ שֶׁהוּא מְכֻוָּן כְּנֶגֶד הַכִּסֵּא שֶׁלְּמַעְלָה, וְהוּא הֲדוֹם לְרַגְלוֹ, עַל הַדֶּרֶךְ שֶׁאָמַר יְשַׁעְיָה (ישעיה סו, א): "כֹּה אָמַר ה’ הַשָּׁמַיִם כִּסְאִי וְהָאָרֶץ הֲדֹם רַגְלָי". וְאָמַר שֶׁזֶּהוּ הַמָּקוֹם שֶׁיִּשְׁכָּן שָׁם בְּתוֹךְ בְּנֵי יִשְׂרָאֵל לְעוֹלָם, וְשֶׁלֹּא יְטַמְּאוּ עוֹד [אֶת] שֵׁם קָדְשׁוֹ, וּלְפִיכָךְ "וְשָׁכַנְתִּי בְתוֹכָם לְעוֹלָם".
 
 
-Yechezkel is prophesying about a building that was measured, and which he saw with its design, its exits, and its entrances. He related that the word of God came to him and a voice told him: “This is the place of My throne, and the resting place for the soles of My feet.” The basis of this translation is that the word *es* in the phrase *es makom kisi,* shares the meaning of the term *zeh,* “this is.” This translation is also reflected in the *Targum Yonason.* Thus, this verse is teaching that the physical *Beis HaMikdash* is aligned opposite God’s throne in the spiritual realms, and that the *Beis HaMikdash* serves as His footstool. This is similar to Yeshayahu’s statement:⁴⁵ 66:1. “Thus says God, ‘The heavens are My throne and the earth, My footstool.’ ” The *Beis HaMikdash* is the place where God will dwell among the Jewish people. In that future era, they will no longer desecrate His holy name. Therefore God states, “I will dwell in their midst forever.”
+Yechezkel is prophesying about a building that was measured, and which he saw with its design, its exits, and its entrances. He related that the word of God came to him and a voice told him: “This is the place of My throne, and the resting place for the soles of My feet.” The basis of this translation is that the word *es* in the phrase *es makom kisi,* shares the meaning of the term *zeh,* “this is.” This translation is also reflected in the *Targum Yonason.* Thus, this verse is teaching that the physical *Beis HaMikdash* is aligned opposite God’s throne in the spiritual realms, and that the *Beis HaMikdash* serves as His footstool. This is similar to Yeshayahu’s statement:⁴⁵ “Thus says God, ‘The heavens are My throne and the earth, My footstool.’ ” The *Beis HaMikdash* is the place where God will dwell among the Jewish people. In that future era, they will no longer desecrate His holy name. Therefore God states, “I will dwell in their midst forever.”
 
 footnotes:
-⁴⁵ Yeshayahu
+⁴⁵ Yeshayahu 66:1.
 
 
 ###### The Third Beit HaMikdash 80:28
@@ -7643,10 +7643,10 @@ footnotes:
 וּבְדוֹמֶה לְזוֹ הַנְּבוּאָה נִבָּא עוֹד יְחֶזְקֵאל עַצְמוֹ בְּפֶרֶק ל”ז, אֶזְכְּרָה לְקַמָּן בִּכְלוֹת דְּבָרֵינוּ, מִמַּה שֶׁרָצִינוּ לְבָאֵר בַּבִּנְיָן הַזֶּה.
 
 
-Yechezkel relates similar prophecies in ch. 37.⁴⁶ 37:26-28. I will discuss this matter further in the conclusion of this text.
+Yechezkel relates similar prophecies in ch. 37.⁴⁶ I will discuss this matter further in the conclusion of this text.
 
 footnotes:
-⁴⁶ See Yechezkel
+⁴⁶ See Yechezkel 37:26-28.
 
 
 ###### The Third Beit HaMikdash 80:29
@@ -7657,10 +7657,10 @@ footnotes:
 **"וְשַׁעֲרֵי** הָעִיר עַל שְׁמוֹת שִׁבְטֵי יִשְׂרָאֵל שְׁעָרִים שְׁלוֹשָׁה צָפוֹנָה, שַׁעַר רְאוּבֵן אֶחָד שַׁעַר יְהוּדָה אֶחָד שַׁעַר לֵוִי אֶחָד, וְאֶל פְּאַת קָדִימָה וְגוֹ’ וּשְׁעָרִים שְׁלֹשָׁה וְשַׁעַר יוֹסֵף אֶחָד שַׁעַר בִּנְיָמִן אֶחָד שַׁעַר דָּן אֶחָד, וּפְאַת נֶגְבָּה וְגוֹ’ וּשְׁעָרִים שְׁלֹשָׁה שַׁעַר שִׁמְעוֹן אֶחָד שַׁעַר יִשָּׂשכָר אֶחָד שַׁעַר זְבוּלֻן אֶחָד, פְּאַת יָמָּה וְגוֹ’ שַׁעַר גָּד אֶחָד שַׁעַר אָשֵׁר אֶחָד שַׁעַר נַפְתָּלִי אֶחָד" (יחזקאל מח, לא-לד).
 
 
-“The gates of the city will be named after the tribes of Israel. There will be three gates northward; one gate of Reuven, one gate of Yehudah, one gate of Levi. At the east, there will be… three gates; and one gate of Yosef, one gate of Benyamin, one gate of Dan. At the south, there will be… three gates; one gate of Shimon, one gate of Yissachar, one gate of Zevulun. At the west, there will be… three gates; one gate of Gad, one gate of Asher, one gate of Naftali.”⁴⁷ 48:21-34.
+“The gates of the city will be named after the tribes of Israel. There will be three gates northward; one gate of Reuven, one gate of Yehudah, one gate of Levi. At the east, there will be… three gates; and one gate of Yosef, one gate of Benyamin, one gate of Dan. At the south, there will be… three gates; one gate of Shimon, one gate of Yissachar, one gate of Zevulun. At the west, there will be… three gates; one gate of Gad, one gate of Asher, one gate of Naftali.”⁴⁷
 
 footnotes:
-⁴⁷ Yechezkel
+⁴⁷ Yechezkel 48:21-34.
 
 
 
@@ -7674,10 +7674,10 @@ footnotes:
 **"וְהָיָה** מִגְרָשׁ לָעִיר צָפוֹנָה חֲמִשִּׁים וּמָאתַיִם (קָנִים), וְנֶגְבָּה חֲמִשִּׁים וּמָאתָיִם (קָנִים) וְקֵּדְמָה חֲמִשִּׁים וּמָאתָיִם (קָנִים), וְיָמָּה חֲמִשִּׁים וּמָאתָיִם (קָנִים)" (יחזקאל מח, יז). הִנֵּה שֶׁהָעִיר שֶׁהִיא ד' אֲלָפִים וְחָמֵשׁ מֵאוֹת קָנִים מְרוּבַּעַת, הִיא עִם מִגְרָשָׁהּ חֲמֵשֶׁת אֲלָפִים קָנִים עַל חֲמֵשֶׁת אֲלָפִים, וְהוּא מְמַלֵּא רֹחַב הָרְצוּעָה הַזֹּאת שֶׁבָּהּ הִיא הָעִיר.
 
 
-“And the open space of the city will be 250 [measuring rods] in the north, 250 [measuring rods] in the south, 250 [measuring rods] in the east, and 250 [measuring rods] in the west.”¹ 48:17. The additions are taken from *Ras*hi’s commentary. The city itself covers an area of 4500 measuring rods by 5000 measuring rods. With its empty space, the city is a square, 5000 measuring rods by 5000 measuring rods.² The open space fills the width of the strip of land in which the city is located.
+“And the open space of the city will be 250 [measuring rods] in the north, 250 [measuring rods] in the south, 250 [measuring rods] in the east, and 250 [measuring rods] in the west.”¹ The city itself covers an area of 4500 measuring rods by 5000 measuring rods. With its empty space, the city is a square, 5000 measuring rods by 5000 measuring rods.² The open space fills the width of the strip of land in which the city is located.
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 48:17. The additions are taken from Rashi’s commentary.
 ² For the addition of 250 measuring rods on the east and the west creates a square of 5000 measuring rods.
 
 
@@ -7692,10 +7692,10 @@ footnotes:
 **"וְהַנּוֹתָר** בָּאֹרֶךְ לְעֻמַּת תְּרוּמַת הַקֹּדֶשׁ" שֶׁהִיא חֲמִשָּׁה וְעֶשְׂרִים אֶלֶף קָנִים, וְהָעִיר לֹא הֶחֱזִיקָה רַק חֲמֵשֶׁת אֲלָפִים קָנִים בְּאֶמְצָעָהּ, הִנֵּה נוֹתָר "עֲשֶׂרֶת אֲלָפִים קָדִימָה וַעֲשֶׂרֶת אֲלָפִים יָמָּה [וְגוֹ'] וְהָיְתָה תְבוּאָתֹה לְלֶחֶם לְעֹבְדֵי הָעִיר" (יחזקאל מח, יח).
 
 
-“The remainder [of the 25,000 measuring rod] length along the sanctified [portion of] the *Terumah...*” – of the 25,000 measuring rods of length, the city occupied only 5,000 – “10,000 to the east and 10,000 to the west” – should be used for fields. “Its produce will serve as food for the workers of the city.”¹ 48:18.
+“The remainder [of the 25,000 measuring rod] length along the sanctified [portion of] the *Terumah...*” – of the 25,000 measuring rods of length, the city occupied only 5,000 – “10,000 to the east and 10,000 to the west” – should be used for fields. “Its produce will serve as food for the workers of the city.”¹
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 48:18.
 
 
 
@@ -7712,13 +7712,13 @@ footnotes:
 ¹ רביעית - מרובעת אל תרומת הקדש לכהנים וללוים...: (רש"י)
 
 
-“The entire *Terumah* 25,000 [measuring rods] by 25,000 [measuring rods] square shall be set aside as a sanctified portion”¹ 48:20. – for the *kohanim,* the Levites – “and the property of the city.” These areas were already discussed, each in its place. “The remaining portion [of the land] shall be for the *Nasi,*² (*Rashi*)*.* [his portion being] on either side of the sanctified portion of the *Terumah* and the property of the city along its width of 25,000 [measuring rods] of the *Terumah* to the eastern and western borders.³ was a square, 25,000 measuring rods by 25,000 measuring rods. It was located in the center of one of the 13 strips of land into which *Eretz Yisrael* will be divided. The portions of land to the east and the west will be granted to the *Nasi.* [The area] on the western border parallel to the portions [allocated to the tribes] shall be for the *Nasi.* The consecrated *Terumah* and the Sanctuary of the House will be in it. The property of the Levites and the property of the city will be in the portion that will be for the *Nasi.*”⁴ 28:21-22.
+“The entire *Terumah* 25,000 [measuring rods] by 25,000 [measuring rods] square shall be set aside as a sanctified portion”¹ – for the *kohanim,* the Levites – “and the property of the city.” These areas were already discussed, each in its place. “The remaining portion [of the land] shall be for the *Nasi,*² [his portion being] on either side of the sanctified portion of the *Terumah* and the property of the city along its width of 25,000 [measuring rods] of the *Terumah* to the eastern and western borders.³ [The area] on the western border parallel to the portions [allocated to the tribes] shall be for the *Nasi.* The consecrated *Terumah* and the Sanctuary of the House will be in it. The property of the Levites and the property of the city will be in the portion that will be for the *Nasi.*”⁴
 
 footnotes:
-¹ Yechezkel
-² I.e., the High Priest; alternatively, the king, the Mashiach
-³ As mentioned, the Terumah
-⁴ Yechez­kel
+¹ Yechezkel 48:20.
+² I.e., the High Priest; alternatively, the king, the Mashiach (Rashi).
+³ As mentioned, the Terumah was a square, 25,000 measuring rods by 25,000 measuring rods. It was located in the center of one of the 13 strips of land into which Eretz Yisrael will be divided. The portions of land to the east and the west will be granted to the Nasi.
+⁴ Yechez­kel 28:21-22.
 
 
 ###### The Third Beit HaMikdash 83:2
@@ -7743,10 +7743,10 @@ footnotes:
 הַבִּיטָה וּרְאֵה בַּצּוּרָה הַזֹּאת מְחֻלָּקוֹת הַתְּרוּמָה הַגְּדוֹלָה.
 
 
-This is also reflected in the prophet’s previous statements:⁶ 45:7. “The portion to be given to the *Nasi* will be on either side of the consecrated *Terumah* and the property of the city, facing the consecrated *Terumah* and the property of the city, from the western border, extending westward, and from the eastern border, eastward, its length corresponding to one of the portions [allocated to the tribes] from the western border to the eastern border.”
+This is also reflected in the prophet’s previous statements:⁶ “The portion to be given to the *Nasi* will be on either side of the consecrated *Terumah* and the property of the city, facing the consecrated *Terumah* and the property of the city, from the western border, extending westward, and from the eastern border, eastward, its length corresponding to one of the portions [allocated to the tribes] from the western border to the eastern border.”
 
 footnotes:
-⁶ Yechezkel
+⁶ Yechezkel 45:7.
 
 
 ###### The Third Beit HaMikdash 83:4
@@ -7837,10 +7837,10 @@ footnotes:
 פב. מִמִּזְרַח מִגְרַשׁ הָעִיר, עַד מִזְרַח רְצוּעָה זוֹ, עֲשֶׂרֶת אֲלָפִים קָנִים בְּרֹחַב ה' אֲלָפִים קָנִים. וְכֵן מִמַּעֲרָבָהּ עַד מַעֲרַב הָרְצוּעָה, "וְהָיְתָה תְּבוּאָתֹה לְלֶחֶם לְעֹבְדֵי הָעִיר".
 
 
-פב – The area to the east of the open space around the city until the eastern border of this portion, 10,000 measuring rods by 5,000 measuring rods; a similar area to the west of the open space around the city until the western border of this portion. In it were fields, “whose produce served as food for the workers of the city.”⁷ 48:18.
+פב – The area to the east of the open space around the city until the eastern border of this portion, 10,000 measuring rods by 5,000 measuring rods; a similar area to the west of the open space around the city until the western border of this portion. In it were fields, “whose produce served as food for the workers of the city.”⁷
 
 footnotes:
-⁷ Yechezkel
+⁷ Yechezkel 48:18.
 
 
 ###### The Third Beit HaMikdash 83:12
@@ -7876,10 +7876,10 @@ footnotes:
 ¹ בתחלת הספר התחיל בחלוקת השבעה חלקים לשבעה שבטים אשר מצפון א"י עד לחלק התרומה הגדולה שבה העיר והמקדש. ופירט כל מדות וצורת בנינם, וכעת ממשיך רבינו לפרט חלוקת חמשת החלקים מהתרומה הגדולה לכיוון דרום לחמשת השבטים הנותרים.
 
 
-“[The portions of] the remaining tribes: From the eastern edge to the western edge, Benyamin…, Shimon…, Yissachar…, Zevulun…, Gad.”¹ 48:23-27. In the preface, *Tosafos Yom Tov* had mentioned the seven tribes that will be given a portion to the north of the *Terumah.* Here, he mentions those whose portion will be to the south of it. These tribes were given their portions south of the Great *Terumah.*
+“[The portions of] the remaining tribes: From the eastern edge to the western edge, Benyamin…, Shimon…, Yissachar…, Zevulun…, Gad.”¹ These tribes were given their portions south of the Great *Terumah.*
 
 footnotes:
-¹ Yechezkel
+¹ Yechezkel 48:23-27. In the preface, Tosafos Yom Tov had mentioned the seven tribes that will be given a portion to the north of the Terumah. Here, he mentions those whose portion will be to the south of it.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 2
@@ -7894,11 +7894,11 @@ footnotes:
 ² בתורה כתוב: א)לא יהיה לכהנים הלוים כל שבט לוי חלק ונחלה עם ישראל אשי ה' ונחלתו יאכלון: ב) ונחלה לא יהיה לו בקרב אחיו ה' הוא נחלתו כאשר דבר לו: ופרש"י בקרב אחיו - זו נחלת חמשה. ואיני יודע מה היא. ונראה לי שארץ כנען שמעבר הירדן ואילך נקראת ארץ חמשה עממין, ושל סיחון ועוג, שני עממין: אמורי וכנעני. ונחלת שאר לרבות קיני וקנזי וקדמוני. וכן דורש בפרשת מתנות שנאמרו לאהרן: על כן לא היה ללוי וגו' (דברים י, ט) להזהיר על קיני וקנזי וקדמוני. שוב נמצא בדברי רבי קלונימוס: הכי גרסינן בספרי, ונחלה לא יהיה לו - אלו נחלת חמשה. בקרב אחיו - אלו נחלת שבעה. נחלת חמשה שבטים ונחלת שבעה שבטים. ומתוך שמשה ויהושע לא חלקו נחלה אלא לחמשה שבטים בלבד, שכן משה הנחיל לראובן וגד וחצי שבט מנשה, ויהושע הנחיל ליהודה ואפרים ולחצי שבט מנשה, ושבעה האחרים נטלו מאליהן אחרי מות יהושע - מתוך כך הזכיר חמשה לבד ושבעה לבד.
 
 
-See our opening statements.² There it was stated that seven tribes received their ancestral portions north of the Great *Terumah.* This can possibly clarify the version of the *Sifri* favored by Rabbi Klonymus, and cited by *Rashi* in his commentary to *Parshas Shoftim:*³ 18:2.
+See our opening statements.² There it was stated that seven tribes received their ancestral portions north of the Great *Terumah.* This can possibly clarify the version of the *Sifri* favored by Rabbi Klonymus, and cited by *Rashi* in his commentary to *Parshas Shoftim:*³
 
 footnotes:
 ² P. 21.
-³ See Rashi, Devarim
+³ See Rashi, Devarim 18:2.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 3
@@ -7930,10 +7930,10 @@ footnotes:
 ¹ כפי שכתב רבינו בפתיחה, שהחלוקה היא חלוקה שווה של רוחב כ"ה אלף קנים מן המזרח למערב, כשורות הכרם, שכל שורה מקבילה לחברתה. מקורו הוא לשון רש"י (מח, א) בשם הקליר: וזהו שיסד רבי אלעזר בפיוט (בסילוק דיום שני של סוכות) כי אקח מועד לעת חלוק ארצותיה כשורת הכרם לחוצותיה, באורך מפאת קדים לקצותיה עד ים אוקיינוס למצותיה, ברחב שבעים וחמשה מיל חריצותיה.
 
 
-“ ‘This is the land that you will allot as an inheritance to the tribes of Israel and these are their divisions,’ spoke God, the Lord.”⁵ 48:29. The prophecy that the land will be divided equally among the twelve tribes, with each tribe receiving an equal portion, like rows in a vineyard was never realized from the time God’s people entered the land onward. Therefore, Yechezkel’s prophecy serves as proof that ultimately our people who have been dispersed in exile will return to *Eretz Yisrael* from the four corners of the earth.
+“ ‘This is the land that you will allot as an inheritance to the tribes of Israel and these are their divisions,’ spoke God, the Lord.”⁵ The prophecy that the land will be divided equally among the twelve tribes, with each tribe receiving an equal portion, like rows in a vineyard was never realized from the time God’s people entered the land onward. Therefore, Yechezkel’s prophecy serves as proof that ultimately our people who have been dispersed in exile will return to *Eretz Yisrael* from the four corners of the earth.
 
 footnotes:
-⁵ Yechezkel
+⁵ Yechezkel 48:29.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 5
@@ -7944,12 +7944,12 @@ footnotes:
 **וּדְאָמַר** ר' עֲקִיבָא בְּפֶרֶק חֵלֶק (סנהדרין קי:) עֲשֶׂרֶת הַשְּׁבָטִים אֵינָם עֲתִידִין לַחֲזֹר וְכוּ', הַיְנוּ אוֹתוֹ הַדּוֹר שֶׁגָּלוּ, כְּמוֹ שֶׁכָּתַב רַשִׁ"י שָׁם, וְזוֹ לְשׁוֹנוֹ: לֹא בִבְנֵיהֶם וּבִבְנֵי בְנֵיהֶם קָאָמַר, אֶלָּא אוֹתָן שֶׁגָּלוּ עַצְמָן – אֵין לָהֶם חֵלֶק, שֶׁרְשָׁעִים גְּמוּרִים הֵם, אֲבָל בְּנֵיהֶן וְדוֹרוֹת הַבָּאִים זוֹכִין וּמְזַכִּין, מ"ר, ע"כ.
 
 
-Rabbi Akiva stated⁶ 110b. that in the Ultimate Future, the Ten Tribes will not return to *Eretz Yisrael.* This does not contradict the prophecy mentioned above, for as *Rashi* explains,⁷ 110b. Rabbi Akiva was only referring to the generation that was exiled: “This does not refer to their children and their descendants, but only to those who were exiled. [The exiled] do not possess a portion [in the land],⁸ is teaching that even at the time of the Resurrection of the Dead, those members of the Ten Tribes who were exiled will not merit to arise and receive a portion of *Eretz Yisrael,* as is evident from the discussion in *Sanhedrin, loc. cit.* because they were utterly wicked men. Their children and their coming generations, by contrast, merit a portion in the land, and convey that right [to their descendants].” [The Talmud’s continuation of this discussion proves that Rabbi Akiva did not mean that the descendants of the Ten Tribes would not receive a portion in *Eretz Yisrael*:]
+Rabbi Akiva stated⁶ that in the Ultimate Future, the Ten Tribes will not return to *Eretz Yisrael.* This does not contradict the prophecy mentioned above, for as *Rashi* explains,⁷ Rabbi Akiva was only referring to the generation that was exiled: “This does not refer to their children and their descendants, but only to those who were exiled. [The exiled] do not possess a portion [in the land],⁸ because they were utterly wicked men. Their children and their coming generations, by contrast, merit a portion in the land, and convey that right [to their descendants].” [The Talmud’s continuation of this discussion proves that Rabbi Akiva did not mean that the descendants of the Ten Tribes would not receive a portion in *Eretz Yisrael*:]
 
 footnotes:
-⁶ See Sanhedrin
-⁷ Rashi, Sanhedrin
-⁸ Rashi
+⁶ See Sanhedrin 110b.
+⁷ Rashi, Sanhedrin 110b.
+⁸ Rashi is teaching that even at the time of the Resurrection of the Dead, those members of the Ten Tribes who were exiled will not merit to arise and receive a portion of Eretz Yisrael, as is evident from the discussion in Sanhedrin, loc. cit.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 6
@@ -7960,11 +7960,11 @@ footnotes:
 וּלְפִיכָךְ נַמִּי אָמַר (שם) רַבָּה בַּר בַּר חַנָּה אָמַר ר' יוֹחָנָן שַׁבְקַהּ ר' עֲקִיבָא לַחֲסִידוּתֵיהּ שֶׁנֶּאֱמַר (ירמיה ג, יב): "הָלֹךְ וְקָרָאתָ אֶת הַדְּבָרִים הָאֵלֶּה צָפוֹנָה, וְאָמַרְתָּ שׁוּבָה מְשֻׁבָה יִשְׂרָאֵל נְאֻם ה'. וְלוֹא אַפִּיל פָּנַי בָּכֶם כִּי חָסִיד אֲנִי, נְאֻם ה' לֹא אֶטּוֹר לְעוֹלָם".
 
 
-Ravva bar bar Chanah said in the name of Rabbi Yochanan: Rabbi Akiva departed from his ways of piety, as indicated by the verse,⁹ 3:12. “Go and call out these words to the north,¹⁰ 3:12.). saying, ‘Return O straying Israel, says God, and I will not visit My anger upon you, for I am pious, says God, and I will not bear a grudge forever.’ ”
+Ravva bar bar Chanah said in the name of Rabbi Yochanan: Rabbi Akiva departed from his ways of piety, as indicated by the verse,⁹ “Go and call out these words to the north,¹⁰ saying, ‘Return O straying Israel, says God, and I will not visit My anger upon you, for I am pious, says God, and I will not bear a grudge forever.’ ”
 
 footnotes:
-⁹ Yirmeyahu
-¹⁰ The words, "to the north," are referring to the descendants of the Ten Tribes, who were exiled to the north (See Rashi, Yirmeyahu,
+⁹ Yirmeyahu 3:12.
+¹⁰ The words, "to the north," are referring to the descendants of the Ten Tribes, who were exiled to the north (See Rashi, Yirmeyahu, 3:12.).
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 7
@@ -7997,15 +7997,15 @@ The words, “I will not have My anger fall upon you, for I am pious,” indicat
 אֲבָל אֵין לְפָרֵשׁ שֶׁלְּכָךְ הִקְשָׁה מִדִּבְרֵי יִרְמְיָה שֶׁהוּא הָיָה קוֹדֵם לִיחֶזְקֵאל וְהִתְנַבֵּא עַל הַדּוֹר עַצְמָן שֶׁגָּלוּ, דְּאַף יִרְמְיָה רֵאשִׁית נְבוּאָתוֹ הָיְתָה הַרְבֵּה שָׁנִים אַחֲרֵי שֶׁנֶּאֱסַף הַדּוֹר הַהוּא אֶל עַמּוֹ. שֶׁהֲרֵי הֵם גָלוּ בְּשֵׁשׁ לְחִזְקִיָּה (מל"ב יח, י) וְהוּא מָלַךְ אַחַר כָּךְ כ"ג שָׁנָה (עיין שם פסוק ג), וּמְנַשֶּׁה בְּנוֹ מָלַךְ נ"ב שָׁנָה (שם כא, א), וְאָמוֹן בְּנוֹ שְׁנָתַיִם (שם יט), וּבִשְׁלֹשׁ עֶשְׂרֵה שָׁנָה לְיֹאשִׁיָּה בְּנוֹ, הָיְתָה תְּחִלַּת נְבוּאַת יִרְמְיָה (ירמיה א, ב). הֲרֵי שֶׁמֵּעֵת גָּלוּת י' שְׁבָטִים מֵעַל הָאָרֶץ עַד נְבוּאָתוֹ תִּשְׁעִים שָׁנָה, וִימֵי שְׁנוֹתֵינוּ שִׁבְעִים שָׁנָה, הֲרֵי שֶׁאוֹתוֹ הַדּוֹר כְּבָר עָבַר וּבָטֵל מִן הָעוֹלָם. וּמַה גַּם דְּוַדַּאי לֹא נִקְרְאוּ בִּכְלַל אוֹתוֹ הַדּוֹר שֶׁגָּלוּ, וְשֶׁלֹּא יִהְיֶה לָהֶם חֵלֶק, כִּי אִם אוֹתָן שֶׁהֵם בְּנֵי עֳנָשִׁין בְּטֶרֶם שֶׁגָּלוּ. אֶלָּא דְּמִלְּשׁוֹן "מְשֻׁבָה יִשְׂרָאֵל" קָא דָּיִק וּמַקְשֶׁה לֵיהּ.
 
 
-One should not interpret the Talmud as posing a question from the prophecy of Yirmeyahu – who preceded Yechezkel – because Yirmehahu’s prophecy was directed to the members of the Ten Tribes who themselves were exiled from the land. However, that is impossible, for Yirmeyahu did not begin his prophecy until many years after the generation that had been exiled passed on. To explain: The Ten Tribes were exiled in the sixth year of King Chizkiyahu’s reign.¹¹ 18:10. King Chizkiyahu’s reign continued for 23 years after the Ten Tribes were exiled.¹² 18:13. Menashe, Chizkiyahu’s son, ruled for 52 years.¹³ 21:1. Menashe’s son, Amon, ruled for 2 years.¹⁴:19. Amon was succeeded by his son, Yoshiyahu. Yirmeyahu’s prophecy began in the 13th year of King Yoshiyahu’s reign.¹⁵ 1:2. Thus, there were 90 years between the time the Ten Tribes were exiled and Yirmeyahu’s prophecy. Since, “the days of our lifespan are 70 years,”¹⁶ 90:10. it can be assumed that the members of the Ten Tribes who were themselves exiled had already passed on. Moreover, certainly only those members of the Ten Tribes who had reached the age for which they would be considered liable for punishment before they were exiled would not be included in the Resurrection of the Dead. Thus, the Talmud is not using chronological evidence as its argument. Rather, by basing its statement on the phrase, “Return, O straying Israel,” the Talmud is inferring that even the wayward and wicked among the Jews will return and, hence, is questioning Rabbi Akiva’s statement.
+One should not interpret the Talmud as posing a question from the prophecy of Yirmeyahu – who preceded Yechezkel – because Yirmehahu’s prophecy was directed to the members of the Ten Tribes who themselves were exiled from the land. However, that is impossible, for Yirmeyahu did not begin his prophecy until many years after the generation that had been exiled passed on. To explain: The Ten Tribes were exiled in the sixth year of King Chizkiyahu’s reign.¹¹ King Chizkiyahu’s reign continued for 23 years after the Ten Tribes were exiled.¹² Menashe, Chizkiyahu’s son, ruled for 52 years.¹³ Menashe’s son, Amon, ruled for 2 years.¹⁴ Amon was succeeded by his son, Yoshiyahu. Yirmeyahu’s prophecy began in the 13th year of King Yoshiyahu’s reign.¹⁵ Thus, there were 90 years between the time the Ten Tribes were exiled and Yirmeyahu’s prophecy. Since, “the days of our lifespan are 70 years,”¹⁶ it can be assumed that the members of the Ten Tribes who were themselves exiled had already passed on. Moreover, certainly only those members of the Ten Tribes who had reached the age for which they would be considered liable for punishment before they were exiled would not be included in the Resurrection of the Dead. Thus, the Talmud is not using chronological evidence as its argument. Rather, by basing its statement on the phrase, “Return, O straying Israel,” the Talmud is inferring that even the wayward and wicked among the Jews will return and, hence, is questioning Rabbi Akiva’s statement.
 
 footnotes:
-¹¹ See II Melachim
-¹² This can be deduced from II Melachim
-¹³ II Melachim
-¹⁴ Ibid.
-¹⁵ See Yirmeyahu
-¹⁶ Tehillim
+¹¹ See II Melachim 18:10.
+¹² This can be deduced from II Melachim 18:13.
+¹³ II Melachim 21:1.
+¹⁴ Ibid.:19.
+¹⁵ See Yirmeyahu 1:2.
+¹⁶ Tehillim 90:10.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 10
@@ -8027,12 +8027,12 @@ This is also implied by *Rashi* who, in his commentary to that passage, states t
 וּלְפִיכָךְ לָא מַקְשֶׁה לֵיהּ מֵהָנָךְ קְרָאֵי שֶׁבִּנְבוּאָה זוֹ, דְּמוּכָח מִנָּהּ חֲזָרַת י' הַשְּׁבָטִים. וְכִדְמוּכָח עוֹד מִמַּה שֶּׁנִּבָּא בְּפֶרֶק ל"ז (יט) "הִנֵּה אֲנִי לֹקֵחַ אֶת עֵץ יוֹסֵף אֲשֶׁר בְּיַד אֶפְרַיִם וְשִׁבְטֵי יִשְׂרָאֵל חֲבֵרָו, וְנָתַתִּי אוֹתָם עָלָיו אֶת עֵץ יְהוּדָה וַעֲשִׂיתִם לְעֵץ אֶחָד וְגוֹ'". רָצָה בָּזֶה כִּי יַחְזְרוּ מַמְלֶכֶת עֲשֶׂרֶת הַשְּׁבָטִים לְמַמְלֶכֶת בֵּית דָּוִד לִהְיוֹת אֶחָד, שֶׁזֶּהוּ רֶמֶז עֵץ שֶׁהוּא שֵׁבֶט מֶמְשָׁלָה, הֲרֵי שֶׁיַּחְזְרוּ כֻּלָּם עַד שֶׁיְּהוּ רְאוּיִן לְמַמְלָכָה. וְכֵן הוּא אוֹמֵר אַחֲרָיו (לז, כא) "הִנֵּה אֲנִי לֹקֵחַ אֶת בְּנֵי יִשְׂרָאֵל מִבֵּין הַגּוֹיִם אֲשֶׁר הָלְכוּ שָׁם, וְקִבַּצְתִּי וְגוֹ' וְעָשִׂיתִי אֹתָם לְגוֹי אֶחָד בָּאָרֶץ וּמֶלֶךְ אֶחָד וְגוֹ' וְלֹא יִהְיֻה עוֹד לִשְׁנֵי גּוֹיִם וְגוֹ' לִשְׁתֵּי מַמְלָכוֹת". וּבְבַיִת שֵׁנִי רַבּוּ כְּמוֹ רַבּוּ הַמִּתְפָּרְצִים בַּאֲדֹנֵיהֶם וְרָצוּ בַּמְּלוּכָה, וְלֹא שֶׁנֶּחֱצוּ לִשְׁנֵי גּוֹיִם כִּי אִם לְרַבָּתִי דֵּעוֹת.
 
 
-For this reason, the Talmud does not challenge Rabbi Akiva’s statements by citing this prophecy, which indicates that the Ten Tribes will return to *Eretz Yisrael,* or by citing a previous prophecy of Yechezkel:¹⁷ 37:19. “Behold, I will take the staff of Yosef, that is in the hand of Ephraim and the tribes of Israel, his companions, and I will place them together with the staff of Yehudah, and I will make them one staff.” This prophecy implies that the Ten Tribes will return to the kingdom of Yehudah, and become one with the other tribes. In this verse, the word עץ, is translated as “staff,” and refers to a staff of leadership. The verse implies that all the people will return, and thus the Jewish nation will be fit to accept the sovereignty of the House of David. This concept is also reflected in a later verse in that same prophecy:¹⁸:21-22. “Behold, I will take the Children of Israel from among the nations to which they have sojourned…. I will make them into one nation in the land with one king…. They will no longer be two nations… two kingdoms.” This prophecy was not fulfilled in the era of the Second *Beis HaMikdash* when many rebelled against their rulers and sought the kingship for themselves. True, the Jews were not divided into two nations, but they were divided into many factions.¹⁹ is emphasizing that this prophecy was not fulfilled in the era of the Second *Beis HaMikdash*, but rather will be fulfilled in the future with the coming of *Mashiach*.
+For this reason, the Talmud does not challenge Rabbi Akiva’s statements by citing this prophecy, which indicates that the Ten Tribes will return to *Eretz Yisrael,* or by citing a previous prophecy of Yechezkel:¹⁷ “Behold, I will take the staff of Yosef, that is in the hand of Ephraim and the tribes of Israel, his companions, and I will place them together with the staff of Yehudah, and I will make them one staff.” This prophecy implies that the Ten Tribes will return to the kingdom of Yehudah, and become one with the other tribes. In this verse, the word עץ, is translated as “staff,” and refers to a staff of leadership. The verse implies that all the people will return, and thus the Jewish nation will be fit to accept the sovereignty of the House of David. This concept is also reflected in a later verse in that same prophecy:¹⁸ “Behold, I will take the Children of Israel from among the nations to which they have sojourned…. I will make them into one nation in the land with one king…. They will no longer be two nations… two kingdoms.” This prophecy was not fulfilled in the era of the Second *Beis HaMikdash* when many rebelled against their rulers and sought the kingship for themselves. True, the Jews were not divided into two nations, but they were divided into many factions.¹⁹
 
 footnotes:
-¹⁷ Yechezkel
-¹⁸ Ibid.
-¹⁹ By citing these verses, Tosafos Yom Tov
+¹⁷ Yechezkel 37:19.
+¹⁸ Ibid.:21-22.
+¹⁹ By citing these verses, Tosafos Yom Tov is emphasizing that this prophecy was not fulfilled in the era of the Second Beis HaMikdash, but rather will be fulfilled in the future with the coming of Mashiach.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 12
@@ -8043,11 +8043,11 @@ footnotes:
 **וְאָמַר** (לז, כג-כה) "וְלֹא יִטַּמְּאוּ עוֹד בְּגִלּוּלֵיהֶם וּבְשִׁקּוּצֵיהֶם וּבְכֹל פִּשְׁעֵיהֶם וְהוֹשַׁעְתִּי אֹתָם וְגוֹ'". וְדָוִד יִהְיֶה הַמֶּלֶךְ, וְיֵלְכוּ בְּמִשְׁפְּטֵי הַשֵּׁם שֶׁמָּאֲסוּ בָּהֶם וְהָלְכוּ בְּגִלּוּלִים [בֶּעָבָר], וְעַכְשָׁו "וְעָשׂוּ אוֹתָם," אוֹתָם הַחֻקִּים שֶׁמָּאֲסוּ בִּימֵי יְחֶזְקֵאל, וְהֵם חֻקֵּי תּוֹרָתֵנוּ הַקְּדוֹשָׁה, וְהוּא עֵדוּת עַל נִצְחִיּוּתָהּ וְשֶׁלֹּא תִּשְׁתַּנֶּה. "וְיָשְׁבוּ עַל הָאָרֶץ וְגוֹ' הֵמָּה וּבְנֵיהֶם וּבְנֵי בְנֵיהֶם עַד עוֹלָם", וְהִנְנוּ גָּלִינוּ מִמֶּנָּה וְלֹא יָשַׁבְנוּ עָלֶיהָ עַד עוֹלָם. אֶלָּא שֶׁעֲדַיִן לֹא הִתְחִילָה הַנְּבוּאָה הַזֹּאת וְלֹא בָאָה, וּבְבוֹאָהּ תִּתְקַיֵּם. וְנָשׁוּב וְנֵשֵׁב עַל אַדְמָתֵנוּ, וְיִהְיֶה יְשִׁיבָתֵנוּ בָּהּ עַד עוֹלָם.
 
 
-The prophecy continues:²⁰ 37:23-24. “Nor shall they defile themselves any more with their idols, nor with their detestable things, nor with any of their transgressions; I will save them… David… shall be king… they will follow My judgments” – i.e., the judgments that they despised previously and exchanged for idol worship – “and perform them,” observing the judgments, the statutes of our holy Torah, that they despised in the days of Yechezkel. This prophecy thus serves as testimony to the eternal nature of the Torah’s laws, indicating that they will not change. “They will dwell in the land…, they and their children, and their descendants forever.”²¹:25. We were exiled from *Eretz Yisrael,* and have not yet dwelt in it. Thus, this prophecy has not yet come to fruition. Ultimately, it will. We will return and dwell in our land for all time.
+The prophecy continues:²⁰ “Nor shall they defile themselves any more with their idols, nor with their detestable things, nor with any of their transgressions; I will save them… David… shall be king… they will follow My judgments” – i.e., the judgments that they despised previously and exchanged for idol worship – “and perform them,” observing the judgments, the statutes of our holy Torah, that they despised in the days of Yechezkel. This prophecy thus serves as testimony to the eternal nature of the Torah’s laws, indicating that they will not change. “They will dwell in the land…, they and their children, and their descendants forever.”²¹ We were exiled from *Eretz Yisrael,* and have not yet dwelt in it. Thus, this prophecy has not yet come to fruition. Ultimately, it will. We will return and dwell in our land for all time.
 
 footnotes:
-²⁰ Yechezkel
-²¹ Ibid.
+²⁰ Yechezkel 37:23-24.
+²¹ Ibid.:25.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 13
@@ -8058,12 +8058,12 @@ footnotes:
 וְאָמַר (לז, כה): "וְדָוִד עַבְדִּי נָשִׂיא לָהֶם לְעוֹלָם", וַהֲרֵי בְּבַיִת שֵׁנִי הָיוּ מְלָכֵינוּ מִבְּנֵי חַשְׁמוֹנָאִי הַכֹּהֲנִים, וְעִם שֶׁבַּתְּחִלָּה הָיוּ פַּחַת יְהוּדָה כַּנִּזְכָּר בְּעֶזְרָא (ו, ז) וּבְדִבְרֵי חַגַּי (א, א) וּזְכַרְיָה, הֲרֵי לֹא הָיָה זֶה לְעוֹלָם.
 
 
-The prophecy continues: “My servant David shall be their prince forever.” This prophecy was not fulfilled in the era of the Second *Beis HaMikdash,* when the kings were the descendants of the Chashmonaim, who were *kohanim.* True, initially, there was a governor from the tribe of Yehudah, as mentioned in the words of Ezra,²² 6:7. Chaggai,²³ 1:1, 2:2. and Zechariah,²⁴ 4:6-10. but his rule was not perpetuated.
+The prophecy continues: “My servant David shall be their prince forever.” This prophecy was not fulfilled in the era of the Second *Beis HaMikdash,* when the kings were the descendants of the Chashmonaim, who were *kohanim.* True, initially, there was a governor from the tribe of Yehudah, as mentioned in the words of Ezra,²² Chaggai,²³ and Zechariah,²⁴ but his rule was not perpetuated.
 
 footnotes:
-²² See Ezra
-²³ See Chaggai
-²⁴ See Zechariah
+²² See Ezra 6:7.
+²³ See Chaggai 1:1, 2:2.
+²⁴ See Zechariah 4:6-10.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 14
@@ -8074,14 +8074,14 @@ footnotes:
 וְאָמַר (לז, כו) שֶׁיִּכְרֹת "לָהֶם בְּרִית שָׁלוֹם, בְּרִית עוֹלָם יִהְיֶה אוֹתָם", וּבַעֲוֹנוֹתֵינוּ אֵין שָׁלוֹם לַיּוֹצֵא וְלַבָּא מִבְּנֵי עַמֵּנוּ. וְאָמַר (שם) "וְהִרְבֵּיתִי אוֹתָם", וַאֲנַחְנוּ הַמְּעַט. וְאָמַר (שם פסוקים כו-כז) "וְנָתַתִּי אֶת מִקְדָּשִׁי בְּתוֹכָם לְעוֹלָם, וְהָיָה מִשְׁכָּנִי עֲלֵיהֶם וְהָיִיתִי לָהֶם לֵאלֹקִים וְהֵמָּה יִהְיוּ לִי לְעָם", וְלָמָּה יֹאמְרוּ בָּעַמִּים אַיֵּה נָא אֱלֹהֵיהֶם.
 
 
-The prophecy further states:²⁵ 37:26. “I will establish a covenant of peace with them; it will be an eternal covenant with them.” This is yet to be fulfilled. On the contrary, due to our sins, our people do not enjoy peace. That verse continues, “I will multiply you.” This prophecy also has not yet been fulfilled, as we are the smallest among the nations.²⁶ 7:7. Yechezkel’s prophecy continues with the promises:²⁷ 37:26-27. “I will place My Sanctuary in their midst forever. My presence will rest upon them; I will be their God, and they shall be My people.” Similarly, this promise has yet to be fulfilled. On the contrary, in our era we ask, “Why is it said among the nations, ‘Where is their God?”²⁸ 115:2. Certainly, we are His nation and He is our God, but the point of the prophecy is that the relationship will be obvious, that Divine favor will be manifest upon us to the extent that the nations of the world will recognize that the God of Israel is the true God, and that Israel is His nation, as the prophecy concludes,²⁹ 37:28. “The nations shall know that I, God, sanctify Israel, since My sanctuary will be in their midst forever.” The implication is that the nations of the world will realize and acknowledge that, “I will be their God.” The nations’ realization will stem from the awareness that, “My sanctuary will be in their midst forever.”
+The prophecy further states:²⁵ “I will establish a covenant of peace with them; it will be an eternal covenant with them.” This is yet to be fulfilled. On the contrary, due to our sins, our people do not enjoy peace. That verse continues, “I will multiply you.” This prophecy also has not yet been fulfilled, as we are the smallest among the nations.²⁶ Yechezkel’s prophecy continues with the promises:²⁷ “I will place My Sanctuary in their midst forever. My presence will rest upon them; I will be their God, and they shall be My people.” Similarly, this promise has yet to be fulfilled. On the contrary, in our era we ask, “Why is it said among the nations, ‘Where is their God?”²⁸ Certainly, we are His nation and He is our God, but the point of the prophecy is that the relationship will be obvious, that Divine favor will be manifest upon us to the extent that the nations of the world will recognize that the God of Israel is the true God, and that Israel is His nation, as the prophecy concludes,²⁹ “The nations shall know that I, God, sanctify Israel, since My sanctuary will be in their midst forever.” The implication is that the nations of the world will realize and acknowledge that, “I will be their God.” The nations’ realization will stem from the awareness that, “My sanctuary will be in their midst forever.”
 
 footnotes:
-²⁵ Yechezkel
-²⁶ Cf. Devarim
-²⁷ Yechezkel
-²⁸ Tehillim
-²⁹ Yechezkel
+²⁵ Yechezkel 37:26.
+²⁶ Cf. Devarim 7:7.
+²⁷ Yechezkel 37:26-27.
+²⁸ Tehillim 115:2.
+²⁹ Yechezkel 37:28.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 15
@@ -8092,10 +8092,10 @@ footnotes:
 אֶלָּא שֶׁעֲדַיִן לֹא נִתְקַיֵּם זֶה, שֶׁוַּדַּאי אֲנַחְנוּ עַמּוֹ וְהוּא אֱלֹקֵינוּ. אֲבָל רָצָה בְּכָאן שֶׁיִּהְיֶה זֶה מְפֻרְסָם, עַד שֶׁיֵּדְעוּ הַגּוֹיִם כִּי אֱלֹקֵי יִשְׂרָאֵל הוּא ה', וְשֶׁעַם ה' הֵמָּה יִשְׂרָאֵל. וְזֶהוּ שֶׁאָמַר (שם, כח) "וְיָדְעוּ הַגּוֹיִם כִּי אֲנִי ה' מְקַדֵּשׁ אֶת יִשְׂרָאֵל בִּהְיוֹת מִקְדָּשִׁי בְּתוֹכָם". הֲרֵי שֶׁבָּזֶה מְבֹאָר דְּבָרָיו אֵלּוּ "וְהָיִיתִי לָהֶם לֵאלֹקִים" וְגוֹ', שֶׁהוּא בִּידִיעַת הַגּוֹיִם וּבְהַכָּרָתָם, וְשֶׁיֵּדְעוּ וְיַכִּירוּ "בִּהְיוֹת מִקְדָּשִׁי בְּתוֹכָם לְעוֹלָם". וְאַיֵּה בֵּית קָדְשֵׁנוּ וְתִפְאַרְתֵּנוּ? הַאִם יִתָּכֵן לוֹמַר עַל בַּיִת שֵׁנִי – 'לְעוֹלָם', וּכְבָר חָרֵב כִּמְעַט כִּפְלֵי כִּפְלַיִם שָׁנִים יוֹתֵר מִזְּמַן עֲמִידָתוֹ. אַךְ אָמְנָם כֵּן, שֶׁאֵין דְּבָרִים אֵלּוּ אֲמוּרִים כִּי אִם בֶּעָתִיד, שֶׁאָז יִשְׁכֹּן בְּתוֹכָם לְעוֹלָם, וְיַכִּירוּ וְיֵדְעוּ כָּל הַגּוֹיִם כִּי ה' אֱלֹקֵינוּ וַאֲנַחְנוּ עַמּוֹ.
 
 
-Where is the House of our holiness and glory? Can it be said that this prophecy was fulfilled with the Second *Beis HaMikdash*? Did the Second *Beis HaMikdash* last forever? On the contrary, it has been destroyed for more than twice as long as the time when it stood.³⁰ stood for 420 years, and *Tosafos Yom Tov* composed his text in 5362 (1602), 1532 years after its destruction. Instead, this prophecy concerns the Ultimate Future, when God will dwell among us for all eternity, and all the nations will recognize that God is our God and we are His nation.
+Where is the House of our holiness and glory? Can it be said that this prophecy was fulfilled with the Second *Beis HaMikdash*? Did the Second *Beis HaMikdash* last forever? On the contrary, it has been destroyed for more than twice as long as the time when it stood.³⁰ Instead, this prophecy concerns the Ultimate Future, when God will dwell among us for all eternity, and all the nations will recognize that God is our God and we are His nation.
 
 footnotes:
-³⁰ The Second Beis HaMikdash
+³⁰ The Second Beis HaMikdash stood for 420 years, and Tosafos Yom Tov composed his text in 5362 (1602), 1532 years after its destruction.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 16
@@ -8142,10 +8142,10 @@ our explanation of the design of God’s new House.
 וְכַאֲשֶׁר זָכִינוּ לְסַדֵּר אוֹתוֹ
 
 
-As we have merited to arrange it,³²‘s words recall the *Chasal Siddur Pesach* hymn that concludes the Pesach *Seder*.
+As we have merited to arrange it,³²
 
 footnotes:
-³² Tosafos Yom Tov
+³² Tosafos Yom Tov‘s words recall the Chasal Siddur Pesach hymn that concludes the Pesach Seder.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 20
@@ -8220,10 +8220,10 @@ footnotes:
 ¹ כנ"ל.
 
 
-in the service unique to our tribe³³ , was a Levite. With these words, he expresses his prayer to resume the function his tribe performed in the *Beis HaMikdash*.
+in the service unique to our tribe³³
 
 footnotes:
-³³ Rav Yom Tov Lipmann Heller, author of Tosafos Yom Tov
+³³ Rav Yom Tov Lipmann Heller, author of Tosafos Yom Tov , was a Levite. With these words, he expresses his prayer to resume the function his tribe performed in the Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash, Concluding Statements 26
@@ -8259,11 +8259,11 @@ To Fulfill the Promise Made in the Introduction to Explain what is Enigmatic in 
 (מלכים א ז, ב): "וַיִּבֶן אֶת בֵּית יַעַר הַלְּבָנוֹן מֵאָה אַמָּה אָרְכּוֹ וַחֲמִשִּׁים אַמָּה רָחְבּוֹ וּשְׁלֹשִׁים אַמָּה קוֹמָתוֹ עַל אַרְבָּעָה טוּרֵי עַמּוּדֵי אֲרָזִים", הָעוֹמְדִים בְּאֹרֶךְ הַמֵּאָה אַמָּה, כָּל טוּר וְטוּר לְאֹרֶךְ הַמֵּאָה. וּמִטּוּר הָרִאשׁוֹן לַטּוּר הָרְבִיעִי חֲמִשִּׁים אַמָּה, וְהוּא רֹחַב הַבָּיִת. "וּכְרֻתוֹת אֲרָזִים עַל הָעַמּוּדִים", שֶׁהָעַמּוּדִים הַלָּלוּ עֲשׂוּיִם פְּתָחִים פְּתָחִים כְּעֵין אַכְסַדְרָה, וְהָיוּ הַכְּרֻתוֹת כְּמוֹ מַשְׁקוֹף שֶׁעַל הַמְּזוּזוֹת.
 
 
-“He built the House of the Forest of Lebanon.¹. True, our Sages (*Yoma* 39b; *Pirkei d’Rabbi Eliezer,* ch. 49) used the term “the House of the Forest of Lebanon” to refer to the *Beis HaMikdash.* Nevertheless, the building itself was a palace used by the king. It was one hundred cubits long, fifty cubits wide, and thirty cubits high, [supported by] four rows of cedar columns.”² 7:2. Each row of cedar columns was 100 cubits long, and there were 50 cubits between the first row and the last one, this being the width of the palace. “There were cedar beams (כרתות) above the pillars.” The pillars had openings between them like exedras do. Thus, the beams were like lintels over the door posts.
+“He built the House of the Forest of Lebanon.¹ It was one hundred cubits long, fifty cubits wide, and thirty cubits high, [supported by] four rows of cedar columns.”² Each row of cedar columns was 100 cubits long, and there were 50 cubits between the first row and the last one, this being the width of the palace. “There were cedar beams (כרתות) above the pillars.” The pillars had openings between them like exedras do. Thus, the beams were like lintels over the door posts.
 
 footnotes:
-¹ This building was a royal palace built by King Shlomoh, and was not part of the Beis HaMikdash
-² I Melachim
+¹ This building was a royal palace built by King Shlomoh, and was not part of the Beis HaMikdash. True, our Sages (Yoma 39b; Pirkei d’Rabbi Eliezer, ch. 49) used the term “the House of the Forest of Lebanon” to refer to the Beis HaMikdash. Nevertheless, the building itself was a palace used by the king.
+² I Melachim 7:2.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 3
@@ -8274,10 +8274,10 @@ footnotes:
 וְהָיוּ גַּם כֵּן אֵלּוּ הַכְּרֻתוֹת כְּדֵי לְהַעֲמִיד עֲלֵיהֶם הַמְּחִיצוֹת, שֶׁהֵם הַצְּלָעוֹת הַנִּזְכָּר בַּכָּתוּב (שם ג), וְשֶׁאָמַר (שם) "הַצְּלָעוֹת אֲשֶׁר עַל הָעַמּוּדִים". וְלֹא אָמַר עַל הַכְּרֻתוֹת, לְפִי שֶׁהָעַמּוּדִים הֵם הָעִקָּר אֲשֶׁר הַבַּיִת נָכוֹן אֲלֵיהֶם, וְהַכְּרֻתוֹת אֵינָם אֶלָּא לְהַחֲזִיק וּלְחַבֵּר עַמּוּד לְעַמּוּד לִהְיוֹת הָאֹהֶל אֶחָד וּמֻנָּחִים עַל צִדָּן וְלֹא הָיוּ זְקוּפִין. וּבְאָמְרוֹ "עַל הָעַמּוּדִים", רָצָה לוֹמַר עַל הַכְּרֻתוֹת שֶׁעַל הָעַמּוּדִים, וְלֹא נִקְרְאוּ בְּשֵׁם לְגַבַּיְיהוּ.
 
 
-These beams also served as support for the boards, the צְּלָעוֹת mentioned in the following verse:³:3. “the boards that were on the pillars.” [This phrase teaches numerous details about the building’s structure.] The boards are described as being, “on the pillars,” and not on the beams, because the pillars served as the main supports for the building. The beams merely strengthened the structure by joining one pillar to another so that the structure would be a single entity. The beams lay on their sides and did not stand upright. Thus, the phrase, “the boards that were on the pillars,” should be understood as meaning “the boards were on the beams that were on the pillars.” The beams were not mentioned in this verse because they were secondary.
+These beams also served as support for the boards, the צְּלָעוֹת mentioned in the following verse:³ “the boards that were on the pillars.” [This phrase teaches numerous details about the building’s structure.] The boards are described as being, “on the pillars,” and not on the beams, because the pillars served as the main supports for the building. The beams merely strengthened the structure by joining one pillar to another so that the structure would be a single entity. The beams lay on their sides and did not stand upright. Thus, the phrase, “the boards that were on the pillars,” should be understood as meaning “the boards were on the beams that were on the pillars.” The beams were not mentioned in this verse because they were secondary.
 
 footnotes:
-³ Ibid.
+³ Ibid.:3.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 4
@@ -8299,10 +8299,10 @@ Alternatively, it is possible to say that the beams were not positioned above th
 וְהַצְּלָעוֹת שֶׁהֵם מְחִיצוֹת שֶׁעַל הָעַמּוּדִים, עֲשׂוּיִּם גַּם כֵּן מֵעַמּוּדִים הַנְּתוּנִים עַל הַכְּרֻתוֹת וְהָעַמּוּדִים שֶׁלְּמַטָּה, כְּמוֹ שֶׁכָּתוּב (שם ו) "וְעַמֻּדִים וְעָב עַל פְּנֵיהֶם", וּפֵרֵשׁ רַשִׁ"י הָעַמּוּדִים לֶאֱרֹג בָּהֶן צְלָעוֹת מִזֶּה לָזֶה.
 
 
-The צלעות, the boards, on top of the pillars, were fashioned from the same wood as were the pillars. Thus, it was as if there were pillars lying on the beams and pillars. This is indicated by the verse,⁴:6. “And pillars and timber on top of them,” which *Rashi* interprets as referring to the wood that served as the boards.
+The צלעות, the boards, on top of the pillars, were fashioned from the same wood as were the pillars. Thus, it was as if there were pillars lying on the beams and pillars. This is indicated by the verse,⁴ “And pillars and timber on top of them,” which *Rashi* interprets as referring to the wood that served as the boards.
 
 footnotes:
-⁴ Ibid.
+⁴ Ibid.:6.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 6
@@ -8316,10 +8316,10 @@ footnotes:
 ¹ לא מצאתי חבר למילה זאת.
 
 
-The palace had a ceiling made of cedar wood. The ceiling contained 45 cedar planks, which were placed on these boards. This ceiling was divided into three portions for the three spaces between the four rows of pillars.⁵ 7:4. Each of these spaces contained fifteen cedar planks, their length extending over the width of the structure, from one row of pillars to the next. The width of the cedar planks, as they were placed one next to the other, ran across the length of the structure. The fifteen planks were not long enough to extend over the entire 100-cubit length of the structure. Therefore, shorter cedar beams were placed at the end of the structure. These beams were placed lengthwise, along the length of the structure. They were fashioned like a lintel at their ends so that they could be attached to the beams fashioned for them on either side.
+The palace had a ceiling made of cedar wood. The ceiling contained 45 cedar planks, which were placed on these boards. This ceiling was divided into three portions for the three spaces between the four rows of pillars.⁵ Each of these spaces contained fifteen cedar planks, their length extending over the width of the structure, from one row of pillars to the next. The width of the cedar planks, as they were placed one next to the other, ran across the length of the structure. The fifteen planks were not long enough to extend over the entire 100-cubit length of the structure. Therefore, shorter cedar beams were placed at the end of the structure. These beams were placed lengthwise, along the length of the structure. They were fashioned like a lintel at their ends so that they could be attached to the beams fashioned for them on either side.
 
 footnotes:
-⁵ See Rashi, I Melachim
+⁵ See Rashi, I Melachim 7:4.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 7
@@ -8330,10 +8330,10 @@ footnotes:
 **וְזֶה מַעֲשֵׂה הַמְּכוֹנָה**
 
 
-**“This is the craftsmanship of the stands”** ¹ 7:28. This verse is referring to the stands for the basins. In the First *Beis HaMikdash*, Shlomoh had ten basins made. The basins rested on these stands. The stands had wheels so that they could be moved easily.
+**“This is the craftsmanship of the stands”** ¹
 
 footnotes:
-¹ I Melachim
+¹ I Melachim 7:28. This verse is referring to the stands for the basins. In the First Beis HaMikdash, Shlomoh had ten basins made. The basins rested on these stands. The stands had wheels so that they could be moved easily.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 8
@@ -8344,13 +8344,13 @@ footnotes:
 עָשָׂה אַרְבָּעָה אוֹפַנֵּי נְחֹשֶׁת שֶׁנֶּאֱמַר (ל): "וְאַרְבָּעָה אוֹפַנֵּי נְחֹשֶׁת לַמְּכוֹנָה הָאַחַת" כְּצוּרַת עֲגָלָה גְּדוֹלָה. (לב-לג): "וְקוֹמַת הָאוֹפַן הָאֶחָד אַמָּה וַחֲצִי הָאַמָּה, וּמַעֲשֵׂה הָאוֹפַנִּים כְּמַעֲשֵׂה אוֹפַן הַמֶּרְכָּבָה", אוֹפַן בְּתוֹךְ אוֹפַן, לְמַעַן יוּכְלוּ לְהוֹלִיכָם אֶל אֲשֶׁר יִהְיֶה הָרוּחַ וְהָרָצוֹן לְהוֹלִיכָם, שָׁמָּה יוֹלִיכוּם, מִבְּלִי שֶׁיִּצְטָרֵךְ לְהָפְכָם אָנֶה וָאָנָה.
 
 
-He made “four copper wheels for each stand.”² 7:30. Each stand resembled a large wagon.³ “Each wheel was one-and-one-half cubits high. The wheels were fashioned like chariot wheels.”⁴ 7:32-33. Each wheel was made up of two wheels, one inside the other,⁵ 7:33. *Rashi* based his commentary on this verse on *Yechezkel* 1:16. in a crisscross. Thus, the person moving the stand could easily turn it in any direction without having to maneuver it extensively.
+He made “four copper wheels for each stand.”² Each stand resembled a large wagon.³ “Each wheel was one-and-one-half cubits high. The wheels were fashioned like chariot wheels.”⁴ Each wheel was made up of two wheels, one inside the other,⁵ in a crisscross. Thus, the person moving the stand could easily turn it in any direction without having to maneuver it extensively.
 
 footnotes:
-² I Melachim
+² I Melachim 7:30.
 ³ I.e., the stands resemble carriages in which the basins were placed.
-⁴ I Melachim
-⁵ Rashi, I Melachim
+⁴ I Melachim 7:32-33.
+⁵ Rashi, I Melachim 7:33. Rashi based his commentary on this verse on Yechezkel 1:16.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 9
@@ -8361,10 +8361,10 @@ footnotes:
 וְהַמֶּרְחָק שֶׁמֵּאוֹפַן לְאוֹפַן מִמִּזְרָח לְמַעֲרָב אַרְבַּע אַמּוֹת, וְכֵן מִצָּפוֹן לַדָּרוֹם שֶׁהִיא מְרֻבַּעַת, לֹא אֲרֻכָּה כַּעֲגָלוֹת שֶׁלָּנוּ, וְזֶהוּ שֶׁכָּתוּב (כז) "אַרְבַּע בָּאַמָּה אֹרֶךְ הַמְּכוֹנָה הָאַחַת וְאַרְבַּע בָּאַמָּה רָחְבָּהּ".
 
 
-There were 4 cubits between the wheel on the east and the one on the west, and the wheel on the north and the one on the south. Thus, the bases of the stands were square, not rectangular like our wagons. This is intimated by the verse,⁶ 7:27. “four cubits was the length of one base and four cubits its breadth.”
+There were 4 cubits between the wheel on the east and the one on the west, and the wheel on the north and the one on the south. Thus, the bases of the stands were square, not rectangular like our wagons. This is intimated by the verse,⁶ “four cubits was the length of one base and four cubits its breadth.”
 
 footnotes:
-⁶ I Melachim
+⁶ I Melachim 7:27.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 10
@@ -8375,10 +8375,10 @@ footnotes:
 וּמַקֵּל עָב וְאָרֹךְ נִתְחַב בִּשְׁנֵי הָאוֹפַנִּים שֶׁמִּמִּזְרָח לְמַעֲרָב הַצְּפוֹנִיִּים, וְכֵן בַּשְּׁנַיִם הַדְּרוֹמִיִּים, וְכֵן נַמִּי בְּאוֹתָן הָאוֹפַנִּים, שֶׁבְּתוֹךְ אֵלּוּ הָיָה מַקֵּל נָתוּן וְנִתְחָב בִּשְׁנַיִם מֵהֶם שֶׁמִּצָּפוֹן לַדָּרוֹם הַמִּזְרָחִיִּים, וְכֵן בַּשְּׁנַיִם הַמַּעֲרָבִיִּים, וְאֵלּוּ הַמַּקְלוֹת קְרָאָם הַכָּתוּב יָדוֹת, זֶהוּ שֶׁאָמַר (לג) "יְדוֹתָם".
 
 
-A long, thick rod was inserted in both of the northern wheels, running from east to west, to serve as the wheels’ axle. A similar axle was inserted in the southern wheels. The inner wheels also had an axle inserted in the eastern and western wheels, running from north to south. These axles are referred to as יְדוֹתָם in the narrative.⁷33.
+A long, thick rod was inserted in both of the northern wheels, running from east to west, to serve as the wheels’ axle. A similar axle was inserted in the southern wheels. The inner wheels also had an axle inserted in the eastern and western wheels, running from north to south. These axles are referred to as יְדוֹתָם in the narrative.⁷
 
 footnotes:
-⁷ Ibid.:
+⁷ Ibid.:33.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 11
@@ -8400,11 +8400,11 @@ That narrative also mentions ְגַבֵּיהֶם, “their hubs,” referring t
 וּפֵרוּשׁ "וְחִשֻּׁקֵיהֶם" (שם) הֵם הָעִגּוּלִים הַחִיצוֹנִיִּם שֶׁמְּקַשֵּׁר חִשּׁוּקֵיהֶם, שֶׁהֵם הָעֵצִים הַדַּקִּים כְּמִין זְרוֹעוֹת הַנִּתְחָבִים וּנְתוּנִים מִגַּב לַחִשּׁוּק, וְהוּא מִלְּשׁוֹן (שמות כז י) "וַחֲשֻׁקֵיהֶם כָּסֶף", וְהוּא הַגַּלְגַּל הַמְּגַלְגֵּל עַל הָאָרֶץ, וּרְגִילִין לַעֲשׂוֹת סְבִיבוֹ בַּרְזֶל עָגֹל, וְנִקְרָא בִּלְשׁוֹן הַמִּשְׁנָה בְּפֶרֶק י"א דְּכֵלִים (מ"ג) סוֹבֵב שֶׁל גַּלְגַּל, וְכָאן לֹא הָיָה צָרִיךְ לַסּוֹבֵב לְפִי שֶׁהוּא כֻּלּוֹ מִנְּחֹשֶׁת.
 
 
-The verse uses the word ְחִשֻּׁקֵיהֶם to refer to the wheels’ rims. The rims connect the spokes, which are referred to as חִשֻּׁרֵיהֶם. The term חִשֻּׁקֵיהֶם is also used when the Torah discusses the *Mishkan:*⁸ 27:10. “Their bands (חִשֻּׁקֵיהֶם) were silver.” The rim of a wheel is the part of the wheel that revolves and is in contact with the earth. Usually, wheels have an iron rim. Thus, the *mishnah*⁹ 11:3. mentions “an iron rim.” In this instance, it was not necessary for the wheels to have an iron rim, because the wheel was made entirely of copper.¹⁰
+The verse uses the word ְחִשֻּׁקֵיהֶם to refer to the wheels’ rims. The rims connect the spokes, which are referred to as חִשֻּׁרֵיהֶם. The term חִשֻּׁקֵיהֶם is also used when the Torah discusses the *Mishkan:*⁸ “Their bands (חִשֻּׁקֵיהֶם) were silver.” The rim of a wheel is the part of the wheel that revolves and is in contact with the earth. Usually, wheels have an iron rim. Thus, the *mishnah*⁹ mentions “an iron rim.” In this instance, it was not necessary for the wheels to have an iron rim, because the wheel was made entirely of copper.¹⁰
 
 footnotes:
-⁸ See Shmos
-⁹ Keilim
+⁸ See Shmos 27:10.
+⁹ Keilim 11:3.
 ¹⁰ Copper is both ductile and tough, making it easy to shape into wheels and sturdy enough not to need an outer iron rim.
 
 
@@ -8416,11 +8416,11 @@ footnotes:
 וּמִסְגָּרֹת (כח) פֵּרוּשׁ כְּמִין טַבְלָאוֹת עָשׂוּי לָהֶם עַל הַיָּדוֹת לְאַרְבַּע רוּחוֹת בְּרִבּוּעַ, וְזֶהוּ שֶׁאָמַר (לא) "וּמִסְגְּרֹתֵיהֶם מְרֻבָּעוֹת לֹא עֲגֻלּוֹת", וְהֵם סוֹגְרִים הָעֲגָלָה מֵאַרְבַּע רוּחוֹתֶיהָ, לְפִיכָךְ נִקְרְאוּ מִסְגָּרֹת.
 
 
-The verse uses the term ¹¹ 7:28.וּמִסְגְּרֹת to refer to the frames that were attached to the axles on all four sides. These frames formed a square, as stated,¹²:31. “Their frames were square, not round.” These appendages are called frames because they enclose – or frame – the stand’s axles on all four sides.
+The verse uses the term ¹¹וּמִסְגְּרֹת to refer to the frames that were attached to the axles on all four sides. These frames formed a square, as stated,¹² “Their frames were square, not round.” These appendages are called frames because they enclose – or frame – the stand’s axles on all four sides.
 
 footnotes:
-¹¹ I Melachim
-¹² Ibid.
+¹¹ I Melachim 7:28.
+¹² Ibid.:31.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 14
@@ -8434,12 +8434,12 @@ footnotes:
 ¹ עגלה עם קירוי, וז"ל רש"י (במדבר ז ג): שש עגלת צב - אין צב אלא מחופים וכן (ישעיה סו כ) בצבים ובפרדים, עגלות מכוסות קרויות צבים:
 
 
-Copper planks were attached to these frames. Scripture¹³30. refers to these copper planks as סַרְנֵי נְחֹשֶׁת. The root of the word סַרְנֵי is סרן, which is made up of the same letters as the word נסר, “board.” Hence, the commentaries explain that the term סַרְנֵי נְחֹשֶׁת should be understood as meaning “planks of copper.” Attached to these planks was a façade, resembling the rungs of a ladder. The rungs were attached to the surface of the planks, and were not suspended above the planks. Between each rung was a frame on which there were forms of oxen, lions, and cherubs.¹⁴ The planks reached above the frames, all the way to the wheels. They ascended on an angle, appearing like a cap, or a covering for wagons, until they reached the level of the wheels. The planks continued to be extended until they covered the wheels. However, the two sides did not meet in the center, and they were not covered from above. There, they had a round hole, a cubit and a half in diameter, over the center of the wheels. This covering was called¹⁵ 7:31. a כּוֹתֶרֶת, “a coronet.” The hole in the coronet was referred to as פי כותרת, “the opening of the coronet.” Although the word פי is normally translated as “mouth”, it can also be translated as “opening” as in the phrase, ופיה עגול מעשה כן אמה וחצי האמה, “its opening was round, like the craftsmanship of the stands, a cubit and a half in diameter.”
+Copper planks were attached to these frames. Scripture¹³ refers to these copper planks as סַרְנֵי נְחֹשֶׁת. The root of the word סַרְנֵי is סרן, which is made up of the same letters as the word נסר, “board.” Hence, the commentaries explain that the term סַרְנֵי נְחֹשֶׁת should be understood as meaning “planks of copper.” Attached to these planks was a façade, resembling the rungs of a ladder. The rungs were attached to the surface of the planks, and were not suspended above the planks. Between each rung was a frame on which there were forms of oxen, lions, and cherubs.¹⁴ The planks reached above the frames, all the way to the wheels. They ascended on an angle, appearing like a cap, or a covering for wagons, until they reached the level of the wheels. The planks continued to be extended until they covered the wheels. However, the two sides did not meet in the center, and they were not covered from above. There, they had a round hole, a cubit and a half in diameter, over the center of the wheels. This covering was called¹⁵ a כּוֹתֶרֶת, “a coronet.” The hole in the coronet was referred to as פי כותרת, “the opening of the coronet.” Although the word פי is normally translated as “mouth”, it can also be translated as “opening” as in the phrase, ופיה עגול מעשה כן אמה וחצי האמה, “its opening was round, like the craftsmanship of the stands, a cubit and a half in diameter.”
 
 footnotes:
-¹³ Ibid.:
+¹³ Ibid.:30.
 ¹⁴ Thus, the frames and the planks served as decorative coverings, hiding the wheels from view.
-¹⁵ I Melachim
+¹⁵ I Melachim 7:31.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 15
@@ -8450,11 +8450,11 @@ footnotes:
 וּסְבִיב זֶה הַנֶּקֶב עוֹלָה מְחִיצָה בְּגֹבַהּ חֲצִי אַמָּה, זֶהוּ שֶׁאָמַר (לה) "וּבְרֹאשׁ הַמְּכוֹנָה חֲצִי הָאַמָּה קוֹמָה עָגֹל סָבִיב". וּבְתוֹךְ הַמְחִיצָה הַזֹּאת נִכְנַס וְנִתְחַב הַכַּן, שֶׁהוּא כְּלִי קִבּוּל הַמְקַבֵּל הַכִּיּוֹר, שֶׁהַכִּיּוֹר תָּחוּב בַּכַּן, וְהַכַּן בְּתוֹךְ מְחִיצָה זוֹ שֶׁעַל הָעֲגָלָה. וְהַכַּן בַּתַּחְתּוֹנָה הוּא עָגוֹל בַּחֲצִי אַמָּה כְּשִׁעוּר גֹבַהּ הַמְּחִיצָה שֶׁעַל הַנֶּקֶב הֶעָגֹל שֶׁבַּמְּכוֹנָה לְמַעְלָה, וְעוֹלֶה הַכַּן עַל הַמְחִיצָה הַזֹּאת אַמָּה, וְזֶה מַה שֶּׁכָּתוּב (לא) "וּפִיהוּ מִבֵּית לַכֹּתֶרֶת וָמַעְלָה בָּאַמָּה".
 
 
-This hole was surrounded by a shield that rose half a cubit high. This is derived from the phrase,¹⁶:35. “At the top of the stand, there was a round shield half a cubit high.” The base would be inserted into this shield. The base was a receptacle in which the basin was held, i.e., the basin would be inserted into the base, which in turn was within the shield above the round hole in the higher portion of the stand. The base would rise a cubit above this shield. This is implied by the phrase,¹⁷:31. “Its opening extended a cubit from the inside of the coronet.”
+This hole was surrounded by a shield that rose half a cubit high. This is derived from the phrase,¹⁶ “At the top of the stand, there was a round shield half a cubit high.” The base would be inserted into this shield. The base was a receptacle in which the basin was held, i.e., the basin would be inserted into the base, which in turn was within the shield above the round hole in the higher portion of the stand. The base would rise a cubit above this shield. This is implied by the phrase,¹⁷ “Its opening extended a cubit from the inside of the coronet.”
 
 footnotes:
-¹⁶ Ibid.
-¹⁷ Ibid.
+¹⁶ Ibid.:35.
+¹⁷ Ibid.:31.
 
 
 ###### The Third Beit HaMikdash, Explanations of Problematic Passages in I Melachim 16
@@ -8465,10 +8465,10 @@ footnotes:
 וּמֵעַתָּה יֵשׁ לָנוּ שָׁלֹשׁ אַמּוֹת קוֹמוֹת הַמְּכוֹנָה, שֶׁהָאוֹפַן אַמָּה וָחֵצִי, וְהַמְּחִיצָה הָעֲגֻלָּה חֲצִי אַמָּה, וְאַמָּה יוֹצֵא גֹּבַהּ הַכַּן מֵעָלֶיהָ, וְהָאַמָּה הַזֹּאת הִיא מְרֻבַּעַת, וְלוֹ אַרְבַּע כְּתֵפוֹת בְּאַרְבַּע פִּנּוֹתָיו. וְזֶהוּ שֶׁאָמַר (לד) "וְאַרְבַּע כְּתֵפוֹת אֶל וְגוֹ' הַמְּכֹנָה הָאַחַת מִן הַמְּכֹנָה כְּתֵפֶיהָ", לְפִי שֶׁהַכִּיּוֹר הוּא לְמַטָּה בְּשִׁפּוּלוֹ מְשֻׁפָּע שֶׁיִּכְנֹס לְתוֹךְ הַכַּן, וּכְדֵי שֶׁלֹּא יִפֹּל אֶל תּוֹכוֹ יוֹתֵר מִשִּׁעוּר הַנִּרְצֶה לְכָךְ נַעֲשׂוּ אֵלּוּ הַכְּתֵפוֹת שֶׁיִּשָּׂאוּהוּ וְיִסְבְּלוּהוּ.
 
 
-Thus, each stand was three cubits high: The wheel was a cubit and a half high. The round shield was half a cubit high, and the base itself was a cubit high; it emerged from the shield. The cubit-high base was square, and it had four shafts, one on each of its four corners. This is reflected by the verse,¹⁸:34. “There were four shafts to… each stand. The shafts emerged from the stands.” The rationale is that the bottoms of the basins narrowed so they could be inserted into the bases. To prevent them from slipping down lower than the desired height, the shafts were constructed around the bases as support.
+Thus, each stand was three cubits high: The wheel was a cubit and a half high. The round shield was half a cubit high, and the base itself was a cubit high; it emerged from the shield. The cubit-high base was square, and it had four shafts, one on each of its four corners. This is reflected by the verse,¹⁸ “There were four shafts to… each stand. The shafts emerged from the stands.” The rationale is that the bottoms of the basins narrowed so they could be inserted into the bases. To prevent them from slipping down lower than the desired height, the shafts were constructed around the bases as support.
 
 footnotes:
-¹⁸ Ibid.
+¹⁸ Ibid.:34.
 
 
 
@@ -8515,10 +8515,10 @@ When I beg and request and plead that He forgive in abundance,
 **מֵ**עֲוֹנֹתַי נִכְלַמְתִּי, חָטָאתִי אָשַׁמְתִּי, פְּשָׁעַי הִרְבֵּתִי
 
 
-For I am abashed by my transgressions: I have sinned, and am guilty of numerous iniquities.¹ 43:10, which associates the feelings of shame for one’s sins with knowledge of the Future *Beis HaMikdash*.
+For I am abashed by my transgressions: I have sinned, and am guilty of numerous iniquities.¹
 
 footnotes:
-¹ See Yechezkel
+¹ See Yechezkel 43:10, which associates the feelings of shame for one’s sins with knowledge of the Future Beis HaMikdash.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 5
@@ -8529,10 +8529,10 @@ footnotes:
 **טֶ**רֶם אֶקְרָא, שְׂפָתַי אֶפְרַע מֵה' נַעֲנֵיתִי
 
 
-Even before I called and opened my lips, He answered me;² 65:24.
+Even before I called and opened my lips, He answered me;²
 
 footnotes:
-² Cf. Yeshayahu
+² Cf. Yeshayahu 65:24.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 6
@@ -8576,10 +8576,10 @@ A man who loved the Temple Mount stood here and measured its bounds.
 **נְ**חֹשֶׁת מַרְאֵהוּ, פָּתִיל בְּיָדֵהוּ, וּקְנֵה מִדָּתִי
 
 
-He shone like copper, and his hand held a flaxen cord and a measuring rod.³ 40:3.
+He shone like copper, and his hand held a flaxen cord and a measuring rod.³
 
 footnotes:
-³ See Yechezkel
+³ See Yechezkel 40:3.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 10
@@ -8612,10 +8612,10 @@ To measure the bounds of My home and abode, to banish impurity
 **אֶ**שְׁכֹּן לְעוֹלָם, וְזֶה הַחִלָּם, לַעֲשׂוֹת פְּקֻדָּתִי
 
 
-So that I may dwell here forever – here, where they began to fulfill My commands.”⁴ 43:9. As *Tosafos Yom Tov* explains in the introduction, the repentance of the Jewish people and their observance of God’s commands will cause the Divine presence to rest in the Future *Beis HaMikdash* forever.
+So that I may dwell here forever – here, where they began to fulfill My commands.”⁴
 
 footnotes:
-⁴ See Yechezkel
+⁴ See Yechezkel 43:9. As Tosafos Yom Tov explains in the introduction, the repentance of the Jewish people and their observance of God’s commands will cause the Divine presence to rest in the Future Beis HaMikdash forever.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 13
@@ -8626,11 +8626,11 @@ footnotes:
 **לְ**שַׁעַר הָאִיתוֹן, בָּא רִאשׁוֹן, וְי"ב מַעֲלוֹתָי
 
 
-The prophet first came to the Gate of Eison⁵ 40:15 and sec. 2 above. and to the twelve stairs,⁶ 40:6 and sec. 2 above.
+The prophet first came to the Gate of Eison⁵ and to the twelve stairs,⁶
 
 footnotes:
-⁵ See Yechezkel
-⁶ See Yechez­kel
+⁵ See Yechezkel 40:15 and sec. 2 above.
+⁶ See Yechez­kel 40:6 and sec. 2 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 14
@@ -8641,10 +8641,10 @@ footnotes:
 **יַ**רְאֵהוּ אוּלָם, תָּאִים וְאֵילִם, וַאֲטוּמִים חַלּוֹנוֹתָי
 
 
-And God showed him the entrance hall and the cells and the pillars and the narrow windows.⁷ 40:6-11, 14-16, and sections 4-7 above.
+And God showed him the entrance hall and the cells and the pillars and the narrow windows.⁷
 
 footnotes:
-⁷ See Yechezkel
+⁷ See Yechezkel 40:6-11, 14-16, and sections 4-7 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 15
@@ -8666,10 +8666,10 @@ Gates were positioned throughout the northern and southern facades.
 **מָ**דַד אוֹתָם, וַתְּהִי דֻגְמָתָם, כָּרִאשׁוֹן לְבִיאָתִי
 
 
-He measured them, and they were like the one at the first entrance,⁸ 40:23-24 and sections 9-10 above.
+He measured them, and they were like the one at the first entrance,⁸
 
 footnotes:
-⁸ See Yechezkel
+⁸ See Yechezkel 40:23-24 and sections 9-10 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 17
@@ -8680,10 +8680,10 @@ footnotes:
 **נִ**שְׁכּוֹת שְׁלֹשִׁים, בְּגֹבַהּ חֲמִשִּׁים, עַל רִצְפָתִי
 
 
-With thirty chambers rising fifty cubits from the floor.⁹ 40:17 and sec. 12 above.
+With thirty chambers rising fifty cubits from the floor.⁹
 
 footnotes:
-⁹ See Yechezkel
+⁹ See Yechezkel 40:17 and sec. 12 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 18
@@ -8694,10 +8694,10 @@ footnotes:
 **בְּ**אַרְבַּע מִקְצֹעוֹתָיו, קְטֻרוֹת חֲצֵרֹתָיו, לְבַשֵּׁל קָרְבְּנוֹתָי
 
 
-Smoke rose from the courtyard’s four corners, where God’s sacrifices were prepared,¹⁰ 46:22 and sec. 13 above.
+Smoke rose from the courtyard’s four corners, where God’s sacrifices were prepared,¹⁰
 
 footnotes:
-¹⁰ See Yechezkel
+¹⁰ See Yechezkel 46:22 and sec. 13 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 19
@@ -8719,10 +8719,10 @@ Opposite the inner gates that were located as the prophet had been shown.
 **הַ**גְּדֶרֶת הֲגִינָה, לִפְנֵי הַשְּׁכִינָה, לַמְנַצֵּחַ בִּנְגִינוֹתָי
 
 
-Before the Divine presence he saw a platform for the conductor of His musical praises,¹¹ 42:12 and sec. 26 above.
+Before the Divine presence he saw a platform for the conductor of His musical praises,¹¹
 
 footnotes:
-¹¹ See Yechezkel
+¹¹ See Yechezkel 42:12 and sec. 26 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 21
@@ -8733,11 +8733,11 @@ footnotes:
 **ר**וּם הַמִּזְבֵּחַ, וּבֵית הַמִּטְבְּחַיִם, לְזֶבַח זָבַחְתִּי
 
 
-And a high altar,¹² 40:47 and sec. 37 above. and carving space for the sacrifices that were offered;¹³ 40:39 and sec. 31 above.
+And a high altar,¹² and carving space for the sacrifices that were offered;¹³
 
 footnotes:
-¹² See Yechezkel
-¹³ See Yechezkel
+¹² See Yechezkel 40:47 and sec. 37 above.
+¹³ See Yechezkel 40:39 and sec. 31 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 22
@@ -8748,10 +8748,10 @@ footnotes:
 **רָ**אֹה אוּלָמוֹת, וּלְשָׁכוֹת רָמוֹת, לִמְשָׁרְתֵי בֵיתִי
 
 
-He saw chambers aloft, and compartments for those who serve in this House.¹⁴ 42:13 and sec. 71 above.
+He saw chambers aloft, and compartments for those who serve in this House.¹⁴
 
 footnotes:
-¹⁴ See Yechezkel
+¹⁴ See Yechezkel 42:13 and sec. 71 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 23
@@ -8762,11 +8762,11 @@ footnotes:
 **נְ**תִיבוֹת הָאוּלָם, וְאַתִּיקָיו לְמוּלָם, וּשְׁתֵּי עַמּוּדוֹתַי
 
 
-Facing them, he saw the walkways of the Entrance Hall, with its corridors¹⁵ 41:15 and sec. 50 above. and two mighty columns:¹⁶ 40:48-49 and sections 47-48 above.
+Facing them, he saw the walkways of the Entrance Hall, with its corridors¹⁵ and two mighty columns:¹⁶
 
 footnotes:
-¹⁵ See Yechezkel
-¹⁶ See Yechezkel
+¹⁵ See Yechezkel 41:15 and sec. 50 above.
+¹⁶ See Yechezkel 40:48-49 and sections 47-48 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 24
@@ -8777,10 +8777,10 @@ footnotes:
 **תַּ**בְנִית הֵיכַל, פִּשְׁפָּשִׁים לַאֲמַרְכָּלִים, סַפִּיר גִּזְרָתִי
 
 
-The entire structure of the Sanctuary, with its wicket entrances¹⁷ 44:1-2 and sec. 52 above. for the men in charge, engraved like sapphire.
+The entire structure of the Sanctuary, with its wicket entrances¹⁷ for the men in charge, engraved like sapphire.
 
 footnotes:
-¹⁷ See Yechezkel
+¹⁷ See Yechezkel 44:1-2 and sec. 52 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 25
@@ -8791,10 +8791,10 @@ footnotes:
 **נִ**כְנָס בִּלְחָשִׁים, לְקֹדֶשׁ קָּדָשִׁים, חֶדֶר הוֹרָתִי
 
 
-Here the High Priest stepped whispering into the Holy of Holies,¹⁸ 41:4 and sec. 59 above. the chamber of my birth.
+Here the High Priest stepped whispering into the Holy of Holies,¹⁸ the chamber of my birth.
 
 footnotes:
-¹⁸ See Yechezkel
+¹⁸ See Yechezkel 41:4 and sec. 59 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 26
@@ -8816,10 +8816,10 @@ Its gold-paneled walls were ornamented with cherubs;
 **לִ**כְפִיר וְתִימוֹרָה, חָקוּק צוּרָה, עַל דַּלְתוֹתָי
 
 
-its doors were engraved with young lions and palm trees.¹⁹ 41:18-20.
+its doors were engraved with young lions and palm trees.¹⁹
 
 footnotes:
-¹⁹ See Yechezkel
+¹⁹ See Yechezkel 41:18-20.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 28
@@ -8830,10 +8830,10 @@ footnotes:
 **לְ**ג' צְלָעוֹת, בַּהֵיכָל קְבוּעוֹת, כְּאֹהֶל יְרִיעוֹתָי
 
 
-On the three sides of the Sanctuary were side-chambers,²⁰ 41:5-7 and sec. 65 above. affixed in it like the curtains of a tent.
+On the three sides of the Sanctuary were side-chambers,²⁰ affixed in it like the curtains of a tent.
 
 footnotes:
-²⁰ See Yechezkel
+²⁰ See Yechezkel 41:5-7 and sec. 65 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 29
@@ -8844,10 +8844,10 @@ footnotes:
 **וּ**לְעֻמָּתָן הַלְּשָׁכוֹת, בְּכ' מְשׁוּכוֹת, וּבַקָּדִים לְחַצְרוֹתָי
 
 
-And facing them twenty cubits away were chambers;²¹ 41:10 and sec. 70 above. and to the east of the courtyard,
+And facing them twenty cubits away were chambers;²¹ and to the east of the courtyard,
 
 footnotes:
-²¹ See Yechezkel
+²¹ See Yechezkel 41:10 and sec. 70 above.
 
 
 ###### The Third Beit HaMikdash, The Closing Ode 30

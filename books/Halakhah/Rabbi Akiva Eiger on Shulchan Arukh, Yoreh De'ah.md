@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 1409)
 
-Version (En): [fr] (Segments: 3)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Siman 1
@@ -8656,9 +8656,6 @@ Version (En): [fr] (Segments: 3)
 (ט"ז ס"ק י"ז) **מחלקים** בין כיבוד. ואולם כפי דעת תוספות שם דההוא דאיזהו נשך הוי בכלל קלון א"כ מוכח דבלא עשה תשובה אינו מוזהר על קלונו וע' במ"ל (פ"ד ה"ד ממלוה) דמחלק בין קלון דמעשה לקלון דממילא א"כ הכל ניחא וע' בדרשות הראנ"ח (פ' תולדות):
 
 
-(Là-bas, sur le Taz, sous-section 17) : Contrairement à ce qu’écrit le Rema au paragraphe 8, etc. — il [le Taz] a écrit à son sujet [au sujet du Rema] qu’il ne s’est pas exprimé correctement. Mais en vérité, le Rema lui-même a statué sans équivoque au chapitre 241, paragraphes 4 et 5, qu’il est interdit de faire souffrir son père. Il est donc certain que ce que le Rema a écrit au paragraphe 8 concerne uniquement les questions d’ordre financier. Et c’est clair
-
-
 ###### Rabbi Akiva Eiger on Shulchan Arukh, Yoreh De'ah 240:8
 
 [https://torahapp.org/share/book/Rabbi%20Akiva%20Eiger%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/240:8](https://torahapp.org/share/book/Rabbi%20Akiva%20Eiger%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/240:8)
@@ -9596,9 +9593,6 @@ Version (En): [fr] (Segments: 3)
 
 
 (שם) **משבעה** שמות שאינם נמחקים. ואם כתובים בשאר לשונות דינם ככנויים. תשב"ץ (ח"א סימן ב') וע"ש עוד (סי' קכ"ז ובח"ב סי' ע"ג):
-
-
-(שם) — Il s'agit des sept Noms de Dieu qu’il est interdit d’effacer. Et s’ils sont écrits dans d’autres langues, leur statut est comme celui des substituts (kinouïm) [et non comme le Nom lui-même]. Voir le Tachebets (vol. I, siman 2) et encore là-bas (siman 127) et dans le vol. II (siman 73).
 
 
 ###### Rabbi Akiva Eiger on Shulchan Arukh, Yoreh De'ah 276:5

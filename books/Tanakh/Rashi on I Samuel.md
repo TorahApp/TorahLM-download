@@ -1365,10 +1365,10 @@ footnotes:
 **וּבֹזַי יֵקָלּוּ.** מֵאֲלֵיהֶם, מִשֶּׁאֶסְתַּלֵּק מֵהֶם:
 
 
-**And those who dishonor Me will be cursed.** By. themselves, when I will withdraw Myself from them.²⁹ would be removed in the time of Shlomo Hamelech.
+**And those who dishonor Me will be cursed.** By. themselves, when I will withdraw Myself from them.²⁹
 
 footnotes:
-²⁹ Referring to Eili’s sons from whom the kehunah gedolah
+²⁹ Referring to Eili’s sons from whom the kehunah gedolah would be removed in the time of Shlomo Hamelech.
 
 
 

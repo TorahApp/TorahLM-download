@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Radak on Nach (Segments: 801, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 7)
+Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 7)
 
 
 ## Chapter 1

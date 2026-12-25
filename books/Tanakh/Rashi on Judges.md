@@ -237,10 +237,10 @@ footnotes:
 **מֵעִיר הַתְּמָרִים.** הִיא יְרִיחוֹ, שֶׁנִּתַּן לָהֶם דּוּשְׁנָהּ שֶׁל יְרִיחוֹ לְאָכְלָהּ עַד שֶׁיִּבָּנֶה בֵּית הַמִּקְדָּשׁ, וּמִי שֶׁיִּבְנֶה בֵּית הַבְּחִירָה בְּחֶלְקוֹ יִטְּלֶנָּה, כְּדֵי שֶׁיְּהֵא לְכָל יִשְׂרָאֵל חֵלֶק בְּבֵית הַבְּחִירָה, וּנְתָנוּהָ לִבְנֵי יִתְרוֹ אַרְבַּע מֵאוֹת אַרְבָּעִים שָׁנָה, וְהַתַּלְמִידִים שֶׁבָּהֶם הִנִּיחוּהָ וְהָלְכוּ אֵצֶל עָתְנִיאֵל בֶּן קְנַז הוּא יַעְבֵּץ בְּמִדְבַּר יְהוּדָה אֲשֶׁר בְּנֶגֶב עֲרָד לִלְמוֹד תּוֹרָה:
 
 
-**From the city of dates.** This refers to Yericho, as the fertile tract of Yericho¹⁷ by five hundred *amohs*. (Yalkut, 38.) was given to them for their consumption until the Beis HaMikdosh would be built. The one in whose portion the Beis HaMikdosh would be built¹⁸ would then receive it,¹⁹ so that all of Yisroel could share in the Beis HaMikdosh. It was given to the descendants of Yisro for four hundred and forty years.²⁰ The scholars among them departed, and went to Asniel, the son of Kenaz, also known as Ya'avetz, to the wilderness of Yehudah south of Arad to study Torah.²¹
+**From the city of dates.** This refers to Yericho, as the fertile tract of Yericho¹⁷ was given to them for their consumption until the Beis HaMikdosh would be built. The one in whose portion the Beis HaMikdosh would be built¹⁸ would then receive it,¹⁹ so that all of Yisroel could share in the Beis HaMikdosh. It was given to the descendants of Yisro for four hundred and forty years.²⁰ The scholars among them departed, and went to Asniel, the son of Kenaz, also known as Ya'avetz, to the wilderness of Yehudah south of Arad to study Torah.²¹
 
 footnotes:
-¹⁷ An area outside the city, measuring five hundred amohs
+¹⁷ An area outside the city, measuring five hundred amohs by five hundred amohs. (Yalkut, 38.)
 ¹⁸ The tribe of Binyomin. (Ibid).
 ¹⁹ In return for the Beis Hamikdosh territory, which would become the property of all the tribes.
 ²⁰ From the conquest of Eretz Yisroel by Yehoshua, until the construction of the Beis Hamikdosh by King Solomon. (See Melachim 1,6:1.)
@@ -1569,10 +1569,10 @@ footnotes:
 **עַד שַׁקַּמְתִּי.** כְּמוֹ שֶׁקַּמְתִּי, וְכֵן (שופטים ו:יז) שָׁאַתָּה מְדַבֵּר עִמִּי:
 
 
-**Until I rose.** This¹⁰ vowelization for the *“segol”* in the opening ‘ש’ of שקמתי. The *“kametz”* vowelization of the opening ‘ש’ is substituted for the *“segol”.* is the same as שֶׁקַמְתִּי Similarly, 'That you are speaking to me'
+**Until I rose.** This¹⁰ is the same as שֶׁקַמְתִּי Similarly, 'That you are speaking to me'
 
 footnotes:
-¹⁰ Scripture substitutes the “pasach”
+¹⁰ Scripture substitutes the “pasach” vowelization for the “segol” in the opening ‘ש’ of שקמתי. The “kametz” vowelization of the opening ‘ש’ is substituted for the “segol”.
 
 
 
@@ -2567,10 +2567,10 @@ footnotes:
 **שָׁאַתָּה.** כְּמוֹ שֶׁאַתָּה:
 
 
-**That you.** The same as שֶׁאַתׇּה, with the *segol* vocalization.¹¹ vocalization, which appears in the text, is the same as שֶׁאַתׇּה “that you.”
+**That you.** The same as שֶׁאַתׇּה, with the *segol* vocalization.¹¹
 
 footnotes:
-¹¹ שֶׁאַתׇּה, with the “kamatz”
+¹¹ שֶׁאַתׇּה, with the “kamatz” vocalization, which appears in the text, is the same as שֶׁאַתׇּה “that you.”
 
 
 
@@ -2695,10 +2695,10 @@ footnotes:
 **שֶׁבַע שָׁנִים.** (תרגום:) דְּאִיתְפַּטַּם שֶׁבַע שְׁנִין לַעֲבוֹדָה זָרָה. שְׁמוֹנָה דְבָרִים הוּתְרוּ אוֹתוֹ הַלַּיְלָה: מוּקְצֶה, אֲשֵׁרָה, וְלַיְלָה, וּבָמָה וְכוּ׳, כִּדְאִיתָא בִּתְמוּרָה (כח ב):
 
 
-**Seven year.** Which had been fattened for seven years to be brought as an idolatrous sacrifice. Eight prohibitions were suspended¹⁸ sacrifices were now used. 3. The wood of the *Asheirah* tree was used as fuel. 4. The offering was brought at night. 5. It was brought on a personal altar outside the Mishkon at Shiloh. 6. The second bull had been actually worshipped as a deity. 7. Gidon was not a Kohein. 8. He did not use the required sacred utensils. that night; 'designated', *'asheirah',* 'night', 'altar', etc., as enumerated in Temurah.¹⁹
+**Seven year.** Which had been fattened for seven years to be brought as an idolatrous sacrifice. Eight prohibitions were suspended¹⁸ that night; 'designated', *'asheirah',* 'night', 'altar', etc., as enumerated in Temurah.¹⁹
 
 footnotes:
-¹⁸ 1. The second bull, which had been designated as an idolatrous sacrifice, was now brought as an offering. 2. Utensils used previously for the Asheirah
+¹⁸ 1. The second bull, which had been designated as an idolatrous sacrifice, was now brought as an offering. 2. Utensils used previously for the Asheirah sacrifices were now used. 3. The wood of the Asheirah tree was used as fuel. 4. The offering was brought at night. 5. It was brought on a personal altar outside the Mishkon at Shiloh. 6. The second bull had been actually worshipped as a deity. 7. Gidon was not a Kohein. 8. He did not use the required sacred utensils.
 ¹⁹ 29:a.
 
 
@@ -4372,11 +4372,11 @@ footnotes:
 **הַכְרֵעַ הִכְרַעְתִּנִי.** לְשׁוֹן נְקֵבָה, וְדוֹמֶה לוֹ (שיר השירים ד:ט): לִבַּבְתִּנִי אֲחוֹתִי כַלָּה:
 
 
-**You are among those who ruined me.** This is the feminine usage.¹⁸” vocalization under the **ת**, is generally translated as referring to the first person neuter, “I brought to the knees.” Here, however, the translation is the feminine “you brought to the knees.” Similarly, "You captured my heart, my sister bride."¹⁹” vocalization under the the **ת**, is translated as the feminine “you captured my heart.”
+**You are among those who ruined me.** This is the feminine usage.¹⁸ Similarly, "You captured my heart, my sister bride."¹⁹
 
 footnotes:
-¹⁸ הִכְרַעְתִּנִי, with the “cherik
-¹⁹ Shir Hashirim, 4:9. Here, too, לִבַּבֽתִּנִי, with the “cherik
+¹⁸ הִכְרַעְתִּנִי, with the “cherik” vocalization under the ת, is generally translated as referring to the first person neuter, “I brought to the knees.” Here, however, the translation is the feminine “you brought to the knees.”
+¹⁹ Shir Hashirim, 4:9. Here, too, לִבַּבֽתִּנִי, with the “cherik” vocalization under the the ת, is translated as the feminine “you captured my heart.”
 
 
 ###### Rashi on Judges 11:35:2
@@ -6327,10 +6327,10 @@ footnotes:
 **מִמַּעֲרֵה גָבַע.** מִמָּקוֹם צַר, עֶרְוָתָהּ וְגִלּוּיָהּ שֶׁל גִּבְעַת בִּנְיָמִין, מְקוֹם תּוֹרְפָה שֶׁלָּהּ שֶׁהִיא נוֹחָה לִיכָּבֵשׁ מִשָּׁם, כְּמוֹ (בראשית מב:ט): ״לִרְאוֹת אֶת עֶרְוַת הָאָרֶץ בָּאתֶם״:
 
 
-**Maareh Gev'ah.** From a narrow pass, the "nakedness,"¹⁰ nakedness. or exposed overlook of Givas Binyomin; its uncovered part from which it was defenseless against conquest, as in, "You have come to gaze at the nakedness of the land."¹¹
+**Maareh Gev'ah.** From a narrow pass, the "nakedness,"¹⁰ or exposed overlook of Givas Binyomin; its uncovered part from which it was defenseless against conquest, as in, "You have come to gaze at the nakedness of the land."¹¹
 
 footnotes:
-¹⁰ “Maareh” is from “Ervah,”
+¹⁰ “Maareh” is from “Ervah,” nakedness.
 ¹¹ Beraishis, 42:9. Yoseif accused his brothers of spying, claiming. that they were seeking Egypt’s “nakedness,” or exposed, defenseless areas.
 
 

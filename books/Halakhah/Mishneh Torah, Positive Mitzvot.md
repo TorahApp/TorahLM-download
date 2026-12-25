@@ -984,11 +984,11 @@ For the [High] Court to offer a sacrifice if it renders an erroneous decision, a
 להקריב היחיד קרבן חטאת אם שגג במצות לא תעשה שחייבים עליה כרת, שנאמר: "וְנֶפֶשׁ כִּי תֶחֱטָא" (ויקרא ה, א).
 
 
-For each individual to offer a sin offering if he unintentionally violates a negative commandment punishable by *karet*², as [Leviticus 5:1] states: "When a person sins...."³ it appears to be an error, for the passage it introduces deals with the adjustable guilt offering (Positive Mitzvah 72). The verse which introduces the laws of the sin offerings is Leviticus 4:27: "If one person sins...."
+For each individual to offer a sin offering if he unintentionally violates a negative commandment punishable by *karet*², as [Leviticus 5:1] states: "When a person sins...."³
 
 footnotes:
 ² Karet refers to premature death at the hand of God, the death of one's children, and a severe spiritual punishment for the soul. (See Hilchot Teshuvah 8:1.)
-³ Though this prooftext is quoted in the printed editions of the Mishneh Torah,
+³ Though this prooftext is quoted in the printed editions of the Mishneh Torah, it appears to be an error, for the passage it introduces deals with the adjustable guilt offering (Positive Mitzvah 72). The verse which introduces the laws of the sin offerings is Leviticus 4:27: "If one person sins...."
 
 
 
@@ -1047,10 +1047,10 @@ To offer "the adjustable guilt offering" [as atonement for the violation of cert
 להתוודות לפני ה' מכל חטא שיעשה האדם, בשעת הקרבן ושלא בשעת הקרבן, שנאמר: "והתוודו, את חטאתם אשר עשו" (במדבר ה,ז).
 
 
-For a person to confess before God for any sin which he has committed. [This applies] when he brings a sacrifice [for atonement] and when he does not bring a sacrifice, as [Numbers 5:6] states: "And they shall confess the sins that they committed."⁵ the Rambam defines this mitzvah as return to God and repentance, a more encompassing service, of which confession is only one facet.(See *Hilchot Teshuvah* 2:2.)
+For a person to confess before God for any sin which he has committed. [This applies] when he brings a sacrifice [for atonement] and when he does not bring a sacrifice, as [Numbers 5:6] states: "And they shall confess the sins that they committed."⁵
 
 footnotes:
-⁵ Note that in Hilchot Teshuvah,
+⁵ Note that in Hilchot Teshuvah, the Rambam defines this mitzvah as return to God and repentance, a more encompassing service, of which confession is only one facet.(See Hilchot Teshuvah 2:2.)
 
 
 
@@ -1274,10 +1274,10 @@ To eat the remains of the meal offerings, as [Leviticus 6:9] states: "Aaron and 
 לאכול בשר חטאת ואשם, שנאמר: "ואכלו אותם אשר כופר בהם" (שמות כט,לג).
 
 
-To eat the flesh of the sin and guilt offerings,⁶ the Rambam includes eating other sacrifices and sacred foods in the scope of this mitzvah. as [Exodus 29:33] states: "And they shall eat [the sacrifices] with which atonement was made for them."
+To eat the flesh of the sin and guilt offerings,⁶ as [Exodus 29:33] states: "And they shall eat [the sacrifices] with which atonement was made for them."
 
 footnotes:
-⁶ In Sefer HaMitzvot,
+⁶ In Sefer HaMitzvot, the Rambam includes eating other sacrifices and sacred foods in the scope of this mitzvah.
 
 
 
@@ -1770,10 +1770,10 @@ To leave the incompletely formed grape clusters.
 להניח פרט הכרם לפי שבכל אלו נאמר "לֶעָנִי וְלַגֵּר תַּעֲזֹב אֹתָם" (ויקרא יט, י) (ויקרא כג, כב) וזו היא מצות עשה שלהם.
 
 
-To leave the individual fallen grapes. With regard to all these [five mitzvot], [Leviticus 19:10] states: "Leave them for the poor and the stranger." This [verse states] the positive commandment for all these.⁸ the Rambam notes that the command to leave a forgotten sheaf in the field is derived, not from this verse, but from Deuteronomy 24:19, which states: "When you reap your harvest... and forget a sheaf in the field..., it shall be for the stranger..."
+To leave the individual fallen grapes. With regard to all these [five mitzvot], [Leviticus 19:10] states: "Leave them for the poor and the stranger." This [verse states] the positive commandment for all these.⁸
 
 footnotes:
-⁸ In Sefer HaMitzvot,
+⁸ In Sefer HaMitzvot, the Rambam notes that the command to leave a forgotten sheaf in the field is derived, not from this verse, but from Deuteronomy 24:19, which states: "When you reap your harvest... and forget a sheaf in the field..., it shall be for the stranger..."
 
 
 
@@ -3047,10 +3047,10 @@ For a groom to rejoice together with his wife for a year, as [Deuteronomy *24:5]
 למול את הבן, שנאמר: "וביום השמיני ימול בשר ערלתו" (ויקרא יב, ג).
 
 
-To circumcise a son, as [Leviticus 12:3] states: "On the eighth day, the flesh of his foreskin shall be circumcised."⁹ 7:6.)
+To circumcise a son, as [Leviticus 12:3] states: "On the eighth day, the flesh of his foreskin shall be circumcised."⁹
 
 footnotes:
-⁹ The Rambam cites this verse, rather than a verse from Genesis, Chapter 17, which describes the circumcision of Abraham, because he prefers to cite a prooftext that was given after the giving of the Torah. Nevertheless, we also learn some particulars regarding this mitzvah from the passage from Genesis. (See also the Rambam's Commentary on the Mishnah, Chulin
+⁹ The Rambam cites this verse, rather than a verse from Genesis, Chapter 17, which describes the circumcision of Abraham, because he prefers to cite a prooftext that was given after the giving of the Torah. Nevertheless, we also learn some particulars regarding this mitzvah from the passage from Genesis. (See also the Rambam's Commentary on the Mishnah, Chulin 7:6.)
 
 
 

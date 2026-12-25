@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Four commentaries on Rashi. Warsaw, 1862 (Segments: 5297, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 14)
+Version (En): Sefaria Community Translation (Segments: 12)
 
 # Mizrachi — part 1 of 2
 
@@ -1172,18 +1172,12 @@ Version (En): Sefaria Community Translation (Segments: 14)
 **השיאני הטעני.**לא מלשון הסתה ופתוי כמו השיאוך יכלו לך דאם כן אין זאת תשובה לדברי השם:
 
 
-Os que propõem a explicação de "השיאני הטעני" (induzir e enganar). Não é do termo instigação e sedução, como em "השיאוך יכלו לך", pois, caso contrário, esta não seria uma resposta às palavras do Nome [Divino]:
-
-
 ###### Mizrachi, Genesis 3:13:2
 
 [https://torahapp.org/share/book/Mizrachi/s/Genesis/r/3:13:2](https://torahapp.org/share/book/Mizrachi/s/Genesis/r/3:13:2)
 
 
 **כמו אל ישיא אתכם חזקיהו.**שהוא מלשון הטעאה גם יתכן שהגזר' הזאת בכל מקום הוא מלשון הטעאה ומה שהביא אל ישיא אתכם חזקיהו לראיה שהוא מלשון הטעאה ולא משאר המקראות אינו רק להיותו יותר מבואר ואיך שיהי' הוא חולק עם הרד"ק ז"ל שפירש הכל מלשון הסתה ופתוי. אך יש לתמוה ממה שכתב גבי כי עשית זאת מכאן שאין מהפכין בזכותו של מסית אלמא השאה זאת לשון הסתה ופתוי הוא ולא לשון השעאה שהרי גבי מסית כתוב בפי' כי יסיתך ושמא יש לומר שההסת' עצמה אינה אלא ע"י הטעאה ומה שפירש גבי כי יסיתך אין הסתה אלא גירוי שמשיאו לעשות כן הוא מפני שהגירוי אינו בא אלא מדברים מטעים ופירוש שמשיאו לעשות כן מטעהו לעשות כן וכן מה שאמרו משיאו עצה פירוש מטעהו בעצה שאינה הוגנת לו:
-
-
-Assim como em "אל ישיא אתכם חזקיהו" (Que Chizkiyahu não vos engane), que deriva do termo engano. Também é possível que essa raiz {השא} em todos os lugares seja do termo engano. E o fato de ele ter trazido "אל ישיא אתכם חזקיהו" como prova de que se trata de engano, e não das outras passagens das Escrituras, ocorre apenas porque ali está mais explicitamente claro. E de qualquer forma, ele discorda do Radak, que explicou tudo como sendo do termo instigação e sedução. Contudo, é surpreendente o que ele escreveu sobre "כי עשית זאת" (porque fizeste isso), de onde se aprende que não se absolve em favor do incitador — afinal, aqui fica evidente que "השאה" (induzir) refere-se ao termo instigação e sedução, e não ao termo engano, pois quanto ao incitador está escrito claramente "כי יסיתך" (quando ele te incitar). Talvez se possa dizer que a própria instigação ocorre apenas por meio de engano. E o que foi explicado sobre "כי יסיתך" (quando ele te incitar) — que instigação significa induzir alguém a agir assim — ocorre porque a motivação para agir só vem através de coisas enganosas. A explicação de "שמשיאו לעשות כן" (que induz a fazer isso) é que na verdade "מטעיו לעשות כן" (ele engana para fazer isso). Da mesma forma, o que eles disseram, "משיאו עצה" (dá-lhe conselho), significa "מטעהו בעצה" (engana-o com um conselho inadequado para ele).
 
 
 ###### Mizrachi, Genesis 3:14:1

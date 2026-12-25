@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chiddushei HaRitva, Berlin, 1860. (Segments: 962, License: Public Domain)
 
-Version (En): [fr] (Segments: 1)
-
 
 ## Daf 2a
 
@@ -4336,9 +4334,6 @@ Version (En): [fr] (Segments: 1)
 
 
 נזדמן לי זקן אחד כבר כתבנו למעלה מה שאמרו בירושלמי דכבוד שכינה היה.
-
-
-« Il s’est présenté à moi un vieillard — nous avons déjà écrit plus haut ce qu’ont dit [les Sages] dans le Yeroushalmi, à savoir que c’était la gloire de la Présence divine (Kavod haShekhina). »
 
 
 ###### Ritva on Yoma 39b:3

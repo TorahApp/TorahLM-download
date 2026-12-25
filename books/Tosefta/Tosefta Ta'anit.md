@@ -142,7 +142,10 @@ For [the conclusion of] the first [of the six blessings], he recites, "Blessed b
 ארבעה משמרות עלו מן הגולה ידעיה חרום פשחור ואימר עמדו נביאים שבירושלים [ועשאום] עשרים וארבעה משמרות ובללום והטילום לתוך הקלפי ובא ידעיה ונטל חמש והוא הרי כאן שש בא חרום ונטל חמש והוא הרי שש בא פשחור ונטל חמש והוא הרי שש בא אימר ונטל חמש והוא הרי [שש] וכך התנו עמהם הנביאים שאפילו [יהויריב] עולה מן הגולה לא [יהא אחד מהן נדחה מפניו אלא יעשה טפלה לו] עמדו ראשי משמרות וקבעו את עצמן בבתי אבות.
 
 
-Four [Priestly] watches ascended from the exile: Yod'ayah, Charum, Pashchor, and Eimar. The prophets who were in Jerusalem divided them and installed them*, and made them into twenty-four watches, and they [inscribed their names on lots and] mixed them up and tossed them inside the ballot box. And Yod'ayah came and took out five, and with his own, behold, he had six. Charum came and took five, and with his own, behold, he had six. Pashchor came and took five, and with his own, behold, he had six. Eimar came and took five, and with his own, behold, he had six. And thus the prophets distributed [the watches] among them, for even should Yehoyariv (the head of the watches (see 1 Chron. 24:7) come up from the exile, Yod'ayah will not be displaced from its position; rather Yod'ayah will be the main [watch] and Yehoyariv will be secondary. The heads of the watches stood up and they affixed themselves to ancestral houses (see Taan. 2:6).
+Four [Priestly] watches ascended from the exile: Yod'ayah, Charum, Pashchor, and Eimar. The prophets who were in Jerusalem divided them and installed them¹, and made them into twenty-four watches, and they [inscribed their names on lots and] mixed them up and tossed them inside the ballot box. And Yod'ayah came and took out five, and with his own, behold, he had six. Charum came and took five, and with his own, behold, he had six. Pashchor came and took five, and with his own, behold, he had six. Eimar came and took five, and with his own, behold, he had six. And thus the prophets distributed [the watches] among them, for even should Yehoyariv (the head of the watches (see 1 Chron. 24:7) come up from the exile, Yod'ayah will not be displaced from its position; rather Yod'ayah will be the main [watch] and Yehoyariv will be secondary. The heads of the watches stood up and they affixed themselves to ancestral houses (see Taan. 2:6).
+
+footnotes:
+¹ וחלקום והעמידום (GR"A)
 
 
 ###### Tosefta Ta'anit 2:2
@@ -153,7 +156,12 @@ Four [Priestly] watches ascended from the exile: Yod'ayah, Charum, Pashchor, and
 כל משמר שיש בו ארבעה חמשה ששה שבעה שמונה תשעה משמר שיש בו ארבעה שלשה מקריבין שני ימים ואחד מקריב יום אחד משמר שיש בו חמשה שלשה מקריבין שני ימים ושנים מקריבין יום אחד משמר שיש בו ששה חמשה מקריבין חמשה ימים ואחד מקריב שני ימים משמר שיש בו שבעה כל אחד ואחד מקריב יומו משמר שיש בו שמונה ששה מקריבין ששה ימים ושנים מקריבין יום אחד משמר שיש בו תשעה חמשה מקריבין חמשה ימים וארבעה מקריבין שני ימים [ויש] מהן שקבעו עצמן [לעולם] הבא בשבת בא בשבת לעולם לאחר השבת לאחר השבת לעולם יש מהן [שמגדילין] פעם אחת בחודש יש מהן [שמגדילין] פעם אחת בשבת יש מהן [שמגדילין] פעם אחת בשבוע ויש מהם [שמגדילין בכל משמר ומשמר].
 
 
-Every [Priestly] watch has* four, five, six, seven, eight, [or] nine [members]. A watch that has four: Three sacrifice for two days [each], and one sacrifices on one day*. A watch that has five: Three sacrifice for two days [each], and two sacrifice on one day. A watch that has six: Five sacrifice on five days, and one sacrifices for two days. A watch that has seven: Each and every one sacrifices on his [particular] day. A watch that has eight: Six sacrifice on six days and two sacrifice on one day. A watch that has nine: Five sacrifice on five days, and four sacrifice on two days. And there are those among them who affixed themselves permanently. One who comes [to serve] on Shabbat comes on Shabbat permanently. [One who comes] after Shabbat, [comes] after Shabbat permanently. And there are those among them who draw lots* once a month; there are those among them who draw lots once a week; and there are those among them who draw lots on each and every watch.
+Every [Priestly] watch has¹ four, five, six, seven, eight, [or] nine [members]. A watch that has four: Three sacrifice for two days [each], and one sacrifices on one day². A watch that has five: Three sacrifice for two days [each], and two sacrifice on one day. A watch that has six: Five sacrifice on five days, and one sacrifices for two days. A watch that has seven: Each and every one sacrifices on his [particular] day. A watch that has eight: Six sacrifice on six days and two sacrifice on one day. A watch that has nine: Five sacrifice on five days, and four sacrifice on two days. And there are those among them who affixed themselves permanently. One who comes [to serve] on Shabbat comes on Shabbat permanently. [One who comes] after Shabbat, [comes] after Shabbat permanently. And there are those among them who draw lots³ once a month; there are those among them who draw lots once a week; and there are those among them who draw lots on each and every watch.
+
+footnotes:
+¹ יש בו, not שיש בו ("that has") (Kometz Minchah)
+² i.e., for a total of seven days for that watch; and so too for each of the subsequent calculations
+³ שמגרילין not שמגדילין (GR"A)
 
 
 ###### Tosefta Ta'anit 2:3
@@ -164,7 +172,10 @@ Every [Priestly] watch has* four, five, six, seven, eight, [or] nine [members]. 
 [כל שמכיר את משמרתו ואת בית אב שלו והוא מבתי אבות קבועין אין אסור אלא אותו יום בלבד כל שמכיר את משמרתו ואין מכיר את בית אב שלו והוא מבתי אבות קבועין אסור כל אותה שבת כל שאין מכיר לא את משמרתו ולא את בית אב שלו והוא מבתי אבות קבועין אסור כל חודש רבי אומר אומר אני שיהא זה אסור לעולם אלא שתקנתו קלקלתו].
 
 
-Whoever knows his watch and his ancestral house*, and he is from one of the permanent ancestral houses, he is only forbidden [from drinking wine] on that same day (i.e., since there is no doubt when he will be called into service (see Taan. 2:7)). Whoever knows his watch but does not know his ancestral house, and he is from one of the permanent ancestral houses, he is forbidden for the whole week. Anyone who does not know either his watch or his ancestral house, and he is from one of the permanent ancestral houses, he is forbidden for the whole month. Rebbi says, I say that this one should be forbidden forever, for his repair is his ruin (see San. 22b:11).
+Whoever knows his watch and his ancestral house¹, and he is from one of the permanent ancestral houses, he is only forbidden [from drinking wine] on that same day (i.e., since there is no doubt when he will be called into service (see Taan. 2:7)). Whoever knows his watch but does not know his ancestral house, and he is from one of the permanent ancestral houses, he is forbidden for the whole week. Anyone who does not know either his watch or his ancestral house, and he is from one of the permanent ancestral houses, he is forbidden for the whole month. Rebbi says, I say that this one should be forbidden forever, for his repair is his ruin (see San. 22b:11).
+
+footnotes:
+¹ in other words, he knows which week his ancestral house is scheduled to perform the Temple service, and which day of the week his watch is scheduled (Minchat Yitzchak)
 
 
 ###### Tosefta Ta'anit 2:4
@@ -175,7 +186,10 @@ Whoever knows his watch and his ancestral house*, and he is from one of the perm
 מפני מה אנשי משמר מותרין לשתות יין בלילות אבל לא בימים [שאם] תכבד העבודה על אנשי בית אב [יסמכו עליהן] אנשי בית אב לא ביום ולא בלילה מפני שהן [תדירין בעבודה].
 
 
-For what reason are the men of the watch permitted to drink wine by night but not by day? For if the service weighs heavily* on the men of the ancestral house, they will rely upon them. The men of the ancestral house [drink wine] neither by day nor by night because they are permanently in service.
+For what reason are the men of the watch permitted to drink wine by night but not by day? For if the service weighs heavily¹ on the men of the ancestral house, they will rely upon them. The men of the ancestral house [drink wine] neither by day nor by night because they are permanently in service.
+
+footnotes:
+¹ תכבד העבודה (see Ex.5:9)
 
 
 ###### Tosefta Ta'anit 2:5
@@ -186,7 +200,11 @@ For what reason are the men of the watch permitted to drink wine by night but no
 אנשי משמר ואנשי מעמד אסורין לספר ולכבס בין משחרב הבית ובין עד שלא חרב הבית רבי יוסי אומר משחרב הבית מותרין מפני שאבל הוא להם יום שני וחמישי הוחדו לתענית צבור ובהן בתי דינים יושבין בעיירות ובהן נכנסין לבתי כנסיות וקורין ובהן [מפסיקין] למקרא מגילה.
 
 
-The men of the watch and the men of the "post"* are forbidden to cut their hair or to launder their clothes [during their week of service (Taan. 2:7)], both from the time that the Temple was destroyed and before the Temple was destroyed. Rabbi Yosei says, from the time that the Temple was destroyed, they are permitted because [the destruction] is [itself a source of] mourning for them. § On Monday and Thursday, an individual [who takes upon himself to fast on behalf of the public] may sit* for a public fast, and on those days the Batei Dinim (courts) sit in the towns, and on those days they enter the synagogues and read [from the Torah], and on those days they interrupt the [regular] reading of the Megillah (see Meg. 3:4).
+The men of the watch and the men of the "post"¹ are forbidden to cut their hair or to launder their clothes [during their week of service (Taan. 2:7)], both from the time that the Temple was destroyed and before the Temple was destroyed. Rabbi Yosei says, from the time that the Temple was destroyed, they are permitted because [the destruction] is [itself a source of] mourning for them. § On Monday and Thursday, an individual [who takes upon himself to fast on behalf of the public] may sit² for a public fast, and on those days the Batei Dinim (courts) sit in the towns, and on those days they enter the synagogues and read [from the Torah], and on those days they interrupt the [regular] reading of the Megillah (see Meg. 3:4).
+
+footnotes:
+¹ אנשי מעמד (" a division of popular representatives deputed to accompany the daily services in the Temple with prayers, and also a corresponding division in the country towns, answering to the divisions (guards, v. מִשְׁמָר) of priests and Levites") (Jastrow)
+² יחיד יושב (see Lieberman)
 
 
 ###### Tosefta Ta'anit 2:6
@@ -199,7 +217,10 @@ The men of the watch and the men of the "post"* are forbidden to cut their hair 
 
 What is the difference between a communal fast and an individual fast? On a communal fast, they may eat and drink while it is still daytime, which is not the case with an individual fast. On a communal fast, they are forbidden from working, bathing, and anointing, and wearing shoes, and marital relations, which is not the case with an individual fast. On a communal fast, they enter the synagogues, which is not the case with an individual fast. On a communal fast, they take out the Ark to the open space of the city, which is not the case with an individual fast. On a communal fast, they pray with twenty-four blessings [during the Amidah], which is not the case with an individual fast. On a communal fast, the Priests raise their hands four times in a day, which is not the case with an individual fast. On a communal fast, they do not interrupt [the regular service of] the Festivals written in Megillat [Ta'anit] (Taan. 12a:9), which is not the case with an individual fast.
 It so happened that they decreed that there be a fast on Chanukah in Lod. They informed Rabbi Eliezer, and he cut his hair; Rabbi Yehoshua, and he bathed (i.e., to show that they did not accept the fast). Rabbi Yehoshua said to them, go out and fast [in penitence] for that which you have [already] fasted (i.e., for having fasted on Chanukah, which is prohibited).
-As long as Rabban Gamaliel was alive, the halacha followed according to his words. After the death of Rabban Gamaliel, Rabbi Yehoshua sought to abolish his words. Rabbi Yochanan ben Nuri stood up on his legs and said, "I see that the body must follow the head*. As long as Rabban Gamaliel was alive, the halacha followed according to his words. Now that he is dead, you (pl.) are seeking to abolish his words?" Said Rabbi Yehoshua, "We hear you. The halacha will be established according to the words of Rabban Gamaliel." And there was no one who contested his words.
+As long as Rabban Gamaliel was alive, the halacha followed according to his words. After the death of Rabban Gamaliel, Rabbi Yehoshua sought to abolish his words. Rabbi Yochanan ben Nuri stood up on his legs and said, "I see that the body must follow the head¹. As long as Rabban Gamaliel was alive, the halacha followed according to his words. Now that he is dead, you (pl.) are seeking to abolish his words?" Said Rabbi Yehoshua, "We hear you. The halacha will be established according to the words of Rabban Gamaliel." And there was no one who contested his words.
+
+footnotes:
+¹ i.e., the subsequent generations must follow the rulings of the earlier generations (see Eruvin 41a:6); note that the preceding portion of Rabbi Yochanan ben Nuri's oration is in Aramaic; the remainder is in Mishnaic Hebrew
 
 
 ###### Tosefta Ta'anit 2:7
@@ -221,7 +242,10 @@ As to Shabbats and Festivals, it is permitted to fast before them and after them
 ותשעה באב שחל להיות בערב שבת אוכל אדם כביצה ושותה כביצה כדי שלא יכנס לה כשהוא מעונה דברי רבי יהודה רבי יוסי אומר [הרי זה] מתענה ומשלים אמר לו רבי יוסי אי אתה מודה בתשעה באב שחל להיות אחר השבת שאוכלין ושותין מבעוד יום מה לי [ליכנס] לה מעונה מה לי [יצא] הימנה מעונה אמר לו לא אם אמרת בזה שאוכלין ושותין כל היום תאמר בזה שאין אוכלין ושותין אלא משחשכה.
 
 
-And [when] the Ninth of Av falls out on Erev Shabbat (Friday), a person eats the equivalent of an egg's bulk and drinks the equivalent of an egg's bulk* the equivalent of an egg's bulk and drinks the equivalent of an egg's bulk" (MS Erfurt); alt., "eats the equivalent of an egg's bulk and *even* drinks the equivalent of an egg's bulk" (MS Vienna; GR"A), so that [Shabbat] does not come in while he is in a state of affliction, the words of Rabbi Yehuda. Rabbi Yosei says, behold, he must fast and complete [his fast]. Rabbi Yosei said to him, "Do you not agree that when the Ninth of Av falls out after Shabbat, that they [only] eat and drink while it is still day? What is the difference between entering into Shabbat in a state of affliction, and leaving Shabbat in a state of affliction?" He said to him, "No. If you are saying so in regards to [the fast commencing after Shabbat], when they can eat and drink the whole day, can you say the same in regards to [the fast commencing the day before Shabbat], when they can only eat and drink with the coming of nightfall?"
+And [when] the Ninth of Av falls out on Erev Shabbat (Friday), a person eats the equivalent of an egg's bulk and drinks the equivalent of an egg's bulk¹, so that [Shabbat] does not come in while he is in a state of affliction, the words of Rabbi Yehuda. Rabbi Yosei says, behold, he must fast and complete [his fast]. Rabbi Yosei said to him, "Do you not agree that when the Ninth of Av falls out after Shabbat, that they [only] eat and drink while it is still day? What is the difference between entering into Shabbat in a state of affliction, and leaving Shabbat in a state of affliction?" He said to him, "No. If you are saying so in regards to [the fast commencing after Shabbat], when they can eat and drink the whole day, can you say the same in regards to [the fast commencing the day before Shabbat], when they can only eat and drink with the coming of nightfall?"
+
+footnotes:
+¹ alt., "eats even the equivalent of an egg's bulk and drinks the equivalent of an egg's bulk" (MS Erfurt); alt., "eats the equivalent of an egg's bulk and even drinks the equivalent of an egg's bulk" (MS Vienna; GR"A)
 
 
 ###### Tosefta Ta'anit 2:9
@@ -232,7 +256,10 @@ And [when] the Ninth of Av falls out on Erev Shabbat (Friday), a person eats the
 [כשם שמתריעין על הגשמים בשאר שני שבוע כך מתריעין עליהם בשביעית מפני פרנסת אחרים ומתריעין על האילן] בפרוס הפסח [ועל] הבורות ועל השיחין ועל המערות בפרוס החג אם אין להם [מה שישתו] מתריעין עליהן מיד [איזו הוא] מיד שלהן [יום] שני [ויום חמישי] ועל כולן אין מתריעין עליהן אלא [באותה הפרכיא בלבד].
 
 
-Just as they blow the shofar for the rains during the other years of the agricultural cycle (lit., "the week"), so too they blow the shofar for them on the Sabbatical Year for the sake of sustaining others*. And they blow the shofar for the trees during the Passover season, and for the cisterns and for the ditches and for the caves [that have not been filled with water] during the Sukkot season. If they do not have water to drink, they blow the shofar for them (i.e., the rains) immediately. And what do they mean by "immediately"? Monday and Thursday. And in all of these cases, they only blow the shofar on their account in the same province.
+Just as they blow the shofar for the rains during the other years of the agricultural cycle (lit., "the week"), so too they blow the shofar for them on the Sabbatical Year for the sake of sustaining others¹. And they blow the shofar for the trees during the Passover season, and for the cisterns and for the ditches and for the caves [that have not been filled with water] during the Sukkot season. If they do not have water to drink, they blow the shofar for them (i.e., the rains) immediately. And what do they mean by "immediately"? Monday and Thursday. And in all of these cases, they only blow the shofar on their account in the same province.
+
+footnotes:
+¹ e.g., the poor, who are permitted to take produce from the fields during the Sabbatical Year (Minchat Yitzchak)
 
 
 ###### Tosefta Ta'anit 2:10
@@ -255,7 +282,11 @@ A pestilence where there is an interruption (i.e., a full day passes without fat
 
 
 A city that is surrounded by Gentile [troops], or by a river, and so too a ship foundering on the sea (Taan. 3:7), and so too an individual who is being pursued by Gentiles, or by bandits, or by an evil spirit -- they do not have the right to afflict themselves by fasting, so as not to break their strength. And so too would Rabbi Yosei say, an individual does not have the right to afflict himself with fasting lest [this cause] the community to fall, as they may need to sustain him [as a result of his fasting].
-*It so happened that they told a certain pious man to pray for the rains to fall, and the rains fell. They said to him, "Just as you prayed for the rains to fall, so too you should now pray for them to cease." He said to them, "Go out and take a look. If a man can stand at Keren Ophil and dangle* his leg in the Kidron Brook, we will pray that the rains not fall, but we are certain that the Place will never bring [another] flood, as it is said (Gen. 9:15), 'And never again shall the waters become a flood, [to bring all flesh to ruin]'; [and it says] (Is. 54:9), 'For to me this [eternal kindness] is like the waters of Noah, which I swore [would never again pass over the earth].'" Rabbi Meir says, a flood of water there will not be, but a flood of fire and of brimstone there will be, in the same way that it was brought upon the Sodomites, as it is said (Gen. 19:24), "And God rained upon Sodom [and Gomorrah fire and brimstone]." Rabbi Yehuda says, a flood for "all flesh" there will not be, but an "individual" flood there will be. How so? One who fell into the sea, [or] his ship sank in the sea, and he died, behold, that is his [individual] flood. Rabbi Yosei says, a flood of water there will not be, but a flood of pestilence to the Gentiles (alt., "to the nations of the world" (MS Vienna")) in the days of the Messiah there will be, as it is said (Zech. 11:10-11), "And I took (or 'will take') My staff of Grace [and cleft it asunder, to annual the covenant that I entered into with the nations]." What does it [then] say, "And it was (or 'will be') annulled on that day."
+¹It so happened that they told a certain pious man to pray for the rains to fall, and the rains fell. They said to him, "Just as you prayed for the rains to fall, so too you should now pray for them to cease." He said to them, "Go out and take a look. If a man can stand at Keren Ophil and dangle² his leg in the Kidron Brook, we will pray that the rains not fall, but we are certain that the Place will never bring [another] flood, as it is said (Gen. 9:15), 'And never again shall the waters become a flood, [to bring all flesh to ruin]'; [and it says] (Is. 54:9), 'For to me this [eternal kindness] is like the waters of Noah, which I swore [would never again pass over the earth].'" Rabbi Meir says, a flood of water there will not be, but a flood of fire and of brimstone there will be, in the same way that it was brought upon the Sodomites, as it is said (Gen. 19:24), "And God rained upon Sodom [and Gomorrah fire and brimstone]." Rabbi Yehuda says, a flood for "all flesh" there will not be, but an "individual" flood there will be. How so? One who fell into the sea, [or] his ship sank in the sea, and he died, behold, that is his [individual] flood. Rabbi Yosei says, a flood of water there will not be, but a flood of pestilence to the Gentiles (alt., "to the nations of the world" (MS Vienna")) in the days of the Messiah there will be, as it is said (Zech. 11:10-11), "And I took (or 'will take') My staff of Grace [and cleft it asunder, to annual the covenant that I entered into with the nations]." What does it [then] say, "And it was (or 'will be') annulled on that day."
+
+footnotes:
+¹ According to MS Erfurt, the third chapter of Taanit starts here, and the fourth chapter starts where the third chapter of the printed version commences.
+² ומקשקש; alt., וישכשך ("dip") (GR"A; see Taan. 22b:17); alt., משקשק ("make noise with") (MS Erfurt; Y. Taan. III.9.9 )
 
 
 ###### Tosefta Ta'anit 2:12
@@ -266,8 +297,11 @@ A city that is surrounded by Gentile [troops], or by a river, and so too a ship 
 העוברות והמיניקות מתענים בט"ב וביוה"כ ובג' תעניות של צבור ושאר תעניות לא היו מתענות ולא שיענגו [את] עצמן בתפנוקין אלא שאוכלות ושותות כדי קיום הולד [הרי] שהיה מתענה על החולה [ונתרפא על הצרה ועברה הרי זה משלים תעניתו הרי שהיה מתענה ושכח ואכל ושתה משלים את תעניתו ההולך ממקום שמתענין למקום שאין מתענין הרי זה משלים תעניתו הנכנס לעיר ומצאו שמתענין הרי זה מתענה עמהן איזהו] הלל הגדול (תהילים קל״ו:ב׳) הודו לאלהי האלהים הודו לאדוני האדונים וגו'.
 
 
-Pregnant and nursing women fast on the Ninth of Av, and Yom Kippur, and on the three public fast days, but they would not fast on the remainder of the fast days. Not that they were allowed to indulge in delicacies*; rather, they eat and drink as much as is required to sustain the newborn. One who was fasting for a sick person, and he recovered, [or] due to a matter of distress, and it passed -- behold, he should [nonetheless] complete his fast. Behold, one who was fasting and forgot, and ate and drank, [nonetheless] completes his fast. One who goes from a place where they are fasting to a place where they are not fasting -- behold, this one completes his fast. One who entered a city and found that they are fasting -- behold, this one fasts along with them.
+Pregnant and nursing women fast on the Ninth of Av, and Yom Kippur, and on the three public fast days, but they would not fast on the remainder of the fast days. Not that they were allowed to indulge in delicacies¹; rather, they eat and drink as much as is required to sustain the newborn. One who was fasting for a sick person, and he recovered, [or] due to a matter of distress, and it passed -- behold, he should [nonetheless] complete his fast. Behold, one who was fasting and forgot, and ate and drank, [nonetheless] completes his fast. One who goes from a place where they are fasting to a place where they are not fasting -- behold, this one completes his fast. One who entered a city and found that they are fasting -- behold, this one fasts along with them.
 What is the "Great Hallel" (see Taan. 3:9)? (Ps. 136:2-3), "Give thanks to the God of gods, [for His mercy endures forever]; Give thanks to the Lord of lords, [for His mercy endures forever]."
+
+footnotes:
+¹ ולא שיענגו את עצמן בתפנוקין (Jastrow)
 
 
 
@@ -281,7 +315,10 @@ What is the "Great Hallel" (see Taan. 3:9)? (Ps. 136:2-3), "Give thanks to the G
 בשלשה פרקים נושאין כפיהן ד' פעמים ביום [בשחר] בחצות במנחה [ובנעילה] דברי ר' מאיר וחכמים אומרים במנחה ובנעילה לא היה שם נשיאת כפים שנאמר (דברים י״ח:ה׳) לעמוד לשרת בשם ה' הוא ובניו מקיש בניו [לו] מה הוא מעומד ונשיאות כפים בבוקר אף בניו מעומד ונשיאות כפים בבוקר.
 
 
-On three occasions, [the Priests] lift up their hands four times in a day -- at dawn, at noon*, at minchah, and at neilah, the words of Rabbi Meir. And the Sages say, at minchah and neilah there was not the lifting of the hands, as it is said (Deut. 18:5), "[For God chose him (i.e., the Priest) from all your tribes] for standing and administering in the name of God, him and his sons, all the *days*." "His sons" are juxtaposed with "him": Just as he stands and lifts up his hands in the morning, his sons also stand and lift up their hands in the morning.
+On three occasions, [the Priests] lift up their hands four times in a day -- at dawn, at noon¹, at minchah, and at neilah, the words of Rabbi Meir. And the Sages say, at minchah and neilah there was not the lifting of the hands, as it is said (Deut. 18:5), "[For God chose him (i.e., the Priest) from all your tribes] for standing and administering in the name of God, him and his sons, all the *days*." "His sons" are juxtaposed with "him": Just as he stands and lifts up his hands in the morning, his sons also stand and lift up their hands in the morning.
+
+footnotes:
+¹ presumably referring to the mussaf prayer, as per Taan. 4:1 (see Minchat Yitzchak)
 
 
 ###### Tosefta Ta'anit 3:2
@@ -314,7 +351,10 @@ Moses instituted eight watches for the Priesthood, and eight watches for the Lev
 פרשה גדולה קורין אותה בשנים וקטנה ביחיד בשחרית ובמוסף דברי ר"מ וחכמים אומרים כל שיש בו מוסף קורין בו מוסף וכל שאין בו מוסף אין קורין בו מוסף בשחרית ובמוסף נכנסין [לבתי כנסיות וקורין במנחה קורין על פה רי"א אין היחיד קורא ע"פ אלא נכנסין לבתי כנסיות וקורין על פה כדרך שקורין את שמע].
 
 
-A large portion (i.e., more than three verses of the Act of Creation) is read by two [men of the post], and a small one by an individual, during the morning service and during mussaf, the words of Rabbi Meir.* And the Sages say, any [day] in which there is a mussaf [offering], they they read [the Act of Creation] during mussaf; and any [day] in which there is no mussaf [offering], they do not read it during mussaf. For the morning service and for mussaf, they enter the synagogues and read, and for minchah they read (i.e., recite) by heart. Rabbi Yehuda says, an individual does not read by heart; rather, they enter the synagogues and read by heart in the same way that they read the Shema (see Tos. Sotah 6:2).
+A large portion (i.e., more than three verses of the Act of Creation) is read by two [men of the post], and a small one by an individual, during the morning service and during mussaf, the words of Rabbi Meir.¹ And the Sages say, any [day] in which there is a mussaf [offering], they they read [the Act of Creation] during mussaf; and any [day] in which there is no mussaf [offering], they do not read it during mussaf. For the morning service and for mussaf, they enter the synagogues and read, and for minchah they read (i.e., recite) by heart. Rabbi Yehuda says, an individual does not read by heart; rather, they enter the synagogues and read by heart in the same way that they read the Shema (see Tos. Sotah 6:2).
+
+footnotes:
+¹ In Taan. 4:3, Rabbi Meir's opinion is presented anonymously, and the opinion of the Sages (which follows) is not mentioned.
 
 
 ###### Tosefta Ta'anit 3:5
@@ -358,7 +398,10 @@ What are the "children of the pestle-stealers" (*b'nei gonvei eli*) and the "chi
 [מה הוא אומר בני סלמאי הנטופתי שבשעה שהושיבו מלכי יון פרדסאות על הדרכים שלא לעלות לירושלים כדרך שהושיב ירבעם בן נבט כל מי שהוא ירא חטא וכשר באותו הדור היה מביא שני גזרי עצים ועושה אותן כמין סולם ומניחן על כתפו ועולה כשהגיע לאותו משמר אמר לו לאן אתה הולך א"ל ליטול ב' גוזלות משובך הלז שבפני בסולם זה שעל כתפו כיון שעבר מאותו משמר מפרקן ומעלן לירושלים] ולפי שמסרו עצמן על התורה ועל המצות [לפיכך] נמצא להם שם טוב וזכר טוב בעולם ועליהם [הוא אומר] (משלי י׳:ז׳) זכר צדיק לברכה ועל ירבעם בן נבט וחביריו [הוא אומר] (שם) ושם רשעים ירקב.
 
 
-What is the meaning of the "children of Salmai, the Netophatite"?* It was at the time that the kings of Greece stationed border guards on the roads so that [the pilgrims] would not ascend to Jerusalem, in the same way that Jeroboam ben Nebat had stationed them. Whoever was sin-fearing and fit [to enter the Temple] in that generation would bring two logs of wood and fashion them into a type of ladder (*sulam*), and place them on his shoulder, and ascend. When he arrived to that same guard-post, he said to him, "Where are you going?" He said, "To take two doves from that dovecote over there that is before me, with this ladder that is on my shoulder." As soon as he passed that same guard-post, he broke up [the logs of wood] and brought them up to Jerusalem, and according to how they delivered themselves on account of the Torah and on account of the commandments, therefore it turned out that they had a good name and a good remembrance for all time. And about them it says (Prov. 10:7), "The memory of the righteous shall be for a blessing," and about Jeroboam ben Nebat and his colleagues it says (ibid.), "And the name of the wicked shall rot."
+What is the meaning of the "children of Salmai, the Netophatite"?¹ It was at the time that the kings of Greece stationed border guards on the roads so that [the pilgrims] would not ascend to Jerusalem, in the same way that Jeroboam ben Nebat had stationed them. Whoever was sin-fearing and fit [to enter the Temple] in that generation would bring two logs of wood and fashion them into a type of ladder (*sulam*), and place them on his shoulder, and ascend. When he arrived to that same guard-post, he said to him, "Where are you going?" He said, "To take two doves from that dovecote over there that is before me, with this ladder that is on my shoulder." As soon as he passed that same guard-post, he broke up [the logs of wood] and brought them up to Jerusalem, and according to how they delivered themselves on account of the Torah and on account of the commandments, therefore it turned out that they had a good name and a good remembrance for all time. And about them it says (Prov. 10:7), "The memory of the righteous shall be for a blessing," and about Jeroboam ben Nebat and his colleagues it says (ibid.), "And the name of the wicked shall rot."
+
+footnotes:
+¹ בני סלמאי הנטופתי. Per Lieberman, this refers to the genealogical list at I Chron. 2:54, "The children of Salma: Bethlehem, the Netophatites, etc." (בני שלמא בית לחם ונטופתי). But note the different orthography (סלמאי vs. שלמא). Also notably, while the previous Tosefta (expounding on the "children of the pestle-stealers" and "children of the fig-cutters") relates directly to families who are identified in the Mishnah as being designated to bring the wood offering, the "children of Salmai" are not referenced.
 
 
 ###### Tosefta Ta'anit 3:9
@@ -380,7 +423,10 @@ What is the meaning of the "children of Salmai, the Netophatite"?* It was at the
 [בתשעה בחודש הובקעה העיר בשניה ובראשונה ובז' בו אם נאמר (ירמיהו נ״ב:ו׳) בז' בחודש למה נאמר בט' בחודש אם נאמר בט' בחודש למה נאמר בז' בחודש אלא בז' בחודש כיבשו האומות את ההיכל] ונטלו את העמודים ואת הים ואת המכונות [והיו מקרקרים] שביעי שמיני ותשיעי [עד שפנה יום] וכה"א (שם) אוי לנו כי פנה היום כי ינטו צללי ערב לעתותי ערב הציתו בו את האור ונשרף עם שקיעת החמה בעשור לחודש.
 
 
-"On the ninth of the [fourth] month the [walls of the] city were breached" (Jer. 39:2) -- regarding the Second [Temple] and regarding the First [Temple]. And [it says] (2 Kings 25:9), "[In the fifth month,] on the seventh [of the month ... Nabuzaradan ... came to Jerusalem and he burnt the House of the Lord"]" (see Taan. 29a:8). If it is said* of the *fourth* month, the famine was severe in the city.", "on the seventh of the month," why is it [also] said, "on the ninth of the month"? [And] if it is said, "on the ninth of the month," why is it [also] said, "on the seventh of the month"? Rather, on the seventh of the month, the nations conquered the Heichal, and they carried away the pillars, and the Sea [of Solomon (1 Kings 7:23-26)], and the slaughtering-stalls. And they were working on its demolition on the seventh, eighth, and ninth, until the turning of the day (i.e., twilight). And thus it says (Jer. 6:4), "Alas for us, for the day is turning, for the shadows of the evening are stretching out." At evening time, they set fire to it, and it was burned with the setting of the sun, on the tenth of the month.
+"On the ninth of the [fourth] month the [walls of the] city were breached" (Jer. 39:2) -- regarding the Second [Temple] and regarding the First [Temple]. And [it says] (2 Kings 25:9), "[In the fifth month,] on the seventh [of the month ... Nabuzaradan ... came to Jerusalem and he burnt the House of the Lord"]" (see Taan. 29a:8). If it is said¹, "on the seventh of the month," why is it [also] said, "on the ninth of the month"? [And] if it is said, "on the ninth of the month," why is it [also] said, "on the seventh of the month"? Rather, on the seventh of the month, the nations conquered the Heichal, and they carried away the pillars, and the Sea [of Solomon (1 Kings 7:23-26)], and the slaughtering-stalls. And they were working on its demolition on the seventh, eighth, and ninth, until the turning of the day (i.e., twilight). And thus it says (Jer. 6:4), "Alas for us, for the day is turning, for the shadows of the evening are stretching out." At evening time, they set fire to it, and it was burned with the setting of the sun, on the tenth of the month.
+
+footnotes:
+¹ The reference here to Jer. 52:6 must be erroneous, for that verse states, "On the ninth day of the fourth month, the famine was severe in the city."
 
 
 ###### Tosefta Ta'anit 3:11

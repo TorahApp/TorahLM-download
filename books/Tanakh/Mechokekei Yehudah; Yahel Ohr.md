@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
-
 
 ## Introduction
 
@@ -8252,9 +8250,6 @@ Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
 
 
 (פט) עיין קרני אור ההבדל בזה:
-
-
-(פט) Veja Kornei Or sobre esta distinção:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Genesis 3:90:1

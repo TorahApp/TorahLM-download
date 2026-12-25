@@ -67,12 +67,12 @@ As an initial and preferred option, a king may be appointed only by a court of 7
 אֵין מַעֲמִידִין מֶלֶךְ מִקְּהַל גֵּרִים אֲפִלּוּ אַחַר כַּמָּה דּוֹרוֹת עַד שֶׁתִּהְיֶה אִמּוֹ מִיִּשְׂרָאֵל. שֶׁנֶּאֱמַר (דברים יז טו) "לֹא תוּכַל לָתֵת עָלֶיךָ אִישׁ נָכְרִי אֲשֶׁר לֹא אָחִיךָ הוּא". וְלֹא לְמַלְכוּת בִּלְבַד אֶלָּא לְכָל שְׂרָרוֹת שֶׁבְּיִשְׂרָאֵל. לֹא שַׂר צָבָא וְלֹא שַׂר חֲמִשִּׁים אוֹ שַׂר עֲשָׂרָה. אֲפִלּוּ מְמֻנֶּה עַל אַמַּת הַמַּיִם שֶׁמְּחַלֵּק מִמֶּנָּה לַשָּׂדוֹת. וְאֵין צָרִיךְ לוֹמַר דַּיָּן אוֹ נָשִׂיא שֶׁלֹּא יְהֵא אֶלָּא מִיִּשְׂרָאֵל. שֶׁנֶּאֱמַר (דברים יז טו) "מִקֶּרֶב אַחֶיךָ תָּשִׂים עָלֶיךָ מֶלֶךְ" כָּל מְשִׂימוֹת שֶׁאַתָּה מֵשִׂים לֹא יְהוּ אֶלָּא מִקֶּרֶב אַחֶיךָ:
 
 
-A king should not be appointed from converts to Judaism. This applies even if the convert's ancestors had been Jewish for many generations, unless his mother [or father¹ is questioned only at the beginning of a dynasty. Once the dynasty has been established, a son may assume his father's position, even if his mother is a convert (Noda B’Yehudah, Choshen Mishpat, Responsum l).] is a native-born Israelite, as Deuteronomy 17:15 states: 'You may not appoint a foreigner who is not one of your brethren.'
+A king should not be appointed from converts to Judaism. This applies even if the convert's ancestors had been Jewish for many generations, unless his mother [or father¹] is a native-born Israelite, as Deuteronomy 17:15 states: 'You may not appoint a foreigner who is not one of your brethren.'
 This does not apply to the monarchy alone, but to all positions of authority within Israel. A convert may not serve as an army commander, a leader of fifty, or as a leader of ten. He may not even supervise the allocation of water from a stream to various fields.
 Needless to say, a judge or a *nasi* should only be a native-born Israelite, as it is stated (*ibid.*): 'Appoint a king over you from among your brethren.' This implies that all appointments must only be 'from your brethren.'
 
 footnotes:
-¹ Tosafot (Yevamot 102a) explain that if a person's father is a native-born Israelite, he may be appointed to positions of authority, regardless of his mother's origins. Alternatively, a king's yichus
+¹ Tosafot (Yevamot 102a) explain that if a person's father is a native-born Israelite, he may be appointed to positions of authority, regardless of his mother's origins. Alternatively, a king's yichus is questioned only at the beginning of a dynasty. Once the dynasty has been established, a son may assume his father's position, even if his mother is a convert (Noda B’Yehudah, Choshen Mishpat, Responsum l).
 
 
 ###### Mishneh Torah, Kings and Wars 1:5

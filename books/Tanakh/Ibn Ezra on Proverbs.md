@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ibn Ezra on Proverbs -- Daat (Segments: 1349, License: Public Domain)
 
-Version (En): Ibn Ezra on Proverbs -- Daat (Segments: 20)
+Version (En): Sefaria Community Translation; Ibn Ezra on Proverbs -- Daat (Segments: 20)
 
 
 ## Chapter 1
@@ -12246,7 +12246,10 @@ The rich man's wealth is like a fortress that will save him from moments of trou
 פרוש אחר: בן יקה - בן יקהת עמים, כי בשביל דוד נאמר לבן: שלמה בן יקה וקהלת ואגור - הוא נאם הגבר לאיתיאל בדבר הנשים והסוסים שאמר: ארבה ולא אסור לבבי ואוכל, כי בער, איתיאל מתנחם אח"כ ואמר: עשיתי כמי שלא למד חכמה ולא ידע דעת שחקים ובקש קהלת שידע במשפט להצדיק ולהרשיע בלא עדים ולא אמרה תורה אלא על פי עדים, ועל זה נאמר: בקש קהלת וגו' שיענה מן השמים ולא היה לו כן, או אמר וכתוב: יושר דברי אמת, בשביל התורה כל אמרת אלוה צרופה אל תוסף וגומר, ואני לא שאלתי דבר נכון ששאלתי דבר שלא היה לי לישאל, כיצד היה לו למשה שעלה שמים וירד ואהרן שאסף רוח שנא' ויעמוד בין החיים ובין המתים ואליהו שצרר מים בשמלה ויהושע שהקים כל אפסי ארץ שמש בגבעון דום?! מה שמו - כי בניהם לא הגיעו לשמם ולדעתם, אף אני שאני מהם, ועתה שתים שאלתי מעמך.
 
 
-Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqhat 'amim*). For regarding David it was said of his son, Shlomo, son of Yaqeh, and Qohelet, and Agur — that is, **the saying of the man to Itiel** — about the matter of women and horses (Deuteronomy 17:16-17), as he said: "I will increase, but my heart will not stray, and I am capable,"1 which was foolish. Itiel repented after that and said, "I acted as one who had not learned wisdom nor known heavenly knowledge." And Qohelet sought knowledge in judgment to acquit and convict without witnesses, but the Torah says only with witnesses. And about this it is said **Qohelet sought** (Eccl. 12:10) — i.e. that he be answered from heaven, but it was not so. Or the verse says **upright words of truth** (*ibid.*) for the Torah: **every word of God is forged**, **do not add** etc. (Prov. 30:5-6). "But I did not ask the right thing, for I asked what was not mine to ask." What was he compared to Moses who **went up to heaven and went down** (Prov. 30:4), or Aaron who **gathered the winds** (*ibid.*), as it is said, **and he stood between the living and the dead** (Num. 17:13), or Elijah who **bound the water with a cloak**, or Joshua who **established all the earth's ceasings** — **Sun be still in Gibeon** (Joshua 10:12)!? **What is his name —** for their sons did not reach their name and their knowledge, even I, as I am one of them! and now I ask two things of you.
+Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqhat 'amim*). For regarding David it was said of his son, Shlomo, son of Yaqeh, and Qohelet, and Agur — that is, **the saying of the man to Itiel** — about the matter of women and horses (Deuteronomy 17:16-17), as he said: "I will increase, but my heart will not stray, and I am capable,"¹ which was foolish. Itiel repented after that and said, "I acted as one who had not learned wisdom nor known heavenly knowledge." And Qohelet sought knowledge in judgment to acquit and convict without witnesses, but the Torah says only with witnesses. And about this it is said **Qohelet sought** (Eccl. 12:10) — i.e. that he be answered from heaven, but it was not so. Or the verse says **upright words of truth** (*ibid.*) for the Torah: **every word of God is forged**, **do not add** etc. (Prov. 30:5-6). "But I did not ask the right thing, for I asked what was not mine to ask." What was he compared to Moses who **went up to heaven and went down** (Prov. 30:4), or Aaron who **gathered the winds** (*ibid.*), as it is said, **and he stood between the living and the dead** (Num. 17:13), or Elijah who **bound the water with a cloak**, or Joshua who **established all the earth's ceasings** — **Sun be still in Gibeon** (Joshua 10:12)!? **What is his name —** for their sons did not reach their name and their knowledge, even I, as I am one of them! and now I ask two things of you.
+
+footnotes:
+¹ Punning on the names Itiel = God is with me, and Ukhal = I am capable
 
 
 

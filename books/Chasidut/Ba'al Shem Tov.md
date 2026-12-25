@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer Baal Shem Tov. Lodz, 1938 (Segments: 1715, License: Public Domain)
 
-Version (En): Baal Shem Tov; mystical teachings on the weekly Torah portion; by Rabbi Eliezer Shore. 2012 (Segments: 769)
+Version (En): Baal Shem Tov; mystical teachings on the weekly Torah portion; by Rabbi Eliezer Shore. 2012; Sefaria Community Translation; Ami Silver, 2020 (Segments: 768)
 
 
 ## Introduction
@@ -186,11 +186,11 @@ A soul like that of the Baal Shem Tov comes into this world once in a thousand y
 (נתיב מצותיך שביל א' אומ י"ג מנתיב המורה).
 
 
-The Baal Shem Tov said that his soul did not want to descend into this world because of the poisonous serpents in each generation.⁹, the nascent “Jewish Enlightenment” movement. For he [feared that] would not be able to stand against them, G-d forbid, and that they would upset him to the point that he could not function. Therefore, [heaven] gave him sixty warriors – the souls of Tzaddikim – to protect him. One of them was [Rabbi Meir Margoliot] the author of *Meir Nesivos*, and others like him.
+The Baal Shem Tov said that his soul did not want to descend into this world because of the poisonous serpents in each generation.⁹ For he [feared that] would not be able to stand against them, G-d forbid, and that they would upset him to the point that he could not function. Therefore, [heaven] gave him sixty warriors – the souls of Tzaddikim – to protect him. One of them was [Rabbi Meir Margoliot] the author of *Meir Nesivos*, and others like him.
 *Nesiv Mitzvosecha, Nesiv HaTorah* 1:13
 
 footnotes:
-⁹ In the time of the Baal Shem Tov, this most likely refers to members of the Haskala
+⁹ In the time of the Baal Shem Tov, this most likely refers to members of the Haskala, the nascent “Jewish Enlightenment” movement.
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 5:1
@@ -242,10 +242,10 @@ The Baal Shem Tov had one disciple [who was so great] that anyone who came withi
 
 
 Rabbi Dov Ber (the Maggid) of Mezritch did not want to subjugate himself to the Baal Shem Tov and come to see him. It was only due to his extremely poor health that he sought the Baal Shem Tov’s help and treatment. And so, the Baal Shem Tov began his recovery through prayers, supplications to G-d, and miracles. Eventually, he transmitted to him all of the wellsprings of his wisdom, so that the Maggid was worthy to become the leader of the generation. The light of his holiness still shines via his disciples from generation to generation. From their words we live, until the coming of the Redeemer, may it be soon in our days. The Baal Shem Tov had to show him miracles in order to draw him under his wings.
-*Tiferes Shlomo, rimzei Purim*.¹*Praise of the Baal Shem Tov,* side 37(?).
+*Tiferes Shlomo, rimzei Purim*.¹
 
 footnotes:
-¹ See also, In
+¹ See also, In Praise of the Baal Shem Tov, side 37(?).
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 10:1
@@ -336,13 +336,13 @@ footnotes:
 In the city of the Baal Shem Tov lived a brilliant scholar, an expert in the entire Talmud and legal codes, who refused to listen to the teachings of the Baal Shem Tov, and did not believe in his lofty perceptions. However, the Baal Shem Tov wanted dearly to claim him for a student.
 Once, this scholar learned a very complex law and a certain Tosephos¹² that he could not understand. And though he devoted great mental energy in trying to understand it, he was unsuccessful. This troubled him greatly.
 One night, in a dream, he saw that they were lifting him up to the supernal worlds, taking him into ever more recondite chambers, until he could no longer see due to the great supernal illumination, and had to shut his eyes. Finally, they brought him to one inner chamber and said to him, “Open your eyes.” He opened them and beheld many great sages and Tzaddikim sitting and studying Torah, with the Baal Shem Tov sitting at the head of them all. The Baal Shem Tov said to him, “Why are you having so much trouble understanding the Tosephos. The answer is as follows…”
-When the scholar awoke in the morning, he took his Gemara and looked over the words of the Tosephos. He saw that the Baal Shem Tov’s answer was remarkably clear. Nevertheless, he still thought that it was only a dream. When the holy Shabbos arrived, he went to the Third Meal¹³, held before sundown at the conclusion of Shabbos – traditionally a time when Chasidim gather together with their Rebbes to sing and hear words of Torah. of the Baal Shem Tov. As soon as he walked into the house, the Baal Shem Tov said to him, “Welcome! Did you look over explanation of the Tosephos that I told you to see if it is true?” From that day on, he attended to the Baal Shem Tov and became a great Chasid.
+When the scholar awoke in the morning, he took his Gemara and looked over the words of the Tosephos. He saw that the Baal Shem Tov’s answer was remarkably clear. Nevertheless, he still thought that it was only a dream. When the holy Shabbos arrived, he went to the Third Meal¹³ of the Baal Shem Tov. As soon as he walked into the house, the Baal Shem Tov said to him, “Welcome! Did you look over explanation of the Tosephos that I told you to see if it is true?” From that day on, he attended to the Baal Shem Tov and became a great Chasid.
 I heard this from honest individuals.
 *Kesser Shem Tov* 2, p. 16a
 
 footnotes:
 ¹² Thirteenth century commentary on the Talmud.
-¹³ Seudah Shelishit
+¹³ Seudah Shelishit, held before sundown at the conclusion of Shabbos – traditionally a time when Chasidim gather together with their Rebbes to sing and hear words of Torah.
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 17:1
@@ -355,12 +355,12 @@ footnotes:
 
 
 The Zohar says: “If a person is worthy, they give him the *nefesh-*soul. If he is worthy, they give him the *ruach-*soul. If he is more worthy, they give him the *neshama-*soul. If he is more worthy, they give him the *neshama* to the *neshama-*soul.”⁶ Rabbi Mordechai of Chernobyl said that the Baal Shem Tov attained the *neshama* to the *neshama-*soul.
-It is known that the *nefesh* comes from the world of Asiyah (Action), the *ruach* from *Yetzirah*, the *neshama* from *Beriyah*, and the *neshama* to the *neshama* from *Atzilus.* The soul of Baal Shem Tov was from the world of *Atzilus*.⁷, by the Komarno Rebbe: “Our Master the Baal Shem Tov merited the *nefesh-*soul from the world of *Atzilus*, and our Master the Arizal merited the *ruach*-soul [from the world of *Atzilus*].”
+It is known that the *nefesh* comes from the world of Asiyah (Action), the *ruach* from *Yetzirah*, the *neshama* from *Beriyah*, and the *neshama* to the *neshama* from *Atzilus.* The soul of Baal Shem Tov was from the world of *Atzilus*.⁷
 *Tzror HaChaim*, p. 29a, in the name of the Trisker Rav
 
 footnotes:
 ⁶ Zohar 2:94b
-⁷ The highest of the four spiritual worlds. See the work Zohar Chai
+⁷ The highest of the four spiritual worlds. See the work Zohar Chai, by the Komarno Rebbe: “Our Master the Baal Shem Tov merited the nefesh-soul from the world of Atzilus, and our Master the Arizal merited the ruach-soul [from the world of Atzilus].”
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 18:1
@@ -413,11 +413,11 @@ footnotes:
 (דברי שלום בהקדמה ד"ו ע"ב).
 
 
-Another positive trait of our Rabbi, the Baal Shem Tov, was that the light of the Messiah began to shine with him – a tradition we have received from Tzaddikim, the foundations of the world. The Baal Shem Tov himself asked the Messiah, “When will Master come?” and the latter replied, “When your teachings are known throughout the world.”¹³, p. 12a) Thus G-d arranged for many great Jewish sages to become his students.
+Another positive trait of our Rabbi, the Baal Shem Tov, was that the light of the Messiah began to shine with him – a tradition we have received from Tzaddikim, the foundations of the world. The Baal Shem Tov himself asked the Messiah, “When will Master come?” and the latter replied, “When your teachings are known throughout the world.”¹³ Thus G-d arranged for many great Jewish sages to become his students.
 *Divrei Shalom,* Introduction
 
 footnotes:
-¹³ “It is known that the Messiah told the Baal Shem Tov that his coming depends upon the spreading of the Baal Shem Tov’s disciples throughout the world. Therefore, whenever a book based upon the teachings of the Baal Shem Tov is introduced to the world, it hastens the redemption.” (Divrei Shalom
+¹³ “It is known that the Messiah told the Baal Shem Tov that his coming depends upon the spreading of the Baal Shem Tov’s disciples throughout the world. Therefore, whenever a book based upon the teachings of the Baal Shem Tov is introduced to the world, it hastens the redemption.” (Divrei Shalom, p. 12a)
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 22:1
@@ -429,11 +429,11 @@ footnotes:
 (זכר צדיק ד"י ע"א).
 
 
-The holy Rabbi of Kaidnov said that the whole path of the Baal Shem Tov is to learn how to draw upon oneself the type of worship that will be practiced in the Messianic Era. For from the time of the Baal Shem Tov onward, sparks of the Messiah’s soul are manifest in the leaders of each generation. This is as the Talmud says: “Two thousand years of the days of the Messiah.”¹³ 97a: “The world will exist for six thousand years: Two thousand desolate (i.e., without Torah), two thousand of Torah, and two thousand of the days of the Messiah (i.e., in readiness for the Messiah).” “*Alaphim*” (Thousands) has the meaning of “Teaching,” as in “And I will teach you wisdom – *ve’a’alephcha chochmah*” (Job 33:33). He should teach himself the path of devotion that will be practiced in the days of the Messiah. In general, the entire path of Hasidism revolves upon these two wheels: humility and joy.
+The holy Rabbi of Kaidnov said that the whole path of the Baal Shem Tov is to learn how to draw upon oneself the type of worship that will be practiced in the Messianic Era. For from the time of the Baal Shem Tov onward, sparks of the Messiah’s soul are manifest in the leaders of each generation. This is as the Talmud says: “Two thousand years of the days of the Messiah.”¹³ “*Alaphim*” (Thousands) has the meaning of “Teaching,” as in “And I will teach you wisdom – *ve’a’alephcha chochmah*” (Job 33:33). He should teach himself the path of devotion that will be practiced in the days of the Messiah. In general, the entire path of Hasidism revolves upon these two wheels: humility and joy.
 *Zecher Tzaddik*, p. 10a
 
 footnotes:
-¹³ Sanhedrin
+¹³ Sanhedrin 97a: “The world will exist for six thousand years: Two thousand desolate (i.e., without Torah), two thousand of Torah, and two thousand of the days of the Messiah (i.e., in readiness for the Messiah).”
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 23:1
@@ -466,12 +466,12 @@ The great sages from the time of the Baal Shem Tov until the complete revelation
 (ישועות ישראל ח"ב אות ו').
 
 
-The holy rabbi of Ruzhin said, many people claim that the he was called the Baal Shem Tov because he used holy Names,¹⁰ but this is not the case. Rather, “The Tzaddik rules with the fear of G‑d” (II Samuel 23:3), for “G‑d decrees and the Tzaddik annuls.”¹¹ 16b. He was called the Baal Shem because he annulled many decrees issued by G‑d against all the Jews, as it were.¹²
+The holy rabbi of Ruzhin said, many people claim that the he was called the Baal Shem Tov because he used holy Names,¹⁰ but this is not the case. Rather, “The Tzaddik rules with the fear of G‑d” (II Samuel 23:3), for “G‑d decrees and the Tzaddik annuls.”¹¹ He was called the Baal Shem because he annulled many decrees issued by G‑d against all the Jews, as it were.¹²
 *Yeshuos Yisroel*, 2:6
 
 footnotes:
 ¹⁰ “Baal Shem Tov” literally means, “Master of the Good Name.” The Baal Shem Tov used these names for contemplative and healing purposes.
-¹¹ Mo’ed Katan
+¹¹ Mo’ed Katan 16b.
 ¹² Meaning, the words “Master of the Name” – Baal Shem – are read as “Master of HaShem (G‑d),” for the Tzaddik has the power to annul heavenly decrees.
 
 
@@ -493,7 +493,7 @@ footnotes:
 
 
 My teacher and father-in-law, Rabbi Abraham Mordechai of Finshtov told me that once, one of the disciples of the Baal Shem Tov asked our Master, “What will be my livelihood?” The Baal Shem Tov answered him, “You will be a cantor.” The disciple said, “But I can’t sing!” And the Baal Shem Tov replied, “I will bind you to the World of Melody.” My father-in-law told me that he knew that man, and said that there was not another cantor in the entire world equal to him.
-Once, this cantor came to our Rabbi, Rebbe Elimelech of Lizensk. An argument ensued between the Rebbe and his son, the Tzaddik, Reb Elazar, over whether or not to honor the cantor with *Kabbalas Shabbos*.⁹ Rebbe Elimelech was afraid that the cantor would disrupt him from his holiness.¹⁰ The Cantor had two men who accompanied him: a bass singer, and another singer.¹¹” Perhaps, one who would sing a harmony line.
+Once, this cantor came to our Rabbi, Rebbe Elimelech of Lizensk. An argument ensued between the Rebbe and his son, the Tzaddik, Reb Elazar, over whether or not to honor the cantor with *Kabbalas Shabbos*.⁹ Rebbe Elimelech was afraid that the cantor would disrupt him from his holiness.¹⁰ The Cantor had two men who accompanied him: a bass singer, and another singer.¹¹
 After the debate, they decided to honor the cantor with his two accompanists. This was out of their great fear of the holiness of the Baal Shem Tov, for the cantor was known as “the Cantor of the Baal Shem Tov.” Out of respect, they were forced to honor him, and whatever would be, would be.
 When the cantor began to receive the Sabbath, Rebbe Elimelech sent word that the second accompanist should leave, and only the cantor and the bass singer should sing together. Afterward, he ordered them both to stop, for he was afraid that he would be completely annihilated in the great light and supernal holiness and illuminations that they opened up for him through their singing.
 On subsequent Sabbaths, the Rebbe showed great honor to the cantor,¹² but he would not let him pray before the congregation, out of fear, as we explained.
@@ -502,7 +502,7 @@ From the Manuscripts of R. Yitzchok Isaac of Komarna
 footnotes:
 ⁹ “Receiving the Shabbat”; i.e. leading the Friday night prayers.
 ¹⁰ Apparently, they were afraid that the cantor would not sing well, or that he was on a low spiritual level, that would be reflected in his voice. This would disturb the spiritual attachment of Rebbe Elimelech.
-¹¹ In Yiddish, “meshorer zinger.
+¹¹ In Yiddish, “meshorer zinger.” Perhaps, one who would sing a harmony line.
 ¹² This may imply that he honored him to sing songs at the Shabbat table.
 
 
@@ -621,12 +621,12 @@ Some time after, the cantor died. One Friday afternoon, within the thirty days [
 סיפר צדיק אחד תלמיד מרן הבעל שם טוב ז"ל למורי חמי מו"ה אברהם מרדכי הצדיק מפינטשוב שהלך עם מרן למקוה בימי החורף בעת קור גדול אשר במשך הגליד מן הגגות ונקרא סאנפיל, והמקוה נתחמם תיכף על ידי יחודים, וענין זה היו יכולים כל בית מרן לחמם המקוה בחום גדול ועמד במקוה איזה שעות עד שהתחיל הנר לטפטף וליכבות, ואמר לו לרבינו הנה הנר מטפסף ליכבות, ואמר לו הבעש"ט בזה הלשון, דארניע, קח סנפיל מן הגג והדלק, מי שאמר לשמן וידלוק יאמר לזה וידלוק, וסיפר שהיה דולק והולך עד שהלך עמו לביתו אחר שעה ושתים, וכשבא לבית נשאר מעט מים ביד.
 
 
-Once, a disciple of the Baal Shem Tov accompanied him to the mikvah in the depths of the winter, when the icicles were hanging from the rooftops. Using mystical intentions,¹⁴ – mystical Unifications. they immediately heated up water in the mikvah, for all the disciples of the Baal Shem Tov could do this – to warm a mikvah until it was very hot. The Baal Shem Tov stood in the mikvah for quite some time, until the candle began to go out. The disciple said to him, “Our Rabbi, the candle is about to be extinguished!” The Baal Shem Tov replied to him, “Take an icicle and light it. The One who told oil to burn will tell this to burn.”¹⁵ 25a “One Friday afternoon, [Rabbi Chanina ben Dosa] saw that his daughter was upset. ‘Why are you upset, my daughter?’ he asked. She answered, ‘By mistake, I took a bottle of vinegar instead of one of oil and used it for the Shabbos lights.’ ‘What difference does that make to you?’ he replied. ‘The One who told oil to burn will tell the vinegar to burn!’ The vinegar burned the entire day, and they used a flame from it for Havdalah.” The icicle lit and burned until they returned home a few hours later. When the disciple arrived home, only a little bit of water remained in his hand.
+Once, a disciple of the Baal Shem Tov accompanied him to the mikvah in the depths of the winter, when the icicles were hanging from the rooftops. Using mystical intentions,¹⁴ they immediately heated up water in the mikvah, for all the disciples of the Baal Shem Tov could do this – to warm a mikvah until it was very hot. The Baal Shem Tov stood in the mikvah for quite some time, until the candle began to go out. The disciple said to him, “Our Rabbi, the candle is about to be extinguished!” The Baal Shem Tov replied to him, “Take an icicle and light it. The One who told oil to burn will tell this to burn.”¹⁵ The icicle lit and burned until they returned home a few hours later. When the disciple arrived home, only a little bit of water remained in his hand.
 *Notzer Chesed*, chapter 6
 
 footnotes:
-¹⁴ Yichudim
-¹⁵ Based upon the Talmud, Ta’anis
+¹⁴ Yichudim – mystical Unifications.
+¹⁵ Based upon the Talmud, Ta’anis 25a “One Friday afternoon, [Rabbi Chanina ben Dosa] saw that his daughter was upset. ‘Why are you upset, my daughter?’ he asked. She answered, ‘By mistake, I took a bottle of vinegar instead of one of oil and used it for the Shabbos lights.’ ‘What difference does that make to you?’ he replied. ‘The One who told oil to burn will tell the vinegar to burn!’ The vinegar burned the entire day, and they used a flame from it for Havdalah.”
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 35:1
@@ -915,13 +915,13 @@ However, because it was so far away, it was impossible for them to get a detaile
 (דברי צדיקים).
 
 
-The parable can be understood as follows. Rabbi Shimon bar Yochai and his companions, in the Holy Zohar and especially in the two Idras,⁴and Idra*Zutra*; two parts of the Zohar. were the first to reveal a little of “G‑d’s secrets to those who fear Him” (Psalms 25:14). However, they greatly hid the meaning of their words. Thus it remained until the “World of Repair” was revealed in the generation of the Arizal. For he came to make known and explain that which Rabbi Shimon bar Yochai and his companions had concealed. However, all the holy words of the Arizal deal with supernal lights and supernal worlds, and are not graspable by every person. All his words are in the highest heavens, and relate to spiritual matters, and the multitude cannot become enlightened by them. Finally, our Master and Teacher, the Rabbi of the entire Diaspora, the holy Baal Shem Tov, revealed Divinity even in this lowly world, in each and every detail, and specially, in human beings. He showed how everything – every limb and gesture – is a garment for a Divine power hidden within it. So too, with everything in the world, for there is no place devoid of Him. And he revealed the great power of Tzaddikim, who liken the form to its Creator.⁵ For there is no movement or word that does not contain awesome and wondrous unifications, and every person is created upon this earth in order to achieve greatness and wonders, and to act in this world, while alluding to the Supernal world. He taught us how to bind ourselves in *devekus* to G‑d with every action – even the mundane conversation, as it says: “‘And their leaves shall not wither’ – this refers to the common talk of Torah scholars.”⁶ 21b. Thus, he brought the king before our eyes – the King of kings, the Holy One, may He be blessed.
+The parable can be understood as follows. Rabbi Shimon bar Yochai and his companions, in the Holy Zohar and especially in the two Idras,⁴ were the first to reveal a little of “G‑d’s secrets to those who fear Him” (Psalms 25:14). However, they greatly hid the meaning of their words. Thus it remained until the “World of Repair” was revealed in the generation of the Arizal. For he came to make known and explain that which Rabbi Shimon bar Yochai and his companions had concealed. However, all the holy words of the Arizal deal with supernal lights and supernal worlds, and are not graspable by every person. All his words are in the highest heavens, and relate to spiritual matters, and the multitude cannot become enlightened by them. Finally, our Master and Teacher, the Rabbi of the entire Diaspora, the holy Baal Shem Tov, revealed Divinity even in this lowly world, in each and every detail, and specially, in human beings. He showed how everything – every limb and gesture – is a garment for a Divine power hidden within it. So too, with everything in the world, for there is no place devoid of Him. And he revealed the great power of Tzaddikim, who liken the form to its Creator.⁵ For there is no movement or word that does not contain awesome and wondrous unifications, and every person is created upon this earth in order to achieve greatness and wonders, and to act in this world, while alluding to the Supernal world. He taught us how to bind ourselves in *devekus* to G‑d with every action – even the mundane conversation, as it says: “‘And their leaves shall not wither’ – this refers to the common talk of Torah scholars.”⁶ Thus, he brought the king before our eyes – the King of kings, the Holy One, may He be blessed.
 *Divrei Tzaddikim*
 
 footnotes:
-⁴ Idra Rabbah
+⁴ Idra Rabbah and Idra Zutra; two parts of the Zohar.
 ⁵ I.e. who see within the forms of creations, and especially the human form, a reflection to supernal realities, as the verse says: “From my flesh, I will behold G‑d” (Job 19:26).
-⁶ Sukkot
+⁶ Sukkot 21b.
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 58:1
@@ -999,11 +999,11 @@ The essence of Hasidism is to always remember the work one needs to do in each s
 ושקר העלילו המתנגדים על דרכי החסידות, באמרם, כי דרך החסידות הוא למעט בלימוד התורה, לפי שהעקר אצל החסידים הוא היראה, אלה וכאלה העלילו בשקר, כי האמת הוא שאין לו להקדוש ברוך הוא בעולמו אלא ד' אמות של הלכה בלבד (ברכות ד"ח ע"א) אבל שורש החסידות הוא שיזכור האדם היטב שגם בעת התורה והתפלה ובעת עסקו בפעולת המצוה והמעשים הטובים יש גם בתוך זאת הפעולה עצמה חלק רע מחלקו של יצר הרע וצריכים להתאמץ מאוד להרחקו.
 
 
-The *misnagdim¹²* lie when they claim that the Hasidism discourages Torah study and claims instead that the main thing is the fear of G‑d. Such accusations are false; for in this world, the Holy One only has “the four cubits so halacha.”¹³ 8a: “R. Chiya bar Ami said, Since the day the Beis HaMikdash was destroyed, the Holy One only has the four cubits of Halacha.” The essence of Hasidism is to remember that even during Torah study, prayer and the performance of mitzvos and good deeds there is also a side from the evil inclination, and that one must make every effort to reject it.
+The *misnagdim¹²* lie when they claim that the Hasidism discourages Torah study and claims instead that the main thing is the fear of G‑d. Such accusations are false; for in this world, the Holy One only has “the four cubits so halacha.”¹³ The essence of Hasidism is to remember that even during Torah study, prayer and the performance of mitzvos and good deeds there is also a side from the evil inclination, and that one must make every effort to reject it.
 
 footnotes:
 ¹² The opponents of Hasidism.
-¹³ Berachos
+¹³ Berachos 8a: “R. Chiya bar Ami said, Since the day the Beis HaMikdash was destroyed, the Holy One only has the four cubits of Halacha.”
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 59:6
@@ -1168,11 +1168,11 @@ A great Tzaddik who knows how to perform unifications and combinations of Divine
 (שארית ישראל דט"ו ע"ג וע"ד).
 
 
-Until the Baal Shem Tov, the [predominant] form of worship was through self-affliction. This gave power to the angels of the L‑rd (Elokim), in the aspect of limitation (*zimzum*). However, from the Baal Shem Tov and onward, the service of G‑d was reconceived through Unifications. Then, power was given to the angels of G‑d (*Haveyeh*) and the angels of the G‑d of H-sts (*Haveyeh Tziva-os*).¹⁵) represents forces of Mercy. Before the Baal Shem Tov, the common service of G‑d was through self-affliction, and thus empowered the Divine Name of Judgment. After the Baal Shem Tov, the service of G‑d changed to one of supernal unifications through prayer. This empowered the forces of loving-kindness in the universe.
+Until the Baal Shem Tov, the [predominant] form of worship was through self-affliction. This gave power to the angels of the L‑rd (Elokim), in the aspect of limitation (*zimzum*). However, from the Baal Shem Tov and onward, the service of G‑d was reconceived through Unifications. Then, power was given to the angels of G‑d (*Haveyeh*) and the angels of the G‑d of H-sts (*Haveyeh Tziva-os*).¹⁵
 *Sheiris Yisroel* p. 15c,d
 
 footnotes:
-¹⁵ G‑d’s Name “Elokim” symbolizes forces of restraint and constriction, whereas the Tetragrammaton (Havayeh
+¹⁵ G‑d’s Name “Elokim” symbolizes forces of restraint and constriction, whereas the Tetragrammaton (Havayeh) represents forces of Mercy. Before the Baal Shem Tov, the common service of G‑d was through self-affliction, and thus empowered the Divine Name of Judgment. After the Baal Shem Tov, the service of G‑d changed to one of supernal unifications through prayer. This empowered the forces of loving-kindness in the universe.
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 69:1
@@ -1288,7 +1288,7 @@ In our time, prayer is the main purification of the soul, allowing us to enter i
 
 The Tzaddik, Rabbi Yosef of Yampeleh, the son of Rabbi Michal of Zlotichov used to pray with intense concentration, especially the evening prayer. So much so that he was critical of anyone who would not pray that prayer with great concentration. About him, his holy father once: “My son, Yosef, is able to pray.”
 Once, he became sick and fell into a coma. His soul ascended Above and was immersed in the Dinar River.⁸ Afterward, he beheld the Heavenly Court weighing all of his merits. They brought forth all the prayers he had ever recited, from his childhood onward, with not one missing. Suddenly, a fearsome angel came and declared: “What, are these prayers!?” He blew upon them and they scattered, until nothing was left but a single letter *hey* that shone with a pure light. R. Yosef stood before the heavenly court with his hands shaking.
-However, on that very day, his holy father suddenly passed away during the third meal of Shabbos. For about two years before his death, his family needed to watch him during that time, so that that his soul not leave him due to his intense attachment to G‑d. He would eat the third meal of Shabbos in his private room with some of his sons. Then he would go to the study hall to deliver words of Torah and to sing, until the meal was finished.⁹ Then he would walk back and forth in deep mystical attachment, repeating the words: “In that [time of] will, Moses departed,”¹⁰) is revealed. until his face burned like a fire. Once, his student Rabbi Yosef of Zhemigrad said to his brother, the Tzaddik, Rabbi Avraham Mordechai: “Do you see how the heels of our Rabbi are standing in the Upper Garden of Eden.” Thus, he required special supervision.
+However, on that very day, his holy father suddenly passed away during the third meal of Shabbos. For about two years before his death, his family needed to watch him during that time, so that that his soul not leave him due to his intense attachment to G‑d. He would eat the third meal of Shabbos in his private room with some of his sons. Then he would go to the study hall to deliver words of Torah and to sing, until the meal was finished.⁹ Then he would walk back and forth in deep mystical attachment, repeating the words: “In that [time of] will, Moses departed,”¹⁰ until his face burned like a fire. Once, his student Rabbi Yosef of Zhemigrad said to his brother, the Tzaddik, Rabbi Avraham Mordechai: “Do you see how the heels of our Rabbi are standing in the Upper Garden of Eden.” Thus, he required special supervision.
 This time, however, there was no one there, and he ran back and forth in his room saying: “In that [time of] will, Moses departed.” Suddenly, his daughter saw him, and rushed to tell her brother, Rabbi Yitzchok. He ran into the room and grabbed R. Michal in an attempt to disrupt his thoughts, and bring him down from his *devekus*. R. Michal fell on his son’s shoulder and cried, “*Shema Yisroel, Hashem Elokeinu, Hashem Echad*” and departed.
 Now, R. Yosef was still Above, until Sunday morning. As he stood before the Court, he heard a proclamation that all the Tzaddikim should go to welcome Rabbi Michal of Zlotichov who was now arriving. All the Tzaddikim went, and among them was our Master, the Baal Shem Tov, who was R. Michal’s teacher. When he saw R. Yosef standing before the court, he asked him: “Yosef, my son, what are you doing here?” R. Yosef told him everything. The Baal Shem Tov went before the court and said: “How can you claim that the prayers of my dear friend, R. Yosef, are not pure. I will tell him to pray the morning prayer, and you will see that his prayers are indeed sincere and true.” He called to him and said: “Pray here, my son, before the Creator of all, and He will save you.” He began to pray, and with this one prayer, he uplifted all the other prayers so that they all shone brightly. Because of the great intensity with which he prayed, his body down below began to sweat, and he awoke and was healed of his sickness. His mother and sisters were there, and he said to them: “Why do not you remove your jewelry? Our father has passed away.”¹¹
 *Nesiv Mitzvosecha: Nesiv Emunah, Shevil* 3:25
@@ -1296,7 +1296,7 @@ Now, R. Yosef was still Above, until Sunday morning. As he stood before the Cour
 footnotes:
 ⁸ A river of fire that souls must immerse in before being admitted into heaven.
 ⁹ Apparently, he would then retreat to his private study to pace the floor.
-¹⁰ The Zohar states that Moses died at Mincha time of Shabbos, the highest point of the week, when the inner will of G‑d (ra’ava d’ra’avin
+¹⁰ The Zohar states that Moses died at Mincha time of Shabbos, the highest point of the week, when the inner will of G‑d (ra’ava d’ra’avin) is revealed.
 ¹¹ Perhaps this event occurred in a different town, and so his mother and sister had not yet learned of R. Michal’s passing, or perhaps they had been to busy taking care of R. Yosef to remove their jewelry as a sign of mourning.
 
 
@@ -1425,12 +1425,12 @@ footnotes:
 
 
 **In the beginning – *Bereishis*…** (Genesis 1:1)
-When the Moshiach comes, may it be speedily in our days, he will expound upon the letter combinations of each word in the Torah, from beginning to end.¹, letter recombination; *gematria*, using the numerical value of each Hebrew letter, *roshei tevos*and *sofei tevos*, words derived from the first and last letters of words in a verse; the division of letters into their component parts. Thus, there is an infinite amount of meaning that can be derived from the Torah. Then he will combine the entire Torah into one word,², Introduction, p. 3c: “About this, they said that the entire Torah is all one Name, and all the words are Names that can cause effects.” so that the letter permutations will be infinite. Then he will expound upon all the combinations.
+When the Moshiach comes, may it be speedily in our days, he will expound upon the letter combinations of each word in the Torah, from beginning to end.¹ Then he will combine the entire Torah into one word,² so that the letter permutations will be infinite. Then he will expound upon all the combinations.
 *Teshuos Chen, Tazria* ***Bereishis…***
 
 footnotes:
-¹ The letters of the Torah, though inscribed in a pattern that tells the story of the creation of the world, and the history and laws of the Jewish people, are not fixed. It is possible to rearrange the letters to gain new insights into the meaning of the text, and G-d’s will for man. Furthermore, the letters of Torah represent the creative energies of G-d that enter the world, and arranging them in different patterns can affect the flow of energy from above. By meditating on the letters, in their different combinations, mystical states of consciousness can be obtained. There are various techniques for letter combination, such as tzerufi osiyos
-² See Zohar 3:36a: “The Torah is all one holy Name of the Holy One.” Also, ibid. 2:90b: “The Torah is really all one Name of G-d. Fortunate is the lot of one who merits it. One who merits the Torah, merits the holy Name.” See also ibid. 3:73a, 3:268b, 2:144a. See, also, Bris Menucha
+¹ The letters of the Torah, though inscribed in a pattern that tells the story of the creation of the world, and the history and laws of the Jewish people, are not fixed. It is possible to rearrange the letters to gain new insights into the meaning of the text, and G-d’s will for man. Furthermore, the letters of Torah represent the creative energies of G-d that enter the world, and arranging them in different patterns can affect the flow of energy from above. By meditating on the letters, in their different combinations, mystical states of consciousness can be obtained. There are various techniques for letter combination, such as tzerufi osiyos, letter recombination; gematria, using the numerical value of each Hebrew letter, roshei tevos and sofei tevos, words derived from the first and last letters of words in a verse; the division of letters into their component parts. Thus, there is an infinite amount of meaning that can be derived from the Torah.
+² See Zohar 3:36a: “The Torah is all one holy Name of the Holy One.” Also, ibid. 2:90b: “The Torah is really all one Name of G-d. Fortunate is the lot of one who merits it. One who merits the Torah, merits the holy Name.” See also ibid. 3:73a, 3:268b, 2:144a. See, also, Bris Menucha, Introduction, p. 3c: “About this, they said that the entire Torah is all one Name, and all the words are Names that can cause effects.”
 
 
 ###### Ba'al Shem Tov, Bereshit 2:1
@@ -1442,10 +1442,10 @@ footnotes:
 
 
 **In the beginning, G-d created the heaven and the earth.** (Genesis 1:1)
-All the early commentators¹ – usually a reference to the Torah sages of eleventh to fourteenth century Europe, many of whom were involved in philosophical speculation, such as Maimonides, R. Chasdei Crescas, Ibn Pakuda, etc. asked a question: Why did G-d not create the world earlier, for to action is always better than inaction. Furthermore, why did G-d’s will change from not wanting [to create] to wanting at that time, and not earlier? G-d is not subject to change, as it is written: “I am G-d, I do not change” (Malachi 3:6).
+All the early commentators¹ asked a question: Why did G-d not create the world earlier, for to action is always better than inaction. Furthermore, why did G-d’s will change from not wanting [to create] to wanting at that time, and not earlier? G-d is not subject to change, as it is written: “I am G-d, I do not change” (Malachi 3:6).
 
 footnotes:
-¹ Rishonim
+¹ Rishonim – usually a reference to the Torah sages of eleventh to fourteenth century Europe, many of whom were involved in philosophical speculation, such as Maimonides, R. Chasdei Crescas, Ibn Pakuda, etc.
 
 
 ###### Ba'al Shem Tov, Bereshit 2:2
@@ -1467,10 +1467,10 @@ The answer lies in the fact that G-d is not like a human worker. For a human wor
 והראיה לזה, דהרי העולם שיהיה לעתיד לבא, עולם שכולו שבת, צדיקים יושבים ועטרותיהם בראשיהם (ברכות די"ז ע"א), ונשגב ה' לבדו ביום ההוא, וודאי מעלתו יותר גדולה מן מעלת העולם שהוא עתה, ופעולה טובה כזו בוודאי גם כן יותר טובה מן ההעדר, ולמה לא הקדימו הקב"ה אלא שכל זה צריך לבוא בעתו ובזמנו דווקא, כמו שדרך השבת לבא דווקא אחר ששת ימי החול, כן הוא בענין בריאת העולם שאף על פי שידע השי"ת שפעולה טובה מהעדר, אף על פי כן התנגד רצונו ית"ש לידיעתו, כי מקדמת דנא, כמו שהיה ידיעתו שהפעולה טובה, כך היה מיד רצונו שלא לעשות הפעולה מיד, עד שיבא העת, ולכן עזב את הידיעה ונמשך אחר הרצון, וקודם הבריאה היה דרך משל עולם שכולו שבת וזהו שאמר הכתוב (קהלת ג׳:י״א) את הכל עשה יפה בעתו, גם את העולם, וזהו סוד עמוק והמשכיל יבין:
 
 
-A proof for this is the fact that the world as it will exist in the world-to-come is certainly better that the world as it is now. Then, the world we be entirely Shabbat, Tzaddikim will sit with crowns on their heads,² 17a. and G-d alone will be exalted on that day (Isaiah 2:11). The existence of such a creation is certainly better than its lack of existence. So why does not G-d speed its arrival? The reason is because everything must come exactly in its right time. Just as the Shabbat comes only after six week days, so too, in the creation of the world. Although G-d knew that [the existence of] the creation was better than its lack, nonetheless, His will opposed His knowledge. From of old, just as He knew that the act [of creation] was good, so, immediately, did He have the will not to perform the act then, until the time came. Therefore, he relinquished His knowledge and followed His will. Before the creation, it was, in a sense, a world that was entirely Shabbat. This is what is written: “He has made everything beautiful in its time” (Ecclesiastes 3:11) – even the world. This is a very deep secret, and the wise will understand it.
+A proof for this is the fact that the world as it will exist in the world-to-come is certainly better that the world as it is now. Then, the world we be entirely Shabbat, Tzaddikim will sit with crowns on their heads,² and G-d alone will be exalted on that day (Isaiah 2:11). The existence of such a creation is certainly better than its lack of existence. So why does not G-d speed its arrival? The reason is because everything must come exactly in its right time. Just as the Shabbat comes only after six week days, so too, in the creation of the world. Although G-d knew that [the existence of] the creation was better than its lack, nonetheless, His will opposed His knowledge. From of old, just as He knew that the act [of creation] was good, so, immediately, did He have the will not to perform the act then, until the time came. Therefore, he relinquished His knowledge and followed His will. Before the creation, it was, in a sense, a world that was entirely Shabbat. This is what is written: “He has made everything beautiful in its time” (Ecclesiastes 3:11) – even the world. This is a very deep secret, and the wise will understand it.
 
 footnotes:
-² Berachos
+² Berachos 17a.
 
 
 ###### Ba'al Shem Tov, Bereshit 2:4
@@ -1510,14 +1510,14 @@ footnotes:
 (כתבי קודש דכ"ו ע"א).
 
 
-The Talmud states about the Ten Utterances of Creation³ 21b). that the word “*Bereishis*” is also an utterance. Why then does the Torah not use the words “And He said”?⁴
-This is because the brilliance of that first utterance is too great to perceive.⁵ 4:49) explained that each of the Divine Utterances used in creating the world were actually channels that funneled the Divine light into creation. In the same was as human speech both limits the flow of thought at the same time as it reveals it, so these Utterances limited G-d’s infinite light in the process of revealing the creation. These channels are the letters and words through which G-d creates. The word *Bereishis* refers to a level *before* the creation of letters. It is the world in G-d’s mind, as it were, before the contraction of His light into letters and channels. Thus it transcends all means of perception. According to R. Shapira, this is alluded to in the verse itself: “In the beginning, G-d created…” “*Bereishis bara es…*.” The particle *es* (את) alludes to the entire Hebrew alphabet. The verse implies that “In the beginning, G-d first created the letters from *aleph* to *tav*, א-ת.” The word *Bereishis*, however, precedes the creation of the letters.
+The Talmud states about the Ten Utterances of Creation³ that the word “*Bereishis*” is also an utterance. Why then does the Torah not use the words “And He said”?⁴
+This is because the brilliance of that first utterance is too great to perceive.⁵
 *Kisvei Kodesh*, p. 26a
 
 footnotes:
-³ The opening chapter of Genesis contains nine verses that state: “And G-d said….” Yet, the Talmud calls these the “Ten Utterances” (Megilah
+³ The opening chapter of Genesis contains nine verses that state: “And G-d said….” Yet, the Talmud calls these the “Ten Utterances” (Megilah 21b).
 ⁴ I.e. “And G-d said, Beginning!”
-⁵ Rabbi Tzvi Elimelech Shapira of Dinov (Bnei Yissaschar, Chodesh Kislev-Teves
+⁵ Rabbi Tzvi Elimelech Shapira of Dinov (Bnei Yissaschar, Chodesh Kislev-Teves 4:49) explained that each of the Divine Utterances used in creating the world were actually channels that funneled the Divine light into creation. In the same was as human speech both limits the flow of thought at the same time as it reveals it, so these Utterances limited G-d’s infinite light in the process of revealing the creation. These channels are the letters and words through which G-d creates. The word Bereishis refers to a level before the creation of letters. It is the world in G-d’s mind, as it were, before the contraction of His light into letters and channels. Thus it transcends all means of perception. According to R. Shapira, this is alluded to in the verse itself: “In the beginning, G-d created…” “Bereishis bara es….” The particle es (את) alludes to the entire Hebrew alphabet. The verse implies that “In the beginning, G-d first created the letters from aleph to tav, א-ת.” The word Bereishis, however, precedes the creation of the letters.
 
 
 ###### Ba'al Shem Tov, Bereshit 4:1
@@ -1533,7 +1533,7 @@ footnotes:
 And the faithfulness of your times shall be a storehouse of salvation – wisdom and knowledge, and the fear of G-d is His storehouse. (Isaiah 33:6). “Faithfulness” is the Mishnaic Order of *Zeraim*.⁶ “Your times” is *Mo’ed.* “Stock” is *Nashim*. “Salvation” is *Nezikim*. “Wisdom” is *Kodshim*.**“Knowledge” is *Taharos.* Nevertheless, “the fear of G-d is his storehouse.” ⁷
 This is like a man who said to his worker, “Put a bushel of wheat in the loft for me.” He went and did it. “Did you mix in a handful of salt?” ⁸ he asked him. “No,” he replied. “Then it would have been better if you had never put it up there,” he said.
 My grandfather [the Baal Shem Tov] pointed out a discrepancy in this parable. According to the parable, the salt is secondary to the wheat, which is the main thing. However, in the [Talmud’s interpretation of the] verse, the fear of G-d is the main thing, while the Torah is secondary.
-With pure words, he gave a great answer. His mouth spoke mighty things, of the innermost hidden secrets. The essence of what he said is as follows. When the Holy One created the world, it was unable to exist, for everything kept returning to its source in the Infinite. But when He finally created Israel, the world could exist. Now, the name Israel, ישראל, alludes to this. The *reish*is *Chochmah*, the *lamed* is *Binah*, the *aleph* is *Da'as*,⁹ and the remaining letters – *yud-shin* – are the substance (*yesh* – יש) through which the world exists, making it something from nothing.¹⁰ – יש מאין. This is Israel, and the existence of all the worlds that were created *ex nihilo.* Therefore, Israel sustains all the worlds and the creation, for if they did not, everything would return to its original state of nothingness. It is the existence of Israel that maintains all the worlds. However, this is only when a Jew has no more existence than is necessary to maintain the world, as opposed to when he has too much, G-d forbid.¹¹ means “existence” or “substance” – both material and spiritual. An overabundance of *yeshus* (pl.) means having more ego and a sense of self than is necessary. This is the essence of his awesome words. The mouth cannot express all that is implied by them. Words would be exhausted by their great depth and our limited understanding. To my mind, they allude to the entire Torah.
+With pure words, he gave a great answer. His mouth spoke mighty things, of the innermost hidden secrets. The essence of what he said is as follows. When the Holy One created the world, it was unable to exist, for everything kept returning to its source in the Infinite. But when He finally created Israel, the world could exist. Now, the name Israel, ישראל, alludes to this. The *reish*is *Chochmah*, the *lamed* is *Binah*, the *aleph* is *Da'as*,⁹ and the remaining letters – *yud-shin* – are the substance (*yesh* – יש) through which the world exists, making it something from nothing.¹⁰ This is Israel, and the existence of all the worlds that were created *ex nihilo.* Therefore, Israel sustains all the worlds and the creation, for if they did not, everything would return to its original state of nothingness. It is the existence of Israel that maintains all the worlds. However, this is only when a Jew has no more existence than is necessary to maintain the world, as opposed to when he has too much, G-d forbid.¹¹ This is the essence of his awesome words. The mouth cannot express all that is implied by them. Words would be exhausted by their great depth and our limited understanding. To my mind, they allude to the entire Torah.
 *Degel Machane Ephraim, Ve'eschanan*
 
 footnotes:
@@ -1541,8 +1541,8 @@ footnotes:
 ⁷ Meaning, this is the main thing, as the Talmud explains with a parable.
 ⁸ To prevent it from becoming bug-infested.
 ⁹ Chochmah, Binah and Da'as – Wisdom,
-¹⁰ Yesh m’ayin
-¹¹ The Hebrew word yesh
+¹⁰ Yesh m’ayin – יש מאין.
+¹¹ The Hebrew word yesh means “existence” or “substance” – both material and spiritual. An overabundance of yeshus (pl.) means having more ego and a sense of self than is necessary.
 
 
 ###### Ba'al Shem Tov, Bereshit 5:1
@@ -1555,12 +1555,12 @@ footnotes:
 
 
 **In the beginning, G-d created the world…**
-It was impossible to create the world, for it would have expanded infinitely. Therefore, G-d looked at the deeds of the wicked, ¹² and greatly contracted His light. ¹³the contraction of G-d’s light to make room for the existence of a finite universe. Then he looked at the deeds of the righteous and drew down a line of life, in the mystery of “below and not below.” All of this is known from the writings of our Master, the Arizal, and the Light of Israel, the Baal Shem Tov.
+It was impossible to create the world, for it would have expanded infinitely. Therefore, G-d looked at the deeds of the wicked, ¹² and greatly contracted His light. ¹³ Then he looked at the deeds of the righteous and drew down a line of life, in the mystery of “below and not below.” All of this is known from the writings of our Master, the Arizal, and the Light of Israel, the Baal Shem Tov.
 *Heichal HaBracha*, *Bereishis*
 
 footnotes:
 ¹² The Midrash states that before the creation, G-d foresaw the deeds of the righteous, and created the world on their account. However, the world that G-d desired to create on their account was overflowing with love for them. As such, it was unable to exist in the Divine Effulgence. G-d therefore looked at the deeds of the wicked, which resulted in a withholding of His light. But it was precisely this withholding that allows the world to exist. There is a constant pendular movement, between the desire to create and the desire to restrain. This is known as “below and not below” – מטי ולא מטי.
-¹³ According to the teachings of the Arizal, the first stage in creation was the tzimzum;
+¹³ According to the teachings of the Arizal, the first stage in creation was the tzimzum; the contraction of G-d’s light to make room for the existence of a finite universe.
 
 
 ###### Ba'al Shem Tov, Bereshit 6:1
@@ -1572,11 +1572,11 @@ footnotes:
 (תשואות חן בפ' חיי ובליקוטים לפ' שלח).
 
 
-When it arose in the Will of the Blessed One to bestow upon the creation – that is, when He beheld the deeds of the righteous – there was an arousal of Will, and a great longing to give to them. Because of this, it arose in His Mind to create the world. However, the great outpouring of love would have completely annihilated the creation, and it therefore had to be restrained. That is, G-d looked at the deeds of the wicked and *Gevuros* were aroused in the world.¹⁴ (pl. *Gevuros*) means “strength” or “power,” and refers to the forces of contraction and restraint that G-d used in creating the world. (As the Mishnah says in Pirkei Avos 4:1: “Who is strong? One who subdues his own nature.”) This made it possible to create the world.¹⁵
+When it arose in the Will of the Blessed One to bestow upon the creation – that is, when He beheld the deeds of the righteous – there was an arousal of Will, and a great longing to give to them. Because of this, it arose in His Mind to create the world. However, the great outpouring of love would have completely annihilated the creation, and it therefore had to be restrained. That is, G-d looked at the deeds of the wicked and *Gevuros* were aroused in the world.¹⁴ This made it possible to create the world.¹⁵
 *Teshuos Chen, Chaye Sarah*
 
 footnotes:
-¹⁴ Gevurah
+¹⁴ Gevurah (pl. Gevuros) means “strength” or “power,” and refers to the forces of contraction and restraint that G-d used in creating the world. (As the Mishnah says in Pirkei Avos 4:1: “Who is strong? One who subdues his own nature.”)
 ¹⁵ Implied in both this teaching and the previous one is that deeds of the wicked also contain a point of goodness, since they provide the context in which G-d could create the world. This reflects the Baal Shem Tov’s teaching that there is a spark of holiness in all things, and that light shines greater when it comes out of darkness.
 
 
@@ -1608,11 +1608,11 @@ footnotes:
 **G‑d looked in the Torah and created the world.** (Zohar I:134a²)
 Thought is like a book. Just as you read what is in a book, so you say what is in your thoughts. 
 It seems to me that I heard this is an explanation of the Zohar’s statement. For the Torah emanates from the Supernal Wisdom. Meaning to say, G‑d wanted to create what He saw in His thoughts. And thus he did.
-*Likutim Amarim* 4a³, part 2, p. 2d.
+*Likutim Amarim* 4a³
 
 footnotes:
 ² See also Zohar 2:161a
-³ See also Kesser Shem Tov
+³ See also Kesser Shem Tov, part 2, p. 2d.
 
 
 ###### Ba'al Shem Tov, Bereshit 9:1
@@ -1639,11 +1639,11 @@ I heard from the late R. Yaakov Yosef HaKohen, who heard my grandfather (the Baa
 
 **In the beginning – *Bereishis bara*…** (Genesis 1:1)
 *Bereishis* is “*yirah boshes*” – “fear of shame.”⁴ For instance, a person sits before the king feels great shame, so that he does not think about whether the king loves him or not, in order that he love him back; rather, he thinks about the king’s greatness, so that he becomes ashamed of him.
-*Kesser Shem Tov*, part 2, p. 3b⁵, p. 2d.
+*Kesser Shem Tov*, part 2, p. 3b⁵
 
 footnotes:
 ⁴ Tikunei Zohar, Tikun 7, בראשית – ירא בשת.
-⁵ See also Likutim Amarim
+⁵ See also Likutim Amarim, p. 2d.
 
 
 ###### Ba'al Shem Tov, Bereshit 11:1
@@ -1655,12 +1655,12 @@ footnotes:
 (תולדות יעקב יוסף ר"פ בראשית ד"ח ע"ג.)
 
 
-Just as there are twenty-two letters in the words of Torah and prayer, so there are twenty-two letters in the entire physical universe, for the world and everything in it was created through them. Thus, the Talmud states that “Betzalel knew how to combine the letters through which heaven and earth were created.”¹ 55a. These letters, however, are enclothed in the physical stuff of the world, beneath numerous coverings, garments and *kelipot*. Within the letters dwells the spirituality of G-d. Now, G-d’s glory fills the entire earth and everything in it, and there is no place devoid of Him.²*ar, tikun*26. However, it is concealed. But when enlightened individuals realize this, it no longer a concealement for them and shinui (?). this is what it says in the Tikkunei Zohar: “But those who depend upon the Holy One, ….”
+Just as there are twenty-two letters in the words of Torah and prayer, so there are twenty-two letters in the entire physical universe, for the world and everything in it was created through them. Thus, the Talmud states that “Betzalel knew how to combine the letters through which heaven and earth were created.”¹ These letters, however, are enclothed in the physical stuff of the world, beneath numerous coverings, garments and *kelipot*. Within the letters dwells the spirituality of G-d. Now, G-d’s glory fills the entire earth and everything in it, and there is no place devoid of Him.² However, it is concealed. But when enlightened individuals realize this, it no longer a concealement for them and shinui (?). this is what it says in the Tikkunei Zohar: “But those who depend upon the Holy One, ….”
 *Toldos Yaakov Yosef*, 8c
 
 footnotes:
-¹ Berachos
-² Tikkunei Zoh
+¹ Berachos 55a.
+² Tikkunei Zohar, tikun 26.
 
 
 ###### Ba'al Shem Tov, Bereshit 12:1
@@ -1893,12 +1893,12 @@ I received from my Master and grandfather that the letter *aleph* contains five 
 (תוי"י ויצא דכ"ת ע"ג)
 
 
-I heard from my Master that the letter *aleph* is the mystery of the *Alupho shel Olam* (the Master of the World) which is hidden within it. The letter *beis* is two *alephs*, and the letter *gimel* is three *alephs*, until the letter *tav*, which is four hundred *alephs.* Therefore, in its root, the letter of the Torah which is closest to the spiritual life-force of the light of the Infinite is the letter *aleph*. Afterward, it descends and becomes enclothed subsequent letters, and becomes distant from the life-force, until it reaches the letter *tav*, which is *Malchus* of *Malchus*, where it becomes enclothed in evil and foreign thoughts. Tzaddikim, however, are agents of the “Matron”⁹ who are sent to bind themselves to the letters and to elevate them in their thought to the Supernal Thought. Then they uplift the sparks of the Shechinah that were enclothed there from the depths to the highest realm. This is known as “learning with selfless intent” (*limud l’shema*). Thus, he merits many things.¹⁰ 6:1: “Rabbi Meir said: Whoever toils at Torah for its own sake merit many things. Not only that, he is worth the entire world having been created on his account. He is called a friend [of G‑d], beloved, a lover of G‑d, a lover of creatures...” For within each letter, there are numerous levels, and he purifies them to uplift them, and becomes purified with them.
+I heard from my Master that the letter *aleph* is the mystery of the *Alupho shel Olam* (the Master of the World) which is hidden within it. The letter *beis* is two *alephs*, and the letter *gimel* is three *alephs*, until the letter *tav*, which is four hundred *alephs.* Therefore, in its root, the letter of the Torah which is closest to the spiritual life-force of the light of the Infinite is the letter *aleph*. Afterward, it descends and becomes enclothed subsequent letters, and becomes distant from the life-force, until it reaches the letter *tav*, which is *Malchus* of *Malchus*, where it becomes enclothed in evil and foreign thoughts. Tzaddikim, however, are agents of the “Matron”⁹ who are sent to bind themselves to the letters and to elevate them in their thought to the Supernal Thought. Then they uplift the sparks of the Shechinah that were enclothed there from the depths to the highest realm. This is known as “learning with selfless intent” (*limud l’shema*). Thus, he merits many things.¹⁰ For within each letter, there are numerous levels, and he purifies them to uplift them, and becomes purified with them.
 *Toldos Yaakov Yosef*, p. 28c
 
 footnotes:
 ⁹ An appellation for the Shechinah, the Divine Presence.
-¹⁰ Pirkei Avos
+¹⁰ Pirkei Avos 6:1: “Rabbi Meir said: Whoever toils at Torah for its own sake merit many things. Not only that, he is worth the entire world having been created on his account. He is called a friend [of G‑d], beloved, a lover of G‑d, a lover of creatures...”
 
 
 ###### Ba'al Shem Tov, Bereshit 23:1
@@ -1961,13 +1961,13 @@ footnotes:
 (כש"ט ח"ב דכ"ד ע"ג).
 
 
-Thus, our Sages taught: “In the future, G‑d will take the sun out of its shield, the righteous will be healed by it, and the wicked will be judged in it.”¹¹ That is, [He will take the name YHVH] out of the name Elokim – nature –which now conceals it. Then the verse will be fulfilled: “And your eyes shall behold your Master” (Isaiah 30:20). G‑d will lead them above the natural order, and they will perceive His great light and compassion. The wicked, however, will be burned by [this revelation], as the prophet said: “YHVH will go forth as a mighty man” (Isaiah 42:13). That is, even though the name YHVH represents the attribute of compassion, when it leaves of its “sheath,” it wreaks vengeance like a warrior. Because for the wicked, the trait of Compassion is transformed to the trait of Judgment.¹² As the verses say: “And YHVH smote all the firstborn in the land of Egypt,”¹³ myself in the midst of Egypt.” In other words, the same revelation which killed the Egyptian firstborn brought about the redemption of the Jews. See R. Tzadok HaKohen of Lublin, Tzidkas HaTzadik 171, for a similar idea. and “And YHVH said: ‘I will blot out man whom I have created from the face of the earth” (Genesis 6:7).
+Thus, our Sages taught: “In the future, G‑d will take the sun out of its shield, the righteous will be healed by it, and the wicked will be judged in it.”¹¹ That is, [He will take the name YHVH] out of the name Elokim – nature –which now conceals it. Then the verse will be fulfilled: “And your eyes shall behold your Master” (Isaiah 30:20). G‑d will lead them above the natural order, and they will perceive His great light and compassion. The wicked, however, will be burned by [this revelation], as the prophet said: “YHVH will go forth as a mighty man” (Isaiah 42:13). That is, even though the name YHVH represents the attribute of compassion, when it leaves of its “sheath,” it wreaks vengeance like a warrior. Because for the wicked, the trait of Compassion is transformed to the trait of Judgment.¹² As the verses say: “And YHVH smote all the firstborn in the land of Egypt,”¹³ and “And YHVH said: ‘I will blot out man whom I have created from the face of the earth” (Genesis 6:7).
 *Kesser Shem Tov*, part 2, p. 24c
 
 footnotes:
 ¹¹ Nedarim 8b, on the verses from Malachi: “For, behold, the day comes, it burns like a furnace; and all the proud, and all that work wickedness, shall be stubble; and the day that comes shall set them ablaze, says the L‑rd of hosts, and it shall leave them neither root nor branch. But for you who fear My name, the sun of righteousness shall arise with healing in its wings; and you shall go forth, and gambol as calves out of the stall” (Malachi 3:19-20). See also, Isaiah 30:26: “Moreover the light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold, as the light of the seven days, in the day that the L‑rd binds up the bruise of His people and heals the stroke of their wound.”
 ¹² In the World to Come, the revelation of G‑d will be perceived differently by each individual. Those who lived lives of holiness will have the vessels to perceive this light in a way that heals. Those whose lives are impure will experience this revelation as a destructive force.
-¹³ See Exodus 11:4: ‘Thus says the L‑rd: At about midnight, I will go out in the midst of Egypt,” which Unkelos translates as “I will reveal
+¹³ See Exodus 11:4: ‘Thus says the L‑rd: At about midnight, I will go out in the midst of Egypt,” which Unkelos translates as “I will reveal myself in the midst of Egypt.” In other words, the same revelation which killed the Egyptian firstborn brought about the redemption of the Jews. See R. Tzadok HaKohen of Lublin, Tzidkas HaTzadik 171, for a similar idea.
 
 
 ###### Ba'al Shem Tov, Bereshit 27:1
@@ -2073,11 +2073,11 @@ I heard in the name of our Rabbi, the Rebbe Yisrael Baal Shem Tov (may the memor
 **And it was evening and it was morning, one day** (Genesis …)
 In your prayers, imagine that you are going palace to palace. If you have a stray thought, it means that they are ejecting you [from the palace]. For in every palace, they judge you as to whether you are fit to enter.
 If you cannot pray with passion, then start by praying with effort. And if you do pray passionately, pay close attention to your extraneous thoughts. If they are about illicit love, like adultery, elevate them to their source, which is the love of G-d.
-For there are only seven types of thoughts, corresponding to the seven days of creation,¹ to *Malchus.* and each one has an evening and a morning. “Evening” – *EReV* – is related to the word “*tARuVot*,”² for a person thinks unrelated thoughts.³ Morning – *BoKeR* – is from the word *BiKuR*,⁴ for he comes close to G-d.
+For there are only seven types of thoughts, corresponding to the seven days of creation,¹ and each one has an evening and a morning. “Evening” – *EReV* – is related to the word “*tARuVot*,”² for a person thinks unrelated thoughts.³ Morning – *BoKeR* – is from the word *BiKuR*,⁴ for he comes close to G-d.
 The seven thoughts are as follows: (1) Love of G-d and love of sin; (2) Fear of G-d and negative fear, such as hatred; (3) the glorification of G-d, and on the side of evil, self-aggrandizement; (4) competitiveness, (5) thanksgiving, and (6) Yesod, which implies connection.⁵ And each one contains ten.⁶ Every bad thought gives life to the seven nations, G-d forbid. This is the meaning of the *Midrash Ne’elam*: “The world was crumbling. The Holy One said, Behold, it is time for Abraham to enter the worlds.” Meaning, the attribute of love. “Behold, it is time for Ishmael to enter.” That is, illicite loves, for when you think about illicite desire, you enliven Ishmael and the nine others that are with him. “Behold, Isaac” – the attribute of fear. “Behold, Esau” – meaning, murder.⁷ When you have negative fears, G-d forbid, you enliven Esau and the nine others that are with him.
 
 footnotes:
-¹ Each corresponding to one of the lower seven Sefiros, from Chesed
+¹ Each corresponding to one of the lower seven Sefiros, from Chesed to Malchus.
 ² “Admixture.” ערב – תערובות.
 ³ I.e. instead of thinking about the words of prayer or Torah that he is saying, his thoughts are mixed with extraneous considerations.
 ⁴ From the word “to visit.”
@@ -2139,10 +2139,10 @@ If you think prideful thoughts, you are in the World of Pride. If you think abou
 
 
 When a king has a son in a filthy place, he goes there to take him out, out of his love for his son. Likewise, sometimes a person has a thought because the [supernal] worlds have descended from above, and so that thought comes to him. If he is wise enough to discern the nature of the thought, whether it is of love, or fear, or pride, even though it pertains to the sensual nature of this world, he can elevate it. You should know tht that thought needs a rectification at that moment, whether it is of love, fear, or pride; for it was damaged in the Breakage [of the Vessels], and now is the time to elevate it. Thus, it descended from the upper worlds and came to a person so that he raises it from its broken state.
-Likutey Amarim p. 3d¹⁰, part 2, p. 3c.
+Likutey Amarim p. 3d¹⁰
 
 footnotes:
-¹⁰ See, also Kesser Shem Tov
+¹⁰ See, also Kesser Shem Tov, part 2, p. 3c.
 
 
 ###### Ba'al Shem Tov, Bereshit 39:1
@@ -2156,11 +2156,11 @@ footnotes:
 
 In the final analysis, whatever a peson sees or hears, and all that happens to him, is all in order to wake him up, whether it is a matter of love, or fear, or pride, of competition, or praise, or relationships, or general forms of authority. They have two aspects. Either they come to him during prayer as thoughts of bad thingshe has already done. They enter his thought in order that he fix them and elevate them. This is like looking in a mirror – you see a face in front of you. So too, the thoughts of his own deeds. Or they are letters from the Breakage, and one must discern if they are letters from love, or fear, or other traits. This also happens during prayer.
 There are also times when a person suddenly becomes afraid of something, or of some creature. Everything comes to him in order to be elevated. Sometimes, he sees some manner of love or fear. For instance, a person who is makes constantly ridicules things, is shown the mockery of idolatry. That is, if he suddenly sees some idol, he should understand that it was not accidental. Or if he hears some mockery, it is all in order that he fix the mockery and “sweeten” (meliorate) it in its source, that he should elevate it to its source, which is love.
-Therefore, for every forbidden thing, there is a permitted one.¹¹ 109b. Understand this! For above all, all of one’s actions should be done with cleaving to G-d. He should take note of everything he sees or hears, and all the more so, what he does. Thus, it says about King Solomon: “And he spoke about the trees… and also of beasts, and of fowl, and of creeping things, and of fishes” (I Kings 5:13). Whatever he saw, he explained how they could lead one to serve G-d.
+Therefore, for every forbidden thing, there is a permitted one.¹¹ Understand this! For above all, all of one’s actions should be done with cleaving to G-d. He should take note of everything he sees or hears, and all the more so, what he does. Thus, it says about King Solomon: “And he spoke about the trees… and also of beasts, and of fowl, and of creeping things, and of fishes” (I Kings 5:13). Whatever he saw, he explained how they could lead one to serve G-d.
 *Likutey Amarim*, p. 28d
 
 footnotes:
-¹¹ Chulin
+¹¹ Chulin 109b.
 
 
 ###### Ba'al Shem Tov, Bereshit 40:1
@@ -2180,13 +2180,13 @@ footnotes:
 **ויהי ערב ויהי בוקר וגו'.**במדרש (רבתי פרשה ג) ויהי ערב אלו מעשיהם של רשעים, ויהי בוקר אלו מעשיהן של צריקים כו', ושמעתי ממורי זללה"ה שפירש בזה על פי ביאור משנה (דאבות פרק ה') ארבע מדות בנותני צדקה וכו', והקושיא מפורסמת איך הוא ארבע מדות, דמדה זו לא יתן ולא יתנו אחרים אינו מנותני צדקה, וכן ד' מדות בהולכי לבית המדרש וכו' קשה גם כן כנ"ל, וביאר לי שאלת חלום וכו' וביאר פסוק (תהילים קי״ט:נ״ט) חשבתי דרכי ואשיבה רגלי אל עדותיך, על פי מדרש ויהי ערב אלו מעשיהם של רשעים ויהי בוקר אלו מעשיהם של צדיקים וכו' ושם איתא ואיני יודע באיזה מהם חפץ כשהוא אומר וירא אלהים את האור כי טוב הוי במעשיהם של צדיקים חפץ יותר, והוא תמוה, וכי סלקא דעתך שחפץ במעשה רשעים, וביאר מה שקיבל מרבו כי דוד המלך עליו השלום היה במזל שלא עלו לו מחשבותיו כהוגן, והוא מצד מזל שבתאי המקבל מבינה וכו' לכך היה חושב בדרכיו הגשמיים וממילא היה בהיפוך וכו' וזהו שאמר חשבתי דרכי ואז ואשובה רגלי, ר"ל אשובה להרגיל בו אל עדותיך, והבן, והלבנה שהוא בסוד דוד מלך ישראל חי וקיים (ר"ה דכ"ה ע"א) אין לה אור מעצמה רק מה שמקבלת מן השמש כנודע לחכמי התכונה.
 
 
-The Baal Shem Tov told me the answer he received via a dream-request, as well as explain the verse: “I considered my ways, and turned my feet to Your testimonies” (Psalms 119:59), and the Midrash on “And it was evening – these are the deeds of the wicked.” For how could G-d prefer the deeds of the wicked? He also explained what he received from his Rebbe, that King David had the *mazal¹⁵, referring to the constellations.* that nothing ever came out as he planned right. This was due to the influence of *Shabtai*,¹⁶ refers to the planet Saturn. The Talmud discusses the astrological influence of various planets and constellations (Shabbos 156a): “One born under the influence of *Shabtai* will be a person whose plans are all fail.” that receives from Binah, etc. Therefore, he contemplated his actions, and inevitably, [knew that the truth] was opposite.¹⁷ Thus, he said: “I considered my ways, and then, I turned my feet (“*RaGLai*”) to Your testimonies.” That is, “I turned to accustom myself (“*l’haRGeL*”) in Your testimonies.” Understand this, for the moon is the mystery of “David, King of Israel, lives forever!”¹⁸ 25a. It has no light of its own, other than what it receives from the sun, as is known to astronomers.
+The Baal Shem Tov told me the answer he received via a dream-request, as well as explain the verse: “I considered my ways, and turned my feet to Your testimonies” (Psalms 119:59), and the Midrash on “And it was evening – these are the deeds of the wicked.” For how could G-d prefer the deeds of the wicked? He also explained what he received from his Rebbe, that King David had the *mazal¹⁵*that nothing ever came out as he planned right. This was due to the influence of *Shabtai*,¹⁶ that receives from Binah, etc. Therefore, he contemplated his actions, and inevitably, [knew that the truth] was opposite.¹⁷ Thus, he said: “I considered my ways, and then, I turned my feet (“*RaGLai*”) to Your testimonies.” That is, “I turned to accustom myself (“*l’haRGeL*”) in Your testimonies.” Understand this, for the moon is the mystery of “David, King of Israel, lives forever!”¹⁸ It has no light of its own, other than what it receives from the sun, as is known to astronomers.
 
 footnotes:
-¹⁵ The fate. From the word mazalot
-¹⁶ Shabtai
+¹⁵ The fate. From the word mazalot, referring to the constellations.
+¹⁶ Shabtai refers to the planet Saturn. The Talmud discusses the astrological influence of various planets and constellations (Shabbos 156a): “One born under the influence of Shabtai will be a person whose plans are all fail.”
 ¹⁷ The point, as will become clearer below, is that Dovid knew the right thing to do by contemplating on the bad.
-¹⁸ Rosh Hashana
+¹⁸ Rosh Hashana 25a.
 
 
 ###### Ba'al Shem Tov, Bereshit 41:2
@@ -2197,13 +2197,13 @@ footnotes:
 אמנם יש תועלת, ויתרון לאור מן החושך (קהלת ב׳:י״ג), דהיינו מעלת יתרון האור ניכר מצד החושך, וכן החכם ניכר מצד הטיפש, וניכר מעלת הצדיק מצד הרשע, והתענוג ניכר מכח הנגע והיסורין, ומעלת הדעת נודע מכח השכחה, אם כן נעשה זה כסא לזה כמו יד האדם המושיט דבר למעלה אז הוא בעצמו שם, וזהו מעלת גזרה שוה, כי ברוחניי אחר שיש לו שיווי בצד מה נעשה אחד, ולכן דנין בגזרה שוה גם למיתה החמורה וכן כתב הרמב"ם שגרגר חרדל מצד שהוא עיגולי כדורי שוה לרקיע וכו'.
 
 
-Now, there is a superiority to light that emerges from darkness.¹⁹ That is, the superiority of light becomes apparent because of the existence of darkness. Likewise, a wise person is recognizable because of the existence of folly. And the greatness of the Tzaddik is apparent because of the existence of the wicked, and pleasure (“*oneg*”) is appreciated because of affliction (“*nega*”).²⁰ and *nega* have the same letters: ענג – נגע. Therefore, one becomes a “throne” for the other, like a person who extends his hand upward – he is there himself. And this is the greatness of a *gezirah shava*,²¹ for spiritually, when two things are in some way similar, they become one. As Maimonides, writes that a mustard seed is similar to firmament, in that both of them are round.²², part I, chap. 56.
+Now, there is a superiority to light that emerges from darkness.¹⁹ That is, the superiority of light becomes apparent because of the existence of darkness. Likewise, a wise person is recognizable because of the existence of folly. And the greatness of the Tzaddik is apparent because of the existence of the wicked, and pleasure (“*oneg*”) is appreciated because of affliction (“*nega*”).²⁰ Therefore, one becomes a “throne” for the other, like a person who extends his hand upward – he is there himself. And this is the greatness of a *gezirah shava*,²¹ for spiritually, when two things are in some way similar, they become one. As Maimonides, writes that a mustard seed is similar to firmament, in that both of them are round.²²
 
 footnotes:
 ¹⁹ A play on the words of Ecclesiastes 2: 13: “Then I saw that wisdom is superior to folly, like light is superior to darkness.”
-²⁰ Oneg
+²⁰ Oneg and nega have the same letters: ענג – נגע.
 ²¹ A hermeneutical device in which two verses are …
-²² Guide for the Perplexed
+²² Guide for the Perplexed, part I, chap. 56.
 
 
 ###### Ba'al Shem Tov, Bereshit 41:3
@@ -2314,12 +2314,12 @@ When a person is in a state of “smallness” regarding his Torah study and ser
 (לקוטים יקרים דט"ו ע"ד).
 
 
-“Light” – these are the deeds of the rightous”. A wise person can eat good food and enjoy other pleasures, yet still afflict himself. He can look wherever he wants, and still not look out of his four cubits.²⁶ That is, to constantly see the four letter name in each thing, in the mystery of “I have set YHVH before me aways” (Psalms 17:…), the mystery of “Do not look at the bottle, but what is in it.”²⁷ 4:… For the main ting (essence) of everything in the world is the spirit it contains, which comes from G-d, who gives it taste an sustains it. Likewise, with speech, a person can speak even idle chatter once in a while, and still cleave to G-d. So too, with prayer. a person can pray to G-d in a way that is completely unapparent to others. He does not make the slightest movement, only in his soul, his heart is burning up, and he cries out in silent over the fire (passion). For the service of the inner part of the heart is greater than the service that is manifest in the external parts of the body (limbs, organs).
+“Light” – these are the deeds of the rightous”. A wise person can eat good food and enjoy other pleasures, yet still afflict himself. He can look wherever he wants, and still not look out of his four cubits.²⁶ That is, to constantly see the four letter name in each thing, in the mystery of “I have set YHVH before me aways” (Psalms 17:…), the mystery of “Do not look at the bottle, but what is in it.”²⁷ For the main ting (essence) of everything in the world is the spirit it contains, which comes from G-d, who gives it taste an sustains it. Likewise, with speech, a person can speak even idle chatter once in a while, and still cleave to G-d. So too, with prayer. a person can pray to G-d in a way that is completely unapparent to others. He does not make the slightest movement, only in his soul, his heart is burning up, and he cries out in silent over the fire (passion). For the service of the inner part of the heart is greater than the service that is manifest in the external parts of the body (limbs, organs).
 *Likutim Yikarim*, p. 15d
 
 footnotes:
 ²⁶ …
-²⁷ Pirkei Avos
+²⁷ Pirkei Avos 4:…
 
 
 ###### Ba'al Shem Tov, Bereshit 48:1
@@ -2996,11 +2996,11 @@ footnotes:
 אפילו הדיבור עם חבירו בשוק, צריך להיות הדיבור בדחילו ורחימו, מפני שהדיבור הוא על ידי אותיות, וכמו שאמר הבעל שם טוב ז"ל, ראוה מדברת עם אחד בשוק (כתובות די"ג ע"א) שראוי להיות דיבורו עם האחד מיוחד וכו': (אור הגנוז פ' פקודי):
 
 
-Even when you speak to a friend in the street, do so with fear and love. For speech is composed of letters, as the Talmud’s statest: “They see her speaking with one in the market.”² 13a. That is, your speech should always be with the One and Only.
+Even when you speak to a friend in the street, do so with fear and love. For speech is composed of letters, as the Talmud’s statest: “They see her speaking with one in the market.”² That is, your speech should always be with the One and Only.
 *Ohr HaGenuz, Pekudei*
 
 footnotes:
-² Kesuvos
+² Kesuvos 13a.
 
 
 ###### Ba'al Shem Tov, Bereshit 111:1
@@ -3065,11 +3065,11 @@ You must serve G-d with all of your might, for everything is needed. For G-d wan
 (תוי"י ויצא דכ"ו ע"ג.)
 
 
-Wise people know how to perform yihudim even when they conversing with their friends, as I heard from my Master [on the Talmud’s statement]: “A woman’s voice is alluring.”³ 24a. To remove depression, open some business (become involved in some activity) and there will also be (also do?) a yihud. Likewise, when you see something wrong in another person, or if he disturbs your learning and prayer, remember that G-d is doing it to you for your own good.
+Wise people know how to perform yihudim even when they conversing with their friends, as I heard from my Master [on the Talmud’s statement]: “A woman’s voice is alluring.”³ To remove depression, open some business (become involved in some activity) and there will also be (also do?) a yihud. Likewise, when you see something wrong in another person, or if he disturbs your learning and prayer, remember that G-d is doing it to you for your own good.
 *Toldos Yaakov Yosef*, *Vayetse*, p. 26c
 
 footnotes:
-³ Berachos
+³ Berachos 24a.
 
 
 ###### Ba'al Shem Tov, Bereshit 116:1
@@ -3940,11 +3940,11 @@ Serve G‑d with fear and joy – these are two friends that are never apart. Fo
 
 
 **These are the generations of Noah; Noah was a righteous man…** (Genesis 6:9)
-Some need preparation, but do not require thought, thought and preparation, thought without preparation, no preparation and no thought.¹ 3:1. In the laws of ritual purity, all foodstuffs can become *tumeh* (impure). Some however, such as those intended for human consumption, need to first come in contact with one of seven types of liquid (water, dew, oil, wine, milk, blood, or bee honey). This is called *heksher*, or “preparation.” Other foods do not require preparation to become impure, such as the carcass of an impure animal. Furthermore, some foods require “thought” or “intention” to contact types of *tumah*. That is, food not initially intended for human consumption (such as animal fodder), needs to be *intended* for human use in order to contact *tumah* through contact with liquid. The Baal Shem Tov uses these categories homiletically.
+Some need preparation, but do not require thought, thought and preparation, thought without preparation, no preparation and no thought.¹
 I heard from my friend, the famous Rabbi and Chasid, our teacher Shlomo of Dalina, in the name of the holy Rabbi Moshe ben Rabbi Dan, a question raised on this Mishnah from the Baal Shem Tov. Why was it written out of order? [It should have been written] “preparation without thought, thought without preparation, thought and preparation, no thought and no preparation”?
 
 footnotes:
-¹ Mishnah, Uktzin
+¹ Mishnah, Uktzin 3:1. In the laws of ritual purity, all foodstuffs can become tumeh (impure). Some however, such as those intended for human consumption, need to first come in contact with one of seven types of liquid (water, dew, oil, wine, milk, blood, or bee honey). This is called heksher, or “preparation.” Other foods do not require preparation to become impure, such as the carcass of an impure animal. Furthermore, some foods require “thought” or “intention” to contact types of tumah. That is, food not initially intended for human consumption (such as animal fodder), needs to be intended for human use in order to contact tumah through contact with liquid. The Baal Shem Tov uses these categories homiletically.
 
 
 ###### Ba'al Shem Tov, Noach 6:2
@@ -3955,10 +3955,10 @@ footnotes:
 ואמר אף שעיקר עבודת האדם, החיות והדבקות והשמחה, ואור אלוקי זיו השכינה השופע על נשמת הצדיק בעת תורה ותפלה ומצוות, אשר נועם זה לא ישוער אהבה בתענוגים, וכל זה, כשאדם נזדכך בתכלית הזיכוך, אז בחר קטירא אתקטרנא ביה בקודשא בריך הוא (לשון זוהר הקדוש פ' האזינו דרפ"ח ע"א) ואין צריך הכנה ויגיעה לזה, אבל מי שעדיין לא הזדכך, צריך הכנה והכשר מעשים טובים וכפיות הרע הרבה, כולי האי ואולי, שיזכה לראות עולמו בחייו.
 
 
-The Baal Shem Tov explained that the main form of worship – in which vitality, *devekus* and joy, and the Divine light and radiance of the Shechinah pour down – depends upon a person completely purifying himself. He then enters into a single bond with the Holy One,² 3:288a. and with no need for preparation or exertion to attain it.³ But a person who is not yet pure must prepare himself through the performance of many good deeds and by subduing his lower inclination. Even then, there is no guarantee that he will merit to “see his world.”⁴
+The Baal Shem Tov explained that the main form of worship – in which vitality, *devekus* and joy, and the Divine light and radiance of the Shechinah pour down – depends upon a person completely purifying himself. He then enters into a single bond with the Holy One,² and with no need for preparation or exertion to attain it.³ But a person who is not yet pure must prepare himself through the performance of many good deeds and by subduing his lower inclination. Even then, there is no guarantee that he will merit to “see his world.”⁴
 
 footnotes:
-² Zohar
+² Zohar 3:288a.
 ³ This is “preparation and thought.” First, the person prepares himself, and then he experiences the light of the Shechinah.
 ⁴ A phrase from the Talmud; i.e. he will merit to see his spiritual reward in this world.
 
@@ -3971,10 +3971,10 @@ footnotes:
 ולכן יש צריכין לתקן נפשם בכפיות הרע לבא להכשר מעשה, לעשות מצוות ללמוד תורה ולהתפלל וכל זה הם מצריכין לנפשם, ודוחקין עצמן לזה, ואינן צריכין לעצמן לבא למחשבה לאהבה וליראה, ולזיו נועם השכינה כל"ת נפ"ש באש להבה שלהבת, אלא מתפללין עם פירוש המלות ומניחין תפלין, בלי הרגש חיות אלהות ונועם זיוו והדרו ומוחין הקדושים, ולומדים תורה באהבה זוטא, בלתי נועם מתוקים מדבש ונפת צופים, ופעמים הרבה הוא מחמת שאין נשמתם מסוגל לזה, או לא זכו עדיין, ולכן הקדוש ברוך הוא מעלה עליהם מחשבה והכשר כאילו השיגו כל המראות עליונים, כי עשה מה שביכלתו בכל כחו.
 
 
-However, thought without preparation is nothing, leaving a person with neither thought nor preparation. For even though the main thing really is the thought,⁶. for the practice of making Unifications is much greater than studying Torah, in that one actually draws down the light of the Infinite to enliven all the worlds, and gives satisfaction to one’s Creator, and sustains the holy Shechinah who is in exile, still, this is only for lofty and holy souls. For the upper worlds are not moved by the thoughts of man, unless he is fit to draw upon them supernal light, and enliven them with new vitality from the *Ayin*,⁷ with the light of the Infinite. Then, in that joy, the same light will also be drawn upon him, until he is actually bound and attached to the light of the Infinite and the pleasantness of the glow of the Shechinah. Then his soul goes out in his words,⁸ and he loses his power of speech in the powerful light, radiance, and pleasantness.
+However, thought without preparation is nothing, leaving a person with neither thought nor preparation. For even though the main thing really is the thought,⁶ for the practice of making Unifications is much greater than studying Torah, in that one actually draws down the light of the Infinite to enliven all the worlds, and gives satisfaction to one’s Creator, and sustains the holy Shechinah who is in exile, still, this is only for lofty and holy souls. For the upper worlds are not moved by the thoughts of man, unless he is fit to draw upon them supernal light, and enliven them with new vitality from the *Ayin*,⁷ with the light of the Infinite. Then, in that joy, the same light will also be drawn upon him, until he is actually bound and attached to the light of the Infinite and the pleasantness of the glow of the Shechinah. Then his soul goes out in his words,⁸ and he loses his power of speech in the powerful light, radiance, and pleasantness.
 
 footnotes:
-⁶ I.e., the devekus
+⁶ I.e., the devekus.
 ⁷ “Nothingness” – a reference to the infinite, unperceivable G‑d.
 ⁸ From Song of Songs 5:6.
 
@@ -3988,14 +3988,14 @@ footnotes:
 (מעשה אורג במס' עוקצין)
 
 
-However, if he is unable to draw upon himself the supernal light of the Infinite, they⁹ do not pay attention to him at all. They do not desire to draw near to him, neither to help him or to drawn his thoughts above. For his thoughts are empty, inefficacious and of no import.¹⁰, part 3, sha’ar 5. Therefore, the thoughts of a simple person who has not completely purified himself are vacuous and of no consequence. If he wastes his life on thoughts without first preparing himself through Torah and mitzvos, G‑d considers it as if he has neither preparation nor thought.¹¹ He returns naked to his source. Furthermore, he exposes himself to the dangerous heresy of that uncouth heathen Aristotle, may his name be erased, who defamed the Torah and mitzvos.
+However, if he is unable to draw upon himself the supernal light of the Infinite, they⁹ do not pay attention to him at all. They do not desire to draw near to him, neither to help him or to drawn his thoughts above. For his thoughts are empty, inefficacious and of no import.¹⁰ Therefore, the thoughts of a simple person who has not completely purified himself are vacuous and of no consequence. If he wastes his life on thoughts without first preparing himself through Torah and mitzvos, G‑d considers it as if he has neither preparation nor thought.¹¹ He returns naked to his source. Furthermore, he exposes himself to the dangerous heresy of that uncouth heathen Aristotle, may his name be erased, who defamed the Torah and mitzvos.
 However, the Torah is not addressing those who are as dead. Rather, it is necessary to admonish the remnant of our people, so that they realize the importance of preparation through Torah and mitzvos. Even the Arizal, whose mind ascended to the Infinite, claimed to have grasped so much only due to the joy and light of the mitzvos. For one must focus on the preparation of Torah and mitzvos.
 These are the holy words of our teacher, Rabbi Yisroel Baal Shem Tov, with added commentary.
 *Ma’aseh Oreg*, on tractate *Uktzin*
 
 footnotes:
 ⁹ Heaven, or the supernal forces.
-¹⁰ See Sha’arei Kedusha
+¹⁰ See Sha’arei Kedusha, part 3, sha’ar 5.
 ¹¹ The Baal Shem Tov seems to be addressing those people who wish to study and meditate on the mysteries of Torah without purifying themselves through Torah study and mitzvah observance. In the end, they have neither preparation nor thought; i.e. devekus to G‑d.
 
 
@@ -4038,12 +4038,12 @@ This is how G-d relates to His creatures. When a person is aflame with spiritual
 (קדושת לוי פ' שמות)
 
 
-For this reason, G-d is called “the hidden G-d.” For a Tzaddik never feels that he has reached perfection in serving G-d, and always feels far from Him. This is in order that he comes even closer. It is the meaning of “He will lead us eternally.” G-d is called “He” when He is hidden.² This is in order that “He lead us eternally (*al’mus*, עלמות*)* – like a child (*al’miah*, עלמיה³ (עלם) means a “youth.”), so that we keep coming closer.
+For this reason, G-d is called “the hidden G-d.” For a Tzaddik never feels that he has reached perfection in serving G-d, and always feels far from Him. This is in order that he comes even closer. It is the meaning of “He will lead us eternally.” G-d is called “He” when He is hidden.² This is in order that “He lead us eternally (*al’mus*, עלמות*)* – like a child (*al’miah*, עלמיה³), so that we keep coming closer.
 *Kedushas Levi, Shemos*
 
 footnotes:
 ² See below.
-³ In Aramaic. In Hebrew, as well, the word elem
+³ In Aramaic. In Hebrew, as well, the word elem (עלם) means a “youth.”
 
 
 ###### Ba'al Shem Tov, Noach 9:1
@@ -4101,12 +4101,12 @@ Constant pleasure becomes second nature, and is no longer pleasurable. Therefore
 
 
 **The living creatures ran and returned.** (Ezekiel 1:14)
-Everything desires to return and cling to its source. The soul constantly longs to cleave to its source Above, through its desire for Torah and serving G-d. However, if it were to burn constantly, it would be annihilated, as it was prior the World of Rectification. This is the mystery of *Kivrot HaTa’avah*,⁴), because there they buried the people that lusted.” as is written in the sefer*Brit Menucha*. It is also the inner meaning of: “And the windows of heaven were opened” (Genesis 7:11).⁵
+Everything desires to return and cling to its source. The soul constantly longs to cleave to its source Above, through its desire for Torah and serving G-d. However, if it were to burn constantly, it would be annihilated, as it was prior the World of Rectification. This is the mystery of *Kivrot HaTa’avah*,⁴ as is written in the sefer*Brit Menucha*. It is also the inner meaning of: “And the windows of heaven were opened” (Genesis 7:11).⁵
 Thus, G-d saw to it that we must devote time to the needs of the body, eating, drinking, and working a little for our livelihood – even a person with few needs. By ceasing from serving G-d during these times, the soul rests and the power of intellect renews itself so that it can serve G-d again.
 *Tzafnah Paneach*, p. 33b, 85d, 89a
 
 footnotes:
-⁴ Numbers 11:34: “And the name of that place was called 'Graves of Craving' (Kivrot-HaTa'avah
+⁴ Numbers 11:34: “And the name of that place was called 'Graves of Craving' (Kivrot-HaTa'avah), because there they buried the people that lusted.”
 ⁵ Referring to the flood of Noah.
 
 
@@ -4135,21 +4135,21 @@ This refers to the illumination that a person experiences when he first sets out
 
 
 **You shall make a light for the ark (*teiva*), and you shall finish it to an *amah* above.¹ Make a door on its side, with lower, second, and third stories shall you make it.** (Genesis 6:16)
-The word (*teiva*)² – תבה – in Hebrew means both “ark” and “word.” [that you utter in Torah study and prayer] should shine. For every letter contains worlds, souls and divinity. These ascend, join together, and unite with Divinity. Then, the letters form a word, and make true unifications in G-dliness. You must merge you soul with each of these aspects. Then all the worlds will join together and ascend, which causes immeasurable pleasure and delight.
+The word (*teiva*)² [that you utter in Torah study and prayer] should shine. For every letter contains worlds, souls and divinity. These ascend, join together, and unite with Divinity. Then, the letters form a word, and make true unifications in G-dliness. You must merge you soul with each of these aspects. Then all the worlds will join together and ascend, which causes immeasurable pleasure and delight.
 “**Lower, second, and third stories”** – That is, “worlds, souls, and G-dliness” for “G-d has three worlds.”³ You must also listen to each word that you say, for the Shechinah – the “World of Speech”⁴ – is speaking, and you become its handmaid.
-“**A light**” – it should shine out and give joy to your Creator. One needs great faith for this, for the Shechinah is called “the faith of a craftsman.”⁵ But without faith, it is called “A murmurer separates the *aleph*”⁶. (Proverbs 16:28).
-**“You shall finish it to an *amah* above”** – that is, [it should rise to] *Imah*.⁷, called the Supernal Mother. Alternatively, once the word leaves your mouth, you needn’t keep it in mind, and to watch it rise to its high place, just as you can not look at the sun. This is the meaning of, “you shall finish it above.”
+“**A light**” – it should shine out and give joy to your Creator. One needs great faith for this, for the Shechinah is called “the faith of a craftsman.”⁵ But without faith, it is called “A murmurer separates the *aleph*”⁶ (Proverbs 16:28).
+**“You shall finish it to an *amah* above”** – that is, [it should rise to] *Imah*.⁷ Alternatively, once the word leaves your mouth, you needn’t keep it in mind, and to watch it rise to its high place, just as you can not look at the sun. This is the meaning of, “you shall finish it above.”
 How can you do all this? **“You and your entire household should come into the ark”** (Genesis 7:1). That is, enter into the word with all your body and energy.
 *Tzava’as HaRivash*
 
 footnotes:
 ¹ A cubit.
-² Teiva
+² Teiva – תבה – in Hebrew means both “ark” and “word.”
 ³ Zohar 3:159a.
 ⁴ Zohar 3:290a.
 ⁵ Zohar 3:16b.
-⁶ A reference to the Master of the World – Alupho shel Olam
-⁷ Referring to the world of Binah
+⁶ A reference to the Master of the World – Alupho shel Olam.
+⁷ Referring to the world of Binah, called the Supernal Mother.
 
 
 ###### Ba'al Shem Tov, Noach 16:1
@@ -4161,12 +4161,12 @@ footnotes:
 (כש"ט ח"ב די"ז ע"ב, וק"א ד"ז ע"ד סוד"ה אורייתא, ועיין לקמן פ' שמיני אות ו').
 
 
-A person must pray with complete concentration, passing from one letter to the next, until he forgets his physicality. He should imagine that the letters are uniting together, which is a great pleasure. For if this is a physical pleasure,⁸ it is certainly an even greater spiritual one. This is the world of *Yetzirah*. Afterward, he should progress to the letters of thought. He no longer hears what he is saying, and has come to the world of *Beriyah*. Finally, he comes to the level of Nothing,⁹. in which his entire physicality is annulled. This is the world of *Atzilut*, the level of Wisdom (*Chochmah*).
+A person must pray with complete concentration, passing from one letter to the next, until he forgets his physicality. He should imagine that the letters are uniting together, which is a great pleasure. For if this is a physical pleasure,⁸ it is certainly an even greater spiritual one. This is the world of *Yetzirah*. Afterward, he should progress to the letters of thought. He no longer hears what he is saying, and has come to the world of *Beriyah*. Finally, he comes to the level of Nothing,⁹ in which his entire physicality is annulled. This is the world of *Atzilut*, the level of Wisdom (*Chochmah*).
 *Kesser Shem Tov*, part 2, p. 17b
 
 footnotes:
 ⁸ I.e., sexual union.
-⁹ Ayin
+⁹ Ayin.
 
 
 ###### Ba'al Shem Tov, Noach 17:1
@@ -4215,11 +4215,11 @@ I heard in the name of the Baal Shem Tov of blessed memory, that he explained th
 
 
 **You shall make a window (*tzohar*) for the ark (*teivah*)**. (Genesis 6:16).
-“Tzohar” has the meaning of “light,” and “teivah” means “word.” When a Jew wants to speak, he must first see that his thought illuminates his words, for though is comprised of the letters “*chashav mah*.”²¹,” can be rearranged as *chashav mah* – “He thought about what” (מחשבה – חשב מה).
+“Tzohar” has the meaning of “light,” and “teivah” means “word.” When a Jew wants to speak, he must first see that his thought illuminates his words, for though is comprised of the letters “*chashav mah*.”²¹
 *Toldos Yitzchok*, Noach
 
 footnotes:
-²¹ The letters of the word “thought” – “machshava
+²¹ The letters of the word “thought” – “machshava,” can be rearranged as chashav mah – “He thought about what” (מחשבה – חשב מה).
 
 
 ###### Ba'al Shem Tov, Noach 21:1
@@ -4281,11 +4281,11 @@ I heard [from the Baal Shem Tov] that every word contains within it the entire w
 (צוואת הריב"ש ד"ד ע"ב)
 
 
-Every word has a complete form,⁷⁸. See parashas Miketz, fn. 5. and a person must put all of his concentration into it. If not, it will be missing a limb.
+Every word has a complete form,⁷⁸ and a person must put all of his concentration into it. If not, it will be missing a limb.
 *Tzivos HaRivash*, p. 4b
 
 footnotes:
-⁷⁸ Komah Shleimah
+⁷⁸ Komah Shleimah. See parashas Miketz, fn. 5.
 
 
 ###### Ba'al Shem Tov, Noach 26:1
@@ -4310,11 +4310,11 @@ When a person prays with the mystical intentions, he can only use those intentio
 (ליקוטים יקרים די"ב ע"א)
 
 
-If your prayers are pure and clear, the holy breath that leaves your mouth will attach itself to the Supernal breath that clings to you and enters you constantly. This is as our Rabbis have said: “Everything that has a soul, praise G-d!” (Psalms 150:6). That is, over each and every breath a person takes, [he should praise G-d].”¹⁴ 14:9. The word “soul” (*neshama*) and “breath” (*neshima*) are related. The entire passage from the Midrash reads: “Rabbi Bisni and Rabbi Acha and Rabbi Yochanan said in the name of Rabbi Meir, ‘The soul fills the entire body, and when a person sleeps, it rises to draw down life from above.’ Rabbi Levi said in the name of Rabbi Chanina, ‘Over each and every breath that a person takes, he should praise the Creator…” (I.e., G-d renews one’s breath every minute, not just during sleep.) For the breath leaves him from below to above, and returns to him from above to below. Surely, it is easy to attach your inner portion of G-d to its root.
+If your prayers are pure and clear, the holy breath that leaves your mouth will attach itself to the Supernal breath that clings to you and enters you constantly. This is as our Rabbis have said: “Everything that has a soul, praise G-d!” (Psalms 150:6). That is, over each and every breath a person takes, [he should praise G-d].”¹⁴ For the breath leaves him from below to above, and returns to him from above to below. Surely, it is easy to attach your inner portion of G-d to its root.
 *Likutim Yikarim*, p. 12a
 
 footnotes:
-¹⁴ Midrash Rabbah, Bereishis
+¹⁴ Midrash Rabbah, Bereishis 14:9. The word “soul” (neshama) and “breath” (neshima) are related. The entire passage from the Midrash reads: “Rabbi Bisni and Rabbi Acha and Rabbi Yochanan said in the name of Rabbi Meir, ‘The soul fills the entire body, and when a person sleeps, it rises to draw down life from above.’ Rabbi Levi said in the name of Rabbi Chanina, ‘Over each and every breath that a person takes, he should praise the Creator…” (I.e., G-d renews one’s breath every minute, not just during sleep.)
 
 
 ###### Ba'al Shem Tov, Noach 28:1
@@ -4352,11 +4352,11 @@ Even when you pray with great *devekus*, and with the proper love and fear [of G
 (ליקוטים יקרים דף א', ועיין לקמן פ' ואתחנן אות כ"ב)
 
 
-If a person reads the Torah and sees the lights of its letters, though he does not properly understand the cantillation marks and fails to pronounce the words properly, G‑d is not critical of him, since he reads with great love and passion. This is like a child who asks something from his father, who loves him greatly. Even though he stutters and doesn’t say the words right, his father doesn’t insist that he say them properly. This is like what our Sages said: “‘…His banner over me is love’ (Song of Songs 2:4). Don’t read the word as ‘His banner over me is love’ (*diglo alai ahava*); rather, read it as ‘over the mistakes I make, there is love’ (*laglago alai ahava*).¹⁵ 2:3.
+If a person reads the Torah and sees the lights of its letters, though he does not properly understand the cantillation marks and fails to pronounce the words properly, G‑d is not critical of him, since he reads with great love and passion. This is like a child who asks something from his father, who loves him greatly. Even though he stutters and doesn’t say the words right, his father doesn’t insist that he say them properly. This is like what our Sages said: “‘…His banner over me is love’ (Song of Songs 2:4). Don’t read the word as ‘His banner over me is love’ (*diglo alai ahava*); rather, read it as ‘over the mistakes I make, there is love’ (*laglago alai ahava*).¹⁵
 *Likutim Yikarim*, p. 1
 
 footnotes:
-¹⁵ Midrash Rabbah, Shir HaShirim
+¹⁵ Midrash Rabbah, Shir HaShirim 2:3.
 
 
 ###### Ba'al Shem Tov, Noach 31:1
@@ -4388,12 +4388,12 @@ footnotes:
 (צוואת הריב"ש ד"ג ע"ב ע"ש)
 
 
-Whatever you see, remember the Holy one. If it is something you love, remember the love of G‑d; if it is something you fear, remember the fear of G‑d.²⁰, and how they also compose the word “fear” – *yirah* (אריה, יראה). He came to such an intense fear of G‑d, that the lion was suddenly ripped in half. (*Kovetz Eliyahu*, p. 6) Even when you go to the bathroom, you should think to yourself: “I am now separating the bad from the good, so that the good should remain for the service of G‑d.”
+Whatever you see, remember the Holy one. If it is something you love, remember the love of G‑d; if it is something you fear, remember the fear of G‑d.²⁰ Even when you go to the bathroom, you should think to yourself: “I am now separating the bad from the good, so that the good should remain for the service of G‑d.”
 This is the meaning of *Yichudim* (Unifications).
 *Tzava’as HaRivash*, p. 3b
 
 footnotes:
-²⁰ Once, when the Baal Shem Tov was walking alone in the forest, he encountered a lion. He started to meditate on the letters of the word “lion” – aryeh
+²⁰ Once, when the Baal Shem Tov was walking alone in the forest, he encountered a lion. He started to meditate on the letters of the word “lion” – aryeh, and how they also compose the word “fear” – yirah (אריה, יראה). He came to such an intense fear of G‑d, that the lion was suddenly ripped in half. (Kovetz Eliyahu, p. 6)
 
 
 ###### Ba'al Shem Tov, Noach 33:1
@@ -4439,12 +4439,12 @@ With this argument, he sweetened the harsh judgments. And this is the meaning of
 (תוי"י תזריע דצ"ב ע"א).
 
 
-A person should strengthen his mind before praying so that he will, at least, not have foreign thoughts, or [ideally, pray] with devekus. He does this by first reciting psalms or studying Torah, and then rising to pray amidst those words. Then he will have presence of mind.⁸ – mentalities,” a kabbalistic term for states of consciousness: *mohin d’gadlus*, “expanded consciousness,” or *mohin d’katnus*, “constricted consciousness.” Yet, there are some people for whom saying a lot of psalms or studying Torah decreases their ability to concentrate. Thus, it says: “One gives a lot and another a little, as long as his heart is directed to heaven”⁹ 110a. – as long as he has the consciousness to pray, in which case, they are equal.
+A person should strengthen his mind before praying so that he will, at least, not have foreign thoughts, or [ideally, pray] with devekus. He does this by first reciting psalms or studying Torah, and then rising to pray amidst those words. Then he will have presence of mind.⁸ Yet, there are some people for whom saying a lot of psalms or studying Torah decreases their ability to concentrate. Thus, it says: “One gives a lot and another a little, as long as his heart is directed to heaven”⁹ – as long as he has the consciousness to pray, in which case, they are equal.
 *Toldos Yaakov Yosef*, p. 92a
 
 footnotes:
-⁸ Literally, “Then he will have mohin
-⁹ Menachos
+⁸ Literally, “Then he will have mohin – mentalities,” a kabbalistic term for states of consciousness: mohin d’gadlus, “expanded consciousness,” or mohin d’katnus, “constricted consciousness.”
+⁹ Menachos 110a.
 
 
 ###### Ba'al Shem Tov, Noach 36:1
@@ -4469,12 +4469,12 @@ Do not recite too many psalms [in the morning] before prayer, so as not to weake
 (כתר שם טוב ח"ב ד"ד ע"ד)
 
 
-Our Rabbis have said: “Where a Psalms begins ‘A song to David,’ it means that David would play, and the Divine Presence would rest upon him afterward. “A song to bring holy inspiration to David.”²³ 117a; Zohar 1:67a.
+Our Rabbis have said: “Where a Psalms begins ‘A song to David,’ it means that David would play, and the Divine Presence would rest upon him afterward. “A song to bring holy inspiration to David.”²³
 According to that, we should be completely ashamed how we say Psalms, for when does holy inspiration come on us before or after we say Psalms. Therefore, make sure that you say them in holiness and purity, amidst fear and awe.
 *Kesser Shem Tov*, 2
 
 footnotes:
-²³ Pesachim
+²³ Pesachim 117a; Zohar 1:67a.
 
 
 ###### Ba'al Shem Tov, Noach 38:1
@@ -4513,11 +4513,11 @@ Do not take this lightly, for it is extremely important. The Baal Shem Tov was s
 (קול אריה פ' תולדות)
 
 
-The reason why is it forbidden to recite one’s prayer before the congregation²⁴ 28b and *Shulchan Aruch*, *Orach Chayim*, 90:10. is because it is before all the limbs desire and agree.
+The reason why is it forbidden to recite one’s prayer before the congregation²⁴ is because it is before all the limbs desire and agree.
 *Kol Aryeh*, *Toldos*
 
 footnotes:
-²⁴ … See Berachos
+²⁴ … See Berachos 28b and Shulchan Aruch, Orach Chayim, 90:10.
 
 
 ###### Ba'al Shem Tov, Noach 41:1
@@ -4569,11 +4569,11 @@ It is a great miracle that a person remains alive after praying, and that his so
 (ליקוטים יקרים ד"ד ע"ב)
 
 
-When a person speaks without thinking, it is as though he is spilling seed, G-d forbid. For a person’s thought is a complete entity (*shi’ur komah*). The proof for this is that when a man thinks of something else during intercourse, he gives birth to an “exchanged son.”²⁵ 20b. According to the Talmud, if a husband thinks about another woman at the time when he is with his wife, he can cause a blemish in the child that is conceived. This is called an “exchanged child.” The Baal Shem Tov’s point is that thought is a complete entity, which can influence the nature of another human being in the moment of conception. Likewise, when he does not think about intercourse, he is unable to copulate. For thought is Chochmah and speech is the birth. There are also letters in thought, for a person thinks in letters. But when a man does not think about what he is saying, then he is spilling seed, for speech is his life-force.
+When a person speaks without thinking, it is as though he is spilling seed, G-d forbid. For a person’s thought is a complete entity (*shi’ur komah*). The proof for this is that when a man thinks of something else during intercourse, he gives birth to an “exchanged son.”²⁵ Likewise, when he does not think about intercourse, he is unable to copulate. For thought is Chochmah and speech is the birth. There are also letters in thought, for a person thinks in letters. But when a man does not think about what he is saying, then he is spilling seed, for speech is his life-force.
 *Likutey Yikarim*4b
 
 footnotes:
-²⁵ Nedarim
+²⁵ Nedarim 20b. According to the Talmud, if a husband thinks about another woman at the time when he is with his wife, he can cause a blemish in the child that is conceived. This is called an “exchanged child.” The Baal Shem Tov’s point is that thought is a complete entity, which can influence the nature of another human being in the moment of conception.
 
 
 ###### Ba'al Shem Tov, Noach 45:1
@@ -4598,15 +4598,15 @@ When a person is on a low level, it is better for him to look in the prayer book
 (כתונת פסים בלק דמ"ג ע"ג)
 
 
-A wise person knows if the time is right for him to pray with the inner mystical intentions and to delight [in mystical rapture]. But if he finds that he is in the mystery of Smallness,²⁶. A state of constricted consciousness in which the mind can not concentrate or attach itself to G‑d. unable to concentrate and overwhelmed by extraneous thoughts, he should pray like a small child, reading from the printed text. My Master (the Baal Shem Tov) said that once he was in a foreign land for a period of time in this state of mind,²⁷ for his [expanded consciousness] had left him, he attached himself to the letters. One who prays with the written words and cleaves to the letters uplifts the aspect of Asiyah,²⁸. for the word “Writing” – *ketav*, כתב – is an acronym for ***K**eter* of *Malchus*(**כ**תר),²⁹, the highest Sefirah unites with *Malchus*, the lowest Sefirah. which is [the letter] *Tav -* **ת**,³⁰ is the last letter of the Hebrew alphabet and corresponds to *Malchus*, the lowest Sefirah. by means of *Binah* (**ב**ינה). He once ordered someone to do this until the latter regained his high spiritual level.
+A wise person knows if the time is right for him to pray with the inner mystical intentions and to delight [in mystical rapture]. But if he finds that he is in the mystery of Smallness,²⁶ unable to concentrate and overwhelmed by extraneous thoughts, he should pray like a small child, reading from the printed text. My Master (the Baal Shem Tov) said that once he was in a foreign land for a period of time in this state of mind,²⁷ for his [expanded consciousness] had left him, he attached himself to the letters. One who prays with the written words and cleaves to the letters uplifts the aspect of Asiyah,²⁸ for the word “Writing” – *ketav*, כתב – is an acronym for ***K**eter* of *Malchus*(**כ**תר),²⁹ which is [the letter] *Tav -* **ת**,³⁰ by means of *Binah* (**ב**ינה). He once ordered someone to do this until the latter regained his high spiritual level.
 *Katones Passim, Balak*
 
 footnotes:
-²⁶ Katnus
+²⁶ Katnus. A state of constricted consciousness in which the mind can not concentrate or attach itself to G‑d.
 ²⁷ This happened in Istanbul, during the Baal Shem Tov’s attempted to journey to the Land of Israel.
-²⁸ The lowest of the spiritual worlds, corresponding to the Sefirah of Malchus
-²⁹ Meaning, when Keter
-³⁰ Tav
+²⁸ The lowest of the spiritual worlds, corresponding to the Sefirah of Malchus.
+²⁹ Meaning, when Keter, the highest Sefirah unites with Malchus, the lowest Sefirah.
+³⁰ Tav is the last letter of the Hebrew alphabet and corresponds to Malchus, the lowest Sefirah.
 
 
 ###### Ba'al Shem Tov, Noach 47:1
@@ -4618,12 +4618,12 @@ footnotes:
 (צוואת הריב"ש ד"ד ע"א)
 
 
-A person should proceed level by level in his prayers, and not spend all his energy at the beginning. Rather, he should start slowly, and in the middle, attach himself with great cleaving [to G-d]. Then, he will even be able to say the words of prayer quickly.⁷ p.4b).
+A person should proceed level by level in his prayers, and not spend all his energy at the beginning. Rather, he should start slowly, and in the middle, attach himself with great cleaving [to G-d]. Then, he will even be able to say the words of prayer quickly.⁷
 Even though he cannot pray with mystical attachment at the beginning of the prayers, he should still say the words with great concentration. He should keep applying himself slowly, until G-d helps him to pray with great attachment.
 *Tzava’as HaRivash*, p.4a
 
 footnotes:
-⁷ The Baal Shem Tov taught: “Sometimes it is possible to pray very quickly, because one’s heart burns fiercely with the love of G-d, and the words come out by themselves” ( Tzava’as HaRivash
+⁷ The Baal Shem Tov taught: “Sometimes it is possible to pray very quickly, because one’s heart burns fiercely with the love of G-d, and the words come out by themselves” ( Tzava’as HaRivash p.4b).
 
 
 ###### Ba'al Shem Tov, Noach 48:1
@@ -4636,12 +4636,12 @@ footnotes:
 
 
 Likewise, if a person falls from his level [of attachment] in the middle of the prayers, he should say the words with even a little bit of concentration – as much as possible. Afterward, he should try to regain his [previous] level, even if it requires many attempts.
-At first, one should cling to the form of the word,⁸ and then, give the word its soul.⁹, part 2, p. 4d. One should start by applying all of his physical energy,¹⁰ and then the power of his soul will shine in him, as the Zohar states: “When wood does not burn, hit it and it will light.”¹¹ Finally, he will be able to serve G-d with his thoughts alone, without any physical motions.
+At first, one should cling to the form of the word,⁸ and then, give the word its soul.⁹ One should start by applying all of his physical energy,¹⁰ and then the power of his soul will shine in him, as the Zohar states: “When wood does not burn, hit it and it will light.”¹¹ Finally, he will be able to serve G-d with his thoughts alone, without any physical motions.
 *Ibid.* p.7a
 
 footnotes:
 ⁸ Literally, the “body” of the word.
-⁹ A person’s ability to concentrate comes from a revelation of the soul. The Baal Shem Tov taught, “Concentration (or “intention”) is the soul, and this is mystical attachment.” When a person puts all of his concentration into the words of prayers, he divests his soul of its physicality. The soul can then enter into the letters, which now give birth to new revelations of G-dliness. See Kesser Shem Tov
+⁹ A person’s ability to concentrate comes from a revelation of the soul. The Baal Shem Tov taught, “Concentration (or “intention”) is the soul, and this is mystical attachment.” When a person puts all of his concentration into the words of prayers, he divests his soul of its physicality. The soul can then enter into the letters, which now give birth to new revelations of G-dliness. See Kesser Shem Tov, part 2, p. 4d.
 ¹⁰ Meaning, a person should put all of his physical energy into the prayers, such as by praying in a loud voice, with swaying movements of the body, or with ecstatic gestures.
 ¹¹ Zohar 3:168a. Pre-chasidic ethical texts interpreted this statement as referring to self-affliction; i.e., breaking the body in order to release the soul. However, the path of asceticism was rejected by the Baal Shem Tov, who stressed the efficacy of loudly-recited prayers and ecstatic physical movements to arouse the concentration and emotions.
 
@@ -4684,12 +4684,11 @@ footnotes:
 (לקוטים יקרים ד"ג ע"ד)
 
 
-Sometimes a person prays with constricted consciousness, until, in one minute, the light of his soul shines and he rises to the supernal world,¹³ writes a similar thought, in the name of the Baal Shem Tov: “‘A song of Ascents: I lift my eyes to the mountains, from where will my help come?’ (Psalms 121:1). I lift my eyes to the mountains – that is, to the [higher levels of] consciousness; for the ‘mountains’ are the ‘Forefathers’ [the upper Sefiros]. When I see that at times this consciousness leaves me, G-d forbid, then ‘from where (*m’ayin*) will my help come?’ Because I see and understand this, my heart is broken and I become nothing (*ayin*). Therefore, my help will come from the Infinite (the *Ein Sof*).”
-The meaning of this passage is that when a person, having lost the connection with G-d, becomes humble and contrite, making himself like nothing – *ayin* – then a new light shines on him from the Source of All, which is the *Ein Sof*, the One Without End. like a person who climbs a ladder. Thus it is written: “Send Your light and Your truth, they will lead me” (Psalms 43:3) – that is, the supernal light.
+Sometimes a person prays with constricted consciousness, until, in one minute, the light of his soul shines and he rises to the supernal world,¹³ like a person who climbs a ladder. Thus it is written: “Send Your light and Your truth, they will lead me” (Psalms 43:3) – that is, the supernal light.
 *Likutey Ikarim*, p.3d
 
 footnotes:
-¹³ The Degel Machane Ephraim
+¹³ The Degel Machane Ephraim writes a similar thought, in the name of the Baal Shem Tov: “‘A song of Ascents: I lift my eyes to the mountains, from where will my help come?’ (Psalms 121:1). I lift my eyes to the mountains – that is, to the [higher levels of] consciousness; for the ‘mountains’ are the ‘Forefathers’ [the upper Sefiros]. When I see that at times this consciousness leaves me, G-d forbid, then ‘from where (m’ayin) will my help come?’ Because I see and understand this, my heart is broken and I become nothing (ayin). Therefore, my help will come from the Infinite (the Ein Sof).” The meaning of this passage is that when a person, having lost the connection with G-d, becomes humble and contrite, making himself like nothing – ayin – then a new light shines on him from the Source of All, which is the Ein Sof, the One Without End.
 
 
 ###### Ba'al Shem Tov, Noach 52:1
@@ -4701,11 +4700,11 @@ footnotes:
 (צוואת הריב"ש ד"ז ע"ב)
 
 
-Sometimes, a person can only serve G-d with constricted consciousness.³⁸ – “smallness” (often referred as *Mochin d'Katnus,* “small-mindedness”) as opposed to *Gadlus* – “largeness” (or *Mochin d'Gadlus*, “expanded consciousness”). That is, he does not enter the Supernal Worlds at all, but merely thinks how the entire world is filled with His glory, and that He is close to him. Then he is like a child, whose mind has developed only a little bit. Nonetheless, though he serves G-d in smallness, he does so with great spiritual attachment.
+Sometimes, a person can only serve G-d with constricted consciousness.³⁸ That is, he does not enter the Supernal Worlds at all, but merely thinks how the entire world is filled with His glory, and that He is close to him. Then he is like a child, whose mind has developed only a little bit. Nonetheless, though he serves G-d in smallness, he does so with great spiritual attachment.
 *Tzava’as HaRivash*, p. 7b
 
 footnotes:
-³⁸ Literally, Katnus
+³⁸ Literally, Katnus – “smallness” (often referred as Mochin d'Katnus, “small-mindedness”) as opposed to Gadlus – “largeness” (or Mochin d'Gadlus, “expanded consciousness”).
 
 
 ###### Ba'al Shem Tov, Noach 53:1
@@ -4717,11 +4716,11 @@ footnotes:
 (ליקוטים יקרים דט"ו ע"ב, ובכתר שם טוב דכ"א ע"א קצת בשינוי לשון).
 
 
-Even when you fall from your [spiritual] level, you should cleave to G-d with small thoughts, for at times there is also “smallness” above in *Zeir Anpin*.³⁹ is one of the central configurations on the Sefirotic realm. Paralleling human growth, it goes through stages of gestation, birth, smallness and largeness. These represent different steps in the process of revelation, as the light of G‑dliness passes through the Sefiros to reach this world. The point here is that constricted consciousness is inherent in the very supernal processes of creation. It should not be avoided, but worked with and transformed. By means of this “smallness,” you can come to “largeness.” Like coals, as long as one spark remains, it can be fanned into a great bonfire. But if not even a small spark remains, it cannot be stoked into a flame. So too, if a person does not constantly cling to G-d with small thoughts, his soul can be extinguished completely, G-d forbid.
+Even when you fall from your [spiritual] level, you should cleave to G-d with small thoughts, for at times there is also “smallness” above in *Zeir Anpin*.³⁹ By means of this “smallness,” you can come to “largeness.” Like coals, as long as one spark remains, it can be fanned into a great bonfire. But if not even a small spark remains, it cannot be stoked into a flame. So too, if a person does not constantly cling to G-d with small thoughts, his soul can be extinguished completely, G-d forbid.
 *Likutey Ikarim,* p. 15b
 
 footnotes:
-³⁹ Zeir Anpin
+³⁹ Zeir Anpin is one of the central configurations on the Sefirotic realm. Paralleling human growth, it goes through stages of gestation, birth, smallness and largeness. These represent different steps in the process of revelation, as the light of G‑dliness passes through the Sefiros to reach this world. The point here is that constricted consciousness is inherent in the very supernal processes of creation. It should not be avoided, but worked with and transformed.
 
 
 ###### Ba'al Shem Tov, Noach 54:1
@@ -4790,11 +4789,11 @@ It is impossible to pray properly unless you have light surrounding you from all
 (צוואת הריב"ש ד"ז ע"ב)
 
 
-When you want to pray, it should first be with awe, for this is the gate to enter before the Blessed One.⁴¹ 31b. You should say in your heart: “To Whom do I want to attach myself? To He Who Created the worlds with His words, and Who enlivens and sustains them!” You should meditate on His greatness and exaltedness. Then you can be in the supernal worlds.
+When you want to pray, it should first be with awe, for this is the gate to enter before the Blessed One.⁴¹ You should say in your heart: “To Whom do I want to attach myself? To He Who Created the worlds with His words, and Who enlivens and sustains them!” You should meditate on His greatness and exaltedness. Then you can be in the supernal worlds.
 *Tzava’as HaRivash*, p. 7b
 
 footnotes:
-⁴¹ See Shabbat
+⁴¹ See Shabbat 31b.
 
 
 ###### Ba'al Shem Tov, Noach 59:1
@@ -4806,12 +4805,12 @@ footnotes:
 (ליקוטים יקרים ד"ג ע"א)
 
 
-There are those who pray out of depression, because they are overwhelmed by melancholy.⁴, literally, “black bile.” This is based upon a medical theory that the body produces various types of bile that affect the emotions, as is clear in the continuation this piece. The point is that one may feel that they are praying with *devekus* – spiritual attachment – whereas their emotions are merely a product of their physiology. Yet they think that they are praying with great fear [of G‑d]. Others think that are praying with great love for G‑d, though it really due to red bile. However, when [a person prays] out of love of G‑d, and then suddenly feels ashamed, longs to glorify G‑d and to overcome his own evil inclination for His sake, that it is good.
+There are those who pray out of depression, because they are overwhelmed by melancholy.⁴ Yet they think that they are praying with great fear [of G‑d]. Others think that are praying with great love for G‑d, though it really due to red bile. However, when [a person prays] out of love of G‑d, and then suddenly feels ashamed, longs to glorify G‑d and to overcome his own evil inclination for His sake, that it is good.
 Because a person is not called a servant of G‑d unless it is in fear and love. The fear must fall upon him [suddenly], and not through his own initiation, which is the uplifting of the “Feminine waters.” True fear happens when fear and trembling come upon him until he does not know where he is, his mind becomes purified, and tears flow by themselves. But when it is not like this, though he thinks that he loves the Creator, it doesn’t amount to anything. For *this*is the gate to G‑d. Fear is the gate to love, and if he is not in the gate of fear, how can he be in love? A person like this isn’t even a servant, and certainly not on a level for fear to descend upon him. He isn’t performing the type of worship that is fit for a Jew at all. He is only serving G‑d by rote. He imagines that he is serving G‑d in joy, but it is only the joy of debauchery. Therefore, he should return to G‑d with all of his heart and soul.
 *Likutey Yikarim*, p. 3a
 
 footnotes:
-⁴ Marah shechora
+⁴ Marah shechora, literally, “black bile.” This is based upon a medical theory that the body produces various types of bile that affect the emotions, as is clear in the continuation this piece. The point is that one may feel that they are praying with devekus – spiritual attachment – whereas their emotions are merely a product of their physiology.
 
 
 ###### Ba'al Shem Tov, Noach 60:1
@@ -4837,12 +4836,12 @@ Joyous prayer is certainly more acceptable to G-d than that depressed and tearfu
 
 
 **We will make you circlets of gold with dots of silver.** (Song of Songs 1:11)
-“Circlets of gold” is fear [of G‑d]. “Dots of silver” means love [of G‑d].⁴³, is related to the word “to long for” – *l’kesof* (לכסוף), implying love, and relates the Sefirah of Chesed. That is, do not speak words of Torah and prayer with ulterior motives,⁴⁴ for that creates *kelipot* that clothe themselves in wicked people to take vengeance upon you. This is the meaning of [G‑d’s promise to Noah], that the wicked people of the generation would not kill him.⁴⁵ Understand this!
+“Circlets of gold” is fear [of G‑d]. “Dots of silver” means love [of G‑d].⁴³ That is, do not speak words of Torah and prayer with ulterior motives,⁴⁴ for that creates *kelipot* that clothe themselves in wicked people to take vengeance upon you. This is the meaning of [G‑d’s promise to Noah], that the wicked people of the generation would not kill him.⁴⁵ Understand this!
 You also need more fear than love, the latter being called “dots of silver.”
 *Ben Poras Yosef*, p. 21b
 
 footnotes:
-⁴³ Kabbalistically, gold corresponds to the Sefirah of Gevurah, which is the root of fear of G‑d. Silver, kesef
+⁴³ Kabbalistically, gold corresponds to the Sefirah of Gevurah, which is the root of fear of G‑d. Silver, kesef, is related to the word “to long for” – l’kesof (לכסוף), implying love, and relates the Sefirah of Chesed.
 ⁴⁴ Such as to gain respect from others.
 ⁴⁵ When he built the ark. See Rashi on Genesis 6:18.
 
@@ -4890,13 +4889,13 @@ footnotes:
 
 
 **All the days of the poor are evil** (Proverbs 15:15).
-According to the statement of our Rabbis, that “there is no poverty except from knowledge,”⁴⁹ 41a. the verse then means: “All the days of the poor – who lacks knowledge – are evil.” Meaning to say, none of his prayers or studies are worth anything to G-d, for they certainly lack fear and love, and do not fly upward.⁵⁰ But the gemara asks: “But what about Sabbaths and Festivals?”⁵¹ 146a. Certainly, on those days every person feels an arousal from above (receives an arousal from above) and prays with more concentration. But the gemara answers: “…” That is, even if he now prays with more intensity, he *realizes* that he is praying with more intensity and is filled with pride (arrogance, etc.). He thinks that he has ascended to a high level. Therefore, they are evil because “a change in … is the beginning of intestinal sickness.” Meaning to say, “the evil inclination is only aroused (?) amidst eating and drinking,”⁵² and because of this he became proud (arrogant, etc.)
+According to the statement of our Rabbis, that “there is no poverty except from knowledge,”⁴⁹ the verse then means: “All the days of the poor – who lacks knowledge – are evil.” Meaning to say, none of his prayers or studies are worth anything to G-d, for they certainly lack fear and love, and do not fly upward.⁵⁰ But the gemara asks: “But what about Sabbaths and Festivals?”⁵¹ Certainly, on those days every person feels an arousal from above (receives an arousal from above) and prays with more concentration. But the gemara answers: “…” That is, even if he now prays with more intensity, he *realizes* that he is praying with more intensity and is filled with pride (arrogance, etc.). He thinks that he has ascended to a high level. Therefore, they are evil because “a change in … is the beginning of intestinal sickness.” Meaning to say, “the evil inclination is only aroused (?) amidst eating and drinking,”⁵² and because of this he became proud (arrogant, etc.)
 *Tzava’as HaRivash*, 16b.
 
 footnotes:
-⁴⁹ Nedarim
+⁴⁹ Nedarim 41a.
 ⁵⁰ See Tikunei Zohar 10, p. …: “
-⁵¹ Bava Basra
+⁵¹ Bava Basra 146a.
 ⁵² Zohar 1:110a, Midrash HaNe’elam.
 
 
@@ -4951,12 +4950,12 @@ At times, a person may desire to pray with enthusiasm, but cannot due to heavine
 (שפתי צדיקים סו"פ פקודי, תולדות יצחק ואתחנן, ושם ברמזי תהלים).
 
 
-Sometimes, a person becomes impassioned to serve G-d through Torah study or prayer, but his desire does not age [slowly]; rather it becomes immediately lost, as though the mitzvah has become old. This is similar to what it says: “...like an old decree.”⁸⁹61 writes that one should recite the Kriyat Shema with fear and trembling, like a newly issued imperial decree, edict issued by a king, an not like an old edict that no longer inspires fear. Thus it says, “Do not cast me off” from my enthusiasm,⁸⁹ the time of old age” (אַל תַּשְׁלִיכֵנִי לְעֵת זִקְנָה). That is, let me mature slowly in my service of G-d; do not cast me quickly into a time of old age. [that my worship] should seem to be like an old decree. Rather, let it be like a new edict from the King.
+Sometimes, a person becomes impassioned to serve G-d through Torah study or prayer, but his desire does not age [slowly]; rather it becomes immediately lost, as though the mitzvah has become old. This is similar to what it says: “...like an old decree.”⁸⁹ Thus it says, “Do not cast me off” from my enthusiasm,⁸⁹ [that my worship] should seem to be like an old decree. Rather, let it be like a new edict from the King.
 *Sifsei Tzaddikim, Pikudei*
 
 footnotes:
-⁸⁹ The halachic work Tur, Orach Chaim
-⁸⁹ The words, “Do not cast me off in the time of old age,” can also be read, “Do not cast me into
+⁸⁹ The halachic work Tur, Orach Chaim 61 writes that one should recite the Kriyat Shema with fear and trembling, like a newly issued imperial decree, edict issued by a king, an not like an old edict that no longer inspires fear.
+⁸⁹ The words, “Do not cast me off in the time of old age,” can also be read, “Do not cast me into the time of old age” (אַל תַּשְׁלִיכֵנִי לְעֵת זִקְנָה). That is, let me mature slowly in my service of G-d; do not cast me quickly into a time of old age.
 
 
 ###### Ba'al Shem Tov, Noach 69:1
@@ -4968,11 +4967,11 @@ footnotes:
 (צוואת הריב"ש ד"ד ע"ב)
 
 
-You should accustom yourself to praying in a low voice, even the verses of praise.⁸⁹ – the section of the morning prayers composed of Psalms. You should cry out in a whisper. Yet, whether you are praying or studying Torah, you should say the words with all of your strength, as it is said, “All my bones will say G-d, who is like You!” (Psalms 35:10). This cry, born out of attachment to G-d, should be in a whisper.
+You should accustom yourself to praying in a low voice, even the verses of praise.⁸⁹ You should cry out in a whisper. Yet, whether you are praying or studying Torah, you should say the words with all of your strength, as it is said, “All my bones will say G-d, who is like You!” (Psalms 35:10). This cry, born out of attachment to G-d, should be in a whisper.
 *Ibid.* p. 4b
 
 footnotes:
-⁸⁹ The pesukei d’zimrah
+⁸⁹ The pesukei d’zimrah – the section of the morning prayers composed of Psalms.
 
 
 ###### Ba'al Shem Tov, Noach 70:1
@@ -4985,12 +4984,12 @@ footnotes:
 
 
 At times, a person should serve G‑d in his soul alone; that is, in his thoughts, while the body stands still so as not to weaken those thoughts with extraneous movements. And sometimes, a person can say the prayers with love, awe and great passion without any physical movements, until it seems to another person that is praying without any attachment [to G‑d] at all. A person can do this when he is deeply attached to G‑d. Then he can serve Him in his soul alone, with a great and powerful love.
-This form of worship is better, and goes faster and deeper in its attachment to G‑d, than prayers that outwardly affect the body. The *kelipot*¹¹, Teachings on Purim, fn. 2. are not able to attach themselves to prayers that are completely internal.¹² (*parashas BeShalach*)**writes in the name of the Baal Shem Tov: “A person should [serve G‑d] discreetly, so that others will not notice his piety (*chasidus*). However, before he reaches this high level, his [pious] actions should be manifest. For if he behaves like the rest of the world, and wants to be a chasid only in his heart, he can still be drawn after them, and lose his good intentions.”
+This form of worship is better, and goes faster and deeper in its attachment to G‑d, than prayers that outwardly affect the body. The *kelipot*¹¹ are not able to attach themselves to prayers that are completely internal.¹²
 *Tzava’as HaRivash* p. 13a
 
 footnotes:
-¹¹ “Impure shells.” In this case, alluding to extraneous thoughts. See Sefer Baal Shem Tov on the Torah
-¹² The author of the Chasidic work Dudaim BaSadeh
+¹¹ “Impure shells.” In this case, alluding to extraneous thoughts. See Sefer Baal Shem Tov on the Torah, Teachings on Purim, fn. 2.
+¹² The author of the Chasidic work Dudaim BaSadeh (parashas BeShalach) writes in the name of the Baal Shem Tov: “A person should [serve G‑d] discreetly, so that others will not notice his piety (chasidus). However, before he reaches this high level, his [pious] actions should be manifest. For if he behaves like the rest of the world, and wants to be a chasid only in his heart, he can still be drawn after them, and lose his good intentions.”
 
 
 ###### Ba'al Shem Tov, Noach 71:1
@@ -5015,13 +5014,13 @@ Sometimes, you can pray extremely quickly because of the love of G‑d that burn
 (סידור ר' שבתי ז"ל)
 
 
-I received from my Master (the Baal Shem Tov) that to purify your thoughts, you should concentrate on the name כוז"ו.⁹ – has the numerical value of 39, as does this Name. Each day, as well, there is a personal aspect of the Resurrection of the Dead, when the sparks of the Fallen Kings are enlivened. This happens by concentrating on the names טפטפי"ה כוזו כף ואו זין ואו. In the future, there will be a universal resurrection, through the influence of *Mocha Setimah* (the Concealed Mind), which is the Dew of Onyx Stone, that removes all impurity and enlivens all the souls and the Kings that died. (*Zohar Chai, Terumah* 176). Whereas our Teacher and Master M.P.¹⁰, based upon the writings of the Arizal. wrote that this name is in Chochmah, the place of thought. This is the aspect of Judgment.¹¹. When spelled out in full, as follows, כ"ף וא"ו זי"ן וא"א, it has the numerical value of the name טפטפי"ה, the Name of thought.
+I received from my Master (the Baal Shem Tov) that to purify your thoughts, you should concentrate on the name כוז"ו.⁹ Whereas our Teacher and Master M.P.¹⁰ wrote that this name is in Chochmah, the place of thought. This is the aspect of Judgment.¹¹ When spelled out in full, as follows, כ"ף וא"ו זי"ן וא"א, it has the numerical value of the name טפטפי"ה, the Name of thought.
 *Siddur Rabbi Shabsai*
 
 footnotes:
-⁹ This name is constructed from the four letters of the Hebrew alphabet that follow the letters of the Tetragrammaton: כ follows י, ו follows ה, etc.. Rabbi Yitzchok Isaac of Komarno writes that this alludes to the heavenly dew that will revive the dead in the World to Come, for the word “dew” – tal
-¹⁰ This apparently refers to Rabbi Meir Popperas (1624-1662), author of the famous Kabbalistic work Pri Etz Chayim
-¹¹ Din
+⁹ This name is constructed from the four letters of the Hebrew alphabet that follow the letters of the Tetragrammaton: כ follows י, ו follows ה, etc.. Rabbi Yitzchok Isaac of Komarno writes that this alludes to the heavenly dew that will revive the dead in the World to Come, for the word “dew” – tal – has the numerical value of 39, as does this Name. Each day, as well, there is a personal aspect of the Resurrection of the Dead, when the sparks of the Fallen Kings are enlivened. This happens by concentrating on the names טפטפי"ה כוזו כף ואו זין ואו. In the future, there will be a universal resurrection, through the influence of Mocha Setimah (the Concealed Mind), which is the Dew of Onyx Stone, that removes all impurity and enlivens all the souls and the Kings that died. (Zohar Chai, Terumah 176).
+¹⁰ This apparently refers to Rabbi Meir Popperas (1624-1662), author of the famous Kabbalistic work Pri Etz Chayim, based upon the writings of the Arizal.
+¹¹ Din.
 
 
 ###### Ba'al Shem Tov, Noach 73:1
@@ -5067,13 +5066,13 @@ footnotes:
 (רב ייבי תהלים פי"ח ופ"ל)
 
 
-The name *Kuzu* is the “backside” of the Tetragrammaton.¹⁴ The Tetragrammaton is the attribute of compassion, and the Name *Kuzu* is the attribute of *Gevurah*.¹⁵ manifests itself in negative ways, such as in violence or destructiveness. Now, the letters *Ku*, from this Name, have the same numerical value of the Tetragrammaton itself (כ"ו, 26). It turns out that the name *Kuzu*, which is the attribute of *Gevurah*, exceeds the Name Y-H-V-H, which is the attribute of compassion, by the letters *zu*. Thus, it is written: “Also this (*zu*) – which is the attribute of *Gevurah* – is for the good,”¹⁶ 21a), who would declare over everything that befell him: “Also this is for the good – *gam zu l’tovah*.” for it is also included in G-d’s love (*Chesed*).
+The name *Kuzu* is the “backside” of the Tetragrammaton.¹⁴ The Tetragrammaton is the attribute of compassion, and the Name *Kuzu* is the attribute of *Gevurah*.¹⁵ Now, the letters *Ku*, from this Name, have the same numerical value of the Tetragrammaton itself (כ"ו, 26). It turns out that the name *Kuzu*, which is the attribute of *Gevurah*, exceeds the Name Y-H-V-H, which is the attribute of compassion, by the letters *zu*. Thus, it is written: “Also this (*zu*) – which is the attribute of *Gevurah* – is for the good,”¹⁶ for it is also included in G-d’s love (*Chesed*).
 *Rav Yeibi*, *Tehilim*, chap. 18 and 30
 
 footnotes:
 ¹⁴ In that the letters of this Name follow the letters of the Tetragrammaton, it is considered to be “behind” the Y-H-V-H; i.e. its backside, and an aspect of concealment (in that the back conceals a person’s face or identity).
-¹⁵ “Strength” or “Power.” The untempered attribute of Gevurah
-¹⁶ Based on the Talmud’s story of Rabbi Nachum Ish Gamzu (Ta’anis
+¹⁵ “Strength” or “Power.” The untempered attribute of Gevurah manifests itself in negative ways, such as in violence or destructiveness.
+¹⁶ Based on the Talmud’s story of Rabbi Nachum Ish Gamzu (Ta’anis 21a), who would declare over everything that befell him: “Also this is for the good – gam zu l’tovah.”
 
 
 ###### Ba'al Shem Tov, Noach 76:1
@@ -5112,13 +5111,13 @@ The root of prayer is to bind the Judgment of Malchus, and to sweeten the Judgme
 
 
 **And I looked, and, behold, a stormy wind came out of the north, a great cloud, with a fire flashing up, so that brightness was round about it; and out of the midst thereof as the color of electrum (*chashmal*).** (Ezekiel 1:4)
-At times they were silent (*chash*), and at times they spoke (*milel*) – *chash mal.⁸⁹ 13b.*
-First you must be silent, until you cut away (*mal*⁸⁹.”) the *kelipos*. Then you can speak and cling [to G‑d], in order to sweeten the Strict Judgments in their source. This is the mystery of prayer, as my Master explained it in the name of his teacher.
+At times they were silent (*chash*), and at times they spoke (*milel*) – *chash mal.⁸⁹*
+First you must be silent, until you cut away (*mal*⁸⁹) the *kelipos*. Then you can speak and cling [to G‑d], in order to sweeten the Strict Judgments in their source. This is the mystery of prayer, as my Master explained it in the name of his teacher.
 *Ben Poras Yosef*, p. 29c
 
 footnotes:
-⁸⁹ Chagiga
-⁸⁹ From the word “milah
+⁸⁹ Chagiga 13b.
+⁸⁹ From the word “milah.”
 
 
 ###### Ba'al Shem Tov, Noach 79:1
@@ -5187,11 +5186,11 @@ I heard in the name of my Master that one must bind oneself to prayer, its mysti
 
 
 **Ask for a sign (*os*) from the L‑rd your G‑d…** (Isaiah 7:11)
-You should beseech the Holy One to give you a letter.⁸⁶ – אות means both “sign” and “letter.” That is, the letters [that you speak in Torah study and prayer] should be from those that are attached to the L‑rd your G‑d; i.e., you should merit attaching them to their source.
+You should beseech the Holy One to give you a letter.⁸⁶ That is, the letters [that you speak in Torah study and prayer] should be from those that are attached to the L‑rd your G‑d; i.e., you should merit attaching them to their source.
 *Me’ or Einayim, Ki Sisa*
 
 footnotes:
-⁸⁶ The Hebrew word os
+⁸⁶ The Hebrew word os – אות means both “sign” and “letter.”
 
 
 ###### Ba'al Shem Tov, Noach 84:1
@@ -5220,12 +5219,12 @@ footnotes:
 (כש"ט ח"ב ד"ה ע"ב, והוא קיצור מלק"א ד"ו ע"ב ד"ה בן בג בג)
 
 
-There is no speech without thought, for a person first thinks what he is going to say. Now, when you think before you speak, you will certainly feel fear and shame. You will fear the words themselves, when you realize that the World of Speech – the *Shechinah* – is speaking through you, that incorporates all the Attributes – fear, love, beauty – as is known.⁸⁹ How can a person not be scared and ashamed when he knows that he arouses the Shechinah and all the Attributes? This is the meaning of: “They do His word” (Psalms 103:20) – they make speech into action.⁸⁹.
+There is no speech without thought, for a person first thinks what he is going to say. Now, when you think before you speak, you will certainly feel fear and shame. You will fear the words themselves, when you realize that the World of Speech – the *Shechinah* – is speaking through you, that incorporates all the Attributes – fear, love, beauty – as is known.⁸⁹ How can a person not be scared and ashamed when he knows that he arouses the Shechinah and all the Attributes? This is the meaning of: “They do His word” (Psalms 103:20) – they make speech into action.⁸⁹
 *Kesser Shem Tov*, part 2, p. 5b
 
 footnotes:
 ⁸⁹ The Shechinah – the Divine Presence – corresponds to the world of Malchus, which is the lowest Sefirah and incorporates in it all the upper Sefiros – the Divine Attributes.
-⁸⁹ In Hebrew, the words “to do” and “to make” are the same – asseh
+⁸⁹ In Hebrew, the words “to do” and “to make” are the same – asseh.
 
 
 ###### Ba'al Shem Tov, Noach 86:1
@@ -5238,10 +5237,10 @@ footnotes:
 
 
 When you speak, think about “allusion, voice and speech.” Speak with fear and love, and imagine that the World of Speech is speaking through your mouth. Then you will elevate the words.
-*Kesser Shem Tov* II, p. 4b.⁸⁴, p. 4
+*Kesser Shem Tov* II, p. 4b.⁸⁴
 
 footnotes:
-⁸⁴ See Likutim Amarim
+⁸⁴ See Likutim Amarim, p. 4
 
 
 ###### Ba'al Shem Tov, Noach 87:1
@@ -5288,10 +5287,10 @@ footnotes:
 
 
 Imagine that the World of Speech is talking through you; for otherwise, it would be impossible to talk. Thus, it is written: “L-rd, open my lips and my mouth will declare your praise” (Psalms 51:17). Likewise, it is impossible to think without the World of Thought. You are like a shofar, which emits only what is blown inside. And if the blower puts it down, it gives off no sound. So too, without G‑d’s power, it is impossible to speak or to think.
-*Kesser Shem Tov*, part 2, p. 21a¹⁵, p. 18a.
+*Kesser Shem Tov*, part 2, p. 21a¹⁵
 
 footnotes:
-¹⁵ See also, Likutey Amarim
+¹⁵ See also, Likutey Amarim, p. 18a.
 
 
 ###### Ba'al Shem Tov, Noach 90:1
@@ -5303,15 +5302,15 @@ footnotes:
 (כתר שם טוב ח"ב דכ"א ע"א לקוטי אמרים די"ח ע"א)
 
 
-When you speak, imagine that the World of Speech is speaking through you – a world so immense that all of the worlds were created through it. Thus it says: “These are the generations of the heaven and the earth in their creation” (Genesis 2:4)⁸⁹ – is written in the sefer Torah with a small letter *hey*: בְּ**הִ**בָּרְאָם, as if to suggest the reading: “These are the generations of the heaven and the earth – with [the letter] *hey* they were created.” – that is, with the five parts of the mouth.⁸⁹: forces of constriction that limit and make accessible the infinite light of G‑d. See Likutey Moharan I:38. This should lead you to think about the splendor of G‑d, and how the vitality of the words is from speech. This itself is the World of Fear. For the Shechinah constricts herself to rest in your words and mouth, as it says in the *Sefer Yetzirah* – “He established them in the mouth.”⁸⁹ 2:3
+When you speak, imagine that the World of Speech is speaking through you – a world so immense that all of the worlds were created through it. Thus it says: “These are the generations of the heaven and the earth in their creation” (Genesis 2:4)⁸⁹ – that is, with the five parts of the mouth.⁸⁹ This should lead you to think about the splendor of G‑d, and how the vitality of the words is from speech. This itself is the World of Fear. For the Shechinah constricts herself to rest in your words and mouth, as it says in the *Sefer Yetzirah* – “He established them in the mouth.”⁸⁹
 Furthermore, if speech is so great, imagine what the World of Thought must be like, not to mention the luminous worlds that are without limit. When you begin to realize that the immense World of Thought has been contracted into the mind, the attributes of Chochmah and Binah, it is only right that you become ashamed before G‑d.
-*Kesser Shem Tov* II, p. 21a⁸⁹, p. 18a
+*Kesser Shem Tov* II, p. 21a⁸⁹
 
 footnotes:
-⁸⁹ The word “in their creation” – behiboram
-⁸⁹ The Sefer Yetzirah (2:3) divides the letters of the Hebrew alphabet into five groups, depending upon the different parts of the mouth used in their pronunciation: the throat (אחהע, the gutturals), the tongue (דטלנת, linguals), the palette (גיכק, palatals), the teeth (זסשרצ, dentals), and the lips (בומפ, labials). According to Kabbalah, these correspond to the five Gevuros
-⁸⁹ Sefer Yetzirah
-⁸⁹ See also Likutim Amarim
+⁸⁹ The word “in their creation” – behiboram – is written in the sefer Torah with a small letter hey: בְּהִבָּרְאָם, as if to suggest the reading: “These are the generations of the heaven and the earth – with [the letter] hey they were created.”
+⁸⁹ The Sefer Yetzirah (2:3) divides the letters of the Hebrew alphabet into five groups, depending upon the different parts of the mouth used in their pronunciation: the throat (אחהע, the gutturals), the tongue (דטלנת, linguals), the palette (גיכק, palatals), the teeth (זסשרצ, dentals), and the lips (בומפ, labials). According to Kabbalah, these correspond to the five Gevuros: forces of constriction that limit and make accessible the infinite light of G‑d. See Likutey Moharan I:38.
+⁸⁹ Sefer Yetzirah 2:3
+⁸⁹ See also Likutim Amarim, p. 18a
 
 
 ###### Ba'al Shem Tov, Noach 91:1
@@ -5337,12 +5336,12 @@ This is the meaning of praying *lishmah*, for its own sake. This really means fo
 
 The speech of Israel is the World of Speech that enlivens the world. The thought of Israel is the World of Thought. And this world⁸ receives the letters of speech by way of the character traits – *Hesed*, *Din* and *Rachamim*.⁹ Because this world has limited dimensions, and must receive through the traits.
 This can be understood by way of example. It is impossible to look at the sun because of its great brilliance, but one can look at the light it emits, to grasp and derive benefit from it because the sun’s strength has been diminished. Whereas, were the light of the sun to have the same brilliance as the sun itself, it would also be impossible to look at it. This is what is written: “Sun and shield is Hashem Elokim” (Psalms 84:12).
-*Kesser Shem Tov*, part 2, p. 19d¹⁰, p. 19a.
+*Kesser Shem Tov*, part 2, p. 19d¹⁰
 
 footnotes:
 ⁸ I.e. the physical world.
 ⁹ Love, Judgment, and Compassion.
-¹⁰ See also Likutim Amarim
+¹⁰ See also Likutim Amarim, p. 19a.
 
 
 ###### Ba'al Shem Tov, Noach 93:1
@@ -5386,15 +5385,15 @@ So too, G-d longs for the words [of prayer]. And this is the meaning of: “from
 (תוי"י פ' אחרי דצ"ז ע"ד)
 
 
-I heard from my Master (the Baal Shem Tov) that the morning prayers should reflect what is written: “I wake up the dawn, and the dawn does not wake me up.”¹⁰, *Orach Chaim* 1, based upon the verse: “Awake, my glory; awake, lyre and harp; I will awake the dawn” (Psalms 57:9). The simple meaning is that a person should rise early to pray, and not be woken up by the sun. That is, a person should make an effort to gradually ascend until he reaches the words “Blessed is He who speaks.”¹¹ – the beginning of *Pesukei d’Zimrah.* This section corresponds to the world of Asiyah,¹² which exists below, in the place of the “impure shells.”¹³ – impure shells – was discussed in earlier chapters translated from *Sefer Baal Shem Tov.* He should then concentrate more, until “May He be blessed,”¹⁴ which is the world of Yetzirah, where there are not as many “shells.” And from “May He be blessed,” until the Amidah, he should concentrate even more. Finally, in the Amidah, which is the true embrace and union, he should divest himself of physicality, as it is written in the *Tur*, *Orach Chaim* 98.
+I heard from my Master (the Baal Shem Tov) that the morning prayers should reflect what is written: “I wake up the dawn, and the dawn does not wake me up.”¹⁰ That is, a person should make an effort to gradually ascend until he reaches the words “Blessed is He who speaks.”¹¹ This section corresponds to the world of Asiyah,¹² which exists below, in the place of the “impure shells.”¹³ He should then concentrate more, until “May He be blessed,”¹⁴ which is the world of Yetzirah, where there are not as many “shells.” And from “May He be blessed,” until the Amidah, he should concentrate even more. Finally, in the Amidah, which is the true embrace and union, he should divest himself of physicality, as it is written in the *Tur*, *Orach Chaim* 98.
 This generates “Feminine Waters,” which are followed by the “Masculine Waters,” so that a “male” is born. This is not the case when a person is aroused spontaneously, which indicates trouble, G-d forbid, and is the meaning of the verse: “his prayer will be turned into sin” (Psalms 109:7). The solution is to realize what is going on, fear greatly, and pray from the depths of one’s heart.
 *Toldos Yaakov Yosef*, *Acharei* *Mot,* p. 97d
 
 footnotes:
-¹⁰ Tur
-¹¹ Baruch she’omar
+¹⁰ Tur, Orach Chaim 1, based upon the verse: “Awake, my glory; awake, lyre and harp; I will awake the dawn” (Psalms 57:9). The simple meaning is that a person should rise early to pray, and not be woken up by the sun.
+¹¹ Baruch she’omar – the beginning of Pesukei d’Zimrah.
 ¹² There are six sections to the morning prayers: the sacrificial offerings, the songs of praise, the Keriyat Shema and its blessings, the Amidah, Tachanun, and the concluding psalms. The first four sections correspond to the four worlds Asiyah (Action), Yetzirah (Formation), Beriyah (Creation) and Atzilut (Emanation), the last being the highest level. The remaining sections deal with drawing down and integrating of the light.
-¹³ The concept of kelipot
+¹³ The concept of kelipot – impure shells – was discussed in earlier chapters translated from Sefer Baal Shem Tov.
 ¹⁴ Barchu.
 
 
@@ -5407,12 +5406,12 @@ footnotes:
 (ליקוטי אמרים ד"א ע"ב)
 
 
-When a person begins to pray, as soon as he says the words “L-rd, open my lips,”⁸⁹ the Divine Presence clothes itself in him and speaks his words [of prayer]. If a person believes this, he will certainly experience fear and awe. G-d also contracts Himself, as it were, and rests with him, as it says: “He peers through the cracks” (Song of Songs 2:9), that is, through the letters, which are palaces. A person goes from palace to palace [during the prayer service], and is judged in each one whether he deserves to enter. If he would only realize that they are judging him when extraneous thoughts enter his mind,⁸⁹, *parashas VaYakhel*, “The Pillar of Prayer.” he would certainly pray with more concentration. The problem is that he forgets that they are judging him.
+When a person begins to pray, as soon as he says the words “L-rd, open my lips,”⁸⁹ the Divine Presence clothes itself in him and speaks his words [of prayer]. If a person believes this, he will certainly experience fear and awe. G-d also contracts Himself, as it were, and rests with him, as it says: “He peers through the cracks” (Song of Songs 2:9), that is, through the letters, which are palaces. A person goes from palace to palace [during the prayer service], and is judged in each one whether he deserves to enter. If he would only realize that they are judging him when extraneous thoughts enter his mind,⁸⁹ he would certainly pray with more concentration. The problem is that he forgets that they are judging him.
 *Likutey Amorim*, p. 1b
 
 footnotes:
 ⁸⁹ “L-rd, open my lips, and my mouth shall declare Your praise” (Psalms 51:17). This verse is recited at the beginning of the Amidah prayer. The implication is that the mouth declares G-d’s own words of praise, not merely our praise of Him.
-⁸⁹ The Baal Shem Tov explains elsewhere that the extraneous thoughts that enter a person’s mind during prayer are really the “guards” of the King, meant to keep the unworthy away. A person who loves the King, however, will push through all of these barriers, until he experiences a Divine revelation. See Sefer Baal Shem Tov on the Torah
+⁸⁹ The Baal Shem Tov explains elsewhere that the extraneous thoughts that enter a person’s mind during prayer are really the “guards” of the King, meant to keep the unworthy away. A person who loves the King, however, will push through all of these barriers, until he experiences a Divine revelation. See Sefer Baal Shem Tov on the Torah, parashas VaYakhel, “The Pillar of Prayer.”
 
 
 ###### Ba'al Shem Tov, Noach 97:1
@@ -5441,15 +5440,15 @@ footnotes:
 (צוואת הריב"ש ד"י ע"ב, לקוטי אגדות בס"ס אור תורה, לקוטי אמרים די"ח ע"ב)
 
 
-If an extraneous thought suddenly enters your mind [during prayer], you should feel humiliated, for they are pushing you out of the King’s palace. You should return to the palace with great shame and submission. For the sin of having foreign thoughts is like that of giving birth to an illegitimate child, as the Gemara states: “one sheep follows the other”⁷ 63a. I.e. the acts of the children follow the acts of the parents. For thought is masculine and feminine, and voice and speech are masculine and feminine.⁸ If you have a foreign thought and speak words of holiness, those words are like a bastard, whose body is normal, but whose soul is bad.⁹ So too, the speech uses holy letters, but the thought is bad; for by thinking about something else, you give birth to a bastard with these holy words.
+If an extraneous thought suddenly enters your mind [during prayer], you should feel humiliated, for they are pushing you out of the King’s palace. You should return to the palace with great shame and submission. For the sin of having foreign thoughts is like that of giving birth to an illegitimate child, as the Gemara states: “one sheep follows the other”⁷ For thought is masculine and feminine, and voice and speech are masculine and feminine.⁸ If you have a foreign thought and speak words of holiness, those words are like a bastard, whose body is normal, but whose soul is bad.⁹ So too, the speech uses holy letters, but the thought is bad; for by thinking about something else, you give birth to a bastard with these holy words.
 You should also imagine that G‑d is asking you, “Why have you come into the word, while I am not in the word?”– for you thoughts are in other things.
-*Tzava’as HaRivash*, p. 10b¹⁰, and the end of the *sefer Ohr Torah*, and *Likutim Amarim*, p. 18b.
+*Tzava’as HaRivash*, p. 10b¹⁰
 
 footnotes:
-⁷ Kesuvos
+⁷ Kesuvos 63a. I.e. the acts of the children follow the acts of the parents.
 ⁸ Voice is non-differentiated sound, and is considered masculine. Speech gives it shape and meaning, and is considered feminine. This follows the principle that the vessel – the feminine aspect – gives form to the expansive masculine element.
 ⁹ The Sages consider the soul of an illegitimately conceived individual to be blemished by the sinful act of his parents.
-¹⁰ See also Likutey Agados
+¹⁰ See also Likutey Agados, and the end of the sefer Ohr Torah, and Likutim Amarim, p. 18b.
 
 
 ###### Ba'al Shem Tov, Noach 99:1
@@ -5461,13 +5460,13 @@ footnotes:
 (צוואת הריב"ש ד"ח ע"א)
 
 
-If you have foreign thoughts when you pray, G‑d forbid, the “impure shell”¹¹; i.e. a force of unholiness. rides on your words; for thought rides upon speech. This is the meaning of: “to the horses in the chariot of Pharaoh, I have compared you, my beloved” (Song of Songs 1:9). Speech is called “horses,” and when Pharaoh – the foreign thought – rides upon it, then “I have compared you (“*dimisicha*”), my beloved.” For it would be better to be silent.¹²” is “*domeh*,” which is related to the word *dumiah* –”silence.” Thus, at a time when foreign thoughts ride on one’s words of prayer, it would be better to be silent.
+If you have foreign thoughts when you pray, G‑d forbid, the “impure shell”¹¹ rides on your words; for thought rides upon speech. This is the meaning of: “to the horses in the chariot of Pharaoh, I have compared you, my beloved” (Song of Songs 1:9). Speech is called “horses,” and when Pharaoh – the foreign thought – rides upon it, then “I have compared you (“*dimisicha*”), my beloved.” For it would be better to be silent.¹²
 However, “a word that comes from the heart, enters the heart” – that is, the Supernal Heart, by means of the breath, as is known.
 *Tzava’as HaRivash*, p. 8a
 
 footnotes:
-¹¹ Kelipah
-¹² The grammatical root of the word “dimisicha
+¹¹ Kelipah; i.e. a force of unholiness.
+¹² The grammatical root of the word “dimisicha” is “domeh,” which is related to the word dumiah –”silence.” Thus, at a time when foreign thoughts ride on one’s words of prayer, it would be better to be silent.
 
 
 ###### Ba'al Shem Tov, Noach 100:1
@@ -5491,17 +5490,17 @@ The meaning of Unification (*Yichud*) is not to allow the intellect and the word
 (צוואת הריב"ש ד"ז ע"א, ודי"ב ע"א)
 
 
-If I am not for myself, who is for me? And if I am for myself, what am I?⁸⁹ 1:14.
+If I am not for myself, who is for me? And if I am for myself, what am I?⁸⁹
 In prayer, one must be completely divorced from physicality, and not feel one”s existence in this world. This is the meaning of: “If I am not for myself, who is for me?” Meaning, when I come to the level that I neither know or feel “if I am for myself”⁸⁹ – that is, if I am in this world or not – then I will certainly not be afraid of foreign thoughts. For which foreign thoughts can approach me when I am separated from this world? This is, “who is for me?” – meaning to say, which foreign thought can approach me?
 However, “When I am for myself,” that is, when I consider myself as a separate entity in this world, then the opposite is true – I am not considered anything. This is the meaning of “What am I?” That is: “In what way am I important, and in what way is my worship important to G‑d? For foreign thoughts will distract me,⁸⁹ and it is as though I am not in this world at all. For a person is created to serve G‑d, which I can not due to these thoughts.”
-This also explains what the Sages said: “If I am here, all are here.”⁸⁹ 53a. This statement by Hillel the Elder, who made the same statement in *Pirkei Avos*, above.
+This also explains what the Sages said: “If I am here, all are here.”⁸⁹
 *Tzava’as HaRivash*, p. 7a, 12a
 
 footnotes:
-⁸⁹ Pirkei Avos
+⁸⁹ Pirkei Avos 1:14.
 ⁸⁹ The Baal Shem Tov is stressing the words: “If I am not…” (אם אין אני). That is, if I have negated my existence to G‑d, then no foreign thoughts can distract me.”
 ⁸⁹ That is, when a person has a sense of ego and independent self, he becomes subject to extraneous thoughts in prayer.
-⁸⁹ Succah
+⁸⁹ Succah 53a. This statement by Hillel the Elder, who made the same statement in Pirkei Avos, above.
 
 
 ###### Ba'al Shem Tov, Noach 102:1
@@ -5598,13 +5597,13 @@ A human being is composed of numerous forces, and each one is necessary for anot
 וכשהוא מבין באיזה ענין הוא המחשבה אם בתאוה הוא מעולם התאוה נפל, אם ביראה רעה הוא מעולם היראה, אם בגאוה הוא מעולם התפארת, וכן בשארי דברים, שכולם משבעת ימי הבנין נפלו, וכשהוא מקשר אותם בהשם יתברך באהבת הבורא וביראת הבורא, הוא מחזיר אותם לשורשם, וכן בשאר מדות, כל מחשבה לפי המדה שנפלה ממנה הוא מקשר אותה לאותה המדה, והקליפות נופלים ממנה, ונעשה הצירוף טוב, וזהו דאיתא (שבת דקנ"ג ע"א) מתיר החבלים והשקים נופלים, השקים דהיינו הקליפות נופלים.
 
 
-But when he understands the nature of the thought – if it is desire, then it has fallen from the World of Desire,⁸⁹ if negative fear, from the World of Fear,⁸⁹ if pride, from the World of Tiferes, and so on, all that fell from the “Seven Days of Building”⁸⁹ – and he binds them to G‑d in love and fear of the Creator, he returns them to their source. The same holds true of the other attributes, each thought according to the attribute from which it fell. When he binds it to that attribute, the shell falls away, and it forms a good combination. This is what is said: “They open the cords and the sacks fall”⁸⁹ 153a – that is, the shells fall.
+But when he understands the nature of the thought – if it is desire, then it has fallen from the World of Desire,⁸⁹ if negative fear, from the World of Fear,⁸⁹ if pride, from the World of Tiferes, and so on, all that fell from the “Seven Days of Building”⁸⁹ – and he binds them to G‑d in love and fear of the Creator, he returns them to their source. The same holds true of the other attributes, each thought according to the attribute from which it fell. When he binds it to that attribute, the shell falls away, and it forms a good combination. This is what is said: “They open the cords and the sacks fall”⁸⁹ – that is, the shells fall.
 
 footnotes:
 ⁸⁹ This is related to the Sefirah of Chesed.
 ⁸⁹ Related to the Sefirah of Gevurah.
 ⁸⁹ A reference to the seven days of creation, which correspond to the seven lower Sefiros, from Chesed to Malchus, that fell during the primordial Breaking of the Vessels.
-⁸⁹ Shabbat
+⁸⁹ Shabbat 153a
 
 
 ###### Ba'al Shem Tov, Noach 107:3
@@ -5642,12 +5641,12 @@ When a person has a foreign though during prayer or Torah study, he should break
 (תולדות יעקב יוסף חקת דקנ"ח ע"א)
 
 
-If a person does not study Torah and pray with love and fear of G‑d, his words do not ascend.¹⁴, p. 25b. All the more so, if he has extraneous thoughts, which are called invalid offerings,” for they are given to the “externalities.” When he repents, though, he uplifts those holy sparks, and they then enter his mind as foreign thoughts during prayer or Torah study. These are his very sins that attack him like in a battle. However, their real desire is that he repair and redeem them from the depths of the impure shells. He does this by trembling at the realization that they are his sins, and acknowledging that he must regret them.
+If a person does not study Torah and pray with love and fear of G‑d, his words do not ascend.¹⁴ All the more so, if he has extraneous thoughts, which are called invalid offerings,” for they are given to the “externalities.” When he repents, though, he uplifts those holy sparks, and they then enter his mind as foreign thoughts during prayer or Torah study. These are his very sins that attack him like in a battle. However, their real desire is that he repair and redeem them from the depths of the impure shells. He does this by trembling at the realization that they are his sins, and acknowledging that he must regret them.
 I received this explanation from my Teacher, and there is no need to explain it further.
 *Toldos Yaakov Yosef*, p. 158a
 
 footnotes:
-¹⁴ Tikunei Zohar
+¹⁴ Tikunei Zohar, p. 25b.
 
 
 ###### Ba'al Shem Tov, Noach 110:1
@@ -5659,15 +5658,15 @@ footnotes:
 (תוי"י בסופו דר"ח ע"ד)
 
 
-I heard from my Master (the Baal Shem Tov) the inner meaning of the Alphabet, and how one apply to each word the principles of subjugation, separation, and amelioration.³; literally, “Sweetening.” Meaning to say, all the mystical intentions needed [to annul] the 320 and 280 Judgments,⁴ (ש”ך) and *par* (פ”ר) *dinim.* alluded to in the first word of the *Amidah* – *Ado-nai* – must be applied to each word of prayer, in order to sweeten the judgments. For the letter *aleph* (אלף) is the mystery of *peleh* (פלא). It is clothed in the letter *beis*, which is two *alephs*, then the letter *gimel*, which**is three *alephs*, until the letter *tav*, which is four hundred *alephs.*⁵ has the numerical value of 400. For the further a letter is from the beginning of the alphabet, the further it is from vitality, and the more it becomes clothed in the impure shells, until Malchus of Malchus,⁶. The nature of the *Sefiros* is holographic, so that each one contains within it aspects of all the rest. (Thus, for instance, we count 49 combinations of *Sefiros* during the days of *Sefiras Ha’Omer*, between Passover and Shavuos. The first day of the Omer is *Chesed* in *Chesed*, and the last day of the Omer is *Malchus* in *Malchus*.) The Baal Shem Tov means that just as there is a downward progression from the highest Sefirah to the last, so there is a degression from first letter of the alphabet to the last; from *aleph* to *tav*. On this last level, the letters arise in the mind in the form of negative patterns and thoughts. However, when a person recalls that even there, the Divine Presence is concealed, he can disperse all the bad thoughts, and direct his mind again to G‑d. which is the place of bad thoughts. But when a person remembers that the Divine Presence is in exile [there], and that a spark of the Shechina is clothed in this odious shell, he will feel appalled. Then, “all the workers of iniquity will be dispersed” (Psalms 92:10), and a Unification will be made between “fear” and “awesome.”⁷ of *Tiferet* and *Malchus*. The spark of holiness will be removed and reunited with the life-force above, in the mystery of “the living creatures ran and returned” (Ezekiel 1:14). This is its redemption from captivity. And this is the meaning of “submission.” It is as though you are not speaking, only the Divine Presence. Whereas “separation” means removing the “shell,” and “amelioration” means uplifting it and sweetening it in its root.
+I heard from my Master (the Baal Shem Tov) the inner meaning of the Alphabet, and how one apply to each word the principles of subjugation, separation, and amelioration.³ Meaning to say, all the mystical intentions needed [to annul] the 320 and 280 Judgments,⁴ alluded to in the first word of the *Amidah* – *Ado-nai* – must be applied to each word of prayer, in order to sweeten the judgments. For the letter *aleph* (אלף) is the mystery of *peleh* (פלא). It is clothed in the letter *beis*, which is two *alephs*, then the letter *gimel*, which**is three *alephs*, until the letter *tav*, which is four hundred *alephs.*⁵ For the further a letter is from the beginning of the alphabet, the further it is from vitality, and the more it becomes clothed in the impure shells, until Malchus of Malchus,⁶ which is the place of bad thoughts. But when a person remembers that the Divine Presence is in exile [there], and that a spark of the Shechina is clothed in this odious shell, he will feel appalled. Then, “all the workers of iniquity will be dispersed” (Psalms 92:10), and a Unification will be made between “fear” and “awesome.”⁷ The spark of holiness will be removed and reunited with the life-force above, in the mystery of “the living creatures ran and returned” (Ezekiel 1:14). This is its redemption from captivity. And this is the meaning of “submission.” It is as though you are not speaking, only the Divine Presence. Whereas “separation” means removing the “shell,” and “amelioration” means uplifting it and sweetening it in its root.
 *Toldos Yaakov Yosef*, p. 208d
 
 footnotes:
-³ Hamtaka
-⁴ The shach
-⁵ The Hebrew letter tav
-⁶ The Baal Shem Tov is drawing a correlation between the letters of the Hebrew alphabet and the ten Sefiros
-⁷ This is the union between the Sefiros
+³ Hamtaka; literally, “Sweetening.”
+⁴ The shach (ש”ך) and par (פ”ר) dinim.
+⁵ The Hebrew letter tav has the numerical value of 400.
+⁶ The Baal Shem Tov is drawing a correlation between the letters of the Hebrew alphabet and the ten Sefiros. The nature of the Sefiros is holographic, so that each one contains within it aspects of all the rest. (Thus, for instance, we count 49 combinations of Sefiros during the days of Sefiras Ha’Omer, between Passover and Shavuos. The first day of the Omer is Chesed in Chesed, and the last day of the Omer is Malchus in Malchus.) The Baal Shem Tov means that just as there is a downward progression from the highest Sefirah to the last, so there is a degression from first letter of the alphabet to the last; from aleph to tav. On this last level, the letters arise in the mind in the form of negative patterns and thoughts. However, when a person recalls that even there, the Divine Presence is concealed, he can disperse all the bad thoughts, and direct his mind again to G‑d.
+⁷ This is the union between the Sefiros of Tiferet and Malchus.
 
 
 ###### Ba'al Shem Tov, Noach 111:1
@@ -5681,13 +5680,13 @@ footnotes:
 
 **Our oxen are bearing** (*alupheinu mesubalim*), **with no breach, and no bad tidings, and no outcry in our streets.** (Psalms 144:14)
 When a person knows that the Master of the World (*Alupho shel Olam*) is in every movement in the world, he can bear everything. Then there is “no breach and no bad tidings.” I also heard from the Baal Shem Tov that when a person knows that G‑d’s glory fills the whole world, and that every action and thought comes from Him (even though the words of certain prayers seems to contradict this), then, “all the workers of iniquity will be disbanded” (Psalms 92:10).⁸⁹
-I also heard from him that a person needs to do subjugation, division, and amelioration,⁸⁹,*Havdalah*, and *Hamtaka*; the last literally meaning “Sweetening.” See this year’s teaching on Purim from the Baal Shem Tov. on account of the Breakage of the Vessels that caused the holy sparks to fall among the “shells.” That is, one must separate adverse and foreign thoughts from the Shechinah.⁸⁹ And this can be done in two ways, in general and in particular, as I heard from him on the Gemara: “How does one dance before the Bride?⁸⁹ Beis Shammai said: ‘The bride, as she is.’ Beis Hillel said, ‘A pleasant and gracious bride!’” Beis Shammai felt that in the period of exile, the general way is enough, as she is. Beis Hillel, however, said that we must adorn the bride in a specific way, so that she becomes pleasant and gracious.
+I also heard from him that a person needs to do subjugation, division, and amelioration,⁸⁹ on account of the Breakage of the Vessels that caused the holy sparks to fall among the “shells.” That is, one must separate adverse and foreign thoughts from the Shechinah.⁸⁹ And this can be done in two ways, in general and in particular, as I heard from him on the Gemara: “How does one dance before the Bride?⁸⁹ Beis Shammai said: ‘The bride, as she is.’ Beis Hillel said, ‘A pleasant and gracious bride!’” Beis Shammai felt that in the period of exile, the general way is enough, as she is. Beis Hillel, however, said that we must adorn the bride in a specific way, so that she becomes pleasant and gracious.
 So too, if you are able to purify your thoughts, how good is it to do this specifically, through subjugation, division, and amelioration, for this is very deep. However, if you cannot, you should at least know in a general way that everything is from G‑d. Then you can stand firm and not be pushed from your level by the “shells.” You will remain attached to G‑d, which is His promise: “And I will give you a path between these standers” (Zechariah 3:7). This refers to the angels, for the external forces and impure shells will not push you out of your place.⁸⁹
 *Ketones Passim*, p. 27a
 
 footnotes:
 ⁸⁹ I.e. all the forces of evil will dissipate.
-⁸⁹ Hachna’ah
+⁸⁹ Hachna’ah, Havdalah, and Hamtaka; the last literally meaning “Sweetening.” See this year’s teaching on Purim from the Baal Shem Tov.
 ⁸⁹ This is the second stage. The first stage is “subjugation,” in which the foreign thoughts are brought under control. The second stage, “separation,” entails distinguishing between the false, exterior element of the thought, and its inner point of truth (the fallen spark of holiness). The third stage, “amelioration,” entails uplifting that truth and incorporating it in the service of G‑d.
 ⁸⁹ I.e. how does one praise a bride at a wedding?
 ⁸⁹ I.e. a person’s place will be among the angels, who stand before G‑d, above the forces of evil.
@@ -5703,15 +5702,15 @@ footnotes:
 
 
 How does one dance before the bride? Beis Shammai said: “The bride, as she is.” Beis Hillel said, “A pleasant and gracious bride!”
-In the future, the Shechinah will be called “bride,” as opposed to now, when she is called “*Zos*” (“this”).⁸⁹ is a feminine pronoun and refers to the Divine Presence in Kabbalistic texts. How do we dance before the Shechinah now, when she is in exile, before she is called “bride”? For dancing serves to raise up the sparks and the lowest level to a high level, such as in holy dance.⁸⁹ However, in the period of the exile it does not ascend well, for who can do this perfectly, as is explained⁸⁹ in the mystery of *nefilas apayim*,⁸⁹, recited in the morning and afternoon weekday service, in which the worshipper falls on his face (i.e. places his face on his forearm), in an act of repentance. This represents the “falling” to the lowest level; for once the worshipper has ascended to the highest world of Atzilus during the Amidah, he can now descend to collect the fallen sparks that are in the netherworlds. which uplifts the sparks from the world of Asiyah to the highest level. As Rabbi Chaim Vital said about this, that none of us know how.
+In the future, the Shechinah will be called “bride,” as opposed to now, when she is called “*Zos*” (“this”).⁸⁹ How do we dance before the Shechinah now, when she is in exile, before she is called “bride”? For dancing serves to raise up the sparks and the lowest level to a high level, such as in holy dance.⁸⁹ However, in the period of the exile it does not ascend well, for who can do this perfectly, as is explained⁸⁹ in the mystery of *nefilas apayim*,⁸⁹ which uplifts the sparks from the world of Asiyah to the highest level. As Rabbi Chaim Vital said about this, that none of us know how.
 Therefore, Beis Shammai said “The bride, as she is,” as the Zohar says: “Her husband is known in the gates (*she’arim*).” That is, “according to what each person approximates (*mesha’er*) in his mind and ability.” Meaning, in a general way. For if he is unable to unite and adorn the Shechinah in a specific way,⁸⁹ he should still appraise the Bride as she is. But Beis Hillel says “A pleasant and gracious bride!” That is, one must know how to remove the dirty garments from the spark in a specific way and to adorn it, so that the Shechinah should be pleasant and gracious.
 *Tzafnah Paneach*, p. 46a
 
 footnotes:
-⁸⁹ Zos
+⁸⁹ Zos is a feminine pronoun and refers to the Divine Presence in Kabbalistic texts.
 ⁸⁹ When a person dances within a holy context, such as at a Jewish wedding or on the festivals, his uplifted feet parallel the redemption of the lowest level of creation (Malchus, Asiyah) from its attachment to the impure shells.
 ⁸⁹ In the writings of the Arizal.
-⁸⁹ The prayer immediately following the Amidah
+⁸⁹ The prayer immediately following the Amidah, recited in the morning and afternoon weekday service, in which the worshipper falls on his face (i.e. places his face on his forearm), in an act of repentance. This represents the “falling” to the lowest level; for once the worshipper has ascended to the highest world of Atzilus during the Amidah, he can now descend to collect the fallen sparks that are in the netherworlds.
 ⁸⁹ I.e. to know exactly which sparks of the Shechinah are in exile and the precise Unifications required to free her.
 
 
@@ -5755,11 +5754,11 @@ When a person knows and believes that G‑d’s glory fills the whole world, and
 
 
 I heard from my Master how to uplift the inner part of foreign thoughts and fix them, and how to remove the external part. Also, that if you do not know how to do this with a specific thought, you should at least keep in mind that within each thing exists a union between the names Y-H-V-H and Adnus.
-Along these lines, I also heard from him the mystical meaning of the “spear.”⁸⁹.
+Along these lines, I also heard from him the mystical meaning of the “spear.”⁸⁹
 *Tzafnah Paneach*, p. 86b**
 
 footnotes:
-⁸⁹ This concept will be explained in parashas Balak
+⁸⁹ This concept will be explained in parashas Balak.
 
 
 ###### Ba'al Shem Tov, Noach 116:1
@@ -5770,16 +5769,16 @@ footnotes:
 שמעתי בשם מורי זלה"ה ביאור ש"ס (דברכות דל"ג ע"ב) א"ר זירא כל האומר שמע שמע משתקין אותו אמר ליה ר"פ לאביי דלמא מעיקרא לא איכוין דעתיה וכו' אמר ליה חברותא כלפי שמיא מי איכא אי לא כוון דעתיה מעיקרא מחינן ליה במרזפתא דנפחא עד דמכוון דעתיה, והקשה מורי זלה"ה דאכתי הקושיא במקומה עומדת מכל מקום דלמא מעיקרא לא איכוין והשתא בא לצאת ידי שמים ולכוון, וכו', ועוד קשה למה נקט ר' זירא דווקא האומר שמע שמע ב' פעמים וכו' ולא פסוק אחר בקריאת שמע או כיוצא, וביאר מה הוא ענין קבלת עול מלכות שמים, והענין כי האדם מחוייב להאמין כי מלא כל הארץ כבודו יתברך לית אתר פנוי מיניה וכל המחשבות של האדם יש בו מציאותו יתברך וכל מחשבה הוא קומה שלימה, וכאשר יעלה במחשבתו של אדם בעת עסקו בתפלה איזה מחשבה רעה וזרה היא באה אל האדם לתקנה ולהעלותה, ואם אינו מאמין בזה אין זה קבלת עול מלכות שמים שלימה, כי מקצר ח"ו במציאותו ית' ובזה מובן האומר שמע שמע וכו' וקשה למה אמר שני פעמים, וצריך לומר כי מעיקרא לא איכוון דעתיה, דהיינו שהיה לו איזה מחשבה זרה, אמנם אם ידע ששם גם כן הוא מציאות השם יתברך לא היה צריך לומר שני פעמים שמע, וזהו צחות לשון הש"ס מחינן ליה במרזפתא דנפחא, והכוונה כי המחשבה עצמה הוא מכה את האדם כמו במרזפתא דנפחא כדי לתקנו ולהעלותו, ולמה הוא חוזר פעם שנית לומר שמע כאילו ח"ו בפעם ראשון לא היה שם מציאות השם יתברך, ונמצא הוא מקצר במציאותו יתברך ובקבלת עול מלכות שמים, ולכך אמר משתקין אותו ודפח"ח.
 
 
-Rav Zeirah said: “If a person says ‘*Shema*, *Shema’*⁸⁹ twice in a row. we silence him.” Rav Papa said to Abaye, ‘But perhaps he wasn’t concentrating the first time.” … “Is he G‑d’s friend?” [Abaye] replied.⁸⁹. “If he doesn’t concentrate the first time, we hit him with a blacksmith’s hammer until he does.”⁸⁹ 33b.
+Rav Zeirah said: “If a person says ‘*Shema*, *Shema’*⁸⁹ we silence him.” Rav Papa said to Abaye, ‘But perhaps he wasn’t concentrating the first time.” … “Is he G‑d’s friend?” [Abaye] replied.⁸⁹ “If he doesn’t concentrate the first time, we hit him with a blacksmith’s hammer until he does.”⁸⁹
 But the question remains, maybe he *didn’t* concentrate the first time, and is now trying to concentrate in order to fulfill his obligation. Furthermore, why did Rav Zeirah choose the example of repeating “*Shema*, *Shema*,” as opposed to another verse in the *Keriyas Shema*, or somewhere else?
 The answer lies in the meaning of “accepting the yoke of heaven” (*kabalas ol malchus shamayim*). A person must believe that the entire world is filled with G‑d’s glory, and that no place is empty of Him. G‑d’s existence is found in all of a person’s thoughts, and each one of them is a complete structure. Adverse and foreign thoughts enter one’s mind during prayer in order to be fixed and uplifted. If a person fails to believe this, he has not fully accepted the yoke of heaven, for he limits G‑d’s being.⁸⁹ This is the meaning of “*Shema*, *Shema*.” Why did he say it twice? Most likely because he was not concentrating the first time, for he was having a foreign thought. Yet, had he realized that G‑d’s Presence is there too, he would not have had to say it twice.
 This is captured in the Talmud’s terse language: “We hit him with a blacksmith’s hammer.” Meaning, one’s own thoughts strike him like a hammer, in order to be fixed and uplifted. But by say Shema twice, it is as though G‑d wasn’t there the first time. This person limits on G‑d’s existence and his own acceptance of the yoke of heaven. Thus, we silence him.
 *Ben Poras Yosef*, p. 50b-c
 
 footnotes:
-⁸⁹ That is, if he recites Keriyas Shema
-⁸⁹ That he can be so casual when addressing him in Keriyas Shema
-⁸⁹ Berachos
+⁸⁹ That is, if he recites Keriyas Shema twice in a row.
+⁸⁹ That he can be so casual when addressing him in Keriyas Shema.
+⁸⁹ Berachos 33b.
 ⁸⁹ As though He were not in the thought, G‑d forbid.
 
 
@@ -5791,16 +5790,16 @@ footnotes:
 ועל פי זה ביאר ש"ס (דברכות ד"ח ע"ב) רצוצא דמיית (פירש"י אפרוח שמת בקליפתו) מהיכן נפיק רוחיה, ומשני מהיכא דעייל נפיק, וש"ס זה צריך ביאור, ואמר על פי ש"ס דברכות פרק הרואה (דנ"ז ע"א) הרואה ביצים בחלום כו' כי בחינת ביצה מראה בחינת התפלה, והענין, שאין לך מחשבה שלא יהא בה קומה שלימה, אף מחשבה רעה וזרה שבאה אל האדם היא באה כדי לתקנה ולהעלותא כנ"ל, ואם האדם דוחה המחשבה ההיא ממנו, אז הוי כאילו דוחה והורג קומה שלימה, אמנם לפעמים יש מחשבה שצריך לדחותה, ואם נפשך לומר במה אדע איזה מחשבה לדחותה ואיזה לקרבה ולהעלותה, יתבונן האדם אם בשעה שבאה המחשבה זרה מיד עלה במחשבתו במה לתקנה ולהעלותה אז יראה לקרבה ולהעלותה, ואם לא יעלה מיד במחשבתו במה לתקנה, אז מסתמא באה לבטל את האדם בתפלתו ולבלבל מחשבתו, ואז יש רשות לדחות המחשבה ההוא כי הבא להורגך השכם כו' ובזה יובן רצוצא דמיית מהיכן נפיק רוחיה, כלומר המחשבה שבאה בשעת התפלה שנקרא ביצה, דמיית, דהיינו שדוחה אותה המחשבה וממית אות ההיכי נפיק רוחיה כלומר האיך הוא ממית ודוחה קומה שלימה, ומשני מהיכי דעל נפיק, כמו שעלה המחשבה לבלבל את האדם ולדחותו, כך נפיק, שיש רשות לאדם לדחות את המחשבה ולהוציא אותה וזהו שאמר מהיכא דעל נפיק ודפח"ח.
 
 
-This explains the statement of the Talmud: “If a chick dies in its shell, from where does its spirit leave.”⁸⁹ 8b. And it answers: “From the same place that it came in.” For it says in tractate *Berachos*: “One who sees eggs in a dream, his supplications are in abeyance; broken ones – his supplications are answered.”⁸⁹ 57a. Just as the insides of an egg are revealed (Rashi, loc. cit.). Because eggs corresponds to prayer.⁸⁹ That is, every thought is a complete entity,⁸⁹” – literally, “a complete figure.” and even an evil or foreign thought comes to you to be repaired and uplifted. If you reject that thought, you have rejected and killed a complete entity.
-Yet, at times, a certain thought must be pushed away. And if you want to know how to differentiate between those you should reject and those to draw close and uplift, think what happened when the thought came to you. If it immediately occurred to you how to fix and elevate it, then draw it close and do so. But if it does not immediately occur to you how to fix it, then it is most likely coming to distract you from your prayers, and disturb your thoughts. Then, you are allowed to push it away, for “if a person comes to kill you, rise up and kill him first.”⁸⁹ 72a.
+This explains the statement of the Talmud: “If a chick dies in its shell, from where does its spirit leave.”⁸⁹ And it answers: “From the same place that it came in.” For it says in tractate *Berachos*: “One who sees eggs in a dream, his supplications are in abeyance; broken ones – his supplications are answered.”⁸⁹ Because eggs corresponds to prayer.⁸⁹ That is, every thought is a complete entity,⁸⁹ and even an evil or foreign thought comes to you to be repaired and uplifted. If you reject that thought, you have rejected and killed a complete entity.
+Yet, at times, a certain thought must be pushed away. And if you want to know how to differentiate between those you should reject and those to draw close and uplift, think what happened when the thought came to you. If it immediately occurred to you how to fix and elevate it, then draw it close and do so. But if it does not immediately occur to you how to fix it, then it is most likely coming to distract you from your prayers, and disturb your thoughts. Then, you are allowed to push it away, for “if a person comes to kill you, rise up and kill him first.”⁸⁹
 This is the meaning of “If a chick dies in its shell, from where does the spirit leave.” Meaning to say, a foreign thought during prayer, which is called “an egg,” that “dies” that is, that you reject and kill, “from where does its spirit leave?” Meaning, how dare you reject and kill a complete entity? The answer is, “The same way it came in.” Just as it came in to distract you and push you away [from G‑d], that’s how it leaves. You are allowed to reject it from your thoughts.
 
 footnotes:
-⁸⁹ Bechoros
-⁸⁹ Berachos
+⁸⁹ Bechoros 8b.
+⁸⁹ Berachos 57a. Just as the insides of an egg are revealed (Rashi, loc. cit.).
 ⁸⁹ Prayer, in Aramaic is
-⁸⁹ “Komah shleimah
-⁸⁹ Sanhedrin
+⁸⁹ “Komah shleimah” – literally, “a complete figure.”
+⁸⁹ Sanhedrin 72a.
 
 
 ###### Ba'al Shem Tov, Noach 116:3
@@ -5858,20 +5857,20 @@ footnotes:
 
 
 **May his prayer be turned into sin… May his children be fatherless, and his wife a widow… May the creditor confiscate all that is his…” (Psalms 109: 7,9,11).**
-Why is the wicked man punished by his wife and children being widowed and orphaned? The Baal Shem Tov explained this with a statement from the Talmud: “What is more important? Torah study or deed?... Study is greater because it leads to deed.”⁸⁹ 40b. But this implies that action *is* greater. Rather, Torah study has two aspects, as our Rabbis have said: “Whoever studies the teachings of the *Olah* sacrifice, is considered to have offered it.”⁸⁹ 110a. Therefore, he achieves them both, which is not the case with action alone.
-Now, the *nefesh*-soul enclothes the *ruach*, and the *ruach* enclothes the *neshama*. Therefore, the *nefesh* is the “wife” in relationship to the *ruach*, and the *ruach* is the “wife” in relationship to the *neshama*,⁸⁹ as our Sages have said: “He swallows up a Tzaddik greater than him.”⁸⁹ 6b: “Rav Huna said, What does it means: ‘Why do You look on when they deal treacherously, and hold Your peace when the wicked swallows up one who is more righteous than he?” (Habakkuk 1:13)? One who is more righteous than he, he can swallow up, but the perfectly righteous (*Tzadik gamur*) he cannot swallow up.” The Baal Shem Tov uses this as another example of the paradigm of lights and vessels. In this case, the corrupt “vessel” of the evil man “swallows up” (i.e. covers) the Tzadik. In this sense, the wicked are feminine in relationship to the Tzadik. This was the case of King David and his two enemies: Do’eg Ha’Adomi (a servant of King Saul – I Samuel 22), and Achitofel HaGiloni (who sided with David’s son, Avshalom, during the latter’s rebellion – 2 Samuel 15). Thus, the Baal Shem Tov states that they learned Torah (despite their wickedness), which makes them feminine in relationship to David, who was the embodiment of prayer (that descends from Above). Thus, David was also speaking about⁸⁹ Do’eg and Achitofel, who did learn Torah, which is considered the “feminine waters”⁸⁹ in relationship to prayer, as the Maharsha writes, that the whole Torah is a preparation for attaining “fear of G‑d,” which is prayer.⁸⁹ 72b, s.v. “*Va’tirah sh’peiresh*.”
+Why is the wicked man punished by his wife and children being widowed and orphaned? The Baal Shem Tov explained this with a statement from the Talmud: “What is more important? Torah study or deed?... Study is greater because it leads to deed.”⁸⁹ But this implies that action *is* greater. Rather, Torah study has two aspects, as our Rabbis have said: “Whoever studies the teachings of the *Olah* sacrifice, is considered to have offered it.”⁸⁹ Therefore, he achieves them both, which is not the case with action alone.
+Now, the *nefesh*-soul enclothes the *ruach*, and the *ruach* enclothes the *neshama*. Therefore, the *nefesh* is the “wife” in relationship to the *ruach*, and the *ruach* is the “wife” in relationship to the *neshama*,⁸⁹ as our Sages have said: “He swallows up a Tzaddik greater than him.”⁸⁹ Thus, David was also speaking about⁸⁹ Do’eg and Achitofel, who did learn Torah, which is considered the “feminine waters”⁸⁹ in relationship to prayer, as the Maharsha writes, that the whole Torah is a preparation for attaining “fear of G‑d,” which is prayer.⁸⁹
 Then, in prayer, they bestow upon the person “masculine waters,” corresponding to the “feminine waters.” When a person studies Torah selflessly, the masculine waters reflect back the feminine waters,⁸⁹ but when he studies for personal motives, *that*becomes reflected back to him in his prayers. Then, his “prayers are turned to sin,” for they confound his prayers with extraneous thoughts. His “wife,” who is his *nefesh*, becomes a widow, for she does not clothe the *ruach*, providing it with “feminine waters.” And his “children” which are his good deeds, become orphans. For the Torah is called “deed,” as we mentioned above, and because he studied for ulterior motives, his good deeds wander off and do not ascend. Thus, they are orphans.
 “May the creditor confiscate all that is his…” This is the evil inclination who “loans” him mitzvos to feel haughty, or to study Torah, which is called “deed,” for the sake of honor. And so will they give him “masculine waters” from above – great evils and troubles. Then his creditor, the evil inclination, comes to collect his loan, as it is written: “May the creditor confiscate all that is his.”⁸⁹
 *Toldos Yaakov Yosef*, p. 108d
 
 footnotes:
-⁸⁹ Kidushin
-⁸⁹ Menachos
+⁸⁹ Kidushin 40b.
+⁸⁹ Menachos 110a.
 ⁸⁹ This follows the kabbalistic division of the world into “lights” and “vessels,” which correspond to the archetypes of “masculine” and “feminine.” Lights are always enclosed in vessels (as the soul is enclothed in the body). Thus, that which is outer is feminine to that which it contains.
-⁸⁹ Megilah
+⁸⁹ Megilah 6b: “Rav Huna said, What does it means: ‘Why do You look on when they deal treacherously, and hold Your peace when the wicked swallows up one who is more righteous than he?” (Habakkuk 1:13)? One who is more righteous than he, he can swallow up, but the perfectly righteous (Tzadik gamur) he cannot swallow up.” The Baal Shem Tov uses this as another example of the paradigm of lights and vessels. In this case, the corrupt “vessel” of the evil man “swallows up” (i.e. covers) the Tzadik. In this sense, the wicked are feminine in relationship to the Tzadik. This was the case of King David and his two enemies: Do’eg Ha’Adomi (a servant of King Saul – I Samuel 22), and Achitofel HaGiloni (who sided with David’s son, Avshalom, during the latter’s rebellion – 2 Samuel 15). Thus, the Baal Shem Tov states that they learned Torah (despite their wickedness), which makes them feminine in relationship to David, who was the embodiment of prayer (that descends from Above).
 ⁸⁹ In the verse from Psalms, above.
 ⁸⁹ “Feminine waters” or “masculine waters” refer to spiritual influences that either ascend from below, or descend from above, respectively.
-⁸⁹ This cannot be found in the commentary of the Maharsha. Still, see Rashi on Yoma
+⁸⁹ This cannot be found in the commentary of the Maharsha. Still, see Rashi on Yoma 72b, s.v. “Va’tirah sh’peiresh.”
 ⁸⁹ With pure prayers.
 ⁸⁹ The Baal Shem Tov may mean here, “all the is the creditor’s,” since it was he who gave the person these mitzvos in the first place.
 
@@ -5885,15 +5884,15 @@ footnotes:
 (תוי"י ויקהל רע"ה ע"ג).
 
 
-It is explained in the writings of the Arizal that until the coming of the Messiah, no two day’s prayers ever share the same aspect. This is the meaning of the Mishnah: “If a person makes his prayers fixed, his prayers are not a supplication.”⁹ 18b. A proof of this is found in the extraneous thoughts that enter a person's mind during prayers, which derive from the mystery of the Breaking [of the Vessels] and the 288 sparks that a person must extract each day.¹⁰ These come to a person in order for him to repair and uplift them. Thus, the foreign thoughts of one day are not like those of the next, as is clear to anyone who pays attention.
-Now, I heard from my Master a way to rectify these thoughts. If a man has fantasies about women, he should uplift them and attach them to their root in *Chesed*, in the mystery of the verse: “If a man takes his sister . . . and sees her nakedness, and she sees his nakedness,¹¹ it is kindness (*Chesed*)” (Leviticus 20:17). Similarly, idolatrous thoughts blemish the Beauty of Israel.¹² (see Lamentation 2:1). The reference here is to the *Sefirah* of *Tiferes*, embodying the Divine forces of Beauty and Harmony. Idolatry is a fallen manifestation of this force, in that the idol becomes a focus of adoration. Likewise, illicit desire is a perversion of the pure love that derives from the *Sefirah* of *Chesed*. Let this be sufficient.
+It is explained in the writings of the Arizal that until the coming of the Messiah, no two day’s prayers ever share the same aspect. This is the meaning of the Mishnah: “If a person makes his prayers fixed, his prayers are not a supplication.”⁹ A proof of this is found in the extraneous thoughts that enter a person's mind during prayers, which derive from the mystery of the Breaking [of the Vessels] and the 288 sparks that a person must extract each day.¹⁰ These come to a person in order for him to repair and uplift them. Thus, the foreign thoughts of one day are not like those of the next, as is clear to anyone who pays attention.
+Now, I heard from my Master a way to rectify these thoughts. If a man has fantasies about women, he should uplift them and attach them to their root in *Chesed*, in the mystery of the verse: “If a man takes his sister . . . and sees her nakedness, and she sees his nakedness,¹¹ it is kindness (*Chesed*)” (Leviticus 20:17). Similarly, idolatrous thoughts blemish the Beauty of Israel.¹² Let this be sufficient.
 *Toldos Yaakov Yosef, Vayakhel,*p. 275c
 
 footnotes:
-⁹ Berachos
+⁹ Berachos 18b.
 ¹⁰ In the primordial Shattering of the Vessels, 288 sparks of holiness fell into the lower worlds. Fragments of these sparks are uplifted each day through the work Torah study and mitzvos. When all of the sparks have been redeemed, the Messianic Era will arrive.
 ¹¹ I.e., if they have sexual relations.
-¹² Tiferes Yisroel
+¹² Tiferes Yisroel (see Lamentation 2:1). The reference here is to the Sefirah of Tiferes, embodying the Divine forces of Beauty and Harmony. Idolatry is a fallen manifestation of this force, in that the idol becomes a focus of adoration. Likewise, illicit desire is a perversion of the pure love that derives from the Sefirah of Chesed.
 
 
 ###### Ba'al Shem Tov, Noach 121:1
@@ -5938,18 +5937,18 @@ footnotes:
 (תוי"י דר"ט ע"א).
 
 
-Rav Chiya Rabba said, “I never concentrated in prayer. One time alone, when I wanted to concentrate, I started thinking ‘who should enter before the king first, the exilarch or the *arkabasa.*⁸⁹‘” Shmuel said, “I found myself counting chicks.” R. Bun bar Chiya said, “I was counting the rows of bricks in the wall.”⁸⁹ 17b, cited in *Tosephos*, *Berachos* 16b, s.v. “*v’Iyun tefillah*.” One must elevate one’s thoughts from below to above, in the mystery of the 248 sparks.⁸⁹ into which they fell, thus bringing the world to perfection. For all extraneous thoughts are in Malkhut of Malkhut,⁸⁹ and when a foreign thought enters your mind, you must be scared of it.⁸⁹ For by means of this fear, you unite “fear” and “awesome” and remove the holy spark from the impure shell, which is the foreign thought itself.
+Rav Chiya Rabba said, “I never concentrated in prayer. One time alone, when I wanted to concentrate, I started thinking ‘who should enter before the king first, the exilarch or the *arkabasa.*⁸⁹‘” Shmuel said, “I found myself counting chicks.” R. Bun bar Chiya said, “I was counting the rows of bricks in the wall.”⁸⁹ One must elevate one’s thoughts from below to above, in the mystery of the 248 sparks.⁸⁹ For all extraneous thoughts are in Malkhut of Malkhut,⁸⁹ and when a foreign thought enters your mind, you must be scared of it.⁸⁹ For by means of this fear, you unite “fear” and “awesome” and remove the holy spark from the impure shell, which is the foreign thought itself.
 Now, the thoughts of Rabbi Bun were pure and clear, and he had no way to uplift them, not until it occurred to him to count the bricks of his house, or the chicks [in the case of Shmuel].
-Furthermore, each of these cases also needs to be understood.⁸⁹ 233. It is worth noting that the word “chicks” (as in Shmuel’s prayers) is *ephroach* (אפרוח), which has the letters RPCh in its root, that may allude to the 248 (רפ”ח) sparks that fell.
+Furthermore, each of these cases also needs to be understood.⁸⁹
 *Toldos Yaakov Yosef*, p. 209a
 
 footnotes:
 ⁸⁹ A high Persian dignitary.
-⁸⁹ Jerusalem Talmud, Berachos
-⁸⁹ According to the Arizal, at the time of the Breakage of the Vessels, the lights of the vessels ascended to their source, and only the vessels themselves broke. However, 248 sparks of light remained in the vessels to enliven them. It is the main task of human beings throughout history to redeem these sparks from the kelipah nogah
+⁸⁹ Jerusalem Talmud, Berachos 17b, cited in Tosephos, Berachos 16b, s.v. “v’Iyun tefillah.”
+⁸⁹ According to the Arizal, at the time of the Breakage of the Vessels, the lights of the vessels ascended to their source, and only the vessels themselves broke. However, 248 sparks of light remained in the vessels to enliven them. It is the main task of human beings throughout history to redeem these sparks from the kelipah nogah into which they fell, thus bringing the world to perfection.
 ⁸⁹ Each of the Sefiros contains aspects of all the others. The lowest Sefirah is Malchus, and the lowest aspect of Malchus is “Malchus of Malchus.” It is from this lowest level that all disruptive and extraneous come.
 ⁸⁹ For they are pushing you away from the King, as the Baal Shem Tov explained elsewhere.
-⁸⁹ See R. Tzaddok HaKohen of Lublin, Tzidkas HaTzaddik
+⁸⁹ See R. Tzaddok HaKohen of Lublin, Tzidkas HaTzaddik 233. It is worth noting that the word “chicks” (as in Shmuel’s prayers) is ephroach (אפרוח), which has the letters RPCh in its root, that may allude to the 248 (רפ”ח) sparks that fell.
 
 
 ###### Ba'al Shem Tov, Noach 124:1
@@ -5960,19 +5959,19 @@ footnotes:
 קבלתי מרבותי ומפי ספרים דהתפלה בכל יום צריך כוונה אחרת, וזהו שאמרו בש"ס (ברכות דכ"ט ע"ב) אם יכול לחדש דבר וכו', וראיה מוכרחת לזה, דענין תפלה הוא לברר ניצוצות מרפ"ח ניצוצות מאנין תבירין, וזהו בסוד העלאת מיין נוקבין למלכות להזדווג אשה בבעלה, והעלאת הניצוצות הוא המחשבה העולה במחשבתו לאדם בשעת תפלתו, והחכם אשר עיניו בראשו יודע מן המחשבות זרות, לברר הפנימיות שבו, שהוא ניצוצות קדושות שנכנסו בתוך הקליפות ונעשו מחשבות זרות, ובדרך משל שאם בא לו הרהורי תאוות נשים הוא מצד חסד כמו שנאמר (בפ' קדושים) אשר יקח את אחותו וגו' חסד הוא, ויבין שאם יש לה לזה תאוה מצד ניצוץ אחד קדוש שיש לו, אם ידבק את עצמו בשורש של זה התענוג, ששם הוא התענוג בלי קצבה וערך, וכן בהרהור עבו"ז ח"ו, ושפיכות דמים שהוא קו שמאל, והאריכות בזה הוא סכנה, והמשכיל ידום, והנה עינינו הרואות שזה אי אפשר שיהיה בכל יום הרהור אחד כמו תמול שלשום, ואם כן, גם התפלה שיתחדש בה לפי ראות עיניו בהרהורים שלו, ולזה צריך דעת רחבה וכוונה גדולה שיהיה פיו ולבו ומחשבתו בהסכמה אחת שוין כנודע, מה שאין כן אם מתפלל בקביעות כמו תמול ושלשום, לשונו רגיל לדבר, והראש כורע במודים מעצמו, ולבו בל עמו וכמו שכתבו תוספות (ראש השנה דט"ז ע"ב ד"ה ועיון) בשם ירושלמי מחזיקנא טיבותא לרישא דכשהגיע למודים כורע מעצמו: לזה נראה לי שיש עשר לשונות של תפלה (רבתי ר"פ ואתתנן) שהם נגד יו"ד מדות שבמלכות הנקרא תפלה, ומדה אחרונה שבה מלכות שבמלכות ולפי מדת ימיו של אדם שבכל יום צריך לתקן ניצוץ אחד מפרקי י' מדות שבמלכות עד שלבסוף ימיו שתיקן מדה אחרונה, תשוב בתשובה שלימה למלכות הנקרא תפלה, בערך אדם זה וצינור שלו, כמו בעקבות משיחא שיהיה התיקון בכלל העולם כולו עד עקביים, ויעלה כל ניצוצות המלכות בערך כל העולם, אזי בלע המות לנצח וייתי משיח, כך בפרטות אדם אחד נעשה מדת ימיו קומה אחת וכו':
 
 
-I received from my teachers and from *seforim* that each day’s prayers must have a different mystical intention. Thus, it says in the Talmud: “…if a person is able to say something new.”⁸⁹ 28b, 29b: “Rabbi Eliezer said, ‘If a person makes his prayers routine, they will not be heard… What does ‘routine’ mean? Rabbi Yosef said: ‘Whoever is not able to say something new in his prayers.’” This is because the essence of prayer is to extract the 288 sparks of the broken vessels, which is the mystery of raising the “feminine waters,” to Malchus, in order to reunite the wife to her husband.⁸⁹. This occurs when [extraneous] thoughts arise in one’s mind during prayer. A wise person knows how to extract the essence of these thoughts, which is the holy spark in the impure shells.
-For instance, if a person has lustful thoughts, which come from the side of *Chesed*, as it is written: “If a man takes his sister⁸⁹… it is a shameful thing (*Chesed*)”⁸⁹, in Aramaic, means “shameful.” The Baal Shem Tov, however, follows the Hebrew meaning of the word, which is “love,” or “kindness.” The underlying idea is that all desire, even the most illicit, has a root in holiness. However, as a result of the primordial Breaking of the Vessels, that emotion fell to an impure, material state. The task of man is to uplift all thoughts and emotions to their supernal root. (Leviticus 20:17), he should realize that this pleasure’s whole existence derives from the one holy spark within it, [How much greater, then, is the pleasure] of clinging to its root, where it is beyond limit. The same applies if a person has thoughts of idolatry, G-d forbid, or murder, which is from the left column.⁸⁹), and are the supernal root of emotions such as fear, anger and bloodthirstiness. However, it is dangerous to expound on this theme, and a wise person will be silent.
-Now, we see for ourselves that one day’s thoughts can never be like another’s. And so too, the prayers one formulates according to these thoughts. But for this, one needs a truly broad mind and tremendous concentration in order that his mouth and heart be aligned. This is not the case of one who prays by rote, each day the same. His mouth routinely utters the words, and his head bows automatically when he reaches “*Modim*.” His heart is absent, as Tosephos writes in the name of the Jerusalem Talmud: “We are grateful to the head that bows by itself at *Modim*.”⁸⁹ 16b.
-For this reason, it seems to me, there are ten types of prayer, which correspond to the ten qualities of *Malchus*,⁸⁹ the lowest Sefirah, contains within it a reflection of all the upper Sefiros. which is called “prayer” (*tefilah*) and is the last quality of *Malchus* – *Malchus* of *Malchus*. Now, each day of a person’s life, he must repair one spark of these ten qualities, until the very end of his life, when he repairs the last quality of *Malchus* and returns in perfect repentance to *Malchus-*prayer – each individual according to his level and his personal channel of influence. This is similar to the generation before the Moshiach, when the entire world will be repaired down to the “heels,” and all the sparks of the universal *Malchus* will ascend. Then “death will be swallowed up forever” (Isaiah 25:8), and the Moshiach will come. So too, the life of each individual is a complete structure.
+I received from my teachers and from *seforim* that each day’s prayers must have a different mystical intention. Thus, it says in the Talmud: “…if a person is able to say something new.”⁸⁹ This is because the essence of prayer is to extract the 288 sparks of the broken vessels, which is the mystery of raising the “feminine waters,” to Malchus, in order to reunite the wife to her husband.⁸⁹ This occurs when [extraneous] thoughts arise in one’s mind during prayer. A wise person knows how to extract the essence of these thoughts, which is the holy spark in the impure shells.
+For instance, if a person has lustful thoughts, which come from the side of *Chesed*, as it is written: “If a man takes his sister⁸⁹… it is a shameful thing (*Chesed*)”⁸⁹ (Leviticus 20:17), he should realize that this pleasure’s whole existence derives from the one holy spark within it, [How much greater, then, is the pleasure] of clinging to its root, where it is beyond limit. The same applies if a person has thoughts of idolatry, G-d forbid, or murder, which is from the left column.⁸⁹ However, it is dangerous to expound on this theme, and a wise person will be silent.
+Now, we see for ourselves that one day’s thoughts can never be like another’s. And so too, the prayers one formulates according to these thoughts. But for this, one needs a truly broad mind and tremendous concentration in order that his mouth and heart be aligned. This is not the case of one who prays by rote, each day the same. His mouth routinely utters the words, and his head bows automatically when he reaches “*Modim*.” His heart is absent, as Tosephos writes in the name of the Jerusalem Talmud: “We are grateful to the head that bows by itself at *Modim*.”⁸⁹
+For this reason, it seems to me, there are ten types of prayer, which correspond to the ten qualities of *Malchus*,⁸⁹ which is called “prayer” (*tefilah*) and is the last quality of *Malchus* – *Malchus* of *Malchus*. Now, each day of a person’s life, he must repair one spark of these ten qualities, until the very end of his life, when he repairs the last quality of *Malchus* and returns in perfect repentance to *Malchus-*prayer – each individual according to his level and his personal channel of influence. This is similar to the generation before the Moshiach, when the entire world will be repaired down to the “heels,” and all the sparks of the universal *Malchus* will ascend. Then “death will be swallowed up forever” (Isaiah 25:8), and the Moshiach will come. So too, the life of each individual is a complete structure.
 
 footnotes:
-⁸⁹ Berachos
-⁸⁹ The Shechinah with the Sefirah of Tiferes
+⁸⁹ Berachos 28b, 29b: “Rabbi Eliezer said, ‘If a person makes his prayers routine, they will not be heard… What does ‘routine’ mean? Rabbi Yosef said: ‘Whoever is not able to say something new in his prayers.’”
+⁸⁹ The Shechinah with the Sefirah of Tiferes.
 ⁸⁹ I.e., has incestuous relations with her.
-⁸⁹ According to most Biblical commentators, the word chesed
-⁸⁹ The Sefiros on the right-hand column of the Sefirotic chart are expansive, and are the root of human emotions, such as love, desire, and pleasure. The Sefiros of the left-hand column are contractive (Binah, Gevurah, Hod
-⁸⁹ Rosh Hashanah
-⁸⁹ Malchus,
+⁸⁹ According to most Biblical commentators, the word chesed, in Aramaic, means “shameful.” The Baal Shem Tov, however, follows the Hebrew meaning of the word, which is “love,” or “kindness.” The underlying idea is that all desire, even the most illicit, has a root in holiness. However, as a result of the primordial Breaking of the Vessels, that emotion fell to an impure, material state. The task of man is to uplift all thoughts and emotions to their supernal root.
+⁸⁹ The Sefiros on the right-hand column of the Sefirotic chart are expansive, and are the root of human emotions, such as love, desire, and pleasure. The Sefiros of the left-hand column are contractive (Binah, Gevurah, Hod), and are the supernal root of emotions such as fear, anger and bloodthirstiness.
+⁸⁹ Rosh Hashanah 16b.
+⁸⁹ Malchus, the lowest Sefirah, contains within it a reflection of all the upper Sefiros.
 
 
 ###### Ba'al Shem Tov, Noach 124:2
@@ -5983,10 +5982,10 @@ footnotes:
 ולפי זה ידע האדם שאין התפלה לצורך עצמו, כי אם צורך גבוה לתועלת השכינה וכמו שכתב האר"י, דאם מכוון לתועלת עצמו השכינה מקוננת עליו (איכה א') נתנני ה' בידי לא אוכל קום, ואם מכוון לתועלת השכינה מיד נענה, כמו שכתוב בתיקונים (תיקון י"ח דנ"ה ע"א) אם שכינתא תמן מיד פתחין ליה עיין בסוף ל"ג, וגם מבוקש האדם נכלל בבינה שהוא אם כל חי, וכל הנשמות הוא חלק השכינה וגם הוא נענה, אבל אם מכוון לשכינה כדי שיהיה הוא נענה גם כן נעשה מסך מבדיל, השם יתברך יאיר לנו לעבדו באמת ובתמים.
 
 
-Thus, a person should thus realize that prayer is not for his own sake, but for the sake a higher purpose – for the good of the Shechinah. The Arizal wrote that if a person prays for himself, the Shechinah laments over him: “G-d has delivered me into their hands; I am unable to rise” (Lamentations 1:14). But if he is concerned with the good of the Shechinah, he is answered immediately. Thus, it is written in the *Tikunei Zohar*: “If the Shechinah is there, they immediately open [the supernal gates] for him.”⁸⁹ p. 55a. See, also, the end of *Tikun* 33. Furthermore, his requests are included in *Binah*, which is the “mother of all living.” For all souls are part of the Shechinah, and he too will be answered.⁸⁹ However, if he prays for the Shechinah in order to be answered, he creates a barrier. May G-d enlighten us to serve him in truth and simplicity!
+Thus, a person should thus realize that prayer is not for his own sake, but for the sake a higher purpose – for the good of the Shechinah. The Arizal wrote that if a person prays for himself, the Shechinah laments over him: “G-d has delivered me into their hands; I am unable to rise” (Lamentations 1:14). But if he is concerned with the good of the Shechinah, he is answered immediately. Thus, it is written in the *Tikunei Zohar*: “If the Shechinah is there, they immediately open [the supernal gates] for him.”⁸⁹ Furthermore, his requests are included in *Binah*, which is the “mother of all living.” For all souls are part of the Shechinah, and he too will be answered.⁸⁹ However, if he prays for the Shechinah in order to be answered, he creates a barrier. May G-d enlighten us to serve him in truth and simplicity!
 
 footnotes:
-⁸⁹ Tikunei Zohar
+⁸⁹ Tikunei Zohar p. 55a. See, also, the end of Tikun 33.
 ⁸⁹ I.e. by praying for the benefit of the Divine Presence, he draws down goodness to everyone who needs the same thing that he is praying for, including himself, for all souls are offshoots of the Shechinah.
 
 
@@ -6024,19 +6023,18 @@ This is called the “Shechina quarrels with her husband.” It is enough of an 
 (דגל מחנה אפרים הפטורת תצא ד"ה רני)
 
 
-“Do not be like servants who serve their master in order to receive recompense; rather be like servants who serve their master not in order to receive recompense.”¹² 1:…
-There is another version of this statement: “be like servants who serve their master in order not to receive recompense.”¹³ I heard from my grandfather that both versions are correct, and reflect two different levels, one higher than the other. “Not in order to receive recompense,” is indeed the proper and great form of worship. Your intention in praying for something should be for the sake of G‑d.¹⁴, lit. “for the needs of the high one.” And it does not matter whether or not you receive the object of your prayers. Indeed, everything you do should be for the sake of G‑d, and not for your own pleasure at all.
+“Do not be like servants who serve their master in order to receive recompense; rather be like servants who serve their master not in order to receive recompense.”¹²
+There is another version of this statement: “be like servants who serve their master in order not to receive recompense.”¹³ I heard from my grandfather that both versions are correct, and reflect two different levels, one higher than the other. “Not in order to receive recompense,” is indeed the proper and great form of worship. Your intention in praying for something should be for the sake of G‑d.¹⁴ And it does not matter whether or not you receive the object of your prayers. Indeed, everything you do should be for the sake of G‑d, and not for your own pleasure at all.
 However, there is another, higher level. By way of example, a certain person has a deep and burning desire to speak with the king. The king issues a decree that anyone who presents him with a request will have it granted. When this person who longs to speak to the king presents his request, he is actually afraid that the king will fulfill it, and then he will have nothing more to talk to him about. He prefers, rather, that the king *not*fulfill his request, so that he has a reason to come before the king and speak to him again.
-This is the meaning of: “A prayer of the poor, when he faints, and pours out his words before G‑d” (Psalms 102:1). That is, his prayer itself is that he can pour out his words before G‑d. This is also alluded to in the Talmud, in the story of Shmuel HaKatan.¹⁵ 25b. Once, in a period of drought, Shmuel HaKatan declared a public fast. The rains fell that same day, although after sunset. (This was considered late, as another story in the gemara tells of the rain falling immediately in the morning.) The people assumed that it was because G‑d desired to hear the prayers of the congregation the entire day. Shmuel HaKatan, however, rejected this assumption.
-However, see the *Zohar* 2:15a: “Once, the world needed rain. Rabbi Eliezer came and decreed forty fasts, but the rain did not come. He prayed, but the rain did not come. Rabbi Akiva rose to pray. He said: ‘Who makes the wind blow,’ and the wind started to blow. ‘Who makes the rains fall,’ and the rains started to fall. Rabbi Eliezer became dejected. Rabbi Akiva looked in his face and stood before him. ‘I will tell you a parable,’ he said. ‘What is this like? Rabbi Eliezer is like the beloved of a king. The king is pleased when he comes before him, and does not grant him his request speedily, in order that he not leave him, for he is pleased to talk with him. But I am like a servant of the king that makes a request. He does not want me to enter the palace gates, and all the more so, to talk to him. Thus, the king says, “Fulfill his request quickly, and do not let him in.” Thus, Rabbi Eliezer is a beloved of the King, and I am a servant. The King wants to talk to [Rabbi Eliezer] the entire day, and not have him leave. But the King does not want me to enter the gates of the palace.’ Rabbi Eliezer was placated.”
+This is the meaning of: “A prayer of the poor, when he faints, and pours out his words before G‑d” (Psalms 102:1). That is, his prayer itself is that he can pour out his words before G‑d. This is also alluded to in the Talmud, in the story of Shmuel HaKatan.¹⁵
 This is the meaning of: “in order *not to* receive a reward.”
 *Degel Machane Ephraim*, *Haftarah Ki Setze*, s.v. “*Rani*”
 
 footnotes:
-¹² Pirkei Avos
+¹² Pirkei Avos 1:…
 ¹³ שלא על מנת לקבל פרס or על מנת שלא לקבל פרס.
-¹⁴ Tzorech gavo’ah
-¹⁵ Ta’anis
+¹⁴ Tzorech gavo’ah, lit. “for the needs of the high one.”
+¹⁵ Ta’anis 25b. Once, in a period of drought, Shmuel HaKatan declared a public fast. The rains fell that same day, although after sunset. (This was considered late, as another story in the gemara tells of the rain falling immediately in the morning.) The people assumed that it was because G‑d desired to hear the prayers of the congregation the entire day. Shmuel HaKatan, however, rejected this assumption. However, see the Zohar 2:15a: “Once, the world needed rain. Rabbi Eliezer came and decreed forty fasts, but the rain did not come. He prayed, but the rain did not come. Rabbi Akiva rose to pray. He said: ‘Who makes the wind blow,’ and the wind started to blow. ‘Who makes the rains fall,’ and the rains started to fall. Rabbi Eliezer became dejected. Rabbi Akiva looked in his face and stood before him. ‘I will tell you a parable,’ he said. ‘What is this like? Rabbi Eliezer is like the beloved of a king. The king is pleased when he comes before him, and does not grant him his request speedily, in order that he not leave him, for he is pleased to talk with him. But I am like a servant of the king that makes a request. He does not want me to enter the palace gates, and all the more so, to talk to him. Thus, the king says, “Fulfill his request quickly, and do not let him in.” Thus, Rabbi Eliezer is a beloved of the King, and I am a servant. The King wants to talk to [Rabbi Eliezer] the entire day, and not have him leave. But the King does not want me to enter the gates of the palace.’ Rabbi Eliezer was placated.”
 
 
 ###### Ba'al Shem Tov, Noach 126:1
@@ -6048,11 +6046,11 @@ footnotes:
 (צפנת פענח ר"פ שמוח ד"ב ע"ג)
 
 
-The Shechinah is called “prayer,” as it is written: “And I am prayer” (Psalms 109:4).⁸⁹) refers to the *Sefirah* of *Malchus*, the lowest of the *Sefiros* in the Divine structure, and paralleling the Shechinah, that dwells (*shochen*) within creation. When you pray, intent on uniting the Shechinah with her Husband, and don’t think of your own benefit, G-d forbid, for of this it is said: “The L-rd has delivered me into the hands of those I cannot withstand” (Lamentations 1:14). That is, if a person intents on his own material desires to be fulfilled through his prayers, he creates a division [between him and G-d], for he has brought materialism into a spiritual realm, and he will not be answered at all.
+The Shechinah is called “prayer,” as it is written: “And I am prayer” (Psalms 109:4).⁸⁹ When you pray, intent on uniting the Shechinah with her Husband, and don’t think of your own benefit, G-d forbid, for of this it is said: “The L-rd has delivered me into the hands of those I cannot withstand” (Lamentations 1:14). That is, if a person intents on his own material desires to be fulfilled through his prayers, he creates a division [between him and G-d], for he has brought materialism into a spiritual realm, and he will not be answered at all.
 *Tzafnah Paneach*, p. 2c
 
 footnotes:
-⁸⁹ The pronoun “I” (Ani
+⁸⁹ The pronoun “I” (Ani) refers to the Sefirah of Malchus, the lowest of the Sefiros in the Divine structure, and paralleling the Shechinah, that dwells (shochen) within creation.
 
 
 ###### Ba'al Shem Tov, Noach 127:1
@@ -6064,12 +6062,12 @@ footnotes:
 (בפ"י בסופו דקכ"ז ע"א).
 
 
-I heard from my Master about prayer in the Diaspora.⁸⁹, this should read “prayer during the week.” The main thing is faith. That is, to believe that G-d’s glory fills the entire world. Through this, you raise the feet of the Shechinah.
+I heard from my Master about prayer in the Diaspora.⁸⁹ The main thing is faith. That is, to believe that G-d’s glory fills the entire world. Through this, you raise the feet of the Shechinah.
 You should also believe that as soon as the words of prayer leave your mouth, your request is immediately answered. And if you wonder why, at times, you do not get what you asked for; the reason is because it is concealed from you.⁸⁹ For instance, your request may have been fulfilled on a universal level. And although you asked as an individual for the problem be alleviated, really, [the suffering] is for your own good, such as to cleanse you of your sins, etc. Whereas if you have in mind to be answered yourself, you have made physical your request, when it should be purely spiritual – for the sake of the Shechinah, and not for the sake of this world. Therefore, it became an obstruction.
 *Ben Poras Yosef*, p. 127a
 
 footnotes:
-⁸⁹ According to the editor of Sefer Baal Shem Tov
+⁸⁹ According to the editor of Sefer Baal Shem Tov, this should read “prayer during the week.”
 ⁸⁹ That is, the manner of its fulfillment is concealed from you.
 
 
@@ -6081,11 +6079,11 @@ footnotes:
 בבחינת תפלה זו, יש כמה בחינות זו למעלה מזו כאשר קבלתי מפי ספרים וסופרים, בחינה הפחותה, המתפלל לעצמו שיתוקן החסרון לעצמו, והוא בחינת מדרגת העולם וכמו שכתוב (ישעיהו מ׳:ו׳) כל בשר חציר וגו', כל חסד דעבדין לגרמוי עבדין וכו' (תקוני הזוהר תיקון ל') למעלה מזה המכוון לתקן למעלה חסרון השכינה, וממילא נתקן החסרון עצמו למטה בתיקון שרשו למעלה, כי הכל למעלה ולמטה אחדות אחד הוא, ועל כל פנים לא יכוון בתיקון למעלה וגם למטה לעצמו, כי הוי כמו קוצץ בנטיעות לעשות פירוד, כאשר שמעתי ממורי וזכרתי במקום אחר.
 
 
-There are many aspects of prayer, one higher than the other. On the lowest level, a person prays for his own needs. This is the level of the world, as it is written: “All flesh is grass, and all their goodness is like the flower of the field” (Isaiah 40:6), and “Their acts of kindness are only for themselves.”⁵⁴, *Tikun* 30, p.73b
+There are many aspects of prayer, one higher than the other. On the lowest level, a person prays for his own needs. This is the level of the world, as it is written: “All flesh is grass, and all their goodness is like the flower of the field” (Isaiah 40:6), and “Their acts of kindness are only for themselves.”⁵⁴
 The next higher level is to pray to fill a lack in the Shechinah. Indeed, by rectifying the supernal source, the deficiency below is also filled; for Above and below are one. However, you should not *intend* to repair both Above and below, for this is like “uprooting the shoots”⁵⁵ to create a division.
 
 footnotes:
-⁵⁴ Tikunei Zohar
+⁵⁴ Tikunei Zohar, Tikun 30, p.73b
 ⁵⁵ A Rabbinic term for heresy.
 
 
@@ -6127,16 +6125,16 @@ footnotes:
 שלשה ספרים נפתחים בראש השנה וכו' (ר"ה דט"ז ע"ב) ספרים, רצה לומר דיבורים, וצדיקים גמורים הם שכל דיבורם בדברי קדושה בתפלה ובתורה, הם לייחד הדיבור בעולם המחשבה, שבכל תפלה ודברי תורה צריך להאמין שמיחד בוודאי עולם הדיבור בעולם המחשבה, אם הוא בכוונה, ואף על פי שמתפלל ואין נותנים לו בקשתו מה שהוא מתפלל, עם כל זה באתערותא דלתתא שהוא מיחד עולם הדיבור בעולם המחשבה בזה הוא גורם למעלה גם כן כזה, ואלו בני אדם שכל כוונתם לייחד עולם הדיבור עם עולם המחשבה הם צדיקים גמורים, וזהו שאמרו רבותינו ז"ל (ברכות ד"ל ע"ב) אין עומדין להתפלל אלא מתוך כובד ראש, רצו לומר שיחשוב שמה שחסד לו [חסר למעלה גם כן] וכן בשלומו לא יפסיק, דהיינו כשמתפלל בכוונה אז הקדוש ברוך הוא מתפאר בעולם הדיבור, ובא ההתפארות בכל העולמות ונופל עליו גם כן התפארות, ויזהר שלא יבטל מהדבקות שיש לו, לחשוב בהתפארות שלו איך הוא מתפלל בכוונה גדולה:
 
 
-“Three books are opened on Rosh Hashana,”¹ 16b. meaning to say, “words.” For the completely righteous, all of their holy words, in prayer and Torah study, are to unite speech with the World of Thought. For you must believe that, if you have intention, you certainly unite the World of Speech with the World of Thought. Even though you pray and do not receive what you are requesting, nevertheless, the “lower arousal” of uniting the World of Speech to the World of Thought causes a parallel occurance above. Those people whose whole intention is to unite the World of Speech to the World of Thought are perfect Tzaddikim.
-This is as our Rabbis said: “One may not stand to pray except with a heavy head”² 30b. – meaning to say, that he should think that what you lack is also lacking Above. “And even if the king …. (inquires about your welfare, greets you) do not reply.”³ That is, when you pray with concentration, G-d takes pride from the World of Speech. This pride spreads though all the worlds, even to the one who is praying. You must be careful not to break your connetion to G-d, and to become proud of how you are praying with great concentration.
+“Three books are opened on Rosh Hashana,”¹ meaning to say, “words.” For the completely righteous, all of their holy words, in prayer and Torah study, are to unite speech with the World of Thought. For you must believe that, if you have intention, you certainly unite the World of Speech with the World of Thought. Even though you pray and do not receive what you are requesting, nevertheless, the “lower arousal” of uniting the World of Speech to the World of Thought causes a parallel occurance above. Those people whose whole intention is to unite the World of Speech to the World of Thought are perfect Tzaddikim.
+This is as our Rabbis said: “One may not stand to pray except with a heavy head”² – meaning to say, that he should think that what you lack is also lacking Above. “And even if the king …. (inquires about your welfare, greets you) do not reply.”³ That is, when you pray with concentration, G-d takes pride from the World of Speech. This pride spreads though all the worlds, even to the one who is praying. You must be careful not to break your connetion to G-d, and to become proud of how you are praying with great concentration.
 “Intermediaries” are those people who have in mind when they pray that G-d should fulfill their requests for their mundane needs. They are left hanging until Yom Kippur. That is, the “World of Thought” is called “Yom HaKippur.” He is left hanging until the thoughts – after the intentions of his heart. If his intentions were pure (for heaven) when he made his mundane request, in order that he should have time to sere G-d, he is also writen for life. For even with these intentions he united the World of Speech with the World of Thought.
-*Tzava’as HaRivash*, p. 15a⁴, *Rimzei Hagadot*, p. 65.130
+*Tzava’as HaRivash*, p. 15a⁴130
 
 footnotes:
-¹ “Three books are opened on Rosh Hashana. The Book of the Completely Wicked, the Book of the Completely Righteous, and the Book of the Intermediaries. Tzaddikim are immediately written and sealed for life, the wicked are immediately written and sealed for death, and the Intermediaries are left hanging until Yom HaKippur. If they are worthy, they are written for life, if not, they are written for death.” Rosh Hashana
-² I.e., amidst seriousness. Berachos
+¹ “Three books are opened on Rosh Hashana. The Book of the Completely Wicked, the Book of the Completely Righteous, and the Book of the Intermediaries. Tzaddikim are immediately written and sealed for life, the wicked are immediately written and sealed for death, and the Intermediaries are left hanging until Yom HaKippur. If they are worthy, they are written for life, if not, they are written for death.” Rosh Hashana 16b.
+² I.e., amidst seriousness. Berachos 30b.
 ³ ibid.
-⁴ See also Ohr Torah
+⁴ See also Ohr Torah, Rimzei Hagadot, p. 65.
 
 
 ###### Ba'al Shem Tov, Noach 129:2
@@ -6149,10 +6147,10 @@ footnotes:
 
 
 “Intermediaries” are those people who have in mind when they pray that G-d should fulfill their requests for their mundane needs. They are left hanging until Yom Kippur. That is, the “World of Thought” is called “Yom HaKippur.” He is left hanging until the thoughts – after the intentions of his heart. If his intentions were pure (for heaven) when he made his mundane request, in order that he should have time to sere G-d, he is also writen for life. For even with these intentions he united the World of Speech with the World of Thought.
-*Tzava’as HaRivash*, p. 15a⁴, *Rimzei Hagadot*, p. 65.130
+*Tzava’as HaRivash*, p. 15a⁴130
 
 footnotes:
-⁴ See also Ohr Torah
+⁴ See also Ohr Torah, Rimzei Hagadot, p. 65.
 
 
 ###### Ba'al Shem Tov, Noach 130:1
@@ -6165,12 +6163,12 @@ footnotes:
 
 
 When a person puts himself into his words, they testify on his behalf, but only so long as his whole intention is to join the World of Speech to the World of Thought. This is the meaning of the three books that are opened on Rosh Hashana. “Books” has the implication of “speech.” The words of Tzaddikim, whose whole intention is to unite the World of Speech with the World of Thought, are immediately inscribed for life. Meaning, they immediately become attached to G‑d to be alive.¹² The Intermediaries, who intend both to create this union and also that G‑d fulfill their requests, are left hanging until Yom HaKippur, when the World of Thought becomes revealed. Then every thought ascends, and their thoughts are also fulfilled.¹³
-*Kesser Shem Tov*, part 2, p. 4b¹⁴, p. 4d
+*Kesser Shem Tov*, part 2, p. 4b¹⁴
 
 footnotes:
 ¹² The Tzaddik’s words are united with G‑d, and are filled with life and vitality.
 ¹³ Apparently, this means that the essence of their thoughts, which is to unite with G‑d alone, is fulfilled.
-¹⁴ See also Likutey Amarim
+¹⁴ See also Likutey Amarim, p. 4d
 
 
 ###### Ba'al Shem Tov, Noach 131:1
@@ -6182,13 +6180,13 @@ footnotes:
 (ליקוטי אמרים די"ח ריש ע"ג, והוא בקיצור בכתר שם טוב ח"ב ד"כ ע"ד).
 
 
-A person must consider himself as nothing, forgetting himself completely and praying only for the good of the Shechinah. Then he can attain a level that transcends time – the world of thought, where everything is equal: life and death, ocean and land. This is the meaning of the Zohar: “‘Why do they cry to Me?’ (Exodus 14:15) – ‘to Me’ specifically, for the matter depends upon *Atik*.”⁵⁸ 2:48a. When the Jewish people stood before the Red Sea, they cried out to G‑d. G‑d responded to Moses: “Why do they cry out to Me. Speak to the Children of Israel and tell them to travel on.” The *Zohar* explains that their prayers were to a lower level of Divine manifesation – “to Me” – whereas the redemption depended upon the revelation of *Atik*, which is the most recondite level of Divinity, the place above all duality and difference. They had to abandon themselves completely and forget their own danger in order to enter the World of Thought, where everything is equal.⁵⁹ However, when a person is attached to this physical world, he is attached to the duality of good and evil; that is, the seven days of creation. How then can he rise above temporality, to absolute Oneness? So too, when he considers himself as something and prays for his own needs. Then, G‑d is unable to clothe Himself in him, for G‑d is infinite, and no vessel can contain Him. This is not the case if he considers himself as nothing.
-*Likutim Amarim*, p. 18c⁶⁰ II, p. 20d for a shorter version of this teaching.
+A person must consider himself as nothing, forgetting himself completely and praying only for the good of the Shechinah. Then he can attain a level that transcends time – the world of thought, where everything is equal: life and death, ocean and land. This is the meaning of the Zohar: “‘Why do they cry to Me?’ (Exodus 14:15) – ‘to Me’ specifically, for the matter depends upon *Atik*.”⁵⁸ They had to abandon themselves completely and forget their own danger in order to enter the World of Thought, where everything is equal.⁵⁹ However, when a person is attached to this physical world, he is attached to the duality of good and evil; that is, the seven days of creation. How then can he rise above temporality, to absolute Oneness? So too, when he considers himself as something and prays for his own needs. Then, G‑d is unable to clothe Himself in him, for G‑d is infinite, and no vessel can contain Him. This is not the case if he considers himself as nothing.
+*Likutim Amarim*, p. 18c⁶⁰
 
 footnotes:
-⁵⁸ Zohar
+⁵⁸ Zohar 2:48a. When the Jewish people stood before the Red Sea, they cried out to G‑d. G‑d responded to Moses: “Why do they cry out to Me. Speak to the Children of Israel and tell them to travel on.” The Zohar explains that their prayers were to a lower level of Divine manifesation – “to Me” – whereas the redemption depended upon the revelation of Atik, which is the most recondite level of Divinity, the place above all duality and difference.
 ⁵⁹ I.e., by transcending their own concerns and reaching the World of Thought, the sea turned into dry land, allowing them to pass though. Since on that level of oneness, everything is equal, land and sea, good and bad.
-⁶⁰ See Kesser Shem Tov
+⁶⁰ See Kesser Shem Tov II, p. 20d for a shorter version of this teaching.
 
 
 ###### Ba'al Shem Tov, Noach 132:1
@@ -6228,16 +6226,16 @@ Now, the king is best defined as a “poor man,” for he really does not have a
 (כתונת פסים דמ"ג ע"ב).
 
 
-Even though Rabbi Nechunia ben HaKaneh knew all the mystical intentions of prayer, he still prayed like a small child.³ This is because there are the two aspects of *avodas Hashem*, one on the left, when G-d pushes a person away, and the other on His right, which draws a person closer. This also relates to the *Tur’s* statement: “When you refer to G-d [by the Name] ‘Ado-nai,’ remember that He is L-rd over everything. At the same time, keep in mind the written meaning of the Tetragrammaton, that G-d is, was, and will be, and that He brings into existence all the worlds.”⁴, *Orach Chayim* 5.
+Even though Rabbi Nechunia ben HaKaneh knew all the mystical intentions of prayer, he still prayed like a small child.³ This is because there are the two aspects of *avodas Hashem*, one on the left, when G-d pushes a person away, and the other on His right, which draws a person closer. This also relates to the *Tur’s* statement: “When you refer to G-d [by the Name] ‘Ado-nai,’ remember that He is L-rd over everything. At the same time, keep in mind the written meaning of the Tetragrammaton, that G-d is, was, and will be, and that He brings into existence all the worlds.”⁴
 Thus, when you say the words “Blessed are You,” you should realize that G-d is right before you, and that His Name means “is, was, and will be." Indeed, there no greater pleasure than mentioning this Name and speaking to the King of the world face to face, as it is written: “Let him kiss me with the kisses of his mouth” (Song of Songs 1:2). This is called “His right hand will embrace me” (ibid. 2:6). On the other hand, if a person’s sins separate him from his Creator, so that when he says: “Blessed are You,” mundane thoughts enter his mind, making it him unable to concentrate, and causing him to lose the wondrous pleasure of “the kisses of his mouth,” this is called the “left hand” of the Holy One.
-Nevertheless, even when His left hand completely pushes a person away, it is only in order for His right hand to receive him in repentance.⁵, *Beshalach*, p. 47c: “I heard from my Master, that the pushing away of the left hand is done by G-d Himself, in order to draw a person closer with His right hand.” A wise person will realize that G-d Himself is there, even when His left hand rejects him. For when one person pushes another, he is right there. Therefore, he will lovingly accept this rejection, kiss it and be in great fear, knowing that this rejection is for the sake of bringing him even closer to G-d. For His right hand is outstretched to embrace the penitent.
+Nevertheless, even when His left hand completely pushes a person away, it is only in order for His right hand to receive him in repentance.⁵ A wise person will realize that G-d Himself is there, even when His left hand rejects him. For when one person pushes another, he is right there. Therefore, he will lovingly accept this rejection, kiss it and be in great fear, knowing that this rejection is for the sake of bringing him even closer to G-d. For His right hand is outstretched to embrace the penitent.
 So too, one should use the experience of externally generated fears to come to an inner fear [of G-d]. And from bad thoughts themselves, to understand [their inner point of goodness]. And even though G-d’s kisses are better than His rebuffs, nevertheless, do [as I have explained].
 *Ketones Passim*, p. 43b
 
 footnotes:
 ³ I.e. with simplicity.
-⁴ Tur
-⁵ See also, Tzafnah Paneach
+⁴ Tur, Orach Chayim 5.
+⁵ See also, Tzafnah Paneach, Beshalach, p. 47c: “I heard from my Master, that the pushing away of the left hand is done by G-d Himself, in order to draw a person closer with His right hand.”
 
 
 ###### Ba'al Shem Tov, Noach 135:1
@@ -6249,11 +6247,11 @@ footnotes:
 (תוי"י ר"פ וישב, דל"ב ע"א ויקהל דע"ה ע"ג).
 
 
-If a perfected individual⁶” – referring to a Tzadik. finds himself wasting time from Torah study or prayer, he should see this as G-d’s hand pushing him away in order to draw him nearer. This is the mystery of: “His left hand is under my head, and his write hand embraces me” (Song of Songs 2:6).
+If a perfected individual⁶ finds himself wasting time from Torah study or prayer, he should see this as G-d’s hand pushing him away in order to draw him nearer. This is the mystery of: “His left hand is under my head, and his write hand embraces me” (Song of Songs 2:6).
 *Toldos Yaakov Yosef*, *Vayeshev⁷*
 
 footnotes:
-⁶ “Adam sholem
+⁶ “Adam sholem” – referring to a Tzadik.
 ⁷ See also, idem, p. 75c.
 
 
@@ -6276,13 +6274,13 @@ footnotes:
 
 
 A person’s many sins cause him to become far from the service of G-d. Because in his lowliness, he does not believe that his prayers and Torah study draw Divine blessing into all the worlds, and that even the angels are nourished by his Torah and prayer. For if he believed this, he would serve G-d in joy and fear, and would be careful to say each letter and word properly. He would remember what it says: “When you lie between the sheepfolds (*sefasoyim*)” (Psalms 68:14) – that G-d watches a man’s lips (*sefasayim*), to kiss them when he says words of Torah and prayer in reverence and love. Who would not be filled with fear and dread upon realizing that the great and awesome King watches the lips of a man who is “despised and forsaken of men” (Isaiah 53:3)?
-This reflects our Sages’ statement: “The humility of Rabbi Zechariah caused the destruction of the Temple.”⁸ 56a. For a person should remember that he is a “ladder standing upon the earth, with his head reaching heaven” (Genesis 28:12), and that his every gesture, word, step and action makes its mark high above. Then, he will certainly be careful that all of his deeds are for the sake of G-d. This is not the case when a person thinks, “Am I really significant enough to damage or repair what is above and below. Are all of my deeds really recorded above?” This person will feel unaccountable for his deeds, saying “I will have peace” (Deuteronomy 29:18). But this is not true. Because through a person’s good deeds, he actually clings to G-d, as it is written: “And you shall go in His ways” (ibid. 29:9). By being compassionate below, he arouses the attribute of compassion in all the worlds above.
-This is as I wrote on the phrase: “Know what is above from you.”⁹ 2:1. That is, from you yourself, from the different emotions that you feel, know that *that* is what is above you.
+This reflects our Sages’ statement: “The humility of Rabbi Zechariah caused the destruction of the Temple.”⁸ For a person should remember that he is a “ladder standing upon the earth, with his head reaching heaven” (Genesis 28:12), and that his every gesture, word, step and action makes its mark high above. Then, he will certainly be careful that all of his deeds are for the sake of G-d. This is not the case when a person thinks, “Am I really significant enough to damage or repair what is above and below. Are all of my deeds really recorded above?” This person will feel unaccountable for his deeds, saying “I will have peace” (Deuteronomy 29:18). But this is not true. Because through a person’s good deeds, he actually clings to G-d, as it is written: “And you shall go in His ways” (ibid. 29:9). By being compassionate below, he arouses the attribute of compassion in all the worlds above.
+This is as I wrote on the phrase: “Know what is above from you.”⁹ That is, from you yourself, from the different emotions that you feel, know that *that* is what is above you.
 *Toldos Yaakov Yosef*, p. 181c-d
 
 footnotes:
-⁸ Gitten
-⁹ Pirkei Avos
+⁸ Gitten 56a.
+⁹ Pirkei Avos 2:1.
 
 
 ###### Ba'al Shem Tov, Noach 138:1
@@ -6324,14 +6322,14 @@ footnotes:
 (לק"י ד"ד ע"א, כש"ט ד"ב סע"ד).
 
 
-The reason we recite “For the sake of the unification of the Holy One and His Shechinah”⁷⁴ is to unite Tiferet to Malchus,⁷⁵ and *Imma* (Chochmah and Binah), which engenders Divine effluence in the world. so that the Holy One becomes proud⁷⁶” means “to boast about,” or “to take pride,” in something. of Malchus, which is the lowest level, the world of speech. For this level enlivens all the worlds, as it is written: “With the word of G‑d, the heavens were made” (Psalms 33:6), and “You give life to them all” (Nehemiah 9:6). G‑d’s words constantly enliven the worlds. When a person performs a commandment, the Holy One takes pride in Malchus; that is, in His speech which is within the worlds. Then the person brings Malchus to G‑d; that is, G‑d takes pride in the world of speech. This is the meaning of the union of the Holy One and his Shechinah – that G‑d should take pride in his Kingship that is within the worlds. And he should reveal His Kingship, so that everyone will recognize that He is the Ruler of the worlds. This is a great delight for the Holy One.
+The reason we recite “For the sake of the unification of the Holy One and His Shechinah”⁷⁴ is to unite Tiferet to Malchus,⁷⁵ so that the Holy One becomes proud⁷⁶ of Malchus, which is the lowest level, the world of speech. For this level enlivens all the worlds, as it is written: “With the word of G‑d, the heavens were made” (Psalms 33:6), and “You give life to them all” (Nehemiah 9:6). G‑d’s words constantly enliven the worlds. When a person performs a commandment, the Holy One takes pride in Malchus; that is, in His speech which is within the worlds. Then the person brings Malchus to G‑d; that is, G‑d takes pride in the world of speech. This is the meaning of the union of the Holy One and his Shechinah – that G‑d should take pride in his Kingship that is within the worlds. And he should reveal His Kingship, so that everyone will recognize that He is the Ruler of the worlds. This is a great delight for the Holy One.
 Now, [a revelation] of His Kingship is from our side. When we acknowledge His greatness and dominion, His trait of Malchus is complete, for “there is no King without a people.” On account of the people, His Kingship is revealed. This gives G‑d great pleasure.
 *Likutim Yikarim*, p. 4a
 
 footnotes:
 ⁷⁴ This formula was established by the Arizal to be recited before each prayer and the performance of mitzvos.
-⁷⁵ Literally, “Beauty” to “Kingship.” The union of Tiferet and Malchus is the principle mystical union achieved by our prayers and mitzvos. It brings about a higher union between Abba
-⁷⁶ The word Tiferet means splendor or beauty. Its conjugation “l’hitpa’er
+⁷⁵ Literally, “Beauty” to “Kingship.” The union of Tiferet and Malchus is the principle mystical union achieved by our prayers and mitzvos. It brings about a higher union between Abba and Imma (Chochmah and Binah), which engenders Divine effluence in the world.
+⁷⁶ The word Tiferet means splendor or beauty. Its conjugation “l’hitpa’er” means “to boast about,” or “to take pride,” in something.
 
 
 ###### Ba'al Shem Tov, Noach 141:1
@@ -6358,21 +6356,21 @@ However, one who has both these traits is the highest of all. That is, he relies
 (ליקוטים יקרים ד"ד ע"ג, וקצת מזה הוא בצוואת הריב"ש די"ט ע"ב)
 
 
-There is a reason why we say “*Hodu*”⁸⁹ between the Sacrificial Section and the Verses of Song,⁸⁹ and not in the middle of the Verses of Song.⁸⁹. For it is known that the Sacrificial Section is in [the world of] Asiyah, the Verses of Song is in Yetzirah, and the blessing “who forms light” is in Beriyah. This is the mystery of *Ophanayim*, *Chayos* and *Seraphim*.⁸⁹ In Asiyah they are called *Ophanayim*, from the word “wheel”⁸⁹ (pl. *Ophanayim*) is another word for “wheel.” (*galgal*), for these angels desire and clamor⁸⁹, literally, “roll over.” to be bound Above. They are also the mystery of the *nefesh*, which implies gain and addition, for they long to add greater [Divine] effluence and vitality to themselves. The angels in the world of Yetzirah are higher, and so a greater amount of supernal life reaches them. Thus, they are called *Chayos*.⁸⁹ Whereas, the angels of *Beriyah* are still higher, and are more aflame to bind themselves Above, and are thus called *Seraphim* (Fiery Angels).
-Now, a human being is a microcosm. When he wakes in the morning, he has no fear [of G‑d] at all. But when he recites the Sacrificial section, he purifies himself,⁸⁹ and is in the mystery of Asiyah. He is like an *Ophan* that yearns to move and bind itself to G‑d. And with what? With the Verses of Song. For in these verses, he experiences greater enthusiasm than in the Sacrificial section. However, before he comes to this great enthusiasm, he must start on a lower level. Therefore, it was established that *Hodu* be recited first, which is merely an assortment of verses, and not the Verses of Song themselves. But this helps him reach the Verses of Song with greater enthusiasm. Then he has more vitality; for enthusiasm is the *Chayos*.⁸⁹, which means life and vitality. And in [the blessing] “who forms light,” he will be even more enthusiastic, and will arrive at the level of the *Seraphim*.
-*Likutey Yikarim*, p. 4c⁸⁹, p. 19b.
+There is a reason why we say “*Hodu*”⁸⁹ between the Sacrificial Section and the Verses of Song,⁸⁹ and not in the middle of the Verses of Song.⁸⁹ For it is known that the Sacrificial Section is in [the world of] Asiyah, the Verses of Song is in Yetzirah, and the blessing “who forms light” is in Beriyah. This is the mystery of *Ophanayim*, *Chayos* and *Seraphim*.⁸⁹ In Asiyah they are called *Ophanayim*, from the word “wheel”⁸⁹ (*galgal*), for these angels desire and clamor⁸⁹ to be bound Above. They are also the mystery of the *nefesh*, which implies gain and addition, for they long to add greater [Divine] effluence and vitality to themselves. The angels in the world of Yetzirah are higher, and so a greater amount of supernal life reaches them. Thus, they are called *Chayos*.⁸⁹ Whereas, the angels of *Beriyah* are still higher, and are more aflame to bind themselves Above, and are thus called *Seraphim* (Fiery Angels).
+Now, a human being is a microcosm. When he wakes in the morning, he has no fear [of G‑d] at all. But when he recites the Sacrificial section, he purifies himself,⁸⁹ and is in the mystery of Asiyah. He is like an *Ophan* that yearns to move and bind itself to G‑d. And with what? With the Verses of Song. For in these verses, he experiences greater enthusiasm than in the Sacrificial section. However, before he comes to this great enthusiasm, he must start on a lower level. Therefore, it was established that *Hodu* be recited first, which is merely an assortment of verses, and not the Verses of Song themselves. But this helps him reach the Verses of Song with greater enthusiasm. Then he has more vitality; for enthusiasm is the *Chayos*.⁸⁹ And in [the blessing] “who forms light,” he will be even more enthusiastic, and will arrive at the level of the *Seraphim*.
+*Likutey Yikarim*, p. 4c⁸⁹
 
 footnotes:
 ⁸⁹ The section of the prayers beginning with Psalms 105:1: “O give thanks to G‑d, call upon His name; make His deeds known among the peoples.”
 ⁸⁹ In the morning prayers.
-⁸⁹ As had been the custom of European Jews before, the Baal Shem Tov, and still today in nusach ashkenaz
+⁸⁹ As had been the custom of European Jews before, the Baal Shem Tov, and still today in nusach ashkenaz.
 ⁸⁹ Various types of angels. See Ezekiel 1.
-⁸⁹ Ophan
-⁸⁹ Golalim
+⁸⁹ Ophan (pl. Ophanayim) is another word for “wheel.”
+⁸⁹ Golalim, literally, “roll over.”
 ⁸⁹ “Living creatures.”
 ⁸⁹ See Zohar 3:120b.
-⁸⁹ This word can also be read as chiyos
-⁸⁹ See also Tzava’as HaRivash
+⁸⁹ This word can also be read as chiyos, which means life and vitality.
+⁸⁹ See also Tzava’as HaRivash, p. 19b.
 
 
 ###### Ba'al Shem Tov, Noach 143:1
@@ -6397,11 +6395,11 @@ At the very least, you should be careful to recite *Keriyas Shema* twice a day w
 (צוואת הריב"ש ד"ד ע"ב)
 
 
-In the silent prayer (the *Amidah*) when you attach yourself Above, you will merit to be lifted even higher during that prayer, as our Rabbis have said: “When one comes to purify himself, they help him.”⁸⁹ 38b. Through this prayer, you merit for your thoughts to cling Above, and with this power, you can come to an even greater level – to cleave to the Supernal World even outside the time of prayer.
+In the silent prayer (the *Amidah*) when you attach yourself Above, you will merit to be lifted even higher during that prayer, as our Rabbis have said: “When one comes to purify himself, they help him.”⁸⁹ Through this prayer, you merit for your thoughts to cling Above, and with this power, you can come to an even greater level – to cleave to the Supernal World even outside the time of prayer.
 *Tzava’as HaRivash*, p. 4b
 
 footnotes:
-⁸⁹ Yoma
+⁸⁹ Yoma 38b.
 
 
 ###### Ba'al Shem Tov, Noach 145:1
@@ -6414,20 +6412,20 @@ footnotes:
 
 
 **“Blessed are You…”**
-[When you say] “blessed,” the *vav* bows down to the *hey*, “You,” the *yud* bows down to the *hey*.⁷⁷, “*atzilus d’arvit*” ch. 4:8-9. Meaning, the letter *vav*of the Tetragrammaton descends to the “lower” *hey*, and the letter *yud* descends to the “upper” *hey*, as will be explained below.
-The *yud* bowing to the *hey* refers to the cognizing mind,⁷⁸”), the Known (“*muskal*”), and the act of knowing (*sekhel*). (See Joseph Albo, *Sefer Ikkarim*, part 3, ch. 3). Interpreting these terms Kabbalistically, the Knower corresponds to the Sefirah of Chochmah, and the act of knowing to the Sefirah of Binah. The act of knowing is considered to be in potential in the Knower (i.e. before the cognitive process). Thus, Binah cannot grasp Chochmah, just as the act of knowing cannot grasp the knower, since it is included within it. Chochmah, which is inapprehensible to that which is below it. For the intellect, Binah, is not able to grasp Chochmah. The World of Thought⁷⁹ cannot be grasped in Chochmah, for it is hidden there. For example, a person plants a seed, which grows into a tree and bears fruit. Now, certainly, the entire tree was present in the seed, with all of its branches and fruit, for everything came out of it. It was there at the beginning, hidden within the seed. However, being greatly concealed, it was impossible to distinguish where the branches and fruit were.
+[When you say] “blessed,” the *vav* bows down to the *hey*, “You,” the *yud* bows down to the *hey*.⁷⁷
+The *yud* bowing to the *hey* refers to the cognizing mind,⁷⁸ Chochmah, which is inapprehensible to that which is below it. For the intellect, Binah, is not able to grasp Chochmah. The World of Thought⁷⁹ cannot be grasped in Chochmah, for it is hidden there. For example, a person plants a seed, which grows into a tree and bears fruit. Now, certainly, the entire tree was present in the seed, with all of its branches and fruit, for everything came out of it. It was there at the beginning, hidden within the seed. However, being greatly concealed, it was impossible to distinguish where the branches and fruit were.
 The same applies here. Chochmah is the primordial hyle⁸⁰ that contains all the aspects of the intellect, which is thought, as well as love, fear and all the [emotions]. However, the specific details of thought are concealed there, for everything is in complete unity. Only in Binah does thought become revealed to manifest in one way or another.
-Now, the principle is: “From my flesh I will behold G‑d” (Job 19:26).⁸¹ When a person wants to have children, he marries a wife. At first, the idea of marrying and having children was only in his mind. This is called Binah, the World of Beriyah, the World of Thought. This is what our Rabbis said: “Israel ascended in thought [first].”⁸² 1:24a. Meaning, G‑d thought about the pleasure he would have from Israel’s being in the world, and in light of this, created the worlds. Speech enlivens the worlds, and is called the “wife.” And from this is born children, which are the good deeds performed. G‑d takes delight in this. When a person bends his head,⁸³ prayer. he causes a “lower arousal” that initiates a higher one, and draws the *yud* to the *hey*. That is, the cognizing mind to the Intellect, Binah. And when he says “Blessed,” he draws the *vav* to the *hey*, that is, Tiferet to Malchus, so that G‑d takes pride in the lowest levels, Malchus, which is the speech within the worlds enlivening them.
+Now, the principle is: “From my flesh I will behold G‑d” (Job 19:26).⁸¹ When a person wants to have children, he marries a wife. At first, the idea of marrying and having children was only in his mind. This is called Binah, the World of Beriyah, the World of Thought. This is what our Rabbis said: “Israel ascended in thought [first].”⁸² Meaning, G‑d thought about the pleasure he would have from Israel’s being in the world, and in light of this, created the worlds. Speech enlivens the worlds, and is called the “wife.” And from this is born children, which are the good deeds performed. G‑d takes delight in this. When a person bends his head,⁸³ he causes a “lower arousal” that initiates a higher one, and draws the *yud* to the *hey*. That is, the cognizing mind to the Intellect, Binah. And when he says “Blessed,” he draws the *vav* to the *hey*, that is, Tiferet to Malchus, so that G‑d takes pride in the lowest levels, Malchus, which is the speech within the worlds enlivening them.
 *Likutim Yikarim*, p. 4a
 
 footnotes:
-⁷⁷ Mishnas Chasidim
-⁷⁸ The Baal Shem Tov makes use here of classic philosophical distinction between the Knower (“maskil
+⁷⁷ Mishnas Chasidim, “atzilus d’arvit” ch. 4:8-9. Meaning, the letter vav of the Tetragrammaton descends to the “lower” hey, and the letter yud descends to the “upper” hey, as will be explained below.
+⁷⁸ The Baal Shem Tov makes use here of classic philosophical distinction between the Knower (“maskil”), the Known (“muskal”), and the act of knowing (sekhel). (See Joseph Albo, Sefer Ikkarim, part 3, ch. 3). Interpreting these terms Kabbalistically, the Knower corresponds to the Sefirah of Chochmah, and the act of knowing to the Sefirah of Binah. The act of knowing is considered to be in potential in the Knower (i.e. before the cognitive process). Thus, Binah cannot grasp Chochmah, just as the act of knowing cannot grasp the knower, since it is included within it.
 ⁷⁹ Binah. Chochmah is the World of Silence.
 ⁸⁰ The primordial, undifferentiated matter from which the universe was created.
 ⁸¹ That is, from human physical and psychological processes, the workings of the upper worlds can be inferred.
-⁸² Zohar
-⁸³ At the word “Blessed” in the Amidah
+⁸² Zohar 1:24a.
+⁸³ At the word “Blessed” in the Amidah prayer.
 
 
 ###### Ba'al Shem Tov, Noach 146:1
@@ -6441,13 +6439,13 @@ footnotes:
 
 ***Ein k’Elokeinu . . . Mi k’Elokeinu . . . Nodeh l’Elokeinu . . . Atah Hu Elokeinu . . .***¹⁰
 **There is none like our G-d** – This is in the world of Asiyah, which is like a book about which it is impossible to err.
-**Who is like our G-d?** – This is in Yetzirah, where it is possible to err, G-d forbid, like Acher erred when he saw Metatron.¹¹ 15a. The Talmud relates how the Sage Elisha ben Abuya, during a mystical ascent, saw the archangel Metatron and mistook him for an autonomous heavenly power. This led to his apostasy. Afterward, he was called *Acher*, which means “Other,” for he had changed completely. However, I do not err because “Who is like our G-d!”
+**Who is like our G-d?** – This is in Yetzirah, where it is possible to err, G-d forbid, like Acher erred when he saw Metatron.¹¹ However, I do not err because “Who is like our G-d!”
 **Let us acknowledge our G-d** – This is in Beriyah, where it is impossible to err due to its closeness to Atzilus, and in Atzilus one speaks directly: **You are our G-d**.
 *Kesser Shem Tov*, p. 19c; *Likutey Yikarim*, p. 5a
 
 footnotes:
 ¹⁰ From the conclusion of the morning prayers.
-¹¹ Ta’anis
+¹¹ Ta’anis 15a. The Talmud relates how the Sage Elisha ben Abuya, during a mystical ascent, saw the archangel Metatron and mistook him for an autonomous heavenly power. This led to his apostasy. Afterward, he was called Acher, which means “Other,” for he had changed completely.
 
 
 ###### Ba'al Shem Tov, Noach 147:1
@@ -6459,12 +6457,12 @@ footnotes:
 (תוי"י קדושים דק"ט ע"ד).
 
 
-**You are He, our G-d⁶”**
+**You are He, our G-d⁶**
 At first, one addresses G-d directly (“You”), and then in an indirect, concealed way (“He”). Because if a person imagines that he is clinging to G-d, and that he stands before Him, then he is really far off. But, if he thinks that he is far, then he is close. Thus, the one who thinks “You,” is really [on the level of] “He,” but when one thinks “He,” then [He is] “our G-d.”
 *Toldos Yaakov Yosef, Kedoshim*, p. 109d
 
 footnotes:
-⁶ From the end of the morning prayers: “Ein k’Elokeinu… Atah Hu, Elokeinu, Atah Hu, Adoneinu, Atah Hu Malcheinu, Atah Hu, Moshienu.
+⁶ From the end of the morning prayers: “Ein k’Elokeinu… Atah Hu, Elokeinu, Atah Hu, Adoneinu, Atah Hu Malcheinu, Atah Hu, Moshienu.”
 
 
 ###### Ba'al Shem Tov, Noach 148:1
@@ -6518,16 +6516,16 @@ The Baal Shem Tov was very strict about saying “Blessed is G‑d forever, amen
 (תוי"י פ' שלח דקמ"ט ע"א)
 
 
-I heard [a teaching] from my Master on the subject of bridal adornments. That is, a bride is bedecked in various garments to make her desirable for marital union. At the time of union, however, “they remove their garments in physical intimacy.”⁶⁴, 66.
-Now, “from my flesh, I shall behold G‑d.”⁶⁵ Prayer is the Shechinah, the Supernal Bride, and the Tzaddik is the bridesmaid. When he prays from the depths of his heart, he unites prayer, the Bride, with the G‑d of Israel. This is the supernal union. Therefore, before the union, he must bedeck the bride with many adornments. However, he needs to know which garments are the proper ones. For, as is known, the Tzaddik is like the fruit and the wicked are like the “garment” or chaff. Now, it is against nature for fruit to grow without chaff, except in the future era, when: “the Land of Israel will put forth pastries and clothing.”⁶⁶ 111b. Now, however, is a time when “one man rules over another to his detriment” (Ecclesiastes 8:9), that is, to his *own* detriment; i.e. to remove the spark of holiness that enlivens them.⁶⁷
+I heard [a teaching] from my Master on the subject of bridal adornments. That is, a bride is bedecked in various garments to make her desirable for marital union. At the time of union, however, “they remove their garments in physical intimacy.”⁶⁴
+Now, “from my flesh, I shall behold G‑d.”⁶⁵ Prayer is the Shechinah, the Supernal Bride, and the Tzaddik is the bridesmaid. When he prays from the depths of his heart, he unites prayer, the Bride, with the G‑d of Israel. This is the supernal union. Therefore, before the union, he must bedeck the bride with many adornments. However, he needs to know which garments are the proper ones. For, as is known, the Tzaddik is like the fruit and the wicked are like the “garment” or chaff. Now, it is against nature for fruit to grow without chaff, except in the future era, when: “the Land of Israel will put forth pastries and clothing.”⁶⁶ Now, however, is a time when “one man rules over another to his detriment” (Ecclesiastes 8:9), that is, to his *own* detriment; i.e. to remove the spark of holiness that enlivens them.⁶⁷
 And as we said above, the wicked is considered the “narrow garment” on the Tzaddik, in order that the cry out from the constriction. Thus, the wicked is an adornment of the Shechinah, for he causes the Tzaddik to pray from the narrowness, and brings about a union between the Bride and her Beloved. Then, when the union is made, the garments are removed, “and all the workers of iniquity will be dispersed” (Psalms 92:10).
 This is what the Baal Shem Tov said, if not his exact words.
 *Toldos Yaakov Yosef*, p. 149a
 
 footnotes:
-⁶⁴ Tikunei Zohar
+⁶⁴ Tikunei Zohar, 66.
 ⁶⁵ Job 19:26. Meaning, from the various aspects of human life – actions, emotions, cognitive processes – one can discern the workings of the Supernal Worlds.
-⁶⁶ Kesuvos
+⁶⁶ Kesuvos 111b.
 ⁶⁷ That is, the wicked are like the chaff surrounding a kernel, or a tight garment constraining the Tzaddik. This is to their own detriment, however, since it causes the Tzaddik to cry out to G‑d, which brings about a union between prayer and the Holy One. And in the moment of union, all the garments fall away.
 
 
@@ -6540,11 +6538,11 @@ footnotes:
 
 
 **Hear me, pursuers of righteousness, you who seek G‑d. Look at the rock from where you were hewn, the pit from where you were dug. Look at Abraham your father, and Sarah who bore you. He was one alone when I called him, and I blessed him and made him many.** (Isaiah 51:1)
-“Pursuers of righteousness” – these are they who run after faith, who are surely pursuers of righteousness. They are the seekers of G‑d. If you want to know faith and to be attached to this righteousness, do not look at it yourself, as do others, and cause themselves to die. Rather, look at the rock from where you were hewn.⁶⁸ 3:222b.
+“Pursuers of righteousness” – these are they who run after faith, who are surely pursuers of righteousness. They are the seekers of G‑d. If you want to know faith and to be attached to this righteousness, do not look at it yourself, as do others, and cause themselves to die. Rather, look at the rock from where you were hewn.⁶⁸
 I heard from my Master that this passage contains a central principle in the service of G‑d. However, I have forgotten all of what he said. Still, a little bit can be offered, although I don’t know it is at all what he said or not. May G‑d save me from mistakes!
 
 footnotes:
-⁶⁸ Zohar
+⁶⁸ Zohar 3:222b.
 
 
 ###### Ba'al Shem Tov, Noach 152:2
@@ -6574,14 +6572,14 @@ footnotes:
 
 
 **Hear me, pursuers of righteousness, you who seek G‑d. Look at the rock from where you were hewn, the pit from where you were dug. Look at Abraham your father, and Sarah who bore you. He was one alone when I called him, and I blessed him and made him many.** (Isaiah 51:1)
-Now, the lowest level is called “*Malchus*” by itself, which is not the case when the Shechinah is united with the Holy One during a person’s prayers, by realizing that the Shechinah herself prays to G‑d [through him]. Then he is attached to Life. For *Zeir Anpin*is called “Life,” which is not the case of *Malchus*, which is called “her feet drag down to death (Proverbs 5:5).⁸⁹ (literally, the “Small Countenance”) is the *Sefirotic* configuration from *Chesed* to *Yesod*. It is also known by the term “the Holy One.” The union of *Zeir Anpin*and*Malchus*, the Holy One and the Shechinah*,* creates a chain reaction that draws down new spiritual light from the G-dhead. But when *Malchus* is united by means of *Yesod*, the Tzaddik, who is called “Life,” then this person is also attached to life. This is what is written: “Hear me, pursuers of righteousness, you who seek G‑d” (Isaiah 51:1). Do not look at *Malchus* alone, as does the rest of the world, who pray from themselves,⁸⁹ by itself, divorced from its connection with *Zeir Anpin*. save the occassional pious person who is kind to his Creator.⁸⁹ 3:281a. Thus it says: “Pursuers of justice, who search for G‑d.” These are the righteous, the messengers of the Shechinah. It is as though they beseech G‑d for righteousness’s sake, to unite the Shechinah with the Holy One. This is the meaning of: “Look at the rock from where you were hewn, the pit from where you were dug.”
+Now, the lowest level is called “*Malchus*” by itself, which is not the case when the Shechinah is united with the Holy One during a person’s prayers, by realizing that the Shechinah herself prays to G‑d [through him]. Then he is attached to Life. For *Zeir Anpin*is called “Life,” which is not the case of *Malchus*, which is called “her feet drag down to death (Proverbs 5:5).⁸⁹ But when *Malchus* is united by means of *Yesod*, the Tzaddik, who is called “Life,” then this person is also attached to life. This is what is written: “Hear me, pursuers of righteousness, you who seek G‑d” (Isaiah 51:1). Do not look at *Malchus* alone, as does the rest of the world, who pray from themselves,⁸⁹ save the occassional pious person who is kind to his Creator.⁸⁹ Thus it says: “Pursuers of justice, who search for G‑d.” These are the righteous, the messengers of the Shechinah. It is as though they beseech G‑d for righteousness’s sake, to unite the Shechinah with the Holy One. This is the meaning of: “Look at the rock from where you were hewn, the pit from where you were dug.”
 Understand this!
 *Toldos Yaakov Yosef*, p. 100d
 
 footnotes:
-⁸⁹ Zeir Anpin
-⁸⁹ I.e. praying for one’s personal needs is like praying for Malchus
-⁸⁹ See Zohar
+⁸⁹ Zeir Anpin (literally, the “Small Countenance”) is the Sefirotic configuration from Chesed to Yesod. It is also known by the term “the Holy One.” The union of Zeir Anpin and Malchus, the Holy One and the Shechinah, creates a chain reaction that draws down new spiritual light from the G-dhead.
+⁸⁹ I.e. praying for one’s personal needs is like praying for Malchus by itself, divorced from its connection with Zeir Anpin.
+⁸⁹ See Zohar 3:281a.
 
 
 ###### Ba'al Shem Tov, Noach 153:1
@@ -6593,13 +6591,13 @@ footnotes:
 (תוי"י פ' בשלח דנ"ג ע"ב).
 
 
-A wise and intelligent person will realize that any pain he experiences is the pain of the Divine Presence, as the Talmud says: “When a person suffers, what does the Shechinah say? ‘May head hurts me! My arm hurts me!’”⁶²46a.
-He should pray to alleviate the suffering of the Shechinah, and as a result, his own suffering will abate by itself.⁶³ (*parashas Vayeshev*) writes: I heard in the name of the Baal Shem Tov that prayer even affects the Holy One, if such a thing could be said. Because when even the sinners of Israel suffer, the Shechinah declares: “My head hurts me….” Because G-d’s intention in creating the world was in order to bestow goodness upon the creation, for He desires loving-kindness. It turns out that prayer is really for a supernal need – that G-d’s will to bestow upon creation should be fulfilled. This was the trait of Nachum Ish Gamzu (See *Ta’anis* 21a), who understood that there was a hidden goodness in all that happened to him, for evil does not issue forth from G-d. That goodness is presently concealed, in the aspect of ‘Smallness.’ But through his faith in this, and by saying ‘This is also for the good (*gamzu l’tova*),’ the hidden goodness became activated and revealed, attaining a state of “Largeness.’
+A wise and intelligent person will realize that any pain he experiences is the pain of the Divine Presence, as the Talmud says: “When a person suffers, what does the Shechinah say? ‘May head hurts me! My arm hurts me!’”⁶²
+He should pray to alleviate the suffering of the Shechinah, and as a result, his own suffering will abate by itself.⁶³
 *Toldos Yaakov Yosef, Beshalach*
 
 footnotes:
-⁶² Sanhedrin
-⁶³ The Chasidic work Teshuos Chen
+⁶² Sanhedrin 46a.
+⁶³ The Chasidic work Teshuos Chen (parashas Vayeshev) writes: I heard in the name of the Baal Shem Tov that prayer even affects the Holy One, if such a thing could be said. Because when even the sinners of Israel suffer, the Shechinah declares: “My head hurts me….” Because G-d’s intention in creating the world was in order to bestow goodness upon the creation, for He desires loving-kindness. It turns out that prayer is really for a supernal need – that G-d’s will to bestow upon creation should be fulfilled. This was the trait of Nachum Ish Gamzu (See Ta’anis 21a), who understood that there was a hidden goodness in all that happened to him, for evil does not issue forth from G-d. That goodness is presently concealed, in the aspect of ‘Smallness.’ But through his faith in this, and by saying ‘This is also for the good (gamzu l’tova),’ the hidden goodness became activated and revealed, attaining a state of “Largeness.’
 
 
 ###### Ba'al Shem Tov, Noach 154:1
@@ -6653,15 +6651,14 @@ footnotes:
 שמעתי בשם מורי איך יתפלל על שונאו, והתועלת הוא זה, כי (משלי כ״ד:ט״ז) שבע יפול צדיק וקם, רצה לומר בזיי"ן ספירות נתגלגל נר"ן שלו, דהיינו נפש הם עבדים והבהמות שלו, ורוח היא אשתו, והדיבור הוא גם כן זווג שבפה נקרא אשתו, שאמרו חכמינו ז"ל (יבמות דס"ג ע"א) זכה עזר לא זכה כנגדו, דהיינו כשפגם בדיבורו כמו לשון הרע וכיוצא, מזה נעשו אנשים שונאיו המדברים עליו, הנשמה ממוח והם בניו, ופגם שבמוח במחשבה, גורם שיש לו צער מבניו, ובנפש גם כן, אם פגם במעשיו ובעובדא, גורם לו צער מעבדיו ובהמתו. ובכל הספירות יכול להעלות נר"ן, מה שאין כן בספירה שביעית הוא במלכות, ומשם יונקים הקליפות נגה, קשה לו להעלות נר"ן משם, נמצא שונאיו שבאו על ידי פגם הדיבור, צריך לתקנם להעלותם על ידי דיבורי התפלה, ובאם לאו שדוחה אותן, נעשו יותר שונאים על ידי עבייות וחומרייות, לכך (משלי י״ז:כ״ו) גם ענוש לצדיק לא טוב כי הוא רוחו של צדיק עצמו, לכך צריך להתפלל על שונאיו לתקנם ולהעלותם, ועל ידי התפלה נמתק בשורשה, ומוציא מהם רוחו, ומה שנשאר בהם הם כלים מאליהם, ישמע חכם ויוסיף לקח, ודפח"ח .
 
 
-I heard from my Master (the Baal Shem Tov) how to pray for one’s enemies, and the benefit that comes from doing so. It is written: “A Tzaddik falls seven times and rises” (Proverbs 24:16). Meaning, the *nefesh*, *ruach* and *neshama* of the Tzaddik are incarnated in the seven [lower] Sefiros.⁸⁹ and *Malchus*. That is, his *nefesh* is his servants and livestock.⁸⁹ is the lowest of the souls, corresponding to the world of *Asiyah* – Action, and is manifest as the basic life energy. This is personified by one’s servants and animals. Furthermore, the Divine Name that corresponds to the *nefesh*is *B’an* (ב”ן), which has the same numerical value as the word “beast” (*behemah*).
-Although the Baal Shem Tov has just stated that the Tzaddik’s soul is incarnated in the Sefiros, he apparently means physical objects that *correspond* to the Sefiros above, as he subsequently explains. This reflects a cardinal teaching of the Baal Shem Tov that a person’s soul is not merely located in his body, but extends outward to be found in everything he possesses. His *ruach* is his wife. Speech, too, is a union in the mouth, and is also referred to as his wife. Thus, the Sages said: “If he is worthy, she is a helper. If he is unworthy, she is against him.”⁸⁹ 63a, on Genesis 2:18: “And G‑d said, ‘It is not good for man to be alone. I will make a helper against him’” (*ezer-kenegdo*). That is, if he blemishes his power of speech, such as by speaking gossip and slander, he creates enemies who will speak against him.
+I heard from my Master (the Baal Shem Tov) how to pray for one’s enemies, and the benefit that comes from doing so. It is written: “A Tzaddik falls seven times and rises” (Proverbs 24:16). Meaning, the *nefesh*, *ruach* and *neshama* of the Tzaddik are incarnated in the seven [lower] Sefiros.⁸⁹ That is, his *nefesh* is his servants and livestock.⁸⁹ His *ruach* is his wife. Speech, too, is a union in the mouth, and is also referred to as his wife. Thus, the Sages said: “If he is worthy, she is a helper. If he is unworthy, she is against him.”⁸⁹ That is, if he blemishes his power of speech, such as by speaking gossip and slander, he creates enemies who will speak against him.
 The *neshama*, which is in the mind, is his children, so that by blemishing one’s thoughts, he suffers from his children. The same, too, of his *nefesh*. If he ruins his deeds, he will suffer from his servants and livestock.
 It is possible to elevate the *nefesh*, *ruach*, and *neshama* in all the Sefiros, except for the seventh Sefirah, which is Malchus. For the *kelipat nogah* leeches onto there, making it is difficult to uplift the parts of the soul from there. Therefore, a person’s enemies that come from a blemish in speech must be fixed and uplifted through words of prayer, for if he pushes them away, they will hate him more due to their denseness and physicality.⁸⁹ Therefore, “for a Tzaddik to punish is not good”⁸⁹ (Proverbs 17:26), for a Tzaddik’s enemies are his very spirit. Rather, one must pray for one’s enemies, to fix and uplift them. And through means of prayer, they are sweetened in their root, he removes their spirit from them, and what remains vanishes by itself. “May a wise man hear, and add understanding!” (Proverbs 1:5).
 
 footnotes:
-⁸⁹ Chesed, Gevurah, Tiferet, Netzach, Hod, Yesod
-⁸⁹ The nefesh
-⁸⁹ Yevamot
+⁸⁹ Chesed, Gevurah, Tiferet, Netzach, Hod, Yesod and Malchus.
+⁸⁹ The nefesh is the lowest of the souls, corresponding to the world of Asiyah – Action, and is manifest as the basic life energy. This is personified by one’s servants and animals. Furthermore, the Divine Name that corresponds to the nefesh is B’an (ב”ן), which has the same numerical value as the word “beast” (behemah). Although the Baal Shem Tov has just stated that the Tzaddik’s soul is incarnated in the Sefiros, he apparently means physical objects that correspond to the Sefiros above, as he subsequently explains. This reflects a cardinal teaching of the Baal Shem Tov that a person’s soul is not merely located in his body, but extends outward to be found in everything he possesses.
+⁸⁹ Yevamot 63a, on Genesis 2:18: “And G‑d said, ‘It is not good for man to be alone. I will make a helper against him’” (ezer-kenegdo).
 ⁸⁹ That is, the only way to defeat one’s enemies is by realizing that they are a part of one’s own soul, haven been created by one’s own misdeeds. By uplifting them, they are repaired. But if a person pushes his enemies away, he only casts them deeper into corporeality and further from spirituality, and so they will hate him even more.
 ⁸⁹ This is a Chasidic interpretation of the verse. The literal meaning is: “even punishment for the Tzaddik is not good” – i.e. it is not good for a Tzaddik to receive punishment.
 
@@ -6675,11 +6672,11 @@ footnotes:
 (בן פורת יוסף בסופו דקכ"ו ע"ד)
 
 
-This was the greatness of Moses, who uplifted and rectified his speech. At first, they were the flocks that he tended,⁸⁹-soul, which was first incarnated in his flock, and later, in his students. and then they were reincarnated as his students, to whom he gave the Torah and studied with.
+This was the greatness of Moses, who uplifted and rectified his speech. At first, they were the flocks that he tended,⁸⁹ and then they were reincarnated as his students, to whom he gave the Torah and studied with.
 *Ben Poras Yosef*, p. 126d
 
 footnotes:
-⁸⁹ Apparently, the Baal Shem Tov is now speaking about Moses’ nefesh
+⁸⁹ Apparently, the Baal Shem Tov is now speaking about Moses’ nefesh-soul, which was first incarnated in his flock, and later, in his students.
 
 
 ###### Ba'al Shem Tov, Noach 158:1
@@ -6691,23 +6688,23 @@ footnotes:
 (תוי"י פ' לך די"ז ע"ג).
 
 
-I heard from my Master that a person’s *nefesh*, *ruach*, and *neshama* are embodied in the seven [lower] Sefiros, and that his *nefesh* corresponds to his servants and livestock.² and *neshama* (the other two, *chaya* and *yechida*, are considered to surround a person from without). They correspond to a person’s physical, emotional and mental faculties. The *nefesh*, being the lowest, corresponds to those things that are most material in relationship to a person, in this case, his servants and livestock. If he blemishes his *nefesh –* his actions – then his servants and animals will cause him pain.
-The *ruach* – the “speaking spirit”³). – is his power of speech. If he damages his speech with slander, gossip and the like, it becomes people who will abuse him, and gossip about him. “Speech” also corresponds to marital union, as our Sages have said: “he sees her speaking.”⁴ 13a. The Mishnah states: “They [the court] saw [an unmarried woman] speaking with someone.” In the Gemara, Rav Assi explains that this is a euphemism for sexual relations. Therefore, one’s wife is also his *ruach* – “if he is worthy, she is a helper, if not, she opposes him.”⁵
+I heard from my Master that a person’s *nefesh*, *ruach*, and *neshama* are embodied in the seven [lower] Sefiros, and that his *nefesh* corresponds to his servants and livestock.² If he blemishes his *nefesh –* his actions – then his servants and animals will cause him pain.
+The *ruach* – the “speaking spirit”³ – is his power of speech. If he damages his speech with slander, gossip and the like, it becomes people who will abuse him, and gossip about him. “Speech” also corresponds to marital union, as our Sages have said: “he sees her speaking.”⁴ Therefore, one’s wife is also his *ruach* – “if he is worthy, she is a helper, if not, she opposes him.”⁵
 The *neshama* dwells in the mind, where the sperm originates.⁶ Thus, it corresponds to his children. If he blemishes his thoughts, he will suffer from his children.
 Now, it is possible to elevate the *nefesh*, *ruach*, and *neshama* from all the Sefiros. However, as the *kelipas* *nogah* attaches itself to the seventh Sefirah of Malchus, it is very difficult to elevate the parts of one’s soul from there.
-All this teaches us that a person’s enemies come from his own blemished speech, and that he must elevate and repair his speech with words of prayer. He should pray that his enemies repent and be rectified, as in the story of Rabbi Meir and Beruria: “Let the sins be erased, but not the sinners.”⁷ 10a. That Talmud relates that Rabbi Meir had a neighbor who was an apostate, who constantly abused him. Rabbi Meir wanted to pray for the man to die, but Beruria, Rabbi Meir’s wife, taught him the verse: “Let sin cease from the earth” (Psalms 104:35). “It is written ‘sin’ (*chatayim*),” she said, “not ‘sinners’ (*chotayim*).” Rabbi Meir prayed for the man to repent, and he did so. If you do not do this, but reject them further, they will become even more material and hate you more.⁸ Thus, the Sages said: “Punishment, for the righteous, is also not good” (Proverbs 17:26).⁹ 3a. This is an interpretive reading of the verse, which actually states: “To punish the righteous is also not good.” The Talmud means that it is not good for a Tzaddik to punish others. Because a Tzaddik’s enemy is his own *ruach*, which becomes a human being who hates him. He must fix this person and elevate him with his prayers, which "sweeten" him in his root. Then his *ruach*will be removed from him, and what is left will disappear by itself. ¹⁰, p. 23b. Thus, Moses was first a shepherd; later he gave them the Torah, and they became his disciples.¹¹
+All this teaches us that a person’s enemies come from his own blemished speech, and that he must elevate and repair his speech with words of prayer. He should pray that his enemies repent and be rectified, as in the story of Rabbi Meir and Beruria: “Let the sins be erased, but not the sinners.”⁷ If you do not do this, but reject them further, they will become even more material and hate you more.⁸ Thus, the Sages said: “Punishment, for the righteous, is also not good” (Proverbs 17:26).⁹ Because a Tzaddik’s enemy is his own *ruach*, which becomes a human being who hates him. He must fix this person and elevate him with his prayers, which "sweeten" him in his root. Then his *ruach*will be removed from him, and what is left will disappear by itself. ¹⁰ Thus, Moses was first a shepherd; later he gave them the Torah, and they became his disciples.¹¹
 *Toldos Yaakov Yosef*, p. 17c
 
 footnotes:
-² There are three levels of soul found within the human being: nefesh, ruach
-³ On the words of Genesis 2:7, “…and the man became a living soul,” the Targum Unkelos translates: “and the man became a speaking spirit (ruach m’malelah
-⁴ Kesuvos
+² There are three levels of soul found within the human being: nefesh, ruach and neshama (the other two, chaya and yechida, are considered to surround a person from without). They correspond to a person’s physical, emotional and mental faculties. The nefesh, being the lowest, corresponds to those things that are most material in relationship to a person, in this case, his servants and livestock.
+³ On the words of Genesis 2:7, “…and the man became a living soul,” the Targum Unkelos translates: “and the man became a speaking spirit (ruach m’malelah).
+⁴ Kesuvos 13a. The Mishnah states: “They [the court] saw [an unmarried woman] speaking with someone.” In the Gemara, Rav Assi explains that this is a euphemism for sexual relations.
 ⁵ See Rashi on Genesis 2:18: “And the L-rd G-d said… I will make him a helper opposite him.'
 ⁶ The Midrash and Kabbalistic literature speak of the formation of sperm as occurring in the mind (i.e. whiteness from whiteness), from where it descends to the reproductive organs.
-⁷ Berachos
+⁷ Berachos 10a. That Talmud relates that Rabbi Meir had a neighbor who was an apostate, who constantly abused him. Rabbi Meir wanted to pray for the man to die, but Beruria, Rabbi Meir’s wife, taught him the verse: “Let sin cease from the earth” (Psalms 104:35). “It is written ‘sin’ (chatayim),” she said, “not ‘sinners’ (chotayim).” Rabbi Meir prayed for the man to repent, and he did so.
 ⁸ That is, since they derive from the lowest part of your soul, which is trapped in the impure shells, if you push them away, they fall even lower and become more grossly physical; thus, they will hate you even more.
-⁹ Berachos
-¹⁰ See, also, Ben Poras Yosef
+⁹ Berachos 3a. This is an interpretive reading of the verse, which actually states: “To punish the righteous is also not good.” The Talmud means that it is not good for a Tzaddik to punish others.
+¹⁰ See, also, Ben Poras Yosef, p. 23b.
 ¹¹ That is, the souls of the Jewish people, who were all part of Moses’ soul, were embodied in Moses’ flocks. Afterward, he uplifted them and gave them the Torah.
 
 
@@ -6720,17 +6717,17 @@ footnotes:
 (כתונת פסים דמ"ז ע"ב)
 
 
-Nachmanides asks a question concerning the nature of prayer.⁸, *Berachos*, chapter 5. How can prayer change a divine decree from bad to good? Can there be a change in G‑d’s will?⁹ Perhaps we can understand it if a person is praying for himself, for just as he changed from bad to good, so the divine decree changed from bad to good. But this does not apply to prayers offered by others on his behalf.
+Nachmanides asks a question concerning the nature of prayer.⁸ How can prayer change a divine decree from bad to good? Can there be a change in G‑d’s will?⁹ Perhaps we can understand it if a person is praying for himself, for just as he changed from bad to good, so the divine decree changed from bad to good. But this does not apply to prayers offered by others on his behalf.
 The Baal Shem Tov answered in the name of his teacher,¹⁰ that prayer sweetens the judgment of Malchus, which is called Judgment (*Din*) in its root in Binah. When you pray in this way for a friend, you bind him to his root above, and he becomes a different person than he was.
-To explain this further, it is known that the divine decree is a drop of seed in the womb of Malchus, and that it is composed of letters, as the Talmud says: “Betzalel knew how to combine the letters that went into the creation of heaven and earth.”¹¹ 55a. Certainly, the King does not enact His decrees upon others Himself. He appoints an emissary, who uses the word-combinations that convey the decree. But the emissary can arrange the first letters of the words so that they imply something else.¹²
+To explain this further, it is known that the divine decree is a drop of seed in the womb of Malchus, and that it is composed of letters, as the Talmud says: “Betzalel knew how to combine the letters that went into the creation of heaven and earth.”¹¹ Certainly, the King does not enact His decrees upon others Himself. He appoints an emissary, who uses the word-combinations that convey the decree. But the emissary can arrange the first letters of the words so that they imply something else.¹²
 Now, the Tzaddik is the emissary of the Matron,¹³ who knows how to sweeten the judgments and to bind the drop that is in Malchus to Binah, so that it is transformed to something else.
 *Katones Passim*, p. 47b
 
 footnotes:
-⁸ See also the commentary “HaKosev” on Ein Yaakov
+⁸ See also the commentary “HaKosev” on Ein Yaakov, Berachos, chapter 5.
 ⁹ Seeing that G‑d’s Will is part of His Essence, since He is unchangeable, so His Will is unchangeable.
 ¹⁰ The prophet, Achiya HaShiloni.
-¹¹ Berachos
+¹¹ Berachos 55a.
 ¹² The Baal Shem Tov here specifies recombining the first letters of words to change the meaning of the decree. However, in other lessons, he speaks about different types of letter combinations that can alter the decree that descends from above.
 ¹³ The Shechinah.
 
@@ -6745,10 +6742,10 @@ footnotes:
 
 **He fulfills the desire of those who fear Him; He will hear their cry and save them.** (Psalms 145:19)
 There is a problem with this verse. If G‑d already fulfilled the desire of those who fear Him, why must He hear their cry and save them? It should have been written in reverse: “He hears their cry, and fulfills the desire of those who fear Him.”
-The answer lies in the fact that G‑d listens to all who call upon Him, for good or for bad. Thus, our Sages said: “A thief on the verge of a break-in calls out to the Compassionate One.”⁶, *Berachos* #139. And if you then ask, wherein lies the difference between a Tzaddik and a sinner, the answer is that there is a very big difference. Because when a thief, whose prayers to steal are answered, gets caught, G‑d will not answer his prayers to be released, for he chose this himself. But when a Tzaddik prays for something, G‑d gives it to him, even though He knows it is not for his good – “He fulfills the desire of those who fear Him.” Later, when the Tzaddik himself sees that it is bad for him and prays to G‑d, He, in His compassion, “will hear their cry and save them.”
+The answer lies in the fact that G‑d listens to all who call upon Him, for good or for bad. Thus, our Sages said: “A thief on the verge of a break-in calls out to the Compassionate One.”⁶ And if you then ask, wherein lies the difference between a Tzaddik and a sinner, the answer is that there is a very big difference. Because when a thief, whose prayers to steal are answered, gets caught, G‑d will not answer his prayers to be released, for he chose this himself. But when a Tzaddik prays for something, G‑d gives it to him, even though He knows it is not for his good – “He fulfills the desire of those who fear Him.” Later, when the Tzaddik himself sees that it is bad for him and prays to G‑d, He, in His compassion, “will hear their cry and save them.”
 
 footnotes:
-⁶ See Ein Yaakov
+⁶ See Ein Yaakov, Berachos #139.
 
 
 ###### Ba'al Shem Tov, Noach 160:2
@@ -6760,12 +6757,12 @@ footnotes:
 (תוי"י פ' שופטים דקפ"ו ע"ג).
 
 
-Along these lines, I heard from Rav Yoel an explanation of the Midrash: “… If only they forsook Me, and kept My Torah!”⁷, 2, on Jeremiah 16:11: “…they have forsaken Me, and not kept My Torah.” This is an astounding statement! He explained it with the Sages’ comment about the thief. For, really, why *are* his prayers answered when he transgresses G‑d’s will? It must be that were they not answered, he would have no free will, in that he would not be able to sin. In addition, the fact that they were answered will lead him pray to do good, since he sees that there is a Higher Power who hears his prayers – even those that cause another person harm. Surely, then, He will listen to him when he seeks to do good.
+Along these lines, I heard from Rav Yoel an explanation of the Midrash: “… If only they forsook Me, and kept My Torah!”⁷ This is an astounding statement! He explained it with the Sages’ comment about the thief. For, really, why *are* his prayers answered when he transgresses G‑d’s will? It must be that were they not answered, he would have no free will, in that he would not be able to sin. In addition, the fact that they were answered will lead him pray to do good, since he sees that there is a Higher Power who hears his prayers – even those that cause another person harm. Surely, then, He will listen to him when he seeks to do good.
 It turns out that these people only sin because they trust that G‑d will listen to their prayers. Otherwise, they would never dream of stealing, and would keep what the Torah says: “Thou shall not steal.” This is the meaning of: “If only they forsook Me and kept My Torah.” Meaning to say, “If they didn’t trust me to help them sin, they would keep My Torah, which states: ‘Thou shall not steal.’ But this is not the case now, when they steal because they trust in Me.”
 *Toldos Yaakov Yosef*, p. 186c
 
 footnotes:
-⁷ Eicha Rabbosai
+⁷ Eicha Rabbosai, 2, on Jeremiah 16:11: “…they have forsaken Me, and not kept My Torah.”
 
 
 ###### Ba'al Shem Tov, Noach 161:1
@@ -6859,13 +6856,13 @@ When there are harsh Judgments upon a person, G‑d forbid, you should pray only
 
 
 It is known what my Grandfather (the Baal Shem Tov) said, that following prayer, a person should be cautious with his actions, for he can fall into anger or some other improper behavior, G‑d forbid. Meaning, if he prays with the attribute of fear, he can fall into anger.⁸⁹ And if he prays with the attribute of great love, he can come at times to unnecessary love. From these examples, you can understand how this applies to every character trait. The recommendation, then, is immediately after prayer to study Torah or do some work.
-These words require a broad and deep explanation, which is impossible to put in a book. Rabbi Yaakov Yosef HaKohen⁸⁹ and other early works of Chasidism. found support for [the Baal Shem Tov’s] words in a Mishnah: “All Torah that is not accompanied by work, will ultimately be nullified and lead to sin.”⁸⁹ 2:2.
+These words require a broad and deep explanation, which is impossible to put in a book. Rabbi Yaakov Yosef HaKohen⁸⁹ found support for [the Baal Shem Tov’s] words in a Mishnah: “All Torah that is not accompanied by work, will ultimately be nullified and lead to sin.”⁸⁹
 *Degel Machane Ephraim, Ki Sisa*
 
 footnotes:
 ⁸⁹ Anger is a lower manifestation of feelings of awe and fear of G‑d. Every emotion and character trait has both an elevated form, which is manifested in moments of spiritual awakening, and a debased form, that surface in times of distance from G‑d.
-⁸⁹ Author of Toldos Yaakov Yosef,
-⁸⁹ Pirkei Avos
+⁸⁹ Author of Toldos Yaakov Yosef, and other early works of Chasidism.
+⁸⁹ Pirkei Avos 2:2.
 
 
 ###### Ba'al Shem Tov, Noach 168:1
@@ -6877,11 +6874,11 @@ footnotes:
 (תוי"י פ' עקב דקפ"א ע"ב).
 
 
-There is another way by which a person can know if his prayers have been answered. That is, if he feels happy after he prays, and the opposite applies if he feels depressed. Based on this, I heard an explanation of the Talmud’s statement: “One day [Rabbi Buna] joined Redemption to Prayer and he did not stop smiling the entire day.” The question on this is famous,⁷¹ 9b. The simple meaning of this is that he recited the blessing: “Redeemer of Israel” (*go’al Yisroel*) adjacent to the Amidah prayer. However, since the contiguity of these prayers is a normal part of the daily morning liturgy, the Talmudic commentators have sought alternative ways to understand this statement. Tosephos, *loc. cit.,* writes that Rabbi Buna joined these two prayer together at dawn. He finished the blessing “Redeemer of Israel,” and started the Amidah prayer at the exact moment of sunrise. This is known as praying like the *vatikin*. The Baal Shem Tov offers a different explanation. for surely he joined Redemption to Prayer every day. However, he never knew if his prayers had any effect Above. On the day that he joined Redemption to Prayer and did not stop smiling, he realized that he had caused a Supernal Unification. Thus he was overjoyed.
+There is another way by which a person can know if his prayers have been answered. That is, if he feels happy after he prays, and the opposite applies if he feels depressed. Based on this, I heard an explanation of the Talmud’s statement: “One day [Rabbi Buna] joined Redemption to Prayer and he did not stop smiling the entire day.” The question on this is famous,⁷¹ for surely he joined Redemption to Prayer every day. However, he never knew if his prayers had any effect Above. On the day that he joined Redemption to Prayer and did not stop smiling, he realized that he had caused a Supernal Unification. Thus he was overjoyed.
 *Toldos Yaakov Yosef, Ekev*
 
 footnotes:
-⁷¹ Berachos
+⁷¹ Berachos 9b. The simple meaning of this is that he recited the blessing: “Redeemer of Israel” (go’al Yisroel) adjacent to the Amidah prayer. However, since the contiguity of these prayers is a normal part of the daily morning liturgy, the Talmudic commentators have sought alternative ways to understand this statement. Tosephos, loc. cit., writes that Rabbi Buna joined these two prayer together at dawn. He finished the blessing “Redeemer of Israel,” and started the Amidah prayer at the exact moment of sunrise. This is known as praying like the vatikin. The Baal Shem Tov offers a different explanation.
 
 
 ###### Ba'al Shem Tov, Noach 168:2
@@ -6909,11 +6906,11 @@ footnotes:
 
 
 **For the heart of man is evil from his youth.** (ibid. 8:21)
-Our Rabbis have said: “[G-d says], I created the evil inclination, and I created the Torah as a spice for it.”³ 30b. And this is what is written: “Great is G-d, and highly to be praised, in the city of our G-d, His holy mountain” (Psalms 48:2). Meaning to say, Your love and affection for us is very great, as it is written: “Israel, in whom I am glorified” (Isaiah 49:3). For G-d takes great pride, pleasure and delight from the deeds of Tzaddikim in Torah study and prayer. Even though everything is from You – You created the evil inclination and You created the Torah, and you give us the ability to overcome our inclination and to rectify it through the Torah, like spice in a stew. It comes out that everything is from you, and from You and Your power we do all this. Nevertheless, you take great delight in this, and you are proud of us, as if we did it ourselves. Through this, Your love for us becomes apparent, and the great affection is known to us, that we are called the children of ….⁴ 3:14: “…”
+Our Rabbis have said: “[G-d says], I created the evil inclination, and I created the Torah as a spice for it.”³ And this is what is written: “Great is G-d, and highly to be praised, in the city of our G-d, His holy mountain” (Psalms 48:2). Meaning to say, Your love and affection for us is very great, as it is written: “Israel, in whom I am glorified” (Isaiah 49:3). For G-d takes great pride, pleasure and delight from the deeds of Tzaddikim in Torah study and prayer. Even though everything is from You – You created the evil inclination and You created the Torah, and you give us the ability to overcome our inclination and to rectify it through the Torah, like spice in a stew. It comes out that everything is from you, and from You and Your power we do all this. Nevertheless, you take great delight in this, and you are proud of us, as if we did it ourselves. Through this, Your love for us becomes apparent, and the great affection is known to us, that we are called the children of ….⁴
 
 footnotes:
-³ I.e. as a means to rectify it. Kiddushin
-⁴ Pirkei Avos
+³ I.e. as a means to rectify it. Kiddushin 30b.
+⁴ Pirkei Avos 3:14: “…”
 
 
 ###### Ba'al Shem Tov, Noach 170:2
@@ -6936,20 +6933,20 @@ This is like a father and his beloved son. A guest comes to visit and wants to t
 (צוואות הריב"ש די"ח ע"א וע"ב, לקוטים יקרים דל"ד ע"א)
 
 
-Now, when the guest sees that the father takes pleasure in this, he wants to add to the fathers pleasure and tries to defeat (overcome) the son, and so he asks him new and more difficult questions. But since the son trusts (knows he can rely on) his father, he himself wakes up to answer all the questions on his own. This is what the Sages have said: “Whoever is greater than his friend, has a greater [evil] inclination.”⁵ 52a. And they likewise said: “The Satan intents for the sake of heaven.”⁶ 16a.
-The meaning of the parable can be understand that when the Satan sees that the Tzaddik has defeated his evil inclination, and that G-d takes delight in this, he attacks him again each day, and so he ust overcome and defeat his inclination. This is what the Sages said: “The Holy One called Jacob El,”⁷ 18a. which has the implication of strength and might,⁸ 21a. as in “…” (Ezekiel 17:…). This, that He called him El is because the Tzaddik is called a mighty one, for he conquers his evil inclination.⁹ 4:1: “Who is mighty? One who conquers his inclination.” And concerning the future, the Sages have said: “For Tzaddikim, the evil inclination will appear like a great mountain.”¹⁰ 52a. Then the strength (might, power) of the Tzaddikim will be obviously apparent to all, that they conquered this great mountain. Possibly, in the future, everyone will call the Tzaddikim by the name El, as is alluded to in the verse: “As in the time when they will say to Jacob and Israel, What has El done?” (Numbers 23:23). For it is known that “Israel” is a name for the Tzaddik, and thus the verse says: As in the time when they will say to Israel – who is the Tzaddik – what has El done? This is like one person asking another: “How are you? What do you do?” So they will say to the Tzaddik: “What do you do, you who are El?”
-And this is the continuation of the verse: ““Great is G-d, and highly to be praised…” – that is, we must exalt and praise Him over all the good that He bestows upon us. For all the greatness and glroy that G-d has from our efforts, is all due to him. “In the city (*ir*) of our G-d, His holy mountain” (Psalms 48:2). *IR*, from the word *hisORerus* of our G-d, for He arouses us, and gives us the ability to serve Him and to overcome our evil inclination. As our Rabbis have said: “If the Holy One did not help a person, …”¹¹ 52b. Nevertheless, G-d takes pleasure and pride in this, and rewards a person as though he did it all himself. However, really, the true work should have been because or our own arousal, for we are a portion of G-d above. This is b’*, meaning with the arousal of the goood inclination, the portion of G-d within us. This is, b’Ir*, meaning, with the arousal of the good inclination, the portion of G-d within us. And this is “[the city] of our G-d.”]
-*Tzava’as HaRivash*, p. 18a¹², p. 34a.
+Now, when the guest sees that the father takes pleasure in this, he wants to add to the fathers pleasure and tries to defeat (overcome) the son, and so he asks him new and more difficult questions. But since the son trusts (knows he can rely on) his father, he himself wakes up to answer all the questions on his own. This is what the Sages have said: “Whoever is greater than his friend, has a greater [evil] inclination.”⁵ And they likewise said: “The Satan intents for the sake of heaven.”⁶
+The meaning of the parable can be understand that when the Satan sees that the Tzaddik has defeated his evil inclination, and that G-d takes delight in this, he attacks him again each day, and so he ust overcome and defeat his inclination. This is what the Sages said: “The Holy One called Jacob El,”⁷ which has the implication of strength and might,⁸ as in “…” (Ezekiel 17:…). This, that He called him El is because the Tzaddik is called a mighty one, for he conquers his evil inclination.⁹ And concerning the future, the Sages have said: “For Tzaddikim, the evil inclination will appear like a great mountain.”¹⁰ Then the strength (might, power) of the Tzaddikim will be obviously apparent to all, that they conquered this great mountain. Possibly, in the future, everyone will call the Tzaddikim by the name El, as is alluded to in the verse: “As in the time when they will say to Jacob and Israel, What has El done?” (Numbers 23:23). For it is known that “Israel” is a name for the Tzaddik, and thus the verse says: As in the time when they will say to Israel – who is the Tzaddik – what has El done? This is like one person asking another: “How are you? What do you do?” So they will say to the Tzaddik: “What do you do, you who are El?”
+And this is the continuation of the verse: ““Great is G-d, and highly to be praised…” – that is, we must exalt and praise Him over all the good that He bestows upon us. For all the greatness and glroy that G-d has from our efforts, is all due to him. “In the city (*ir*) of our G-d, His holy mountain” (Psalms 48:2). *IR*, from the word *hisORerus* of our G-d, for He arouses us, and gives us the ability to serve Him and to overcome our evil inclination. As our Rabbis have said: “If the Holy One did not help a person, …”¹¹ Nevertheless, G-d takes pleasure and pride in this, and rewards a person as though he did it all himself. However, really, the true work should have been because or our own arousal, for we are a portion of G-d above. This is b’*, meaning with the arousal of the goood inclination, the portion of G-d within us. This is, b’Ir*, meaning, with the arousal of the good inclination, the portion of G-d within us. And this is “[the city] of our G-d.”]
+*Tzava’as HaRivash*, p. 18a¹²
 
 footnotes:
-⁵ Sukkah
-⁶ Bava Basra
-⁷ Megilah
-⁸ Yevamos
-⁹ See Pirkei Avos
-¹⁰ Sukkah
-¹¹ Ibid.
-¹² See also Likutim Yikarim
+⁵ Sukkah 52a.
+⁶ Bava Basra 16a.
+⁷ Megilah 18a.
+⁸ Yevamos 21a.
+⁹ See Pirkei Avos 4:1: “Who is mighty? One who conquers his inclination.”
+¹⁰ Sukkah 52a.
+¹¹ Ibid. 52b.
+¹² See also Likutim Yikarim, p. 34a.
 
 
 ###### Ba'al Shem Tov, Noach 171:1
@@ -7070,14 +7067,14 @@ I heard from my Master in the name of Rav Sa’adiah Gaon, that a person is crea
 
 
 For instance, if the heat of his liver makes him hot-tempered,¹ he should break his inclination and anger as much as possible. Likewise, if an over-excitable nature causes him to spill seed, G‑d forbid, he should break this [characteristic]. And there is no virtue in being depressed by nature, to bemoan and complain even when serving G‑d. And if a person’s is a hedonist and reveler by nature, he should break his trait and do the opposite.
-This is what the Sages said: “One who is born on a Tuesday will be wealthy and adulterous (*atir v’zanai*).”² The problem is that these are opposite traits. If he is adulterous, it is more likely that he will be poor, as it is written: “On account of a harlot, a man is brought to a loaf of bread…” (Proverbs 6:26).³ 4b: “Rava said, ‘Whoever has relations with a harlot will end up begging for a loaf of bread.’” “He with big pumpkins and she with small ones.”⁴
+This is what the Sages said: “One who is born on a Tuesday will be wealthy and adulterous (*atir v’zanai*).”² The problem is that these are opposite traits. If he is adulterous, it is more likely that he will be poor, as it is written: “On account of a harlot, a man is brought to a loaf of bread…” (Proverbs 6:26).³ “He with big pumpkins and she with small ones.”⁴
 Rather, this must refer to a person who by nature is adulterous, but who breaks his nature and becomes a *zanai* – one who sells different types of foodstuff (*mazon*), as Rashi says about Rachav: “A woman of *zonah*” (Joshua 2:1) – that she sold different types of *mazon*. Therefore, it is good that he is rich and a *zanai*.
 *Ben Poras Yosef,*p. 85b
 
 footnotes:
 ¹ Anger was thought to be a result of too much heat in the liver.
 ² Shabbat 156a
-³ See Sotah
+³ See Sotah 4b: “Rava said, ‘Whoever has relations with a harlot will end up begging for a loaf of bread.’”
 ⁴ Megilah 12a/b. The verse from the Scroll of Esther states: “On the seventh day, when the heart of the king was merry with wine, he commanded . . . to bring Vashti the queen before the king with the crown royal, to show the peoples and the princes her beauty; for she was fair to look upon (Esther 1:10-11). The gemara comments that just as King Achashverus had licentious intent, so was Queen Vashti willing to appear for the same reason. “He with big pumpkins and she with small ones” – i.e. both their intentions were for evil. However, it is not clear how this proves the Baal Shem Tov’s point that promiscuity leads to poverty.
 
 
@@ -7091,11 +7088,11 @@ footnotes:
 
 
 …and in you will be blessed all the families of the earth</b> (Genesis 12:3)
-When there are a number of wicked people in a city or in a country who act deceitfully, and there is one Tzaddik among them who acts truthfully, when he studies Torah, prays and attaches himself to truth, “all the workers of iniquity and liars will be dispersed.”⁵, p. 209a for a similar teaching in which the Baal Shem Tov seems to be referring to community leaders who act deceitfully and arrogantly.
+When there are a number of wicked people in a city or in a country who act deceitfully, and there is one Tzaddik among them who acts truthfully, when he studies Torah, prays and attaches himself to truth, “all the workers of iniquity and liars will be dispersed.”⁵
 *Toldos Yaakov Yosef*, *Vayera*, p. 20c
 
 footnotes:
-⁵ From Psalms 92:10. See Imrei Peninim
+⁵ From Psalms 92:10. See Imrei Peninim, p. 209a for a similar teaching in which the Baal Shem Tov seems to be referring to community leaders who act deceitfully and arrogantly.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 6:1
@@ -7108,12 +7105,12 @@ footnotes:
 
 
 And Abram took Sarai his wife, his nephew Lot, and all their belongings, as well as the souls that they made in Haran; and they left to go into the land of Canaan…</b> (Ibid. 12:5)
-When a person is in a state of small-mindedness (*mohin d’katnus*), he gives birth to the souls of converts.⁶ – returnees to Judaism. Their ability to repent comes from the influence of a Tzaddik who has fallen to a lower level and raised himself again. See *Kedushas Levi*, by R. Levi Yitzchok of Berditchov, on the verse: “Your ointments have a goodly fragrance” (Song of Songs 1:3): “It is necessary to understand why G-d created a situation in which a Tzaddik falls from his level. It would certainly be better for him to remain constantly on his level and serve G-d with an expanded consciousness and to love Him perfectly. The Baal Shem Tov and my Master, Rabbi Dov Baer (the Maggid of Mezritch) explained it as follows. When the Tzaddik falls from his level and endeavors to regain his strength, he creates the souls of converts. This is like someone who wants to take his friend out of the mud. He also has to go down into the muck to raise him up.” This is the meaning of: “the souls that they made in Haran,” which is the three aspects of Elokim in Smallness,⁷, chapter 13. having the numerical value of the word Haran.⁸
+When a person is in a state of small-mindedness (*mohin d’katnus*), he gives birth to the souls of converts.⁶ This is the meaning of: “the souls that they made in Haran,” which is the three aspects of Elokim in Smallness,⁷ having the numerical value of the word Haran.⁸
 *Degel Machane Ephraim*, Vayera, p. 5.
 
 footnotes:
-⁶ This idea, found throughout the teachings of the Baal Shem Tov, is based upon the principle of root and branch souls. When a root soul falls to a lower level, it is in order to raise up the “branch” souls that are connected to him, who themselves are on a low level. Although converts may have very high souls – according to the Talmud, they observe the mitzvos with more exactitude than born Jews – before their conversion, their souls are locked in a Gentile body. A similar teaching can be found in the writings of the Baal Shem Tov concerning ba’alei teshuva
-⁷ See R. Yitzchok Luria, Etz Chayim, Sha’ar HaKelalim
+⁶ This idea, found throughout the teachings of the Baal Shem Tov, is based upon the principle of root and branch souls. When a root soul falls to a lower level, it is in order to raise up the “branch” souls that are connected to him, who themselves are on a low level. Although converts may have very high souls – according to the Talmud, they observe the mitzvos with more exactitude than born Jews – before their conversion, their souls are locked in a Gentile body. A similar teaching can be found in the writings of the Baal Shem Tov concerning ba’alei teshuva – returnees to Judaism. Their ability to repent comes from the influence of a Tzaddik who has fallen to a lower level and raised himself again. See Kedushas Levi, by R. Levi Yitzchok of Berditchov, on the verse: “Your ointments have a goodly fragrance” (Song of Songs 1:3): “It is necessary to understand why G-d created a situation in which a Tzaddik falls from his level. It would certainly be better for him to remain constantly on his level and serve G-d with an expanded consciousness and to love Him perfectly. The Baal Shem Tov and my Master, Rabbi Dov Baer (the Maggid of Mezritch) explained it as follows. When the Tzaddik falls from his level and endeavors to regain his strength, he creates the souls of converts. This is like someone who wants to take his friend out of the mud. He also has to go down into the muck to raise him up.”
+⁷ See R. Yitzchok Luria, Etz Chayim, Sha’ar HaKelalim, chapter 13.
 ⁸ G-d’s Name “Elokim” has the numerical value of 86. When multiplied by three, gives the number 258, which is the numerical value of the word “Haran.” The implication is that when Abraham and Sarah were in the land of Haran – in a state of small-mindedness – they gave birth to the souls of converts: “the souls that they had made in Haran.”
 
 
@@ -7127,12 +7124,12 @@ footnotes:
 
 
 **Whatever your hand can do by your strength, do…** (Ecclesiastes 9:10)
-That is, in order to uplift people on [the level of] *Assiyah*¹¹ to [the level of] thought, which is known by the letter *yud*,¹² represents the world of thought; i.e. the beginning of creation. The letter *hey*, as the last letter of the Tetragrammaton, corresponds to *Malchus* and the world of *Asiyah.* that also spells out the word *yado* – “his hand” (יוד – ידו). This is by means of *Da'as*, which is the aspect of Yosef, as is known.
+That is, in order to uplift people on [the level of] *Assiyah*¹¹ to [the level of] thought, which is known by the letter *yud*,¹² that also spells out the word *yado* – “his hand” (יוד – ידו). This is by means of *Da'as*, which is the aspect of Yosef, as is known.
 *Ben Poras Yosef*, p. 68d
 
 footnotes:
 ¹¹ The lowest of the spiritual worlds.
-¹² As the first letter of the Tetragrammaton, the letter yud
+¹² As the first letter of the Tetragrammaton, the letter yud represents the world of thought; i.e. the beginning of creation. The letter hey, as the last letter of the Tetragrammaton, corresponds to Malchus and the world of Asiyah.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 8:1
@@ -7145,14 +7142,14 @@ footnotes:
 
 
 **I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?** (Song of Songs 5:3)
-After the Tzaddik ascends Above, he descends again to uplift the lowest levels. This is the mystery of: “A righteous man falls seven times and rises” (Proverbs 24:16),⁹, at the end of *Tikun* 32. and of: “the souls that they had made in Haran.”
-This concept applies both to this world and the next, for the Tzaddik returns in subsequent incarnations to uplift those individuals who are offshoots¹⁰ – sparks. of his branches, so that they are all repaired.
+After the Tzaddik ascends Above, he descends again to uplift the lowest levels. This is the mystery of: “A righteous man falls seven times and rises” (Proverbs 24:16),⁹ and of: “the souls that they had made in Haran.”
+This concept applies both to this world and the next, for the Tzaddik returns in subsequent incarnations to uplift those individuals who are offshoots¹⁰ of his branches, so that they are all repaired.
 However, at first, he does not want to come down, for he is afraid that he will not return and will come to sin. Thus, they promise him that he will not sin.
 *Toldos Yaakov Yosef*, *Chaye Sarah*, p. 21b
 
 footnotes:
-⁹ See Tikunei Zohar
-¹⁰ Literally, nitzutzos
+⁹ See Tikunei Zohar, at the end of Tikun 32.
+¹⁰ Literally, nitzutzos – sparks.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 9:1
@@ -7206,13 +7203,13 @@ footnotes:
 
 
 **And it came to pass, as they approached Egypt, that [Abraham] said to his wife Sarai: Behold, please (*na*), I realize now that you are a good-looking woman. When the Egyptians see you, they will say: This is his wife; and they will kill me, allowing you to live. Say, please, that you are my sister. They will then be good to me for your sake, and enliven my soul through your efforts.** (Genesis 12:11).
-The word *na* (נא) represents the descent of Malchus fifty levels² has the numerical value of fifty, and represents the lowest level of the sefirotic structure. If the sefirah of *Binah*is counted as one, and each of the seven lower *Sefiros* are comprised of seven (such as *Chesed*within *Chesed*, *Netzach* within *Yesod*), then *Malchus* in *Malchus*, is the fiftieth level down. Being the first letter of the alphabet, *aleph* represents the highest level. The word *aluph* also has the meaning of Master, as in the *Alupho shel Olam*– the Master of the World. This implies the supernal Source of vitality. from the life-force, which is the letter *aleph*. It yearns to return and draw close to the *aleph* again.
+The word *na* (נא) represents the descent of Malchus fifty levels² from the life-force, which is the letter *aleph*. It yearns to return and draw close to the *aleph* again.
 Now, before Divine retribution strikes, a person will have evil and foreign thoughts, such as licentiousness or idolatry. The difference between them being that illicit thoughts pertain to others, whereas idolatrous thoughts reflect upon oneself. It depends upon the type of death penalty that is coming from heaven.
 This thought is repaired when one realizes that a spark of the Shechina is within it – within the impure shell – due to the “Breaking of the Vessels.”³ Furthermore, one must commiserate with the Shechinah. Then he will feel fear and trembling, and “all the workers of iniquity will be disbanded.” A unification will occur between “fear” and “awesome” (*yirah v’norah*), and the person will be delivered from death.
 This explains the verse: “**Behold, please, I realize now that you are a good-looking woman….**” That is, because he [suddenly] had illicit thoughts, he feared that “**they will kill me**.”⁴ “**Say, please, that you are my sister**” – which the Zohar connects to the verse: “‘Say to wisdom, you are my sister’ (Proverbs 7:4), based upon the extra word “you.” Meaning to say, a person must share in the Shechinah’s pain, which is called “**my sister**.” Through this: “**they will enliven my soul through your efforts.**”⁵
 
 footnotes:
-² The Hebrew letter nun
+² The Hebrew letter nun has the numerical value of fifty, and represents the lowest level of the sefirotic structure. If the sefirah of Binah is counted as one, and each of the seven lower Sefiros are comprised of seven (such as Chesed within Chesed, Netzach within Yesod), then Malchus in Malchus, is the fiftieth level down. Being the first letter of the alphabet, aleph represents the highest level. The word aluph also has the meaning of Master, as in the Alupho shel Olam – the Master of the World. This implies the supernal Source of vitality.
 ³ The primordial “Breaking of the Vessels,” which scattered sparks of holiness into all things in this world, including dark and negative thoughts and situations.
 ⁴ I.e. that he was deserving of death from heaven.
 ⁵ His soul will be saved from death.
@@ -7227,11 +7224,11 @@ footnotes:
 (חוי"י בסופו דר"ט ע"א, וישלח דכ"ט ע"א).
 
 
-This explains: “If you deal with me thusly (“*kakha*”)…” (Numbers 11:15). For in the *Kedusha* of *Kesser*,⁶ in the Shabbos Mussaf prayers. one should concentrate on the name *KaKHa* (ככה) – *Kesser Khol haKessarim* (“the Crown of All Crowns). This is amazingly effective for uplifting souls from the depths [of the impure shells].
+This explains: “If you deal with me thusly (“*kakha*”)…” (Numbers 11:15). For in the *Kedusha* of *Kesser*,⁶ one should concentrate on the name *KaKHa* (ככה) – *Kesser Khol haKessarim* (“the Crown of All Crowns). This is amazingly effective for uplifting souls from the depths [of the impure shells].
 *Toldos Yaakov Yosef*, p. 29a, 109a
 
 footnotes:
-⁶ The recitation of Kedusha
+⁶ The recitation of Kedusha in the Shabbos Mussaf prayers.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 12:1
@@ -7244,17 +7241,17 @@ footnotes:
 
 
 **And it came to pass, as they approached Egypt, that [Abraham] said to his wife Sarai: Behold, please (*na*), I realize now that you are a good-looking woman.**
-Is it possible that he never saw her before? Rather, Abraham was a “chariot” for the Divine, and his thoughts were constantly bound to the Root of Thought. He never saw her physical beauty before, for he was very distant from it. Though he saw her all the time, his thoughts never connected to physical vision. Thus, he did not recognize [her beauty] until now. Only when he went to Egypt does it say: “And Abram *descended* to Egypt” – he descended from his prior level. For the wicked people in the time of the Great Flood cast the aspect of Torah and thought down into the impure shell of Egypt.⁷ Thus, Israel had to descend there to collect the sparks and unite them as before. For the Egyptians were filled with lust, whose root is the World of Love,⁸) that conceals the spark, the essence of the spark can be discerned. In physical desire is a spark of love of G‑d. In mortal fear is a spark of the fear and awe of the Divine. and it fell to Egypt from the Torah, which is the aspect of love (*chesed*), as it is written: “And the Torah of love is upon her tongue” (Proverbs 31:26).
-Israel, however, did not descend into lust, as the verses testify: “*HaReubeni*, *HaShimoni* – the letter *hey* on one side, the letter *yud* on the other.”⁹ 4:24, on Numbers 26. When the verses list all the different tribes, *HaReubeni* – the tribe of Reuben; *HaShimoni* – the tribe of Shimon, with the prefix *hey* and the suffix *yud*. The letters *yud* and *hey* spell out G‑d’s Name. G‑d was testifying that even in Egypt, they did not fall into licentiousness and lose their connection with Him; thus, they were able to uplift the fallen sparks of Divine love. And thus, they were able to raise the fallen love to its root, and to the Torah, that is called “love.” And this reason, they could receive the Torah immediately, in the third month [after the exodus], because they had redeemed the aspect of the Torah that had been in exile.
-However, in the time of Abraham, the redemption of the sparks had not been completed. Therefore, when Abram went to Egypt and descended from his level, he started to have thoughts that reflected the Breakage, as it says: “For a tzaddik falls seven times, and rises again…” (Proverbs 24:16). Meaning, a tzaddik falls in the aspect of seven, which are the seven types of thoughts that fell from their source.¹⁰ to *Malchus*. But because he is a tzaddik, he rises and unites the thoughts with their root in the Source of Thought, which is called *Chochmah*(Wisdom), the aspect of “My sister.” Thus, his service is considered even higher.
+Is it possible that he never saw her before? Rather, Abraham was a “chariot” for the Divine, and his thoughts were constantly bound to the Root of Thought. He never saw her physical beauty before, for he was very distant from it. Though he saw her all the time, his thoughts never connected to physical vision. Thus, he did not recognize [her beauty] until now. Only when he went to Egypt does it say: “And Abram *descended* to Egypt” – he descended from his prior level. For the wicked people in the time of the Great Flood cast the aspect of Torah and thought down into the impure shell of Egypt.⁷ Thus, Israel had to descend there to collect the sparks and unite them as before. For the Egyptians were filled with lust, whose root is the World of Love,⁸ and it fell to Egypt from the Torah, which is the aspect of love (*chesed*), as it is written: “And the Torah of love is upon her tongue” (Proverbs 31:26).
+Israel, however, did not descend into lust, as the verses testify: “*HaReubeni*, *HaShimoni* – the letter *hey* on one side, the letter *yud* on the other.”⁹ And thus, they were able to raise the fallen love to its root, and to the Torah, that is called “love.” And this reason, they could receive the Torah immediately, in the third month [after the exodus], because they had redeemed the aspect of the Torah that had been in exile.
+However, in the time of Abraham, the redemption of the sparks had not been completed. Therefore, when Abram went to Egypt and descended from his level, he started to have thoughts that reflected the Breakage, as it says: “For a tzaddik falls seven times, and rises again…” (Proverbs 24:16). Meaning, a tzaddik falls in the aspect of seven, which are the seven types of thoughts that fell from their source.¹⁰ But because he is a tzaddik, he rises and unites the thoughts with their root in the Source of Thought, which is called *Chochmah*(Wisdom), the aspect of “My sister.” Thus, his service is considered even higher.
 Therefore, Abraham said: “**Behold, please, I realize now**” that I have fallen from my level, so much so that I realize “**that you are a good-looking woman,**” which I did not see before. And he her taught how one escapes from this – from Egypt – by saying that “**you are my sister.**” Meaning, by clinging to the aspect of “My sister,” which is the supernal Wisdom. Then the thought that is in Egypt, that came not to disrupt him, but to be elevated to its source, to serve G‑d [will be redeemed]. And this is “**They will… enliven my soul through your efforts.**”
 *Me’or Einayim*, *Lech Lecha*
 
 footnotes:
 ⁷ The scattering of holy sparks that occurred in the Breaking of the Vessels before creation can either be redeemed, or further scattered, depending upon the actions of each generation. The sins of the generation preceding the Great Flood cast down many holy sparks into the degenerate nation of Egypt. This is the kabbalistic reason for the exile of the Jewish people there – to redeem the fallen sparks. Likewise, Abraham, several generations earlier, also went to Egypt to achieve this.
-⁸ I.e. from the nature of the “impure shell” (kelipah
-⁹ Midrash Shir HaShirim
-¹⁰ Corresponding to the seven supernal attributes, or sefirot, from Chesed
+⁸ I.e. from the nature of the “impure shell” (kelipah) that conceals the spark, the essence of the spark can be discerned. In physical desire is a spark of love of G‑d. In mortal fear is a spark of the fear and awe of the Divine.
+⁹ Midrash Shir HaShirim 4:24, on Numbers 26. When the verses list all the different tribes, HaReubeni – the tribe of Reuben; HaShimoni – the tribe of Shimon, with the prefix hey and the suffix yud. The letters yud and hey spell out G‑d’s Name. G‑d was testifying that even in Egypt, they did not fall into licentiousness and lose their connection with Him; thus, they were able to uplift the fallen sparks of Divine love.
+¹⁰ Corresponding to the seven supernal attributes, or sefirot, from Chesed to Malchus.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 13:1
@@ -7356,18 +7353,18 @@ footnotes:
 
 
 “The steps of a man are arranged by G‑d, who delights in his way. Though he falls, he shall not be cast down” (Psalms 37:23-24).
-A person must do everything possible to perfect himself. He must examine his personality traits and his opinions to see if he is flawed in any way. Thus, the verse says: “Seek peace and pursue it” (Psalms 34:15). That is, look into yourself to see if you have flaws, and seek to perfect yourself in that area.²⁶, is the same as that for the word perfection, *SHeLeiMot*. However, this only applies to a person who can perfect himself, if he cannot, he should “pursue it” – perhaps he will find a wise man who can help him fix himself.
-At times, a person can perfect himself where he lives, in his town, without needing to travel afar, for no parts of him have fallen there.²⁷ At other times, parts of his life-force have fallen to other places, and he should have to travel to redeem them; however, if he is great in Torah, he can extract them all from where he is, because Torah study is equal to everything.²⁸9, and *parashas Ki Tavo*1, for more on this idea. Thus it says: “The Torah of G‑d is perfect, it restores the soul” (Psalms 19:8), that is, by means of the Torah a person studies, he can restore the lost fragments of his soul. It also says: “One who studies Torah selflessly, merits many things.”²⁹ 6:1. That is, he merits extracting the life-force from all places, because all these places themselves were created from the Torah.³⁰1:2). Since all reality is based upon the Torah, a person who learns Torah can extract the sparks of soul that are scattered in all places of the world.
+A person must do everything possible to perfect himself. He must examine his personality traits and his opinions to see if he is flawed in any way. Thus, the verse says: “Seek peace and pursue it” (Psalms 34:15). That is, look into yourself to see if you have flaws, and seek to perfect yourself in that area.²⁶ However, this only applies to a person who can perfect himself, if he cannot, he should “pursue it” – perhaps he will find a wise man who can help him fix himself.
+At times, a person can perfect himself where he lives, in his town, without needing to travel afar, for no parts of him have fallen there.²⁷ At other times, parts of his life-force have fallen to other places, and he should have to travel to redeem them; however, if he is great in Torah, he can extract them all from where he is, because Torah study is equal to everything.²⁸ Thus it says: “The Torah of G‑d is perfect, it restores the soul” (Psalms 19:8), that is, by means of the Torah a person studies, he can restore the lost fragments of his soul. It also says: “One who studies Torah selflessly, merits many things.”²⁹ That is, he merits extracting the life-force from all places, because all these places themselves were created from the Torah.³⁰
 However, it is rare to find a person who can do this. This was the quality of Jacob, who could extract the life-force scattered in all places by means of his Torah study. Thus, he was “a simple man, who dwelt in tents.”³¹ Though he studied Torah in his one tent, where he lived, it was as if he dwelt in many places and many tents.
 Others, however, must travel to various places in order to repair their life-force. Sometimes a person wishes to travel to one destination, yet ends up arriving somewhere else. This is no accident, for he must repair his life-force that has fallen there. At times, it may be enough to merely eat or drink in that place, in order to perfect himself.
 *Ohr HaChochmah, Vayerah*
 
 footnotes:
-²⁶ The root of the Hebrew word for peace, SHaLoM
+²⁶ The root of the Hebrew word for peace, SHaLoM, is the same as that for the word perfection, SHeLeiMot.
 ²⁷ According to the writings of the Arizal, when G‑d created the world, due to a flaw in creation, sparks of holiness were dispersed throughout the world. It was the job of Adam to reunite these sparks with their source. When Adam sinned, he cause even more sparks to be scattered, and the job of collecting them fell to all of humanity, and ultimately, to the Jewish people. This explains the reason for the many exiles the Jews have suffered – their purpose was to regain the lost sparks of holiness. The Baal Shem Tov implies here that this process occurs on the individual level as well as the cosmic; that is, each soul, on descending into this world, also experiences a dispersal of essential sparks, which must be regained in the course of ones life, and integrated into the service of G‑d. This is the true path of self-perfection.
-²⁸ Mishnayos Pe’ah 1:1. The mishnah lists various mitzvos for which a person receives reward in this world and in the next, such as respecting one’s parents, welcoming guests, visiting the sick, and concludes that the study of Torah is equal to them all. By quoting this mishna, the Baal Shem Tov implies that all these good deeds serve the purpose of redeeming lost sparks. However, the act of Torah study, which “restores the soul,” can accomplish the same effect, without the physical exertion. See later, parashas VaYetze
-²⁹ Pirkei Avos
-³⁰ The Midrash states that G‑d looked in the Torah and created the world, and that He used to Torah as a blueprint of reality (Bereishis Rabbah
+²⁸ Mishnayos Pe’ah 1:1. The mishnah lists various mitzvos for which a person receives reward in this world and in the next, such as respecting one’s parents, welcoming guests, visiting the sick, and concludes that the study of Torah is equal to them all. By quoting this mishna, the Baal Shem Tov implies that all these good deeds serve the purpose of redeeming lost sparks. However, the act of Torah study, which “restores the soul,” can accomplish the same effect, without the physical exertion. See later, parashas VaYetze 9, and parashas Ki Tavo 1, for more on this idea.
+²⁹ Pirkei Avos 6:1.
+³⁰ The Midrash states that G‑d looked in the Torah and created the world, and that He used to Torah as a blueprint of reality (Bereishis Rabbah 1:2). Since all reality is based upon the Torah, a person who learns Torah can extract the sparks of soul that are scattered in all places of the world.
 ³¹ The verse uses the plural. Rashi explains that this means the study halls of the prophets Shem and Ever.
 
 
@@ -7408,15 +7405,15 @@ footnotes:
 
 
 **And He brought him outside and said: “Look at the sky, and count the stars, if you are able to count them.” Then He said to him: “So shall your descendants be.”** (Ibid. 15:5)
-Abraham said to G‑d: “Master of the World! I looked at my astrological chart, and I am not able to have a son.” G‑d said to him: “Put aside your astrology! No constellation rules Israel (*ein mazal b’Yisroel*).”¹⁶ 156a.
-Tosephos asks a question on this. Doesn’t it say: “Children, life and livelihood do not depend upon merit, but upon one’s constellation (*mazla*)”?¹⁷ 28a.
-The Baal Shem Tov answered: “Nothingness” (*Ayin*) is the constellation of Israel. Meaning, that which is nothing – i.e. the [Supernal] Will called “Nothing” due to its great concealment in that it cannot be grasped – is the ruling force of Israel. This, too, is what the Sages meant: “Children, life, and livelihood do not depend upon merit, but upon one’s *mazla*(מזלא).” That is, *mazal aleph* – מזל-א – that which flows down¹⁸ is *nozel* – “that which flows down.” from the Will, as it is written: “I will be gracious to whom I will be gracious” (Exodus 33:19), which refers to the Will. And the Will is *aleph*, which is the beginning of all, transcending all worthiness. For that which comes as a reward is not true kindness, in .that it comes as recompense. True kindness depends upon the Will, [that comes] without any merit. And this is: “…it depends upon one’s *mazal aleph*,” which is true kindness. It is called *chas dalet* – חס-ד¹⁹ – for He takes compassion (*chas*) on the level of the indigent (*dalim*) to draw them near. This is the main thing.
+Abraham said to G‑d: “Master of the World! I looked at my astrological chart, and I am not able to have a son.” G‑d said to him: “Put aside your astrology! No constellation rules Israel (*ein mazal b’Yisroel*).”¹⁶
+Tosephos asks a question on this. Doesn’t it say: “Children, life and livelihood do not depend upon merit, but upon one’s constellation (*mazla*)”?¹⁷
+The Baal Shem Tov answered: “Nothingness” (*Ayin*) is the constellation of Israel. Meaning, that which is nothing – i.e. the [Supernal] Will called “Nothing” due to its great concealment in that it cannot be grasped – is the ruling force of Israel. This, too, is what the Sages meant: “Children, life, and livelihood do not depend upon merit, but upon one’s *mazla*(מזלא).” That is, *mazal aleph* – מזל-א – that which flows down¹⁸ from the Will, as it is written: “I will be gracious to whom I will be gracious” (Exodus 33:19), which refers to the Will. And the Will is *aleph*, which is the beginning of all, transcending all worthiness. For that which comes as a reward is not true kindness, in .that it comes as recompense. True kindness depends upon the Will, [that comes] without any merit. And this is: “…it depends upon one’s *mazal aleph*,” which is true kindness. It is called *chas dalet* – חס-ד¹⁹ – for He takes compassion (*chas*) on the level of the indigent (*dalim*) to draw them near. This is the main thing.
 *Me’or Einayim, Likutim*
 
 footnotes:
-¹⁶ Shabbat
-¹⁷ Mo’ed Katan
-¹⁸ The root of the word mazal
+¹⁶ Shabbat 156a.
+¹⁷ Mo’ed Katan 28a.
+¹⁸ The root of the word mazal is nozel – “that which flows down.”
 ¹⁹ Meaning, this is true kindness – Chesed (חסד) – for it comes without our being worthy.
 
 
@@ -7604,12 +7601,12 @@ footnotes:
 
 
 **And he said, please my L-rd, if I have found favor in your eyes, do not pass by your servant.** (Genesis 18:3-4)
-Greater is welcoming in guests than receiving the face of the Shechina.²⁰ 127a. The Talmud deduces this from the use of the word L-rd in the above verse, which refers to G-d (not one of the travelers). Abraham had been in a state of communion with G-d, but when the three travelers passed by, he asked G-d to wait for him while he tended to their needs.
+Greater is welcoming in guests than receiving the face of the Shechina.²⁰
 Even though welcoming guests sometimes entails wasting time from Torah study, or can cause one to hear defamatory stories, it is still greater than receiving the Shechina.
 *Toldos Yaakov Yosef*, p. 109b
 
 footnotes:
-²⁰ Shabbat
+²⁰ Shabbat 127a. The Talmud deduces this from the use of the word L-rd in the above verse, which refers to G-d (not one of the travelers). Abraham had been in a state of communion with G-d, but when the three travelers passed by, he asked G-d to wait for him while he tended to their needs.
 
 
 ###### Ba'al Shem Tov, Vayera 2:1
@@ -7621,14 +7618,14 @@ footnotes:
 (דגל מחנה אפרים בסופו, בקונטרס דברים ששמעתי מפי אא"ז זללה"ה)
 
 
-“Guest” – *Oreach*(*אורח*) is *Or Chet* – the Light of Eight (אור ח'). Thus, Abraham received guests, for *chet* is the World that is Coming,²¹) represents one level above the creation, which is the transcendent World to Come. It also corresponds to the sefirah of Binah, which is the eighth sefirah when counting up from Malchus. like a guest that is coming. And this is the World of Binah. Therefore, Abraham was the attribute of Kindness (*Chesed*), “the day of all days.”²², on *parashas Yisro* 19:6. Because the light of *Chesed* goes in all the Sefiros. (See the writings of the Arizal in the laws of Succah).
-Therefore, Abraham would bring the Light of *Chet*, [which is] the *Binah,* into all the Sefiros. Thus, he merited the entire Torah by means of the letter *hey* added to his name.²³ to his name, changing it from Abram to Abraham. The first letter *hey* in the Tetragrammaton corresponds to the sefirah of *Binah*, which is the source of the Torah. For this is the World of *Binah*, from where the Torah issues forth.
+“Guest” – *Oreach*(*אורח*) is *Or Chet* – the Light of Eight (אור ח'). Thus, Abraham received guests, for *chet* is the World that is Coming,²¹ like a guest that is coming. And this is the World of Binah. Therefore, Abraham was the attribute of Kindness (*Chesed*), “the day of all days.”²² Because the light of *Chesed* goes in all the Sefiros. (See the writings of the Arizal in the laws of Succah).
+Therefore, Abraham would bring the Light of *Chet*, [which is] the *Binah,* into all the Sefiros. Thus, he merited the entire Torah by means of the letter *hey* added to his name.²³ For this is the World of *Binah*, from where the Torah issues forth.
 *Degel Machane Ephraim,*in the section: “Things I heard from my Grandfather”
 
 footnotes:
-²¹ The number seven represent the completion of creation, as in the seven days of the week. The number eight (chet
-²² See Be’er Mayim Chayim
-²³ The Sages say that Abraham knew and observed the entire Torah, as the verse says: “Because Abraham hearkened to My voice, and kept My charge, My commandments, My statutes, and My laws” (Genesis 26:5). According to the Baal Shem Tov, this is because G-d added the letter hey
+²¹ The number seven represent the completion of creation, as in the seven days of the week. The number eight (chet) represents one level above the creation, which is the transcendent World to Come. It also corresponds to the sefirah of Binah, which is the eighth sefirah when counting up from Malchus.
+²² See Be’er Mayim Chayim, on parashas Yisro 19:6.
+²³ The Sages say that Abraham knew and observed the entire Torah, as the verse says: “Because Abraham hearkened to My voice, and kept My charge, My commandments, My statutes, and My laws” (Genesis 26:5). According to the Baal Shem Tov, this is because G-d added the letter hey to his name, changing it from Abram to Abraham. The first letter hey in the Tetragrammaton corresponds to the sefirah of Binah, which is the source of the Torah.
 
 
 ###### Ba'al Shem Tov, Vayera 3:1
@@ -7640,11 +7637,11 @@ footnotes:
 (דגל מחנה אפרים פ' וירא)
 
 
-I received from my grandfather [an explanation] of “Opening with the hosts of Torah.”²⁴b. The Talmud relates that when the Sages reassembled in the town of Yavneh, after the destruction of Jerusalem, they opened their discourses with statements of thanks and respect for the local residents who made their homes available to the members of the gathering. For the guest that comes brings Torah to the host, and according to the guest, is the nature of Torah that is revealed to the host.
+I received from my grandfather [an explanation] of “Opening with the hosts of Torah.”²⁴ For the guest that comes brings Torah to the host, and according to the guest, is the nature of Torah that is revealed to the host.
 *Ibid,Va’era*
 
 footnotes:
-²⁴ Berachos 83
+²⁴ Berachos 83b. The Talmud relates that when the Sages reassembled in the town of Yavneh, after the destruction of Jerusalem, they opened their discourses with statements of thanks and respect for the local residents who made their homes available to the members of the gathering.
 
 
 ###### Ba'al Shem Tov, Vayera 4:1
@@ -7693,16 +7690,16 @@ footnotes:
 
 
 **For I have known him, to the end that he will command his children and his household after him, that they may keep G‑d’s way, doing charity and justice. G‑d will bring about for Abraham everything He promised.’** (Genesis 18:19)
-The Baal Shem Tov refuted the question of the heretics, who asked how a person can serve G‑d in the “days of understanding,” as the Sages said: “At forty, to wisdom.”⁸5:21: “…at twenty to pursuit, thirty to strength, forty to wisdom…” For if he served G‑d until then, he will have to keep serving G‑d that way: “Since most of his years have passed and he has not sinned, he is guaranteed not to sin henceforth.”⁹ 38b. But in that case, he does not deserve reward or punishment for his acts; yet a person was created to receive reward or punishment, as is known. And if he has not served G‑d until now, we have learned: “From a bad person, no good comes out,”¹⁰ 129a. and there is no point in admonishing him further.
+The Baal Shem Tov refuted the question of the heretics, who asked how a person can serve G‑d in the “days of understanding,” as the Sages said: “At forty, to wisdom.”⁸ For if he served G‑d until then, he will have to keep serving G‑d that way: “Since most of his years have passed and he has not sinned, he is guaranteed not to sin henceforth.”⁹ But in that case, he does not deserve reward or punishment for his acts; yet a person was created to receive reward or punishment, as is known. And if he has not served G‑d until now, we have learned: “From a bad person, no good comes out,”¹⁰ and there is no point in admonishing him further.
 The Baal Shem Tov replied with a parable. A son once asked his aging father for advice on choosing an profession. His father answered him: “Listen to me. Don’t take up my occupation, which I worked so hard at. I am a slave to it day and night, so that my strength has left me, and my eyes have become dim. Choose something better. And don’t ask me why I am still working at this job, for I am already lost. I have been stuck in this job since my youth, and I cannot leave it in my old age.”
 This person’s words reveal that he hates his job. And the proof is that he prohibits someone he loves from entering it. This is not the case of someone who dearly loves his job. He would tell his children and grandchildren what to do even before they ask him: “Do not let the work seem onerous to you. Get up and grab hold of it! For it is more precious than pearls, gold and rare coins. Don’t exchange for ten times the price, for you are wise and intelligent people.”
 This is the meaning of the verse: “For I have known him, to the end that he will command his children and his household after him – before [they ask] – that they may keep G‑d’s way.” Meaning, G‑d considers a good thought like a deed. Since this person’s service of G‑d is so precious to him that he commands his children and his household, he deserves reward for servicing G‑d even on the levels he attained after reaching middle-age, since it is not his fault that he did not reach these levels earlier.¹¹
 *Teshuos Chen, Likutim; Sifsei Tzaddikim, Lech Lecha*
 
 footnotes:
-⁸ Pirkei Avos
-⁹ Yoma
-¹⁰ Shabbat
+⁸ Pirkei Avos 5:21: “…at twenty to pursuit, thirty to strength, forty to wisdom…”
+⁹ Yoma 38b.
+¹⁰ Shabbat 129a.
 ¹¹ Meaning, since he was busy serving G‑d his whole life, he could not have reached the spiritual levels he attained after forty at any time earlier. Yet, because of the person’s great love of his work, G‑d rewards him for his later efforts as if he had done them earlier.
 
 
@@ -7742,17 +7739,17 @@ footnotes:
 
 **And G‑d remembered Sarah as He had said, and G‑d did what he had promised for Sarah. And Sarah conceived, and bore Abraham a son in his old age, at the set time of which G‑d had spoken to him.** (ibid. 21:1-2)
 Whoever prays for mercy on behalf of his friend, and he needs the same thing, will be answered first. (*Bava Kama* 92a)
-It is known what the Sages said on the verse: “‘Ruler over men shall be the Tzaddik; he that rules with the fear of G‑d” (II Samuel 23:2) – “Who rules over Me? The Tzaddik; for the Holy One decrees and the Tzaddik annuls its.”¹² 16b. The full verse from Samuel reads: “The God of Israel said, The Rock of Israel spoke to me: ‘Ruler over men shall be the righteous; he that rules with the fear of God.’” However, by changing the punctuation, the Sages derive a different reading of this verse: “The Rock of Israel is ruler over men, the righteous rules over G‑d.’” How does he annul the G‑d’s decree? The answer is as follows.
+It is known what the Sages said on the verse: “‘Ruler over men shall be the Tzaddik; he that rules with the fear of G‑d” (II Samuel 23:2) – “Who rules over Me? The Tzaddik; for the Holy One decrees and the Tzaddik annuls its.”¹² How does he annul the G‑d’s decree? The answer is as follows.
 All evil and suffering are Judgments, and Judgments are only sweetened in their root, as the Zohar says: “From the side of Binah, the Judgments issue forth.”¹³ The Tzaddik raises all the Judgments to Binah, where they are sweetened in their root.
-According to this, we can understand why a Tzaddik is unable to do this for himself. That is, when he himself suffers, he is unable to raise the Judgments to Binah. And although our Rabbis have stated: “A prisoner cannot release himself from jail,”¹⁴ 5b. we still need to understand why.
-The reason is that he can only achieve this through *Da’at* (“Knowledge”), and what can he do when they take the *Da’at* and the *Mohin* away from him?¹⁵ refers to a state of mystical attachment to G‑d. *Mohin* (literally “Minds”) refers to a state of expanded consciousness – *mohin d’gadlus* – that accompanies *Da’at*. When a Tzaddik is in such a state, he can annul all states of narrowness and constriction – whether physical or mental. These are the roots of suffering. He annuls the Judgments (*Dinim*) by lifting them to their root. There, they are annulled in the light of the Infinite. However, when he himself has fallen into a state of constricted consciousness, he is unable to free himself. Therefore, he can’t help himself at all. For this reason, it is a great mitzvah for others to pray for him and uplift the Judgments.
+According to this, we can understand why a Tzaddik is unable to do this for himself. That is, when he himself suffers, he is unable to raise the Judgments to Binah. And although our Rabbis have stated: “A prisoner cannot release himself from jail,”¹⁴ we still need to understand why.
+The reason is that he can only achieve this through *Da’at* (“Knowledge”), and what can he do when they take the *Da’at* and the *Mohin* away from him?¹⁵ Therefore, he can’t help himself at all. For this reason, it is a great mitzvah for others to pray for him and uplift the Judgments.
 Now, to understand how the Judgments are sweetened in their root, and the meaning of “From the side of Binah, the Judgments issue forth,” we must know that there are fifty gates of Binah. Forty-nine gates are called “her side.”¹⁶ From there, the Judgments issue forth. However, the fiftieth gate is called *Ayin* – Nothingness,¹⁷ where there is complete mercy, with no Judgments at all. Therefore, when the Judgments are raised to the Gate of Nothingness, they are rectified. This is as the Baal Shem Tov said, that a thing that lacks expanse cannot break.
 
 footnotes:
-¹² Mo’ed Katan
+¹² Mo’ed Katan 16b. The full verse from Samuel reads: “The God of Israel said, The Rock of Israel spoke to me: ‘Ruler over men shall be the righteous; he that rules with the fear of God.’” However, by changing the punctuation, the Sages derive a different reading of this verse: “The Rock of Israel is ruler over men, the righteous rules over G‑d.’”
 ¹³ Zohar 2:175b. See, also, Zohar 3:65a.
-¹⁴ Berachos
-¹⁵ In Chasidism, Da’at
+¹⁴ Berachos 5b.
+¹⁵ In Chasidism, Da’at refers to a state of mystical attachment to G‑d. Mohin (literally “Minds”) refers to a state of expanded consciousness – mohin d’gadlus – that accompanies Da’at. When a Tzaddik is in such a state, he can annul all states of narrowness and constriction – whether physical or mental. These are the roots of suffering. He annuls the Judgments (Dinim) by lifting them to their root. There, they are annulled in the light of the Infinite. However, when he himself has fallen into a state of constricted consciousness, he is unable to free himself.
 ¹⁶ I.e. the side of Binah.
 ¹⁷ A reference to the Sefirah of Keter, which reveals the infinite “Nothingness” of the G‑dhead – beyond all limitation and perception.
 
@@ -7805,10 +7802,10 @@ There are questions to be raised on this verse. It is fine what it says: “I wi
 ואפשר לומר על פי מה שכתב בזוהר הקדוש (וירא דקי"ט ע"ב) והאלהים נסה את אברהם הוי לו לומר נסה לאברהם, ויובן על פי הידוע כי מדת אברהם הוא חסד כמו שאמר הכתוב (מיכה זיי"ן) חסד לאברהם, ואמרו רבותינו ז"ל (חולין דצ"א ע"ב) שיש מלאכים שאין אומרים שירה אלא פעם אחד בשבוע, ויש אומרים פעם אחד ביובל, ומה שאומרים הם אומרים בקיצור יש אומרים קדוש, ויש אומרים ברוך, ויש אומרים פסוק אחד, כמו שמצאנו על מלאכים ידועים שאומרים כל אחר פסוק מן המזמור (תהילים קל״ו:א׳) הודו לה' כי טוב וכיוצא, והנה לאיש הישראלי הורשה לומר ולקלם בכל עת וזמן, ולהאריך בכל מיני קילוסין ושירות ותשבחות.
 
 
-Perhaps it can be explained according to the Zohar’s statement: “‘G-d tested Abraham’ – it is not written ‘G-d tested *l’Avraham*, but *es Avraham*.”¹, and read: “G-d [gave a] test *to* Abraham.” However, it was written with the definitive particle *es* (את) This can be understood with the well-known principle that the trait of Abraham was love (*chesed*), as it is written: “Give… love to Abraham…” (Micah 7:20). And our Rabbis have said that there are angels that only sing praises to G-d once in seven years. Others sing once in fifty years. And they say it very briefly. Some say “Holy,” others say “Blessed.” Some say an entire verse, as we find by those angels [...]
+Perhaps it can be explained according to the Zohar’s statement: “‘G-d tested Abraham’ – it is not written ‘G-d tested *l’Avraham*, but *es Avraham*.”¹ This can be understood with the well-known principle that the trait of Abraham was love (*chesed*), as it is written: “Give… love to Abraham…” (Micah 7:20). And our Rabbis have said that there are angels that only sing praises to G-d once in seven years. Others sing once in fifty years. And they say it very briefly. Some say “Holy,” others say “Blessed.” Some say an entire verse, as we find by those angels [...]
 
 footnotes:
-¹ Zohar 1:119b. The verse could have been written with the prefix lamed
+¹ Zohar 1:119b. The verse could have been written with the prefix lamed, and read: “G-d [gave a] test to Abraham.” However, it was written with the definitive particle es (את)
 
 
 ###### Ba'al Shem Tov, Vayera 14:3
@@ -7880,13 +7877,13 @@ footnotes:
 
 
 **And Abraham took the wood of the burnt-offering, and placed it upon Isaac his son; and he himself took the fire and the slaughter knife; and the two of them went together. And Isaac said to Abraham his father: 'My father.' And he said: 'Here am I, my son.' And he said: ‘Here is the fire and the wood; but where is the lamb for a offering?' And Abraham said: 'G-d will provide Himself with the lamb to be an offering, my son.' So the two of them went on together.** (Ibid. 22:6-8)
-Why did Isaac ask about the fire and the wood? And why did Abraham answer him: “G-d will provide Himself with the lamb to be an offering (*l’olah*), my son”? He should have said “for an offering, my son.”².” This can be explained by an episode in the Gemara,³*m*66a. that in the days of Bnei Besirah, they forgot the law if the Pesach sacrifice can be performed on Shabbos or not. They asked Hillel the Elder, and he said that it did. However, they also forgot how to allow the people to carry their slaughtering knives to the Holy Temple on the Shabbos. Hillel also forgot the law. “Leave them alone,” Hillel said. “If Israel are not prophets, then they are the children of prophets.”⁴ On the eve of Passover, each one came with his offering. If it was a lamb, he stuck the knife in the wool. If it was a goat, he stuck the knife between the horns. Then the question arose as to whether the people were making desecrating their offerings by using them in a profane way. Hillel explained that the people did not designate their animals as sacrificial offerings until they reached the Temple grounds, and could remove the knives.
+Why did Isaac ask about the fire and the wood? And why did Abraham answer him: “G-d will provide Himself with the lamb to be an offering (*l’olah*), my son”? He should have said “for an offering, my son.”² This can be explained by an episode in the Gemara,³ that in the days of Bnei Besirah, they forgot the law if the Pesach sacrifice can be performed on Shabbos or not. They asked Hillel the Elder, and he said that it did. However, they also forgot how to allow the people to carry their slaughtering knives to the Holy Temple on the Shabbos. Hillel also forgot the law. “Leave them alone,” Hillel said. “If Israel are not prophets, then they are the children of prophets.”⁴ On the eve of Passover, each one came with his offering. If it was a lamb, he stuck the knife in the wool. If it was a goat, he stuck the knife between the horns. Then the question arose as to whether the people were making desecrating their offerings by using them in a profane way. Hillel explained that the people did not designate their animals as sacrificial offerings until they reached the Temple grounds, and could remove the knives.
 This was what Isaac had in mind. For at first, it states that Abraham took the fire, etc., split the wood for the offering and put it on Isaac. Thus, Isaac asked: “You are carrying the fire, and it is impossible for you to be the offering. And I am carrying the wood, and a burnt-offering is the ‘holy of holies,’ and becomes … while alive.⁵ Therefore, there must be some lamb for the offering.’ And so, Abraham replied, “G-d will provide himself with the lamb….” That is: “You may be correct, and G-d will provide an offering for Himself, but if not: ‘to be an offering – my son.’”⁶ Abraham did not at that moment say: “for an offering – my son,” for that would imply that he already designated Isaac as the offering.⁷ Rather, he said: “to be an offering” – meaning, “When we get there, I will designate you.” This follows Hillel’s opinion.
 *Kesser Shem Tov*, part 2, p. 23a
 
 footnotes:
-² The verse could have been written: אֱלֹה-ים יִרְאֶה לּוֹ הַשֶּׂה עֹלָה בְּנִי– “Hashem yireh lo ha’she olah, bnei
-³ Pesachi
+² The verse could have been written: אֱלֹה-ים יִרְאֶה לּוֹ הַשֶּׂה עֹלָה בְּנִי– “Hashem yireh lo ha’she olah, bnei.”
+³ Pesachim 66a.
 ⁴ I.e. they will know what to do by themselves.
 ⁵ In other words, Isaac was saying that his carrying the wood seems to have made him unfit to be offered as a sacrifice.
 ⁶ Abraham alluded to Isaac that he would offer him as the sacrifice. Thus, the Sages read the verse: “And Abraham said: 'G-d will provide Himself with the lamb for an offering – [you], my son.'”
@@ -7935,13 +7932,12 @@ footnotes:
 
 **And Abraham was old, well advanced in years; and G-d had blessed Abraham with everything**. (Genesis 24:1)
 Based upon what I heard from my grandfather on the verse: “It came to pass, when Solomon was old, that his wives turned away his heart after other gods…” (I Kings 11:4), we see here that [when Abraham was old] “G-d had blessed Abraham with everything.”
-“Everything” – *bakol* – has the numerical value of *ben* – “son.”¹ The wise will understand this.² 72b). These two aspects also correspond to the spiritual paradigms of Giver and Receiver, or Lights and Vessels, and Kabbalistically, are represented by the Masculine and Feminine dimensions of creation. Only when they are united can harmony reign in the universe. Even then, however, the influence must be from above to below – from giver to receiver, spirit to matter. When the aspect of receiver dominates, then the vessel can be too strong, and the light can be concealed. This model applies to every word of the Torah, and is the meaning of the verse: “his wives turned away his heart.” Abraham, however, merited “everything” – i.e. a son. He learned Torah from the side of light and revelation.
-Along these lines, the *Degel Machane Ephraim* (*parashas Masai*) writes: “I heard from my grandfather, in the name of the *sefer Bris Menucha*, that if you see a Torah scholar who has incorrect opinions and acts improperly, he certainly has drunk from the ‘bitter waters.’” Thus, the Rabbis taught in *Pirkei Avos* (1:11): “Sages, be careful with your words, lest you incur the penalty of exile, and be banished to a place of evil waters, and the disciples who follow you there will drink and die (spiritually) and consequently, the Name of Heaven will be desecrated.”
+“Everything” – *bakol* – has the numerical value of *ben* – “son.”¹ The wise will understand this.²
 *Degel Machane Ephraim*, *Chayeh Sarah*
 
 footnotes:
 ¹ The words בכל and בן both have the numerical value of 52.
-² The verse says “For the ways of the L-rd are right; the just walk in them, but transgressors stumble in them” (Hosea 14:10). The Torah is comprised of two aspects – spirit and matter, revelation and concealment, the Tree of Life and the Tree of Knowledge. Thus, the Talmud states: “If a person is unworthy, the Torah becomes a potion of death for him; if he is worthy, it is a potion of life” (Yoma
+² The verse says “For the ways of the L-rd are right; the just walk in them, but transgressors stumble in them” (Hosea 14:10). The Torah is comprised of two aspects – spirit and matter, revelation and concealment, the Tree of Life and the Tree of Knowledge. Thus, the Talmud states: “If a person is unworthy, the Torah becomes a potion of death for him; if he is worthy, it is a potion of life” (Yoma 72b). These two aspects also correspond to the spiritual paradigms of Giver and Receiver, or Lights and Vessels, and Kabbalistically, are represented by the Masculine and Feminine dimensions of creation. Only when they are united can harmony reign in the universe. Even then, however, the influence must be from above to below – from giver to receiver, spirit to matter. When the aspect of receiver dominates, then the vessel can be too strong, and the light can be concealed. This model applies to every word of the Torah, and is the meaning of the verse: “his wives turned away his heart.” Abraham, however, merited “everything” – i.e. a son. He learned Torah from the side of light and revelation. Along these lines, the Degel Machane Ephraim (parashas Masai) writes: “I heard from my grandfather, in the name of the sefer Bris Menucha, that if you see a Torah scholar who has incorrect opinions and acts improperly, he certainly has drunk from the ‘bitter waters.’” Thus, the Rabbis taught in Pirkei Avos (1:11): “Sages, be careful with your words, lest you incur the penalty of exile, and be banished to a place of evil waters, and the disciples who follow you there will drink and die (spiritually) and consequently, the Name of Heaven will be desecrated.”
 
 
 ###### Ba'al Shem Tov, Chayei Sara 2:1
@@ -7953,11 +7949,11 @@ footnotes:
 (בן פורת יוסף די"ד ע"ג).
 
 
-There is no word in the Torah that cannot yield two interpretations,³, p. 23d, R. Yaakov Yosef writes: “In every word, there are two meanings, one of compassion, which is the aspect of the Masculine, and one of judgment, which is called the Feminine.” which are the aspect of masculine and feminine. And thus, there is nothing created in the world that does not include everything, with free choice given to choose either aspect. Thus, “his wives turned away his heart.”
+There is no word in the Torah that cannot yield two interpretations,³ which are the aspect of masculine and feminine. And thus, there is nothing created in the world that does not include everything, with free choice given to choose either aspect. Thus, “his wives turned away his heart.”
 *Ben Poras Yosef*, p. 14c
 
 footnotes:
-³ In Ben Poras Yosef
+³ In Ben Poras Yosef, p. 23d, R. Yaakov Yosef writes: “In every word, there are two meanings, one of compassion, which is the aspect of the Masculine, and one of judgment, which is called the Feminine.”
 
 
 ###### Ba'al Shem Tov, Chayei Sara 3:1
@@ -7969,11 +7965,11 @@ footnotes:
 (בן פורת יוסף דכ"ג ע"ד).
 
 
-There is no word in the Torah that cannot yield two interpretations,³, p. 23d, R. Yaakov Yosef writes: “In every word, there are two meanings, one of compassion, which is the aspect of the Masculine, and one of judgment, which is called the Feminine.” which are the aspect of masculine and feminine. And thus, there is nothing created in the world that does not include everything, with free choice given to choose either aspect. Thus, “his wives turned away his heart.”
+There is no word in the Torah that cannot yield two interpretations,³ which are the aspect of masculine and feminine. And thus, there is nothing created in the world that does not include everything, with free choice given to choose either aspect. Thus, “his wives turned away his heart.”
 *Ben Poras Yosef*, p. 14c
 
 footnotes:
-³ In Ben Poras Yosef
+³ In Ben Poras Yosef, p. 23d, R. Yaakov Yosef writes: “In every word, there are two meanings, one of compassion, which is the aspect of the Masculine, and one of judgment, which is called the Feminine.”
 
 
 ###### Ba'al Shem Tov, Chayei Sara 4:1
@@ -7986,12 +7982,12 @@ footnotes:
 
 
 **And [Lavan] said [to Eliezer]: “Come in, you blessed of G-d.”** (24:31)
-The Midrash states: “Because he served that Tzaddik (Abraham) faithfully, he left the category of the cursed, and entered the category of the blessed.”⁴ 60:7. According to the Midrash, Abraham's servant, Eliezer, was a descendent of Canaan, of who it was said: “Cursed is Canaan, a servant of servants he will be to his brothers” (Genesis 9:25).
+The Midrash states: “Because he served that Tzaddik (Abraham) faithfully, he left the category of the cursed, and entered the category of the blessed.”⁴
 The Baal Shem Tov said that even a non-Jew who eats something which contains a holy spark, and then serves a Jew with the vitality he gets from that food, elevates the spark to some degree, though not as much as if a Jew would eat it.
 *Me’or Einayim, Matos*
 
 footnotes:
-⁴ Bereishis Rabbah
+⁴ Bereishis Rabbah 60:7. According to the Midrash, Abraham's servant, Eliezer, was a descendent of Canaan, of who it was said: “Cursed is Canaan, a servant of servants he will be to his brothers” (Genesis 9:25).
 
 
 ###### Ba'al Shem Tov, Chayei Sara 5:1
@@ -8004,13 +8000,13 @@ footnotes:
 
 
 **Now, I came this day to the well...** (Ibid. 24:42)
-“Today I left (Haran) and today I arrived.” From here [we learn that] the way was shortened for him.⁵ – a miraculous shortening of a journey, in which great distances are covered in a short amount of time. Rabbi Eliezer said, “The common talk of the servants of the Forefathers is better than the Torah of their descendents.”⁶ (Rashi)
+“Today I left (Haran) and today I arrived.” From here [we learn that] the way was shortened for him.⁵ Rabbi Eliezer said, “The common talk of the servants of the Forefathers is better than the Torah of their descendents.”⁶ (Rashi)
 This very verse is the source of the Divine Name that causes *kefitzas haderech*. This is the meaning of: “‘Today I left (Haran) and today I arrived.’ From here, the way was shortened for him.” From here precisely! From these very words that he said!
 This is the meaning of “The common talk of the servants of the Forefathers is better than the Torah of their descendents.” For their words hint to wondrous mysteries and Unifications to shorten the way, which is not true of their descendents, even by means of the Torah they study.
 *Avodas Yisroel, Chayeh Sarah*
 
 footnotes:
-⁵ Kefitzat Haderech
+⁵ Kefitzat Haderech – a miraculous shortening of a journey, in which great distances are covered in a short amount of time.
 ⁶ Eliezer relates the events surrounding his meeting with Rivkah several times in great detail. This is the common talk of the servants of the Forefathers. In other chapters, however, the Torah is so sparse with words that dozens of laws must be derived from the nuances of a single verse, as the Talmud states concerning the laws of the Shabbat, that they are like mountains hanging by hairs; i.e. huge amounts of laws are derived from very few words.
 
 
@@ -8097,11 +8093,11 @@ footnotes:
 
 
 This is also the meaning of the verse: “Your eyes will behold your teacher” (ibid. 30:20). For then, everything will be revealed – the source of the commandments and all their inner secrets, how they illuminate and enliven human beings and all the worlds, and how it is impossible to reach human perfection without them.
-Then, everyone will apprehend the path of life, as did our father, Abraham.³⁵ in the world-to-come, but that the element of *commandment* will be removed from them. Since their inner light and the connection they forge between G‑d and the soul will be revealed, human beings will be drawn to perform them naturally, without external decree.
+Then, everyone will apprehend the path of life, as did our father, Abraham.³⁵
 *Degel Machane Ephraim, Tzav*
 
 footnotes:
-³⁵ Returning to the opening statement of the Sages, that the commandments will be annulled in the future, we can now understand the Baal Shem Tov’s insight. It is not that the commandments will no longer be observed
+³⁵ Returning to the opening statement of the Sages, that the commandments will be annulled in the future, we can now understand the Baal Shem Tov’s insight. It is not that the commandments will no longer be observed in the world-to-come, but that the element of commandment will be removed from them. Since their inner light and the connection they forge between G‑d and the soul will be revealed, human beings will be drawn to perform them naturally, without external decree.
 
 
 ###### Ba'al Shem Tov, Toldot 5:1
@@ -8164,17 +8160,17 @@ Inner fear [of G‑d] is called “Rechovos,” for there is no fear of the *kel
 
 
 **May G‑d grant you the dew of heaven and the fat of the earth, much grain and wine.** (ibid. 27:28)
-Rabbi Levi said: All the good that enters the world comes only in the merit of the Jewish nation. All the rain that falls is in their merit. All the dew that drops is in their merit. As it says: May G‑d grand you the dew of heaven and the fat of the earth.” “Grant *you*” – in your merit, and upon you it depends.² 66:2.
-The Talmud’s states: “Every day, a heavenly voice proclaims: ‘The entire world is sustained on account of (*beshevil*) my son, Chanina,³ and my son, Chanina, makes do with a *kav* of carobs from week to week.”⁴ 17b. That is, the Tzaddik is like a path and a pipeline that carries fluids. Through his holy deeds, he draws down bounty to the entire world. And just as the pipe takes no pleasure from what passes through it, likewise, the Tzaddik’s only will and desire is to bestow upon others. And this is what the heavenly voice declares: “The entire world is sustained *b’shevil* – that is, in the channel – that my son, Chanina, makes.”⁵ means “path.” Thus, the word *beshevil* (“on account of”) can be read as “in the path of” (ב”שביל). The *Toldos Yaakov Yosef*writes: “Moses, our Teacher, opened the path of fear [of G‑d] in the world, and Aharon opened the path of love. Likewise, Chanina ben Dosa opened the path of livelihood in the world, as I heard from my Teacher: ‘The whole world is nourished through the path of Chanina ben Dosa.’” For he is like a path and a channel that thinks nothing of its own good, but suffices with a little: “with a *kav* of carobs from week to week.”⁶p. 173b: “[Chanina] did not want to benefit from this world, and so others take benefit from his sustenance, while he will take benefit in the World to Come.”
-*Avodas Yisroel, Likutim*⁷ 66:2 is taken from a parallel teaching in the sefer *Tzafnah Paneach*, by Rabbi Yaakov Yosef of Polnoye.
+Rabbi Levi said: All the good that enters the world comes only in the merit of the Jewish nation. All the rain that falls is in their merit. All the dew that drops is in their merit. As it says: May G‑d grand you the dew of heaven and the fat of the earth.” “Grant *you*” – in your merit, and upon you it depends.²
+The Talmud’s states: “Every day, a heavenly voice proclaims: ‘The entire world is sustained on account of (*beshevil*) my son, Chanina,³ and my son, Chanina, makes do with a *kav* of carobs from week to week.”⁴ That is, the Tzaddik is like a path and a pipeline that carries fluids. Through his holy deeds, he draws down bounty to the entire world. And just as the pipe takes no pleasure from what passes through it, likewise, the Tzaddik’s only will and desire is to bestow upon others. And this is what the heavenly voice declares: “The entire world is sustained *b’shevil* – that is, in the channel – that my son, Chanina, makes.”⁵ For he is like a path and a channel that thinks nothing of its own good, but suffices with a little: “with a *kav* of carobs from week to week.”⁶
+*Avodas Yisroel, Likutim*⁷
 
 footnotes:
-² Bereishis Rabbah
+² Bereishis Rabbah 66:2.
 ³ Rabbi Chanina ben Dosa.
-⁴ Berachos
-⁵ The word shevil
-⁶ See Toldos Yaakov Yosef,
-⁷ The quote from Bereishis Rabbah
+⁴ Berachos 17b.
+⁵ The word shevil means “path.” Thus, the word beshevil (“on account of”) can be read as “in the path of” (ב”שביל). The Toldos Yaakov Yosef writes: “Moses, our Teacher, opened the path of fear [of G‑d] in the world, and Aharon opened the path of love. Likewise, Chanina ben Dosa opened the path of livelihood in the world, as I heard from my Teacher: ‘The whole world is nourished through the path of Chanina ben Dosa.’”
+⁶ See Toldos Yaakov Yosef, p. 173b: “[Chanina] did not want to benefit from this world, and so others take benefit from his sustenance, while he will take benefit in the World to Come.”
+⁷ The quote from Bereishis Rabbah 66:2 is taken from a parallel teaching in the sefer Tzafnah Paneach, by Rabbi Yaakov Yosef of Polnoye.
 
 
 ###### Ba'al Shem Tov, Toldot 9:2
@@ -8201,13 +8197,13 @@ footnotes:
 
 
 **And Jacob went out from Be’er Sheva, and went toward Haran.** (Genesis 27:10)
-The Midrash quotes Jacob as saying: “‘I will lift my eyes to the mountains. From where will my help come?’ (Psalms 121:1). What! Have I lost hope in my Creator? G‑d forbid, I certainly have not lost hope in Him; rather ‘My help comes from G‑d, who made heaven and earth’ (ibid. 121:2).”³⁶ 68:2.
-This teaches us that when the heavenly court wants to mete out punishment to a person, they first take away his trust in G‑d.³⁷, *parashas Ekev*, adds to this teaching (in the name of the Baal Shem Tov), that G‑d never sends afflictions to a person, unless He first throws them into depression. It is therefore wise to beseech G‑d to strengthen out trust in Him.
+The Midrash quotes Jacob as saying: “‘I will lift my eyes to the mountains. From where will my help come?’ (Psalms 121:1). What! Have I lost hope in my Creator? G‑d forbid, I certainly have not lost hope in Him; rather ‘My help comes from G‑d, who made heaven and earth’ (ibid. 121:2).”³⁶
+This teaches us that when the heavenly court wants to mete out punishment to a person, they first take away his trust in G‑d.³⁷ It is therefore wise to beseech G‑d to strengthen out trust in Him.
 *Toldos Yaakov Yosef, Misphotim*
 
 footnotes:
-³⁶ Bereishis Rabbah
-³⁷ This teaching reflects a central chasidic idea that faith in G‑d as the one, true Ruler of creation can actually draw down His beneficent guidance into our lives. As long as a person completely believes in G‑d’s Providence, no other force in the world can harm him. Thus, when heaven seeks to punish someone, they first take away this trust. How good if we could have it always! The Degel Machane Ephraim
+³⁶ Bereishis Rabbah 68:2.
+³⁷ This teaching reflects a central chasidic idea that faith in G‑d as the one, true Ruler of creation can actually draw down His beneficent guidance into our lives. As long as a person completely believes in G‑d’s Providence, no other force in the world can harm him. Thus, when heaven seeks to punish someone, they first take away this trust. How good if we could have it always! The Degel Machane Ephraim, parashas Ekev, adds to this teaching (in the name of the Baal Shem Tov), that G‑d never sends afflictions to a person, unless He first throws them into depression.
 
 
 ###### Ba'al Shem Tov, Vayetzei 2:1
@@ -8229,12 +8225,12 @@ footnotes:
 
 
 **And he dreamt, and behold a ladder set upon the earth, with it top reaching heaven, and behold, the angels of G‑d ascended and descended on it.** (27:12)
-The Hebrew word for “ladder,” *sulam*, has the same numerical value as the word for “money,” *mamon*.³⁸ This ladder – money – is set upon the earth, as it is a very material thing, yet its “top” reaches heaven, for it can bring a person eternal reward. “The angels of G‑d ascended and descended on it.” This refers to human beings.³⁹, *parashas VaYetze*, by Rabbi Yaakov Yosef of Polnoye. Some ascend to great heights through the proper use of money, and some descend to the depths of hell, as the verse says, “Wealth safeguards its owner for his detriment” (Proverbs 5:12).
+The Hebrew word for “ladder,” *sulam*, has the same numerical value as the word for “money,” *mamon*.³⁸ This ladder – money – is set upon the earth, as it is a very material thing, yet its “top” reaches heaven, for it can bring a person eternal reward. “The angels of G‑d ascended and descended on it.” This refers to human beings.³⁹ Some ascend to great heights through the proper use of money, and some descend to the depths of hell, as the verse says, “Wealth safeguards its owner for his detriment” (Proverbs 5:12).
 *Turei Zahav, VaYetze*
 
 footnotes:
 ³⁸ 136.
-³⁹ Human beings can also be called “Angels,” which means “messenger” in Hebrew, because their role, too, is to carry out the will of G‑d in this world. See Ben Poras Yosef
+³⁹ Human beings can also be called “Angels,” which means “messenger” in Hebrew, because their role, too, is to carry out the will of G‑d in this world. See Ben Poras Yosef, parashas VaYetze, by Rabbi Yaakov Yosef of Polnoye.
 
 
 ###### Ba'al Shem Tov, Vayetzei 4:1
@@ -8247,12 +8243,12 @@ footnotes:
 
 
 “[Rabbi Akiva] used to say: Everything is given on collateral,⁴⁰ and a net is spread over all the living…” (*Pirkei Avos* 3:16).
-The Hebrew word “spread,” *prusa*, is from the word *pras*, “reward,”⁴¹” (*Pirkei Avos*1:3). which itself is related to the word “livelihood,” *parnasa*. The net of *parnasa* is spread over the entire world. Everyone is so preoccupied with making a living that no one has the time to think about serving G‑d.
+The Hebrew word “spread,” *prusa*, is from the word *pras*, “reward,”⁴¹ which itself is related to the word “livelihood,” *parnasa*. The net of *parnasa* is spread over the entire world. Everyone is so preoccupied with making a living that no one has the time to think about serving G‑d.
 *Bas Ayin, Bamidbar*
 
 footnotes:
 ⁴⁰ That is, a person is responsible for everything he has in life, and in the end, must give an accounting on all that he did.
-⁴¹ As in: “Do not be like servants who serve their master in order to receive reward – pras
+⁴¹ As in: “Do not be like servants who serve their master in order to receive reward – pras” (Pirkei Avos 1:3).
 
 
 ###### Ba'al Shem Tov, Vayetzei 5:1
@@ -8293,16 +8289,16 @@ This is why we say in our prayers: “G‑d of Abraham, G‑d of Isaac [and G‑
 
 
 It is known that the Forefathers corresponded to the sefirot of Chesed, Gevurah and Tiferet. Abraham embodied the quality of Chesed – loving-kindness. He loved and showed generosity to the entire creation, and tried to instill in them faith in G‑d, and a de.sire to serve Him; because the trait of Chesed corresponds to love. Through Abraham’s great dedication to this trait, he came to recognize and comprehend the Creator, and realize that G‑d runs the entire world.
-Isaac learned and received this approach from Abraham; however, he still wanted to come to his own understanding of G‑d. This is as the verse says: “*Know* the G‑d of your fathers, and serve Him” (I Chronicles 28:9). One should not merely accept this service as a tradition, to be fulfilled by rote.⁴², “knowledge,” also has the connotation of mystical union. The use of the word *da'at* for union can be first found in Genesis 4:1: “And Adam *knew* Eve, his wife.” And concerning the days of the Messiah, the verse says: “The earth will be filled with the knowledge of G‑d, as the sea is covered with water” (Isaiah 11:9), referring to a direct, mystical knowledge of G‑d that all humanity will then experience. Therefore, Isaac devoted himself to the trait of piety.⁴³ And out of his great care [to fulfill the will of G‑d], he came to know and comprehend G‑d for himself, besides what he received from his father.
-Now, Jacob realized that there must be a middle way in the operation of the world, that mediated between Chesed and Gevurah, because the world could not survive if it can only function according to one of these two extremes. Therefore, he devoted himself to the trait of Tiferet.⁴⁴ Through this, he arrived at a deeper perception of G‑d than his fathers, and is called the “Chosen of the Forefathers.”⁴⁵ 76. He saw that the world could not exist in unmitigated judgment, and so tempered it with the trait of Compassion.⁴⁶, is associated with the sefirah of Gevurah, because it has the implication of restriction and uncompromising demands. Compassion is considered an admixture of Chesed-love, and Gevurah-judgment. Because, whereas pure Chesed gives uncompromisingly, and pure Gevurah withholds absolutely, Compassion gives in accordance with the needs of the receiver, neither totally overwhelming, nor denying. The Baal Shem Tov is also alluding to the midrash that states that G‑d first sought to create the world with the attribute of Judgment. When He saw that it could not stand, he added the attribute of Compassion. Likewise, Jacob saw that the world could not serve G‑d following the extreme patterns of Abraham and Isaac, and so combined them in the trait of compassion, which enables all creatures to find a place in the worship of G‑d.
+Isaac learned and received this approach from Abraham; however, he still wanted to come to his own understanding of G‑d. This is as the verse says: “*Know* the G‑d of your fathers, and serve Him” (I Chronicles 28:9). One should not merely accept this service as a tradition, to be fulfilled by rote.⁴² Therefore, Isaac devoted himself to the trait of piety.⁴³ And out of his great care [to fulfill the will of G‑d], he came to know and comprehend G‑d for himself, besides what he received from his father.
+Now, Jacob realized that there must be a middle way in the operation of the world, that mediated between Chesed and Gevurah, because the world could not survive if it can only function according to one of these two extremes. Therefore, he devoted himself to the trait of Tiferet.⁴⁴ Through this, he arrived at a deeper perception of G‑d than his fathers, and is called the “Chosen of the Forefathers.”⁴⁵ He saw that the world could not exist in unmitigated judgment, and so tempered it with the trait of Compassion.⁴⁶
 *Likutey Yakarim*, p. 9b
 
 footnotes:
-⁴² That is, each person must come to his own knowledge of G‑d. In Chasidus, the word da'at
+⁴² That is, each person must come to his own knowledge of G‑d. In Chasidus, the word da'at, “knowledge,” also has the connotation of mystical union. The use of the word da'at for union can be first found in Genesis 4:1: “And Adam knew Eve, his wife.” And concerning the days of the Messiah, the verse says: “The earth will be filled with the knowledge of G‑d, as the sea is covered with water” (Isaiah 11:9), referring to a direct, mystical knowledge of G‑d that all humanity will then experience.
 ⁴³ Literally “fear,” that corresponds to the sefirah of Gevurah.
 ⁴⁴ Tiferet means “beauty” or “splendor,” and is positioned below and between the sefirot of Chesed and Gevurah. It includes them both, and mediates between them.
-⁴⁵ Pesikta Rabotai, Vayishlach
-⁴⁶ Judgment, Din
+⁴⁵ Pesikta Rabotai, Vayishlach 76.
+⁴⁶ Judgment, Din, is associated with the sefirah of Gevurah, because it has the implication of restriction and uncompromising demands. Compassion is considered an admixture of Chesed-love, and Gevurah-judgment. Because, whereas pure Chesed gives uncompromisingly, and pure Gevurah withholds absolutely, Compassion gives in accordance with the needs of the receiver, neither totally overwhelming, nor denying. The Baal Shem Tov is also alluding to the midrash that states that G‑d first sought to create the world with the attribute of Judgment. When He saw that it could not stand, he added the attribute of Compassion. Likewise, Jacob saw that the world could not serve G‑d following the extreme patterns of Abraham and Isaac, and so combined them in the trait of compassion, which enables all creatures to find a place in the worship of G‑d.
 
 
 ###### Ba'al Shem Tov, Vayetzei 8:1
@@ -8315,12 +8311,12 @@ footnotes:
 
 
 **The land upon which you lie, I will give to you…** (28:13)
-Rashi states that G‑d folded up the entire land of Israel under Jacob’s head.⁴⁷9ab. This means that Jacob would not have to travel from place to place to retrieve his sparks, but could find them in his place.⁴⁸, that is, when a person concentrates on the letters of his Torah study and prayers, and knows how to cull out the sparks that fell in the “breaking of the vessels,” by means of these letters.
+Rashi states that G‑d folded up the entire land of Israel under Jacob’s head.⁴⁷ This means that Jacob would not have to travel from place to place to retrieve his sparks, but could find them in his place.⁴⁸
 *Ben Poras Yosef*, p. 18b
 
 footnotes:
-⁴⁷ Based upon the Talmud, Chulin
-⁴⁸ See the Baal Shem Tov on parashat Toldos: Genesis 25:27. Rabbi Yaakov Yosef of Polnoye explains: “This is accomplished through da'at
+⁴⁷ Based upon the Talmud, Chulin 9ab.
+⁴⁸ See the Baal Shem Tov on parashat Toldos: Genesis 25:27. Rabbi Yaakov Yosef of Polnoye explains: “This is accomplished through da'at, that is, when a person concentrates on the letters of his Torah study and prayers, and knows how to cull out the sparks that fell in the “breaking of the vessels,” by means of these letters.
 
 
 ###### Ba'al Shem Tov, Vayetzei 9:1
@@ -8332,11 +8328,11 @@ footnotes:
 
 
 **And behold, G‑d was standing over him, and said: “I am the L-rd, the G‑d of Abraham your father, the G‑d of Isaac. The land upon which you are lying, I will give to you and to your descendants. And your descendants shall be like the dust of the earth, and you shall spread out to the west, to the east, to the north and to the south. And in you and in your seed will be blessed all the families of the earth.”** (Genesis 28:13-14)
-Rabbi Yitzchok said: “This teaches us that the Holy One folded up the entire Land of Israel under him, that it should be easy for his children to conquer.¹ 91b.
+Rabbi Yitzchok said: “This teaches us that the Holy One folded up the entire Land of Israel under him, that it should be easy for his children to conquer.¹
 Why was it necessary to fold up the land and why wasn’t the promise that it would be easy to conquer sufficient?
 
 footnotes:
-¹ Chulin
+¹ Chulin 91b.
 
 
 ###### Ba'al Shem Tov, Vayetzei 9:2
@@ -8348,13 +8344,13 @@ footnotes:
 
 
 Elsewhere, I wrote an explanation of the Talmud’s statement:
-“A place finds favor in the eyes of those who live there.”²*h* 47a.
+“A place finds favor in the eyes of those who live there.”²
 And on tractate *Berachos*:
-“Rabbi Yossi ben Chanina said: ‘What is the meaning of, “[Where is G‑d, that brought us up out of the land of Egypt; that led us] . . . through a land that no one passed through, and where no man (*adam*) settled?’ (Jeremiah 2:6). Since no one passed through, obviously no man could have settled there. Rather, it teaches us that any land that Adam decreed for settlement became settled, and every land that he did not decree for settlement, was not settled.”³ 31a.
+“Rabbi Yossi ben Chanina said: ‘What is the meaning of, “[Where is G‑d, that brought us up out of the land of Egypt; that led us] . . . through a land that no one passed through, and where no man (*adam*) settled?’ (Jeremiah 2:6). Since no one passed through, obviously no man could have settled there. Rather, it teaches us that any land that Adam decreed for settlement became settled, and every land that he did not decree for settlement, was not settled.”³
 
 footnotes:
-² Sota
-³ Berachos
+² Sotah 47a.
+³ Berachos 31a.
 
 
 ###### Ba'al Shem Tov, Vayetzei 9:3
@@ -8365,19 +8361,19 @@ footnotes:
 ולהבין זה יש לומר דמבואר בכתבי האר"י זלה"ה בפדי עץ חיים די"ב ודף מ"ה כי על ידי חטא אדם הראשון נפלו כל הניצוצות של הנשמות קדושות בתוך הקליפות ונתערב טוב ברע, וצריך לבררן על ידי התורה והעבודה והמצוות של בני אדם בעזר וסיוע העליון, השכינה אשר עמהם, בסוד (תהילים ס״ח:ל״ה) תנו עוז לאלהים, ואז מתבררץ ועולין בבחינת מיין נוקבין וכו', ולכן הוצרך גלות ישראל בכל שבעים אומות שנפלו שם הניצוצות, וצריך כל אחד מישראל לגלות שם במקום שיש שם הניצוצות משורש נשמתו להוציאן ולבררן, רק במצרים נאמר (בפ' בשלח) לא תוסיפו לראותם וגו' לפי שנאמר (בפ' בא) וינצלו את מצרים ודרשו חכמינו ז"ל (ברכות ד"ט ע"ב) כמצולה שאין בה דגים, שלא נשאר בה שום ניצוץ קדושה, והיה שם גלות השכינה לגמרי וכו' יעו"ש, וזהו שדרשו חכמינו ז"ל (הובא ברש"י פ' ויגש) ואתנה לכם את טוב ארץ מצרים ניבא ואינו יודע מה ניבא סופם לעשותה כמצולה שאין בה דגים וכו', והכוונה שיבררו בארץ מצרים כל חלק הטוב שנתערב בין הרע והקליפות שם, והכל על ידי הדעת והמחשבה, וכמו שאמרו (עיין בזוה"ק שמות ד"כ ע"א) במחשבה אתברירו, והוא על ידי משה, שנקרא דעת שבקדושה הנקרא טוב וכמו שכתב בליקוטי תורה פ' שמות ותרא אותו כי טוב הוא, דאמרו חכמינו ז"ל (בספרי פ' ברכה) ולא קם נביא עוד בישראל כמשה וכו' אבל באומות קם וכו' כי משה ובלעם הם סוד הדעת זה בקדושה וזה בטומאה ותחלה נתערב טוב ודע על ידי חטא אדם הראשון וקין והבל ואחר כך ניתקן, ויצא משה טוב לבדו, וזהו שכתוב (בפ' שמות) ותרא אותו כי טוב הוא, ונפרד ממנו בלעם השקול כמשה בדעת של הטומאה, וזהו שכתוב (בפ' בלק) ויודע דעת עליון וכו', ודורו של משה נקרא דור דעה, וכן בכל דור ודור משה בתוכם להשלימם כו'.
 
 
-We can understand this by means of the Arizal,⁴, p. 12; p. 45. who taught that Adam’s sin cast all the sparks of the holy souls among the impure shells, causing good and evil became intermingled. These [sparks] must be sifted out through Torah study, serving G‑d, and performing mitzvos – all with G‑d’s help, which is the Divine Presence among us. This is the mystery of “Give strength to G‑d” (Psalms 68:35), for when the sparks are sifted out, they ascend as “feminine waters.” Thus, Israel was exiled among all the seventy nations, to the place of the sparks, and each individual Jew must go into exile to the place of the sparks of his own soul, to extract and rectify them.
-The exception is Egypt, of which it states: “you shall never see them again” (Exodus 14:13). This is because: “they despoiled the Egyptians” (ibid. 13:36) – “like a trap empty of fish.”⁵ 9b. Not one holy spark was left there,⁶ though the Shechinah had been in complete exile there. They removed from there all the portions of goodness that had been intermingled with the evil and the impure shells.
+We can understand this by means of the Arizal,⁴ who taught that Adam’s sin cast all the sparks of the holy souls among the impure shells, causing good and evil became intermingled. These [sparks] must be sifted out through Torah study, serving G‑d, and performing mitzvos – all with G‑d’s help, which is the Divine Presence among us. This is the mystery of “Give strength to G‑d” (Psalms 68:35), for when the sparks are sifted out, they ascend as “feminine waters.” Thus, Israel was exiled among all the seventy nations, to the place of the sparks, and each individual Jew must go into exile to the place of the sparks of his own soul, to extract and rectify them.
+The exception is Egypt, of which it states: “you shall never see them again” (Exodus 14:13). This is because: “they despoiled the Egyptians” (ibid. 13:36) – “like a trap empty of fish.”⁵ Not one holy spark was left there,⁶ though the Shechinah had been in complete exile there. They removed from there all the portions of goodness that had been intermingled with the evil and the impure shells.
 This happened through the intervention of *da’at*⁷ and thought, as it states: “It is sorted out in thought.”⁸ For Moses is the “*da’at*” of holiness, which is “good,” as it is written: “And she saw that he was good” (Exodus 2:2). About this, the Sages said:
-“‘And another prophet like Moses did not arise in Israel…’ (Deuteronomy 34:10) – in Israel, he did not arise, but among the nations he did arise. And who was he? Balaam!”⁹, *Zos HaBracha* §15.
+“‘And another prophet like Moses did not arise in Israel…’ (Deuteronomy 34:10) – in Israel, he did not arise, but among the nations he did arise. And who was he? Balaam!”⁹
 Moses and Balaam were both in the mystery of *da’at*, but one was from the side of holiness, and the other from the side of impurity. First, good and evil were intermingled, as a result of the Adam’s sin, and that of Cain and Abel. Later, it was rectified, so that Moses emerged completely good, and Balaam was separated from him. He was equal to Moses, but in the da’at of the impure shells. Thus, it is written: “He knows the knowledge (da’at) of the Most High” (Numbers 24:16). Moses’ generation, too, was known as the Generation of Knowledge (*dor de’ah*), and Moses is in every generation in order to perfect it.
 
 footnotes:
-⁴ Pri Etz Chaim
-⁵ Berachos
+⁴ Pri Etz Chaim, p. 12; p. 45.
+⁵ Berachos 9b.
 ⁶ Therefore, they do not need to go back to Egypt.
 ⁷ Da’at – knowledge – usually implies a mystical or intuitive knowledge of G‑d.
 ⁸ See Zohar 2:20b.
-⁹ Sifri
+⁹ Sifri, Zos HaBracha §15.
 
 
 ###### Ba'al Shem Tov, Vayetzei 9:4
@@ -8388,10 +8384,10 @@ footnotes:
 ונודע כי מקום נפילת הניצוצות הוא בקליפת נגה כמבואר בעץ חיים יעו"ש, גם **נגה** גימטריא **חן**, ובזה יובן חן מקום על יושביה, ר"ל כי מקום שנפלו ניצוצות שורש נשמתו בקליפות נגה הנקרא חן, יש לו חן המקום על יושביה כדי לברר שם ניצוצין שלו מקליפת נגה.
 
 
-Now, it is known that the sparks fell into the *kelipat nogah*,¹⁰ – has aspects that can be redeemed. See *Sefer HaTanya*, chap. 7. and that “*nogah*” has the numerical value of the word “grace” (*chen*).¹¹ This is the meaning of: “A place finds favor in the eyes of those who live there.” Because the sparks from the root of a person’s soul fell into the *kelipat nogah*, which is called *chen*. Therefore, the place where he lives finds favor in his eyes, so that he will extract his own sparks from the *kelipat nogah*.
+Now, it is known that the sparks fell into the *kelipat nogah*,¹⁰ and that “*nogah*” has the numerical value of the word “grace” (*chen*).¹¹ This is the meaning of: “A place finds favor in the eyes of those who live there.” Because the sparks from the root of a person’s soul fell into the *kelipat nogah*, which is called *chen*. Therefore, the place where he lives finds favor in his eyes, so that he will extract his own sparks from the *kelipat nogah*.
 
 footnotes:
-¹⁰ The “bright shell.” There are four impure shells. Three are completely evil, while the fourth – the kelipat nogah
+¹⁰ The “bright shell.” There are four impure shells. Three are completely evil, while the fourth – the kelipat nogah – has aspects that can be redeemed. See Sefer HaTanya, chap. 7.
 ¹¹ 58. חן – נגה.
 
 
@@ -8427,11 +8423,11 @@ Now, let us return to the Baal Shem Tov’s explanation of the verse. A person t
 
 Why did G‑d so this for Jacob, and not the other Forefathers, or other individuals. It could as I heard from Rabbi Nachman [Horodenker], on the first Mishnah of tractate *Pe’ah*:
 “These are the things that when a person does them, he eats from their fruits in this world, while their primary reward waits for him in the world to come… making peace between friends or between husband and wife, and the study of Torah is equal to them all.”
-Just as both peace and disharmony exist in throughout the world, so they exist in each person, following the principle of “space, time, and soul.”¹² talks about three primary co-ordinates of reality: *olam, shana, nefesh* – space, time, and soul. Whatever manifests on one level, manifests itself similarly on the other. A person can contain two conflicting individuals within him, but if he wants, he can remove the inner division and draw unity into the world. This is by studying Torah, and inevitably, this affects the physical realm as well. Thus, “the study of Torah is equal to them all.” Even though there is an aspect of peace, by means of the Torah, everything is fixed.¹³
+Just as both peace and disharmony exist in throughout the world, so they exist in each person, following the principle of “space, time, and soul.”¹² A person can contain two conflicting individuals within him, but if he wants, he can remove the inner division and draw unity into the world. This is by studying Torah, and inevitably, this affects the physical realm as well. Thus, “the study of Torah is equal to them all.” Even though there is an aspect of peace, by means of the Torah, everything is fixed.¹³
 But to my mind, the answer is straightforward. Just as the general population rectifies the world through their actions, so Torah scholars can do this through their Torah study. For actions are created from the Torah. The Torah is the tool of the Holy One, and through it, the world was created. Thus, “the study of Torah is equal to them all.”
 
 footnotes:
-¹² The Sefer Yetzirah
+¹² The Sefer Yetzirah talks about three primary co-ordinates of reality: olam, shana, nefesh – space, time, and soul. Whatever manifests on one level, manifests itself similarly on the other.
 ¹³ Apparently, he means that even though there is an way in which peace can be achieved by acting in the world, it can also be achieved by studying Torah.
 
 
@@ -8456,10 +8452,10 @@ But to my mind, the answer is straightforward. Just as the general population re
 
 
 Now, Jacob was the aspect of the Torah itself, as it is written: “The voice is the voice of Jacob” (Genesis 27:22), and “Give truth to Jacob” (Micah 7:20), for the Torah is called “truth.” Therefore, he could sort out [the sparks] in his place, whereas someone else would have had to travel around, because “the study of Torah is equal to all.” Thus, G‑d folded the entire Land of Israel under Jacob, so that he could extract the sparks through the study of Torah, which corresponds to the entire world. This is the meaning of “**and you shall spread out to the west, to the east, to the north and to the south**.” That is, while you are still in your place, you will sift out all the sparks from the four corner of the earth, and not need to journey around, for “the study of Torah is equal to all.” And thus, the Talmud states that this was not like Abraham, of whom it was written: “Rise and walk the land, its length and breadth” (Genesis 13:17). He needed to travel from place to place to take them out. But of Jacob it is written: “**the land upon which you are lying…**” for there the sparks have fallen.
-*Ketones Passim*, p. 35b-c¹⁴, p. 114a.
+*Ketones Passim*, p. 35b-c¹⁴
 
 footnotes:
-¹⁴ See also Tzafnah Paneach
+¹⁴ See also Tzafnah Paneach, p. 114a.
 
 
 ###### Ba'al Shem Tov, Vayetzei 10:1
@@ -8471,11 +8467,11 @@ footnotes:
 (דגל מחנה אפרים בחקותי).
 
 
-Jacob was the aspect of Truth, which is the beginning, middle and end.⁴⁹, *mem*, and *tav*, the first, middle and last letters of the alphabet. The Baal Shem Tov seems to means that since Jacob corresponds to truth, which embraces the entire alphabet, he can redeem the fallen sparks without effort. This is similar to what the Baal Shem Tov said about the Torah (which also corresponds to Jacob and Truth), that through study alone, one can redeem the sparks in one’s place, without having to travel afar. See the previous footnote, and see fn. 4 in parashas Toldos. This is the meaning of G‑d’s folding up the Land of Israel under him, so that he didn’t have to exert himself at all to separate out the sparks.
+Jacob was the aspect of Truth, which is the beginning, middle and end.⁴⁹ This is the meaning of G‑d’s folding up the Land of Israel under him, so that he didn’t have to exert himself at all to separate out the sparks.
 *Degel Machane Ephraim, Bechukosai*
 
 footnotes:
-⁴⁹ The sefirah of Tiferet also corresponds to the trait of Truth. Thus the verse says, “Give truth to Jacob (Tiferet), kindness to Abraham (Chesed)” (Micah 7:20). Truth is called the “beginning, middle and end,” because the Hebrew letters that comprise the word Truth – Emet, are aleph
+⁴⁹ The sefirah of Tiferet also corresponds to the trait of Truth. Thus the verse says, “Give truth to Jacob (Tiferet), kindness to Abraham (Chesed)” (Micah 7:20). Truth is called the “beginning, middle and end,” because the Hebrew letters that comprise the word Truth – Emet, are aleph, mem, and tav, the first, middle and last letters of the alphabet. The Baal Shem Tov seems to means that since Jacob corresponds to truth, which embraces the entire alphabet, he can redeem the fallen sparks without effort. This is similar to what the Baal Shem Tov said about the Torah (which also corresponds to Jacob and Truth), that through study alone, one can redeem the sparks in one’s place, without having to travel afar. See the previous footnote, and see fn. 4 in parashas Toldos.
 
 
 ###### Ba'al Shem Tov, Vayetzei 11:1
@@ -8488,16 +8484,12 @@ footnotes:
 
 
 **Surely, G‑d is in this place, and I did not know it!** (28:16)
-Meaning, “If I had known it, I would not have slept here.”⁵⁰ That is, if a person knows how to unite this trait, it would not be called sleep.⁵¹ – knowledge of G‑d – has the ability to cut through all levels of darkness and confusion immediately. *Da'at*is the ability to remember G‑d, on whatever level a person is on. According to this teaching, all the. A person only needs to remember that the spiritual darkness he finds himself in is *also* from G‑d, and that G‑d is as present there as He is in the moments of inspiration, to be immediately catapulted to a level of closeness to G‑d, and the dissipation of the darkness; for distance from G‑d *only* comes into existence because we fail to remember that it too is from Him. Rabbi Yaakov Yosef writes: “If [Jacob] knew he was in the aspect of small-mindedness and sleep (a synonym for spiritual unconsciousness), he could unite this level *also* [with G‑d], and it would no longer be called the aspect of sleep.” A famous parable of the Baal Shem Tov illustrates this point:
-There was once a king who wanted to test the loyalty of his servants in all the distant lands of his reign. He send a fleet of his ships across the ocean, bearing the flags of an enemy nation. When the fleet drew close to each port, it sent a message to the citizens of the town, “You have five days to surrender, or we will destroy you.”
-In every town there was panic. In some towns, the people prepared for war. “We are loyal citizens of the king, and we will fight for him to the death.” In other towns, they were ready to surrender, “The king is so far from here, he has nothing to do with our lives. Why should we die for him.”
-However, in one town, the people calmly replied, “This is a test! We love our king. He need not test us!”
-The challenge of the battleships represents the evil inclination in man, that seeks to seduce him to transgress G‑d’s will. Some people fight it, while others give in. In both cases, a test exists, because the individual forgets that the side of evil is also from G‑d, and merely testing him. As soon as a person realizes that the tests is itself from G‑d, and not something outside of Him, the test itself disappears, and one comes close to G‑d again.
+Meaning, “If I had known it, I would not have slept here.”⁵⁰ That is, if a person knows how to unite this trait, it would not be called sleep.⁵¹
 Katones Passim, p. 35a
 
 footnotes:
 ⁵⁰ Rashi’s comment on this verse.
-⁵¹ This refers to a very deep and central teaching of the Baal Shem Tov; that the attribute of da'at
+⁵¹ This refers to a very deep and central teaching of the Baal Shem Tov; that the attribute of da'at – knowledge of G‑d – has the ability to cut through all levels of darkness and confusion immediately. Da'at is the ability to remember G‑d, on whatever level a person is on. According to this teaching, all the. A person only needs to remember that the spiritual darkness he finds himself in is also from G‑d, and that G‑d is as present there as He is in the moments of inspiration, to be immediately catapulted to a level of closeness to G‑d, and the dissipation of the darkness; for distance from G‑d only comes into existence because we fail to remember that it too is from Him. Rabbi Yaakov Yosef writes: “If [Jacob] knew he was in the aspect of small-mindedness and sleep (a synonym for spiritual unconsciousness), he could unite this level also [with G‑d], and it would no longer be called the aspect of sleep.” A famous parable of the Baal Shem Tov illustrates this point: There was once a king who wanted to test the loyalty of his servants in all the distant lands of his reign. He send a fleet of his ships across the ocean, bearing the flags of an enemy nation. When the fleet drew close to each port, it sent a message to the citizens of the town, “You have five days to surrender, or we will destroy you.” In every town there was panic. In some towns, the people prepared for war. “We are loyal citizens of the king, and we will fight for him to the death.” In other towns, they were ready to surrender, “The king is so far from here, he has nothing to do with our lives. Why should we die for him.” However, in one town, the people calmly replied, “This is a test! We love our king. He need not test us!” The challenge of the battleships represents the evil inclination in man, that seeks to seduce him to transgress G‑d’s will. Some people fight it, while others give in. In both cases, a test exists, because the individual forgets that the side of evil is also from G‑d, and merely testing him. As soon as a person realizes that the tests is itself from G‑d, and not something outside of Him, the test itself disappears, and one comes close to G‑d again.
 
 
 ###### Ba'al Shem Tov, Vayetzei 12:1
@@ -8683,12 +8675,11 @@ Thus, when Laban pursued Jacob, it was because some Torah still remained hidden 
 
 **And the messengers returned to Jacob and said, We came to your brother Esau, and he is also coming to meet you, and four hundred men are with him. Then Jacob was very afraid and distressed”** (Genesis 32:7-8)
 The verse says: “May only goodness and kindness pursue me all the days of my life” (Psalms 23:6). A person does not always know what is good for him; for who is wise enough to think that they always know what is in their best interest? Sometimes, the goodness even runs after a person. G-d, in His mercy, wants to shine His light, deliverance and success upon him; yet the person has no idea that he would benefit from this thing and be successful, and so he turns around and runs away from what is for his own good.
-Therefore, with holy inspiration, King David asked on behalf of all Israel, “May only goodness and kindness pursue me.” Even when I don’t have enough insight to accept these things in my life, and, in fact, I run away from them; still, I beg You that they should run after me, until they overtake me, and I welcome them and bring blessing into my life.⁵² be repaired through suffering, such as purification from certain sins. In such as case, Divine blessing would only come *after* the experience of purification. However, the Baal Shem Tov, in his great love for the Jewish people, propounded yet another principle: G-d is all-powerful, and can therefore accomplish the same repair that suffering achieves through loving means. The Baal Shem Tov composed the following prayer that reflects this idea: “I know that even the bad is for my good. However, You are G-d, and not a man, and you can transform the bad to real good, so that even though there won’t be any aspect of bad left, even so, it will be completely for my benefit, so that the necessary repair can come from the good itself.” (See *Mishmeret Yitamar, Vayishlach.*)
-This can be understood with a parable taught be the Baal Shem Tov: Once, a simple country villager rebelled against the king. Everyone was sure that he would be caught and sentenced to death. However, the king did something else. As soon as he learnt of the rebellion, he appointed the villager to be mayor of his town. Later, he appointed him to a higher position, and then to an even higher one, until he made him one of the dukes of the land. However, the more he promoted the man, the worse the man felt for having originally rebelled against the king, who showed him so much kindness. This was the king’s intention. For had he punished the man once at first, the man’s pain would not have been as great as that which he felt over a long period of time, in the face of the king’s continual beneficence. Likewise, when a person sins, G-d showers upon him even more grace than before. When the person realizes G-d’s goodness to him, despite his behavior, he is immediately humbled and repents of all that he is doing wrong. (See *Otzar Mishle Chasidim*, vol. 1, p. 85).
+Therefore, with holy inspiration, King David asked on behalf of all Israel, “May only goodness and kindness pursue me.” Even when I don’t have enough insight to accept these things in my life, and, in fact, I run away from them; still, I beg You that they should run after me, until they overtake me, and I welcome them and bring blessing into my life.⁵²
 *Likutey Torah, Ki Tavo*
 
 footnotes:
-⁵² This teaching reflects the idea that even apparently negative occurrences are actually for our own good. G-d’s nature is ultimately loving and beneficent, and therefore, even suffering will ultimately be revealed to have been for our benefit. Indeed, Kabbalah teaches that there are many things that can only
+⁵² This teaching reflects the idea that even apparently negative occurrences are actually for our own good. G-d’s nature is ultimately loving and beneficent, and therefore, even suffering will ultimately be revealed to have been for our benefit. Indeed, Kabbalah teaches that there are many things that can only be repaired through suffering, such as purification from certain sins. In such as case, Divine blessing would only come after the experience of purification. However, the Baal Shem Tov, in his great love for the Jewish people, propounded yet another principle: G-d is all-powerful, and can therefore accomplish the same repair that suffering achieves through loving means. The Baal Shem Tov composed the following prayer that reflects this idea: “I know that even the bad is for my good. However, You are G-d, and not a man, and you can transform the bad to real good, so that even though there won’t be any aspect of bad left, even so, it will be completely for my benefit, so that the necessary repair can come from the good itself.” (See Mishmeret Yitamar, Vayishlach.) This can be understood with a parable taught be the Baal Shem Tov: Once, a simple country villager rebelled against the king. Everyone was sure that he would be caught and sentenced to death. However, the king did something else. As soon as he learnt of the rebellion, he appointed the villager to be mayor of his town. Later, he appointed him to a higher position, and then to an even higher one, until he made him one of the dukes of the land. However, the more he promoted the man, the worse the man felt for having originally rebelled against the king, who showed him so much kindness. This was the king’s intention. For had he punished the man once at first, the man’s pain would not have been as great as that which he felt over a long period of time, in the face of the king’s continual beneficence. Likewise, when a person sins, G-d showers upon him even more grace than before. When the person realizes G-d’s goodness to him, despite his behavior, he is immediately humbled and repents of all that he is doing wrong. (See Otzar Mishle Chasidim, vol. 1, p. 85).
 
 
 ###### Ba'al Shem Tov, Vayishlach 4:1
@@ -8734,11 +8725,11 @@ Yet, when they win the war, with G-d’s help, it is the horsemen who return and
 (דמ"א פ' צו).
 
 
-What does this parable mean? The foot soldiers are spiritual people,⁵³, as opposed to “men of substance,” *anshei chomer.* The Baal Shem Tov uses the classic distinction between “form” and “substance,” the spiritual and the material, to describe the two types of people. Rabbi Yaakov Yosef of Polnoye writes that there is an inherent conflict between the physical and the spiritual. Whereas the spiritual is drawn to high ideals and seeks to unite with its G-dly source, the physical is drawn after material desires and lower cravings. The test in life is not to abandon the physical, but to uplift it so that it too can serve G-d. This is done when the physical is used in the service of the soul, such as in the performance of the commandments, giving charity, and other good deeds. And just as this applies to each individual, so does it apply to human beings as a whole: there are those who are involved in spiritual pursuits, and those who follow after material gain. When the latter lend financial support to the former, then together, they form one body whose direction in life is transcendence and G-dliness. Not only that, but since all material wealth descends from the spiritual realm, both will be blessed materially as well. However, when “men of substance” do not support the “men of form,” then both of them can fall away from the spiritual realm. According to the Zohar, this is the meaning of the struggle between Jacob and the angel (who was the guardian angel of Esau). Although Jacob, the man of the spirit, subdued him, he still caused Jacob harm by inflicting his legs, which represent the financial supporters of Torah – those who put Torah scholars “on their feet.” who constantly serve G-d, and give their lives for the honor of the king – the King of the world. *They* win the war, and defeat all the accusing forces that rise against them and try to prevent blessing from reaching this world. It is because of them that material bounty descends into this world. The horsemen are physical people, who ride on large and good horses; that is, their good fate.⁵⁴ When the war is won, and bounty flows into this world, they grab most of it; whereas the spiritual people make due with just enough for one day, as is the way of the Torah, and all those who trust in G-d. They are satisfied that they won the war, and that the king’s honor will be exalted, and they assume that the physical people will provide for their needs, since the spiritual people are really the more important of the two. However, material people don’t see it that way, and don’t want to give them anything. “All the bounty belongs to us,” they say. Eventually, though, the King will take notice, and will look upon His servants and their actions. Then, in His great goodness, He will certainly reward them with all manner of goodness and prosperity; for He knows the truth, that the victory depended upon them, and that they deserve all the rewards and bounty that descended in the first place.
+What does this parable mean? The foot soldiers are spiritual people,⁵³ who constantly serve G-d, and give their lives for the honor of the king – the King of the world. *They* win the war, and defeat all the accusing forces that rise against them and try to prevent blessing from reaching this world. It is because of them that material bounty descends into this world. The horsemen are physical people, who ride on large and good horses; that is, their good fate.⁵⁴ When the war is won, and bounty flows into this world, they grab most of it; whereas the spiritual people make due with just enough for one day, as is the way of the Torah, and all those who trust in G-d. They are satisfied that they won the war, and that the king’s honor will be exalted, and they assume that the physical people will provide for their needs, since the spiritual people are really the more important of the two. However, material people don’t see it that way, and don’t want to give them anything. “All the bounty belongs to us,” they say. Eventually, though, the King will take notice, and will look upon His servants and their actions. Then, in His great goodness, He will certainly reward them with all manner of goodness and prosperity; for He knows the truth, that the victory depended upon them, and that they deserve all the rewards and bounty that descended in the first place.
 *Degel Machane Ephraim,*
 
 footnotes:
-⁵³ Literally, “men of form,” anshei tzurah
+⁵³ Literally, “men of form,” anshei tzurah, as opposed to “men of substance,” anshei chomer. The Baal Shem Tov uses the classic distinction between “form” and “substance,” the spiritual and the material, to describe the two types of people. Rabbi Yaakov Yosef of Polnoye writes that there is an inherent conflict between the physical and the spiritual. Whereas the spiritual is drawn to high ideals and seeks to unite with its G-dly source, the physical is drawn after material desires and lower cravings. The test in life is not to abandon the physical, but to uplift it so that it too can serve G-d. This is done when the physical is used in the service of the soul, such as in the performance of the commandments, giving charity, and other good deeds. And just as this applies to each individual, so does it apply to human beings as a whole: there are those who are involved in spiritual pursuits, and those who follow after material gain. When the latter lend financial support to the former, then together, they form one body whose direction in life is transcendence and G-dliness. Not only that, but since all material wealth descends from the spiritual realm, both will be blessed materially as well. However, when “men of substance” do not support the “men of form,” then both of them can fall away from the spiritual realm. According to the Zohar, this is the meaning of the struggle between Jacob and the angel (who was the guardian angel of Esau). Although Jacob, the man of the spirit, subdued him, he still caused Jacob harm by inflicting his legs, which represent the financial supporters of Torah – those who put Torah scholars “on their feet.”
 ⁵⁴ Literally, their good constellations.
 
 
@@ -8752,14 +8743,14 @@ footnotes:
 
 
 **And when he saw that he could not defeat him, he touched the hollow of [Jacob’s] thigh; and Jacob's hip joint became dislocated as he wrestled with him.** (ibid. 32:26)
-I heard from my Master [the Baal Shem Tov], an explanation of the Mishnah: “When the spirits of a person’s fellowmen are pleased (*nocha*) with him, G-d is pleased with him, and when the spirits of a person’s fellowmen are not pleased with him, G-d is not pleased with him.”³ 3:10. A human being is a microcosm, as is the entire Jewish nation.⁴, p. 11d.) One individual corresponds to the head, another, to the foot. Thus, we find the “heads of the generation,”⁵ or the “eyes of the congregation.”⁶ When the head of the generation makes himself into a vessel for the presence of the Shechinah, it radiates from him to the rest of his generation. Thus, the Mishnah can be read: “When the spirits of a person’s fellowmen rest upon them (*nocha*) from**him,”⁷ it is because the spirit of G-d rests upon the entire world through him.
+I heard from my Master [the Baal Shem Tov], an explanation of the Mishnah: “When the spirits of a person’s fellowmen are pleased (*nocha*) with him, G-d is pleased with him, and when the spirits of a person’s fellowmen are not pleased with him, G-d is not pleased with him.”³ A human being is a microcosm, as is the entire Jewish nation.⁴ One individual corresponds to the head, another, to the foot. Thus, we find the “heads of the generation,”⁵ or the “eyes of the congregation.”⁶ When the head of the generation makes himself into a vessel for the presence of the Shechinah, it radiates from him to the rest of his generation. Thus, the Mishnah can be read: “When the spirits of a person’s fellowmen rest upon them (*nocha*) from**him,”⁷ it is because the spirit of G-d rests upon the entire world through him.
 The opposite is also true. If the spirit of G-d does not rest upon them, he is to blame, and not the generation.
  Although this isn’t the Baal Shem Tov’s exact words, it captures their meaning.
 *Toldos Yaakov Yosef*, p. 98a
 
 footnotes:
-³ Pirkei Avos
-⁴ That is, the entire Jewish people correspond to the human structure. (The words “as is the entire Jewish nation” are an addition from the parallel teaching in Kesser Shem Tov
+³ Pirkei Avos 3:10.
+⁴ That is, the entire Jewish people correspond to the human structure. (The words “as is the entire Jewish nation” are an addition from the parallel teaching in Kesser Shem Tov, p. 11d.)
 ⁵ As in Numbers 13:3.
 ⁶ As in Numbers 15:24 and 20:27.
 ⁷ I.e., when the people are uplifted by an indwelling of spirit.
@@ -8825,14 +8816,14 @@ All of Israel is one entity: some individuals are “matter” and some “form.
 (תוי"י בסופו דר"ח ע"ג).
 
 
-**These are the names of the chieftains of Esau, according to their families in their respective areas, by their names: …*Aluph*Teman,**¹” means “chief” or “Master. The Baal Shem Tov will make a play on the word, reading it as the Hebrew letter “*aleph*.” ***Aluph* Mivtzar, *Aluph* Magdiel….** (Genesis 36:40-43)
-Every word of slander and gossip² is composed of the twenty-two letters of the Torah.³, as first letter, is closer to the source of emanation than the *tav* – the last letter (which corresponds to *Malchus*). Thus, G‑d, who stands at head of the chain of emanation, is said to dwell most intensely in the letter *aleph*. When a person speaks improperly, and then studies Torah with the twenty-two letters, he elevates the letters of those improper words. The Baal Shem Tov said, in jest, thus it says: “*Aluph* Teman.” That is, the Master of the World – the *Alupho shel Olam* – is within the letter *aleph*.⁴ It is a wonder (*tamu’a⁵*) how a person can speak slander in secret (*b’ mivtzar⁶*) with the letter *aleph*, the head of the letters. However, *Aleph Magdiel* – when he recounts words of wisdom (*Magid E-l⁷*), he uplifts it.
+**These are the names of the chieftains of Esau, according to their families in their respective areas, by their names: …*Aluph*Teman,**¹ ***Aluph* Mivtzar, *Aluph* Magdiel….** (Genesis 36:40-43)
+Every word of slander and gossip² is composed of the twenty-two letters of the Torah.³ When a person speaks improperly, and then studies Torah with the twenty-two letters, he elevates the letters of those improper words. The Baal Shem Tov said, in jest, thus it says: “*Aluph* Teman.” That is, the Master of the World – the *Alupho shel Olam* – is within the letter *aleph*.⁴ It is a wonder (*tamu’a⁵*) how a person can speak slander in secret (*b’ mivtzar⁶*) with the letter *aleph*, the head of the letters. However, *Aleph Magdiel* – when he recounts words of wisdom (*Magid E-l⁷*), he uplifts it.
 *Toldos Yaakov Yosef*, p. 108c
 
 footnotes:
-¹ “Aluph
+¹ “Aluph” means “chief” or “Master. The Baal Shem Tov will make a play on the word, reading it as the Hebrew letter “aleph.”
 ² Lashon hara.
-³ As primal forces in creation, the Hebrew alphabet is at times described as a chain that links heaven to earth. In that sense, the aleph
+³ As primal forces in creation, the Hebrew alphabet is at times described as a chain that links heaven to earth. In that sense, the aleph, as first letter, is closer to the source of emanation than the tav – the last letter (which corresponds to Malchus). Thus, G‑d, who stands at head of the chain of emanation, is said to dwell most intensely in the letter aleph.
 ⁴ As the first letter of the Hebrew alphabet.
 ⁵ I.e. a reference to Aluph Teman.
 ⁶ Literally, “in a fortress.” The allusion is to Aluph Mivtzar.
@@ -8874,16 +8865,16 @@ When a person speaks, his life-force leaves him. Only holy words of Torah and pr
 
 
 Rabbi Eliezer said: “Warm yourself by the fire of the Sages, but beware of their embers, lest you be burnt – for their bite is the bite of a fox, their sting is the sting of a scorpion, their hiss is the hiss of a serpent, and all their words are like fiery coals.” (</b>*Pirkei Avos* 2:10)
-The Tannaim⁸ used to open their lectures with a joke. This is because there are aspects of “Smallness” and “Greatness”⁹ in space, time, and soul,¹⁰ speaks about three primary co-ordinates of creation: *olam*, *shana*, and *nefesh* – world (space), year (time) and soul. Whatever occurs on one of these co-ordinates automatically occurs on the others. and by means of a joke, one can rise from Smallness and cleave to Greatness.
-Now, at a time of “Greatness,” one can study and pray with fear and love. A person realizes that he is speaking to the exalted King, and can cling to him – there is no greater pleasure than this. On the other hand, in a time of Smallness, a person must wage a great battle to come close to G‑d, although this is also the main source of reward, for a person must force himself [to serve G‑d]. Even when he cannot actualize his good intentions, nevertheless: “I have hidden Your word in my heart” (Psalms 119:11),¹¹ whereas outwardly, he should be involved with material concerns. Thus, the Sages said of Torah study and labor that “the effort expended at both of them keeps sin out of mind.”¹² 2:2. Also, it is possible to perform *Yichudim* in the stories that one person tells another. This is the Maharsha explained, that when Nehemiah would talk to the king, he would have in mind to pray to G‑d.¹³, *Rosh Hashana* 3b. See also Maharam m’Pano, *Eser Ma’amarot*, *“Em Kol Chai*,” chap. 1:7 There are many similar examples.
+The Tannaim⁸ used to open their lectures with a joke. This is because there are aspects of “Smallness” and “Greatness”⁹ in space, time, and soul,¹⁰ and by means of a joke, one can rise from Smallness and cleave to Greatness.
+Now, at a time of “Greatness,” one can study and pray with fear and love. A person realizes that he is speaking to the exalted King, and can cling to him – there is no greater pleasure than this. On the other hand, in a time of Smallness, a person must wage a great battle to come close to G‑d, although this is also the main source of reward, for a person must force himself [to serve G‑d]. Even when he cannot actualize his good intentions, nevertheless: “I have hidden Your word in my heart” (Psalms 119:11),¹¹ whereas outwardly, he should be involved with material concerns. Thus, the Sages said of Torah study and labor that “the effort expended at both of them keeps sin out of mind.”¹² Also, it is possible to perform *Yichudim* in the stories that one person tells another. This is the Maharsha explained, that when Nehemiah would talk to the king, he would have in mind to pray to G‑d.¹³ There are many similar examples.
 
 footnotes:
 ⁸ Sages of first and second century Israel.
 ⁹ States of constriction and concealment, and states of expansion and revelation.
-¹⁰ The Sefer Yetzirah
+¹⁰ The Sefer Yetzirah speaks about three primary co-ordinates of creation: olam, shana, and nefesh – world (space), year (time) and soul. Whatever occurs on one of these co-ordinates automatically occurs on the others.
 ¹¹ I.e., even when outwardly, he seems far from G‑d, in his heart, he still remains close to Him.
-¹² Pirkei Avos
-¹³ Chidushei Agados
+¹² Pirkei Avos 2:2.
+¹³ Chidushei Agados, Rosh Hashana 3b. See also Maharam m’Pano, Eser Ma’amarot, “Em Kol Chai,” chap. 1:7
 
 
 ###### Ba'al Shem Tov, Vayishlach 14:2
@@ -8937,13 +8928,13 @@ It seems to me that I heard this in the name of my Master (the Baal Shem Tov).
 
 
 **These are the generations of Jacob, Joseph was seventeen years old, and shepherded the flock with his brothers.** (Genesis 37:2)
-The word “shepherd” (*ro’eh*) implies “to unite, join or link together,” as in the words “brotherliness” and “friendship.”¹ is grammatically connected to the word for “friendship” – *re’ut.* A shepherd is called a *ro’eh* because he brings the flock together in one place, lest they become scattered. Thus, Joseph united his brothers – that is, all of Israel and the sparks of the Divine Presence.² – is one of the central teachings of the Baal Shem Tov, and operates on many levels. The basic level is the recognition of the presence of the Creator in all aspects of creation, be they physical, emotional, conceptual, and even spiritual. Thus, the Baal Shem Tov said: “Whatever you see – remember G-d. If you feel love, remember the love of G-d. If you experience fear, recall the fear of G-d. Even when you go to the bathroom, think to yourself, I am removing the bad from the good, so that the good will remain in the service of G-d. This is the meaning of unification” (*Tzivos HaRivash,* p.3b). On a deeper level, it means the mystical recombination of the letters of creation, especially in prayer and Torah study, that can produce a revelation of the Divine Oneness in the world. In the verse above, the Baal Shem Tov is saying that Joseph, who represents the Tzaddik, is able to see the divinity in each Jew, and through this, uplift all of Israel to the Father in Heaven. Alternatively, Joseph could see the Hebrew letters that constitute all of reality, and combine them in patterns that would reveal the Divine Presence in creation. He uplifted and repaired all of them by means of the holy mystical unifications that he performed. He did this with the “flock,” which implies Unifications.³, can be divided into *tz-o* (*tzade aleph*), whose numerical value is 91, and *nun*. The number 91 is also the numerical value (*gematria*) of two of G-d’s holy names together – the Tetragrammaton, Y-H-V-H (26), and the name Ado-nai (65). The union of these names represents the complete integration of the spiritual and the physical, from the first emanations from G-d, until malchus, the world in which we live. (See Likutey Moharan I:66.) The letter *nun* usually represents the world of Binah, which corresponds to the revelation of the world-to-come, and is the sefirah through which Divine blessing flows into the world. All this is alluded to in the word *tzon* – the union of G-d’s two names, which leads to a subsequent outflow of blessing in the world. Thus, R. Yaakov Yosef of Polnoye writes, in the name of the Baal Shem Tov: “A human being in this world is composed of matter and form (i.e., the material and the spiritual), and through him, the lower world and the upper world are joined, and a union is created between the two names Y-H-V-H and Ado-nai, which have the numerical value of 91, from the world *tzon*. Whereas the effluence that pours forth from there is the expansion of the *nun*” (*Tzafna Paneach, Teruma*). It is also possible that the Baal Shem Tov uses the term *tzon* to represent this idea, because a flock is a group of animals that are joined together, and convey the idea of union. Furthermore, the word *tzon* is from the Hebrew word *tze*, which means “to go out,” and represents the idea of that which emanates from a source. (See *Torah Ohr*, by the Ba’al HaTanya, *VaYetze*, p. 23c, who discusses this idea).
+The word “shepherd” (*ro’eh*) implies “to unite, join or link together,” as in the words “brotherliness” and “friendship.”¹ A shepherd is called a *ro’eh* because he brings the flock together in one place, lest they become scattered. Thus, Joseph united his brothers – that is, all of Israel and the sparks of the Divine Presence.² He uplifted and repaired all of them by means of the holy mystical unifications that he performed. He did this with the “flock,” which implies Unifications.³
 *Degel Machane Ephraim, Vayeshev*
 
 footnotes:
-¹ The Hebrew word ro’eh
-² The concept of mystical unifications – yichudim
-³ The three letters of the Hebrew word for flock, tzon
+¹ The Hebrew word ro’eh is grammatically connected to the word for “friendship” – re’ut.
+² The concept of mystical unifications – yichudim – is one of the central teachings of the Baal Shem Tov, and operates on many levels. The basic level is the recognition of the presence of the Creator in all aspects of creation, be they physical, emotional, conceptual, and even spiritual. Thus, the Baal Shem Tov said: “Whatever you see – remember G-d. If you feel love, remember the love of G-d. If you experience fear, recall the fear of G-d. Even when you go to the bathroom, think to yourself, I am removing the bad from the good, so that the good will remain in the service of G-d. This is the meaning of unification” (Tzivos HaRivash, p.3b). On a deeper level, it means the mystical recombination of the letters of creation, especially in prayer and Torah study, that can produce a revelation of the Divine Oneness in the world. In the verse above, the Baal Shem Tov is saying that Joseph, who represents the Tzaddik, is able to see the divinity in each Jew, and through this, uplift all of Israel to the Father in Heaven. Alternatively, Joseph could see the Hebrew letters that constitute all of reality, and combine them in patterns that would reveal the Divine Presence in creation.
+³ The three letters of the Hebrew word for flock, tzon, can be divided into tz-o (tzade aleph), whose numerical value is 91, and nun. The number 91 is also the numerical value (gematria) of two of G-d’s holy names together – the Tetragrammaton, Y-H-V-H (26), and the name Ado-nai (65). The union of these names represents the complete integration of the spiritual and the physical, from the first emanations from G-d, until malchus, the world in which we live. (See Likutey Moharan I:66.) The letter nun usually represents the world of Binah, which corresponds to the revelation of the world-to-come, and is the sefirah through which Divine blessing flows into the world. All this is alluded to in the word tzon – the union of G-d’s two names, which leads to a subsequent outflow of blessing in the world. Thus, R. Yaakov Yosef of Polnoye writes, in the name of the Baal Shem Tov: “A human being in this world is composed of matter and form (i.e., the material and the spiritual), and through him, the lower world and the upper world are joined, and a union is created between the two names Y-H-V-H and Ado-nai, which have the numerical value of 91, from the world tzon. Whereas the effluence that pours forth from there is the expansion of the nun” (Tzafna Paneach, Teruma). It is also possible that the Baal Shem Tov uses the term tzon to represent this idea, because a flock is a group of animals that are joined together, and convey the idea of union. Furthermore, the word tzon is from the Hebrew word tze, which means “to go out,” and represents the idea of that which emanates from a source. (See Torah Ohr, by the Ba’al HaTanya, VaYetze, p. 23c, who discusses this idea).
 
 
 ###### Ba'al Shem Tov, Vayeshev 2:1
@@ -8980,14 +8971,14 @@ Thought precedes speech, and gives birth to it. Thus, thought is called “fathe
 **And he said, I am seeking my brothers…** (37:16)
 The Zohar says:
 Rabbi Yehuda commented on the verse: “O, were you like my brother, who nursed from the breasts of my mother. When I would find you outside, I would kiss you.” (Song of Songs 8:1). I would find You outside – meaning, in the exile, in other lands.”⁴
-In this piece of Zohar, one can find the words of the Baal Shem Tov, that in the Diaspora, special help is available to a person seeking Divine inspiration,⁵ despite the fact that the Shechina does not dwell in exile.⁶ Even if a person is not entirely worthy, heaven is still not so particular with him, as in the Land of Israel. For when a king is on the road, he must sleep in inns and hotels that are not as clean and beautiful as befitting his honor; yet, the king is not disgraced, because everyone knows that he is traveling. Understand this well.⁷, *Ekev*, 181b): “Especially in our time, when the Divine Presence is in exile and finds no place to rest, as soon as a person prepares all of his actions for the sake of heaven, he immediately becomes a “throne” for the Shechina, which rests upon him. He is even considered higher than those of earlier generations, when there were many Tzaddikim in the world; whereas today, “the pious man ceases” (Psalms 12:2) – that is, those who are pious before their Creator (Zohar III:281b). A person should strengthen himself like a warrior, and show kindness to the Shechina, so that he becomes a throne for the attribute of Loving-Kindness (Chesed). Just as in Abraham’s time, when there was no one to help the Shechina but him, now too, besides a very few individuals, no one thinks about how to help and support the Shechina in this bitter exile. Thus, a person who is willing to sacrifice will certainly become a throne for the Divine Presence with the trait of loving-kindness.”
+In this piece of Zohar, one can find the words of the Baal Shem Tov, that in the Diaspora, special help is available to a person seeking Divine inspiration,⁵ despite the fact that the Shechina does not dwell in exile.⁶ Even if a person is not entirely worthy, heaven is still not so particular with him, as in the Land of Israel. For when a king is on the road, he must sleep in inns and hotels that are not as clean and beautiful as befitting his honor; yet, the king is not disgraced, because everyone knows that he is traveling. Understand this well.⁷
 *Igra d’Pirka* 148
 
 footnotes:
 ⁴ Zohar I:184a, on Genesis 37:16.
 ⁵ Ruach HaKodesh.
 ⁶ Zohar II:5a, 82a.
-⁷ The Baal Shem Tov means that because the Divine Presence is in exile in the world, and no longer focused in the land of Israel and the Holy Temple, it is actually easier to come to a perception of G-d than in the past. On this idea, Rabbi Yaakov Yosef of Polnoye writes (Toldos Yaakov Yosef
+⁷ The Baal Shem Tov means that because the Divine Presence is in exile in the world, and no longer focused in the land of Israel and the Holy Temple, it is actually easier to come to a perception of G-d than in the past. On this idea, Rabbi Yaakov Yosef of Polnoye writes (Toldos Yaakov Yosef, Ekev, 181b): “Especially in our time, when the Divine Presence is in exile and finds no place to rest, as soon as a person prepares all of his actions for the sake of heaven, he immediately becomes a “throne” for the Shechina, which rests upon him. He is even considered higher than those of earlier generations, when there were many Tzaddikim in the world; whereas today, “the pious man ceases” (Psalms 12:2) – that is, those who are pious before their Creator (Zohar III:281b). A person should strengthen himself like a warrior, and show kindness to the Shechina, so that he becomes a throne for the attribute of Loving-Kindness (Chesed). Just as in Abraham’s time, when there was no one to help the Shechina but him, now too, besides a very few individuals, no one thinks about how to help and support the Shechina in this bitter exile. Thus, a person who is willing to sacrifice will certainly become a throne for the Divine Presence with the trait of loving-kindness.”
 
 
 ###### Ba'al Shem Tov, Vayeshev 5:1
@@ -9000,11 +8991,11 @@ footnotes:
 
 
 **When Judah saw her [Tamar], he thought that she was a harlot, because she had covered her face.** (38:15)
-Our Sages said that Tamar covered her face while in her father-in-law’s house.⁸ 10a. Tamar was exceedingly modest while in Yehuda’s house, and constantly covered her face with a veil. Thus, when she pretended to be a harlot, she merely had to *uncover* her face to deceive him. When the Baal Shem Tov was in Istanbul,⁹ he saw young Torah scholars who had the souls of Tannaim,¹⁰ due to the great modesty of the women there.¹¹
+Our Sages said that Tamar covered her face while in her father-in-law’s house.⁸ When the Baal Shem Tov was in Istanbul,⁹ he saw young Torah scholars who had the souls of Tannaim,¹⁰ due to the great modesty of the women there.¹¹
 *Midrash Pinchas HaChadash* 28
 
 footnotes:
-⁸ Sotah
+⁸ Sotah 10a. Tamar was exceedingly modest while in Yehuda’s house, and constantly covered her face with a veil. Thus, when she pretended to be a harlot, she merely had to uncover her face to deceive him.
 ⁹ During his aborted trip to the Land of Israel.
 ¹⁰ The Tannaim were the Sages of the Land of Israel from the first to third centuries, such as Rabbi Akiva, Rabbi Eliezer the Great, Rabbi Yishmael, and whose statements comprise the Mishnah. They were among the greatest souls in Jewish history.
 ¹¹ This is based upon the principle that modesty, both on the part of men and women, enables a couple to bring down holy souls to their children. The Talmud tells the story of Kimchit, who would cover her hair even in her house, and who deserved to have seven sons who served as High Priests in the Temple in Jerusalem. From Tamar, as well, came the King David, and eventually, the Messiah.
@@ -9020,12 +9011,12 @@ footnotes:
 
 
 **And it came to pass, as she spoke to Joseph day by day, that he did not listen to her, to lie with her, or to be with her. And it came to pass, about this time, that Joseph went into the house to do his work, and there was none of the men in the house within. And she caught him by his garment and said, Like with me; and he left his garment in her hand, and fled and went outside.** (39:10-12)
-Our Sages have explained that when Potiphar’s wife tried to seduce Joseph, he saw an image of his father, Jacob.¹² It is known that Potiphar’s wife would make herself look extremely beautiful to Joseph.¹³, *Vayeshev* 5. “The clothing she wore in the morning, she would not wear in the afternoon, and that what she wore in the afternoon, she would change in the evening” – all in order to seduce him. Joseph did not want this beauty; however, by means of this beauty, he desired and was burned for the Supernal Beauty, which was [represented by] the image of his father – *Tiferet Yisroel*.¹⁴ This is what it means, “he fled and went outside.” He fled from the physical beauty and was inspired to run out beyond this world, to cleave to the Supernal Beauty.
+Our Sages have explained that when Potiphar’s wife tried to seduce Joseph, he saw an image of his father, Jacob.¹² It is known that Potiphar’s wife would make herself look extremely beautiful to Joseph.¹³ “The clothing she wore in the morning, she would not wear in the afternoon, and that what she wore in the afternoon, she would change in the evening” – all in order to seduce him. Joseph did not want this beauty; however, by means of this beauty, he desired and was burned for the Supernal Beauty, which was [represented by] the image of his father – *Tiferet Yisroel*.¹⁴ This is what it means, “he fled and went outside.” He fled from the physical beauty and was inspired to run out beyond this world, to cleave to the Supernal Beauty.
 *Ohr Torah, VaYetze*
 
 footnotes:
 ¹² Sotah 36b.
-¹³ Midrash Tanchuma
+¹³ Midrash Tanchuma, Vayeshev 5.
 ¹⁴ A phrase meaning the beauty, or glory, of Israel. Here, the Baal Shem Tov applies it to Jacob-Israel. According to Kabbalah, Jacob corresponds to the sefirah of Tiferet, which means beauty or resplendence. Joseph was not satisfied by physical beauty, for he saw it as only a lower manifestation, of spiritual beauty. This principle can be applied to all things in the world. (See footnote 2, above.) Although the wife of Potiphar tried to seduce him with physical beauty, he saw in it a reflection of Tiferet, the supernal source of beauty, represented by his father Jacob.
 
 
@@ -9039,15 +9030,15 @@ footnotes:
 
 
 **And Pharaoh said to Joseph: “I have dreamt a dream, and there is no one who can interpret it.** (Ibid. 41:15)
-To annul a bad dream, immerse in a mikvah and unite the three [Divine] Names that are in the Name “Yabok” (יבק).⁵ (65), Y-H-V-H (26), and *Ekiyeh* (21). These correspond to the Sefiros of *Malchus, Tiferes*, and *Kesser*, respectively. Do this is as follows: The floor of the mikvah is *Ad’nus*,⁶ is read as *Adnus*, so as not to unnecessarily pronounce the Name the person himself is *Havayeh*,⁷ and the water above his head, wherein is his consciousness, is *Ekiyeh*.⁸.” These have the combined numerical value of 112.⁹ Meditate also on אלד, which has the numerical value of אגלא, interspersed in the Name Ekiyeh, which is its source, as follows: אאהלידה.
+To annul a bad dream, immerse in a mikvah and unite the three [Divine] Names that are in the Name “Yabok” (יבק).⁵ Do this is as follows: The floor of the mikvah is *Ad’nus*,⁶ the person himself is *Havayeh*,⁷ and the water above his head, wherein is his consciousness, is *Ekiyeh*.⁸ These have the combined numerical value of 112.⁹ Meditate also on אלד, which has the numerical value of אגלא, interspersed in the Name Ekiyeh, which is its source, as follows: אאהלידה.
 This is good to do on Rosh Hashanah and Hoshanah Rabbah.
 *The Siddur of R. Shabsai*, p. 44
 
 footnotes:
-⁵ The Name Yabok has the numerical value of the three Divine Names, Ad’nus
-⁶ G-d’s name spelled Ado-nai
+⁵ The Name Yabok has the numerical value of the three Divine Names, Ad’nus (65), Y-H-V-H (26), and Ekiyeh (21). These correspond to the Sefiros of Malchus, Tiferes, and Kesser, respectively.
+⁶ G-d’s name spelled Ado-nai is read as Adnus, so as not to unnecessarily pronounce the Name
 ⁷ I.e., the Tetragrammaton.
-⁸ From Exodus 3:14: “I will be what I will be.” Read as “Ekiyeh
+⁸ From Exodus 3:14: “I will be what I will be.” Read as “Ekiyeh.”
 ⁹ Equal to the Name Yabok, יבק – קיב.
 
 
@@ -9061,13 +9052,13 @@ footnotes:
 
 
 **And Joseph dreamed a dream.** (Ibid. 37:5)
-Rabbi Yehoshua ben Levi said: “Come and see. G-d’s traits are not like man’s traits. A human being inflicts with a knife and heals with a bandage. G-d, however, heals with the very thing with which He inflicts, as it says: ‘For I will restore to you your health, and I will heal you from your wounds”³ (Jeremiah 30:17). Joseph was sold because of a dream… and he ruled because of a dream.⁴ 9.
+Rabbi Yehoshua ben Levi said: “Come and see. G-d’s traits are not like man’s traits. A human being inflicts with a knife and heals with a bandage. G-d, however, heals with the very thing with which He inflicts, as it says: ‘For I will restore to you your health, and I will heal you from your wounds”³ (Jeremiah 30:17). Joseph was sold because of a dream… and he ruled because of a dream.⁴
 On the verse: “It is a time of distress for Jacob, and from it he will be delivered” (Jeremiah 30:7), the Baal Shem Tov commented: From the Harsh Judgments themselves sprout forth the deliverance.
 *Beis Yisroel Zidichov*, *Vayetze*
 
 footnotes:
 ³ The implication being that G-d heals with the wound itself.
-⁴ Midrash Tanchuma, Vayeshev
+⁴ Midrash Tanchuma, Vayeshev 9.
 
 
 ###### Ba'al Shem Tov, Vayeshev 8:2
@@ -9095,13 +9086,13 @@ footnotes:
 **“And it came to pass, at the end of two years . . .”** (Genesis 41:1)
 “He makes an end to darkness” (Job 28:3). A limit was set as to how long the world will remain in darkness. For as long as the evil inclination is in the world, there is darkness and distress; when the evil inclination is removed from the world, there will be no more darkness and distress.
 *Midrash Rabbah, Miketz 89:1*
-The mystical writings of the Arizal¹ explain the concept of the extraction of the holy sparks, that fell in the time of the breakage [of the vessels],², footnote 3. and how a person must raise these sparks from the level of mineral to vegetable, animal and speaker.³ Extracting these sparks of holiness from among the “shells”⁴, the lower realms of reality that cover and conceal the essence of the Divine, as a shell covers a fruit. is the purpose of all a Jews actions, in Torah study, fulfillment of the commandments, and in the mystical intentions of eating.
+The mystical writings of the Arizal¹ explain the concept of the extraction of the holy sparks, that fell in the time of the breakage [of the vessels],² and how a person must raise these sparks from the level of mineral to vegetable, animal and speaker.³ Extracting these sparks of holiness from among the “shells”⁴ is the purpose of all a Jews actions, in Torah study, fulfillment of the commandments, and in the mystical intentions of eating.
 
 footnotes:
 ¹ Rabbi Yitzchok Luria (1534-1572), one of the most influential kabbalists in history, known also as the Arizal, the “Lion,” of blessed memory.
-² See the Baal Shem Tov on the Torah portion Toldos
-³ According to the Arizal, as a consequence of the primordial breaking of the vessels, and the subsequent sin of Adam, sparks of holiness became dispersed in all things in this world, on all levels of existence: mineral, vegetable, animal, and even human. On the one hand, the food chain produces a natural process of elevation, as plants grow from the ground, animals eat them, and man eats animal. However, human beings also elevate the sparks in the mineral and vegetable kingdoms by consuming them directly, or making use of them in other ways.The Baal Shem Tov’s list also includes “speakers,” that is, human beings; for while all people can participate in the process of uplifting sparks, not all actually do so. It depends upon how a person uses his life. One who puts the strength he receives from eating into the service of G-d uplifts the sparks that were in the food. However, a person who eats for physical gratification, and does not invest his energy into good deeds, merely traps the sparks in a further level of corporeality. However, if this person helps another person fulfill a mitzvah (for instance, a gentile worker in a Jewish religious institution), then the sparks are uplifted from him as well, and the Divine Presence is reconstituted in the world.
-⁴ Kelipot
+² See the Baal Shem Tov on the Torah portion Toldos, footnote 3.
+³ According to the Arizal, as a consequence of the primordial breaking of the vessels, and the subsequent sin of Adam, sparks of holiness became dispersed in all things in this world, on all levels of existence: mineral, vegetable, animal, and even human. On the one hand, the food chain produces a natural process of elevation, as plants grow from the ground, animals eat them, and man eats animal. However, human beings also elevate the sparks in the mineral and vegetable kingdoms by consuming them directly, or making use of them in other ways. The Baal Shem Tov’s list also includes “speakers,” that is, human beings; for while all people can participate in the process of uplifting sparks, not all actually do so. It depends upon how a person uses his life. One who puts the strength he receives from eating into the service of G-d uplifts the sparks that were in the food. However, a person who eats for physical gratification, and does not invest his energy into good deeds, merely traps the sparks in a further level of corporeality. However, if this person helps another person fulfill a mitzvah (for instance, a gentile worker in a Jewish religious institution), then the sparks are uplifted from him as well, and the Divine Presence is reconstituted in the world.
+⁴ Kelipot, the lower realms of reality that cover and conceal the essence of the Divine, as a shell covers a fruit.
 
 
 ###### Ba'al Shem Tov, Miketz 1:2
@@ -9113,14 +9104,14 @@ footnotes:
 (בן פורת יוסף דע"ד ע"ב).
 
 
-Each spark found within these lower levels of existence has a complete form,⁵. Just as a human being has limbs and organs that are arranged according to a certain pattern, with the preeminent organ being the head, and moving from there down to the feet, so each holy spark also has a complete spiritual stature. Rabbi Nachman of Breslov speaks about each Torah commandment also as having a *komah shleimah*, with the “feet” of the commandment represents its lowest aspect; the part of the commandment whose details are least observed, or least fulfilled with enthusiasm. with 248 [spiritual] organs and 365 sinews.⁶ However, as long as it is on that level, it is imprisoned, with its head is on its knees and belly,⁷ unable to extend its hands and feet. A person who has good thoughts and intentions, can uplift the spark of holiness from the these levels brings them out to freedom.⁸, *mitzvah Korban Pesach*, by the Tzemach Tzedek of Lubovitch. This is the greatest fulfillment of the mitzvah of redeeming captives. And since it is the king’s son himself who is in captivity, a person works to free him from his imprisonment will certainly receive abundant reward. Nevertheless, everything follows the supernal judgment that puts a limit to darkness, and has determined just how long something will remain imprisoned, when it will deserve to exit, and through whom it will attain freedom.
+Each spark found within these lower levels of existence has a complete form,⁵ with 248 [spiritual] organs and 365 sinews.⁶ However, as long as it is on that level, it is imprisoned, with its head is on its knees and belly,⁷ unable to extend its hands and feet. A person who has good thoughts and intentions, can uplift the spark of holiness from the these levels brings them out to freedom.⁸ This is the greatest fulfillment of the mitzvah of redeeming captives. And since it is the king’s son himself who is in captivity, a person works to free him from his imprisonment will certainly receive abundant reward. Nevertheless, everything follows the supernal judgment that puts a limit to darkness, and has determined just how long something will remain imprisoned, when it will deserve to exit, and through whom it will attain freedom.
 *Ben Poras Yosef*, p. 74b
 
 footnotes:
-⁵ Literally, a “full stature,” komah shleimah
+⁵ Literally, a “full stature,” komah shleimah. Just as a human being has limbs and organs that are arranged according to a certain pattern, with the preeminent organ being the head, and moving from there down to the feet, so each holy spark also has a complete spiritual stature. Rabbi Nachman of Breslov speaks about each Torah commandment also as having a komah shleimah, with the “feet” of the commandment represents its lowest aspect; the part of the commandment whose details are least observed, or least fulfilled with enthusiasm.
 ⁶ The Talmud sets the number of human limbs and organs at 613 (the same as the number of Biblical commandments). These are referred to as the 248 organs and 365 sinews.
 ⁷ As long as the spark of holiness, whose source is the human being himself, is trapped within the non-human world, it cannot express itself fully in the service of G-d. The Baal Shem Tov uses the image of a fetus, doubled over, with its head on its knees. Only when this spark is incorporated in a human being, who serves G-d, can it attain its realized state.
-⁸ This is also the meaning of the Pascal lamb, that was roasted with its head upon its stomach, in fetal position, to symbolize the slavery of the Jewish people in Egypt, who were not able to achieve their full stature as servants of G-d, until the exodus. On this, see Derech Mitzvosecha
+⁸ This is also the meaning of the Pascal lamb, that was roasted with its head upon its stomach, in fetal position, to symbolize the slavery of the Jewish people in Egypt, who were not able to achieve their full stature as servants of G-d, until the exodus. On this, see Derech Mitzvosecha, mitzvah Korban Pesach, by the Tzemach Tzedek of Lubovitch.
 
 
 ###### Ba'al Shem Tov, Miketz 2:1
@@ -9132,13 +9123,13 @@ footnotes:
 (דגל מחנה אפרים בשלח, אור המאיר בהעלותך).
 
 
-“Happy is the man who makes G-d his trust…” (Psalms 40:5). This refers to Joseph.⁹ 89:3.
+“Happy is the man who makes G-d his trust…” (Psalms 40:5). This refers to Joseph.⁹
 The verse says, “Blessed is the man who trusts in G-d, and G-d will be his trust” (Jeremiah 17:7). The Baal Shem Tov taught, there is the one who trusts, the one who promises, and the thing that is trusted in; that is, the agent upon which a person relies to receive the promise. For instance, G-d promises to provide a person with all of his needs, if he follows His ways, and the person trusts in this. However, he still needs some causal agent by means of which G-d will send him his livelihood, such as a business deal, or other transaction.
 Such a person has not reached the essence of faith. Because the main thing is to believe in G-d alone, and nothing else. A person with faith does not need any intermediary agents through which to attain his livelihood. G-d is the ultimate cause and mover of all. Even if he makes *no* efforts to support himself, G-d can still send him his livelihood, in His great love. This is the meaning of: “Blessed is the man who trusts in G-d, and G-d will be his trust.” That is, our trust is G-d Himself, for He alone is the source of our livelihood. Everything is only G-d, may He be blessed. Even if a person receives support through intermediary means, he must believe fully that it is only from G-d, who wants to support him this way, though it does not necessarily have to come through this channel. Only trust in G-d. This is a very high level.
 *Degel Machane Ephraim, BeShalach*
 
 footnotes:
-⁹ Midrash Rabbah, Bereishis
+⁹ Midrash Rabbah, Bereishis 89:3.
 
 
 ###### Ba'al Shem Tov, Miketz 3:1
@@ -9195,13 +9186,13 @@ I heard from my master an explanation of the Talmud (Berakhot 35b): Many did lik
 
 
 **He will do the desire of those who fear Him, He will hear their cry and deliver them** (Psalms 145:19).
-Really, those who truly fear G-d have no desire of their own. Their trust and faith in Him is so great that they say “Whatever the Compassionate One does is for the good.”¹⁰ 60b. They known that G-d desires their welfare more than they could ever ask for themselves. However, the Holy One longs for the prayers of His righteous,¹¹ 64a. and creates in them desire, that they should pray to Him, and He can fulfill their prayers. Thus, the verse says, “He makes the desire of those who fear Him,”¹² can mean both “make” and “do.” in order that “He will hear their cry and deliver them.”
+Really, those who truly fear G-d have no desire of their own. Their trust and faith in Him is so great that they say “Whatever the Compassionate One does is for the good.”¹⁰ They known that G-d desires their welfare more than they could ever ask for themselves. However, the Holy One longs for the prayers of His righteous,¹¹ and creates in them desire, that they should pray to Him, and He can fulfill their prayers. Thus, the verse says, “He makes the desire of those who fear Him,”¹² in order that “He will hear their cry and deliver them.”
 *Tefilah l’Moshe, Tehilim*
 
 footnotes:
-¹⁰ Berachos
-¹¹ Yevamos
-¹² The Hebrew word aseh
+¹⁰ Berachos 60b.
+¹¹ Yevamos 64a.
+¹² The Hebrew word aseh can mean both “make” and “do.”
 
 
 ###### Ba'al Shem Tov, Miketz 8:1
@@ -9214,12 +9205,12 @@ footnotes:
 
 
 **“Happy is the man who makes G‑d his trust, and does not turn to the arrogant”** (Psalms 40:5).
-This is Joseph. [However,] by saying to the wine steward, “remember me,” and “mention me to Pharaoh” two years were added [to his sentence].¹*Rabbah*, *Bereishis*89:3.
+This is Joseph. [However,] by saying to the wine steward, “remember me,” and “mention me to Pharaoh” two years were added [to his sentence].¹
 The verse says: “Blessed is the man who trusts in G‑d, and G‑d will be his trust” (Jeremiah 17:7). You should not trust in G‑d to provide you with a lot of food and material goods, for perhaps He will not. Rather, when you serve Him, you can trust that He will send you a mitzvah, and surely give you the strength to fulfill it. Don’t rely on food for this strength; just trust simply that G‑d will give it to you. For G‑d is not limited to food to deliver a person. This is the meaning of “and G‑d will be his trust” – and not by eating.
 *Kisvei Kodesh*, p. 18b
 
 footnotes:
-¹ Midrash
+¹ Midrash Rabbah, Bereishis 89:3.
 
 
 ###### Ba'al Shem Tov, Miketz 9:1
@@ -9333,21 +9324,21 @@ footnotes:
 
 
 **And Judah drew near to him and said, Oh my lord,** (Genesis 44:18)
-The Talmud says, “A person should always praise G-d first, and then pray [for his needs].¹31a. Yet, in another place, the Talmud states the opposite view.² 7b. The answer is that there are two separate opinions. The Ramban³ writes that the essence of a craftsman can be found in the craft that he creates.⁴ [Likewise], the Creation is compared to a snail, whose garment is part of itself.⁵21:5. Just as the garments of a locust are part of itself, so the creation is not something separate from or outside of the Divine. It is part of Him, and His Presence is continually present within it. In all suffering, there exists a spark of holiness from G-d, although it is hidden within many garments. This is the meaning of the verse: “the seven maids chosen to be given to her, from the king’s house”⁶, is related to the word “to shake out,” *mino’ar*, because the holiness found in these sparks has been “shaken out” of them, until almost nothing remains. However, these sparks yearn to return to their root. Thus, the verse from Esther continues: “When it came the turn for each maid to come into the king…” (Esther 2:12); that is, each spark of holiness has a pre-determined time that it will leave the shells of impurity, and come before the King. (See Baal Shem Tov on the Torah, Miketz, on Genesis 41:1. (Esther 2:9). When a person realizes that G-d is with him even there, the garments become transparent and disappear, and the suffering is abated.
-This is what it means to offer praise first. G-d’s praise is that His glory fills the entire universe. “In all their afflictions, He is afflicted” (Isaiah 63:9) – then, there is *no* affliction⁷in this verse is written different than it is read. It is written *lamed vav*, which mean “him,” in this case, G-d. However, tradition tells us to read the word *lo* as though it were written with *lamed aleph*, which means “no,” in this case, “there is not.” The Baal Shem Tov combines both readings. When a person realizes that G-d is present in all of his afflictions, then the afflictions themselves cease to exist. – and one can pray. When one knows how to praise G-d in this way, the suffering will disappear by itself.⁸
-The other opinion says to pray first.⁹ In this case, a person’s has faith that G-d is also there [in the affliction], so that he can offer his praise [afterward].¹⁰ that G-d is with him even there, he will eventually come to this realization.
+The Talmud says, “A person should always praise G-d first, and then pray [for his needs].¹ Yet, in another place, the Talmud states the opposite view.² The answer is that there are two separate opinions. The Ramban³ writes that the essence of a craftsman can be found in the craft that he creates.⁴ [Likewise], the Creation is compared to a snail, whose garment is part of itself.⁵ In all suffering, there exists a spark of holiness from G-d, although it is hidden within many garments. This is the meaning of the verse: “the seven maids chosen to be given to her, from the king’s house”⁶ (Esther 2:9). When a person realizes that G-d is with him even there, the garments become transparent and disappear, and the suffering is abated.
+This is what it means to offer praise first. G-d’s praise is that His glory fills the entire universe. “In all their afflictions, He is afflicted” (Isaiah 63:9) – then, there is *no* affliction⁷ – and one can pray. When one knows how to praise G-d in this way, the suffering will disappear by itself.⁸
+The other opinion says to pray first.⁹ In this case, a person’s has faith that G-d is also there [in the affliction], so that he can offer his praise [afterward].¹⁰
 
 footnotes:
-¹ Berachos
-² “Rabbi Eliezer said, a person should first ask for his needs, and then pray.” Avoda Zara
+¹ Berachos 31a.
+² “Rabbi Eliezer said, a person should first ask for his needs, and then pray.” Avoda Zara 7b.
 ³ Nachmanidies (1194-1270).
 ⁴ Meaning, whenever a person creates something, something of his soul enters into and remains in their handicraft. Great kabbalists, such as the Arizal and the Baal Shem Tov could look at an object, and immediately know everything about the one who made it. Here, the Baal Shem Tov applies the principle to creation itself. Since it is G-d’s handiwork, there must be a remnant of the Creator within it.
-⁵ Midrash Rabbosai, Bereishis
-⁶ The “seven maids” represent the sparks of holiness that have fallen among the “shells” of impurity. The word maid, na’arah
-⁷ The word lo
+⁵ Midrash Rabbosai, Bereishis 21:5. Just as the garments of a locust are part of itself, so the creation is not something separate from or outside of the Divine. It is part of Him, and His Presence is continually present within it.
+⁶ The “seven maids” represent the sparks of holiness that have fallen among the “shells” of impurity. The word maid, na’arah, is related to the word “to shake out,” mino’ar, because the holiness found in these sparks has been “shaken out” of them, until almost nothing remains. However, these sparks yearn to return to their root. Thus, the verse from Esther continues: “When it came the turn for each maid to come into the king…” (Esther 2:12); that is, each spark of holiness has a pre-determined time that it will leave the shells of impurity, and come before the King. (See Baal Shem Tov on the Torah, Miketz, on Genesis 41:1.
+⁷ The word lo in this verse is written different than it is read. It is written lamed vav, which mean “him,” in this case, G-d. However, tradition tells us to read the word lo as though it were written with lamed aleph, which means “no,” in this case, “there is not.” The Baal Shem Tov combines both readings. When a person realizes that G-d is present in all of his afflictions, then the afflictions themselves cease to exist.
 ⁸ R. Yaakov Yosef adds here: “I heard from my Master (the Baal Shem Tov) that this is the meaning of ‘You will establish their heart, Your ears will hear [their prayers]” (Psalms 10:17).
 ⁹ I.e., a person who prays for his needs, without first praising G-d; that is, coming to the realization that G-d is present even in the affliction.
-¹⁰ In other words, even though a person does not perceive the spark of holiness in the suffering, if he believes
+¹⁰ In other words, even though a person does not perceive the spark of holiness in the suffering, if he believes that G-d is with him even there, he will eventually come to this realization.
 
 
 ###### Ba'al Shem Tov, Vayigash 1:2
@@ -9359,13 +9350,13 @@ footnotes:
 (תוי"י ר"פ ויחי)
 
 
-With this, we can understand the verse: “And Judah drew near to him.”¹¹, *Vayigash*1, by Rabbi Tzaddok HaKohen of Lublin, who explains that tzaddikim often address their words to the Divine Presence, even when they are speaking to other human beings. He praised the Holy One.¹²” – to praise. As Leah said, when he was born: “Now I will praise G-d; therefore, she called his name Judah” (Genesis 29:35). And Jacob said: “Judah, your brothers will praise you” (ibid. 49:8). First, he said, “Oh my L-rd” – because all affliction derives from this name.¹³.” The Baal Shem Tov sees this as alluding to G-d’s name Ado-nai, which represents the forces of concealment and strict judgment. But when he drew near to Him and praised and exalted Him, the affliction was annulled.¹⁴
+With this, we can understand the verse: “And Judah drew near to him.”¹¹ He praised the Holy One.¹² First, he said, “Oh my L-rd” – because all affliction derives from this name.¹³ But when he drew near to Him and praised and exalted Him, the affliction was annulled.¹⁴
 *Toldos Yaakov Yosef, Vayechi*
 
 footnotes:
-¹¹ The Baal Shem Tov reads Judah’s words as not being addressed to Joseph, but to G-d himself. See Pri Tzaddik
-¹² The name Judah – Yehuda – is from the Hebrew word “hodu
-¹³ The Hebrew reads: “Bi Adoni
+¹¹ The Baal Shem Tov reads Judah’s words as not being addressed to Joseph, but to G-d himself. See Pri Tzaddik, Vayigash 1, by Rabbi Tzaddok HaKohen of Lublin, who explains that tzaddikim often address their words to the Divine Presence, even when they are speaking to other human beings.
+¹² The name Judah – Yehuda – is from the Hebrew word “hodu” – to praise. As Leah said, when he was born: “Now I will praise G-d; therefore, she called his name Judah” (Genesis 29:35). And Jacob said: “Judah, your brothers will praise you” (ibid. 49:8).
+¹³ The Hebrew reads: “Bi Adoni.” The Baal Shem Tov sees this as alluding to G-d’s name Ado-nai, which represents the forces of concealment and strict judgment.
 ¹⁴ I.e., Joseph revealed himself. Then, the very source of the their problem – the evil viceroy of Egypt – turned out to be their beloved brother, whose intentions were only for their good.
 
 
@@ -9379,15 +9370,15 @@ footnotes:
 
 
 **Then Judah drew near to him, and said: ‘Oh my lord, let your servant, I pray you, speak a word in my lord’s ears. Do not be angry with your servant; for you are even like Pharaoh.** (Genesis 44:18)
-A careful reading of this verse raises several questions. The words “drew near” (*hagasha*) denote a sense of confrontation. But in that case, the words “Oh” (בי) and “I pray you” (נא) are redundant. Likewise, in the phrase “Do not be angry,” the word “not” (אל) is redundant, since it would have been more appropriate to say “Be angry; I do not care.” Similarly, the word “like” (כ) is redundant, for it should have said: “For Pharaoh is a person like you, who decrees and does not fulfill.¹ (כִּי כָמוֹךָ כְּפַרְעֹה) It would have been sufficient to write “*ki k’mocha Pharaoh*.”
-However, all of these extra letters (בי נא אל כ) form an acronym for the verse: “How shall a young man keep his way pure? By guarding it according to Your word” (Psalms 119:9).² And these words have the numerical value of the Divine Names *S’ag* (ס”ג) and *B’an* (ב”ן),³ and *B’an* have the numerical equivalent of 113. By adding one (a common technique in *gematria*) they equal the numerical equivalent of the seven first letters of the verse from Psalms. which rectify anger.
+A careful reading of this verse raises several questions. The words “drew near” (*hagasha*) denote a sense of confrontation. But in that case, the words “Oh” (בי) and “I pray you” (נא) are redundant. Likewise, in the phrase “Do not be angry,” the word “not” (אל) is redundant, since it would have been more appropriate to say “Be angry; I do not care.” Similarly, the word “like” (כ) is redundant, for it should have said: “For Pharaoh is a person like you, who decrees and does not fulfill.¹
+However, all of these extra letters (בי נא אל כ) form an acronym for the verse: “How shall a young man keep his way pure? By guarding it according to Your word” (Psalms 119:9).² And these words have the numerical value of the Divine Names *S’ag* (ס”ג) and *B’an* (ב”ן),³ which rectify anger.
 This is a wondrous thing.
 *Yismach Moshe*, *Vayigash*
 
 footnotes:
-¹ See Rashi on this verse. The Baal Shem Tov’s reading is based upon a redundancy in the Hebrew, which contains a double adjective “like” – ki k’mocha k’Pharaoh
+¹ See Rashi on this verse. The Baal Shem Tov’s reading is based upon a redundancy in the Hebrew, which contains a double adjective “like” – ki k’mocha k’Pharaoh (כִּי כָמוֹךָ כְּפַרְעֹה) It would have been sufficient to write “ki k’mocha Pharaoh.”
 ² בַּמֶּה יְזַכֶּה נַּעַר אֶת אָרְחוֹ לִשְׁמֹר כִּדְבָרֶךָ.
-³ S’ag
+³ S’ag and B’an have the numerical equivalent of 113. By adding one (a common technique in gematria) they equal the numerical equivalent of the seven first letters of the verse from Psalms.
 
 
 ###### Ba'al Shem Tov, Vayigash 3:1
@@ -9440,11 +9431,11 @@ footnotes:
 
 
 **And Jacob called to his sons and said, Gather yourselves together, that I may tell you what will happen to you in the end of days.** (Genesis 49:1)
-Jacob said, “What will happen” – because the redemption will seem to just happen.⁶⁷ in Hebrew means “an occurrence,” and has the implication of a chance happening. Everyone will be busy with their work, not thinking about it at all, and suddenly, the Messiah will come.
+Jacob said, “What will happen” – because the redemption will seem to just happen.⁶⁷ Everyone will be busy with their work, not thinking about it at all, and suddenly, the Messiah will come.
 *Yalkut Moshe, Vayechi*
 
 footnotes:
-⁶⁷ The word mikreh
+⁶⁷ The word mikreh in Hebrew means “an occurrence,” and has the implication of a chance happening.
 
 
 ###### Ba'al Shem Tov, Vayechi 2:1
@@ -9482,12 +9473,12 @@ Issachar is a strong-boned ass, crouching down between the stables (Gen. 49:14).
 
 
 **Yissachar is a strong ass, crouching down between the sheep-folds.** (49:14)
-That is, [spiritual] reward⁶⁸ – “there is reward.” The very name Yissachar is related to this idea, as Leah said when she named him: “G-d has given me my reward, because I gave my handmaid to my husband” (Genesis 30:18). can be brought forth from the material world.⁶⁹, is related to the word for material substance, *chomer*, and the word for “strong,” in this verse *gorem*, also has the meaning of “to cause” or “bring about.” By eating and drinking, for instance, we uplift the sparks of holiness⁷⁰ that were “crouching down” amidst the different elements of the physical world, and in the low places.
+That is, [spiritual] reward⁶⁸ can be brought forth from the material world.⁶⁹ By eating and drinking, for instance, we uplift the sparks of holiness⁷⁰ that were “crouching down” amidst the different elements of the physical world, and in the low places.
 *Ohr HaGanuz LaTzaddikim, Vayechi*
 
 footnotes:
-⁶⁸ The name Yissachar can be divided into two words, yesh sachar
-⁶⁹ The hebrew word for donkey, chamor
+⁶⁸ The name Yissachar can be divided into two words, yesh sachar – “there is reward.” The very name Yissachar is related to this idea, as Leah said when she named him: “G-d has given me my reward, because I gave my handmaid to my husband” (Genesis 30:18).
+⁶⁹ The hebrew word for donkey, chamor, is related to the word for material substance, chomer, and the word for “strong,” in this verse gorem, also has the meaning of “to cause” or “bring about.”
 ⁷⁰ The idea that the physical world contains sparks of holiness was discussed in previous week lessons.
 
 
@@ -9499,10 +9490,10 @@ footnotes:
 איתא בגמרא (ר"ה דכ"ז ע"א) התורה חסה על ממונם של ישראל, ולמה כן, כי זה כלל גדול שכל דבר שאדם לובש או אוכל או משתמש בכלי הוא נהנה מהחיות שיש באותו הדבר, כי לולא אותו הרוחניות לא היה שום קיום לאותו דבר, ויש שם ניצוצות קדושות השייכים לשורש נשמתו, ושמעתי כי זה טעם שיש אדם שהוא אוהב דבר זה ויש אדם ששונא דבר זה ואוהב דבר אחר, וכשהוא משתמש באותו כלי, או אוכל מאכלים אפילו לצורך גופו הוא מתקן הניצוצות, כי אחר כך הוא עובד, באותו כח הבא לגופו מאותו מאכל או מלבוש או שאר דברים, בזה הכח עובד להשם יתברך נמצא שעל ידי זה הם מתוקנים, לכך פעמים יארע שכשכלה כבר לתקן כל הניצוצות שהיו באותו דבר השייכים לשורש נשמתו, אז לוקח ממנו השם יתברך אותו הכלי, ונותן לאחר ששייכים הניצוצות שיש באותו הכלי לשורש אחר:
 
 
-The Talmud says: “The Torah is careful with a Jew’s money.”⁷¹ 27a. Why? Because in everything a Jew uses, be it clothing, food, or utensils, there is a spiritual life-force from which he derives pleasure. Without this energy, the object could not exist. Furthermore, these sparks of holiness are connected to the person’s own soul, which explains why one person loves one thing, and another person hates it, and loves something else. And even when a person uses the object, or eats the food, just to sustain himself, he can still repairs its sparks, if he later serves G-d with the strength that he received from it. This explains why sometimes, after a person has repaired the sparks in a object related to his soul, G-d removes it from him and gives it to someone else, because it still contains other sparks from a different source.
+The Talmud says: “The Torah is careful with a Jew’s money.”⁷¹ Why? Because in everything a Jew uses, be it clothing, food, or utensils, there is a spiritual life-force from which he derives pleasure. Without this energy, the object could not exist. Furthermore, these sparks of holiness are connected to the person’s own soul, which explains why one person loves one thing, and another person hates it, and loves something else. And even when a person uses the object, or eats the food, just to sustain himself, he can still repairs its sparks, if he later serves G-d with the strength that he received from it. This explains why sometimes, after a person has repaired the sparks in a object related to his soul, G-d removes it from him and gives it to someone else, because it still contains other sparks from a different source.
 
 footnotes:
-⁷¹ Rosh Hashana
+⁷¹ Rosh Hashana 27a.
 
 
 ###### Ba'al Shem Tov, Vayechi 5:2
@@ -9514,11 +9505,11 @@ footnotes:
 (צוואת הריב"ש די"ג ע"א).
 
 
-The Baal Shem Tov said: “We eat people, we drink people, and we use people” – referring to the sparks that are in each thing.⁷²(commentary on the Hagada), gives a slightly different interpretation of these words: “The Baal Shem Tov said, ‘Three people who eat together, and do not share word of Torah, are considered to have eaten from the sacrifices of the dead’ (Pirkei Avos 3:4). This refers to the souls of the deceased that are incarnated in human food, so that people will share words of Torah over them. Through this ‘the dead are resurrected’ (i.e. repaired). However, if they do not share Torah, it is as if they sacrificed that soul and threw it down to the level of inanimate objects.” Therefore, we should be careful with our possessions, because of the sparks that they contain. We should have compassion on our own sparks of holiness.
+The Baal Shem Tov said: “We eat people, we drink people, and we use people” – referring to the sparks that are in each thing.⁷² Therefore, we should be careful with our possessions, because of the sparks that they contain. We should have compassion on our own sparks of holiness.
 *Tzivos HaRivash*, p.13a
 
 footnotes:
-⁷² Rabbi Chaim of Chernovitz, in the famous chasidic work Be’er Mayim Chayim
+⁷² Rabbi Chaim of Chernovitz, in the famous chasidic work Be’er Mayim Chayim (commentary on the Hagada), gives a slightly different interpretation of these words: “The Baal Shem Tov said, ‘Three people who eat together, and do not share word of Torah, are considered to have eaten from the sacrifices of the dead’ (Pirkei Avos 3:4). This refers to the souls of the deceased that are incarnated in human food, so that people will share words of Torah over them. Through this ‘the dead are resurrected’ (i.e. repaired). However, if they do not share Torah, it is as if they sacrificed that soul and threw it down to the level of inanimate objects.”
 
 
 ###### Ba'al Shem Tov, Vayechi 6:1
@@ -9531,12 +9522,12 @@ footnotes:
 
 
 **“And [Jacob] expired, and was gathered to his people”** (49:33)
-The Torah never says that Jacob died.⁷³ Likewise, the Sages said: “Our father Jacob did not die.”⁷⁴ 5b. I heard from my grandfather (the Baal Shem Tov) that the Torah is called “Jacob.” Just as Jacob did not die, so the Torah is eternal, and will never disappear.
+The Torah never says that Jacob died.⁷³ Likewise, the Sages said: “Our father Jacob did not die.”⁷⁴ I heard from my grandfather (the Baal Shem Tov) that the Torah is called “Jacob.” Just as Jacob did not die, so the Torah is eternal, and will never disappear.
 *Degel Machane Ephraim, Vayigash*
 
 footnotes:
 ⁷³ See Rashi on this verse.
-⁷⁴ Ta’anis
+⁷⁴ Ta’anis 5b.
 
 
 ###### Ba'al Shem Tov, Vayechi 6:2
@@ -9574,13 +9565,13 @@ When a person experiences fear of G‑d, or a sense of satisfaction in performin
 (צוואת הריב"ש דט"ו ע"ב. אור תורה פ' שמות).
 
 
-This may be hinted to in the verse above: “These are the names (*shemos*).” That is, what caused the exile and destruction (*shemomon*), and brought them to Egypt – to the straits of exile?¹ – is related to the word *metzer* – a place of constriction. The answer is: “Reuben” – when a person serves G‑d and says “See the difference (*re’u bein*) between me and other people! My service of G‑d is perfect. G‑d should hear my voice and accompany me.” This is “Simeon, Levi.”², “to hear,” and *“levi*,” to accompany, as in: “And [Leah] conceived again, and bore a son; and said: ‘Because G‑d has heard (*shoma*) that I am hated, He has given me this son also.’ And she called his name Simeon (Shimon). And she conceived again, and bore a son; and said: ‘Now my husband will be joined to me (*yiloveh*), because I have born him three sons.’ Therefore his name was called Levi” (Genesis 29:33-34). This applies to the other names, as well.
-*Tzava’as HaRivash*, p. 15b³, *Shemos*.
+This may be hinted to in the verse above: “These are the names (*shemos*).” That is, what caused the exile and destruction (*shemomon*), and brought them to Egypt – to the straits of exile?¹ The answer is: “Reuben” – when a person serves G‑d and says “See the difference (*re’u bein*) between me and other people! My service of G‑d is perfect. G‑d should hear my voice and accompany me.” This is “Simeon, Levi.”² This applies to the other names, as well.
+*Tzava’as HaRivash*, p. 15b³
 
 footnotes:
-¹ The word Egypt – Mitzrayim
-² From the words shimo’ah
-³ See, also Ohr Torah
+¹ The word Egypt – Mitzrayim – is related to the word metzer – a place of constriction.
+² From the words shimo’ah, “to hear,” and “levi,” to accompany, as in: “And [Leah] conceived again, and bore a son; and said: ‘Because G‑d has heard (shoma) that I am hated, He has given me this son also.’ And she called his name Simeon (Shimon). And she conceived again, and bore a son; and said: ‘Now my husband will be joined to me (yiloveh), because I have born him three sons.’ Therefore his name was called Levi” (Genesis 29:33-34).
+³ See, also Ohr Torah, Shemos.
 
 
 ###### Ba'al Shem Tov, Shemot 2:1
@@ -9595,17 +9586,17 @@ footnotes:
 **Reuben, Simeon, Levi, Judah, Issachar, Zebulun…** (Ibid.)
 Just as the names of the tribes exist on the side holiness, so they exist in the *kelipos.⁴*
 Reuben – “See (*re’u*) that I am a son (*ben*).”⁵
-Simeon – he does good in order for his fame⁶” – from “Shimon.” to spread throughout the land.
+Simeon – he does good in order for his fame⁶ to spread throughout the land.
 Levi – he attaches himself to righteous individuals.
-Yehuda – in order that they will praise him.⁷, from the name Yehuda.
+Yehuda – in order that they will praise him.⁷
 Then he will be in a Issachar-Zebulun relationship – he will study Torah and they will support him.
 *Toldos Yaakov Yosef*, p. 150d with *Ben Poras Yosef*, p. 5d
 
 footnotes:
 ⁴ The realm of evil.
 ⁵ I.e., “See that I am a Tzaddik, a beloved son of G‑d.”
-⁶ “Sham’u
-⁷ Yodu
+⁶ “Sham’u” – from “Shimon.”
+⁷ Yodu, from the name Yehuda.
 
 
 ###### Ba'al Shem Tov, Shemot 3:1
@@ -9688,11 +9679,11 @@ There are two types of exile: one is the physical exile of the nation, and the o
 **And He said, I am the G-d of your father.** (Exodus 3:6)
 This is what is written: “A fool (*pesi*) believes in everything” (Proverbs 14:15). What is the meaning of “a fool”? A child. Because in Arabia, they call a child a *pasia*.
 *Midrash Rabbah, Shemos 3*
-The Baal Shem Tov told his students: “Despite the profound levels of understanding that I attained in the [supernal] roots of the Torah and the mitzvos, and despite all the spiritual ecstasy that I experienced, I put everything aside to serve G-d in simple faith. I am a fool and believe – *Ich bin a naar un gleib!*¹, is similar to the Yiddish word for fool. And even though it is written: “A fool believes in everything,” it is also written: “G-d protects the fools” (Psalms 116:6).
+The Baal Shem Tov told his students: “Despite the profound levels of understanding that I attained in the [supernal] roots of the Torah and the mitzvos, and despite all the spiritual ecstasy that I experienced, I put everything aside to serve G-d in simple faith. I am a fool and believe – *Ich bin a naar un gleib!*¹ And even though it is written: “A fool believes in everything,” it is also written: “G-d protects the fools” (Psalms 116:6).
 *Yesod Ha’Avodah*, letter 24
 
 footnotes:
-¹ The Baal Shem Tov is making a word-play on the statement of the Midrash, above. The Hebrew word for child, na’ar
+¹ The Baal Shem Tov is making a word-play on the statement of the Midrash, above. The Hebrew word for child, na’ar, is similar to the Yiddish word for fool.
 
 
 ###### Ba'al Shem Tov, Shemot 11:1
@@ -9705,13 +9696,13 @@ footnotes:
 
 
 **And I have come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land to a good and broad land, a land flowing with milk and honey; to the place of the Canaanite, and the Hittite, and the Amorite, and the Perizzite, and the Hivite, and the Jebusite.** (3:8)
-The seven nations that inhabited the Land of Israel stand in direct opposition to the seven attributes.² For instance, opposite the love of G-d are the Canaanites, who represent the love of other things. Opposite fear of G-d,³” – the fear of Isaac. A reference to G-d, from Genesis 31:42. are the Hittites.⁴ relates to the Hebrew *hit*, which means “to be terrified.” This is true of them all. And since love should be only for G-d, and for those whom G-d wishes to make beloved, the land is called the “Land of the Canaanites.”⁵
+The seven nations that inhabited the Land of Israel stand in direct opposition to the seven attributes.² For instance, opposite the love of G-d are the Canaanites, who represent the love of other things. Opposite fear of G-d,³ are the Hittites.⁴ This is true of them all. And since love should be only for G-d, and for those whom G-d wishes to make beloved, the land is called the “Land of the Canaanites.”⁵
 *Zos Zicharon, Emor*
 
 footnotes:
 ² I.e., the seven traits that are associated with the seven lower sefirot: Chesed – love, Gevurah – fear, Tiferet – balance, etc.
-³ Literally, “pachad Yitzchok
-⁴ The word Hittite
+³ Literally, “pachad Yitzchok” – the fear of Isaac. A reference to G-d, from Genesis 31:42.
+⁴ The word Hittite relates to the Hebrew hit, which means “to be terrified.”
 ⁵ Apparently, the Baal Shem Tov means that the intrinsic nature of the Land of Israel is the love of G-d; thus it is called the Land of Canaan. However, before the Jewish people took possession of the land, this love was distorted into love of other things (materialism, licentiousness, etc.). With the Jewish people’s presence in the land, this trait was uplifted. Rabbi Nathan of Breslov, in Likutey Halachot, Milah 3:5, writes that the seven Canaanite nations that inhabited the Land of Israel correspond to the seven days that a Jewish male child must pass through until his circumcision on the eight day. Cutting off the foreskin, which symbolizes the forces of concealment and animalism, is similar to the defeat of the seven nations, and the uplifting of love to its Divine source.
 
 
@@ -9741,11 +9732,11 @@ footnotes:
 (צוואת הריב"ש ד"ג ע"א)
 
 
-If you feel the desire to commit a sin, recite the Torah verses that speak of that sin, with all its syllables and cantillation marks, in fear and love of G-d, and the desire will pass. Likewise, if you feel overwhelmed by some bad trait, say the names of the six nations:⁶ (the “Small Letter”), writes that a person should say the names of all seven nations. the Canaanites, etc., with absolute concentration, in fear and love, and the bad trait will pass.
+If you feel the desire to commit a sin, recite the Torah verses that speak of that sin, with all its syllables and cantillation marks, in fear and love of G-d, and the desire will pass. Likewise, if you feel overwhelmed by some bad trait, say the names of the six nations:⁶ the Canaanites, etc., with absolute concentration, in fear and love, and the bad trait will pass.
 *Tzava’as HaRivash*, p.3a
 
 footnotes:
-⁶ It is not clear whether the Baal Shem Tov means the six nations mentioned in this verse, or in the verse from Nechemiah 9:8: “You found his heart faithful before You, and made a covenant with him to give the land of the Canaanite, the Hittite, the Amorite, and the Perizzite, and the Jebusite, and the Girgashite, even to give it to his seed.” R. Elimelech of Lizensk, in the Tzetel Katan
+⁶ It is not clear whether the Baal Shem Tov means the six nations mentioned in this verse, or in the verse from Nechemiah 9:8: “You found his heart faithful before You, and made a covenant with him to give the land of the Canaanite, the Hittite, the Amorite, and the Perizzite, and the Jebusite, and the Girgashite, even to give it to his seed.” R. Elimelech of Lizensk, in the Tzetel Katan (the “Small Letter”), writes that a person should say the names of all seven nations.
 
 
 ###### Ba'al Shem Tov, Shemot 14:1
@@ -9775,25 +9766,25 @@ footnotes:
 (תוי"י סוף וישלח).
 
 
-The essence of the Egyptian exile was that the people lacked *da’at*,¹refers to a direct, spiritual perception of G-d. See the Torah portion VaYetze, fn. 7. which is the ability**to conclude²: *l’hachria* – להכריע, which means to weigh and decide between multiple options in order to reach a conclusion. The nature of the *da’at* consciousness is the reconciliation of opposites (as in the unified, mystical experience). The lack of *da’at*, therefore, would mean that a person is trapped between opposites, unable to come to a single conclusion about the existence of G-d. that there is One Creator, “who in His goodness, constantly renews the act of creation.”³ Not until Moses came, and through the miracles he performed, demonstrated that there is One Creator who constantly renews the world.
-However, the aspect of *da’at* that was revealed in the Exodus was Feminine⁴in the Aramaic of the Zohar.; whereas the *da’at* that will be revealed in the future, in the days of the Messiah, will be Masculine.⁵To briefly explain this complex idea: According to the Sages, there are two levels of prophecy – through a clear lens, and through an unclear lens, *aspaklaria d’me’ira* and *aspaklaria d’eina me’ira*. Feminine *da’at*, that was revealed at the Exodus, means that the Jewish people had a perception of G-d that was filtered through their emotions and intellectual facilities. Only Moses merited perceiving G-d through a clear lens, which means a direct, perception of Divinity and the workings of the supernal worlds. All Israel *did* attain this level briefly at the revelation at Sinai, although they lost it soon afterward. However, in the World to Come, this level of spiritual perception will be regained. Thus, the verse says: “Your eyes will behold your Master” (Isaiah 30:20). Then, everyone will see with their eyes the letters of Torah and prayers that they are studying and praying, for these are the purified worlds.⁶), this is not merely a visual experience of the letters, but a perception of the absolute Oneness and Providence of G-d: “…each person will feel and see that the entire world is filled with His glory, for the darkness of the impure shells causes concealment and illusion, until the future time, when the glory of His kingdom will be revealed. And the entire world will see that everything is His simple Will, and that all that happened was through His direction, down to the smallest detail, and that the Master of the World was in each and every gesture, for the essence of the craftsman is in the object he creates, and the creation is like a snail, whose garment is of itself.” (See *Baal Shem Tov on the Torah, parashas Vayigash*, for more on the metaphor of the snail.) This is what the Sages said: “[Know what is above you,] an eye sees, and an ear hears.”⁷
-This is also what is written in the Passover Hagadah: “Rabbi Elazar ben Azariah said, Though I am like a man of seventy years, I did not merit to mention the Exodus from Egypt in the nights.”⁸, which does not apply at night. That is, to make known the renewal of the world – called “the Exodus from Egypt” – in the night, when the lights and supernal worlds are hidden. This is because the darkness of the impure shells, called “nights,” makes it impossible to mention the Exodus from Egypt, which is the revelation of the renewal of the worlds.
-“Not until Ben Zoma expounded….” For exposition has the power to break the shells.⁹, brings to light previously unrecognized details of the text or clarifies issues that were difficult to understand. In both cased, it is as though a “shell” that covers the meaning of the text has been cracked. When Ben Zoma expounded upon the verse, he not only broke the shell of the Torah, he broke the “impure shells” that prevent the consciousness from experiencing a perception of G-d. Thus R. Elazar was able to make mention of the Exodus from Egypt in the night; that is, to reveal the presence of G-d even in exile – a foretaste of the revelation of the World to Come. Then it was possible to demonstrate the presence of the Exodus from Egypt, which would otherwise be impossible until the future,¹⁰ when we will see “eye to eye.”¹¹ And this is what the Sages said,¹² the days of your life.” R. Elazar says that the word “all” comes to teach us that the redemption from Egypt can be proclaimed in the nights, i.e., the period of exile, by breaking the impure shells. However, the Sages say that the world “all” comes to include the World to Come, when the revelation of Masculine *da’at* will occur. that this goal will be reached in the days of the Moshiach.
+The essence of the Egyptian exile was that the people lacked *da’at*,¹ which is the ability**to conclude² that there is One Creator, “who in His goodness, constantly renews the act of creation.”³ Not until Moses came, and through the miracles he performed, demonstrated that there is One Creator who constantly renews the world.
+However, the aspect of *da’at* that was revealed in the Exodus was Feminine⁴; whereas the *da’at* that will be revealed in the future, in the days of the Messiah, will be Masculine.⁵ Thus, the verse says: “Your eyes will behold your Master” (Isaiah 30:20). Then, everyone will see with their eyes the letters of Torah and prayers that they are studying and praying, for these are the purified worlds.⁶ This is what the Sages said: “[Know what is above you,] an eye sees, and an ear hears.”⁷
+This is also what is written in the Passover Hagadah: “Rabbi Elazar ben Azariah said, Though I am like a man of seventy years, I did not merit to mention the Exodus from Egypt in the nights.”⁸ That is, to make known the renewal of the world – called “the Exodus from Egypt” – in the night, when the lights and supernal worlds are hidden. This is because the darkness of the impure shells, called “nights,” makes it impossible to mention the Exodus from Egypt, which is the revelation of the renewal of the worlds.
+“Not until Ben Zoma expounded….” For exposition has the power to break the shells.⁹ Then it was possible to demonstrate the presence of the Exodus from Egypt, which would otherwise be impossible until the future,¹⁰ when we will see “eye to eye.”¹¹ And this is what the Sages said,¹² that this goal will be reached in the days of the Moshiach.
 *Toldos Yaakov Yosef, VaYishlach*
 
 footnotes:
-¹ Da’at
-² The Baal Shem Tov uses a uncommon word to describe this lack of da’at
+¹ Da’at refers to a direct, spiritual perception of G-d. See the Torah portion VaYetze, fn. 7.
+² The Baal Shem Tov uses a uncommon word to describe this lack of da’at: l’hachria – להכריע, which means to weigh and decide between multiple options in order to reach a conclusion. The nature of the da’at consciousness is the reconciliation of opposites (as in the unified, mystical experience). The lack of da’at, therefore, would mean that a person is trapped between opposites, unable to come to a single conclusion about the existence of G-d.
 ³ From the daily, morning prayers.
-⁴ Da’at d’nukba,
-⁵ Da’at d’d’chura.
-⁶ According to R. Yitzchok Isaac of Komarna (Otzar HaChaim, Behar
+⁴ Da’at d’nukba, in the Aramaic of the Zohar.
+⁵ Da’at d’d’chura. To briefly explain this complex idea: According to the Sages, there are two levels of prophecy – through a clear lens, and through an unclear lens, aspaklaria d’me’ira and aspaklaria d’eina me’ira. Feminine da’at, that was revealed at the Exodus, means that the Jewish people had a perception of G-d that was filtered through their emotions and intellectual facilities. Only Moses merited perceiving G-d through a clear lens, which means a direct, perception of Divinity and the workings of the supernal worlds. All Israel did attain this level briefly at the revelation at Sinai, although they lost it soon afterward. However, in the World to Come, this level of spiritual perception will be regained.
+⁶ According to R. Yitzchok Isaac of Komarna (Otzar HaChaim, Behar), this is not merely a visual experience of the letters, but a perception of the absolute Oneness and Providence of G-d: “…each person will feel and see that the entire world is filled with His glory, for the darkness of the impure shells causes concealment and illusion, until the future time, when the glory of His kingdom will be revealed. And the entire world will see that everything is His simple Will, and that all that happened was through His direction, down to the smallest detail, and that the Master of the World was in each and every gesture, for the essence of the craftsman is in the object he creates, and the creation is like a snail, whose garment is of itself.” (See Baal Shem Tov on the Torah, parashas Vayigash, for more on the metaphor of the snail.)
 ⁷ Pirkei Avos 2:1. R. Elazar bemoans the fact that he could not achieve a level of revelation comparable to that of the World to Come; that is, to “mention” the revelation, as one person says to another, “Do you see this before you?” Apparently, the term “Exodus from Egypt” is a general term for the revelation of da'at. In the original Exodus, the feminine da'at was revealed, and in the World to Come, masculine da'at will be revealed. The difference being that in the future redemption, speech itself will be revelatory, as the letters of prayer and Torah study will be seen.
-⁸ I.e., in the evening prayers, in the last passage of the Shema, that speaks of the commandment of tzitzit. This passage was included in the evening prayers because it mentions the Exodus, not because of the mitzvah of tzitzit
-⁹ The process of expounding upon the Torah, derush
+⁸ I.e., in the evening prayers, in the last passage of the Shema, that speaks of the commandment of tzitzit. This passage was included in the evening prayers because it mentions the Exodus, not because of the mitzvah of tzitzit, which does not apply at night.
+⁹ The process of expounding upon the Torah, derush, brings to light previously unrecognized details of the text or clarifies issues that were difficult to understand. In both cased, it is as though a “shell” that covers the meaning of the text has been cracked. When Ben Zoma expounded upon the verse, he not only broke the shell of the Torah, he broke the “impure shells” that prevent the consciousness from experiencing a perception of G-d. Thus R. Elazar was able to make mention of the Exodus from Egypt in the night; that is, to reveal the presence of G-d even in exile – a foretaste of the revelation of the World to Come.
 ¹⁰ The Komarna Rebbe explains that although this form of revelation will not be fully achieved until the World to Come, certain holy individuals throughout the generations, such as the Arizal, the Baal Shem Tov, or R. Elazar ben Azaria (as in this Mishna), were able to attain this level of revelation.
 ¹¹ Isaiah 52:8: “Hark, your watchmen! They lift up the voice, together they sing; for they shall see eye to eye the return of the L-rd to Zion.”
-¹² That is, what the Sages said in the Hagada, in their disagreement with R. Elazar over the extra word in the verse: “all
+¹² That is, what the Sages said in the Hagada, in their disagreement with R. Elazar over the extra word in the verse: “all the days of your life.” R. Elazar says that the word “all” comes to teach us that the redemption from Egypt can be proclaimed in the nights, i.e., the period of exile, by breaking the impure shells. However, the Sages say that the world “all” comes to include the World to Come, when the revelation of Masculine da’at will occur.
 
 
 ###### Ba'al Shem Tov, Shemot 17:1
@@ -9806,14 +9797,14 @@ footnotes:
 
 
 I learned from the Baal Shem Tov the nature of the Egyptian exile, as well this bitter exile today. [That is,] wicked people imagine the world to be ownerless, and “the way of the wicked to prosper” (Jeremiah 12:1). But this is because of a lack of Da’as.¹ In Egyptian exile, they could not draw the conclusion that there is One Creator, whose glory fills the entire world, and who renews the creation each day in His goodness. Not until Moses came, who was the aspect of Da’as, and revealed to the world, through the miracles he did, that there is a Creator who directs each and every detail [of creation], every step and every word.
-However, [at that time] only the Feminine aspect of Da’as was revealed. Thus, our present exile is the aspect of “Women are light-headed.”² 33b. Literally, “light of Da’as,” meaning that women can be easily swayed by men. However, the Baal Shem Tov interprets it as meaning that the feminine aspect of Da’as is “light” ‘ i.e. impermanent, and was lost in the duration of the exile. This is because the Jews, at the time of the exodus, received a spiritual illumination from Above, without any effort on their part (thus, as receivers the Da’as was feminine.) However, in the future, the Da’as will be achieved as a result of the struggles we overcame during the exile, and thus will be masculine; i.e. more integrated and ever-lasting. Thus, this Da’as withdrew, until heretical beliefs because stronger, that declare: “G‑d does not see” (Psalms 94:7). However, the Masculine aspect of Da’as will be revealed in the future. Then “your eyes shall behold your Teacher” (Isaiah 30:20). Before their very eyes, they will behold the letters of the Torah that they are studying and the prayers they recite, and will see that they are purified worlds.
-This is the meaning of “I did not merit to mention the Exodus from Egypt in the nights”³1:5; cited in the Passover Haggadah: “Rabbi Elazar ben Azariah said, Though I am like a man of seventy years, I did not merit to mention the Exodus from Egypt in the nights.” ‘ that is, to proclaim the glory of G‑d, until every person feels and sees that the earth is filled with His glory. For the darkness of the *kelipos* brings about concealment and deceit. In the future, though, the glory of His Kingship will be revealed, and the entire world will see that everything is part of His Unified will, and that everything is under His direction, even the smallest detail, for the Master of the World is in every movement, for the essence of craftsman is in the object he creates, and the creation is like a snail, whose garment is part of itself.
+However, [at that time] only the Feminine aspect of Da’as was revealed. Thus, our present exile is the aspect of “Women are light-headed.”² Thus, this Da’as withdrew, until heretical beliefs because stronger, that declare: “G‑d does not see” (Psalms 94:7). However, the Masculine aspect of Da’as will be revealed in the future. Then “your eyes shall behold your Teacher” (Isaiah 30:20). Before their very eyes, they will behold the letters of the Torah that they are studying and the prayers they recite, and will see that they are purified worlds.
+This is the meaning of “I did not merit to mention the Exodus from Egypt in the nights”³ ‘ that is, to proclaim the glory of G‑d, until every person feels and sees that the earth is filled with His glory. For the darkness of the *kelipos* brings about concealment and deceit. In the future, though, the glory of His Kingship will be revealed, and the entire world will see that everything is part of His Unified will, and that everything is under His direction, even the smallest detail, for the Master of the World is in every movement, for the essence of craftsman is in the object he creates, and the creation is like a snail, whose garment is part of itself.
 *Otzar HaChayim*, p. 264b
 
 footnotes:
 ¹ “Knowledge,” usually signifying a direct, mystical perception of G‑d.
-² Shabbat
-³ Mishnayos Berachos
+² Shabbat 33b. Literally, “light of Da’as,” meaning that women can be easily swayed by men. However, the Baal Shem Tov interprets it as meaning that the feminine aspect of Da’as is “light” ‘ i.e. impermanent, and was lost in the duration of the exile. This is because the Jews, at the time of the exodus, received a spiritual illumination from Above, without any effort on their part (thus, as receivers the Da’as was feminine.) However, in the future, the Da’as will be achieved as a result of the struggles we overcame during the exile, and thus will be masculine; i.e. more integrated and ever-lasting.
+³ Mishnayos Berachos 1:5; cited in the Passover Haggadah: “Rabbi Elazar ben Azariah said, Though I am like a man of seventy years, I did not merit to mention the Exodus from Egypt in the nights.”
 
 
 ###### Ba'al Shem Tov, Shemot 18:1
@@ -9826,13 +9817,13 @@ footnotes:
 
 
 The cause of the Egyptian exile was that they did not know what they lacked,¹¹ as is explained in the writings of the Arizal, for in the Egyptian exile, ]their] *da'at* left them. Thus, the verse says about Moses (at the burning bush), “And G-d saw that he turned to see” (Exodus 3:4).
-Thus, they were in exile under the rule of Pharaoh, who is the aspect of the neck, which is the place of forgetfulness.¹² עורף. In Kabbalah, the face always corresponds to that which gives illumination. The Hebrew word for face, *panim*, is the same as the word for “interiority,” *penim*, for the face reveals the soul. The “back” always represents that which conceals, for little can be discerned by seeing someone’s back. Based upon the coordinates of the sefirot and the human body, Da'at corresponds to the throat, for the throat is the passageway that unites the mind and the heart – a function of da'at. Moses corresponds to da'at, the throat, illumination, whereas Pharaoh corresponds to the back of the neck, exile and concealment. (Thus, according to the Midrash, Pharaoh sought to cut off Moses’ head.) Pharaoh said, “I do not know G-d,” which is the opposite of *da'at*. [The exile continued] until the aspect of Moses was revealed in the world, the aspect of *da'at*. Then, “the king of Egypt died” (ibid. 2:23), which is Pharaoh, the neck. Forgetfulness was lifted, and the aspect of *da'at* came into the world. Then they realized their shortcomings, and “The children of Israel cried out from their labor” (ibid.). They realized that they were lacking in the service of G-d. “And their cries rose to G-d from their labor.” All of this was because of Moses: “And Moses was a shepherd” (ibid.).¹³
+Thus, they were in exile under the rule of Pharaoh, who is the aspect of the neck, which is the place of forgetfulness.¹² Pharaoh said, “I do not know G-d,” which is the opposite of *da'at*. [The exile continued] until the aspect of Moses was revealed in the world, the aspect of *da'at*. Then, “the king of Egypt died” (ibid. 2:23), which is Pharaoh, the neck. Forgetfulness was lifted, and the aspect of *da'at* came into the world. Then they realized their shortcomings, and “The children of Israel cried out from their labor” (ibid.). They realized that they were lacking in the service of G-d. “And their cries rose to G-d from their labor.” All of this was because of Moses: “And Moses was a shepherd” (ibid.).¹³
 Therefore, since the essence of the Egyptian exile was the removal of *da'at*, which was a spiritual exile, the aspect of forgetfulness, and their inability to recognize their own shortcomings, it also became a physical exile. This is not true of one who recognizes his own shortcomings by means of *da'at*. For then, he can repent and fix what he lacks, and speed the final redemption.
 *Toldos Yaakov Yosef, Pekudei*
 
 footnotes:
 ¹¹ The recognition of one’s faults and lacking is the first step in coming to deliverance, since one can then cry out to G-d over what is lacking. This is a common theme in the writings of R. Yaakov Yitzchok of Polnoye.
-¹² The root letters of the word Pharaoh, פרעה, also constitute the letters of the word “neck,” oref,
+¹² The root letters of the word Pharaoh, פרעה, also constitute the letters of the word “neck,” oref, עורף. In Kabbalah, the face always corresponds to that which gives illumination. The Hebrew word for face, panim, is the same as the word for “interiority,” penim, for the face reveals the soul. The “back” always represents that which conceals, for little can be discerned by seeing someone’s back. Based upon the coordinates of the sefirot and the human body, Da'at corresponds to the throat, for the throat is the passageway that unites the mind and the heart – a function of da'at. Moses corresponds to da'at, the throat, illumination, whereas Pharaoh corresponds to the back of the neck, exile and concealment. (Thus, according to the Midrash, Pharaoh sought to cut off Moses’ head.)
 ¹³ Moses was the aspect of da'at, and when he came to redeem the Israelites, he invested them with da'at as well.
 
 
@@ -9845,11 +9836,11 @@ footnotes:
 (תוי"י בראשית די"ב ע"ב).
 
 
-A human being is a microcosm of the world, and has within him Moses, Aharon and Egypt. And the [aspect of] peace that is in him – the consciousness he has to unite all the individual’s of his generation, on all their levels, and to uplift them and attach them to their [spiritual] root, by including himself with them – is called “Moses,” who included in himself all the people of his generation. This is called “*da'at*,” the Generation of Knowledge.¹⁴, the Generation of Knowledge, because they were all attached to his soul. However, a wicked person is called “a child,” for he lacks da'at.¹⁵
+A human being is a microcosm of the world, and has within him Moses, Aharon and Egypt. And the [aspect of] peace that is in him – the consciousness he has to unite all the individual’s of his generation, on all their levels, and to uplift them and attach them to their [spiritual] root, by including himself with them – is called “Moses,” who included in himself all the people of his generation. This is called “*da'at*,” the Generation of Knowledge.¹⁴ However, a wicked person is called “a child,” for he lacks da'at.¹⁵
 *Toldos Yaakov Yosef, Bereishis* p.12b
 
 footnotes:
-¹⁴ That is, Moses’ generation is called the dor de’ah
+¹⁴ That is, Moses’ generation is called the dor de’ah, the Generation of Knowledge, because they were all attached to his soul.
 ¹⁵ According to the Talmud, a child is disqualified from many mitzvos and communal activities because he has no “da'at.” The simple meaning is that his mind is too immature to grasp the significance of what he is doing. However, the Baal Shem Tov uses the term da'at with the connotation of mystical experience. A wicked person is called a child, because he lacks a perception of G-d, and the consciousness of da'at.
 
 
@@ -9862,12 +9853,12 @@ footnotes:
 (תוי"י פ' מצורע דצ"ה ע"א).
 
 
-In Egypt, Da’as was in exile, for the generation of Moses was the mystery of Da’as. Therefore, speech was also in exile; for it is known that “‘saying’ is done quietly, ‘speech’ is out loud.”⁴ refers to whispered speech, whereas the word *dibur* refers to words spoken with force. In Egypt, the *dibur* was in exile, thus the Jewish people did not have the power to connect to G‑d through words of prayer. Likewise, the Shechinah, representing the Divine speech, was concealed. The process of the exodus entailed returning the power of speech to the nation, which culminated in the Song of the Red Sea. Thus, when a person’s Da’as is in exile in the evil inclination, which is the force of constriction,⁵, is from the word *metzer*, which means a narrow place, and the force of limitation. he is in the Egyptian exile.
+In Egypt, Da’as was in exile, for the generation of Moses was the mystery of Da’as. Therefore, speech was also in exile; for it is known that “‘saying’ is done quietly, ‘speech’ is out loud.”⁴ Thus, when a person’s Da’as is in exile in the evil inclination, which is the force of constriction,⁵ he is in the Egyptian exile.
 *Toldos Yaakov Yosef*, p. 95a
 
 footnotes:
-⁴ The word amirah
-⁵ The word for Egypt, Mitzrayim
+⁴ The word amirah refers to whispered speech, whereas the word dibur refers to words spoken with force. In Egypt, the dibur was in exile, thus the Jewish people did not have the power to connect to G‑d through words of prayer. Likewise, the Shechinah, representing the Divine speech, was concealed. The process of the exodus entailed returning the power of speech to the nation, which culminated in the Song of the Red Sea.
+⁵ The word for Egypt, Mitzrayim, is from the word metzer, which means a narrow place, and the force of limitation.
 
 
 ###### Ba'al Shem Tov, Shemot 21:1
@@ -9919,14 +9910,14 @@ This was due to the coarseness of the physical world, which was much stronger in
 **I revealed Myself to Abraham, to Isaac, and to Jacob, as G-d Almighty, but by My name Y-H-V-H I did not make Myself known to them.** (Exodus 6:3)
 I heard from the holy Rabbi Jacob Joseph HaKohen [who certainly heard it from the Baal Shem Tov], that the letters of the word “to” – *el*¹ – refer to the *Alupho shel Olam* (the Master of the World), with the *lamed*, which is composed of three lines. This is as much as he said.
 This can be compared to a flowing fountain. If the pipes that carry the water are clean, then the water will also be pure. But if the pipes are not clean, then the water will be dirty. So too, each person, depending upon his level, upon the Torah he studies and the spiritual work he does, draws a holy outflow from the Supernal Fountain through the channel of his soul. If these conduits are clean and free of damage, so that he draws through them the *Alupho shel Olam*, then the water and [spiritual] outflow they carry will be clean and pure. But if, G-d forbid, he damages the channels of his soul, so that the Master of the World is not revealed through them, then the outflow that descends through them will not be clean.
-This is the meaning of the verse: “I revealed Myself *to* Abraham, *to* Isaac, and *to* Jacob…” The word *el* is mentioned before each one, for each one drew the *aleph* – the *Alupho shel Olam* – through the *lamed*, which is the three clean conduits of his soul.² of expansiveness – *Chochmah, Chesed* and *Netzach*; the left hand column embodying the *Sefiros* of Limitation – *Binah, Gevurah* and Hod; and the middle column with the *Sefiros* of balance: *Kesser*, (*Da'at*), *Tiferes, Yesod* and *Malchus*. Thus, G-d appeared to each of them in that very same aspect of “*el*” – as “E-l Shakai” (G-d Almighty). This is the holy emanation that flowed out to them from the Supernal Fountain.
-This principle applies to the entire Torah, to laws of the permitted and forbidden, or Torah legislation, as my grandfather said, that the three forefathers are represented by the three judges [that sit on a rabbinical court].³– must be comprised of a minimum of three judges. The Baal Shem Tov explained that they correspond to the three columns of the Sefiros, embodied by the three forefathers, Abraham (*Chesed*), Isaac (*Gevurah*) and Jacob (*Tiferes*).
+This is the meaning of the verse: “I revealed Myself *to* Abraham, *to* Isaac, and *to* Jacob…” The word *el* is mentioned before each one, for each one drew the *aleph* – the *Alupho shel Olam* – through the *lamed*, which is the three clean conduits of his soul.² Thus, G-d appeared to each of them in that very same aspect of “*el*” – as “E-l Shakai” (G-d Almighty). This is the holy emanation that flowed out to them from the Supernal Fountain.
+This principle applies to the entire Torah, to laws of the permitted and forbidden, or Torah legislation, as my grandfather said, that the three forefathers are represented by the three judges [that sit on a rabbinical court].³
 *Degel Machane Ephraim*, *Va’erah*
 
 footnotes:
 ¹ Spelled aleph lamed – אל.
-² Referring to the three columns on the chart of the Sefiros: the right hand column embodying the Sefiros
-³ Every rabbinical court – a beis din
+² Referring to the three columns on the chart of the Sefiros: the right hand column embodying the Sefiros of expansiveness – Chochmah, Chesed and Netzach; the left hand column embodying the Sefiros of Limitation – Binah, Gevurah and Hod; and the middle column with the Sefiros of balance: Kesser, (Da'at), Tiferes, Yesod and Malchus.
+³ Every rabbinical court – a beis din – must be comprised of a minimum of three judges. The Baal Shem Tov explained that they correspond to the three columns of the Sefiros, embodied by the three forefathers, Abraham (Chesed), Isaac (Gevurah) and Jacob (Tiferes).
 
 
 ###### Ba'al Shem Tov, Vaera 2:1
@@ -9940,13 +9931,13 @@ footnotes:
 
 **And God spoke unto Moses, and said unto him: 'I am the L-rd; and I appeared to Abraham, to Isaac, and to Jacob, as God Almighty, but My Name YHWH – I was not known to them.** (Exodus 6:2)
 G-d and His Name are one, unlike His creatures, whose names and essence are distinct. It would be incorrect for the verse to say “My Name YHWH, I did not make known to them,” because the Name itself is speaking.¹ Therefore, the verse must say, “I was not known to them.”
-These are the words of the Ohr HaChaim,² and I also heard them from my grandfather [the Baal Shem Tov], in the name of the *Chovas HaLevavos*.³a famous Twelfth Century philosophical work, by R. Bachya ibn Paquda. However, this teaching is not found in the edition of the book we have today.
+These are the words of the Ohr HaChaim,² and I also heard them from my grandfather [the Baal Shem Tov], in the name of the *Chovas HaLevavos*.³
 *Degel Machane Ephraim*, *Terumah*
 
 footnotes:
 ¹ I.e., there is a discrepancy in the use of the verb “to know” in this verse. Since G-d is speaking about something He did, it should say, “but My Name YHWH, I did not make known to them”; however, it says, “I was not known to them.”
 ² The great Sefardic Sage (1696-1743). See his commentary on this verse.
-³ Duties of the Heart –
+³ Duties of the Heart – a famous Twelfth Century philosophical work, by R. Bachya ibn Paquda. However, this teaching is not found in the edition of the book we have today.
 
 
 ###### Ba'al Shem Tov, Vaera 3:1
@@ -9974,18 +9965,18 @@ footnotes:
 (דגל מחנה אפרים פ' ואתתנן).
 
 
-Though this concept is extremely deep, and impossible to explain, there is still a little we can say about it. A person who has wealth, honor, and blessing in his life, should realize that they come from the side of *Chesed* (Loving-kindness) that is in the Shechina.⁵ Because each human being is a “limb” of the Shechina, and the entire world together constitutes its complete form. Likewise, a person who suffers poverty and affliction, G-d forbid, is experiencing the trait of *Gevurah* (Severity) in the Shechina. And from that place, he must pray to G-d. This is the meaning of the verse: “With this, shall Aharon come into the holy place” (Leviticus 16:3).⁶, refers to the Shechina. If he feels that both traits are present in his life, he should realize that they derive from the trait of Tiferet (Harmony). This applies to all traits.
-A person who one day finds himself unable to serve G-d, should realize that this too is in the Shechina, and is called “First Smallness,” or “Second Smallness.”⁷. When this illumination is cut off, often as part of the process of sefirotic development, they are in a state of Smallness, *Katnus.* There are several stages in this process, including First Smallness and Second Smallness. The Baal Shem Tov is applying these states to the human mind. Everything a person feels or experiences is in the Shechina, and he has to know how to unite that trait with the corresponding trait Above.
-This is true in general, and in particular; for there are myriads of details in which this applies. A perfected human being can unite the Holy One and the Shechina with every step.⁸, by R. Moshe Chaim Luzzato, chapter 26, for a beautiful discussion of this point. Everything he does, including physical actions, his food, his job, everything can be united, and reflect to him the corresponding trait in the Shechina.
+Though this concept is extremely deep, and impossible to explain, there is still a little we can say about it. A person who has wealth, honor, and blessing in his life, should realize that they come from the side of *Chesed* (Loving-kindness) that is in the Shechina.⁵ Because each human being is a “limb” of the Shechina, and the entire world together constitutes its complete form. Likewise, a person who suffers poverty and affliction, G-d forbid, is experiencing the trait of *Gevurah* (Severity) in the Shechina. And from that place, he must pray to G-d. This is the meaning of the verse: “With this, shall Aharon come into the holy place” (Leviticus 16:3).⁶ If he feels that both traits are present in his life, he should realize that they derive from the trait of Tiferet (Harmony). This applies to all traits.
+A person who one day finds himself unable to serve G-d, should realize that this too is in the Shechina, and is called “First Smallness,” or “Second Smallness.”⁷ Everything a person feels or experiences is in the Shechina, and he has to know how to unite that trait with the corresponding trait Above.
+This is true in general, and in particular; for there are myriads of details in which this applies. A perfected human being can unite the Holy One and the Shechina with every step.⁸ Everything he does, including physical actions, his food, his job, everything can be united, and reflect to him the corresponding trait in the Shechina.
 This is the meaning of the verse: “Know the G-d of your fathers,” and also, the meaning of the quote from the Zohar above.
 Understand this!
 *Degel Machane Ephraim, Va'eschanan*
 
 footnotes:
 ⁵ The Divine Presence that is found within creation.
-⁶ That is, nothing is accidental. If a person is in a low place, it is because G-d wants him to pray to Him from there, and lift up the low level to its root in holiness. According to the Zohar, the word “this,” zos
-⁷ The Baal Shem Tov is referring to movements in the sefirotic realm. When the various lower sefirot receive illumination from their higher sources, they are in a state of Largeness, Gadlus
-⁸ The union of the Holy One and the Shechina is the goal of all kabbalistic practice, and means the complete unity of all elements of creation, to bring about a revelation of G-d in the world. See The Path of the Just
+⁶ That is, nothing is accidental. If a person is in a low place, it is because G-d wants him to pray to Him from there, and lift up the low level to its root in holiness. According to the Zohar, the word “this,” zos, refers to the Shechina.
+⁷ The Baal Shem Tov is referring to movements in the sefirotic realm. When the various lower sefirot receive illumination from their higher sources, they are in a state of Largeness, Gadlus. When this illumination is cut off, often as part of the process of sefirotic development, they are in a state of Smallness, Katnus. There are several stages in this process, including First Smallness and Second Smallness. The Baal Shem Tov is applying these states to the human mind.
+⁸ The union of the Holy One and the Shechina is the goal of all kabbalistic practice, and means the complete unity of all elements of creation, to bring about a revelation of G-d in the world. See The Path of the Just, by R. Moshe Chaim Luzzato, chapter 26, for a beautiful discussion of this point.
 
 
 ###### Ba'al Shem Tov, Vaera 4:1
@@ -10014,16 +10005,16 @@ footnotes:
 (תוי"י בשלח דנ"ג ע"ג).
 
 
-I heard in the name of my Master the nature of the Ten Plagues in regard to Pharaoh. The plague of “blood” (דם) has [the numerical value of] one less than the Name *Mah* (מ"ה). ⁵, as follows: יוד-הא-ואו-הא, it has the numerical value of 45, “*Mah*” in Hebrew.Thus, it was a plague for Pharaoh, who is forgetfulness,⁶, R. Jacob Joseph explains that Pharaoh is the aspect of the “neck” (*oreph*), and both share the same letters (פרעה – עורף). Kabbalistically, “neck” and “face” are spiritual opposites. “Face” represents Divine illumination, as in the verse: “May G-d shine His face upon you and be gracious to you” (Numbers 6:24), just as on the human level, a person’s face reveals the light of his soul. The neck, on the other hand, is behind the face and lacks all illumination. Furthermore, the neck is the narrow junction between the head and the heart; i.e. between the realization that G-d exists and the integrations of that knowledge into one’s life. Moses was the aspect of Da'at, for he sought to reveal Divinity in the world, to unite the “head” with the “heart.” Pharaoh opposed that revelation. Thus, according to the Midrash, Pharaoh sought to cut of Moses’ head. However, a miracle occurred and Moses’ neck turned into marble, signifying that his Da'at was unbreakable. whereas for Israel, it was water without limit.⁷ Likewise, *tzefar-deah* (i.e. the plague of frogs⁸. The Baal Shem Tov divides the word into two, as he will explain.). For the word *tzefar* means “light,”⁹ and *deah* (“wisdom”) is the opposite of forgetfulness, which is Pharaoh.¹⁰ means thought or wisdom, and usually refers to “*Da'at*” which means mystical knowledge of G-d. Thus, it was a plague to Pharaoh, but for Israel it was “the Light of Wisdom.”
+I heard in the name of my Master the nature of the Ten Plagues in regard to Pharaoh. The plague of “blood” (דם) has [the numerical value of] one less than the Name *Mah* (מ"ה). ⁵Thus, it was a plague for Pharaoh, who is forgetfulness,⁶ whereas for Israel, it was water without limit.⁷ Likewise, *tzefar-deah* (i.e. the plague of frogs⁸). For the word *tzefar* means “light,”⁹ and *deah* (“wisdom”) is the opposite of forgetfulness, which is Pharaoh.¹⁰ Thus, it was a plague to Pharaoh, but for Israel it was “the Light of Wisdom.”
 *Toldos Yaakov Yosef*, *Beshalach*
 
 footnotes:
-⁵ When the Tetragrammaton is spelled out in full, using the letter aleph
-⁶ In parashas Bo
+⁵ When the Tetragrammaton is spelled out in full, using the letter aleph, as follows: יוד-הא-ואו-הא, it has the numerical value of 45, “Mah” in Hebrew.
+⁶ In parashas Bo, R. Jacob Joseph explains that Pharaoh is the aspect of the “neck” (oreph), and both share the same letters (פרעה – עורף). Kabbalistically, “neck” and “face” are spiritual opposites. “Face” represents Divine illumination, as in the verse: “May G-d shine His face upon you and be gracious to you” (Numbers 6:24), just as on the human level, a person’s face reveals the light of his soul. The neck, on the other hand, is behind the face and lacks all illumination. Furthermore, the neck is the narrow junction between the head and the heart; i.e. between the realization that G-d exists and the integrations of that knowledge into one’s life. Moses was the aspect of Da'at, for he sought to reveal Divinity in the world, to unite the “head” with the “heart.” Pharaoh opposed that revelation. Thus, according to the Midrash, Pharaoh sought to cut of Moses’ head. However, a miracle occurred and Moses’ neck turned into marble, signifying that his Da'at was unbreakable.
 ⁷ The Midrash says that the plague of blood only affected the Egyptians; the Jews had water.
-⁸ The Hebrew word for “frog” is tzefardeah
+⁸ The Hebrew word for “frog” is tzefardeah. The Baal Shem Tov divides the word into two, as he will explain.
 ⁹ In Aramaic.
-¹⁰ Deah
+¹⁰ Deah means thought or wisdom, and usually refers to “Da'at” which means mystical knowledge of G-d.
 
 
 ###### Ba'al Shem Tov, Vaera 7:1
@@ -10058,7 +10049,7 @@ footnotes:
 
 
 **And Moses said: ‘Thus says the L‑rd: At about midnight, I will go out in the midst of Egypt.** (Exodus 11:4)
-The main thing is that one’s intentions be for the sake of G‑d, even when one’s deeds are questionable, such as in the case of Lot’s daughters.¹ And if you raise a objection from the case of Baal Pe’or, where the people’s intentions were pure, but they were punished anyway,² we would have to say that deep contemplation and deliberation are needed, in order to know whether one is acting for the sake of G‑d, or not.³ One should seclude oneself and study Torah to attain a level of objectivity. Then the verse will apply: “And G‑d said, Let there be light” (Genesis 1:3). That is, G‑d will enlighten you from His Torah as to how to proceed. This corresponds to something I wrote elsewhere, on the verse: “At about midnight, I will go out in the midst of Egypt.” Doubt occurs at midnight – when an issue can go either way⁴ – then “I will go out among Egypt” – into a person’s limited awareness,⁵,” is related to the word *metzer*, which means narrowness or constriction. to enlighten him.
+The main thing is that one’s intentions be for the sake of G‑d, even when one’s deeds are questionable, such as in the case of Lot’s daughters.¹ And if you raise a objection from the case of Baal Pe’or, where the people’s intentions were pure, but they were punished anyway,² we would have to say that deep contemplation and deliberation are needed, in order to know whether one is acting for the sake of G‑d, or not.³ One should seclude oneself and study Torah to attain a level of objectivity. Then the verse will apply: “And G‑d said, Let there be light” (Genesis 1:3). That is, G‑d will enlighten you from His Torah as to how to proceed. This corresponds to something I wrote elsewhere, on the verse: “At about midnight, I will go out in the midst of Egypt.” Doubt occurs at midnight – when an issue can go either way⁴ – then “I will go out among Egypt” – into a person’s limited awareness,⁵ to enlighten him.
 *Ben Poras Yosef*, p. 18a
 
 footnotes:
@@ -10066,7 +10057,7 @@ footnotes:
 ² “And Israel joined himself to Baal Pe’or, and the anger of the L‑rd was kindled against Israel” (Numbers 25:3). The Zohar (3:238a) explains that this was done unintentionally. The worship of Baal Pe’or included defecating in front of the idol. The Israelites saw this, and assumed it to be an act of desecration, and so unwittingly participated in the ceremony.
 ³ Literally, “If it is for G‑d or for Azazel” – a reference to the Yom Kippur service (Leviticus 16), in which two identical goats were used: one sacrificed in the Temple, and the other sent to a demon in the wilderness. The Baal Shem Tov uses the latter as a metaphor for one’s own ego.
 ⁴ I.e., midnight represents the mid-point between the two possibilities.
-⁵ The Hebrew word for Egypt, “Mitzrayim
+⁵ The Hebrew word for Egypt, “Mitzrayim,” is related to the word metzer, which means narrowness or constriction.
 
 
 ###### Ba'al Shem Tov, Bo 2:1
@@ -10116,14 +10107,14 @@ footnotes:
 
 
 **Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, so that you will be able to slaughter the Passover sacrifice.** (Exodus 12:21)
-I received from my Master and Teacher, the holy Baal Shem Tov, that in order to annul Harsh Judgments, [do the following].¹ On Sabbath eve, circle the table seven times. There should be four people, three among them the *beis din*.² [The judges] should meditate on three forms of *Ekiyeh*.³” (Exodus 3:14). (The letter *hey* in the original spelling of the Name is replaced here with a “k,” so as not to write the Name needlessly.) [The judge] on the right, should do so with the letter *yud*; in the middle, with the letter *aleph*, and on the left, with the letter *hey*.⁴ They should do so while standing still. Afterward, he⁵ should encircle the table and recite: “For the Leader; with string-music, etc” (Psalms 67). With each time around, he should perform the mystical intentions of Hoshanah Rabbah – Man, Speech, but not Action. Only Man and Speech, but no more. The *beis din* should meditate on the 42 letter Name; that is, on the first encircling, the name א ב ג י ת ץ.⁶ On the second ק ר ע ש ט ן, etc. The next morning, the one going around should meditate on Man, Speech, and say each time: “May the pleasantness of the L‑rd be upon us, etc” (Psalms 90:17). The *beis din* should concentrate on the 42 letter Name, as at night. Afterward, they should say (both in the night and morning) the verses: “Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, and kill the Passover lamb…” until “…and the people bowed down and worshipped” (Exodus 12:21-27). While saying this, he should meditate on the Name: וזפהלאפעבביבבאמובהוהו.⁷ Then say the verse: “And they struck the men that were at the door of the house with blindness – young and old alike – so that [the Sodomites] tried in vain to find the door” (Genesis 19:11) – והאפההבמוגולה.⁸ He should meditate on these Names and say the verses three times forward and backward – וזפ הלא פעב ביב באמ ובה והו. And also – והא פהה במו גולה, all these Names of three letters upon the word as well,⁹ and three times backwards. Also: “And the people bowed down and worshipped, sparing our homes, and the Egyptians, when He smote the Egyptians, the houses of the Children of Israel, on the passing over that is G‑d’s, it is the Passover service to G‑d, and you will say.”¹⁰ Also: “The door to find and they wearied themselves from the great to the small with blindness they struck them the house door that were the people.”¹¹ And the letter combinations that are derived from the reverse [reading], which are והו הבו מאב ביב בעפ אלה פזו and also הלו גומ בהה פאהו, or like this הלוג ומב ההפ אהו. Do this before sunrise during the week, and on the Sabbath, before sunrise. One should circle the table with a Torah scroll, and say “For the Leader; with string-music, etc,” and meditate on an image of the menorah in the image of those words, with a different image each time around.¹². The *beis din* should also be the three [Names] *Ekiyeh,*as above, and also in the image, of the**42 letter name as above. On the seventh time, [meditate on] the entire 45 letter name from beginning to end.
+I received from my Master and Teacher, the holy Baal Shem Tov, that in order to annul Harsh Judgments, [do the following].¹ On Sabbath eve, circle the table seven times. There should be four people, three among them the *beis din*.² [The judges] should meditate on three forms of *Ekiyeh*.³ [The judge] on the right, should do so with the letter *yud*; in the middle, with the letter *aleph*, and on the left, with the letter *hey*.⁴ They should do so while standing still. Afterward, he⁵ should encircle the table and recite: “For the Leader; with string-music, etc” (Psalms 67). With each time around, he should perform the mystical intentions of Hoshanah Rabbah – Man, Speech, but not Action. Only Man and Speech, but no more. The *beis din* should meditate on the 42 letter Name; that is, on the first encircling, the name א ב ג י ת ץ.⁶ On the second ק ר ע ש ט ן, etc. The next morning, the one going around should meditate on Man, Speech, and say each time: “May the pleasantness of the L‑rd be upon us, etc” (Psalms 90:17). The *beis din* should concentrate on the 42 letter Name, as at night. Afterward, they should say (both in the night and morning) the verses: “Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, and kill the Passover lamb…” until “…and the people bowed down and worshipped” (Exodus 12:21-27). While saying this, he should meditate on the Name: וזפהלאפעבביבבאמובהוהו.⁷ Then say the verse: “And they struck the men that were at the door of the house with blindness – young and old alike – so that [the Sodomites] tried in vain to find the door” (Genesis 19:11) – והאפההבמוגולה.⁸ He should meditate on these Names and say the verses three times forward and backward – וזפ הלא פעב ביב באמ ובה והו. And also – והא פהה במו גולה, all these Names of three letters upon the word as well,⁹ and three times backwards. Also: “And the people bowed down and worshipped, sparing our homes, and the Egyptians, when He smote the Egyptians, the houses of the Children of Israel, on the passing over that is G‑d’s, it is the Passover service to G‑d, and you will say.”¹⁰ Also: “The door to find and they wearied themselves from the great to the small with blindness they struck them the house door that were the people.”¹¹ And the letter combinations that are derived from the reverse [reading], which are והו הבו מאב ביב בעפ אלה פזו and also הלו גומ בהה פאהו, or like this הלוג ומב ההפ אהו. Do this before sunrise during the week, and on the Sabbath, before sunrise. One should circle the table with a Torah scroll, and say “For the Leader; with string-music, etc,” and meditate on an image of the menorah in the image of those words, with a different image each time around.¹² The *beis din* should also be the three [Names] *Ekiyeh,*as above, and also in the image, of the**42 letter name as above. On the seventh time, [meditate on] the entire 45 letter name from beginning to end.
 Do this for seven days straight, with the *beis din* and the one circling meditating on the forms and names of the people who are against them.
 *Ateres Tiferes Yisroel*, p. 80b
 
 footnotes:
 ¹ The following is a mystical technique for annulling harsh decrees. The text in the original is highly obscure (perhaps intentionally so), and thus, the following translation is only a close approximation. The actual technique may differ on several points.
 ² A rabbinical court, which must always be comprised of at least three judges.
-³ The Divine Name found in the verse: “I will be that which I will be” – “Ekiyeh asher Ekiyeh
+³ The Divine Name found in the verse: “I will be that which I will be” – “Ekiyeh asher Ekiyeh” (Exodus 3:14). (The letter hey in the original spelling of the Name is replaced here with a “k,” so as not to write the Name needlessly.)
 ⁴ As follows אלף-הי-יוד-הי אלף-הא-יוד-הא אלף-הה-יוד-הה.
 ⁵ I.e. the fourth man.
 ⁶ This is from the prayer of Rabbi Nechunia ben HaKaneh, found in the Sacrificial section of most prayer books. There are 42 words in this prayer, in seven stanzas. The first letters of the words comprise the 42 letter Name of G‑d.
@@ -10132,7 +10123,7 @@ footnotes:
 ⁹ This direction is unclear.
 ¹⁰ This is Exodus 12:27 read backwards.
 ¹¹ This is Genesis 19:11 backwards.
-¹² According to the Zohar, this Psalm has a special ability to annul negative judgments when the words are arranged and read in the shape of a menorah. Examples of this can often be found in prayer books of nusach sefardi
+¹² According to the Zohar, this Psalm has a special ability to annul negative judgments when the words are arranged and read in the shape of a menorah. Examples of this can often be found in prayer books of nusach sefardi.
 
 
 ###### Ba'al Shem Tov, Bo 5:1
@@ -10218,21 +10209,21 @@ footnotes:
 
 
 **And it was, when Pharaoh let the people go, that G‑d did not lead them by way of the land of the Philistines, for it was near; for G‑d said: perhaps the people will lose heart when they see war, and return to Egypt. But G‑d led the people indirectly, by the way of the wilderness by the Red Sea….”** (Exodus 13:17-18)
-When the masculine [letters] of the Tetragrammaton come first,¹-*hey*correspond to the Sefiros of *Ch**ochmah* and *Binah*, and the *vav*-*hey* correspond to Tiferes and *Malchus*. *Chochmah* is considered masculine in regards to *Binah*, as is *Tiferes* in relationship to *Malchus*. Kabbalah considers the masculine *Sefiros* to be the source of beneficence, whereas the feminine *Sefiros*, in as much as they create a vessel for containing spiritual downflow, are considered an expression of limitation and Judgment. Furthermore, the four letters of the Name can be arranged in twelve different patters. When the letters *yud* and *vav* come first, it symbolizes an abundance of Divine compassion; when the letters *hey* come first, it symbolizes an excess of *din* and concealment. The verse from Exodus, cited above, begins “*Vayehi beshalach...*” – וַיְהִי בְּשַׁלַּח . The letters of the first word contain the four letters of the Tetragrammaton, with the letters *vav* and *yud* coming first. the forces of Loving-kindness prevail; if not, forgetfulness rules, which is called “Pharaoh.”²” (neck), and the two concepts correspond. See Sefer Baal Shem Tov on the Torah, *parashas Va’era* 5764, footnote 6. For a human being is a microcosm, and has within him Pharaoh and Egypt. The verse, then, is teaching us the path of repentance; that it should be level after level – “indirectly” – and not all at once. For were that so, a person would be completely annihilated.³ Thus it is written: “And it was, when Pharaoh let the people go” – these are the limbs of the body that were enslaved to Pharaoh til now. But now, he lets the people – the limbs – go out to freedom. “But G‑d did not lead them by way of the land of the Philistines” – for there is a [spiritual] concept called “way.” This is the [holy] Names *S’ag* and *Ekiyeh Ka’sa*,⁴ refers to the Tetragrammaton spelled out as follows: יוד די ואו די which has the numerical value of 63 (ס”ג). (The letter *hey* in the Name is written here with a *dalet*, so as not to unnecessarily write the Holy Name.) This corresponds to the world of *Binah*. Likewise, the name *Ekiyeh*, when spelled out as follows, corresponds to *Binah*: אלף די יוד די. It has the numerical value of 161 (קס”א). which have the numerical value of *derech* (“way”).⁵ (דרך) has the numerical value of 224, equal to the two Divine Names Even the wicked draw sustenance from there, for it is unblemished by human sin, as it says: “If you sinned, what did you do against Him?” (Job 35:6).⁶, chap. 6). The Baal Shem Tov will explain below that were evil to receive a direct illumination from this world, it would become empowered more. For this reason, repentance helps, for the damage of sin does not reach there. [For instance,] a person who commits adultery arouses in the [upper] world the aspect of love.⁷ Only in the world below do his sins have a bad effect. But when he repents, his deeds have a positive effect, and he repairs everything, for he uplifts the [lower] levels to Binah, which is *Ekiyeh*.
-Thus, the verse says: “G‑d did not lead them by way of the land of the Philistines.” For from this “way,”⁸ the Land of the Philistine, the impure shells, also derive nourishment. G‑d did not lead them that way, “for it was near” – that is, it was near to forgetfulness, which is called Pharaoh, lest they see this aspect, which is called “way,” as we explained above… For as soon as they realize this, they come close to returning to Pharaoh, who is forgetfulness. Therefore, “God led the people indirectly…”⁹ – everything is in fact good, then the evil inclination– the Philistines, who also derive sustenance from that world – would be empowered, and cause a person to return again to Pharaoh – Forgetfulness.
-*Kesser Shem Tov*110¹⁰, p. 53b.
+When the masculine [letters] of the Tetragrammaton come first,¹ the forces of Loving-kindness prevail; if not, forgetfulness rules, which is called “Pharaoh.”² For a human being is a microcosm, and has within him Pharaoh and Egypt. The verse, then, is teaching us the path of repentance; that it should be level after level – “indirectly” – and not all at once. For were that so, a person would be completely annihilated.³ Thus it is written: “And it was, when Pharaoh let the people go” – these are the limbs of the body that were enslaved to Pharaoh til now. But now, he lets the people – the limbs – go out to freedom. “But G‑d did not lead them by way of the land of the Philistines” – for there is a [spiritual] concept called “way.” This is the [holy] Names *S’ag* and *Ekiyeh Ka’sa*,⁴ which have the numerical value of *derech* (“way”).⁵ Even the wicked draw sustenance from there, for it is unblemished by human sin, as it says: “If you sinned, what did you do against Him?” (Job 35:6).⁶ For this reason, repentance helps, for the damage of sin does not reach there. [For instance,] a person who commits adultery arouses in the [upper] world the aspect of love.⁷ Only in the world below do his sins have a bad effect. But when he repents, his deeds have a positive effect, and he repairs everything, for he uplifts the [lower] levels to Binah, which is *Ekiyeh*.
+Thus, the verse says: “G‑d did not lead them by way of the land of the Philistines.” For from this “way,”⁸ the Land of the Philistine, the impure shells, also derive nourishment. G‑d did not lead them that way, “for it was near” – that is, it was near to forgetfulness, which is called Pharaoh, lest they see this aspect, which is called “way,” as we explained above… For as soon as they realize this, they come close to returning to Pharaoh, who is forgetfulness. Therefore, “God led the people indirectly…”⁹
+*Kesser Shem Tov*110¹⁰
 
 footnotes:
-¹ The four letters of the Tetragrammaton can be divided into two sets of two: the yud
-² The word “Pharaoh” shares the same letters as the word “oref
+¹ The four letters of the Tetragrammaton can be divided into two sets of two: the yud-hey correspond to the Sefiros of Chochmah and Binah, and the vav-hey correspond to Tiferes and Malchus. Chochmah is considered masculine in regards to Binah, as is Tiferes in relationship to Malchus. Kabbalah considers the masculine Sefiros to be the source of beneficence, whereas the feminine Sefiros, in as much as they create a vessel for containing spiritual downflow, are considered an expression of limitation and Judgment. Furthermore, the four letters of the Name can be arranged in twelve different patters. When the letters yud and vav come first, it symbolizes an abundance of Divine compassion; when the letters hey come first, it symbolizes an excess of din and concealment. The verse from Exodus, cited above, begins “Vayehi beshalach...” – וַיְהִי בְּשַׁלַּח . The letters of the first word contain the four letters of the Tetragrammaton, with the letters vav and yud coming first.
+² The word “Pharaoh” shares the same letters as the word “oref” (neck), and the two concepts correspond. See Sefer Baal Shem Tov on the Torah, parashas Va’era 5764, footnote 6.
 ³ If a person’s repentance would bring him too quickly into high levels of perfection, his being would be annihilated. Thus, G‑d leads him on the path of repentance slowly, so that his being can grow as a whole.
-⁴ The Name S’ag
-⁵ The word derech
-⁶ The wicked draw benefit from this spiritual world because it is a source of pure beneficence. However, they do not receive this sustenance directly, but rather “behind the back,” as one would give to one’s enemy, indirectly. (See Sefer HaTanya
+⁴ The Name S’ag refers to the Tetragrammaton spelled out as follows: יוד די ואו די which has the numerical value of 63 (ס”ג). (The letter hey in the Name is written here with a dalet, so as not to unnecessarily write the Holy Name.) This corresponds to the world of Binah. Likewise, the name Ekiyeh, when spelled out as follows, corresponds to Binah: אלף די יוד די. It has the numerical value of 161 (קס”א).
+⁵ The word derech (דרך) has the numerical value of 224, equal to the two Divine Names
+⁶ The wicked draw benefit from this spiritual world because it is a source of pure beneficence. However, they do not receive this sustenance directly, but rather “behind the back,” as one would give to one’s enemy, indirectly. (See Sefer HaTanya, chap. 6). The Baal Shem Tov will explain below that were evil to receive a direct illumination from this world, it would become empowered more.
 ⁷ As we have discussed elsewhere, immoral lusts are a fallen form of the pure love of G‑d. The higher one rises on the ladder of the worlds, the more the pure essence of any act is revealed, while the outward, impure manifestation falls away.
 ⁸ I.e., the way of direct repentance.
-⁹ The Baal Shem Tov seems to be saying that if G‑d were to lead a person along a direct path of repentance, which means the revelation that at the root of all his sins – in the World of Binah
-¹⁰ See also Toldos Yaakov Yosef
+⁹ The Baal Shem Tov seems to be saying that if G‑d were to lead a person along a direct path of repentance, which means the revelation that at the root of all his sins – in the World of Binah – everything is in fact good, then the evil inclination– the Philistines, who also derive sustenance from that world – would be empowered, and cause a person to return again to Pharaoh – Forgetfulness.
+¹⁰ See also Toldos Yaakov Yosef, p. 53b.
 
 
 ###### Ba'al Shem Tov, Beshalach 2:1
@@ -10245,13 +10236,13 @@ footnotes:
 
 
 See Zohar 2:240a on Elisha
-The Talmud says: “Hillel the Elder had eighty disciples… the greatest among them was Yonasan ben Uziel… They said about him that when he would sit and study Torah, any bird that flew above him would be instantly burned.”⁹ The Talmud also says about the Prophet Elisha that a fly was never over his table.¹⁰ 10b.
+The Talmud says: “Hillel the Elder had eighty disciples… the greatest among them was Yonasan ben Uziel… They said about him that when he would sit and study Torah, any bird that flew above him would be instantly burned.”⁹ The Talmud also says about the Prophet Elisha that a fly was never over his table.¹⁰
 [The meaning is that] depending upon a person’s thoughts, so are the worlds above him. If his thoughts are holy and spiritual, so will be the worlds above him. If his thoughts are impure, so will be the worlds. And according to his thoughts and the worlds, so will he see things in the physical world – pure or impure birds, various pure or impure creatures. There are three categories of this: (1) the pure; (2) the impure, and (3) the intermediary. Beyond this is the world of the Intellect, which is ungraspable (?). This is the meaning of: “Any bird flying overhead would be instantly burnt,” and “no flies were seen over his table.” Based upon this, the Shulamit knew that he was a holy man, and that his thoughts were pure.
 *Ben Poras Yosef*, p. 56d
 
 footnotes:
 ⁹ Sukkah 28a.
-¹⁰ Berachos
+¹⁰ Berachos 10b.
 
 
 ###### Ba'al Shem Tov, Beshalach 3:1
@@ -10313,13 +10304,13 @@ footnotes:
 
 
 A man once came to the Baal Shem Tov with a question. He had studied the natural sciences and philosophy, and discovered that according to the laws of nature, the Red Sea was supposed to split at that very moment the Children of Israel arrived there. Why, then, do we believe that the splitting of the sea was such a great thing? This question deeply troubled him, and he traveled to the Baal Shem Tov.
-When he arrived there, even before presenting his question, the Baal Shem Tov rose and went to the study hall, where he summoned all the townspeople to hear a sermon. “There are fools and heretics in this world who have trouble believing that the splitting of the sea was a miracle,” he said. “These people have eyes, but cannot see. It is written: ‘In the beginning, G‑d created the heavens and the earth.’ G‑d’s Name ‘Elokim’¹² has the numerical value of ‘Nature,’¹³ as *hatevah* (הטבע), 86. for nature is also created by G‑d. Thus, the Sages said on the verse: ‘And the sea returned to its strength’ (Exodus 14:27), that ‘G‑d made a condition with the sea.’¹⁴ 21:6. The words “to its strength” – *l’eitano*, is interpreted by the Sages as “*l’tanao*” – “to its stipulation.” That is, G‑d made a stipulation with the sea, when He created it, that it would split at that moment for the Children of Israel. From the very beginning, G‑d built it into the sea to split before the Children of Israel at that time. This makes the miracle even greater! For from the beginning of creation, G‑d created the natural order for the sake of Israel, as it says: ‘In the beginning’ – for the sake of Israel, who is called ‘the beginning.’¹⁵ This nature of the sea was created for Israel. Had they not required this miracle, G‑d would not have built it into the sea.”
+When he arrived there, even before presenting his question, the Baal Shem Tov rose and went to the study hall, where he summoned all the townspeople to hear a sermon. “There are fools and heretics in this world who have trouble believing that the splitting of the sea was a miracle,” he said. “These people have eyes, but cannot see. It is written: ‘In the beginning, G‑d created the heavens and the earth.’ G‑d’s Name ‘Elokim’¹² has the numerical value of ‘Nature,’¹³ for nature is also created by G‑d. Thus, the Sages said on the verse: ‘And the sea returned to its strength’ (Exodus 14:27), that ‘G‑d made a condition with the sea.’¹⁴ From the very beginning, G‑d built it into the sea to split before the Children of Israel at that time. This makes the miracle even greater! For from the beginning of creation, G‑d created the natural order for the sake of Israel, as it says: ‘In the beginning’ – for the sake of Israel, who is called ‘the beginning.’¹⁵ This nature of the sea was created for Israel. Had they not required this miracle, G‑d would not have built it into the sea.”
 *Beis Yaakov*, *Bereishis* and *Beshalach*
 
 footnotes:
 ¹² Each of G‑d’s Names has a different significance. The Name used in the first chapter of Genesis, describing the creation of the world, is Elokim.
-¹³ Elokim has the same gematria
-¹⁴ Midrash Rabbah, Bereishis
+¹³ Elokim has the same gematria as hatevah (הטבע), 86.
+¹⁴ Midrash Rabbah, Bereishis 21:6. The words “to its strength” – l’eitano, is interpreted by the Sages as “l’tanao” – “to its stipulation.” That is, G‑d made a stipulation with the sea, when He created it, that it would split at that moment for the Children of Israel.
 ¹⁵ See Rashi’s commentary on Genesis 1:1. Israel is called “the beginning,” as in the verse: “Israel is the L‑rd’s hallowed portion, the beginning of His produce” (Jeremiah 2:3).
 
 
@@ -10350,12 +10341,12 @@ footnotes:
 
 
 **The enemy said: I will pursue, I will overtake, I will divide the spoil; my lust shall be satisfied upon them . . .** (ibid. 15:9)
-The first five words of this verse begin with the letter *aleph*,³אָמַר אוֹיֵב אֶרְדּף אַשִּׂיג אֲחַלֵּק. because the Master of the World (*Alupho shel Olam*) is hidden there, in the mystery of the name Sa’l.⁴”), who is appointed over evil. The Talmud states that in the World to Come, G‑d will slaughter the evil inclination (Succah 52a). According to the Baal Shem Tov, this means that G‑d will make the evil inclination “kosher,” by removing the bad from it, symbolized here by the letter *mem*. Then, only the name סא"ל will remain, which has the combined numerical value of G‑d’s two names, Y-H-V-H and Ado-nai (91). This is the meaning of the verse: “On that day, G‑d (Y-H-V-H) and His name (Ado-nai) will be One” (Zechariah 14:9), for the result will be a revelation of G‑d’s Oneness.
+The first five words of this verse begin with the letter *aleph*,³ because the Master of the World (*Alupho shel Olam*) is hidden there, in the mystery of the name Sa’l.⁴
 *Toldos Yaakov Yosef, Bereishis*, p.8c
 
 footnotes:
-³ Omar oyev, erdof, asig, achalek –
-⁴ סא"ל– one of the 72 names of G‑d, that closely resembles the name of the angel Sam’el, סמא"ל (pronounced “the samech mem
+³ Omar oyev, erdof, asig, achalek – אָמַר אוֹיֵב אֶרְדּף אַשִּׂיג אֲחַלֵּק.
+⁴ סא"ל– one of the 72 names of G‑d, that closely resembles the name of the angel Sam’el, סמא"ל (pronounced “the samech mem”), who is appointed over evil. The Talmud states that in the World to Come, G‑d will slaughter the evil inclination (Succah 52a). According to the Baal Shem Tov, this means that G‑d will make the evil inclination “kosher,” by removing the bad from it, symbolized here by the letter mem. Then, only the name סא"ל will remain, which has the combined numerical value of G‑d’s two names, Y-H-V-H and Ado-nai (91). This is the meaning of the verse: “On that day, G‑d (Y-H-V-H) and His name (Ado-nai) will be One” (Zechariah 14:9), for the result will be a revelation of G‑d’s Oneness.
 
 
 ###### Ba'al Shem Tov, Beshalach 10:1
@@ -10383,11 +10374,11 @@ footnotes:
 (תר"י סו"פ וישב דל"ד ע"ד).
 
 
-There are five *alephs* in these words, because the Master of the World is hidden there, in order to bring [the Jewish people] close to Him, as the verse says: “And Pharaoh drew near” (ibid. 14:10).⁶ (הקריב), which literally means, “he drew others near.” According to the Baal Shem Tov, G‑d clothes Himself even in the source of affliction, in order to draw us back to Him. When we recognize that G‑d is present even there, then the external enemy is annulled. See Pirkei d’Rabbi Eliezer, chapter 42, on this verse.
+There are five *alephs* in these words, because the Master of the World is hidden there, in order to bring [the Jewish people] close to Him, as the verse says: “And Pharaoh drew near” (ibid. 14:10).⁶
 *Toldos Yaakov Yosef, Vayeshev*, p.34d
 
 footnotes:
-⁶ The word uses the transitive form of the verb “to draw near,” hikriv
+⁶ The word uses the transitive form of the verb “to draw near,” hikriv (הקריב), which literally means, “he drew others near.” According to the Baal Shem Tov, G‑d clothes Himself even in the source of affliction, in order to draw us back to Him. When we recognize that G‑d is present even there, then the external enemy is annulled. See Pirkei d’Rabbi Eliezer, chapter 42, on this verse.
 
 
 ###### Ba'al Shem Tov, Beshalach 12:1
@@ -10577,17 +10568,17 @@ footnotes:
 
 
 **And on the next day, Moses sat to judge the people; and the people stood around Moses from morning to evening.** (ibid. 18:13)
-Any judge who judges with absolute truth, even one hour a day, is considered by the Torah as though he were G‑d’s partner in the work of creation.² 10a, quoted in Rashi on this verse.
-“…with absolute truth” – as opposed to a deceitful judgment.³,*Shabbat*10a, , s.v. *din emes l’amiso*. A deceitful judgment is based upon the false testimony of the witnesses. That is, if a judge knows that the witnesses are lying, but cannot prove it, he is still not obligated to closely analyze their words. This is judging with absolute truth. To heed the false words of the witnesses would be to issue a deceitful judgment. (See *Tosefos*, *Bava Basra*8b, s.v. *din emes l’amiso*.)
-I heard from my Master (the Baal Shem Tov) an explanation of the gemara’s admonition to judge truthfully. The two attributes of *Chesed* and *Gevurah* borrow from each other and are included in each another. When they join together, they make *Tiferes*. This happens through the judges, who are the “three heads.” Therefore, they must hate illicit gain⁴ – “*Botza*”*–*which is formed from the second letters of the names A**b**raham, Yi**tz**chok, Ya**a**kov.⁵ – illicit gain. When they clarify [the dispute] and are united in their thinking, they attain “absolute truth.” Furthermore, below, there exists gold and silver dross that steal from each other.⁶, *Gevurah*. Rather than combining together positively to serve, as do the supernal qualities, they “steal” from one another. (Only when the various attributes of the personality are used in the service of G‑d can opposite combine, as in the verse: “rejoice with trembling” (Psalms 2:11).) In the act of judging truthfully, the judges purify the fallen attributes and uplift them to their source in holiness. Through the judges, these traits are refined.
+Any judge who judges with absolute truth, even one hour a day, is considered by the Torah as though he were G‑d’s partner in the work of creation.²
+“…with absolute truth” – as opposed to a deceitful judgment.³
+I heard from my Master (the Baal Shem Tov) an explanation of the gemara’s admonition to judge truthfully. The two attributes of *Chesed* and *Gevurah* borrow from each other and are included in each another. When they join together, they make *Tiferes*. This happens through the judges, who are the “three heads.” Therefore, they must hate illicit gain⁴ – “*Botza*”*–*which is formed from the second letters of the names A**b**raham, Yi**tz**chok, Ya**a**kov.⁵ When they clarify [the dispute] and are united in their thinking, they attain “absolute truth.” Furthermore, below, there exists gold and silver dross that steal from each other.⁶ Through the judges, these traits are refined.
 *Toldos Yaakov Yosef*, p. 209a
 
 footnotes:
-² Shabbat
-³ Tosefos
+² Shabbat 10a, quoted in Rashi on this verse.
+³ Tosefos, Shabbat 10a, , s.v. din emes l’amiso. A deceitful judgment is based upon the false testimony of the witnesses. That is, if a judge knows that the witnesses are lying, but cannot prove it, he is still not obligated to closely analyze their words. This is judging with absolute truth. To heed the false words of the witnesses would be to issue a deceitful judgment. (See Tosefos, Bava Basra 8b, s.v. din emes l’amiso.)
 ⁴ As the verse says: “Now, you (Moshe) should seek out from among all the people capable, God-fearing men - men of truth, who hate unjust gain, and appoint them over [the people] as leaders of thousands, leaders of hundreds, leaders of fifties, and leaders of tens. And let them judge the people at all times” (Exodus 18:21-22).
-⁵ Abraham, Isaac and Jacob (Avraham, Yitzchok and Yaakov) also correspond to Chesed, Gevurah and Tiferes. The second letters of their names, however, represent the forces of concealment. Thus, they spell out botza
-⁶ Due to the primordial “breaking of the vessels,” each of the supernal attributes also has a fallen manifestation. For instance, love of G‑d falls to the level of material lusts, awe of G‑d falls to the level of mortal fears. These fallen emotions must be refined of their “dross” and uplifted to the service of G‑d. Silver and gold correspond to the Sefiros of Chesed
+⁵ Abraham, Isaac and Jacob (Avraham, Yitzchok and Yaakov) also correspond to Chesed, Gevurah and Tiferes. The second letters of their names, however, represent the forces of concealment. Thus, they spell out botza – illicit gain.
+⁶ Due to the primordial “breaking of the vessels,” each of the supernal attributes also has a fallen manifestation. For instance, love of G‑d falls to the level of material lusts, awe of G‑d falls to the level of mortal fears. These fallen emotions must be refined of their “dross” and uplifted to the service of G‑d. Silver and gold correspond to the Sefiros of Chesed, Gevurah. Rather than combining together positively to serve, as do the supernal qualities, they “steal” from one another. (Only when the various attributes of the personality are used in the service of G‑d can opposite combine, as in the verse: “rejoice with trembling” (Psalms 2:11).) In the act of judging truthfully, the judges purify the fallen attributes and uplift them to their source in holiness.
 
 
 ###### Ba'al Shem Tov, Yitro 3:1
@@ -10648,13 +10639,13 @@ By way of example, deep in a forest is a den of robbers who constantly send out 
 
 
 **And Moses brought forth the people out of the camp to meet God; and they stood at the bottom of the mountain.** (Exodus 19:17)
-Our Sages said that G-d uprooted Mountain Sinai and held it over the Israelites’ heads like a barrel, “If you accept My Torah, good. If not, this will be your burial place.”¹ This teaches that even when your do not feel like studying Torah or serving G-d, you must do so anyway, as if someone was forcing you; for “you are not a free man to exempt yourself from it.”² This is a good approach when you are in a time of small-mindedness.³and *Gadlut*) are kabbalistic terms used to describe various stages of the development of the sefiros. Lower sefiros move from Smallness to Largeness when the higher sefiros, that correspond to the intellectual faculties, enter into them. The Baal Shem Tov applies these terms to the human psyche, which at times is able to perceive something of G-d’s light, and feel a purpose to existence, and at other times, loses the vision, and falls to small-mindedness. See Baal Shem Tov on the Torah, *Vayerah*, for more on this idea. You should never stop studying or serving G-d, even when you lack the desire, for at least, you are performing the action.⁴
+Our Sages said that G-d uprooted Mountain Sinai and held it over the Israelites’ heads like a barrel, “If you accept My Torah, good. If not, this will be your burial place.”¹ This teaches that even when your do not feel like studying Torah or serving G-d, you must do so anyway, as if someone was forcing you; for “you are not a free man to exempt yourself from it.”² This is a good approach when you are in a time of small-mindedness.³ You should never stop studying or serving G-d, even when you lack the desire, for at least, you are performing the action.⁴
 *Ben Poras Yosef*, *Vayeshev*, p. 66d
 
 footnotes:
 ¹ Shabbat 88a.
 ² Pirkei Avos …
-³ Literally, “Days of Smallness.” Smallness and Largeness (Katnus
+³ Literally, “Days of Smallness.” Smallness and Largeness (Katnus and Gadlut) are kabbalistic terms used to describe various stages of the development of the sefiros. Lower sefiros move from Smallness to Largeness when the higher sefiros, that correspond to the intellectual faculties, enter into them. The Baal Shem Tov applies these terms to the human psyche, which at times is able to perceive something of G-d’s light, and feel a purpose to existence, and at other times, loses the vision, and falls to small-mindedness. See Baal Shem Tov on the Torah, Vayerah, for more on this idea.
 ⁴ The Baal Shem Tov taught that the main reward given to a person for observing Torah and mitzvos is based on his efforts during the time of Smallness. See Ben Poras Yosef, Vayeshev.
 
 
@@ -10667,11 +10658,11 @@ footnotes:
 (בן פורת יוסף דכ"ג ע"ד).
 
 
-I heard in the name of my Master (the Baal Shem Tov) that just as the Ten Commandments contain the entire Torah, as Rabbi Sa’adiah Gaon wrote,¹⁰ so the whole Torah is included in a single one of its words.¹¹, א, which can be divided into a *vav* with two *yuds*, י ו י), or by spelling out each letter in full (*aleph*= *aleph, lamed, pheh*). However, on a deeper level, the Baal Shem Tov is alluding to the absolute unity of the Torah, so that even smallest word contains within it all the rest.
+I heard in the name of my Master (the Baal Shem Tov) that just as the Ten Commandments contain the entire Torah, as Rabbi Sa’adiah Gaon wrote,¹⁰ so the whole Torah is included in a single one of its words.¹¹
 *Ben Poras Yosef*, p. 23d
 
 footnotes:
-¹¹ On a simple level, this means that each Hebrew letter contains within it all the 22 letters of the alphabet, either by breaking letters down into component parts (such as the letter aleph
+¹¹ On a simple level, this means that each Hebrew letter contains within it all the 22 letters of the alphabet, either by breaking letters down into component parts (such as the letter aleph, א, which can be divided into a vav with two yuds, י ו י), or by spelling out each letter in full (aleph = aleph, lamed, pheh). However, on a deeper level, the Baal Shem Tov is alluding to the absolute unity of the Torah, so that even smallest word contains within it all the rest.
 
 
 ###### Ba'al Shem Tov, Yitro 9:1
@@ -10684,15 +10675,15 @@ footnotes:
 
 
 **I am the L-rd Your G-d.** (Exodus …)
-The Talmud says that the word “I” – *Anochi* – is an acronym for the words, “I gave over My soul in writing.”⁵. אנא נפשאי כתבית יהבית. Shabbat 105a. For it is known that the Torah corresponds to the human being, as the verse says: “This is the Torah – man” (Numbers …).⁶ Just as a human being has 258 limbs and 365 sinews,⁷ so the Torah has 248 positive commandments and 365 negative commandments.⁸ Every commandment corresponds to a particular organ, and gives life to that organ from the source of that commandment. Thus, a person’s life flows from the entire Torah. And just as there are five aspects of the soul: the nefesh, ruach, neshama, chaya and yechida, so there is the “body” of the Torah, and the spirit, its hidden secrets – *Pardes*.⁹literal, *Remez* – symbolic, *Derush* – homiletic, and *Sod* – mystical. Thus the word *Anochi* means “I gave over My soul in writing” – “My soul” refers to the Torah.
+The Talmud says that the word “I” – *Anochi* – is an acronym for the words, “I gave over My soul in writing.”⁵ For it is known that the Torah corresponds to the human being, as the verse says: “This is the Torah – man” (Numbers …).⁶ Just as a human being has 258 limbs and 365 sinews,⁷ so the Torah has 248 positive commandments and 365 negative commandments.⁸ Every commandment corresponds to a particular organ, and gives life to that organ from the source of that commandment. Thus, a person’s life flows from the entire Torah. And just as there are five aspects of the soul: the nefesh, ruach, neshama, chaya and yechida, so there is the “body” of the Torah, and the spirit, its hidden secrets – *Pardes*.⁹ Thus the word *Anochi* means “I gave over My soul in writing” – “My soul” refers to the Torah.
 *Degel Machane Ephraim, Ha’Azinu*
 
 footnotes:
-⁵ Ana nafshai ketavit yehavit
+⁵ Ana nafshai ketavit yehavit. אנא נפשאי כתבית יהבית. Shabbat 105a.
 ⁶ The full verse reads: “…”. However, in Hebrew, the first three words lack the conjunctive “of,’ and can therefore be interpreted to mean that a human being and the Torah correspond.
 ⁷ The Talmud uses this t
 ⁸ See Talmud, Makos 23b; Zohar 1:170b.
-⁹ Literally, “an orchard,” but used as an acronym for the four modes of Torah interpreation: Peshat –
+⁹ Literally, “an orchard,” but used as an acronym for the four modes of Torah interpreation: Peshat – literal, Remez – symbolic, Derush – homiletic, and Sod – mystical.
 
 
 ###### Ba'al Shem Tov, Yitro 10:1
@@ -11112,11 +11103,11 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 
 
 Once, when the Baal Shem Tov prayed the Kabbalas Shabbos prayers in the field, all the flocks gathered around him and bleated the entire time he was praying.
-It is said that with his prayers, he lifted up all the lower levels, until even the flocks and the herds attained a realization of G-d, and cried out with him.¹², p. 58, who says this happened when the Baal Shem Tov recited the words: “He sets the needy on high from affliction, and makes families like a flock” (Psalms 107:41).
+It is said that with his prayers, he lifted up all the lower levels, until even the flocks and the herds attained a realization of G-d, and cried out with him.¹²
 *Divrei Elmelech, Bechukosai*
 
 footnotes:
-¹² See Toldos Adam
+¹² See Toldos Adam, p. 58, who says this happened when the Baal Shem Tov recited the words: “He sets the needy on high from affliction, and makes families like a flock” (Psalms 107:41).
 
 
 ###### Ba'al Shem Tov, Yitro 31:1
@@ -11478,15 +11469,15 @@ footnotes:
 
 
 **If a person grazes a field or a vineyard, and lets his livestock loose so that it grazes in another person’s field, he must make restitution with the best of his field and the best of his vineyard.** (Exodus 22:4)
-Our Rabbis have taught: “There are four major categories of damages: the bull (*shor*), the pit (*bor*), the teeth (*maveh*), and the flame (*heveir*).”¹ 1:1. the Baal Shem Tov now explains how these four categories of damages apply to human beings and their bad personality traits.
-The word *shor* is from *ashorenu* – “I behold him.”²) but not soon.” It implies the type of looking and gazing that causes damage to people.³
+Our Rabbis have taught: “There are four major categories of damages: the bull (*shor*), the pit (*bor*), the teeth (*maveh*), and the flame (*heveir*).”¹
+The word *shor* is from *ashorenu* – “I behold him.”² It implies the type of looking and gazing that causes damage to people.³
 *Bor* is related to the words *sadeh bor* – an unplowed and unsowed field. This alludes to a person who does not study Torah, but wastes his time doing nothing.
 *Maveh* refers to “teeth” – that is, a person who eats everything. *Heveir* is anger, which is a burning fire.
 *Tzava’as HaRivash*, p. 15a
 
 footnotes:
-¹ Mishnayos, Bava Kama
-² As in Numbers 24:17: “I see him but not now, I behold him (ashorenu
+¹ Mishnayos, Bava Kama 1:1. the Baal Shem Tov now explains how these four categories of damages apply to human beings and their bad personality traits.
+² As in Numbers 24:17: “I see him but not now, I behold him (ashorenu) but not soon.”
 ³ The Baal Shem Tov likely means looking at others with a bad and critical eye.
 
 
@@ -11517,12 +11508,12 @@ footnotes:
 
 
 **Do not put your hand with the wicked to be an unrighteous witness.** (ibid. 23:1)
-Never say anything bad about another Jew, G‑d forbid, because then you will be called to serve as an “unrighteous witness.” When the evil inclination accuses someone, he will call you to bear witness to his words.²).
+Never say anything bad about another Jew, G‑d forbid, because then you will be called to serve as an “unrighteous witness.” When the evil inclination accuses someone, he will call you to bear witness to his words.²
 If you must speak disparagingly about some bad trait or person, state clearly that you are not referring to any specific individual, but only to the bad characteristic itself.
 *Rishpei Aish, Mishpotim* 44
 
 footnotes:
-² R. Moshe of Peshavorsk explained that when the evil inclination rises above to indict a Jew, his words are not heeded, since he is only one voice, and the Torah says: “According to two witnesses . . . shall the matter be established” (Deuteronomy 19:15). Thus, he waits until another individual also speaks badly about the person. Then, he joins with him, to bear witness and accuse (Hakdamos Likutey Torah v’Shas
+² R. Moshe of Peshavorsk explained that when the evil inclination rises above to indict a Jew, his words are not heeded, since he is only one voice, and the Torah says: “According to two witnesses . . . shall the matter be established” (Deuteronomy 19:15). Thus, he waits until another individual also speaks badly about the person. Then, he joins with him, to bear witness and accuse (Hakdamos Likutey Torah v’Shas).
 
 
 ###### Ba'al Shem Tov, Mishpatim 7:1
@@ -11534,12 +11525,12 @@ footnotes:
 
 
 One Rosh Hashana, when the disciples of the Baal Shem Tov were praying together, one of them dropped a snuff-box, and bent down in the middle of his prayers to retrieve it. Another of the disciples saw this, and severely berated him for interrupting his prayers just for a whiff of tobacco. The Baal Shem Tov, with his spiritual insight, realized that the rebuke of his holy disciple had brought a heavenly judgment upon his friend, to die within the coming year. The Baal Shem Tov made a “soul ascension,” and argued fiercely before the Heavenly Court, but to no avail. He continued trying, and on the night of Hoshana Rabbah,³ his soul ascended one last time, and he argued and cried out in prayer. Finally, it was agreed that if the accuser himself would judge his friend favorably, the latter would be delivered from the verdict.
-The Baal Shem Tov entered the study hall and found the disciple who had chastised his friend reciting the book of Deuteronomy.⁴ The Baal Shem Tov took away his ability to concentrate,⁵),” which refers, as well, to higher states of consciousness. making it impossible for him to recite the verses with the appropriate attachment to G‑d. The student began to pace the study hall, contemplating on the greatness of G‑d, His Oneness, and other matters (in order to regain his concentration). Suddenly, a thought entered his mind. “Why is it that the tobacco plant has only recently been discovered, making it possible now for people to snuff or smoke it?⁶ Perhaps there are souls in our generations too sublime to be clothed in the physical world, and that the only way to rectify them is through something equally refined, like the sense of smell.” This led him to feelings of regret over the anger he had showed his friend; for who knows which souls he raised up by snuffing tobacco with the mystical intentions?
+The Baal Shem Tov entered the study hall and found the disciple who had chastised his friend reciting the book of Deuteronomy.⁴ The Baal Shem Tov took away his ability to concentrate,⁵ making it impossible for him to recite the verses with the appropriate attachment to G‑d. The student began to pace the study hall, contemplating on the greatness of G‑d, His Oneness, and other matters (in order to regain his concentration). Suddenly, a thought entered his mind. “Why is it that the tobacco plant has only recently been discovered, making it possible now for people to snuff or smoke it?⁶ Perhaps there are souls in our generations too sublime to be clothed in the physical world, and that the only way to rectify them is through something equally refined, like the sense of smell.” This led him to feelings of regret over the anger he had showed his friend; for who knows which souls he raised up by snuffing tobacco with the mystical intentions?
 
 footnotes:
 ³ According to Kabbalah, the verdict issued on Rosh Hashana, and considered during the entire holiday period, is finally handed over to the Heavenly Court on the night of Hoshana Rabbah (the last night of Succot). From then on, it can no long be rescinded.
 ⁴ There is a custom to recite the entire book of Deuteronomy on the night of Hoshana Rabbah, as the following days are Shemini Atzerus and Simchos Torah, when the yearly cycle of Torah reading is complete.
-⁵ Literally, “he took away his ‘mind’ (mochin
+⁵ Literally, “he took away his ‘mind’ (mochin),” which refers, as well, to higher states of consciousness.
 ⁶ Tobacco was introduced into Eastern Europe in about 1600, one hundred years before the birth of the Baal Shem Tov.
 
 
@@ -11567,15 +11558,15 @@ That disciple, who had berated his friend, chose to ask his question about the d
 
 
 **If you see the donkey of your enemy buckling under its load, you shall not refrain from helping him; you shall surely help together with him.** (Ibid. 23:5)
-The body is called a “donkey.”⁴, is related to the word *chomer*– material substance; suggesting the materialism of the body. “Your enemy” is a nickname for the evil inclination.⁵ explains that “your enemy” refers to fellow Jews who have left the path of Torah, and who scorn the teachings of the Sages. If he acts like your enemy, it may only be because of distain that you have for him. In such a case, the Torah commands us to help and pray for him – as long as he shows some sign of repenting himself. However, if he truly rejects the Torah and hates all those involved with it, without any signs of repentance, one need not try and draw him back in *teshuvah.* When it is buckling under its load⁶ – be it due to sickness, impoverishment, or any other problem, “you shall surely help him.” Help him with your prayers.
-This accords with what the Sages said: “...together with him.”⁷ 32a. That is, you are only obligated to help if he works as well. If he sits on the side and expects you to do the work, you are not obliged. That is, he must also pray and repent, as opposed to merely sitting and not turning to G‑d. For in that case, you are also free from helping.
+The body is called a “donkey.”⁴ “Your enemy” is a nickname for the evil inclination.⁵ When it is buckling under its load⁶ – be it due to sickness, impoverishment, or any other problem, “you shall surely help him.” Help him with your prayers.
+This accords with what the Sages said: “...together with him.”⁷ That is, he must also pray and repent, as opposed to merely sitting and not turning to G‑d. For in that case, you are also free from helping.
 *Degel Machane Ephraim*, *Likutim-Mishpotim*
 
 footnotes:
-⁴ The Hebrew word for donkey, chamor
-⁵ The sefer Otzar HaMelech
+⁴ The Hebrew word for donkey, chamor, is related to the word chomer – material substance; suggesting the materialism of the body.
+⁵ The sefer Otzar HaMelech explains that “your enemy” refers to fellow Jews who have left the path of Torah, and who scorn the teachings of the Sages. If he acts like your enemy, it may only be because of distain that you have for him. In such a case, the Torah commands us to help and pray for him – as long as he shows some sign of repenting himself. However, if he truly rejects the Torah and hates all those involved with it, without any signs of repentance, one need not try and draw him back in teshuvah.
 ⁶ That is, when you see your friend suffering physically.
-⁷ Bava Metziah
+⁷ Bava Metziah 32a. That is, you are only obligated to help if he works as well. If he sits on the side and expects you to do the work, you are not obliged.
 
 
 ###### Ba'al Shem Tov, Mishpatim 9:1
@@ -11751,13 +11742,13 @@ When you discuss words of Torah at your meals, the words become the soul for the
 
 **And G‑d spoke to Moses saying, Speak to the Israelites and have them take for Me an offering…** (Exodus 25:2)
 “for Me” – For the sake of My Name.¹ (Rashi)
-It is always appropriate to give charity, even when not done so with selfless intent,²” – “for the sake of heaven.” because the poor person is nevertheless sustained. Thus, the verse does not say: “and have them *give* Me an offering,” as the words “for Me” implies selfless giving; i.e. “for the sake of My Name,” and charity does not have to be given for the sake of G‑d.
+It is always appropriate to give charity, even when not done so with selfless intent,² because the poor person is nevertheless sustained. Thus, the verse does not say: “and have them *give* Me an offering,” as the words “for Me” implies selfless giving; i.e. “for the sake of My Name,” and charity does not have to be given for the sake of G‑d.
 However, while it is permissible to *give* charity not for the sake of heaven, at the very least “have them *take* for Me an offering.” The one *receiving* the charity should do so for the sake of heaven, and not to buy luxuries, G‑d forbid; rather, only for what he needs to sustain himself and his family.
 *Teshuos Chen*³
 
 footnotes:
 ¹ I.e., selflessly, for G‑d’s sake.
-² Literally, “l’shem shamayim
+² Literally, “l’shem shamayim” – “for the sake of heaven.”
 ³ In the name of R. S. Kaminker, who presented this insight to the Baal Shem Tov, based upon the latter’s principle that giving charity is always good. The present version is slightly abridged.
 
 
@@ -11771,11 +11762,11 @@ footnotes:
 
 
 **And the L-rd spoke to Moses, saying: Speak to the children of Israel, that they take for Me an offering; of every man whose heart prompts him, you shall take My offering.** (Exodus 25:1-2)
-Each person should seek ways to transform his mundane desires¹). See below, where the Baal Shem Tov explains that within every mundane desire the love of G-d can be found. – all that “his heart prompts him” – into good qualities. And from his habitual, bad traits, he should learn how to serve the Creator with the same passion and desire, even more intensely.
+Each person should seek ways to transform his mundane desires¹ – all that “his heart prompts him” – into good qualities. And from his habitual, bad traits, he should learn how to serve the Creator with the same passion and desire, even more intensely.
 *Tiferes Shlomo, Toldos*
 
 footnotes:
-¹ Literally, “external desires” (tava’ot chitzonim
+¹ Literally, “external desires” (tava’ot chitzonim). See below, where the Baal Shem Tov explains that within every mundane desire the love of G-d can be found.
 
 
 ###### Ba'al Shem Tov, Terumah 3:1
@@ -11865,11 +11856,11 @@ footnotes:
 (אוצר החיים פ' שמיני דפ"ח ע"א).
 
 
-We received from our Master, the Baal Shem Tov, that the *keresh* is the image of a human being, [which is made up of] the pupil of the eye,⁶ and the word *bat* (ש’ בת). This is the secret of the human eye, which has three colors (white, red, and blue/brown), corresponding to the three lines of the *shin* and the pupil of the eye, called in Hebrew, the *bat ayin* (literally: “daughter of the eye”). These four aspects also correspond to the four worlds, Atzilus, Beriyah, Yetzirah and Asiyah, the four letters of the Tetragrammaton, all of which are reflected in the human form. The Baal Shem Tov is teaching that a human being is comprised of different forces, represented by the letter *shin*, which are all united in his essence, which corresponds to the pupil of the eye. [which is] the inner point that configures the whole force of the human likeness, and binds together all his limbs by means of the two hands, which is the mystery of the letter *shin*. For the word “image” (ציר), when multiplied by two, has the numerical value of “*keresh*.” From there, the souls of the Righteous are formed.
+We received from our Master, the Baal Shem Tov, that the *keresh* is the image of a human being, [which is made up of] the pupil of the eye,⁶ [which is] the inner point that configures the whole force of the human likeness, and binds together all his limbs by means of the two hands, which is the mystery of the letter *shin*. For the word “image” (ציר), when multiplied by two, has the numerical value of “*keresh*.” From there, the souls of the Righteous are formed.
 *Otzar HaChayim*, p. 88a
 
 footnotes:
-⁶ The Tikunei Zohar (p. 126b) teaches that the word “Shabbat” can be divided into two words: the letter shin
+⁶ The Tikunei Zohar (p. 126b) teaches that the word “Shabbat” can be divided into two words: the letter shin and the word bat (ש’ בת). This is the secret of the human eye, which has three colors (white, red, and blue/brown), corresponding to the three lines of the shin and the pupil of the eye, called in Hebrew, the bat ayin (literally: “daughter of the eye”). These four aspects also correspond to the four worlds, Atzilus, Beriyah, Yetzirah and Asiyah, the four letters of the Tetragrammaton, all of which are reflected in the human form. The Baal Shem Tov is teaching that a human being is comprised of different forces, represented by the letter shin, which are all united in his essence, which corresponds to the pupil of the eye.
 
 
 ###### Ba'al Shem Tov, Terumah 8:1
@@ -11904,17 +11895,17 @@ footnotes:
 
 
 **And Aaron shall bear the names of the children of Israel on the Breastplate of Judgment upon his heart, when he goes into the holy place, for a memorial before the L-rd continually. And you shall put in the Breastplate of Judgment the Urim and the Thummim; and they shall be upon Aaron's heart, when he goes in before the L-rd…”** (Exodus 28:29-30)
-It is known that the Breastplate barely contained all twenty-two letters of the Hebrew alphabet, as our Sages have said.¹ 73b. There were twelve precious stones set in the Breastplate of Judgment. They were engraved with the names of the Patriarchs, Abraham, Isaac and Jacob, the names of the twelve tribes, and the words “tribes of Yeshurun.” Certain letters, such as the *gimel*or the *zayin*, were written only once. Therefore, when they had to ask a question², vol. 1 (New York: Moznaim, 1979), 6:36 and fn. 110, for more on this subject. that used several of the same letters, such as “Should I go to Bavel,”³, and three *lameds –*האלך לבבל. However, it is likely that the author was only using this as an example of a phrase with repeating letters, because there were at least five *beits* and four *lameds* in the Breastplate –enough to spell out these words. how were they answered? There is a very great mystery in this . . . I heard from my grandfather [the Baal Shem Tov], that each of the twenty-two letters [of the Hebrew alphabet] contains within it all the other letters of the alphabet⁴ in full provides a *lamed* and a *phey* (אלף). Furthermore, each of these letters can further expanded, to produce even more letters, until the entire Hebrew alphabet is reconstituted. (except for the letter *mem*⁵, when written in full, will not produce any additional letters – מם. (Original editor’s note.)). Since G-d commanded that all twenty-two letters be inscribed on the Breastplate, when the priest would be enwrapped in Divine inspiration, the letters would shine in their expanded forms. This enabled them to receive everything they needed to know. Understand this!
-This is the meaning of “onyx stones, and stones to be set,⁶,” read alternatively as “stones that are filled out” – meaning that the engraved letters shone in their expanded forms. In a number of other lessons on this theme, the Baal Shem Tov explains that additional letters can be derived from a single letter by using the techniques of *gematria* (numerical value of the letters), or by dividing the letters into their component parts. It is possible that those approaches were originally mentioned with this lesson, since there are a number of other letters, such as the *gimel, zayin, ches, tes* and *samech* that could never be derived from the other letters, no matter how many times they are spelled out. See Baal Shem Tov on the Torah, *parashas* Yisro, fn. 11, for more on this subject. for the ephod, and for the breastplate” (Exodus 25:7).
+It is known that the Breastplate barely contained all twenty-two letters of the Hebrew alphabet, as our Sages have said.¹ Therefore, when they had to ask a question² that used several of the same letters, such as “Should I go to Bavel,”³ how were they answered? There is a very great mystery in this . . . I heard from my grandfather [the Baal Shem Tov], that each of the twenty-two letters [of the Hebrew alphabet] contains within it all the other letters of the alphabet⁴ (except for the letter *mem*⁵). Since G-d commanded that all twenty-two letters be inscribed on the Breastplate, when the priest would be enwrapped in Divine inspiration, the letters would shine in their expanded forms. This enabled them to receive everything they needed to know. Understand this!
+This is the meaning of “onyx stones, and stones to be set,⁶ for the ephod, and for the breastplate” (Exodus 25:7).
 *Degel Machane Ephraim, Likutim*
 
 footnotes:
-¹ Yoma
-² The Breastplate of Judgment was a prophetic device, worn by the High Priest, through which questions could be asked of G-d. When the king or the High Court (Sanhedrin) would ask a question, the Priest would see various letters sparkle or bulge out. Using Divine Inspiration, he would then be able to combine the letters to spell out the answer. See Aryeh Kaplan, Handbook of Jewish Thought
-³ The question “Should I go to Bavel?” contains two letters beit
-⁴ These can be attained by spelling out each letter in full. For instance, writing out the letter aleph
-⁵ The letter mem
-⁶ “Avnei miluyim
+¹ Yoma 73b. There were twelve precious stones set in the Breastplate of Judgment. They were engraved with the names of the Patriarchs, Abraham, Isaac and Jacob, the names of the twelve tribes, and the words “tribes of Yeshurun.” Certain letters, such as the gimel or the zayin, were written only once.
+² The Breastplate of Judgment was a prophetic device, worn by the High Priest, through which questions could be asked of G-d. When the king or the High Court (Sanhedrin) would ask a question, the Priest would see various letters sparkle or bulge out. Using Divine Inspiration, he would then be able to combine the letters to spell out the answer. See Aryeh Kaplan, Handbook of Jewish Thought, vol. 1 (New York: Moznaim, 1979), 6:36 and fn. 110, for more on this subject.
+³ The question “Should I go to Bavel?” contains two letters beit, and three lameds –האלך לבבל. However, it is likely that the author was only using this as an example of a phrase with repeating letters, because there were at least five beits and four lameds in the Breastplate –enough to spell out these words.
+⁴ These can be attained by spelling out each letter in full. For instance, writing out the letter aleph in full provides a lamed and a phey (אלף). Furthermore, each of these letters can further expanded, to produce even more letters, until the entire Hebrew alphabet is reconstituted.
+⁵ The letter mem, when written in full, will not produce any additional letters – מם. (Original editor’s note.)
+⁶ “Avnei miluyim,” read alternatively as “stones that are filled out” – meaning that the engraved letters shone in their expanded forms. In a number of other lessons on this theme, the Baal Shem Tov explains that additional letters can be derived from a single letter by using the techniques of gematria (numerical value of the letters), or by dividing the letters into their component parts. It is possible that those approaches were originally mentioned with this lesson, since there are a number of other letters, such as the gimel, zayin, ches, tes and samech that could never be derived from the other letters, no matter how many times they are spelled out. See Baal Shem Tov on the Torah, parashas Yisro, fn. 11, for more on this subject.
 
 
 ###### Ba'al Shem Tov, Tetzaveh 1:2
@@ -11940,15 +11931,15 @@ footnotes:
 
 
 **This they shall give, every one that passes among them that are numbered, half a shekel after the shekel of the sanctuary.** (Exodus 30:13)
-G-d showed Moses a shekel of fire, and said, “They should give like this.”¹ 9. Quoted by Rashi on the verse.
+G-d showed Moses a shekel of fire, and said, “They should give like this.”¹
 A goldsmith had an apprentice. When he finished teaching him the craft, he wrote down for his student all the steps in the process. However, he did not write down that he had to ignite the coals before he started, because that was the main thing, and unnecessary to mention. However, the student forgot, etc.²
-This parable is easily understood. The main thing [in serving G-d] is that there be a spark of fire that can be ignited.³, p.5c)
+This parable is easily understood. The main thing [in serving G-d] is that there be a spark of fire that can be ignited.³
 *Ben Poras Yosef*, p. 119b
 
 footnotes:
-¹ Midrash Tanchuma, Ki Sisa
+¹ Midrash Tanchuma, Ki Sisa 9. Quoted by Rashi on the verse.
 ² The parable ends here. Obviously, the student forgot to light the coals, and was unable to produce any results.
-³ The Baal Shem Tov said about the Magid of Mezritch, when the latter first came to see him, “A box full of candles has come to me. They only need to be lit.” (Zicharon Tov
+³ The Baal Shem Tov said about the Magid of Mezritch, when the latter first came to see him, “A box full of candles has come to me. They only need to be lit.” (Zicharon Tov, p.5c)
 
 
 ###### Ba'al Shem Tov, Ki Tisa 2:1
@@ -11973,13 +11964,13 @@ I heard from my Master (the Baal Shem Tov) that the eleven spices of the incense
 
 
 **A person who makes [incense] similar to it, to enjoy its fragrance, shall be cut off [spiritually] from his people.** (ibid. 30:37)
-This refers to a person who wants his own good “fragrance” to spread; i.e. he wants to gain a reputation as being one of the pious, who are called “incense” (*ketores*), in that they bind and unite the Holy One and the Shechinah.¹ – is similar to the Hebrew word for “incense” – *ketores.* However, if he does this for the sake of the “fragrance,”² he shall be cut off from his people.
-*Tzafnah Paneach*, p. 84b³, p. 70a.
+This refers to a person who wants his own good “fragrance” to spread; i.e. he wants to gain a reputation as being one of the pious, who are called “incense” (*ketores*), in that they bind and unite the Holy One and the Shechinah.¹ However, if he does this for the sake of the “fragrance,”² he shall be cut off from his people.
+*Tzafnah Paneach*, p. 84b³
 
 footnotes:
-¹ The Aramaic word for “knot” – ketorah
+¹ The Aramaic word for “knot” – ketorah – is similar to the Hebrew word for “incense” – ketores.
 ² That is, for ulterior motives, such as prestige and personal gain.
-³ See, also, Toldos Yaakov Yosef
+³ See, also, Toldos Yaakov Yosef, p. 70a.
 
 
 ###### Ba'al Shem Tov, Ki Tisa 4:1
@@ -12015,12 +12006,12 @@ footnotes:
 
 
 **It is a sign between Me and the Children of Israel for ever; for in six days the G‑d made heaven and earth, and on the seventh day He ceased from work and rested (*vayinofash*).** (ibid. 31:17)
-Why do we say at the beginning of Shabbat “*vayinofash*”? – as the Talmud says “Oy, how I lost my soul!”⁵ prayer of Shabbat Eve.**According to Chazal, this is to remind us of the additional soul that we receive on the Shabbat. They interpret the word *vayinofash* as “*Vay*, *nefesh*!” or, in their words: “Since it is Shabbat, *Vay* (*Oy*), how I lost my *nefesh* – my soul! (*Beitzah* 16a; *Zohar* 3:204b.) The proper time to say this should be *motzoi Shabbos*. The reason is to increase our love and joy of the holy Shabbat, by remembering that afterward, the great additional soul will leave us.
-*Zichron Zos*, *hashmatos, parashas Ki Sisa⁶, Matos.*
+Why do we say at the beginning of Shabbat “*vayinofash*”? – as the Talmud says “Oy, how I lost my soul!”⁵ The proper time to say this should be *motzoi Shabbos*. The reason is to increase our love and joy of the holy Shabbat, by remembering that afterward, the great additional soul will leave us.
+*Zichron Zos*, *hashmatos, parashas Ki Sisa⁶*
 
 footnotes:
-⁵ The above verse from Exodus 31 is recited in the Amidah
-⁶ See also Divrei Emet
+⁵ The above verse from Exodus 31 is recited in the Amidah prayer of Shabbat Eve. According to Chazal, this is to remind us of the additional soul that we receive on the Shabbat. They interpret the word vayinofash as “Vay, nefesh!” or, in their words: “Since it is Shabbat, Vay (Oy), how I lost my nefesh – my soul! (Beitzah 16a; Zohar 3:204b.)
+⁶ See also Divrei Emet, Matos.
 
 
 ###### Ba'al Shem Tov, Ki Tisa 7:1
@@ -12067,7 +12058,7 @@ footnotes:
 אך הנה אמרו ז"ל (סנהדרין דכ"ז ע"ב) שכל ישראל ערבים זה בזה, ורצו לומר, שהמה מעורבים זה בזה. כי כולם המה שורש אחד לכולם, ואמר ז"ל, כי לפי זה, כאשר בא על העולם איזה התעוררות לטובה מן היצר טוב מצד הקדושה, אותו התעוררות הוא בכל אחד ואחד מבני ישראל. והוא פועל בכל אחד ואחד לפי ערכו, הצדיק הוא מתעורר הרבה בעבודת השם יתברך בקדושה גדולה, ובחשקות גדול, ומי שאינו צדיק כל כך הוא מתעורר גם כן, אך בהתעוררות קטנה, גם אפילו רשע גמור, מכל מקום הוא מתעורר באיזה הרהור תשובה, הגם שהוא רק לפי שעה, מכל מקום מתעורר קצת. ויכול להיות שעל ידי התעוררות הזה יחזור בתשובה שלימה, וכן להיפוך כאשר בא איזה התעוררות מצד היצר הרע, גם כן בא לכל אחד ואחד, והרשע נכשל בו הרבה, ועושה איזה מעשה בפועל, אך הצדיק גם כן נכשל באיזה הרהור לפי שעה: והנה כאשר אנו רואים שמרשעים יצא רשע בפועל, שנכשלים באיזה עבירה, אז יש להסתפק מי הוא החייב בדבר, כי יש לומר שהצדיק הוא החייב, כי הלא גם אליו בא איזה הרהור כנ"ל, והנה אם היה תיכף מתחזק את עצמו לבטל הכח הזה אשר ממנו בא ההרהור הזה, אז היה מתבטל הכח הזה, ולא היה הרשע בא לידי מכשול, אך יש לומר דהרשע הוא החייב, כי לפי שהוא עשה בפועל הרשע הזאת תיכף כאשר בא אליו ההרהור, שוב אין בכחו של הצדיק לבטלו, וזהו מהותו של ענוותנותו של משה רבינו עליו השלום, שכל מה שראה איזה דבר לא טוב בישראל, היה תולה בעצמו, וחשב בלבו מסתמא אני הגורם, כנ"ל, וזהו גם כן מה שאמר מחני נא, ר"ל אני הוא החייב בדבר ולא הם כנ"ל, ועל זה השיב לו השם יתברך מי אשר חטא לי וכו', ר"ל לפני גלוי מי הוא החייב, עד כאן דברי פי קדשו: (דברי משה פ' שמיני).
 
 
-It is written: “All Israel are responsible for one another”⁵ – meaning, they are commingled with one another,⁶ (literally “guarantor”) and the word “mixed together” – *me’orav*share the same root. for they all share a single root. Therefore, whenever a positive spirit from the source of goodness and holiness⁷. This does not refer to the individual’s good inclination, rather to the source of goodness that radiates into every soul. enters the world, it affects each and every Jew, according to his or her level. A Tzaddik will be greatly inspired to serve G-d, with great holiness and longing. A person who is not such a Tzaddik will also be inspired, but to a lesser degree. Even a completely wicked person will be moved to thoughts of repentance, albeit only temporarily. Still, he is inspired a little, which may lead him to complete repentance.
+It is written: “All Israel are responsible for one another”⁵ – meaning, they are commingled with one another,⁶ for they all share a single root. Therefore, whenever a positive spirit from the source of goodness and holiness⁷ enters the world, it affects each and every Jew, according to his or her level. A Tzaddik will be greatly inspired to serve G-d, with great holiness and longing. A person who is not such a Tzaddik will also be inspired, but to a lesser degree. Even a completely wicked person will be moved to thoughts of repentance, albeit only temporarily. Still, he is inspired a little, which may lead him to complete repentance.
 The opposite is also true. When a spirit emanates from the side of evil, it also affects each person. The wicked will fall severely and commit a sin; whereas the Tzaddik will experience some [improper] thought, albeit momentarily.
 Now, when we see that a wicked person has actually committed a sin, we have to ask, who is to blame? Perhaps the Tzaddik is to blame, because the improper thought also came to him, and had he immediately worked to nullify it at its root, the wicked person would not have sinned. On the other hand, perhaps the wicked person is to blame, because once he actually committed the sin, as soon as the thought entered his mind, the Tzaddik could no longer annul it.
 This is the essence of Moses’ humility. Whenever he saw some bad trait in a Jew, he would blame himself, thinking that it was most likely his fault. This was his intention, when he said, “Erase me, please.” That is, “I am the guilty one, not them!” But G-d answered him, “Whoever has sinned against Me, him will I erase from My book.” Meaning to say, “I know who is to blame!”
@@ -12075,8 +12066,8 @@ This is the essence of Moses’ humility. Whenever he saw some bad trait in a Je
 
 footnotes:
 ⁵ Shavuos 39a; Sanhedrin 27b. The Talmud means that each Jew is responsible for the sins of his fellow, when he is able to prevent them.
-⁶ The word for “responsible” – arev
-⁷ Literally, “from the good inclination” – the yetzer tov
+⁶ The word for “responsible” – arev (literally “guarantor”) and the word “mixed together” – me’orav share the same root.
+⁷ Literally, “from the good inclination” – the yetzer tov. This does not refer to the individual’s good inclination, rather to the source of goodness that radiates into every soul.
 
 
 ###### Ba'al Shem Tov, Ki Tisa 10:1
@@ -12288,16 +12279,16 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 
 
 **Do not burn a fire in any of your dwellings on Shabbat.** (Exodus 35:3)
-One may move a new lamp [on Shabbat],¹, things which are forbidden to move on Shabbat by rabbinic decree. A new oil lamp may be moved if used to hold a permissible substance. but not an old one.² Rabbi Shimon says, One may move any lamp, except a lamp which burns on Shabbat.³ Shabbat 44a
-The human soul is called “a lamp,” as it says: “The soul of man is the lamp of G-d” (Proverbs 20:27), and the Sages said: “Your lamp is in My hands.”⁴ 31:4. According to the holy Zohar, all souls are taken out of Hell on Shabbat, except for those who desecrated Shabbat [during their lives].”⁵
+One may move a new lamp [on Shabbat],¹ but not an old one.² Rabbi Shimon says, One may move any lamp, except a lamp which burns on Shabbat.³ Shabbat 44a
+The human soul is called “a lamp,” as it says: “The soul of man is the lamp of G-d” (Proverbs 20:27), and the Sages said: “Your lamp is in My hands.”⁴ According to the holy Zohar, all souls are taken out of Hell on Shabbat, except for those who desecrated Shabbat [during their lives].”⁵
 This explains the Mishnah above. “One may move a new lamp” – a soul, which is called a lamp, that did not [completely] befoul itself with sin⁶ can be moved out of hell on Shabbat; however, an old lamp – a soul that had been entrenched in sin – may not. But R. Shimon says,⁷ One may move any lamp except the lamp which burns on Shabbat. A person who desecrated Shabbat will burn in Hell even on the Shabbat, as retribution.
 *Kesser Shem Tov*, part 2, p. 17a
 
 footnotes:
-¹ The Mishnah discusses the laws of muktza
+¹ The Mishnah discusses the laws of muktza, things which are forbidden to move on Shabbat by rabbinic decree. A new oil lamp may be moved if used to hold a permissible substance.
 ² An oil lamp that has already been used cannot be moved on Shabbat, even if it is empty, since it is no longer fit for anything but lighting. (Earthenware lamps of ancient times generally became unsuitable for other purposes after their first use.)
 ³ R. Shimon disagrees and states that only lamps that are actually burning on the Shabbat cannot be moved, lest the fire go out.
-⁴ Midrash Rabbah, Emor
+⁴ Midrash Rabbah, Emor 31:4.
 ⁵ Zohar 2:150b.
 ⁶ I.e., which is still relatively new.
 ⁷ R. Shimon’s opinion in the Mishna is in keeping with the statement of the Zohar, which he authored.
@@ -12314,16 +12305,15 @@ footnotes:
 
 **And Betzalel made the ark…** (37:1)
 For the shadow of the Holy One was there, between the Cherubim.⁸ *Midrash Tanchuma*,*VaYakhel* 7
-The Baal Shem Tov once taught his students the following lesson. Pointing to a cask of beer that was in the room, he said, “This cask is made from clay and formed by human hands. Its material substance is simple, for the main thing is its form, as it is said, ‘The last in deed is the first in thought.’⁹ prayer recited at the onset of Shabbat. This means that the original intention (of G‑d or of an artisan) is reflected in the final product. Thus, the vessel is actually formed from the craftsman’s thoughts, so that the life-force of the craftsman is embodied in the life-force of the vessel, and his intellect radiates into it. It is therefore possible to discern in the vessel the entire personality and conduct of its maker, just as a branch bears the life-force of the root.
+The Baal Shem Tov once taught his students the following lesson. Pointing to a cask of beer that was in the room, he said, “This cask is made from clay and formed by human hands. Its material substance is simple, for the main thing is its form, as it is said, ‘The last in deed is the first in thought.’⁹ Thus, the vessel is actually formed from the craftsman’s thoughts, so that the life-force of the craftsman is embodied in the life-force of the vessel, and his intellect radiates into it. It is therefore possible to discern in the vessel the entire personality and conduct of its maker, just as a branch bears the life-force of the root.
 “It turns out, then, that I can see in this cask that it was made by a craftsman who had no legs. Now, if the existence of the cask depends upon the presence of his wisdom, were we to remove his wisdom from it, it would lack any unifying factor.”
-After the class, one of the students lifted the cask and set it on one of the benches. As soon as he did so, the entire cask crumbled into dust, as though it never existed.¹⁰, by R. Zev Wolf of Zhitomer, *parashas Ha’Azinu*, who writes:**Once, the Baal Shem Tov heard a wicked man playing on the violin, and could hear in the music all the sins that the man had ever committed. And had he heard the man singing, he could have discerned even more, such as the outcome of all of his sins, because a person puts all of his energy into his singing (therefore revealing more of his soul).
-The meaning of the verse from Exodus, quoted above, is that because Betzalel put all of himself into the work of building the Ark, it became an appropriate place for the dwelling of the Divine Presence, itself called the “Shadow of G‑d.”
+After the class, one of the students lifted the cask and set it on one of the benches. As soon as he did so, the entire cask crumbled into dust, as though it never existed.¹⁰
 *Kisvei Kodesh*, p. 26a.
 
 footnotes:
 ⁸ G‑d’s “shadow” refers to the Divine Presence that was manifest over the Ark of the Covenant. The name Betzalel means, “In the shadow of G‑d.” Thus, Betzalel knew how to build the Ark, so that it would be a fitting place for the revelation of G‑d.
-⁹ From the Lecha Dodi
-¹⁰ Apparently, the Baal Shem Tov removed the life-force from the cask, as he said. See Ohr HaMeir
+⁹ From the Lecha Dodi prayer recited at the onset of Shabbat. This means that the original intention (of G‑d or of an artisan) is reflected in the final product.
+¹⁰ Apparently, the Baal Shem Tov removed the life-force from the cask, as he said. See Ohr HaMeir, by R. Zev Wolf of Zhitomer, parashas Ha’Azinu, who writes: Once, the Baal Shem Tov heard a wicked man playing on the violin, and could hear in the music all the sins that the man had ever committed. And had he heard the man singing, he could have discerned even more, such as the outcome of all of his sins, because a person puts all of his energy into his singing (therefore revealing more of his soul). The meaning of the verse from Exodus, quoted above, is that because Betzalel put all of himself into the work of building the Ark, it became an appropriate place for the dwelling of the Divine Presence, itself called the “Shadow of G‑d.”
 
 
 ###### Ba'al Shem Tov, Vayakhel 2:2
@@ -12351,12 +12341,12 @@ footnotes:
 **These are the accounts of the Tabernacle, the Tabernacle of the Testimony. . .** (Exodus 38:21)
 Why does the Torah, when listing all the details that went into [the construction of] the Tabernacle and the vessels, conclude each stage by stating that it was done “as G‑d commanded Moses.” Why mention this each time, rather than as a general conclusion at the end?
 The Torah is teaching us a fundamental lesson in the service of G‑d and the fulfillment of the commandments, be it shofar, succah, Pesach, tefillin, etc. Each one consists of action, words and intention, i.e., thought. The underlying intentions of the commandments and prayers are great and awesome. Few people, even those on a high spiritual level, grasp more than a minute portion of the intentions that the Men of the Great Assembly had in [formulating] the prayers.¹ The same holds true of the performance of the commandments.
-And yet, every Jew must partake of these three aspects, because the physical act of the commandment creates a garment for the soul in the lower Gan Eden,² 155. and the intention put in the commandment creates a garment for the soul in the upper Gan Eden.
+And yet, every Jew must partake of these three aspects, because the physical act of the commandment creates a garment for the soul in the lower Gan Eden,² and the intention put in the commandment creates a garment for the soul in the upper Gan Eden.
 The answer, then, is to include oneself and ones intentions – be it in prayer or in the performance of commandments, in one’s weekday meals, and all the more so, in the three meals of Shabbat – with the “perfectly faithful of Israel,”³ who know the inner meaning of the prayers and the commandments, following those of the Men of the Great Assembly. This is the meaning of the Arizal’s statement that one should precede each prayer with the words: “I hereby accept upon myself the positive commandment to love your fellow as yourself.’” Then one includes one’s own prayers with those who know how to unite the supernal attributes.
 
 footnotes:
 ¹ The Men of the Great Assembly (c. 4th century B.C.E.), formalized the prayer service that has been in use until today.
-² Gan Eden literally means “the Garden of Eden,” but refers here to the spiritual dimension to which the soul ascends after death. According to Kabbalah, when the soul leaves the physical body, it enters a spiritual body, called the “Garment of the Rabbis,” that is formed of all the good deeds and mitzvos that the person performed during life. And just as a living person has a physical and a spiritual side, an outer and inner dimension, so the soul after death has an outer dimension, the “Garment of the Rabbis,” and an inner dimension, that was formed by the intention he or she put into the performance of the mitzvos in this world. Furthermore, as the soul continues to ascend after death, the inner dimensions become externalized to become outer garments, and new inner dimensions become revealed. See R. Tzadok HaKohen of Lublin, Tzidkas HaTzaddik
+² Gan Eden literally means “the Garden of Eden,” but refers here to the spiritual dimension to which the soul ascends after death. According to Kabbalah, when the soul leaves the physical body, it enters a spiritual body, called the “Garment of the Rabbis,” that is formed of all the good deeds and mitzvos that the person performed during life. And just as a living person has a physical and a spiritual side, an outer and inner dimension, so the soul after death has an outer dimension, the “Garment of the Rabbis,” and an inner dimension, that was formed by the intention he or she put into the performance of the mitzvos in this world. Furthermore, as the soul continues to ascend after death, the inner dimensions become externalized to become outer garments, and new inner dimensions become revealed. See R. Tzadok HaKohen of Lublin, Tzidkas HaTzaddik 155.
 ³ I.e., the Tzaddikim.
 
 
@@ -12369,12 +12359,12 @@ footnotes:
 (בן פורת יוסף בהקדמה דף ח' ודף ט' עיין שם)
 
 
-Now, in building the Tabernacle [in the desert], their thoughts were focused on building the Supernal Tabernacle, as the verse says: “And the Tabernacle was erected” (Exodus 40:17) – that is, when the Tabernacle below was erected, so was the Tabernacle above.⁴ 18; Zohar 2:240a. And while their thoughts and intentions were carried out in the physical world below, they had in mind the spiritual world, to build the Tabernacle above, which is the secret of the creation of heaven and earth and all the worlds. However, not every mind can grasp this. Therefore, after the construction of each vessel of the Tabernacle, the people clearly stated that they were doing it according to the inner intention that G‑d commanded Moses.
+Now, in building the Tabernacle [in the desert], their thoughts were focused on building the Supernal Tabernacle, as the verse says: “And the Tabernacle was erected” (Exodus 40:17) – that is, when the Tabernacle below was erected, so was the Tabernacle above.⁴ And while their thoughts and intentions were carried out in the physical world below, they had in mind the spiritual world, to build the Tabernacle above, which is the secret of the creation of heaven and earth and all the worlds. However, not every mind can grasp this. Therefore, after the construction of each vessel of the Tabernacle, the people clearly stated that they were doing it according to the inner intention that G‑d commanded Moses.
 This is also as we say [before the performance of each mitzvah]: “May the pleasantness of the L-rd our G‑d be upon us, and establish the work of our hands, and establish the work of our hands” (Psalms 90:17).
 *Ben Poras Yosef*, Introduction, p.8-9
 
 footnotes:
-⁴ Midrash Tanchuma, Ki Sisa
+⁴ Midrash Tanchuma, Ki Sisa 18; Zohar 2:240a.
 
 
 ###### Ba'al Shem Tov, Pekudei 2:1
@@ -12454,11 +12444,11 @@ The Baal Shem Tov cured people only through Unifications, by unifying and uplift
 
 
 **Speak to the children of Israel, and tell them as follows: When any man of you brings an offering to G‑d, the sacrifice must be taken from the cattle, from the herd or from the flock…** (Leviticus 1:2)
-According to its mystical meaning, a flock of sheep or goats corresponds to the ascension of the worlds, of Malchus that contains the properties of both Judgment and Kindness,¹ and *Chesed*. for “flock” incorporates them both. Every “flock” is the aspect of Unification.²
+According to its mystical meaning, a flock of sheep or goats corresponds to the ascension of the worlds, of Malchus that contains the properties of both Judgment and Kindness,¹ for “flock” incorporates them both. Every “flock” is the aspect of Unification.²
 *Otzar HaChayim*, p. 25d
 
 footnotes:
-¹ Din
+¹ Din and Chesed.
 ² See next selection.
 
 
@@ -12471,11 +12461,11 @@ footnotes:
 (צפנת פענח לפ' תרומה דפ"ט ע"ג).
 
 
-A human being is an intermediary between matter and form. Through him, the lower and upper worlds are joined, and G‑d’s Names Havaye-Adnus are united. Together, these have the numerical value of 91, “*tzo*” from the word “*tzon*” (צא – צאן).³, *Vayikra*: “I heard that *tzon* (“flock”) is the Unification of *tzo* and *nun*. That is, the Union of the Holy One and His Shechina.” Whereas the blessing that pours forth from there is the letter *nun* (ן).
+A human being is an intermediary between matter and form. Through him, the lower and upper worlds are joined, and G‑d’s Names Havaye-Adnus are united. Together, these have the numerical value of 91, “*tzo*” from the word “*tzon*” (צא – צאן).³ Whereas the blessing that pours forth from there is the letter *nun* (ן).
 *Tzafnah Paneach*, p. 89c
 
 footnotes:
-³ See Degel Machane Ephraim
+³ See Degel Machane Ephraim, Vayikra: “I heard that tzon (“flock”) is the Unification of tzo and nun. That is, the Union of the Holy One and His Shechina.”
 
 
 ###### Ba'al Shem Tov, Vayikra 6:1
@@ -12496,14 +12486,14 @@ footnotes:
 
 
 **And he shall split the bird apart by its wings without tearing it completely in half. And the priest shall then burn it on the altar, on the wood that is on the fire. It is a burnt offering, a fire offering that is a pleasing fragrance to G‑d.** (Leviticus 1:17)
-It says concerning a bird [offering] “a pleasant fragrance,” and by a beast [offering] “a pleasant fragrance” (ibid. 1:9). This teaches you that while one person does a lot and another a little, the main thing is for their hearts to be directed to G‑d.⁴ 110a, quoted also in Rashi on Leviticus 1:17.
-I heard from my teacher an answer to the *Turei Zahav’s* question: “Why are they comparable in their intention?”⁵#3, on *Shulchan Aruch, Orach Chaim* 1:4. The *Shulchan Aruch* states: “Better are fewer supplications with concentration, than many without concentration.” This is based upon the Talmud’s statement: “One person prays a lot, and one prays a little, etc.” on which the *Turei Zahav* asks: “If a person can pray with more concentration why is he equal to someone who can pray with less?" He explained that a person must study and pray with expanded consciousness,⁶,” literally, Mentalities. whereas, on the other hand…⁷ Therefore, if he does less in order to keep his mind focused, he is equal to a person with a good Mentalities who can do a lot. Thus it says, as long as they direct their hearts to G‑d.
+It says concerning a bird [offering] “a pleasant fragrance,” and by a beast [offering] “a pleasant fragrance” (ibid. 1:9). This teaches you that while one person does a lot and another a little, the main thing is for their hearts to be directed to G‑d.⁴
+I heard from my teacher an answer to the *Turei Zahav’s* question: “Why are they comparable in their intention?”⁵ He explained that a person must study and pray with expanded consciousness,⁶ whereas, on the other hand…⁷ Therefore, if he does less in order to keep his mind focused, he is equal to a person with a good Mentalities who can do a lot. Thus it says, as long as they direct their hearts to G‑d.
 *Toldos Yaakov Yosef*, p. 156a
 
 footnotes:
-⁴ Menachos
-⁵ Commentary Turei Zahav
-⁶ “Mochin
+⁴ Menachos 110a, quoted also in Rashi on Leviticus 1:17.
+⁵ Commentary Turei Zahav #3, on Shulchan Aruch, Orach Chaim 1:4. The Shulchan Aruch states: “Better are fewer supplications with concentration, than many without concentration.” This is based upon the Talmud’s statement: “One person prays a lot, and one prays a little, etc.” on which the Turei Zahav asks: “If a person can pray with more concentration why is he equal to someone who can pray with less?"
+⁶ “Mochin,” literally, Mentalities.
 ⁷ The author does not finish his sentence. He probably means, “on the other hand, to pray without higher consciousness is worth little.”
 
 
@@ -12517,12 +12507,12 @@ footnotes:
 
 
 **Do not make any meal offering that is sacrificed to G‑d out of leavened dough; for no leaven and no honey shall be burned as a fire offering to G‑d.** (ibid. 2:11)
-The inner meaning of leaven and honey is pride, which rises up, like the arrogance that inflates a person’s heart. These are the Judgments of smallness-mindedness, for a child wants to be big, and a small person jumps to the lead.⁸ 12b. About this, the verse says, “for no leaven and no honey shall be burned as a fire offering to G‑d” – meaning, do not serve Him with arrogance; rather, with “your first offerings.” That is, only when you begin to draw close to G‑d can be done amidst haughtiness. Afterward, do not offer it as a sweet fragrance on the Supernal altar. For G‑d does not take pleasure in pride. “The proud in heart are all an abomination to G‑d” (Proverbs 16:5), on which our Rabbis commented: “even a little bit.”⁹ 5a.
+The inner meaning of leaven and honey is pride, which rises up, like the arrogance that inflates a person’s heart. These are the Judgments of smallness-mindedness, for a child wants to be big, and a small person jumps to the lead.⁸ About this, the verse says, “for no leaven and no honey shall be burned as a fire offering to G‑d” – meaning, do not serve Him with arrogance; rather, with “your first offerings.” That is, only when you begin to draw close to G‑d can be done amidst haughtiness. Afterward, do not offer it as a sweet fragrance on the Supernal altar. For G‑d does not take pleasure in pride. “The proud in heart are all an abomination to G‑d” (Proverbs 16:5), on which our Rabbis commented: “even a little bit.”⁹
 *Kesser Shem Tov*, part 2, p. 18b
 
 footnotes:
-⁸ Megilah
-⁹ I.e. even a little bit of arrogance. Sotah
+⁸ Megilah 12b.
+⁹ I.e. even a little bit of arrogance. Sotah 5a.
 
 
 ###### Ba'al Shem Tov, Vayikra 9:1
@@ -12554,13 +12544,13 @@ Once there was a king whose son was sent to a far away place, and his father was
 (תוי"י פ' בהעלותך דקל"ז ע"ג אריכות גדול).
 
 
-The meaning of the parable is obvious. The “raiment” is our good deeds, as the verse says: “At all times, may your garments be white” (Ecclesiastes 9:8). The “peasant’s garb” are like soiled garments, though they are not really. This is as is written: “If the anointed priest commits an [inadvertent] violation, bringing guilt to his people.” For the generation and its leaders share a single root, as was the case of Moses and his generation. Thus, the leaders are appropriate to the generation, and the generation appropriate to the leaders.¹⁰ 17a. In this case, too, the sins of the people caused the leader of the generation to sin. But then, when the leader descends to their level and puts on the lowly garment of the generation, he finds a point that unites them.
+The meaning of the parable is obvious. The “raiment” is our good deeds, as the verse says: “At all times, may your garments be white” (Ecclesiastes 9:8). The “peasant’s garb” are like soiled garments, though they are not really. This is as is written: “If the anointed priest commits an [inadvertent] violation, bringing guilt to his people.” For the generation and its leaders share a single root, as was the case of Moses and his generation. Thus, the leaders are appropriate to the generation, and the generation appropriate to the leaders.¹⁰ In this case, too, the sins of the people caused the leader of the generation to sin. But then, when the leader descends to their level and puts on the lowly garment of the generation, he finds a point that unites them.
 May the coming generations learn from this a great way to serve G‑d.
 I received this teaching from my Master orally, and it is impossible to explain it in writing. Understand it!
 *Toldos Yaakov Yosef*, p. 137c
 
 footnotes:
-¹⁰ See Archin
+¹⁰ See Archin 17a.
 
 
 ###### Ba'al Shem Tov, Vayikra 10:3
@@ -12586,14 +12576,14 @@ footnotes:
 (לקוטי אמרים ד"ג ע"ג, והוא בקיצור בכש"ט ח"ב ד"ג ע"ב).
 
 
-It is said that whoever studies the laws of the burnt offering is considered to have actually offered it.¹ 110a. [This is because] when a person develops an original insight into the [words of] Torah, he imbues those words with consciousness.², which literally means “brains,” but has the connotation of states of consciousness, such as *Mochin d’Gadlus –* expanded consciousness, and *Mochin d’Katnus –* constricted consciousness. Whereas, at first, the consciousness was hidden and enclothed in the words, he now divests it of its garments, and it becomes revealed and expanded. These are the “Ornaments of the Bride.” Likewise, when a person speaks words of Torah with fear and love [of G-d], he imbues the words with consciousness.
-[Therefore], whoever studies the laws of the burnt offering is considered to have offered it, for by cleaving to the words with fear and love, one gives them new life. Even though they have been damaged by sin, they are still the garments of the King.³, par. 193. However, the Baal Shem Tov may mean that even though the Temple and sacrificial order has been destroyed due to the sins of the Jewish people, the words of Torah that correspond to these mitzvos remain. They are like a garment that covers the essential spiritual energy of the sacrifices, and allows us to add vitality to that energy when we recite the words properly. When the Temple actually stood, however, and the sacrifices were offered, vitality was drawn into the physical world itself, as the Baal Shem Tov explains further. However, when the Holy Temple stood, and the [priests] would offer the burnt offering, they would enliven even the physical world.⁴
+It is said that whoever studies the laws of the burnt offering is considered to have actually offered it.¹ [This is because] when a person develops an original insight into the [words of] Torah, he imbues those words with consciousness.² Whereas, at first, the consciousness was hidden and enclothed in the words, he now divests it of its garments, and it becomes revealed and expanded. These are the “Ornaments of the Bride.” Likewise, when a person speaks words of Torah with fear and love [of G-d], he imbues the words with consciousness.
+[Therefore], whoever studies the laws of the burnt offering is considered to have offered it, for by cleaving to the words with fear and love, one gives them new life. Even though they have been damaged by sin, they are still the garments of the King.³ However, when the Holy Temple stood, and the [priests] would offer the burnt offering, they would enliven even the physical world.⁴
 *Likutey Amorim* 32
 
 footnotes:
-¹ See Menachos
-² The Baal Shem Tov uses the Kabbalistic term Mochin
-³ The intention of this statement is not clear, and the words are not included in the version of this teaching found in Keter Shem Tov
+¹ See Menachos 110a.
+² The Baal Shem Tov uses the Kabbalistic term Mochin, which literally means “brains,” but has the connotation of states of consciousness, such as Mochin d’Gadlus – expanded consciousness, and Mochin d’Katnus – constricted consciousness.
+³ The intention of this statement is not clear, and the words are not included in the version of this teaching found in Keter Shem Tov, par. 193. However, the Baal Shem Tov may mean that even though the Temple and sacrificial order has been destroyed due to the sins of the Jewish people, the words of Torah that correspond to these mitzvos remain. They are like a garment that covers the essential spiritual energy of the sacrifices, and allows us to add vitality to that energy when we recite the words properly. When the Temple actually stood, however, and the sacrifices were offered, vitality was drawn into the physical world itself, as the Baal Shem Tov explains further.
 ⁴ Literally, “the world of action.”
 
 
@@ -12607,11 +12597,11 @@ footnotes:
 
 
 **This is the law of the sacrifice of peace-offerings, which one may offer to the L-rd. If he offers it for a thanksgiving. . .** (Leviticus 7:11-12)
-At times, a person can draw down goodness by speaking words. For instance, a person in captivity should speak about the four who need to give thanks.⁵ 54b) speaks about four instances in which a person must give thanks. This is based upon Psalm 107, and is expressed in Jewish Law in the blessing “*HaGomel*.” Among the four is the person who is freed from captivity: “Those who sit in darkness and in the shadow of death, being bound in affliction and iron . . . He brought them out of darkness and the shadow of death, and broke their bands in sunder” (Psalm 107:10,14). And if he is sick, he should speak about the supernal sefirot that correspond to the organ that is ailing.
+At times, a person can draw down goodness by speaking words. For instance, a person in captivity should speak about the four who need to give thanks.⁵ And if he is sick, he should speak about the supernal sefirot that correspond to the organ that is ailing.
 *Keter Shem Tov* 2, p. 4a
 
 footnotes:
-⁵ The Talmud (Berachos
+⁵ The Talmud (Berachos 54b) speaks about four instances in which a person must give thanks. This is based upon Psalm 107, and is expressed in Jewish Law in the blessing “HaGomel.” Among the four is the person who is freed from captivity: “Those who sit in darkness and in the shadow of death, being bound in affliction and iron . . . He brought them out of darkness and the shadow of death, and broke their bands in sunder” (Psalm 107:10,14).
 
 
 ###### Ba'al Shem Tov, Tzav 3:1
@@ -12624,17 +12614,17 @@ footnotes:
 
 
 **If he offers it for a thanksgiving. . .**
-This is what the verse says: “A fool explains his sin” (Proverbs 14:9). Rabbi Yuden said, “This fool has to explicate his sins with his mouth.”⁶ 9:2.
+This is what the verse says: “A fool explains his sin” (Proverbs 14:9). Rabbi Yuden said, “This fool has to explicate his sins with his mouth.”⁶
 The Baal Shem Tov often taught that a person who sins by night will inevitably tell people what he did the next day. However, they may not understand what he is saying, and he himself will be unaware as to what his own words testify.
-Once, the Baal Shem Tov was traveling with his disciples [by wagon]. “You should know,” he said, “that last night, this wagon driver slept with his wife who is in *nidah*.”⁷ – a ritual pool or body of water – before she can be with her husband. The Baal Shem Tov knew this through his divine inspiration. The disciples were surprised. “We didn’t hear even a suggestion of this the entire day,” they replied. Immediately, they started to pay closer attention to everything the wagon driver said for the rest of the day.
-It was almost sundown, and they stopped at a roadside inn. The wagon driver jumped from the wagon and entered the house, and they followed him to hear what he would say and imply. “Sell me some vodka,” they heard him say to the innkeeper. The innkeeper poured him a cup, and gave it to him. He was about to drink it, when the innkeeper said, “Wait! I will give you another cup, because that one wasn’t immersed [in a mikvah].”⁸before they may be used. See Numbers 31:23. “So what if it wasn’t immersed?” the wagon-driver answered him. 
+Once, the Baal Shem Tov was traveling with his disciples [by wagon]. “You should know,” he said, “that last night, this wagon driver slept with his wife who is in *nidah*.”⁷ The disciples were surprised. “We didn’t hear even a suggestion of this the entire day,” they replied. Immediately, they started to pay closer attention to everything the wagon driver said for the rest of the day.
+It was almost sundown, and they stopped at a roadside inn. The wagon driver jumped from the wagon and entered the house, and they followed him to hear what he would say and imply. “Sell me some vodka,” they heard him say to the innkeeper. The innkeeper poured him a cup, and gave it to him. He was about to drink it, when the innkeeper said, “Wait! I will give you another cup, because that one wasn’t immersed [in a mikvah].”⁸ “So what if it wasn’t immersed?” the wagon-driver answered him. 
 When the disciples heard this, they rejoiced and praised G-d, for they saw that He shares His wisdom with His Tzaddikim and those who fear Him. And they saw that the G-d’s words were indeed in the Baal Shem Tov’s mouth.
 *Sifsei Tzaddikim*, *Matos*
 
 footnotes:
-⁶ Vayikra Rabbah
-⁷ Ritual impurity. The Torah forbids marital relations during and slightly after a woman’s menstrual cycle. Furthermore, even after the conclusion of her period, she must immerse in a mikvah
-⁸ All vessels that a Jew acquires from a Gentile must also be immersed in a mikvah
+⁶ Vayikra Rabbah 9:2.
+⁷ Ritual impurity. The Torah forbids marital relations during and slightly after a woman’s menstrual cycle. Furthermore, even after the conclusion of her period, she must immerse in a mikvah – a ritual pool or body of water – before she can be with her husband. The Baal Shem Tov knew this through his divine inspiration.
+⁸ All vessels that a Jew acquires from a Gentile must also be immersed in a mikvah before they may be used. See Numbers 31:23.
 
 
 ###### Ba'al Shem Tov, Tzav 3:2
@@ -12735,10 +12725,10 @@ First cleave to G‑d, and then attend to some household matter, or do or say so
 
 **And Moses said: This is the thing which the L-rd commanded that you should do, so that the glory of the L-rd may appear to you.** (Leviticus 9:6)
 Do not look into other people’s faces, even when you speak with them. For if their thoughts are not constantly attached to G‑d, you will blemish your soul. However, you should definitely look into the faces of righteous people whose thoughts are attached to G‑d, for this will bring holiness to your soul.
-*Tzava’as HaRivash*, p. 6b¹*sharos*, p. 12a.
+*Tzava’as HaRivash*, p. 6b¹
 
 footnotes:
-¹ See, also, Hanhagos Ye
+¹ See, also, Hanhagos Yesharos, p. 12a.
 
 
 ###### Ba'al Shem Tov, Shmini 6:1
@@ -12762,14 +12752,14 @@ Constantly imagine that the Divine Presence, whose glory fills the world, is gui
 (ההנהגות ישרות די"ב ע"ב, כש"ט ח"ב ד"ב ע"ג, לקוטי תהלים בס"ס אור תורה דמ"ד ע"ד).
 
 
-When you rise in your thoughts to the world of Asiyah or Yetzirah, imagine that you are speaking in that world, and that your words leave your mouth in that world. Imagine that the Tetragrammaton is across from you there, in the ten Sefiros, which are infinite in their greatness. And the more you ascend, imagine that you are drawing closer to G‑d in a high place, as the Zohar says: “The foot of the King can be compared to the head of the King.”² 2:82a.
+When you rise in your thoughts to the world of Asiyah or Yetzirah, imagine that you are speaking in that world, and that your words leave your mouth in that world. Imagine that the Tetragrammaton is across from you there, in the ten Sefiros, which are infinite in their greatness. And the more you ascend, imagine that you are drawing closer to G‑d in a high place, as the Zohar says: “The foot of the King can be compared to the head of the King.”²
 Indeed, the entire day, not just during prayer, you should be constantly ascending in your thoughts above. It requires a lot of effort to attach your thoughts above, and you should strengthen yourself with all of your might.
 At first, though you are able to ascent to a lofty place, do not rise beyond the world of Asiyah to rectify things there. Afterward, [you can rise] to the world of Yetzirah, to Beriyah, and then to Atzilus. You should take this as a fundamental principle.
-*Hanhagos Yesharos*, p. 12b³, II:2c; *Likutey Tehilim*, at the end of *Ohr Torah*, p. 44d.
+*Hanhagos Yesharos*, p. 12b³
 
 footnotes:
-² Zohar
-³ See, also, Kesser Shem Tov
+² Zohar 2:82a.
+³ See, also, Kesser Shem Tov, II:2c; Likutey Tehilim, at the end of Ohr Torah, p. 44d.
 
 
 ###### Ba'al Shem Tov, Shmini 7:1
@@ -12783,16 +12773,16 @@ footnotes:
 
 **And Moses said to Aharon: Draw near to the altar . .** **.** (ibid. 9:7)
 Rashi comments that Aharon was ashamed and afraid to draw near [to the altar].⁶ Moses therefore said to him, “Why are you ashamed? You were chosen for this.”⁷ 
-This is a surprising explanation. Just because he was chosen doesn’t mean that he should not be ashamed. Rather, I heard from my grandfather [the Baal Shem Tov] this explanation: [Moses said,] “You were chosen *because*you feel fear and shame before G‑d,”⁸ of this.” for “The sacrifices of G‑d are a broken spirit” (Psalms 51:19).⁹
-This idea has also been mentioned in the writings of the Arizal.¹⁰ on this verse): “Because you have the qualities of humility and shame, you were chosen over your fellows to be the Kohen.” R. Tzadok HaKohen writes that it was the very shame Aharon felt over having made the Golden Calf that made him worthy of being chosen as Kohen Gadol; for every fall can lead a person rise in the very area he stumbled, to the opposite extreme.
+This is a surprising explanation. Just because he was chosen doesn’t mean that he should not be ashamed. Rather, I heard from my grandfather [the Baal Shem Tov] this explanation: [Moses said,] “You were chosen *because*you feel fear and shame before G‑d,”⁸ for “The sacrifices of G‑d are a broken spirit” (Psalms 51:19).⁹
+This idea has also been mentioned in the writings of the Arizal.¹⁰
 *Degel Machane Ephraim*, *Shemini*
 
 footnotes:
 ⁶ Because of his involvement in the making of the Golden Calf.
 ⁷ I.e., to serve G‑d in the Sanctuary.
-⁸ That is, when Moses said, “You were chosen for this,” he meant, “You where chosen because
+⁸ That is, when Moses said, “You were chosen for this,” he meant, “You where chosen because of this.”
 ⁹ I.e., because Aharon was humble, he merited offering sacrifices to G-d.
-¹⁰ The Arizal writes (Likutey Torah
+¹⁰ The Arizal writes (Likutey Torah on this verse): “Because you have the qualities of humility and shame, you were chosen over your fellows to be the Kohen.” R. Tzadok HaKohen writes that it was the very shame Aharon felt over having made the Golden Calf that made him worthy of being chosen as Kohen Gadol; for every fall can lead a person rise in the very area he stumbled, to the opposite extreme.
 
 
 ###### Ba'al Shem Tov, Shmini 8:1
@@ -12831,12 +12821,12 @@ footnotes:
 
 
 **For I am G‑d, that brought out of the land of Egypt, to be for you a G‑d. Therefore, you shall be holy, for I am holy.** (Leviticus 11:45)
-That is, even earthly and material things, called by the term “for you” – as it says: “Half for G‑d and half for you”⁴ 15b. The Talmud states that of the time spent during the holidays, half should be for devoted to G‑d (through prayer and Torah study), and half “to you” – to enjoy the physical aspects of the day, the festive meal, the rest. – should also be devoted to G‑d, without any earthly desires at all.
- *Mevaser Tzedek*, *Kedoshim, Behar⁵1; Chesed l’Avraham, Shavuos*: “I person must see to it that also the ‘for you’ – that is, permissible desires – are ‘for G‑d’ – only for G‑d alone.”
+That is, even earthly and material things, called by the term “for you” – as it says: “Half for G‑d and half for you”⁴ – should also be devoted to G‑d, without any earthly desires at all.
+ *Mevaser Tzedek*, *Kedoshim, Behar⁵*
 
 footnotes:
-⁴ Beitzah
-⁵ See, also, Sheiris Yisroel, Likutim, sha’ar
+⁴ Beitzah 15b. The Talmud states that of the time spent during the holidays, half should be for devoted to G‑d (through prayer and Torah study), and half “to you” – to enjoy the physical aspects of the day, the festive meal, the rest.
+⁵ See, also, Sheiris Yisroel, Likutim, sha’ar 1; Chesed l’Avraham, Shavuos: “I person must see to it that also the ‘for you’ – that is, permissible desires – are ‘for G‑d’ – only for G‑d alone.”
 
 
 ###### Ba'al Shem Tov, Shmini 11:1
@@ -12886,16 +12876,15 @@ That is, you should make physicality shine so brilliantly that even things that 
 
 
 **And the L-rd spoke to Moses, saying: Speak to the children of Israel, saying: If a woman gives seed, and bears a male child . . .** (Leviticus 12:1-2)
-The Sages said: “When a woman emits seed first, she will conceive a male child.”¹ 31a. According to the Talmud, both men and women emit seed during coitus. If the woman emits seed first, the child will be a boy. If the man emits seed first, the child will be a girl. That is, there are two levels of [spiritual] awakening. In one case, a person takes the initiative to repent or perform some good deed, and afterward, receives help from Above, as it is said: “When a person comes to purify himself, they help him.”² 38b. In the second case, a person does not think of repenting or doing good unless they arouse him first from Above. Only then does he become motivated to repent.
-The difference between these two forms of arousal is alluded to in the verse: “If a woman gives seed, and bears a male child” – which is Compassion, etc.³– Harmony). When we engender a relationship with G-d through our proper actions, then the “woman” – i.e. this world – takes an active role, and engenders the “birth” of a corresponding flow of compassion from Above, a “male child.” However, when an influx of spiritual light reaches us spontaneously, without our participation, then we are merely receivers, which is the aspect of severity and judgment, and the light that reaches us reflects these qualities as well.
-R. Yaakov Meir Shechter, a contemporary Jerusalem kabbalist, explains this differently. When a person initiates the relationship with G-d, he deserves any illumination that he receives. However, when the illumination reaches him spontaneously, then heaven judges him to see what he did, or what he will do, to deserve such a gift. That is, if the lower arousal, which is “Feminine Waters,”⁴, means all those actions that we take the initiative to perform, and that rise up from this lower world to engender a corresponding outflow – Masculine Waters, *Mayin D’churin* – from the upper worlds. comes first, then the “Masculine Waters” – Compassion – will descend from above. But if the opposite occurs, the result will be Strict Judgments.
+The Sages said: “When a woman emits seed first, she will conceive a male child.”¹ That is, there are two levels of [spiritual] awakening. In one case, a person takes the initiative to repent or perform some good deed, and afterward, receives help from Above, as it is said: “When a person comes to purify himself, they help him.”² In the second case, a person does not think of repenting or doing good unless they arouse him first from Above. Only then does he become motivated to repent.
+The difference between these two forms of arousal is alluded to in the verse: “If a woman gives seed, and bears a male child” – which is Compassion, etc.³ That is, if the lower arousal, which is “Feminine Waters,”⁴ comes first, then the “Masculine Waters” – Compassion – will descend from above. But if the opposite occurs, the result will be Strict Judgments.
 *Ben Poras Yosef*, *Derush l’Shabbos Teshuva*, p. 230
 
 footnotes:
-¹ Nidah
-² Yoma
-³ This is based upon the Kabbalistic principle that there are two basic spiritual forces at work in the universe: love-compassion versus severity-judgment. These forces are also defined in terms of lights and vessels, expansion and contraction, upper and lower worlds. Masculine energy is considered expansive, whereas feminine energy is contractive, in that it forms a vessel to hold the light. Both must work in conjunction to create a harmonious balance in the Sefirot and in the Worlds (thus forming a third principle of Tiferet
-⁴ Feminine Waters, Mayin Nukvin
+¹ Nidah 31a. According to the Talmud, both men and women emit seed during coitus. If the woman emits seed first, the child will be a boy. If the man emits seed first, the child will be a girl.
+² Yoma 38b.
+³ This is based upon the Kabbalistic principle that there are two basic spiritual forces at work in the universe: love-compassion versus severity-judgment. These forces are also defined in terms of lights and vessels, expansion and contraction, upper and lower worlds. Masculine energy is considered expansive, whereas feminine energy is contractive, in that it forms a vessel to hold the light. Both must work in conjunction to create a harmonious balance in the Sefirot and in the Worlds (thus forming a third principle of Tiferet – Harmony). When we engender a relationship with G-d through our proper actions, then the “woman” – i.e. this world – takes an active role, and engenders the “birth” of a corresponding flow of compassion from Above, a “male child.” However, when an influx of spiritual light reaches us spontaneously, without our participation, then we are merely receivers, which is the aspect of severity and judgment, and the light that reaches us reflects these qualities as well. R. Yaakov Meir Shechter, a contemporary Jerusalem kabbalist, explains this differently. When a person initiates the relationship with G-d, he deserves any illumination that he receives. However, when the illumination reaches him spontaneously, then heaven judges him to see what he did, or what he will do, to deserve such a gift.
+⁴ Feminine Waters, Mayin Nukvin, means all those actions that we take the initiative to perform, and that rise up from this lower world to engender a corresponding outflow – Masculine Waters, Mayin D’churin – from the upper worlds.
 
 
 ###### Ba'al Shem Tov, Tazria 2:1
@@ -12908,14 +12897,14 @@ footnotes:
 
 
 I heard from my Master (the Baal Shem Tov), that a person must strengthen himself before prayer, so that he will have the clarity of mind to at least pray without extraneous thoughts, or [ideally] with *devekut*.⁵ This can be accomplished by first reciting psalms or studying Torah, which will give one clarity of consciousness.
-There are some people, however, who will lose their consciousness by reciting too many psalms or studying too much Torah before prayers. This is what is written: “One may do a lot and another a little, as long as their intention is for the sake of Heaven”⁶ 110. – that is, [as long as they intend] to attain the proper consciousness for prayer, they are equal . . .
+There are some people, however, who will lose their consciousness by reciting too many psalms or studying too much Torah before prayers. This is what is written: “One may do a lot and another a little, as long as their intention is for the sake of Heaven”⁶ – that is, [as long as they intend] to attain the proper consciousness for prayer, they are equal . . .
 When a person seeks ways to arouse himself in prayer, it is called “male” – masculine consciousness.⁷ On the other hand, sometimes they arouse him from Above, such as when he spontaneously begins to cry [in his prayers]. This is called “woman” – feminine consciousness. Then, G-d forbid, “his prayer will be turned into sin” (Psalms 109:7).
 The solution is to tremble at the realization that he did not arouse himself in the first place, but needed to be awoken from above; he should cry over the first crying. Then the “female waters” will be converted to “male waters,” and become masculine.⁸
 *Toldos Yaakov Yosef*, *Tazria*, p. 92a
 
 footnotes:
 ⁵ Spiritual cleaving to G-d.
-⁶ Menachos
+⁶ Menachos 110.
 ⁷ Because the worshiper initiates the relationship with the Divine, he consciousness and the corresponding down flow is considered masculine, as explained above
 ⁸ That is, by adding more emotion and fervor to the prayers than one receives from Above, one again assumes the role of the initiator, which is masculine, and engenders an outflow of kindness.
 
@@ -12951,23 +12940,23 @@ footnotes:
 **זאת תהיה תורת המצורע וגו' ועץ ארז ושני תולעת ואזוב,**ובמדרש (תנחומא סי' ג') מה תקנתו ויתרפא, ישפיל עצמו מגאוותו כתולעת וכאזוב, והובא ברש"י ע"ש: העצה שיקח למטהר שני צפרים ועץ ארז ואזוב, גבוה ונמוך, שישפיל דעתו מגסות הרוח, כדי שיוכל [הכהן שהוא הצדיק] להעלותו, דשמעתי בשם מורי זלה"ה משל, אדם גבוה קומה מאוד עמד נגד זריחת השמש, שזרחה והקדירה חמה עליו ממש, וחכם אחד ראה מרחוק גודל חמימות אדם גדול הנ"ל שלא מצא תרופה לנפשו להקר במים קרים על נפשו העייפה, מה עשה, בא וישב כנגדו ולקח כלי של מים לעצמו ושתה כל פעם, כדי שיראה ממנו וכן יעשה, רק שזה עם הכלי מים היה קצר קומה, וזה היה קומתו גבוה, והיה צריך להרכין ראשו ולהשפיל קומתו כדי שיקח מעט מים לצמאו, ולא רצה להכניע עצמו שיקח ממנו מים מחמת גסות רוחו וגובה קומתו, כאילו נצרך לזולתו, וזה החכם הבין זה ולא מצא תרופה לו כדי שיקח ממנו מעט מים, עד שהוכרח לזרוק מעט מים למעלה נגד פני האיש הנ"ל, אולי יקח בפיו מעט מים לצמאו, והוא דחק שפתיו זה בזה, שלא יכנוס בפיו מעט מים מזולתו, שאין זה כבודו, וחזרו ונפלו המים לתוך פי הזורק, מה שאין כן זה שלא רצה לקבל עד שמת בצמא. והמשיל זה נגד עיר גדולה של חכמים וסופרים שלא רצו לשמוע ולקבל חכמה ומוסר איך ינהגו בדרכי ה', עד שנסתלק מהם ומהדור, ונשאר דור יתום, והכי נמי דכתיב (ישעיהו נ״ה:ג׳) שמעו אלי ותחי נפשכם וגו' שהוא רפואה לכל הגוף והנשמה, לשמוע ולקבל מוסר מן החכמים, שהם רופאי הנפשות כמו שכתב הרמב"ם (בפ"ב מהלכות דעות הלכה א'), ומי שלא ירצה לשמוע מוסר עליהם נאמר (משלי א׳:ז׳) חכמה ומוסר אוילים בזו עכ"ל, והנגע שבא עבור גסות רוחו כארז, שלא קיבל מוסר, עתה ישפיל עצמו כאזוב, ויקבל מוסר, ומזה רפואתו וטהרת המצורע, והבן:
 
 
-**This is the law of the *metzorah¹* on the day of his cleansing: he shall be brought to the priest . . . Then the priest shall command to take for the one who is to be cleansed two living clean birds, and cedar-wood, and scarlet*tola’as*,²*a’as*– a type of insect from which a scarlet dye can be produced. and hyssop.** (Leviticus 14:2, 4)
-How can he be fixed and healed? He should lower himself from his pride like a *tola’as* and a hyssop.³3, quoted in Rashi on this verse.
-The one being purified is advised to take two birds, cedar-wood, and hyssop – [things which are] tall and lowly.⁴ He should lower himself from his arrogance, so that [the priest, who is the Tzaddik⁵.] can lift him up.
+**This is the law of the *metzorah¹* on the day of his cleansing: he shall be brought to the priest . . . Then the priest shall command to take for the one who is to be cleansed two living clean birds, and cedar-wood, and scarlet*tola’as*,² and hyssop.** (Leviticus 14:2, 4)
+How can he be fixed and healed? He should lower himself from his pride like a *tola’as* and a hyssop.³
+The one being purified is advised to take two birds, cedar-wood, and hyssop – [things which are] tall and lowly.⁴ He should lower himself from his arrogance, so that [the priest, who is the Tzaddik⁵] can lift him up.
 I heard a parable in the name of my Master (the Baal Shem Tov). A very tall man was standing in the sun, being scorched by its rays. A wise man saw from afar that the tall man was very hot, and did not know how to help himself – to cool himself down with “cold water on a weary soul.”⁶ What did he do? He sat in front of him and sipped water from a bottle, hoping that [the tall man] would see him and do likewise. The man with the bottle was very short, however, and that the tall man had to bend down his head and body in order to take a little water for himself. But because of his arrogance and his stature, he refused to lower himself – as if to show that he needed someone else!
 The wise man understood this, and could find no way to get him to take a little water. Finally, he had to throw some water up into the [tall] man’s face. Perhaps then he would drink a little and quench his thirst. However, the tall man pressed his lips together, so that not even a drop of water should go in, for that wasn’t in keeping with his prestige. The water fell back into the mouth of the one who threw it, and as for the one who refused to drink, he died of thirst.
-The allusion is to a great city, full of scholars and scribes, who refuse to hear wisdom and accept guidance on how to follow the way of G-d, until they pass on from [the city] and the generation, and leave the generation orphaned. Thus, it is written: “Hear and your souls shall live” (Isaiah 55:3).⁷ For listening to the wise and accepting their admonishment heals the body and the soul, as Maimonidies writes,⁸, chapter 2:1. that they (the Sages) are the healers of the soul. As for a person who refuses to hear admonition, it is said: “The foolish despise wisdom and reproof” (Proverbs 1:7).
+The allusion is to a great city, full of scholars and scribes, who refuse to hear wisdom and accept guidance on how to follow the way of G-d, until they pass on from [the city] and the generation, and leave the generation orphaned. Thus, it is written: “Hear and your souls shall live” (Isaiah 55:3).⁷ For listening to the wise and accepting their admonishment heals the body and the soul, as Maimonidies writes,⁸ that they (the Sages) are the healers of the soul. As for a person who refuses to hear admonition, it is said: “The foolish despise wisdom and reproof” (Proverbs 1:7).
 *Tzora’as*strikes a person because he lifts himself up like a cedar, and refuses to accept criticism. Therefore, he should lower himself like a hyssop and accept admonishment, for this will lead to his healing and purification.
 
 footnotes:
 ¹ Usually translated as leprosy, but in actuality, a spiritual disease reflected in physical symptoms.
-² Tol
-³ Midrash Tanchuma
+² Tola’as – a type of insect from which a scarlet dye can be produced.
+³ Midrash Tanchuma 3, quoted in Rashi on this verse.
 ⁴ I.e., the cedar is an exceptionally tall tree, whereas hyssop is a shrub.
-⁵ Insert from the original text of Sefer Baal Shem Tov
+⁵ Insert from the original text of Sefer Baal Shem Tov.
 ⁶ Proverbs 25:25.
 ⁷ This chapter from Isaiah begins: “Ho, every one that thirsts, come for water; and he that has no money, come, buy and eat; yea, come, buy wine and milk without money and without price. Why do you spend money for that which is not bread, and your gain for that which satisfies not? Hearken diligently to Me and eat that which is good, and let your soul delight itself in fatness. Hear and your souls shall live . . .”
-⁸ Mishnah Torah, De’ot
+⁸ Mishnah Torah, De’ot, chapter 2:1.
 
 
 ###### Ba'al Shem Tov, Metzora 1:2
@@ -12979,13 +12968,13 @@ footnotes:
 (צפנת פענח דכ"ו ע"ד).
 
 
-This explains the Mishnah: “Who is wise? He who learns from all men”⁹ 4:1. – even from the wicked. When he sees the latter sinning, he learns from him, because from the perspective of oneness, he also has a little bit of that [sin] in him.¹⁰ He must remove that little bit [of sin] from within himself, which will purify the other man as well. Thus, “This is the Law of ‘one who removes evil’ from his friend,¹¹ into two words – *motzi ra*, removing evil. on the day of his own cleansing.” It seems to me that I heard something similar from my Master.
+This explains the Mishnah: “Who is wise? He who learns from all men”⁹ – even from the wicked. When he sees the latter sinning, he learns from him, because from the perspective of oneness, he also has a little bit of that [sin] in him.¹⁰ He must remove that little bit [of sin] from within himself, which will purify the other man as well. Thus, “This is the Law of ‘one who removes evil’ from his friend,¹¹ on the day of his own cleansing.” It seems to me that I heard something similar from my Master.
 *Tzafnah Paneach*, p.26d
 
 footnotes:
-⁹ Pirkei Avos
+⁹ Pirkei Avos 4:1.
 ¹⁰ That is, because all Jewish souls are united in their root, when a person sees another individual sinning, he must examine himself for the same crime. If he did not have it in him, he would never see it in another.
-¹¹ The author is making a play on words, by dividing the word metzorah
+¹¹ The author is making a play on words, by dividing the word metzorah into two words – motzi ra, removing evil.
 
 
 ###### Ba'al Shem Tov, Metzora 2:1
@@ -13024,12 +13013,12 @@ I also heard an explanation of the verse: “G-d is King, He is clothed in pride
 (דמ"א בדרוש לפורים)
 
 
-My grandfather [the Baal Shem Tov] raised a question. The verse says: “G-d is King, he is clothed in pride,” yet it is written: “In every place you find the greatness of the Holy One, there you find His humility.”¹³ 31a. Where is His humility alluded to here (in the verse from Psalms)?
+My grandfather [the Baal Shem Tov] raised a question. The verse says: “G-d is King, he is clothed in pride,” yet it is written: “In every place you find the greatness of the Holy One, there you find His humility.”¹³ Where is His humility alluded to here (in the verse from Psalms)?
 The answer is that only the clothing is pride; in His inner essence, you find His humility.¹⁴
 *Degel Machane Ephraim*, Purim
 
 footnotes:
-¹³ Megilah
+¹³ Megilah 31a.
 ¹⁴ G-d’s essence is described as “humble” because it is beyond all perception and limitation, just as a truly humble person makes no statement about himself, and is, in a sense, invisible. However, G-d created a “garment” of pride; that is, the created world that allows for a manifestation of divinity. Thus, the Baal Shem Tov reverses the meaning of this Talmudic statement. According to the simple meaning, G-d’s greatness refers to His transcendence: “Thus says the High and Lofty One that inhabits eternity, whose name is Holy: I dwell in the high and holy place…” (Isaiah 57:15), whereas His humility refers to His lowering Himself to show concern for the creation: “[and I dwell] also with him that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones” (ibid.). However, to the Baal Shem Tov, G-d’s “greatness” is His manifestation in creation, whereas His “humility,” is His essence, which transcends creation entirely and cannot be perceived. See Likutey Moharan I:4 for a similar explanation.
 
 
@@ -13056,20 +13045,20 @@ This is based upon a true story.
 (תוי"י ויצא דכ"ח ע"א, חקת דקס"ב ע"א, רשפי אש פ' בראשית אות י"ד).
 
 
-Rabbi Ami said: “What is the meaning of, ‘If the serpent bites because it was not charmed,¹ then the master of speech has no advantage” (Ecclesiastes 10:11)? If you see a generation in which the sky is as rust-colored as copper, from not precipitating dew and rain, it is because the generation lacks those who pray softly.² prayer). The Sages use the same word as in the verse from Ecclesiastes – *lochashi lechishos.* What is the solution? They should go to one who knows how to whisper, as it is written: “His colleague should speak on his behalf” (Job 36:33)…. And if he whispers and succeeded [in bringing rain], and then becomes haughty, he brings Divine anger to the world, as it is said: “He acquires wrath, one who swells up with pride”³ (ibid).⁴ 8a.
+Rabbi Ami said: “What is the meaning of, ‘If the serpent bites because it was not charmed,¹ then the master of speech has no advantage” (Ecclesiastes 10:11)? If you see a generation in which the sky is as rust-colored as copper, from not precipitating dew and rain, it is because the generation lacks those who pray softly.² What is the solution? They should go to one who knows how to whisper, as it is written: “His colleague should speak on his behalf” (Job 36:33)…. And if he whispers and succeeded [in bringing rain], and then becomes haughty, he brings Divine anger to the world, as it is said: “He acquires wrath, one who swells up with pride”³ (ibid).⁴
 If he sinned and become haughty,⁵ what did the world do wrong [to deserve punishment]?
-In the ideal state, “the One who makes oil burn can also make vinegar burn,” as in the story of R. Chanina ben Dosa.⁶ 25a. The Talmud relates that one Friday afternoon close to sunset, the daughter of Rabbi Chanina ben Dosa accidentally put vinegar in the Shabbos lamps, rather than oil. When she told her father, he remarked: “The One who tells oil to burn can tell vinegar to burn.” The Talmud relates that the candles lit and burned until the end of Shabbos. Now, if all the people in the world were truly pious, this would not be such an amazing feat, for everyone could do it. But when the whole world is debased, so that only a single individual can accomplish this, it is amazing to witness how his prayers are answered. However, if he then becomes proud due to the other people, this brings [Divine] fury upon the world.⁷
-*Toldos Yaakov Yosef*, p. 28a, 162a⁸, *Bereishis* 14.
+In the ideal state, “the One who makes oil burn can also make vinegar burn,” as in the story of R. Chanina ben Dosa.⁶ Now, if all the people in the world were truly pious, this would not be such an amazing feat, for everyone could do it. But when the whole world is debased, so that only a single individual can accomplish this, it is amazing to witness how his prayers are answered. However, if he then becomes proud due to the other people, this brings [Divine] fury upon the world.⁷
+*Toldos Yaakov Yosef*, p. 28a, 162a⁸
 
 footnotes:
 ¹ Literally, “whispered to.”
-² Literally, “those who whisper” (as in the Amidah
+² Literally, “those who whisper” (as in the Amidah prayer). The Sages use the same word as in the verse from Ecclesiastes – lochashi lechishos.
 ³ This is a homiletic interpretation of the verse, and not the literal meaning.
-⁴ Ta’anis
+⁴ Ta’anis 8a.
 ⁵ The one whose prayers were answered.
-⁶ Ibid.
+⁶ Ibid. 25a. The Talmud relates that one Friday afternoon close to sunset, the daughter of Rabbi Chanina ben Dosa accidentally put vinegar in the Shabbos lamps, rather than oil. When she told her father, he remarked: “The One who tells oil to burn can tell vinegar to burn.” The Talmud relates that the candles lit and burned until the end of Shabbos.
 ⁷ That is, he feels pride because he is unique among other men. This creates an accusing force against the rest of the world for not being on a higher level themselves.
-⁸ See also Rishpei Eish
+⁸ See also Rishpei Eish, Bereishis 14.
 
 
 ###### Ba'al Shem Tov, Metzora 6:1
@@ -13147,13 +13136,13 @@ I heard from my Master an all-encompassing moral principle: If you want to belit
 (תולדות יעקב יוסף פ' וישב דל"ג ע"א).
 
 
-Though these words are self-explanatory, I would like to offer one reason. I already explained the verse: “I have set G-d opposite me⁹ – usually translated as “before me.” always” (Psalms 16:8), as meaning that even when things go opposite your will, if you lose time from Torah study or prayer, or if you see something offensive in your friend, you should bear in mind that this is from G-d for your own benefit, in order that you amend your ways.
+Though these words are self-explanatory, I would like to offer one reason. I already explained the verse: “I have set G-d opposite me⁹ always” (Psalms 16:8), as meaning that even when things go opposite your will, if you lose time from Torah study or prayer, or if you see something offensive in your friend, you should bear in mind that this is from G-d for your own benefit, in order that you amend your ways.
 I heard this great principle from my Master, that no perturbance should ever upset you. For a person imagines that the whole world was created for him. And were he alone in the world, he would think that he was a tzaddik, upright, pious and devoted. But now that he sees something objectionable in his friend, he understands that he shares in this trait. Thus, if he wants to disparage another person, he should belittle himself. Thus, you fulfill the main tenet of the Torah: “Love your neighbor as yourself.”
 The opposite is true when it comes to giving praise. All praise goes to G-d, as it says: “Who preceded Me, and I will pay him?” (Job 41:3). This is the inner meaning of “L-rd, open my lips, and my mouth shall declare Your praise” (Psalms 51:17). For all praise due to human beings is really due to him.
 *Toldos Yaakov Yosef*, p. 33a
 
 footnotes:
-⁹ Kenegdi
+⁹ Kenegdi – usually translated as “before me.”
 
 
 ###### Ba'al Shem Tov, Metzora 11:1
@@ -13334,12 +13323,12 @@ If a person serves G-d every minute, he will have no time to become egotistical 
 
 
 **And G-d spoke to Moses after the death of the two sons of Aharon…** (Leviticus 16:1)
-The Zohar explains that the two sons of Aharon were “two halves of a body” – *Netzach*and *Hod*.¹ and *Hod* parallel one another on the Tree of the Sefirot (corresponding to the right and left thighs on a human being). Kabbalistic texts often speak of them as one aspect – two sides of the body – the must always operate in conjunction. I received from my Master [the Baal Shem Tov] that they are the “Two Supporters of Truth,” the aspect of Faith and Devekut, as I wrote elsewhere.² – and its attachment to the Sefirah of Tiferet. This attachment is accomplished through the Sefirot of *Yesod* – represented by the Tzaddik – and the Sefirot of *Netzach* and *Hod.* Each Sefirah embodies a different characteristic: *Malchut* corresponds to Faith, while *Tiferet* corresponds to Truth. *Netzach* and *Hod* are called the “Supporters of Truth.” Both faith and mystical experience share the characteristic of being beyond the intellect. However, for faith to become mystical experience, it must first be purified through a revelation of the truth of G-d’s existence. This happens in the encounter with the Tzaddik.
+The Zohar explains that the two sons of Aharon were “two halves of a body” – *Netzach*and *Hod*.¹ I received from my Master [the Baal Shem Tov] that they are the “Two Supporters of Truth,” the aspect of Faith and Devekut, as I wrote elsewhere.²
  *Tzafnah Paneach,*p. 118a
 
 footnotes:
-¹ Zohar 3:57b. The Sefirot of Netzach
-² The Baal Shem Tov explains that the process of mystical cleaving to G-d involves the uplifting of the lowest Sefirah – Malkhut
+¹ Zohar 3:57b. The Sefirot of Netzach and Hod parallel one another on the Tree of the Sefirot (corresponding to the right and left thighs on a human being). Kabbalistic texts often speak of them as one aspect – two sides of the body – the must always operate in conjunction.
+² The Baal Shem Tov explains that the process of mystical cleaving to G-d involves the uplifting of the lowest Sefirah – Malkhut – and its attachment to the Sefirah of Tiferet. This attachment is accomplished through the Sefirot of Yesod – represented by the Tzaddik – and the Sefirot of Netzach and Hod. Each Sefirah embodies a different characteristic: Malchut corresponds to Faith, while Tiferet corresponds to Truth. Netzach and Hod are called the “Supporters of Truth.” Both faith and mystical experience share the characteristic of being beyond the intellect. However, for faith to become mystical experience, it must first be purified through a revelation of the truth of G-d’s existence. This happens in the encounter with the Tzaddik.
 
 
 ###### Ba'al Shem Tov, Achrei Mot 2:1
@@ -13352,13 +13341,13 @@ footnotes:
 
 
 **With this shall Aharon enter the Sanctuary…** (ibid. 16:3)
- That is, for the sake of a higher purpose, to raise the lower level to the higher one. This is the meaning of “With this shall Aharon enter the Sanctuary.”³ – refers to the Shechina, the Divine Presence (corresponding to the Sefirah of *Malchus*). In this case, the Baal Shem Tov uses it as a reference to the common folk, who are also on the lowest level. 
+ That is, for the sake of a higher purpose, to raise the lower level to the higher one. This is the meaning of “With this shall Aharon enter the Sanctuary.”³ 
 However, in order to uplift it, one must first descend to that level, as in the parable of the king’s minister who exchanged his beautiful garments for those of the commoner in order to return the prince to his father. Because the “inner man,” are the “perfectly faithful of Israel,” whereas the “garments of man” are the masses, who are on the outside.⁴ This is the meaning of “a woman shall surround a man” (Jeremiah 31:21).⁵ A person must divest himself of the level and aspect of the “inner man,” and descend to the level of the garments, which are external. This is in order to be on their level, in order to uplift him. 
 Thus, we explained the Talmud’s statement: “One who is himself not obligated in a mitzvah cannot exempt the public from their obligation.”⁶ And as we explained the statement from the Jerusalem Talmud: “Samuel the Prophet wore the garment of Israel, when he said, ‘We have sinned…’” (I Samuel 7:6).⁷ That is, he descended to the level of the garment, which are the masses, and said, “*We* have sinned.”
  *Toldos Yaakov Yosef, Metzorah*, p. 33d
 
 footnotes:
-³ According to the Zohar, the word “this” – zot
+³ According to the Zohar, the word “this” – zot – refers to the Shechina, the Divine Presence (corresponding to the Sefirah of Malchus). In this case, the Baal Shem Tov uses it as a reference to the common folk, who are also on the lowest level.
 ⁴ The Baal Shem Tov compares the entire congregation of Israel to a man and his garments. The body of this “man” are the Righteous, who believe in and serve G-d with complete faith. The common folk are compared to the garments.
 ⁵ In Kabbalah, the concept of man and woman, or masculine and feminine, correspond to the concepts of lights and vessels, giver and receiver, or inner and outer. (Of course, these are only general categories that cannot be applied wholesale to individuals.) The Baal Shem Tov reads the verse from Jeremiah as referring to the quality of the female surrounding – i.e., containing within her – the masculine, for every vessels contains light within it.
 ⁶ Rosh Hashana 29a. The Talmud’s discussion revolves around the mitzvah of blowing the shofar on Rosh Hashana. It concludes that only a person who is himself obligated to hear the shofar can blow it for others, as opposed to a slave or a non-Jew, who are exempt from the mitzvah. In this context, the Baal Shem Tov means that a Tzaddik can only elevate the masses if he has some connection to their level.
@@ -13374,12 +13363,12 @@ footnotes:
 (תוי"י פ' יתרו דנ"ט ע"ג, בן פורת יוסף ד"צ ע"א).
 
 
-It is known that the main purpose of all of our service of G-d, be it Torah study, prayer, the mystical intentions of mitzvos or of eating, is in order to sort out and uplift the sparks of holiness from the depths of the impure shells. This is reflected on the human level when “men of substance” are uplifted to the level of “form.”⁸ and *tzurah*), to human beings. The spiritual leaders of the community are “men of form,” who must uplift and refine the masses, who are “men of substance.” See *Baal Shem Tov on the Torah*, *parashas Vayishlach*, on Genesis 32:26, for more on this idea. 
+It is known that the main purpose of all of our service of G-d, be it Torah study, prayer, the mystical intentions of mitzvos or of eating, is in order to sort out and uplift the sparks of holiness from the depths of the impure shells. This is reflected on the human level when “men of substance” are uplifted to the level of “form.”⁸ 
 This is the meaning of “With this shall Aharon enter the Sanctuary.” But in order to be able to uplift the lower level to the higher one, one must first conjoin with that level. Then, one can uplift it.
 *Toldos Yaakov Yosef, Yisro*, p. 59c
 
 footnotes:
-⁸ The Baal Shem Tov is applying the classic philosophical distinction between substance and form, or matter and spirit (chomer
+⁸ The Baal Shem Tov is applying the classic philosophical distinction between substance and form, or matter and spirit (chomer and tzurah), to human beings. The spiritual leaders of the community are “men of form,” who must uplift and refine the masses, who are “men of substance.” See Baal Shem Tov on the Torah, parashas Vayishlach, on Genesis 32:26, for more on this idea.
 
 
 ###### Ba'al Shem Tov, Achrei Mot 4:1
@@ -13450,13 +13439,13 @@ A mitzvah done by rote is a dried up thing. Rather, you should do each mitzvah w
 (לקוטים יקרים ד"ג ע"ד).
 
 
-Each prophet beheld his prophecy in [a different] limb of the King.¹, explained the nature of our deeds in a similar fashion. Each one according to a known limb, and not more. Some in the head of the King, some in the hairs of the head, which are the stars and constellations beyond number, some in the eyes, some in the ears, some in the face, some in the nose, or in the mouth or neck, some in the hands in the body, in the thighs and in the phallus, some in the garments of the King, for they did not have permission to gaze beyond.², *Tikun* 18, p. 32a
+Each prophet beheld his prophecy in [a different] limb of the King.¹ Each one according to a known limb, and not more. Some in the head of the King, some in the hairs of the head, which are the stars and constellations beyond number, some in the eyes, some in the ears, some in the face, some in the nose, or in the mouth or neck, some in the hands in the body, in the thighs and in the phallus, some in the garments of the King, for they did not have permission to gaze beyond.²
 That is, some commandments depend upon the hand and some upon the head, such as phylacteries and love and fear of G‑d. By fulfilling them, a person arouses the head of the King and the hand of the King Above. The same applies to all the commandments, for an “arousal from below” initiates an “arousal from above.”
 *Likutim Yikarim*, p. 3d
 
 footnotes:
-¹ Although G‑d, in His essence, transcends all form and likeness, Jewish texts from the Bible onward, nevertheless depict Him through various representations. Chasidic texts explain that these descriptions refer to manifestations of G‑d within the mind’s eye of His creation. For created beings can only perceive through the lens of their own particular nature. Furthermore, the human form is understood to be the archetype upon which G‑d based all the supernal worlds. Thus, to state that a prophet received his prophecy from “the head of the King,” does not mean from the Infinite G‑d Himself, but by way of that level of manifestation (in creation and in the consciousness) that corresponds to the “head” – i.e. the upper level of the supernal archetype. The Baal Shem Tov is making a further point that a direct connection exists between the human form and actions and the workings of the supernal worlds. Whatever we do below initiates a similar movement above. R. Moshe Cordovero, in Tomer Devorah
-² Tikunei Zohar
+¹ Although G‑d, in His essence, transcends all form and likeness, Jewish texts from the Bible onward, nevertheless depict Him through various representations. Chasidic texts explain that these descriptions refer to manifestations of G‑d within the mind’s eye of His creation. For created beings can only perceive through the lens of their own particular nature. Furthermore, the human form is understood to be the archetype upon which G‑d based all the supernal worlds. Thus, to state that a prophet received his prophecy from “the head of the King,” does not mean from the Infinite G‑d Himself, but by way of that level of manifestation (in creation and in the consciousness) that corresponds to the “head” – i.e. the upper level of the supernal archetype. The Baal Shem Tov is making a further point that a direct connection exists between the human form and actions and the workings of the supernal worlds. Whatever we do below initiates a similar movement above. R. Moshe Cordovero, in Tomer Devorah, explained the nature of our deeds in a similar fashion.
+² Tikunei Zohar, Tikun 18, p. 32a
 
 
 ###### Ba'al Shem Tov, Achrei Mot 10:1
@@ -13481,11 +13470,11 @@ The first thing is to remove all trace of self-interest from your service of G�
 (תוי"י פ' קדושים דצ"ט ע"ד).
 
 
-**The reward of a mitzvah is a mitzvah.**³ 4:2. There is no greater reward than that a person delights in performance of a mitzvah. This is a very great thing. Even if there were no other reward, this would be enough. How much greater is it, then, seeing that the reward for a mitzvah done joyfully is infinite.
+**The reward of a mitzvah is a mitzvah.**³ There is no greater reward than that a person delights in performance of a mitzvah. This is a very great thing. Even if there were no other reward, this would be enough. How much greater is it, then, seeing that the reward for a mitzvah done joyfully is infinite.
 *Toldos Yaakov Yosef*, p. 99d
 
 footnotes:
-³ Pirkei Avos
+³ Pirkei Avos 4:2.
 
 
 ###### Ba'al Shem Tov, Achrei Mot 12:1
@@ -13533,11 +13522,11 @@ footnotes:
 
 
 **In righteousness you shall judge your people**. (Leviticus 19:15)
-“[This means that] you should judge your friend favorably.”¹*os* 30a. 
+“[This means that] you should judge your friend favorably.”¹ 
 The Baal Shem Tov explained the verse: “Deliver me from all my transgressions; make me not the reproach of the despised” (Psalms 19:9), that when you see a wicked person commit some despicable act or grievous sin, you should judge him favorably. He only did it because his passions overcame him, and he has a coarse physical nature, or he doesn’t realize the seriousness of the crime. [You should think] these and similar thoughts. Then, you also save yourself from judgment; for seeing this low thing in your friend should make you realize that you share a similar trait, and that there are Judgments and Accusations upon you, as well. When your can judge your friend favorably, you will likewise be judged. By not arousing judgment upon a sinner, who is overcome by his desires, you fulfill the verse: “You shall not incline the judgment of your poor in his dispute” (Exodus 23:6). When trials and conflicts overwhelm him,² from the “waters of dispute”³ – evil, malicious waters – you should arouse favorable judgments upon him.
 
 footnotes:
-¹ Shavu
+¹ Shavuos 30a.
 ² I.e., when he struggles against his own evil inclination.
 ³ From Numbers 20:13.
 
@@ -13615,13 +13604,13 @@ footnotes:
 (תולדות אהרן פ' שמות).
 
 
-We find many instances in which the Sages [of the Talmud] speak against *lashon hara*.⁷ How, then, did they themselves say: “Most people commit theft, and everyone speaks the “dust” of *lashon hara*.”⁸ 165a. The “dust” of *lashon hara* means those subtle innuendos that everyone makes, even those careful not to speak overt *lashon hara*. Yet, by making this statement, the Sages themselves seem to be saying *lashon hara* about the Jewish people.
+We find many instances in which the Sages [of the Talmud] speak against *lashon hara*.⁷ How, then, did they themselves say: “Most people commit theft, and everyone speaks the “dust” of *lashon hara*.”⁸
 Actually, the Talmud is judging Israel favorably. They said this as a prayer: “Master of the World! How long until you show compassion on Israel, and take them out of this bitter exile? They have already sunken so deeply among the impure shells, and face such great concealment and obstacles. The longer You draw out the exile, the deeper they will fall into impurity, G-d forbid. Hurry, please, and redeem them!”
 *Toldos Aharon*, *Shemos*
 
 footnotes:
 ⁷ Literally, “evil speech” – slander, gossip and tale-bearing.
-⁸ Bava Basra
+⁸ Bava Basra 165a. The “dust” of lashon hara means those subtle innuendos that everyone makes, even those careful not to speak overt lashon hara. Yet, by making this statement, the Sages themselves seem to be saying lashon hara about the Jewish people.
 
 
 ###### Ba'al Shem Tov, Kedoshim 9:1
@@ -13690,19 +13679,19 @@ I heard from the holy mouth of the late rabbi, pious man and outstanding preache
 
 
 **And G‑d sent fiery serpents against the people, and they bit them; and many of the people of Israel died.** (Numbers 21:6)
-Torah scholars, leaders who admonish the people, must do so out of love, like a father chastises his son whom he loves, as it is written: “For whom G‑d loves He corrects” (Proverbs 3:12). But individuals³ who do so for their own prestige, for money, or for other self-centered reasons, G‑d forbid, and who agitate their listeners with their woeful voices, about them, the verse says: “My tears were my bread” (Psalms 42:2).⁴ They are called “accusers,” for they arouse the Great Accuser with the tears they cause to be shed,⁵, p. 24d, where the second half of this sentence is taken from. and they cause strife between Israel and their Father in Heaven.
+Torah scholars, leaders who admonish the people, must do so out of love, like a father chastises his son whom he loves, as it is written: “For whom G‑d loves He corrects” (Proverbs 3:12). But individuals³ who do so for their own prestige, for money, or for other self-centered reasons, G‑d forbid, and who agitate their listeners with their woeful voices, about them, the verse says: “My tears were my bread” (Psalms 42:2).⁴ They are called “accusers,” for they arouse the Great Accuser with the tears they cause to be shed,⁵ and they cause strife between Israel and their Father in Heaven.
 This is the meaning of: “And the people spoke out against G‑d and Moses… And G‑d sent fiery serpents against the people.” This refers to two types of speakers, as in the following parable I heard from my Master: A king sent his only son away [for a long time]. He sent after him two servants. The first one returned with a disparaging report about the son. The second servant, however, while bring the same report, sympathized with the pain of the king and of his son, who had been gone so long that he forgot the ways of royalty, and all who had once honored him now belittled him. Then, the king was filled with compassion.
-So too, an orator who speak badly about Israel cause an accusation to be made against them⁶, p. 12b. – the primeval Serpent.⁷ Thus, it states: “And G‑d sent fiery serpents against the people” – who burn them with their venom. Their words do not follow their hearts, since they think about their own benefits while claiming to act for G‑d’s honor. But they cause only evil, G‑d forbid. Furthermore, they humiliate others, but never themselves, as it is written: “Rebuking, you must rebuke your neighbor, and not bear sin because of him” (Leviticus 19:17).⁸” (הוֹכֵחַ תּוֹכִיחַ), usually translated as “You shall surely rebuke your neighbor.” They do not “bear sin,” because they exclude themselves from the congregation.
+So too, an orator who speak badly about Israel cause an accusation to be made against them⁶ – the primeval Serpent.⁷ Thus, it states: “And G‑d sent fiery serpents against the people” – who burn them with their venom. Their words do not follow their hearts, since they think about their own benefits while claiming to act for G‑d’s honor. But they cause only evil, G‑d forbid. Furthermore, they humiliate others, but never themselves, as it is written: “Rebuking, you must rebuke your neighbor, and not bear sin because of him” (Leviticus 19:17).⁸ They do not “bear sin,” because they exclude themselves from the congregation.
 Rather, a speaker must feel himself as part of the people, as I wrote, “Rebuking – yourself – you must rebuke your neighbor and not bear sin because of him.”
 *Toldos Yaakov Yosef*, p. 103d
 
 footnotes:
 ³ The Baal Shem Tov is referring to the itinerant preachers, common in his day, who would arouse the people to repentance with harsh words and threats of Divine retribution. In addition to unsympathetic approach, many were not even sincere; as the Baal Shem Tov goes on to explain.
 ⁴ That is, the tears that they cause the people to shed due to their harsh words are really only for their bread; i.e. for the sake of making a living.
-⁵ See Toldos Yaakov Yosef
-⁶ See the version of this teaching in Kesser Shem Tov
+⁵ See Toldos Yaakov Yosef, p. 24d, where the second half of this sentence is taken from.
+⁶ See the version of this teaching in Kesser Shem Tov, p. 12b.
 ⁷ I.e. the force of the Accuser.
-⁸ This verse uses a double form of the verb “to rebuke” – “hocheakh tochiakh
+⁸ This verse uses a double form of the verb “to rebuke” – “hocheakh tochiakh” (הוֹכֵחַ תּוֹכִיחַ), usually translated as “You shall surely rebuke your neighbor.”
 
 
 ###### Ba'al Shem Tov, Kedoshim 15:1
@@ -13866,15 +13855,15 @@ footnotes:
 
 **And the L-rd said to Moses: Speak to the priests…** (Leviticus 21:1)
 This is what the verse says: “Day to day utters speech” (Psalms 19:3)¹
-I heard from my Master [a commentary on the verse]: “Day to day utters speech, and night to night expresses knowledge.” The Sages have said, “A person is judged first² for the time he wasted from Torah study, as it says: ‘The beginning of strife is [like] the release of water’ (Proverbs 17:14).”³ 7a. The simple meaning of this verse is that strife and contentiousness break forth like a gush of water. Water is a classic metaphor for Torah, as in the verse: “Ho, every one that thirsts, come you for water…” (Isaiah 55:1). However, the Talmud interprets this verse different: “The beginning of strife” – that is, the beginning of a person’s judgment is over “the release of water” – the time he wasted from studying Torah.
+I heard from my Master [a commentary on the verse]: “Day to day utters speech, and night to night expresses knowledge.” The Sages have said, “A person is judged first² for the time he wasted from Torah study, as it says: ‘The beginning of strife is [like] the release of water’ (Proverbs 17:14).”³
 Does a person really believe that he can escape judgment due to the burden of making a living by day, and the [need to] rest from his work at night? The days of winter contradict this, and the nights of summer destroy [his argument].⁴
 *Ben Poras Yosef*, p. 127c
 
 footnotes:
 ¹ From the Midrash on this verse (Vayikra Rabbah 26:4).
 ² In the World to Come.
-³ Sanhedrin
-⁴ In the past, most people would work only until nightfall. The short winter days prove that a person can finish work early and still make a living, thus contradicting the argument that a person must work long hours, leaving himself no time for Torah study. Likewise, the short nights of summer demonstrate that a person can make do with less sleep and still function. Why, then, should he need so much sleep the rest of the year, rather than study Torah?The connection of this teaching to the verse from Psalm 19 may be that day and night express words that negate a person’s arguments. Alternatively, the Midrash that cites this verse (Vayikra Rabbah 26:4), speaks of the day and night as “borrowing” from each other throughout the year. The long summer days borrow hours from the night, and the long summer nights borrow hours from the day. Only on the spring and autumn equinoxes are day and night equal. This is in order to prove to people that there is always time to study Torah.
+³ Sanhedrin 7a. The simple meaning of this verse is that strife and contentiousness break forth like a gush of water. Water is a classic metaphor for Torah, as in the verse: “Ho, every one that thirsts, come you for water…” (Isaiah 55:1). However, the Talmud interprets this verse different: “The beginning of strife” – that is, the beginning of a person’s judgment is over “the release of water” – the time he wasted from studying Torah.
+⁴ In the past, most people would work only until nightfall. The short winter days prove that a person can finish work early and still make a living, thus contradicting the argument that a person must work long hours, leaving himself no time for Torah study. Likewise, the short nights of summer demonstrate that a person can make do with less sleep and still function. Why, then, should he need so much sleep the rest of the year, rather than study Torah? The connection of this teaching to the verse from Psalm 19 may be that day and night express words that negate a person’s arguments. Alternatively, the Midrash that cites this verse (Vayikra Rabbah 26:4), speaks of the day and night as “borrowing” from each other throughout the year. The long summer days borrow hours from the night, and the long summer nights borrow hours from the day. Only on the spring and autumn equinoxes are day and night equal. This is in order to prove to people that there is always time to study Torah.
 
 
 ###### Ba'al Shem Tov, Emor 2:1
@@ -13887,11 +13876,11 @@ footnotes:
 
 
 **“Day to day utters speech…”**
-That is, each day boasts to its friend about the deeds that the Tzaddik did on it.⁵). The Maggid of Mezritch explains that the entire creation exists only for the sake of human beings, to become uplifted through their service of G-d. When a Tzaddik – a fully realized human being – serves G-d, he justifies the creation of that day, which then “boasts” of the goodness that was performed on it. The Maggid tells the parable of a king who sends his generals to battle, with their lieutenants and troops. After the battle is won, each general praises his lieutenant’s wisdom. (*Rimzei Torah*207). See also the story of “The Thirteen Beggars,” in *Tales of Rabbi Nachman*, in which time is described as being created from the deeds of kindness performed each day.
+That is, each day boasts to its friend about the deeds that the Tzaddik did on it.⁵
 *Divrei Shalom, Ki Sisa*
 
 footnotes:
-⁵ “The days speak and boast. One says, ‘The Tzaddik did this thing on me!” and the other one says, ‘The Tzaddik did this thing on me!’” (Divrei Shalom, Derash l’Purim
+⁵ “The days speak and boast. One says, ‘The Tzaddik did this thing on me!” and the other one says, ‘The Tzaddik did this thing on me!’” (Divrei Shalom, Derash l’Purim). The Maggid of Mezritch explains that the entire creation exists only for the sake of human beings, to become uplifted through their service of G-d. When a Tzaddik – a fully realized human being – serves G-d, he justifies the creation of that day, which then “boasts” of the goodness that was performed on it. The Maggid tells the parable of a king who sends his generals to battle, with their lieutenants and troops. After the battle is won, each general praises his lieutenant’s wisdom. (Rimzei Torah 207). See also the story of “The Thirteen Beggars,” in Tales of Rabbi Nachman, in which time is described as being created from the deeds of kindness performed each day.
 
 
 ###### Ba'al Shem Tov, Emor 3:1
@@ -13904,15 +13893,15 @@ footnotes:
 
 
 **And the L-rd said to Moses: Speak to the priests, the sons of Aaron, and say to them: There shall none defile himself for the dead among his people.** (Leviticus ibid.)
-“‘Speak . . . and say’ – to warn the adults on account of the children”⁶ The double use of the verb “to say” in this verse implies that two groups of individuals are being addressed. Thus Rashi, based upon *Yevamos* 114a, writes that even the children of the priests, too young to be obligated in other commandments, are still forbidden to become ritually impure, with the obligation to keep them pure resting on their parents. (Rashi).
-This is the secret of the “Great Light” and the “Small Light.”⁷ The “small ones” are the mystery of “hearing” and “receiving,” because they listen to the “big ones.” If they form a union between [G-d’s Names] Ado-nai and Y-H-V-H, which is the “bestower,” then they become two great lights, when they are bound as one. This is the meaning of “I will give peace in the land” (Leviticus 26:6), for through this union, there is peace in the land.⁸ This is not true of the opposite case, as I heard from my Master, and as I wrote elsewhere.⁹, where the author defines “peace” as the union of Tiferet and Malchut. This is accomplished by the Tzaddik, who is himself called “Peace,” as in: “Behold, I give him My covenant of peace” (Numbers 25:12). The Tzaddik corresponds to the Sefirah of Yesod that stands in the middle column on the chart of the sefirot, uniting Tiferet and Malchut.
+“‘Speak . . . and say’ – to warn the adults on account of the children”⁶ (Rashi).
+This is the secret of the “Great Light” and the “Small Light.”⁷ The “small ones” are the mystery of “hearing” and “receiving,” because they listen to the “big ones.” If they form a union between [G-d’s Names] Ado-nai and Y-H-V-H, which is the “bestower,” then they become two great lights, when they are bound as one. This is the meaning of “I will give peace in the land” (Leviticus 26:6), for through this union, there is peace in the land.⁸ This is not true of the opposite case, as I heard from my Master, and as I wrote elsewhere.⁹
 *Toldos Yaakov Yosef, Vayikra*
 
 footnotes:
-⁶ Literally, the “big ones on account of the small ones” – gedolim al haketanim.
+⁶ Literally, the “big ones on account of the small ones” – gedolim al haketanim. The double use of the verb “to say” in this verse implies that two groups of individuals are being addressed. Thus Rashi, based upon Yevamos 114a, writes that even the children of the priests, too young to be obligated in other commandments, are still forbidden to become ritually impure, with the obligation to keep them pure resting on their parents.
 ⁷ “And G-d made the two great lights: the greater light to rule the day, and the lesser light to rule the night; and the stars” (Genesis 1:16). According to Kabbalah, these represent the Sefirot of Tiferet and Malchut, respectively. Malchut, which corresponds to this world, was originally created as a “great light,” as the beginning of this verse implies. However, due to a necessary flaw in the process of creation, its connection with Tiferet was severed, and its light was reduced. When Malchut ascends and reunites with Tiferet, as it will in the World to Come, then it will again become a “great light,” and the world will reach perfection. These two Sefirot are also represented by the Divine Names “Y-H-V-H” (the Tetragrammaton) and “Ado-nai,” which literally means “L-rd,” and reflecting the nature of Malchut as the setting for the revelation of G-d’s Kingdom.
 ⁸ “Land” corresponds to the Sefirah of Malchut. When Malchut is united with Tiferet, it transcends the apparent duality of this world, and reveals G-d’s Oneness. Thus, there is peace, for all opposites are reconciled.
-⁹ See Toldos Yaakov Yosef, Shelach
+⁹ See Toldos Yaakov Yosef, Shelach, where the author defines “peace” as the union of Tiferet and Malchut. This is accomplished by the Tzaddik, who is himself called “Peace,” as in: “Behold, I give him My covenant of peace” (Numbers 25:12). The Tzaddik corresponds to the Sefirah of Yesod that stands in the middle column on the chart of the sefirot, uniting Tiferet and Malchut.
 
 
 ###### Ba'al Shem Tov, Emor 4:1
@@ -13938,12 +13927,12 @@ For the Baal Shem Tov’s commentary on this verse, see *Sefer Baal Shem Tov, pa
 
 **Speak unto the children of Israel, and say to them: When you come into the land which I give to you, and shall reap its harvest, then you shall bring the sheaf of the first-fruits of your harvest to the priest.** (ibid. 23:10)
 They asked [our Rabbi, the great Maggid of Mezritch] the meaning of the Zohar, which compares the First-Fruits offering to the meal offering of the Sotah.¹⁰ He said, in the name of the Baal Shem Tov, that once, the citizens of a country rebelled against the king. However, the king did not know who they were. And so he made a banquet, and amidst the joy, everything came out and was revealed.¹¹
-*Kisvei Kodesh*, p. 12b¹² is a collection of personal notes, written down by the famous Chasidic master, R. Yisroel, the Maggid of Koshnitz. It contains numerous teachings that he heard directly from his teacher, the Maggid of Mezritch, many of which are cryptic.
+*Kisvei Kodesh*, p. 12b¹²
 
 footnotes:
 ¹⁰ The Sotah is a woman accused of adultery, whose guilt or innocence is determined in a special ceremony held in the Holy Temple (see Numbers 5). As part of the ceremony, she must offer a sacrifice of barley meal, usually considered animal fodder, symbolic of the carnal act that she allegedly committed. Likewise, the First Fruits Offering, brought on the day after Passover, also consists of barley meal.
 ¹¹ The meaning of this parable is still open to interpretation.
-¹² Kisvei Kodesh
+¹² Kisvei Kodesh is a collection of personal notes, written down by the famous Chasidic master, R. Yisroel, the Maggid of Koshnitz. It contains numerous teachings that he heard directly from his teacher, the Maggid of Mezritch, many of which are cryptic.
 
 
 ###### Ba'al Shem Tov, Emor 6:1
@@ -13955,12 +13944,12 @@ footnotes:
 (זכרון טוב די"ב ע"ד).
 
 
-The Baal Shem Tov once made a dream-request to find out the status of *chadash* in our day.¹² is the new wheat crop that is forbidden to eat until after Passover. They told him that when the B’ach¹³, a halachic work written by R. Yoel Sirkes (1561-1640). passed away, they cooled down hell for forty days in his honor. The next morning, the Baal Shem Tov sent for beer made from *chadash* and drank it. “It is sufficient for us to rely on the B’ach who permitted this.”
+The Baal Shem Tov once made a dream-request to find out the status of *chadash* in our day.¹² They told him that when the B’ach¹³ passed away, they cooled down hell for forty days in his honor. The next morning, the Baal Shem Tov sent for beer made from *chadash* and drank it. “It is sufficient for us to rely on the B’ach who permitted this.”
 *Zichron Tov*, p. 12d
 
 footnotes:
-¹² Chadash
-¹³ An acronym for Bayis Chadash
+¹² Chadash is the new wheat crop that is forbidden to eat until after Passover.
+¹³ An acronym for Bayis Chadash, a halachic work written by R. Yoel Sirkes (1561-1640).
 
 
 ###### Ba'al Shem Tov, Emor 7:1
@@ -13986,12 +13975,12 @@ At first, the Baal Shem Tov was lenient about *chadash.* Once, though, he was tr
 
 
 **In sukkos, you shall dwell seven days.** (Leviticus 23:42)
-According to its simple meaning, this verse should have been written in reverse: “Seven days you shall dwell in sukkos.” Rather, it means to say: “Through your deeds, see that you cause to dwell in the sukkos the seven Supernal days,¹” not as “you shall dwell,” but as, "you shall cause to dwell" (*tushvu*). which are the seven Supernal Guests."² from *Chesed* to *Malchus*, as represented by the seven biblical figures that “visit” during the week of Sukkos: Abraham, Isaac, Jacob, Moses, Aharon, Joseph, and David.
+According to its simple meaning, this verse should have been written in reverse: “Seven days you shall dwell in sukkos.” Rather, it means to say: “Through your deeds, see that you cause to dwell in the sukkos the seven Supernal days,¹ which are the seven Supernal Guests."²
 *Likutim Yikarim*, p. 31d
 
 footnotes:
-¹ The Baal Shem Tov reads the word “teshvu
-² Referring to the seven Sefiros
+¹ The Baal Shem Tov reads the word “teshvu” not as “you shall dwell,” but as, "you shall cause to dwell" (tushvu).
+² Referring to the seven Sefiros from Chesed to Malchus, as represented by the seven biblical figures that “visit” during the week of Sukkos: Abraham, Isaac, Jacob, Moses, Aharon, Joseph, and David.
 
 
 ###### Ba'al Shem Tov, Emor 9:1
@@ -14042,11 +14031,11 @@ footnotes:
 
 
 **Six years you shall sow your field, and six years you shall prune your vineyard, and gather in its produce. But in the seventh year there shall be a Sabbath of solemn rest for the land…** (Leviticus 25:3)
-There are seven paths . . . based upon what I heard from my Master [on the verse]: “Six years you shall sow year your field.” (1) There are those who do not follow the right path, and fail to realize it. They are in the depths of the great abyss.¹ – נוקבא דתהומא רבה. (2) Those who realize that they are not acting properly, but continue on that path without praying for themselves. (3) Those who know that they are not following the right path, but pray to G-d for help. They create a [Supernal] Unification,² etc.³
+There are seven paths . . . based upon what I heard from my Master [on the verse]: “Six years you shall sow year your field.” (1) There are those who do not follow the right path, and fail to realize it. They are in the depths of the great abyss.¹ (2) Those who realize that they are not acting properly, but continue on that path without praying for themselves. (3) Those who know that they are not following the right path, but pray to G-d for help. They create a [Supernal] Unification,² etc.³
 *Toldos Yaakov Yosef*, *Tzav*
 
 footnotes:
-¹ Nukba d’tehoma rabba
+¹ Nukba d’tehoma rabba – נוקבא דתהומא רבה.
 ² The Baal Shem Tov taught that a person’s soul is found wherever he places his thoughts. If he is far from G-d, and turns to Him for help, he unifies the lowest level with the highest one. This is the very purpose of creation.
 ³ There is no tradition from the Baal Shem Tov as to the nature of the the other four paths. However, Rabbi Yaakov Yosef of Polnoye explained that the seventh path is that of the Tzaddik. This he compares to the seven branches of the Menorah in the Sanctuary. The six lights, three on each side, all incline toward the seventh light in the center. Likewise, the six types of people all turn to the Tzaddik, who unites them and brings them closer to G-d.
 
@@ -14069,13 +14058,13 @@ footnotes:
 
 
 **If you sell something to your neighbor, or buy from your neighbor's hand, you shall not wrong one another.** (Leviticus 25:14)
-Everyday business transactions are also service [of G-d] and Torah,⁴ for there are many laws that pertain to them. For instance, the Mishnah says: “One who exchanges a cow for a donkey…”⁵ 100a. If a person who studies this piece of Torah for G-d’s sake is very important to G-d, how much more so if he actually performs the act and exchanges a cow for a donkey, conducting himself according to the Torah in this case. This is surely considered an even greater form of worship!
+Everyday business transactions are also service [of G-d] and Torah,⁴ for there are many laws that pertain to them. For instance, the Mishnah says: “One who exchanges a cow for a donkey…”⁵ If a person who studies this piece of Torah for G-d’s sake is very important to G-d, how much more so if he actually performs the act and exchanges a cow for a donkey, conducting himself according to the Torah in this case. This is surely considered an even greater form of worship!
 G-d created the entire world for the sake of His honor, and everything, from the smallest to the greatest, operates only according to the Torah (except for the nations, who are guided by the constellations). It is possible to serve G-d and recognize His wonders in everything, and to perceive the Supernal Intellect in all. Even a simple person who conducts himself according to Torah, with “a just weight, a just measure, a just scale,”⁶ also fulfills a commandment. The Sages said: “One who sits and does not sin is rewarded as if he performed a mitzvah.”⁷ A person who acts this way is constantly involved in Torah, even when he is busy with his merchandise.
 *Ma’or Eynayim, Shabbat*, p. 5.
 
 footnotes:
 ⁴ Not Torah study per se, but “Torah” in the broadest sense of the word, as the embodiment of G-d’s will in the world.
-⁵ Bava Metziah
+⁵ Bava Metziah 100a.
 ⁶ Based upon Leviticus 19:36.
 ⁷ Kiddushin 39b. Although the Talmud concludes that this refers to a person was given the opportunity to sin yet he refrained from doing so, the Baal Shem Tov interprets it to mean that even a person involved with everyday activities is fulfilling the Torah, so long as he does not sin.
 
@@ -14090,11 +14079,11 @@ footnotes:
 
 
 …t**he Levites shall have an eternal redemption.** (ibid. 25:32).
-The Levites are called the aspect of “intermediary,” which is the aspect of *da'at* and spirit. They redeem the world.⁸ means both “world” and “eternity.” The words “eternal redemption,” *ge’ulas* *olam* (גאולת עולם), can thus mean “the redemption of the world.”
+The Levites are called the aspect of “intermediary,” which is the aspect of *da'at* and spirit. They redeem the world.⁸
 *Degel Machane Ephraim, Emor*
 
 footnotes:
-⁸ The word olam
+⁸ The word olam means both “world” and “eternity.” The words “eternal redemption,” ge’ulas olam (גאולת עולם), can thus mean “the redemption of the world.”
 
 
 ###### Ba'al Shem Tov, Behar 7:1
@@ -14160,10 +14149,10 @@ footnotes:
 
 
 **If you follow My statutes . . . I will give your rain in its season” (Leviticus 26:3-4)**
-According to its simple meaning, this verse can be explained as follows. The Talmud states: “Rabbi Chanina ben Dosa was traveling on the road. It began to rain. ‘Master of the World! The entire world is comfortable, and Chanina is suffering!’ he said. The rain stopped.”¹ 24b. The Talmud continues: “When he arrived home, he said, ‘Should the entire world suffer (for loss of rain) and Chanina be at ease?’ It started to rain.” It turns out that the rain stopped for the sake of this Tzaddik. However, “If you follow My statutes” you will all be Tzaddikim. Then the prayers of an individual Tzaddik will be ineffective compared to those of the majority. Then your rain will come in its season.
+According to its simple meaning, this verse can be explained as follows. The Talmud states: “Rabbi Chanina ben Dosa was traveling on the road. It began to rain. ‘Master of the World! The entire world is comfortable, and Chanina is suffering!’ he said. The rain stopped.”¹ It turns out that the rain stopped for the sake of this Tzaddik. However, “If you follow My statutes” you will all be Tzaddikim. Then the prayers of an individual Tzaddik will be ineffective compared to those of the majority. Then your rain will come in its season.
 
 footnotes:
-¹ Ta’anis
+¹ Ta’anis 24b. The Talmud continues: “When he arrived home, he said, ‘Should the entire world suffer (for loss of rain) and Chanina be at ease?’ It started to rain.”
 
 
 ###### Ba'al Shem Tov, Bechukotai 1:2
@@ -14186,13 +14175,13 @@ I heard another question about [R. Chanina’s] statement: “The entire world i
 (לקוטים יקרים ד"ו ע"ד, אור תורה פ' בחקותי).
 
 
-I think that this can be explained with a statement of our Sages: “Every day, a Heavenly Voice issues forth and says, ‘The entire world is sustained on account of (*bishvil*) My son Chanina, while My son Chanina subsists on a *kav* of carobs from Friday to Friday.’”² is about 2.5 pints. It turns out that Rabbi Chanina ben Dosa was the conduit that channeled blessing to the entire world. This is the meaning of “on account of My son Chanina,” for [*shvil*] has the meaning of path and conduit.³, which means “on account of” can also be read *b’shvil*, “in the path of.” Just like a pathway through which everything passes, so he transmitted blessing to the world.
+I think that this can be explained with a statement of our Sages: “Every day, a Heavenly Voice issues forth and says, ‘The entire world is sustained on account of (*bishvil*) My son Chanina, while My son Chanina subsists on a *kav* of carobs from Friday to Friday.’”² It turns out that Rabbi Chanina ben Dosa was the conduit that channeled blessing to the entire world. This is the meaning of “on account of My son Chanina,” for [*shvil*] has the meaning of path and conduit.³ Just like a pathway through which everything passes, so he transmitted blessing to the world.
 Thus he said, “The entire world is comfortable,” meaning, “Since their comfort reaches them through my influence, how can there be blessing if I am suffering? It will not be a complete comfort. Perhaps, G-d forbid, the rain will not carry blessing and benevolence due to my pain. And even though he sufficed with a little, as is the way of Tzaddikim, and did not suffer over this at all, in this case, he really was suffering and was unable to bestow complete blessing. He was upset that the world would be ruined. The essence of his prayer was that the rain should stop now, but that when he arrives home, he will be at ease and able to pray that the rain start again (to convey blessing).
 *Likutim Yikarim*, p. 6d
 
 footnotes:
-² Ibid. A kav
-³ The word bishvil
+² Ibid. A kav is about 2.5 pints.
+³ The word bishvil, which means “on account of” can also be read b’shvil, “in the path of.”
 
 
 ###### Ba'al Shem Tov, Bechukotai 2:1
@@ -14204,13 +14193,13 @@ footnotes:
 
 
 **If you walk in My statutes and keep My commandments, I will give you rain in its time, so that the land will yield her produce, and the trees of the field will yield their fruit.** (Leviticus 26:3-4)
-The stringency (“*chomer*”) of *kodesh* over *terumah* is that we immerse vessels within vessels for *terumah*, but not for *kodesh.*¹ 20b.
-The main service of G‑d is through *devekus*, fervent worship, and Torah study done with love and reverence. Through this, a person becomes attached to G‑d, as it were. For the breath of his speech clings to the Supernal Breath, his voice to the Supernal Voice, his words to the Supernal Words, and so too his thoughts. This is as our Rabbis stated, that the Shechinah spoke out of Moses’ throat.²*har* 3:219a. For in his great holiness and attachment to G‑d, he clove to his root and it was as though G‑d Himself spoke his words. His body was purified and he became a “G‑dly man” (Deuteronomy 33:1), as it says: “Remove your shoes” (Exodus 3:5), refering to his physicality.
+The stringency (“*chomer*”) of *kodesh* over *terumah* is that we immerse vessels within vessels for *terumah*, but not for *kodesh.*¹
+The main service of G‑d is through *devekus*, fervent worship, and Torah study done with love and reverence. Through this, a person becomes attached to G‑d, as it were. For the breath of his speech clings to the Supernal Breath, his voice to the Supernal Voice, his words to the Supernal Words, and so too his thoughts. This is as our Rabbis stated, that the Shechinah spoke out of Moses’ throat.² For in his great holiness and attachment to G‑d, he clove to his root and it was as though G‑d Himself spoke his words. His body was purified and he became a “G‑dly man” (Deuteronomy 33:1), as it says: “Remove your shoes” (Exodus 3:5), refering to his physicality.
 This may be alluded to in the Mishnah: “*chomer b’kodesh m’b’terumah*.” That is, if you want to purify your physicality (*chomereicha*)**to attain supernal holiness (*kodesh*), which is the Supernal Thought, you must constantly raise (*tarum*) your eyes and heart, and purify your thoughts in the thoughts of G‑d with complete devekus and fiery worship. For wherever a person focuses his thoughts, that is where he is. If you practice this constantly, you will ascend to the place of Supernal Thought – to your root, and even your body will be purified in the Supernal Holiness.
 
 footnotes:
-¹ Chagigah
-² See Zo
+¹ Chagigah 20b.
+² See Zohar 3:219a.
 
 
 ###### Ba'al Shem Tov, Bechukotai 2:2
@@ -14221,11 +14210,11 @@ footnotes:
 והנה ידוע שהאותיות נקראים כלים, והנקודות הם חיות ונשמות הכלים, והנה האדם כשמחשב איזה מחשבה יהיה מה שיהיה, הוא מחשב אותיות, וכבר ידעת שאם באה זרה, בלימודו או בתפלתו היא אינה מקריות, כי יש עת לכל חפץ, וכמו שכתוב (אסתר ב') ובהגיע תור נערה ונערה, שהוא הניצוץ שנתון בעמקי הקליפות הנקרא נערה שמנוערת מכל טוב, ורוצה להתדבק בשרשה, והגיע עת וזמן לעלות בקדושה, הנה אז צריך האדם להתעורר מאוד מאוד, כי לא לחנם באה זאת המחשבה אם לא להעלותה, ואם לא עכשיו אימתי, כי אפשר שלא יהיה עוד עת ותור הנערה ההיא, כי על פי רוב המחשבה באה מענין הדומה לענין התפלה והברכה, או מענין הלימוד שהוא עוסק:
 
 
-Now, it is known that the letters [of speech] are called “vessels,” whereas the vowel marks are the life and soul of the vessels. And whatever a person thinks, he thinks in letters. You also know that if an extraneous thought comes to mind during Torah study or prayer it is not accidental. For everything has its appointed time, as it is written: “Now when the turn of every maiden came to go in to king” (Esther 2:12). This is the spark [of holiness] that is exists in the depths of the impure shells. It is called *na’arah* (“maiden”), because it is devoid³, מנוערת, from the same root as *na’arah*, נערה. Literally meaning, “to be shaken out” – in this case, of all good. of all good, and longs to cling to its root. But you must be fully alert when the moment comes for it to ascend, for the thought comes to you for a reason, in order to be elevated, and if you fail to do so now, then when?⁴ 1:14. This maiden may never have another turn; for, in most cases, the thought relates to the subject of your prayers or your blessings, or the topic that your are studying.
+Now, it is known that the letters [of speech] are called “vessels,” whereas the vowel marks are the life and soul of the vessels. And whatever a person thinks, he thinks in letters. You also know that if an extraneous thought comes to mind during Torah study or prayer it is not accidental. For everything has its appointed time, as it is written: “Now when the turn of every maiden came to go in to king” (Esther 2:12). This is the spark [of holiness] that is exists in the depths of the impure shells. It is called *na’arah* (“maiden”), because it is devoid³ of all good, and longs to cling to its root. But you must be fully alert when the moment comes for it to ascend, for the thought comes to you for a reason, in order to be elevated, and if you fail to do so now, then when?⁴ This maiden may never have another turn; for, in most cases, the thought relates to the subject of your prayers or your blessings, or the topic that your are studying.
 
 footnotes:
-³ Meno’ar
-⁴ “If not now, when?” - Pirkei Avos
+³ Meno’ar, מנוערת, from the same root as na’arah, נערה. Literally meaning, “to be shaken out” – in this case, of all good.
+⁴ “If not now, when?” - Pirkei Avos 1:14.
 
 
 ###### Ba'al Shem Tov, Bechukotai 2:3
@@ -14260,11 +14249,11 @@ This is the meaning of: “We immerse vessels in vessels.” That is, the vessel
 (כתר שם טוב די"ט ע"ד, לקוטים יקרים ד"ז ע"א, אור תורה פ' בחקותי).
 
 
-And this is the meaning of: “If you walk in My statutes,” which refers to Torah study.⁵ The verse uses the language of “walk,” as if to say that you should keep walking, not to stand in one place, on one level; rather, ascend from level to level in devekus and fiery passion until you reach the ultimate level and join your thoughts to all the worlds above, like someone who rises from world to world. This is the meaning of the four who entered the Garden,⁶ 14b. The “Garden” refers to the upper worlds. The four sages were Rabbi Akiva, Ben Zoma, Ben Azai, and Elisha ben Abuya. by means of their great devekus and the pure thoughts. Then, “I will give you rain in its time.” That is, even your physical nature will become pure, and the spark will rise “in its time” – in the time when it can ascend. You will have a extraneous thought so that you merit to elevate its spark. Not like others who have foreign thoughts because their minds are not purified from physicality. But you who walk in my statutes, if a foreign thought comes, you will be able to uplift it.<br<*Kesser Shem Tov*, p.19d
+And this is the meaning of: “If you walk in My statutes,” which refers to Torah study.⁵ The verse uses the language of “walk,” as if to say that you should keep walking, not to stand in one place, on one level; rather, ascend from level to level in devekus and fiery passion until you reach the ultimate level and join your thoughts to all the worlds above, like someone who rises from world to world. This is the meaning of the four who entered the Garden,⁶ by means of their great devekus and the pure thoughts. Then, “I will give you rain in its time.” That is, even your physical nature will become pure, and the spark will rise “in its time” – in the time when it can ascend. You will have a extraneous thought so that you merit to elevate its spark. Not like others who have foreign thoughts because their minds are not purified from physicality. But you who walk in my statutes, if a foreign thought comes, you will be able to uplift it.<br<*Kesser Shem Tov*, p.19d
 
 footnotes:
 ⁵ Toras Kohanim, Bechukosai
-⁶ Chagigah
+⁶ Chagigah 14b. The “Garden” refers to the upper worlds. The four sages were Rabbi Akiva, Ben Zoma, Ben Azai, and Elisha ben Abuya.
 
 
 ###### Ba'al Shem Tov, Bechukotai 3:1
@@ -14330,15 +14319,15 @@ footnotes:
 Every day, a Heavenly Voice issues from Mount Horeb saying, “Woe to the creatures for the disgrace of the Torah.”
 *Pirkei Avos* 4:2
 If no one hears this voice, why does it issue forth? Whereas to say that someone hears it goes against our senses, for who can claim to hear the Voice from Above? And even if you find one person who claims to hear it, who would be foolish enough to believe him? What, then, is the purpose of the proclamation if it does not have any effect?
-The Baal Shem Tov answered as follows (though not with these precise words). The Talmud says: Rabbi Yehoshua ben Chanania was once standing before the Caesar. A certain apostate signaled to him with his hand, “You are a nation whose Master has turned His face away from them.” Rabbi Yehoshua signaled back, “His hand is still spread over us.”⁴ 5b. The story concludes with the king asking each of them the meaning of their gestures. Rabbi Yehoshua understood the gesture of the apostate, but the apostate did not understand Rabbi Yehoshua. The king said, “A person who does not understand what is being signaled to him should not be making signs before the king,” and he sentenced the apostate to death.
-We need to understand this. Why did they speak in signs and not explicitly. And why does the Talmud tell us this story? Perhaps the message to be gleaned is that the proclamation from Above is not [in the form of] speech, which is physical, for Above, “There is no speech, there are no words.”⁵ A proof for this is that kingship on earth reflects the Kingship of Heaven.⁶ 58a. The Talmud states that from the conduct of earthly monarchies we can discern the workings of the Supernal Kingdom. It is inappropriate for a king to speak at length with his ministers and advisors, only through allusions, as is the custom of the Arab empires today.
+The Baal Shem Tov answered as follows (though not with these precise words). The Talmud says: Rabbi Yehoshua ben Chanania was once standing before the Caesar. A certain apostate signaled to him with his hand, “You are a nation whose Master has turned His face away from them.” Rabbi Yehoshua signaled back, “His hand is still spread over us.”⁴
+We need to understand this. Why did they speak in signs and not explicitly. And why does the Talmud tell us this story? Perhaps the message to be gleaned is that the proclamation from Above is not [in the form of] speech, which is physical, for Above, “There is no speech, there are no words.”⁵ A proof for this is that kingship on earth reflects the Kingship of Heaven.⁶ It is inappropriate for a king to speak at length with his ministers and advisors, only through allusions, as is the custom of the Arab empires today.
 This is what the Talmud is telling us. The proclamations that issue forth from the King of the World are also in veiled allusions, and a person has to know how to read the signs. They manifest themselves in the thoughts of repentance that come to a person each day, among other things. This is clear to a person with insight, who is not like those of whom it is said: “Be not like a horse or a mule, who has no understanding…”(Psalms 32:9). For whenever a certain fear or panic spreads through the world, it is a sign from above that people should attach themselves to the source of the fear. And when there is a joy in the world, a person should attach himself with joy to the service of G-d, and similar cases.⁷
 *Toldos Yaakov Yosef, Re’eh*
 
 footnotes:
-⁴ Chagiga
+⁴ Chagiga 5b. The story concludes with the king asking each of them the meaning of their gestures. Rabbi Yehoshua understood the gesture of the apostate, but the apostate did not understand Rabbi Yehoshua. The king said, “A person who does not understand what is being signaled to him should not be making signs before the king,” and he sentenced the apostate to death.
 ⁵ Psalms 19:4.
-⁶ Berachos
+⁶ Berachos 58a. The Talmud states that from the conduct of earthly monarchies we can discern the workings of the Supernal Kingdom.
 ⁷ I.e., the Supernal Voice can proclaim many messages. These manifest themselves in the general emotions and concerns of the world. When the message is discerned, one must attach oneself to its supernal source: mortal fears should lead to fear of G-d, material abundance should be exchanged for spiritual bounty.
 
 
@@ -14367,12 +14356,12 @@ My Master said this [third category] applied to him. Understand this!
 (בן פורת יוסף בהקדמה ד"ח ע"ג).
 
 
-The Heavenly proclamation is [heard] in thought. Thus the word “proclamation” – *keruz* (כרוז) has the numerical value of 72 + 161, which is the mystery of Father and Mother, [which is] thought.⁸ are known as the “Intellects,” because they parallel the intellectual faculties in human beings. They are called *Abba*and *Ima,*Father and Mother, because they give birth to the lower worlds (just as thought gives birth to feelings). The numbers 72 and 161 are derived from the way in which the names of G-d corresponding to these Sefiros are spelled out in full. The Y-H-V-H, when spelled out with all *yuds*, has a total numerical value is 72 – …. This corresponds to the realm of Father, *Chochmah*, or Wisdom. The Name A-H-Y-H, spelled out with *yuds*, has a resulting numerical value is 161. This corresponds to the realm of Mother, *Binah*, or Understanding. The sum of both names is 233, which is the same as the word *keruz*, proclamation. There is not a wicked person who does not have thoughts of repentance when he hears the proclamation in his mind, because Above, “There is no speech, there are no words,” only in thought. Sometimes, the proclamation is [heard] from the mouths of children and fools, as has been the case since the destruction of the Temple.⁹ 12b: “From the time of the destruction of the Temple, prophecy was taken from the prophets and given to children and fools.”
+The Heavenly proclamation is [heard] in thought. Thus the word “proclamation” – *keruz* (כרוז) has the numerical value of 72 + 161, which is the mystery of Father and Mother, [which is] thought.⁸ There is not a wicked person who does not have thoughts of repentance when he hears the proclamation in his mind, because Above, “There is no speech, there are no words,” only in thought. Sometimes, the proclamation is [heard] from the mouths of children and fools, as has been the case since the destruction of the Temple.⁹
 *Ben Poras Yosef, Hakdama*, p. 8c
 
 footnotes:
-⁸ According to Kabbalah, the upper Sefiros
-⁹ Bava Basra
+⁸ According to Kabbalah, the upper Sefiros are known as the “Intellects,” because they parallel the intellectual faculties in human beings. They are called Abba and Ima, Father and Mother, because they give birth to the lower worlds (just as thought gives birth to feelings). The numbers 72 and 161 are derived from the way in which the names of G-d corresponding to these Sefiros are spelled out in full. The Y-H-V-H, when spelled out with all yuds, has a total numerical value is 72 – …. This corresponds to the realm of Father, Chochmah, or Wisdom. The Name A-H-Y-H, spelled out with yuds, has a resulting numerical value is 161. This corresponds to the realm of Mother, Binah, or Understanding. The sum of both names is 233, which is the same as the word keruz, proclamation.
+⁹ Bava Basra 12b: “From the time of the destruction of the Temple, prophecy was taken from the prophets and given to children and fools.”
 
 
 ###### Ba'al Shem Tov, Bechukotai 10:1
@@ -14394,12 +14383,12 @@ footnotes:
 
 
 **And I will remember My covenant with Jacob, as well as My covenant with Isaac, and My covenant with Abraham; and I will remember the land.** (ibid. 26:42)
-Why are only Abraham, Isaac and Jacob called “Forefathers,” and why does the “merit of the Forefathers”⁷– זכות אבות. only apply to them?
+Why are only Abraham, Isaac and Jacob called “Forefathers,” and why does the “merit of the Forefathers”⁷ only apply to them?
 Because in their lives, all their spiritual work and all their prayers were for the sake of future generations, until the end of time.
 *Ohr HaGanuz LaTzaddikim*, *Ki Setze*
 
 footnotes:
-⁷ Zechus avos
+⁷ Zechus avos – זכות אבות.
 
 
 ###### Ba'al Shem Tov, Bechukotai 12:1
@@ -14437,10 +14426,10 @@ In the name of the Baal Shem Tov, may his memory be a blessing for the world to 
 
 
 **And G-d spoke to Moses in the Sinai Desert, in the Tabernacle of Meeting.** (Numbers 1:1)
-Until the Tabernacle was erected, He spoke with him at the [burning] bush…, and afterward “And G-d spoke to Moses and Aharon in the land of Egypt, saying” (Exodus 12:1), and He spoke with him in Midian… And He spoke to him at Sinai… But once the Tabernacle was erected, He said, “Modesty is the best,” as it says: “walk modestly with your G-d”¹ 1:3.
+Until the Tabernacle was erected, He spoke with him at the [burning] bush…, and afterward “And G-d spoke to Moses and Aharon in the land of Egypt, saying” (Exodus 12:1), and He spoke with him in Midian… And He spoke to him at Sinai… But once the Tabernacle was erected, He said, “Modesty is the best,” as it says: “walk modestly with your G-d”¹
 
 footnotes:
-¹ Midrash Rabbah, Bamidbar
+¹ Midrash Rabbah, Bamidbar 1:3.
 
 
 ###### Ba'al Shem Tov, Bamidbar 1:2
@@ -14452,11 +14441,11 @@ footnotes:
 (ס' תולדות יעקב יוסף פ' תצא דקצ"ח ע"א).
 
 
-Rabbi Moshe Isserles writes: “A person should not be ashamed if other people mock him in his service of G-d. He should also act modestly…”²*n Aruch, Orach Chaim* 1:1, based upon Micah 6:8: “…what does the L-rd require of you, but to do justly and to love true loyalty, and to walk modestly with your G-d?” Rabbi Isserles seems to present these as two separate traits: not to be embarrassed of others, and to be modest in one’s behavior, even when alone in one’s house (See *Mishnah Berurah*, note 7). The Baal Shem Tov explains the connection between the two. That is, when should he not be ashamed of others? When he acts modestly. For the main thing is that one’s Torah study and service of G-d be done in truth and faith. One’s words and heart should be together, be he among others or alone.³
+Rabbi Moshe Isserles writes: “A person should not be ashamed if other people mock him in his service of G-d. He should also act modestly…”² That is, when should he not be ashamed of others? When he acts modestly. For the main thing is that one’s Torah study and service of G-d be done in truth and faith. One’s words and heart should be together, be he among others or alone.³
 *Toldos Yaakov Yosef*, *Ki Setze*, p. 198a
 
 footnotes:
-² Shulcha
+² Shulchan Aruch, Orach Chaim 1:1, based upon Micah 6:8: “…what does the L-rd require of you, but to do justly and to love true loyalty, and to walk modestly with your G-d?” Rabbi Isserles seems to present these as two separate traits: not to be embarrassed of others, and to be modest in one’s behavior, even when alone in one’s house (See Mishnah Berurah, note 7). The Baal Shem Tov explains the connection between the two.
 ³ Meaning, when a person is completely sincere in his service of G-d, and behaves the same whether he is at home alone or with others, then he will not be ashamed when others mock him. However, if his piety is only external and done to impress others, he should certainly be ashamed when others mock him. Rabbi Yaakov Yosef of Polnoye also writes in the name of the Baal Shem Tov that when a person is attached to G-d, he will pay absolutely no to those who mock him. Only when he falls from his spiritual attachment will the attitude of others affect him.
 
 
@@ -14486,15 +14475,15 @@ footnotes:
 
 
 **And God spoke to Moses, saying: Bring near the tribe of Levi, and present them to Aaron the priest, so that they may minister to him.** (Numbers 3:5-6)
-Thus it is written: “A Tzaddik shall flourish like the date tree; he shall grow like a cedar in Lebanon.” (Psalms 92:13).¹ 3:1. 
+Thus it is written: “A Tzaddik shall flourish like the date tree; he shall grow like a cedar in Lebanon.” (Psalms 92:13).¹ 
 There are two types of Tzaddikim. Both are complete Tzaddikim, yet there is a difference between them. One is constantly attached to G‑d, and fulfills the service that is required of him. However, he is a Tzaddik for himself alone and for no one else. He does not share his righteousness with others, and is like the cedar tree that does not bear fruit.² That is, he does not help others become better, to increase the number of Tzaddikim in the world.
-The second type of Tzaddik is like the date tree that bears fruit. That is, he removes the valuable from the dross, and increases goodness in the world. Thus, our Rabbis have said: “In the place where the repentant stands, even complete Tzaddikim cannot stand there.”³*os* 34b. Meaning to say, this second type of Tzaddik is himself called a “penitent,”⁴, literally “a Master of Return.” for he “rules” over repentance. He causes people back to become good, “and turned many away from iniquity” (Malachi 2:6). He brings repentance to the world and his reward is far greater than the first type of Tzaddik, even though the first is a complete Tzaddik as well.<br<*Tzava’as HaRivash*, p. 15b
+The second type of Tzaddik is like the date tree that bears fruit. That is, he removes the valuable from the dross, and increases goodness in the world. Thus, our Rabbis have said: “In the place where the repentant stands, even complete Tzaddikim cannot stand there.”³ Meaning to say, this second type of Tzaddik is himself called a “penitent,”⁴ for he “rules” over repentance. He causes people back to become good, “and turned many away from iniquity” (Malachi 2:6). He brings repentance to the world and his reward is far greater than the first type of Tzaddik, even though the first is a complete Tzaddik as well.<br<*Tzava’as HaRivash*, p. 15b
 
 footnotes:
-¹ Bamidbar Rabbah
+¹ Bamidbar Rabbah 3:1.
 ² See ibid.
-³ Berach
-⁴ Baal teshuva
+³ Berachos 34b.
+⁴ Baal teshuva, literally “a Master of Return.”
 
 
 ###### Ba'al Shem Tov, Bamidbar 3:2
@@ -14519,13 +14508,13 @@ footnotes:
 קבלתי ממורי נר"ו [הבעל שם טוב] כשחל שבועות ביום שקבלו התורה בזמן שקדשו על פי ראיה, או ביום זיי"ן לדעת ר' יוסי (שבת דפ"ו ע"ב) שיכוין בשעת אמירת עשרת הדברות שם היוצא מפסוק (תהילים קי״ט:י״ח) גל עיני וכו' [בשילוב שם הוי"ה ב"ה]: כזה **יגהבווה ילהיותה יעהטומה ייההותה (יבהבווה) [ינהנווה] ייהפורה יוהלותה יאהאוךה.** (סידור הר"ר שבתי ז"ל).
 
 
-I have a tradition from my Master [the Baal Shem Tov] that when Shavuos falls out on the day that they received the Torah, in the time when they sanctified [the moon] according to visual testimony,¹ or on the seventh [of Sivan] according to Rabbi Yossi,² 86b. According to Rabbi Yossi, the Torah was given on the seventh of Sivan, not the sixth. that during the reading of the Ten Commandments, one should concentrate on the [Divine] Name derived from the verse: “Open my eyes, that I may behold wondrous things in Your Torah” (Psalms 119:18) [interspersed with the Name Y-H-V-H]:
+I have a tradition from my Master [the Baal Shem Tov] that when Shavuos falls out on the day that they received the Torah, in the time when they sanctified [the moon] according to visual testimony,¹ or on the seventh [of Sivan] according to Rabbi Yossi,² that during the reading of the Ten Commandments, one should concentrate on the [Divine] Name derived from the verse: “Open my eyes, that I may behold wondrous things in Your Torah” (Psalms 119:18) [interspersed with the Name Y-H-V-H]:
 יגהבווה ילהיותה יעהטומה ייההותה (יבהבווה) [ינהנווה]³ ייהפורה יוהלותה יאהאוךה
 *Siddur Rav Shabsai*
 
 footnotes:
 ¹ In the days when the Holy Temple in Jerusalem, the first of each month was determined (sanctified) according to the testimony of witnesses to the new moon. The Baal Shem Tov apparently means that when Shavuos falls out on Shabbat, as it did when the Torah was first given, the following mystical intention applies.
-² Shabbat
+² Shabbat 86b. According to Rabbi Yossi, the Torah was given on the seventh of Sivan, not the sixth.
 ³ In classic Jewish texts, words marked off by paranthesis usually means inaccurate text that appeared in early editions, whereas brackets means a later emendation.
 
 
@@ -14537,13 +14526,13 @@ footnotes:
 בשם מורי נר"ו [הבעל שם טוב] צריך ליזהר מאוד אחר התיקון שעשה בלילה שלא יפסיק בשום שיחה בטילה עד אחר שאמר במוסף קדושת כתר, כי אז עולין כל קישוטי הכלה שעשה בלילה, על כן יזהר מאוד לטהר מחשבתו, על כל פנים עד כתר זה: (סידור הר"ר שבתי ז"ל). סליק
 
 
-One must be extremely careful not to speak a single idle word from the recitation of the *Tikun* of [Shavuos] night⁴, or “Rectification,” of Shavuos night is a collection of short verses and citations drawn from the Written and Oral Torah. It is the custom of many to recite this Shavuos night. These are called the “Ornaments of the Bride,” referring to the Shechinah – the Divine Presence – which ascends to unite with G-d during the Shavuos morning prayers. until after the *Kedusha* prayer of *Musaf*.⁵ prayer, begins “A crown they will give to You – *Kesser itnu Lecha…*” For then, all the Ornaments of the Bride ascend.⁶, as well as the 24 possible combinations of G-d’s holy Name Ado-nai, that correspond to the Sefirah of Malchus. By reciting the *Tikun* of Shavuos night, one clothes the Bride – the Divine Presence – in beautiful garments that make her fit for union with the King. Thus, one should be very careful to purify his thoughts at least until this *Kesser*.
+One must be extremely careful not to speak a single idle word from the recitation of the *Tikun* of [Shavuos] night⁴ until after the *Kedusha* prayer of *Musaf*.⁵ For then, all the Ornaments of the Bride ascend.⁶ Thus, one should be very careful to purify his thoughts at least until this *Kesser*.
 *Siddur Rav Shabsai*
 
 footnotes:
-⁴ The Tikun
-⁵ This prayer, recited during the Reader’s Repetition of the Musaf Amidah
-⁶ There are 24 Ornaments of the Bride (See Rashi on Exodus 31:18). These correspond to the 24 books of Scripture that comprise the main part of the Shavuos night Tikun
+⁴ The Tikun, or “Rectification,” of Shavuos night is a collection of short verses and citations drawn from the Written and Oral Torah. It is the custom of many to recite this Shavuos night. These are called the “Ornaments of the Bride,” referring to the Shechinah – the Divine Presence – which ascends to unite with G-d during the Shavuos morning prayers.
+⁵ This prayer, recited during the Reader’s Repetition of the Musaf Amidah prayer, begins “A crown they will give to You – Kesser itnu Lecha…”
+⁶ There are 24 Ornaments of the Bride (See Rashi on Exodus 31:18). These correspond to the 24 books of Scripture that comprise the main part of the Shavuos night Tikun, as well as the 24 possible combinations of G-d’s holy Name Ado-nai, that correspond to the Sefirah of Malchus. By reciting the Tikun of Shavuos night, one clothes the Bride – the Divine Presence – in beautiful garments that make her fit for union with the King.
 
 
 
@@ -14562,13 +14551,13 @@ footnotes:
 
 
 **And G‑d spoke to Moses, saying: Speak to the children of Israel: When a man or woman shall commit any sin that men commit, to commit a trespass against G‑d, and that soul be found guilty, they shall confess sin which they committed; and shall make restitution for his guilt in full…** (Numbers 5:5-7)
-The Arizal taught that until a person repents, the good that he does empowers the side of evil, G‑d forbid. However, by simply refraining from sin one prevents this. Afterward, when possible, he can rectify more through verbal confession, feelings of regret, and even mortification.¹ process.
-Thus, it is written: “He that covers his transgressions shall not prosper; but one who confesses and forsakes them shall obtain mercy” (Proverbs 28:13). The word “mercy” (*yerucham*) is related to the phase: “*d’rachim rabbanen*” – “one who loves the Rabbis.”² 23b. The Hebrew word “to show mercy” – *rachem* – is related to the Aramaic word for love – *rechima.* Meaning, by confessing and abandoning [one’s sins], one attains a love of G‑d. One’s deeds will be accepted, and one will be find grace. Afterward, however, he can do whatever he wants in penetance. I saw this in *seforim* in the name of the Baal Shem Tov.
+The Arizal taught that until a person repents, the good that he does empowers the side of evil, G‑d forbid. However, by simply refraining from sin one prevents this. Afterward, when possible, he can rectify more through verbal confession, feelings of regret, and even mortification.¹
+Thus, it is written: “He that covers his transgressions shall not prosper; but one who confesses and forsakes them shall obtain mercy” (Proverbs 28:13). The word “mercy” (*yerucham*) is related to the phase: “*d’rachim rabbanen*” – “one who loves the Rabbis.”² Meaning, by confessing and abandoning [one’s sins], one attains a love of G‑d. One’s deeds will be accepted, and one will be find grace. Afterward, however, he can do whatever he wants in penetance. I saw this in *seforim* in the name of the Baal Shem Tov.
 *Zichron Zos*, *Bo*
 
 footnotes:
-¹ In general, the Baal Shem Tov rejected the use of self-affliction in the repentance process, such as fasting, privation and other forms of self-denial. However, various Chasidic Tzaddikim in later generations reaffirmed their usefulness, in measure, in the teshuva
-² Shabbos
+¹ In general, the Baal Shem Tov rejected the use of self-affliction in the repentance process, such as fasting, privation and other forms of self-denial. However, various Chasidic Tzaddikim in later generations reaffirmed their usefulness, in measure, in the teshuva process.
+² Shabbos 23b. The Hebrew word “to show mercy” – rachem – is related to the Aramaic word for love – rechima.
 
 
 ###### Ba'al Shem Tov, Nasso 2:1
@@ -14580,10 +14569,10 @@ footnotes:
 
 
 **Speak unto the children of Israel: When a man or woman shall commit any sin that men commit, to commit a trespass against the L-rd, and that soul is guilty. Then they shall confess their sin which they have done; and he shall make restitution for his guilt in full. . . .** (Numbers 5:6) Bereishis 40
-I heard from my Master that the pleasure of sin comes from the sparks of the Primordial Kings that fell in the Shattering [of the Vessels] into the Bright Shell (*Kelipas Nogah*).¹, a realm of creation that stands between the pure and the impure. (See Sefer HaTanya for a full discussion of this level of creation and our relationship to it.) These are the sparks of holiness that are enclothed in and enliven all elements of creation. They are the spiritual root of all physical pleasure, including the pleasure derived from sin. It is the role of human beings to uplift these sparks to their supernal root. This is done through the path of Torah and mitzvos, and in the case of sin, through the act of repentance, as this teaching of the Baal Shem Tov explains.
+I heard from my Master that the pleasure of sin comes from the sparks of the Primordial Kings that fell in the Shattering [of the Vessels] into the Bright Shell (*Kelipas Nogah*).¹
 
 footnotes:
-¹ The Zohar and Lurianic writings speak of a cataclysmic even at the early stages of the creation called the “Breaking of the Vessels,” or the “Death of the Eight Kings,” based upon the verse from Genesis 36:31: “These are the kings that reigned in the land of Edom, before there reigned any king over the children of Israel.” According to this teaching, the light that emanated from the G-dhead to fill the vessels of creation was too strong, and the eight lower Sefiros, from Da’at to Malchus, shattered and fell into the Kelipas Nogah
+¹ The Zohar and Lurianic writings speak of a cataclysmic even at the early stages of the creation called the “Breaking of the Vessels,” or the “Death of the Eight Kings,” based upon the verse from Genesis 36:31: “These are the kings that reigned in the land of Edom, before there reigned any king over the children of Israel.” According to this teaching, the light that emanated from the G-dhead to fill the vessels of creation was too strong, and the eight lower Sefiros, from Da’at to Malchus, shattered and fell into the Kelipas Nogah, a realm of creation that stands between the pure and the impure. (See Sefer HaTanya for a full discussion of this level of creation and our relationship to it.) These are the sparks of holiness that are enclothed in and enliven all elements of creation. They are the spiritual root of all physical pleasure, including the pleasure derived from sin. It is the role of human beings to uplift these sparks to their supernal root. This is done through the path of Torah and mitzvos, and in the case of sin, through the act of repentance, as this teaching of the Baal Shem Tov explains.
 
 
 ###### Ba'al Shem Tov, Nasso 3:1
@@ -14595,11 +14584,11 @@ footnotes:
 
 
 It is this very spark that causes a person to repent. For when he regrets his sins, he uplifts this spark to the Supernal World, as it is written: “who bears iniquity…” (Exodus 34:7).²
-*Tzafnah Paneach*, *Terumah*3, p. 90b³, p. 19b.
+*Tzafnah Paneach*, *Terumah*3, p. 90b³
 
 footnotes:
 ² That is, a person who repents literally bears, or lifts up, the sin that he committed and returns the spark of holiness to its source.
-³ The second paragraph in this translation is from Tzava’as HaRivash
+³ The second paragraph in this translation is from Tzava’as HaRivash, p. 19b.
 
 
 ###### Ba'al Shem Tov, Nasso 4:1
@@ -14638,12 +14627,12 @@ footnotes:
 
 
 **After I returned, I regretted, and after I was informed, I smote on my thigh…** (Jeremiah 31:18)
-Meaning to say, if I did *teshuva*, I was comforted,⁴, can mean either “I regretted” or “I was comforted.” for G‑d certainly accepts the *teshuva* of the repentant, and His right hand is outstretched to receive them. “And after I was informed…” – after I knew this – “I had doubts.”⁵ – is homonymous with the word “doubt” – *safek*. I feel into doubt as to whether my *teshuva* was accepted. “On my thigh” – for I saw that I still had “sins of the thigh.”⁶ That is, I had fallen into impurity.
+Meaning to say, if I did *teshuva*, I was comforted,⁴ for G‑d certainly accepts the *teshuva* of the repentant, and His right hand is outstretched to receive them. “And after I was informed…” – after I knew this – “I had doubts.”⁵ I feel into doubt as to whether my *teshuva* was accepted. “On my thigh” – for I saw that I still had “sins of the thigh.”⁶ That is, I had fallen into impurity.
 *Migdal Dovid*, *Hagohos*
 
 footnotes:
-⁴ The Hebrew word used here, nechamti
-⁵ The word “smite” – sofak
+⁴ The Hebrew word used here, nechamti, can mean either “I regretted” or “I was comforted.”
+⁵ The word “smite” – sofak – is homonymous with the word “doubt” – safek.
 ⁶ Sins of improper seminal emmission (i.e. from the male organ close to the thigh), that cause spiritual impurity.
 
 
@@ -14656,11 +14645,11 @@ footnotes:
 (רחמי האב אות ל"ב).
 
 
-The Baal Shem Tov once came to a certain town where the people showed him great honor. “You should know,” he told them, “when you honor someone, Heaven scrutinizes his deeds to see if he deserves it. It would seem, then, that you cause him evil by honoring him. However, if G‑d gives him wisdom, he will repent and examine his deeds as soon as he is honored.⁷5:5). See also Likutey Moharan I:15. So, actually, you help him by honoring him, since you cause him to repent.
+The Baal Shem Tov once came to a certain town where the people showed him great honor. “You should know,” he told them, “when you honor someone, Heaven scrutinizes his deeds to see if he deserves it. It would seem, then, that you cause him evil by honoring him. However, if G‑d gives him wisdom, he will repent and examine his deeds as soon as he is honored.⁷ So, actually, you help him by honoring him, since you cause him to repent.
 *Rachamei Ha’Av* 32
 
 footnotes:
-⁷ As the Midrash says: “When judgement is passed below, there is no judgement Above. And when there is no judgement below, judgement is passed Above” (Devorim Rabbah
+⁷ As the Midrash says: “When judgement is passed below, there is no judgement Above. And when there is no judgement below, judgement is passed Above” (Devorim Rabbah 5:5). See also Likutey Moharan I:15.
 
 
 ###### Ba'al Shem Tov, Nasso 8:1
@@ -14683,12 +14672,12 @@ footnotes:
 (צפנת פענח דק"ד ע"ד, בן פורת יוסף ד"ס ע"ג).
 
 
-If a person does not know how to chose the right path, let him go to Torah scholars, who are “physicians of souls,” as Maimonides writes.⁸, *De’os* 2:1. This explains the verse: “If any man’s wife strays” – “wife” means the body and physicality. If one’s physicality causes one to stray from the straight path, so that he does not know the way to chose, then: “the man shall bring his wife to the priest.” These are the Torah scholars, the physicians of souls. “And the priest shall take holy water” – that is, words of Torah. “In a earthen bowl” – clothed in parables and pleasant language, to admonish and heal him, as he best understands it.
+If a person does not know how to chose the right path, let him go to Torah scholars, who are “physicians of souls,” as Maimonides writes.⁸ This explains the verse: “If any man’s wife strays” – “wife” means the body and physicality. If one’s physicality causes one to stray from the straight path, so that he does not know the way to chose, then: “the man shall bring his wife to the priest.” These are the Torah scholars, the physicians of souls. “And the priest shall take holy water” – that is, words of Torah. “In a earthen bowl” – clothed in parables and pleasant language, to admonish and heal him, as he best understands it.
 However, if the scholar becomes proud, his words will go unheeded. Therefore, “he shall take … from the dirt of the Tabernacle floor” – that is, the priest should learn the trait of humility, to be like the dirt on the floor of the Tabernacle, and put it in the water of the Torah and his words of admonition.
 *Tzafnah Paneach*, p. 104d
 
 footnotes:
-⁸ Mishnah Torah
+⁸ Mishnah Torah, De’os 2:1.
 
 
 ###### Ba'al Shem Tov, Nasso 9:1
@@ -14701,12 +14690,12 @@ footnotes:
 
 
 **And God spoke to Moses, saying: Speak to Aaron and his sons, saying: Like this you shall bless the children of Israel. Say to them: “May God bless you and keep watch over you. May God shine His face upon you and be gracious to you. May God lift His countenance to you, and grant you peace.”** (ibid. 6:22-26).
-Rabbi Shimon ben Chalafta said: G‑d found no other vessel to hold blessing than peace, as it says: “G‑d will give strength to His people; G‑d will bless His people with peace” (Psalms 29:11).⁹*tzin* 3:12.
+Rabbi Shimon ben Chalafta said: G‑d found no other vessel to hold blessing than peace, as it says: “G‑d will give strength to His people; G‑d will bless His people with peace” (Psalms 29:11).⁹
 Peace is the vessel and blessing is its content. For if the windows of a house are wide open, what good is wealth. Thieves will steal in by day, and burglers by night. However, when there is peace and one is protected from thieves, then “wealth protects its owner” (Ecclesiastes 5:12). For the main thing is peace. It is the vessel through which blessing and wealth are contained.
 *Sifsei Tzadikim*, *Emor*
 
 footnotes:
-⁹ Mishnayos, Uk
+⁹ Mishnayos, Uktzin 3:12.
 
 
 ###### Ba'al Shem Tov, Nasso 9:2
@@ -14741,18 +14730,17 @@ footnotes:
 
 
 **And G‑d spoke to Moses, saying . . . this is the work of the Menorah, beaten work of gold; until its base, and until its flowers, it was beaten work; according to the pattern which G‑d had shown Moses, so he made the Menorah.** (Numbers 8:1,4)
-The Holy One showed him [the Menorah] with His finger, because Moses had difficulty understanding [its construction]. Thus, it is written “*This* is the work of the Menorah...”¹ – as referring to something visible, that one could point to. See Rashi on Exodus 12:2, ibid. 15:2, I Samuel 14:1.
+The Holy One showed him [the Menorah] with His finger, because Moses had difficulty understanding [its construction]. Thus, it is written “*This* is the work of the Menorah...”¹
 Why did Moses have a harder time understanding the construction of the Menorah than of the other vessels of the Tabernacle? Furthermore, G‑d knows what is in a person’s heart. Since he knew that Moses would not be able to understand with words, but only by seeing, why did He tell him in the first place? Why didn’t He just show him the completed Menorah at the outset? Rather, the matter is as follows.
-The construction of the Tabernacle paralleled the creation of the world, as the Sages said: “Betzalel knew how to combine the letters through which heaven and earth were made.”² 55a. Betzalel was the architect and executor of the Tabernacle (Exodus 31).
-According to classic mystical texts, such as the *Sefer Yetzirah*, the Hebrew are letters the underlying components of creation. Through the infinite combination of these letters the universe came into existence. See *Sha’ar HaYichud ve’haEmunah*, chap. 1, by R. Shneur Zalman of Liadi (printed in *Sefer HaTanya*). This implies by this is that they needed to know the letter combinations of the creation in order to construct the Tabernacle.
-Now, there are Ten Utterances in the work of creation,³ for the word *Bereishis* – “In the beginning” – is also an Utterance, as our Sages have said.⁴ 21b. But why does it not say: “And He said…” as in the other instances?⁵ The answer is that it was a Supernal Utterance that was not revealed. For to G‑d, each Utterance is an outflow from Him that is revealed to the creation – similar to a person whose words reveal his innermost thoughts to others. However, the work of the Menorah corresponded to the first Utterance of creation, in which [the words] “And He said” were unstated, for it is not revealed to creation. Therefore, Moses had difficulty understanding a verbal description of the Menorah’s construction. Because, the Creator wanted Moses to realize the correspondence between the Menorah and the first Utterance, in which the words “And He said” were not explicitly stated, being unrevealed to creation. Therefore, G-d explained it to him in words, which he did not understand. Then Moses realized that it corresponded to the first the Utterance of creation.
+The construction of the Tabernacle paralleled the creation of the world, as the Sages said: “Betzalel knew how to combine the letters through which heaven and earth were made.”² This implies by this is that they needed to know the letter combinations of the creation in order to construct the Tabernacle.
+Now, there are Ten Utterances in the work of creation,³ for the word *Bereishis* – “In the beginning” – is also an Utterance, as our Sages have said.⁴ But why does it not say: “And He said…” as in the other instances?⁵ The answer is that it was a Supernal Utterance that was not revealed. For to G‑d, each Utterance is an outflow from Him that is revealed to the creation – similar to a person whose words reveal his innermost thoughts to others. However, the work of the Menorah corresponded to the first Utterance of creation, in which [the words] “And He said” were unstated, for it is not revealed to creation. Therefore, Moses had difficulty understanding a verbal description of the Menorah’s construction. Because, the Creator wanted Moses to realize the correspondence between the Menorah and the first Utterance, in which the words “And He said” were not explicitly stated, being unrevealed to creation. Therefore, G-d explained it to him in words, which he did not understand. Then Moses realized that it corresponded to the first the Utterance of creation.
 *Bnei Yissaschar,*in the name of the disciples of the Baal Shem Tov*, Chodesh Kislev-Teves*4:49
 
 footnotes:
-¹ Throughout his commentary on the Torah, Rashi consistently explains the word “this” – zeh
-² Berachos
+¹ Throughout his commentary on the Torah, Rashi consistently explains the word “this” – zeh – as referring to something visible, that one could point to. See Rashi on Exodus 12:2, ibid. 15:2, I Samuel 14:1.
+² Berachos 55a. Betzalel was the architect and executor of the Tabernacle (Exodus 31). According to classic mystical texts, such as the Sefer Yetzirah, the Hebrew are letters the underlying components of creation. Through the infinite combination of these letters the universe came into existence. See Sha’ar HaYichud ve’haEmunah, chap. 1, by R. Shneur Zalman of Liadi (printed in Sefer HaTanya).
 ³ According to tradition, G‑d said, “Let there be...” ten times in the story of creation. However, only nine such statements can be found in the verses.
-⁴ Megilah
+⁴ Megilah 21b.
 ⁵ I.e. “And G‑d said, Let there be a beginning!”
 
 
@@ -14806,12 +14794,11 @@ footnotes:
 
 
 **And the name of that place was called Kivrot-Hata’avah, because there they buried the people that lusted.** (Ibid. 11:34)
-I heard from my grandfather (the Baal Shem Tov) in the name of the *sefer Bris Menucha*, that Kivrot-Hata’avah is the aspect of Wisdom (*Chochma*), because there they buried the people that lusted – meaning, when a person attains the attribute of Wisdom, all of his desires are annulled due to his great attachment to G‑d.⁶, *loc. cit.*, explains that the location Kivrot-Hata’avah had the power to annul the physical desires of the Israelites, had they camped there with the proper intentions. However, when they behaved improperly, failing to attach themselves to its inner nature of that place, its spiritual potential turned against them, and they died in a plague, as the verses relate.
-See also *Sichos HaRan*, chap. 51, by Rabbi Nachman of Breslov: “Even a single point of intelligence can stand up to the entire world and its desires. And in every place it is possible to be close to G‑d.”
+I heard from my grandfather (the Baal Shem Tov) in the name of the *sefer Bris Menucha*, that Kivrot-Hata’avah is the aspect of Wisdom (*Chochma*), because there they buried the people that lusted – meaning, when a person attains the attribute of Wisdom, all of his desires are annulled due to his great attachment to G‑d.⁶
 *Degel Machane Ephraim, Masai*
 
 footnotes:
-⁶ The Degel Machane Ephraim
+⁶ The Degel Machane Ephraim, loc. cit., explains that the location Kivrot-Hata’avah had the power to annul the physical desires of the Israelites, had they camped there with the proper intentions. However, when they behaved improperly, failing to attach themselves to its inner nature of that place, its spiritual potential turned against them, and they died in a plague, as the verses relate. See also Sichos HaRan, chap. 51, by Rabbi Nachman of Breslov: “Even a single point of intelligence can stand up to the entire world and its desires. And in every place it is possible to be close to G‑d.”
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 9:1
@@ -14824,12 +14811,12 @@ footnotes:
 
 
 **Now the man Moses was very humble, more so than any man on the face of the earth.** (Numbers 12:3)
-There are two levels. The first is when a person’s thoughts are completely divorced from the physical realm. They remain transcendent, even when the person thinks about mundane matters. The second level is not so removed from physicality. This is the meaning of: “Moses, Moses – without a separation. Jacob, Jacob – with a separation”¹ 3:138a. Both in Genesis 22:11, where G‑d calls “Abraham, Abraham” and Genesis 46:2, where He calls “Jacob, Jacob,” the oral tradition inserts a pause between the reading of the two names, indicated by the cantillation mark ׀. However, no pause is found in Exodus 3:4, where G‑d calls, “Moses Moses.” Because there is Moses above and Moses below; a Jacob above and Jacob below. There is no separation in Moses’ case because he was always one, whether above or below. He was always above and removed from physicality.
+There are two levels. The first is when a person’s thoughts are completely divorced from the physical realm. They remain transcendent, even when the person thinks about mundane matters. The second level is not so removed from physicality. This is the meaning of: “Moses, Moses – without a separation. Jacob, Jacob – with a separation”¹ Because there is Moses above and Moses below; a Jacob above and Jacob below. There is no separation in Moses’ case because he was always one, whether above or below. He was always above and removed from physicality.
 Nevertheless, he remained humble even when involved with transcendent things – “more so than any man on the face of the earth.” That is, even more than a man whose thoughts are completely below, “on the face of the earth.” Moses thought of himself as lower than even him.
 *Likutim Yikarim*
 
 footnotes:
-¹ Zohar
+¹ Zohar 3:138a. Both in Genesis 22:11, where G‑d calls “Abraham, Abraham” and Genesis 46:2, where He calls “Jacob, Jacob,” the oral tradition inserts a pause between the reading of the two names, indicated by the cantillation mark ׀. However, no pause is found in Exodus 3:4, where G‑d calls, “Moses Moses.”
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 10:1
@@ -14845,11 +14832,11 @@ footnotes:
 If her father had been angry at her, would she not be embarrassed seven days? All the more so, the Divine Presence, [let her be ashamed] for fourteen days. However, it is sufficient for the derived law to be the same as the source law. Therefore, despite My anger, let her be quarantined for seven days.
 Rashi
 What did the Holy One means “all the more so, the Divine Presence?” Why did He respond with this hermeneutical principle?
-The answer is that the first of the thirteen principles of Torah interpretation²” – “all the more so”; i.e. we learn from a lesser principle to a greater one. In this case, since Miriam would have been embarrassed for seven days had her father been angry with her, all the more so she should be embarrassed in the face of G‑d’s angry. is the *kal v’chomer*, which corresponds to the quality “E-l.”³ Moses said: “E-l, please heal her!” (ibid. 12:13). Thus G‑d answered with the trait of *kal v’chomer*.
+The answer is that the first of the thirteen principles of Torah interpretation² is the *kal v’chomer*, which corresponds to the quality “E-l.”³ Moses said: “E-l, please heal her!” (ibid. 12:13). Thus G‑d answered with the trait of *kal v’chomer*.
 *Kisvei Kodesh*, p. 26a
 
 footnotes:
-² There are a numerous hermeneutical principles used in Torah interpretation. The most well-known are the Thirteen Hermeneutical Principles of Rabbi Ishmael (found in every prayer book, at the end of the sacrificial section). The first principle is “kal v’chomer
+² There are a numerous hermeneutical principles used in Torah interpretation. The most well-known are the Thirteen Hermeneutical Principles of Rabbi Ishmael (found in every prayer book, at the end of the sacrificial section). The first principle is “kal v’chomer” – “all the more so”; i.e. we learn from a lesser principle to a greater one. In this case, since Miriam would have been embarrassed for seven days had her father been angry with her, all the more so she should be embarrassed in the face of G‑d’s angry.
 ³ The prophet Micah mentions thirteen attributes of Divine Compassion: “Who is a G‑d like You, that pardons iniquity, and passes by the transgression of the remnant of His heritage? He does not retains His anger for ever, because He delights in mercy” (Micah 7:18). The first is attribute is G‑d’s Name itself, “E-l.” According to Kabbalah, these traits correspond to the Thirteen Hermeneutical Principles of Rabbi Ishmael.
 
 
@@ -14877,18 +14864,18 @@ footnotes:
 
 
 **And they went up into the south, and they came to Hebron.** (Numbers 13:22)
-Caleb went there alone and prostrated himself on the graves of the forefathers, that he not be persuaded by his fellow spies to participate in their scheme.¹based upon *Sotah* 34b.
-When a person in a later generation studies and repeats the words of a Tanna² or other early Sage, whose life and intellect³ – literally “Minds” or “Intelligences.” are those very words, he puts his own his own life and intellect into theirs. This is called “the joining of spirit to spirit.”⁴. See Zohar 2:124b. For through this, he enlivens that Sage and his words. Thus it says: “His lips move in the grave.”⁵ 97a: “Rabbi Yochanan said in the name of Rabbi Shimon bar Yochai, ‘Whenever the words of a [deceased] Torah scholar are quoted in this world, his lips move in the grave.”
+Caleb went there alone and prostrated himself on the graves of the forefathers, that he not be persuaded by his fellow spies to participate in their scheme.¹
+When a person in a later generation studies and repeats the words of a Tanna² or other early Sage, whose life and intellect³ are those very words, he puts his own his own life and intellect into theirs. This is called “the joining of spirit to spirit.”⁴ For through this, he enlivens that Sage and his words. Thus it says: “His lips move in the grave.”⁵
 This may be a form of prostration on the graves of Tzaddikim,⁶ for the life-force of the Tzaddik is buried and hidden in his words, and the one who studies them, by investing them with his own life and intellect, enlivens the consciousness of that Tzaddik. This is called "the joining of spirit to spirit.”
 *Me’or Einayim, Likutey Mesechta Shabbat*
 
 footnotes:
-¹ Rashi loc. cit.,
+¹ Rashi loc. cit., based upon Sotah 34b.
 ² First and second century Sages of the Mishnah.
-³ Mochin
-⁴ Itdabkut Rucha b’Rucha
-⁵ Yevamos
-⁶ The practice of prostration on the graves of Tzaddikim is discussed in the Talmud and Midrashim, and attributed it to the earliest generations of Jewish people, as in the Midrashic statement above. The supplicant may either beseech G-d to answer his prayers in the merit of the deceased Tzaddik, or he may request the Tzaddik to petition G-d on his behalf.Kabbalistically, if accompanied by the proper mystical intentions, the act of prostration can create a union of spirits between the supplicant and the deceased, for part of the Tzaddik’s soul always remains attached to his body. This can bring the supplicant to higher states of consciousness. This practice was followed by the great Kabbalists of 16th Century Tzefat, in Israel.
+³ Mochin – literally “Minds” or “Intelligences.”
+⁴ Itdabkut Rucha b’Rucha. See Zohar 2:124b.
+⁵ Yevamos 97a: “Rabbi Yochanan said in the name of Rabbi Shimon bar Yochai, ‘Whenever the words of a [deceased] Torah scholar are quoted in this world, his lips move in the grave.”
+⁶ The practice of prostration on the graves of Tzaddikim is discussed in the Talmud and Midrashim, and attributed it to the earliest generations of Jewish people, as in the Midrashic statement above. The supplicant may either beseech G-d to answer his prayers in the merit of the deceased Tzaddik, or he may request the Tzaddik to petition G-d on his behalf. Kabbalistically, if accompanied by the proper mystical intentions, the act of prostration can create a union of spirits between the supplicant and the deceased, for part of the Tzaddik’s soul always remains attached to his body. This can bring the supplicant to higher states of consciousness. This practice was followed by the great Kabbalists of 16th Century Tzefat, in Israel.
 
 
 ###### Ba'al Shem Tov, Sh'lach 2:1
@@ -14901,11 +14888,11 @@ footnotes:
 
 
 **But Joshua the son of Nun and Caleb the son of Jephunneh lived from those men that went to spy out the land.** (Ibid. 14:38)
-[A Tzaddik] should join his life-force to the life-force of the wicked. But if the wicked refuse to attach themselves to him, then their life-force remains with the Tzaddik.⁷ *Da'as Moshe* (*parashas Noach*) explains this as follows: The Talmud states that G-d created a world of opposites, based upon the verse: “G-d made one thing against another” (Ecclesiastes 7:14). Every Tzaddik has a wicked person opposite him, and both have two portions – in heaven and in hell. If the Tzaddik is worthy, he will receive his own portion in the World to Come and the portion of his wicked protagonist. If he is undeserving it, he will receive his own portion in hell, and that of the wicked. According to the Baal Shem Tov, this principle applies to this world as well. The Magid of Mezritch explained that this occurs when the Tzaddik admonishes the wicked. The Tzaddik’s words are the aspect of the Sefirah of *Malchus*, and the listener’s ears correspond to the World of Hearing, *Binah* – which is higher than *Malchus*. When the listener does not heed the words of the Tzaddik, then the Tzaddik regains his own words, as well as the aspect of the listener. This is what is written: “But Joshua . . . lived from those men that went to spy out the land.”⁸
+[A Tzaddik] should join his life-force to the life-force of the wicked. But if the wicked refuse to attach themselves to him, then their life-force remains with the Tzaddik.⁷ This is what is written: “But Joshua . . . lived from those men that went to spy out the land.”⁸
 *Ben Poras Yosef, Vayetze*
 
 footnotes:
-⁷ The sefer
+⁷ The sefer Da'as Moshe (parashas Noach) explains this as follows: The Talmud states that G-d created a world of opposites, based upon the verse: “G-d made one thing against another” (Ecclesiastes 7:14). Every Tzaddik has a wicked person opposite him, and both have two portions – in heaven and in hell. If the Tzaddik is worthy, he will receive his own portion in the World to Come and the portion of his wicked protagonist. If he is undeserving it, he will receive his own portion in hell, and that of the wicked. According to the Baal Shem Tov, this principle applies to this world as well. The Magid of Mezritch explained that this occurs when the Tzaddik admonishes the wicked. The Tzaddik’s words are the aspect of the Sefirah of Malchus, and the listener’s ears correspond to the World of Hearing, Binah – which is higher than Malchus. When the listener does not heed the words of the Tzaddik, then the Tzaddik regains his own words, as well as the aspect of the listener.
 ⁸ That is, his own life force was added to from those of the other spies.
 
 
@@ -14926,12 +14913,12 @@ footnotes:
 (מדרש פינחס ד"ל ע"א אות י"ג).
 
 
-Regarding the knots that people make at the end of their *tzitzis*,¹² Rabbi Pinchas of Koretz said in the name of the Baal Shem Tov that one should not tie them on the same day as he ties his *tzitzis*; rather, he should wait until the next day. This takes into account the opinion of the Magen Avraham,¹³, *Orach Chayim*11:23. so that it does not look like you are adding extra knots.
+Regarding the knots that people make at the end of their *tzitzis*,¹² Rabbi Pinchas of Koretz said in the name of the Baal Shem Tov that one should not tie them on the same day as he ties his *tzitzis*; rather, he should wait until the next day. This takes into account the opinion of the Magen Avraham,¹³ so that it does not look like you are adding extra knots.
 *Midrash Pinchas*, p. 30a
 
 footnotes:
 ¹² To keep them from unraveling.
-¹³ Shulchan Aruch
+¹³ Shulchan Aruch, Orach Chayim 11:23.
 
 
 ###### Ba'al Shem Tov, Sh'lach 5:1
@@ -14956,12 +14943,12 @@ My father told me that the *tzitzis* of the Baal Shem Tov were alive, and that t
 (צוואת הריב"ש ד"ג ע"ב).
 
 
-When you wrap yourself in your tallis, you should see the *techeles*.¹⁴. Today, we have lost the tradition as to how to how to manufacture the necessary dye. That is, you should be overwhelmed with awe of G-d.¹⁵43b, in which the blue of the *tzitzis* is meant to remind one of the ocean, the ocean of the sky, and the sky of the Throne of Glory. Thus, looking at the *techeles* can engender awe of G-d.
+When you wrap yourself in your tallis, you should see the *techeles*.¹⁴ That is, you should be overwhelmed with awe of G-d.¹⁵
 *Tzava’as HaRivash*, p. 3b
 
 footnotes:
-¹⁴ The blue thread of the tzitzis
-¹⁵ See Menachos
+¹⁴ The blue thread of the tzitzis. Today, we have lost the tradition as to how to how to manufacture the necessary dye.
+¹⁵ See Menachos 43b, in which the blue of the tzitzis is meant to remind one of the ocean, the ocean of the sky, and the sky of the Throne of Glory. Thus, looking at the techeles can engender awe of G-d.
 
 
 ###### Ba'al Shem Tov, Sh'lach 6:2
@@ -14988,20 +14975,20 @@ footnotes:
 
 
 **And when Moses heard it, he fell upon his face.** (Numbers 16:4)
-What did he hear? Rabbi Shmuel bar Nachmani said in the name of Rabbi Yonatan, he heard that they suspected him of adultery.¹ 110a.
-I heard from my grandfather (the Baal Shem Tov) an explanation of the Talmud's statement: “Your rabbi, Moses, was either a thief or a swindler,”² 5a. According to the tally of the silver donated toward the building of the Tabernacle (Exodus 38), it seems that only half the amount collected was actually used. Moses was suspected of theft, until it became known that the weight-unit used in building the Tabernacle was double that used in the tally of the donations. and of the verse: “And it came to pass, when Moses went out to the Tent, that all the people rose up and stood, every man at his tent door, and looked after Moses” (Exodus 33:8).³ 27: “Rabbi Yitzchok interpreted this disparagingly. They looked after him and said, ‘Look at that neck! Look at those thighs! It is because of our food and drink that he is consuming!’” And especially, that they suspected him of adultery.
+What did he hear? Rabbi Shmuel bar Nachmani said in the name of Rabbi Yonatan, he heard that they suspected him of adultery.¹
+I heard from my grandfather (the Baal Shem Tov) an explanation of the Talmud's statement: “Your rabbi, Moses, was either a thief or a swindler,”² and of the verse: “And it came to pass, when Moses went out to the Tent, that all the people rose up and stood, every man at his tent door, and looked after Moses” (Exodus 33:8).³ And especially, that they suspected him of adultery.
 He explained it as follows. Moses was born [with the inclination] to be totally wicked, with every possible vice. However, he transformed and broke all of these bad character traits, and worked to acquire only good ones.
-This is all that [the Baal Shem Tov] said, yet his holy words can be explained as follows. It is known from the mystical intentions of the incense offering that the letters *mem hey shin,⁴* when spelled out in full, have the numerical value of *ma’ves* – death. [But when] they are rectified⁵ they become *ha’emes* – “the truth.”⁶, מות and *ha’emes*, האמת. Moses embodied both aspects – goodness, which is the truth, and complete evil, which is death. However, the people did not grasp or perceive the truth. They saw only his aspect of evil; that is, the letter combination alluded to in his name that spelled out death. This is why “they looked after Moses.” They looked only at the aspect of his backside,⁷) to describe states of revelation and concealment. Perceiving the “Back” means grasping only the external aspect of a situation, not its internal nature. The people saw only Moses’ potential for evil, but not how he had transformed it and overcome it. and thus they suspected him of adultery, for he was indeed born with all the worse character traits.
+This is all that [the Baal Shem Tov] said, yet his holy words can be explained as follows. It is known from the mystical intentions of the incense offering that the letters *mem hey shin,⁴* when spelled out in full, have the numerical value of *ma’ves* – death. [But when] they are rectified⁵ they become *ha’emes* – “the truth.”⁶ Moses embodied both aspects – goodness, which is the truth, and complete evil, which is death. However, the people did not grasp or perceive the truth. They saw only his aspect of evil; that is, the letter combination alluded to in his name that spelled out death. This is why “they looked after Moses.” They looked only at the aspect of his backside,⁷ and thus they suspected him of adultery, for he was indeed born with all the worse character traits.
 *Degel Machane Ephraim*, *Ki Sisa*
 
 footnotes:
-¹ Sanhedrin
-² Bechoros
-³ Midrash Tanchuma, Ki Sisa
+¹ Sanhedrin 110a.
+² Bechoros 5a. According to the tally of the silver donated toward the building of the Tabernacle (Exodus 38), it seems that only half the amount collected was actually used. Moses was suspected of theft, until it became known that the weight-unit used in building the Tabernacle was double that used in the tally of the donations.
+³ Midrash Tanchuma, Ki Sisa 27: “Rabbi Yitzchok interpreted this disparagingly. They looked after him and said, ‘Look at that neck! Look at those thighs! It is because of our food and drink that he is consuming!’”
 ⁴ One of the Divine Names that comprise the seventy-two letter Name of G-d. When arranged differently, they spell out the name Moshe (Moses) – מה"ש, משה.
 ⁵ Literally, “sweetened,” a Kabbalistic term for the amelioration of the Strict Judgments.
-⁶ The name Moshe, when spelled out in full, מם הא שין, has the numerical value of 446, the same as the words ma’ves
-⁷ Kabbalistic texts often use the terms “Face” and “Back” (Panim, Achor
+⁶ The name Moshe, when spelled out in full, מם הא שין, has the numerical value of 446, the same as the words ma’ves, מות and ha’emes, האמת.
+⁷ Kabbalistic texts often use the terms “Face” and “Back” (Panim, Achor) to describe states of revelation and concealment. Perceiving the “Back” means grasping only the external aspect of a situation, not its internal nature. The people saw only Moses’ potential for evil, but not how he had transformed it and overcome it.
 
 
 ###### Ba'al Shem Tov, Korach 2:1
@@ -15076,12 +15063,12 @@ This applies only when the accusations are not from one’s enemies; whereas the
 
 
 Whatever Balaam and the mixed multitude did, they accused Moses of doing, such as adultery, although it was due to their own wickedness. Still, theirs was not a complete lie, for Balaam and the mixed multitude were sparks of Moses’ soul, and so whatever they did, he was accused of doing.
-Yet there is nothing else in creation other than G‑d: “the humiliation of those whom You scorn has fallen upon me” (Psalms 79:12).³ Moses and other Tzaddikim strive to the repair the world and rectify everything, for “everything is prepared for the banquet.”⁴3:16.
+Yet there is nothing else in creation other than G‑d: “the humiliation of those whom You scorn has fallen upon me” (Psalms 79:12).³ Moses and other Tzaddikim strive to the repair the world and rectify everything, for “everything is prepared for the banquet.”⁴
 *Ibid.* *Nesiv HaYichud*, 6:5
 
 footnotes:
 ³ Meaning to say, the Tzaddik understands that if he is being accused of a sin, it is G-d who is accusing him through the sinner. He takes the words to heart, and through his repentance, seeks to repair both himself and those who accuse him.
-⁴ Pirkei Avos
+⁴ Pirkei Avos 3:16.
 
 
 ###### Ba'al Shem Tov, Korach 6:1
@@ -15118,11 +15105,11 @@ footnotes:
 (בארות המים בליקוטים).
 
 
-The plant *rota* protects a person from the plague.⁸, *Tikun HaMagefa*, ch. 1. This is because the word “*rota*” has the numerical value of 216 (רי”ו), which is related to the 72 letter Name of G‑d,⁹ and is an acronym for the words: “Heal us, G‑d, and we shall be healed.”¹⁰
+The plant *rota* protects a person from the plague.⁸ This is because the word “*rota*” has the numerical value of 216 (רי”ו), which is related to the 72 letter Name of G‑d,⁹ and is an acronym for the words: “Heal us, G‑d, and we shall be healed.”¹⁰
 *Be’rot HaMayim*, *Likutim*
 
 footnotes:
-⁸ See Mishnas Chasidim
+⁸ See Mishnas Chasidim, Tikun HaMagefa, ch. 1.
 ⁹ I.e. 3 times 72 equals 216.
 ¹⁰ From the daily Amidah prayer.
 
@@ -15162,13 +15149,13 @@ All the commandments are eternal in the mind. Although, in practice they require
 
 
 The Baal Shem Tov answered that this pertains to the ego. Because if a person acts wrongly and is far from G‑d, the beginning of his reform depends upon the ego, and [actions that are] not for the sake of heaven.¹ For instance, in order to show off, or to merit the World to Come. For this too is a hidden type of egotism, in that he thinks it fitting for G‑d to reward him for his deeds. He imagines that he has done something for G‑d, when really, without G‑d’s influence in our lives, what are we? How can we possibly receive reward?
-However, it is impossible to realize this at first, and the person would remain in the “externalities,”² – i.e. trapped in a superficial relationship with life, and far from G‑d. G‑d forbid. Therefore, it is permitted for him to use pride, ostentation and self-centered actions, for “amidst selfish reasons, one comes to selflessness.”³ 50b. The Talmud speaks about a person who studies Torah in order to be honored with the title “Rabbi.” Even though his motivation is self-serving, the very act of studying Torah will purify him and bring him to a level of selflessness in his studies.
+However, it is impossible to realize this at first, and the person would remain in the “externalities,”² G‑d forbid. Therefore, it is permitted for him to use pride, ostentation and self-centered actions, for “amidst selfish reasons, one comes to selflessness.”³
 On the other hand, selfless worship must be pure and clean from all traces of ego, which will ruin the action. Ego, then, purifies the impure that are distant from G‑d, and defiles the pure that are already close to Him, for if become prideful, they are despised by G‑d.
 
 footnotes:
 ¹ I.e. not with selfless intent.
-² In the chitzoniyut
-³ Pesachim
+² In the chitzoniyut – i.e. trapped in a superficial relationship with life, and far from G‑d.
+³ Pesachim 50b. The Talmud speaks about a person who studies Torah in order to be honored with the title “Rabbi.” Even though his motivation is self-serving, the very act of studying Torah will purify him and bring him to a level of selflessness in his studies.
 
 
 ###### Ba'al Shem Tov, Chukat 1:3
@@ -15180,13 +15167,13 @@ footnotes:
 
 
 This applies even to Tzaddikim, who are already pure. They, too, must always follow this path, that requires both pride and humility to draw close to G‑d. Because before a person wants to come close to G‑d through the performance of an important mitzvah, or Torah study, or prayer, he is still far-off. Compared to the degree of closeness he will attain through this deed, he is, in a sense, still impure. It is impossible for him to come close to G‑d without his ego.
-For just as there is Smallness and Largeness in holiness, so do they exist on the side of evil,⁴ – the “Other Side,” referring to the forces in creation that appear opposite the Divine will. G‑d forbid. Smallness in the *Sitra Achra* occurs when the evil inclination tells us, “You are not fit to perform such an important mitzvah or act of worship as this.” Then, one must become proud in the way of G‑d.⁵ This is as our Sages said: “Why was Adam created alone, so that a [each] person should say, ‘The world depends upon me.’”⁶ 37a. Lacking this attitude, his evil inclination will tell him that he is unfit to approach G‑d through his action. Thus, he must use his very ego to come close to G‑d, for this is really humility, as we explained. It only seems like pride compared to the evil inclination, who seeks to deceive him into thinking that it is a mitzvah to be lowly.
+For just as there is Smallness and Largeness in holiness, so do they exist on the side of evil,⁴ G‑d forbid. Smallness in the *Sitra Achra* occurs when the evil inclination tells us, “You are not fit to perform such an important mitzvah or act of worship as this.” Then, one must become proud in the way of G‑d.⁵ This is as our Sages said: “Why was Adam created alone, so that a [each] person should say, ‘The world depends upon me.’”⁶ Lacking this attitude, his evil inclination will tell him that he is unfit to approach G‑d through his action. Thus, he must use his very ego to come close to G‑d, for this is really humility, as we explained. It only seems like pride compared to the evil inclination, who seeks to deceive him into thinking that it is a mitzvah to be lowly.
 Thus, he pride purifies him and allow him to draw close to G‑d through Torah study, prayer, or the commandments. However, afterward, when he is actually involved in the act, he must be on guard to all forms of pride. He must humble himself before G‑d and others. This is holy Smallness – not thinking that he is better than anyone else because they do not do this deed. It turns out that feeling egotistical during the actual performance of the mitzvah, when a person is called pure, actually makes him impure, G‑d forbid.
 
 footnotes:
-⁴ The Sitra Achra
+⁴ The Sitra Achra – the “Other Side,” referring to the forces in creation that appear opposite the Divine will.
 ⁵ Based upon II Chronicles 17:6: “And [Jehoshaphat’s] heart was lifted up in the ways of the L‑rd; and furthermore he took away the high places and the Asherim out of Judah.”
-⁶ Sanhedrin
+⁶ Sanhedrin 37a.
 
 
 ###### Ba'al Shem Tov, Chukat 1:4
@@ -15198,15 +15185,15 @@ footnotes:
 (כתר שם טוב ח"ב די"ח ע"א).
 
 
-Now, pride is called a Heifer, for it increases and enlarges a person’s mind.⁷, is related to the word *Pore’ah*, “to be fruitful” – translated here as “to increase.” It is also red, from the side of the “shells.”⁸ – the impure shells that block the perception of G‑d. Therefore, one must throw into the pyre of the Heifer cedar wood, hyssop and crimson [wool], as the Talmud says: “One who is as proud as a cedar should lower himself like a hyssop.”⁹ 3. And Maimonidies decided that the rod of cedar wood must be a hands breath long.¹⁰, 11:1. That is, the power and the greatness that a person uses to perform the mitzvah has to be precisely measured to a hands breath, and immediately afterward, he must lower himself like a hyssop.
+Now, pride is called a Heifer, for it increases and enlarges a person’s mind.⁷ It is also red, from the side of the “shells.”⁸ Therefore, one must throw into the pyre of the Heifer cedar wood, hyssop and crimson [wool], as the Talmud says: “One who is as proud as a cedar should lower himself like a hyssop.”⁹ And Maimonidies decided that the rod of cedar wood must be a hands breath long.¹⁰ That is, the power and the greatness that a person uses to perform the mitzvah has to be precisely measured to a hands breath, and immediately afterward, he must lower himself like a hyssop.
 This is called the Red Heifer that purifies the impure, and makes impure the pure.
 *Kesser Shem Tov*, part 2, p. 18a
 
 footnotes:
-⁷ The Hebrew word for “Heifer,” Parah
-⁸ The color red is usually associates with forces of negativity, such as blood, or the Sefirah of Gevurah. Here, it represents the kelipot
-⁹ Midrash Tanchuma, Metzora
-¹⁰ Mishnah Torah, Hilchos Metzorah
+⁷ The Hebrew word for “Heifer,” Parah, is related to the word Pore’ah, “to be fruitful” – translated here as “to increase.”
+⁸ The color red is usually associates with forces of negativity, such as blood, or the Sefirah of Gevurah. Here, it represents the kelipot – the impure shells that block the perception of G‑d.
+⁹ Midrash Tanchuma, Metzora 3.
+¹⁰ Mishnah Torah, Hilchos Metzorah, 11:1.
 
 
 ###### Ba'al Shem Tov, Chukat 2:1
@@ -15218,13 +15205,13 @@ footnotes:
 (תוי"י ריש פ' אמור דק"י ע"א).
 
 
-There are two types of rebuke, one for Torah scholars and the other for the masses. Each must be addressed according to his particular nature and spiritual level, as the Zohar says on the verse: “‘Thus shall you say to the house of Jacob, and tell the children of Israel” (Exodus 19:3).¹ Scholars must be cautioned not to have the slightest ulterior motive [when serving G‑d], whereas for the masses, this would be permitted, as the Sages said: “A person should always study Torah even with ulterior motives, for this will bring him to study it for selfless motives.”² 50b.
+There are two types of rebuke, one for Torah scholars and the other for the masses. Each must be addressed according to his particular nature and spiritual level, as the Zohar says on the verse: “‘Thus shall you say to the house of Jacob, and tell the children of Israel” (Exodus 19:3).¹ Scholars must be cautioned not to have the slightest ulterior motive [when serving G‑d], whereas for the masses, this would be permitted, as the Sages said: “A person should always study Torah even with ulterior motives, for this will bring him to study it for selfless motives.”²
 I heard from Rabbi Menachem Mendel that this is the meaning of the Red Heifer, which made the pure impure, and the impure pure.
 *Toldos Yaakov Yosef*, p. 110a
 
 footnotes:
 ¹ Zohar 2:79b.
-² Pesachim
+² Pesachim 50b.
 
 
 ###### Ba'al Shem Tov, Chukat 3:1
@@ -15266,12 +15253,12 @@ footnotes:
 (דודאים בשדה בסופו, לקוטי אמרים דכ"ט ע"ד).
 
 
-**And Balaam raised his eyes, and saw Israel dwelling at peace by tribes, and the spirit of God came upon him.** (Numbers 24:2) He saw that their doors were not opposite one another, and he said, “It is fitting to bless them.”¹ 60a. See Rashi on this verse. Sometimes, two scholars who are debating one another cannot admit to the truth. Each one seeks to disprove his friend's words. Even though he knows that the other is right, his intention in arguing merely to harass, G‑d forbid. Yet, the main intention in a debate should be to admit to the truth, and to fulfill what our Sages have said: “If two people sit together and share words of Torah, the Divine Presence dwells among them.”² 3:2. Now, the mouth is called a “door,” for speech goes out from it. This is the meaning of: “Their doors were not opposite one another.” They did not intend to oppose or provoke each other in their debates, but to admit to the truth. And so he said, “It is fitting to bless them.” 
+**And Balaam raised his eyes, and saw Israel dwelling at peace by tribes, and the spirit of God came upon him.** (Numbers 24:2) He saw that their doors were not opposite one another, and he said, “It is fitting to bless them.”¹ Sometimes, two scholars who are debating one another cannot admit to the truth. Each one seeks to disprove his friend's words. Even though he knows that the other is right, his intention in arguing merely to harass, G‑d forbid. Yet, the main intention in a debate should be to admit to the truth, and to fulfill what our Sages have said: “If two people sit together and share words of Torah, the Divine Presence dwells among them.”² Now, the mouth is called a “door,” for speech goes out from it. This is the meaning of: “Their doors were not opposite one another.” They did not intend to oppose or provoke each other in their debates, but to admit to the truth. And so he said, “It is fitting to bless them.” 
 *Dudayim BaSadeh*, *Likutey Amorim*, p. 29d
 
 footnotes:
-¹ Bava Basra
-² Pirkei Avos
+¹ Bava Basra 60a. See Rashi on this verse.
+² Pirkei Avos 3:2.
 
 
 ###### Ba'al Shem Tov, Balak 3:1
@@ -15317,17 +15304,17 @@ footnotes:
 
 
 **And he took up his parable, and said: This is the word of Balaam the son of Beor, and the saying of the man with the blinded eye.** (ibid. 24:3)
-…this is the saying of the man who sees well. (*Targum Unkelos***³, translated above as “blind eye,” following the Talmud, *Sanhedrin* 105a and *Niddah* 31a.**)
-I heard in the name of the Baal Shem Tov the meaning of this Targum. The Midrash asks why G‑d chose to rest His Presence on such a wicked Gentile as [Balaam]? And it answers, so that the Gentile nations will not have any allegation [against G‑d], saying “Had you given us prophets, we too would have improved our ways.”⁴ *Balak*. Cited in Rashi, Numbers 22:5
-It is known, though, that the attainment of prophecy required very great holiness. Now, a person has five senses: sight, hearing, taste, smell and touch. These correspond to five spiritual senses, as it is written: “My heart has seen much wisdom” (Ecclesiastes 1:17), “You have given to Your servant a listening heart” (I Kings 3:9), “And he shall smell with the fear of G‑d” (Isaiah 11:3), and likewise with the other senses.⁵ 1:36. When a person purifies and sanctifies his external [physical] sense, holiness rests upon his spiritual ones, and the spirit of prophecy descends upon him. But the wicked Balaam was the opposite of this. He defiled all of his physical senses, as our Rabbis said, that he practiced bestiality with his donkey.⁶ 105a. In addition, he was a necromancer, a diviner, a sorcerer, and a soothsayer. How was it possible for prophecy to have rested upon him? It was not possible! And yet, it was extremely necessary for him to become a prophet, so that the nations of the world could not have a claim [against G‑d], “You rejected us!” But the matter was still very difficult, for there was no idea what could be done with him. What did G‑d do? He blinded him in one of his eyes, and because he could not sin with that eye, holiness and prophecy rested upon it.
+…this is the saying of the man who sees well. (*Targum Unkelos***³**)
+I heard in the name of the Baal Shem Tov the meaning of this Targum. The Midrash asks why G‑d chose to rest His Presence on such a wicked Gentile as [Balaam]? And it answers, so that the Gentile nations will not have any allegation [against G‑d], saying “Had you given us prophets, we too would have improved our ways.”⁴
+It is known, though, that the attainment of prophecy required very great holiness. Now, a person has five senses: sight, hearing, taste, smell and touch. These correspond to five spiritual senses, as it is written: “My heart has seen much wisdom” (Ecclesiastes 1:17), “You have given to Your servant a listening heart” (I Kings 3:9), “And he shall smell with the fear of G‑d” (Isaiah 11:3), and likewise with the other senses.⁵ When a person purifies and sanctifies his external [physical] sense, holiness rests upon his spiritual ones, and the spirit of prophecy descends upon him. But the wicked Balaam was the opposite of this. He defiled all of his physical senses, as our Rabbis said, that he practiced bestiality with his donkey.⁶ In addition, he was a necromancer, a diviner, a sorcerer, and a soothsayer. How was it possible for prophecy to have rested upon him? It was not possible! And yet, it was extremely necessary for him to become a prophet, so that the nations of the world could not have a claim [against G‑d], “You rejected us!” But the matter was still very difficult, for there was no idea what could be done with him. What did G‑d do? He blinded him in one of his eyes, and because he could not sin with that eye, holiness and prophecy rested upon it.
 The Targum reveals this to us by translating “blinded eye” as “who sees well.” That is, because he was blind in one of his eyes, he was able to see well with prophetic vision. But had he not been blind in that eye, there would not have been any way for prophecy to rest upon him.
 *Koheles Yitzchok*, *Balak*
 
 footnotes:
-³ Targum Onkelos is a second century translation of the Torah. There are numerous interpretations of the words in this verse, shasum ayin
-⁴ Midrash Rabbah,
-⁵ See Midrash Rabbah, Koheles
-⁶ Sanhedrin
+³ Targum Onkelos is a second century translation of the Torah. There are numerous interpretations of the words in this verse, shasum ayin, translated above as “blind eye,” following the Talmud, Sanhedrin 105a and Niddah 31a.
+⁴ Midrash Rabbah, Balak. Cited in Rashi, Numbers 22:5
+⁵ See Midrash Rabbah, Koheles 1:36.
+⁶ Sanhedrin 105a.
 
 
 ###### Ba'al Shem Tov, Balak 5:1
@@ -15340,12 +15327,12 @@ footnotes:
 
 
 **How goodly are your tents, O Jacob, your dwellings, O Israel!** (ibid. 24:5)
-Fear of G‑d is greatest when it is internal, when it is concealed and inapparent. This is not like the words of the prayer: “A man should always be G‑d-fearing inwardly as he is outwardly.”⁷ commonly used by the Chasidim, and *nusach Sefardi*. However, the *Ashkenazi*prayer book, as well as the Chabad text, merely says: “A man should always be G‑d-fearing inwardly.” This is the meaning of “How goodly are your tents, O Jacob,” which refers to the curtains that hung as a tent over the Tabernacle. It is good that your tents – your revealed side – should be Jacob, the simple level. However, “your dwellings” – that is, your internality – should be Israel, which is a lofty level.⁸, as in the verse: “and after that the second one came out, and his hand was holding the heal of Esau” (ibid. 25:26). The heel also represents the lowest levels. On the other hand, the name Israel was given to Jacob after he defeated the angel, and contains the letters *li rosh* – “He is a head to me.” After I wrote these words, I heard the same thing in the name of the Rabbi Israel Baal Shem Tov, and I rejoiced. 
+Fear of G‑d is greatest when it is internal, when it is concealed and inapparent. This is not like the words of the prayer: “A man should always be G‑d-fearing inwardly as he is outwardly.”⁷ This is the meaning of “How goodly are your tents, O Jacob,” which refers to the curtains that hung as a tent over the Tabernacle. It is good that your tents – your revealed side – should be Jacob, the simple level. However, “your dwellings” – that is, your internality – should be Israel, which is a lofty level.⁸ After I wrote these words, I heard the same thing in the name of the Rabbi Israel Baal Shem Tov, and I rejoiced. 
 *Zerizusa d’Avraham*
 
 footnotes:
-⁷ This is the text used in a number of prayer books, such as nusach Sefard,
-⁸ In Midrashic and Kabbalistic texts, the name Jacob represents simplicity and the common folk, as the verse says, “And Jacob was a simple man…” (Genesis 25:27). The name Jacob is also from the word “heel” ekev
+⁷ This is the text used in a number of prayer books, such as nusach Sefard, commonly used by the Chasidim, and nusach Sefardi. However, the Ashkenazi prayer book, as well as the Chabad text, merely says: “A man should always be G‑d-fearing inwardly.”
+⁸ In Midrashic and Kabbalistic texts, the name Jacob represents simplicity and the common folk, as the verse says, “And Jacob was a simple man…” (Genesis 25:27). The name Jacob is also from the word “heel” ekev, as in the verse: “and after that the second one came out, and his hand was holding the heal of Esau” (ibid. 25:26). The heel also represents the lowest levels. On the other hand, the name Israel was given to Jacob after he defeated the angel, and contains the letters li rosh – “He is a head to me.”
 
 
 ###### Ba'al Shem Tov, Balak 6:1
@@ -15357,15 +15344,15 @@ footnotes:
 (בסוף ס' אור האמת, ואמרי צדיקים).
 
 
-**How goodly are your tents, Jacob, your dwellings, Israel!** (Numbers 24:5) From the blessings of that wicked man, you can learn what he wanted to curse. *Sanhedrin*98b That is, from the blessing: “How goodly are your tents, Jacob, your dwellings, Israel.” For the Gemara says: “Not like Abraham, who called [the place of the Temple] a mountain, nor like Isaac, who called it a field, but like Jacob, who called it a house.”¹ 88a: “Not like Abraham, of whom it is written ‘mountain,’ as it says: ‘As it is said today, in the mount where G‑d is seen’ (Genesis 22:14). Nor like Isaac, of whom it is written ‘field,’ as it says: ‘And Isaac went out to meditate in the field’ (ibid. 24:63). But like Jacob, who called it ‘house,’ as it says: ‘And he called that place “the house of G‑d” (*Beit E-l*).’” However, the Baal Shem Tov will assign two alternative verses from Scripture to Abraham and Isaac, both of which speak of the Temple’s destruction. Only the Third Temple, built in the merit of Jacob, will last forever. As the verse says: “For My house will be called a house of prayer for all peoples” (Isaiah 56:7). That is, not like Abraham who called it a mountain, as it says: “the mountain of Zion, which is desolate” (Lamentations 5:18), nor like Isaac, who called it a field: “Zion is a plowed field” (Micah 3:12), for in the future, the Temple will be rebuild in the merit of Jacob, who called it a house. But then, why wasn’t the Temple originally built in the merit of Jacob, so that it would not be destroyed? The answer is found in the Midrash: “He poured out his wrath on wood and stone.”² 4:14. That is, rather than G‑d directing his anger toward the Jewish People, He poured it on the Holy Temple. Instead of destruction, we were sentenced to exile. Had the Temple been built in the merit of Jacob, nothing would have remained of the Jewish people,³ as the Midrash says: “Why was [the Tabernacle] called *Mishkan*? Because it was twice used as collateral (‘*mashkan*’).”⁴ 51:3. The *Mishkan*, like the First and Second Temples, was also destroyed or captured due to the nation’s sins. It was a type of collateral; for when the people sinned, it was taken instead of them. That is, the *Mishkan* was taken as collateral for the sake of Israel. Now we can understand the curse in Balaam’s blessing: “How goodly are your tents, Jacob.” He wanted the Tabernacle, called “your tents,”⁵ was also called the *Ohel Mo’ed*, the Tent of Meeting. to [already] be built in the merit of Jacob. Then, “your *mishkenosecha*” – Your collateral – would be “Israel” itself.⁶
+**How goodly are your tents, Jacob, your dwellings, Israel!** (Numbers 24:5) From the blessings of that wicked man, you can learn what he wanted to curse. *Sanhedrin*98b That is, from the blessing: “How goodly are your tents, Jacob, your dwellings, Israel.” For the Gemara says: “Not like Abraham, who called [the place of the Temple] a mountain, nor like Isaac, who called it a field, but like Jacob, who called it a house.”¹ That is, not like Abraham who called it a mountain, as it says: “the mountain of Zion, which is desolate” (Lamentations 5:18), nor like Isaac, who called it a field: “Zion is a plowed field” (Micah 3:12), for in the future, the Temple will be rebuild in the merit of Jacob, who called it a house. But then, why wasn’t the Temple originally built in the merit of Jacob, so that it would not be destroyed? The answer is found in the Midrash: “He poured out his wrath on wood and stone.”² Had the Temple been built in the merit of Jacob, nothing would have remained of the Jewish people,³ as the Midrash says: “Why was [the Tabernacle] called *Mishkan*? Because it was twice used as collateral (‘*mashkan*’).”⁴ That is, the *Mishkan* was taken as collateral for the sake of Israel. Now we can understand the curse in Balaam’s blessing: “How goodly are your tents, Jacob.” He wanted the Tabernacle, called “your tents,”⁵ to [already] be built in the merit of Jacob. Then, “your *mishkenosecha*” – Your collateral – would be “Israel” itself.⁶
  *Ohr Ha’Emes*, and *Imrei Tzaddikim*
 
 footnotes:
-¹ Pesachim
-² Eicha Rabbosai
+¹ Pesachim 88a: “Not like Abraham, of whom it is written ‘mountain,’ as it says: ‘As it is said today, in the mount where G‑d is seen’ (Genesis 22:14). Nor like Isaac, of whom it is written ‘field,’ as it says: ‘And Isaac went out to meditate in the field’ (ibid. 24:63). But like Jacob, who called it ‘house,’ as it says: ‘And he called that place “the house of G‑d” (Beit E-l).’” However, the Baal Shem Tov will assign two alternative verses from Scripture to Abraham and Isaac, both of which speak of the Temple’s destruction. Only the Third Temple, built in the merit of Jacob, will last forever. As the verse says: “For My house will be called a house of prayer for all peoples” (Isaiah 56:7).
+² Eicha Rabbosai 4:14. That is, rather than G‑d directing his anger toward the Jewish People, He poured it on the Holy Temple. Instead of destruction, we were sentenced to exile.
 ³ Because the Temple would have been perfect and indestructible, G‑d would have taken out His anger on the nation itself.
-⁴ Shemos Rabbah
-⁵ The Mishkan
+⁴ Shemos Rabbah 51:3. The Mishkan, like the First and Second Temples, was also destroyed or captured due to the nation’s sins. It was a type of collateral; for when the people sinned, it was taken instead of them.
+⁵ The Mishkan was also called the Ohel Mo’ed, the Tent of Meeting.
 ⁶ I.e. they would be destroyed.
 
 
@@ -15387,16 +15374,16 @@ footnotes:
 (דגל מחנה אפרים סו"פ בלק).
 
 
-**And when Pinchas, the son of Elazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*)**in his hand.** (ibid. 25:7) Pinchas saw the letter *mem* floating in the air… and he attached to it *reish-ches* and also *vav*, so that it made *romach*.(*Zohar* 3:237a). I heard from my grandfather that Pinchas saw and understood from within himself that *Malchus* lacked unification – for a human being is a microcosm.⁷, *parashas Pinchas*, also writes: “I heard from my grandfather that [Pinchas] understood this from his own pure thoughts. Therefore, ‘he took the spear.’” Meaning, he perceived that the aspect of Malchus in his own mind had fallen, and so he raised it up by taking the “spear.” Thus, he made the unification [in himself].⁸ also writes on this (*parasha Vayikra*, s.v. “*Bamidbar Rabbah*,” that the floating *mem* relates to the level of prophecy known as “*aspaklaria d’eino me’ira*” – “a vision through an unclear lens.” This was the level of prophecy experienced by all prophets other than Moses. The floating *mem* lets the prophet know the level of his clarity. To explain this a little further. Pinchas realized this from his own thoughts of fallen love (*Chesed*).⁹ of *Malchus* (where all thoughts are manifest) had fallen from its attachment to G‑d. This is the meaning of the floating *mem*; i.e. *Malchus* disconnected from its higher source. By overcoming the thought, through the trait of Isaac, he reconnected it to its source. This is the meaning of the *romach*. However, he strengthened himself, as it says: “Who is strong? He who conquers his nature.”¹⁰ 4:1. This reflects the aspect of *Gevurah*, the trait of Isaac, whose name has the numerical value of the letters *reish-ches* (208). Then the sparks of *chesed* rose from their fall and brokenness and were revealed through the letter *vav*, making the aspect of *romach*, whose numerical value is that of Abraham (248).¹¹ of the word *romach*, when spelled with the letter *vav* is 254. When it is spelled with the *vav*, as it is in the verse, it equals 248; the same as Abraham – אברהם. This is true of every harsh Judgment, which occurs because *Malchus* lacks unification. But when you find the aspect of love in the Judgment, the Judgment is rectified in its root and transformed into the aspect of Abraham. The good ascends and the evil falls away. This also happened in the story of Nachum Ish Gamzu, who said “This is also for the good” (*gam zu l’tovah*).¹² 21a. He found the aspect of *Chesed* that was there, and so the Judgment was sweetened to become love. And this is what Elijah said in the story, that it was the dirt was that of Abraham; meaning, from the aspect of Abraham, which is love. Then it rose up, and they fell and were broken. There is much more that could be said here, but this should be sufficient to the wise. A wise person will understand from my grandfather’s words that the *reish* is *Chochmah*, and that *Chochmah*is the source of *Gevurah*.
+**And when Pinchas, the son of Elazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*)**in his hand.** (ibid. 25:7) Pinchas saw the letter *mem* floating in the air… and he attached to it *reish-ches* and also *vav*, so that it made *romach*.(*Zohar* 3:237a). I heard from my grandfather that Pinchas saw and understood from within himself that *Malchus* lacked unification – for a human being is a microcosm.⁷ Thus, he made the unification [in himself].⁸ To explain this a little further. Pinchas realized this from his own thoughts of fallen love (*Chesed*).⁹ However, he strengthened himself, as it says: “Who is strong? He who conquers his nature.”¹⁰ This reflects the aspect of *Gevurah*, the trait of Isaac, whose name has the numerical value of the letters *reish-ches* (208). Then the sparks of *chesed* rose from their fall and brokenness and were revealed through the letter *vav*, making the aspect of *romach*, whose numerical value is that of Abraham (248).¹¹ This is true of every harsh Judgment, which occurs because *Malchus* lacks unification. But when you find the aspect of love in the Judgment, the Judgment is rectified in its root and transformed into the aspect of Abraham. The good ascends and the evil falls away. This also happened in the story of Nachum Ish Gamzu, who said “This is also for the good” (*gam zu l’tovah*).¹² He found the aspect of *Chesed* that was there, and so the Judgment was sweetened to become love. And this is what Elijah said in the story, that it was the dirt was that of Abraham; meaning, from the aspect of Abraham, which is love. Then it rose up, and they fell and were broken. There is much more that could be said here, but this should be sufficient to the wise. A wise person will understand from my grandfather’s words that the *reish* is *Chochmah*, and that *Chochmah*is the source of *Gevurah*.
 *Degel Machane Ephraim*, *Balak*
 
 footnotes:
-⁷ The Degel Machane Ephraim
-⁸ The Degel Machane Ephraim
-⁹ Every human emotion and characteristic, in its purest form, is directed toward G‑d. However, these emotions can fall to lower manifestations. Thus, the love of G‑d can become love of the flesh. According to the Baal Shem Tov, it was not the illicit act of Kosbi and Zimri that Pinchas saw, but his own inner fall – an extraneous thought of carnal love that entered his mind. This signified that the Sefirah
-¹⁰ Pirkei Avos
-¹¹ Actually, the gematria
-¹² Ta’anis
+⁷ The Degel Machane Ephraim, parashas Pinchas, also writes: “I heard from my grandfather that [Pinchas] understood this from his own pure thoughts. Therefore, ‘he took the spear.’” Meaning, he perceived that the aspect of Malchus in his own mind had fallen, and so he raised it up by taking the “spear.”
+⁸ The Degel Machane Ephraim also writes on this (parasha Vayikra, s.v. “Bamidbar Rabbah,” that the floating mem relates to the level of prophecy known as “aspaklaria d’eino me’ira” – “a vision through an unclear lens.” This was the level of prophecy experienced by all prophets other than Moses. The floating mem lets the prophet know the level of his clarity.
+⁹ Every human emotion and characteristic, in its purest form, is directed toward G‑d. However, these emotions can fall to lower manifestations. Thus, the love of G‑d can become love of the flesh. According to the Baal Shem Tov, it was not the illicit act of Kosbi and Zimri that Pinchas saw, but his own inner fall – an extraneous thought of carnal love that entered his mind. This signified that the Sefirah of Malchus (where all thoughts are manifest) had fallen from its attachment to G‑d. This is the meaning of the floating mem; i.e. Malchus disconnected from its higher source. By overcoming the thought, through the trait of Isaac, he reconnected it to its source. This is the meaning of the romach.
+¹⁰ Pirkei Avos 4:1.
+¹¹ Actually, the gematria of the word romach, when spelled with the letter vav is 254. When it is spelled with the vav, as it is in the verse, it equals 248; the same as Abraham – אברהם.
+¹² Ta’anis 21a.
 
 
 ###### Ba'al Shem Tov, Balak 9:1
@@ -15417,11 +15404,11 @@ footnotes:
 (צפנת פענח די"ח ע"ב ושם ע"ג ע"ש באריכות).
 
 
-The Zohar says: “He saw the letter *mem*, etc.” For *Malchus* without unification becomes Judgment – a consuming fire. But by means of the unification, it becomes compassion. Pinchas felt this, and immediately made the unification of “*romach*” in his mind, joining the two attributes: “I am G‑d,”¹³ – is a name for *Malchus*. “G‑d” – Y-H-V-H – is the Name related to *Tiferes*. The repair of *Malchus* occurs when it rises out of the impure shells and unites with *Tiferes*. which is the union of the Holy One and the Shechina. This creates compassion. For the letters *reish ches* have the numerical value of the name “Isaac.” People should realize that extraneous thoughts come from *Malchus*, which is the letter *mem*, not being in union. And they should at once join the *mem* to *reish ches*in their thoughts, to create *RMCh,*and through faith, it becomes*romach*, as Pinchas did.
+The Zohar says: “He saw the letter *mem*, etc.” For *Malchus* without unification becomes Judgment – a consuming fire. But by means of the unification, it becomes compassion. Pinchas felt this, and immediately made the unification of “*romach*” in his mind, joining the two attributes: “I am G‑d,”¹³ which is the union of the Holy One and the Shechina. This creates compassion. For the letters *reish ches* have the numerical value of the name “Isaac.” People should realize that extraneous thoughts come from *Malchus*, which is the letter *mem*, not being in union. And they should at once join the *mem* to *reish ches*in their thoughts, to create *RMCh,*and through faith, it becomes*romach*, as Pinchas did.
 *Tzafnah Paneach*, p. 18b,c
 
 footnotes:
-¹³ “I” – Ani
+¹³ “I” – Ani – is a name for Malchus. “G‑d” – Y-H-V-H – is the Name related to Tiferes. The repair of Malchus occurs when it rises out of the impure shells and unites with Tiferes.
 
 
 ###### Ba'al Shem Tov, Balak 11:1
@@ -15433,11 +15420,11 @@ footnotes:
 (צפנת פענח דכ"ב ע"ב).
 
 
-All the suffering in the world results from *Malchus* not being united with its Beloved, as I heard from my Master, and as I wrote elsewhere on the verse: “For the L‑rd G‑d is a consuming fire” (Deuteronomy 4:24). This is the secret of *romach* – to unite [the Names] *Havaye* and *Adnus*.¹⁴ and *Malchus*.
+All the suffering in the world results from *Malchus* not being united with its Beloved, as I heard from my Master, and as I wrote elsewhere on the verse: “For the L‑rd G‑d is a consuming fire” (Deuteronomy 4:24). This is the secret of *romach* – to unite [the Names] *Havaye* and *Adnus*.¹⁴
 *Tzafnah Paneach*, p. 22b
 
 footnotes:
-¹⁴ Corresonding to Tiferes
+¹⁴ Corresonding to Tiferes and Malchus.
 
 
 ###### Ba'al Shem Tov, Balak 12:1
@@ -15476,11 +15463,11 @@ footnotes:
 (אוצר החיים פ' ויקרא ד"ח ע"ג).
 
 
-I received from our Master, the Baal Shem Tov, that as long as *Malchus,*the open letter *mem* – מ – it is not united with its Beloved, extraneous thoughts will be drawn to her and attack her, G‑d forbid. One must uplift it and bind her to its source. Then the unification of the Holy One and the Shechinah is made, in the mystery of the *mem* that is open to her husband, with holy thoughts. See the *Zohar Chadash*: “The open *mem* is the mystery of the perfect feminine.”¹⁵, *Midrash HaNe’elam*, *Shir HaShirim.*
+I received from our Master, the Baal Shem Tov, that as long as *Malchus,*the open letter *mem* – מ – it is not united with its Beloved, extraneous thoughts will be drawn to her and attack her, G‑d forbid. One must uplift it and bind her to its source. Then the unification of the Holy One and the Shechinah is made, in the mystery of the *mem* that is open to her husband, with holy thoughts. See the *Zohar Chadash*: “The open *mem* is the mystery of the perfect feminine.”¹⁵
 *Otzar HaChayim*, *Vayikra*, p. 8c
 
 footnotes:
-¹⁵ Zohar Chadash
+¹⁵ Zohar Chadash, Midrash HaNe’elam, Shir HaShirim.
 
 
 ###### Ba'al Shem Tov, Balak 16:1
@@ -15519,10 +15506,10 @@ My Master once told someone: “If you accept all that happens to you in this wo
 
 
 **Pinchas, the son of Elazar, the son of Aaron the priest, has turned My anger away from the children of Israel, in that he was zealous for My sake among them, so that I did not destroy them in My jealousy. Therefore, tell him that I have given him My covenant of peace.** (Numbers 25:12-13)
-Rabbi Shimon ben Lakish said: Pinchas is Elijah [the prophet]. The Holy One said to him, “Just as you made peace between Me and the Children of Israel in this world, so you will make peace between Me and the Children of Israel in the world-to-come, as it says: ‘Behold, I will send you Elijah the prophet, before the coming of the great and awesome day of the L-rd. And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers…’ (Malachi 3:23-24). Rabbi Eliezer said: the Holy One called the name of Pinchas after the name of Elijah, a resident (*toshav*) of Gilad, who brought Israel to repentance (*teshuva*) on Mount Gilad, as it says “Behold, I give him My covenant of peace” (Numbers 13:12), “My covenant was with him, of life and of peace” (Malachi 2:5). The Holy One gave him life in this world, and life in the world-to-come, and He gave him a good reward: “It will be a covenant of eternal priesthood, to him and his descendants after him” (Numbers 13:13).¹, *Pinchas* #771. See *Pirkei d’Rabbi Eliezer*, chapter 46.
+Rabbi Shimon ben Lakish said: Pinchas is Elijah [the prophet]. The Holy One said to him, “Just as you made peace between Me and the Children of Israel in this world, so you will make peace between Me and the Children of Israel in the world-to-come, as it says: ‘Behold, I will send you Elijah the prophet, before the coming of the great and awesome day of the L-rd. And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers…’ (Malachi 3:23-24). Rabbi Eliezer said: the Holy One called the name of Pinchas after the name of Elijah, a resident (*toshav*) of Gilad, who brought Israel to repentance (*teshuva*) on Mount Gilad, as it says “Behold, I give him My covenant of peace” (Numbers 13:12), “My covenant was with him, of life and of peace” (Malachi 2:5). The Holy One gave him life in this world, and life in the world-to-come, and He gave him a good reward: “It will be a covenant of eternal priesthood, to him and his descendants after him” (Numbers 13:13).¹
 
 footnotes:
-¹ Midrash Yalkut Shimoni
+¹ Midrash Yalkut Shimoni, Pinchas #771. See Pirkei d’Rabbi Eliezer, chapter 46.
 
 
 ###### Ba'al Shem Tov, Pinchas 1:2
@@ -15533,10 +15520,10 @@ footnotes:
 אמר הריב"ש פירוש הגמרא (עיין בגמרא סוטה די"ד ע"א) הדבק במידותיו, ולא אמרו למידותיו, כי עיקר העבדות הוא שידבק האדם בהפנימיות, והוא החיות של המדות, ולא ידבק בחיצוניות המדות, כי אם הוא מדבק עצמו דרך משל למדת החסד בחיצוניות, אם כן אינו מדובק בגבורה, כי בחיצוניות הם נפרדים, שאם הוא חסד אינו גבורה, אבל בפנימיות כתיב (מלאכי ג') אני ה' לא שניתי ונכלל הכל, אם כן האדם הרוצה לעבוד את השם צריך לדבק בפנימיות החיות של המדות ששם כלול כל המדות, שהחיות הוא אין סוף ברוך הוא, ואם כן בחסד נכלל גבורה וכן בגבורה נכלל החסד, [עיין לעיל פ' שמות בהגה ג']:
 
 
-The Baal Shem Tov explained the statement of the gemara, to “cling in His attributes.”² 14a. “Rabbi Chama bar Chanina said: What does it mean, ‘You shall follow after the L-rd your G‑d’ (Deuteronomy 13:5)? Is it possible for a human being to follow after the *Shechinah*? Hasn’t it been said, ‘For the L-rd your G‑d is a consuming fire’? Rather, go after the attributes of the Holy One. Just as He clothes the bare, so you should cloth the bare. Just as the Holy One visits the sick, so you should visit the sick. Just as the Holy One buries the dead, so you should bury the dead.” (slightly abridged.) The Talmud does not actually use the phrase cited by the Baal Shem Tov, “cling in His attributes.” However, the Baal Shem Tov may have had in mind several earlier authors who used the phrase when discussing this gemara, such as *Shnei Luchos HaBris*, *Toldos Adam: Beis Dovid*, 7, and *Sefer HaBris*, *ma’amar* 14, chapter 1. Furthermore, Rashi on Deuteronomy 11:22, says, “cling in His students and scholars.” It does not state, “to cling *to* His attributes.” For the main principle in serving G‑d is to attach oneself to the inner essence and vitality of the attributes, not their outer expression. For if you attach yourself to the outer manifestation of Chesed (“love” or “kindness”), you cannot attach yourself to the trait of Gevurah (“might” or “severity”), for outwardly, they are separate – a loving person does not show severity. Inwardly, however, the attributes are all united, as it is written: “I am G‑d, I do not change” (Malachi 3:6). Thus, if you want to serve G‑d, you must cling to the inner nature and vitality of the attributes, where they are one, for this is the Infinite One Himself. Then, kindness embraces severity and severity contains kindness.
+The Baal Shem Tov explained the statement of the gemara, to “cling in His attributes.”² It does not state, “to cling *to* His attributes.” For the main principle in serving G‑d is to attach oneself to the inner essence and vitality of the attributes, not their outer expression. For if you attach yourself to the outer manifestation of Chesed (“love” or “kindness”), you cannot attach yourself to the trait of Gevurah (“might” or “severity”), for outwardly, they are separate – a loving person does not show severity. Inwardly, however, the attributes are all united, as it is written: “I am G‑d, I do not change” (Malachi 3:6). Thus, if you want to serve G‑d, you must cling to the inner nature and vitality of the attributes, where they are one, for this is the Infinite One Himself. Then, kindness embraces severity and severity contains kindness.
 
 footnotes:
-² See Sotah
+² See Sotah 14a. “Rabbi Chama bar Chanina said: What does it mean, ‘You shall follow after the L-rd your G‑d’ (Deuteronomy 13:5)? Is it possible for a human being to follow after the Shechinah? Hasn’t it been said, ‘For the L-rd your G‑d is a consuming fire’? Rather, go after the attributes of the Holy One. Just as He clothes the bare, so you should cloth the bare. Just as the Holy One visits the sick, so you should visit the sick. Just as the Holy One buries the dead, so you should bury the dead.” (slightly abridged.) The Talmud does not actually use the phrase cited by the Baal Shem Tov, “cling in His attributes.” However, the Baal Shem Tov may have had in mind several earlier authors who used the phrase when discussing this gemara, such as Shnei Luchos HaBris, Toldos Adam: Beis Dovid, 7, and Sefer HaBris, ma’amar 14, chapter 1. Furthermore, Rashi on Deuteronomy 11:22, says, “cling in His students and scholars.”
 
 
 ###### Ba'al Shem Tov, Pinchas 1:3
@@ -15547,11 +15534,11 @@ footnotes:
 ופירש הרב כיצד הוא הכלליות, והוא כי מדת החסד הוא התפשטות ודרכו להיטיב לכל, והוא סוד האהבה כמו שכתוב (בירמיהו ל״א:ג׳) ואהבת עולם אהבתיך על כן משכתיך חסד, אם כן מי שמדבק עצמו בחיצוניות החסד יש באפשר שלא יבחין בין חסד לחסד, ויהיה אוהב לכל בין טוב ובין רע ח"ו, דרך משל, חסד הוא השפעה, ויש השפעה בענין זיווגים, ויש השפעה בענין ממון, ואם ח"ו אינו מבחין ויהיה הכל השפעה שוה לטוב ולרע, ויכול להיות רשע גמור ח"ו אף שיהיו בו מדות טובות גם כן, וזהו שאנחנו רואים שיש אנשים בעלי צדקה והם הולכים אחרי עיניהם, והוא, לפי שהם בעלי חיצוניות החסד, אבל העיקר לדבק בפנימיות החסד, אם כן נכלל הגבורה בהחסד, והוא כי קו ימין של הגבורה הוא מצמצם השמאל של החסד והוא החסד הרע, שלא להתפשט יותר, אם כן הוא עומד בחסד הטוב, וזהו התכללות הגבורה בחסד:
 
 
-The Baal Shem Tov gave an example of the principle of integration. The trait of *Chesed* is expansive, and gives to everyone. It is the essence of love, as it is written: “I have loved you with an everlasting love; therefore I have drawn you with *chesed*” (Jeremiah 31:2). However, a person attached to the externality of *Chesed* may not be able to distinguish between one type of love and another, and may love everyone – the good and the evil, G‑d forbid. For instance, love is a type of outflow. It can be expressed in physical relationships, or in terms of money. If a person fails to make a distinction, all types of outflow will be equal to him, whether good or bad. He can be completely wicked, G‑d forbid, and yet still have some good traits. Thus, there are very generous people who are also licentious.³ This is because they connect to only the external part of *Chesed*. The main thing, however, is to be attached to *Chesed’s* inner nature. For then, strictness is part of *Chesed*. Because the right column of *Gevurah* restrains the left column of *Chesed*,⁴, on the right side of the *Sefirotic* tree has an element of *Gevurah* on its left, and *Gevurah*, on the left side of the tree, has an element of *Chesed* on its right. Each side tempers the *Sefirah* opposite it. *Gevurah* restrains overabundant *Chesed*, and *Chesed* uses *Gevurah* for compassionate purposes. which is the evil *Chesed*, and prevents it from spreading out. It therefore stands in the place of the good *Chesed*. This is the inclusion of the *Gevurah* in *Chesed*.
+The Baal Shem Tov gave an example of the principle of integration. The trait of *Chesed* is expansive, and gives to everyone. It is the essence of love, as it is written: “I have loved you with an everlasting love; therefore I have drawn you with *chesed*” (Jeremiah 31:2). However, a person attached to the externality of *Chesed* may not be able to distinguish between one type of love and another, and may love everyone – the good and the evil, G‑d forbid. For instance, love is a type of outflow. It can be expressed in physical relationships, or in terms of money. If a person fails to make a distinction, all types of outflow will be equal to him, whether good or bad. He can be completely wicked, G‑d forbid, and yet still have some good traits. Thus, there are very generous people who are also licentious.³ This is because they connect to only the external part of *Chesed*. The main thing, however, is to be attached to *Chesed’s* inner nature. For then, strictness is part of *Chesed*. Because the right column of *Gevurah* restrains the left column of *Chesed*,⁴ which is the evil *Chesed*, and prevents it from spreading out. It therefore stands in the place of the good *Chesed*. This is the inclusion of the *Gevurah* in *Chesed*.
 
 footnotes:
 ³ Literally, “who stray after their eyes.” From Deuteronomy 15:39.
-⁴ When there is inclusiveness among the Sefiros (the Divine attributes), then each one contains all the others. Chesed
+⁴ When there is inclusiveness among the Sefiros (the Divine attributes), then each one contains all the others. Chesed, on the right side of the Sefirotic tree has an element of Gevurah on its left, and Gevurah, on the left side of the tree, has an element of Chesed on its right. Each side tempers the Sefirah opposite it. Gevurah restrains overabundant Chesed, and Chesed uses Gevurah for compassionate purposes.
 
 
 ###### Ba'al Shem Tov, Pinchas 1:4
@@ -15562,10 +15549,10 @@ footnotes:
 וכן התכללות החסד בגבורה הוא גם כן בענין זה, כי אם הוא רוצה לעשות גבורה, דהיינו למשל כשהיו הבית דין דנין מיתה לרוצח או לשאר חייבי מיתות, היה הפעולה להמתיק הגבורות, שהיו מתעוררין על ידי הבעל עבירה, שנתן תוקף לחיצונים להשפיע להם מהגבורות, והבית דין המתיקו הגבורות ההם בגבורה שעשו, שחייבו אותו, וממילא היו נכפין הגבורות של בעל העבירה ונמתקו, ובא לחיי עולם הבא, וזהו החסד שנכלל בגבורה, אם כן בכל מקום צריך לקרב הימין ולדחות השמאל, הן בחסד הן בגבורה, וזהו שאמרו (סוטה דמ"ז ע"א) יצר תינוק ואשה תהא השמאל דוחה וימין מקרבת, ולא אמרו דוחה בשמאל, אלא הורו בלשון הזה שידחה את השמאל בכל הענינים ויקרב הימין, והבן:
 
 
-This likewise applies to *Chesed’s* inclusion in *Gevurah*. For instance, if you want to do some act of severity; for instance, when the court judged a capital offence, they sought to sweeten the judgments that were caused by the sinner, who strengthened the *Gevurot* to empower the externalities. The court sweetens those *Gevurot* with their own act of *Gevurah* when they convicted him. Then, by themself, the sinner’s *Gevurot* are subdued and ameliorated, so that he receives the world-to-come. This is the aspect of *Chesed* within *Gevurah*. You must always draw to yourself the right side, and reject the left, whether in *Chesed* or in *Gevurah*. Thus it says: “the evil inclination… your left hand should push away and your right hand draw near.”⁵ 47a. It does not say: “you should push it away with your left hand’ – rather, it implies that you should push away the left in all situations, and draw near the right.
+This likewise applies to *Chesed’s* inclusion in *Gevurah*. For instance, if you want to do some act of severity; for instance, when the court judged a capital offence, they sought to sweeten the judgments that were caused by the sinner, who strengthened the *Gevurot* to empower the externalities. The court sweetens those *Gevurot* with their own act of *Gevurah* when they convicted him. Then, by themself, the sinner’s *Gevurot* are subdued and ameliorated, so that he receives the world-to-come. This is the aspect of *Chesed* within *Gevurah*. You must always draw to yourself the right side, and reject the left, whether in *Chesed* or in *Gevurah*. Thus it says: “the evil inclination… your left hand should push away and your right hand draw near.”⁵ It does not say: “you should push it away with your left hand’ – rather, it implies that you should push away the left in all situations, and draw near the right.
 
 footnotes:
-⁵ Sotah
+⁵ Sotah 47a.
 
 
 ###### Ba'al Shem Tov, Pinchas 1:5
@@ -15576,12 +15563,12 @@ footnotes:
 והעיקר להעלות המלכות שבהפגם מהעבירות, וח"ו תגבורת הדינים שם הם, ואם כן צריך להמתיק הדינים ולהעלותה, וזהו שאמרו לחבר **ה"א** תתאה ב**ה"א** עילאה, והענין כי כשהמדה ההוא אינה בשלמותה נקראת **דל"ת** דלית לה מגרמה כלום, ומדת תפארת נקרא גימ"ל, וזה ג"ד שאמרו (שבת דק"ד ע"א) גמול דלים, כי כשנקראת דל"ת בלא נקודה שבתוכה אז הוא נקרא גימ"ל, מפני שהטפה עדיין בתוך הוא"ו קשור עמו, ולכך הוא **ג** וכשמשפיע הטפה בתוכה אם כן נקרא הוא **ו** והיא נקראת **הא** עם השפעה שבתוכה, וזהו שאחר ג"ד הוא **ה ו,** והבן:
 
 
-The main thing is to uplift *Malchus* once it has been damaged by sin. To do this, you must sweeten and elevate the *Dinim* by joining the lower *hey* to the upper *hey*.⁶ of the Tetragrammaton, representing the world of *Binah*, and the last letter *hey*, corresponding to *Malchus.* This rectifies the *Dinim* (“stringencies”) that exist when *Malchus* is not united with *Tiferes.* For when *Malchus* is incomplete, it is called *dalet* – “that it has nothing (*d’leit* *lei*) of its own” – and *Tiferes* is called *gimel*. This is the meaning of “*gimel dalet*” – “giving to the poor”.⁷,” in Hebrew. See *Shabbat* 4a. For when *Malchus*is called *dalet*, lacking the middle point, *Tiferes*is known as *gimel*, because the drop [of seed] that is still bound to the *vav*. But when it bestows that drop, it is called *vav*, and *Malchus*is called *hey*, due to the outflow that has entered her. And thus, following *gimel-dalet* is *hey-vav*.⁸ of *Malchus* corresponds to the second letter *hey* in the Tetragrammaton – ה. However, when *Malchus* is disconnected with *Tiferet*, the *hey* lacks the lower point, and becomes the letter *dalet* – ד – which signifies lack and poverty (*dal* also means an indigent). Then *Tiferet*, corresponding to the letter *vav* – ו – takes the form of a *gimel* – ג – which looks like a *vav* with a point at the bottom – the very point missing from the *hey*. When *Malchus* is reconnected with *Tiferet*, is goes from *gimel dalet-gomel dalim*, giving to the poor, to *hey-vav*, for the point in the *gimel* has been transferred.
+The main thing is to uplift *Malchus* once it has been damaged by sin. To do this, you must sweeten and elevate the *Dinim* by joining the lower *hey* to the upper *hey*.⁶ For when *Malchus* is incomplete, it is called *dalet* – “that it has nothing (*d’leit* *lei*) of its own” – and *Tiferes* is called *gimel*. This is the meaning of “*gimel dalet*” – “giving to the poor”.⁷ For when *Malchus*is called *dalet*, lacking the middle point, *Tiferes*is known as *gimel*, because the drop [of seed] that is still bound to the *vav*. But when it bestows that drop, it is called *vav*, and *Malchus*is called *hey*, due to the outflow that has entered her. And thus, following *gimel-dalet* is *hey-vav*.⁸
 
 footnotes:
-⁶ The first letter hey
-⁷ “Gomel dalim
-⁸ The meaning of this paragraph is as follows: The Sefirah
+⁶ The first letter hey of the Tetragrammaton, representing the world of Binah, and the last letter hey, corresponding to Malchus. This rectifies the Dinim (“stringencies”) that exist when Malchus is not united with Tiferes.
+⁷ “Gomel dalim,” in Hebrew. See Shabbat 4a.
+⁸ The meaning of this paragraph is as follows: The Sefirah of Malchus corresponds to the second letter hey in the Tetragrammaton – ה. However, when Malchus is disconnected with Tiferet, the hey lacks the lower point, and becomes the letter dalet – ד – which signifies lack and poverty (dal also means an indigent). Then Tiferet, corresponding to the letter vav – ו – takes the form of a gimel – ג – which looks like a vav with a point at the bottom – the very point missing from the hey. When Malchus is reconnected with Tiferet, is goes from gimel dalet-gomel dalim, giving to the poor, to hey-vav, for the point in the gimel has been transferred.
 
 
 ###### Ba'al Shem Tov, Pinchas 1:6
@@ -15592,15 +15579,15 @@ footnotes:
 ואמר הרב כי כשהיו"ד באה בתוכה אם כן נקרא גם כן **אלף,** וזהו חכמה תתאה כמו שהחכמה עילאה נקראת **אלף** כמו שאמרו בגמרא (שבת שם דק"ד) אלוף בינה, והוא, שאל"ף קודם שבאה לבינה נקראת פל"א לשון מופלא ומכוסה, כי לא ידענו מה היה לו, אבל כשנתחברה בבינה נקראת **אלף** לשון לימוד, כי אז ידענו להבין דבר מתוך דבר, אם כן כשבאה היו"ד במדה אחרונה גם כן נקראת אלף, והוא שאמרו (בזוה"ק פינחס דרנ"ח ע"א) על פסוק (משלי ג׳:י״ט) ה' בחכמה יסד ארץ אבא יסד ברתא, כי השפעה הוא החיות והחיות הוא החכמה כאמור (קהלת זיי"ן) והחכמה תחיה את בעליה, ואחר שנקראת **אלף** מתחברת באבות, כי האבות הן הן המרכבה (בראשית רבה פ' מ"ז סי' י') ואז נקראת **אל** כי מתחברת בג' קוין של **ל** שהן האבות, וזהו השפעת הרחמים למלכות, וגם כשמתחברת בג' אחרונות הוא בסוד יחידות והוא גימ"ל גם כן השפעת הרחמים, ואם כן שני השפעות האלו נקראים ג"ל, וזהו הסוד שכתב האר"י ז"ל בכוונת פסח, שהשם **אמגל** הוא רחמים שהאותיות אמצעיות של אלהי"ם שם **לה"י** מתחלפים באותיות הקודמות להם **כ ד ט** והם רחמים מפני שנעלם הדין עכ"ל, והוא מכוון לזה, שמתחברת המדה הזאת שנקראת אלהים בגימל, והם ג' אחרונות, ואחר כך בלמ"ד והם ג' אמצעיות, אם כן נשפעת ברחמים, וזהו סוד **גלעד** שהדל"ת נשפעת מהזיי"ן ספירות שכל אחת כלולה מעשר וזהו **עד,** ואימתי יהיה זה, כשיהיה **גל** חילוף אותיות **להי**, ועוד שתחבר **גל** עם אותיות **אם** של אלהים שאין להם חילוף הוא בגימטריא **עד**:
 
 
-Now, when the *yud* enters *Malchus*, the latter is also called *aleph*. This is the “Lower Wisdom” (“*Chochmah tata’ah*”), just as the Supernal Wisdom is called *aleph*, as the gemara states: “*elaph binah*.”⁹ That is, before the *aleph*(*Chochmah*) reaches *Binah*, it is called *peleh*,¹⁰ and *peleh* have the same letters – אלף, פלא. which means “mysterious” and “hidden,” for we know nothing about it. But when it unites with *Binah*, it is called *aleph*, from the word “to teach” (*ileph*). Then we can understand one thing from another.¹¹, which means “understanding.” Therefore, when the *yud*reaches the final attribute (*Malchus*), it is also called *aleph*. Thus it is said about the verse: “G‑d founded the earth with wisdom” (Proverbs 3:19), that “the father founded the daughter.”¹² 3:258a. For the supernal outflow is vitality, *Chochmah*, as it says: “Wisdom enlivens one who has it” (Ecclesiastes 7:12). Then, once it is called *aleph*, it becomes attached to the Forefathers, who are themselves the *merkavah*.¹³ 47:10. Then it is called E-l, because the *aleph* unites with the three lines of the *lamed* – ל – which represent the Forefathers. Then there is an outpouring of compassion to *Malchus*.
+Now, when the *yud* enters *Malchus*, the latter is also called *aleph*. This is the “Lower Wisdom” (“*Chochmah tata’ah*”), just as the Supernal Wisdom is called *aleph*, as the gemara states: “*elaph binah*.”⁹ That is, before the *aleph*(*Chochmah*) reaches *Binah*, it is called *peleh*,¹⁰ which means “mysterious” and “hidden,” for we know nothing about it. But when it unites with *Binah*, it is called *aleph*, from the word “to teach” (*ileph*). Then we can understand one thing from another.¹¹ Therefore, when the *yud*reaches the final attribute (*Malchus*), it is also called *aleph*. Thus it is said about the verse: “G‑d founded the earth with wisdom” (Proverbs 3:19), that “the father founded the daughter.”¹² For the supernal outflow is vitality, *Chochmah*, as it says: “Wisdom enlivens one who has it” (Ecclesiastes 7:12). Then, once it is called *aleph*, it becomes attached to the Forefathers, who are themselves the *merkavah*.¹³ Then it is called E-l, because the *aleph* unites with the three lines of the *lamed* – ל – which represent the Forefathers. Then there is an outpouring of compassion to *Malchus*.
 Furthermore, when it unites with the last three, (?) which is the mystery of Oneness, which is gimel, there is also an outpouring of compassion. Thus, these two outflows together are called *gal*(ג"ל).⁶ This is the meaning of what the Arizal wrote in the mystical intentions of Pesach, that the name אמגל is compassion, because the middle letters of the name Elo-him are “LHI” (א-להי-ם), which can be transposed with the preceding letters, כדט, which signify compassion, wince the Din is concealed.⁷ And this is what he meant, that this attribute called Elo-him becomes united with the *gimel*, which are the three last ones (?). Then, with the *lamed*, which are the three middle ones. Therefore, one is blessed with compassion (there is an outpouring of compassion). And this is the meaning of “*Gileid*” (גלעד). The letter *dalet* is influence (receives from) the the seven sefirot, with each one consisting of ten, to make altogether “*eid*” (עד). And when will this be? When the גל is transposed (?) for the להי, and the גל unites with the letters אם, from the Name Elo-him, that cannot be transposed. This makes the gematria “*eid*” – עד.
 
 footnotes:
 ⁹ Literally, “learn understanding.” Shabbat, ibid.
-¹⁰ Aleph
-¹¹ This is the trait of Binah
-¹² Zohar
-¹³ The Divine Chariot. Genesis Rabbah
+¹⁰ Aleph and peleh have the same letters – אלף, פלא.
+¹¹ This is the trait of Binah, which means “understanding.”
+¹² Zohar 3:258a.
+¹³ The Divine Chariot. Genesis Rabbah 47:10.
 ⁶ Literally, a “wave” or a “pile.”
 ⁷ Up until here is the Arizal’s teaching.
 
@@ -15637,14 +15624,14 @@ This is the mystery of Elijah. Meaning, when this attribute becomes influenced a
 
 **Therefore say: Behold, I give him My covenant of peace. (Number 25:12)
 **
-According to the Zohar and *Likutey Torah*, Nadav and Avihu were “two halves of a body.”¹, by the Arizal. Nadav and Avihu never married, thus the Zohar considers each as only half a person. When Pinchas smote Zimri and Kosbi during their illicit act, the souls of Nadav and Avihu united with his own. Therefore, Pinchas took both their souls, so that they are considered as one. Thus, it is written: “Behold, I give him My covenant of peace,” for when two things are united, it is called peace. Thus, *Yesod* is called Peace, etc.,² is the ninth Sefirah, from Keter down, and serves to unite the upper Sefiros with the tenth Sefirah of Malchus. Thus, it is called “Peace.” and “From my flesh, I will behold G‑d.”³ corresponds to the male member, which is the organ of union. *Yesod* also corresponds to the Tzaddik, whose consciousness unites heaven and earth.
+According to the Zohar and *Likutey Torah*, Nadav and Avihu were “two halves of a body.”¹ Therefore, Pinchas took both their souls, so that they are considered as one. Thus, it is written: “Behold, I give him My covenant of peace,” for when two things are united, it is called peace. Thus, *Yesod* is called Peace, etc.,² and “From my flesh, I will behold G‑d.”³
 Likewise, when there is division among people, the one who can unite them is called “a pursuer of peace.” The reason Nadav and Avihu sinned was because they did not ask each other’s advice [before entering the Holy of Holies], as it says: “And Nadav and Avihu, the sons of Aaron, each took his censer. . .” (Leviticus 10:1).⁴ There was no peace between them. But Pinchas rectified this when he was given the covenant of peace, in order to unite the souls of Nadav and Avihu in one body.
 *Toldos Yaakov Yosef, Acharei*, p. 96d
 
 footnotes:
-¹ See Zohar 3:57b; Likutey Torah, parashas Vayikra
-² Yesod
-³ Job 19:26. Chasidic writings cite this verse often, to support the idea that the physical, emotional and mental constituents of a human being parallel and reflect the workings of the supernal Sefiros, through which G‑d directs the world. The Sefirah of Yesod
+¹ See Zohar 3:57b; Likutey Torah, parashas Vayikra, by the Arizal. Nadav and Avihu never married, thus the Zohar considers each as only half a person. When Pinchas smote Zimri and Kosbi during their illicit act, the souls of Nadav and Avihu united with his own.
+² Yesod is the ninth Sefirah, from Keter down, and serves to unite the upper Sefiros with the tenth Sefirah of Malchus. Thus, it is called “Peace.”
+³ Job 19:26. Chasidic writings cite this verse often, to support the idea that the physical, emotional and mental constituents of a human being parallel and reflect the workings of the supernal Sefiros, through which G‑d directs the world. The Sefirah of Yesod corresponds to the male member, which is the organ of union. Yesod also corresponds to the Tzaddik, whose consciousness unites heaven and earth.
 ⁴ I.e. each one took it alone, without consulting the other.
 
 
@@ -15658,11 +15645,11 @@ footnotes:
 
 
 **May the L‑rd, the G‑d of the spirits of all flesh, set a man over the congregation, who can go out before them and come in before them, who will bring them out, and bring them in, so that the congregation of G‑d be not as sheep without a shepherd.** (Ibid. 27:16-17)
-The leader of the generation is able to uplift all of the speech and conversation of the people of his generation – to join the physical to the spiritual. This is similar to the two jokesters…⁵ 22a. Rabbi Broka was once conversing with the prophet Elijah in the marketplace of Bei Lefet. “Is there anyone in this marketplace who will receive the World to Come,” he asked him. Elijah pointed to two men. Rabbi Broka asked them what they did. They told him that they were jokesters, and that when they saw people depressed, they would cheer them up.
+The leader of the generation is able to uplift all of the speech and conversation of the people of his generation – to join the physical to the spiritual. This is similar to the two jokesters…⁵
 *Ben Poras Yosef,*p. 16a
 
 footnotes:
-⁵ Ta’anis
+⁵ Ta’anis 22a. Rabbi Broka was once conversing with the prophet Elijah in the marketplace of Bei Lefet. “Is there anyone in this marketplace who will receive the World to Come,” he asked him. Elijah pointed to two men. Rabbi Broka asked them what they did. They told him that they were jokesters, and that when they saw people depressed, they would cheer them up.
 
 
 ###### Ba'al Shem Tov, Pinchas 4:1
@@ -15674,11 +15661,11 @@ footnotes:
 (תוי"י פ' לך די"ט ריש ע"ב).
 
 
-*Yesod*is called “All” (*kol*) because all of the supernal attributes are included in it. It unites them all and shines [them] into Malchus, which is called “the Bride” (*kallah*) for the same reason, that all the attributes are also included in her.⁶, which corresponds both to the Sefirah of Malchus and to the last letter *hey*of the Tetragrammaton. Malchus, like Yesod, is also a microcosm of the entire Sefirotic realm. However, Malchus is feminine and receptive, whereas Yesod is masculine and imbuing. Likewise, the Tzaddik unites all the attributes, as I wrote on the verse: “....who can go out before them, and come in before them,” in the name of my Master.
+*Yesod*is called “All” (*kol*) because all of the supernal attributes are included in it. It unites them all and shines [them] into Malchus, which is called “the Bride” (*kallah*) for the same reason, that all the attributes are also included in her.⁶ Likewise, the Tzaddik unites all the attributes, as I wrote on the verse: “....who can go out before them, and come in before them,” in the name of my Master.
 *Toldos Yaakov Yosef, Lech Lecha,*p. 19b
 
 footnotes:
-⁶ The words “All” – Kol, כל, and the word “Bride” – Kallah, כלה, share the same root - kaf lamed. However, the word Kallah has an additional letter hey
+⁶ The words “All” – Kol, כל, and the word “Bride” – Kallah, כלה, share the same root - kaf lamed. However, the word Kallah has an additional letter hey, which corresponds both to the Sefirah of Malchus and to the last letter hey of the Tetragrammaton. Malchus, like Yesod, is also a microcosm of the entire Sefirotic realm. However, Malchus is feminine and receptive, whereas Yesod is masculine and imbuing.
 
 
 ###### Ba'al Shem Tov, Pinchas 5:1
@@ -15690,12 +15677,12 @@ footnotes:
 (תוי"י פ' אמור דק"י ע"ג).
 
 
-For the individual, “[Torah study] not for the sake of the G-d⁷ leads to study for the sake of the G-d.”⁸50b. That is, he uplifts his own self-centeredness by means of his selfless study. But if this aspect is not found in any individuals, it is found in the leaders of the generation. Thus the verse says: “…who will bring them in.” That is, who will bring them into his perspective [of selfless worship].
+For the individual, “[Torah study] not for the sake of the G-d⁷ leads to study for the sake of the G-d.”⁸ That is, he uplifts his own self-centeredness by means of his selfless study. But if this aspect is not found in any individuals, it is found in the leaders of the generation. Thus the verse says: “…who will bring them in.” That is, who will bring them into his perspective [of selfless worship].
 *Toldos Yaakov Yosef, Emor,*p. 10c
 
 footnotes:
 ⁷ Literally, “for the sake of the Name,” a term for selfless study.
-⁸ Pesachim
+⁸ Pesachim 50b.
 
 
 ###### Ba'al Shem Tov, Pinchas 6:1
@@ -15763,11 +15750,11 @@ footnotes:
 
 
 **And Moses spoke to the tribal heads of the Israelites, saying: This is the thing that G-d has commanded. If a man makes a vow to God, or makes an oath to obligate himself, he must not break his word. He must do all that he expressed verbally.** (Numbers 30:2-3)
-This is what is written: “Better not to make a vow, than to make a vow and not complete it” (Ecclesiastes 5:4). The Holy One says, Be careful making vows, and do not break them, for all who breaks vows will eventually transgress oath.¹ And one who transgresses oaths is considered to have denied G-d. There is no forgiveness for him, as it says: “You shall not take the name of the L-rd your God in vain; for G-d will not hold him guiltless that takes His name in vain” (Exodus 20:6). And it is written: “If you will return to me, O Israel . . . and will swear, ‘As the L-rd lives’…” (Jeremiah 4:1-3). The Holy One said to Israel, “Do not think that it is permissible for you to swear, even in truth. You are not permitted to swear by My Name . . . .”² #284.
+This is what is written: “Better not to make a vow, than to make a vow and not complete it” (Ecclesiastes 5:4). The Holy One says, Be careful making vows, and do not break them, for all who breaks vows will eventually transgress oath.¹ And one who transgresses oaths is considered to have denied G-d. There is no forgiveness for him, as it says: “You shall not take the name of the L-rd your God in vain; for G-d will not hold him guiltless that takes His name in vain” (Exodus 20:6). And it is written: “If you will return to me, O Israel . . . and will swear, ‘As the L-rd lives’…” (Jeremiah 4:1-3). The Holy One said to Israel, “Do not think that it is permissible for you to swear, even in truth. You are not permitted to swear by My Name . . . .”²
 
 footnotes:
 ¹ Taking an oath involves swearing on G-d’s Name. Thus, transgressing it is a more serious offense than breaking a vow.
-² Yalkut Shimoni, Matos
+² Yalkut Shimoni, Matos #284.
 
 
 ###### Ba'al Shem Tov, Matot 2:2
@@ -15779,10 +15766,10 @@ footnotes:
 
 
 Our Sages enjoined us to say before each mitzvah: “For the sake of the union of the Holy One and His Shechinah. . . .” This is alluded to in the verse: “This is the thing that G-d has commanded.” The matter is as follows.
-King Solomon said: “Better not to make a vow.” But what type of individual is he addressing? If it is a person who does not plan on fulfilling his vow, obviously he is forbidden to make it, for he transgresses a negative commandment and a positive one, as the Talmud says.³3b. And if it is a person who wants to fulfill his vow, why is it better for him not to make it. The Sages said: “How do we know that a person can vow to fulfill a mitzvah? From the verse: ‘I have sworn and I have fulfilled it, to observe Your righteous ordinances” (Psalms 119:106). King David also said: “My vows to G-d I will fulfill” (ibid. 116:14). And would David transgress this, G-d forbid?
+King Solomon said: “Better not to make a vow.” But what type of individual is he addressing? If it is a person who does not plan on fulfilling his vow, obviously he is forbidden to make it, for he transgresses a negative commandment and a positive one, as the Talmud says.³ And if it is a person who wants to fulfill his vow, why is it better for him not to make it. The Sages said: “How do we know that a person can vow to fulfill a mitzvah? From the verse: ‘I have sworn and I have fulfilled it, to observe Your righteous ordinances” (Psalms 119:106). King David also said: “My vows to G-d I will fulfill” (ibid. 116:14). And would David transgress this, G-d forbid?
 
 footnotes:
-³ Nedarim
+³ Nedarim 3b.
 
 
 ###### Ba'al Shem Tov, Matot 2:3
@@ -15793,13 +15780,13 @@ footnotes:
 אלא הענין הוא, דכל מצוה שאדם עושה, הוא מתקן בכל הבחינות של נר"ן, עד למעלה בקוצו של יו"ד שהוא טמיר ונעלם, ואם המצוה בעובדא, הוא ענין בחינה אחרונה של המצוה, שהוא צריך לתקן עוד בדיבור ובמחשבה, ואם המצוה בדיבור, זהו ענין אחרונה של המצוה, וצריך לתקן עוד קול ומחשבה, וכשאדם מחשב לעשות מצוה, עדיין אין לו פחד מקטרוג הקליפות כי אין להם אחיזה במחשבה, רק כשהאדם מדבר בפיו לעשות מצוה, אז יש לו קטרוגים לבטל המצוה, מפני שהקליפות יש להם יניקה ממקום הדיבור:
 
 
-Rather, with every mitzvah that a person performs, he fixes all the aspects of *nefesh, ruach,* and *neshama*, up until the highest point – the tip of the *yud*,⁴ and *neshama* – he alludes here to still higher levels – the *chaya* and *yechida*. These five levels are alluded to in the four letters of the Tetragrammaton. The *nefesh* corresponds to the final *hey*, the *ruach* to the *vav*, the *neshama* to the first *hey*, the *chaya* to the *yud*, and the *yechida* to the small point at the top left of the *yud* – י which is hidden and concealed. If the commandment requires action, making that the lowest level of the commandment, a person must still fix speech and thought. If it involves speech, then that is the lowest aspect of the mitzvah, and he still must fix voice and thought.⁵ – undifferentiated sound) and thought.
-Now, when a person thinks about performing a mitzvah, he still has no fear of the accusation of the “shells,”⁶ – forces of impurity and evil that oppose the performance of a mitzvah, by claiming that a person is not worthy to do it. for they have no attachment to thought. However, when he verbalizes [his intention] to do a mitzvah, then there are Accusing Forces to hinder the mitzvah, for the “shells” draw sustenance from the place of speech.⁷
+Rather, with every mitzvah that a person performs, he fixes all the aspects of *nefesh, ruach,* and *neshama*, up until the highest point – the tip of the *yud*,⁴ which is hidden and concealed. If the commandment requires action, making that the lowest level of the commandment, a person must still fix speech and thought. If it involves speech, then that is the lowest aspect of the mitzvah, and he still must fix voice and thought.⁵
+Now, when a person thinks about performing a mitzvah, he still has no fear of the accusation of the “shells,”⁶ for they have no attachment to thought. However, when he verbalizes [his intention] to do a mitzvah, then there are Accusing Forces to hinder the mitzvah, for the “shells” draw sustenance from the place of speech.⁷
 
 footnotes:
-⁴ Although the Baal Shem Tov explicitly names the three lowest levels of the soul – nefesh, ruach,
-⁵ The Baal Shem Tov divides each mitzvah into three components. When the mitzvah is performed with speech, such as prayer or Torah study, then that is the lowest level. The two higher levels would then be voice (kol
-⁶ Kelipot
+⁴ Although the Baal Shem Tov explicitly names the three lowest levels of the soul – nefesh, ruach, and neshama – he alludes here to still higher levels – the chaya and yechida. These five levels are alluded to in the four letters of the Tetragrammaton. The nefesh corresponds to the final hey, the ruach to the vav, the neshama to the first hey, the chaya to the yud, and the yechida to the small point at the top left of the yud – י
+⁵ The Baal Shem Tov divides each mitzvah into three components. When the mitzvah is performed with speech, such as prayer or Torah study, then that is the lowest level. The two higher levels would then be voice (kol – undifferentiated sound) and thought.
+⁶ Kelipot – forces of impurity and evil that oppose the performance of a mitzvah, by claiming that a person is not worthy to do it.
 ⁷ See Likutey Moharan I:38,2, on the verse: “Sin couches at the door” (Genesis 4:7), alluding to the “door” of the mouth.
 
 
@@ -15888,11 +15875,11 @@ This is what David said: “My vows to G-d I will fulfill.” Meaning, the vow w
 
 **These are the journeys of the children of Israel, who had left Egypt by their hosts, under the leadership of Moses and Aaron.** (Numbers 33:1)
 There were forty-two journeys in all. My grandfather (the Baal Shem Tov) explained that they exist in every the life of human being, from the moment of birth until the day of death.
-This can be understood as follows. When a person is born and leaves the womb, that corresponds to the exodus from Egypt. Afterward, he journeys from one place to another, until he reaches the Supernal Land of Life.¹ Thus it is written: “At the word of G‑d they encamped and at the word of G‑d the traveled” (Numbers 9:23), which correspond to constricted consciousness and expanded consciousness.²*us* and *gadlus* – smallness and greatness.
+This can be understood as follows. When a person is born and leaves the womb, that corresponds to the exodus from Egypt. Afterward, he journeys from one place to another, until he reaches the Supernal Land of Life.¹ Thus it is written: “At the word of G‑d they encamped and at the word of G‑d the traveled” (Numbers 9:23), which correspond to constricted consciousness and expanded consciousness.²
 
 footnotes:
 ¹ I.e. the World to Come, corresponding to the Land of Israel.
-² Literally, katn
+² Literally, katnus and gadlus – smallness and greatness.
 
 
 ###### Ba'al Shem Tov, Masei 1:2
@@ -16016,12 +16003,12 @@ footnotes:
 
 
 **These (*eleh*) are the word which Moses spoke to all Israel.** (Deuteronomy 1:1)
-Thought is ungraspable, except to the person himself, who knows what he thinks. From thought comes voice, and from voice, it goes to the five articulators of the mouth.¹ 2:3. This is “*eleh*” (אלה). The *aleph* is “*elaph binah*” (“learn understanding”).² 104a) expounds on the letters of the Hebrew alphabet: “*aleph, beis*” implies *elaph*(“to learn”), and *binah* (“understanding”). It is drawn to the three lines of the *lamed*, and from there to the five articulators of the mouth, which is the *hey*…³
+Thought is ungraspable, except to the person himself, who knows what he thinks. From thought comes voice, and from voice, it goes to the five articulators of the mouth.¹ This is “*eleh*” (אלה). The *aleph* is “*elaph binah*” (“learn understanding”).² It is drawn to the three lines of the *lamed*, and from there to the five articulators of the mouth, which is the *hey*…³
 *Likutey Amarim*, p. 12b
 
 footnotes:
-¹ The five parts of the mouth that form the different letters: the throat, the palate, the tongue, the teeth and the lips. See the Sefer Yetzirah
-² The Talmud (Shabbos
+¹ The five parts of the mouth that form the different letters: the throat, the palate, the tongue, the teeth and the lips. See the Sefer Yetzirah 2:3.
+² The Talmud (Shabbos 104a) expounds on the letters of the Hebrew alphabet: “aleph, beis” implies elaph (“to learn”), and binah (“understanding”).
 ³ The end of this teaching is missing.
 
 
@@ -16036,10 +16023,10 @@ footnotes:
 **Behold, you are this day as the stars of heaven for multitude.** (Deuteronomy 1:10)
 Were they like the stars on that day? Why, they only numbered six-hundred thousand! Rather, what is the meaning of “Behold, you are this day”? Behold, you are likened to the day, that is, you will always exist, like the sun and the moon and the stars. (Rashi, ibid.)
 It is written: “The path of the righteous is as the gleam of sunlight, that shines ever brighter until the height of the day” (Proverbs 4:18). That is, the sun in itself shines in its place equally, both at the onset of the day and in the middle. The only thing that obstructs it is the earth, which stands between us and the sun. therefore, its light does not shine so brightly at dawn – only a little bit – until it spreads across the earth.
-The same holds true of the Tzaddik. In himself, he is always shining: the blockage is only on the part of the receivers. This too is due to the obstruction of the earth – that is, this world. For people are sunk in this world, and are unable to receive the light of the Tzaddik. This is as the Talmud said on the verse: “I lifted my eyes, and beheld a folded scroll” (Zechariah 5:1): “When you unfold it….When you peel it…”¹ 21a. The Talmud juxtaposes two verses from the Books of the Prophets. In Zechariah 5, the prophet sees a rolled up scroll of phenomenal size: “Then again I lifted up my eyes, and saw, and behold: a rolled up scroll. And he (an angel) said to me: 'What do you see?' And I answered: 'I see a rolled up scroll; the length of it is twenty cubits, and its breadth ten cubits.” According to the Talmud, these measurements are not based upon human dimensions, but Divine ones: Ten of G‑d’s cubits (as it were). The second verse is from Ezekiel (2:9-10): “And when I looked, behold, a hand was stretched out to me; and lo, a scroll of a book was in it. And He spread it before me, and it was written on the back and the front.” The Talmud considers these two scrolls as one, and tries to determine its full size. First, the scroll must be unrolled and then peeled, so that both sides face front and can be measured together. The conclusion is that the scroll is 20 x 40 of G‑d’s cubits. The Talmud then cites Isaiah 40:12 to determine the size of the universe: “Who has measured the waters in the hollow of His hand, and meted out heaven with a span, and comprehended the dust of the earth in a measure, and weighed the mountains in scales, and the hills in a balance?” According to Biblical measurements, a “span” (*zeres*) is half the length of a cubit (*amah*), and one square span is a quarter of a square cubit. It comes out that 800 square cubits contain 3,200 square spans. Thus, the scroll of the Torah is 3,200 times the size of the universe. It comes out that the entire world is 1/3,200 the size of the Torah, which is exceedingly great and “broader than the ocean.”² It is difficult to understand how such a small thing as the world can block such a great thing as the Torah, which is thousands of times the size, for the entire world is minute in comparison.
+The same holds true of the Tzaddik. In himself, he is always shining: the blockage is only on the part of the receivers. This too is due to the obstruction of the earth – that is, this world. For people are sunk in this world, and are unable to receive the light of the Tzaddik. This is as the Talmud said on the verse: “I lifted my eyes, and beheld a folded scroll” (Zechariah 5:1): “When you unfold it….When you peel it…”¹ It comes out that the entire world is 1/3,200 the size of the Torah, which is exceedingly great and “broader than the ocean.”² It is difficult to understand how such a small thing as the world can block such a great thing as the Torah, which is thousands of times the size, for the entire world is minute in comparison.
 
 footnotes:
-¹ Eiruvin
+¹ Eiruvin 21a. The Talmud juxtaposes two verses from the Books of the Prophets. In Zechariah 5, the prophet sees a rolled up scroll of phenomenal size: “Then again I lifted up my eyes, and saw, and behold: a rolled up scroll. And he (an angel) said to me: 'What do you see?' And I answered: 'I see a rolled up scroll; the length of it is twenty cubits, and its breadth ten cubits.” According to the Talmud, these measurements are not based upon human dimensions, but Divine ones: Ten of G‑d’s cubits (as it were). The second verse is from Ezekiel (2:9-10): “And when I looked, behold, a hand was stretched out to me; and lo, a scroll of a book was in it. And He spread it before me, and it was written on the back and the front.” The Talmud considers these two scrolls as one, and tries to determine its full size. First, the scroll must be unrolled and then peeled, so that both sides face front and can be measured together. The conclusion is that the scroll is 20 x 40 of G‑d’s cubits. The Talmud then cites Isaiah 40:12 to determine the size of the universe: “Who has measured the waters in the hollow of His hand, and meted out heaven with a span, and comprehended the dust of the earth in a measure, and weighed the mountains in scales, and the hills in a balance?” According to Biblical measurements, a “span” (zeres) is half the length of a cubit (amah), and one square span is a quarter of a square cubit. It comes out that 800 square cubits contain 3,200 square spans. Thus, the scroll of the Torah is 3,200 times the size of the universe.
 ² Based upon Job 11:9.
 
 
@@ -16101,11 +16088,11 @@ I also heard that the Baal Shem Tov said, “Woe, woe! The whole world is filled
 
 **…and the matter that is difficult for you, bring it to me, and I will make you hear it.** (Deuteronomy 1:17)
 There is a problem here. The verse should have said: “The matter that is difficult, bring it to me.” Why does it say: “for you”? Furthermore, it should have said: “and I will inform you.” Why does it say: “and I will make you hear it”?
-I think this is coming to tell us something about the nature of the question [they were asking], which is, can one actually hear the Supernal Voice that calls out each day to arouse Jewish hearts in repentance, as our Sages have said throughout the Talmud and Zohar? Moses therefore answered them, concerning “the matter that is difficult” – that is, the heavenly proclamation, called “the matter,” that you find hard to believe in – know that the problem is “from you.” Your own coarseness and impure physicality creates a barrier that keeps you from hearing it, as the Zohar states on the verse: “Hear, O you deaf” (Isaiah 42:18).⁴ 1:224a: “‘Hear, O you deaf.’ These are people who do not listen to the words of Torah, and who do not open their ears to hear the commandments of the Torah.” This is the meaning of “bring it to me,” as it is written: “and Pharaoh drew near” (Exodus 14:10). That is, draw near to the aspect of Moses, of whom it says: “Remove your shoes” (ibid. 3:5). Remove your physicality, and purify it. Then, “I will make you hear it.” That is, through the intermediary of Moses you will be able to hear it.
+I think this is coming to tell us something about the nature of the question [they were asking], which is, can one actually hear the Supernal Voice that calls out each day to arouse Jewish hearts in repentance, as our Sages have said throughout the Talmud and Zohar? Moses therefore answered them, concerning “the matter that is difficult” – that is, the heavenly proclamation, called “the matter,” that you find hard to believe in – know that the problem is “from you.” Your own coarseness and impure physicality creates a barrier that keeps you from hearing it, as the Zohar states on the verse: “Hear, O you deaf” (Isaiah 42:18).⁴ This is the meaning of “bring it to me,” as it is written: “and Pharaoh drew near” (Exodus 14:10). That is, draw near to the aspect of Moses, of whom it says: “Remove your shoes” (ibid. 3:5). Remove your physicality, and purify it. Then, “I will make you hear it.” That is, through the intermediary of Moses you will be able to hear it.
 *Ben Poras Yosef*, p. 9c
 
 footnotes:
-⁴ Zohar
+⁴ Zohar 1:224a: “‘Hear, O you deaf.’ These are people who do not listen to the words of Torah, and who do not open their ears to hear the commandments of the Torah.”
 
 
 ###### Ba'al Shem Tov, Devarim 3:2
@@ -16169,14 +16156,14 @@ footnotes:
 
 **Behold, I have taught you rules and laws, as the L-rd G-d has commanded me, that you should keep them, in the land to which you are coming to possess. You shall observe them and do them…** (Deuteronomy 4:60)
 “Observe them” – this is Mishnah.¹ “And do them” – as it implies. (Rashi)
-You should be pure-hearted in your service of G-d, [to do] a pure service. The main thing is not to forget [the essential] things, to study a certain amount of *mussar* every day,² or *Reishis Chochma**h*. (The Baal Shem Tov predated the *mussar* movement of R. Yisroel Salant by about a hundred years.) be it a lot or a little, and to see that you are always attached to good character traits and proper behavior. Do not let a day go by without doing a mitzvah, whether it is easy or difficult to perform. This is alluded to in [the Mishnah]: Be as careful (*zahir*) in the performance of a minor mitzvah as of a major one.”³ 2:1. *Zahir* – as in the words: “And the wise shall shine (*yaZHiRu*) as the brightness of the firmament” (Daniel 12:3). That is, the soul should shine and radiate [in the performance] of a minor mitzvah just as it does with a major one. For G-d desires the heart.⁴ 105b.
+You should be pure-hearted in your service of G-d, [to do] a pure service. The main thing is not to forget [the essential] things, to study a certain amount of *mussar* every day,² be it a lot or a little, and to see that you are always attached to good character traits and proper behavior. Do not let a day go by without doing a mitzvah, whether it is easy or difficult to perform. This is alluded to in [the Mishnah]: Be as careful (*zahir*) in the performance of a minor mitzvah as of a major one.”³ *Zahir* – as in the words: “And the wise shall shine (*yaZHiRu*) as the brightness of the firmament” (Daniel 12:3). That is, the soul should shine and radiate [in the performance] of a minor mitzvah just as it does with a major one. For G-d desires the heart.⁴
 *Tzava’as HaRivash*, p. 2a
 
 footnotes:
 ¹ I.e. the study of the Oral Torah, so as not to forget it.
-² A general term for inspirational and ethical literature, such as Sha’arei Teshuva
-³ Pirkei Avos
-⁴ Sanhedrin
+² A general term for inspirational and ethical literature, such as Sha’arei Teshuva or Reishis Chochmah. (The Baal Shem Tov predated the mussar movement of R. Yisroel Salant by about a hundred years.)
+³ Pirkei Avos 2:1.
+⁴ Sanhedrin 105b.
 
 
 ###### Ba'al Shem Tov, Vaetchanan 6:1
@@ -16189,13 +16176,13 @@ footnotes:
 
 
 This is a very great thing. For then, a person knows that he did [a mitzvah] on that day, and created one angel – “And if there is for him an angel, an intercessor, one among a thousand⁵ to vouch for a man’s uprightness, then He will be gracious to him, and say, ‘Deliver him from descending to the pit, I have found a ransom’” (Job 33:23).
-This is alluded to in [the verse]: “He who keeps (*shomer*) the commandment will not know an evil thing…” (Ecclesiastes 8:5). That is, when a person commits himself to being constantly attentive – from morning till eve – for a mitzvah to present itself to him. This is the meaning of *shomer*, as in “And his father watched out for the matter (*shomar et hadavar*)” (Genesis 37:11). Then, the result will be that he “will not know an evil thing.” That is, he will not have an improper seminal emission, which is called “evil,” G-d forbid.⁶. (As in the verse: “And Er, Judah’s first-born, was evil in the sight of G-d…” (Genesis 38:7), on which Rashi comments that he intentionally spilled his seed on the ground.) According to Kabbalah, this act was part of the sin of Adam, and causes damage even when it happens unintentionally, such as during sleep. Much of Chasidic thought deals with rectifying this sin on the personal and cosmic level. In addition to the mystical power of mitzvah observance to engender purity, the Baal Shem Tov may have meant that constant attentiveness to fulfilling the will of G-d protects a man from impure thoughts during the day, so that his dreams will be pure at night. This is as the Talmud states: “A person shouldn’t think about illicit things during the day that will bring him to impurity in the night” (*Kesuvos* 46a).
+This is alluded to in [the verse]: “He who keeps (*shomer*) the commandment will not know an evil thing…” (Ecclesiastes 8:5). That is, when a person commits himself to being constantly attentive – from morning till eve – for a mitzvah to present itself to him. This is the meaning of *shomer*, as in “And his father watched out for the matter (*shomar et hadavar*)” (Genesis 37:11). Then, the result will be that he “will not know an evil thing.” That is, he will not have an improper seminal emission, which is called “evil,” G-d forbid.⁶
 This is alluded to in the verse: “The kindness of G-d is all the day” (Psalms 52:3). That is, each and every day, you must do kindness to G-d.
 *Tzava’as HaRivash*, p. 3b
 
 footnotes:
 ⁵ A thousand accusers.
-⁶ The Torah considers the act of spilling seed as one of the most grievous sins possible, so much so that it is given the unique title of “evil” – ra
+⁶ The Torah considers the act of spilling seed as one of the most grievous sins possible, so much so that it is given the unique title of “evil” – ra. (As in the verse: “And Er, Judah’s first-born, was evil in the sight of G-d…” (Genesis 38:7), on which Rashi comments that he intentionally spilled his seed on the ground.) According to Kabbalah, this act was part of the sin of Adam, and causes damage even when it happens unintentionally, such as during sleep. Much of Chasidic thought deals with rectifying this sin on the personal and cosmic level. In addition to the mystical power of mitzvah observance to engender purity, the Baal Shem Tov may have meant that constant attentiveness to fulfilling the will of G-d protects a man from impure thoughts during the day, so that his dreams will be pure at night. This is as the Talmud states: “A person shouldn’t think about illicit things during the day that will bring him to impurity in the night” (Kesuvos 46a).
 
 
 ###### Ba'al Shem Tov, Vaetchanan 7:1
@@ -16245,13 +16232,13 @@ One day, the ship came to land and the wife jumped off and went looking for food
 (תו"י פ' שופטים דק"צ ע"ד ודקצ"א ע"א, כתונת פסים פ' קרח ד"מ ע"ג).
 
 
-This parable alludes to all that has and will happen, from the destruction of the Temple until the coming of the Moshiach. My Master made a soul-ascent and saw the archangel Michael, the great guardian of Israel, speaking favorably about the Jews, and claiming that all of their debts are really merits, for all the money they borrow is only to for the sake of marrying their children into the families of Torah scholars, or in order to give charity, etc. And that all of it is absolutely necessary, etc. The modest woman is the Shechinah, which is the mystery of “A virtuous woman is a crown to her husband” (Proverbs 12:4). The Accuser¹ became jealous and said [to G‑d]: “Right now, they have the Holy Temple and the sacrifices. If You want to test them, destroy the Temple and I will seduce them.” The maid-servant who stole the ring is the great mystery of the two goats, one for G‑d and the other for Azazel. And due to their sin, it came up in the left hand, and the Temple was destroyed, as the Ramban wrote. They were exiled in a ship, and it is as though G‑d changes Himself in the holy Name Sa’el. And this is the mystery of confession,². and the complaint of the Divine Presence to G‑d over being forced, etc., until it finally becomes clear that the accusation against her was false. Then: “there is a sacrifice to G‑d in Botzrah” (Isaiah 34:6), etc., for this parable is extremely profound.
-*Toldos Yaakov Yosef*, p. 190-191³, p. 40c.
+This parable alludes to all that has and will happen, from the destruction of the Temple until the coming of the Moshiach. My Master made a soul-ascent and saw the archangel Michael, the great guardian of Israel, speaking favorably about the Jews, and claiming that all of their debts are really merits, for all the money they borrow is only to for the sake of marrying their children into the families of Torah scholars, or in order to give charity, etc. And that all of it is absolutely necessary, etc. The modest woman is the Shechinah, which is the mystery of “A virtuous woman is a crown to her husband” (Proverbs 12:4). The Accuser¹ became jealous and said [to G‑d]: “Right now, they have the Holy Temple and the sacrifices. If You want to test them, destroy the Temple and I will seduce them.” The maid-servant who stole the ring is the great mystery of the two goats, one for G‑d and the other for Azazel. And due to their sin, it came up in the left hand, and the Temple was destroyed, as the Ramban wrote. They were exiled in a ship, and it is as though G‑d changes Himself in the holy Name Sa’el. And this is the mystery of confession,² and the complaint of the Divine Presence to G‑d over being forced, etc., until it finally becomes clear that the accusation against her was false. Then: “there is a sacrifice to G‑d in Botzrah” (Isaiah 34:6), etc., for this parable is extremely profound.
+*Toldos Yaakov Yosef*, p. 190-191³
 
 footnotes:
 ¹ I.e. the forces of evil.
-² Vidui
-³ See, also, Ketones Passim
+² Vidui.
+³ See, also, Ketones Passim, p. 40c.
 
 
 ###### Ba'al Shem Tov, Vaetchanan 10:1
@@ -16417,13 +16404,13 @@ A person’s main intention when saying the word “One,” in the unification o
 
 **And you shall love the L-rd your G‑d (*Hashem Elo-hecha*) with all your heart, with all your soul and with all your might.** (ibid. 6:4)
 My Master, Baal Shem Tov asked a question: What benefit does G‑d have from our loving Him. If tiny gnats like us love the great and awesome King, does it mean anything? And I heard from him the following, amazing answer.
-The world was created through *Din*,⁴ which is the mystery of the *zimzum*, as is known. Therefore, all the suffering and affliction that a person experiences are like the body in relationship to the soul and the spiritual life-force. When a person accepts affliction with love and joy, which are the aspect of vitality and spirituality, he binds the body to the soul, which annuls the *Din*. The opposite also applies, G‑d forbid, if a person pushes his body away from the life-force. Therefore, the Baal Shem Tov made the following suggestion: “You shall love the L-rd your G‑d (*Havaye Elo-hecha*)” – [Elo-hecha] is the aspect of *Din*.⁵ alludes to the attribute of *Din*. Accept it cheerfully, and bind it to *Havaye*,⁶(a reference for the Tetragrammaton) corresponds to the soul, which is part of G‑d’s essence. which is the soul, through your love.
+The world was created through *Din*,⁴ which is the mystery of the *zimzum*, as is known. Therefore, all the suffering and affliction that a person experiences are like the body in relationship to the soul and the spiritual life-force. When a person accepts affliction with love and joy, which are the aspect of vitality and spirituality, he binds the body to the soul, which annuls the *Din*. The opposite also applies, G‑d forbid, if a person pushes his body away from the life-force. Therefore, the Baal Shem Tov made the following suggestion: “You shall love the L-rd your G‑d (*Havaye Elo-hecha*)” – [Elo-hecha] is the aspect of *Din*.⁵ Accept it cheerfully, and bind it to *Havaye*,⁶ which is the soul, through your love.
 *Toldos Yaakov Yosef*, p. 180c
 
 footnotes:
 ⁴ Literally, “Judgment,” and referring to forces of limitation and restriction (i.e. G‑d’s self-limitation to allow room for creation)
-⁵ The Divine Name Elo-him
-⁶ The Name Havaye
+⁵ The Divine Name Elo-him alludes to the attribute of Din.
+⁶ The Name Havaye (a reference for the Tetragrammaton) corresponds to the soul, which is part of G‑d’s essence.
 
 
 ###### Ba'al Shem Tov, Vaetchanan 17:1
@@ -17114,14 +17101,14 @@ footnotes:
 
 
 **And He humbled you, and caused you to hunger, and fed you with manna, which you knew not . . . that He make known to you that not by bread alone does the man live, but by every word that leaves the mouth of G-d the man lives.”** (Ibid. 8:3)
-There is a problem [with this verse.] The words “the,” which appear twice in the words “*the* man,”² – *ha-adam.* are unnecessary. It should have said: “*a* man does not live by bread alone.”
+There is a problem [with this verse.] The words “the,” which appear twice in the words “*the* man,”² are unnecessary. It should have said: “*a* man does not live by bread alone.”
 This can be explained with a statement in *Likutey Torah* by the Arizal, that scientists once questioned the source of the soul’s vitality. To say that the soul’s life force comes from bread and physical food makes no sense. On the other hand, the soul cannot be said to live without food, like an angel. If so, why does a person die from hunger if he does not eat for several days? Death is the separation of the soul from the body. Still, why does the soul depart for lack of food, since it does not derive benefit from it? They became very confused over this issue.
-The Arizal explained that they were fools, and did not understand the root of creation. Our Sages have said: “G-d created the world with ten utterances”³*Avos* 5. – meaning, everything came into existence by means of the utterances themselves, for the utterance of G-d is lofty and holy. As soon as G-d said, “Let there be a firmament,” the firmament came into existence, as it is says: “With the word of G-d the heavens were made” (Psalms 33:6). That utterance entered into the inner vitality of the firmament to enliven it, so that it should remain for as long as the world exists, as it says: “Forever, O G-d, Your word stands in the heavens” (Psalms 119:99).⁴, chapter 1, printed together with *Sefer HaTanya.* Likewise, when He said, “Let the earth put forth grass and fruit trees,” or “Let the earth put forth living creatures” (Genesis 1:11, 24). Those utterances brought them all into existence, and the utterance itself is their inner vitality.
+The Arizal explained that they were fools, and did not understand the root of creation. Our Sages have said: “G-d created the world with ten utterances”³ – meaning, everything came into existence by means of the utterances themselves, for the utterance of G-d is lofty and holy. As soon as G-d said, “Let there be a firmament,” the firmament came into existence, as it is says: “With the word of G-d the heavens were made” (Psalms 33:6). That utterance entered into the inner vitality of the firmament to enliven it, so that it should remain for as long as the world exists, as it says: “Forever, O G-d, Your word stands in the heavens” (Psalms 119:99).⁴ Likewise, when He said, “Let the earth put forth grass and fruit trees,” or “Let the earth put forth living creatures” (Genesis 1:11, 24). Those utterances brought them all into existence, and the utterance itself is their inner vitality.
 
 footnotes:
-² In Hebrew, the prefix hey
-³ Pirkei
-⁴ The R. Shneur Zalman of Liadi explains that the letters of G-d’s speech descend from the spiritual realm, undergoing countless permutations, until they become concretized in the objects of the physical world. See Sha’ar HaYichud v’HaEmunah
+² In Hebrew, the prefix hey – ha-adam.
+³ Pirkei Avos 5.
+⁴ The R. Shneur Zalman of Liadi explains that the letters of G-d’s speech descend from the spiritual realm, undergoing countless permutations, until they become concretized in the objects of the physical world. See Sha’ar HaYichud v’HaEmunah, chapter 1, printed together with Sefer HaTanya.
 
 
 ###### Ba'al Shem Tov, Eikev 2:2
@@ -17143,12 +17130,12 @@ Now, when a person takes a fruit or other piece of food and makes a blessing ove
 וזהו שאמר הכתוב ויענך וירעיבך, כי המן היה רוחניי מאוד, וההדיוטות לא היה להם קורת רוח ממנו, שעל כן אמרו (בפ' בהעלותך) ונפשינו קצה וגו', וזהו שאמר ויאכילך את המן שהוא רוחניי מאוד, לחם אבירים שמלאכי השרת אוכלים, אלא שנתגשם קצת, כדי שיהיה בו תפיסת יד, לבא לידי כך למען הודיעך, אפילו בזמן שתבא לארץ ישראל ותאכל לחם גשמיי, שתקדים כבוד נשמתך לכבוד גופך, ולהעלות הכל מגשמיות לרוחניות, כי לא על הלחם לבדו, פירוש בזמן שהוא לבדו גשמיות, בלי התעוררות הרוחני בו, יחיה האדם, פירוש, הנשמה שנקרא האדם בה"א הידיעה, כי הגוף נקרא בשר אדם והנשמה נקרא האדם (זוהר בראשית ד"כ ע"ב), כי על כל מוצא פי ה', כשאתה מוציא השם בכוונה על ידי הברכה שברכת עליו, שעל ידי זה מתעורר בו הרוחניות, ומזה יחיה האדם, שהוא הנשמה, שניזונה מרוחניות המאכלים, כי הקדוש ברוך הוא עשה כן בכוונה מכוונת, שעל ידי שהיה בונה עולמות ומחריבן (רבתי בראשית פרשה ג') נפלו ניצוצין קדושין לד' חלקי הבריאה דומם צומח חי מדבר שראוי לאדם להעלותם:
 
 
-This is what is written: “**And He humbled you, and caused you to hunger**.” For the manna was extremely spiritual, and the base people were not satisfied with it and said: “Our souls loathe this miserable bread” (Numbers 21:5). Thus it says, “**and fed you with manna**,” that was extremely spiritual, the bread of mighty, that the ministering angels eat.⁵ However, it became concretized somewhat, so that they could grasp it, in order “**that** **He make known to you.**” Even when you enter the Land of Israel and eat physical bread, you should place the honor of your souls before the honor of your bodies, and uplift everything from physical to spiritual. For “**not by bread alone**” – that is, when it is merely physical, without awakening its spiritual component. “**Does the man live**” – that is, the soul which is called “*the* man” (whereas the body is called “the flesh of man” – *basar adam*).⁶, *Bereishis* 20b. “**But by every word that leaves the mouth of G-d**” – for when you pronounce the name with concentration, in the blessing that you make over [the food], you arouse its spirit. From *this* **lives the man**, i.e. the soul, which is sustained by the spiritual component in the food. G-d arranged this precise intention, for by creating worlds and destroying them, sparks of holiness fell into the four parts of creation: mineral, vegetable, animal and human,⁷literally, “Speaker.” and it is fitting for a person to uplift them.
+This is what is written: “**And He humbled you, and caused you to hunger**.” For the manna was extremely spiritual, and the base people were not satisfied with it and said: “Our souls loathe this miserable bread” (Numbers 21:5). Thus it says, “**and fed you with manna**,” that was extremely spiritual, the bread of mighty, that the ministering angels eat.⁵ However, it became concretized somewhat, so that they could grasp it, in order “**that** **He make known to you.**” Even when you enter the Land of Israel and eat physical bread, you should place the honor of your souls before the honor of your bodies, and uplift everything from physical to spiritual. For “**not by bread alone**” – that is, when it is merely physical, without awakening its spiritual component. “**Does the man live**” – that is, the soul which is called “*the* man” (whereas the body is called “the flesh of man” – *basar adam*).⁶ “**But by every word that leaves the mouth of G-d**” – for when you pronounce the name with concentration, in the blessing that you make over [the food], you arouse its spirit. From *this* **lives the man**, i.e. the soul, which is sustained by the spiritual component in the food. G-d arranged this precise intention, for by creating worlds and destroying them, sparks of holiness fell into the four parts of creation: mineral, vegetable, animal and human,⁷ and it is fitting for a person to uplift them.
 
 footnotes:
 ⁵ Based upon Psalms 78:25: “Man ate the bread of angels: He sent them provision to the full.”
-⁶ Zohar
-⁷ Medaber,
+⁶ Zohar, Bereishis 20b.
+⁷ Medaber, literally, “Speaker.”
 
 
 ###### Ba'al Shem Tov, Eikev 2:4
@@ -17170,10 +17157,10 @@ This is like a parable of a king who lost a precious stone from his ring. Even t
 והנמשל מובן שתחילת בריאת העולמות היה, כדי לברר הניצוצין קדישין על ידי אומה ישראלית, כמו שדרשו (במדרש רבתי בחקותי פרשה ל"ו) בשביל ישראל שנקראו ראשית, שהם יבררו ממאכלים מותרים וכשרים:
 
 
-The meaning of this parable is clear. The creation of the worlds was in order for the Israelite nation to sort out the sparks of holiness from permitted and kosher foods, as the Sages said: “For the sake of Israel, that is called ‘the beginning.’”⁸ 36:.
+The meaning of this parable is clear. The creation of the worlds was in order for the Israelite nation to sort out the sparks of holiness from permitted and kosher foods, as the Sages said: “For the sake of Israel, that is called ‘the beginning.’”⁸
 
 footnotes:
-⁸ Vayikra Rabbah
+⁸ Vayikra Rabbah 36:.
 
 
 ###### Ba'al Shem Tov, Eikev 2:6
@@ -17185,17 +17172,17 @@ footnotes:
 (כתר שם טוב די"ת ע"ב)
 
 
-Thus the Baal Shem Tov commented on the verse: “Hungry and also thirsty, their souls faint (*tisatef*) in them” (Psalms 107:5). He explained here a great secret. Why did G-d create various types of food and drink that human beings desire? Because they contain sparks of Adam, the first man that became enclothed in the mineral, vegetable, animal and human levels, and that long to become attached to holiness. They arouse the “feminine waters,”⁹. That is, the arousal from below, following human actions, that uplift the fallen sparks in creation, and initiate a flow of Divine blessing from above – the “masculine waters,” *mayin d’chorin*. in the mystery of the Sages’ statement: “A drop does not descend from above that does not have two drops rising to meet it.”¹⁰ 3:147b. Everything a person eats and drinks contain his very sparks that he needs to repair.¹¹ Thus, it is written: “hungry and also thirsty,” for a person hungers and thirsts for them. And it says: “His soul is enwrapped in them,”¹², from the root *ATeF*, means both to faint, and to enwrap. in the mystery of exile, in a garment: “And he took her for a prostitute because her face was covered” (Genesis 38:15). For all that a person makes use of is really like his children, which are enwrapped [in the physical]. Understand this!
-G-d sends numerous clues to Israel, so that they can find the lost object and return to its owner – to their Father in Heaven. He commands neither His angels, seraphs or ophanim.¹³ Furthermore, the item was intentionally lost, as our Rabbis have said: “He built worlds and destroyed them.”¹⁴ 3:7.
+Thus the Baal Shem Tov commented on the verse: “Hungry and also thirsty, their souls faint (*tisatef*) in them” (Psalms 107:5). He explained here a great secret. Why did G-d create various types of food and drink that human beings desire? Because they contain sparks of Adam, the first man that became enclothed in the mineral, vegetable, animal and human levels, and that long to become attached to holiness. They arouse the “feminine waters,”⁹ in the mystery of the Sages’ statement: “A drop does not descend from above that does not have two drops rising to meet it.”¹⁰ Everything a person eats and drinks contain his very sparks that he needs to repair.¹¹ Thus, it is written: “hungry and also thirsty,” for a person hungers and thirsts for them. And it says: “His soul is enwrapped in them,”¹² in the mystery of exile, in a garment: “And he took her for a prostitute because her face was covered” (Genesis 38:15). For all that a person makes use of is really like his children, which are enwrapped [in the physical]. Understand this!
+G-d sends numerous clues to Israel, so that they can find the lost object and return to its owner – to their Father in Heaven. He commands neither His angels, seraphs or ophanim.¹³ Furthermore, the item was intentionally lost, as our Rabbis have said: “He built worlds and destroyed them.”¹⁴
 *Kesser Shem Tov*, p. 18b
 
 footnotes:
-⁹ Mayin nukvin
-¹⁰ Zohar
+⁹ Mayin nukvin. That is, the arousal from below, following human actions, that uplift the fallen sparks in creation, and initiate a flow of Divine blessing from above – the “masculine waters,” mayin d’chorin.
+¹⁰ Zohar 3:147b.
 ¹¹ That is, although the holy sparks originally came from Adam’s soul, that was fragmented and scattered throughout creation as a result of his sin, each person can only collect the sparks that are related to his individual soul, for each human soul was also present in Adam before the sin.
-¹² Tisatef
+¹² Tisatef, from the root ATeF, means both to faint, and to enwrap.
 ¹³ A type of angel. See Ezekiel 1.
-¹⁴ Bereishis Rabbah
+¹⁴ Bereishis Rabbah 3:7.
 
 
 ###### Ba'al Shem Tov, Eikev 3:1
@@ -17230,13 +17217,13 @@ The Tzaddik Reb Shlomo said in the name of the Baal Shem Tov that even if you ha
 (כתר שם טוב ח"ב ד"ה ע"א, לק"א ד"ה ע"א).
 
 
-**One who wants to accept upon himself the yoke of the Kingdom of Heaven perfectly, should turn,**¹ **wash his hands, don tefilin, recite *keriyas shema*, and pray…**²14b-15a.
+**One who wants to accept upon himself the yoke of the Kingdom of Heaven perfectly, should turn,**¹ **wash his hands, don tefilin, recite *keriyas shema*, and pray…**²
 That is, you should turn your mind from passing thoughts, so that even when you eat and drink, you intend to do so to gain strength to serve G‑d. You must magnify spiritual delight over physical desires. Then you will derive strength from the spirituality of the food. This is the meaning of: “How fair and how pleasant are you, O love, for delights!” (Song of Songs 7:7) – that you should have love of [spiritual] delights.
 *Kesser Shem Tov*, part 2, p. 5a
 
 footnotes:
 ¹ A euphemism for going to the bathroom.
-² Berachos
+² Berachos 14b-15a.
 
 
 ###### Ba'al Shem Tov, Eikev 6:1
@@ -17262,12 +17249,12 @@ You must be constantly attached to spiritual delight. Even when you enjoy transi
 
 
 **Lest when you have eaten and been satisfied, and have built fine houses, and are living in them. And when your herds and flocks have multiplied, and you amass much silver and gold, and everything that you own has increased. Then your heart will grow haughty, and you will forget the L‑rd your God, who brought you out of the land of Egypt, from the house of bondage.** (Ibid. 8:12-14)
- G‑d created man out of form and substance,³. so that form and soul should rule over substance and body, causing them to serve G‑d. In the Egyptian exile, however, the opposite occurred – the soul was enslaved and forced to serve the needs of the body, which is called “*Mitzrayim*,”⁴ is “*metzer*,” which means a narrow or constricted place. due to its limitations and boundaries – the opposite of the eternal spirit. The exodus took the soul out of exile and the enslavement to the body. This is the meaning of: “who brought you out of the land of Egypt, from the house of bondage.”
+ G‑d created man out of form and substance,³ so that form and soul should rule over substance and body, causing them to serve G‑d. In the Egyptian exile, however, the opposite occurred – the soul was enslaved and forced to serve the needs of the body, which is called “*Mitzrayim*,”⁴ due to its limitations and boundaries – the opposite of the eternal spirit. The exodus took the soul out of exile and the enslavement to the body. This is the meaning of: “who brought you out of the land of Egypt, from the house of bondage.”
 *Ben Poras Yosef*, p. 71a
 
 footnotes:
-³ Chomer v’Tzurah
-⁴ The root of the word Mitrayim
+³ Chomer v’Tzurah.
+⁴ The root of the word Mitrayim is “metzer,” which means a narrow or constricted place.
 
 
 ###### Ba'al Shem Tov, Eikev 8:1
@@ -17280,14 +17267,14 @@ footnotes:
 
 
 **Then your heart will grow haughty, and you will forget the L‑rd your G‑d, who brought you out of the land of Egypt, from the house of bondage.** (Ibid.)
-The Talmud sees this verse as a caveat against becoming haughty, and Rabbi Meir of Kutzi⁵. counts it among the Torah’s prohibitions (writing that G‑d appeared to him in a dream). For the primary injunction of the entire Torah is to remember, whereas the opposite – the ruination of the Torah – is a result of forgetfulness, G‑d forbid.
-The Baal Shem Tov explained that when a person’s blood has been sullied, he is in the aspect of “*achorayim*,” which has the numerical value of “you will forget” (728).⁶ – תשכח. Because memory comes from the masculine Names and forgetfulness from the backside of *Abbah* and *Ima*, which is 728, as is stated in the mystical Unifications. This applies on both the individual level and to the whole. Exile is drawn from forgetfulness and redemption comes from remembrance.
-*Ben Poras Yosef*, p. 73a⁷ , p. 96b.
+The Talmud sees this verse as a caveat against becoming haughty, and Rabbi Meir of Kutzi⁵ counts it among the Torah’s prohibitions (writing that G‑d appeared to him in a dream). For the primary injunction of the entire Torah is to remember, whereas the opposite – the ruination of the Torah – is a result of forgetfulness, G‑d forbid.
+The Baal Shem Tov explained that when a person’s blood has been sullied, he is in the aspect of “*achorayim*,” which has the numerical value of “you will forget” (728).⁶ Because memory comes from the masculine Names and forgetfulness from the backside of *Abbah* and *Ima*, which is 728, as is stated in the mystical Unifications. This applies on both the individual level and to the whole. Exile is drawn from forgetfulness and redemption comes from remembrance.
+*Ben Poras Yosef*, p. 73a⁷
 
 footnotes:
-⁵ One of the ba’alei Tosephos
-⁶ Tishkach
-⁷ See also Tzafnah Paneach
+⁵ One of the ba’alei Tosephos.
+⁶ Tishkach – תשכח.
+⁷ See also Tzafnah Paneach , p. 96b.
 
 
 ###### Ba'al Shem Tov, Eikev 9:1
@@ -17309,15 +17296,15 @@ footnotes:
 
 **But you shall remember that it is the L‑rd your G‑d who gives you the power to become prosperous…** (ibid. 8:18)
 You shall remember that it is the L‑rd your G‑d who gives you the advice to purchase acquisitions. (*Targum Unkelos*)
-The Talmud states that the wicked are always filled with regret over their sins. Why, then, are they called wicked? For it states: “A person who marries a woman on condition that he is righteous is married, even if it turns out that he is wicked, for perhaps he had feelings of regret at that moment.”⁸ 49b.
+The Talmud states that the wicked are always filled with regret over their sins. Why, then, are they called wicked? For it states: “A person who marries a woman on condition that he is righteous is married, even if it turns out that he is wicked, for perhaps he had feelings of regret at that moment.”⁸
 The answer is that the Talmud is not talking about heavenly matters,⁹ but mundane ones. That is, a person should realize that whatever befalls him, and whatever he himself does, is under G‑d’s direction. G‑d puts it in his mind to do things, as it says: “But you shall remember that it is the L‑rd your G‑d who gives you the power to become prosperous,” which the Targum translates as: “who gives you the advice to purchase acquisitions.”
-Thus, a person should never regret anything that he does, for it happened because G‑d willed it. If he regrets what he did, then he does not really believe that everything is under G‑d’s control – that is why he is called “wicked”! For that was not actually the case. For everything followed the Supernal Will, “except for fear of G‑d.”¹⁰ 33b.
+Thus, a person should never regret anything that he does, for it happened because G‑d willed it. If he regrets what he did, then he does not really believe that everything is under G‑d’s control – that is why he is called “wicked”! For that was not actually the case. For everything followed the Supernal Will, “except for fear of G‑d.”¹⁰
 *Diglei Hodayah v’HaMitzvos*, *mitzvah* 95
 
 footnotes:
-⁸ Kidushin
+⁸ Kidushin 49b.
 ⁹ In the performance of those commandments that relate a person to G‑d, or those that apply between one person and the next.
-¹⁰ Berachos
+¹⁰ Berachos 33b.
 
 
 ###### Ba'al Shem Tov, Eikev 11:1
@@ -17344,9 +17331,6 @@ footnotes:
 
 **ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.**ואיתא בגמרא (ברכות דל"ג ע"ב) אטו יראת שמים מלתא זוטרתא הוא וכו', אין לגבי משה מלתא זוטרתא הוא ע"ש, שמעתי ממורי ביאור ש"ס אין לגבי משה וכו' והקושיא מפורסמת הא לישראל אמר דבר זה, וביאר דכתב מהרש"א את ה' אלהיך תירא לרבות תלמידי חכמים (ב"ק דמ"א ע"ב), כי אין בור ירא חטא, ועל ידי שהוא תלמיד חכם בא ליראת ה', ושפיר דרשו לרבות תלמידי חכמים וכו', והנה במשה מצינו (בפ' תשא) ויראו מגשת אליו, אם כן כבר נכנסו ליראת תלמיד חכם, אז בנקל יוכלו לבא ליראת ה', וזהו, שאמרו אין לגבי משה מלתא זוטרא, ר"ל מאחר שכבר נכנסו ביראת תלמיד חכם, שהוא לגבי משה שנאמר וייראו מגשת אליו, אם כן מלתא זוטרתא הוא לבא גם כן ליראת ה', שזה נמשך מזה, ודפח"ח:
 (תוי"י דר"ח ע"ג).
-
-
-Traducción al Español: Por Jaim Yoel ben Avraham
 
 
 ###### Ba'al Shem Tov, Eikev 13:1
@@ -18017,11 +18001,11 @@ footnotes:
 
 
 **Behold, I set before you today a blessing and a curse. The blessing, if you obey the commandments of the L-rd your G-d, which I command you today. And the curse, if you do not obey the commandments of the L-rd your G-d…”** (Deuteronomy 11:26-28)
-There are aspects of blessing and curse. They occur when a person’s attachment to the inner dimension of the Torah and the mitzvos is only by means of the “bejeweled woman” – in ways that are pleasing to each one of Israel, according to his nature and desire.¹ writes: “When Torah study is for the sake of any material end, this itself is a blessing and a curse. The very study is a blessing; however, the extraneous intention is called a curse. Therefore, this type of study is called a blessing and a curse together. Thus, the verse continues: ‘The blessing, if you obey the commandments….’ That is, a person must separate the blessing from the curse, and study Torah in a way that will only be for blessing.”
+There are aspects of blessing and curse. They occur when a person’s attachment to the inner dimension of the Torah and the mitzvos is only by means of the “bejeweled woman” – in ways that are pleasing to each one of Israel, according to his nature and desire.¹
 *Toldos Yaakov Yosef*, *Bo*, p. 51a
 
 footnotes:
-¹ The compiler of sefer Baal Shem Tov
+¹ The compiler of sefer Baal Shem Tov writes: “When Torah study is for the sake of any material end, this itself is a blessing and a curse. The very study is a blessing; however, the extraneous intention is called a curse. Therefore, this type of study is called a blessing and a curse together. Thus, the verse continues: ‘The blessing, if you obey the commandments….’ That is, a person must separate the blessing from the curse, and study Torah in a way that will only be for blessing.”
 
 
 ###### Ba'al Shem Tov, Re'eh 2:1
@@ -18034,11 +18018,11 @@ footnotes:
 
 
 **And you will say, I will eat flesh…** (Ibid. 12:20)
-The Talmud says: “Love compresses the flesh.”² 84a. The context of this statement is a discussion in the Talmud between a Roman matron and Rabbi Yishmael bar Rabbi Yossi and Rabbi Elazar bar Rabbi Shimon, both of whom the Talmud describes as being extremely fat. The matron said to them, “Your children are not your own.” They answered, “Our wives stomachs are bigger than ours!” “All the more so!” she replied. “Love compresses the flesh,” they answered her. Meaning to say, love of G-d compresses and purifies the flesh, which is the body. It can also be said that love compresses and sweetens the flesh, which is Harsh Judgment; for the flesh comes from the side of Judgment, as is known.
+The Talmud says: “Love compresses the flesh.”² Meaning to say, love of G-d compresses and purifies the flesh, which is the body. It can also be said that love compresses and sweetens the flesh, which is Harsh Judgment; for the flesh comes from the side of Judgment, as is known.
 *Likutey Yikarim*, p. 5c
 
 footnotes:
-² Bava Metziah
+² Bava Metziah 84a. The context of this statement is a discussion in the Talmud between a Roman matron and Rabbi Yishmael bar Rabbi Yossi and Rabbi Elazar bar Rabbi Shimon, both of whom the Talmud describes as being extremely fat. The matron said to them, “Your children are not your own.” They answered, “Our wives stomachs are bigger than ours!” “All the more so!” she replied. “Love compresses the flesh,” they answered her.
 
 
 ###### Ba'al Shem Tov, Re'eh 3:1
@@ -18059,11 +18043,11 @@ footnotes:
 
 
 **If the place which the L-rd your G-d shall choose to dedicate to His name shall be too far from you, you shall slaughter of your herd and your flock that G-d will give you in the manner I have prescribed…** (ibid. 12:21)
-There is a tradition from Tzaddikim, the disciples of the Baal Shem Tov, that the words of the *sefer* *Simla Chadasha¹⁷.* are especially propitious to safeguard ritual slaughters (*shochtim*) from making errors, much in the same way as are the words of the Zohar. If a slaughter is well versed in this holy *sefer*, the merit of its author will save him from mistakes when he slaughters.
+There is a tradition from Tzaddikim, the disciples of the Baal Shem Tov, that the words of the *sefer* *Simla Chadasha¹⁷* are especially propitious to safeguard ritual slaughters (*shochtim*) from making errors, much in the same way as are the words of the Zohar. If a slaughter is well versed in this holy *sefer*, the merit of its author will save him from mistakes when he slaughters.
 The “Minchas Elazar” of Munkatch, in his approbation to the *sefer* *Simlah Chadasha*, pub. Munkatch 1901
 
 footnotes:
-¹⁷ A classic work on the laws of shechita
+¹⁷ A classic work on the laws of shechita.
 
 
 ###### Ba'al Shem Tov, Re'eh 5:1
@@ -18084,14 +18068,14 @@ footnotes:
 
 
 **Of these you shall not eat…** **the buzzard (*ra’ah*)**. (Ibid. 14:13)
-Why is it called the *ra’ah*? Because it sees (*ro’eh*) very far. It is taught, she stands in Babylon and sees a carcass in the Land of Israel.³ 63b.
-An unrefined person is called Babylon, for he stands amidst the foolishness and vanities of the world.⁴) that arise in a coarse and unrefined mind. A Tzaddik is called the “Land of Israel.” The one who stands in Babylon – in foolishness – looks at the Land of Israel – upon the upright man – as though he were a carcass.⁵ 50a. Understand this!
+Why is it called the *ra’ah*? Because it sees (*ro’eh*) very far. It is taught, she stands in Babylon and sees a carcass in the Land of Israel.³
+An unrefined person is called Babylon, for he stands amidst the foolishness and vanities of the world.⁴ A Tzaddik is called the “Land of Israel.” The one who stands in Babylon – in foolishness – looks at the Land of Israel – upon the upright man – as though he were a carcass.⁵ Understand this!
 *Ohr Ha’Emes*, p. 107b
 
 footnotes:
-³ Chulin
-⁴ The ancient settlement of Babylon (present day Iraq) is the site of the Tower of Babel, where the nations of the world were dispersed. To “stand in Babylon” means to be overwhelmed by the confusing thoughts (BilBuLim
-⁵ I.e., something rotten and spoiled. This reflects the teaching of the Baal Shem Tov that the entire world serves as a mirror for each individual. If a person sees negative traits in others, it is because he embodies that same trait himself.  Kesuvos
+³ Chulin 63b.
+⁴ The ancient settlement of Babylon (present day Iraq) is the site of the Tower of Babel, where the nations of the world were dispersed. To “stand in Babylon” means to be overwhelmed by the confusing thoughts (BilBuLim) that arise in a coarse and unrefined mind.
+⁵ I.e., something rotten and spoiled. This reflects the teaching of the Baal Shem Tov that the entire world serves as a mirror for each individual. If a person sees negative traits in others, it is because he embodies that same trait himself. Kesuvos 50a.
 
 
 ###### Ba'al Shem Tov, Re'eh 7:1
@@ -18105,13 +18089,13 @@ footnotes:
 
 **You shall surely tithe the produce of your seed, which the field brings forth every year.** (Ibid. 14:22)
 Bring all the tithes into the storehouse, so that there may be food in My house, and put Me to the test with that, says the L-rd of hosts, if I will not open for you the windows of heaven and pour out for you blessing immeasurable (*ad bli dai*). (Malachi 3:10)
-Until your lips are worn out from saying, “Enough – *Dai!*”⁶ 9a. The gemara is making a play on the words *ad BLi dai*, reading them, *ad sh’yiBaLeh –*“until your lips are worn out” – from saying *dai*.
+Until your lips are worn out from saying, “Enough – *Dai!*”⁶
 But the word *dai* isn’t pronounced with the lips at all!
 Really, that is how much the lips will be worn out from constantly saying “*Dai*, Enough!” – though it doesn’t require the movement of the lips at all.
 *Rishpei Esh, Likutey Agados*, 203
 
 footnotes:
-⁶ Ta’anis
+⁶ Ta’anis 9a. The gemara is making a play on the words ad BLi dai, reading them, ad sh’yiBaLeh – “until your lips are worn out” – from saying dai.
 
 
 ###### Ba'al Shem Tov, Re'eh 8:1
@@ -18147,12 +18131,12 @@ This applies when the giver initiates the act of charity, before the poor man st
 (וציוה הכהן פרק ט"ו).
 
 
-They asked the Baal Shem Tov why he gave more than a fifth [of his income to charity], which contradicts the words of our Rabbis: “One who wants to be generous, should not give more than a fifth.”⁷ 50a.
+They asked the Baal Shem Tov why he gave more than a fifth [of his income to charity], which contradicts the words of our Rabbis: “One who wants to be generous, should not give more than a fifth.”⁷
 He answered that the word “to be generous” – *bizbez –* is from the word “booty” – *bizah*. That is, a person who does not give joyfully, but rather like one who is stealing from himself, opposing his own will to fulfill the mitzvah of his Creator, for him, the Sages set a limit at a fifth. However, one who gives joyfully and takes pleasure in giving has no set amount.
 *VeTzivah HaKohen*, chap. 15
 
 footnotes:
-⁷ Kesuvos
+⁷ Kesuvos 50a.
 
 
 ###### Ba'al Shem Tov, Re'eh 11:1
@@ -18204,11 +18188,11 @@ Every good gesture performed below arouses a corresponding movement in the Super
 
 
 **If there is a poor man among you . . . you shall surely open your hand wide to him…** (Ibid. 15:7-8)
-One who wants to derive benefit from others, may do so like the prophet Elisha… and one who does not want to benefit from others, should not do so, like the prophet Samuel.¹ 10b. The prophet Elisha, for instance, regularly accepted food and board from the Shunamit woman (2 Kings 4). On the other hand, Samuel would take his tent and all his supplies with him as he traveled throughout Israel to judge the people, so as not to derive benefit from others.
+One who wants to derive benefit from others, may do so like the prophet Elisha… and one who does not want to benefit from others, should not do so, like the prophet Samuel.¹
 There is a problem here. Since taking from others is optional – one can do so if one pleases or not – why did the redactor of the Talmud have to mention it.² Furthermore, we can deduce one part of the statement from the other. Since it states that one who wants to derive benefit from others may do so like Elisha, we can deduce the opposite, and likewise from the beginning to the end. [So why mention both?]
 
 footnotes:
-¹ Berachos
+¹ Berachos 10b. The prophet Elisha, for instance, regularly accepted food and board from the Shunamit woman (2 Kings 4). On the other hand, Samuel would take his tent and all his supplies with him as he traveled throughout Israel to judge the people, so as not to derive benefit from others.
 ² Since both options are acceptable, the matter could have been left unstated.
 
 
@@ -18221,16 +18205,16 @@ footnotes:
 (כתר שם טוב ח"ב דכ"ג ע"א).
 
 
-The Baal Shem Tov explained this as follows. A rich man who gives charity fulfills the mitzvah “you shall surely open your hand wide to him.” The poor man who receives it, however, does not seem to be fulfilling a mitzvah. Still, if the man can not make a living, and accepts charity because he must – as it states: “If a person needs to take and doesn’t, it is as though he spilled blood,”³ 37a. and, “If a person has two hundred [*dinarim*] minus one,⁴ even if a thousand people give him one [*dinar*] each, he can take”⁵ – and if he accepts it with the intention to give the rich person merit for showing him charity, then “greater is one who causes others to do [mitzvos] than one who does it himself.”⁶ 9a. For a pauper can receive donations from more people in one day than a rich person can give to. Our Sages stated this in their commentary on the verse from Ruth: “‘The man’s name whom I did for today is Boaz’ (Ruth 2:19). It does not state: ‘who did for me,’ but ‘whom I did for.’ For more than the almsgiver does for the pauper, the pauper does for the almsgiver.”
+The Baal Shem Tov explained this as follows. A rich man who gives charity fulfills the mitzvah “you shall surely open your hand wide to him.” The poor man who receives it, however, does not seem to be fulfilling a mitzvah. Still, if the man can not make a living, and accepts charity because he must – as it states: “If a person needs to take and doesn’t, it is as though he spilled blood,”³ and, “If a person has two hundred [*dinarim*] minus one,⁴ even if a thousand people give him one [*dinar*] each, he can take”⁵ – and if he accepts it with the intention to give the rich person merit for showing him charity, then “greater is one who causes others to do [mitzvos] than one who does it himself.”⁶ For a pauper can receive donations from more people in one day than a rich person can give to. Our Sages stated this in their commentary on the verse from Ruth: “‘The man’s name whom I did for today is Boaz’ (Ruth 2:19). It does not state: ‘who did for me,’ but ‘whom I did for.’ For more than the almsgiver does for the pauper, the pauper does for the almsgiver.”
 Now, since the poor man is taking charity selflessly, it is only right that he take it from righteous individuals who will gain merit on account of him, and not take it from the wicked. This was the case of Elisha, who did not want to take [a gift] from Na’aman,⁷ even though the latter converted, so as not to give him the merit of having given him.
 And this is the meaning of the Talmud’s statement: “One who wants to derive benefit from others, should do so like the prophet Elisha.” That is, he should take charity in order to bring merit to the giver. Thus, he should take it only from righteous Jews. On the other hand, even though it is a mitzvah to take charity in this way, he needn’t run after such a person. If he does not want to benefit from others, he need not do so, like Samuel, who did not take from anyone.
 *Kesser Shem Tov*, part 2, p. 23a
 
 footnotes:
-³ Jerusalem Talmud, Peah
+³ Jerusalem Talmud, Peah 37a.
 ⁴ And is therefore in the category of a pauper, and can receive charity.
 ⁵ From the leftovers of the harvest and from corners of the field.
-⁶ Bava Basra
+⁶ Bava Basra 9a.
 ⁷ 2 Kings 5.
 
 
@@ -18269,12 +18253,12 @@ footnotes:
 
 
 **And you shall rejoice in your festival.** (ibid. 16:14)
-There is no rejoicing except with flesh.⁹ 109a. That is, except when eating meat, as the verse says: “And you shall sacrifice peace-offerings, and shall eat there; and rejoice before the L-rd your G-d” (Deuteronomy 27:7).
+There is no rejoicing except with flesh.⁹
 That is, there is no joy Above other than that which rises from below, from flesh and blood.¹⁰
 *Tefilah l’Moshe*, *Hakdamah*
 
 footnotes:
-⁹ Pesachim
+⁹ Pesachim 109a. That is, except when eating meat, as the verse says: “And you shall sacrifice peace-offerings, and shall eat there; and rejoice before the L-rd your G-d” (Deuteronomy 27:7).
 ¹⁰ That is, the greatest joy in heaven is when creatures of flesh and blood serve G-d from earth.
 
 
@@ -18302,11 +18286,11 @@ footnotes:
 
 
 **Judges and officers you shall put for yourself in all of your gates…** (Deuteronomy 16:18)
-You must put love and fear [of G-d] in all of your gates – in all of your thoughts, as in the words: “Her husband is known in the gates” (Proverbs 31:23).¹*m*) – this is the Holy One, who becomes known and attached to according to the amount a person can gauge in his heart, each one to the degree that he can cling to the spirit of wisdom. And according to what he gauges in his heart, that is how much He will be made known in his heart” (Zohar 1:103b).
+You must put love and fear [of G-d] in all of your gates – in all of your thoughts, as in the words: “Her husband is known in the gates” (Proverbs 31:23).¹
 *Likutey Yikarim*, p. 18a
 
 footnotes:
-¹ This is a reference to the Zohar’s comment on this verse: “Her husband is known in the gates (she’ari
+¹ This is a reference to the Zohar’s comment on this verse: “Her husband is known in the gates (she’arim) – this is the Holy One, who becomes known and attached to according to the amount a person can gauge in his heart, each one to the degree that he can cling to the spirit of wisdom. And according to what he gauges in his heart, that is how much He will be made known in his heart” (Zohar 1:103b).
 
 
 ###### Ba'al Shem Tov, Shoftim 2:1
@@ -18319,11 +18303,11 @@ footnotes:
 
 
 **And you shall come to the Priests the Levites…** (Ibid. 17:9)
-“The Priests the Levites” – for all Supernal Outflow comes in two aspects: Love and Limitation.², correspond to the Sefiros of the right, which convey the downward flow of love (*Chesed*), whereas the Levites correspond to the Sefiros of the left, which represent the forces of limitation (*Tzimtzum*). Love, on account of which G-d bestows upon the lower world, and the aspect of Limitation, which is that very Outflow which descends from the upper world to serve the lower world.
+“The Priests the Levites” – for all Supernal Outflow comes in two aspects: Love and Limitation.² Love, on account of which G-d bestows upon the lower world, and the aspect of Limitation, which is that very Outflow which descends from the upper world to serve the lower world.
 *Ohr Torah, Shemos. Likutey Amorim* p.9b
 
 footnotes:
-² According to Kabbalah, the Priests, Kohanim
+² According to Kabbalah, the Priests, Kohanim, correspond to the Sefiros of the right, which convey the downward flow of love (Chesed), whereas the Levites correspond to the Sefiros of the left, which represent the forces of limitation (Tzimtzum).
 
 
 ###### Ba'al Shem Tov, Shoftim 3:1
@@ -18336,12 +18320,12 @@ footnotes:
 
 
 **According to the law which they shall teach you, and according to the judgment which they shall tell you, shall you act; you shall stray to the right or left from the word that they declare to you.** (ibid. 17:11)
-According to the Baal Shem Tov, the Shach and the Taz¹⁰, written by R. Shabsai ben Meir HaKohen. The “Taz” refers to the “Turei Zahav,” also on the *Shulchan Aruch*, written by Dovid ben Shmuel HaLevi. were the final legal arbitrators [of the Torah]. Therefore, one must be cautious not to transgress their legal opinions, except in a case of being more stringent. However, one must not be lenient in opposition to them, except when there is an attenuating circumstance with which they would also agree to be lenient, such as excessive monetary loss.
+According to the Baal Shem Tov, the Shach and the Taz¹⁰ were the final legal arbitrators [of the Torah]. Therefore, one must be cautious not to transgress their legal opinions, except in a case of being more stringent. However, one must not be lenient in opposition to them, except when there is an attenuating circumstance with which they would also agree to be lenient, such as excessive monetary loss.
 Nevertheless, it is forbidden to question even those commentaries written after the Taz and the Shach, since they were accepted and agreed upon [by the Jewish people], and thus, the power of Divine Inspiration¹¹ came into them.
 *Sheiris Yisroel*, *Rimzei l’Sukkos*
 
 footnotes:
-¹⁰ “Shach” is an acronym for the commentary “Sifsei Kohen” on the Shulchan Aruch
+¹⁰ “Shach” is an acronym for the commentary “Sifsei Kohen” on the Shulchan Aruch, written by R. Shabsai ben Meir HaKohen. The “Taz” refers to the “Turei Zahav,” also on the Shulchan Aruch, written by Dovid ben Shmuel HaLevi.
 ¹¹ Ruach HaKodesh.
 
 
@@ -18383,11 +18367,11 @@ The Baal Shem Tov greatly praised the righteousness of the Maharsha. If people k
 (צרור החיים דלב ע"ג בשם הר"י מסקווירא).
 
 
-In the early days of the sage, Rabbi Yechezkel of Prague,⁹.” the Baal Shem Tov said that heaven proclaimed: “Be careful with Yechezkel and his Torah.”
+In the early days of the sage, Rabbi Yechezkel of Prague,⁹ the Baal Shem Tov said that heaven proclaimed: “Be careful with Yechezkel and his Torah.”
 *Tzror HaChayim*, p. 32c, in the name of Rabbi Y. of Skevere
 
 footnotes:
-⁹ Also know by the name of his famous work, the “Noda B’Yehudah
+⁹ Also know by the name of his famous work, the “Noda B’Yehudah.”
 
 
 ###### Ba'al Shem Tov, Shoftim 7:1
@@ -18413,14 +18397,14 @@ The Baal Shem Tov said that the sage and Tzaddik, the author of the *Noda B’Ye
 
 **You shall set a king upon yourself, whom the L-rd your G-d shall choose; from among your brothers you shall set king over yourself...** (Deuteronomy 17:15)
 The king of Israel is the heart of Israel. This explains the verse: “How can I go, for Saul will hear and kill me?” (I Samuel 16:2).³ Why was he scared to go? He could have gone in secret. What he should have said was: “How can I return, after I have anointed someone else as king? Saul will kill me.”
-The reason is because the king is the heart of Israel, and the heart hears⁴ – that is, it understands.⁵ writes in the name of the Baal Shem Tov: “The king is the aspect of the head of the world, and is able to know the thoughts of people.” This is what Samuel meant: “How can I go, for Saul will hear?” Since he was still the king of Israel before David’s anointment, “he will hear” – that is, he will understand the purpose of my going, “and he will kill me.” However, he was not afraid to return, because by then David had been appointed king, and Saul would not understand or hear,⁶ writes: “Since he anointed David, so that he would be the head, Saul immediately lost the power to know people’s thoughts.” for certainly Samuel acted in secret.
+The reason is because the king is the heart of Israel, and the heart hears⁴ – that is, it understands.⁵ This is what Samuel meant: “How can I go, for Saul will hear?” Since he was still the king of Israel before David’s anointment, “he will hear” – that is, he will understand the purpose of my going, “and he will kill me.” However, he was not afraid to return, because by then David had been appointed king, and Saul would not understand or hear,⁶ for certainly Samuel acted in secret.
 *Degel Machane Ephraim, Va’eschanan*
 
 footnotes:
 ³ When G-d told the Prophet Samuel to go to Bethlehem and anoint David as king instead of Saul, Samuel expressed fear that Saul would hear of his trip and try to kill him.
 ⁴ Based upon I Kings 3:9, where King Solomon prays: ““And now, O L-rd my G-d, You have made Your servant king instead of David my father; and I am but a little child; I do not know how to go out or come in … Give, then, Your servant a listening heart, to judge your people…”
-⁵ In a related teaching, the Teshuos Chen
-⁶ The Teshuos Chen
+⁵ In a related teaching, the Teshuos Chen writes in the name of the Baal Shem Tov: “The king is the aspect of the head of the world, and is able to know the thoughts of people.”
+⁶ The Teshuos Chen writes: “Since he anointed David, so that he would be the head, Saul immediately lost the power to know people’s thoughts.”
 
 
 ###### Ba'al Shem Tov, Shoftim 9:1
@@ -18443,11 +18427,11 @@ footnotes:
 
 **You shall be pure-hearted (**תָּמִים) **with the L-rd your G‑d.** (Deuteronomy 18:13)
 The letter *tav* in the word “whole-hearted” (*tamim*) is accented with a *dagesh*,¹ which alludes to the inner “point” of the heart. Meaning to say, you should be pure-hearted with your heart’s innermost point.
-*Da’at Moshe*, *Noach*, *Shoftim*², *Tehilim* 19 and 119.
+*Da’at Moshe*, *Noach*, *Shoftim*²
 
 footnotes:
 ¹ A diacritic dot place within a Hebrew letter.
-² See, also, Vayachel Moshe
+² See, also, Vayachel Moshe, Tehilim 19 and 119.
 
 
 ###### Ba'al Shem Tov, Shoftim 11:1
@@ -18461,13 +18445,13 @@ footnotes:
 
 **You shall be whole-hearted with the L-rd your G-d.** (Deuteronomy 18:13)
 External fears⁷ that strike a person are meant to awaken him to fear of G-d. What is this like? Like a soldier full of wrath, who is sent by the king to summon a man, and strikes fear and dread in him. Yet, there is no reason to fear this messenger, only to immediately go to the king to placate him. Similarly, external loves are meant to awaken a person to love of G-d. What is this like? Like a messenger of the king who shows gestures of love. A foolish person will delight in and spend time with the messenger, but a wise person will say, “Why should I spend time with the messenger, let me go the root of the king’s love.”
-Thus it is written “You shall be whole-hearted with the L-rd your G-d,” with an oversized letter *tav*.⁸, in the word *tamim*, was written large, as follows תמים תהיה עם ה' אל-היך. However, that tradition has been lost to contemporary scribes. This is only one of several differences to be found in the Torah scrolls of the Baal Shem Tov. For the *tav*is distant from the *aleph*. This implies [that one must] uplift all the distant things,⁹ is the last in the Hebrew alphabet, and represents the material world which is distant from its spiritual root. be they love, fear, joy, or physical pleasure, to the *Aluph*; that is, the Master of the World (*Alupho shel Olam*).
+Thus it is written “You shall be whole-hearted with the L-rd your G-d,” with an oversized letter *tav*.⁸ For the *tav*is distant from the *aleph*. This implies [that one must] uplift all the distant things,⁹ be they love, fear, joy, or physical pleasure, to the *Aluph*; that is, the Master of the World (*Alupho shel Olam*).
 *Kesser Shem Tov*, p. 19d
 
 footnotes:
 ⁷ That is, fear of things in this world, whether real or imagined.
-⁸ Apparently, the Baal Shem Tov had a tradition that the letter tav
-⁹ The letter tav
+⁸ Apparently, the Baal Shem Tov had a tradition that the letter tav, in the word tamim, was written large, as follows תמים תהיה עם ה' אל-היך. However, that tradition has been lost to contemporary scribes. This is only one of several differences to be found in the Torah scrolls of the Baal Shem Tov.
+⁹ The letter tav is the last in the Hebrew alphabet, and represents the material world which is distant from its spiritual root.
 
 
 ###### Ba'al Shem Tov, Shoftim 12:1
@@ -18480,15 +18464,15 @@ footnotes:
 
 
 **You shall be pure-hearted with the L-rd your G‑d.**
-That is, even when you study Torah, of which it is said: “The Torah of G‑d is perfect”³, related to the word *Tamim*, “pure hearted.” (Psalms 19:8), you must still be “pure-hearted with G‑d.” Do not assume that this happens of itself, since the Torah is called “the Torah of G‑d,”⁴ for you must be quite careful with this. This is as the Sages said in the Mishnah: “One who walks on the road and studies, and is interrupted from his studies,⁵ and says, ‘How lovely is this tree, and how lovely is this field,’ is considered by the verse as if he were guilty of a mortal sin.”⁶ 3:7. It *should*have stated: “One who walks on the road and is interrupted from his studies,” and we would have known that he was studying. Furthermore, it says “the verse considers it…,” without stating which verse.
+That is, even when you study Torah, of which it is said: “The Torah of G‑d is perfect”³ (Psalms 19:8), you must still be “pure-hearted with G‑d.” Do not assume that this happens of itself, since the Torah is called “the Torah of G‑d,”⁴ for you must be quite careful with this. This is as the Sages said in the Mishnah: “One who walks on the road and studies, and is interrupted from his studies,⁵ and says, ‘How lovely is this tree, and how lovely is this field,’ is considered by the verse as if he were guilty of a mortal sin.”⁶ It *should*have stated: “One who walks on the road and is interrupted from his studies,” and we would have known that he was studying. Furthermore, it says “the verse considers it…,” without stating which verse.
 But perhaps this is speaking of a person who follows the straight way, and is nevertheless alone, in that he is not attached to G‑d. He studies, and is interrupted from his studies – that is, his attachment to G‑d is interrupted from his studies themselves. He becomes proud and haughty due to his studies, and thinks that his knowledge is his own. “How lovely is this tree,” he says, referring to himself, as it is written: “For a man is a tree of the field” (Deuteronomy 20:19). He thinks that he is “a tree that grows and becomes mighty.”⁷ “How lovely is this field,” as it is written: “…break up for yourself a fallow ground…” (Jeremiah 4:3). Meaning, he claims to be preparing himself a portion in the world-to-come through his studies. Thus “the verse considers it” – that is, the verse: “You shall be whole-hearted with the L-rd your G‑d” – considers it as if he were guilty of a mortal sin. For this verse includes the entire Torah.
 *Kesser Shem Tov*, part 2, p. 22b
 
 footnotes:
-³ Temimah
+³ Temimah, related to the word Tamim, “pure hearted.”
 ⁴ Exodus 13:9.
 ⁵ Usually translated as “and interrupts his studies.” The current translation is in keeping with the Baal Shem Tov’s reading, as will become apparent below.
-⁶ Pirkei Avos
+⁶ Pirkei Avos 3:7.
 ⁷ Paraphrasing Daniel 4:8.
 
 
@@ -18603,14 +18587,14 @@ I already explained in the name of my grandfather [the Baal Shem Tov] that extra
 
 
 **If a man commits a sin** (*chet*, חֵטְא) **worthy of death…** (Deuteronomy 21:22)
-Reish Lakish said, “Great is the power of *teshuva*, for a person’s intentional sins become like unintentional sins...” Really? But Reish Lakish also said: “Great is the power of *teshuva*, for a person’s intentional sins become like merits...” There is no contradiction. The first case speaks about *teshuva* out of fear [of punishment], the second speaks about *teshuva* out of love [of G‑d].¹ 86b.
-G‑d’s glory fills the entire world. Even the existence of sin and the pleasure of the sinner come from the Supernal Pleasure. For there is an attribute called “delight” (*chemdah*), from which G‑d draws upon the entire creation: man, beasts, animals, insects, etc., as we clearly see.² And within every delight are [the Names] Y-H-V-H and Adnut. Before the delight is experienced, it is Y-H-V-H, and after it is experienced, Adnut is created. Now, the letter *ches* from the word *chet*refers to the eight letters of these two Names together, and the letter *tes* in the word refers to the goodness hidden within it. Whereas the letter *aleph* is silent.³ is not pronounced in the word. It refers to G‑d who is hidden in the sin. See the following pieces. This is *chet*.
+Reish Lakish said, “Great is the power of *teshuva*, for a person’s intentional sins become like unintentional sins...” Really? But Reish Lakish also said: “Great is the power of *teshuva*, for a person’s intentional sins become like merits...” There is no contradiction. The first case speaks about *teshuva* out of fear [of punishment], the second speaks about *teshuva* out of love [of G‑d].¹
+G‑d’s glory fills the entire world. Even the existence of sin and the pleasure of the sinner come from the Supernal Pleasure. For there is an attribute called “delight” (*chemdah*), from which G‑d draws upon the entire creation: man, beasts, animals, insects, etc., as we clearly see.² And within every delight are [the Names] Y-H-V-H and Adnut. Before the delight is experienced, it is Y-H-V-H, and after it is experienced, Adnut is created. Now, the letter *ches* from the word *chet*refers to the eight letters of these two Names together, and the letter *tes* in the word refers to the goodness hidden within it. Whereas the letter *aleph* is silent.³ This is *chet*.
 *Ketones Passim*, p. 35b
 
 footnotes:
-¹ Yoma
+¹ Yoma 86b.
 ² Every creature in the world takes pleasure in something. That pleasure is derived from the Supernal pleasure whose source is G‑d. This is true even of the pleasure a person derives from sin.
-³ The letter aleph
+³ The letter aleph is not pronounced in the word. It refers to G‑d who is hidden in the sin. See the following pieces.
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 7:2
@@ -18668,13 +18652,13 @@ The reason why the letter *aleph* is not pronounced is because the sinner, at th
 
 
 I heard from my Master that the *Alupho shel Olam* is hidden within sin. That is, the letter *aleph* can not be heard when pronouncing the word, and it is written last. So too in the word “impure” (*tuma*, טמא), the *aleph* is also silent and last.
-Understand this! For when a person sins, his awareness of G‑d⁶ leaves him, as the Sages said: “A person does not sin unless a spirit of folly enters him.”⁷ 3a. He imagines then that G‑d has abandoned the world and is unaware of him. For if he knew and believed that G‑d is aware of everything that he does, and watches over him constantly, he would never sin.
+Understand this! For when a person sins, his awareness of G‑d⁶ leaves him, as the Sages said: “A person does not sin unless a spirit of folly enters him.”⁷ He imagines then that G‑d has abandoned the world and is unaware of him. For if he knew and believed that G‑d is aware of everything that he does, and watches over him constantly, he would never sin.
 But this is a total falsehood, for G‑d’s providence is there too, for if you could imagine that He were to remove His influence for even an instant, G‑d forbid, the person would immediately die. He would not have the power to do anything. The Holy One is certainly there, though greatly concealed. This is alluded to by the silent *aleph*, which refers to the *Alupho shel Olam*.
 *Ibid. parashas Emor*
 
 footnotes:
 ⁶ “Da’at”
-⁷ Sotah
+⁷ Sotah 3a.
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 11:1
@@ -18689,13 +18673,13 @@ footnotes:
 **If a man has committed a sin (*chet*) worthy of death, and is executed, and you hang him on a tree, you must not allow his body to remain on the tree overnight, but you must bury it on the same day.** (ibid. 21:22)
 There is a problem with this verse. A *chet* is an unintentional sin. Why should he receive the death penalty, which applies only to intentional sins?
 The answer is that the sin of spilling seed is a capital offense, even when it happens unintentionally.⁸ Because the first time it happens, the *Sitra Achara*⁹ removes the person’s *nefesh*, the second time, his *ruach*, and the third time, his *neshama*. It leads him into the *kelipot* so that he rejects all rebuke, and the result is death, G‑d forbid.
-This is the meaning of: “If a man has committed a *chet*.” That is, the type of unintentional sin that nonetheless carries the death penalty; i.e. spilling seed. “And you hang him on a tree” – that is, even if you hang him on the Tree of Life and admonish him, he won’t accept it. Therefore, “you must not allow his body to remain on the tree overnight, but you must bury it on the same day.” That is, the moment he enters the aspect of “day” – “his day is pure”¹⁰ 2a. – in order to purify his soul, then “you must bury it” – i.e. separate the dross from him.¹¹
+This is the meaning of: “If a man has committed a *chet*.” That is, the type of unintentional sin that nonetheless carries the death penalty; i.e. spilling seed. “And you hang him on a tree” – that is, even if you hang him on the Tree of Life and admonish him, he won’t accept it. Therefore, “you must not allow his body to remain on the tree overnight, but you must bury it on the same day.” That is, the moment he enters the aspect of “day” – “his day is pure”¹⁰ – in order to purify his soul, then “you must bury it” – i.e. separate the dross from him.¹¹
 *Degel Machane Ephraim*, *parashas Ekev*
 
 footnotes:
 ⁸ Such as in a nocturnal emission.
 ⁹ The “Side of Evil.”
-¹⁰ Berachos
+¹⁰ Berachos 2a.
 ¹¹ Meaning, sin causes a person to become insensitive to spiritual admonition. However, there is a moment when a sinner enters the aspect of “day,” and has an arousal of spiritual purity. At that moment, he will hear your words, and thus you can separate the bad in his personality – the dross – from the good.
 
 
@@ -18744,13 +18728,13 @@ footnotes:
 
 
 **You must not allow his body to remain on the tree overnight, but you must bury it on the same day.**
-If you need to add onto a cemetery (G‑d forbid!), you must do so as follows. First, ten men, and no less, must circle the place that they want to add on seven times. With each time around, at each of the four corners of the area, they should recite Psalms 102, 103, 104, and Isaiah, chapter 42, from the verse: “Sing to G‑d a new song” (verses 10-25). They should begin from the south-east corner, and while still there, recite Psalm 102. They should begin to encircle the area and recite: “May the pleasant of the L‑rd be upon us, etc” (Psalm 90:17) as they go, until they reach the north-east corner, where they should say Psalm 103. They should continue on from there, saying “May the pleasantness, etc.” until they reach the north-west corner, where they should recite Psalm 104. They should continue going around, saying “May the pleasantness…” until they reach the south-west corner, where they should recite Isaiah, chapter 42: “Sing to G‑d a new song.” When they finish the first cycle, they should recite “*Ana bakoach*…,”¹² section, or in the prayers following the recitation of *Sefiras ha’Omer.* concentrating on the first name derived from the first verse.¹³” verse reads as follows: אָנָּא בְּכֹחַ גְּדֻלַּת יְמִינְךָ תַּתִּיר צְרוּרָה, the first letters of which form the Divine Name: אבגית”צ. They should follow this procedure after each round, reciting “*Ana bakoach*” each time, and concentrating on one of the seven names, until they finish all seven names in the seven rounds. And when they start to build the walls of the new area, they should not begin from the north side, nor should they begin to bury people from the north side, nor should they bury a Cohen first.
+If you need to add onto a cemetery (G‑d forbid!), you must do so as follows. First, ten men, and no less, must circle the place that they want to add on seven times. With each time around, at each of the four corners of the area, they should recite Psalms 102, 103, 104, and Isaiah, chapter 42, from the verse: “Sing to G‑d a new song” (verses 10-25). They should begin from the south-east corner, and while still there, recite Psalm 102. They should begin to encircle the area and recite: “May the pleasant of the L‑rd be upon us, etc” (Psalm 90:17) as they go, until they reach the north-east corner, where they should say Psalm 103. They should continue on from there, saying “May the pleasantness, etc.” until they reach the north-west corner, where they should recite Psalm 104. They should continue going around, saying “May the pleasantness…” until they reach the south-west corner, where they should recite Isaiah, chapter 42: “Sing to G‑d a new song.” When they finish the first cycle, they should recite “*Ana bakoach*…,”¹² concentrating on the first name derived from the first verse.¹³ They should follow this procedure after each round, reciting “*Ana bakoach*” each time, and concentrating on one of the seven names, until they finish all seven names in the seven rounds. And when they start to build the walls of the new area, they should not begin from the north side, nor should they begin to bury people from the north side, nor should they bury a Cohen first.
 May it be His will that death be swallowed up forever, speedily in our day. Amen.
 *Ner Yisroel*, *Likutey Rav Hai Gaon*
 
 footnotes:
-¹² The 42 word prayer written by Rabbi Nechunia ben HaKaneh, found in most prayerbooks in the Korbonot
-¹³ The first letters of the 42 word prayer together constitute the 42 letter name of G‑d. This name is divided into seven groups of six letters. For instance, the “ana bakoach
+¹² The 42 word prayer written by Rabbi Nechunia ben HaKaneh, found in most prayerbooks in the Korbonot section, or in the prayers following the recitation of Sefiras ha’Omer.
+¹³ The first letters of the 42 word prayer together constitute the 42 letter name of G‑d. This name is divided into seven groups of six letters. For instance, the “ana bakoach” verse reads as follows: אָנָּא בְּכֹחַ גְּדֻלַּת יְמִינְךָ תַּתִּיר צְרוּרָה, the first letters of which form the Divine Name: אבגית”צ.
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 16:1
@@ -18854,15 +18838,15 @@ footnotes:
 
 **And it shall be, when you come into the land that the L‑rd you G‑d is giving you for an inheritance, and you possess it and settle it, you shall take the first of all the fruit of the ground, produced by the land that L‑rd your G‑d is giving you. And you shall place it in a basket, and go to the site that G‑d will choose as the place associated with His Name.** (Deuteronomy 26:2)
 In the words of our holy Teacher,¹ the secret of the First Fruits is the return of the light of the Feminine to the priest, who is *Chesed*, so that the Externalities² do not draw [sustenance] from it.
-We can explain our Master”s words according to the teaching: “Whoever brings a gift to a Torah scholar is as though he has brought First Fruits.”³ 105b. Why are first fruits singled out as opposed to all the other priestly gifts?⁴ This can be explained as follows. “G‑d has made everything for His own purpose...” (Proverbs 16:4). Everything is created for His honor, to retrieve the sparks of purity that were scattered in all things. The Congregation of Israel⁵ then ascends with these sparks to make “a new offering to G‑d,” as in the case of “a new measure and an old measure,”⁶ 4:4 as is known to the wise. For a person who clings to G‑d creates a Unification of His Name with everything he sees, hears, smells and touches. Through this, the Divine Presence is adorned with ornaments that did not previously exist.⁷ Then, “all the workers of iniquity will be scattered,”⁸ the evil will be sweetened, the good removed, and an awesome Unification will take place above, to be reflected below.
+We can explain our Master”s words according to the teaching: “Whoever brings a gift to a Torah scholar is as though he has brought First Fruits.”³ Why are first fruits singled out as opposed to all the other priestly gifts?⁴ This can be explained as follows. “G‑d has made everything for His own purpose...” (Proverbs 16:4). Everything is created for His honor, to retrieve the sparks of purity that were scattered in all things. The Congregation of Israel⁵ then ascends with these sparks to make “a new offering to G‑d,” as in the case of “a new measure and an old measure,”⁶ as is known to the wise. For a person who clings to G‑d creates a Unification of His Name with everything he sees, hears, smells and touches. Through this, the Divine Presence is adorned with ornaments that did not previously exist.⁷ Then, “all the workers of iniquity will be scattered,”⁸ the evil will be sweetened, the good removed, and an awesome Unification will take place above, to be reflected below.
 
 footnotes:
 ¹ The Kabbalist, R. Yitzchok Luria.
 ² These are the forces of evil that exist beyond the realm of holiness.
-³ Kesuvos
+³ Kesuvos 105b.
 ⁴ There are 24 gifts that Israel is required to give to the priests throughout the year, such as the First Fruits, the firstborn of the flock, the first shearing, and various portions of the Temple sacrifices.
 ⁵ A synonym for the Shechinah.
-⁶ Mishnayos Challah
+⁶ Mishnayos Challah 4:4
 ⁷ Based upon the Zohar 2:95a, referring to the sparks of holiness that are removed from the impure shells and given to the restoration of the Shechinah. These sparks are said to not have existed prior to their redemption from the kelipot.
 ⁸ Psalms 92:10. The forces of evil only exist due the spark of holiness trapped within them. When this spark is removed, they are annulled.
 
@@ -18876,15 +18860,15 @@ footnotes:
 (אוצר החיים פ' משפטים דקצ"ט ע"ב).
 
 
-The mystery of the First Fruits is the mystery of the sparks⁹ – literally, “that which is sorted out.” that are sorted out in holy thought,¹⁰ in order to uplift the lights of “Feminine Waters,” of the Female Aspect to their roots, so that the impure shells do not leech on it. “And he wraps a band around it;”¹¹ – גמי) around the first fruits so that he can identify them later. in the mystery of “Great are the works of G‑d…” (Psalms 111:2).¹² form an acronym for the word *gami*, band. However, not every person can endure having his soul cling to the supernal G‑d, to create unifications with all the things in the world, and ornaments and [letter] combinations. Therefore, G‑d, in His great love for the holy nation, commanded us to bring First Fruits to the Temple, and through them to make a great and awesome Unification, to uplift the soul of all living beings, and through this mitzvah, to bind all objects, actions and pleasures of this world to G‑d. For everything follows after the beginning, and since he revealed the first time that his whole intention is to uplift the soul of all life to G‑d, all of his fruits and crops are rectified and refined. This is the meaning of giving a gift to the Torah scholar.
+The mystery of the First Fruits is the mystery of the sparks⁹ that are sorted out in holy thought,¹⁰ in order to uplift the lights of “Feminine Waters,” of the Female Aspect to their roots, so that the impure shells do not leech on it. “And he wraps a band around it;”¹¹ in the mystery of “Great are the works of G‑d…” (Psalms 111:2).¹² However, not every person can endure having his soul cling to the supernal G‑d, to create unifications with all the things in the world, and ornaments and [letter] combinations. Therefore, G‑d, in His great love for the holy nation, commanded us to bring First Fruits to the Temple, and through them to make a great and awesome Unification, to uplift the soul of all living beings, and through this mitzvah, to bind all objects, actions and pleasures of this world to G‑d. For everything follows after the beginning, and since he revealed the first time that his whole intention is to uplift the soul of all life to G‑d, all of his fruits and crops are rectified and refined. This is the meaning of giving a gift to the Torah scholar.
 Understand this well, for the Tzaddik has the power to rectify everything, and everything that belongs to a person is rectified by means of this gift.¹³ This was the practice of the Baal Shem Tov and his disciples. For sometimes, a Tzaddik can pass by a certain place with a Unification of His Name or a holy thought in mind, and he repairs all the vegetation of the field.
 *Otzar HaChayim*, *Mishpotim*, p. 199b
 
 footnotes:
-⁹ Birurin
+⁹ Birurin – literally, “that which is sorted out.”
 ¹⁰ That is, the holy consciousness of a Tzaddik is able to discern and uplift the sparks of holiness in all things.
-¹¹ Rashi (Exodus 23:19) explains that at the beginning of the season, a farmer wraps a band (gami
-¹² The words “Great are the works of G‑d” – Gadol ma”asei Y-H-V-H –
+¹¹ Rashi (Exodus 23:19) explains that at the beginning of the season, a farmer wraps a band (gami – גמי) around the first fruits so that he can identify them later.
+¹² The words “Great are the works of G‑d” – Gadol ma”asei Y-H-V-H – form an acronym for the word gami, band.
 ¹³ I.e., just as the First Fruits uplifts the holy sparks that are in the rest of the crop, so a gift to a Tzaddik can redeem the holy sparks that are in the rest of a person”s possessions.
 
 
@@ -18985,11 +18969,11 @@ It comes out that you will continually ascend your entire life. For by finding m
 
 
 The fundamental principle is that it is impossible to remain on one level, for “the living creatures ran and returned” (Ezekiel 1:14). If a person can not attain a higher level, then perforce, he must fall from the one he is on. It is impossible to remain on one level; either he goes up, or he goes down.
-This is the meaning of: “Your life will hang in doubt before you.” Your life – that is, your vitality, which is your fear and love of G‑d – will hang before you as if you have not yet deserved it, as if you do not have it. “And you will fear night and day, and not believe in your life” – that is, you will not believe that you have this life; for you should always think that you have not yet attained it. For instance, who is greater than Rav Abahu, who beheld thirteen rivers of pure balsam oil before his death,¹, *Bereishis* 62:2; *Shemos* 52:3; *Midrash Tanchuma*, *Bereishis* 49. yet declared: “And I said I labored in vain”² (Isaiah 49:4). For he thought that he had never fulfilled his obligation to G‑d, as it says: “Behold, the heavens are not pure in His eyes” and “He charges His angels with folly…” (Job 15:15 and 4:18).
+This is the meaning of: “Your life will hang in doubt before you.” Your life – that is, your vitality, which is your fear and love of G‑d – will hang before you as if you have not yet deserved it, as if you do not have it. “And you will fear night and day, and not believe in your life” – that is, you will not believe that you have this life; for you should always think that you have not yet attained it. For instance, who is greater than Rav Abahu, who beheld thirteen rivers of pure balsam oil before his death,¹ yet declared: “And I said I labored in vain”² (Isaiah 49:4). For he thought that he had never fulfilled his obligation to G‑d, as it says: “Behold, the heavens are not pure in His eyes” and “He charges His angels with folly…” (Job 15:15 and 4:18).
 *Amtachto Benyamin on Ecclesiastes*4:13
 
 footnotes:
-¹ A metaphor for thirteen channels of Divine Illumination that he would receive after his death. See Midrash Rabbah
+¹ A metaphor for thirteen channels of Divine Illumination that he would receive after his death. See Midrash Rabbah, Bereishis 62:2; Shemos 52:3; Midrash Tanchuma, Bereishis 49.
 ² I.e., at Torah and serving G‑d.
 
 
@@ -19020,10 +19004,10 @@ footnotes:
 
 
 **You shall sell yourselves there to your enemies as slaves and maids, but no one shall buy you.** (ibid. 28:68)
-Before our holy teacher, the Baal Shem Tov passed away, he said: “Let not the foot of pride overcome me…” (Psalms 36:12). And he said: “You shall sell yourselves there – in your heart – to your enemy. For you should constantly feel broken-hearted and concerned that you have been sold “to your enemy – the evil inclination – as slaves and maids.” For everything you do is in order to receive some kind of reward, like a slave or a maid. You should feel all this in your heart, for it is not written: “you were sold,” but “you have sold yourself.” Then, “no one will buy you.” That is, there is no one who can rule over you.⁵ 60a.
+Before our holy teacher, the Baal Shem Tov passed away, he said: “Let not the foot of pride overcome me…” (Psalms 36:12). And he said: “You shall sell yourselves there – in your heart – to your enemy. For you should constantly feel broken-hearted and concerned that you have been sold “to your enemy – the evil inclination – as slaves and maids.” For everything you do is in order to receive some kind of reward, like a slave or a maid. You should feel all this in your heart, for it is not written: “you were sold,” but “you have sold yourself.” Then, “no one will buy you.” That is, there is no one who can rule over you.⁵
 
 footnotes:
-⁵ See the Zohar Chadash
+⁵ See the Zohar Chadash 60a.
 
 
 ###### Ba'al Shem Tov, Ki Tavo 11:2
@@ -19084,13 +19068,13 @@ footnotes:
 
 
 **And it shall come to pass, when he hears the words of this dread curse, that he bless himself in his heart and say: “I will have peace, even though I walk in the stubbornness of my heart” . . . G‑d will not agree to forgive such a person.** (Ibid. 29:18-19)
-The Baal Shem Tov told a parable. There was once a king who had three devoted followers. However, other people spoke evil of them, and claimed that they did not truly love the king. And so, the king commanded each one of them to feed his dog from the king’s treasury. One of the men was very wise and said: “Why should I feed my dog and waste the king’s money? It is better if I use the money to make a crown for the king.” The second man fed his dog, but only enough to keep it alive. The third wasted the king’s money and fed his dog well.², all the pleasures and desires of this world are completely annulled…. And when he eats and drinks and has marital relations, it was all done with holy Unifications, and in the brilliant light of the Shechinah, of which there is no pleasure in the world that can compare. In comparison to this delight, all material pleasures are completely nothing, and do not even make a mark. Until, from the great light of holiness, the dog is not fed at all, and it is transformed into a holy angel (i.e., the evil inclination is turned into an angel for good)… Others are not on this level, and they fast and afflict themselves and eat only enough to sustain their lives, so as not to waste the king’s money on a dog. This is also good. But the third level follows the desires of his evil heart and feeds the dog well. And so, the King sicks the evil inclination upon him. He does every sin, until he repents and finds favor.” And so, the king sicked the dog on him. But as for the one who made him the crown…³
-*Heichal HaBracha, Bechukosai*, p. 287d⁴p. 127d, where the parable is also presented.
+The Baal Shem Tov told a parable. There was once a king who had three devoted followers. However, other people spoke evil of them, and claimed that they did not truly love the king. And so, the king commanded each one of them to feed his dog from the king’s treasury. One of the men was very wise and said: “Why should I feed my dog and waste the king’s money? It is better if I use the money to make a crown for the king.” The second man fed his dog, but only enough to keep it alive. The third wasted the king’s money and fed his dog well.² And so, the king sicked the dog on him. But as for the one who made him the crown…³
+*Heichal HaBracha, Bechukosai*, p. 287d⁴
 
 footnotes:
-² The Komarno Rebbe explains this parable as follows: “There are righteous people, intermediate, and wicked people. There are accusations against them in heaven, and the matter is clarified through the King commanding them to feed a dog – that is, the evil inclination and the impure body – from the King’s treasury. For “The earth is the L‑rd‘s and its fullness” (Psalms 24:1). The wise and righteous one makes holy Unifications from all the things in this world, and a crown for the King, until, from the abundance of spiritual light, joy, life and devekus
+² The Komarno Rebbe explains this parable as follows: “There are righteous people, intermediate, and wicked people. There are accusations against them in heaven, and the matter is clarified through the King commanding them to feed a dog – that is, the evil inclination and the impure body – from the King’s treasury. For “The earth is the L‑rd‘s and its fullness” (Psalms 24:1). The wise and righteous one makes holy Unifications from all the things in this world, and a crown for the King, until, from the abundance of spiritual light, joy, life and devekus, all the pleasures and desires of this world are completely annulled…. And when he eats and drinks and has marital relations, it was all done with holy Unifications, and in the brilliant light of the Shechinah, of which there is no pleasure in the world that can compare. In comparison to this delight, all material pleasures are completely nothing, and do not even make a mark. Until, from the great light of holiness, the dog is not fed at all, and it is transformed into a holy angel (i.e., the evil inclination is turned into an angel for good)… Others are not on this level, and they fast and afflict themselves and eat only enough to sustain their lives, so as not to waste the king’s money on a dog. This is also good. But the third level follows the desires of his evil heart and feeds the dog well. And so, the King sicks the evil inclination upon him. He does every sin, until he repents and finds favor.”
 ³ The king rewarded him.
-⁴ The last few words of the translation are taken from Ben Poras Yosef,
+⁴ The last few words of the translation are taken from Ben Poras Yosef, p. 127d, where the parable is also presented.
 
 
 ###### Ba'al Shem Tov, Nitzavim 3:1
@@ -19138,11 +19122,11 @@ A person may carry with him sins from a first or second lifetime. But when he pr
 
 
 **And you will then return to the L‑rd your G‑d, and you will heed His voice, according to all that I command you today. You and your children [will repent] will all of your heart and with all of your soul.**
-In the place where the *ba’al teshuva* stands, complete Tzaddikim cannot stand.³ 34b.
+In the place where the *ba’al teshuva* stands, complete Tzaddikim cannot stand.³
 The greatness of the *ba’al teshuva*lies in his familiarity with the heat and passion of sin, for when he does *teshuva* and applies himself to Torah study and mitzvos, he does so with great enthusiasm and passion. He remembers well the fervor, which is not the case of the Tzaddik, who has never experienced this in his life.
 
 footnotes:
-³ Berachos
+³ Berachos 34b.
 
 
 ###### Ba'al Shem Tov, Nitzavim 6:2
@@ -19167,12 +19151,12 @@ My Master and Teacher (the Baal Shem Tov) offered another reason. Good deeds and
 (רב ייבי בתהלים ל"ו).
 
 
-What is the definition of a *ba’al teshuva*? Rav Yehuda said, “For instance, when the opportunity for sin comes his way a first and a second time and he is saved from it.… Rav Yehuda said: “With the same woman, at the same time, in the same place.”⁴ 86b.
+What is the definition of a *ba’al teshuva*? Rav Yehuda said, “For instance, when the opportunity for sin comes his way a first and a second time and he is saved from it.… Rav Yehuda said: “With the same woman, at the same time, in the same place.”⁴
 The Heavenly Academy raised a question about this: When a person is about to sin with that woman, he does so brazenly, laughing with her, until they sin. Now, when he repents, he goes to the place of the woman feeling ashamed and in secrecy, so that the sin should be despicable to him. How, then, is this complete *teshuva*, since it doesn’t resemble the original transgression? The answer the Heavenly Assembly gave was that, in truth, they let him…⁵
 *Rav Yeibi*, *Tehilim* 36
 
 footnotes:
-⁴ Yoma
+⁴ Yoma 86b.
 ⁵ That is, they let him experience the same lusts and emotions so that he enteres a similar situation as before. Now, however, he overcomes it.
 
 
@@ -19186,13 +19170,13 @@ footnotes:
 
 
 **Then the L‑rd your G‑d will bring back your remnants, and have mercy on you, and will once again gather you from among the nations where the L‑rd your G‑d has scattered you.** (Ibid. 30:3)
-Every single Jew must perfect and make ready the part of the Messiah⁵literally, the “structure of the Messiah.” The soul of the Messiah, like that of Adam, incorporates all the souls of the Jewish people, from the forefathers until the last generation. Every Jew has his place in the soul of the Messiah. By working to refine one’s own soul, the collective soul of the Messiah is built, and the redemption draws nearer. that relates to his own soul. As it is known, the word “Adam” is an acronym for the words “Adam, David, Messiah.”⁶ Adam’s size was from one end of the earth to the other,⁷ 12a. and included in it all the souls of Israel. After the sin, however, his stature was diminished. Likewise, the Messiah’s soul will be made up of all the 600,000 souls of Israel, as it was before Adam’s sin. Therefore, every Jew must make ready that portion of the Messiah that corresponds to his own soul, until the entire structure is fixed and established. Then there will be a universal Unification, without end. May it be soon in our days!
+Every single Jew must perfect and make ready the part of the Messiah⁵ that relates to his own soul. As it is known, the word “Adam” is an acronym for the words “Adam, David, Messiah.”⁶ Adam’s size was from one end of the earth to the other,⁷ and included in it all the souls of Israel. After the sin, however, his stature was diminished. Likewise, the Messiah’s soul will be made up of all the 600,000 souls of Israel, as it was before Adam’s sin. Therefore, every Jew must make ready that portion of the Messiah that corresponds to his own soul, until the entire structure is fixed and established. Then there will be a universal Unification, without end. May it be soon in our days!
 *Me’or Einayim, Pinchas*
 
 footnotes:
-⁵ Komat HaMoshiach –
+⁵ Komat HaMoshiach – literally, the “structure of the Messiah.” The soul of the Messiah, like that of Adam, incorporates all the souls of the Jewish people, from the forefathers until the last generation. Every Jew has his place in the soul of the Messiah. By working to refine one’s own soul, the collective soul of the Messiah is built, and the redemption draws nearer.
 ⁶ א”דם, ד”וד, מ”שיח – אדם.
-⁷ Chagiga
+⁷ Chagiga 12a.
 
 
 ###### Ba'al Shem Tov, Nitzavim 9:1
@@ -19320,14 +19304,14 @@ So too, as long as G-d looks over His children Israel, the Forces of Judgment ca
 (דמ"א בליקוטים לפ' צו, בפ"י דכ"ח ע"ג, צ"פ ד"ב ע"א ודנ"א ע"ג, כ"פ דל"ה ע"א).
 
 
-**On that day I will utterly hide¹*ir* (הַסְתֵּר אַסְתִּיר), literally “hiding, I will hide.” My face because of all the evil that they have done in turning to alien gods.** (Ibid. 31:18)
+**On that day I will utterly hide¹ My face because of all the evil that they have done in turning to alien gods.** (Ibid. 31:18)
 When a person is unaware that there is a state of concealment, it is certainly not good, for he can think that he is a perfect Tzaddik, and will not repent. However, when he realizes that there is concealment, and feels it in his soul, he will be humbled before G-d and beseech Him.
 This is the meaning of “hiding, I will hide.” That is, I will hide the concealment itself, so that the person will not even realize that it is hidden.
-*Degel Machane Ephraim, Tzav*², p. 28c; *Tzafnah Paneach* p. 2a and 51c; *Katones Passim*, p. 35a.
+*Degel Machane Ephraim, Tzav*²
 
 footnotes:
-¹ Hastar ast
-² See, also, Ben Poras Yosef
+¹ Hastar astir (הַסְתֵּר אַסְתִּיר), literally “hiding, I will hide.”
+² See, also, Ben Poras Yosef, p. 28c; Tzafnah Paneach p. 2a and 51c; Katones Passim, p. 35a.
 
 
 ###### Ba'al Shem Tov, Vayeilech 5:1
@@ -19387,12 +19371,12 @@ footnotes:
 (תוי"י ר"פ בראשית, בן פורת יוסף דקי"א ע"א)
 
 
-It is written in the Tikunei Zohar: “‘I am the L-rd, I do not change’ (Malachi 3:6). But for the iniquitous, He does change.”⁴ 26, p. 71b. He hides Himself in many garments and concealments. Yet, if a person knows that the Holy One is hidden there, it ceases to be concealment, for “all the workers of iniquity will be dispersed” (Psalms 92:10). And this is the meaning of: “I will hide my face from them.” That is, He will hide from them in a way that they do not realize He is hidden there.
+It is written in the Tikunei Zohar: “‘I am the L-rd, I do not change’ (Malachi 3:6). But for the iniquitous, He does change.”⁴ He hides Himself in many garments and concealments. Yet, if a person knows that the Holy One is hidden there, it ceases to be concealment, for “all the workers of iniquity will be dispersed” (Psalms 92:10). And this is the meaning of: “I will hide my face from them.” That is, He will hide from them in a way that they do not realize He is hidden there.
 Similarly, I heard from my Teacher (the Baal Shem Tov) that the words: “The enemy said, I will pursue, I will overtake, I will divide [the spoil]” (Exodus 15:9), all begin with the letter *aleph*. Because the *Alupho shel Olam* (the Master of the World) is hidden there, in the mystery of the Name “Sa’el” (סאל).
 *Toldos Yaakov Yosef, Bereishis*; *Ben Poras Yosef*, p. 111a
 
 footnotes:
-⁴ Tikunei Zohar
+⁴ Tikunei Zohar 26, p. 71b.
 
 
 ###### Ba'al Shem Tov, Vayeilech 8:1
@@ -19480,13 +19464,13 @@ footnotes:
 (צפנת פענח דכ"ה ע"ד)
 
 
-The Sages ordained the blowing the shofar [after morning prayers] from the first of the month [of Elul], as was the case in the desert.⁶, chapter 45: “One the first of Elul, G‑d said to [Moses], ‘Come up the mountain to Me.’ They blew a shofar throughout the camp to declare that Moses was ascending the mountain, so that they should not stray after idolatry again.” That is, if the leaders of the generation seclude themselves from the first of Elul in order to improve (*m’shaper⁷, שופר.*) their deeds, like Moses in the desert, then they will ascend and join with the people of their generation. But if not – if they are in the exile of the evil inclination – then, the nation must work for itself.
+The Sages ordained the blowing the shofar [after morning prayers] from the first of the month [of Elul], as was the case in the desert.⁶ That is, if the leaders of the generation seclude themselves from the first of Elul in order to improve (*m’shaper⁷*) their deeds, like Moses in the desert, then they will ascend and join with the people of their generation. But if not – if they are in the exile of the evil inclination – then, the nation must work for itself.
 The High Holiday cantors are the generals of the army, and they should wear armor.⁸ If not, however, they cannot be relied upon, and each person must fend for himself.
 *Tzafnah Paneach*, p. 25d
 
 footnotes:
-⁶ Pirkei d’Rebbe Eliezer
-⁷ משפר, a homonym of the word shofar
+⁶ Pirkei d’Rebbe Eliezer, chapter 45: “One the first of Elul, G‑d said to [Moses], ‘Come up the mountain to Me.’ They blew a shofar throughout the camp to declare that Moses was ascending the mountain, so that they should not stray after idolatry again.”
+⁷ משפר, a homonym of the word shofar, שופר.
 ⁸ Possibly an allusion to sexual purity, which protects a person from the onslaught of the evil inclination, like armor.
 
 
@@ -19531,11 +19515,11 @@ Once, two kings were at war with each other. One king was very powerful, for his
 **Happy is the people that know the joyful shout; they walk, O LORD, in the light of Thy countenance.** (Psalms 89:16)
 A certain country had a great warrior. The people relied upon him so much that no else learned the art of battle. However, the enemy stole away his weapons one by one. Later, during the war, he sought to prepare them but could find none left. And so he was captured together with the other soldiers who relied upon him.
 This explains the verse: “Fortunate are the people who know the call of the *teruah*.”⁹ That is, when the people do not rely on the mighty warrior but know for themselves the call of battle, then “G‑d, they will go in the light of Your Countenance.” They will not rely solely on the leaders of the generation.
-*Toldos Yaakov Yosef*, p. 114d¹⁰, p. 102b.
+*Toldos Yaakov Yosef*, p. 114d¹⁰
 
 footnotes:
 ⁹ The sound of the shofar, akin to the sound of the horns in battle.
-¹⁰ See also Toldos Yaakov Yosef
+¹⁰ See also Toldos Yaakov Yosef, p. 102b.
 
 
 ###### Ba'al Shem Tov, Rosh Hashana and Yom Kippur 5:1
@@ -19546,11 +19530,11 @@ footnotes:
 פעם אחת שמעתי ממנו [מאא"ז הבעל שם טוב הקדוש זכותו יגן עלינו] אם היה יכול עוד אחד לומר אל רחום שמך ועננו כמו אני, אזי הייתי מביא משיח: (בסוף ס' דמ"א) ענין המצא לנו בבקשתינו מבואר לעיל בפ' נח הגה קי"ט:
 
 
-I once heard the Baal Shem Tov say: “If there was another person who could say ‘The Compassionate G‑d is Your Name,’ and ‘Answer us!’¹⁰ and Yom Kippur prayers. like I do, I could bring the Messiah.
+I once heard the Baal Shem Tov say: “If there was another person who could say ‘The Compassionate G‑d is Your Name,’ and ‘Answer us!’¹⁰ like I do, I could bring the Messiah.
 *Degel Machane Ephraim*
 
 footnotes:
-¹⁰ From the Selichos
+¹⁰ From the Selichos and Yom Kippur prayers.
 
 
 ###### Ba'al Shem Tov, Rosh Hashana and Yom Kippur 5:2
@@ -19798,12 +19782,12 @@ as it says of our father Abraham: “He believed in G‑d, and He counted it to 
 
 
 **If there be for him an angel, and intercessor, one among a thousand, to vouch for a man’s uprightness; Then He is gracious unto him, and says: “Deliver him from going down to the pit, I have found a ransom.”** (Job 33:23)
-Master of the World! Pray for the sake of Your children, as our Rabbis have said: “From where do we know that the Holy One prays?”¹⁵ 7a: “Rabbi Yochanan said in the name of Rabbi Yossi: From where do we know that the Holy One prays? From the verse: ‘And I will bring them to My holy mountain, and make them rejoice in the house of My prayer’ (Isaiah 56:7). It does not say, ‘their prayer,’ but ‘My prayer.’ From here we see the Holy One prays.” For You are compassionate and just, as it is written: “G‑d is just in all of His ways, and gracious in all His works” (Psalms 145:17). It is also written: “If there be for him an angel, an intercessor” – which is good. But if not, then the intercessor must be “one among a thousand” – the Holy One Himself, who is One among the world called “thousand,” which is Chochmah and Binah.
+Master of the World! Pray for the sake of Your children, as our Rabbis have said: “From where do we know that the Holy One prays?”¹⁵ For You are compassionate and just, as it is written: “G‑d is just in all of His ways, and gracious in all His works” (Psalms 145:17). It is also written: “If there be for him an angel, an intercessor” – which is good. But if not, then the intercessor must be “one among a thousand” – the Holy One Himself, who is One among the world called “thousand,” which is Chochmah and Binah.
 Moses asked: “Have I conceived this entire people?” (Numbers 11:12). But You – we really are Your children.
 *Kesser Shem Tov*, part 2, p. 12b
 
 footnotes:
-¹⁵ Berachos
+¹⁵ Berachos 7a: “Rabbi Yochanan said in the name of Rabbi Yossi: From where do we know that the Holy One prays? From the verse: ‘And I will bring them to My holy mountain, and make them rejoice in the house of My prayer’ (Isaiah 56:7). It does not say, ‘their prayer,’ but ‘My prayer.’ From here we see the Holy One prays.”
 
 
 ###### Ba'al Shem Tov, Rosh Hashana and Yom Kippur 13:1
@@ -20028,13 +20012,13 @@ footnotes:
 (כש"ט ח"ב דכ"ב ע"א)
 
 
-Each person knows the foreign thoughts that cook in his heart the whole year during Torah study and prayer. If only the heart were a vessel of copper, [that requires] scrubbing and rinsing [to become pure].¹ For, unfortunately, an earthenware vessel does not release [its impurities] and must be broken.² 30b. Metal vessels can be easily koshered of non-kosher foodstuffs they may have absorbed; ceramic vessels, however, cannot be koshered, and must be broken.
+Each person knows the foreign thoughts that cook in his heart the whole year during Torah study and prayer. If only the heart were a vessel of copper, [that requires] scrubbing and rinsing [to become pure].¹ For, unfortunately, an earthenware vessel does not release [its impurities] and must be broken.²
 “A broken and a contrite heart, O G‑d, You will not despise” (Psalms 51:19).
 *Kesser Shem Tov,*part 2, p. 22a
 
 footnotes:
 ¹ Leviticus 6:21.
-² Pesachim
+² Pesachim 30b. Metal vessels can be easily koshered of non-kosher foodstuffs they may have absorbed; ceramic vessels, however, cannot be koshered, and must be broken.
 
 
 ###### Ba'al Shem Tov, Rosh Hashana and Yom Kippur 28:1
@@ -20055,11 +20039,11 @@ footnotes:
 (כש"ט ח"ב דכ"ב ע"ב)
 
 
-Is not Rosh Hashanah a holiday? It says in the Mishnah: “The holiday of Rosh Hashanah.”³29b. It is a day of joy, and so we make the blessing “*Shechiyanu*.”⁴ As for the Arizal’s statement that a person should cry on Rosh Hashanah, that is for the exile of the Shechinah, and in order to be judged favorably by G‑d. For it is written: “Go your way, eat the fat, and drink the sweet, and send portions to him who has nothing prepared; for this day is holy unto our L‑rd. Be not grieved, for the joy of the L‑rd is your strength.” (Nehemiah 8:10).⁵ We cry out of joy, because “He has enlivened us and sustained us.” Therefore, since it is a day of joy, it is appropriate to remember Jerusalem, as it is written: “If I do not set Jerusalem above my greatest joy” (Psalms 137:6). For we accepted this upon ourselves by oath and by curse, as it is written: “If I forget you Jerusalem, let my right hand forget” (ibid. 137:5).
+Is not Rosh Hashanah a holiday? It says in the Mishnah: “The holiday of Rosh Hashanah.”³ It is a day of joy, and so we make the blessing “*Shechiyanu*.”⁴ As for the Arizal’s statement that a person should cry on Rosh Hashanah, that is for the exile of the Shechinah, and in order to be judged favorably by G‑d. For it is written: “Go your way, eat the fat, and drink the sweet, and send portions to him who has nothing prepared; for this day is holy unto our L‑rd. Be not grieved, for the joy of the L‑rd is your strength.” (Nehemiah 8:10).⁵ We cry out of joy, because “He has enlivened us and sustained us.” Therefore, since it is a day of joy, it is appropriate to remember Jerusalem, as it is written: “If I do not set Jerusalem above my greatest joy” (Psalms 137:6). For we accepted this upon ourselves by oath and by curse, as it is written: “If I forget you Jerusalem, let my right hand forget” (ibid. 137:5).
 *Kesser Shem Tov*, part 2, p. 22b
 
 footnotes:
-³ Rosh Hashanah
+³ Rosh Hashanah 29b.
 ⁴ “Blessed are You, L‑rd our G‑d, Who has enlivened us, sustained us, and brought us to this time.” This blessing is recited on all Jewish holidays.
 ⁵ Ezra the Scribe said this to the people of Israel on the first Rosh Hashanah after the return of the exiles from Babylonia.
 
@@ -20074,13 +20058,13 @@ footnotes:
 
 
 The Baal Shem Tov offered a parable for the shofar-blowers and prayer-leaders [of the high holidays]. Once, all the animals rebelled against the lion, their king. The king was furious, and his anger burned within him. And so, the animals sought a way to pacify him. The clever fox spoke up and said to them, “Follow me to the king. I know three hundred parables that draw the heart. Perhaps I will be able to assuage him.” And so they went with him. As they were going, while still far from the king’s court, the fox said to them, “My brothers, please do not be upset with me, since I was the one who suggested that we appease the king with the beautiful parables. However, I’ve forgotten some of them.” But they said to him, “Perhaps the king will be appeased with the parables that you still remember.”
-When they arrived at the court of the king, the fox spoke up again. “Please do not be angry with me, but I have forgotten everything.⁷, p. 44b in the name of the Midrash Rabbah (*Vayishlach* 78:7), which has a different end to the parable: “The fox said to them, “I forgot everything; therefore, let each one appease the king as best as he can.” On this, Rabbi Yaakov Yosef writes: “We have to understand the intention of the fox. What did he think at first, and what did he think in the end? It seems to me that the clever fox meant for them all to humble themselves before the king, and to appease him. But had he not told them that he had the means to do so, they would never have gone to the king. Afterward, however, when he saw that they had become too self-assured, by overly trusting in him and his parables, he told them that he had forgotten them all. Then they would be humbled, and each one would make his own effort to appease the king.” Nevertheless, follow me. Perhaps G‑d will grant us mercy and grace before the king, and he will be willing to hear the voice of our cries. For we have no recourse left but to cry out to the king.”
+When they arrived at the court of the king, the fox spoke up again. “Please do not be angry with me, but I have forgotten everything.⁷ Nevertheless, follow me. Perhaps G‑d will grant us mercy and grace before the king, and he will be willing to hear the voice of our cries. For we have no recourse left but to cry out to the king.”
 When the animals heard these words, they heeded the fox and went with him to the king, where they fell to the earth upon their faces. “Our lord, the king” the fox said, “may our words be pleasing to you. At first, we were ashamed and embarrassed to raise our faces to you. But since I was an expert in parables and verses that appeal to the heart, I convinced them, and they said, ‘We will follow you, perhaps you will be able to appease the king with your words and your pleasant parables.’ But what should I do now that I have forgotten them? Behold, we are like clay in the hands of the potter. In your hand is life and death. We seek your face amidst tears and cries. May your compassion be aroused upon us. Do not destroy us. Show us your gratuitous love, for that is your way.”
 When the king heard they cries and their broken heartedness, he showed them favor and forgave them. The parable is easily understood.
 *Ahavas Shalom, Nitzavim*
 
 footnotes:
-⁷ The parable is quoted in Ben Poras Yosef
+⁷ The parable is quoted in Ben Poras Yosef, p. 44b in the name of the Midrash Rabbah (Vayishlach 78:7), which has a different end to the parable: “The fox said to them, “I forgot everything; therefore, let each one appease the king as best as he can.” On this, Rabbi Yaakov Yosef writes: “We have to understand the intention of the fox. What did he think at first, and what did he think in the end? It seems to me that the clever fox meant for them all to humble themselves before the king, and to appease him. But had he not told them that he had the means to do so, they would never have gone to the king. Afterward, however, when he saw that they had become too self-assured, by overly trusting in him and his parables, he told them that he had forgotten them all. Then they would be humbled, and each one would make his own effort to appease the king.”
 
 
 ###### Ba'al Shem Tov, Rosh Hashana and Yom Kippur 31:1
@@ -20138,12 +20122,12 @@ footnotes:
 
 
 **Blow on the new moon a shofar … For it is a statute for Israel, a law of the G-d of Jacob.** (Psalms 81:4-5)
-The verse should have said: “Blow a shofar on the new moon.” Rather, it implies the person himself who must be new² [or: it is the commandment that must be new,] and not do it like a fixed statute. Thus it is written: “it is a statute for Israel, a judgmentfcs1³” can mean both a statute and a court hearing itself. of the G-d of Jacob.”fcs1⁴
+The verse should have said: “Blow a shofar on the new moon.” Rather, it implies the person himself who must be new² [or: it is the commandment that must be new,] and not do it like a fixed statute. Thus it is written: “it is a statute for Israel, a judgmentfcs1³ of the G-d of Jacob.”fcs1⁴
 *Toldos Yaakov Yosef*, p. 86a
 
 footnotes:
 ² The verse is read homolitically as: "Blow, in a new way (b'chadash – b'chodesh), the shofar."
-³ The word “mishpot
+³ The word “mishpot” can mean both a statute and a court hearing itself.
 ⁴ Meaning to say, the fact that the person performs the commandments like a statute, as something routine and hackneyed, that itself is the judgment of the G-d of Jacob. For he is judged for considering it routine. For a person must fulfill them with love, and to experience them anew each and every time.
 
 
@@ -20487,12 +20471,12 @@ footnotes:
 (במכתב הרב דמעזבוש הרימ"ד)
 
 
-That parchment was inherited by the Baal Shem Tov’s grandson, the holy rabbi of Sidilkov (author of *Degel Machane Ephraim*). Whenever someone would get sick, he would tell [the family] to place the parchment under the sick person’s head, who would immediately recover. This continued for two years. They would put the parchment under the pillow of the head of every sick person, who would immediately get better. During that entire two year period, not one person in the city died. Once, however, they put it under the head of a sick person, and it disappeared. The rabbi explained that it had been revealed to him that heaven was not pleased with what he was doing, for all those born must eventually die.¹³ 4:22. Therefore, he had prayed that they take the parchment back.
+That parchment was inherited by the Baal Shem Tov’s grandson, the holy rabbi of Sidilkov (author of *Degel Machane Ephraim*). Whenever someone would get sick, he would tell [the family] to place the parchment under the sick person’s head, who would immediately recover. This continued for two years. They would put the parchment under the pillow of the head of every sick person, who would immediately get better. During that entire two year period, not one person in the city died. Once, however, they put it under the head of a sick person, and it disappeared. The rabbi explained that it had been revealed to him that heaven was not pleased with what he was doing, for all those born must eventually die.¹³ Therefore, he had prayed that they take the parchment back.
 I heard from honest people who heard from the Tzaddik, Rabbi Yoskie, the grandson of the “Degel” that he himself saw the parchment in his grandfather’s possession.
 From a Letter of the Rabbi of Mezhibuz
 
 footnotes:
-¹³ Pirkei Avos
+¹³ Pirkei Avos 4:22.
 
 
 ###### Ba'al Shem Tov, Succot 2:1
@@ -20542,11 +20526,11 @@ footnotes:
 
 
 **And to Levi he said…** (Deuteronomy 33:8)
-That is, “to Levi” – to one who is attached to G‑d,¹,” which means “to accompany” or “to be joined with,” as in the verse: “And she conceived again, and bore a son; and said: ‘Now this time my husband will be joined to me, because I have born him three sons.’ Therefore his name was called Levi” (Genesis 29:34). “He said” – the Holy One Himself says Torah, and he does not need to overly exert himself [when studying].
+That is, “to Levi” – to one who is attached to G‑d,¹ “He said” – the Holy One Himself says Torah, and he does not need to overly exert himself [when studying].
 *Likutim Yikarim*, p. 32a
 
 footnotes:
-¹ The name Levi is from the word “loveh
+¹ The name Levi is from the word “loveh,” which means “to accompany” or “to be joined with,” as in the verse: “And she conceived again, and bore a son; and said: ‘Now this time my husband will be joined to me, because I have born him three sons.’ Therefore his name was called Levi” (Genesis 29:34).
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 3:1
@@ -20566,11 +20550,11 @@ footnotes:
 
 
 **So Moses the servant of the L‑rd died there in the land of Moab, according to the word of the L‑rd.** (Ibid. 34:5)
-Could Moses have already died when he wrote, “And Moses died”? Rather, Moses wrote up until this point, and from there onward, Joshua wrote. Rabbi Meir said, “Is it possible that the Sefer Torah [that Moses wrote] was lacking something? He said, “Take this Sefer Torah”² (ibid. 31:26). Rather, the Holy One dictated it and Moses wrote it in tears (*b’dimah*).³ 15a.These holy words do not seem to have any meaning. Rashi asks simply, “Could Moses have already died?” for it is impossible to say that he was alive when he wrote “And Moses died.” One must say that he was dead, which makes Rashi’s question a good one. But how did Rashi answer it, by saying that Moses wrote in tears? Does the fact that he wrote it in tears help? The original question still applies: How did he write “And Moses died” while he was still alive?
+Could Moses have already died when he wrote, “And Moses died”? Rather, Moses wrote up until this point, and from there onward, Joshua wrote. Rabbi Meir said, “Is it possible that the Sefer Torah [that Moses wrote] was lacking something? He said, “Take this Sefer Torah”² (ibid. 31:26). Rather, the Holy One dictated it and Moses wrote it in tears (*b’dimah*).³These holy words do not seem to have any meaning. Rashi asks simply, “Could Moses have already died?” for it is impossible to say that he was alive when he wrote “And Moses died.” One must say that he was dead, which makes Rashi’s question a good one. But how did Rashi answer it, by saying that Moses wrote in tears? Does the fact that he wrote it in tears help? The original question still applies: How did he write “And Moses died” while he was still alive?
 
 footnotes:
 ² I.e. in its completed form, with all the words and letters.
-³ Rashi on this verse, based upon Bava Basra
+³ Rashi on this verse, based upon Bava Basra 15a.
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 4:2
@@ -20581,12 +20565,12 @@ footnotes:
 אמנם כן הוא, כי הנה לכאורה יפלא בעיני כל, הלא התורה קדמה אלפים שנה קודם שנברא העולם (מדרש רבה בראשית פ"ח סי' ב') ואם כן קשה האיך נכתבו אז בהתורה כל הסיפורים הקדושים מעניני בריאת העולם, ומעניני אדם וחוה ונח ואבות הקדושים, ושאר דברים מן בראשית עד לעיני כל ישראל, הלא עדיין לא נתהוו אז אלו הדברים, וביותר קשה הלא המיתה באה לעולם בשביל חטא אדם הראשון, ואם לא היה אדם הראשון חוטא לא היה מיתה בעולם, וזה ידוע שהבחירה ניתנה לאדם, ואם כן האיך נכתבו בתורה מאז ומקדם עניני מיתה כגון וימת פלוני, או אדם כי ימות באוהל והלא עדיין לא חטא אדם הראשון, ואף שהכל צפוי מכל מקום הרשות נתונה עיין ברמב"ם ז"ל ובתוספות יום טוב (במס' אבות פרק ג') והבן שם:
 
 
-This is indeed how it was. For it is an amazing thing to everyone how the Torah preceded the creation of the world by two thousand years.⁴ 8:2. For how were all the holy stories of the Torah written then – about the creation of the world, Adam and Eve, Noah, the holy Forefathers, and all the other things from “In the beginning” until “in the eyes of all Israel”?⁵ Those events had not yet occurred. Even more problematic is the fact that death only entered the world with the sin of Adam. Had he not sinned, there would be no death, for he had free will. How was the topic of death written in the Torah so far in advance: for instance, “And so-and-so died,” or “When a man dies in a tent” (Numbers 19:14). Adam had not yet sinned, and even though everything is foreseen [by G‑d], permission is granted.⁶ 3:15.
+This is indeed how it was. For it is an amazing thing to everyone how the Torah preceded the creation of the world by two thousand years.⁴ For how were all the holy stories of the Torah written then – about the creation of the world, Adam and Eve, Noah, the holy Forefathers, and all the other things from “In the beginning” until “in the eyes of all Israel”?⁵ Those events had not yet occurred. Even more problematic is the fact that death only entered the world with the sin of Adam. Had he not sinned, there would be no death, for he had free will. How was the topic of death written in the Torah so far in advance: for instance, “And so-and-so died,” or “When a man dies in a tent” (Numbers 19:14). Adam had not yet sinned, and even though everything is foreseen [by G‑d], permission is granted.⁶
 
 footnotes:
-⁴ Bereishis Rabbah
+⁴ Bereishis Rabbah 8:2.
 ⁵ The last words of the Torah (Deuteronomy 34:12).
-⁶ I.e., permission is granted for individuals to act as they choose. See Maimonides and Tosephos Yom Tov on Pirkei Avos
+⁶ I.e., permission is granted for individuals to act as they choose. See Maimonides and Tosephos Yom Tov on Pirkei Avos 3:15.
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 4:3
@@ -20611,11 +20595,11 @@ footnotes:
 נמצא כמו כן כאשר הגיע עת מיתת משה, ואז כבר היתה התורה כולה בצירופי תיבות מן בראשית עד וימת שם משה, כי בעת הזאת, כל המעשים הללו כבר נתהוו, רק מן וימת שם משה עד לעיני כל ישראל עדיין לא נצטרפו האותיות בתיבות, כי עדיין היה משה חי, רק מחמת שמוכרח היה שמשה יכתוב גם מן וימת שם משה עד לעיני כל ישראל מטעם שנאמר (בפ' וילך) לקוח את ספר התורה, והיתה צריכה להיות שלימה, וגם מטעם שנקראת על שמו כמו שכתוב (מלאכי ג׳:כ״ב) זכרו תורת משה עבדי, על כן מה עשה השם יתברך, היה אומר למשה האותיות שנשארו מן וימת שם משה עד לעיני כל ישראל כמו שהיו מעורבין עדיין בלא צירופי תיבות, ומשה היה כותבם כך, ואחר כך כשמת משה מיד נצטרפו אלו האותיות, ונעשו התיבות מן וימת שם משה עד לעיני כל ישראל, ונמצא שכל התורה כתבה משה, ושפיר נאמר לקוח את ספר התורה ושפיר נקראת על שמו, כי באמת הוא כתבה בשלימות מן בראשית עד לעיני כל ישראל:
 
 
-It turns out that when the time came for Moses to die, the entire Torah up until, “So Moses died” had already been arranged into words. For all these events had already transpired. Only the letters of the words “So Moses died” until “in the eyes of all Israel” had not yet been arranged into words, because Moses was still alive. However, it was necessary for Moses to write all the words [of the Torah], as it says: “Take this Sefer Torah,” which means that it needed to be complete, and furthermore, it is called by his name, as in: “Remember the Torah of Moses, My servant” (Malachi 3:22).⁸ adds another reason, in that the Sefer Torah that Moses wrote was not able to be missing one letter.
+It turns out that when the time came for Moses to die, the entire Torah up until, “So Moses died” had already been arranged into words. For all these events had already transpired. Only the letters of the words “So Moses died” until “in the eyes of all Israel” had not yet been arranged into words, because Moses was still alive. However, it was necessary for Moses to write all the words [of the Torah], as it says: “Take this Sefer Torah,” which means that it needed to be complete, and furthermore, it is called by his name, as in: “Remember the Torah of Moses, My servant” (Malachi 3:22).⁸
 What then did G‑d do? He told Moses the letters that remained as they were still intermingled, without being combined into words. This is how Moses wrote them. Later, when he died, these letters immediately formed the words from the verse “And Moses… died” until “in the eyes of all Israel.” Thus, Moses *did* write the entire Torah, and it is correct to say: “Take this Sefer Torah,” and to be called by his name, for he really did write the entire thing from beginning to end.
 
 footnotes:
-⁸ The sefer Machazeh Avraham
+⁸ The sefer Machazeh Avraham adds another reason, in that the Sefer Torah that Moses wrote was not able to be missing one letter.
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 4:5
@@ -20627,13 +20611,13 @@ footnotes:
 (פתגמין קדישין מס' גאולת ישראל)
 
 
-This is what Rashi wrote, that G‑d dictated it to Moses, and Moses wrote it. However, so as to avoid the problem as to how Moses wrote “And he died” while still being alive, Rashi explains that Moses wrote it in tears. The word “tears” – *dimah* – also has the meaning of “admixture,” as in “*hamidameh*”⁹ 52b. or *terumah midamas*,¹⁰ – the priestly tithes – becomes accidentally mixed with *chulin* – unsanctified food, the result is called *demai*, which means an “admixture.” which are mixed together. So too, Moses wrote it a letter at a time, mixed together. After he died, the words were formed from “So Moses died” until “in the eyes of all Israel.”
+This is what Rashi wrote, that G‑d dictated it to Moses, and Moses wrote it. However, so as to avoid the problem as to how Moses wrote “And he died” while still being alive, Rashi explains that Moses wrote it in tears. The word “tears” – *dimah* – also has the meaning of “admixture,” as in “*hamidameh*”⁹ or *terumah midamas*,¹⁰ which are mixed together. So too, Moses wrote it a letter at a time, mixed together. After he died, the words were formed from “So Moses died” until “in the eyes of all Israel.”
 Understand this!
 *Pitgamei Kedushin, Ge’ulas Yisroel*
 
 footnotes:
-⁹ Gitten
-¹⁰ When terumah
+⁹ Gitten 52b.
+¹⁰ When terumah – the priestly tithes – becomes accidentally mixed with chulin – unsanctified food, the result is called demai, which means an “admixture.”
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 5:1
@@ -20693,15 +20677,14 @@ footnotes:
 
 
 **On the seventh day, when the heart of the king was merry with wine, he commanded . . . to bring Vashti the queen before the king with the crown royal** . . . **But the queen Vashti refused to come at the king’s commandment by the chamberlains.** (Esther 1:10-12)
-The Talmud states that she was ordered to appear naked.¹ 12b. That is, *only* in her crown, and nothing else. This is because the “impure shells,”²*elipot –*are the forces of evil caused by the “breaking of the vessels,” the initial act of creation in which too much Divine light entered the sefirot, causing them to shatter and fall to the lower worlds. The *kelipot* are those aspects of creation that conceal G-d, yet depend upon this hidden spark of Divinity for their existence. When this spark is removed (as through the act of prayer or the performance of mitzvot), the “shells” disappear. The purification of the shells and the removal of their Divine content is one of the main focuses of Jewish mystical practice. See Jacob Immanuel Schochet, “Mystical Concepts in Hassidism,” printed in the back of English editions of the Tanya (Brooklyn: Kehot, 1981), chapters 10 and 11 for more on this theme. 
-The Baal Shem Tov formulated a psychological understanding of the *kelipot*, and often speaks of them as the power of the imagination or lower fears and desires that overwhelm a person (especially during prayer, etc.). However, were it not for their attachment to holiness, a “face” that they wear that makes these illusions seem valid, it would be impossible to be seduced by them. To see the *kelipot*“naked,” is to recognize them as mere illusion, without substance of their own. This causes their demise. The “king,” in the verse above, alludes to G-d. G-d destroys the *kelipot* by revealing that they have no objective substance of their own. to not have any real existence in the world, only when they are enclothed in some aspect. And since the king requested to bring Vashti – an allusion to the “shells” (as opposed to Esther who is on the side of holiness³) in the world.) – naked, without a garment, she refused to come. For how could she? She lacks existence without the garments.
+The Talmud states that she was ordered to appear naked.¹ This is because the “impure shells,”² to not have any real existence in the world, only when they are enclothed in some aspect. And since the king requested to bring Vashti – an allusion to the “shells” (as opposed to Esther who is on the side of holiness³) – naked, without a garment, she refused to come. For how could she? She lacks existence without the garments.
 This is a very deep matter, and not every mind can grasp these holy words.
 *Ohr HaMeir* on *Megilat Esther*
 
 footnotes:
-¹ Megilah
-² Impure shells – k
-³ Kabbalistically, Esther symbolizes the Divine Presence that is hidden (hastir
+¹ Megilah 12b. That is, only in her crown, and nothing else.
+² Impure shells – kelipot –are the forces of evil caused by the “breaking of the vessels,” the initial act of creation in which too much Divine light entered the sefirot, causing them to shatter and fall to the lower worlds. The kelipot are those aspects of creation that conceal G-d, yet depend upon this hidden spark of Divinity for their existence. When this spark is removed (as through the act of prayer or the performance of mitzvot), the “shells” disappear. The purification of the shells and the removal of their Divine content is one of the main focuses of Jewish mystical practice. See Jacob Immanuel Schochet, “Mystical Concepts in Hassidism,” printed in the back of English editions of the Tanya (Brooklyn: Kehot, 1981), chapters 10 and 11 for more on this theme. The Baal Shem Tov formulated a psychological understanding of the kelipot, and often speaks of them as the power of the imagination or lower fears and desires that overwhelm a person (especially during prayer, etc.). However, were it not for their attachment to holiness, a “face” that they wear that makes these illusions seem valid, it would be impossible to be seduced by them. To see the kelipot “naked,” is to recognize them as mere illusion, without substance of their own. This causes their demise. The “king,” in the verse above, alludes to G-d. G-d destroys the kelipot by revealing that they have no objective substance of their own.
+³ Kabbalistically, Esther symbolizes the Divine Presence that is hidden (hastir) in the world.
 
 
 ###### Ba'al Shem Tov, Esther 2:1
@@ -20738,10 +20721,10 @@ footnotes:
 
 
 **Now when the turn of every maiden came to go in to king Achashverus. . .** (ibid. 2:12)
-This refers to the spark of holiness that exists in the depths of the impure shells. Because in that place, all the goodness has been shaken out of them, they are called “maidens.”⁶, is related to the word “to shake out,” *mino’ar*, because the holiness found in these sparks has been “shaken out” of them, until almost nothing remains. However, we must be strong to free them from this enslavement, and to attach them to their source. This is “to go into the King.”
+This refers to the spark of holiness that exists in the depths of the impure shells. Because in that place, all the goodness has been shaken out of them, they are called “maidens.”⁶ However, we must be strong to free them from this enslavement, and to attach them to their source. This is “to go into the King.”
 
 footnotes:
-⁶ The word maiden, na’arah
+⁶ The word maiden, na’arah, is related to the word “to shake out,” mino’ar, because the holiness found in these sparks has been “shaken out” of them, until almost nothing remains.
 
 
 ###### Ba'al Shem Tov, Esther 5:1
@@ -20754,12 +20737,12 @@ footnotes:
 
 
 Nothing that a person sees or hears is accidental. In every place, there are holy sparks and holy letters that constantly long for and desire their root. Each one wants to attach itself to that which resembles it – love to love, beauty to beauty, etc.⁷ If a person uplifts them, his reward will be very great. For each thing has its time, as it is written: “When the turn of every maiden came to go in to king.”
-This [fallen] thought is called “the feminine,”⁸. Every lower level, that longs to ascend, is considered feminine in relationship to the level above it. and wants to receive holiness. For example, one person witnesses a war [among non-Jews] and relates it to a Tzaddik. The Tzaddik lifts this up in his thoughts to G-d. It turns out that this thought was originally among the “shells,” that is, the war that the person saw between the nations. When he related it to his friend [the Tzaddik], the act became speech. And afterward, it entered into thought.⁹
+This [fallen] thought is called “the feminine,”⁸ and wants to receive holiness. For example, one person witnesses a war [among non-Jews] and relates it to a Tzaddik. The Tzaddik lifts this up in his thoughts to G-d. It turns out that this thought was originally among the “shells,” that is, the war that the person saw between the nations. When he related it to his friend [the Tzaddik], the act became speech. And afterward, it entered into thought.⁹
 *Likutey Amorim* p. 32a.
 
 footnotes:
 ⁷ In other words, fallen traits, such as materialistic loves, desire for physical beauty, are in their root desire and longing for G-d, and constantly long to ascend to their true source.
-⁸ Nukba
+⁸ Nukba. Every lower level, that longs to ascend, is considered feminine in relationship to the level above it.
 ⁹ The Baal Shem Tov is giving an example of how sparks are uplifted from among the shells. Just as there is a downward movement from thought, to speech, to action, so does the process work in reverse. A mundane sight becomes speech, when it is related, and then enters thought. In the present example, after hearing about the war, the Tzaddik might become inspired to think of G-d’s might, or His Providence, or His justice, or he might transform a lower fear of an impending battle to the higher fear of G-d.
 
 
@@ -21042,14 +21025,14 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 
 
 **Let your eyes be on the field that they reap, and go you after them.** (Ruth 2:9)
-It is written: “A good eye will bless” (Proverbs 22:9).⁸ The eye is called Wisdom, for truly, vision is the lowest level of wisdom. And a person with a good eye, that is, with good wisdom, brings blessing wherever he gazes. When he looks at a thing, he realizes that it is nothing compared to the Blessed One. That is, it truly has no existence other than the Divinity within it, [for the] the essence of a creator is in his creation.⁹ Without this it is nothing, as it is written: “And what are we” (Exodus 16:7).¹⁰ (מה) – corresponds to the sefirotic structure of *Zeir Anpin*. It also has the same numerical value as the word “Man” – *Adam* (אדם), because the essence of a human being is neither the body, nor the thoughts and emotions. Rather, it is the Divine soul, which derives from this supernal level. Through this type of looking, one draws from His Divinity increased vitality to the thing. Thus, “A good eye will bless” that thing.
+It is written: “A good eye will bless” (Proverbs 22:9).⁸ The eye is called Wisdom, for truly, vision is the lowest level of wisdom. And a person with a good eye, that is, with good wisdom, brings blessing wherever he gazes. When he looks at a thing, he realizes that it is nothing compared to the Blessed One. That is, it truly has no existence other than the Divinity within it, [for the] the essence of a creator is in his creation.⁹ Without this it is nothing, as it is written: “And what are we” (Exodus 16:7).¹⁰ Through this type of looking, one draws from His Divinity increased vitality to the thing. Thus, “A good eye will bless” that thing.
 The opposite also applies. When a person with a bad eye looks at something and is impressed with it; for instance, [he says] “How beautiful is this thing,” then he separates it from its root and vitality, that is, from the divinity. For it is known that all vision creates a vessel, and because of this comes the evil eye, G-d save us.
 *Likutey Amorim*, p.11c
 
 footnotes:
 ⁸ The literal reading of this verse should be: “A good eye will be blessed.” However, without the vowel points, the verse can also be read as above, according to the interpretation of the Baal Shem Tov.
 ⁹ Whenever a person creates something, an essential part of his soul is captured in the creation. This is even truer of the universe, which is continually being created and sustained by G-d.
-¹⁰ When the Children of Israel complained to Moses and Aharon in the desert, after the food they took out from Egypt was exhausted, they responded: “…for He has heard your murmurings against the L-rd; and what are we, that you murmur against us?” They realized that they were nothing without the presence of G-d within them.On a deeper level, the Hebrew word “what” – mah
+¹⁰ When the Children of Israel complained to Moses and Aharon in the desert, after the food they took out from Egypt was exhausted, they responded: “…for He has heard your murmurings against the L-rd; and what are we, that you murmur against us?” They realized that they were nothing without the presence of G-d within them. On a deeper level, the Hebrew word “what” – mah (מה) – corresponds to the sefirotic structure of Zeir Anpin. It also has the same numerical value as the word “Man” – Adam (אדם), because the essence of a human being is neither the body, nor the thoughts and emotions. Rather, it is the Divine soul, which derives from this supernal level.
 
 
 ###### Ba'al Shem Tov, Ruth 2:1

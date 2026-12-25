@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Malbim, Vilna Romm, 1892. (Segments: 1205, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 76)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 75)
 
 
 ## Chapter 1
@@ -1097,9 +1097,6 @@ footnotes:
 
 
 **הנחש השיאני.** כבר בארתי ההבדל בין משיא ומסית ומפתה, שהמשיא מסיר הפחד, ר"ל אני נמנעתי מלאכול מפני הפחד שמזיק וממית והנחש ברר לי שאינו ממית בטבע ובסור פחד המות ממני אכלתי:
-
-
-A serpente astuta. Já expliquei a diferença entre "messiá" (instigador), "masit" (sedutor) e "mefate" (tentador), pois o "messiá" remove o medo, ou seja, eu me abstive de comer por causa do medo de que isso causasse dano e morte, e a serpente me assegurou que não era mortal por natureza, e ao desaparecer o medo da morte de mim, comi.
 
 
 

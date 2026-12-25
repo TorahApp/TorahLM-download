@@ -336,7 +336,7 @@ Concerning them, [Proverbs 5:17] teaches: "They shall be for you and not for oth
 
 
 The spheres are called the heavens, the firmament, the habitation, the skies.
-There are nine spheres. The closest sphere is the sphere of the moon. The second sphere, which is above it, is the sphere which contains the planet *Kochav.* ¹ The third sphere, which is above it, contains [the planet] *Nogah.* ² The fourth sphere contains the sun. The fifth sphere contains [the planet] *Ma'dim.* ³ The sixth sphere contains the planet *Tzedek.* ⁴ The seventh sphere contains [the planet] *Shabbtai.* ⁵The eighth sphere contains all the stars which are seen in the sky. The ninth sphere is the sphere which revolves each day from the east to the west.⁶ 91b states that the *Shechinah* (Divine Presence) is in the west. Hence, the movement of this sphere in this direction can be considered an act of service to God. It surrounds and encompasses everything.
+There are nine spheres. The closest sphere is the sphere of the moon. The second sphere, which is above it, is the sphere which contains the planet *Kochav.* ¹ The third sphere, which is above it, contains [the planet] *Nogah.* ² The fourth sphere contains the sun. The fifth sphere contains [the planet] *Ma'dim.* ³ The sixth sphere contains the planet *Tzedek.* ⁴ The seventh sphere contains [the planet] *Shabbtai.* ⁵The eighth sphere contains all the stars which are seen in the sky. The ninth sphere is the sphere which revolves each day from the east to the west.⁶ It surrounds and encompasses everything.
 The planets and stars all appear to be in one sphere, even though one is higher than another. This is because the spheres are pure and refined like glass or sapphire. Therefore, the stars in the eighth sphere appear lower than the first sphere.
 
 footnotes:
@@ -345,7 +345,7 @@ footnotes:
 ³ In translation, this word means "reddening." It refers to the planet Mars.
 ⁴ In translation, this word means "justice." It refers to the planet Jupiter.
 ⁵ In translation, this word means "the Sabbatical." It refers to the planet Saturn.
-⁶ Sanhedrin
+⁶ Sanhedrin 91b states that the Shechinah (Divine Presence) is in the west. Hence, the movement of this sphere in this direction can be considered an act of service to God.
 
 
 ###### Mishneh Torah, Foundations of the Torah 3:2
@@ -395,13 +395,11 @@ Some of the planets have small spheres fixed [around] them. These spheres do not
 
 
 The total number of spheres which surround the Earth entirely is eighteen,⁹ and the number of smaller spheres which do not surround [the world] is eight.
-From the movement of the planets and the knowledge of the extent of their revolution each day and each moment, their position either northward or southward, and their distance above the Earth and closeness to it, [it is possible to] know the number of all these spheres, the manner in which they proceed, and the nature of their orbit. This is the science of calculating the seasons and astronomy. Many books about these subjects were written by the wise men of Greece.¹⁰ 17:24:
-This is the science of the seasons and geometry about which the wise men of Greece composed many books. These are presently found in the hands of the Sages. However, the texts which were composed by the Sages of Israel of the tribe of Issachar in the time of the Prophets have not reached us.
-[Nevertheless,] since these concepts have been proven conclusively... we are not concerned about the author, regardless of whether they were authored by the prophets or the gentiles.... We are not relying on the person who states or teaches the concept, but on the proofs.
+From the movement of the planets and the knowledge of the extent of their revolution each day and each moment, their position either northward or southward, and their distance above the Earth and closeness to it, [it is possible to] know the number of all these spheres, the manner in which they proceed, and the nature of their orbit. This is the science of calculating the seasons and astronomy. Many books about these subjects were written by the wise men of Greece.¹⁰
 
 footnotes:
 ⁹ These include some of the smaller spheres which are included with the eight larger spheres.
-¹⁰ Note the Rambam's remarks in Hilchot Kiddush HaChodesh
+¹⁰ Note the Rambam's remarks in Hilchot Kiddush HaChodesh 17:24: This is the science of the seasons and geometry about which the wise men of Greece composed many books. These are presently found in the hands of the Sages. However, the texts which were composed by the Sages of Israel of the tribe of Issachar in the time of the Prophets have not reached us. [Nevertheless,] since these concepts have been proven conclusively... we are not concerned about the author, regardless of whether they were authored by the prophets or the gentiles.... We are not relying on the person who states or teaches the concept, but on the proofs.
 
 
 ###### Mishneh Torah, Foundations of the Torah 3:6
@@ -413,11 +411,10 @@ footnotes:
 
 
 The ninth sphere, which encompasses all the others, was divided by the Sages of the early generations into twelve sections. They gave each of these sections a name, based on the shapes that appeared to be formed by the stars below it which correspond to it.
-These are the *mazalot,*¹¹ literally means "source of influence." In the Rambam's time, it was commonly felt that the position of the stars affected one's future. For this reason, the word *mazal* is often translated as "fortune" or "luck." Many Torah Sages shared these ideas - albeit with the qualification that a Jew always has the potential to rise above these influences. (See the Ra'avad's comments to *Hilchot Teshuvah* 5:5; Ramban, Responsum 282; and the Nimukei Yosef, Sanhedrin, Chapter 7).
-The Rambam totally dismisses the influence of astrology. In his Commentary on the Mishnah, *Avodah Zarah* 4:7, he describes it as "empty words and lies," and in *Shemonah Perakim*, Chapter 8, he mentions "the madness with which the astrologers attempt to deceive." which are called the lamb, the ox, the twins, the crab, the lion, the virgin, the scales, the scorpion, the bow, the goat, the bucket, and the fish.
+These are the *mazalot,*¹¹ which are called the lamb, the ox, the twins, the crab, the lion, the virgin, the scales, the scorpion, the bow, the goat, the bucket, and the fish.
 
 footnotes:
-¹¹ The term mazal
+¹¹ The term mazal literally means "source of influence." In the Rambam's time, it was commonly felt that the position of the stars affected one's future. For this reason, the word mazal is often translated as "fortune" or "luck." Many Torah Sages shared these ideas - albeit with the qualification that a Jew always has the potential to rise above these influences. (See the Ra'avad's comments to Hilchot Teshuvah 5:5; Ramban, Responsum 282; and the Nimukei Yosef, Sanhedrin, Chapter 7). The Rambam totally dismisses the influence of astrology. In his Commentary on the Mishnah, Avodah Zarah 4:7, he describes it as "empty words and lies," and in Shemonah Perakim, Chapter 8, he mentions "the madness with which the astrologers attempt to deceive."
 
 
 ###### Mishneh Torah, Foundations of the Torah 3:7
@@ -453,10 +450,10 @@ Our Earth is approximately 40 times larger than the moon, and the sun is approxi
 
 
 All the stars and spheres possess a soul, knowledge, and intellect. They are alive and stand in recognition of the One who spoke and [thus brought] the world into being.
-According to their size and level, each one praises and glorifies their Creator as the angels do.¹² 2a interprets Psalms 148:3, "Praise Him all shining stars," simply - i.e., the stars render praise to God. However, note how the *Targum* and the *Midrash Sachar Tov* interpret Psalms 19:2, "The heavens relate the glory of God," as "The heavens cause others to relate. Just as they are aware of the Holy One, blessed be He, they are also aware of themselves and of the angels which surpass them. The knowledge of the stars and the spheres is less than the knowledge of the angels, but greater than that of men.¹³
+According to their size and level, each one praises and glorifies their Creator as the angels do.¹² Just as they are aware of the Holy One, blessed be He, they are also aware of themselves and of the angels which surpass them. The knowledge of the stars and the spheres is less than the knowledge of the angels, but greater than that of men.¹³
 
 footnotes:
-¹² Thus, Pesachim
+¹² Thus, Pesachim 2a interprets Psalms 148:3, "Praise Him all shining stars," simply - i.e., the stars render praise to God. However, note how the Targum and the Midrash Sachar Tov interpret Psalms 19:2, "The heavens relate the glory of God," as "The heavens cause others to relate.
 ¹³ Note the differences between this halachah and Chapter 2, Halachah 8.
 
 

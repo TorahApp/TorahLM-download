@@ -107,10 +107,10 @@ footnotes:
 גר שמל ולא טבל טבל ולא מל הכל הולך אחר המילה דברי ר"א רע"א אין טבילה מעכבת:
 
 
-If a proselyte has been circumcised but has not yet bathed [he is a proselyte]; if he has bathed but not yet been circumcised [he is not yet a proselyte]; everything depends on the circumcision. This is the view of R. Eliezer, but R. ‘Aḳiba said: Also¹⁴ with MS.K. and H instead of *’en* (not) in V. [Cf. the discussion on the subject in Yeb. 46a, b (Sonc. ed., pp. 302ff.).] [the lack of] bathing is a bar.
+If a proselyte has been circumcised but has not yet bathed [he is a proselyte]; if he has bathed but not yet been circumcised [he is not yet a proselyte]; everything depends on the circumcision. This is the view of R. Eliezer, but R. ‘Aḳiba said: Also¹⁴ [the lack of] bathing is a bar.
 
 footnotes:
-¹⁴ Reading ’af
+¹⁴ Reading ’af with MS.K. and H instead of ’en (not) in V. [Cf. the discussion on the subject in Yeb. 46a, b (Sonc. ed., pp. 302ff.).]
 
 
 ###### Tractate Gerim 1:7
@@ -148,11 +148,11 @@ A man gives immersion to a man, and a woman to a woman but not to a man.
 גר שנתגייר והיו לו יינות ואמר בריא לי שלא נתנסך מהם מותר לו ואסורים לאחרים רע"א מה אם לאחרים אסורים אוסר לעצמו אם אמר אף גבי כל חבר נעשו בטהרה הרי זה נאמן:
 
 
-If a man became a proselyte who had vessels of wine¹⁸, ‘wine of libation’, and is forbidden to Jews on the suspicion that it may have been used in idolatrous rites.] in his possession and he says, ‘I am positive that none of it has been poured out as a libation’, the wine is permitted to him and forbidden to others. R. ‘Aḳiba said: ¹⁹If it is forbidden to others, surely it is forbidden to himself! If he says, ‘[The wine has been made] in a state of purity in the presence of So-and-so who is a *ḥaber*, he is believed’.
+If a man became a proselyte who had vessels of wine¹⁸ in his possession and he says, ‘I am positive that none of it has been poured out as a libation’, the wine is permitted to him and forbidden to others. R. ‘Aḳiba said: ¹⁹If it is forbidden to others, surely it is forbidden to himself! If he says, ‘[The wine has been made] in a state of purity in the presence of So-and-so who is a *ḥaber*, he is believed’.
 Similarly should an *‘am ha-’areẓ* take upon himself to become a *ḥaber*, and he had food which should be in a state of ritual purity and said, ‘I am positive that it has been prepared in ritual cleanliness’, it is permitted to him and forbidden to others. R. ‘Aḳiba said: If it is forbidden to others, all the more it is forbidden to himself! But if he said, ‘It was prepared in ritual cleanliness in the presence of So-and-so who is a *ḥaber’*, he is believed.²⁰
 
 footnotes:
-¹⁸ [Wine in the possession of a Gentile is termed yayin nesek
+¹⁸ [Wine in the possession of a Gentile is termed yayin nesek, ‘wine of libation’, and is forbidden to Jews on the suspicion that it may have been used in idolatrous rites.]
 ¹⁹ A comparison with Tosiftha Ṭohoroth sec. 9 shows that there is a lacuna in the text and that R. ‘Aḳiba is speaking of the case where the wine had not been made by the proselyte himself but by another Gentile.
 ²⁰ This paragraph is omitted in V and inserted in MS.K. and H.
 
@@ -180,11 +180,11 @@ footnotes:
 הא כיצד נולד לבן אדם בן בכור עד שלא נתגייר פטור משנתגייר חייב ואם ספק פטור. היו לו עיסה לעשות ושדה לקצור עד שלא נתגייר פטור משנתגייר חייב ואם ספק פטור:
 
 
-How [is the law]? If a first-born son was born to him before he was converted, he is exempt;²³ but if after he was converted he is liable; in case of doubt he is exempt. If he had dough ready for baking and a field ready for reaping, until he is converted he is exempt²⁴ and the tithe. but from the time he is converted he is liable. If there is doubt he is exempt.
+How [is the law]? If a first-born son was born to him before he was converted, he is exempt;²³ but if after he was converted he is liable; in case of doubt he is exempt. If he had dough ready for baking and a field ready for reaping, until he is converted he is exempt²⁴ but from the time he is converted he is liable. If there is doubt he is exempt.
 
 footnotes:
 ²³ From his redemption (cf. Ex. 34, 20). MS.K. and H read: ‘If a son were born to him or his cow calved or his cow were slaughtered before he was converted, he is exempt’ from the priestly dues.
-²⁴ From ḥallah
+²⁴ From ḥallah and the tithe.
 
 
 
@@ -258,11 +258,11 @@ footnotes:
 כשם שישראל נכנסין לברית בג׳ מצות כך גרים נכנסין למילה ולטבילה ולקרבן ב׳ מעכבין וא׳ אינו מעכב רא"א גר שנתגייר צריך שיפריש רביעית לקנו רש"א א"צ:
 
 
-Just as Israel were initiated into the covenant by three precepts, so proselytes are initiated by circumcision, immersion and a sacrifice. [The omission of] the first two debars him [from becoming a proselyte], but [the omission of] the third does not debar him. R. Eliezer [b. Jacob] said: The omission of the sacrifice is also a bar.⁹ This was the ruling of R. Eliezer b. Jacob: A proselyte who becomes a convert is required to set aside a fourth part [of a *dinar*] for his sacrifice of birds;¹⁰ (Sonc. ed., p. 67, n. 12). but R. Simeon says that he is not required to do so.
+Just as Israel were initiated into the covenant by three precepts, so proselytes are initiated by circumcision, immersion and a sacrifice. [The omission of] the first two debars him [from becoming a proselyte], but [the omission of] the third does not debar him. R. Eliezer [b. Jacob] said: The omission of the sacrifice is also a bar.⁹ This was the ruling of R. Eliezer b. Jacob: A proselyte who becomes a convert is required to set aside a fourth part [of a *dinar*] for his sacrifice of birds;¹⁰ but R. Simeon says that he is not required to do so.
 
 footnotes:
 ⁹ Omitted by V but added by MS.K. and H. Cf. Kerith. 9a (Sonc. ed., p. 66).
-¹⁰ To be offered when the Temple will be rebuilt; Kerith. loc. cit.
+¹⁰ To be offered when the Temple will be rebuilt; Kerith. loc. cit. (Sonc. ed., p. 67, n. 12).
 
 
 ###### Tractate Gerim 2:6
@@ -304,11 +304,11 @@ footnotes:
 איזהו גר תושב כל שקבל עליו שלא לעבוד ע"ז דברי רבי מאיר רבי יהודה אומר כל שקבל עליו שלא להיות אוכל נבילות:
 
 
-What is a ‘resident proselyte’?¹ as distinguished from *ger ẓedeḳ*, ‘a righteous proselyte’. Whoever undertakes to abstain from idolatry, in the view of R. Meir; R. Judah said: Whoever undertakes not to eat flesh that has not been ritually slaughtered.² is defined as one who undertook to keep all the commandments except the prohibition against eating flesh not ritually slaughtered, and perhaps that should be the reading here.
+What is a ‘resident proselyte’?¹ Whoever undertakes to abstain from idolatry, in the view of R. Meir; R. Judah said: Whoever undertakes not to eat flesh that has not been ritually slaughtered.²
 
 footnotes:
-¹ Heb. ger toshab
-² According to ‘A.Z. 64b (Sonc. ed., p. 314) a ger toshab
+¹ Heb. ger toshab as distinguished from ger ẓedeḳ, ‘a righteous proselyte’.
+² According to ‘A.Z. 64b (Sonc. ed., p. 314) a ger toshab is defined as one who undertook to keep all the commandments except the prohibition against eating flesh not ritually slaughtered, and perhaps that should be the reading here.
 
 
 ###### Tractate Gerim 3:2
@@ -336,10 +336,10 @@ footnotes:
 אין משיאין לו ולא נושאין ממנו נשים ולא מלוין אותו ולא לוין ממנו ברבית:
 
 
-We do not marry him [to a Jewess] or take to wife women from him.⁷. We do not lend to him or borrow from him on interest.
+We do not marry him [to a Jewess] or take to wife women from him.⁷ We do not lend to him or borrow from him on interest.
 
 footnotes:
-⁷ Those within the category of ger toshab
+⁷ Those within the category of ger toshab.
 
 
 ###### Tractate Gerim 3:4
@@ -380,10 +380,10 @@ footnotes:
 הא כיצד היה נשוא אחות אמו ואת אחותה (אמו) מאם רמ"א יוציא וחכ"א יקיים א' מהן:
 
 
-How is this? If he was married to the sister of his mother and her sister from the [same] mother, R. Meir says that he must dismiss her, but the Sages say that he may keep one of them.¹² it is adduced as an illustration of the statement that ‘a proselyte whose conception was not in holiness, but whose birth was in holiness (i.e. after his mother’s conversion) is forbidden to his mother’s relatives but not to his father’s’. In that case, however, we should certainly have to read here, ‘if he had married his father’s sister from the same father he may keep her, but if from the same mother, R. Meir says’, etc.
+How is this? If he was married to the sister of his mother and her sister from the [same] mother, R. Meir says that he must dismiss her, but the Sages say that he may keep one of them.¹²
 
 footnotes:
-¹² This is the lit. rendering of V, which is hopelessly corrupt. MS.K. and H read: ‘How is this? If he was married to the sister of his father from the same father or the sister of his father from the same mother, R. Meir says that he must dismiss her, but the Sages say that he may keep her. [If he has married] two sisters from the same mother, R. Meir says that he must dismiss both, but the Sages say that he must dismiss one of them’. The instance here adduced has nothing to do with the statement which precedes. In Sanh. loc. cit.
+¹² This is the lit. rendering of V, which is hopelessly corrupt. MS.K. and H read: ‘How is this? If he was married to the sister of his father from the same father or the sister of his father from the same mother, R. Meir says that he must dismiss her, but the Sages say that he may keep her. [If he has married] two sisters from the same mother, R. Meir says that he must dismiss both, but the Sages say that he must dismiss one of them’. The instance here adduced has nothing to do with the statement which precedes. In Sanh. loc. cit. it is adduced as an illustration of the statement that ‘a proselyte whose conception was not in holiness, but whose birth was in holiness (i.e. after his mother’s conversion) is forbidden to his mother’s relatives but not to his father’s’. In that case, however, we should certainly have to read here, ‘if he had married his father’s sister from the same father he may keep her, but if from the same mother, R. Meir says’, etc.
 
 
 ###### Tractate Gerim 3:7
@@ -490,12 +490,12 @@ footnotes:
 (שמות כ״ב:כ׳) וגר לא תונה ולא תלחצנו לא תונה לו בדברים ולא תלחצנו בממון אל תאמר לו אמש היית עובד הבל ואתה מקודם עד עכשיו חזיר בין שיניך אתה עומד ומדבר עמי ומניין להונאתו (נ"א שאם הוניתו) שהוא יכול לומר כי גרים הייתם מכאן היה ר׳ נתן אומר מום שבך אל תאמר לחבירך:
 
 
-*And a stranger* [*ger*] *shalt thou not wrong, neither shalt thou oppress him:*¹ you shall not *wrong* him in speech or *oppress* him in money dealings. Do not say to him,² (קרס), *Nebo stoopeth*, alluding to Babylonian deities. ‘Yesterday you were worshipping Bel, Ḳores and Nebo, and till now pig’s flesh was between your teeth, and now you stand up and speak with me!’ And whence [do I learn] [not] to *wrong* him? He can retort, *For ye were strangers in the land of Egypt?*³ [The more correct version is found in Mekilta *ad loc.*: ‘If you wrong him he is able to wrong you? Therefore there is a saying, *For ye were strangers*, etc.’ Hence R. Nathan used to say: Do not taunt your neighbour with the blemish which you yourself have.⁴
+*And a stranger* [*ger*] *shalt thou not wrong, neither shalt thou oppress him:*¹ you shall not *wrong* him in speech or *oppress* him in money dealings. Do not say to him,² ‘Yesterday you were worshipping Bel, Ḳores and Nebo, and till now pig’s flesh was between your teeth, and now you stand up and speak with me!’ And whence [do I learn] [not] to *wrong* him? He can retort, *For ye were strangers in the land of Egypt?*³ Hence R. Nathan used to say: Do not taunt your neighbour with the blemish which you yourself have.⁴
 
 footnotes:
 ¹ Ex. 22, 20.
-² What follows is according to MS.K. For Bel, etc., cf. Isa. 46, 1, Bel boweth down
-³ Ex. loc. cit.
+² What follows is according to MS.K. For Bel, etc., cf. Isa. 46, 1, Bel boweth down (קרס), Nebo stoopeth, alluding to Babylonian deities.
+³ Ex. loc. cit. [The more correct version is found in Mekilta ad loc.: ‘If you wrong him he is able to wrong you? Therefore there is a saying, For ye were strangers, etc.’
 ⁴ [Cf. B.M. 59b (Sonc. ed.,p. 356).]
 
 
@@ -522,14 +522,14 @@ footnotes:
 חביבין הגרים שבכל מקום מכנה אותם כישראל שנא׳ (מלאכי א׳:ב׳) אהבתי אתכם אמר ה׳ (ישעיהו מ״א:ח׳) ואתה ישראל עבדי יעקב אשר בחרתיך ונאמר אהבה בישראל שנאמר אהבתי אתכם אמר ה׳ ונאמר אהבה בגרים (דברים י׳:י״ח) שנאמר ואוהב גר לתת לו לחם נקראו ישראל עבדים והגרים שנאמר (ישעיהו נ״ו:ו׳) להיות לו לעבדים נאמר רצון לישראל שנאמר (שמות כ״ח:ל״ח) והיה על מצחו תמיד לרצון ונאמר רצון בגרים שנאמר (ישעיהו נ״ו:ז׳) עולותיהם וזבחיהם לרצון על מזבחי נאמר שמירה בישראל שנאמר (תהלים קכא) ה׳ שומרך ונאמר שמירה בגרים שנאמר (שם קמו) ה׳ שומר את גרים נאמר שירות בישראל שנאמר (ישעיהו ס״א:ו׳) ואתם כהני ה׳ תקראו משרתי אלהינו [יאמר לכם] ונאמר שירות בגרים שנאמר (שם נו) ובני נכר הנלוים על ה׳ לשרתו חביבין גרים שלא מל א"א לא בן כ׳ ולא בן למ"ד אלא בן צ"ט שנה שאלו מל א"א בן כ׳ ובן למ"ד לא היה גר שנתגייר מן כ׳ שנה ומעלה או בן למ"ד שנה ומעלה אלא הקב"ה היה עמו ובא עד שהגיע לצ"ט שנה שלא לנעול דלת בפני הגרים א"א קרא עצמו גר שנאמר (בראשית כ״ג:ד׳) גר ותושב וגו׳ דוד מלך ישראל קרא עצמו גר שנאמר (תהילים ל״ט:י״ג) כי גר אנכי עמך וכן הוא אומר (ד"ה א כט) כי גרים אנחנו לפניך וגו׳ חביבה א"י שמכשרת גרים היה בא"י ואמר גר אני מקבלים אותו מיד ובחוצה לארץ אין מקבלין אותו אלא אם כן היו עדיו עמו וחביבה א"י שהיא מכפרת על עונות ופשעים שנאמר (ישעיהו ל״ג:כ״ד) ובל יאמר שכן חליתי וכן אתה מוצא בד׳ כיתות העומדים לפני הקדוש ברוך הוא שנאמר (שם מב) זה יאמר לה׳ אני זה שכלו למקום ולא נתערב בו חטא וזה יקרא בשם יעקב אלו גרי הצדק וזה יכתוב ידו לה׳ אלו בעלי תשובה ובשם ישראל יכנה אלו יראי שמים:
 
 
-Beloved are proselytes [by God], for [Scripture] everywhere uses the same epithets of them as of Israel; [61*b*] as it is stated, *But thou, Israel, My servant, Jacob whom I have chosen*.⁷ is here interpreted as *ibid.* XLIV, 5, *And another shall call himself by the name of Jacob*—these are the proselytes of righteousness (cf. towards the end of this tractate). The order of the quotations in V is confused. The term ‘love’ is applied to Israel, as it is stated, *I have loved you, saith the Lord*,⁸ and the term ‘love’ is applied to proselytes, as it is stated, *And He loveth the stranger, in giving him food and raiment*.⁹ Israel are called ‘servants’, as it is stated, *For unto Me the children of Israel are servants*,¹⁰ and proselytes are called ‘servants’, as it is stated, *To be His servants*.¹¹ The term ‘acceptable’ is used of Israel, as it is stated, *And it shall be always upon his forehead, that they may be accepted before the Lord*,¹² and the term ‘acceptable’ is used of proselytes, as it is stated, *Their burnt-offerings and their sacrifices shall be acceptable upon Mine altar*.¹³ The term ‘keeping’ is applied to Israel, as it is stated, *The Lord is thy keeper, the Lord is thy shade upon thy right hand*,¹⁴ and the term ‘keeping’ is applied to proselytes, as it is stated, *The Lord preserveth the strangers*.¹⁵ CXLVI, 9. The term ‘ministering’ is applied to Israel, as it is stated, *But ye shall be named the priests of the Lord, men shall call you the ministers of our God*,¹⁶ and the term ‘ministering’ is applied to proselytes, as it is stated, *Also the aliens, that join themselves to the Lord, to minister unto Him*.¹⁷ LVI, 6.
+Beloved are proselytes [by God], for [Scripture] everywhere uses the same epithets of them as of Israel; [61*b*] as it is stated, *But thou, Israel, My servant, Jacob whom I have chosen*.⁷ The term ‘love’ is applied to Israel, as it is stated, *I have loved you, saith the Lord*,⁸ and the term ‘love’ is applied to proselytes, as it is stated, *And He loveth the stranger, in giving him food and raiment*.⁹ Israel are called ‘servants’, as it is stated, *For unto Me the children of Israel are servants*,¹⁰ and proselytes are called ‘servants’, as it is stated, *To be His servants*.¹¹ The term ‘acceptable’ is used of Israel, as it is stated, *And it shall be always upon his forehead, that they may be accepted before the Lord*,¹² and the term ‘acceptable’ is used of proselytes, as it is stated, *Their burnt-offerings and their sacrifices shall be acceptable upon Mine altar*.¹³ The term ‘keeping’ is applied to Israel, as it is stated, *The Lord is thy keeper, the Lord is thy shade upon thy right hand*,¹⁴ and the term ‘keeping’ is applied to proselytes, as it is stated, *The Lord preserveth the strangers*.¹⁵ The term ‘ministering’ is applied to Israel, as it is stated, *But ye shall be named the priests of the Lord, men shall call you the ministers of our God*,¹⁶ and the term ‘ministering’ is applied to proselytes, as it is stated, *Also the aliens, that join themselves to the Lord, to minister unto Him*.¹⁷
 Beloved are proselytes seeing that our father Abraham did not circumcise himself when he was twenty or thirty years of age, but when he was ninety-nine years old;¹⁸ since if he had circumcised himself when he was twenty or thirty years old, no Gentile would have become a proselyte when he had passed the age of twenty or thirty. The Holy One, blessed be He, kept putting it off¹⁹ until he had reached ninety-nine years, so as not to close the door in the face of proselytes, [and to allow more days and years so as to increase the reward of those who do His will, as it is stated, *The Lord was pleased, for His righteousness’ sake, to make the teaching great and glorious*].²⁰
 Our father Abraham called himself a *ger*, as it is stated, *I am a stranger* [*ger*] *and a sojourner with you*.²¹ Similarly David, king of Israel, called himself a *ger*, as it is stated, *For I am a stranger* [*ger*] *with Thee*,²² and likewise it states, *For we are strangers before Thee*.²³
 Beloved is the Land of Israel because it makes proselytes fit [to be received]. If a man says in the Land of Israel, ‘I am a proselyte’, he is accepted at once, but outside the Land of Israel he is not accepted unless his witnesses are with him. Beloved is the Land of Israel because it atones for iniquities and transgressions, as it is stated, *And the inhabitant shall not say: ‘I am sick’, the people that dwell therein shall be forgiven their iniquity*.²⁴
-And so you find in the four classes that stand before the Holy One, blessed be He, as it is stated, *One shall say: ‘I am the Lord’s’; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel*.²⁵ XLIV, 5. *One shall say: ‘I am the Lord’s’*—this alludes to one who belongs wholly to the Omnipresent and has no admixture of sin. *Another shall call himself by the name of Jacob*—this alludes to the proselytes of righteousness.²⁶ *Another shall subscribe with his hand unto the Lord*—this alludes to those who repent. *And surname himself by the name of Israel*—this alludes to those who fear Heaven.
+And so you find in the four classes that stand before the Holy One, blessed be He, as it is stated, *One shall say: ‘I am the Lord’s’; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel*.²⁵ *One shall say: ‘I am the Lord’s’*—this alludes to one who belongs wholly to the Omnipresent and has no admixture of sin. *Another shall call himself by the name of Jacob*—this alludes to the proselytes of righteousness.²⁶ *Another shall subscribe with his hand unto the Lord*—this alludes to those who repent. *And surname himself by the name of Israel*—this alludes to those who fear Heaven.
 
 footnotes:
-⁷ Isa. 41, 8. Jacob
+⁷ Isa. 41, 8. Jacob is here interpreted as ibid. XLIV, 5, And another shall call himself by the name of Jacob—these are the proselytes of righteousness (cf. towards the end of this tractate). The order of the quotations in V is confused.
 ⁸ Mal. 1, 2.
 ⁹ Deut. 10, 18.
 ¹⁰ Lev. 25, 55. V omits the quotation.
@@ -537,9 +537,9 @@ footnotes:
 ¹² Ex. 28, 38.
 ¹³ Isa. 56, 7.
 ¹⁴ Ps. 121, 5.
-¹⁵ ibid.
+¹⁵ ibid. CXLVI, 9.
 ¹⁶ Isa. 61, 6.
-¹⁷ ibid.
+¹⁷ ibid. LVI, 6.
 ¹⁸ Cf. Gen. 17, 24.
 ¹⁹ The verb has fallen out of V.
 ²⁰ Isa. 42, 21. The passage within brackets is added by MS.K. and H.
@@ -547,6 +547,6 @@ footnotes:
 ²² Ps. 39, 13.
 ²³ 1 Chron. 29, 15.
 ²⁴ Isa. 33, 24.
-²⁵ ibid.
+²⁵ ibid. XLIV, 5.
 ²⁶ A term to denote the genuine and complete convert.
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1343, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 499)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 499)
 
 
 ## Daf 2a
@@ -2401,7 +2401,7 @@ footnotes:
 ¹ Generally a defendant (נתבע) is not required to prove that he paid a debt. On the contrary, it is the responsibility of the plaintiff (תובע) to prove that he is owed money. In this case however, it is the responsibility of the נתבע to prove that he paid for his share in the wall above four אמות. The גמרא explains this on 'עמוד ב (cited by רש"י here in the משנה ד"ה בחזקת). It is presumed (חזקה) that a person will not pay a debt unless it is clear (to him) that he actually owes the monies. It is not obvious that by merely building an adjacent wall, one is liable to share in the expenses of the (common) raised wall above ד' אמות. Therefore it is presumed that the נתבע will not pay for the heightened wall unless he is coerced by the בי"ד. Consequently the נתבע must prove that he indeed paid for the raised wall. See footnote.# 3
 ² See ם"מהר.
 ³ Even though there is a חזקה that the נתבע did not pay (see footnote # 1), nevertheless this should be considered (at least) as a מיגו במוקם חזקה (see the גמרא later 'סוף עמוד ב), which may be a valid מיגו.
-⁴ Just as in the רישא when the משנה states מחייבין אותו it means that he is obligated to build the wall initially; here too it means that he is not obligated to participate in raising the wall higher than ד' אמות. Without this inference (had the משנה not stated 'אין מחייבין אותו'), we could have mistakenly interpreted the משנה to be discussing a case where the wall was already rebuilt above four אמות and the תובע (‘A’) demanded that ‘B’ pay him for the entire wall. In this case if ‘B’ would claim that he already paid him he may be believed and not be obligated to pay, for he has a מיגו that he could have claimed that he (‘B’) built the (entire) wall.Now however that the משנה states אין מחייבין אותו, this indicates that we are discussing a stage before the wall was rebuilt (above ד' אמות); where ‘A’ is demanding that ‘B’ should contribute to rebuild the wall (above ד' אמות) and ‘B’ refuses. In this case ‘B’ loses his מיגו.It would seem that (the same would be) if the תובע had עדים that the נתבע refused to pay him at any time after the תובע finished building his wall. The נתבע would subsequently also not be believed to claim פרעתי; for he forfeited his מיגו by virtue of his refusal to pay. תוספות however chooses the case of where the נתבע refused to participate in initially enlarging the wall (above ד' אמות) since that is what is inferred from the expression 'אין מחייבין אותו' (instead of פטור מלשלם or likewise). See footnote # 6.
+⁴ Just as in the רישא when the משנה states מחייבין אותו it means that he is obligated to build the wall initially; here too it means that he is not obligated to participate in raising the wall higher than ד' אמות. Without this inference (had the משנה not stated 'אין מחייבין אותו'), we could have mistakenly interpreted the משנה to be discussing a case where the wall was already rebuilt above four אמות and the תובע (‘A’) demanded that ‘B’ pay him for the entire wall. In this case if ‘B’ would claim that he already paid him he may be believed and not be obligated to pay, for he has a מיגו that he could have claimed that he (‘B’) built the (entire) wall. Now however that the משנה states אין מחייבין אותו, this indicates that we are discussing a stage before the wall was rebuilt (above ד' אמות); where ‘A’ is demanding that ‘B’ should contribute to rebuild the wall (above ד' אמות) and ‘B’ refuses. In this case ‘B’ loses his מיגו. It would seem that (the same would be) if the תובע had עדים that the נתבע refused to pay him at any time after the תובע finished building his wall. The נתבע would subsequently also not be believed to claim פרעתי; for he forfeited his מיגו by virtue of his refusal to pay. תוספות however chooses the case of where the נתבע refused to participate in initially enlarging the wall (above ד' אמות) since that is what is inferred from the expression 'אין מחייבין אותו' (instead of פטור מלשלם or likewise). See footnote # 6.
 ⁵ See footnote # 1.
 ⁶ תוספות rejects the possibility that the משנה is discussing a case where ‘A’ built a חזית; for this is not at all implied in the משנה. However the case of refusal is indeed implied in the משנה. See footnote # 4.
 ⁷ See footnote # 4.
@@ -2563,7 +2563,7 @@ footnotes:
 ⁴ It would seem that whether we actually do believe him or not is dependent on the outcome of the איבעיא later in the גמרא, whether we say מיגו במקום חזקה or not. The following sentences have been translated to reflect the ruling if we were to assume that we do accept a מיגו במקום חזקה.
 ⁵ In either of these two cases had the לוה utilized the מיגו he would be believed. He should therefore also be believed if he claims פרעתיך תוך זמני. Therefore since ר"ל maintains that the לוה is not believed if he claims פרעתיך תוך זמני, we are forced to say that ר"ל is discussing a case where there are עדים that he owed him money and was קובע a זמן. In this instance there is no מיגו. There is only the חזקה of אאפת"ז; the לוה is not believed.
 ⁶ This איבעיא is (only) according to ר"ל. See footnote # 2.
-⁷ Obviously we do not say מיגו במקום חזקה. We can, therefore, derive from the איבעיא, that the דין of ר"ל is (perhaps only) when there is no מיגו, i.e. that there are עדים that he owed money and there was a זמן קביעת. When there are no עדים and there is a מיגו, then it will depend on the outcome of the איבעיא whether a מיגו is accepted במקום חזקה, or not.See ‘Thinking it over # 2.
+⁷ Obviously we do not say מיגו במקום חזקה. We can, therefore, derive from the איבעיא, that the דין of ר"ל is (perhaps only) when there is no מיגו, i.e. that there are עדים that he owed money and there was a זמן קביעת. When there are no עדים and there is a מיגו, then it will depend on the outcome of the איבעיא whether a מיגו is accepted במקום חזקה, or not. See ‘Thinking it over # 2.
 ⁸ תוספות is arguing ממה נפשך. If there are no עדים, then we can derive that ר"ל maintains that לא אמרינן מיגו במקום חזקה. If there are עדים then we can derive that ר"ל maintains  המלוה את חבירו בעדים א"צ לפורעו בעדים.
 ⁹ In the case of ר"ל there are עדים that the לוה owed the מלוה money, nevertheless we cannot prove from here, wherein ר"ל maintains that the (only) reason the לוה is not believed is because it is תוך זמנו; and not because there are עדים who testify that he owed money, that המלוה את חבירו בעדים א"צ לפורעו בעדים.
 ¹⁰ This is does not contradict that which תוספות explained previously that there are witnesses that the לוה owed the מלוה money. as תוספות goes on to explain,
@@ -4579,7 +4579,7 @@ THINKING IT OVER
 footnotes:
 ¹ They need not use the קופה (or תמחוי) money exclusively for קופה (or תמחוי) purposes, but rather they can exchange קופה and תמחוי monies and furthermore they can use these monies for whatever they choose.
 ² The בני העיר can allocate the funds for non-צדקה or non-מצוה uses; to improve the city, for instance.
-³ The text of the גמרא there actually reads as follows: ת"ר ישראל שהתנדב מנורה או נר לבית הכנסת אסור לשנותה סבר רבי חייא בר אבא למימר לא שנא לדבר הרשות ולא שנא לדבר מצוה, אמר ליה רב אמי הכי אמר רבי יוחנן לא שנו אלא לדבר הרשות, אבל לדבר מצוה   מותר לשנותה
+³ The text of the גמרא there actually reads as follows: ת"ר ישראל שהתנדב מנורה או נר לבית הכנסת אסור לשנותה סבר רבי חייא בר אבא למימר לא שנא לדבר הרשות ולא שנא לדבר מצוה, אמר ליה רב אמי הכי אמר רבי יוחנן לא שנו אלא לדבר הרשות, אבל לדבר מצוה מותר לשנותה
 ⁴ ו,א (בסופו).
 ⁵ This (seemingly) means that instead of giving this specific פרוטה (פרוטה זו) for צדקה, he may spend this פרוטה for other purposes (even for a דבר הרשות); however he must keep his promise to give (another) פרוטה to צדקה.
 ⁶ The הגהות הב"ח deletes the words לדבר הרשות.
@@ -5347,7 +5347,7 @@ The גמרא in נדרים states³ that there are two (types of) חמה; one wh
 
 footnotes:
 ¹ See מהרש"א (in ח"א) who suggests that perhaps instead of תימה (and a question) it should read פירוש (an explanation). תוספות is proving that ר' יצחק argues on the previous statement that גדול וכו' בסתר יותר ממשה וכו', for משה רבינו killed חמה, עיי"ש. The translation here (however) follows our גירסא. See מהר"ם.
-² The גמרא there (regarding sמשה' tardiness in making a ברית for his son) reads: דרש רבי יהודה בר ביזנא בשעה שנתרשל משה רבינו מן המילה באו אף וחימה ובלעוהו ולא שיירו ממנו אלא רגליו מיד ותקח צפורה צור ותכרות את ערלת בנה מיד וירף ממנו באותה שעה ביקש משה רבינו להורגן שנאמר הרף מאף ועזוב חמה, ויש אומרים לחימה הרגו שנא' חמה אין לי, והכתיב כי יגורתי מפני האף והחמה, תרי חימה הוו, ואיבעית אימא גונדא דחימה (חיל שלו אבל איהו גופיה נהרג [רש"י])      תוספות question seems to be that from sרב יצחק' statement (אף כופה חמה אינו כופה) it appears that חמה is stronger than אף. However from the גמרא in נדרים it appears that אף is stronger than חמה (for משה killed חמה but not אף).
+² The גמרא there (regarding sמשה' tardiness in making a ברית for his son) reads: דרש רבי יהודה בר ביזנא בשעה שנתרשל משה רבינו מן המילה באו אף וחימה ובלעוהו ולא שיירו ממנו אלא רגליו מיד ותקח צפורה צור ותכרות את ערלת בנה מיד וירף ממנו באותה שעה ביקש משה רבינו להורגן שנאמר הרף מאף ועזוב חמה, ויש אומרים לחימה הרגו שנא' חמה אין לי, והכתיב כי יגורתי מפני האף והחמה, תרי חימה הוו, ואיבעית אימא גונדא דחימה (חיל שלו אבל איהו גופיה נהרג [רש"י]) תוספות question seems to be that from sרב יצחק' statement (אף כופה חמה אינו כופה) it appears that חמה is stronger than אף. However from the גמרא in נדרים it appears that אף is stronger than חמה (for משה killed חמה but not אף).
 ³ See footnote # 2.
 ⁴ See מהר"ם.
 
@@ -11469,14 +11469,14 @@ footnotes:
 OVERVIEW
 The ברייתא includes salt among the items that can be ממעט the שיעור of a פותח טפח, to prevent the טומאה from expanding into the adjoining room, but not snow.
 -------------------------
-**משמע מהכא דאין מלח מקבל טומאה**1-
+**משמע מהכא דאין מלח מקבל טומאה**¹-
 **It seems from** the ברייתא **here that salt is not מקבל טומאה -**
-**אבל**2 **השלג מיירי שלא חישב עליו לאכילה דלא מקבל טומאה**-
+**אבל**² **השלג מיירי שלא חישב עליו לאכילה דלא מקבל טומאה**-
 **However**regarding **the snow** (which the ברייתא states is not ממעט), **it is in a case where he did not plan to eat it, so**therefore**it is not מקבל טומאה** -
-**דאי חשב עליו תיפוק ליה** 3 **דהוי דבר המקבל טומאה כדמוכח במסכת נדה [דף יז,א ועיין שם**– 
+**דאי חשב עליו תיפוק ליה** ³ **דהוי דבר המקבל טומאה כדמוכח במסכת נדה [דף יז,א ועיין שם**– 
 **For if he planned**on eating the snow**, it would be excluded** from being חוצץ on account **that it is something which can become טמא as is evident in מס' נדה–**
 The addendum here attempts to resolve a difficulty
-**וצריך עיון גדול**4, **ואולי צריך לומר אבל השלג מיירי שלא חישב עליו למשקה דלא מקבל טומאה וכולי –** 
+**וצריך עיון גדול**⁴, **ואולי צריך לומר אבל השלג מיירי שלא חישב עליו למשקה דלא מקבל טומאה וכולי –** 
 These words of תוספות **require much contemplation. But perhaps** תוספות **needs to be amended** and read; **however regarding the snow it is in a case where he did not plan on it for drink, so** therefore it is not **מקבל טומאה, etc**. -
 **ועל פי הג"ה זו מובנים דברי התוספות על נכון]:**
 **And according to this emendation the words of תוספות will be properly understood.**
@@ -11484,7 +11484,14 @@ SUMMARY
 Salt is not מקבל טומאה. He had no intention of (eating) [drinking] the snow.
 
 THINKING IT OVER
-תוספות writes that it seems ((משמע from our גמרא that salt is not טומאה מקבל.5 Why does תוספות write משמע when it is evident (מוכח) from our גמרא that salt is not מקבל טומאה?!
+תוספות writes that it seems ((משמע from our גמרא that salt is not טומאה מקבל.⁵ Why does תוספות write משמע when it is evident (מוכח) from our גמרא that salt is not מקבל טומאה?!
+
+footnotes:
+¹ If it were מקבל טומאה it could not be חוצץ בפני הטומאה. See ‘Thinking it over’.
+² See רש"ש who maintains that from the wordsאבל השלג  it is a separate אבל ה"ד תוספות, for there is seemingly no connection to what 'תוס stated previously.
+³ The apparent understanding of the ברייתא is that שלג is not חוצץ since it will melt and not remain there, as is the case with גליד ,ברד, etc. which are mentioned together with שלג. We must therefore say that he had no intention of eating it and therefore the only reason it is not חוצץ is because it will melt.
+⁴ From the גמרא in נדה, it is apparent that snow is considered more of a drink than food. The גמרא there states that if he planned to eat the snow it is not מקבל טומאה, however if he planned to drink it, then it is מקבל טומאה.
+⁵ See footnote # 1.
 
 
 ###### Tosafot on Bava Batra 20a:2:5
@@ -13126,7 +13133,7 @@ footnotes:
 ⁴ See ‘Overview’ (and footnote # 1).
 ⁵ See footnote # 2. People make use of the space near the outside wall of the house, therefore people do not walk adjacent to that wall, so even in an עיר ישנה there is still a need for דוושא by a כותל בית..
 ⁶ See footnote # 3. The entire question was only according to ר' אושעיא who maintains that the רישא (and the סיפא) is discussing an עיר חדשה. According to רב there never was a question from חלונות.
-⁷ The גמרא shortly asks an additional question on רבא (regarding the requirement for דוושא) from this משנה which states that one must distance a wall from a gutter ד' אמות in order to allow him place for a ladder to clean his gutter. The question is why mention the ladder; he needs to distance ד' אמות because of דוושא. Seemingly here too, the גמרא could have answered (as תוספות asked previously) that we are discussing an עיר ישנה where there is no need for דוושא.According to the ר"י the answer is the same, for the גמרא prefers that this משנה as well should follow the pattern of our משנה, which (according to אושעיא) is in an עיר חדשה.
+⁷ The גמרא shortly asks an additional question on רבא (regarding the requirement for דוושא) from this משנה which states that one must distance a wall from a gutter ד' אמות in order to allow him place for a ladder to clean his gutter. The question is why mention the ladder; he needs to distance ד' אמות because of דוושא. Seemingly here too, the גמרא could have answered (as תוספות asked previously) that we are discussing an עיר ישנה where there is no need for דוושא. According to the ר"י the answer is the same, for the גמרא prefers that this משנה as well should follow the pattern of our משנה, which (according to אושעיא) is in an עיר חדשה.
 ⁸ See נחלת משה.
 
 
@@ -16720,7 +16727,7 @@ THINKING IT OVER
 There is a משנה in מס' אהלות פי"ב מ"ו which states that שהמרובע יותר על העגול רביע. Why did not תוספות cite this משנה, rather than citing a ברייתא and a גמרא?!
 
 footnotes:
-¹ This would mean if the area of a square (4x4) is sixteen, the area of a circle (with a diameter of 4) will be twelve; a fourth less than the square. This holds true if we assume (as the גמרא does) the value for pi to be 3.  [𝐴=𝜋𝑟2] Pi is the ratio of the circumference of a circle to its diameter. According to pi = 3 if the diameter of a circle is one, the circumference is three.
+¹ This would mean if the area of a square (4x4) is sixteen, the area of a circle (with a diameter of 4) will be twelve; a fourth less than the square. This holds true if we assume (as the גמרא does) the value for pi to be 3.  [𝐴=𝜋 𝑟 2 ] Pi is the ratio of the circumference of a circle to its diameter. According to pi = 3 if the diameter of a circle is one, the circumference is three.
 ² יד,ב וש"נ. See ‘Thinking it over’.
 
 
@@ -16825,7 +16832,7 @@ THINKING IT OVER
 Why was it necessary for תוספות to cite more than one example how to reconcile אילן דעולא with אילן דמשנה?
 
 footnotes:
-¹ The גמרא reaches this conclusion by first squaring the area (which is 32 x 32 אמות [twice the radius of 16[) which is 1024 square אמות. We then reduce the area of a circle from the area of a square by ¼ (which is 256); subtract that from 1024 it equals 768. Using the equation of 𝐴=𝜋𝑟2 (where 𝜋=3 as the גמרא assumes), we achieve the same result; 3 x 16 x 16 = 768. [A is the area of the circle; 𝜋 is the symbol for pi which is the ratio of the circumference of a circle to its diameter. This is not an exact number; the גמרא assumes it to be 3, and r refers to the radius of the circle.]
+¹ The גמרא reaches this conclusion by first squaring the area (which is 32 x 32 אמות [twice the radius of 16[) which is 1024 square אמות. We then reduce the area of a circle from the area of a square by ¼ (which is 256); subtract that from 1024 it equals 768. Using the equation of 𝐴=𝜋 𝑟 2 (where 𝜋=3 as the גמרא assumes), we achieve the same result; 3 x 16 x 16 = 768. [A is the area of the circle; 𝜋 is the symbol for pi which is the ratio of the circumference of a circle to its diameter. This is not an exact number; the גמרא assumes it to be 3, and r refers to the radius of the circle.]
 ² Using the same formula as in footnote # 1 if r = 16.5 (as in our גירסא) the area will be 816.75 (still a difference of 16.58 sq. אמות approximately, from the משנה); if, however, r = 16.66... (as the ר"ת would have it) the area would be 833.33; virtually the same as the משנה. This is why the ר"ת prefers his גירסא. However, it seems that they did not use this formula (in footnote # 1) in those days, therefore it was necessary for תוספות to use other methods to achieve his goal of finding the right amount that the radius needs to be increased, in order to match עולא with the משנה.
 ³ This means literally that if you will add a strip of land 2/3 of an אמה outside the circumference of the circle which has a radius of sixteen אמות from the tree (making the new radius 16 2/3 אמות).
 ⁴ See ‘Overview’ and in the גמרא.
@@ -18441,7 +18448,7 @@ footnotes:
 ⁸ The הגהות הב"ח amends this to read, הן דהא לא
 ⁹ It would seem that the ח"ר is of the opinion that a חזקה of a rental property requires two conditions; a) that the renters lived there ובלילה ביום ש"ג (so the מערער cannot claim that it was not a proper חזקה) and b) that the מחזיק receives the rent; for only through receiving the rent, does the מחזיק become the מוחזק. See ‘Thinking it over’ # 1. ]See נח"מ who changes the גירסא to אינהו וכו' ואינהו אמרי דיירנא ג"ש.]
 ¹⁰ A classic case of שהתיר הפה הוא שאסר הפה is a woman who comes to בי"ד and states; “I was once married, and now I am single”. When בי"ד does not know the (past) status of a woman and she claims she is single, the woman is believed. If בי"ד knows that the woman was once married, then the woman must bring proof that she is now single. If the only way we know that she was once married is through her admission, then we say שאסר הפה the woman who said she was once married (and thus forbidden to marry) – שהתיר הפה הוא is the same woman who claims that she is now single (and permitted to marry). The woman is believed. We cannot prevent her from remarrying, since the only reason to prevent her from marrying is her exclusive testimony that she was once married, however she simultaneously proclaims that she is now single.
-¹¹ When the עדים state ביה דיירנא, they place themselves at risk; for the מערער can then demand the rent from them (since merely living there three years does not accomplish a חזקה for the מחזיק – see previous footnote # 9).However since they conclude simultaneously that we paid the three year rent to the מחזיק (making him a מוחזק), that removes any threat from the מערער. The concept of 'וכו שאסר הפה is that the testimony is not viewed as two separate statements: a. we lived there, so you have a claim against us; and b. but we paid the מחזיק, so we do not owe you; for then they would be בעדות נוגע for they are testifying that they paid the מחזיק in order to make him a מוחזק. Rather it is considered as one statement; ‘the house belongs to the מחזיק’ (because we lived there and paid him the rent);
+¹¹ When the עדים state ביה דיירנא, they place themselves at risk; for the מערער can then demand the rent from them (since merely living there three years does not accomplish a חזקה for the מחזיק – see previous footnote # 9). However since they conclude simultaneously that we paid the three year rent to the מחזיק (making him a מוחזק), that removes any threat from the מערער. The concept of 'וכו שאסר הפה is that the testimony is not viewed as two separate statements: a. we lived there, so you have a claim against us; and b. but we paid the מחזיק, so we do not owe you; for then they would be בעדות נוגע for they are testifying that they paid the מחזיק in order to make him a מוחזק. Rather it is considered as one statement; ‘the house belongs to the מחזיק’ (because we lived there and paid him the rent);
 ¹² Others amend this to דבעי.
 ¹³ The הגהות הב"ח amends this to read עדים הם רוכלים.
 ¹⁴ The הגהות הב"ח amends this to read, היו לנים בזה.
@@ -18808,7 +18815,7 @@ THINKING IT OVER
 footnotes:
 ¹ It is self-understood that if the מחזיק can present עדים that he purchased the field from the מוכר (even one day) before the מערער, the field would then remain by the מחזיק.
 ² See ‘Thinking it over’ # 1.
-³ Seemingly this seems to be a למפרע מיגו (see לאו ה"ד א,ל תוספות). Originally the מחזיק claimed 'מפלניא זבינתה וכו; to which the מערער responded that he has a שטר that he purchased it four years ago. The מחזיק now claims that he purchased it more than four years ago. However, now he does not have a מיגו of זבינתה מינך, since he already stated זבינתה מפלניא. (See נח"מ.)Perhaps, since in this א"הו we (seemingly) assume that the מחזיק is aware of the מכירה שטר, therefore it was certainly אדעתיה אסיק of the מחזיק that he needs this claim of more than three (four) years. In a case of אסיק אדעתיה we do say למפרע מיגו (see ל"הנ תוספות [footnote # 15]) especially since he is only being דבריו מפרש (minimally); ב"וצ.
+³ Seemingly this seems to be a למפרע מיגו (see לאו ה"ד א,ל תוספות). Originally the מחזיק claimed 'מפלניא זבינתה וכו; to which the מערער responded that he has a שטר that he purchased it four years ago. The מחזיק now claims that he purchased it more than four years ago. However, now he does not have a מיגו of זבינתה מינך, since he already stated זבינתה מפלניא. (See נח"מ.) Perhaps, since in this א"הו we (seemingly) assume that the מחזיק is aware of the מכירה שטר, therefore it was certainly אדעתיה אסיק of the מחזיק that he needs this claim of more than three (four) years. In a case of אסיק אדעתיה we do say למפרע מיגו (see ל"הנ תוספות [footnote # 15]) especially since he is only being דבריו מפרש (minimally); ב"וצ.
 ⁴ See ‘Thinking it over’ # 2.
 ⁵ See footnote # 2.
 ⁶ See קטז אות ב,ל דף י"בל.
@@ -25055,7 +25062,7 @@ THINKING IT OVER
 
 footnotes:
 ¹ See the גמרא later on this עמוד that it applies in cases of either נחית לכולא or נחית לפלגא, or if לית בה דין חלוקה.
-² אריסי בתי אבות are those sharecroppers whose ancestors before them worked as אריסים for these very same landowners.See later מו,ב that only אריסי בתי אבות have no חזקה, but other אריסים do have a חזקה. The question is that just as we see regarding the אריסים, there are some who have a חזקה (i.e. שאר אריסים) and others who do not have a חזקה (like אריסי בתי אבות), and nevertheless the משנה states that אריסים do not have a חזקה, the same should be regarding שותפין that even though there are שותפין that have a חזקה, but since there are also שותפין that do not have a חקה (see footnote # 1), the משנה should have also stated that שותפין אין להם חזקה (just like אריסים). Why does שמואל maintain that the משנה does not mention שותפין?!
+² אריסי בתי אבות are those sharecroppers whose ancestors before them worked as אריסים for these very same landowners. See later מו,ב that only אריסי בתי אבות have no חזקה, but other אריסים do have a חזקה. The question is that just as we see regarding the אריסים, there are some who have a חזקה (i.e. שאר אריסים) and others who do not have a חזקה (like אריסי בתי אבות), and nevertheless the משנה states that אריסים do not have a חזקה, the same should be regarding שותפין that even though there are שותפין that have a חזקה, but since there are also שותפין that do not have a חקה (see footnote # 1), the משנה should have also stated that שותפין אין להם חזקה (just like אריסים). Why does שמואל maintain that the משנה does not mention שותפין?!
 ³ See מהר"ם who explains that regarding אריסים there is a particular type of אריס (meaning אריסי בתי אבות) who have no חזקה. Therefore the משנה can state אריסים אין להם חזקה, referring to the אריסי בתי אבות. However, regarding שותפין there is no special type of שותף which has no חזקה, rather it depends on whether נחית לכולא or נחית לפלגא (and we are not even sure when it is or is not a חזקה), and according to רבא it depends on whether יש בו כדי חלוקה or not, therefore there is no clear cut case where שתופין אין להם חזרה, therefore the משנה did not state it.
 
 

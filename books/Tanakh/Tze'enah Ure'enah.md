@@ -44,11 +44,11 @@ footnotes:
 **אֱמֹר אֶל־הַכֹּהֲנִים**. צוה לכהנים שלא יגעו במת. אפילו בני הכהנים, כשהם עדיין קטנים, לא יגעו במת. ניתן להקשות: רבי ינאי התיר לכהנים לגעת ברבי יהודה הנשיא לאחר פטירתו. ואילו במדרש הזוהר נזכר כי מיד לאחר המוות, כאשר רוחות הטומאה מבחינות כי נשמת האדם עלתה לשמים ובאה לגן עדן, רוחות הטומאה נמשכות אל הגוף. הן סבורות כי גם הן תוכלנה לבוא לשמים כאשר הן מתאחדות עם גוף המת. לכן גוף המת טמא, בגלל רוחות הטומאה. מדרש זה מסביר את הקושי: מדוע כאשר גוי או בעל חי מתים וגופתם מוטלת בבית, כהן מותר להיכנס לאותו הבית, ואילו כאשר יהודי מוטל מת בבית, אסור הכהן להיכנס לאותו הבית, משום שיש שם מת? ההסבר לכך הוא שרוחות הטומאה מבקשות להתחבר דווקא אל גופו של היהודי שנשמתו עולה לשמים. אך הן אינן מתחברות אל גוף של גוי או של בהמה. ניתן אם כן לשאול, מאחר ורוחות הטומאה נמשכות אל גוף שנשמתו עולה לשמים, ונשמתו של רבי יהודה הנשיא וודאי עלתה לשמים, למה אומר הירושלמי שרבי ינאי התיר לכוהנים לבוא במגע עם הגוף של רבי יהודה הנשיא ולקברו? רוחות הטומאה וודאי נמשכו לגופו של רבי יהודה הנשיא ומטמאות אותו! ההסבר הוא שרבי יהודה הנשיא מכונה "רבי" בתלמוד מפני שלימד תורה לכל ישראל, ולכן קראו לו כולם "רבי". וכאשר מת, מאחר שלימד את כלל ישראל תורה והם תמיד עוסקים בתורה שלמדו ממנו, בזכות זאת, השפתיים של רבי יהודה הנשיא מדברות בקבר, כפי שכתוב: "אָגוּרָה בְאׇהׇלְךָ עוֹלָמִים" (תהילים ס״א:ה), ושואל התלמוד: איך אפשר שדוד המלך יחיה בשני העולמות בבת אחת? ההסבר הוא שדוד ביקש שהבריות יזכירו תורה בשמי אחרי מותי ואז אני כביכול חי בשני עולמות, מפני ששפתי משוחחות בקבר כאשר אנשים מזכירים דברי תורה בשמי גם אחר מותי, כפי שכתוב: "דּוֹבֵב שִׂפְתֵי יְשֵׁנִים" (שיר השירים ז׳:י). כלומר, שפתי החכמים מדברות בקבר. זה מסביר את השאלה כיצד רבי ינאי יכול להכריז שרבי יהודה הנשיא אינו טמא: מאחר ורוחות הטומאה רואות ששפתי רבי יהודה הנשיא משוחחות בקבר, הן חושבות שכיוון שרבי יהודה מדבר בפיו, הנשמה עדיין נמצאת בו, מאחר והנשמה היא זו המדברת אצל האדם. לכן רוחות הטומאה אינן מתחברות עם רבי יהודה הנשיא. הן חושבות שהוא עדיין לומד תורה.
 
 
-“*Speak to the priests*” [21:1]. Tell the priests that they should not touch any corpse. The children of the priests should not touch a corpse, even when they are small. One can ask a question. *Rabbi Yannai* told the priests that they could touch *Rabbi Judah the Prince*, even though he had died. There is a midrash in the *Zohar* that disagrees.³ It says, as soon as the person dies, the *spirits of impurity* see that the soul of the person has gone to heaven and the Garden of Eden. The *spirits of impurity* unite with the body. They think that they will also come to heaven when they cleave to the dead body. Therefore a corpse is impure because of the impure spirits. This midrash also answers a question. Why, when a gentile or an animal die and are lying in a house, a priest may go into that house. When a Jew dies and lies in a house, then no priest can come into that house because there is a corpse in the house. The explanation is that the spirits of impurity only desire to cleave to the corpse of a Jew whose soul went to heaven. However, they do not cleave to the body of a gentile or animal. So, one may ask, since the spirits of impurity unite with a body whose soul has gone to heaven. The soul of *Rabbi Judah the Prince* certainly went to heaven. Why does the *Jerusalem Talmud* say that *Rabbi Yannai* announced that the priests may touch *Rabbi Judah the Prince* and to bury him? The spirits of impurity would certainly cleave to the body of *Rabbi Judah the Prince* and make him impure. The explanation is that *Rabbi Judah the Prince* was called “Rabbi” in the Talmud because he taught Torah to all of Israel. Thus, he was called “Rabbi” and when he died, he had taught the whole world Torah and they always recited Torah that they had learned from him. Through this, the lips of *Rabbi Judah the Prince* speak in the grave, as the verse says, “*O that I might dwell in Your tent forever*” [Psalms, 61:5]. Here the Talmud asks a question. How is it possible that *King David* said that he would live in two worlds at one time? The explanation is that *King David* said, let people say *words of Torah* for my sake after my death and it will be as if I would live in two worlds because the lips of my mouth speak in the grave when people will say words of Torah for my sake after my death, as the verse says, “*gliding over the lips of sleepers*” [Song of Songs, 7:10]. This means, the lips of the *scholars* speak in the grave.⁴, 96b-97a. Thus, this explains the question about how could Rabbi Yannai announce that *Rabbi Judah the Prince* is not impure, since the spirits see that the lips of *Rabbi Judah the Prince* speak in the grave. They think that because Rabbi Judah is speaking with his lips, the soul must still be in him, since the soul speaks by every person. Therefore, the spirits of impurity do not cleave to Rabbi Judah the Prince. They think that he is still teaching.⁵
+“*Speak to the priests*” [21:1]. Tell the priests that they should not touch any corpse. The children of the priests should not touch a corpse, even when they are small. One can ask a question. *Rabbi Yannai* told the priests that they could touch *Rabbi Judah the Prince*, even though he had died. There is a midrash in the *Zohar* that disagrees.³ It says, as soon as the person dies, the *spirits of impurity* see that the soul of the person has gone to heaven and the Garden of Eden. The *spirits of impurity* unite with the body. They think that they will also come to heaven when they cleave to the dead body. Therefore a corpse is impure because of the impure spirits. This midrash also answers a question. Why, when a gentile or an animal die and are lying in a house, a priest may go into that house. When a Jew dies and lies in a house, then no priest can come into that house because there is a corpse in the house. The explanation is that the spirits of impurity only desire to cleave to the corpse of a Jew whose soul went to heaven. However, they do not cleave to the body of a gentile or animal. So, one may ask, since the spirits of impurity unite with a body whose soul has gone to heaven. The soul of *Rabbi Judah the Prince* certainly went to heaven. Why does the *Jerusalem Talmud* say that *Rabbi Yannai* announced that the priests may touch *Rabbi Judah the Prince* and to bury him? The spirits of impurity would certainly cleave to the body of *Rabbi Judah the Prince* and make him impure. The explanation is that *Rabbi Judah the Prince* was called “Rabbi” in the Talmud because he taught Torah to all of Israel. Thus, he was called “Rabbi” and when he died, he had taught the whole world Torah and they always recited Torah that they had learned from him. Through this, the lips of *Rabbi Judah the Prince* speak in the grave, as the verse says, “*O that I might dwell in Your tent forever*” [Psalms, 61:5]. Here the Talmud asks a question. How is it possible that *King David* said that he would live in two worlds at one time? The explanation is that *King David* said, let people say *words of Torah* for my sake after my death and it will be as if I would live in two worlds because the lips of my mouth speak in the grave when people will say words of Torah for my sake after my death, as the verse says, “*gliding over the lips of sleepers*” [Song of Songs, 7:10]. This means, the lips of the *scholars* speak in the grave.⁴ Thus, this explains the question about how could Rabbi Yannai announce that *Rabbi Judah the Prince* is not impure, since the spirits see that the lips of *Rabbi Judah the Prince* speak in the grave. They think that because Rabbi Judah is speaking with his lips, the soul must still be in him, since the soul speaks by every person. Therefore, the spirits of impurity do not cleave to Rabbi Judah the Prince. They think that he is still teaching.⁵
 
 footnotes:
 ³ Most probably, Zohar, III:88b.
-⁴ B. Yevamot
+⁴ B. Yevamot, 96b-97a.
 ⁵ This is most likely an original interpretation.
 
 
@@ -97,10 +97,10 @@ footnotes:
 **וַיְהִי בִּימֵי אֲחַשְׁוֵרוֹשׁ** אוּנ עֶשׂ אִיז גִיוֶוען אִין דִיא טֶעג פוּן אֲחַשְׁוֵרוֹשׁ דִיא חֲכָמִים זָאגִין וואוּ עֶשׂ שְׁטֵייט וַיְהִי אִיז אַין צָרָה אוּנ דָא אִיז אוֹיךְ גִיוֶוען צוּ יִשְׂרָאֵל אַין צָרָה דֶען אֲחַשְׁוֵרוֹשׁ אִיז גִיוֶוען אַיין גְרוֹישֶׂער רָשָׁע:
 
 
-“*And it was in the days of Ahasuerus*” [1:1]. And it was in the days of Ahasuerus. The sages say that wherever it says “*and it was*” refers to a trouble that occurred in the world and it also affected Israel,¹ 10b. since *Ahasuerus* was a great evildoer all his days.
+“*And it was in the days of Ahasuerus*” [1:1]. And it was in the days of Ahasuerus. The sages say that wherever it says “*and it was*” refers to a trouble that occurred in the world and it also affected Israel,¹ since *Ahasuerus* was a great evildoer all his days.
 
 footnotes:
-¹ B. Megillah,
+¹ B. Megillah, 10b.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:2
@@ -111,13 +111,13 @@ footnotes:
 **הַמוֹלֵךְ** עֶר הָאט פוּן זִיךְ זֶעלְבֶּרְט גִיקִינִיגְט אוּנ אִיז נִיט גִיוֶוען פוּן זֶרַע מְלוּכָה אוּנ עֶר אִיז גִיוֶוען אַיין מֶלֶךְ אִיבֶּר הוּנְדֶרְט אוּנ זִיבִּין אוּנ צְוָואנְצִיג מְדִינוֹת אַזוֹא וִויא עֶר אִיז גִיוֶוען אַיין מֶלֶךְ פוּן הוֹדוּ בִּיז כּוּשׁ וָושׂ זֵיי זַיינֶן גִוֶוען נָאהִינְט בַּיי אַנַאנְדֶר אֲחַשְׁוֵרוֹשׁ הָאט זוֹכֶה גִוֶוען צוּ זַיין אַיין מֶלֶךְ אִיבֶּר הוּנְדֶרְט אוּנ זִיבִּין אוּנ צְוָואנְצִיג מְדִינוֹת וַוייל עֶר הָאט גִינוּמֶן אֶסְתֵּר פַאר אַיין וַוייבּ וָואשׂ זִיא קוּמְט אַרוֹיש פוּן שָׂרָה וָואשׂ זִיא הָאט גִילֶעבְּט הוּנְדֶרְט אוּנ זִיבֶּן אוּנ צְוָואנְצִיג יָאר אִיז קָשֶׁה וָוארוּם הָאט מֶען גִימַאכְט אוּם פּוּרִים זָאל מֶען לֵייעֶנֶן דִיא מְגִילָה אוּנ אוּם חֲנוּכָּה הָאט מֶען גִימַאכְט אַיין אַנְדֶרִין זִכָּרוֹן אוֹיף דֶעם נֵס אוּנ נִיט קַיין מְגִילָה לֵייעֶנֶן דֶער תִּירוּץ אִיז אוּם חֲנוּכָּה הָאט מֶען בַּאשֵׁיידְלִיךְ גִיזֶעהֶען דֶעם נֵס דָאשׂ וֵויינִיג יהוּדִים הָאבִּין פִיל טוֹיזִינְט אוֹישׂ גִיהַרְגֶתְּ דְרוּם הָאט מֶען נִיט גִידַארְפְט קַיין מְגִילָה לֵייעֶנֶען אָבֶּר בַּיי אֲחַשְׁוֵרוֹשׁ וֶועלִין דִיא לַייט זָאגִין עֶשׂ אִיז קַיין נֵס נִיט גִיוֶוען נָאר אֲחַשְׁוֵרוֹשׁ הָאט לִיבּ גִהַאט צוּ אֶסְתֵּר אוּנ הָאט דוּרְךְ אִיר אוֹיס גִיהַרְגֶתְּ פִיל עֲמָלֵקִים וַוייל זִיא הָאט אִים גִיבֶּעטִין אוּנ אֲחַשְׁוֵרוֹשׁ אִיז מְשׁוּגָע גִוֶוען אוּנ אַיין נַאר דְרוּם הָאבִּן דִי חֲכָמִים גִימַאכְט מֶען זָאל לֵייעֶנֶען דִי מְגִילָה וָואשׂ שְׁטֵייט דְרִינֶן דָאשׂ וַשְׁתִּי וואשׂ זִיא אִיז גִיוֶוען אַיין מִיוּחֶסֶת דָאס אֵינִיקִיל פוּן דֶעם גְרוֹיסְן מֶלֶךְ נְבוּכַדְנֶצַר פוּן דֶעשְׂט וֶועגִין הָאט זִיא אֲחַשְׁוֵרוֹשׁ נִיט גִחַנְפֶתְּ אוּנ הָאט זִיא גִיהֵייסְן הַרְגֶנֶן אזוֹ זֶעהֶען מִיר דָאשׂ אֲחַשְׁוֵרוֹשׁ הָאט נִיט גִיטָאן קַיין אוּם רֶעכְט פוּן וֶועגִין וַוייבֶּער נָאר גָאט הָאט גִיטָאן אַיין נֵס אוּנ הָאט גִימַאכט דָאשׂ דִי יְהוּדִים הָאבִּין דֶר שְׁלָאגִין פִיל פוּן דִי עוֹבְדֵי כּוֹכָבִים:
 
 
-“*Who ruled*” [1:1]. He made himself a king and killed many ministers. He was not born of a king.² He was the ruler of one hundred and twenty-seven lands, just like he was the king of *Hodu and Kush*, which were next to each other.³ 11a. Ahasuerus was worthy to be the king of one hundred and twenty-seven lands because he took Esther as his wife. She was a descendant of Sarah who lived one hundred and twenty-seven years.⁴ 1.8. Here one asks a question. They were supposed to suppress the book of Esther and not read it and they were supposed to make a memorial for the miracle that the Holy One saved us. However, at *Hanukkah* we do not read a scroll. The answer is that on *Hanukkah* we saw publicly that a few Jews killed many thousands of the enemy. Therefore, there is no need to read a scroll. However, concerning Ahasuerus, people would say that there was no miracle, but Ahasuerus loved Esther very much. Therefore, he killed many Amalekites because Esther asked him to do it. People would say that Ahasuerus was crazy and a fool and that is why he killed many Amalekites. Therefore, the sages ordained that the Scroll should be read. It is written that *Vashti* was descended from a great king, *king Nebuchadnezzar.*⁵ 10b. Also, he was not flattering anyone when he allowed *Vashti* to be killed even though he loved her. Therefore, one can see that he did not do an injustice out of love for his wives. Rather, the Holy One made a miracle and caused him to kill many of the Amalekites.
+“*Who ruled*” [1:1]. He made himself a king and killed many ministers. He was not born of a king.² He was the ruler of one hundred and twenty-seven lands, just like he was the king of *Hodu and Kush*, which were next to each other.³ Ahasuerus was worthy to be the king of one hundred and twenty-seven lands because he took Esther as his wife. She was a descendant of Sarah who lived one hundred and twenty-seven years.⁴ Here one asks a question. They were supposed to suppress the book of Esther and not read it and they were supposed to make a memorial for the miracle that the Holy One saved us. However, at *Hanukkah* we do not read a scroll. The answer is that on *Hanukkah* we saw publicly that a few Jews killed many thousands of the enemy. Therefore, there is no need to read a scroll. However, concerning Ahasuerus, people would say that there was no miracle, but Ahasuerus loved Esther very much. Therefore, he killed many Amalekites because Esther asked him to do it. People would say that Ahasuerus was crazy and a fool and that is why he killed many Amalekites. Therefore, the sages ordained that the Scroll should be read. It is written that *Vashti* was descended from a great king, *king Nebuchadnezzar.*⁵ Also, he was not flattering anyone when he allowed *Vashti* to be killed even though he loved her. Therefore, one can see that he did not do an injustice out of love for his wives. Rather, the Holy One made a miracle and caused him to kill many of the Amalekites.
 
 footnotes:
 ² Rashi, Esther, 1:1.
-³ B. Megillah,
-⁴ Esther Rabbah,
-⁵ B. Megillah,
+³ B. Megillah, 11a.
+⁴ Esther Rabbah, 1.8.
+⁵ B. Megillah, 10b.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:3
@@ -175,11 +175,11 @@ footnotes:
 דֶער יַלְקוֹט שְׁרַייבְּט אוֹיף דֶעם פָּסוּק **בְּהַרְאוֹתוֹ** דָאשׂ אֲחַשְׁוֵרוֹשׁ הָאט אָן גִיטָאן דִי קְלֵיידֶר פוּן דֶעם כֹּהֵן גָּדוֹל אוּנ הָאט זִיךְ גִיזֶעצְט צוּא דֶער סְעוּדָה אוּנ הָאט גִיוִויזִן זַיין עֲשִׁירוֹת אוּנ אַז דִי יִשְׂרָאֵל הָאבִּין גִיזֶעהֶען דִיא כֵּלִים פוּן דֶעם בֵּית הַמִּקְדָשׁ הָאבִּין דִי יִשְׂרָאֵל אָן גִיהוֹיבִּין צו וֵויינֶן אוּנ גִיוָואלְט אַוֶועק גֵיין הָאט אֲחַשְׁוֵרוֹשׁ זֵיי גִיהֵייסִין מַאכֶן אַיין בַּאזוּנְדֶער אָרְט דָאשׂ זֵיי זָאלִין נִיט זֶעהֶען דִי כֵּלִים פוּן דֶעם בֵּית הַמִּקְדָשׁ אוּנ דָאשׂ עֲשִׁירוֹת הָאט אַחַשְׁוֵרוֹשׁ גִיפוּנֶען אִין דֶר עֶרְד וָואשׂ נְבוּכַדְנֶצַר הָאט עס דָארְטִין בַּאהַאלְטִן:
 
 
-The *Yalkut* writes, “*he displayed*” [1:4], that he donned the garments of the *High Priest* and sat at the banquet, allowing his treasures to be displayed.⁷ 12a. The Jews saw the vessels from the Temple and the Jews began to cry and wanted to leave. Ahasuerus said that a separate place should be prepared for them so that they would not see the vessels. *Ahasuerus found that Nebuchadnezzar* had hidden great treasures in the ground.⁸, Esther, *Remez,* 1047.
+The *Yalkut* writes, “*he displayed*” [1:4], that he donned the garments of the *High Priest* and sat at the banquet, allowing his treasures to be displayed.⁷ The Jews saw the vessels from the Temple and the Jews began to cry and wanted to leave. Ahasuerus said that a separate place should be prepared for them so that they would not see the vessels. *Ahasuerus found that Nebuchadnezzar* had hidden great treasures in the ground.⁸
 
 footnotes:
-⁷ B. Megillah,
-⁸ Yalkut Shimoni
+⁷ B. Megillah, 12a.
+⁸ Yalkut Shimoni, Esther, Remez, 1047.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:8
@@ -201,11 +201,11 @@ footnotes:
 **וְהַשְׁקוֹת בִּכְלֵי זָהָב וְכֵלִים מִכֵּלִים שׁוֹנִים** דִיא כֵּלִים פוּן אֲחַשְׁוֵרוֹשׁ זֵיינֶען וָוארִין פַאר עֶנְדֶערְט אַנְטְקֶעגִין דִי כֵּלִים פוּן דֶעם בֵּית הַמִּקְדָשׁ. אוּנ נָאךְ אַיין פְּשַׁט אִיז אַז אֵינֶר הָאט אוֹיס גִיטְרוּנְקֶן דִי כֵּלִי הָאט מֶען אִים אִין אַיין אַנְדֶרֶע כֵּלִי גִיגֶעבִּן צוּ טְרִינְקֶן. נָאךְ אַיין פְּשַׁט אִיז דִי כֵּלִים זֵיינֶען וָוארִין פַאר עֶנְדֶערְט מִיט אַלֶערְלֵיי גוּטֶע וַויינֶען זִיסֶע אוּנ שְׁטַארְקַע:
 
 
-“*And they gave them to drink in golden vessels and the vessels were diverse*” [1:7]. That is to say, the vessels of Ahasuerus were changed in comparison to the vessels of the Temple.⁹ to Esther 1:7, the other vessels at the banquet changed their appearance to the likeness of lead in the presence of the vessels from the Temple. Another explanation is that as soon as someone finished drinking, the vessel was lifted and he was given another vessel from the treas- ury.¹⁰ Esther, *Remez*, 1048. This was done for everyone. Another explanation, the vessels were changed with all sorts of sweet and strong wine.
+“*And they gave them to drink in golden vessels and the vessels were diverse*” [1:7]. That is to say, the vessels of Ahasuerus were changed in comparison to the vessels of the Temple.⁹ Another explanation is that as soon as someone finished drinking, the vessel was lifted and he was given another vessel from the treas- ury.¹⁰ This was done for everyone. Another explanation, the vessels were changed with all sorts of sweet and strong wine.
 
 footnotes:
-⁹ According to Targum Rishon
-¹⁰ Yalkut Shimoni,
+⁹ According to Targum Rishon to Esther 1:7, the other vessels at the banquet changed their appearance to the likeness of lead in the presence of the vessels from the Temple.
+¹⁰ Yalkut Shimoni, Esther, Remez, 1048.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:10
@@ -216,10 +216,10 @@ footnotes:
 **וְהַשְׁתִיָה כַדָת** אוּנ דָאס טְרִינְקֶן אִיז גִיוֶוען אַזוֹ וִויא דֶר דַת פוּן דֶר תּוֹרָה אִיז מֶען זָאל מֶער עֶסִין וִויא טְרִינְקֶען. אוּנ דִיא וַויינֶן הָאט מֶען אִיטְלִיכִין גִיגֶעבִּין נָאךְ זֵיינֶע יָארִין נָאךְ אַזוֹ וִויא עֶר אִיז אַלְט גִיוֶוען אַזוֹא אַיין וַויין הָאט מֶען אִים גִיגֶעבִּין. אוּנ מֶען הָאט אִיטְלִיכִין גִיגֶעבֶּן וַויין פוּן דֶעם לַאנְד וָואשׂ עֶר אִיז גִיבָּארִן גִיוָוארִין דָאשׂ עֶר אִיז מִיט אִים גִיווֹאנְט:
 
 
-“*The drinking was according to the law*” [1:8]. The drink was what was proper from the Torah, more food than drink. Each person was given wine according to his age. He was given wine as old as he was. Each person was also given wine from the country of his birth and that he was accustomed to drink.¹¹ 12a.
+“*The drinking was according to the law*” [1:8]. The drink was what was proper from the Torah, more food than drink. Each person was given wine according to his age. He was given wine as old as he was. Each person was also given wine from the country of his birth and that he was accustomed to drink.¹¹
 
 footnotes:
-¹¹ B. Megillah,
+¹¹ B. Megillah, 12a.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:11
@@ -230,11 +230,11 @@ footnotes:
 **אֵין אוֹנֵס** מֶען הָאט קֵיינֶם נִיט גִינֵייט צוּא טְרִינְקֶן. רַבִּי לֵוי זָאגט דֶר סֵדֶר אִיז גִיוֶוען אִין לַאנְד פָּרָס וֶוען אֵיינֶר הָאט גִימַאכְט אַיין סְעוּדָה הָאט מֶען גִשְׁטֶעלְט אַיין כֵּלִי פוּן פֶערְצִג מָאס אוּנ אִיטְלִיכֶר הָאט גִימוּזְט דִי כֵּלִי אוֹישׂ טְרִינְקֶן עֶר זָאל אֲפִילוּ שְׁטַארְבִּין אוּנ דִי כֵּלִי הָאט גִיהֵייסְן אוּשְׁקָא אוּנ וֶוער עֶשׂ הָאט נִיט גִוָואלְט דִי כֵּלִי אוֹישׂ טְרִינְקֶן הָאט עֶר גִימוּזְט גֶעבִּן שׁוֹחַד צוּם שַׂר הַמַשְׁקִים עֶר זָאל אִים דִיא כֵּלִי נִיט אָן גִיסִין אָבֶּער בַּייא אֲחַשְׁוֵרוֹשׁ הָאט מֶען דִי כֵּלִי נִיט גִשְׁטֶעלְט דְרוּם שְׁטֵייט **אֵין אוֹנֵס** מֶען הָאט קֵיינֶם נִיט גִינֵייט צוּא טְרִינְקֶן. נָאךְ אַיין פְּשַׁט אִיז אֲחַשְׁוֵרוֹשׁ הָאט בַּאפוֹילִין מֶען זָאל נִיט נֵייטִין קַיין יְהוּדִי צוּא טְרִינְקֶן יַיִן נֶסֶךְ כְּדֵי דֶר יְהוּדִי זָאל מִיט זַיין גוּטִן וִוילִין טְרִינְקֶן יַיִן נֶסֶךְ אַזוֹא וֶועט עֶר טָאן אַיין עֲבֵירָה אָבֶּר אַז עֶר וֶועט טְרִינְקֶן מִיט נוֹיט וֶועט עֶר קַיין עֲבֵירָה נִיט הָאבְּן. נָאךְ אַיין פְּשַׁט אִיז עֶשׂ אִיז בַּייא דֶעם טִישׁ פִיל כֵּלִים גִיוֶוען דָאשׂ מֶען הָאט נִיט גִידַארְפְט קֵיינֶם נֵייטִין עֶר זָאל גִיךְ אוֹישׂ טְרִינְקֶן וַוייל מֶען דַארְף אִין דֶר כֵּלִי אַיין אַנְדֶערִן גֶעבִּן:
 
 
-“*No compulsion*” [1:8]. Rabbi Levi says that the custom in the land of *Persia* was that when someone made a banquet, one was given a vessel containing forty measures. Each one must finish drinking it, even if he died. The vessel was called *suskah* and the ministers gave large bribes that they should not be given that vessel. However, at the *banquet of Ahasuerus* that vessel was not brought out. That is why it is written, “*no compulsion.*” No person was compelled. ¹², Esther, *Remez,* 1048. Another explanation is that *Ahasuerus* commanded that no Jew be given wine offered as a libation,¹³ 2.13. since if he will be compelled then the Jew will have no alternative. Therefore, let him drink wine offered as a libation willingly and he will commit a sin and he will be punished for it. Another explanation is, since there were many vessels on the table, so nobody needed to be compelled to drink. That is to say, to continue drinking so that the other person will also drink.
+“*No compulsion*” [1:8]. Rabbi Levi says that the custom in the land of *Persia* was that when someone made a banquet, one was given a vessel containing forty measures. Each one must finish drinking it, even if he died. The vessel was called *suskah* and the ministers gave large bribes that they should not be given that vessel. However, at the *banquet of Ahasuerus* that vessel was not brought out. That is why it is written, “*no compulsion.*” No person was compelled. ¹² Another explanation is that *Ahasuerus* commanded that no Jew be given wine offered as a libation,¹³ since if he will be compelled then the Jew will have no alternative. Therefore, let him drink wine offered as a libation willingly and he will commit a sin and he will be punished for it. Another explanation is, since there were many vessels on the table, so nobody needed to be compelled to drink. That is to say, to continue drinking so that the other person will also drink.
 
 footnotes:
-¹² Yalkut Shimoni
-¹³ Esther Rabbah,
+¹² Yalkut Shimoni, Esther, Remez, 1048.
+¹³ Esther Rabbah, 2.13.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:12
@@ -245,11 +245,11 @@ footnotes:
 **כִּרְצוֹן אִישׁ וָאִישׁ** אֲחַשְׁוֵרוֹשׁ הָאט גִיוָואלְט גִינוּגִין טָאן צוּ מָרְדְּכַי אוּנ צוּ הָמָן הָאט גָאט גִיזָאגְט דוּ רָשָׁע אֵיינֶר פוּן זֵיי מוּז גִיהַאנְגֶן וֶוערִין אוּנ דֶר אַנְדֶערֶער וֶועט חָשׁוּב אוּנ הוֹיךְ זַיין אוּנ וִויא וֶועשְׂטוּ קֶענֶן צוּ אִיטְלִיכִן זַיין וִוילִן טָאן נָאר גָאט קֶען טָאן צוּ אִיטְלִיכִן בַּאֲשֶׁעפֶענֶשׁ זַיין וִוילִין:
 
 
-“*According to each person*’*s wishes*” [1:8]. Ahasuerus wanted to fulfill the desires of *Mordecai* and *Haman.*¹⁴ 12a. The Holy One said, you evildoer, one of them must be hanged and the other will become mighty and important. You will not be able to do the will of each one. However, the *Holy One* does His will for each person, his creature.¹⁵, Esther, *Remez,* 1048.
+“*According to each person*’*s wishes*” [1:8]. Ahasuerus wanted to fulfill the desires of *Mordecai* and *Haman.*¹⁴ The Holy One said, you evildoer, one of them must be hanged and the other will become mighty and important. You will not be able to do the will of each one. However, the *Holy One* does His will for each person, his creature.¹⁵
 
 footnotes:
-¹⁴ B. Megillah,
-¹⁵ Yalkut Shimoni
+¹⁴ B. Megillah, 12a.
+¹⁵ Yalkut Shimoni, Esther, Remez, 1048.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:13
@@ -260,10 +260,10 @@ footnotes:
 **בֵּית הַמַּלְכוּת** דִיא מַלְכָּה וַשְׁתִּי הָאט גִמַאכְט אַיין סְעוּדָה צוּ דִי וַוייבֶּר אִין דִי גִמָאלְטָע חֲדָרִים פוּן דֶעם מֶלֶךְ. רַבִּי אָבִין זָאגְט דִי וַוייבֶּר הָאבִּן מֶער הֲנָאָה פוּן שֵׁיין גִימֶעל אוּנ צִירוּנְג וִויא פוּן עֶסִין אוּנ טְרִינְקֶען:
 
 
-“*The royal house*” [1:9]. Queen,Vashti made a banquet for the women in decorated chambers. *Rabbi Abin* said: they much preferred the beautiful paintings and jewelry rather than good food and drink, since women desire only beautiful objects.¹⁶ 3.10.
+“*The royal house*” [1:9]. Queen,Vashti made a banquet for the women in decorated chambers. *Rabbi Abin* said: they much preferred the beautiful paintings and jewelry rather than good food and drink, since women desire only beautiful objects.¹⁶
 
 footnotes:
-¹⁶ Esther Rabbah,
+¹⁶ Esther Rabbah, 3.10.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:14
@@ -274,11 +274,11 @@ footnotes:
 **בַּיּוֹם הַשְּׁבִיעִי** אִין דֶעם זִיבֶּעטִין טָאג אַז עֶשׂ אִיז וואוֹל גִיוָוארִין דָאשׂ הַארְץ פוּן דֶעם מֶלֶךְ אִין וַויין הָאבִּין זִיךְ דִיא שָׂרִים בַּארִימְט אִיטְלִיכֶער הָאט גִיזָאגְט אִיךְ הָאבּ אַיין שֵׁיין וַוייבּ הָאט אֲחַשְׁוֵרוֹשׁ גִיזָאגְט אַייעֶרֶע וַוייבֶּר הֵייבְּן זִיךְ נִיט אָן אַנְטְקֶעֶגְן מַיין וַוייבּ מִיט אִיר שֵׁיינְקַייט אוּנ אִיר זָאלְט נִיט מֵיינֶן וַוייל זִיא גֵייט אִין שֵׁיינֶע קְלֵיידֶר פוּן אַיין מַלְכָּה דְרוּם אִיז זִיא שֵׁין אִיךְ וֶועל זִיא הֵייסִין בְּרֵיינְגֶן נַאקֶעט וֶועט אִיר זֶעהֶן אִיר שֵׁיינְקֵייט אַזוֹא בַּאלְד הָאט אַחַשְׁוֵרוֹשׁ גִיהֵייסֶן בְּרֵיינְגֶן צוּא וַשְׁתִּי נַאקֶעט נָאר דִיא קְרוֹין זָאל זִיא אָן טָאן אוֹיף אִיר קָאפּ. רַבִּי אַבָּא זָאגְט דֶער זִיבֶּעטֶער טָאג אִיז גִיוֶוען שַׁבָּת.
 
 
-“*On the seventh day*” [1:10]. When the seventh day came, the king was in good spirits and the ministers started boasting to one another. Each one said, I have a beautiful wife. The *fool Ahasuerus* came and said, your wives are nothing compared to my wife when it comes to beauty. You should not think that because she is wearing beautiful clothes and she is a queen, is why she is beautiful. The ministers said, let her come naked, without clothes, then we will see if she is beautiful. Immediately, Ahasuerus said that *Vashti* should be brought naked, but she should wear her crown.¹⁷, Esther, *Remez,* 1049. *Rabbi Abba* said: the seventh day was the Sabbath when Vashti was brought naked and she was killed on the Sabbath. This is because she took Jewish daughters on the Sabbath and they had to spin on the Sabbath, naked.¹⁸ 12b.
+“*On the seventh day*” [1:10]. When the seventh day came, the king was in good spirits and the ministers started boasting to one another. Each one said, I have a beautiful wife. The *fool Ahasuerus* came and said, your wives are nothing compared to my wife when it comes to beauty. You should not think that because she is wearing beautiful clothes and she is a queen, is why she is beautiful. The ministers said, let her come naked, without clothes, then we will see if she is beautiful. Immediately, Ahasuerus said that *Vashti* should be brought naked, but she should wear her crown.¹⁷ *Rabbi Abba* said: the seventh day was the Sabbath when Vashti was brought naked and she was killed on the Sabbath. This is because she took Jewish daughters on the Sabbath and they had to spin on the Sabbath, naked.¹⁸
 
 footnotes:
-¹⁷ Yalkut Shimoni
-¹⁸ B. Megillah,
+¹⁷ Yalkut Shimoni, Esther, Remez, 1049.
+¹⁸ B. Megillah, 12b.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:15
@@ -289,10 +289,10 @@ footnotes:
 אִיז קָשֶׁה וָוארוּם שְׁטֵייט **לְהַרְאוֹת הָעַמִים וְהַשָׂרִים אֶת יָפְיָהּ** אזוֹא שְׁטֵייט פְרִיעֶר דָאשׂ וָוארְט הָעַמִים וָואשׂ דָאשׂ וַוייזְט אוֹיף פְּרָאסְטֶע לַייט אוּנ דֶר נָאךְ שְׁטֵייט דָאשׂ וָוארְט וְהַשָׂרִים וָואשׂ דָאשׂ וָוארְט אִיז טַייטְשׁ דִי הַארִין עֶשׂ וָואלְט גִיקֶענְט פַאר קֶערְט שְׁטֵיין אִין פָּסוּק פְרִיעֶר דָשׂ וָוארְט הַשָׂרִים וָואשׂ דָאשׂ וַוייזְט אוֹיף דִי הַארִין אוּנ דֶער נָאךְ וָואלְט גִיקֶענְט שְׁטֵיין דָאשׂ וָוארְט וְהָעַמִים דֶען דִי הַארִין זַיינֶען גְרֶעסֶער פוּן דִי פְּרָאסְטֶע דֶער תִּירוּץ אִיז אִיבֶּר דֶעם שְׁטֵייט פְרִיעֶר דָשׂ וָוארְט הָעַמִים דֶען דִי פְּרָאסְטֶע לַייט זִיצִן אוּנְטְן וֶועלֶן זֵיי פְרִיעֶר זֶען וִויא דִי מַלְכָּה קוּמְט אָן. נָאךְ אַיין תִּירוּץ אִיז דִי פְּרָאסְטֶע לַייט הָאבִּין לוּשְׂט צוּ זֶעהֶען אֲבָנִים טוֹבוֹת אוּנ גָאלְד דְרוּם שְׁטֵייט **בְּכֶתֶר מַלְכוּת לְהַרְאוֹת הָעֲמִים** זִיא זָאל אַרַיין קוּמֶען מִיט דֶר קְרוֹין צוּ וַוייזִין דָאשׂ דִי פְּרָאסְטֶע לַייט אוּנ דֶר נָאךְ שְׁטֵייט **וְהַשָׂרִים אֶת יָפְיָהּ** דִיא שָׂרִים הָאבִּין נִיט גִיוָואלְט זֶעהֶען דִי קְרוֹין נָאר דָאשׂ שֵׁיינְקַייט פוּן דֶר מַלְכָּה.
 
 
-“*And the queen refused*” [1:12]. Vashti did not want to come. *Rabbi Yose* said: she became leprous and she was ashamed. Some sages say that the *angel Gabriel* came and gave her a tail on her forehead.¹⁹ 12b. One asks a question. Scripture says, “*to display her beauty to the people and the ministers*” [1:11]. Why did they first show the queen to the ordinary people and afterwards the ministers? The answer is that the ordinary people were at the end of the table and thus they would see the queen first, before the ministers. Another explanation is that one should show the ordinary people the crown, which is something they desired, but to see *precious stones* and gold that shines. Therefore, it is written, “*with the royal crown to show the people*” [1:11], and afterwards it is written “*and the ministers her beauty*” [1:11]. That is, the ministers were not interested in seeing the crown, but would rather see the beauty of the queen.
+“*And the queen refused*” [1:12]. Vashti did not want to come. *Rabbi Yose* said: she became leprous and she was ashamed. Some sages say that the *angel Gabriel* came and gave her a tail on her forehead.¹⁹ One asks a question. Scripture says, “*to display her beauty to the people and the ministers*” [1:11]. Why did they first show the queen to the ordinary people and afterwards the ministers? The answer is that the ordinary people were at the end of the table and thus they would see the queen first, before the ministers. Another explanation is that one should show the ordinary people the crown, which is something they desired, but to see *precious stones* and gold that shines. Therefore, it is written, “*with the royal crown to show the people*” [1:11], and afterwards it is written “*and the ministers her beauty*” [1:11]. That is, the ministers were not interested in seeing the crown, but would rather see the beauty of the queen.
 
 footnotes:
-¹⁹ B. Megillah,
+¹⁹ B. Megillah, 12b.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:16
@@ -303,11 +303,11 @@ footnotes:
 אוֹיךְ אִיז קָשֶׁה וָוארוּם שְׁטֵייט **לְהָבִיא אֶת וַשְׁתִּי הַמַּלְכָּה** שְׁטֵייט פְרִיעֶר וַשְׁתִּי אוּנ דֶר נָאךְ מַלְכָּה אוּנ אִין אַנְדֶרֶן פָּסוּק שְׁטֵייט **וַתְּמָאֵן הַמַּלְכָּה וַשְׁתִּי** שְׁטֵייט פְרִיעֶר דָשׂ וָוארְט מַלְכָּה דֶר תִּירוּץ אִיז דָאשׂ זִיא הָאט בַּאפוֹילְן צוּם מֶלֶךְ אִיךְ בִּין אַיין מַלְכָּה אָן דִיר דֶען אִיךְ בִּין וָוארִן גִיבָּארִן אַיין מַלְכָּה וַוייל מַיין פָאטֶר אִיז אַיין מֶלֶךְ גִיוֶוען דְרוּם שַׁאף נִיט צוּ פִיל מִיט מִיר אוּנ זִיא הָאט אִים גִיזָאגְט דוּ נַאר טָאמֶער זֵיינֶן אַנְדֶרֶע וַוייבֶּער שֶׁענֶער פוּן מִיר אַזוֹ וֶועשְׂטוּ אַיין לִיגְנֶר בְּלַייבִּין אוּנ אוֹיבּ אִיךְ וֶועל זַיין שֶׁענֶער וֶועלִין דִי שָׂרִים דִיךְ הַרְגֶנֶן אוּנ וֶועלִין מִיךְ פַאר אַיין וַוייבּ נֶעמֶען:
 
 
-One asks a question. Why is it written, “*to bring Vashti the queen*” [1:11]? It says Vashti first and afterwards queen. In the next verse it says, “*and the queen Vashti refused*” [1:12]. The explanation is that the queen responded to the king, I am a queen without you. I am a queen because my father was a king.²⁰ 10b. Thus, I was a queen even without you. Therefore, don’t command me too much. She also said, you fool, perhaps other wives are more beautiful than me and you will be a liar. If I am more beautiful, the ministers will kill you and take me as a wife.²¹ 3.14.
+One asks a question. Why is it written, “*to bring Vashti the queen*” [1:11]? It says Vashti first and afterwards queen. In the next verse it says, “*and the queen Vashti refused*” [1:12]. The explanation is that the queen responded to the king, I am a queen without you. I am a queen because my father was a king.²⁰ Thus, I was a queen even without you. Therefore, don’t command me too much. She also said, you fool, perhaps other wives are more beautiful than me and you will be a liar. If I am more beautiful, the ministers will kill you and take me as a wife.²¹
 
 footnotes:
-²⁰ B. Megillah,
-²¹ Esther Rabbah,
+²⁰ B. Megillah, 10b.
+²¹ Esther Rabbah, 3.14.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:17
@@ -329,10 +329,10 @@ And the king laid the judgment before the ministers and said, “*what shall be 
 **וַיֹּאמֶר מְמוּכָן** הָאט הָמָן גִיזָאגְט אוּנ עֶר הֵייסְט מְמוּכָן וַוייל עֶר אִיז גִיוֶוען אָן גִיגְרֵייט צוּ אַלֶע צָרוֹת הָאט עֶר גִיזָאגְט נִיט דֶעם מֶלֶךְ אַלֵיין הָאט וַשְׁתִּי אַיין חַרְפָּה גִיטָאן נַייעֶרְט זִיא הָאט אַלֶע שָׂרִים אַיין חַרְפָּה אָן גִיטָאן דֶען זֵייעֶרֶע וַוייבֶּער וֶועלִין זֵייא אוֹיךְ נִיט וֶועלִין פָאלְגִין אַזוֹ וִויא דִי מַלְכָּה הָאט גִיטָאן דְרוּם זָאל מֶען פַאר שְׁרַייבִּין אִין בּוּךְ פוּן פָּרַס וּמָדַי וַוייל דִיא מַלְכָּה הָאט נִיט גִיוָואלְט קוּמֶען פַאר דֶעם מֶלֶךְ הָאט מֶען זִיא גִיהַרְגֶתְּ אוּנ אִיר מְלוּכָה זָאל דוּ מֶלֶךְ גֶעבִּין צו אַיין אַנְדֶרֶע אִשָׁה **לִרְעוּתָהּ הַטוֹבָה מִמֶנָה** דָאשׂ אִיז טַייטְשׁ מֶען זָאל אוֹישׂ קְלַייבִּין אַיין אִשָׁה וָואשׂ זִיא אִיז גוּט פוּן זִיךְ זֶעלְבֶּרְט אוּנ קוּמְט נִיט אַרוֹיס פוּן מְלָכִים דֶען דִיא אִשָּׁה וָואשׂ זִיא אִיז אַיין מְיוּחֶסֶת דִיא הַאלְט זִיךְ חָשׁוּב אוּנ וִויל נִיט צוּ הֶערְן צוּ אִיר מַאן:
 
 
-“*Memucan said*” [1:16]. *Haman* said. This was *Memucan* who was prepared for all troubles.²² 12b. Haman said, not only did Vashti disgrace the king, but it is not right for the ministers. Their wives will also not do what their husbands will tell them to do, just like the queen did to the king. Therefore, it should be written in the annals of the *Persians and Medes* that the queen did not want to come and her throne should be given to another woman. That is to say, he said, “*to another who is better than her*” [1:19]. This means, a woman should be selected who is good in her own right, who is not noble and is not descended from a king. A woman who has a noble pedigree considers herself important and does not take care of her husband. Therefore, he says, “*better than her*” [1:19], she who is good in her own right.
+“*Memucan said*” [1:16]. *Haman* said. This was *Memucan* who was prepared for all troubles.²² Haman said, not only did Vashti disgrace the king, but it is not right for the ministers. Their wives will also not do what their husbands will tell them to do, just like the queen did to the king. Therefore, it should be written in the annals of the *Persians and Medes* that the queen did not want to come and her throne should be given to another woman. That is to say, he said, “*to another who is better than her*” [1:19]. This means, a woman should be selected who is good in her own right, who is not noble and is not descended from a king. A woman who has a noble pedigree considers herself important and does not take care of her husband. Therefore, he says, “*better than her*” [1:19], she who is good in her own right.
 
 footnotes:
-²² B. Megillah,
+²² B. Megillah, 12b.
 
 
 ###### Tze'enah Ure'enah, Megillot, Megillat Esther 1:19
@@ -354,8 +354,8 @@ footnotes:
 **וּמְדַבֵּר כִּלְשׁוֹן עַמוֹ** אוּנ דָאשׂ וַוייבּ זָאל רֵיידִין מִיט דֶעם לָשׁוֹן וָואשׂ דֶר מַאן רֶעט:
 
 
-“*And should speak the language of his own people*” [1:22]. The wife should speak the same language as the husband speaks.²³, Esther, *Remez* 1051.
+“*And should speak the language of his own people*” [1:22]. The wife should speak the same language as the husband speaks.²³
 
 footnotes:
-²³ Yalkut Shimoni
+²³ Yalkut Shimoni, Esther, Remez 1051.
 

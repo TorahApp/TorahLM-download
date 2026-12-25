@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Daat (Segments: 3192, License: Public Domain)
 
-Version (En): S.H. Glick. En Jacob: Agada of the Babylonian Talmud. New York, 1916-1921 (Segments: 58)
+Version (En): S.H. Glick. En Jacob: Agada of the Babylonian Talmud. New York, 1916-1921; Sefaria Community Translation (Segments: 58)
 
 
 ## Berakhot

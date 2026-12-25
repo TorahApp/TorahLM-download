@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tanakh, Venice, 1617-1619 (Segments: 4019, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 167)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Wikisource Mikraot Gedolot (Segments: 167)
 
 
 ## Introduction

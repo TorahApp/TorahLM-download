@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Deuteronomy -- Daat (Segments: 331, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 319)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 319)
 
 
 ## Chapter 1

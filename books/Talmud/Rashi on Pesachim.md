@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 5058, License: Public Domain)
 
-Version (En): halachaed (Segments: 11)
+Version (En): Sefaria Community Translation; halachaed (Segments: 11)
 
 
 ## Daf 2a

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Likutey Tefilos, Maleh Vigadish, 2021 (Segments: 8482, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 8474)
+Version (En): The Fiftieth Gate. Breslov Research Institute, Jerusalem, c1992-c2016; Sefaria Community Translation (Segments: 8474)
 
 # Likutei Tefilot — part 1 of 2
 
@@ -19868,10 +19868,10 @@ In the merit of the seven Names of God formed by the acronym of each line, may a
 וּתְעוֹרֵר בְּרַחֲמֶיךָ, רַחֲמִים הָעֶלְיוֹנִים מֵאוֹר הַפָּנִים, וּתְעוֹרֵר ש"ע נְהוֹרִין שֶׁל הַפָּנִים הָעֶלְיוֹנִים, וְחֵית חִוַּרְתָּא שֶׁהֵם מִסְפָּר בַּשָּׁלוֹם, וְעַל־יְדֵי־זֶה תַּמְתִּיק וּתְבַטֵּל כָּל הַדִּינִים מֵעָלֵינוּ וּמֵעַל כָּל עַמְּךָ בֵּית יִשְׂרָאֵל תָּמִיד לְעוֹלָם וָעֶד,
 
 
-Compassionate God, arouse supernal compassion from the light of Your countenance. Arouse the 370 lights of Your supernal countenance and the eight whitenesses, ¹, which implies great compassion. which add up to 378, the numerical value of the word *bashalom* (“in peace”). In this way, sweeten and eliminate all judgments against me and against Your entire nation, the Jewish people, constantly and forever.
+Compassionate God, arouse supernal compassion from the light of Your countenance. Arouse the 370 lights of Your supernal countenance and the eight whitenesses, ¹ which add up to 378, the numerical value of the word *bashalom* (“in peace”). In this way, sweeten and eliminate all judgments against me and against Your entire nation, the Jewish people, constantly and forever.
 
 footnotes:
-¹ A Kabbalistic concept referring to the supernal beard of the Divine Persona, Arikh Anpin
+¹ A Kabbalistic concept referring to the supernal beard of the Divine Persona, Arikh Anpin, which implies great compassion.
 
 
 ###### Likutei Tefilot, Volume I 41:25
@@ -21973,10 +21973,10 @@ Help me to keep the mitzvah of wearing tzitzit completely, with all its details,
 וִיהִי רָצוֹן לְפָנֶיךָ שֶׁתְּהֵא חֲשׁוּבָה מִצְוַת צִיצִית שֶׁאָנוּ עוֹשִׂין מִצֶּמֶר לָבָן כְּאִלּוּ קִיַּמְנוּ גַּם מִצְוַת תְּכֵלֶת שֶׁבַּצִּיצִית. כִּי גָּלוּי וְיָדוּעַ לְפָנֶיךָ שֶׁרְצוֹנֵנוּ לַעֲשׂוֹת רְצוֹנְךָ, וְאָנוּ חֲפֵצִים וּמִתְגַּעְגְּעִים לְקַיֵּם מִצְוַת תְּכֵלֶת שֶׁבַּצִּיצִית,
 
 
-May it be Your will that my wearing of tzitzit be considered as though it included the *tekheilet* thread,⁷) using the blood of the *chilazon*, a species of snail found on the shores of the Mediterranean. As the identity of the *chilazon* became lost over the centuries, the threads of the tzitzit are now all white. for You know that it is my desire to do Your will, and I desire and yearn to wear the *tekheilet* thread on the tzitzit.
+May it be Your will that my wearing of tzitzit be considered as though it included the *tekheilet* thread,⁷ for You know that it is my desire to do Your will, and I desire and yearn to wear the *tekheilet* thread on the tzitzit.
 
 footnotes:
-⁷ According to the Talmud, at least one thread on each of the four corners of the tzitzit used to be dyed blue (tekheilet
+⁷ According to the Talmud, at least one thread on each of the four corners of the tzitzit used to be dyed blue (tekheilet) using the blood of the chilazon, a species of snail found on the shores of the Mediterranean. As the identity of the chilazon became lost over the centuries, the threads of the tzitzit are now all white.
 
 
 ###### Likutei Tefilot, Volume I 49:46
@@ -22893,10 +22893,10 @@ At last, this person’s soul is absorbed into its root — into God, the Necess
 רִבּוֹנוֹ שֶׁל עוֹלָם, מָרֵיהּ דְּעָלְמָא כֹּלָּא, אֲדוֹן הַכֹּל, אֶחָד יָחִיד וּמְיֻחָד הָיָה הֹוֶה וְיִהְיֶה, אַתָּה בָּרָאתָ עוֹלָמְךָ בִּרְצוֹנְךָ הַטּוֹב בִּשְׁבִיל יִשְׂרָאֵל עַמְּךָ הַקָּדוֹשׁ, אֲשֶׁר בִּשְׁבִילָם בָּרָאתָ כָּל הָעוֹלָמוֹת כֻּלָּם, כְּדֵי לְהַמְשִׁיךְ נְשָׁמוֹת יִשְׂרָאֵל בָּעוֹלָם, כְּדֵי שֶׁיַּעֲשׂוּ רְצוֹנְךָ בֶּאֱמֶת וְיִמְשְׁלוּ בָּעוֹלָם, לְמַעַן יוּכְלוּ עַל־יְדֵי פְּעֻלָּתָם הַטּוֹבָה לְהַעֲלוֹת וּלְנַשֵּׂא כָּל הָעוֹלָמוֹת כֻּלָּם, מִן תַּכְלִית הָעֲשִׂיָּה עַד תְּחִלַּת הָאֲצִילוּת, לְהַעֲלוֹת וּלְהַגְבִּיהַּ כֻּלָּם לְשָׁרְשָׁם הָעֶלְיוֹן, שֶׁיֻּכְלְלוּ כָּל הָעוֹלָמוֹת כֻּלָּם בְּאַחְדּוּתְךָ הַפָּשׁוּט יִתְבָּרַךְ וְיִתְעַלֶּה לָעַד וּלְנֵצַח נְצָחִים,
 
 
-Master of the entire universe, You Who are One and Unique, You Who were, are and will be, You created Your world with Your beneficent will for the sake of the Jewish people, Your holy nation. You created all the universes for their sake, so that they would truly do Your will and rule; so that with their good deeds, they could raise all the worlds — from the lowest pole of *Asiyah* to the highest peak of *Atzilut* ⁸ (Primordial Man), *Atzilut* (Nearness or Emanation), *Beri’ah* (Creation), *Yetzirah* (Formation) and *Asiyah* (Action). Our physical universe, including the galaxies, solar system, Planet Earth and man, is part of *Asiyah*.— to their supernal root, so that all the universes will be absorbed into Your simple oneness, forever.
+Master of the entire universe, You Who are One and Unique, You Who were, are and will be, You created Your world with Your beneficent will for the sake of the Jewish people, Your holy nation. You created all the universes for their sake, so that they would truly do Your will and rule; so that with their good deeds, they could raise all the worlds — from the lowest pole of *Asiyah* to the highest peak of *Atzilut* ⁸— to their supernal root, so that all the universes will be absorbed into Your simple oneness, forever.
 
 footnotes:
-⁸ According to Kabbalah, the five worlds which God created within the original Vacated Space were: Adam Kadmon
+⁸ According to Kabbalah, the five worlds which God created within the original Vacated Space were: Adam Kadmon (Primordial Man), Atzilut (Nearness or Emanation), Beri’ah (Creation), Yetzirah (Formation) and Asiyah (Action). Our physical universe, including the galaxies, solar system, Planet Earth and man, is part of Asiyah.
 
 
 ###### Likutei Tefilot, Volume I 52:3
@@ -23266,14 +23266,14 @@ For instance, a person receives an object with whose sparks he shares a common r
 In order to guard his awareness of spiritual reality, a person must protect himself from an evil eye, which corresponds to the “death of the heart” and the shattering of the Tablets. In particular, he must guard his own eyes from being deceived by false imagination, which is an animalistic trait — for animals too possess imagination. Such false imagination is generated when a person engages in slander and, as a result, falls to an animalistic state. Then his animalistic trait of false imagination grows stronger. Instead of loving God, he then experiences animalistic desires.
 Such false imagination seeks a container — a body — to enter. Therefore, it goes to people who create *halakhic* insights. Holy Torah insights create heaven and earth, bringing about abundance and blessing for the world. Should a Torah insight be created through the false imaginative faculty, however, vain heavens are created, bringing famine to the world.
 The energy of false imagination of the “husks” was created at twilight after the sixth day of creation and remained without a body. Thus it seeks a body in which to rest. It therefore goes to those who learn *halakhah* and who create realities with their words of Torah, in the hope that a body will be created for it to enter.
-A person can overcome this false imaginative faculty through joyous music, which can even inspire prophecy. A musical instrument gathers together air (i.e., wind), or “spirit.”⁹ means both “wind” and “spirit.” Initially, it contains a mixture of good and evil: a depressed, evil spirit and a good, holy spirit of prophecy. A person who contains both these spirits cannot experience prophecy.
+A person can overcome this false imaginative faculty through joyous music, which can even inspire prophecy. A musical instrument gathers together air (i.e., wind), or “spirit.”⁹ Initially, it contains a mixture of good and evil: a depressed, evil spirit and a good, holy spirit of prophecy. A person who contains both these spirits cannot experience prophecy.
 The musician separates the good spirit of prophecy from the depressed spirit. He builds a tune of joy. When the prophet hears this tune, he receives a spirit of prophecy.
 Depression strengthens false imagination. A depressed spirit blurs the clarity of the good spirit of prophecy, of spiritual “memory,” clinging to supernal reality. Playing joyful music brings forth the good spirit, overcoming the spirit of false imagination — the evil spirit, the spirit of foolishness.
 Therefore, a harp hanging over King David’s bed would begin to play a holy tune at midnight. Midnight is an ideal time to strengthen oneself to arise and serve God. These ideas are also expressed in the underlying concepts of the festival of Chanukah.
 “I will recall my song even at night. I will speak in my heart as my spirit searches.” “At night I recall Your Name, HaShem, and keep Your Torah.” “I recall the works of God; I recall Your wonders from the beginning.” “I recall the days of old; I consider all Your deeds. I speak of the work of Your hands.” “When my spirit is faint, I recall HaShem. And when my spirit recalls, it bows down within me.”
 
 footnotes:
-⁹ The Hebrew word ruach
+⁹ The Hebrew word ruach means both “wind” and “spirit.”
 
 
 ###### Likutei Tefilot, Volume I 54:2
@@ -32997,10 +32997,10 @@ Help us give much charity to the worthy poor, in accordance with Your beneficent
 וְזַכֵּנוּ לְהַרְבּוֹת בִּצְדָקָה תָּמִיד לַעֲנִיִּים הֲגוּנִים בֶּאֱמֶת כִּרְצוֹנְךָ הַטּוֹב, וְנִזְכֶּה לִתֵּן צְדָקָה בִּשְׁעַת הַתְּפִלָּה, בְּעֵת שֶׁאָנוּ אוֹמְרִים פָּסוּק, וְאַתָּה מוֹשֵׁל בַּכֹּל, עַד שֶׁנִּזְכֶּה לְהַעֲלוֹת הַמֶּמְשָׁלָה וְהַכָּבוֹד וְהַמַּלְכוּת מִן הַקְּלִפָּה, לְהַעֲלוֹת וּלְהוֹצִיא וּלְסַלֵּק כָּל הַכָּבוֹד וְהַגְּדֻלָּה וְהַמֶּמְשָׁלָה מִן הָעֲכּוּ"ם וְהָרְשָׁעִים וְהָעַזֵּי פָּנִים שֶׁבַּדּוֹר, וּלְהַחֲזִיר כָּל הַכָּבוֹד וְהַמַּלְכוּת אֶל הַקְּדֻשָּׁה, וְיָשׁוּב הַכָּבוֹד אֶל הַמְּבִינֵי מַדָּע, אֶל הַצַּדִּיקִים וְהַחֲכָמִים הָאֲמִתִּיִּים דִּקְדֻשָּׁה.
 
 
-May we give charity during prayer when we recite the verse, “You rule over all,” ² prayers. until we will raise and extract power, honor, greatness and sovereignty from the “husk” of evil — the non-Jews, the wicked, and the insolent people of the generation — and restore all of that honor and sovereignty to holiness, to those who understand knowledge: the true Tzaddikim and sages of holiness.
+May we give charity during prayer when we recite the verse, “You rule over all,” ² until we will raise and extract power, honor, greatness and sovereignty from the “husk” of evil — the non-Jews, the wicked, and the insolent people of the generation — and restore all of that honor and sovereignty to holiness, to those who understand knowledge: the true Tzaddikim and sages of holiness.
 
 footnotes:
-² This verse is recited during the Pesukey de-Zimra
+² This verse is recited during the Pesukey de-Zimra prayers.
 
 
 ###### Likutei Tefilot, Volume I 67:65
@@ -39099,10 +39099,10 @@ Master of all, mighty to save, give me counsel on how to arise every night at mi
 וְאֶזְכֶּה לְהִתְעוֹרֵר אָז בִּזְרִיזוּת גָּדוֹל, וּלְסַדֵּר תִּקּוּן חֲצוֹת, לְאוֹנֵן וּלְקוֹנֵן עַל חֻרְבַּן בֵּית־הַמִּקְדָּשׁ, וְעַל גָּלוּת הַתּוֹרָה שֶּׁנִּמְסְרוּ רָזֶיהָ לַחִיצוֹנִים, וְעַל חֲטָאַי וַעֲוֹנוֹתַי וּפְשָׁעַי הָעֲצוּמִים וְהָרַבִּים שֶׁגָּרְמוּ כָּל זֶה, וְהֶאֱרִיכוּ אֶת הַגָּלוּת בְּיוֹתֵר, כַּאֲשֶׁר נִגְלָה לְפָנֶיךָ יוֹצֵר הַכֹּל, כַּמָּה וְכַמָּה הֶאֱרַכְתִּי אֶת הַגָּלוּת בַּעֲוֹנוֹתַי הָרַבִּים, בִּכְלָל וּבִפְרָט:
 
 
-May I awaken at that time with alacrity and recite *Tikkun Chatzot*, the Midnight Lament,⁸, published by the Breslov Research Institute. to mourn and wail over the destruction of the Temple and over the exile of the Torah, insofar as its secrets have been given over to evil “outer forces,” and over my many grave sins that have extended the exile exceedingly, as is revealed before You, Creator of all.
+May I awaken at that time with alacrity and recite *Tikkun Chatzot*, the Midnight Lament,⁸ to mourn and wail over the destruction of the Temple and over the exile of the Torah, insofar as its secrets have been given over to evil “outer forces,” and over my many grave sins that have extended the exile exceedingly, as is revealed before You, Creator of all.
 
 footnotes:
-⁸ A special order of prayers mourning the destruction of the Holy Temple. For more details, see The Sweetest Hour
+⁸ A special order of prayers mourning the destruction of the Holy Temple. For more details, see The Sweetest Hour, published by the Breslov Research Institute.
 
 
 ###### Likutei Tefilot, Volume I 88:9
@@ -39863,10 +39863,11 @@ That is true of the entire congregation of Israel. You praise and express affect
 וְאִם גַּם הַמִּצְוֹת בְּעַצְמָן שֶׁאָנוּ עוֹשִׂין הֵם מְלֵאִים פְּסֹלֶת, פְּנִיּוֹת וּמַחֲשָׁבוֹת זָרוֹת וּבִלְבּוּלִים, וַעֲדַיִן לֹא עָשִׂינוּ מֵעוֹלָם שׁוּם מִצְוָה בִּשְׁלֵמוּת, אַף־עַל־פִּי־כֵן, אִי אֶפְשָׁר שֶׁלֹּא יִהְיֶה בָהֶם אֵיזֶה נְקֻדּוֹת טוֹבוֹת, כִּי בְכָל מִצְוָה וּמִצְוָה שֶׁזָּכִינוּ כָּל אֶחָד וְאֶחָד לַעֲשׂוֹת לִפְעָמִים, הֵן צִיצִית אוֹ תְּפִלִּין, אוֹ קַבָּלַת שַׁבָּתוֹת וְיָמִים טוֹבִים, אוֹ אֵיזֶה צְדָקָה וּגְמִילוּת חֶסֶד, וְהַרְחָקוֹת מַאֲכָלוֹת אֲסוּרוֹת, וְכוּ' וְכוּ', בְּוַדַּאי יֵשׁ בְּכָל מִצְוָה וּמַעֲשֶׂה טוֹב אֵיזֶה נְקֻדָּה טוֹבָה עַל כָּל פָּנִים. וְעַל־יְדֵי אֵלּוּ הַנְּקֻדּוֹת טוֹבוֹת רָאוּי לָנוּ לִשְׂמֹחַ כָּל יָמֵינוּ לְעוֹלָם, אֲפִלּוּ בְּעֹצֶם גְּרִיעוּתֵינוּ, מַה שֶּׁזָּכִינוּ לִגְרֹם נַחַת־רוּחַ לְפָנֶיךָ בְּאֵיזֶה נְקֻדּוֹת טוֹבוֹת שֶׁזָּכִינוּ כָּל יְמֵי חַיֵּינוּ. וְעַל־יְדֵי־זֶה נִזְכֶּה לִכְנֹס לְכַף זְכוּת בֶּאֱמֶת, וּלְשַׂמֵּחַ אֶת נַפְשֵׁנוּ תָמִיד, בְּאֹפֶן שֶׁנִזְכֶּה לָשׁוּב בִּתְשׁוּבָה שְׁלֵמָה בֶּאֱמֶת עַל־יְדֵי־זֶה. כִּי אֲנִי מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה שֶׁעַל־יְדֵי הַדֶּרֶךְ וְצִנּוֹר הַחֶסֶד הַנִּפְלָא הַזֶּה, יֵשׁ תִּקְוָה גַּם לִי, וַאֲפִלּוּ לְכָל פּוֹשְׁעֵי יִשְׂרָאֵל הַגְּרוּעִים מְאֹד, לִזְכּוֹת מֵעַתָּה לִתְשׁוּבָה שְׁלֵמָה בֶּאֱמֶת וְלִהְיוֹת בְּשִׂמְחָה תָמִיד:
 
 
-And so even if the mitzvot that we perform are adulterated with dross, ulterior motives, foreign thoughts and confusion, so that we have never performed even a single mitzvah perfectly, they must contain some good. Every mitzvah that we perform — wearing tzitzit,⁹ 43b. putting on tefilin,¹⁰10 See footnote 3, p. 67. keeping the Shabbat, giving charity, performing kind deeds, eating kosher food — contains a good point. As a result of recognizing those good points, may we rejoice for all of our days.
+And so even if the mitzvot that we perform are adulterated with dross, ulterior motives, foreign thoughts and confusion, so that we have never performed even a single mitzvah perfectly, they must contain some good. Every mitzvah that we perform — wearing tzitzit,⁹ putting on tefilin,¹⁰ keeping the Shabbat, giving charity, performing kind deeds, eating kosher food — contains a good point. As a result of recognizing those good points, may we rejoice for all of our days.
 
 footnotes:
-⁹ Tzitzit are specially spun and tied strings which Jewish men are required to affix to their four-cornered garments, as stipulated in Numbers 15:37-41 and discussed in Menachot
+⁹ Tzitzit are specially spun and tied strings which Jewish men are required to affix to their four-cornered garments, as stipulated in Numbers 15:37-41 and discussed in Menachot 43b.
+¹⁰ 10 See footnote 3, p. 67.
 
 
 ###### Likutei Tefilot, Volume I 90:20
@@ -39968,10 +39969,10 @@ Protect all of the children of Your nation, the House of Israel, from those grou
 הֵן מִכִּתּוֹת הָאֶפִּיקוֹרְסִים הָעוֹסְקִים בְּחָכְמוֹת חִיצוֹנִיּוֹת וּלְשׁוֹן עִלְּגִים שֶׁל הָעֲכּוּ"ם, הַמִּתְגַּבְּרִים בְּכָל־עֵת לְחַנֵּךְ נַעֲרֵי בְּנֵי יִשְׂרָאֵל בְּדַרְכֵיהֶם הָרָעִים וְהַמָּרִים, לְהַרְחִיקָם מִלִּמּוּד תּוֹרָה שֶׁבְּעַל פֶּה, וְלִבְלִי לִלְמֹד כִּי אִם תַּנַ"ךְ עִם חָכְמַת הַדִּקְדּוּק, וְגַם זֶה רַק שָׁעָה מוּעֶטֶת בַּיּוֹם, וּלְבַלּוֹת עִקָּר הַזְּמַן עַל לִמּוּד חָכְמוֹת חִיצוֹנִיּוֹת וּלְשׁוֹנוֹת הָעוֹקְרִים אֶת הָאָדָם מִשְּׁנֵי עוֹלָמוֹת.
 
 
-There are heretics who engage in the study of secular subjects and the vulgar languages of the gentiles. They steadily campaign to educate Jewish youth in their evil and bitter ways, in order to distance them from learning the Oral Torah. Instead, they want the youth to learn no more than Tanakh¹¹ (Torah, Prophets, Writings), comprising the twenty-four books of the Hebrew Bible. and Hebrew grammar, and even that for just a short period every day, followed by secular studies and gentile languages — a course of study that uproots a person from both worlds.
+There are heretics who engage in the study of secular subjects and the vulgar languages of the gentiles. They steadily campaign to educate Jewish youth in their evil and bitter ways, in order to distance them from learning the Oral Torah. Instead, they want the youth to learn no more than Tanakh¹¹ and Hebrew grammar, and even that for just a short period every day, followed by secular studies and gentile languages — a course of study that uproots a person from both worlds.
 
 footnotes:
-¹¹ An acronym for Torah, Nevi’im, Ketuvim
+¹¹ An acronym for Torah, Nevi’im, Ketuvim (Torah, Prophets, Writings), comprising the twenty-four books of the Hebrew Bible.
 
 
 ###### Likutei Tefilot, Volume I 90:29
@@ -42778,10 +42779,10 @@ Help us bring all of our thoughts, whether external or internal, into the words 
 וְתִהְיֶה תְפִלָּתֵנוּ שְׁלֵמָה וּשְׁגוּרָה וּסְדוּרָה בְּפִינוּ תָמִיד בְּתַכְלִית הַשְּׁלֵמוּת, בַּעֲנָוָה בְּאֵימָה וְיִרְאָה וְרֶתֶת וְזִיעַ, עַד שֶׁיִּהְיֶה לָנוּ כֹחַ לִמְשֹׁל בִּתְפִלּוֹתֵינוּ לְבַטֵּל כָּל הַגְּזֵרוֹת וְכָל הַדִּינִים עַל־יְדֵי תְפִלּוֹתֵינוּ, הֵן מִכְּלָל יִשְׂרָאֵל, הֵן מִכָּל אֶחָד וְאֶחָד מִיִּשְׂרָאֵל בִּפְרָטִיּוּת, בְּאֹפֶן שֶׁתִּשְׁתַּעֲשֵׁעַ וְתִתְעַדֵּן עִם תְּפִלּוֹתֵינוּ תָמִיד, וְיִתְגַּלּוּ וְיָאִירוּ כָּל הָעֲשָׂרָה מַאֲמָרוֹת הַמְקַיְּמִין אֶת הָעוֹלָם, וְיֻמְשַׁךְ חֶסֶד גָּדוֹל וְנִפְלָא בָּעוֹלָם עַל עַמְּךָ יִשְׂרָאֵל.
 
 
-May our prayers be whole and fluent. May we pray with humility, awe and trembling, until our prayers will have the power to nullify all decrees and judgments against the entire Jewish people and against any individual Jew. May our prayers always bring You delight, so that all ten Divine statements²¹ — In the beginning,” which is considered a “Hidden Statement” because it is not preceded by “God said” (*Rosh HaShanah* 32a). that keep the universe in existence will shine, and wondrous kindness will be drawn upon Your nation, the Jewish people.
+May our prayers be whole and fluent. May we pray with humility, awe and trembling, until our prayers will have the power to nullify all decrees and judgments against the entire Jewish people and against any individual Jew. May our prayers always bring You delight, so that all ten Divine statements²¹ that keep the universe in existence will shine, and wondrous kindness will be drawn upon Your nation, the Jewish people.
 
 footnotes:
-²¹ The sages teach that God created the world with Ten Statements, which are enumerated in the first chapter of the Book of Genesis (“God said…”). The First Statement was “Bereishit
+²¹ The sages teach that God created the world with Ten Statements, which are enumerated in the first chapter of the Book of Genesis (“God said…”). The First Statement was “Bereishit — In the beginning,” which is considered a “Hidden Statement” because it is not preceded by “God said” (Rosh HaShanah 32a).
 
 
 ###### Likutei Tefilot, Volume I 97:50
@@ -48109,11 +48110,11 @@ Master of the world, You are filled with compassion for all creatures, even for 
 רַק שֶׁאִי אֶפְשָׁר לְהָבִין דְּרָכֶיךָ, אֵיךְ אַתָּה מִתְנַהֵג עִם כָּל הָעוֹלָם, בִּפְרָט עִם בַּעֲלֵי הַבְּחִירָה שֶׁבִּשְׁבִילָם נִבְרָא הַכֹּל מֵרֹאשׁ וְעַד סוֹף, מִתְּחִלַּת הָאֲצִילוּת עַד סוֹף נְקֻדַּת הַמֶּרְכָּז שֶׁל עוֹלָם הָעֲשִׂיָּה הַגַּשְׁמִי הַזֶּה. וְכָל הָעוֹלָמוֹת אַלְפֵי אֲלָפִים וְרִבֵּי רְבָבוֹת הַכְּלוּלִים בָּהֶם, וְכָל הַמַּלְאָכִים וּשְׂרָפִים וְאוֹפַנִּים וְחַיּוֹת הַקֹּדֶשׁ, כָּל הַהֵיכָלִין וְהַדַּרְגִין דִּקְדֻשָּׁה, וּלְעֻמַּת זֶה כָּל מַה שֶּׁבַּקְלִפָּה וְסִטְרָא אַחֲרָא, הַכֹּל כַּאֲשֶׁר לַכֹּל, נִבְרָא וְנוֹצָר וְנַעֲשָׂה בִּשְׁבִילֵנוּ,
 
 
-It is impossible to understand how You treat the entire world — particularly creatures with free will, for whom everything was created from beginning to end, from the start of *Atzilut* to the lowest point of this physical world of *Asiyah*.¹ (Nearness), *Yetzirah* (Creation), *Beriah* (Formation) and *Asiyah* (Action). Our physical world is part of *Asiyah*.
+It is impossible to understand how You treat the entire world — particularly creatures with free will, for whom everything was created from beginning to end, from the start of *Atzilut* to the lowest point of this physical world of *Asiyah*.¹
 All worlds, thousands and millions of them, are included in human beings. All the angels, *seraphim*, *ophanim* and holy *chayot*, all the celestial palaces and levels of holiness — and, on the side of evil, everything in the “husk” and the Other Side — everything was made for we human beings who have free will.
 
 footnotes:
-¹ According to the Kabbalah, there are Four Worlds or levels of existence. These are: Atzilut
+¹ According to the Kabbalah, there are Four Worlds or levels of existence. These are: Atzilut (Nearness), Yetzirah (Creation), Beriah (Formation) and Asiyah (Action). Our physical world is part of Asiyah.
 
 
 ###### Likutei Tefilot, Volume I 115:4
@@ -49669,10 +49670,10 @@ Surround me with Your compassion. Help me and save me so that my pulse will beat
 כְּמוֹ שֶׁכָּתוּב, קוֹל דּוֹדִי דוֹפֵק פִּתְחִי לִי אֲחוֹתִי רַעְיָתִי יוֹנָתִי תַמָּתִי שֶׁרֹאשִׁי נִמְלָא טָל קְוֻצּוֹתַי רְסִיסֵי לָיְלָה.
 
 
-As the verse states, “My beloved’s knock is pulsing³, “pulse beat,” teaching that the beating of one’s pulse prompts a person to serve God (*Likutey Moharan* I, 160).: Open to me, my sister, my beloved, my dove, my perfect one, for my head is filled with dew, my locks with the drops of the night.”
+As the verse states, “My beloved’s knock is pulsing³: Open to me, my sister, my beloved, my dove, my perfect one, for my head is filled with dew, my locks with the drops of the night.”
 
 footnotes:
-³ This verse is usually translated, “The voice of my beloved knocks.” According to Rashi, this refers to God arousing the Jewish people to return to Him. Rebbe Nachman points out an alternative translation of dofek
+³ This verse is usually translated, “The voice of my beloved knocks.” According to Rashi, this refers to God arousing the Jewish people to return to Him. Rebbe Nachman points out an alternative translation of dofek, “pulse beat,” teaching that the beating of one’s pulse prompts a person to serve God (Likutey Moharan I, 160).
 
 
 ###### Likutei Tefilot, Volume I 120:4
@@ -50397,10 +50398,10 @@ Have compassion on me, on all those dependent on me, and on the entire Jewish pe
 וּבִפְרָט הַגְּזֵרָה קָשָׁה וּמָרָה שֶׁכְּבָר נִגְזָרָה אֶצְלָם וְנֶחְתְּמָה בְּחוֹתַם הַמֶּלֶךְ, שֶׁבְּנֵי יִשְׂרָאֵל יִהְיוּ מְצֻיָּנִים וּמְזֻיָּנִים בִּכְלֵי זַיִן לְמַעַן יִתְעָרְבוּ בַּגּוֹיִם וְיִלְמְדוּ מַעֲשֵׂיהֶם, תַּכְסִיסֵי מִלְחָמָה בְּתוֹךְ אַנְשֵׁי חָיִל.
 
 
-In particular, the harsh and bitter decree that has already been signed with the seal of the king,⁴, but were reinstated in later editions. The majority of *Likutey Tefilot* was written by 1820, but Reb Noson wrote a few prayers after the Cantonist decrees of 1826-1827, which sanctioned forced conscription of young Jewish children into the Czar’s army. that the children of Israel must be conscripted and armed so that they will assimilate among the gentiles and learn their ways, their war strategies, as soldiers.
+In particular, the harsh and bitter decree that has already been signed with the seal of the king,⁴ that the children of Israel must be conscripted and armed so that they will assimilate among the gentiles and learn their ways, their war strategies, as soldiers.
 
 footnotes:
-⁴ The following references to the conscription of Jewish children were expunged by the Russian censors in several printings of Likutey Tefilot
+⁴ The following references to the conscription of Jewish children were expunged by the Russian censors in several printings of Likutey Tefilot, but were reinstated in later editions. The majority of Likutey Tefilot was written by 1820, but Reb Noson wrote a few prayers after the Cantonist decrees of 1826-1827, which sanctioned forced conscription of young Jewish children into the Czar’s army.
 
 
 ###### Likutei Tefilot, Volume I 122:38
@@ -52464,11 +52465,11 @@ That is the essence of the most wondrous delight in this world and in all worlds
 
 
 **Inheriting 310 Worlds**
-In Your compassion, You promised through Your holy sages that You will give each righteous person an inheritance of 310 worlds. As the verse states, “There is substance to give an inheritance to those who love Me, and I will fill their treasuries.”⁷יש*,* substance) has the numerical value of 310.
+In Your compassion, You promised through Your holy sages that You will give each righteous person an inheritance of 310 worlds. As the verse states, “There is substance to give an inheritance to those who love Me, and I will fill their treasuries.”⁷
 In Your compassion, You revealed to us that all 310 worlds are felt only in the heart. So it is possible for two people to sit next to each other in the Garden of Eden, and one has all 310 worlds in his heart, and the other person is empty, because his heart is lacking all this.
 
 footnotes:
-⁷ The Hebrew word yesh (
+⁷ The Hebrew word yesh (יש, substance) has the numerical value of 310.
 
 
 ###### Likutei Tefilot, Volume I 130:4
@@ -53674,11 +53675,11 @@ Master of the world, have compassion on me. Save me, help me and rescue me from 
 עָזְרֵנִי וְהוֹשִׁיעֵנִי שֶׁתִּהְיֶה הָרֵאָה תָמִיד בִּשְׁלֵמוּת אֶצְלִי, וִירַחֲפוּ כַּנְפֵי הָרֵאָה עַל הַלֵּב תָמִיד, לְהַשְׁקִיט וּלְכַבּוֹת חִמּוּם וְתַבְעֵרַת הַלֵּב, שֶׁלֹּא יַבְעִיר וְלֹא יוֹקִיד אֶת כָּל הַגּוּף חַס וְשָׁלוֹם, וְיִתְקַיֵּם בְּכַנְפֵי הָרֵאָה, וְהָיוּ הַכְּרוּבִים פּוֹרְשֵׂי כְנָפַיִם עַל הַכַּפֹּרֶת, כַּפֻּרְתָּא דְּלִבָּא.
 
 
-Help me and save me so that my lungs will always be perfect, and the lobes of my lungs will always blow upon my heart to calm and extinguish its heat and fire so that it will not burn and inflame my entire body, Heaven forbid. May the verse, “The Cherubim will have their wings spread over the Ark cover” apply to the lobes of my lungs, for the lungs are the atonement of the heart.⁸ ,כפרת** Ark cover)** is related to the word (,כפרה atonement).
+Help me and save me so that my lungs will always be perfect, and the lobes of my lungs will always blow upon my heart to calm and extinguish its heat and fire so that it will not burn and inflame my entire body, Heaven forbid. May the verse, “The Cherubim will have their wings spread over the Ark cover” apply to the lobes of my lungs, for the lungs are the atonement of the heart.⁸
 **Purifying the Mind**
 
 footnotes:
-⁸ The Hebrew word kaporet (
+⁸ The Hebrew word kaporet ( ,כפרת Ark cover) is related to the word (,כפרה atonement).
 
 
 ###### Likutei Tefilot, Volume I 137:3
@@ -54806,10 +54807,10 @@ Master of the world, HaShem, God, You are true, “great in counsel and mighty i
 
 
 **The Rectification of the Mashiach**
-Have compassion on all the Jewish people and on me. Send us wondrous illumination from the world of rectification that we will draw down by means of our righteous Mashiach. Then he will rectify the unresolved questions called “*teiku*” by adding the letter *nun* and turning *TeIKU* into a wondrous and true *TIKUN* (rectification).⁹תיקו)** is an acronym for *Tishbi Yitaretz Kushyot U’ba’ayot (*,תשבי יתרץ קושיות ובעיות** The Tishbite will resolve the questions and difficulties). When the prophet Elijah (the Tishbite) appears to herald the arrival of the Mashiach, he will answer all the unresolved issues of Jewish law. Rebbe Nachman teaches, based on the *Zohar*, that *TeIKU* is an aspect of a lack of *TiKUn* rectification) — i.e., the *Nun* (ן)** of *TIKUN* is missing, so that it becomes *TeIKU* (*Likutey Moharan* I, 247). Then all questions will be resolved and all doubts will be clarified, and we will always attain complete and good, true counsel regarding everything.
+Have compassion on all the Jewish people and on me. Send us wondrous illumination from the world of rectification that we will draw down by means of our righteous Mashiach. Then he will rectify the unresolved questions called “*teiku*” by adding the letter *nun* and turning *TeIKU* into a wondrous and true *TIKUN* (rectification).⁹ Then all questions will be resolved and all doubts will be clarified, and we will always attain complete and good, true counsel regarding everything.
 
 footnotes:
-⁹ The Talmudic term TeIKU (
+⁹ The Talmudic term TeIKU (תיקו) is an acronym for Tishbi Yitaretz Kushyot U’ba’ayot (,תשבי יתרץ קושיות ובעיות The Tishbite will resolve the questions and difficulties). When the prophet Elijah (the Tishbite) appears to herald the arrival of the Mashiach, he will answer all the unresolved issues of Jewish law. Rebbe Nachman teaches, based on the Zohar, that TeIKU is an aspect of a lack of TiKUn rectification) — i.e., the Nun (ן) of TIKUN is missing, so that it becomes TeIKU (Likutey Moharan I, 247).
 
 
 ###### Likutei Tefilot, Volume I 142:10
@@ -54821,10 +54822,10 @@ footnotes:
 
 
 **Mourning Over the Destruction of the Temple**
-Have compassion on us. Teach us the way of truth: how to mourn and lament over the destruction of the Temple at every moment — particularly every night, at midnight, and every day of the Three Weeks, especially on Tisha B’Av¹⁰ 4:6). — to recite the Book of Lamentations and *kinot* (laments) with a truly broken and oppressed heart.
+Have compassion on us. Teach us the way of truth: how to mourn and lament over the destruction of the Temple at every moment — particularly every night, at midnight, and every day of the Three Weeks, especially on Tisha B’Av¹⁰ — to recite the Book of Lamentations and *kinot* (laments) with a truly broken and oppressed heart.
 
 footnotes:
-¹⁰ According to the Mishnah, Tisha B’Av was the day on which both the First and Second Temples were destroyed (Ta’anit
+¹⁰ According to the Mishnah, Tisha B’Av was the day on which both the First and Second Temples were destroyed (Ta’anit 4:6).
 
 
 ###### Likutei Tefilot, Volume I 142:11
@@ -55602,10 +55603,10 @@ See our poverty and toil, for we have no one on whom to rely except You, our Fat
 עֲשֵׂה לְמַעֲנָם וּלְמַעַן הֲרוּגִים עַל שֵׁם קָדְשֶׁךָ, וּבִפְרָט לְמַעַן עֲשָׂרָה הֲרוּגֵי מַלְכוּת שֶׁהֵם רַבִּי עֲקִיבָא וַחֲבֵרָיו, שֶׁנֶּהֶרְגוּ עַל קְדֻשַּׁת שִׁמְךָ בְּיִסּוּרִים קָשִׁים וּמָרִים וְעִנּוּיִים גְּדוֹלִים מְאֹד, וְיָצְאָה נִשְׁמָתָם בִּקְדֻשָּׁה וּבְטָהֳרָה עַל קִדּוּשׁ שְׁמֶךָ.
 
 
-Act for their sake, and for the sake of those killed for Your holy Name — particularly for the sake of the ten martyrs killed by the government, Rabbi Akiva and his companions,¹¹ (laments) of Tisha B’Av and the *Musaf* prayer service of Yom Kippur. who were killed in sanctification of Your Name with harsh and bitter sufferings, whose torments were very great, and whose souls left in holiness and purity in sanctification of Your Name.
+Act for their sake, and for the sake of those killed for Your holy Name — particularly for the sake of the ten martyrs killed by the government, Rabbi Akiva and his companions,¹¹ who were killed in sanctification of Your Name with harsh and bitter sufferings, whose torments were very great, and whose souls left in holiness and purity in sanctification of Your Name.
 
 footnotes:
-¹¹ The Ten Martyrs are recalled during the kinot
+¹¹ The Ten Martyrs are recalled during the kinot (laments) of Tisha B’Av and the Musaf prayer service of Yom Kippur.
 
 
 ###### Likutei Tefilot, Volume I 144:13
@@ -57792,10 +57793,10 @@ In Your vast compassion, have pity on us. Help us and guard us so that we will e
 וְעַל־יְדֵי־זֶה נִזְכֶּה שֶׁתִּשְׁמְרֵנוּ וְתַצִּילֵנוּ מִכָּל מִינֵי חֳלָאִים, וּבִפְרָט מֵחֹלִי הַקַּדַּחַת רַחֲמָנָא לִצְלָן, שֶׁבָּאָה עַל־יְדֵי שֶׁאוֹכְלִין אֲכִילָה יְתֵרָה חַס וְשָׁלוֹם, שֶׁהִיא בְּחִינַת מַאֲכַל בְּהֵמָה. אוֹ עַל־יְדֵי שֶׁאוֹכְלִין מַאֲכָל שֶׁלֹּא נִתְבָּרֵר עֲדַיִן לְמַאֲכַל אָדָם שֶׁהוּא גַם־כֵּן בְּחִינַת מַאֲכַל בְּהֵמָה.
 
 
-As a result, You will guard us and rescue us from every type of illness — particularly from the illness of fever,¹² seems to refer to glandular fever, a severe illness that was prevalent in Rebbe Nachman’s time. which comes either as a result of overeating — which corresponds to animal food — or as a result of eating food that has not yet been purified from being animal food.
+As a result, You will guard us and rescue us from every type of illness — particularly from the illness of fever,¹² which comes either as a result of overeating — which corresponds to animal food — or as a result of eating food that has not yet been purified from being animal food.
 
 footnotes:
-¹² The term kadachat
+¹² The term kadachat seems to refer to glandular fever, a severe illness that was prevalent in Rebbe Nachman’s time.
 
 
 ###### Likutei Tefilot, Volume I 151:6
@@ -57851,10 +57852,10 @@ Have compassion on all the Jewish people, on all who have had this fever, may th
 
 
 **A Healthy Sweat**
-In Your vast compassion, send them a good episode of sweating from Heaven, so that their minds will be set at rest and the energies of kindness and strictness, which are the power of fire and water within them, will blend together in proper balance,¹ (knowledge, awareness) — which is the confluence of *chesed* (kindness) (associated with water and cooling) and *gevurah* (strictness) (associated with heat and burning). See Rebbe Nachman’s lesson in *Likutey Moharan* I, 263. no longer mixed and confused, so that one will no longer overcome the other.
+In Your vast compassion, send them a good episode of sweating from Heaven, so that their minds will be set at rest and the energies of kindness and strictness, which are the power of fire and water within them, will blend together in proper balance,¹ no longer mixed and confused, so that one will no longer overcome the other.
 
 footnotes:
-¹ When someone with a fever breaks out in a sweat, it is a sign that his illness is nearing its end. On the physical level, the flushing and chills of fever give way to a normal body temperature. On the Kabbalistic level, this corresponds to perfected da’at
+¹ When someone with a fever breaks out in a sweat, it is a sign that his illness is nearing its end. On the physical level, the flushing and chills of fever give way to a normal body temperature. On the Kabbalistic level, this corresponds to perfected da’at (knowledge, awareness) — which is the confluence of chesed (kindness) (associated with water and cooling) and gevurah (strictness) (associated with heat and burning). See Rebbe Nachman’s lesson in Likutey Moharan I, 263.
 
 
 ###### Likutei Tefilot, Volume I 151:11

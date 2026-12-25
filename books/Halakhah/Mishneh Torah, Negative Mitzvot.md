@@ -925,10 +925,10 @@ Not to test the promises of God, as [Deuteronomy 6:16] states: "Do not test God,
 שלא לאבד בית המקדש, או בתי כנסייות, או בתי מדרשות; וכן אין מוחקין את השמות המוקדשין, ואין מאבדין כתבי הקודש, שנאמר "אַבֵּד תְּאַבְּדוּן" (דברים יב, ב), "לֹא תַעֲשׂוּן כֵּן לַה' אֱלֹהֵיכֶם" (שם, ד).
 
 
-Not to destroy the Temple, synagogues, or houses of study; and similarly, not to erase any of [God’s] sacred names, nor to destroy any sacred texts, as [Deuteronomy 12:3-4] states: "You shall surely destroy them. Do not do this to God, your Lord."¹ who differentiates between sacred texts whose destruction *Hilchot Yesodei HaTorah* *6:8* considers a rabbinic offense, and the destruction of the other objects which are forbidden by the Torah itself.
+Not to destroy the Temple, synagogues, or houses of study; and similarly, not to erase any of [God’s] sacred names, nor to destroy any sacred texts, as [Deuteronomy 12:3-4] states: "You shall surely destroy them. Do not do this to God, your Lord."¹
 
 footnotes:
-¹ Note the comments of the Kessef Mishneh,
+¹ Note the comments of the Kessef Mishneh, who differentiates between sacred texts whose destruction Hilchot Yesodei HaTorah 6:8 considers a rabbinic offense, and the destruction of the other objects which are forbidden by the Torah itself.
 
 
 
@@ -956,10 +956,10 @@ Not to leave a corpse that was hung on the gallows, as [Deuteronomy 21:23] state
 שלא להשבית שמירה סביב למקדש, שנאמר "וּשְׁמַרְתֶּם אֶת מִשְׁמַרְתִּי" (ויקרא יח, ל).
 
 
-Not to interrupt the watch held around the Temple, as [Leviticus 18:30] states: "And you shall keep My watch."² it appears to be an error, because the passage it introduces deals with sexual offenses. In *Sefer HaMitzvot,* the Rambam quotes as a prooftext Numbers 18:5, "And you shall keep the watch over the holy articles."
+Not to interrupt the watch held around the Temple, as [Leviticus 18:30] states: "And you shall keep My watch."²."
 
 footnotes:
-² Though this prooftext is quoted in the printed editions of the Mishneh Torah,
+² Though this prooftext is quoted in the printed editions of the Mishneh Torah, it appears to be an error, because the passage it introduces deals with sexual offenses. In Sefer HaMitzvot, the Rambam quotes as a prooftext Numbers 18:5, "And you shall keep the watch over the holy articles
 
 
 
@@ -1917,11 +1917,10 @@ For not even a tenant or a hired worker employed by a priest to partake of *teru
 שלא יאכל ערל תרומה, והוא הדין לשאר קודשים. .ודבר זה לימדו הכתוב מן הפסח בגזירה שווה, ואינו בפירוש מן התורה; ומפי השמועה למדו שאיסור ערל בקודשים מגופי תורה, ואינו מדברי סופרים.
 
 
-For an uncircumcised person not to partake of *terumah* or other consecrated foods. This concept was derived from a *gezerah shavah* and is not explicitly mentioned in the Torah. [Nevertheless,] based on the oral tradition, the prohibition against an uncircumcised person partaking of consecrated foods is considered as a [prohibition of] the Torah itself and not a decree of the Sages.⁵ one of the thirteen principles of Biblical exegesis in which an association is drawn between two verses based on a common word.
-In *Sefer HaMitzvot* (General Principle 2), the Rambam states that all of the 613 mitzvot are explicitly mentioned in the Torah and are not dependent on the exegesis of a verse according to the oral tradition. Therefore, he finds it necessary to explain that there is a specific oral tradition that this mitzvah is an exception to that rule.
+For an uncircumcised person not to partake of *terumah* or other consecrated foods. This concept was derived from a *gezerah shavah* and is not explicitly mentioned in the Torah. [Nevertheless,] based on the oral tradition, the prohibition against an uncircumcised person partaking of consecrated foods is considered as a [prohibition of] the Torah itself and not a decree of the Sages.⁵
 
 footnotes:
-⁵ A gezerah shavah is
+⁵ A gezerah shavah is one of the thirteen principles of Biblical exegesis in which an association is drawn between two verses based on a common word. In Sefer HaMitzvot (General Principle 2), the Rambam states that all of the 613 mitzvot are explicitly mentioned in the Torah and are not dependent on the exegesis of a verse according to the oral tradition. Therefore, he finds it necessary to explain that there is a specific oral tradition that this mitzvah is an exception to that rule.
 
 
 
@@ -2162,10 +2161,10 @@ Not to eat the second tithe while in mourning, as [Deuteronomy, *ibid.*] states:
 שלא להוציא דמי מעשר שני בשאר דברים שאין בהם אכילה ושתייה, שנאמר "ולא נתתי ממנו, למת" (דברים כו,יד); וכל שהוא חוץ לצורכי הגוף החי, "נתתי ממנו, למת" אקרא בו.
 
 
-Not to use the proceeds [from the redemption of] the second tithe for anything aside from food and drink, as [Deuteronomy, *ibid.*] states: "I have not used it for the dead." Anything that is not associated with the needs of a living body is referred to as "used for the dead."⁷ his interpretation of the verse appears to be original and not quoted from other sources.
+Not to use the proceeds [from the redemption of] the second tithe for anything aside from food and drink, as [Deuteronomy, *ibid.*] states: "I have not used it for the dead." Anything that is not associated with the needs of a living body is referred to as "used for the dead."⁷
 
 footnotes:
-⁷ Though the Rambam's statements are based on the Sifre,
+⁷ Though the Rambam's statements are based on the Sifre, his interpretation of the verse appears to be original and not quoted from other sources.
 
 
 
@@ -2770,10 +2769,10 @@ Not to drink wine used for idolatrous libations, as [Deuteronomy 32:38] states: 
 שלא לאכול ולשתות דרך זולל וסובא, שנאמר "בננו זה . . . זולל, וסובא" (דברים כא,כ).
 
 
-Not to eat or drink like a glutton and a drunkard, as [Deuteronomy 21:20] states: "This son of ours is a glutton and a drunkard."⁹ 7:1, where the Rambam discusses this prohibition, he quotes a different prooftext.
+Not to eat or drink like a glutton and a drunkard, as [Deuteronomy 21:20] states: "This son of ours is a glutton and a drunkard."⁹
 
 footnotes:
-⁹ Note that in Hilchot Mamrim
+⁹ Note that in Hilchot Mamrim 7:1, where the Rambam discusses this prohibition, he quotes a different prooftext.
 
 
 
@@ -2955,10 +2954,10 @@ For a Nazarite not to become impure through contact with a dead body, as [Number
 שלא ייכנס באוהל המת, שנאמר "על נפש מת, לא יבוא" (במדבר ו,ו).
 
 
-[For a Nazarite] not to enter below any roof beneath which a corpse is found, as [Leviticus 21:11] states: "He shall not come into contact with any dead body."¹⁰ it appears to be an error, because the passage it introduces deals with the prohibition against a High Priest's coming into contact with a corpse. Perhaps the intended prooftext is Numbers 6:6, "he may not have contact with the dead."
+[For a Nazarite] not to enter below any roof beneath which a corpse is found, as [Leviticus 21:11] states: "He shall not come into contact with any dead body."¹⁰."
 
 footnotes:
-¹⁰ Though this prooftext is quoted in the printed editions of the Mishneh Torah,
+¹⁰ Though this prooftext is quoted in the printed editions of the Mishneh Torah, it appears to be an error, because the passage it introduces deals with the prohibition against a High Priest's coming into contact with a corpse. Perhaps the intended prooftext is Numbers 6:6, "he may not have contact with the dead
 
 
 
@@ -4627,10 +4626,10 @@ Not to work on the first day of the seventh month [the day of Rosh HaShanah], as
 שלא לעשות מלאכה ביום הכיפורים, שנאמר בו "כל מלאכה, לא תעשו" (ויקרא טז,כט; ויקרא כג,כח; ויקרא כג,לא; במדבר כט,ז).
 
 
-Not to work on Yom Kippur, as [Leviticus 23:28] states concerning it: "Do not do any servile¹² There is, however, a printing error, for on Yom Kippur the Torah forbids all work, even those labors involved in the preparation of food. work."
+Not to work on Yom Kippur, as [Leviticus 23:28] states concerning it: "Do not do any servile¹² work."
 
 footnotes:
-¹² The verse is quoted in the above manner in the published texts of the Mishneh Torah.
+¹² The verse is quoted in the above manner in the published texts of the Mishneh Torah. There is, however, a printing error, for on Yom Kippur the Torah forbids all work, even those labors involved in the preparation of food.
 
 
 
@@ -4714,10 +4713,10 @@ Not to have intimate relations with one's sister, as [Leviticus 18:9] states: "D
 שלא לגלות ערוות אחות מן האב ומן האם, שנאמר "ערוות בת אשת אביך מולדת אביך, אחותך היא--לא תגלה, ערוותה" (ויקרא יח,יא).
 
 
-Not to have intimate relations with a sister,¹³ notes that this prohibition is almost identical with Negative Mitzvah 331, and explains that the Torah forbids such relations with two separate commands so that a person who commits such a sin will be held liable on two counts. [the daughter of] either your father or your mother, as [Leviticus 18:11] states: "She is the daughter of your father, your father's progeny, do not commit incest with her."
+Not to have intimate relations with a sister,¹³ [the daughter of] either your father or your mother, as [Leviticus 18:11] states: "She is the daughter of your father, your father's progeny, do not commit incest with her."
 
 footnotes:
-¹³ Sefer HaMitzvot
+¹³ Sefer HaMitzvot notes that this prohibition is almost identical with Negative Mitzvah 331, and explains that the Torah forbids such relations with two separate commands so that a person who commits such a sin will be held liable on two counts.
 
 
 
@@ -4759,10 +4758,10 @@ Not to have intimate relations with one's daughter's daughter, as [Leviticus, *i
 שלא לגלות ערוות הבת; ולמה לא נתפרשה בתורה, מפני שאסר בת הבת שתק מן הבת, ומפי השמועה למדו שאיסור הבת מגופי תורה, כשאר עריות.
 
 
-Not to have intimate relations with one's daughter. Why was this prohibition not explicitly stated in the Torah? Since the Torah forbade [relations with] one's daughter's daughter, it did not mention [the prohibition against relations with] one's daughter. [Nevertheless, according to the oral tradition, the prohibition against [relations with] one's daughter has the status of a Torah law like the other sexual offences [and is not considered as Rabbinic in origin].¹⁴ (General Principle 2), the Rambam states that all of the 613 mitzvot are explicitly mentioned in the Torah and are not dependent on the exegesis of a verse according to the oral tradition. Therefore, in *Sefer HaMitzvot,* he elaborates in the explanation why this prohibition can be considered a negative commandment of the Torah even though the Torah does not explicitly mention it.
+Not to have intimate relations with one's daughter. Why was this prohibition not explicitly stated in the Torah? Since the Torah forbade [relations with] one's daughter's daughter, it did not mention [the prohibition against relations with] one's daughter. [Nevertheless, according to the oral tradition, the prohibition against [relations with] one's daughter has the status of a Torah law like the other sexual offences [and is not considered as Rabbinic in origin].¹⁴
 
 footnotes:
-¹⁴ As mentioned in note 15, in Sefer HaMitzvot
+¹⁴ As mentioned in note 15, in Sefer HaMitzvot (General Principle 2), the Rambam states that all of the 613 mitzvot are explicitly mentioned in the Torah and are not dependent on the exegesis of a verse according to the oral tradition. Therefore, in Sefer HaMitzvot, he elaborates in the explanation why this prohibition can be considered a negative commandment of the Torah even though the Torah does not explicitly mention it.
 
 
 

@@ -62,7 +62,10 @@ Rabbi Yehuda says, [among] all the converts, everyone brings [first fruits] but 
 ר' יוסי אומר היה ר"מ אומר כהנים מביאין ולא קורין מפני שלא נטלו חלק בארץ ואני אומר כשם שנטלו לוים כך נטלו כהנים בין מדבר מרובה בין מדבר מועט.
 
 
-Rabbi Yosei says, Rabbi Meir would say that Kohanim bring but do not recite because they were not given a portion of the land, but I say, just as the Levites were given [their own cities], so too the Kohanim were given [priestly gifts] which obtain both with much and with little*.
+Rabbi Yosei says, Rabbi Meir would say that Kohanim bring but do not recite because they were not given a portion of the land, but I say, just as the Levites were given [their own cities], so too the Kohanim were given [priestly gifts] which obtain both with much and with little¹.
+
+footnotes:
+¹ see Sifrei Devarim 165:8, Silverstein tr.
 
 
 ###### Tosefta Bikkurim 1:5
@@ -84,7 +87,10 @@ One who separated his first fruits and [then] sold his field brings but does not
 הרי שהפריש את בכוריו וקרא עליהן וחזר וקנה שדה אחרת ונתבכרו לו מחמשת המינין אע"פ שנתן לתוכן מאותו המין מביא ולא קורא שאין אדם קורא פעמים בשנה.
 
 
-Behold, he separated his first fruits and he recited over them, and then he went back and purchased a different field, and [that field] yielded him five species of first fruits: Even if among them were other species (i.e., that he had not brought the first time)*...", he brings but does not recite, as a person may not recite [the first-fruit declaration] twice in the same year.
+Behold, he separated his first fruits and he recited over them, and then he went back and purchased a different field, and [that field] yielded him five species of first fruits: Even if among them were other species (i.e., that he had not brought the first time)¹, he brings but does not recite, as a person may not recite [the first-fruit declaration] twice in the same year.
+
+footnotes:
+¹ אפילו ממין אחר (following the GR"A's emendation); the printed text reads, "even if among them were the same species..."
 
 
 ###### Tosefta Bikkurim 1:7
@@ -106,7 +112,10 @@ Rabbi Yehuda says, until [he brings them] to the Be'er HaGolah (per Lieberman, a
 רבן שמעון בן גמליאל אומר אין מביאין בכורים מתמרים חוץ מן התמרים שביריחו ואין קורין אלא על הכותבות בלבד ר' שמעון בן אלעזר אומר רימוני עמקים מביאין וקורין.
 
 
-Rabban Shimon ben Gamaliel says, we do not bring first fruits from dates, except for the dates that [grow] in Jericho, and we do not recite [the declaration] except over the dry ones. Rabbi Shimon ben Elazar says, we bring valley pomegranates* and recite [the declaration over them].
+Rabban Shimon ben Gamaliel says, we do not bring first fruits from dates, except for the dates that [grow] in Jericho, and we do not recite [the declaration] except over the dry ones. Rabbi Shimon ben Elazar says, we bring valley pomegranates¹ and recite [the declaration over them].
+
+footnotes:
+¹ i.e., as opposed to valley figs (see notes to Y. Bikkurim I.3.7)
 
 
 ###### Tosefta Bikkurim 1:9
@@ -139,7 +148,10 @@ The stringency with second tithe is that [with respect to wine from] second tith
 חומר בתרומה ובמעשר שני שאין בבכורים שהתרומה ומעשר שני נוהגין בעמון ומואב מה שאין כן בבכורים חומר במעשר שני ובכורים שאין בתרומה שמע"ש ובכורים טעונין הבאת מקום וטעונין וידוי ואסורין לאונן ורבי שמעון מתיר וחייבין בביעור רבי שמעון אומר בכורים פטורין מן הבעור רבי יוסי אומר מע"ש טעון וידוי וביכורים טעונין וידוי מה מע"ש טעון ביעור אף ביכורים טעונין ביעור אמר לו ר' שמעון מה למעשר שני שטעון ביעור שכן דמיו טעונין ביעור תאמר בבכורים שאין דמיהן טעונין ביעור.
 
 
-There is a stringency with Terumah and second tithe that there is not with first fruits: That Terumah and second tithe apply to [the lands of] Ammon and Moab, which is not the case with first fruits. There is a stringency with second tithe and first fruits that there is not with Terumah: That second tithe and first fruits require one to come to the "place" (i.e., the Temple, the "place" that God has chosen to have his name dwell (see Deut. 14:23 (second tithe), Deut. 26:2 (first fruits)), and they require a confession, and they are forbidden to a mourner -- but Rabbi Shimon permits them [to a mourner]. And they are liable in [the laws of] *bi'ur**. Rabbi Shimon says, first fruits are exempt from *bi'ur* (Bikkurim 2:2). Rabbi Yosei says, since second tithe requires confession and first fruits require confession, [you must say that] since second tithe requires removal, so too first fruits must require removal as well. Rabbi Shimon said to him, since with second tithe, in which the requirement of *bi'ur* applies [both to seventh-year produce] as well as to money [exchanged for such produce], you must say that with respect to first fruits, as to which the money exchanged for them does not require *bi'ur*, [the first fruits themselves do not require removal during the sabbatical year].
+There is a stringency with Terumah and second tithe that there is not with first fruits: That Terumah and second tithe apply to [the lands of] Ammon and Moab, which is not the case with first fruits. There is a stringency with second tithe and first fruits that there is not with Terumah: That second tithe and first fruits require one to come to the "place" (i.e., the Temple, the "place" that God has chosen to have his name dwell (see Deut. 14:23 (second tithe), Deut. 26:2 (first fruits)), and they require a confession, and they are forbidden to a mourner -- but Rabbi Shimon permits them [to a mourner]. And they are liable in [the laws of] *bi'ur*¹. Rabbi Shimon says, first fruits are exempt from *bi'ur* (Bikkurim 2:2). Rabbi Yosei says, since second tithe requires confession and first fruits require confession, [you must say that] since second tithe requires removal, so too first fruits must require removal as well. Rabbi Shimon said to him, since with second tithe, in which the requirement of *bi'ur* applies [both to seventh-year produce] as well as to money [exchanged for such produce], you must say that with respect to first fruits, as to which the money exchanged for them does not require *bi'ur*, [the first fruits themselves do not require removal during the sabbatical year].
+
+footnotes:
+¹ i.e., the requirement that one uproot produce growing during the sabbatical year, and declare it ownerless (see Sheviit 7:1, 9:4)
 
 
 ###### Tosefta Bikkurim 1:12
@@ -164,7 +176,10 @@ And so too Rabbi Shimon would say, [the Sages] did not state that produce that g
 כוי כיצד דומה לחיה דמו טעון כסוי [כמו החיה] רבי אליעזר אומר חייבין על חלבו אשם תלוי כיצד שוה לחיה ולבהמה [מפסיד] בו חבור כחיה וכבהמה ונוהג בו גיד הנשה כחיה וכבהמה אם אמר הריני נזיר [שזה חיה ובהמה ה"ז נזיר] ר' יוסי אומר כוי בריה לעצמו ולא יכלו חכמים להכריע עליו אם חיה אם בהמה.
 
 
-A *k'vi* (see Bikkurim 2:8) -- how is it like a wild animal? Its blood requires covering like a wild animal. Rabbi Eliezer says, they are liable to bring a variable guilt-offering for [partaking in] their [forbidden] fats. How is it like both a wild animal and a domesticated animal? One who flays* it, [the laws regarding whether its hide is] connected [to its flesh is] like wild animals and domesticated animals (see Tos. Chullin 8:6). And [the laws of] the sciatic nerve apply to it, like they do to wild animals and domesticated animals. If he said, "Behold, I will become a nazirite if [the *k'vi*] is [neither] a wild animal or a domesticated animal," behold, he has become a nazirite. Rabbi Yosei says, a *k'vi* is a unique creation unto itself, and the Sages were unable to render a decision about it, if it it is a wild animal or a domesticated animal.
+A *k'vi* (see Bikkurim 2:8) -- how is it like a wild animal? Its blood requires covering like a wild animal. Rabbi Eliezer says, they are liable to bring a variable guilt-offering for [partaking in] their [forbidden] fats. How is it like both a wild animal and a domesticated animal? One who flays¹ it, [the laws regarding whether its hide is] connected [to its flesh is] like wild animals and domesticated animals (see Tos. Chullin 8:6). And [the laws of] the sciatic nerve apply to it, like they do to wild animals and domesticated animals. If he said, "Behold, I will become a nazirite if [the *k'vi*] is [neither] a wild animal or a domesticated animal," behold, he has become a nazirite. Rabbi Yosei says, a *k'vi* is a unique creation unto itself, and the Sages were unable to render a decision about it, if it it is a wild animal or a domesticated animal.
+
+footnotes:
+¹ המפשיט not  מפסיד, see GR"A
 
 
 ###### Tosefta Bikkurim 2:2
@@ -175,7 +190,10 @@ A *k'vi* (see Bikkurim 2:8) -- how is it like a wild animal? Its blood requires 
 אנדרוגינוס יש בו דרכים שוה לאנשים ויש בו דרכים שוה לנשים ויש בו דרכים שוה לאנשים ולנשים ויש בו שאינו שוה לא לאנשים ולא לנשים.
 
 
-An *androgynous* (i.e., a hermaphrodite) is in some ways like a man and in some ways like a woman. And in some ways he*. is like both a man and a woman, and in some ways he is like neither a man nor a woman.
+An *androgynous* (i.e., a hermaphrodite) is in some ways like a man and in some ways like a woman. And in some ways he¹ is like both a man and a woman, and in some ways he is like neither a man nor a woman.
+
+footnotes:
+¹ Note: The Tosefta uses the masculine gender as a default in reference to an androgynous.
 
 
 ###### Tosefta Bikkurim 2:3
@@ -186,7 +204,11 @@ An *androgynous* (i.e., a hermaphrodite) is in some ways like a man and in some 
 דרכים ששוה [בהן] לאנשים מטמא בלובן כאנשים נושא אבל לא נושא כאנשים ואין מתייחד עם הנשים כאנשים ואינו נתזן עם הבנות כאנשים [ואין מטמא למתים כאנשים] ועובר על בל תקיף [ועובר על בל] תשחית כאנשים וחייב בכל המצות האמורות בתורה כאנשים.
 
 
-Ways in which he is like men: He imparts impurity with white discharge like men. He marries but is not married* must initiate the act of marriage (see Kidd. 1:1), like men. And he may not seclude himself with women, like men. And he is not provided sustenance* along with [a person's] daughters, like men. And he does not [permit himself to] become impure by the dead, like men (i.e., male priests). He is subject to transgressing the prohibition against "rounding off [the corners of the head]" (Lev. 19:27) and [if he is a priest] he is subject to transgressing the prohibition against "defiling oneself with the dead" (Lev. 21:1), like men, and he is liable for performing all the commandments in the Torah, like men.
+Ways in which he is like men: He imparts impurity with white discharge like men. He marries but is not married¹, like men. And he may not seclude himself with women, like men. And he is not provided sustenance² along with [a person's] daughters, like men. And he does not [permit himself to] become impure by the dead, like men (i.e., male priests). He is subject to transgressing the prohibition against "rounding off [the corners of the head]" (Lev. 19:27) and [if he is a priest] he is subject to transgressing the prohibition against "defiling oneself with the dead" (Lev. 21:1), like men, and he is liable for performing all the commandments in the Torah, like men.
+
+footnotes:
+¹ נישא not נושא (Lieberman); i.e., the androgynous must initiate the act of marriage (see Kidd. 1:1)
+² ניזון not נתזן (Lieberman)
 
 
 ###### Tosefta Bikkurim 2:4
@@ -219,7 +241,10 @@ Ways that he is like both men and women: One who strikes him is liable, as with 
 דרכים [שלא] שוה [בהן לא] לאנשים [ולא לנשים] אין חייבין על [חטאתו] ואין שורפין על טומאתו ואין נערך לא כאנשים [ולא כנשים] אין נמכר לעבד עברי לא כאנשים [ולא כנשים] אם אמר הריני נזיר שאין זה איש ואשה הרי זה נזיר ר' יוסי אומר אנדרוגינוס בריה [לעצמו ולא יכלו חכמים להכריע עליו] אם איש הוא [אם] אשה [הוא] אבל טומטום אינו כן אלא או ספק איש או [ספק] אשה.
 
 
-Ways in which he is like neither men nor women: He is not liable on account of his impure [discharge]*, and he does not burn his impure [Terumah], and he does not have a prescribed value, which is neither like men nor like women, and he is not sold as a Hebrew slave, which is neither like men nor like women. If someone said, "Behold, I will become a nazirite if this one is neither a man nor a woman," behold, he has become a nazirite. Rabbi Yosei says, an *androgynous* is a unique creation unto himself and the Sages were unable to render a decision about him, whether he is a man or woman, but this is not so with a *tumtum*, as to whom there is only a doubt whether he is a man or a woman.
+Ways in which he is like neither men nor women: He is not liable on account of his impure [discharge]¹, and he does not burn his impure [Terumah], and he does not have a prescribed value, which is neither like men nor like women, and he is not sold as a Hebrew slave, which is neither like men nor like women. If someone said, "Behold, I will become a nazirite if this one is neither a man nor a woman," behold, he has become a nazirite. Rabbi Yosei says, an *androgynous* is a unique creation unto himself and the Sages were unable to render a decision about him, whether he is a man or woman, but this is not so with a *tumtum*, as to whom there is only a doubt whether he is a man or a woman.
+
+footnotes:
+¹ טומאתו not חטאתו ("his transgression") (Lieberman)
 
 
 ###### Tosefta Bikkurim 2:7

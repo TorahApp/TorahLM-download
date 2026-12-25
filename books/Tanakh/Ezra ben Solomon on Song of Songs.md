@@ -423,10 +423,10 @@ Thus R. Akiba and his companions entered the Garden.
 And when R. Yohanan b. Zakkai and R. Eliezer b. Arakh
 discoursed upon the mysteries of the Chariot,
 an angel responded from heaven, saying:
-“Such indeed is the work of the Chariot.”⁹ 13a.
+“Such indeed is the work of the Chariot.”⁹
 
 footnotes:
-⁹ b. Ḥagigah
+⁹ b. Ḥagigah 13a.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 11
@@ -605,12 +605,12 @@ enunciated by our sages in the tractate on Oaths:
 “Every Solomon mentioned in the Song of Songs is holy,¹²
 referring to Him who is the possessor of peace,
 save one:
-‘I have my own vineyard: You may have the thousand O Solomon …’ [Cant. 8:12].”¹³ 35b.
+‘I have my own vineyard: You may have the thousand O Solomon …’ [Cant. 8:12].”¹³
 Our sages state further in Sanhedrin,
 the chapter called “Portion”:¹⁴
 “Anyone who recites a verse of the Song of Songs
 treating it as a mere song,
-brings evil into the world.”¹⁵ 101a.
+brings evil into the world.”¹⁵
 In the tractate Hands
 R. Akiva states
 that “the entire world’s value
@@ -628,9 +628,9 @@ and the wise will understand.
 
 footnotes:
 ¹² I.e., a name of God.
-¹³ b. Shavu‘ot
+¹³ b. Shavu‘ot 35b.
 ¹⁴ The final chapter of the Talmudic tractate Sanhedrin.
-¹⁵ b. Sanhedrin
+¹⁵ b. Sanhedrin 101a.
 ¹⁶ m. Yadayim 3:5.
 
 
@@ -653,12 +653,12 @@ However, I must commence with three fundamental principles, in order to instruct
 **הקדמה ראשונה** להודיעך כי הספר חברו שלמה לעת זקנותו ברוח הקודש. וקרא שמו של הקב"ה שלמה כשמו כן הוא, כמו שמצינו שנקרא שלום דכתיב (שופטים ו') ויקרא לו ה' שלום, והיה השם משתמש לשני פנים, גלוי ונסתר וצפה בו כל מה שעתיד להיות מבנין המקדשים והגליות, וסתם הגלות בתוך זכרון כי לא להזכיר בלשון שיר וחתם בראש דבריו זמירות ונפלאות וצדק נוראות, והזכיר בנין כסאו של הקב"ה ומראהו ומעשהו וקומתו ותבניתו וכמה מעלות שיש בו והזכיר כל המאורעות שאירע לישראל מיציאת מצרים אשר מאותו זמן ולהלן נקראו עם ה', ונתייחד ג"כ שמו של הקב"ה באומה עד האלף השביעי שהוא יום שכולו שבת ומנוח' חיי העולמים, וסתם ג"כ וחתם בסוף זכרון קץ גלות ומכל מקום יהיו ישראל מחזיקים בתורתם ועומדים באמונתם, ואף אם יעבדו עליהם תגבורת השמד והגזירות.
 
 
-The first principle serves to inform you that Solomon wrote this book in his old age,¹⁷ inspired by the holy spirit. He referred to God’s name as Solomon, like his own name. For we have found God designated as “Peace,” as in Judges 6:24: “Gideon built an altar there and called it “the Lord of Peace.” The name possesses two usages, one revealed, the second esoteric.¹⁸ refers especially to *tiferet*, the sixth of the ten *sefirot*, the central “male” element of the Godhead, the aspect of divinity understood by the kabbalists as the bridegroom of the Song of Songs. Through it Solomon glimpsed all that would occur in the future with regard to the construction of the Temples and Israel’s exiles. He concealed the mention of the exile in an allusive manner for it was not to be mentioned in poetic language. His first words contained hidden within them wondrous songs, and an awesome righteousness,¹⁹, who is also God’s throne. See Prov. 25:5, etc. The passage here is obscure. making mention of the construction of God’s throne, its appearance, height, work, and shape and the number of steps *[ma‘alot*] which it possessed. He made mention of all of the events which would befall Israel from the Exodus, at which time they attained the appellation of God’s people. For God’s name is united with His people until the seventh millennium, the day which is entirely Shabbat and rest eternal. At the conclusion he concealed, indeed sealed, the work with an allusion to the exile’s end and the fact that Israel would hold fast to their Torah and stand firm in faith in every location, even when suffering from intensified destruction and evil decrees.
+The first principle serves to inform you that Solomon wrote this book in his old age,¹⁷ inspired by the holy spirit. He referred to God’s name as Solomon, like his own name. For we have found God designated as “Peace,” as in Judges 6:24: “Gideon built an altar there and called it “the Lord of Peace.” The name possesses two usages, one revealed, the second esoteric.¹⁸ Through it Solomon glimpsed all that would occur in the future with regard to the construction of the Temples and Israel’s exiles. He concealed the mention of the exile in an allusive manner for it was not to be mentioned in poetic language. His first words contained hidden within them wondrous songs, and an awesome righteousness,¹⁹ making mention of the construction of God’s throne, its appearance, height, work, and shape and the number of steps *[ma‘alot*] which it possessed. He made mention of all of the events which would befall Israel from the Exodus, at which time they attained the appellation of God’s people. For God’s name is united with His people until the seventh millennium, the day which is entirely Shabbat and rest eternal. At the conclusion he concealed, indeed sealed, the work with an allusion to the exile’s end and the fact that Israel would hold fast to their Torah and stand firm in faith in every location, even when suffering from intensified destruction and evil decrees.
 
 footnotes:
 ¹⁷ Following the view of R. Ḥiyya the Great in Cant. Rabbah. 1:10.
-¹⁸ Designating God as Solomon (Shelomo=Shalom)
-¹⁹ “Righteousness” for the kabbalist can be a designation of shekhinah
+¹⁸ Designating God as Solomon (Shelomo=Shalom) refers especially to tiferet, the sixth of the ten sefirot, the central “male” element of the Godhead, the aspect of divinity understood by the kabbalists as the bridegroom of the Song of Songs.
+¹⁹ “Righteousness” for the kabbalist can be a designation of shekhinah, who is also God’s throne. See Prov. 25:5, etc. The passage here is obscure.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 18
@@ -691,10 +691,10 @@ The second principle serves to inform you with words truly reliable that this te
 והמלות האלה מעצי הלבנון. כריח לבנון אתי מלבנון ונוזלים מן לבנון וקבלנו כי הוא חכמה (בזוהר שמות דף ך' ע"ב) וכוונת חכמינו ז"ל היה זה באמרם מעצי הלבנון בעצת התורה המלובנת בדברים. וגם המתרגם אחז הדרך הזה שתרגם ההר הטוב והלבנון טורא טבא הדין ובית מקדשא.
 
 
-We have been taught by tradition that the following phrases refer to divine Wisdom:²⁰, the second of the ten *sefirot*. “of wood from Lebanon” [Cant. 3:9], “the scent of Lebanon” [Cant. 4:11], “Come with me from Lebanon” [Cant. 4:8], “flowing streams from Lebanon” [Cant. 4:15]. This too was the intention of our sages when they interpreted “of wood from Lebanon” [Cant. 3:9] as referring to the counsel of Torah, which is refined [*ha-melubbenet*] in its words. The Aramaic translation also took this tact “From this goodly mountain and Lebanon” as “that goodly mountain and sanctuary” [Deut. 3:25].
+We have been taught by tradition that the following phrases refer to divine Wisdom:²⁰ “of wood from Lebanon” [Cant. 3:9], “the scent of Lebanon” [Cant. 4:11], “Come with me from Lebanon” [Cant. 4:8], “flowing streams from Lebanon” [Cant. 4:15]. This too was the intention of our sages when they interpreted “of wood from Lebanon” [Cant. 3:9] as referring to the counsel of Torah, which is refined [*ha-melubbenet*] in its words. The Aramaic translation also took this tact “From this goodly mountain and Lebanon” as “that goodly mountain and sanctuary” [Deut. 3:25].
 
 footnotes:
-²⁰ Ḥokhmah
+²⁰ Ḥokhmah, the second of the ten sefirot.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 21
@@ -705,11 +705,11 @@ footnotes:
 וכן כי טובים דודיך מיין. אשקך מיין הרקח קבלנו כמו כן כי הוא משל על החכמה. ומצאנו מספר האותיות שבעים רמז לע' שמות הנאצלים מן החכמה מספר החכמה גי' שבעים ושלש. והשלש כבר נודע עקרם כל מה שאמרנו הוא סמך וסעד לדבר מלבד הקבלה. וכן כל ראשי בשמים. לערוגת הבושם. מכל בשמים. יזלו בשמיו על הרי בשמים. הכל משל על החכמה. לפי שהוא תחילת הדבר ומשם התחלת התפשטות הריח.
 
 
-We have further received from tradition that “your love is more delightful than wine” [Cant. 1:2] and “I will let you drink of the spiced wine” [Cant. 8:2] also symbolize divine Wisdom. So too, we have discovered that the number seventy designates the seventy divine names emanated from Wisdom. For Wisdom’s numerical equivalent is seventy-three; the meaning of the remaining three is well-established.²¹, the first *sefirah*, related to a notion of three primal flashes of light (*tzaḥtzeḥot*) that precede the *sefirot*. All that which we have mentioned is support and aid for this matter in addition to what has been received from tradition. Similarly, the terminology of “perfume” or “spice” as in “all choice perfumes” [Cant. 4:14], “to the bed of spices” [Cant. 6:2], “than any spice” [Cant. 4:10], “that its perfume might spread” [Cant. 4:16], and “to the mountain of spices” [Cant. 8:14] figure Wisdom. For it constitutes the beginning of being; from the point of Wisdom commences the propagation and expansion of scent.²² through the sefirotic world.
+We have further received from tradition that “your love is more delightful than wine” [Cant. 1:2] and “I will let you drink of the spiced wine” [Cant. 8:2] also symbolize divine Wisdom. So too, we have discovered that the number seventy designates the seventy divine names emanated from Wisdom. For Wisdom’s numerical equivalent is seventy-three; the meaning of the remaining three is well-established.²¹ All that which we have mentioned is support and aid for this matter in addition to what has been received from tradition. Similarly, the terminology of “perfume” or “spice” as in “all choice perfumes” [Cant. 4:14], “to the bed of spices” [Cant. 6:2], “than any spice” [Cant. 4:10], “that its perfume might spread” [Cant. 4:16], and “to the mountain of spices” [Cant. 8:14] figure Wisdom. For it constitutes the beginning of being; from the point of Wisdom commences the propagation and expansion of scent.²²
 
 footnotes:
-²¹ Obscure. He may be referring to a tripartite division of keter
-²² Reaḥ or scent is a metaphoric figure for the vivifying outflow of emanational energy, wafting forth from ḥokhmah
+²¹ Obscure. He may be referring to a tripartite division of keter, the first sefirah, related to a notion of three primal flashes of light (tzaḥtzeḥot) that precede the sefirot.
+²² Reaḥ or scent is a metaphoric figure for the vivifying outflow of emanational energy, wafting forth from ḥokhmah through the sefirotic world.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 22
@@ -720,11 +720,11 @@ footnotes:
 וכן כתפוח בעצי היער, וריח אפך כתפוחים, רפדוני בתפוחים, תחת התפוח עוררתיך קבלנו כי הוא משל לכבוד השכינה לפי השתנות המראות ירוק, אדום לבן, כמראה הקשת אשר יהיה בענן (ע' בזוהר פרשת שלח לך דף קס"א ע"ב וקס"ב ע"א) והתפוח משל על שני הכרובים וכמו שאמרו חכמים במסכת שבת כריח שדה אשר ברכו ה' אמר רב יהודה אמר רב כריח שדה תפוחים.
 
 
-Similarly, tradition imparts that the following figure the glory of the *shekhinah*: “like the apple among the forest’s trees” [Cant. 2:3]; “your breath is like apples’ fragrance” [Cant. 7:9]; “refresh me with apples” [Cant. 2:5]; and “under the apple tree I aroused you” [Cant. 8:5]. This figure derives from the change of the apple’s cover from green to red to white, like the appearance of the rainbow within the cloud.²³ The apple also figures the two cherubim, as it states in the tractate *Shabbat*: “‘Like the scent of a field blessed by God’ [Gen. 27:27]. R. Yehudah states in the name of Rav: ‘Like the scent of a field of apple trees.’”²⁴ 29b.
+Similarly, tradition imparts that the following figure the glory of the *shekhinah*: “like the apple among the forest’s trees” [Cant. 2:3]; “your breath is like apples’ fragrance” [Cant. 7:9]; “refresh me with apples” [Cant. 2:5]; and “under the apple tree I aroused you” [Cant. 8:5]. This figure derives from the change of the apple’s cover from green to red to white, like the appearance of the rainbow within the cloud.²³ The apple also figures the two cherubim, as it states in the tractate *Shabbat*: “‘Like the scent of a field blessed by God’ [Gen. 27:27]. R. Yehudah states in the name of Rav: ‘Like the scent of a field of apple trees.’”²⁴
 
 footnotes:
 ²³ Ezek. 1:28.
-²⁴ b. Ta ‘anit
+²⁴ b. Ta ‘anit 29b.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 23
@@ -735,10 +735,10 @@ footnotes:
 וכן הרועה בשושנים סוגה בשושנים, שושנת עמקים, ללקוט שושנים, קבלנו כי הוא הצמח הנקרא ליד"י ויש לו ששה עלים. והמשל בו על שש קצוות, וכן לרעות בגנים, היושבת בגנים, מעין גנים, גן נעול המשל בו על השכינה וכמו שאנו עתידים לבאר:
 
 
-“The shepherd among the lilies” [Cant. 6:3], “hedged about by lilies” [Cant. 7:3], “a lily of the valleys” [Cant. 2:1], and “to gather lilies” [Cant. 6:2] refer to that plant known as “lidi,” which possesses six leaves and figures the six supernal boundaries.²⁵ from *ḥesed* to *yesod*. On the other hand, “to browse in the gardens” [Cant. 6:2], “who lingers in the garden” [Cant. 8:13], “the garden spring” [Cant. 4:15], and “a garden locked” [Cant. 4:12] refer to the *shekhinah*, as we will explain further on.
+“The shepherd among the lilies” [Cant. 6:3], “hedged about by lilies” [Cant. 7:3], “a lily of the valleys” [Cant. 2:1], and “to gather lilies” [Cant. 6:2] refer to that plant known as “lidi,” which possesses six leaves and figures the six supernal boundaries.²⁵ On the other hand, “to browse in the gardens” [Cant. 6:2], “who lingers in the garden” [Cant. 8:13], “the garden spring” [Cant. 4:15], and “a garden locked” [Cant. 4:12] refer to the *shekhinah*, as we will explain further on.
 
 footnotes:
-²⁵ The sefirot
+²⁵ The sefirot from ḥesed to yesod.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 24
@@ -765,11 +765,11 @@ There is a mine for silver,
 And a place where gold is refined,
 Iron is taken out of the earth,
 And copper smelted from the rock [Job 28:1–2].
-He mentions the four metals smelted from the rock, corresponding to the four types of elements as manifest in a human: white, red, green, and black biles. Similarly, every living thing, whether sentient or non-sentient, draws its life from the primary spiritual principles which exist among the ten *sefirot*. These are the primal progenitors of all generated things. When the verse enumerates the four terrestrial elements: silver, gold, iron, and copper, it is alluding to the four primary elements, informing us that they possess a place of origin.²⁷; gold is *din*; copper is *tiferet*; and iron is *malkhut*.
+He mentions the four metals smelted from the rock, corresponding to the four types of elements as manifest in a human: white, red, green, and black biles. Similarly, every living thing, whether sentient or non-sentient, draws its life from the primary spiritual principles which exist among the ten *sefirot*. These are the primal progenitors of all generated things. When the verse enumerates the four terrestrial elements: silver, gold, iron, and copper, it is alluding to the four primary elements, informing us that they possess a place of origin.²⁷
 
 footnotes:
 ²⁶ From here through the end of the introduction R. Ezra is explicating Job 28, which he employs to introduce sefirotic discourse.
-²⁷ Silver is ḥesed
+²⁷ Silver is ḥesed; gold is din; copper is tiferet; and iron is malkhut.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 26
@@ -780,10 +780,10 @@ footnotes:
 ופירש ואמר מאין מוצאם קץ שם לחושך (שם) ידוע הוא כי החושך הוא אפיסה ולא יתכן לומר בו בשום פנים יצירה כי אם בריאה והבריאה עצמה ר"ל שבירר מן החושך שאין לו קץ וסוף כלל אחר ואצילות אחר, ובאמרו קץ שם לחושך ד"ל הגביל מן החושך גבול ונתן לו קץ ותכלית ולכל תכלית הוא חקר, ולכל מדה ומדה והוי' העומדת בכח האפיסה ההיא, נתן לה חקר, ר"ל אחר שהוציאו מן הכח אל הפועל פעל בפועל ההוא, ועשה מדות וכלים שיש להם חקר וגבול, ועל כן נאמר במקרא החושך בל' בריאה, והאור שהוא עומד בכח החושך בלשון יצירה יוצר אור ובורא חושך, וזהו מגלה עמוקות מני חושך ויצא לאור צלמות (איוב י"ב) קורא חושך וצלמות האפיסה אשר היה בכחה אור ושאר דברים, וזהו שאמר (שם כ"ח) אבן אופל וצלמות, הבן את זה כי הוא עיקר גדול.
 
 
-The verse furthermore explicates and designates the source of their origin: “He sets bounds for darkness” [Job 28:3]. It is common knowledge that darkness designates absolute nullity.²⁸ or nullity designates the highest *sefirah*, usually described in negative terms. Here that most primordial seed of existence is not clearly separated from *Eyn Sof*, the primordial boundless “darkness” of the unknown and unknowable God. Under no circumstances can nullity be described with the terminology of formation [*yetzirah*] but rather that of creation [*beriah*]. In this context creation designates the manner in which God differentiated another principle and rung of emanation from darkness, which in itself lacks boundary or end. In stating “He sets bounds for darkness,” the intention is that God set a boundary to darkness, infixing within it border and limit. “To, every limit man probes” [Job 28:3]. The possibility of speculative analysis inheres within each and every quality and being existing by the creative power of that nullity. That is to say, after these forces were actualized from their potential state, He made them into qualities and instruments that are subject to measure and hence to inquiry. For this reason Scripture speaks of darkness in terms of creation, and the light which existed within the creative capacity of darkness in terms of formation, as it says: “He forms light and creates darkness” [Isa. 45:7]. This is also the meaning of: “He draws mysteries out of the darkness, and brings obscurities into light” [Job 12:22]. Nullity is designated as darkness and obscurity. Inherent within its creative power were light and other entities. This is further the meaning of: “rocks in deepest darkness” [Job 28:3]. Understand this, for it comprises a fundamental principle.
+The verse furthermore explicates and designates the source of their origin: “He sets bounds for darkness” [Job 28:3]. It is common knowledge that darkness designates absolute nullity.²⁸ Under no circumstances can nullity be described with the terminology of formation [*yetzirah*] but rather that of creation [*beriah*]. In this context creation designates the manner in which God differentiated another principle and rung of emanation from darkness, which in itself lacks boundary or end. In stating “He sets bounds for darkness,” the intention is that God set a boundary to darkness, infixing within it border and limit. “To, every limit man probes” [Job 28:3]. The possibility of speculative analysis inheres within each and every quality and being existing by the creative power of that nullity. That is to say, after these forces were actualized from their potential state, He made them into qualities and instruments that are subject to measure and hence to inquiry. For this reason Scripture speaks of darkness in terms of creation, and the light which existed within the creative capacity of darkness in terms of formation, as it says: “He forms light and creates darkness” [Isa. 45:7]. This is also the meaning of: “He draws mysteries out of the darkness, and brings obscurities into light” [Job 12:22]. Nullity is designated as darkness and obscurity. Inherent within its creative power were light and other entities. This is further the meaning of: “rocks in deepest darkness” [Job 28:3]. Understand this, for it comprises a fundamental principle.
 
 footnotes:
-²⁸ Afisah
+²⁸ Afisah or nullity designates the highest sefirah, usually described in negative terms. Here that most primordial seed of existence is not clearly separated from Eyn Sof, the primordial boundless “darkness” of the unknown and unknowable God.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 27
@@ -805,11 +805,11 @@ The verse further states: “A stream sprang forth from a dwelling-place, forgot
 ואמר (שם) ארץ ממנה יצא להם, קרא ארץ מקום תחילת הדבר והתעוררת הרצון משם הסתפקות כל דבר יצא והם מקור חיים ותוצאות צרכי עליונים ותחתונים, ותחתיה נהפך כמו אש (שם) משל על הזוהר הנפלא והאור הצח אשר אין לו ערך ודמיון.
 
 
-The text further states: “Earth, out of which food grows, is changed below as if into fire. Its rocks are a source of sapphires; it contains gold dust too” [Job 28:5–6]. That locus which is the origin of existence, the awakening of desire, is designated as the “earth.”²⁹, the primal will of God. Providing sustenance for all things, it is the source of life, supplying the needs of the upper and lower worlds. “[It] is changed below as if into fire“: the figure refers to its wondrous illumination and pure light, transcending all likeness and comparison.³⁰, the channel of infinite divine energy.
+The text further states: “Earth, out of which food grows, is changed below as if into fire. Its rocks are a source of sapphires; it contains gold dust too” [Job 28:5–6]. That locus which is the origin of existence, the awakening of desire, is designated as the “earth.”²⁹ Providing sustenance for all things, it is the source of life, supplying the needs of the upper and lower worlds. “[It] is changed below as if into fire“: the figure refers to its wondrous illumination and pure light, transcending all likeness and comparison.³⁰
 
 footnotes:
-²⁹ In the sense of a divine “ground of being.” The passage refers to keter
-³⁰ The light flowing forth from keter
+²⁹ In the sense of a divine “ground of being.” The passage refers to keter, the primal will of God.
+³⁰ The light flowing forth from keter, the channel of infinite divine energy.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 29
@@ -867,11 +867,11 @@ footnotes:
 ובכלל ההויות שנאצלו ביום ראשון הוא עשרה דברים, ומעורבים זה בזה שמים וארץ תוהו ובוהו או"ר וחוש"ך רו"ח "ומים מדת יום ומדת לילה, וזהו (איוב ך"ח) מבכי נהרות חבש, אחר שהיו העשרה דברים אלו נמשלים כאחד והיה העולם מים במים חבש אותם נהרות והבדיל בין מים למים במאמר יהי רקיע. (שם) ותעלומה יוציא אור מפיק ה"א תעלומות החכמה תוציא אור.
 
 
-Among the phenomena emanated on the first day were ten entities commingled one with the other: heaven and earth; primordial chaos;³². light and darkness; wind and water; and the quality of day and the quality of night.³³ 12a. The kabbalists associate this list with the ten *sefirot*. This is the intent of “He dams up the sources of the streams” [Job 28:11]. Since these ten entities were considered as one, the cosmos being in the inchoate state of water intermixed with water, God dammed those watery channels, separating the waters with the command: “Let there be an expanse in the midst of the water …” [Gen 1:6]. Thus the verse continues, “from its hiddenness He brought forth light.” The hiddenness of transcendent Wisdom brought forth light.
+Among the phenomena emanated on the first day were ten entities commingled one with the other: heaven and earth; primordial chaos;³² light and darkness; wind and water; and the quality of day and the quality of night.³³ This is the intent of “He dams up the sources of the streams” [Job 28:11]. Since these ten entities were considered as one, the cosmos being in the inchoate state of water intermixed with water, God dammed those watery channels, separating the waters with the command: “Let there be an expanse in the midst of the water …” [Gen 1:6]. Thus the verse continues, “from its hiddenness He brought forth light.” The hiddenness of transcendent Wisdom brought forth light.
 
 footnotes:
-³² Primordial chaos is twofold: tohu va-vohu
-³³ v. Hagigah
+³² Primordial chaos is twofold: tohu va-vohu.
+³³ v. Hagigah 12a. The kabbalists associate this list with the ten sefirot.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 34
@@ -904,10 +904,10 @@ footnotes:
 אז ראה הביט בה במחשבה הטהורה כמו האדם המשער את המעשה, והעלה בלבו תחילה, ואח"כ מתחיל לעשות ולעסוק בו ועל זה אמרו חכמים ז"ל מחשבותם של ישראל קדמה לכל, וכפי הציוריים שהיה בה צייר באותו כלל שהאציל ממנה. (שם) ויספרה, ג' ספרים, ספר ומפר וסיפור שהם חכמה ותבונה ודעת הכינה ר"ל כי הויות לא היה עומדת על סדר תכונות הבנין והוא ית' המציא אותן ההויות וסדרן על סדר מהם בנין, אחר צירוף ושיקול והמדה בכ"ב אותיות אשר כל אחת ואחת קשורה בחברתה ומקבילות אשה אל אחותה, וגם חקרה, שם במדות שיש להם חקר וגבול, אעפ"י שאין להם גבול מצד התחלת עצמה, (נ"ל עצמותם),
 
 
-“Then He saw and gauged it” [Job 28:27]—gazing upon Purity of Thought [*keter*], just as a man considering an enterprise first examines it within his heart and then begins to undertake it. Thus our sages say: “the thought of the righteous preceded all.”³⁴ already includes and implies the last, associated with righteousness. In accord with the images within, it traced the totality which emanated from it. “He saw it and gaged it”: the three primal “books”—Wisdom, Understanding, and Knowledge. “He measured it”—the existences were not arrayed in accord with the order of the sefirotic structure. Rather God, be He praised, brought the existences into being, arrayed them in order, transformed them into a structure, after combining, measuring, and transposing the twenty-two letters, binding each and every one to its colleague, so that they paralleled one another. “And He probed it”: He affixed boundary to the sefirotic qualities, rendered them accessible to probing, although they in principle possessed no boundary from their beginning.
+“Then He saw and gauged it” [Job 28:27]—gazing upon Purity of Thought [*keter*], just as a man considering an enterprise first examines it within his heart and then begins to undertake it. Thus our sages say: “the thought of the righteous preceded all.”³⁴ In accord with the images within, it traced the totality which emanated from it. “He saw it and gaged it”: the three primal “books”—Wisdom, Understanding, and Knowledge. “He measured it”—the existences were not arrayed in accord with the order of the sefirotic structure. Rather God, be He praised, brought the existences into being, arrayed them in order, transformed them into a structure, after combining, measuring, and transposing the twenty-two letters, binding each and every one to its colleague, so that they paralleled one another. “And He probed it”: He affixed boundary to the sefirotic qualities, rendered them accessible to probing, although they in principle possessed no boundary from their beginning.
 
 footnotes:
-³⁴ Bereshit Rabbah 1:5. The first sefirah
+³⁴ Bereshit Rabbah 1:5. The first sefirah already includes and implies the last, associated with righteousness.
 
 
 ###### Ezra ben Solomon on Song of Songs, Introduction 37
@@ -935,10 +935,10 @@ footnotes:
 **שיר השירים.** נעים זמירות, ומבחר השירות, ודבר גבורות, אשר כסא הכבוד מזמר, ויום ליום יביע אומר, עומד בתפלה סדורה, בשפה ברורה, ערוכה בכל ושמורה:
 
 
-**The Song of Songs:** The most pleasant of canticles, the choicest of songs; words of might recited by the Throne of Glory,³⁵, the tenth *sefirah*, the feminine-receptive aspect of the Godhead. day to day expressing utterance, standing in prayer in good order arrayed, its speech lucid, in all things well ordered and sure.
+**The Song of Songs:** The most pleasant of canticles, the choicest of songs; words of might recited by the Throne of Glory,³⁵ day to day expressing utterance, standing in prayer in good order arrayed, its speech lucid, in all things well ordered and sure.
 
 footnotes:
-³⁵ Usually understood by Kabbalists as referring to malkhut
+³⁵ Usually understood by Kabbalists as referring to malkhut, the tenth sefirah, the feminine-receptive aspect of the Godhead.
 
 
 ###### Ezra ben Solomon on Song of Songs 1:1:2
@@ -949,10 +949,10 @@ footnotes:
 **אשר לשלמה.** שמו של הקב"ה נקרא כן כמה דכתיב (שופטים ו') ויקרא לו ה' שלום, ולזה כוונו חכמינו ז"ל ואמרו שיר שהקב"ה אומרו בכל יום:
 
 
-**Which is Solomon’s:** This is a name designating the Holy One, blessed be He. As it is written: “Gideon built there an altar to the Lord and called it ‘the Lord of peace’” [Judges 6:24]. This is the meaning of the statement of our Sages of blessed memory: “The song which the Holy One blessed be He recites daily.”³⁶ and *malkhut*, bridegroom and bride within the Godhead.
+**Which is Solomon’s:** This is a name designating the Holy One, blessed be He. As it is written: “Gideon built there an altar to the Lord and called it ‘the Lord of peace’” [Judges 6:24]. This is the meaning of the statement of our Sages of blessed memory: “The song which the Holy One blessed be He recites daily.”³⁶
 
 footnotes:
-³⁶ Canticles Rabbah 6:12. The Song is thus sung by tiferet
+³⁶ Canticles Rabbah 6:12. The Song is thus sung by tiferet and malkhut, bridegroom and bride within the Godhead.
 
 
 
@@ -966,12 +966,12 @@ footnotes:
 **ישקני מנשיקות.** דברי הכבוד המתאוה כמשתוקק להתעלות להדבק לאור באור העליון אשר אין לו דמיון, ועולה במחשבה ורעיון, ולכך מדבר דרך נסתר, והנשיקה משל לתענוג דביקות הנשמה במקור החיים ותוספת רוח הקודש. ולכך אמר מנשיקות. כי כל סיבה וסיבה מקבלת המחשבה ותוספת מן האור המתוק והזהר הצח ההוא וכשהוא מדבר עם הכבוד (נ"ל השפע הנמשך אל הכבוד) שהוא שער לדברים מדבר דרך נסתר:
 
 
-**Oh let him kiss me:** These are the Glory’s³⁷, the masculine pole of creative energy in the realm of divine emanation. words, full of longing, desiring to make its ascent, to adhere to the light of the supernal luminescence to which nothing else is like. It ascends in thought and idea and thus speaks in third person. The kiss symbolizes the joy attained by the soul in its adhesion to the source of life and the additional infusion of the holy spirit.³⁸) and holy spirit (*ruaḥ ha-kodesh*) generally symbolize *ḥokhmah* in Geronan sources. Thus the verse specifies “kisses.” For each and every sefirotic power³⁹ or cause. receives consciousness and a superabundance from that sweet light and pure refulgence. When it speaks to the Glory, gateway to the entities [i.e., the *sefirot*], it speaks in third person.
+**Oh let him kiss me:** These are the Glory’s³⁷ words, full of longing, desiring to make its ascent, to adhere to the light of the supernal luminescence to which nothing else is like. It ascends in thought and idea and thus speaks in third person. The kiss symbolizes the joy attained by the soul in its adhesion to the source of life and the additional infusion of the holy spirit.³⁸ Thus the verse specifies “kisses.” For each and every sefirotic power³⁹ receives consciousness and a superabundance from that sweet light and pure refulgence. When it speaks to the Glory, gateway to the entities [i.e., the *sefirot*], it speaks in third person.
 
 footnotes:
-³⁷ The Glory is tiferet
-³⁸ Source of life (mekor ha-ḥayyim
-³⁹ Literally sibah
+³⁷ The Glory is tiferet, the masculine pole of creative energy in the realm of divine emanation.
+³⁸ Source of life (mekor ha-ḥayyim) and holy spirit (ruaḥ ha-kodesh) generally symbolize ḥokhmah in Geronan sources.
+³⁹ Literally sibah or cause.
 
 
 ###### Ezra ben Solomon on Song of Songs 1:2:2
@@ -993,11 +993,11 @@ footnotes:
 ולשון כי טובים הוא שפע וריבוי האור הבהיר הנחלק והמתנוצץ לכל צד כד"א (שמות ל') בהטיבו את הנרות תרגומי' באדלקותיה וכן פירש וירא אלהים את האור כי טוב (נמשך בזה אחר פירוש הרמב"ם ז"ל עיין במסכת תמיד פרק ג' משנה ט' שהביא הר"ע ברטנורא פירוש הרמב"ם ז"ל וכן פירש הרלב"ג על התורה שהטבת הנרות הוא הדלקתן וכן משמע בזוהר ריש פרשת בהעלותך ע"ש):
 
 
-**For your love is better** [*tovim*] **than wine:** The phrase “is better” [*tovim*] refers to the outpouring and amplification of that clear light, which divides and shines in all directions.⁴⁰ is plural: your love is an improvement upon the wine of *ḥokhmah*, as it flows in multiple directions. As it says: “when Aaron lights *[behetivo]* the lamps” [Exod. 30:8]—which the Aramaic translation renders as “kindles.” Such also is the meaning of “God saw that the light was good” [Gen. 1:4].⁴¹ and into the world.
+**For your love is better** [*tovim*] **than wine:** The phrase “is better” [*tovim*] refers to the outpouring and amplification of that clear light, which divides and shines in all directions.⁴⁰ As it says: “when Aaron lights *[behetivo]* the lamps” [Exod. 30:8]—which the Aramaic translation renders as “kindles.” Such also is the meaning of “God saw that the light was good” [Gen. 1:4].⁴¹
 
 footnotes:
-⁴⁰ The word tovim
-⁴¹ “Goodness” is the ongoing flow of light from lamp to lamp, the ceaseless flow of divine life, through the sefirot
+⁴⁰ The word tovim is plural: your love is an improvement upon the wine of ḥokhmah, as it flows in multiple directions.
+⁴¹ “Goodness” is the ongoing flow of light from lamp to lamp, the ceaseless flow of divine life, through the sefirot and into the world.
 
 
 
@@ -1011,10 +1011,10 @@ footnotes:
 **לריח שמניך טובים.** קורא ריח שפע הנמשך אל הכבוד שהוא שער לדברים וממנו מתרבה ויורד על הענפים אשר הם סוד ע' (זוהר שמות) (הגה נ"ל כי נמצא בספרי הקבלה דכמו שיש בחצונים ע' שרים כן בקדושה הפנימי ע' ונגדם ע' זקנים הנשפעים מז' ספירות הבנין אשר כל א' כלול מי'), העומדים סביב הקו האמצעי ועמו ע"א וכפי הענין הזה אמר מנשיקות פיהו מן האור ההוא.
 
 
-**Your oils are of fine aroma:** He calls the effulgent flow from the Glory, the gateway to the entities, “aroma.” From there it increases and flows down into the seventy branches that surround the central column. Counting it, there are seventy-one. Because of this, the text says: “from the kisses of his mouth”: from that very light.⁴² or the central column.
+**Your oils are of fine aroma:** He calls the effulgent flow from the Glory, the gateway to the entities, “aroma.” From there it increases and flows down into the seventy branches that surround the central column. Counting it, there are seventy-one. Because of this, the text says: “from the kisses of his mouth”: from that very light.⁴²
 
 footnotes:
-⁴² Each of the branches is “kissed” or nourished directly from His mouth, from tiferet
+⁴² Each of the branches is “kissed” or nourished directly from His mouth, from tiferet or the central column.
 
 
 ###### Ezra ben Solomon on Song of Songs 1:3:2
@@ -1025,11 +1025,11 @@ footnotes:
 **שמן תורק שמך.** שמך כשמן הטוב המריקין אותו מכלי אל כלי, הע' שמות נאצלים מן הז' ספירות להת"ת והע' לאומה יחידה לישראל כי ישראל יונקים מעיקר האילן שהם ה"ת, (נ"ל הת"ת והע' והכל בחיבור הכל) ר"ל יסוד ומלכות וריחו הולך עד"ל לאומה (מור"ם הגיה וגדל למאוד, ול"נ עד לאומה ישראל) כך שמך מתרבה ונאצל אור צח ובהיר לשכינה הכלולה ותחתומה בכל ועמה ע"ב (דהיינו עם השכינה ע"ב), וזהו על כן עלמות אהבוך ר"ל כל המקבלים עם המ"ל.
 
 
-**Your name is like oil poured forth:** Your name is like fine oil, poured from one vessel into another. The seventy names are emanated from the seven *sefirot. tiferet* and the Crown⁴³, the last of the ten *sefirot*. are for Israel, the singular people, for Israel nurse from the trunk of the tree, *tiferet* and Crown, all joined as one. But its aroma travels a great distance. So too Your name increases and is poured forth as pure light to *shekhinah*, which is contained and sealed into all.⁴⁴, which is the indwelling presence of God in the world, as in the older rabbinic sources. The passage is however difficult. Counting her they are seventy-two. This is the meaning of “therefore the maidens love you.”
+**Your name is like oil poured forth:** Your name is like fine oil, poured from one vessel into another. The seventy names are emanated from the seven *sefirot. tiferet* and the Crown⁴³ are for Israel, the singular people, for Israel nurse from the trunk of the tree, *tiferet* and Crown, all joined as one. But its aroma travels a great distance. So too Your name increases and is poured forth as pure light to *shekhinah*, which is contained and sealed into all.⁴⁴ Counting her they are seventy-two. This is the meaning of “therefore the maidens love you.”
 
 footnotes:
-⁴³ The term here is ‘atarah, referring to malkhut
-⁴⁴ It would seem that a distinction is made here between ‘atarah, the tenth sefirah, and shekhinah
+⁴³ The term here is ‘atarah, referring to malkhut, the last of the ten sefirot.
+⁴⁴ It would seem that a distinction is made here between ‘atarah, the tenth sefirah, and shekhinah, which is the indwelling presence of God in the world, as in the older rabbinic sources. The passage is however difficult.
 
 
 
@@ -1065,10 +1065,10 @@ He calls forth, saying: **The king has brought me to his chambers.** His desire 
 **נזכירה.** מלשון אזכרה ותענוג הנשמה בהנאת רוח:
 
 
-**We will savor it** [*nazkirah*]: *Nazkirah* is derived from *azkarah*,⁴⁵, a “pleasing odor to the Lord.” for the soul’s delight is derived from the pleasure of scent.
+**We will savor it** [*nazkirah*]: *Nazkirah* is derived from *azkarah*,⁴⁵ for the soul’s delight is derived from the pleasure of scent.
 
 footnotes:
-⁴⁵ The memorial offering of flour and frankincense providing a reaḥ niḥ oaḥ
+⁴⁵ The memorial offering of flour and frankincense providing a reaḥ niḥ oaḥ, a “pleasing odor to the Lord.”
 
 
 ###### Ezra ben Solomon on Song of Songs 1:4:4
@@ -1079,10 +1079,10 @@ footnotes:
 **משרים אהבוך.** קורא מישרים העוללים והיונקים הפשוטים מבלי הרכבה וכן הוא אומר כוננת מישרים אהבוך כי תכלית חפצם וכוונתם להתדבק ולהתעלות למקום יניקתם ולכן תקנו חכמינו הברכה והקדושה והיחוד להאציל ולהמשיך מקור החיים אל שאר הספירות האבות (ר"ל חג"ת להסתפק לבניהם) (ר"ל לנצח והוד שהם בנים) אחריהם ואל הענין הזה שפירשתי הפירוש הזה העירו אותי חכמינו ז"ל שאמרו במדרש שיר השירים הביאני המלך חדריו אל חדרי גן עדן:
 
 
-**The upright** [*meisharim*] **love you:** By the upright Solomon refers to the simple infants and sucklings lacking complexity [*harkavah*], as it says: “it is You who have established the upright” [Ps. 99:4]. **Love you:** The goal of their desire and intention is to ascend and adhere to the place from which they draw nourishment.⁴⁶: literally “the place from which they nurse.” Our sages have accordingly instituted liturgical blessings, the recitation of the Sanctus, and the affirmation of divine unity so as to draw forth and emanate the energies of the Fathers [*ḥesed, gevurah, tiferet*] to the other *sefirot*, their children. With respect to this matter and in accord with the interpretation which I have provided here, our Sages have stated in the Midrash to Canticles: ‘“The King has brought me to his chambers’: These are the chambers of the Garden of Eden.”
+**The upright** [*meisharim*] **love you:** By the upright Solomon refers to the simple infants and sucklings lacking complexity [*harkavah*], as it says: “it is You who have established the upright” [Ps. 99:4]. **Love you:** The goal of their desire and intention is to ascend and adhere to the place from which they draw nourishment.⁴⁶ Our sages have accordingly instituted liturgical blessings, the recitation of the Sanctus, and the affirmation of divine unity so as to draw forth and emanate the energies of the Fathers [*ḥesed, gevurah, tiferet*] to the other *sefirot*, their children. With respect to this matter and in accord with the interpretation which I have provided here, our Sages have stated in the Midrash to Canticles: ‘“The King has brought me to his chambers’: These are the chambers of the Garden of Eden.”
 
 footnotes:
-⁴⁶ Mekom yenikatam
+⁴⁶ Mekom yenikatam: literally “the place from which they nurse.”
 
 
 
@@ -1096,12 +1096,12 @@ footnotes:
 **שחורה אני ונאוה.** דברי השכינה שירדה עם יעקב אבינו למצרים כדכתיב (בראשית מ"ו) אנכי ארד עמך מצרים והיתה בגלות עם ישראל כמו שאמרו חכמינו ז"ל במסכת מגילה גלו למצרים שכינה עמהם שנאמר (שמואל ב') הנגלה נגליתי לבית אביך בהיותם במצרים והיתה מתאוננת ומתרעמ' על היותה בגלות מתהלכת קודרת עם שאר הכחות הממונים על האומות ואמר שחורה אני וקודרת מן הגלות ואם אין (נ"ל גלות אני נאוה כיריעות שלמה שמו של הקב"ה) (הג"ה נ"ל שצ"ל שמו של הקב"ה כוונתו לעניות דעתי שהמלכות נאוה כעצם שהוא הקב"ה לזה מביא הפסוק ותחת רגליו כעצם השמים לטוהר וק"ל ועיין מזה בזוהר אחרי דף נ"ט ע"ב ועיין בשמות כ"ד על פסוק כעצם מה שפי' רש"י שם ע"כ הג"ה) ר"ל בעצם השמים לטוהר וכן הוא אומר (תהלים ק"ד) נוטה שמים כיריעה:
 
 
-These are the *shekhinah*’s words, who descended with our father Jacob to Egypt, as it is written: “I will descend with you to Egypt” [Gen. 46:4]. She participated in Israel’s exile, as our sages state: “When they were exiled to Egypt, the Presence was with them, as it states: ‘Was I not exiled with you with the house of your fathers when you were in Egypt?’ [I Sam. 2:27].”⁴⁷ She complains and thunders forth about her being in exile, traveling darkened with the angelic forces apportioned to the world’s nations. She says, **I am dark:** Swarthy from exile. If I am not lovely **like the pavilions of Solomon:** The name of the Holy One, blessed be He,⁴⁸. like the essence of the heavens in its purity. And so it says: “He stretches the heavens like a tent” [Ps. 104:2].⁴⁹ is “darkened” because of her involvement with the lower world.
+These are the *shekhinah*’s words, who descended with our father Jacob to Egypt, as it is written: “I will descend with you to Egypt” [Gen. 46:4]. She participated in Israel’s exile, as our sages state: “When they were exiled to Egypt, the Presence was with them, as it states: ‘Was I not exiled with you with the house of your fathers when you were in Egypt?’ [I Sam. 2:27].”⁴⁷ She complains and thunders forth about her being in exile, traveling darkened with the angelic forces apportioned to the world’s nations. She says, **I am dark:** Swarthy from exile. If I am not lovely **like the pavilions of Solomon:** The name of the Holy One, blessed be He,⁴⁸ like the essence of the heavens in its purity. And so it says: “He stretches the heavens like a tent” [Ps. 104:2].⁴⁹
 
 footnotes:
 ⁴⁷ In Tractate Megillah 29a.
-⁴⁸ “Solomon” here refers to God, specifically to tiferet
-⁴⁹ The rest of the sefirotic world is pure and lovely; only shekhinah
+⁴⁸ “Solomon” here refers to God, specifically to tiferet.
+⁴⁹ The rest of the sefirotic world is pure and lovely; only shekhinah is “darkened” because of her involvement with the lower world.
 
 
 
@@ -1126,10 +1126,10 @@ footnotes:
 **נחרו בי.** כי התקצפו בי והניעוני ממ"ה (מור"מ פירש שהוא ר"ת ממלך המלכים) כמו שאמרו חכמינו ז"ל אין האומה נופלת עד שתפול שרה תחילה שנאמר (ישעיה כ"ד) יפקוד ה' על צבא המרום במרום ועל מלכי אדמה באדמה ואומר (שם י"ד) איך נפלת משמים הלל בן שחר נגרעת לארץ חולש על גוים ואומר (שם ל"ד) כי רותה בשמים חרבי הנה על אדום תרד:
 
 
-**Quarreled with me:** They raged against me and banished me from my place, as our sages say: “No nation falls until his angelic prince is first cast down. As it says: ‘On that day, the Lord will punish the host of heaven in heaven and the kings of the earth on the earth’ [Isa. 24:21]; and: ‘How are you fallen from heaven, O Shining One, son of Dawn! How are you felled to earth, O vanquisher of nations!’ [Isa. 14:12]; and says further: ‘For My sword shall be seen in the sky; Lo, it shall come down upon Edom’ [Isa. 34:5].”⁵⁰ 2.
+**Quarreled with me:** They raged against me and banished me from my place, as our sages say: “No nation falls until his angelic prince is first cast down. As it says: ‘On that day, the Lord will punish the host of heaven in heaven and the kings of the earth on the earth’ [Isa. 24:21]; and: ‘How are you fallen from heaven, O Shining One, son of Dawn! How are you felled to earth, O vanquisher of nations!’ [Isa. 14:12]; and says further: ‘For My sword shall be seen in the sky; Lo, it shall come down upon Edom’ [Isa. 34:5].”⁵⁰
 
 footnotes:
-⁵⁰ Cf. Mekhilta Shirta
+⁵⁰ Cf. Mekhilta Shirta 2.
 
 
 ###### Ezra ben Solomon on Song of Songs 1:6:3
@@ -1165,10 +1165,10 @@ footnotes:
 **איכה תרעה.** קראה רעיה ההסתפקות מתענוג ההמשכה והתוספת וקראוהו רבותינו ז"ל אכילה כמו שאמר במדרש ואלה שמות רבה (שמות י"ד) ויחזו את האלהים שזנו עיניהם מן השכינה ר' יוחנן אמר אכילה ודאית שנ' (משלי ט"ז) באור פני מלך חיים ועיין בילקוט פרשת משפטים רמז שס"ב:
 
 
-**Where do you pasture your sheep?:** Pasturing refers to the satisfaction derived from the joy of emanation and its superabundance. Our sages designated this as “eating.” As they stated in *Midrash Shemot Rabbah: “*They saw God” [Exod. 24:11], their eyes drew their nourishment from the *shekhinah*. R. Yohanan states that this was true eating. As it says: “In the King’s countenance resides life” [Prov. 16:15].⁵¹ 20:10.
+**Where do you pasture your sheep?:** Pasturing refers to the satisfaction derived from the joy of emanation and its superabundance. Our sages designated this as “eating.” As they stated in *Midrash Shemot Rabbah: “*They saw God” [Exod. 24:11], their eyes drew their nourishment from the *shekhinah*. R. Yohanan states that this was true eating. As it says: “In the King’s countenance resides life” [Prov. 16:15].⁵¹
 
 footnotes:
-⁵¹ Compare Vayikra Rabbah
+⁵¹ Compare Vayikra Rabbah 20:10.
 
 
 ###### Ezra ben Solomon on Song of Songs 1:7:3
@@ -1260,11 +1260,11 @@ footnotes:
 **תורי זהב.** נעשה המשל שתנתן תורה שבכתב ושבעל פה על ידה שנמשלו שניהם לזהב ולכסף (תהלים קי"ט) טוב לי תורת פיך מאלפי זהב וכסף, ונמשלו כמו כן ליין וחלב ולדבש וחלב (ישעיה נ"א) ובלא מחיר יין וחלב ודבש וחלב תחת לשונך ר"ל שכולם הדמות והמראה. מים מרוח ואש ממים (בזוהר ויקהל קצ"ז ע"ב שורה ל"א) ולפי שהאדום קרוב לנו מקדים האדום והקב"ה מקדים הלבן שנא' (חגי ב') לי הכסף ולי הזהב. (הג"ה נ"ל דר"ל התורה שבכתב נגד מדה"ר ושבע"פ נגד מדת הדין לכך זהב ויין ודבש שהם אדומים הם נגד תורה שבע"פ וחלב וכסף הם לבנים נגד תורה שבכתב לזה בא במקשה כיון דמים מרוח ואש ממים א"כ המים היו קודמים לאש וא"כ המדה"ר קודם למדה"ד למה מקדים הכתוב זהב ויין ומתרץ לפי שהאדום וכו' ע"כ):
 
 
-**We will add wreaths of gold to your points**⁵³). The term is used as well to designate the vowel signs that are placed above and below the consonants of the Hebrew alphabet and look very much like points (*nekudot*). R. Ezra will construct an elaborate exegetic pun upon the multiple meanings of the term in which the studs (*nekudot*) of silver—the teachings of written Torah—will serve as the animating force of the wreaths of gold—oral Torah—just as the vowels (*nekudot*) transform inert consonants into pliable words and living discourse. **of silver.** The parable conveys that both written and oral Torah are conveyed by the *shekhinah*. The two are compared to gold and silver: “I prefer the teaching You proclaimed to thousands of gold and silver pieces” [Ps. 119:72]. Similarly, they are compared to wine and milk, and honey and milk, as in “All who are thirsty, come for water … buy … wine and milk without cost” [Isa. 55:1]. And “Sweetness drops from your lips O bride; honey and milk are under your tongue” [Song of Songs 4:11]. That is to say that they are all the image and appearance: water from wind and fire from water. Because redness is closer to us, the verse gives precedence to the red. But the Holy One gives precedence to the white, as it says: “Mine is silver and mine is gold” [Hag. 2:8].⁵⁴) to gold (*din*).
+**We will add wreaths of gold to your points**⁵³ **of silver.** The parable conveys that both written and oral Torah are conveyed by the *shekhinah*. The two are compared to gold and silver: “I prefer the teaching You proclaimed to thousands of gold and silver pieces” [Ps. 119:72]. Similarly, they are compared to wine and milk, and honey and milk, as in “All who are thirsty, come for water … buy … wine and milk without cost” [Isa. 55:1]. And “Sweetness drops from your lips O bride; honey and milk are under your tongue” [Song of Songs 4:11]. That is to say that they are all the image and appearance: water from wind and fire from water. Because redness is closer to us, the verse gives precedence to the red. But the Holy One gives precedence to the white, as it says: “Mine is silver and mine is gold” [Hag. 2:8].⁵⁴
 
 footnotes:
-⁵³ Points or studs (nekudot
-⁵⁴ “Wine,” “red,” and “gold” are symbols of the left side, while “white,” “milk,” and “silver” symbolize the right. Isa. 55:1, referring to human access, mentions wine before milk. The Haggai verse, referring to God, reverses the symbolic order: God prefers silver (ḥesed
+⁵³ Points or studs (nekudot). The term is used as well to designate the vowel signs that are placed above and below the consonants of the Hebrew alphabet and look very much like points (nekudot). R. Ezra will construct an elaborate exegetic pun upon the multiple meanings of the term in which the studs (nekudot) of silver—the teachings of written Torah—will serve as the animating force of the wreaths of gold—oral Torah—just as the vowels (nekudot) transform inert consonants into pliable words and living discourse.
+⁵⁴ “Wine,” “red,” and “gold” are symbols of the left side, while “white,” “milk,” and “silver” symbolize the right. Isa. 55:1, referring to human access, mentions wine before milk. The Haggai verse, referring to God, reverses the symbolic order: God prefers silver (ḥesed) to gold (din).
 
 
 ###### Ezra ben Solomon on Song of Songs 1:11:2
@@ -1275,21 +1275,21 @@ footnotes:
 **עם נקודות הכסף.** לפי שתורה שבע"פ נאצלת מן תורה שבכתב והוא המעמיד אותה כלומר התורה שבכתב מעמיד את התורה שבע"פ כמו הרוח מעמיד הגוף המשיל תורה שבכתב לנקודה שהנקודות באותיות כמו הרוח בגוף כמו שאמרו רבותינו ז"ל בגופא דא נשא ושתי התורות נתנו ע"י השכינה כמו שאמרו במדרש (תהלים ס"ח) אדני יתן אומר המבשרות צבא רב מכל זה מבואר שלא היה הקול פנימי נחלק ונשמע עד הסוף והיא הספירה העשירית. (הג"ה. ר"ל שלא נחלק הקול הפנימי אלא מן המ"ל ולהלאה לזה מביא הפסוק ונות בית תחלק שלל וכן הוא אומר (שם) ידודון ידודון ונות בית תחלק שלל, ומה שצריך אתה לדעת מה שאמרו בברכות כל הנהנה מסעודת חתן ואינו משמחו עובר בה' קולות שנאמר (ירמיה ל"ג) קול ששון וקול שמחה קול חתן וקול כלה קול אומר הודו את ה' וגו' ואם שמחו מה שכרו זוכה לתורה שנתנה בה' קולות שנאמר (שמות י"ט) ויהי ביום השלישי בהיות הבוקר ויהי קולות וכו' וקול שופר וכו' ויהי קול השופר וכו' ואלהים יעננו בקול, איני והכתיב וכל העם רואים את הקולות הנך קולות דמעיקרא נינהו ובזוהר (ואתחנן דף רס"א ע"א שורה י"ג) וכולא נפקא מהאי קול פנימאה דכולא בגין דביה תליא מילתא ע"ש ע"כ). הרי כי כאן אמרו ה' קולות ומצינו כי ז' קולות אמר דוד ע"ה במזמור הבו לה' בני אלים וחכמינו ז"ל אמרו היה הדבור יוצא ונחלק לז' קולות ובמכילתא בילקוט תהלים (רמז תש"ט) אמר אם שמוע תשמע לקול ה' אלהיך אלו עשרת הדברות שנתנו מפה לפה ביו"ד קולות הט אזניך ושמע דבר ה' כדי שיהיו דברי חכמים קיימים דע כי מה שהשיג משה רבינו עליו השלום וכל ישראל במעמד ההוא וראו עין בעין ה' קולות ולא עוד, וזהו שהכריחו לרבי חלבו וכל העם רואים את הקולות הנך קולות דמעיקרא והה' האלו הן כלל וביקש מרע"ה להשיג עוד ולא נענה והה' קולות אלו נכללים בהם זיי"ן קצוות מקום ע"כ. נ"ל שהם נשמה לת"ת ומ"ל. ואפשר דר"ל דז' הם ז"ס הבנין כי הג' נעלמים ועם השלשה הם עשר, ומהם ע' שמות הממונים על ע' אומות ועם הקול הפנימי המעמד הכל ע"א, והקול הפנימי ההוא נחלק בדברו אל ע' אומות (ע' בזהר תרומה דף קמ"ו ע"א) וכל אומה שמעה הדיבור וזהו קול גדול ולא יסף, ודימה הכל לפטיש שבחו אינו אלא דבר אחד ומפוצץ הסלע לכמה שברים, הרי שכלל הכל ה' קולות, פרטן זיי"ן זולתי הקול הפנימי שהוא כנגד אומה יחידה, ועליו נאמר קול גדול ולא יסף, והאומר עשרה אחז הכלל הגבוה הם העשר ספירות והכל יוצא לדרך אחד נתנו מרועה אחד:
 
 
-**To your points of silver:** Oral Torah is emanated from the written and it sustains her, just as the spirit upholds the body. Thus written Torah has been compared to points [*nekudot*], since the vowels [*nekudot*] function among the consonants like the spirit in the body, as our sages say.⁵⁵] humanity’s spirit within it” as meaning that the spirit has been tied or bound up within the body in order to animate. See Chavel (cited on page 10 of the editor’s note above), note 39 *ad locum*. Both Torahs, oral and written, were given through the *shekhinah* as they state in the Midrash to Psalms, “The Lord gives a command; the women who bring the news are a great host” [Ps. 68:12].⁵⁶ to the *shekhinah*. However, it only becomes audible, giving rise to the differentiated cosmos and producing prophetic discourse through the aegis of the *shekhinah*, the final rung in the chain of divine being. From here it is clear that the innermost voice was not differentiated and rendered audible until it reached the end of the chain of emanation, the tenth *sefirah*.
+**To your points of silver:** Oral Torah is emanated from the written and it sustains her, just as the spirit upholds the body. Thus written Torah has been compared to points [*nekudot*], since the vowels [*nekudot*] function among the consonants like the spirit in the body, as our sages say.⁵⁵ Both Torahs, oral and written, were given through the *shekhinah* as they state in the Midrash to Psalms, “The Lord gives a command; the women who bring the news are a great host” [Ps. 68:12].⁵⁶ From here it is clear that the innermost voice was not differentiated and rendered audible until it reached the end of the chain of emanation, the tenth *sefirah*.
 Of this Scripture says: “They dance about, dance about; the beautiful one of the house divides the spoils” [Ps. 86:13].
-Now you have to know that which is taught in the Tractate *Berakhot*⁵⁷ 6b.: “Whoever partakes of a wedding-feast and does not make the bridegroom rejoice transgresses five ‘voices,’ as Scripture says: ‘The voice of gladness, the voice of joy, the voice of bridegroom and the voice of bride, a voice saying “Praise to the Lord”’ [Jer. 33:11], and so forth. And if one does give joy to the bridegroom, what is his reward? He attains Torah, which was given with five ‘voices,’ as its says: ‘It was morning on the third day and there were thunderings⁵⁸, the same as “voice” in the Jeremiah passage. The thunderbolts are the “voice” of God as Torah is given. From the reading of the Jeremiah passage it appears that the five “voices” are the five lower *sefirot* from *tiferet* to *malkhut*, or from bridegroom to bride. … and the sound of the shofar …’ [Exod. 19:16]. ‘There was the sound of the shofar … and God responded in thunder’ [Exod. 19:19].” Is it true that there are five? Does it not also say: “And all the people saw the thunderbolts?” [Exod. 20:18].⁵⁹ Those had already occurred previously.
-Here they spoke of five voices. But we have also noted seven voices, those mentioned by King David in the Psalm [29]: “Render unto the Lord, O sons of gods!” Our sages have said that the divine Word was divided into seven voices.⁶⁰ 28, end.
+Now you have to know that which is taught in the Tractate *Berakhot*⁵⁷: “Whoever partakes of a wedding-feast and does not make the bridegroom rejoice transgresses five ‘voices,’ as Scripture says: ‘The voice of gladness, the voice of joy, the voice of bridegroom and the voice of bride, a voice saying “Praise to the Lord”’ [Jer. 33:11], and so forth. And if one does give joy to the bridegroom, what is his reward? He attains Torah, which was given with five ‘voices,’ as its says: ‘It was morning on the third day and there were thunderings⁵⁸ … and the sound of the shofar …’ [Exod. 19:16]. ‘There was the sound of the shofar … and God responded in thunder’ [Exod. 19:19].” Is it true that there are five? Does it not also say: “And all the people saw the thunderbolts?” [Exod. 20:18].⁵⁹ Those had already occurred previously.
+Here they spoke of five voices. But we have also noted seven voices, those mentioned by King David in the Psalm [29]: “Render unto the Lord, O sons of gods!” Our sages have said that the divine Word was divided into seven voices.⁶⁰
 In the *Mekhilta* [to Exod. 15:26] it says: “If you surely listen to the voice of the Lord your God.” These are the ten commandments, given from mouth to mouth by ten voices.
-Now you attune your ear and listen to my words, so that the words of the sages be fulfilled. That which Moses and all Israel attained on that occasion, when they saw eye to eye, was only five voices, no more. That is why they forced Rabbi Helbo to admit that “And all the people saw the thunderbolts” referred to previously heard voices. These five are the totality. Moses asked to attain more, but was not answered. These five voices contain all seven extensions of space.⁶¹. From them are derived the seventy divine names that are appointed over the seventy nations. Together with the innermost voice they comprise seventy-one. That innermost voice split [into seventy] as it addressed the seventy nations. Every nation heard the Word, and that is the “great voice that did not cease” [Deut. 5:19]. All this is compared to a hammer, whose power is one but which fragments the rock into multiple pieces. So the totality of all is five voices, their specification is seven, except for the innermost voice, parallel to the singular nation. Of this it says: “A great voice that did not cease.” But the one who refers to ten voices holds fast to the highest total, that of the ten *sefirot*. All these lead in the same direction, having been “given by a single shepherd” [Eccles. 12:11].
+Now you attune your ear and listen to my words, so that the words of the sages be fulfilled. That which Moses and all Israel attained on that occasion, when they saw eye to eye, was only five voices, no more. That is why they forced Rabbi Helbo to admit that “And all the people saw the thunderbolts” referred to previously heard voices. These five are the totality. Moses asked to attain more, but was not answered. These five voices contain all seven extensions of space.⁶¹ From them are derived the seventy divine names that are appointed over the seventy nations. Together with the innermost voice they comprise seventy-one. That innermost voice split [into seventy] as it addressed the seventy nations. Every nation heard the Word, and that is the “great voice that did not cease” [Deut. 5:19]. All this is compared to a hammer, whose power is one but which fragments the rock into multiple pieces. So the totality of all is five voices, their specification is seven, except for the innermost voice, parallel to the singular nation. Of this it says: “A great voice that did not cease.” But the one who refers to ten voices holds fast to the highest total, that of the ten *sefirot*. All these lead in the same direction, having been “given by a single shepherd” [Eccles. 12:11].
 
 footnotes:
-⁵⁵ See Ecclesiastes Rabbah 8:11, where R. Haninah interprets Zach. 12:1 “God created [yatzar
-⁵⁶ Concerning this verse, the Midrash states: “As for the Holy One, blessed be He, His name and might, when He declaims in enunciated speech, the sound is divided into seven voices.” Divine speech creates the cosmogenerative septet ranging from ḥesed
-⁵⁷ b. Berakhot
-⁵⁸ The term for “thunder” and “sound” throughout this passage is kol
+⁵⁵ See Ecclesiastes Rabbah 8:11, where R. Haninah interprets Zach. 12:1 “God created [yatzar] humanity’s spirit within it” as meaning that the spirit has been tied or bound up within the body in order to animate. See Chavel (cited on page 10 of the editor’s note above), note 39 ad locum.
+⁵⁶ Concerning this verse, the Midrash states: “As for the Holy One, blessed be He, His name and might, when He declaims in enunciated speech, the sound is divided into seven voices.” Divine speech creates the cosmogenerative septet ranging from ḥesed to the shekhinah. However, it only becomes audible, giving rise to the differentiated cosmos and producing prophetic discourse through the aegis of the shekhinah, the final rung in the chain of divine being.
+⁵⁷ b. Berakhot 6b.
+⁵⁸ The term for “thunder” and “sound” throughout this passage is kol, the same as “voice” in the Jeremiah passage. The thunderbolts are the “voice” of God as Torah is given. From the reading of the Jeremiah passage it appears that the five “voices” are the five lower sefirot from tiferet to malkhut, or from bridegroom to bride.
 ⁵⁹ This might mean there were six or seven, thus breaking the parallel of five (wedding shouts) to five (Torah-sounds). Sinai is frequently depicted in the Midrash as the marriage of God and Israel.
-⁶⁰ Shemot Rabbah
-⁶¹ North, east, south, west, up, down, and inward. These will be associated below with the seven lower sefirot
+⁶⁰ Shemot Rabbah 28, end.
+⁶¹ North, east, south, west, up, down, and inward. These will be associated below with the seven lower sefirot.
 
 
 
@@ -1317,12 +1317,12 @@ When the Glory resided upon its throne, this being the revelation at Sinai, the 
 **צרור המור.** דימה לצרור המור הצורות שהם בכבוד פנימים ונעלמים: **ולאשכול הכופר.** הגלוים והמפורסמים וכן נקרא נקרא הכבוד כמו כן צרור החיים על שם שהנשמות צרורות וקשורות שם וכן אמרו ז"ל במדרש שיר השירים תוכו רצוף אהבה אלו נפשות צדיקים שהם נתונות עמו במרום. ג' נכנסו זה לפנים מזה משה נגש אל הערפל (שם כ') פירש בתרגום לצית אמיטתא כלומר השיג כת"ב מכל אחד (הג"ה נ"ל דצ"ל כח"ב ע"כ) באספקלריא העם כן (נ"ל דצ"ל המאירה) א"כ לפנים ממנו צדק ומשפט שכן כתוב (תהלים פ"ט) צדק ומשפט מכון כסאך, (הג"ה מור"ם דשם צ"ז כתיב ענן וערפל סביביו צדק ומשפט מכון כסאו אלמא צדק ומשפט לפנים מן הערפל ובפרק אין דורשין איתא דחשך ענן וערפל מקיפים אותו שנאמר (שם י"ח) ישית חשך סתרו ע"כ) לפני' ממנו נשמות הצדיקים שנאמר (איוב י"ב) אשר בידו נפש כל חי (נ"ל מדקאמר בידו משמע שהוא לפנים מהכסא) ואומר (שמואל א' כ"ה) והיתה נפש אדוני צרורה בצרור החיים (הג"ה נ"ל מדקאמר בצרור החיים במקום שבא חיים לכל אפילו לכסא וכן אמר לעיל שהכבוד עצמו נקרא צרור א"כ הוא לפנים ממנו ע"כ):
 
 
-**A bag of myrrh:** The forms existing occulted within the Glory are likened to a bag of myrrh. **A spray of henna blooms:** The forms which are revealed and rendered accessible. The Glory is similarly called the bundle of life, because souls are bound and connected there. Thus they say in the Midrash to Canticles⁶²: “‘Within it was decked with love’—these are the souls of the righteous which are present with God on high.” Three penetrated [the divine realms], each deeper than the other. “Moses approached the deep darkness” [Exod. 20:9]. The Targum⁶³. interprets this as: “towards the dense cloud.” That is, he perceived divine Will, Wisdom and Understanding, but not through the Speculum. Thus Righteousness and Justice are further inward,⁶⁴ and *yesod*. See *R. Azriel: Perush ha-Aggadot*, ed. Tishby (Jerusalem: Mekize Nirdamim, 1945), index of symbols. as it is written: “Righteousness and justice are the base of Your throne” [Ps. 89:16]. Further beyond are the souls of the righteous, as it says: “In his hands is the soul of every living thing” [Job 12:10] and “May the soul of my lord be bound up in the bond of life” [I Sam. 25:29].⁶⁵
+**A bag of myrrh:** The forms existing occulted within the Glory are likened to a bag of myrrh. **A spray of henna blooms:** The forms which are revealed and rendered accessible. The Glory is similarly called the bundle of life, because souls are bound and connected there. Thus they say in the Midrash to Canticles⁶²: “‘Within it was decked with love’—these are the souls of the righteous which are present with God on high.” Three penetrated [the divine realms], each deeper than the other. “Moses approached the deep darkness” [Exod. 20:9]. The Targum⁶³ interprets this as: “towards the dense cloud.” That is, he perceived divine Will, Wisdom and Understanding, but not through the Speculum. Thus Righteousness and Justice are further inward,⁶⁴ as it is written: “Righteousness and justice are the base of Your throne” [Ps. 89:16]. Further beyond are the souls of the righteous, as it says: “In his hands is the soul of every living thing” [Job 12:10] and “May the soul of my lord be bound up in the bond of life” [I Sam. 25:29].⁶⁵
 
 footnotes:
 ⁶² Midrash Shir ha-Shirim Zuta 3:10.
-⁶³ Targum Onkelos ad locum
-⁶⁴ Probably malkhut
+⁶³ Targum Onkelos ad locum.
+⁶⁴ Probably malkhut and yesod. See R. Azriel: Perush ha-Aggadot, ed. Tishby (Jerusalem: Mekize Nirdamim, 1945), index of symbols.
 ⁶⁵ The “hand” is higher than the “throne.”
 
 
@@ -1390,10 +1390,10 @@ footnotes:
 **רהיטנו ברותים.** ככה הבריחים. (נ"ל דר"ל דהבריחים היו ג"כ ממין ארזים כי בגמרא דר"ה (דף כ"ג) מונה ג"כ ברושים ומפרש עליו ברתה וא"כ ברותים ג"כ ממין ארזים) על שהם רצים במרוצה מן הקצה אל הקצה. (נ"ל שר"ל למה נקראים הבריחים בלשון רהיטים ע"ז אמר לפי שהם רצים ורהיט הוא לשון ריצה בלשון הגמרא) וכל זה משל לענין החיבור והקירוב עת דודים:
 
 
-**Cypresses the rafters:** So too were the tabernacle poles which ran from one extremity [of the sanctuary] to the other.⁶⁷, the divine construct holding them all together. All this is a parable referring to union and intimate closeness: the time of love.
+**Cypresses the rafters:** So too were the tabernacle poles which ran from one extremity [of the sanctuary] to the other.⁶⁷ All this is a parable referring to union and intimate closeness: the time of love.
 
 footnotes:
-⁶⁷ The poles and rafters of the tabernacle are depicted as the lines that flow between the various sefirot
+⁶⁷ The poles and rafters of the tabernacle are depicted as the lines that flow between the various sefirot, the divine construct holding them all together.
 
 
 
@@ -1488,12 +1488,12 @@ The Glory is likened to an apple which possesses multiple colors: green, red, an
 **ודגלו עלי אהבה** שסידר ד' רגלים ומחנה שכינה באמצע כמו שסיבב כסאו בד' מחנות של המלאכים מיכאל בימינו שהוא מלאך החסר והרחמים כנגד ראובן שהיה רגלו בדרום שפתח ברחמים ובהצלה תחילה שנאמר (בראשית ל"ו) וישמע ראובן ויצילהו מידם, אוריאל משמאל שהוא מלאך הממונה על הדין והנקמה כנגד דן שהיה דגלו בצפון שעשה פסל מיכה וקיבל עגל ירבעם, (הג"ה ובזוהר במדבר (דף קי"ח ע"ב) דגבריאל משמאל ולפניו אוריאל וכל הענין שם רק בקצת נ"א ושם דף קנ"ד ע"ב ע"ש), גבריאל מלפניו כנגד מלכות בית יהודה שהיה רגלו במזרח כדכתיב כי יהודה גבר באחיו, רפאל מאחוריו כנגד אפרים שהיה במערב הצריך לרפואה בחטאת ירבעם וכל הסדר הזה ד' רוחות העולם מזרח משם האור יוצא לעולם ומערב אוצרות שלג ואוצרות ברד וקור וחום יוצאים לעולם דרום טללי ברכה וגשמי ברכה יוצאים לעולם צפון משם חושך יוצא לעולם וזהו סדר הבנין ביום פניה למזרח למשול על פקודת היום אבל בלילה פניה למערב להתפלל והוא היפך למה שאמרנו (הג"ה נ"ל פירושם כיון שפניה למזרח הוא הסדר הנ"ל אבל בלילה שפניה למערב הסדר מהופך וזה היפוך למה שאמרנו) וכשם שהרגלים עשויים דוגמת העה"ב והעה"ז כפי מה שבארנו והמשכן כמו כן נעשה על דרך העולם העליון בנין קדש הקדשים ששם השכינה שורה בין שני הכרובים כנגד עולם התיכון שהמשרתים שם אשר משטרם בארץ היה אוה למועד אשר שם השלחן והמנורה ומזבח הזהב אשר הם כלים פנימיים רוחניים, מזבח הזהב לא לעולה ולא לזבח כי אם לקטורת הסמים שהוא דבר דק ורוחני וכנגדו המנורה והאור בששה קנים היוצאים מקשה מן הקנה האמצעי ומפני ששת בקנים (הגה"ת מור"ם ופני ששת הקנים) מאירים אל עבר פניו, וכנגד העולם התחתון מזבח העולה המושם בחיבור (גיר' מור"ם בחצר) אהל מועד להקריב עליו כל הקרבנות כולם וכן באדם ג' עולמות עולם הדיבור הוא הראש ועולם החיות מ' הטבור ולמעלה ועולם הטבע מן הטבור ולמטה אשר הוא בית המכשלים (ואפשר שצ"ל המאכלים) המרובים.
 
 
-**And his banner of love was over me:** He arrayed the four tribal banners and the *shekhinah*’s camp in the middle, just as He surrounded His throne with the four camps of angels. Michael stands to His right, for he is the angel of love and compassion, corresponding to Reuben, whose banner is situated in the south, who began his career with an act of compassion and rescue, as it says: “Reuben heard and saved him from their hands” [Gen. 37:21]. Uriel is positioned on the left, for he is appointed over justice and vengeance. He corresponds to the tribe of Dan, who produced Micah’s statue and received Jeroboam’s calf.⁷⁰, or the left side, with the demonic is strongly enunciated here. Gabriel stands before Him, corresponding to the kingdom of the house of Judah, whose banner was situated in the east. As it says: “For Judah triumphed over his brothers” [I Chron. 5:2]. Raphael is behind him, corresponding to Ephraim situated in the west, fulfilling the need for healing caused by the sin of Jeroboam.
+**And his banner of love was over me:** He arrayed the four tribal banners and the *shekhinah*’s camp in the middle, just as He surrounded His throne with the four camps of angels. Michael stands to His right, for he is the angel of love and compassion, corresponding to Reuben, whose banner is situated in the south, who began his career with an act of compassion and rescue, as it says: “Reuben heard and saved him from their hands” [Gen. 37:21]. Uriel is positioned on the left, for he is appointed over justice and vengeance. He corresponds to the tribe of Dan, who produced Micah’s statue and received Jeroboam’s calf.⁷⁰ Gabriel stands before Him, corresponding to the kingdom of the house of Judah, whose banner was situated in the east. As it says: “For Judah triumphed over his brothers” [I Chron. 5:2]. Raphael is behind him, corresponding to Ephraim situated in the west, fulfilling the need for healing caused by the sin of Jeroboam.
 This order corresponds to the world’s four directions: the east, whence light enters the world; the west, in which lie the treasuries of snow and hail and whence come coldness and warmth; the south, whence dews and rains of blessing come; and the north, from which darkness enters the world. Thus is the structure ordered: by day it faces to the east, ruling over command of the day. But at night it faces west to pray; that is opposed to what we have said.⁷¹ Just as the tribal banners are arrayed to symbolize the world to come and this world as we have explained, so too has the tabernacle been constructed according to the order of the upper world, the building of the holy of holies, where the *shekhinah* rests between the two cherubim. Corresponding to the intermediate angelic world, in which serve those angels whose authority is over the earth, is the tent of meeting, in which are situated the showbread table, the candelabrum and the golden altar, these being inner and spiritual vessels. The golden altar was not designated for wholly burnt offerings or sacrifices, but rather for the incense, which was a matter subtle and spiritual. Facing it was the candelabrum and the light from its six branches issuing as hammered work from its central branch, radiating light at the front of the lamp stand. Corresponding to the terrestrial world is the sacrificial altar, situated in the tabernacle court, upon which all of the sacrifices might be offered.
 Similarly, three worlds exist within a human being: the world of speech corresponding to the head; that of the life-force from the navel and above; and the natural world from the navel and below, in which are situated multitudinous obstacles.
 
 footnotes:
-⁷⁰ The association of din
+⁷⁰ The association of din, or the left side, with the demonic is strongly enunciated here.
 ⁷¹ Perhaps implying that darkness should come from the west (opposite to the east) rather than from the north.
 
 
@@ -1643,12 +1643,12 @@ footnotes:
 **קומי לך.** להעתיק במקדש וללכת לפני מחנה ישראל וכן הראיני את מראיך הכל משל על זה כמו שאמרו ז"ל (דברים ל') ושב ה' אלהיך את שבותך והשיב לא נאמר אלא ושב מלמד שהשכינה שבה עמהם מן הגלות וזהו (ירמיה ל"א) שיתי לבך למסילה דרך הלכת הלכתי כתיב (מיכה ד) ושכנת בשדה שכנתי כתיב:
 
 
-**Arise, my darling:** To move from her place and go before the congregation of Israel. And such is the meaning of “Let me see your face” [Cant. 2:14]. These verses are a parable concerning this, as our sages said: “‘The Lord God has returned with you from captivity and taken you back in love’ [Deut. 30:3]. The verse does not state ‘God will restore you from captivity’ but rather ‘God has returned.’“⁷⁵ 29a. This teaches that the *shekhinah* returned with Israel from exile. And so too: “I set my heart by the highway, the road by which you traveled” [Jer. 31:21]. The received text⁷⁶ is “the road by which I traveled.” So too where Micah [4:10] is read as “So now you must leave the city and dwell in the country,” the received text is “I will dwell in the country.”⁷⁷’s participation in Israel’s exile.
+**Arise, my darling:** To move from her place and go before the congregation of Israel. And such is the meaning of “Let me see your face” [Cant. 2:14]. These verses are a parable concerning this, as our sages said: “‘The Lord God has returned with you from captivity and taken you back in love’ [Deut. 30:3]. The verse does not state ‘God will restore you from captivity’ but rather ‘God has returned.’“⁷⁵ This teaches that the *shekhinah* returned with Israel from exile. And so too: “I set my heart by the highway, the road by which you traveled” [Jer. 31:21]. The received text⁷⁶ is “the road by which I traveled.” So too where Micah [4:10] is read as “So now you must leave the city and dwell in the country,” the received text is “I will dwell in the country.”⁷⁷
 
 footnotes:
-⁷⁵ b. Megillah
+⁷⁵ b. Megillah 29a.
 ⁷⁶ The Masoretic text as written, without the note for proper reading preserved in the margin.
-⁷⁷ All these readings hint at shekhinah
+⁷⁷ All these readings hint at shekhinah’s participation in Israel’s exile.
 
 
 
@@ -1690,10 +1690,10 @@ footnotes:
 **יונתי בחגוי הסלע.** שהיא עד הנה יושבת עם ישראל בגלות כמ"ש חז"ל בפ' ערבי פסחים (תהלי' קי"ג) מושיבי עקרת הבית אם הבנים שמחה אמרה כנס"י לפני הקב"ה עשאוני בני בחולדה שדרה בעקרי הבתים:
 
 
-**O my dove, in the cranny of the rocks:** Until now the *shekhinah* has dwelt with Israel in exile, as our sages said: “‘He sets the childless woman among her household as a happy mother of children’ [Ps. 113:9]. The community of Israel said before the Holy One, blessed be He: ‘My children have made me to dwell, like a weasel, in ruined houses.’”⁷⁸ 118b.
+**O my dove, in the cranny of the rocks:** Until now the *shekhinah* has dwelt with Israel in exile, as our sages said: “‘He sets the childless woman among her household as a happy mother of children’ [Ps. 113:9]. The community of Israel said before the Holy One, blessed be He: ‘My children have made me to dwell, like a weasel, in ruined houses.’”⁷⁸
 
 footnotes:
-⁷⁸ b. Pesahim
+⁷⁸ b. Pesahim 118b.
 
 
 
@@ -1718,14 +1718,14 @@ footnotes:
 **מחבלים כרמים.** המשל על האומות שהיו משתכרין בביאת ישראל לארץ ובבנין בית המקדש כמו שאמרו רבותינו ז"ל ביבמות ונברכו בך כל משפחות האדמה אפילו משפחות הדרים באדמה אינן מתברכות אלא בזכות ישראל ובזמן שהיו ישראל על אדמתן היה המזבח מכפר עליהן כמו שאמרו רז"ל בסוכה אמר אביי ע' פרים כנגד ע' אומות פר יחידי למה כנגד אומה יחידי' משל למלך שאמר עשו לי סעודה באחרונה אמר לאוהבו עשה לי סעודה קטנה כדי שאהנה ממך, אמר רבי יוחנן אוי להם לאומות שאבדו ואינם יודעין מה אבדו בזמן שהיה ביהמ"ק קיים היה מזבח מכפר עליהן האידנא מאן מכפר עלייהו, וכל זה מבואר בהתפרנס הקו האמצעי מתפרנסין הענפין כמו המשכת החיות והשקאה הנמשכת מן המוח לחוט השדרה ומשם מתפשט לגידים אילך ואילך:
 
 
-**That ruin the vineyards:** The parable refers to the nations that profited through Israel’s arrival in the land and the construction of the Temple, as our Sages said: ‘“All of the earth’s families shall be blessed through you’ [Gen. 12:3]—even the foreign families in the land are blessed only on account of Israel.”⁷⁹ 63a.
-When Israel dwelled in their land, the Temple altar atoned for them [the nations]. Thus our sages said: “Abbaye said: ‘The seventy bullocks offered during the holiday corresponded to the world’s seventy nations.’ What was the purpose of the single bullock? It corresponded to that singular nation. A parable concerning a king who said: ‘Prepare a banquet for me.’ At the end, he said to his favorite: ‘Make me a small meal so that I might take pleasure with you.’ R. Yohanan said: ‘Woe to the world’s nations! For they have suffered a loss yet do not realize what they have lost! For throughout the existence of the Temple, the altar atoned for them. Now, who can atone for them?!’”⁸⁰ 55b.
-All of the above is readily explainable. When the central column is nourished, so are all of its branches.⁸¹ and thence to the right and left branches. This is comparable to the [manifestation] of vitality from the brain to the spine, whence it passes throughout all of the sinews.
+**That ruin the vineyards:** The parable refers to the nations that profited through Israel’s arrival in the land and the construction of the Temple, as our Sages said: ‘“All of the earth’s families shall be blessed through you’ [Gen. 12:3]—even the foreign families in the land are blessed only on account of Israel.”⁷⁹
+When Israel dwelled in their land, the Temple altar atoned for them [the nations]. Thus our sages said: “Abbaye said: ‘The seventy bullocks offered during the holiday corresponded to the world’s seventy nations.’ What was the purpose of the single bullock? It corresponded to that singular nation. A parable concerning a king who said: ‘Prepare a banquet for me.’ At the end, he said to his favorite: ‘Make me a small meal so that I might take pleasure with you.’ R. Yohanan said: ‘Woe to the world’s nations! For they have suffered a loss yet do not realize what they have lost! For throughout the existence of the Temple, the altar atoned for them. Now, who can atone for them?!’”⁸⁰
+All of the above is readily explainable. When the central column is nourished, so are all of its branches.⁸¹ This is comparable to the [manifestation] of vitality from the brain to the spine, whence it passes throughout all of the sinews.
 
 footnotes:
-⁷⁹ b. Yebamot
-⁸⁰ b. Sukkah
-⁸¹ The energy flows through the central column of the sefirot
+⁷⁹ b. Yebamot 63a.
+⁸⁰ b. Sukkah 55b.
+⁸¹ The energy flows through the central column of the sefirot and thence to the right and left branches.
 
 
 ###### Ezra ben Solomon on Song of Songs 2:15:3
@@ -1915,10 +1915,10 @@ footnotes:
 **ל בית אמי.** זה ירושלים צדק ילין בה:
 
 
-**To my mother’s house:** This is Jerusalem, “within which Righteousness resides” [Isa. 1:21].⁸³] symbolizes the *shekhinah*.
+**To my mother’s house:** This is Jerusalem, “within which Righteousness resides” [Isa. 1:21].⁸³
 
 footnotes:
-⁸³ Righteousness [tzedek
+⁸³ Righteousness [tzedek] symbolizes the shekhinah.
 
 
 ###### Ezra ben Solomon on Song of Songs 3:4:4
@@ -1957,10 +1957,10 @@ footnotes:
 **מי זאת.** הנשקפה כמו שחר דומה השכינה ההולכת לפני מחנה ישראל לתמרת עשן שהוא מתמר ועולה ואמר עשן לפי שהוא מאש כדכתיב (שמות יט) והר סיני עשן כולו מפני אשר ירד עליו ה' באש ויעל עשנו כעשן הכבשן. ועיקר קבלתה היא מצד שמאל שהוא חשך וחשך הוא באש היסודי שנאמר עליו (דברים יח) ואת האש הגדולה הזאת לא אראה עוד ולא אמות ואומר (דברים ה) ויהי בשמעכם את הקול מתוך החשך:
 
 
-**Who is she who comes up from the desert like columns of smoke:** When journeying before the Israelite camp, the *shekhinah* seemed like a column of smoke, rising upwards and ascending. The verse states “smoke” for she is derived from fire, as it is written: “Now Mount Sinai was all in smoke, for the Lord had come down upon it in fire, the smoke rose like the smoke of a kiln” [Exod. 19:18]. The *shekhinah* receives her emanative energy primarily from the left side, from darkness.⁸⁴, the force of divine judgment. Darkness is elemental fire, as it says concerning it: “Let me not see this great fire anymore, lest I die” [Deut. 18:16]. And it says: “When you heard the voice from amidst the darkness” [Deut. 5:19].
+**Who is she who comes up from the desert like columns of smoke:** When journeying before the Israelite camp, the *shekhinah* seemed like a column of smoke, rising upwards and ascending. The verse states “smoke” for she is derived from fire, as it is written: “Now Mount Sinai was all in smoke, for the Lord had come down upon it in fire, the smoke rose like the smoke of a kiln” [Exod. 19:18]. The *shekhinah* receives her emanative energy primarily from the left side, from darkness.⁸⁴ Darkness is elemental fire, as it says concerning it: “Let me not see this great fire anymore, lest I die” [Deut. 18:16]. And it says: “When you heard the voice from amidst the darkness” [Deut. 5:19].
 
 footnotes:
-⁸⁴ “Darkness” and “fire” here refer to din
+⁸⁴ “Darkness” and “fire” here refer to din, the force of divine judgment.
 
 
 ###### Ezra ben Solomon on Song of Songs 3:6:2
@@ -1971,10 +1971,10 @@ footnotes:
 **מקטרת מור ולבונה.** אמר מקטרת היא נפעלת מקבלת אצילות מזולתה: **מור ולבונה.** (בזוהר שמות דף כ' ע"ב) שני דברים זה היפך זה במראה זה אדום וזה לכן עמוד והתבונן פלאות המשל הזה. ר"ל על שני כרובים הם אבות העולם שהיא נתונה ביניהם ומקבלת משניהם:
 
 
-**Perfumed with clouds of myrrh and frankincense:** The verse states “perfumed” for she is energized through her reception of emanative energy from the other *sefirot*. Myrrh and frankincense are visual polarities, myrrh being red, frankincense white.⁸⁵ white=*ḥesed* or divine love. Attend and carefully contemplate the wonders of this parabolic image. It refers to the two cherubim, the world’s fathers. She is situated and receives emanation from both of them.
+**Perfumed with clouds of myrrh and frankincense:** The verse states “perfumed” for she is energized through her reception of emanative energy from the other *sefirot*. Myrrh and frankincense are visual polarities, myrrh being red, frankincense white.⁸⁵ Attend and carefully contemplate the wonders of this parabolic image. It refers to the two cherubim, the world’s fathers. She is situated and receives emanation from both of them.
 
 footnotes:
-⁸⁵ Red=din;
+⁸⁵ Red=din; white=ḥesed or divine love.
 
 
 ###### Ezra ben Solomon on Song of Songs 3:6:3
@@ -2010,10 +2010,10 @@ Now for the answer to the question: **This is Solomon’s couch:** Of the name o
 **ששים גבורים סביב לה.** אמר ששים נגד ששה קצוות ובכל אחר מן הקצה עשרה ולפי שהקצה השביעי התיכון הוא רוחני ומעמד הכל ומשם מתפרנס הכל לא חשבו וכמו שאנו עתידים לבאר. ואמר גבורים לפי שמקבלים ממדת הגבורה. ושאל עוד על מה הם ממונים על הדין:
 
 
-**Encircled by sixty warriors:** The verse designates sixty corresponding to the six directions.⁸⁶ from *ḥesed* to *yesod*. The ten *sefirot* are reflected in each of them. Since the seventh is an intermediate boundary, a spiritual entity upholding them all, and from it all things derive nurturance, it is not included in the sum, as we will explain further on. The verse designates them as warriors as they receive their being from the side of divine justice. And it enquires further over what they are appointed—over justice.
+**Encircled by sixty warriors:** The verse designates sixty corresponding to the six directions.⁸⁶ The ten *sefirot* are reflected in each of them. Since the seventh is an intermediate boundary, a spiritual entity upholding them all, and from it all things derive nurturance, it is not included in the sum, as we will explain further on. The verse designates them as warriors as they receive their being from the side of divine justice. And it enquires further over what they are appointed—over justice.
 
 footnotes:
-⁸⁶ The six sefirot
+⁸⁶ The six sefirot from ḥesed to yesod.
 
 
 
@@ -2038,10 +2038,10 @@ All of this constitutes the context of the parable, as we explained earlier in t
 **מפחד בלילות.** אמר חכמה. (הג"ה נ"ל שצ"ל מחכמה כלומר מה שקבלת מחכמה כמו שכתבנו לעי' מור ולבונה. ומקשה כיון שממונים על הדין למה מקבלים גם מן החכמה שהיא שורש החסדים לז"א כו' ע"כ). מפחד בלילות מפחד של גיהנם שדומה ללילה וזה באמת כי משם מקבלת (הג"ה נלע"ד פירושו מאחר שהממונים הללו עושים הדין כדי להציל ישראל מן הגיהנם א"כ הדין הזה הוא רחמים ג"כ לכך מקבלת ג"כ מן החכמה הלבונה הנ"ל ואפשר שיש עוד סמך להנ"ל במקרא הזה במה שאמר מלומדי מלחמה ודרשו חז"ל במלחמה של תורה שהיא גובלת חכמה מפחד בלילות להציל מן הגיהנם כנ"ל וק"ל ע"ע). ומתחיל לסדר הבניין:
 
 
-**Because of terror by night:** The Sages said: “from the terror of hell which is likened to night.”⁸⁷. This is said in truth for it is from night (divine Justice) that the *shekhinah* receives her emanation. The text begins to set forth the hierarchy of emanation.
+**Because of terror by night:** The Sages said: “from the terror of hell which is likened to night.”⁸⁷ This is said in truth for it is from night (divine Justice) that the *shekhinah* receives her emanation. The text begins to set forth the hierarchy of emanation.
 
 footnotes:
-⁸⁷ Midrash Yalkut Shim ‘oni ad locum
+⁸⁷ Midrash Yalkut Shim ‘oni ad locum.
 
 
 
@@ -2056,11 +2056,11 @@ footnotes:
 
 
 **Behold King Solomon made for himself a palanquin.** From the outpouring of Wisdom and its luminescence, He radiated light, and from it drew forth emanation. Concerning this it states in Genesis Rabbah [3:4]: “Whence was the light created? The Holy One, blessed be He, enwrapped Himself as in a robe, and radiated His luster from one end of the world to the other.” The robe designates the invocation of the emanation of wisdom which encompasses the totality of all things. The act of enwrapping conveys that He received radiance from that emanational outflow and literally sparked forth light. This is furthermore the opinion of Rabbi Eliezer the Great who said:
-Whence were the heavens created? He took from the light of His garment; He wrapped Himself as in a robe. The light extended outwards, as it says: “wrapped in a robe of light, You spread the heavens like a tent cloth” [Ps. 104:2]. Whence was the earth created? God took hold of some of the snow underlying the Throne of Glory and cast it downwards. As it says: “He commands the snow: ‘Fall to the ground!’” [Job 37:6].⁸⁸, “fall to the ground,” means literally “become ground.”
+Whence were the heavens created? He took from the light of His garment; He wrapped Himself as in a robe. The light extended outwards, as it says: “wrapped in a robe of light, You spread the heavens like a tent cloth” [Ps. 104:2]. Whence was the earth created? God took hold of some of the snow underlying the Throne of Glory and cast it downwards. As it says: “He commands the snow: ‘Fall to the ground!’” [Job 37:6].⁸⁸
 This accords with the opinion of Plato, who argued that it was vain to believe that the Creator created something from nothing, but rather there was a preexistent matter. This is not the same as clay in the potter’s hands or the smith’s iron, who shape from them whatsoever they desire, so that the Creator, be He praised, shaped heaven and earth from primordial matter, but sometime might create something else of it. That God does not create something from nothing should not be considered a diminution of His power, just as there is no diminution in His inability to create logically impossible entities, such as a square whose diagonal is equal to its side or the simultaneous conjunction of two opposites. Just as in these cases, there is no diminution in His capacity, so too there is no denigration if He does not emanate something from nothing, but rather uses a primal element. For this too is included in the general category of impossibility. Solomon too spoke of this, revealing lucid wisdom and sound reasoning, through the aegis of the holy spirit of prophecy.
 
 footnotes:
-⁸⁸ Pirkei deRabbi Eliezer, 3. Havei aretz
+⁸⁸ Pirkei deRabbi Eliezer, 3. Havei aretz, “fall to the ground,” means literally “become ground.”
 
 
 ###### Ezra ben Solomon on Song of Songs 3:9:4
@@ -2138,10 +2138,10 @@ footnotes:
 **ירושלי'** (נ"ל דצ"ל **מבנות ירושלי'**) או הקו האמצעי (נ"ל דצ"ל זה קו האמצעי) (נ"ל כמו שירושלים באמצע העולם) וזה הטעם אשר אמר הנביא (מלאכי ב') לאשר הושיבו נשים נכריות ולא אחד עשה ושאר רוח לו ומה האחר מבקש זרע אלהים
 
 
-**By the maidens of Jerusalem:** The Central Column. This is the meaning of “a man’s wife,” concerning which the prophet said (of those men who brought home foreign wives): “Has not one done this out of excess of spirit? What does one seek but godly seed?” [Mal. 2:15].⁹² is wife to the Central Column, source of godly seed; so too should Israel, husbands and wives, bear godly seed.
+**By the maidens of Jerusalem:** The Central Column. This is the meaning of “a man’s wife,” concerning which the prophet said (of those men who brought home foreign wives): “Has not one done this out of excess of spirit? What does one seek but godly seed?” [Mal. 2:15].⁹²
 
 footnotes:
-⁹² The obscure passage seems to mean that shekhinah
+⁹² The obscure passage seems to mean that shekhinah is wife to the Central Column, source of godly seed; so too should Israel, husbands and wives, bear godly seed.
 
 
 
@@ -2166,12 +2166,12 @@ footnotes:
 **בעטרה שעטרה לו אמו.** שכל הבנין ידבק ומתיחד ומתעלה עד אין סוף ואין שם סילוק רוח הקודש. והעטרה היא האצילות ברכה ותוספת מרוח אלהים חיי' הנקרא" אם במדרש משלי על מאמר ישמח אביך ואמך אמר ר"ע אפילו הקב"ה שמח בו והחכמה שמח בו שנאמר (משלי ך"ג) ישמח אביך זה הקב"ה ואמך זו החכמה (נ"ל ר"ל זה הבינה) דכתיב כי אם לבינה תקרא ולכך הברכה והקדושה והיחוד הנמשכים מאפיסת (נ"ל מאסיפת) המחשבה נקראים עטרת וכתר וכמו שאמרו רז"ל במדרש תהלים מלאך הממונה על התפלה ממתין עד שהתפללו כנסייה אחרונה של ישראל ועושה אותם עטרה לראשו של הקב"ה שנאמר (משלי יו"ד) ברכות לראש צדיק חי העולמים ולכן תקנו בברכות של קריאת שמע קדושה וברכה וסמוך להם ק"ש יחוד ותקנו לאומרם שלשתם בקדושה רבה כי שלשתן נכנסו תחת גדר היחוד חכמה ותבונה ודעת זה הבנין שהוא ז"ס. (הג"ה נ"ל דר"ל שהז' ספירות נכללו בהן ע"כ). ולפי שיו"ד ספירות נכללו בשלשה שהם חכמה ותבונה ודעת לכך הם ג' קדושות ליחד שלשתן ובכללן נכלל הכל. וכן מצינו בפרקי דר"א ביו"ד מאמרות נברא העולם ובג' נכללו שנאמר (שם) ה' בחכמה יסד ארץ כונן שמים בתבונה בדעתו תהומות נבקעו ושחקים ירעפו טל:
 
 
-**The crown with which his mother crowned him on his wedding day:** The entire sefirotic edifice coheres and is unified and ascends towards infinity, nor does it suffer a departure of the holy spirit. The crown stands for the emanation of blessing and superabundance from the spirit of the living God designated as the mother in the Midrash to Proverbs,⁹³ in the Rabbis’ exegesis of “May your father and mother rejoice” [Prov. 23:25]. Rabbi Akiba states: “Even the Holy One, blessed be He, rejoiced in him, as Wisdom rejoiced in him. As it says: ‘Let your father rejoice’: this is the Holy One, blessed be He. ‘And your mother’: this is that wise woman of whom it is written: ‘You shall call understanding a mother’ [Prov. 2:3].” Consequently, blessing, sanctification and unification which draw energy from the negation of thought are designated as the diadem and crown. Our sages say in the Midrash to Psalms [19:2]: “The angel assigned to Israel’s prayers waits until her final congregation has prayed and weaves them into a crown for the Holy One. As it says: ‘Blessings alight upon the head of the righteous, the life of all worlds’ [Prov. 10:6].” For this reason, the sages ordained the Sanctus and blessing within the blessings attached to the recitation of the *shema*, and placed the unification of *shema* in close proximity to them. And they ordained that all three⁹⁴], blessing [*barukh*], and *shema‘*. should be recited in the great Sanctus of the Additional Prayer. For these three enter under the rubric of the unity of divine Wisdom, Understanding and Knowledge, the emanational edifice containing the seven (lower) *sefirot*. Because all of the ten *sefirot* are included within the (upper) three: Wisdom, Knowledge, and Understanding, the three recitations of the Sanctus⁹⁵ of the daily morning service. exist to unify them. Within their totality, all things are included. So we have found in the Chapters of Rabbi Eliezer:⁹⁶ “The world was created with ten statements but these were included in three. As it says: ‘God established the earth in wisdom, founded the heavens in understanding, through His knowledge the depths were split and the heavens shower dew’ [Prov. 3:19].”
+**The crown with which his mother crowned him on his wedding day:** The entire sefirotic edifice coheres and is unified and ascends towards infinity, nor does it suffer a departure of the holy spirit. The crown stands for the emanation of blessing and superabundance from the spirit of the living God designated as the mother in the Midrash to Proverbs,⁹³ in the Rabbis’ exegesis of “May your father and mother rejoice” [Prov. 23:25]. Rabbi Akiba states: “Even the Holy One, blessed be He, rejoiced in him, as Wisdom rejoiced in him. As it says: ‘Let your father rejoice’: this is the Holy One, blessed be He. ‘And your mother’: this is that wise woman of whom it is written: ‘You shall call understanding a mother’ [Prov. 2:3].” Consequently, blessing, sanctification and unification which draw energy from the negation of thought are designated as the diadem and crown. Our sages say in the Midrash to Psalms [19:2]: “The angel assigned to Israel’s prayers waits until her final congregation has prayed and weaves them into a crown for the Holy One. As it says: ‘Blessings alight upon the head of the righteous, the life of all worlds’ [Prov. 10:6].” For this reason, the sages ordained the Sanctus and blessing within the blessings attached to the recitation of the *shema*, and placed the unification of *shema* in close proximity to them. And they ordained that all three⁹⁴ should be recited in the great Sanctus of the Additional Prayer. For these three enter under the rubric of the unity of divine Wisdom, Understanding and Knowledge, the emanational edifice containing the seven (lower) *sefirot*. Because all of the ten *sefirot* are included within the (upper) three: Wisdom, Knowledge, and Understanding, the three recitations of the Sanctus⁹⁵ exist to unify them. Within their totality, all things are included. So we have found in the Chapters of Rabbi Eliezer:⁹⁶ “The world was created with ten statements but these were included in three. As it says: ‘God established the earth in wisdom, founded the heavens in understanding, through His knowledge the depths were split and the heavens shower dew’ [Prov. 3:19].”
 
 footnotes:
 ⁹³ Midrash Mishle, ed. B. Wissocsky, p. 57.
-⁹⁴ Sanctification [kadosh
-⁹⁵ This could refer either to the threefold repetition of “Holy” or to the three kedushot
+⁹⁴ Sanctification [kadosh], blessing [barukh], and shema‘.
+⁹⁵ This could refer either to the threefold repetition of “Holy” or to the three kedushot of the daily morning service.
 ⁹⁶ Chapter 3, end.
 
 
@@ -2250,10 +2250,10 @@ These are the words of the Glory when he dwelt with His mighty Presence in the H
 **אתי מלבנון כלה.** אמר הכבוד אתי הייתה בתוך ההויות העמוקות והנסתרות בחכמה:
 
 
-**From Lebanon my bride with me:** The Glory says (to the *shekhinah*): “You were with me among the profound essences,⁹⁷, i.e., the uppermost *sefirot*. hidden within primordial Wisdom.”
+**From Lebanon my bride with me:** The Glory says (to the *shekhinah*): “You were with me among the profound essences,⁹⁷ hidden within primordial Wisdom.”
 
 footnotes:
-⁹⁷ Ha-havayot ha-‘amukot
+⁹⁷ Ha-havayot ha-‘amukot, i.e., the uppermost sefirot.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:8:2
@@ -2264,10 +2264,10 @@ footnotes:
 **אתי מלבנון תבואי.** עמי באת ונאצלת ממקום נ"ל דצ"ל למקום אחר (הג"ה נ"ל פירושו על שמסיים הפסוק תשורי מראש אמנה כלומר שהיתה בהר אמנון לפניה' ועיין פרש"י ומשם הסתכלה על ישראל ועל הכבוד שהיה בתוך ישראל וזה שמסיים ע"כ) המשל על הליכות השכינה לפני מחנה ישראל לתור להם מנוחה כדכתיב (במדבר יו"ד) וארון ברית ה' נוסע דרך שלשת ימים לתור להם מנוחה:
 
 
-**From Lebanon come with me:** You came forth and were emanated with me from a single place.⁹⁸’s origin is one with that of the Glory, in the most hidden sefirotic realms. The parable refers to the journeying of the *shekhinah* before the Israelite camp to seek out resting places, as it is written: “The Ark of the Covenant traveled in front of them on that three days’ journey to seek out a resting place for them” [Num. 10:33].
+**From Lebanon come with me:** You came forth and were emanated with me from a single place.⁹⁸ The parable refers to the journeying of the *shekhinah* before the Israelite camp to seek out resting places, as it is written: “The Ark of the Covenant traveled in front of them on that three days’ journey to seek out a resting place for them” [Num. 10:33].
 
 footnotes:
-⁹⁸ Following ms. mi-makom eḥad. Shekhinah
+⁹⁸ Following ms. mi-makom eḥad. Shekhinah’s origin is one with that of the Glory, in the most hidden sefirotic realms.
 
 
 
@@ -2281,10 +2281,10 @@ footnotes:
 **לבבתני אחותי כלה.** הסירות לבי מרוב תשקך דבר והיפוכו כמו ודשנו את המזב' כי החשק והרצון והתאחדותם וקרבתם לפי שלימות ההוד ומעלתה (הג"ה נלע"ד פירושו לפי שאמר הכתוב לבבתני משמע שאומר שהיא אהבתו ובאמת החשק והרצון תלוי בו לפי שלימות ההוד כי הוא בהוד לכך מפרש הסירות את לבי ולזה אמר כי הוא דבר והיפוכו כמו ודשנו את המזבח שאינו מדשן רק מסיר הדשן שעל גבי המזבח וק"ל ע"כ):
 
 
-**You have ravished my heart — my bride:** Your extraordinary attractiveness has stopped my heart. This [ravishing of the heart] is the thing and its opposite, similar to “they shall ash the altar” [Num. 4:13].⁹⁹ the ashes. For desire and inclination and their union are drawn to her lofty beauty.
+**You have ravished my heart — my bride:** Your extraordinary attractiveness has stopped my heart. This [ravishing of the heart] is the thing and its opposite, similar to “they shall ash the altar” [Num. 4:13].⁹⁹ For desire and inclination and their union are drawn to her lofty beauty.
 
 footnotes:
-⁹⁹ Ravishing excites and stops the heart at once. “Ashing” the altar means removing
+⁹⁹ Ravishing excites and stops the heart at once. “Ashing” the altar means removing the ashes.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:9:2
@@ -2342,10 +2342,10 @@ He said: **How sweet is your love** emanating forth from the wine of Torah, that
 **וריח שמניך.** המשיל על אור החכמה המתרבה היורד על פי מדותיה הנמשך ממקום שכל הבשמים כלולים שם:
 
 
-**Your ointments more fragrant:** The allusion is to the expanding light of Wisdom, descending via its attributes, drawn out of that place encompassing all spices.¹⁰⁰, the source of all the *sefirot*.
+**Your ointments more fragrant:** The allusion is to the expanding light of Wisdom, descending via its attributes, drawn out of that place encompassing all spices.¹⁰⁰
 
 footnotes:
-¹⁰⁰ The light of Wisdom is the flow of sefirotic energy, coming from supernal ḥokhmah
+¹⁰⁰ The light of Wisdom is the flow of sefirotic energy, coming from supernal ḥokhmah, the source of all the sefirot.
 
 
 
@@ -2381,14 +2381,14 @@ footnotes:
 לקיים מה שנאמר והלכת בדרכיו נצטוו ישראל בעטיפת הטלית שיש בו ל"ב חוטין ונאמר בו וראיתם אותו וזכרתם את כל מצות ה' (מכאן עד סוף כל מניין המצות אין ענין לפי' זה רק הוא דרש בפני עצמו) ולפי (נ"ל דצ"ל ודע) שהחכמה כלולה ומעוטרת ומוכתרת מתרי"ג אבנים יקרות לפי שבה ל"ב נתיבות כל נתיב ונתיב נחלק לשנים טוב ורע. מצות עשה ומצות לא תעשה הנרמזים בעשרת הדברות בזכור ושמור. הרי הם ס"ד נתיבות וכל אחד ואחר כלול מעשר הרי תר"מ הוצא מהם כ"ז אותיות התורה הרי תרי"ג לכך נאמר בציצית וראיתם אותו וזכרתם את כל מצות ה' ואמרו רז"ל במס' שבועות שקולה מצות ציצית כנגד כל המצות.
 
 
-In order to fulfill the verse “You shall walk in His ways” [Deut. 28:9], Israel were commanded to wrap themselves in the *tallit*,¹⁰¹ which possesses thirty-two fringes. Concerning the *tallit* it is written: “You shall gaze upon them and remember all of God’s commandments” [Num. 15:39]. Now Wisdom encompasses, is endiademed and crowned¹⁰². with six hundred and thirteen precious gems. For each of the thirty-two paths within is divisible into two portions: good and evil, the positive and negative commandments. This division finds allusion in the ten divine statements (revealed directly at Sinai) in the words “remember” and “keep” the Sabbath day.¹⁰³ and *malkhut*. Thus there are sixty-four paths. And as each and every one contains the ten [*sefirot*], their sum is six hundred and forty. If one deletes the twenty-seven letters of the Torah,¹⁰⁴ the final sum is six hundred and thirteen. Thus concerning the fringes, Scripture states: “You shall gaze upon them and remember all of God’s commandments” [Num. 15:39]. Therefore our sages said in the tractate *Shavuot*: “The precept of fringes equals all of the commandments.”¹⁰⁵ 25b.
+In order to fulfill the verse “You shall walk in His ways” [Deut. 28:9], Israel were commanded to wrap themselves in the *tallit*,¹⁰¹ which possesses thirty-two fringes. Concerning the *tallit* it is written: “You shall gaze upon them and remember all of God’s commandments” [Num. 15:39]. Now Wisdom encompasses, is endiademed and crowned¹⁰² with six hundred and thirteen precious gems. For each of the thirty-two paths within is divisible into two portions: good and evil, the positive and negative commandments. This division finds allusion in the ten divine statements (revealed directly at Sinai) in the words “remember” and “keep” the Sabbath day.¹⁰³ Thus there are sixty-four paths. And as each and every one contains the ten [*sefirot*], their sum is six hundred and forty. If one deletes the twenty-seven letters of the Torah,¹⁰⁴ the final sum is six hundred and thirteen. Thus concerning the fringes, Scripture states: “You shall gaze upon them and remember all of God’s commandments” [Num. 15:39]. Therefore our sages said in the tractate *Shavuot*: “The precept of fringes equals all of the commandments.”¹⁰⁵
 
 footnotes:
 ¹⁰¹ Prayer shawl, a rectangular garment bearing fringes at its four corners.
-¹⁰² Me-‘uteret u-mukhteret
-¹⁰³ The two versions of the decalogue (Exod. 20 and Deut. 5) differ in the wording of the Sabbath command. Exodus says “Remember the Sabbath Day” and Deuteronomy says “keep.” These are taken to refer to positive and prohibitive aspects of Sabbath observance, and then generalized to refer to positive and negative commandments altogether. For kabbalists they also refer to the two sefirot yesod
+¹⁰² Me-‘uteret u-mukhteret.
+¹⁰³ The two versions of the decalogue (Exod. 20 and Deut. 5) differ in the wording of the Sabbath command. Exodus says “Remember the Sabbath Day” and Deuteronomy says “keep.” These are taken to refer to positive and prohibitive aspects of Sabbath observance, and then generalized to refer to positive and negative commandments altogether. For kabbalists they also refer to the two sefirot yesod and malkhut.
 ¹⁰⁴ Twenty-two plus the five final forms.
-¹⁰⁵ b. Nedarim
+¹⁰⁵ b. Nedarim 25b.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:4
@@ -2399,12 +2399,12 @@ footnotes:
 ויש עלינו לחפשן ולדקדק אחריהן אחת לאחת למצא להם רמז בעשרת הדברות כמו שאנו רואים חכמי ישראל בכל מה שהיו מוצאים מדרך ארץ שאינו בכלל המצות שהיו מחפשים לו רמז בתורה כמו שאמרו בתענית האי ינוקא דאשכחי' ר' יוחנן דגריס בפסוק (משלי י"ט) אולת אדם תסלף דרכו ועל ה' יזעף לבו אמר מי איכא בכתובים מידי דלא רמיזה באורייתא ומרמז רמז בתורה (בראשית מ"ב) ויצא לבם ויחרדו איש אל אחיו לאמר מה זאת עשה אלהים לנו. על אחת כמה וכמה שיש לנו לומר בעיקרי תורה ומצות כי בקול ההוא שנאמר עליו קול גדול ולא יסף אין ספק כי בו נרמזות תרי"ג מצות.
 
 
-It is incumbent upon us to engage in a detailed enquiry concerning all of the commandments, to find an allusion pointing to them in the ten divine statements revealed at Sinai. This is comparable to the manner in which the sages of Israel sought an allusion in the Torah for every aspect of fundamental ethics and courtesy which was not included within its commandments. Thus our sages¹⁰⁶ 9a. stated that R. Yohanan encountered a child who was reciting: “A man’s folly subverts his way and his heart rages against the Lord” [Prov. 19:3]. He said: “Does Scripture¹⁰⁷ contain anything which is not already intimated in the Torah? An allusion to this indeed appears in the Torah. Their hearts sank; and, trembling, they turned to one another, saying, ‘What is this that God has done to us?’ [Gen. 42:28]. How much the more so should we say concerning the fundamentals of the Torah and its precepts that there is no doubt that the six hundred and thirteen commandments find their allusion in that divine voice described as ‘a great voice, which went on no more’ [Deut.5:19].”¹⁰⁸ can be understood as “and He added nothing [further].”
+It is incumbent upon us to engage in a detailed enquiry concerning all of the commandments, to find an allusion pointing to them in the ten divine statements revealed at Sinai. This is comparable to the manner in which the sages of Israel sought an allusion in the Torah for every aspect of fundamental ethics and courtesy which was not included within its commandments. Thus our sages¹⁰⁶ stated that R. Yohanan encountered a child who was reciting: “A man’s folly subverts his way and his heart rages against the Lord” [Prov. 19:3]. He said: “Does Scripture¹⁰⁷ contain anything which is not already intimated in the Torah? An allusion to this indeed appears in the Torah. Their hearts sank; and, trembling, they turned to one another, saying, ‘What is this that God has done to us?’ [Gen. 42:28]. How much the more so should we say concerning the fundamentals of the Torah and its precepts that there is no doubt that the six hundred and thirteen commandments find their allusion in that divine voice described as ‘a great voice, which went on no more’ [Deut.5:19].”¹⁰⁸
 
 footnotes:
-¹⁰⁶ In b. Ta‘anit
+¹⁰⁶ In b. Ta‘anit 9a.
 ¹⁰⁷ The prophetic and hagiographic sections of the Bible.
-¹⁰⁸ And thus everything must be included within it. Alternatively the concluding phrase ve-lo’ yasaf
+¹⁰⁸ And thus everything must be included within it. Alternatively the concluding phrase ve-lo’ yasaf can be understood as “and He added nothing [further].”
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:5
@@ -2426,10 +2426,10 @@ We should interpret each and every commandment in accord with our path, determin
 יש לך לדעת כי כל המצות תלוים בשני עקרים מצות עשה ומצות לא תעשה. ומצות עשה היא נולדה ממדת זכור ומצות לא תעשה ממדת שמור. וזכור ושמור ידוע בביאור כנגד ב' מדות ממדותיו של הקב"ה. ולכך העושה מצות אדונו ומקיים אותה זה נולד ממדת האהבה שהיא המעלה הגדולה והמדה המעולה והיא כנגד מצות עשה. והחדל מעשות דבר מיראת אדוניו הוא הנולד ממדת היראה שהיא למטה ממדת האהבה כמו שמצות לא תעשה למטה ממדריגת מצות עשה. שאינו דומה המקיים והעושה בגופו מצות אדוניו כמי שנשמר מעשות רע מיראת אדוניו ואמרו חז"ל בד"א במצות לא תעשה ר"ל שלוקין אותו ארבעים אבל במצות עשה כגון שאומרים לו עשה סוכ' ואינו עושה עשה לולב ואינו נוטל מכין אותו עד שתצא נפשו.
 
 
-You should realize that all of the precepts depend upon two fundamental principles: the positive and negative commandments. The positive commandments are born of the quality of remembrance [*zakhor*]; the negative commandments of the quality of observance [*shamor*]. It is also well known that remembrance and observance correspond to two of the attributes of the Holy One, blessed be He. Consequently, an individual who performs the command of his master and fulfills it, does so as a consequence of the quality of love. This constitutes the highest degree [of service] and the most excellent virtue, and corresponds to the category of positive commandments. An individual who desists from performing a deed out of fear of his master, does so as a consequence of the quality of awe. This stands on a lower rung than the quality of love, just as negative commandments occupy a gradation lower than the positive. For the person who fulfills the command of his master with his body and his possessions is not to be likened to one who is scrupulous about desisting from evil out of fear of him. Thus our Sages say: “Concerning what situation were these matters related? Concerning negative commandments. That is to say that the transgressor is smitten with forty lashes. However, with respect to positive commandments, such as the case when they instruct him to construct a Sukkah but he does not build it, or take a palm frond but he does not do so, they smite him until his soul departs his body.”¹⁰⁹ 86a. The two examples given refer to the commandments of the *Sukkot* festival, but could be any positive commandments of the Torah.
+You should realize that all of the precepts depend upon two fundamental principles: the positive and negative commandments. The positive commandments are born of the quality of remembrance [*zakhor*]; the negative commandments of the quality of observance [*shamor*]. It is also well known that remembrance and observance correspond to two of the attributes of the Holy One, blessed be He. Consequently, an individual who performs the command of his master and fulfills it, does so as a consequence of the quality of love. This constitutes the highest degree [of service] and the most excellent virtue, and corresponds to the category of positive commandments. An individual who desists from performing a deed out of fear of his master, does so as a consequence of the quality of awe. This stands on a lower rung than the quality of love, just as negative commandments occupy a gradation lower than the positive. For the person who fulfills the command of his master with his body and his possessions is not to be likened to one who is scrupulous about desisting from evil out of fear of him. Thus our Sages say: “Concerning what situation were these matters related? Concerning negative commandments. That is to say that the transgressor is smitten with forty lashes. However, with respect to positive commandments, such as the case when they instruct him to construct a Sukkah but he does not build it, or take a palm frond but he does not do so, they smite him until his soul departs his body.”¹⁰⁹
 
 footnotes:
-¹⁰⁹ b. Ketubot
+¹⁰⁹ b. Ketubot 86a. The two examples given refer to the commandments of the Sukkot festival, but could be any positive commandments of the Torah.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:7
@@ -2465,10 +2465,10 @@ footnotes:
 ולפי ששתי מדות האלה הם יצ"ט ויצר הרע שהם כנגד עשה ולא תעשה הם מוטבעות באדם. ונתנה התורה והמצות במצות עשה ולא תעשה ולהרגיל האדם ולהדריך אותו במדות טובות ולהיות יצר הרע נמשך אחר יצר הטוב ולהיות בטל כנגדו. וע"ז אמרו חכמינו ז"ל ואהבת את ה' אלהיך בכל לבבך בשני יצריך יצר טוב ויצר הרע. ולכוונה הזאת היו המצות והעבודות ותפלות ותענית כדי להכניע היצר הרע שיהא טפל ליצרו הטוב. ושיהי' הגוף אשר יסודו עפר וטבעו רע ויורד למטה נמשך אחר כח הנשמה אשר יסודה חיים. וטבעה כולה טוב ועולה למעלה. הסכת ושמע נפלאות דברי ויהא תמיד נוכח עיניך כי נעים כי תשמרם בבטנך:
 
 
-Since these two qualities, the inclination to the good and the inclination to evil, which correspond to the positive and negative commandments, are impressed upon human nature, the Torah was given with positive and negative commandments to direct an individual and habituate him towards positive qualities. The inclination towards evil would be drawn after the good and annihilated within it. Concerning this our sages said: “‘You shall love the Lord your God with all your heart’ [Deut. 6:5]—with your two inclinations, towards good and evil.”¹¹¹ 54a. This is the purpose of the commandments, the acts of worship, prayers, and fasting. They serve to subjugate the evil inclination so that it might be rendered subordinate to the impulse towards good. Thus the body, whose foundation is dust and nature evil and which descends below, will be drawn after the faculty of the soul, whose foundation is life, whose nature is wholly for the good and ascends upwards. Give careful heed and listen to my wondrous words, let them always be present before your eyes, for they are pleasant and should be stored inside you.
+Since these two qualities, the inclination to the good and the inclination to evil, which correspond to the positive and negative commandments, are impressed upon human nature, the Torah was given with positive and negative commandments to direct an individual and habituate him towards positive qualities. The inclination towards evil would be drawn after the good and annihilated within it. Concerning this our sages said: “‘You shall love the Lord your God with all your heart’ [Deut. 6:5]—with your two inclinations, towards good and evil.”¹¹¹ This is the purpose of the commandments, the acts of worship, prayers, and fasting. They serve to subjugate the evil inclination so that it might be rendered subordinate to the impulse towards good. Thus the body, whose foundation is dust and nature evil and which descends below, will be drawn after the faculty of the soul, whose foundation is life, whose nature is wholly for the good and ascends upwards. Give careful heed and listen to my wondrous words, let them always be present before your eyes, for they are pleasant and should be stored inside you.
 
 footnotes:
-¹¹¹ b. Berakhot
+¹¹¹ b. Berakhot 54a.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:10
@@ -2490,12 +2490,12 @@ footnotes:
 אלו הם תרי"ג מצות בין מ"ע ובין מל"ת הנרמזים בעשרת דברים זכור ושמור וע"ז אמרו רז"ל זכור ושמור בדבור אחד נאמרו מה שאין הפה יכול לדבר ואין האוזן יכול לשמוע ר"ל להשמיע קול א' שני דברות זה היפך זה עשה ול"ת זה א"א לבו"ד לאומרו ולשומעו. וביאר מצות עשה רמ"ח להדריך אברי האדם שהם רמ"ח בדרך הישר והטוב לטהרו ולקדשו וללבנו ולברכו ולהדמות ליוצרו. ומל"ת להרים קו האדם שהם שס"ה בדרך הישר והטוב ולמונעו מדרך הרע והמדה המגונה ובזה יהיה הגוף והנשמה בדרך א' ובהסכמה א'.
 
 
-These¹¹² are the six hundred and thirteen commandments, positive and negative, derived from the ten commandments as “Remember” and “Observe.” Of this our rabbis said: “‘Remember’ and ‘Observe’ were proclaimed in a single utterance, something no mouth could speak nor any ear hear.”¹¹³ 27a. No one voice could simultaneously speak two things, opposite to one another, positive and negative; such is beyond the capacity of the human mouth or ear. He explained the two hundred forty-eight positive commandments guiding the human limbs,¹¹⁴ 23b). which number two hundred forty-eight, in a goodly and upright path, thus purifying, cleansing, and sanctifying the person that he might resemble his Maker. The remaining three hundred sixty-five commandments guide the sinews, which are of that number, in a goodly and upright way, keeping the person from evil paths and ugly qualities. Thus body and soul will be on a single path in harmony with one another.
+These¹¹² are the six hundred and thirteen commandments, positive and negative, derived from the ten commandments as “Remember” and “Observe.” Of this our rabbis said: “‘Remember’ and ‘Observe’ were proclaimed in a single utterance, something no mouth could speak nor any ear hear.”¹¹³ No one voice could simultaneously speak two things, opposite to one another, positive and negative; such is beyond the capacity of the human mouth or ear. He explained the two hundred forty-eight positive commandments guiding the human limbs,¹¹⁴ which number two hundred forty-eight, in a goodly and upright path, thus purifying, cleansing, and sanctifying the person that he might resemble his Maker. The remaining three hundred sixty-five commandments guide the sinews, which are of that number, in a goodly and upright way, keeping the person from evil paths and ugly qualities. Thus body and soul will be on a single path in harmony with one another.
 
 footnotes:
 ¹¹² The following, down to the resumption of the commentary with 4:12, is found on p. 548 of Chavel’s Hebrew edition.
-¹¹³ b. Rosh Hashanah
-¹¹⁴ Also said to number 248, according to a Talmudic source (Makkot
+¹¹³ b. Rosh Hashanah 27a.
+¹¹⁴ Also said to number 248, according to a Talmudic source (Makkot 23b).
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:12
@@ -2506,14 +2506,14 @@ footnotes:
 וממה שאתה צריך לדעת כי התורה ברורה כולה אמורה מפי הגבורה ואין בה אות ונקודה אחת שלא לצורך. כי כולה בנין אלהים חצובה בשמו של הקב"ה. ואין חילוק בין ותמנע היתה פילגש לאליפז ואלוף מגדיאל ואלוף עירם ובין עשרת הדברות ופרשת שמע ישראל וכו' והמחסר אות אחת הרי הוא כאלו חיסר שם מלא ועולם מלא. ולכך היתה הצורך לסיפור האותיות ולספר התיבות וחסרות ויתרות וכתיב ולא קריין וקריין ולא כתיב וסתום ופתוח ואותיות גדולות וקטנות. זה יהיה בלבך נטוע וחקוק בקרבך. והשמר על נפשך אין לאמר כי עזרא הסופר הוסיף בה מלבו בהעתקתו כמו והכנעני אז בארץ הנה ערשו ערש ברזל כי זו הוא כפירה גמורה. וע"ז אחז"ל בפ' חלק כי דבר ה' בזה זה האומר אין תורה משמים. וכל האומר כל התורה מן השמים חוץ מפסוק א' זה שלא נאמר מפי הגבורה אלא משה מפי עצמו אמרו זה הוא (במדבר ט"ו) כי דבר ה' בזה.
 
 
-You should know that the Torah is entirely clear, spoken by the divine dynamis,¹¹⁵, the God of power. containing not a single letter or vowel point that is not needed. All of it is a divine structure, hewn out in the name¹¹⁶ rather than *bi-shemo*. of the blessed Holy One. There is no difference between “Timna was the concubine of Eliphaz” [Gen. 36:12] or “the chieftain of Magdiel, the chieftan of Eram” [Gen. 36:43] and the ten commandments or “Hear O Israel” [Deut. 6:4]. Whoever deletes a single letter is like one who deletes God’s whole name and a whole world. Therefore it was necessary that the letters and words be counted, that *plene* and *lene*¹¹⁷ spellings be recorded, forms written but not pronounced, as well as forms pronounced but not written, open and closed beginnings of sections [i.e., paragraph divisions], larger and smaller letters. Let this be implanted in your heart and inscribed within you. Take care for your soul and lend no ear to [those who] say that Ezra the Scribe added things of his own accord as he copied it, such as “The Canaanites were then in the land” [Gen. 13:6] or “Behold his bed, a bed of iron” [Deut. 3:11].¹¹⁸ This is total heresy, that of which the rabbis spoke in the chapter called “A Portion,” on the verse “For he has despised the word of the Lord” [Num. 15:31]: “This refers to one who says ‘Torah is not from heaven.’ Even one who says that all of Torah is from heaven except for a single verse that Moses spoke on his own: such a person ‘despises the word of the Lord.’”¹¹⁹ 99a.
+You should know that the Torah is entirely clear, spoken by the divine dynamis,¹¹⁵ containing not a single letter or vowel point that is not needed. All of it is a divine structure, hewn out in the name¹¹⁶ of the blessed Holy One. There is no difference between “Timna was the concubine of Eliphaz” [Gen. 36:12] or “the chieftain of Magdiel, the chieftan of Eram” [Gen. 36:43] and the ten commandments or “Hear O Israel” [Deut. 6:4]. Whoever deletes a single letter is like one who deletes God’s whole name and a whole world. Therefore it was necessary that the letters and words be counted, that *plene* and *lene*¹¹⁷ spellings be recorded, forms written but not pronounced, as well as forms pronounced but not written, open and closed beginnings of sections [i.e., paragraph divisions], larger and smaller letters. Let this be implanted in your heart and inscribed within you. Take care for your soul and lend no ear to [those who] say that Ezra the Scribe added things of his own accord as he copied it, such as “The Canaanites were then in the land” [Gen. 13:6] or “Behold his bed, a bed of iron” [Deut. 3:11].¹¹⁸ This is total heresy, that of which the rabbis spoke in the chapter called “A Portion,” on the verse “For he has despised the word of the Lord” [Num. 15:31]: “This refers to one who says ‘Torah is not from heaven.’ Even one who says that all of Torah is from heaven except for a single verse that Moses spoke on his own: such a person ‘despises the word of the Lord.’”¹¹⁹
 
 footnotes:
-¹¹⁵ Or: from the mouth of gevurah
-¹¹⁶ Perhaps should read: “hewn out of”; mi-shemo
+¹¹⁵ Or: from the mouth of gevurah, the God of power.
+¹¹⁶ Perhaps should read: “hewn out of”; mi-shemo rather than bi-shemo.
 ¹¹⁷ “Full” and “lacking,” two ways of spelling Hebrew words.
 ¹¹⁸ These passages seem to indicate a later narrative voice, as was already noted by several medieval authors. See commentary of Abraham Ibn Ezra to Deut. 1:2.
-¹¹⁹ b. Sanhedrin
+¹¹⁹ b. Sanhedrin 99a.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:11:13
@@ -2524,10 +2524,10 @@ footnotes:
 לפי שהמצות הם הם גוף הטהרה והקדושה והעוסק מתטהר ומתקדש. אמר וריח שלמותיך כריח לבנון כי הריח ההוא קיום שני העולמות (נ"ל חיי העולם הזה) וחיי הנשמות:
 
 
-Because the commandments are the very body of purity and holiness, and the one concerned with them becomes purified and holy, Scripture said **the fragrance of your garments is like that of Lebanon,**¹²⁰, “cleansing.” for that fragrance is the life of both worlds.
+Because the commandments are the very body of purity and holiness, and the one concerned with them becomes purified and holy, Scripture said **the fragrance of your garments is like that of Lebanon,**¹²⁰ for that fragrance is the life of both worlds.
 
 footnotes:
-¹²⁰ Deriving “Lebanon” from libbun
+¹²⁰ Deriving “Lebanon” from libbun, “cleansing.”
 
 
 
@@ -2541,19 +2541,19 @@ footnotes:
 **גן נעול אחותי כלה** השכינה נמשלה לגן לפי שאדם נוטע וגודר אותו ומכניס לתוכו מים להשקותו ומוציאים מיני דשאים וצמחים נאים. כן גדר השכינה הם הכרובים הצמחים הם ע' אומות. האילנות הם המלאכים. וכל זה מסתפק מן המעין היוצא מעדן החכמה אשר שם פורחים הנשמות בשמחה. ונמשך ואינו פוסק לא ביום ולא בלילה. ובשבילו העולם מתקיים כמו שאחז"ל ביומא בשביל צדיק אחד נברא העולם ומתקים שנאמר וצדיק יסוד עולם וע"ז אמרו רז"ל בב"ר עץ חיים מהלך ת"ק שנה וכל מימי בראשית מתפלגין מתחתיו. אמר רב יהודא לא סוף דבר גופו אלא קורתו מהלך ת"ק שנה הוא הנהר היוצא מעדן להשקות את הגן ומשם התחלת העולם (נלמהר"ם העולמות). הנפרדים כדכתיב ומשם יפרד והיה לארבעה ראשי'. אמר לשון הוה ועומד בכל זמן. הוא שנא' עליו (תהלים מ"ו) נהר פלגיו ישמחו עיר אלהי' קדוש משכני עליון. הוא שאמר עליו (תהלי' ק"ד) המשלח מעינים בנחלים בין הרים יהלכון ישקו כל חיתו שדי. הוא שנאמר עליו מעין גנים באר מים חיים ונוזלים מן לבנון. ואחז"ל מעין גנים זה יעקב שהוא מעין לגן. באר מים חיים זה יצחק. ונוזלים זה אברהם. והכל מסתפק מן לבנון מן החכמה. התבונן פליאות המשל הזה ותדע ותשכיל מה שכתבו חז"ל. איך שדבריהם הם בתכלית התמימות והשלימו'. וכן יאות לחכמים שכמותם אשר כל דבריהם אמורים ברוח הקודש ברמז להעיר לב המשכילים המקיבלים. לא לפתאים הכסילים והמבהילים. החושבים דבריהם למשלות שועלים. וכן אמר בסנהדרין חזי הוית עד די כורסוון רמיו אחד לו ואחד לדוד דברי ר"ע א"ל ר"י הגלילי עקיבא עד מתי אתה עושה שכינה חול א' לדין וא' לצדקה א"ל ראב"ע מה לך אצל האגדה כלך מדברותיך ולך אצל נגעים ואהלות אלא אחד לכסא ואחד לשרפרף כסא לישב עליו ושרפרף להדום רגליו. ודאי החכמים האלה אינם חולקים זע"ז בעיקר הדבר אין (נ"ל אכן) יש מחלוקת ביניהם בענין הנאות לגלות בו הסוד מקימי יארע (נ"ל אפשר שהוא ממדה"ר וממה"ד). זה במחלוקת דברי רז"ל בדברים אלו:
 
 
-**A garden locked is my own, my bride:** The *shekhinah* is compared to a garden, since a person plants and fences it, bringing in water to irrigate it and producing all manner of lovely herbiage and plants. The *shekhinah*’s fence is the cherubim, the plants are the seventy nations, the trees are the angels. All these are supplied by that spring which proceeds from Wisdom’s paradise, within which souls flower in joy. It flows forth without ceasing either day or night; on its account the world is sustained. As our sages said in tractate Yoma:¹²¹ 38b. “On account of the righteous one is the world created and sustained,” as it says: “The righteous one is the world’s foundation” [Prov. 10:25].¹²² or “the righteous” is *yesod*, the source of sefirotic energy as it flows into the *shekhinah*. Our sages also said concerning this: “The circumference of the tree of life is a journey of five hundred years and all of the waters of creation are divided forth from it.” Rabbi Yehudah said: “It is not the circumference of its bough, but its trunk that constitutes a journey of five hundred years.”¹²³
+**A garden locked is my own, my bride:** The *shekhinah* is compared to a garden, since a person plants and fences it, bringing in water to irrigate it and producing all manner of lovely herbiage and plants. The *shekhinah*’s fence is the cherubim, the plants are the seventy nations, the trees are the angels. All these are supplied by that spring which proceeds from Wisdom’s paradise, within which souls flower in joy. It flows forth without ceasing either day or night; on its account the world is sustained. As our sages said in tractate Yoma:¹²¹ “On account of the righteous one is the world created and sustained,” as it says: “The righteous one is the world’s foundation” [Prov. 10:25].¹²² Our sages also said concerning this: “The circumference of the tree of life is a journey of five hundred years and all of the waters of creation are divided forth from it.” Rabbi Yehudah said: “It is not the circumference of its bough, but its trunk that constitutes a journey of five hundred years.”¹²³
 “A river goes forth from Eden to water the garden” [Gen. 2:10]. The garden constitutes the beginning of the differentiated universe. As it says: “from there it divides and becomes four branches” [ibid.]. The verse is in present tense, the process is eternal. Thus it says: “There is a river whose streams gladden God’s city, the holy dwelling-place of the Most High” [Ps. 46:5]. And “You make springs gush forth in torrents; they make their way between the hills, giving drink to all the wild beasts” [Ps. 104:10–11].
-Concerning this spring, it states: “a garden spring, a well of fresh water, flowing streams from Lebanon” [Cant. 4:15]. Our Sages of blessed memory said: “‘a garden spring’: this is Jacob who is a spring for the garden. ‘A well of fresh water’: this is Isaac. ‘Flowing streams’: this is Abraham.”¹²⁴ Everything is sated from that Lebanon which is divine Wisdom.¹²⁵, and *tiferet*, way-stations in the flow of life from Wisdom, the primal sefirotic font, to the *shekhinah*.
-Contemplate the wonders of this symbolism and you will know and understand what our Sages wrote, the manner in which their words constitute the height of completeness and perfection. Such truly befits sages like these, whose every word was uttered through the holy spirit in allegoric allusion, so as to arouse the consciousness of the Kabbalistic illuminati, rather than the fools, idiots, and confused who treat their words as if they were fox fables! Thus we find in the tractate Sanhedrin: “‘As I looked upon, thrones were set down …’ [Dan. 7:9]—one for God and one for David: these are the words of R. Akiba. R. Yose the Galilean said to him: ‘Akiba, how long are you going to profane the *shekhinah*!? Rather, one throne is for justice and one is for righteousness.’ R. Elazar b. Azaryah said to Akiba: ‘What are you doing occupying yourself with words of *aggadah*!? Desist from your discourse and occupy yourself with the laws of leprosy and tents.¹²⁶ Rather one is a throne and one is for a footstool: a throne upon which to sit, a footstool to rest the feet.’”¹²⁷ 38b. Surely these sages had no essential argument with one another, but they differed on whether it was appropriate to reveal the secret meaning. This occurs in several places where the rabbis are in dispute.
+Concerning this spring, it states: “a garden spring, a well of fresh water, flowing streams from Lebanon” [Cant. 4:15]. Our Sages of blessed memory said: “‘a garden spring’: this is Jacob who is a spring for the garden. ‘A well of fresh water’: this is Isaac. ‘Flowing streams’: this is Abraham.”¹²⁴ Everything is sated from that Lebanon which is divine Wisdom.¹²⁵
+Contemplate the wonders of this symbolism and you will know and understand what our Sages wrote, the manner in which their words constitute the height of completeness and perfection. Such truly befits sages like these, whose every word was uttered through the holy spirit in allegoric allusion, so as to arouse the consciousness of the Kabbalistic illuminati, rather than the fools, idiots, and confused who treat their words as if they were fox fables! Thus we find in the tractate Sanhedrin: “‘As I looked upon, thrones were set down …’ [Dan. 7:9]—one for God and one for David: these are the words of R. Akiba. R. Yose the Galilean said to him: ‘Akiba, how long are you going to profane the *shekhinah*!? Rather, one throne is for justice and one is for righteousness.’ R. Elazar b. Azaryah said to Akiba: ‘What are you doing occupying yourself with words of *aggadah*!? Desist from your discourse and occupy yourself with the laws of leprosy and tents.¹²⁶ Rather one is a throne and one is for a footstool: a throne upon which to sit, a footstool to rest the feet.’”¹²⁷ Surely these sages had no essential argument with one another, but they differed on whether it was appropriate to reveal the secret meaning. This occurs in several places where the rabbis are in dispute.
 
 footnotes:
-¹²¹ b. Yoma
-¹²² Zaddik
+¹²¹ b. Yoma 38b.
+¹²² Zaddik or “the righteous” is yesod, the source of sefirotic energy as it flows into the shekhinah.
 ¹²³ Genesis Rabbah 15:7.
 ¹²⁴ No such interpretation is found in the extant rabbinic sources. It is also found, however, in Zohar 1:135b, a passage possibly dependent upon R. Ezra.
-¹²⁵ The three patriarchs represent ḥesed, gevurah
+¹²⁵ The three patriarchs represent ḥesed, gevurah, and tiferet, way-stations in the flow of life from Wisdom, the primal sefirotic font, to the shekhinah.
 ¹²⁶ Return to your safe haven of halakhic expertise.
-¹²⁷ b. Sanhedrin
+¹²⁷ b. Sanhedrin 38b.
 
 
 ###### Ezra ben Solomon on Song of Songs 4:12:2
@@ -2617,13 +2617,13 @@ footnotes:
 **ובואי תימן** אחר שתקח מדת הצפון את חלקה תתפרנס אחרי' מדת הדרום וימשיכו שניהם ויספיקו לנו מן הרוח המתרבה פרנסתו ודי סיפוקו זהו הפיחי גני יזלו בשמיו. הבשמים היא המשכת זוהר החכמה ותוספת רוח הקודש. והנוסף הנתקרב אל האבות בשביל הקרבן ע"ז אחז"ל נרמזו עורי צפון זו עולה הנשחטת בצפון ובואי תימן אלו שלמים הנשחטים בדרום: **יזלו בשמיו.** זה קטורת הסמים: **יבא דודי לגנו.** זו השכינה:
 
 
-**Come, O south wind:** After the attribute of the north takes its portion, the attribute of the south draws its sustenance.¹²⁹, divine judgment, and “South” is *ḥesed*, divine love. The two of them draw forth and supply us from that spirit which overabounds in its provision and support. This is the meaning of **blow upon my garden, that its perfume might flow.** The spiced perfumes represent the emanation of the radiance of Wisdom with the addition of the Holy Spirit,¹³⁰ and *binah*. drawn closer in great abundance to the Patriarchs¹³¹: Abraham, Isaac, and Jacob represent *ḥesed, din*, and *tiferet*. on account of the sacrifice.
+**Come, O south wind:** After the attribute of the north takes its portion, the attribute of the south draws its sustenance.¹²⁹ The two of them draw forth and supply us from that spirit which overabounds in its provision and support. This is the meaning of **blow upon my garden, that its perfume might flow.** The spiced perfumes represent the emanation of the radiance of Wisdom with the addition of the Holy Spirit,¹³⁰ drawn closer in great abundance to the Patriarchs¹³¹ on account of the sacrifice.
 Concerning this our sages stated allusively: “‘Awake, O north wind’—this is the holocaust offering slaughtered on the northern side of the altar. ‘Come, O south wind’—these are the whole offerings slaughtered on the southern side of the altar. ‘That its perfume might spread’: this is incense. ‘Let my beloved come to his garden’: this is the *shekhinah*. ‘And enjoy its luscious fruits’: these are the sacrifices.”¹³²
 
 footnotes:
-¹²⁹ “North” is kabbalistically din
-¹³⁰ Ḥokhmah
-¹³¹ The intermediate sefirot
+¹²⁹ “North” is kabbalistically din, divine judgment, and “South” is ḥesed, divine love.
+¹³⁰ Ḥokhmah and binah.
+¹³¹ The intermediate sefirot: Abraham, Isaac, and Jacob represent ḥesed, din, and tiferet.
 ¹³² Cant. Rabbah 4:31.
 
 
@@ -2870,11 +2870,11 @@ footnotes:
 **ודודי חמק עבר.** שלא שרתה שם השכינה ופסקה הנבואה מישראל כי מ' שנה אחר בנין הבית היתה חתומה חזון כמו שאז"ל בסדר עולם. ומלך אלכסנדר המוקדן י"ב שנה ומת עד כאן היו הנביאים מתנבאים ברוח הקודש מכאן ואילך הט אזניך ושמע דברי חכמים שאחז"ל ביומא מאי דכתיב וארצה בו ואכבדה ואכבד כתיב אלו ה' דברים שיש בין מקדש ראשון למקדש שני ואלו הן. ארון ואורים ותומים ושמן המשחה ואש ושכינה. וזאת היא הגירסא הנכונה.
 
 
-**But my beloved had turned and gone:** The *shekhinah* did not dwell there and prophecy in Israel ceased. Forty years after the Temple was built, prophetic vision was sealed. As our sages state in *Seder Olam:* “Alexander, king of Macedonia, reigned twelve years and died.” Until this time the prophets prophesied through the holy spirit. From this time onwards, “Incline your ears and listen to the sages’ words” [Prov. 22:17]. As our Sages said in tractate Yoma: “Why is it written: ‘rebuild the House, then I will look on it with favor and I will glorify it’ [Haggai 1:8] where the transmitted text states ‘I will be glorified.’¹³⁸—the written text is *akhabed* (I will be glorified) but it is pronounced *akhabdah* (I will glorify it). The difference between the text as written and pronounced is the letter *heh*, whose numerical equivalent is five. These are the five differences distinguishing the first Temple from the second. They are: the Ark of the Covenant, the Urim and Tummim, the annointing oil, the heavenly fire upon the altar and the divine presence.”¹³⁹ 21b. This is the proper rendition of the text.
+**But my beloved had turned and gone:** The *shekhinah* did not dwell there and prophecy in Israel ceased. Forty years after the Temple was built, prophetic vision was sealed. As our sages state in *Seder Olam:* “Alexander, king of Macedonia, reigned twelve years and died.” Until this time the prophets prophesied through the holy spirit. From this time onwards, “Incline your ears and listen to the sages’ words” [Prov. 22:17]. As our Sages said in tractate Yoma: “Why is it written: ‘rebuild the House, then I will look on it with favor and I will glorify it’ [Haggai 1:8] where the transmitted text states ‘I will be glorified.’¹³⁸ These are the five differences distinguishing the first Temple from the second. They are: the Ark of the Covenant, the Urim and Tummim, the annointing oil, the heavenly fire upon the altar and the divine presence.”¹³⁹ This is the proper rendition of the text.
 
 footnotes:
-¹³⁸ We are dealing with ketiv/keri
-¹³⁹ b. Yoma
+¹³⁸ We are dealing with ketiv/keri—the written text is akhabed (I will be glorified) but it is pronounced akhabdah (I will glorify it). The difference between the text as written and pronounced is the letter heh, whose numerical equivalent is five.
+¹³⁹ b. Yoma 21b.
 
 
 
@@ -2924,11 +2924,11 @@ The kingdom of Babylon is referred to as being threefold because three kings aro
 וקראו משולש שהם היו מלכי מזרח וכבשו ג' רוחו' העול' כדכתיב (ישעיה מ"ו) קורא ממזרח עיט. ואומר (שם מ"א) מי העיר ממזרח וכבש ג' הרוחות כדכתיב ראיתי את האיל בעל קרנים מנגח ימה וצפונה ונגבה ואומר (ד"ה ב' לו) כה אמר כורש מלך פרס כל ממלכות הארץ נתן ה' אלהי השמים לי. ותור זה הרשעה היא החיה הרביעית הנוראה והעצומה שראה דניאל ורצה לעמוד על אמיתת ענינה כדכתיב קרבית על חד מן קמי' ויציבא וגו' ועלי' נאמר (דניאל ז') ותאכל כל ארעה ותדושנה ותדקנה אמר ר' יוחנן זו חייבת שטבעה יוצא בכל העולם כולו.
 
 
-Scripture refers to them as a three-year old [ram] for they were the kings of the east, who conquered the other three directions of the world. As we find in Isaiah [46:11]: “I summoned that swooping bird from the east” and “Who has roused a victor from the east?” [Isa. 41:2]¹⁴¹ He conquered the three remaining directions of the world, as it states: “I saw a ram butting westward, northward, and southward” [Dan. 8:4]. And it says: “So says Cyrus, the king of Persia: ‘The Lord, God of heaven, has granted me all of the kingdoms of the world’” [II Chron. 36:23]. The turtledove represents the wicked one, the fourth awful and mighty beast viewed by Daniel. He desired to comprehend its true meaning, as it is written: “I approached one of the attendants and asked him the true meaning of all of this” [Daniel 7:16]. It is said concerning this beast: “it will devour the whole earth, tread it down and crush it.” R. Yohanan said: “It is requisite that Rome’s nature spread throughout the entire world.”¹⁴² 2b. “Rome” and “Edom” for the medieval Jews refer to Christendom, which they view as a continuation of the Roman empire.
+Scripture refers to them as a three-year old [ram] for they were the kings of the east, who conquered the other three directions of the world. As we find in Isaiah [46:11]: “I summoned that swooping bird from the east” and “Who has roused a victor from the east?” [Isa. 41:2]¹⁴¹ He conquered the three remaining directions of the world, as it states: “I saw a ram butting westward, northward, and southward” [Dan. 8:4]. And it says: “So says Cyrus, the king of Persia: ‘The Lord, God of heaven, has granted me all of the kingdoms of the world’” [II Chron. 36:23]. The turtledove represents the wicked one, the fourth awful and mighty beast viewed by Daniel. He desired to comprehend its true meaning, as it is written: “I approached one of the attendants and asked him the true meaning of all of this” [Daniel 7:16]. It is said concerning this beast: “it will devour the whole earth, tread it down and crush it.” R. Yohanan said: “It is requisite that Rome’s nature spread throughout the entire world.”¹⁴²
 
 footnotes:
 ¹⁴¹ The verses refer to Cyrus.
-¹⁴² b. Avodah Zarah
+¹⁴² b. Avodah Zarah 2b. “Rome” and “Edom” for the medieval Jews refer to Christendom, which they view as a continuation of the Roman empire.
 
 
 ###### Ezra ben Solomon on Song of Songs 5:7:5
@@ -2966,10 +2966,10 @@ I have written all of this because I have seen an interpretation in Genesis Rabb
 וראיתי כמו כן מי שחלק על דברי רבותינו ואמר כי החי' הרביעית שהראוהו לדניאל הוא מלכות ישמעאל שהם פשטו ברוב ישוב העולם ומלכותם גדלה ורחבה וקשה בעינינו (נ"ל בעיניהם) לקרא יון שתי מלכיות והרי הן אומה אחת כדכתיב ובני יון אלישה ותרשיש כיתים. (ר"ל כי כיתים הם רומיים כן הוא ביוסיפון פרק א' וצפו בן אליפז מלך שם וע"ש ואם כן יון ורומי הם אומה אחת כל זה הוא בפירושו על החומש ג"כ בסוף פרשת בלק על פסוק וצים מיד כיתים וגו' ע"ש).
 
 
-I have also seen someone dispute the words of our Sages and state that the fourth beast shown to Daniel represents the kingdom of Ishmael, for they have expanded throughout the majority of the inhabited world, their kingdom being great and widespread. They find it difficult to refer to Greece [and Rome] as representing two kingdoms when they really are one nation. Thus it states: “the offspring of Greece [*Yavan*] are Elisha, Tarshish and the Kittim” [Gen. 10:4]. The Kittim are the Romans. So we find in the first chapter of Josippon:¹⁴⁶. “And Sappho the son of Eliphaz ruled there.” If this is the case, the Greeks and the Romans constitute one people. All of this is found in his commentary to the Pentateuch and also at the conclusion of the pericope Balak, concerning the verse: “Ships come from the quarter of Kittim” [Num. 24:24].
+I have also seen someone dispute the words of our Sages and state that the fourth beast shown to Daniel represents the kingdom of Ishmael, for they have expanded throughout the majority of the inhabited world, their kingdom being great and widespread. They find it difficult to refer to Greece [and Rome] as representing two kingdoms when they really are one nation. Thus it states: “the offspring of Greece [*Yavan*] are Elisha, Tarshish and the Kittim” [Gen. 10:4]. The Kittim are the Romans. So we find in the first chapter of Josippon:¹⁴⁶ “And Sappho the son of Eliphaz ruled there.” If this is the case, the Greeks and the Romans constitute one people. All of this is found in his commentary to the Pentateuch and also at the conclusion of the pericope Balak, concerning the verse: “Ships come from the quarter of Kittim” [Num. 24:24].
 
 footnotes:
-¹⁴⁶ The popular medieval Hebrew adaptation of Josephus’s History of the Jews
+¹⁴⁶ The popular medieval Hebrew adaptation of Josephus’s History of the Jews.
 
 
 ###### Ezra ben Solomon on Song of Songs 5:7:8
@@ -3055,11 +3055,11 @@ footnotes:
 **דגול מרבבה.** סביבותיו (נ"ל דצ"ל **קווצותיו**) **תלתלים.** עומדים מחנה אלהים ורבבות קודש והיא אור בצבאותיו וניכר במחנותיו כמו שאחז"ל על ר"ע כשנכנס לפרדס מה ראית ה' צבאות שמו שהוא אות בצבא שלו:
 
 
-**Preeminent among ten thousand:** Surrounding Him is the divine camp; myriad holy ones are about Him. He is distinguished among His hosts, is recognized among His camps. As our Sages said concerning Rabbi Akiba when he entered the Orchard: “‘What did you see?’¹⁴⁹ ‘The Lord of Hosts [*tzevaot*] is His name’ [Isa. 47:4]. He is distinguished [*ot*] amidst His Host [*tzeva shelo*].”¹⁵⁰ 16a.
+**Preeminent among ten thousand:** Surrounding Him is the divine camp; myriad holy ones are about Him. He is distinguished among His hosts, is recognized among His camps. As our Sages said concerning Rabbi Akiba when he entered the Orchard: “‘What did you see?’¹⁴⁹ ‘The Lord of Hosts [*tzevaot*] is His name’ [Isa. 47:4]. He is distinguished [*ot*] amidst His Host [*tzeva shelo*].”¹⁵⁰
 
 footnotes:
 ¹⁴⁹ This variant reading is found only in the printed text. Alternatively: “What is the meaning of the verse.”
-¹⁵⁰ b. Ḥagigah
+¹⁵⁰ b. Ḥagigah 16a.
 
 
 
@@ -3073,10 +3073,10 @@ footnotes:
 **ראשו כתם פז.** כלול ומוכתר ומעוטר:
 
 
-**His head is finest gold:** All inclusive, crowned and endiademed.¹⁵¹, beginning here with *keter*, but the individual referents are kept somewhat murky.
+**His head is finest gold:** All inclusive, crowned and endiademed.¹⁵¹
 
 footnotes:
-¹⁵¹ The following lines may be read as a progression through the sefirot
+¹⁵¹ The following lines may be read as a progression through the sefirot, beginning here with keter, but the individual referents are kept somewhat murky.
 
 
 ###### Ezra ben Solomon on Song of Songs 5:11:2
@@ -3137,10 +3137,10 @@ footnotes:
 **לחיו בערוגת הבושם.** המשל על זוהר הפנים אשר לא יראה האדם וחי. אין כל בריה יכולה להסתפק מן הזוהר ההוא:
 
 
-**His cheeks are like a bed of spices** The parable alludes to that illuminated countenance which no mortal may see and live. No mortal creature can attain satiety¹⁵² from such a vision. For that reason “No man can see Me and live” [Exod. 33:20]. from that illumination.
+**His cheeks are like a bed of spices** The parable alludes to that illuminated countenance which no mortal may see and live. No mortal creature can attain satiety¹⁵² from that illumination.
 
 footnotes:
-¹⁵² He seems to mean that no one could be sufficiently satisfied in order to depart
+¹⁵² He seems to mean that no one could be sufficiently satisfied in order to depart from such a vision. For that reason “No man can see Me and live” [Exod. 33:20].
 
 
 ###### Ezra ben Solomon on Song of Songs 5:13:2
@@ -3187,11 +3187,11 @@ footnotes:
 **בחור כארזים.** וכן הוא אומר (הושע י"ד) כברוש רענן. עיין בזוהר שמות (דף כ"ח ע"ב) על פסוק אמר אויב. אילן יש להקב"ה ובו י"ב גבורים אלכסונים. גבול מזרחית צפונית (זה משנה בס"י פרק ה' ושם הנוסח להיפך ע"ש) וגבול מזרחית דרומית וגבול צפונית מערבית וגבול מערבית דרומית וגבול מזרחית דרומית וגבול מזרחית תחתית וגבול צפונית רומית וגבול צפונית תחתית וגבול מערבית רומית וגבול מערבית תחתית וגבול דרומית רומית וגבול דרומית תחתית. ומרחיבין והולכין עד עדי עד והם הם זרועות עולם ובפנים מהם הוא האילן. ובכל אלה האלכסונים יש כנגדם פקידים והם י"ב וגם בפנים בגלגל י"ב פקידים והם שלשים ושש פקידים עם האלכסונים (נ"ל אשר) לכל א' שר גבוה דכתיב כי גבוה מעל גבוה שומר. נמצא לרוח מזרחית תשעה לרוח מערבית ט' לרוח דרומית ט' לרוח צפון ט'. והיינו ג' פעמים י"ב פקידים שהם פקידים בתלי וגלגל ולב. (ונ"ל דאפשר דצ"ל שהוא בין הכל ל"ו וכן בלב ל"ו שהוא בין הכל ע"ב וסימן ל"ו ל"ב ל"ו ל"ב, כן הוא בפי' הראב"ד על ס"י פרק ו' ע"ש. עיין בסוף הזוהר ח"ב בספר הבהיר השייך לדף קמ"ו ע"א קודם מאמר וזאת התרומה ועיין בזוהר אמור דף צ"ו למטה משמע דישראל תחת גוף האילן והאומות תחת הענפי') ומהם מתפרנס הלב והלב מתפרנס (נ"ל מוהר"מ מפרנס כולם ול"נ שצ"ל וכל) הצורות קדושות (נ"ל ממונות ובס' הגי' אמונת על כל אומה ואומה). וישראל קדושים (נ"ל תחת צורות הקדושות ועיין בזוהר סוף חלק הראשון ספר הבהיר בסוף הספר ועיין לקמן) וזו אילן נטלו מגוף האילן ומלבו מה לב הדר פרי הגוף אף ישר' פרי עץ הדר ומה אילן תמר ענפיו סביביו ולולבו באמצע אף ישראל נטלו גוף האילן (נ"ל והם פירותיו) הזה אלו (נ"ל ומה אילן זה) תמי' ענפיו (נ"ל מבחו') ולולב (נ"ל ול"ו לב) באמצע אף ישר' נטלו גוף האילן ולבו שהוא לבו זך וכנגד הגוף (נ"א הנוף) חוט השדרה באדם שהוא עיקר הגוף ומה לולב זה כתב ללב אף ללב מסור (ואפשר דצ"ל ומה גוף זה נתיב לל"ב אף ללב זה ל"ב נתיבות וכו' ואפשר דקאי על אומרים הלולב דומה לשדרה ואמר טעם לפי שמן השדרה נתיב לב ואמר מה לולב זה וכו') ומה (נ"ל דצ"ל ומהו) לב זהו ל"ב נתיבות פליאות בחכמה אף בכל נתיב מהם צורה שאמר (נ"ל שאמרנו) שנאמר לשמור את דרך עץ החיים ומאי ניהו נ"ל השומרים צורות דכתיב וישכן ה' מקדם לגן עדן את הכרובים וגו' ומאי גן וישכן מקדם לגן עדן וישכן באותן הנתיבות שקדמו לאותו מקום הנקרא הגן עדן. ושקרא (נלמהר"ם ושקדמו) לכרובים שנא' ואת הכרובי' ושקדמו ללהט החרב המתהפכת שקדם דהא כתיב דמיה (ונ"ל דמים) ואש. (ונ"ל דאפשר דהאי שקדם הוא כמו קושיא איך אפשר שקדם ואפשר שכצ"ל דהא כתיב דמים ואש קדמה דכתיב ה' אלהיך אש אוכלה הוא ונ"ל שאפשר שכוונתו שה' אלהיך רומז על חכמה תתאה והוא אש אוכלה). ואילן דשאים (נ"ל ואילן השמים) הוי הקב"ה דכתיב ואתה תשמע השמים. הן אותן הנקרא שמות על שמן. ועיין לקמן דאי' שם כל השמות נכללים במלת שמים. הכלל שם תמצא הגי' נכונה בס' הבהיר כנ"ל עד כי אין בלתך בדף האחרון של הזוהר ח"ב ע"ב בריש העמוד ע"ש. דכתיב השמים ושמי השמים לא יכלכלוך הוה (נ"ל דצ"ל הוי) דשמו של הקב"ה (נ"ל נקרא שמים. ואפשר שכוונתו שאין לפרש שאתה תשמע מן השמים הלא כתיב השמים ושמי השמי' לא יכלכלוך אלא ששמו שמים). והוי (נ"ל והוא) אש ואמירת קדם אלא או (נ"ל דצ"ל אלא וודאי) כחם קדם (נ"ל דל"ג. ואפשר דר"ל על הכתוב בראשית ברא אלהים וגו' דמשמע דעם החכמה ברא אלהים כל השמות שהם שמים וה' אלהיך אש כנ"ל ומשמע דאש קדם ולז"א כחם קדם ר"ל החכמה העליונה ששם כח המים כמבואר בספר יצירה מים מרוח ואש ממים). של אותם הצורות (נ"ל דכאן צ"ל קדם). ומאפו (נ"ל דצ"ל ומאתו) כחם כד"א אין קדוש בה' כי אין בלתך. ועל הדמיון נאמר (הושע י"ד) כברוש רענן אני נמצא ה' ה' ה'. (נ"ל אני כברוש רענן ממני פריך נמצא). הנשמות הספרי (נ"ל הם פרי) של הקב"ה. ואם רבא ברא גברא השיבו לעפרו כי לא הי' בו כח הנשמה:
 
 
-**He is as majestic as Lebanon, Stately as the cedars.**¹⁵³r, Scholem’s sections 64, 67–69. In similar fashion Scripture states: “I am like a leafy cypress; your fruit comes from Me” [Hos. 14:9]. Souls are the fruit of the blessed Holy One. If Rava created a man,¹⁵⁴ 65b. The reference is to the primary Talmudic source for the later *Golem* tradition. he returned it to dust, for it contained no power of the soul.
+**He is as majestic as Lebanon, Stately as the cedars.**¹⁵³ In similar fashion Scripture states: “I am like a leafy cypress; your fruit comes from Me” [Hos. 14:9]. Souls are the fruit of the blessed Holy One. If Rava created a man,¹⁵⁴ he returned it to dust, for it contained no power of the soul.
 
 footnotes:
-¹⁵³ There follows a long quotation from Sefer ha-Bahi
-¹⁵⁴ b. Sanhedrin
+¹⁵³ There follows a long quotation from Sefer ha-Bahir, Scholem’s sections 64, 67–69.
+¹⁵⁴ b. Sanhedrin 65b. The reference is to the primary Talmudic source for the later Golem tradition.
 
 
 
@@ -3233,10 +3233,10 @@ footnotes:
 **לרעות.** להסתפק לעצמו ולהמשיך הזוהר לגנים עם השכינה:
 
 
-**To browse in the gardens:** To provide nurturance for itself and to pour forth its luminescence to the gardens and the *shekhinah*.¹⁵⁶, the Beloved, “descends” from *ḥokhmah*, bringing sustenance for Himself and *shekhinah*, His garden.
+**To browse in the gardens:** To provide nurturance for itself and to pour forth its luminescence to the gardens and the *shekhinah*.¹⁵⁶
 
 footnotes:
-¹⁵⁶ Tiferet
+¹⁵⁶ Tiferet, the Beloved, “descends” from ḥokhmah, bringing sustenance for Himself and shekhinah, His garden.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:2:4
@@ -3247,11 +3247,11 @@ footnotes:
 **וללקוט שושנים.** היא המחשבה זוהר החכמה לשש קצוות וכל זה בימי הגלות אשר אין זבח ותודה ומנחה והדברים הרוחנים מתעלים ונמשכים אל מקום יניקתם וכן הוא אומר כי מפני הרעה נאסף הצדיק ולכך צריך להשתדל ולהאציל ולהמשיך אל האבות את הברכה להיות לבנים משובו (נ"ל המשכה) ונקראת בכאן אצילות וההמשכה לקיטה.
 
 
-**And to gather the lilies:** This is Thought, the luminescence of Wisdom flowing forth to the six cosmic boundaries [*ketzavot*]. All this takes place during the period of exile, a time bereft of festal offerings, sacrifices of thanksgiving and the meal offerings. The spiritual entities ascend and are drawn to that place from which they nurse. This is the meaning of: “on evil’s account, the righteous one dies” [Isa. 57:1].¹⁵⁷ turn “upward” and *tzaddik*, the righteous one [*yesod*] is not nourished by them. For this reason, one must strive to invoke and emanate an outflow of blessing to the Fathers,¹⁵⁸, symbolized by the Patriarchs. so that the sons too be imbued with emanative energy. In this verse this process of emanation and outpouring is referred to as “gathering.”
+**And to gather the lilies:** This is Thought, the luminescence of Wisdom flowing forth to the six cosmic boundaries [*ketzavot*]. All this takes place during the period of exile, a time bereft of festal offerings, sacrifices of thanksgiving and the meal offerings. The spiritual entities ascend and are drawn to that place from which they nurse. This is the meaning of: “on evil’s account, the righteous one dies” [Isa. 57:1].¹⁵⁷ For this reason, one must strive to invoke and emanate an outflow of blessing to the Fathers,¹⁵⁸ so that the sons too be imbued with emanative energy. In this verse this process of emanation and outpouring is referred to as “gathering.”
 
 footnotes:
-¹⁵⁷ Because of this cosmic exile, the sefirot
-¹⁵⁸ Ḥesed, gevurah, tiferet
+¹⁵⁷ Because of this cosmic exile, the sefirot turn “upward” and tzaddik, the righteous one [yesod] is not nourished by them.
+¹⁵⁸ Ḥesed, gevurah, tiferet, symbolized by the Patriarchs.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:2:5
@@ -3262,10 +3262,10 @@ footnotes:
 וקראו רז"ל כמו כן אצילות ההויות וגלוי' עקירה. אמר כד (נ"ל כדאיתא) בב"ר ויטע ה' אלהים גן בעדן הה"ד (תהלים ק"ד) ישבעו עצי ה' ארזי לבנון אשר נטע. אמר ר' חנינא כקרני חגבים היו. גם בזוהר פנחס ע"ב בסגנון זה. ועקרן הקב"ה ושתלן בתוך גן עדן הבן המאמר הנפלא הזה. עכ"פ הנוטע צריך שהי' בידו נטוע בך הדורות היה אצילותם והמשכותם לעקירה ובריאתם וגדילתן במקומן לנשימה וצריכים הנאים (ונלמהר"ם שצ"ל ולנטיעה). וצריכים הנטעים נטע שעשועים להשקותם לרגעים לכך אמר רבי חנינא כו' (ועיין בפירושו על התורה בבראשית בפסוק ויטע דף ח"י) מדרש רבה שם ישבעו עצי ה'. ישבעו חייהם ישבעו מימיהם ישבעו מטעתם ר"ל כי כל סיבה מקבלה מן הסיבה שהוא למעלה ממנו. החיים שואב ממקור החיים והמים מן החיים והנטיעות מן המים וכל זה באו (נ"ל כאן).
 
 
-Our sages have likewise referred to the emanation of the *sefirot* and their revelation as an act of displacement [*‘akirah*]. It states in Genesis Rabbah [15:1]: “‘The Lord God planted a garden in Eden’ [Gen. 2:8]. As it is written: ‘Let the trees of the Lord be sated, the cedars of Lebanon, his own planting’ [Ps. 104:16]. R. Hanina said: ‘They were like the antennae of locusts [*karnei hagavim*]. The Holy One uprooted them and replanted them in the Garden of Eden.’” Comprehend this wondrous statement. The planter must have in his hands a plantling. Similarly, the emanation and manifestation of the divine entities [*havayot*] was like an act of “displacement” while their creation and nurturance in their respective places was an act of planting. Those who plant “seedlings lovingly attended”¹⁵⁹, after Isa. 5:7. need to water them regularly. This is the meaning of R. Haninah’s statement. It states further in the Midrash: “Let the trees of the Lord drink and be sated” [Ps. 104:16]: “May their lives be sated; may their waters be sated; may their planting be sated.” The meaning here is that each sefirotic power receives its energy from the power above it, life drawing from the source of life, water from life, and the plantlings drawing from water. All this is intimated here. And it is also germane to the next verse which states:
+Our sages have likewise referred to the emanation of the *sefirot* and their revelation as an act of displacement [*‘akirah*]. It states in Genesis Rabbah [15:1]: “‘The Lord God planted a garden in Eden’ [Gen. 2:8]. As it is written: ‘Let the trees of the Lord be sated, the cedars of Lebanon, his own planting’ [Ps. 104:16]. R. Hanina said: ‘They were like the antennae of locusts [*karnei hagavim*]. The Holy One uprooted them and replanted them in the Garden of Eden.’” Comprehend this wondrous statement. The planter must have in his hands a plantling. Similarly, the emanation and manifestation of the divine entities [*havayot*] was like an act of “displacement” while their creation and nurturance in their respective places was an act of planting. Those who plant “seedlings lovingly attended”¹⁵⁹ need to water them regularly. This is the meaning of R. Haninah’s statement. It states further in the Midrash: “Let the trees of the Lord drink and be sated” [Ps. 104:16]: “May their lives be sated; may their waters be sated; may their planting be sated.” The meaning here is that each sefirotic power receives its energy from the power above it, life drawing from the source of life, water from life, and the plantlings drawing from water. All this is intimated here. And it is also germane to the next verse which states:
 
 footnotes:
-¹⁵⁹ Neta sha ‘ashuim
+¹⁵⁹ Neta sha ‘ashuim, after Isa. 5:7.
 
 
 
@@ -3307,10 +3307,10 @@ The meaning is that I receive from my beloved and my beloved, who browses among 
 (נ"ל) שערך כעדר. התחיל לסדר שבחי השכינה בשערה בעיניה בדקתה (נ"ל וברקתה) כפלח הרמון רקתך. מבעד לצאתה (נ"ל לצמתך). סוגה בשושנים כלולה מו' קצוות וחתומה בכל ולכך אמר ששים המה מלכות:
 
 
-**Your hair is like a flock of goats.** The text begins to relate the praises of the *shekhinah*, her hair, eyes, and brow: “Your brow behind your veil [gleams] like a pomegranate split open” [Cant. 6:6]. “Hedged around with lilies” [Cant. 7:3]: She encompasses the six cosmic boundaries and is sealed by them all. Thus the verse states “There are sixty queens …” [Cant. 6:8].¹⁶⁰] is derived from “six” [*shesh*]. Each of the six intermediate or “directional” *sefirot*, multiplied by ten for the fact that the *sefirot* all contain one another, gives us the “sixty queens.”
+**Your hair is like a flock of goats.** The text begins to relate the praises of the *shekhinah*, her hair, eyes, and brow: “Your brow behind your veil [gleams] like a pomegranate split open” [Cant. 6:6]. “Hedged around with lilies” [Cant. 7:3]: She encompasses the six cosmic boundaries and is sealed by them all. Thus the verse states “There are sixty queens …” [Cant. 6:8].¹⁶⁰
 
 footnotes:
-¹⁶⁰ “Lilies” [shoshanim
+¹⁶⁰ “Lilies” [shoshanim] is derived from “six” [shesh]. Each of the six intermediate or “directional” sefirot, multiplied by ten for the fact that the sefirot all contain one another, gives us the “sixty queens.”
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:2
@@ -3481,17 +3481,17 @@ I will now proceed to explicate this psalm as well as expound upon the narrative
 
 
 The text then explicates the manner of the creation of the two worlds, above and below.
-[Ps. 104:2]: “Wrapped in a robe of light; You spread the heavens like a tent cloth”: This denotes the invocation of Wisdom’s emanation enveloping the entirety of being. “Enwrapment” means that it receives illumination from that flow. Its amplification sparked a light which was among the ten entities emanated upon that first day, all as one, without differentiation. These are: heaven and earth; primeval chaos—formless and void, darkness and light, water and wind, the quality of day and the quality of night.¹⁶² of the upper world to these ten attributes which, according to the Talmud [*Ḥagigah* 12a], underlay the creation of this world. They are heaven, earth, formlessness, void, darkness, light, water, wind, day, and night. This is one of several such lists of primordial entities to be found in rabbinic sources.
-And thus [Gen. 1:2 states]: “The world was chaotic, empty”: Chaos is an entity lacking all form; but primal Emptiness enclothed that chaos, until it traced a tracing finer than spirit. “Darkness was upon the face of the deep”: The depth of the supernal heights, the depth below.¹⁶³ = *keter; omek tahat* = *malkhut*. See the Commentary of R. Azriel to *Sefer Yetzirah* 1:5. “And the spirit of God hovered over the waters”: The Messiah’s spirit, the spirit of Wisdom and Understanding, hovered over the waters, covering all. This is all that was emanated upon that first day.
-The essence of all things was emanated upon the first day, just as our Sages taught concerning the primordial human: “In the first hour of the day the dust from which he was created was gathered together.”¹⁶⁴ 38b. When Scripture states: “Let there be light” [Gen. 1:3] its meaning is that Divinity enwrapped Itself in that light as we have explained, meaning that through the amplification of that luminescence, the light entered into a state of actualization.
+[Ps. 104:2]: “Wrapped in a robe of light; You spread the heavens like a tent cloth”: This denotes the invocation of Wisdom’s emanation enveloping the entirety of being. “Enwrapment” means that it receives illumination from that flow. Its amplification sparked a light which was among the ten entities emanated upon that first day, all as one, without differentiation. These are: heaven and earth; primeval chaos—formless and void, darkness and light, water and wind, the quality of day and the quality of night.¹⁶²
+And thus [Gen. 1:2 states]: “The world was chaotic, empty”: Chaos is an entity lacking all form; but primal Emptiness enclothed that chaos, until it traced a tracing finer than spirit. “Darkness was upon the face of the deep”: The depth of the supernal heights, the depth below.¹⁶³ “And the spirit of God hovered over the waters”: The Messiah’s spirit, the spirit of Wisdom and Understanding, hovered over the waters, covering all. This is all that was emanated upon that first day.
+The essence of all things was emanated upon the first day, just as our Sages taught concerning the primordial human: “In the first hour of the day the dust from which he was created was gathered together.”¹⁶⁴ When Scripture states: “Let there be light” [Gen. 1:3] its meaning is that Divinity enwrapped Itself in that light as we have explained, meaning that through the amplification of that luminescence, the light entered into a state of actualization.
 In this first passage we find the word “light” five times, just as the phrase “it was good” appears five times. In the second passage the term “water” is repeated five times. Five were the drops of water, five were the drops of light in their midst. These were the five voices uttered at Torah’s revelation.¹⁶⁵ It is for this reason that Scripture states, “it was good,” for the light was kindled candle from candle, granting the primal essences the power to expand and flow forth.
 “God separated the light from the darkness” [Gen. 1:4]: God set a boundary to the effluence and expansion of each and every one. This is the intent of “Let there be light and there was light” [Gen. 1:3], meaning “the speculum that shines.” “And there was darkness” [Gen. 1:2]: “the speculum that does not shine.”
 Concerning both of them it said: “It was good.” This is the meaning of: “God called the light day, the darkness He called night” [Gen. 1:5]. He drew forth the effluence of the attribute of Day to daytime, the attribute of Night to nighttime. “And there was one day” [Gen. 1:5] all remained unified, in all of this the primal essence came to manifestation. Another interpretation: “There was evening”: the speculum that does not shine. “There was morning”: the speculum which does shine. “One day”: unique and unified in His names.
 
 footnotes:
-¹⁶² The author is linking the ten sefirot
-¹⁶³ The depth above: omek rom
-¹⁶⁴ b. Sanhedrin
+¹⁶² The author is linking the ten sefirot of the upper world to these ten attributes which, according to the Talmud [Ḥagigah 12a], underlay the creation of this world. They are heaven, earth, formlessness, void, darkness, light, water, wind, day, and night. This is one of several such lists of primordial entities to be found in rabbinic sources.
+¹⁶³ The depth above: omek rom = keter; omek tahat = malkhut. See the Commentary of R. Azriel to Sefer Yetzirah 1:5.
+¹⁶⁴ b. Sanhedrin 38b.
 ¹⁶⁵ See comments to Canticles 1:8.
 
 
@@ -3505,16 +3505,16 @@ footnotes:
 
 [Ps. 104:3]: “Let there be a firmament in the midst of the waters” [Gen. 1:6] parallels: “Who lays the beams of Your Upper chambers in the waters.”
 “Let there be a firmament”: let the firmament expand into the midst of the waters, like the expansion of the soul into form. On the second day, God created the boundaries of space. For this reason, Scripture did not state “it was good” on the second day. For the work of the divine attribute of goodness remained incomplete. Such is the meaning of: “Let the firmament divide the waters from the waters.” The basic act of separation is this division into two: the upper waters and the lower waters. The upper waters are allegorically designated as male: the lower waters as female. This division works out in multifarious details. Consequently, Scripture states: “He builds His upper chambers in the heaven” [Amos 9:6]. For they are constructed as rungs upon rungs, as it is written: “For one higher above the higher, watches” [Eccles. 5:7]. All of these entities are traced, one within the other, each encompassing the other. Thus half of the waters are on high, half are below. So it is said: “Just as the *shekhinah* is above, is the *shekhinah* below.”¹⁶⁶
-Corresponding to this matter there are eighteen thousand worlds.¹⁶⁷ 3b. As David the King states: “God’s chariots are myriads, even thousands upon thousands” [Ps. 68:18]. Having stipulated that God’s chariots are myriads, that is twenty thousand worlds, corresponding to ten *sefirot* above and ten below, he subtracts two thousand from their number, for they are the nought. All of the above is true. The worlds number twenty thousand. But two thousand are not included in the count, for they are Nought. Each and every world consists of a thousand generations. There are consequently eighteen thousand worlds. The primal essences originate in the mystery of Wisdom and its Cause. For this reason, it is fitting that the phrase “God said” appears but nine times in the narrative of Creation. The tenth is an allusion to the Nought. It appears in the phrase “In the beginning.” It is proper that it not be enunciated.
-“Who makes the clouds His riding-mount”: The total of divisions wrought in the upper waters is seventy, excepting that at the center, which makes them seventy-one. Facing them are the lower waters, stamped in their image yet considered but one, leading to a total of seventy-two. This is the meaning of “clouds,”¹⁶⁸] is numerically 72. as in “Behold the Lord rides upon a light cloud” [Isa. 19:1] or “Behold I come unto you in a dense cloud” [Exod. 19:9].
+Corresponding to this matter there are eighteen thousand worlds.¹⁶⁷ As David the King states: “God’s chariots are myriads, even thousands upon thousands” [Ps. 68:18]. Having stipulated that God’s chariots are myriads, that is twenty thousand worlds, corresponding to ten *sefirot* above and ten below, he subtracts two thousand from their number, for they are the nought. All of the above is true. The worlds number twenty thousand. But two thousand are not included in the count, for they are Nought. Each and every world consists of a thousand generations. There are consequently eighteen thousand worlds. The primal essences originate in the mystery of Wisdom and its Cause. For this reason, it is fitting that the phrase “God said” appears but nine times in the narrative of Creation. The tenth is an allusion to the Nought. It appears in the phrase “In the beginning.” It is proper that it not be enunciated.
+“Who makes the clouds His riding-mount”: The total of divisions wrought in the upper waters is seventy, excepting that at the center, which makes them seventy-one. Facing them are the lower waters, stamped in their image yet considered but one, leading to a total of seventy-two. This is the meaning of “clouds,”¹⁶⁸ as in “Behold the Lord rides upon a light cloud” [Isa. 19:1] or “Behold I come unto you in a dense cloud” [Exod. 19:9].
 The seventy divisions are the five “voices” divided into seven directions, excepting the central one that gives stability to them all and is not one of them. Actually there are six directions, each of them multiplied by ten. That is why “it was good” is said six times in the chapter on creation. This too is why Scripture speaks of “sixty queens” [Cant. 6:1] and “sixty warriors surround it” [Cant. 3:7]. All of this refers to a single matter, as we are to explain. Counting the seventh [central] direction also as ten, they make up seventy. Adding the innermost spiritual direction they are seventy-one. This is the totality of distinctions made on the second day.
 Each setting of limits is in fact a division of space. Thus it says of man’s creation that in the second hour He “limited” him. This is like a person who is building up a ruined place; he needs to trace out where he will put the upper stories and the chambers. The building is completed by means of these divisions. That is why division exists.
 “He walks upon the wings of the winds”: The blessed Holy One is revealed in and is raised up through the world. His footsteps are known through those attributes, just as the soul’s action is revealed through the body. This is the meaning of “God called the firmament heaven” [Gen. 1:5]. All the names are included in the word “heaven.” Thus Scripture says: “And you hear, O heaven” [II Chron. 6:27], “the Lord, God of heaven” [Neh. 1:8], “He who rides in heaven” [Deut. 33:26].
 
 footnotes:
 ¹⁶⁶ This quotation is not found in the extant rabbinic sources.
-¹⁶⁷ b. Avodah Zarah
-¹⁶⁸ “Cloud [‘av
+¹⁶⁷ b. Avodah Zarah 3b.
+¹⁶⁸ “Cloud [‘av] is numerically 72.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:18
@@ -3536,11 +3536,11 @@ footnotes:
 וכנגד יקוו המים מתחת השמים וגו' ותראה היבשה. אמר המשלח מעינים בנחלים וגו' היא הזמנ' המשכ' הצנורות לים החכמה.
 
 
-[Ps. 104:10]: “You make springs gush forth in torrents, they make their way between the hills” corresponds to “Let the water below the sky be gathered into one area, so that dry land may appear” [Gen. 1:9].¹⁶⁹ This is the preparation of the channels leading into the sea of Wisdom.¹⁷⁰.
+[Ps. 104:10]: “You make springs gush forth in torrents, they make their way between the hills” corresponds to “Let the water below the sky be gathered into one area, so that dry land may appear” [Gen. 1:9].¹⁶⁹ This is the preparation of the channels leading into the sea of Wisdom.¹⁷⁰
 
 footnotes:
 ¹⁶⁹ The gathering of the waters and the appearance of dry land occurs on the third day of creation.
-¹⁷⁰ Malkhut
+¹⁷⁰ Malkhut.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:20
@@ -3551,12 +3551,12 @@ footnotes:
 ואמר יסד ארץ על מכוניה נראו ונבדלו הבדלה ממש לכך חזר וכלל ואמר בו כי טוב תחת יום השני כמו שנאמר באדם הראשון שלישית ריקמו. וזהו שאמר ותראה היבשה. בשם שהי' (נ"ל כשהי') העולם מים במים לא היתה יכולה להתמלאות (נ"ל להתראות). וכנגדו אמר יסד ארץ על מכוני'. (נ"ל דצ"ל בל תמוט עולם ועד) פי' זמנה הקבוע לה לעולם ועד שהי' אלף דור באלף. (נלמהר"ם נ' אלף שנים כי כל דור נ' שנה)
 
 
-[Ps. 104:5]: “He established the earth upon its foundations” indicates that the separation became truly distinct and visible. Therefore, it is in this place that the verse repeats “God saw that it was good” instead of on the second day. Just as our sages said concerning the creation of the primordial human, “God shaped his limbs in the third hour,”¹⁷¹ 38b. similarly, it was on the third day “that dry land was seen” [Gen. 1:9]. For when the world existed as undifferentiated water¹⁷², water within water. the land could not become visible. Paralleling the Genesis text is “He established the world on its foundations, so that it should never totter” [Ps. 104:5]. That is the time allotted it, one thousand generations. That is fifty thousand years, fifty years for a generation.¹⁷³, or cosmic sabbaths, claiming that the world goes through a series of seven-thousand year cycles and then returns to its source.
+[Ps. 104:5]: “He established the earth upon its foundations” indicates that the separation became truly distinct and visible. Therefore, it is in this place that the verse repeats “God saw that it was good” instead of on the second day. Just as our sages said concerning the creation of the primordial human, “God shaped his limbs in the third hour,”¹⁷¹ similarly, it was on the third day “that dry land was seen” [Gen. 1:9]. For when the world existed as undifferentiated water¹⁷² the land could not become visible. Paralleling the Genesis text is “He established the world on its foundations, so that it should never totter” [Ps. 104:5]. That is the time allotted it, one thousand generations. That is fifty thousand years, fifty years for a generation.¹⁷³
 
 footnotes:
-¹⁷¹ b. Sanhedrin
-¹⁷² Lit. mayim be-mayim
-¹⁷³ This alludes to the doctrine of shemitot
+¹⁷¹ b. Sanhedrin 38b.
+¹⁷² Lit. mayim be-mayim, water within water.
+¹⁷³ This alludes to the doctrine of shemitot, or cosmic sabbaths, claiming that the world goes through a series of seven-thousand year cycles and then returns to its source.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:21
@@ -3567,10 +3567,10 @@ footnotes:
 תהום כלבוש כסיתו שהוא (נ"ל שהי') עם העולם? בכדורה וכסית וזהו על ההרים יעמדו מים והאיך נקבו (נ"ל נקוו) בצד אחר כי אתה גערת בהם. (נ"ל וזהו מגערתך ינוסון מקול רעמך יחפזון). כענין קול ה' על המים אל הכבוד הרעים ה' על מים רבים (נ"ל דכאן חסר ענין אחד ואפש' דכוונתו לפי שע"י הרעם נתחלקו המים לכך אמר ב"פ מים (לכך אמר מים ב"פ).
 
 
-[Ps. 104:6]: “You made the deep cover it as a garment”: The deep coexists with the world like a pot and its lid. Thus [the verse continues] “the waters stood above the mountains.” How were the waters gathered to one side? For you rebuked them “and they fled from your rebuke” [Ps. 104:7], as in: “The voice of the Lord is over the waters, the God of glory thunders, the Lord, over the mighty waters” [Ps. 29:3]. That is why it repeats the word: “Water, water.”¹⁷⁴, as described in b. *Ḥagigah* 14b.
+[Ps. 104:6]: “You made the deep cover it as a garment”: The deep coexists with the world like a pot and its lid. Thus [the verse continues] “the waters stood above the mountains.” How were the waters gathered to one side? For you rebuked them “and they fled from your rebuke” [Ps. 104:7], as in: “The voice of the Lord is over the waters, the God of glory thunders, the Lord, over the mighty waters” [Ps. 29:3]. That is why it repeats the word: “Water, water.”¹⁷⁴
 
 footnotes:
-¹⁷⁴ The repetition in Ps. 29:3 is not direct. There may be an allusion here to the tale of R. Akiva’s ascent to the pardes
+¹⁷⁴ The repetition in Ps. 29:3 is not direct. There may be an allusion here to the tale of R. Akiva’s ascent to the pardes, as described in b. Ḥagigah 14b.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:22
@@ -3581,11 +3581,11 @@ footnotes:
 יעלו הרים ירדו בקעות אל מקום זה יסדה להם זה אוקיינוס וזהו (נ"ל דצ"ל יקוו המים אל מקום אחד) ויקרא אלהים ליבשה ארץ. המשיך הרצון שהוא סוף המחשבה אל היבשה. וזה בהקדמת הזוהר דף י"ב ע"א למטה ע"ש. כי (נ"ל יבשה) משמע דבר שאין עושה פרי להמשיך סוף המחשב' אלי' שהכל (נ"ל שהו' כל) כלל כל הדברי' (נ"ל דר"ל דבמה שהמשי' הרצון אל היבש' בזה נקרא' ארץ דמשמע דבר שעושה פירות כשא"ה תוצא הארץ דשא). ויקוו המים ר"ל יעשה הצנורות אשר הנהר יוצא מעדן עתיד להשתלח משם ביום החמישי להשקות את הגן. ועכשיו נראו באותן צנורות גולם אבל לא המשכה ובעבור כי צנורות הם (נלמהר"ם ההם) הזמונה הם (נ"ל הם הזמנה) להמשכת המעינים אמר
 
 
-[Ps. 104:8]: “They rise up to the mountains, flow down to the valleys, to that place You have assigned to them”: This refers to the ocean, as in “Let the waters be gathered to one place” [Gen. 1:9]. “God called the dry place ‘land’” [Gen 1:10] means that He drew forth the Will, which is the [upper] end of Thought, to the “dry place,” “dry” refers to that which does not bear fruit.¹⁷⁵ from *r-ts-h*, meaning “will.” *Keter* is extended to meet *malkhut*. The circle of the *sefirot* is thus closed. He drew to her this end of Thought, which is the totality of all the entities. Thus Scripture says: “Let the land bring forth grass” [Gen 1:11] and “Let the waters be gathered,” making channels through which the river then proceeds from Eden, flowing on the fifth day to water the garden. But for now those channels appeared as raw form [*golem*]; there was as yet no drawing forth. The channels were only preparations for the flowing springs.¹⁷⁶ as *kelim*, or the ordering of the sefirotic structure, “precedes” (better “underlies”) the actual flow of divine energy into these channels. Therefore it says:
+[Ps. 104:8]: “They rise up to the mountains, flow down to the valleys, to that place You have assigned to them”: This refers to the ocean, as in “Let the waters be gathered to one place” [Gen. 1:9]. “God called the dry place ‘land’” [Gen 1:10] means that He drew forth the Will, which is the [upper] end of Thought, to the “dry place,” “dry” refers to that which does not bear fruit.¹⁷⁵ He drew to her this end of Thought, which is the totality of all the entities. Thus Scripture says: “Let the land bring forth grass” [Gen 1:11] and “Let the waters be gathered,” making channels through which the river then proceeds from Eden, flowing on the fifth day to water the garden. But for now those channels appeared as raw form [*golem*]; there was as yet no drawing forth. The channels were only preparations for the flowing springs.¹⁷⁶ Therefore it says:
 
 footnotes:
-¹⁷⁵ He derives ‘erets
-¹⁷⁶ The sefirot
+¹⁷⁵ He derives ‘erets from r-ts-h, meaning “will.” Keter is extended to meet malkhut. The circle of the sefirot is thus closed.
+¹⁷⁶ The sefirot as kelim, or the ordering of the sefirotic structure, “precedes” (better “underlies”) the actual flow of divine energy into these channels.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:23
@@ -3607,10 +3607,10 @@ footnotes:
 ישברו פראים צמאם. קורא פראים מתרצים (נ"ל המלאכים) אשר הם ממונים על עניני עולם כפי הנהגתם וכענין שנאמר הכפירים שאגים לטרף. וזהו ולמקוה המים קרא ימים. המשך הקו האמצעי היונק מן המקור כחוט השדרה היונק מן המוח למדת היום. (נ"ל דחסר וממדת יום למדת לילה הנקראת ים או נראה דא"צ להגיה רק במקום היום צ"ל ים) כענין כל הנחלים הולכים אל הים כל הצנורות נמשכים ממדת יום למדת הלילה דרך יסוד עולם.
 
 
-[Ps. 104:11]: “The wild beasts quench their thirst”: The angels are thus called, those appointed to serve over matters of this world, as it is conducted. These are also “the young lions roar for prey” [Ps. 104:21]. And thus: “the gathering of waters He called seas” [Gen. 1:10]. He drew forth the central line, the one that nurses from the Source, like a spinal column drawing sustenance from the brain, into an attribute of day, passing through the cosmic Foundation, as in “all the rivers flow into the sea” [Eccles.1:6]. All the channels flow from the attribute of day to that of night by means of the cosmic Foundation.¹⁷⁷, the male energy of the central column, reaches into the heights of *keter*, the Will that is above the upper reaches of Mind, and flows down through *yesod*, its sexual manifestation, into *malkhut*, the “garden” or female.
+[Ps. 104:11]: “The wild beasts quench their thirst”: The angels are thus called, those appointed to serve over matters of this world, as it is conducted. These are also “the young lions roar for prey” [Ps. 104:21]. And thus: “the gathering of waters He called seas” [Gen. 1:10]. He drew forth the central line, the one that nurses from the Source, like a spinal column drawing sustenance from the brain, into an attribute of day, passing through the cosmic Foundation, as in “all the rivers flow into the sea” [Eccles.1:6]. All the channels flow from the attribute of day to that of night by means of the cosmic Foundation.¹⁷⁷
 
 footnotes:
-¹⁷⁷ Tiferet
+¹⁷⁷ Tiferet, the male energy of the central column, reaches into the heights of keter, the Will that is above the upper reaches of Mind, and flows down through yesod, its sexual manifestation, into malkhut, the “garden” or female.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:25
@@ -3657,11 +3657,11 @@ Parallel to “Let the earth bring forth grasses” [Gen. 1:11], which sets out 
 ואמר (נ"ל ועשב) לעבודת האדם וגו' ויין ישמח לבב אנוש וגו' (נ"ל ולחם לבב אנוש יסעד). כי המטר והדשאים והעשבים שהם (נ"ל הם) מזון האדם והמשקין משמחין. וכן (נ"ל הם) ישבעו עצי ה' ארזי הלבנון אשר נטע אשר שם צפרים יקננו. העופות והמחצבים הם (נ"ל והיעלים והשפנים שהם) על הסלעים ועל ההרים הגבוהים ובין בעלי חיים המרגישים כולם צריכים ליסודות הראשונים שהם אבי אבות כל התולדות. והאיך ישבעו עצי ה' הם ישבעו תחילה ממקור החיים ויספיקו אחר כך ממותר ההשקאה לכל בעלי חיים מרגיש ושאינו מרגיש. ארזי הלבנון אשר נטע הם ההוויות הדקות כמו שפרשנו וזהו אשר שם צפרים יקננו. הרים הגבוהים ליעלים סלעים מחסה לשפנים. הנה ביאר בכאן כי כל דבר שואב חיים ויונק מן היסודות הראשונים שנראו ונתגלו ביום השלישי. והושם אם (נ"ל אותם) בטבעם בחפץ הנצחי הקדמון. (נ"ל ושם) משטרם בארץ ולהיות כל בעלי חיים דבק ונקשר בהם ומסתפק מהם וסופם לשוב אליהם וזהו שנאמר כאן כי טוב.
 
 
-[Ps. 104:15]: “Grass for man’s labors … wine to make man’s heart glad, and food to satisfy the heart”: The rain and the grasses that grow because of it are human food, and drinks bring us joy. So too: “May the trees of the Lord be sated, the cedars of Lebanon He has planted, there where the birds make their nests” [Ps. 104:16–17]. The mountain goats and rabbits up on the boulders and the high mountains, all sensate beings, need those primal entities which are the first source of the entire birth process. How “may the trees of the Lord¹⁷⁹. be sated”? They are sated first from the Source of Life, giving of the overflow of their water to living creatures, both feeling and unfeeling. “The cedars of Lebanon that He planted” [Ps. 104:16] are those delicate entities, as we have explained. This is the meaning of “where the birds make their nests” [Ps. 104:17]. “The high mountains are for the mountain-goats; the boulders are hiding-places for rabbits” [Ps. 104:18]. Here it has been explained that everything draws life from those primal entities, nursing from those that emerged and appeared on the third day.¹⁸⁰ are born of *binah*, the third *sefirah*, or possibly referring to *tiferet*, the third of the seven upper “days.” This was fixed in their nature as a primal and eternal desire. He placed their rule over the earth, that all creatures be attached to them and sustained by them, and in the end that all return to them. Of this it says here [on the third day] “And it was good.”
+[Ps. 104:15]: “Grass for man’s labors … wine to make man’s heart glad, and food to satisfy the heart”: The rain and the grasses that grow because of it are human food, and drinks bring us joy. So too: “May the trees of the Lord be sated, the cedars of Lebanon He has planted, there where the birds make their nests” [Ps. 104:16–17]. The mountain goats and rabbits up on the boulders and the high mountains, all sensate beings, need those primal entities which are the first source of the entire birth process. How “may the trees of the Lord¹⁷⁹ be sated”? They are sated first from the Source of Life, giving of the overflow of their water to living creatures, both feeling and unfeeling. “The cedars of Lebanon that He planted” [Ps. 104:16] are those delicate entities, as we have explained. This is the meaning of “where the birds make their nests” [Ps. 104:17]. “The high mountains are for the mountain-goats; the boulders are hiding-places for rabbits” [Ps. 104:18]. Here it has been explained that everything draws life from those primal entities, nursing from those that emerged and appeared on the third day.¹⁸⁰ This was fixed in their nature as a primal and eternal desire. He placed their rule over the earth, that all creatures be attached to them and sustained by them, and in the end that all return to them. Of this it says here [on the third day] “And it was good.”
 
 footnotes:
-¹⁷⁹ Here “trees” and “cedars” are taken as symbols of the sefirot
-¹⁸⁰ The seven lower sefirot
+¹⁷⁹ Here “trees” and “cedars” are taken as symbols of the sefirot.
+¹⁸⁰ The seven lower sefirot are born of binah, the third sefirah, or possibly referring to tiferet, the third of the seven upper “days.”
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:29
@@ -3672,10 +3672,10 @@ footnotes:
 וכנגד יהי מאורות אמר עשה ירח למועדים. ומלת (נ"ל ובמלת) יהי אור משך חכמה לך לאו"א (נ"ל לכל אחד ואחד) למעשי (נ"ל של בראשית): כ"א (נ"ל כי או אפשר דצ"ל ולא) נאמר יהי כי אם בדברי' פנימיים האור והרקיע והמאורות. (נ"ל דר"ל שבכל אחד מג' אלו נאמר בהן יהי'). אמר (נ"ל יהי') על מה שהוא בלי צורה שיאירו ויראה בהם כח הצורה היא הנשמה וכמו שאמרו באדם הראשון רביעית נזרקה בו הנשמה וקבל אורה השמש והירח שנתנו להאיר במקומ' כשנגנז לשבעה (נ"ל האור של שבעת הימים). והיו למאורות נצחי (נ"ל דצ"ל לחיי העולם ר"ל שהיסוד נקרא חיי העולם). להאיר על הארץ כדכתיב (תהלים צ"ז) אור זרוע לצדיק.
 
 
-[Ps. 104:19]: Parallel to “Let there be lights” [Gen. 1:14], the Psalmist says: “He made the moon for fixed seasons.” The word “Let there be” indicates a drawing forth from Wisdom; therefore it is used in the account of creation only when referring to inward things:¹⁸¹. light, firmament, luminaries. But of whatever was formless it says “Let there appear,” so that potential form or soul might appear in them.¹⁸² So it is said of Adam, that in his fourth hour the soul-breath was cast into him. [The following line, having to do with the hiding of the light after seven days, and quoting Ps. 97:11, is quite garbled in the manuscript as well as the printed edition, and must be considered untranslatable. It may refer to the light of the seven sefirotic “days” transferred to the *shekhinah*.]
+[Ps. 104:19]: Parallel to “Let there be lights” [Gen. 1:14], the Psalmist says: “He made the moon for fixed seasons.” The word “Let there be” indicates a drawing forth from Wisdom; therefore it is used in the account of creation only when referring to inward things:¹⁸¹ light, firmament, luminaries. But of whatever was formless it says “Let there appear,” so that potential form or soul might appear in them.¹⁸² So it is said of Adam, that in his fourth hour the soul-breath was cast into him. [The following line, having to do with the hiding of the light after seven days, and quoting Ps. 97:11, is quite garbled in the manuscript as well as the printed edition, and must be considered untranslatable. It may refer to the light of the seven sefirotic “days” transferred to the *shekhinah*.]
 
 footnotes:
-¹⁸¹ Sefirot
+¹⁸¹ Sefirot.
 ¹⁸² Hebrew obscure; translation conjectural.
 
 
@@ -3709,10 +3709,10 @@ footnotes:
 יצא אדם לפעלו היום אדם היום. (נ"ל הוא למדת היום). ולעבודתו עדי ערב. (נ"ל הוא) לעבודת מדת הלילה. ולכך נאמר כאן כי טוב על הדלקת האור לקיבל (נ"ל לקביל) כח הנשמה. ע"כ באה השלמת יום ד' ממדת היום והלילה ואמר כי כל ב"ח דבוקים ונקשרים בהם ומשם תוצאותם כי הם מושלים בממשלת האדון על עבדו זה על ממשלת היו' וזה על ממשלת הלילה לכך סיים ואמר מה רבו מעשיך ה' כולם בחכמה עשית מלאה הארץ קנינך:
 
 
-[Ps. 104:23]: “Man goes forth to his work”: the attribute of day; “and to his work unto evening”: serving the attribute of night. That is why it says here “and it was good” [Gen. 1:18], for the lights were kindled to receive the power of the soul. Thus far the completion of the fourth day, including the attributes of day and night. It is said that all creatures are attached and bound to these, the source of all that they bring forth. These rule, as master rules over servant, one over the day and the other over the night. Thus the passage concludes: “How many are Your works, O Lord, You have made them all in wisdom,¹⁸³, the sun or power of day, and *shekhinah*, the moon or power of night, rule by the power of *hokhmah*, source of the flow that animates them. the earth is filled with Your creations” [Ps. 104:24].
+[Ps. 104:23]: “Man goes forth to his work”: the attribute of day; “and to his work unto evening”: serving the attribute of night. That is why it says here “and it was good” [Gen. 1:18], for the lights were kindled to receive the power of the soul. Thus far the completion of the fourth day, including the attributes of day and night. It is said that all creatures are attached and bound to these, the source of all that they bring forth. These rule, as master rules over servant, one over the day and the other over the night. Thus the passage concludes: “How many are Your works, O Lord, You have made them all in wisdom,¹⁸³ the earth is filled with Your creations” [Ps. 104:24].
 
 footnotes:
-¹⁸³ Both tiferet
+¹⁸³ Both tiferet, the sun or power of day, and shekhinah, the moon or power of night, rule by the power of hokhmah, source of the flow that animates them.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:33
@@ -3734,10 +3734,10 @@ Now the Psalm begins to speak of how the divine will flows into all the secondar
 וכנגד ישרצו המים אמר זה הים גדול ורחב ידים שם רמש ואין מספר חיות קטנות עם גדולות פני הכרוב כפני (נ"ל ופני) אדם וכרוב הוא צורת הילד קטן. ומה שאמר ועוף יעופף נ"ל אמר על שני הכרובים המושכים את הברכה מדת דרום ומדת הצפון שעליהם נאמר עורי צפון ובואי תימן הפיחי גני כפי תענין שפרשנו ר"ל אחר שהשמים וארץ פועלים פעולה ימשך ויתרבה עליהם כח שתי המדות.
 
 
-[Ps. 104:25]: Parallel to “Let the waters bring forth creeping things” [Gen. 1:20] it says: “There is the sea, vast and wide, its creatures beyond number, beings both small and great.” “The face of the cherub is like that of a man,”¹⁸⁴ 13b. the cherub being in the form of a little child. When it says “birds shall fly” [Gen. 1:20], it refers to the two cherubim which draw blessing forth, the attributes of south and north. Of these Scripture says: “Awake, O north, and come forth, O south. blow your winds in my garden” [Cant. 4:16], as we have explained it. Once heaven and earth are doing their work, the power of these other two attributes is drawn toward them and added to them.
+[Ps. 104:25]: Parallel to “Let the waters bring forth creeping things” [Gen. 1:20] it says: “There is the sea, vast and wide, its creatures beyond number, beings both small and great.” “The face of the cherub is like that of a man,”¹⁸⁴ the cherub being in the form of a little child. When it says “birds shall fly” [Gen. 1:20], it refers to the two cherubim which draw blessing forth, the attributes of south and north. Of these Scripture says: “Awake, O north, and come forth, O south. blow your winds in my garden” [Cant. 4:16], as we have explained it. Once heaven and earth are doing their work, the power of these other two attributes is drawn toward them and added to them.
 
 footnotes:
-¹⁸⁴ b. Hagigah
+¹⁸⁴ b. Hagigah 13b.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:35
@@ -3798,12 +3798,12 @@ Of the sixth day Scripture says: “Let earth bring forth” [Gen. 1:24]. Let it
 ישמח ה' במעשיו. ישרה רוח הקודש עליו כי הוא כלול ומוכתר ומעוטר מיו"ד ספירות וזהו שאמר באדם הראשון ששית קרא שמות. עד כאן חתם דבריו ביום הששי וחתם בו כי טוב שמו של הקב"ה ובו נאמר ב"פ (נ"ל דצ"ל כפל) ו' פעמים וזהו וירא אלהים את כל אשר עשה והנה טוב מאד. מאד הו' מורה על דביקות באין והו' טוב הוא סיבות חילוף הדורות. וע"ז כתב בתורתו של ר' מאיר והנה טוב מאד והנה טוב זה מות. וע"ז תקנו בבית האבל הטוב והמטיב כי לולא הליכת הדור לא היה דור אחר מתחדש. ושש קצוות אלו כנגד ו' ימי השבוע וששת אלפים שס"ה ?משנות העולם. (נ"ל שכצ"ל ושש קצוות אלו כנגד ו' ימי שבוע וששת אלפים שנה משנות העולם) שנהר היוצא מעדן אינו פוסק לעולם והנשמות חוזרות ומתגלגלות.
 
 
-“May YHVH rejoice in His creatures,” He caused the holy spirit to lie upon him, for he was crowned and adorned with the ten *sefirot.* So too it says of Adam that in the sixth hour he gave the creatures names. Here He concludes His words regarding the sixth day, sealing them with “it was good,” the name of God. Here the phrase is repeated a second time in the verse “God saw all that He had made, and behold it was very good” [Gen. 1:31]. The word “very” refers to attachment to the Nothing, which is [the primal] good, that which brings about the renewal of generations. Thus it said in the Torah scroll of Rabbi Meir: “and behold, death was good.”¹⁸⁶ For this reason too they established the blessing “who is good and does good”¹⁸⁷ 46b. to be recited in the house of mourning, for if one generation did not pass, no new one could come in its place.
+“May YHVH rejoice in His creatures,” He caused the holy spirit to lie upon him, for he was crowned and adorned with the ten *sefirot.* So too it says of Adam that in the sixth hour he gave the creatures names. Here He concludes His words regarding the sixth day, sealing them with “it was good,” the name of God. Here the phrase is repeated a second time in the verse “God saw all that He had made, and behold it was very good” [Gen. 1:31]. The word “very” refers to attachment to the Nothing, which is [the primal] good, that which brings about the renewal of generations. Thus it said in the Torah scroll of Rabbi Meir: “and behold, death was good.”¹⁸⁶ For this reason too they established the blessing “who is good and does good”¹⁸⁷ to be recited in the house of mourning, for if one generation did not pass, no new one could come in its place.
 The six extensions parallel the six days of the week and the six thousand times 365, the years of the world. The river that flows from Eden never ceases, and souls return and are reincarnated.
 
 footnotes:
 ¹⁸⁶ Bereshit Rabbah 9:5.
-¹⁸⁷ b. Berakhot
+¹⁸⁷ b. Berakhot 46b.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:40
@@ -3829,14 +3829,14 @@ footnotes:
 וזהו ויכולו השמים והארץ וכל צבאם נשלמו המדות ונעשו כלים שלימים בקומתן ובתבניתם ובצביונם. ויכל אלהים ביום השביעי מלאכתו אשר עשה. כלל באותו קו האמצעי כל מה שפעל בו' קצוות ורמז כי ביום השביעי הפסק המחשבה אשר בה קיום העולם ויהיה העולם חרב. וישבות ביום השביעי מכל מלאכתו אשר עשה. שבת רוח הקודש בשש קצוות (נ"ל דל"ג) וביום השביעי שהוא הקו האמצעי ממדת טובו של הקב"ה יותר ממה ששבת רוח הקודש בשש קצוות. ויברך אלהים את יום השביעי. ברכו אשאר דברים ותוספת (ואפשר דצ"ל ברכת הנשמה בתוספת רוח הקודש ודייק לה מא"ת דמשמע דבר הטפל ליום השביעי והוא הנשמה שכחה מיום הז'. והיותר נראה דצ"ל ברכו משאר דברים בתוספת ר"ה וכו'). רוח הקודש. רמז ג"כ שהיו (נלמהר"ם שיהיו) באלף השביעי כל הנשמות בצרור החיים ומתעדנת בו. ויקדש אותו כי בו שבת בו נתוסף כח הנשמה להראות (נ"ל להבראות) מכל שאר דברים אשר ברא אלהים לעשות. פעולת לקרא (נ"ל של כל הדורות הבאים מכאן ואילך). ואפשר דר"ל שכל מלאכה ועסק שבעולם אינו מצליח בשבת כמו בחול רק מה שהוא בה הנשמה שזה מצליח בשבת (ולעשות לשון עתיד קאי על פעולת הדורות). ורמז כמו כן שכל אותו אלף שביעי שהוא כנגד הקצה הז' יהיה קדש אין שטן ואין יצה"ר כאמור ויקדש אותו.
 
 
-This is the meaning of “Heaven and earth were completed, and all their hosts” [Gen. 2:1]. They were perfected and made into lovely and perfect vessels,¹⁹⁰, “were completed,” as derived from *keli*, “vessel.” perfect in physical form, in structure, and in type.
+This is the meaning of “Heaven and earth were completed, and all their hosts” [Gen. 2:1]. They were perfected and made into lovely and perfect vessels,¹⁹⁰ perfect in physical form, in structure, and in type.
 “On the seventh day God completed the work that He had made” [Gen. 2:2]. He included within that central column all that he had wrought in the six extensions, indicating that the seventh day is the end of the flow which is the world’s existence, and thus that the world will be destroyed. “And He rested on the seventh day from all the work that He had made” [Gen. 2:2]: Sabbath, the Holy Spirit amid the six extensions.
 “God blessed the seventh day” [Gen. 2:3]: He blessed it above the other entities by an infusion of the Holy Spirit. This indicates also that in the seventh millennium all souls will be in the Bond of Life, delighting in it.
 “And He called it holy, for on it He rested” [Gen. 2:3]: The power of soul was added to it, distinguishing it from all the other entities.
 “That God had made” [Gen. 2:3]: Actions, including the calling forth of future generations. It further indicates that the entire seventh millennium, which parallels the seventh extension, is holy, without Satan and without the evil urge, as it says: “He called it holy.”
 
 footnotes:
-¹⁹⁰ A play on words, reading ve-yekhulu
+¹⁹⁰ A play on words, reading ve-yekhulu, “were completed,” as derived from keli, “vessel.”
 
 
 ###### Ezra ben Solomon on Song of Songs 6:5:42
@@ -3847,11 +3847,11 @@ footnotes:
 הרי שרמז באלף השביעי שלש' דברים חורבן העולם ותענוג הנשמות וביטול היצה"ר. וכנגד חורבן העולם אמר דוד המלך ע"ה (במזמור ק"ד) המביט לארץ ותרעד יגע בהרים ויעשנו. וכנגד תענוג הנשמות אמר אשירה לה' בחיי אזמרה לאלהי בעודי. אין בו רק אם צדיקים יושבים ועטרות תהיינה סביבם מן האור הבהיר על אור הנשמה. ועל התענוג הגדול ההוא ועל הטעם אשר אין ערך אלי' אמר בחיי' כי הם החיים התמידים. אנכי אשמח בה'. השמחה היא תוספת רוח הקודש והנאת זיו השכינה הדבק בנשמה. וכנגד ביטול היצה"ר והעברת רוח הטומאה אמר יתמו חטאים מן הארץ ורשעים עוד אינם. וע"ז אחז"ל ק"ג מזמורים אמר דוד ולא אמר הללוי' עד שראה מפלתן של רשעים.
 
 
-Thus there are three allusions to the seventh millennium: the destruction of the world, the delight of souls, and the negation of the evil urge. Parallel to the world’s destruction, David says in our Psalm: “He looks to earth and it trembles; He touches the mountains and they smoke” [Ps. 104:32]. Of the delight of souls he says: “I will sing to the Lord as I live!” [Ps. 104:33]. “In [that millennium] there will only be the righteous seated and crowned….”¹⁹¹ 17a. There will be haloes about them of the clear light that hovers over the soul’s light. Of that great delight, the taste of which is unequaled, he says “as I live,” referring to life eternal, about which he further says: “I shall rejoice in the Lord” [Ps. 104:34]. This joy is the added Holy Spirit, basking in the light of *shekhinah* as it cleaves to the soul. Of the negation of the evil urge and the passing away of the spirit of defilement, he says: “Sins will vanish from the earth” [Ps. 104:35]. Of this the sages said: “David composed one hundred and three Psalms, but he did not say ‘Hallelujah’ until he saw the fall of the wicked,¹⁹² 9b. meaning the negation of the evil urge. When David foresaw in the holy spirit the soul’s delight and its rest, he cried out ‘Praise the Lord. O my soul, Hallelujah!’”
+Thus there are three allusions to the seventh millennium: the destruction of the world, the delight of souls, and the negation of the evil urge. Parallel to the world’s destruction, David says in our Psalm: “He looks to earth and it trembles; He touches the mountains and they smoke” [Ps. 104:32]. Of the delight of souls he says: “I will sing to the Lord as I live!” [Ps. 104:33]. “In [that millennium] there will only be the righteous seated and crowned….”¹⁹¹ There will be haloes about them of the clear light that hovers over the soul’s light. Of that great delight, the taste of which is unequaled, he says “as I live,” referring to life eternal, about which he further says: “I shall rejoice in the Lord” [Ps. 104:34]. This joy is the added Holy Spirit, basking in the light of *shekhinah* as it cleaves to the soul. Of the negation of the evil urge and the passing away of the spirit of defilement, he says: “Sins will vanish from the earth” [Ps. 104:35]. Of this the sages said: “David composed one hundred and three Psalms, but he did not say ‘Hallelujah’ until he saw the fall of the wicked,¹⁹² meaning the negation of the evil urge. When David foresaw in the holy spirit the soul’s delight and its rest, he cried out ‘Praise the Lord. O my soul, Hallelujah!’”
 
 footnotes:
-¹⁹¹ b. Berakhot
-¹⁹² b. Berakhot
+¹⁹¹ b. Berakhot 17a.
+¹⁹² b. Berakhot 9b.
 
 
 
@@ -3866,11 +3866,11 @@ footnotes:
 
 
 [Here resumes the commentary on the Song of Songs:] **Sixty are the queens:** It is known that the emanation of both worlds took place at once. They are parallel to one another, facing one another. The World to Come has seven spatial extensions, of which Solomon in his wisdom said: “Wisdom has built her house, hewn out her seven pillars” [Prov. 9:1]. Of those the seventh is holy, the six being the six extensions, as we have explained. From these derive seventy names, standing within the twelve cosmic “arms.”¹⁹³
-So too is this world sevenfold, divided into seventy nations which stand within those twelve directions. Below too, the central column is drawn forth as the holy one. It is Zion, as Scripture says: “From Zion, perfect in beauty, God appears” [Ps. 50:2]. This is what the sages meant when they said: “Whoever lives outside the land is like one who has no God.”¹⁹⁴ 110b. Each people derives its power from the extension to which it is parallel, from which it has been drawn forth. Thus it must be that there are seventy nations. Deduct from these ten those that belong to the spiritual central line, the Land of Israel, of which it will not be said in the future: “they did not utterly destroy them” [Josh. 13:13]. All of them as one will be wiped away and will cease to exist, both from the world and from the Throne of Glory. They are the Kenite, the Kenizite, the Kadmonite, the Canaanite, the Hittite, the Amorite, the Hivite, the Girgashite, the Jebusite, and the Perizite. There thus remain sixty, of whom it says: “Sixty are the queens.”
+So too is this world sevenfold, divided into seventy nations which stand within those twelve directions. Below too, the central column is drawn forth as the holy one. It is Zion, as Scripture says: “From Zion, perfect in beauty, God appears” [Ps. 50:2]. This is what the sages meant when they said: “Whoever lives outside the land is like one who has no God.”¹⁹⁴ Each people derives its power from the extension to which it is parallel, from which it has been drawn forth. Thus it must be that there are seventy nations. Deduct from these ten those that belong to the spiritual central line, the Land of Israel, of which it will not be said in the future: “they did not utterly destroy them” [Josh. 13:13]. All of them as one will be wiped away and will cease to exist, both from the world and from the Throne of Glory. They are the Kenite, the Kenizite, the Kadmonite, the Canaanite, the Hittite, the Amorite, the Hivite, the Girgashite, the Jebusite, and the Perizite. There thus remain sixty, of whom it says: “Sixty are the queens.”
 
 footnotes:
 ¹⁹³ Sefer Yesirah 5:1 uses this term (based on Deut. 33:27) for twelve directions, a refinement of the original six.
-¹⁹⁴ Ketubut
+¹⁹⁴ Ketubut 110b.
 
 
 ###### Ezra ben Solomon on Song of Songs 6:8:2
@@ -3893,11 +3893,11 @@ footnotes:
 
 
 **And maidens beyond number:** These are the countries and cities.
-This is why the sages of Israel composed six orders [of Mishnah], parallel to the six extentions, comprising sixty tractates, parallel to the sixty queens. In the order called “Women” there are seven tractates, comprising seventy-one chapters. The Sanhedrin number seventy-one, since they are in charge of justice.¹⁹⁵ or “justice.” The rabbis said in the tractate Kiddushin:¹⁹⁶ “You do not check [for impurities in the family tree] beyond membership in the Sanhedrin. Why? Because it is taught that just as the court is pure with regard to its judgment, so is it pure of any other defect. Said Amemar: ‘What is the basis in Scripture? “You are entirely beautiful, my love; there is no defect in you” [Cant. 4:7].’” This means to say that they are like the *shekhinah*, which comprises seventy-one, and they have to be as free of any defect as She is.
+This is why the sages of Israel composed six orders [of Mishnah], parallel to the six extentions, comprising sixty tractates, parallel to the sixty queens. In the order called “Women” there are seven tractates, comprising seventy-one chapters. The Sanhedrin number seventy-one, since they are in charge of justice.¹⁹⁵ The rabbis said in the tractate Kiddushin:¹⁹⁶ “You do not check [for impurities in the family tree] beyond membership in the Sanhedrin. Why? Because it is taught that just as the court is pure with regard to its judgment, so is it pure of any other defect. Said Amemar: ‘What is the basis in Scripture? “You are entirely beautiful, my love; there is no defect in you” [Cant. 4:7].’” This means to say that they are like the *shekhinah*, which comprises seventy-one, and they have to be as free of any defect as She is.
 The sages also said, regarding the verse “I have said, ‘How shall I place you among the sons and give you a land of delight?’” [Jer. 3:19], that this is like the tale of a king who had concubines and many children born of them. He also had a single son from the queen, his wife, whom he loved very greatly. The king gave fields and vineyards to all the sons of the concubines. Then he gave his son but a single orchard, saying to him: “By your life! All my treasuries are filled only by this orchard! Because I love you so much more than your brothers I have given it to you.”¹⁹⁷ Thus the blessed Holy One created the nations of the world, as it says: “Sixty are the queens and eighty concubines, maidens without number.” These are the nations.
 
 footnotes:
-¹⁹⁵ The text may be assuming the special relationship, well known in later Kabbalah, between the female and din
+¹⁹⁵ The text may be assuming the special relationship, well known in later Kabbalah, between the female and din or “justice.”
 ¹⁹⁶ Kiddushin 76a.
 ¹⁹⁷ Midrash Tanḥuma, Kedoshim 12.
 
@@ -3927,10 +3927,10 @@ footnotes:
 **מי זאת הנשקפה.** משל על השכינה כענין שכתוב (תהלים י"ד) ה' משמים השקיף על בני אדם השקיפה ממעון קדשך:
 
 
-**Who is this who appears** [*ha-nishkafah*]? A reference to *shekhinah,* as Scripture says: “The Lord looked forth [*hishkif*] from heaven at the children of man” [Ps. 14:2];¹⁹⁸ is the power of providence, coming forth from “heaven” or *tiferet.* “Look forth [*hashkifah*] from Your holy dwelling” [Deut. 26:15].
+**Who is this who appears** [*ha-nishkafah*]? A reference to *shekhinah,* as Scripture says: “The Lord looked forth [*hishkif*] from heaven at the children of man” [Ps. 14:2];¹⁹⁸ “Look forth [*hashkifah*] from Your holy dwelling” [Deut. 26:15].
 
 footnotes:
-¹⁹⁸ Shekhinah
+¹⁹⁸ Shekhinah is the power of providence, coming forth from “heaven” or tiferet.
 
 
 
@@ -4104,10 +4104,10 @@ The [sefirotic] form is likened to a palm tree [Cant. 7:8], in image and in para
 **אמצאך בחוץ.** כל חפצי ורצוני כשאמצאך בזמן הגלות. שאת עם וצרתם (נ"ל שאתה עמם בצרתם):
 
 
-**As if you had nursed at my mother’s breast:** You would receive your nurturance from the place of my suckling, that is the spirit of the living God.²⁰¹ as *ruah hayyim*.
+**As if you had nursed at my mother’s breast:** You would receive your nurturance from the place of my suckling, that is the spirit of the living God.²⁰¹
 
 footnotes:
-²⁰¹ Most likely ḥokhmah
+²⁰¹ Most likely ḥokhmah as ruah hayyim.
 
 
 ###### Ezra ben Solomon on Song of Songs 8:1:3
@@ -4154,10 +4154,10 @@ footnotes:
 **אשקך.** כל זה משל הסתפקות אור העליון אשר משם מתברכים האבות והבנים יחדיו:
 
 
-**I would let you drink …** : This is a parable referring to the provision of the transcendent light from which the parents and children²⁰² and Israel below. are blessed together.
+**I would let you drink …** : This is a parable referring to the provision of the transcendent light from which the parents and children²⁰² are blessed together.
 
 footnotes:
-²⁰² The sefirot
+²⁰² The sefirot and Israel below.
 
 
 
@@ -4274,10 +4274,10 @@ footnotes:
 **כחותם על זרועך.** שהוא כנגד הלב כשאחז"ל בברכו' מנין שהקב"ה מניח תפילין וכו':
 
 
-**Like the seal upon your arm:** Which corresponds to the heart, as our Sages said: “Whence do we know that the Holy One, blessed be He wears phylacteries?”²⁰⁵ 6a.
+**Like the seal upon your arm:** Which corresponds to the heart, as our Sages said: “Whence do we know that the Holy One, blessed be He wears phylacteries?”²⁰⁵
 
 footnotes:
-²⁰⁵ In Berakhot
+²⁰⁵ In Berakhot 6a.
 
 
 
@@ -4313,10 +4313,10 @@ footnotes:
 **בוז יבזו לו.** יחלק (נ"ל יקדש שמו) ברבים נ"ל ויהי לו הוד והדר. והוד וקרבן (נלמהר"ם וקרנו) תרום בכבוד ויעלה למעלה עליונה להיו' רצוי ונמנה במקבלי פני השכינה: (ח)
 
 
-**He would be laughed to scorn:** They will publicly offer him splendor and majesty,²⁰⁶ is interpreted to mean “loot” or “bounty” rather than “scorn.” his head lifted in honor, and he will ascend to the highest level to be favored and accounted among those who receive the countenance of the divine Presence.
+**He would be laughed to scorn:** They will publicly offer him splendor and majesty,²⁰⁶ his head lifted in honor, and he will ascend to the highest level to be favored and accounted among those who receive the countenance of the divine Presence.
 
 footnotes:
-²⁰⁶ The word buz
+²⁰⁶ The word buz is interpreted to mean “loot” or “bounty” rather than “scorn.”
 
 
 

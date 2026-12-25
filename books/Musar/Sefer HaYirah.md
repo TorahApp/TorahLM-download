@@ -58,7 +58,7 @@ footnotes:
 Now he should remember his Creator in the days of his youth.⁷
 
 footnotes:
-⁷ Zilber, Moriah read “כחו,” “his strength.” Mea She’arim reads בחורותיו, “his youth.” Vilna gives כחו in round brackets, בחורותיו in square brackets, and resolves the variation thus, “and so it must be read. From the written language, Ecc. 12:1. “Remember your creator in the days of your youth.”Makor ha-Yirah, “I have learned in Duties of the Heart (R. Bachya Ibn Pakuda) which explains that the distinction between today and tomorrow is the same difference as between youth and age, and this is the language in the chapter on making personal accounting (חשבון הנפש) #13 therefore put yourself to this length as much as you are able to pay what you owe to the Creator every day (which means every day you remain (lit., lengthen) upon this earth one should pay back, relieve, and complete today what you owe to the creator, etc.) and do not put off to tomorrow what can be done today lest it should be weighty for you to separate (i.e., die) if you arrive tomorrow and it shall be hard from this if it shall come to your end and closed off for you and your error shall end for the world is like a market that will be gathered and afterward separated and he that pays the reward is happy and he that causes loss feels sorry for it therefore the wise one (Solomon) says “remember your creator…” Thus far his words. [Zilber goes on to cite R. Yonah’s own work, The Gates of Repentance, II:32, “...when one defers repentance, his transgressions age and lose their sting and he does not worry over them as in the beginning.” (The Gates of Repentance, trans. Shraga Silverstein. Feldheim: New York, 1967. 73.)
+⁷ Zilber, Moriah read “כחו,” “his strength.” Mea She’arim reads בחורותיו, “his youth.” Vilna gives כחו in round brackets, בחורותיו in square brackets, and resolves the variation thus, “and so it must be read. From the written language, Ecc. 12:1. “Remember your creator in the days of your youth.” Makor ha-Yirah, “I have learned in Duties of the Heart (R. Bachya Ibn Pakuda) which explains that the distinction between today and tomorrow is the same difference as between youth and age, and this is the language in the chapter on making personal accounting (חשבון הנפש) #13 therefore put yourself to this length as much as you are able to pay what you owe to the Creator every day (which means every day you remain (lit., lengthen) upon this earth one should pay back, relieve, and complete today what you owe to the creator, etc.) and do not put off to tomorrow what can be done today lest it should be weighty for you to separate (i.e., die) if you arrive tomorrow and it shall be hard from this if it shall come to your end and closed off for you and your error shall end for the world is like a market that will be gathered and afterward separated and he that pays the reward is happy and he that causes loss feels sorry for it therefore the wise one (Solomon) says “remember your creator…” Thus far his words. [Zilber goes on to cite R. Yonah’s own work, The Gates of Repentance, II:32, “...when one defers repentance, his transgressions age and lose their sting and he does not worry over them as in the beginning.” (The Gates of Repentance, trans. Shraga Silverstein. Feldheim: New York, 1967. 73.)
 
 
 
@@ -86,10 +86,10 @@ Each and every day he should strengthen and be encouraged in the commandments of
 ויכניס אהבתו בלבו
 
 
-he should bring His love into his heart⁸ that to bring love into one’s heart means to act like Abraham in his great love for his fellowmen. He also discusses the commentators on whether love of God and fear of God are one or two separate *mitzvot*. and
+he should bring His love into his heart⁸ and
 
 footnotes:
-⁸ There are several 3ms pronouns in a row here – the translation tries to keep which refer to God and which refer to man straight by use of capitalization.Makor ha-Yirah: a long exigesis arguing on the basis of Rambam sefer mitzvoth gedolot
+⁸ There are several 3ms pronouns in a row here – the translation tries to keep which refer to God and which refer to man straight by use of capitalization. Makor ha-Yirah: a long exigesis arguing on the basis of Rambam sefer mitzvoth gedolot that to bring love into one’s heart means to act like Abraham in his great love for his fellowmen. He also discusses the commentators on whether love of God and fear of God are one or two separate mitzvot.
 
 
 
@@ -235,9 +235,9 @@ III²⁹ And how good and pleasant it is if he should rise before the light of t
 
 footnotes:
 ¹⁶ Three editions spell with ס while one spells with ש. Meah She'arim points with ָkamatz; Moriah points with chirik; Vilna spells with ס. Thus the verb יָסוב / יִסוב would be parsed qal: jussive: 3ms: ס-ב-ב, do not turn about. The vocalization is a distinction without a difference. Zilber spells ישב: qal: jussive: 3ms: ש-ו-ב, do not return. Vilna: לא יסוב; others אל .
-¹⁷ Square brackets and alternative reading: he should not [lie down on his bed in the manner of the sluggard,] in Vilna edition. N.b. the definite article in this variation.Makor ha-Yirah: : this is the version in the old editions. The מ"א wrote get up immediately not only so (דוקא) but rather stay (שהה) a little as is spelled out (?) in BT, Gittin 70. Therefore our rabbi wrote precisely (דוקא) that he should not sit in bed in a lazy manner but before he gets up from his bed it is good or well that he should tarry a little in his sleep. (אוהל יוסף) Now it seems to me that where our rabbi wrote to sit (יושב) its meaning is is like “to dwell in praise” (יושב תהילות) or “so you dwelt in Kadesh (many days)” (Deut. 1:46) which is the language of delay.
+¹⁷ Square brackets and alternative reading: he should not [lie down on his bed in the manner of the sluggard,] in Vilna edition. N.b. the definite article in this variation. Makor ha-Yirah: : this is the version in the old editions. The מ"א wrote get up immediately not only so (דוקא) but rather stay (שהה) a little as is spelled out (?) in BT, Gittin 70. Therefore our rabbi wrote precisely (דוקא) that he should not sit in bed in a lazy manner but before he gets up from his bed it is good or well that he should tarry a little in his sleep. (אוהל יוסף) Now it seems to me that where our rabbi wrote to sit (יושב) its meaning is is like “to dwell in praise” (יושב תהילות) or “so you dwelt in Kadesh (many days)” (Deut. 1:46) which is the language of delay.
 ¹⁸ See e.g., Shulchan Aruch1:1. See n. 28.
-¹⁹ Hebrew unclear.Makor ha-Yirah: BT Kiddushin 31a, Berachot 43b. SA (__) 2:6. “Our rabbi explains that as is said there the reason is as if the footsteps of the shekhinah were pressing, His glory fills the whole world. since the Shekhina is above his head, it is like as if he removes the fear from off of him, so writes our rabbi, as in # 105, and in another gloss Rabbenu Nissim [Gerondi(?)] on Kiddushin (31a) ‘in order that it appear that he has a lord over him and around him that sees and knows all his hiding places (מצפוניו).’
+¹⁹ Hebrew unclear. Makor ha-Yirah: BT Kiddushin 31a, Berachot 43b. SA (__) 2:6. “Our rabbi explains that as is said there the reason is as if the footsteps of the shekhinah were pressing, His glory fills the whole world. since the Shekhina is above his head, it is like as if he removes the fear from off of him, so writes our rabbi, as in # 105, and in another gloss Rabbenu Nissim [Gerondi(?)] on Kiddushin (31a) ‘in order that it appear that he has a lord over him and around him that sees and knows all his hiding places (מצפוניו).’
 ²⁰ That is, God’s words.
 ²¹ lit., “set his heart upon it.”
 ²² Vilna: בעל חוב כותי; Zilber ed.: בעל חוב גוי. Both mean "a gentile creditor;" כותי may be a nod to medieval Christian censors. Moriah and Meah She’arim read בעל חוב או אדם אחר, “a creditor or another man.” Negrin ed. גוי בעל חוב
@@ -246,7 +246,7 @@ footnotes:
 ²⁵ Zilber ed., Moriah, Mea She’arim all have המלך, "the king"; i.e., the gentile authorities.
 ²⁶ The verb עלל does not occur in the hiphil according to Jastrow, but in the kal it means “abuse.”
 ²⁷ Again, Zilber ed., Moriah, Mea She’arim read המלך, the king.
-²⁸ Makor ha-Yirah: (at his n. 13) [He gives a list of halachic authorities for early rising:] M. Avot 4. (but quoting R. Yehuda b. Teimah, M. Avot 5:20); Shulchan Aruch, Orach Chaim 1:1, Tur 1:1, 2:1, R. Moses Isserles (mappah, gloss on Shulchan Aruch 1:1). And the ב"ח draws an inference that despite that he agrees about rising early, he should get up before the light of the morning.So it is in the older edition, and our rabbi writes here three which are really six reasons which by their hand a man should wake up to conquer his natural inclinations to get up immediately: (a) fear of a man and respect due the man, (b) financial gain and loss, (c) fear and respect of the king to find favor in his eyes. And not to connect solidifying (?) that to write of the most stubborn of them to learn, how much the more so to rise immediately because of the King of Kings, the Holy One Blessed be He. Since just as knowledge has no conclusion, feeling has no conclusion, and each one gets up according to his own marker and level just as one who is a prince and a head does not connect himself to the accounting of fear and honor of man … but this should be understood… thus as written in Duties of the Heart, 30 accountings but for each accounting a man has it in his ability to reverse the accounting from one extreme to the other and to bring himself close to the Blessed Creator. And on the other hand this one must explain always excite a man’s good impulse over his evil appetite, and there is no more room to continue here.
+²⁸ Makor ha-Yirah: (at his n. 13) [He gives a list of halachic authorities for early rising:] M. Avot 4. (but quoting R. Yehuda b. Teimah, M. Avot 5:20); Shulchan Aruch, Orach Chaim 1:1, Tur 1:1, 2:1, R. Moses Isserles (mappah, gloss on Shulchan Aruch 1:1). And the ב"ח draws an inference that despite that he agrees about rising early, he should get up before the light of the morning. So it is in the older edition, and our rabbi writes here three which are really six reasons which by their hand a man should wake up to conquer his natural inclinations to get up immediately: (a) fear of a man and respect due the man, (b) financial gain and loss, (c) fear and respect of the king to find favor in his eyes. And not to connect solidifying (?) that to write of the most stubborn of them to learn, how much the more so to rise immediately because of the King of Kings, the Holy One Blessed be He. Since just as knowledge has no conclusion, feeling has no conclusion, and each one gets up according to his own marker and level just as one who is a prince and a head does not connect himself to the accounting of fear and honor of man … but this should be understood… thus as written in Duties of the Heart, 30 accountings but for each accounting a man has it in his ability to reverse the accounting from one extreme to the other and to bring himself close to the Blessed Creator. And on the other hand this one must explain always excite a man’s good impulse over his evil appetite, and there is no more room to continue here.
 ²⁹ Negrin ed. includes a whole section here labeled (ג) which does not appear in the other four eds. It is in square script, as part of the text, not the Negrin gloss.
 ³⁰ Lit., “which are one-third of the night and at the end [of that one] the second third of the night and to the end of the night…”
 ³¹ הב"ה = הברוך הוא
@@ -279,12 +279,12 @@ Now, he should think to do all of his deeds for the sake of Heaven. And he shoul
 אל יעמוד ערום ממטתו אף מיושב. כמו שהיה מתפאר ר' יוסי ז"ל מימי לא ראו קורות ביתי אמרי חלוקי. אך יקח חלוקו ויכניס בו ראשו וזרועיו ואז בקומו יהיה מכוסה. ואל יאמר הנני בחדרי חדרים בבית אפל מי רואני ומי (וידעני) [יודעני]. כי מלא כל הארץ כבודו. לפניו כחשכה כאורה.
 
 
-Let him not get out of bed naked but only sit up. As Rabbi Yossi explained, “In all my life the inside of my tunic did not see the beams of my house.³⁴ Instead, let him take his undershirt and put his head and arms in it, so that when he gets up he will be covered. And he should not say, “Why, here I am in the inner rooms of a dark house, who will see me and who will know it is me?”³⁵ it is written, מי יועדני ומי רואני, “who will designate me and who will see me?” and it is written in the ב"ח (=בדפוס חדש?) new edition, but this language is to say, ‘who will know it is me, why, there is no man with me and even if there were a man with me, who would see me in the middle of the night?,’ as in the verse in Isaiah, “(…and their works are in the dark,) and they say ‘who sees us?’ and ‘who knows us?’” (Is. 29:15). Not like in *sefer ha-Yirah,*who will designate me, from language of witnessing. So far his words. And on the basis of this explanation it is possible to say what our Rabbi meant by [the apparent redundancy of] “inner rooms” and “dark house”: “will know me,” in the inner rooms and “wil see me” in the dark house. for the whole earth is full of His glory. Before Him, the darkness is like light.³⁶
+Let him not get out of bed naked but only sit up. As Rabbi Yossi explained, “In all my life the inside of my tunic did not see the beams of my house.³⁴ Instead, let him take his undershirt and put his head and arms in it, so that when he gets up he will be covered. And he should not say, “Why, here I am in the inner rooms of a dark house, who will see me and who will know it is me?”³⁵ for the whole earth is full of His glory. Before Him, the darkness is like light.³⁶
 
 footnotes:
 ³⁴ Makor ha-Yirah: BT, Shabbat 118b. Shulchan Aruch 2, Be’ur ha’Gra (Vilna Gaon). That is, he would not pull his undershirt off over his head, thereby turning it inside out and exposing it to the rafters above. We see the value of modesty here, an important value underlying this entire work. See also Leviticus Rabbah 20:11!
-³⁵ Vilna: [יודעני] (וידעני): (and will know me) [will know me]. Zilber ed.: (יועדני)[יודעני] [will know me] (will designate me) (?). Moriah: יוֹעִדֵנִי, will designate me? Meah She'arim: מעדני, will designate me.Makor ha-Yirah: (with respect to the textual variance): In the Tur
-³⁶ AMEN (ה): The reason for this is that the man’s limbs hint at things of the upper worlds, as Job wrote: (19:26) “…from my body, I would see God.” Even the [sign of] the holy covenant [i.e., the circumcision] and therefore it is not fitting to reveal them, for the honor of God is in the secret of his limbs.Negrin further comments on the issue of modesty (his ו’): the inner spark (הפנימי) is pure, but the outer side (הצד החיצון) is susceptible to impurity. Therefore it is not fitting to make the inner outer and the outer inner.
+³⁵ Vilna: [יודעני] (וידעני): (and will know me) [will know me]. Zilber ed.: (יועדני)[יודעני] [will know me] (will designate me) (?). Moriah: יוֹעִדֵנִי, will designate me? Meah She'arim: מעדני, will designate me. Makor ha-Yirah: (with respect to the textual variance): In the Tur it is written, מי יועדני ומי רואני, “who will designate me and who will see me?” and it is written in the ב"ח (=בדפוס חדש?) new edition, but this language is to say, ‘who will know it is me, why, there is no man with me and even if there were a man with me, who would see me in the middle of the night?,’ as in the verse in Isaiah, “(…and their works are in the dark,) and they say ‘who sees us?’ and ‘who knows us?’” (Is. 29:15). Not like in sefer ha-Yirah,who will designate me, from language of witnessing. So far his words. And on the basis of this explanation it is possible to say what our Rabbi meant by [the apparent redundancy of] “inner rooms” and “dark house”: “will know me,” in the inner rooms and “wil see me” in the dark house.
+³⁶ AMEN (ה): The reason for this is that the man’s limbs hint at things of the upper worlds, as Job wrote: (19:26) “…from my body, I would see God.” Even the [sign of] the holy covenant [i.e., the circumcision] and therefore it is not fitting to reveal them, for the honor of God is in the secret of his limbs. Negrin further comments on the issue of modesty (his ו’): the inner spark (הפנימי) is pure, but the outer side (הצד החיצון) is susceptible to impurity. Therefore it is not fitting to make the inner outer and the outer inner.
 
 
 
@@ -298,13 +298,13 @@ footnotes:
 וילבש בגדיו. ויהיה לו טלית קטן וילבשנו מתחת למדיו. כי עיקר מצות ציצית לזכרון ללבשו תמיד. כי לזכרון המצוה נתנה. ולמען לא יסור האדם אחרי שרירות לבו ואחרי מראה עיניו המחטיאים את הגוף. והדרך הזה לא ימצא כי אם בלכתו בדרך אשר דברי ערוה מצויים שם.
 
 
-Now he should put on his clothes. He should have a tallit katan³⁷ and let him put it on underneath his outer garments³⁸ for the crux of the commandment of wearing fringes is always remembering when getting dressed.³⁹ Because the commandment was given for remembering, and so that a man should not turn away after the stubbornness of his heart or after the gaze of his eyes which cause his body to sin. But this way will not be found unless he should go on the way in which the naked things ⁴⁰. One will not stray into sin unless he goes on a way where he will find temptations. are found.⁴¹
+Now he should put on his clothes. He should have a tallit katan³⁷ and let him put it on underneath his outer garments³⁸ for the crux of the commandment of wearing fringes is always remembering when getting dressed.³⁹ Because the commandment was given for remembering, and so that a man should not turn away after the stubbornness of his heart or after the gaze of his eyes which cause his body to sin. But this way will not be found unless he should go on the way in which the naked things ⁴⁰ are found.⁴¹
 
 footnotes:
 ³⁷ That is, a four-cornered, fringed ritual undergarment meant for wearing all day.
 ³⁸ Negrin ed. תכף בקומו כדי שלא ילך ארבע אמות בלא ציצית, “when he gets up in so that he should not walk four cubits without ritual fringes...”
 ³⁹ Zilber ed. deletes the phrase כי עיקר מצוה and simply says כי לזכרון המצוה נתנה, “because the commandment was given for memory.”
-⁴⁰ Lev. 18, Acharei Mot
+⁴⁰ Lev. 18, Acharei Mot. One will not stray into sin unless he goes on a way where he will find temptations.
 ⁴¹ AMEN (ח): Negrin quotes from Zohar, Shelach Lecha 83:331 -- apparently Tallit gadol and tallit katan are symbolic.
 
 
@@ -322,7 +322,7 @@ footnotes:
 Therefore let him dress himself immediately without a blessing if he has not washed his hands. But it is good to be strict to wash his hands first⁴² and to bless after he has done it.⁴³
 
 footnotes:
-⁴² AMEN (ט): The explanation of “first” -- that he touch his clothes according to the custom of the first Chassidim [i.e., in Hasmonean times] (See note כ) who would prepare vessels of water by their bed in order to wash their hands and purify them and not handle their clothes with their impure hands, as mentioned in the Zohar, Bereisheet p. 36:146, and in such manner they would bless before doing it.AMEN (כ) Negrin continues at his XX: “The rabbi ends here, but I need to explain: Know that it is forbidden for a man to walk 4 cubits with impure hands. The first chassidim would prepare a ladle of water by their beds so that when they stirred in the night they washed their hands while they were still in bed in order that they not contaminate their clothes with impure hands.”
+⁴² AMEN (ט): The explanation of “first” -- that he touch his clothes according to the custom of the first Chassidim [i.e., in Hasmonean times] (See note כ) who would prepare vessels of water by their bed in order to wash their hands and purify them and not handle their clothes with their impure hands, as mentioned in the Zohar, Bereisheet p. 36:146, and in such manner they would bless before doing it. AMEN (כ) Negrin continues at his XX: “The rabbi ends here, but I need to explain: Know that it is forbidden for a man to walk 4 cubits with impure hands. The first chassidim would prepare a ladle of water by their beds so that when they stirred in the night they washed their hands while they were still in bed in order that they not contaminate their clothes with impure hands.”
 ⁴³ עובר לעשייתוֹ – high flown Hebrew in original.
 
 
@@ -354,11 +354,11 @@ footnotes:
 ואותו טלית קטן טוב שיהיה כעין סרבל כי אין בזה פקפוק.
 
 
-And it is good for that same tallit katan to be a kind of cloak⁴⁵ for there is no shaking with this.⁴⁶ (ב"י) § 8 and see in Shulchan Aruch (__?) 8:10.
+And it is good for that same tallit katan to be a kind of cloak⁴⁵ for there is no shaking with this.⁴⁶
 
 footnotes:
 ⁴⁵ כעין סרבל
-⁴⁶ פִּיקפּוּק. Makor ha-Yirah: It should be as big as a kind of cloak so that it should be appropriate for [completely] wrapping oneself in, for any kind of shaking, as explained in the Beit Yosef
+⁴⁶ פִּיקפּוּק. Makor ha-Yirah: It should be as big as a kind of cloak so that it should be appropriate for [completely] wrapping oneself in, for any kind of shaking, as explained in the Beit Yosef (ב"י) § 8 and see in Shulchan Aruch (__?) 8:10.
 
 
 
@@ -372,10 +372,10 @@ footnotes:
 וינעול מנעליו של ימין תחילה ואחר כך של שמאל. ויקשר של שמאל ואחר כך של ימין. כמו שאמרו רבותינו ירא השם יצא את כולם לקיים דברי המשנה ודברי רבי יוחנן כתפיליו כך מנעליו. מה תפילין בשמאל אף מנעליו בשמאל.
 
 
-Now let him put on his right shoe first and the left one afterwards but tie the left one [first] and afterwards the right, as our rabbis said, “Awe of heaven coming out of all of them,” to fulfill the words of the Mishnah and the words of R. Yochanan: just as his prayers, thus his shoes: just as his prayers on the left, so his shoes on the left.⁴⁷ 61a; SA __ 2:4.
+Now let him put on his right shoe first and the left one afterwards but tie the left one [first] and afterwards the right, as our rabbis said, “Awe of heaven coming out of all of them,” to fulfill the words of the Mishnah and the words of R. Yochanan: just as his prayers, thus his shoes: just as his prayers on the left, so his shoes on the left.⁴⁷
 
 footnotes:
-⁴⁷ Makor ha-Yirah: BT Shabbat
+⁴⁷ Makor ha-Yirah: BT Shabbat 61a; SA __ 2:4.
 
 
 
@@ -438,11 +438,11 @@ footnotes:
 ושם יהיה צנוע. אל יגלה עצמו כי אם לפניו טפח. ומאחריו טפחיים. והאשה מלאחריה טפח. ולפניה ולא כלום.
 
 
-And there he should be modest.⁵¹ He should not expose himself but for a hands-breadth in front of him and two hands-breadths behind him. And for a woman, one hands-breadth behind her and in front of her, nothing.⁵² and the *Tur, Orach Chaim*, and the scrivener’s error has falllen into the books, in front instead of behind and behind instead of in front. Now the words of our rabbi do not mention but in the new printing (?) הב"ח writes that since even in Sefer ha-Yirah the version is so, it is difficult to dismiss as a scrivener’s error, one falling in all the books but rather it is certain that the versions in the *shas* ibid, and distinguish between a man and a woman, it appears that as to the woman the stricture is greater. But in the new printing (?) it explicates a different reason: to choose the stricter of the two versions. And see in the *Mishnah Berurah* in the name of the Latter [sages]. (אחרונים)
+And there he should be modest.⁵¹ He should not expose himself but for a hands-breadth in front of him and two hands-breadths behind him. And for a woman, one hands-breadth behind her and in front of her, nothing.⁵²
 
 footnotes:
 ⁵¹ Negrin ed., “Now let him be modest in the bathroom and not expose himself until he sits; afterwards he may expose in front of him two hands-breadths and behind him one hands-breadth; and a woman, behind her one handsbreadth and and in front of her, nothing.” (emphasis mine.)
-⁵² AMEN (XV). From here, one must be strict not to expose even his arm when he lays tefillin because all the limbs of a person hint at great and awesome things and there is not praise like modesty.Once again, Negrin shows the kabbalistic idea that the limbs of a person reflect aspects of the divine being.Negrin continues: When he sits, he should face south with his back to the north. The south is associated with [the sefirah of] Hesed, the characteristic of Abraham, as is said, “loyal love (חסד) to Abraham” (Micah 7:20 following Koren), and his back to the north, as is said, “out of the north the evil shall break forth,” (Jer. 1:14, Koren). And he should not sit between east to west, since the Shekhina is in the west and since everlasting memory לזכר בעלמא … is between east to west it is forbidden in whatever place may be. And by my opinion the secret [meaning] of east to west the crown of Tiferet, in order not to divide them, and it is enough to understand.Makor ha-Yirah: But see, in the Shas (the Talmud) BT Berachot 62b, 23__ it is explained the opposite, (as we see in the Negrin ed.), in front of him two hands-breadths because of spouting urine. And behind him one hands-breadth, and so it turns out that there is no distinction between a man and a woman as to the matter of behind. But according to the edition of our rabbi goes the Bet-Yosef
+⁵² AMEN (XV). From here, one must be strict not to expose even his arm when he lays tefillin because all the limbs of a person hint at great and awesome things and there is not praise like modesty. Once again, Negrin shows the kabbalistic idea that the limbs of a person reflect aspects of the divine being. Negrin continues: When he sits, he should face south with his back to the north. The south is associated with [the sefirah of] Hesed, the characteristic of Abraham, as is said, “loyal love (חסד) to Abraham” (Micah 7:20 following Koren), and his back to the north, as is said, “out of the north the evil shall break forth,” (Jer. 1:14, Koren). And he should not sit between east to west, since the Shekhina is in the west and since everlasting memory לזכר בעלמא … is between east to west it is forbidden in whatever place may be. And by my opinion the secret [meaning] of east to west the crown of Tiferet, in order not to divide them, and it is enough to understand. Makor ha-Yirah: But see, in the Shas (the Talmud) BT Berachot 62b, 23__ it is explained the opposite, (as we see in the Negrin ed.), in front of him two hands-breadths because of spouting urine. And behind him one hands-breadth, and so it turns out that there is no distinction between a man and a woman as to the matter of behind. But according to the edition of our rabbi goes the Bet-Yosef and the Tur, Orach Chaim, and the scrivener’s error has falllen into the books, in front instead of behind and behind instead of in front. Now the words of our rabbi do not mention but in the new printing (?) הב"ח writes that since even in Sefer ha-Yirah the version is so, it is difficult to dismiss as a scrivener’s error, one falling in all the books but rather it is certain that the versions in the shas ibid, and distinguish between a man and a woman, it appears that as to the woman the stricture is greater. But in the new printing (?) it explicates a different reason: to choose the stricter of the two versions. And see in the Mishnah Berurah in the name of the Latter [sages]. (אחרונים)
 
 
 
@@ -456,11 +456,11 @@ footnotes:
 ולא ישתין מעומד פן יהיו ניצוצות ניתזות על רגליו ויראה ככרות שפכה. אלא יעמוד במקום גבוה או [ישתין] בעפר תיחוח. ואם ישתין מעומד יזהר פן יאחוז באמה אלא מעטרה ולמטה לצד הארץ ואף אם הוא נשוי. כי אחרי אשר העונש גדול כל כך שהוא מביא מבול לעולם מאד יש לו לאדם להתחזק ולקדש עצמו אף במותר לו. וכן רבינו הקדוש מימיו לא הכניס ידיו למטה מאבנטו.
 
 
-He should not urinate standing up in case there be sprinkles splashing upon his legs and he should appear like one whose urinary canal is mutilated. Rather, let him stand in a high place or urinate in dust. But if he does urinate standing up he should take care lest he take hold of the membrum virile – rather, [he should hold it] from the corona on down the lower side⁵³ even if he be married.⁵⁴ 13a; Shulchan Aruch __ 3:13,14. “Even if he be married…” see the *Beit Yosef* (ב"י) which brings our Rabbi’s words (as) the source for the *Tur*, which forbids (it (masturbation)) even for a married man, and where the *Beit Yosef* explains the characteristic of piety he means according to our Rabbi, and thus it is decided in the Shulchan Aruch. [He appears to disagree with the *Taz* (Turei Zahav?)] *Rambam*, ch. 21 of Laws of forbidden sexual entry: it is not permitted to a married man except to urinate; *Be’ur ha’Gra* (Vilna Gaon); Shabbat 41a (R. Abahu was married.) For the punishment for it⁵⁵ is so great as to destroy the world.⁵⁶ He must strengthen himself and sanctify himself, even in what is permitted to him. And thus our holy Rabbi: in all his days he did not put his hand under his belt.⁵⁷
+He should not urinate standing up in case there be sprinkles splashing upon his legs and he should appear like one whose urinary canal is mutilated. Rather, let him stand in a high place or urinate in dust. But if he does urinate standing up he should take care lest he take hold of the membrum virile – rather, [he should hold it] from the corona on down the lower side⁵³ even if he be married.⁵⁴ For the punishment for it⁵⁵ is so great as to destroy the world.⁵⁶ He must strengthen himself and sanctify himself, even in what is permitted to him. And thus our holy Rabbi: in all his days he did not put his hand under his belt.⁵⁷
 
 footnotes:
 ⁵³ lit., “to the side of the earth.”
-⁵⁴ Evidently, a man should never masturbate, nor even touch the top of his own penis.Makor ha-Yirah: BT Niddah
+⁵⁴ Evidently, a man should never masturbate, nor even touch the top of his own penis. Makor ha-Yirah: BT Niddah 13a; Shulchan Aruch __ 3:13,14. “Even if he be married…” see the Beit Yosef (ב"י) which brings our Rabbi’s words (as) the source for the Tur, which forbids (it (masturbation)) even for a married man, and where the Beit Yosef explains the characteristic of piety he means according to our Rabbi, and thus it is decided in the Shulchan Aruch. [He appears to disagree with the Taz (Turei Zahav?)] Rambam, ch. 21 of Laws of forbidden sexual entry: it is not permitted to a married man except to urinate; Be’ur ha’Gra (Vilna Gaon); Shabbat 41a (R. Abahu was married.)
 ⁵⁵ That is, masturbation.
 ⁵⁶ lit., “bring the flood to the world.” Presumably capital punishment, or he may refer to a divine punishment.
 ⁵⁷ BT, Shabbat 118b.
@@ -557,7 +557,7 @@ Let him take care lest he soil his clothes, whether with urine or with excrement
 If he can, he should have two pairs of pants: one that he wears at the time of prayer only for the sake of being the most clean when praying, but if he cannot, he should be careful not to soil his⁶¹ [pants].
 
 footnotes:
-⁶¹ Me’ah She'arim has: [שֶלּוֹבֵש](שֶלּוֹ), (his)[that he wears]. Others, שלוֹ.If it could not be taken for granted that every man would own at least two pairs of pants, then צדקה would be an important value.
+⁶¹ Me’ah She'arim has: [שֶלּוֹבֵש](שֶלּוֹ), (his)[that he wears]. Others, שלוֹ. If it could not be taken for granted that every man would own at least two pairs of pants, then צדקה would be an important value.
 
 
 
@@ -590,7 +590,7 @@ He should wash his hands completely.⁶² with water if he has it. He should was
 
 footnotes:
 ⁶² Lit., "with cleanness."
-⁶³ AMEN: (A continuation of the note above) Now know that when a man sleeps at night the soul goes out from his body and immediately שורה the unclean spirit upon his hands, and the reason [for] the hands is that they are against two arms of teh world/eternal which seize powers of impurity and therefore the שורה upon the hands. Now the one who walks four cubits with impure hands is liable for death from Heaven since he brought to the Other in his hands and about him it is said, “The tents of robbers prosper, and they who provoke God are secure; they who bring their God in their hand.” (Job 12:6 following Koren). Who they who provoke God? They who bring their Other in their hand. etc.In other words, the hands are vectors of dangerous ritual impurity, and again we see Negrin’s comparison of the human body to the cosmic map.
+⁶³ AMEN: (A continuation of the note above) Now know that when a man sleeps at night the soul goes out from his body and immediately שורה the unclean spirit upon his hands, and the reason [for] the hands is that they are against two arms of teh world/eternal which seize powers of impurity and therefore the שורה upon the hands. Now the one who walks four cubits with impure hands is liable for death from Heaven since he brought to the Other in his hands and about him it is said, “The tents of robbers prosper, and they who provoke God are secure; they who bring their God in their hand.” (Job 12:6 following Koren). Who they who provoke God? They who bring their Other in their hand. etc. In other words, the hands are vectors of dangerous ritual impurity, and again we see Negrin’s comparison of the human body to the cosmic map.
 
 
 
@@ -686,11 +686,11 @@ But every time that he wraps himself he needs to recite the blessing.
 
 
 XXIV
-Then afterwards he should lay the arm-tefillin⁶⁹ on the left arm above the part that they call the elbow in the common tongue,⁷⁰, *kovri,* or *kovdo* in Spanish or French, and there seems to be much confusion among the editions. It could be something like "cubit," which is a measure from elbow to fingertip. "Elbow" is my emendation. adjusted slightly toward the heart and recite the blessing, “…to lay tefillin.” After that he should put on the head-tefillin next to the brain⁷¹ and recite the “…about the commandment of tefillin” blessing.
+Then afterwards he should lay the arm-tefillin⁶⁹ on the left arm above the part that they call the elbow in the common tongue,⁷⁰ adjusted slightly toward the heart and recite the blessing, “…to lay tefillin.” After that he should put on the head-tefillin next to the brain⁷¹ and recite the “…about the commandment of tefillin” blessing.
 
 footnotes:
 ⁶⁹ Vilna: [תפלה](של תפליו). Zilber ed. תפילין של יד. Moriah, Me’ah She’arim: תְּפִלָּה שֶל יָד.
-⁷⁰ Vilna: שקורין קובד"י בלעז. Zilber ed. שקורין קובד"י בלע Makor ha-Yirah ז. Moriah: שֶקּוֹרִין קובר"י בְּלַעַז in small font. Me’ah She'arim: שקורין קובדו בלע"ז in small font.Unclear what language he refers to here. As far as I know there is no word kovdi
+⁷⁰ Vilna: שקורין קובד"י בלעז. Zilber ed. שקורין קובד"י בלע Makor ha-Yirah ז. Moriah: שֶקּוֹרִין קובר"י בְּלַעַז in small font. Me’ah She'arim: שקורין קובדו בלע"ז in small font. Unclear what language he refers to here. As far as I know there is no word kovdi, kovri, or kovdo in Spanish or French, and there seems to be much confusion among the editions. It could be something like "cubit," which is a measure from elbow to fingertip. "Elbow" is my emendation.
 ⁷¹ כנגד המוח
 
 
@@ -740,11 +740,11 @@ footnotes:
 וצריך לברך כשימשמש זמן גדול אחר הנחתן. דקיימא לן כרבנן דבי רב אשרי דכל אימת דממשמשי מברכי.
 
 
-And he needs to bless when he handles them for a long time after putting them on, as it is established⁷⁵ according to the Rabbis in the name of R. Ashi: “every time I handled (them) I blessed (them).”⁷⁶, 46a.
+And he needs to bless when he handles them for a long time after putting them on, as it is established⁷⁵ according to the Rabbis in the name of R. Ashi: “every time I handled (them) I blessed (them).”⁷⁶
 
 footnotes:
 ⁷⁵ Vilna, Zilber ed., דקיימא לן, Moriah, Me’ah She’arim דְּקַיְמָא לָן.
-⁷⁶ BT, Sukkah
+⁷⁶ BT, Sukkah, 46a.
 
 
 
@@ -807,10 +807,10 @@ But when they are held in his hand he may not sleep or nap in case they fall fro
 (ג) ואם הניחן אצל מראשותיו יפרש סודר עליהם ויישן אצלם בין עראי בין קבע.
 
 
-Now if he puts them on where he lies down let him spread a blanket over them and sleep. And in them he may sleep [something] between a nap and a full sleep.⁸⁰ 26; *Berachot* 20. SA __ 44. Also the opinion of the *Rosh* is so.
+Now if he puts them on where he lies down let him spread a blanket over them and sleep. And in them he may sleep [something] between a nap and a full sleep.⁸⁰
 
 footnotes:
-⁸⁰ Makor ha-Yirah: 44-46: BT Sukkah
+⁸⁰ Makor ha-Yirah: 44-46: BT Sukkah 26; Berachot 20. SA __ 44. Also the opinion of the Rosh is so.
 
 
 
@@ -920,11 +920,11 @@ footnotes:
 ויפתח תפלתו על הסדר אחד המרבה ואחד הממעיט. ובלבד שיכוין לבו לשמים.
 
 
-Now let him begin his prayer in the [proper] order, [it does not matter whether] one that lengthens or one that shortens,⁸⁵ only that [so long as] he directs his heart to heaven.⁸⁶ 5b; *Menachot* 110a. Only Mea She'arim gives the second citation.
+Now let him begin his prayer in the [proper] order, [it does not matter whether] one that lengthens or one that shortens,⁸⁵ only that [so long as] he directs his heart to heaven.⁸⁶
 
 footnotes:
 ⁸⁵ Referring to two styles of praying: speaking slowly versus speaking rapidly, but the same keva.
-⁸⁶ BT, Berachot
+⁸⁶ BT, Berachot 5b; Menachot 110a. Only Mea She'arim gives the second citation.
 
 
 
@@ -1103,10 +1103,10 @@ And he should lengthen the [letter] dalet [in the word echad] until he considers
 ואם לא יוכל לכוין כל כך יכוין ה' שהוא עתה אלהינו עתיד להיות אחד.
 
 
-But if he just cannot direct his heart so much (have so much kavvanah) let him direct himself to Hashem, who is now our God, in the future to be one.⁹⁹, “on that day the age-old dream shall be fulfilled: He shall be one and His name shall be one.” This is a very interesting law, for Rabbenu Yonah, who seems so dour and so exacting, to be so understanding of and lenient here toward human nature. Also very interesting temporal theology.
+But if he just cannot direct his heart so much (have so much kavvanah) let him direct himself to Hashem, who is now our God, in the future to be one.⁹⁹
 
 footnotes:
-⁹⁹ C.f. Aleynu lishabeach
+⁹⁹ C.f. Aleynu lishabeach, “on that day the age-old dream shall be fulfilled: He shall be one and His name shall be one.” This is a very interesting law, for Rabbenu Yonah, who seems so dour and so exacting, to be so understanding of and lenient here toward human nature. Also very interesting temporal theology.
 
 
 
@@ -1260,12 +1260,12 @@ footnotes:
 ואל ירמוז בעיניו. ויקרוץ בשפתיו. וימלול ברגליו ויורה באצבעותיו. כי תועבת ה' כל עושה אלה.
 
 
-**and he should not**¹⁰⁶ wink¹⁰⁷ 62b for use of רמז to mean "wink." nor gesticulate with his lips¹⁰⁸ 19b. or one who rubs his legs¹⁰⁹ or one who points with his fingers. For anyone who does these is an abomination of the LORD.¹¹⁰
+**and he should not**¹⁰⁶ wink¹⁰⁷ nor gesticulate with his lips¹⁰⁸ or one who rubs his legs¹⁰⁹ or one who points with his fingers. For anyone who does these is an abomination of the LORD.¹¹⁰
 
 footnotes:
 ¹⁰⁶ Boldface in Moriah, Mea She'arim.
-¹⁰⁷ See BT Shabbat
-¹⁰⁸ Translation following Prof. M. Jastrow. See BT Yoma
+¹⁰⁷ See BT Shabbat 62b for use of רמז to mean "wink."
+¹⁰⁸ Translation following Prof. M. Jastrow. See BT Yoma 19b.
 ¹⁰⁹ וימלול
 ¹¹⁰ See e.g. Prov. 6:12.
 
@@ -1309,11 +1309,11 @@ And his two hands [should be] under his clothes, the right over the left in fron
 וינענע כל גופו לקיים כל עצמותי תאמרנה ה' (תהלים לה).
 
 
-Then he should shake his body [like a lulav]¹¹¹ to fulfill the verse, “all my bones shall say, LORD...” (Ps. 35:10).¹¹² the custom of swaying the body while praying*.*
+Then he should shake his body [like a lulav]¹¹¹ to fulfill the verse, “all my bones shall say, LORD...” (Ps. 35:10).¹¹²
 
 footnotes:
 ¹¹¹ translation following Prof. M. Jastrow.
-¹¹² Perhaps the origin of shuckeling,
+¹¹² Perhaps the origin of shuckeling, the custom of swaying the body while praying.
 
 
 
@@ -1400,11 +1400,11 @@ footnotes:
 אבל כשהוא פוסע ג' פסיעות. נותן שלום בשמאל בתחלה וכורע. לימין וכורע. לפניו וכורע.
 
 
-But¹¹⁴ when he takes three steps he gives peace beginning with the left, to the right and bows, before him and bows.¹¹⁵ after saying יהיו לרצון אמרי פי...
+But¹¹⁴ when he takes three steps he gives peace beginning with the left, to the right and bows, before him and bows.¹¹⁵
 
 footnotes:
 ¹¹⁴ אבל. A stronger "but" than the usual prefixed ו.
-¹¹⁵ i.e., when finishing the Amidah
+¹¹⁵ i.e., when finishing the Amidah after saying יהיו לרצון אמרי פי...
 
 
 
@@ -1455,11 +1455,11 @@ footnotes:
 ולא ירוק בתפלתו. ואם נזדמן לו רוק מבליעו בכסותו.
 
 
-He should not spit during his prayer.¹²¹, in the traditional line which has been edited out of most North American siddurim, even traditional one, but which appears in the ArtScroll siddur and in most Israeli siddurim: (שֶׁהֵם מִשְׁתַּחֲוִים לְהֶבֶל וָרִיק וּמִתְפַּלְלִים אֶל אֵל לֹא יוֹשִׁיעַ). I have seen a Lubavitch edition of the siddur which actually gives the stage direction to spit. Apparently, this custom is older than the Chassidic movement. See *BT, Sanh. 101a; JT Ber. III, 6d*. But if he is spat upon, he hides the spittle in his cloak.¹²². Translation following Jastrow.
+He should not spit during his prayer.¹²¹ But if he is spat upon, he hides the spittle in his cloak.¹²²
 
 footnotes:
-¹²¹ As opposed to the chassidic practice of spitting during the Alenu
-¹²² See BT, Ber. 24b; JT Sabb. VII, 10b
+¹²¹ As opposed to the chassidic practice of spitting during the Alenu, in the traditional line which has been edited out of most North American siddurim, even traditional one, but which appears in the ArtScroll siddur and in most Israeli siddurim: (שֶׁהֵם מִשְׁתַּחֲוִים לְהֶבֶל וָרִיק וּמִתְפַּלְלִים אֶל אֵל לֹא יוֹשִׁיעַ). I have seen a Lubavitch edition of the siddur which actually gives the stage direction to spit. Apparently, this custom is older than the Chassidic movement. See BT, Sanh. 101a; JT Ber. III, 6d.
+¹²² See BT, Ber. 24b; JT Sabb. VII, 10b. Translation following Jastrow.
 
 
 
@@ -1631,10 +1631,10 @@ footnotes:
 ויענה אמן על כל ברכה. כי גדול העונה אמן יותר מן המברך. ופותחין לו שערי גן עדן.
 
 
-Now let him respond "amen" to each and every blessing¹³⁹ that is, phrase beginning (and possibly ending) with יה-וה ... וברוך אתה . For the one who responds "amen" is greater than the one who says the blessing and the gates of paradise open for him.
+Now let him respond "amen" to each and every blessing¹³⁹ For the one who responds "amen" is greater than the one who says the blessing and the gates of paradise open for him.
 
 footnotes:
-¹³⁹ Vilna and Zilber ed. על כל ברכה וברכה, "to each and every blessing,"; Moriah and Me'ah She'arim: עַל כָּל בְּּרָכָה, "to every blessing." "Blessing" is here used to mean a brachah,
+¹³⁹ Vilna and Zilber ed. על כל ברכה וברכה, "to each and every blessing,"; Moriah and Me'ah She'arim: עַל כָּל בְּּרָכָה, "to every blessing." "Blessing" is here used to mean a brachah, that is, phrase beginning (and possibly ending) with יה-וה ... וברוך אתה .
 
 
 
@@ -1648,11 +1648,11 @@ footnotes:
 ויהא שמיה רבא יענה בכל כחו בפיו ובכל כוונתו.
 
 
-[At] "may His great name be blessed..."¹⁴⁰. let him respond with all his ability with his mouth and with all his concentration.¹⁴¹ together with the leader of the prayer both out loud and concentrating on his words.
+[At] "may His great name be blessed..."¹⁴⁰ let him respond with all his ability with his mouth and with all his concentration.¹⁴¹
 
 footnotes:
-¹⁴⁰ A quotation from the Kaddish
-¹⁴¹ That is, he should recite this part of the Kaddish
+¹⁴⁰ A quotation from the Kaddish.
+¹⁴¹ That is, he should recite this part of the Kaddish together with the leader of the prayer both out loud and concentrating on his words.
 
 
 
@@ -1666,10 +1666,10 @@ footnotes:
 ולא יצא מבית הכנסת בשעת קריאת התורה אם לא בין גברא לגברא.
 
 
-And he should not leave the synagogue during the reading of the Torah if not between a man and his fellow.¹⁴² 8a
+And he should not leave the synagogue during the reading of the Torah if not between a man and his fellow.¹⁴²
 
 footnotes:
-¹⁴² אם לא בין גברא לגברא. See BT Berachot
+¹⁴² אם לא בין גברא לגברא. See BT Berachot 8a
 
 
 
@@ -1702,14 +1702,14 @@ footnotes:
 כי אם בידים עד פרק העליון. וצוארו עד חלוקו. אבל לא ברגליו. ובכל שאר בשרו ובמנעליו ואם נגע יטול ידיו או ישפשפם בעפר או בקיסם.
 
 
-Except in his hands¹⁴⁶ up to the forearm,¹⁴⁷ or in his neck as far as the shirt, but not in his legs, and not in all the rest of his flesh or his feet. But if he is plagued let him wash his hands or rub them¹⁴⁸ with dust [or with pebbles]¹⁴⁹ or with [wood] chips.¹⁵⁰ 59a
+Except in his hands¹⁴⁶ up to the forearm,¹⁴⁷ or in his neck as far as the shirt, but not in his legs, and not in all the rest of his flesh or his feet. But if he is plagued let him wash his hands or rub them¹⁴⁸ with dust [or with pebbles]¹⁴⁹ or with [wood] chips.¹⁵⁰
 
 footnotes:
 ¹⁴⁶ Moriah: כִּי אִם בְּיָּדָיו; others: כי אם בידים
 ¹⁴⁷ Zilber ed., Me'ah She'arim: הפרק העליון; Vilna, Moriah: פרק העליון.
 ¹⁴⁸ Moriah, יְשַפְשְפֵם ; others, יְשַפְשְפֵן
 ¹⁴⁹ Moriah, Me'ah She'arim, [או בצרור], ["or with pebbles"]
-¹⁵⁰ Zilber: BT Nazir
+¹⁵⁰ Zilber: BT Nazir 59a
 
 
 
@@ -1966,11 +1966,11 @@ footnotes:
 ויטול ידיו תחלה בהרבה מים. ולכל הפחות יטול (ממי) [מים] רביעית הלוג.
 
 
-But he should wash his hands¹⁷⁴ first with a lot of water. At the very least he should wash with a quarter-log¹⁷⁵ 99a. of water.¹⁷⁶
+But he should wash his hands¹⁷⁴ first with a lot of water. At the very least he should wash with a quarter-log¹⁷⁵ of water.¹⁷⁶
 
 footnotes:
 ¹⁷⁴ That is, a ritual handwashing.
-¹⁷⁵ A Talmudic unit of liquid measurement roughly equal to one large glass. See BT Pesachim
+¹⁷⁵ A Talmudic unit of liquid measurement roughly equal to one large glass. See BT Pesachim 99a.
 ¹⁷⁶ Vilna: [מים] (ממי) "(of water) [water]." Zilber ed. ממי. Moriah, Me'ah She'arim: מַיִם.
 
 
@@ -2051,10 +2051,10 @@ Then let him dry them very well.
 ויברך על הלחם המוציא. ויתן ריוח בין תיבה לתיבה.
 
 
-Now he blesses *hamotzi* over the bread, but he must leave an interval between each and every letter.¹⁸¹ in לחם מין into one another.
+Now he blesses *hamotzi* over the bread, but he must leave an interval between each and every letter.¹⁸¹
 
 footnotes:
-¹⁸¹ Lest he run the two letters mem
+¹⁸¹ Lest he run the two letters mem in לחם מין into one another.
 
 
 
@@ -2085,10 +2085,10 @@ footnotes:
 ואם אינו בקי ילך אצל בקי ללמוד ואל ישים עצמו כבהמה. ואם לא מצא בקי ילך ויניח הנאתו. ולא יהנה מן הדבר עד שידע לברך עליו את בוראו כדת ומשפט.
 
 
-Now, if he has no expert [in blessings] let him go to an expert to learn and not make himself like a [dumb] animal.¹⁸³ eats and smells without saying a blessing. See below. But if he does not find an expert he goes and leaves his enjoyment of it. And he shall not enjoy any thing until he knows how to bless its Creator over it according to the law.¹⁸⁴
+Now, if he has no expert [in blessings] let him go to an expert to learn and not make himself like a [dumb] animal.¹⁸³ But if he does not find an expert he goes and leaves his enjoyment of it. And he shall not enjoy any thing until he knows how to bless its Creator over it according to the law.¹⁸⁴
 
 footnotes:
-¹⁸³ In case he does not know the proper blessing. A beheimah
+¹⁸³ In case he does not know the proper blessing. A beheimah eats and smells without saying a blessing. See below.
 ¹⁸⁴ כדת וכמשפט.
 
 
@@ -2103,13 +2103,13 @@ footnotes:
 וכשיברך יכוין לבו לברך את הבורא. ולא כדבר הרגיל בפה אדם לצאת שלא בכוונה. וכן בברכת המצוה וכל מעשה האדם אשר יעשה [יעשה] דברים לשם פעלם. ולא מצות אנשים מלומדה מנהג אבות.
 
 
-Now when he blesses let him direct his heart to bless the Creator and not as a thing that is a habit in the mouth of a man to come out without [proper] intention. And so too with the blessing over a mitzvah.¹⁸⁵ And any deed that a person may do, let him do¹⁸⁶ things for the sake of doing them¹⁸⁷ and not as a commandment trained by people and an ancestral custom.¹⁸⁸. R. Yonah returns to this theme again and again.
+Now when he blesses let him direct his heart to bless the Creator and not as a thing that is a habit in the mouth of a man to come out without [proper] intention. And so too with the blessing over a mitzvah.¹⁸⁵ And any deed that a person may do, let him do¹⁸⁶ things for the sake of doing them¹⁸⁷ and not as a commandment trained by people and an ancestral custom.¹⁸⁸
 
 footnotes:
 ¹⁸⁵ e.g., anything that one would say אשר קידשנו במצוותיו.
 ¹⁸⁶ Vilna, Moriah: [יעשה] יעשה
 ¹⁸⁷ לְשֵם פֹּעֲלָם
-¹⁸⁸ A frequent trap of ritual observance is doing things by rote and by memory, without giving them proper kavvanah
+¹⁸⁸ A frequent trap of ritual observance is doing things by rote and by memory, without giving them proper kavvanah. R. Yonah returns to this theme again and again.
 
 
 
@@ -2137,11 +2137,11 @@ He should have excellent manners when he eats.
 [ואחר] גמר סעודתו יברך ברכת המזון.
 
 
-And after he finishes¹⁸⁹ his meal he should recite the blessing of the food.¹⁹⁰.
+And after he finishes¹⁸⁹ his meal he should recite the blessing of the food.¹⁹⁰
 
 footnotes:
 ¹⁸⁹ Vilna, גמר  [ואחר] "[and after] he finishes"; Moriah: בַּאֲכִילָתוֹ, גָמַר ("his eating...he finishes...").
-¹⁹⁰ The grace after meals, Birkat ha-Mazon
+¹⁹⁰ The grace after meals, Birkat ha-Mazon.
 
 
 
@@ -2172,10 +2172,10 @@ footnotes:
 והכל לשם שמים:
 
 
-And all [of these blessings] for the sake of heaven.¹⁹². It is not enough just to recite 100 blessings; one should actually mean them.
+And all [of these blessings] for the sake of heaven.¹⁹²
 
 footnotes:
-¹⁹² See the earlier discussions in this work about proper kavvanah
+¹⁹² See the earlier discussions in this work about proper kavvanah. It is not enough just to recite 100 blessings; one should actually mean them.
 
 
 
@@ -2239,11 +2239,11 @@ footnotes:
 והשח בהן עובר בלאו ועשה. עשה. ודברת בם (דברים ו) לא בדברים אחרים ולאו הבא מכלל עשה עשה. ולאו. כל הדברים יגעים לא יוכל איש לדבר (קהלת א). וכל שכן להפסיק מדברי תורה (החייבין) [אשר הוא חייב] לעסוק בהן. ועל המפסיקין נאמר (איוב ל) הקוטפים מלוח עלי שיח ושורש רתמים לחמם [ואמרו רבותינו ז"ל כל הפוסקים מדברי תורה ועוסקים בדברי שיחה] מאכילים אותם גחלי רתמים בגיהנם.
 
 
-And one who chatters on them transgresses both a negative and a positive commandment.¹⁹⁷ The positive commandment to "speak upon them,"¹⁹⁸ prayer, "...teach them faithfully to your children, and speak of them when you lie down and when you rise up..." (Deut. 6:7) not of other things. And the negative [commandment] comes from the positive [commandment]: what it says to do, do [and what it says not to do, do not do].¹⁹⁹ And the negative, "all such things are wearisome; no man can ever state them" (Ecclesiastes, 1:8).²⁰⁰ Moreover, everyone who does break off from words of Torah are obligated²⁰¹ to engage in them. And about those who break off [from Torah] it is said, "They cut up mallows by the bushes, and roots of broom for warmth" (Job, 30:4).²⁰² And our sages of blessed memory said, all those who break off from words of Torah to engage in idle chatter,²⁰³ They feed them fiery coals in *Geihinnom*.²⁰⁴
+And one who chatters on them transgresses both a negative and a positive commandment.¹⁹⁷ The positive commandment to "speak upon them,"¹⁹⁸ (Deut. 6:7) not of other things. And the negative [commandment] comes from the positive [commandment]: what it says to do, do [and what it says not to do, do not do].¹⁹⁹ And the negative, "all such things are wearisome; no man can ever state them" (Ecclesiastes, 1:8).²⁰⁰ Moreover, everyone who does break off from words of Torah are obligated²⁰¹ to engage in them. And about those who break off [from Torah] it is said, "They cut up mallows by the bushes, and roots of broom for warmth" (Job, 30:4).²⁰² And our sages of blessed memory said, all those who break off from words of Torah to engage in idle chatter,²⁰³ They feed them fiery coals in *Geihinnom*.²⁰⁴
 
 footnotes:
 ¹⁹⁷ BT, Yoma, 19b.
-¹⁹⁸ That is, words of Torah. This is a quotation from the Torah portion that contains ve'ahavta
+¹⁹⁸ That is, words of Torah. This is a quotation from the Torah portion that contains ve'ahavta prayer, "...teach them faithfully to your children, and speak of them when you lie down and when you rise up..."
 ¹⁹⁹ ולאו הבא מכלל עשה עשה
 ²⁰⁰ Translation following JPS.
 ²⁰¹ Vilna: [אשר הוא חייב] (החייבין). Zilber ed.: החייבין. Moriah, Me'ah She'arim: שֶהוּא חַיָּב, "since he is obligated."
@@ -2328,11 +2328,11 @@ footnotes:
 וממושב לצים. ואם יצטרך לשבת עמהם פן ילעיגו ויתלוצצו עליו ויראה כעושה עצמו חשוב. אל יכנס לתוך דבריהם ואל (ישוב) [ישיב] להם כי אם בקוצר רוחו ויקום מיד שיוכל.
 
 
-or an assembly of scoffers.²¹⁰ "an assembly of scoffers." But if he must sit with them: in case they mock and make light of him²¹¹ 21b. and he should appear as one who puffs himself up²¹² let him not interrupt their words or reply²¹³ to them except with shortness of breath²¹⁴ and let him get up as immediately as he is able.
+or an assembly of scoffers.²¹⁰ But if he must sit with them: in case they mock and make light of him²¹¹ and he should appear as one who puffs himself up²¹² let him not interrupt their words or reply²¹³ to them except with shortness of breath²¹⁴ and let him get up as immediately as he is able.
 
 footnotes:
-²¹⁰ See M. Avot
-²¹¹ See BT, Eruvin
+²¹⁰ See M. Avot "an assembly of scoffers."
+²¹¹ See BT, Eruvin 21b.
 ²¹² ויראה כעשה עצמו חשוב. Lit., “and he appears as one who makes himself important.”
 ²¹³ Vilna: ואל (ישוב) [ישיב]. "Do not (return) [reply]." All others have the hiphil, יָשִיב, "reply."
 ²¹⁴ Vilna, Zilber ed., קוצר רוחו, "shortness of his breath." Moriah, Me'ah Shearim omit the pronominal suffix 'ו. Or "despondency of his spirit," following Exod. 6:9.
@@ -2499,10 +2499,10 @@ footnotes:
 ובשובו מעסקיו אל ישב בטל. כי מה לאדם להיות יושב בטל הלא הבטלה מביאה לידי שעמום ולידי הרהורים רעים. אף כי תלמוד תורה אין לו שיעור:
 
 
-When he returns from his business, he should not sit idly, for what [does it do] for a man to be sitting idly? does not laziness bring him into the hands of stupefaction and impure fancies? whereas there is no end [to the reward] of learning Torah.²²⁷ BT *Shabbat* 127.
+When he returns from his business, he should not sit idly, for what [does it do] for a man to be sitting idly? does not laziness bring him into the hands of stupefaction and impure fancies? whereas there is no end [to the reward] of learning Torah.²²⁷
 
 footnotes:
-²²⁷ See M. Pe'ah, 1:1;
+²²⁷ See M. Pe'ah, 1:1; BT Shabbat 127.
 
 
 
@@ -2516,11 +2516,11 @@ footnotes:
 ואם יבאו אורחים לביתו יכניסם לביתו בסבר פנים יפות.
 
 
-**Now, if**²²⁸ guests should come to his house, he should welcome them with a cheerful countenance.²²⁹ 1:16.
+**Now, if**²²⁸ guests should come to his house, he should welcome them with a cheerful countenance.²²⁹
 
 footnotes:
 ²²⁸ Boldface in Vilna, Moriah, Me'ah She'arim.
-²²⁹ See, e.g. M. Avot
+²²⁹ See, e.g. M. Avot 1:16.
 
 
 
@@ -2588,13 +2588,13 @@ footnotes:
 ואפילו אם יהיו לו אלף עבדים יטרח הוא בעצמו. ויעמוד עליהם. מי לנו גדול כאברהם ששמש למלאכים והיו לו כמה עבדים ושפחות שנאמר (ובני ביתו) [אולי צ"ל ואת כל ילידי ביתו וגו' (בראשית יז)] אף על פי שנראו כערביים כדברי רבותינו ז"ל. ובכל מה שעשה על ידי עצמו שלם לו הקב"ה לישראל בכבודו ובעצמו.
 
 
-And even if he may have a thousand servants, he should serve them himself. Who do we have as great as Abraham who served the messengers [of the Lord]²³⁶ but had many manservants and maidservants, as it is said, "and all his homeborn slaves, and all those he had bought" (Gen. 17:23).²³⁷ And despite that they appeared like Arabs²³⁸ according to our Rabbis of blessed memory:²³⁹ 86b and with everything that Abraham did by himself, the Holy One Blessed Be He repaid on his behalf to Israel in His dignity and Himself.²⁴⁰
+And even if he may have a thousand servants, he should serve them himself. Who do we have as great as Abraham who served the messengers [of the Lord]²³⁶ but had many manservants and maidservants, as it is said, "and all his homeborn slaves, and all those he had bought" (Gen. 17:23).²³⁷ And despite that they appeared like Arabs²³⁸ according to our Rabbis of blessed memory:²³⁹ and with everything that Abraham did by himself, the Holy One Blessed Be He repaid on his behalf to Israel in His dignity and Himself.²⁴⁰
 
 footnotes:
 ²³⁶ See Gen. 18:1-15, parshat va-yera.
 ²³⁷ Vilna:  [בראשית יז כג  אולי צ"ל =צריך לאמר ואת כול ילידי ביתו](ובני ביתו) ("and the children of his house") Zilber ed. ואנשי ביתו. Moriah, Me'ah She'arim: וְאֵת כָּל-יְלִדֵי בֵיתוֹ (בראשית יז כג) . Context: after Sarai's name change to Sarah, Abraham circumcises his entire household, both those born in his household and all its members. Translation follows JPS.
 ²³⁸ ואע"פ שנראו כערביים. I.e., they looked like ordinary people.
-²³⁹ BT, Bava Metzia
+²³⁹ BT, Bava Metzia 86b
 ²⁴⁰ ובכל מה שעשה על ידי עצמו שלם לו הקב"ה לישראל בכבודו ובעצמו.
 
 
@@ -2702,12 +2702,12 @@ And when they leave he should accompany them.
 כי על פת לחם יפשע גבר. כי על אשר לא נתן יהונתן לדוד פת לחם בהפרדו מאתו נתגלגל הדבר ונהרגו כהני נוב שמונים וחמשה נושאי איפוד בד. והעניק תעניק להם מסת נדבת ידך.
 
 
-He should give them a bit of provision for the road²⁵⁶, for "a man will transgress for a piece of bread," (Prov. 28:21).²⁵⁷ For since Jonathan did not give David a piece of bread when he parted from him the thing caused the priests of Nov to be killed²⁵⁸ 104a. The statement refers to the episode of David and Jonathan. See 1 Sam. 20:1-22:19., eighty-five men who wore the linen Ephod.²⁵⁹ And you shall surely press [gifts] upon them according to the donation of your hand.²⁶⁰
+He should give them a bit of provision for the road²⁵⁶, for "a man will transgress for a piece of bread," (Prov. 28:21).²⁵⁷ For since Jonathan did not give David a piece of bread when he parted from him the thing caused the priests of Nov to be killed²⁵⁸, eighty-five men who wore the linen Ephod.²⁵⁹ And you shall surely press [gifts] upon them according to the donation of your hand.²⁶⁰
 
 footnotes:
 ²⁵⁶ לדרך  Exactly as we say, "for the road"!
 ²⁵⁷ Translation following Koren.
-²⁵⁸ .נתגלגֵל הדבר ונהרגו כהני נוב Perhaps, "the matter spiraled out of control and the Priests of Nov were killed." BT, Sanhedrin.
+²⁵⁸ .נתגלגֵל הדבר ונהרגו כהני נוב Perhaps, "the matter spiraled out of control and the Priests of Nov were killed." BT, Sanhedrin. 104a. The statement refers to the episode of David and Jonathan. See 1 Sam. 20:1-22:19.
 ²⁵⁹ 1 Sam. 22:18. Translation follows JPS.
 ²⁶⁰ והעניק תעניק להם מסת נדבת ידך.
 
@@ -2799,13 +2799,13 @@ footnotes:
 אם יש ברית מילה בעיר טרח ועסוק והיה כמסייע במצוה. כי גדול שכר מסייע כעושה מצוה.
 
 
-If there is a circumcision [to be done]²⁷³ in the city, attend to him²⁷⁴ and be as one who assists in the *mitzvah*,²⁷⁵ 13b on one who does not return מיסב the mitzvah of his friend for the reward of the one who assists is as great as of the one who does the *mitzvah*.²⁷⁶ 5b.
+If there is a circumcision [to be done]²⁷³ in the city, attend to him²⁷⁴ and be as one who assists in the *mitzvah*,²⁷⁵ for the reward of the one who assists is as great as of the one who does the *mitzvah*.²⁷⁶
 
 footnotes:
 ²⁷³ i.e., not only the circumcision itself, but the feast that should take place afterwards.
 ²⁷⁴ טרח ועֲסוק בו
-²⁷⁵ Zilber: See BT Pesachim
-²⁷⁶ Zilber: BT. Makkot
+²⁷⁵ Zilber: See BT Pesachim 13b on one who does not return מיסב the mitzvah of his friend
+²⁷⁶ Zilber: BT. Makkot 5b.
 
 
 
@@ -2836,10 +2836,10 @@ footnotes:
 ואל תשמח בעת כשלונם. והיה שמח בטובתם.
 
 
-Do not rejoice in their downfall, but be happy at their good fortune.²⁷⁸. Zilber, BT *Ta'anit* 20b. M. *Avot*, 4:12 (let the honor of your fellow be as the honor of your teacher).
+Do not rejoice in their downfall, but be happy at their good fortune.²⁷⁸
 
 footnotes:
-²⁷⁸ In a German word, schadenfreude
+²⁷⁸ In a German word, schadenfreude. Zilber, BT Ta'anit 20b. M. Avot, 4:12 (let the honor of your fellow be as the honor of your teacher).
 
 
 
@@ -2853,13 +2853,13 @@ footnotes:
 שמעת צרת ישראל הרחוקים האנח והתפלל עליהם וכ"ש על הקרובים.
 
 
-Moreover, if you have heard of the distress of Jews²⁷⁹ far away, groan and pray²⁸⁰ for them,²⁸¹ 12b, *Ta'anit* 21b, *Yevamot* 52b; *Rambam* ch. 1 of the laws of fasting הל"א = halacha 1 or halacha 31. and just as much for those near by.²⁸² 52b.
+Moreover, if you have heard of the distress of Jews²⁷⁹ far away, groan and pray²⁸⁰ for them,²⁸¹ and just as much for those near by.²⁸²
 
 footnotes:
 ²⁷⁹ ישראל
 ²⁸⁰ הֵאָנַח ותתפלל. Vilna: האָנח.
-²⁸¹ Zilber: 166. BT Berachot
-²⁸² Zilber: "just as much for those near by" BT Yevamot
+²⁸¹ Zilber: 166. BT Berachot 12b, Ta'anit 21b, Yevamot 52b; Rambam ch. 1 of the laws of fasting הל"א = halacha 1 or halacha 31.
+²⁸² Zilber: "just as much for those near by" BT Yevamot 52b.
 
 
 
@@ -2873,17 +2873,16 @@ footnotes:
 ברך הצור על כל הבא על הטוב ועל הרע. תשמח ביסורין וחשוב הכל לטובה בכל מדה ומדה שהוא מודד לך וזהו (דברים ו) בכל מאודך. ואל תבעט ביסורין. וחשוב הכל לטובה. ואמור כל דעביד רחמנא לטב.
 
 
-Bless the Rock²⁸³ [of Israel] over everything that comes, over the good and over the bad, rejoice in suffering²⁸⁴ and consider everything for good, with each and every measure that He measures out for you. And this is²⁸⁵ "and with all your might." (Deut. 6:5).²⁸⁶, "You shall love the LORD your God with all your heart, and with all your soul, and with all your might." And do not be contumacious in suffering,²⁸⁷ but consider²⁸⁸ it all for the good, and say, "Whatever the Merciful One does is for good."²⁸⁹ 60b. Translation following Jastrow. Zilber: BT *Ta'anit* 21a. Vilna, Zilber ed.: כל דעביד רחמנא לטב. Moriah: כָּל דְּעָבֵד רַחֲמָנָא -- לְטוֹב. Me'ah She'arim: כֹּל דְּעָבִיד רַחֲמָנָא לְטַב עָבִיד.
-Makor ha-Yirah: Berachot 54a, 60b. "Rejoice in suffering," BT Shabbat 85b. "And do not rebel..." TY, Shekalim, 8:4 (פ"ח ה"ד). "Consider it all for the good..." BT Berachot 60b. Shulchan Aruch, Orach Chayyim § 222. "Whatever the Merciful One does..." BT Ta'anit 21a.
+Bless the Rock²⁸³ [of Israel] over everything that comes, over the good and over the bad, rejoice in suffering²⁸⁴ and consider everything for good, with each and every measure that He measures out for you. And this is²⁸⁵ "and with all your might." (Deut. 6:5).²⁸⁶ And do not be contumacious in suffering,²⁸⁷ but consider²⁸⁸ it all for the good, and say, "Whatever the Merciful One does is for good."²⁸⁹
 
 footnotes:
 ²⁸³ That is, "the Rock of Israel," an appellation for God, as in the popular Chanukah hymn, מאוז צור. Especially as in צדוק הדין, the acceptance of judgment recited upon a death which repeatedly refers to God as הצור, “the Rock.” Vilna, Zilber ed.: ברך הצור. Moriah, Me'ah She'arim: בָּרֵךְ אֶת הַצּוּר
 ²⁸⁴ Vilna, Moriah: ביסורין (Rabbinic plural). Zilber ed., Me'ah She'arim: ביסורים (Biblical plural).
 ²⁸⁵ Vilna, Zilber ed., Moriah, וזהו בכל-מאדך. Me'ah She'arim: וְזֶהוּ שֶׁכָּתוּב (דברים ו ה) וּבְכָל-מְאֹדֶךָ
-²⁸⁶ As in the ve'ahavta
+²⁸⁶ As in the ve'ahavta, "You shall love the LORD your God with all your heart, and with all your soul, and with all your might."
 ²⁸⁷ Zilber ed. omits this phrase from ואל תבעט through לטובה. Moriah: וְאַל תְּבַעֵט בְּיִסּוּרִין. pointing the verb in the binyan piel, "do not be contumacious" (that is rebellious, challenging instead of accepting). Me'ah She'arim: ואֵל תִּבְעַט בְּיִסּוּרִים. pointing the verb in the qal, "do not resist, or reject."
 ²⁸⁸ Me'ah She'arim: וְתַחְשׁוֹב qal imperfect; others וַחֲשוב, qal imperative.
-²⁸⁹ Aramaic. See BT Berachot
+²⁸⁹ Aramaic. See BT Berachot 60b. Translation following Jastrow. Zilber: BT Ta'anit 21a. Vilna, Zilber ed.: כל דעביד רחמנא לטב. Moriah: כָּל דְּעָבֵד רַחֲמָנָא -- לְטוֹב. Me'ah She'arim: כֹּל דְּעָבִיד רַחֲמָנָא לְטַב עָבִיד. Makor ha-Yirah: Berachot 54a, 60b. "Rejoice in suffering," BT Shabbat 85b. "And do not rebel..." TY, Shekalim, 8:4 (פ"ח ה"ד). "Consider it all for the good..." BT Berachot 60b. Shulchan Aruch, Orach Chayyim § 222. "Whatever the Merciful One does..." BT Ta'anit 21a.
 
 
 
@@ -2897,11 +2896,11 @@ footnotes:
 והתרחק מן הנדרים. כי בעון הנדרים בנים מתים ואשתו של אדם מתה.
 
 
-**Keep away**²⁹⁰ from vows, for on account of broken vows children die and a man's wife dies.²⁹¹ 32b, *Nedarim* 20a. Rabbinic Judaism has long been skeptical of taking vows.
+**Keep away**²⁹⁰ from vows, for on account of broken vows children die and a man's wife dies.²⁹¹
 
 footnotes:
 ²⁹⁰ Boldface in Moriah, Me'ah She'arim.
-²⁹¹ Back to third person. Makor ha-Yirah: BT Shabbat
+²⁹¹ Back to third person. Makor ha-Yirah: BT Shabbat 32b, Nedarim 20a. Rabbinic Judaism has long been skeptical of taking vows.
 
 
 
@@ -2915,10 +2914,10 @@ footnotes:
 ומן השבועות
 
 
-And from oaths.²⁹², 2:5, *Shulchan Aruch, Orach Chayyim,156:71.*
+And from oaths.²⁹²
 
 footnotes:
-²⁹² As in, "May God damn me if..." which contemporary English has shortened to (God) damn! Makor ha-Yirah: TY, Shevuot
+²⁹² As in, "May God damn me if..." which contemporary English has shortened to (God) damn! Makor ha-Yirah: TY, Shevuot, 2:5, Shulchan Aruch, Orach Chayyim,156:71.
 
 
 
@@ -2949,11 +2948,11 @@ footnotes:
 ואפילו אם עשה לך אדם שלא כהוגן אל תקפיד ולמוד מהלל ענותן ז"ל.
 
 
-Even if someone treats you inappropriately, do not lose your temper. But learn from Hillel the modest one,²⁹⁴ of blessed memory.²⁹⁵ 31a.
+Even if someone treats you inappropriately, do not lose your temper. But learn from Hillel the modest one,²⁹⁴ of blessed memory.²⁹⁵
 
 footnotes:
 ²⁹⁴ ולמד מהלל ענותן. BT, Shabbat 31a. The reference is to a famous aggadic story of the sage, when a man made a bet that he could cause the patient Hillel to lose his temper and went to see him on a Friday afternoon before Shabbat, asking pointless questions to try to cause him to lose his patience.
-²⁹⁵ Vilna, Zilber ed., ז"ל. May = זכרונו לברכה, "may his memory be for a blessing." Moriah: זָכוּר לַטוֹב , "may he be remembered for good." Me'ah She'arim:  זִכְרוֹנוֹ לִבְרָכָה.Makor ha-Yirah: BT, Shabbat
+²⁹⁵ Vilna, Zilber ed., ז"ל. May = זכרונו לברכה, "may his memory be for a blessing." Moriah: זָכוּר לַטוֹב , "may he be remembered for good." Me'ah She'arim:  זִכְרוֹנוֹ לִבְרָכָה. Makor ha-Yirah: BT, Shabbat 31a.
 
 
 
@@ -2967,10 +2966,10 @@ footnotes:
 ואך להטיל אימה בתוך ביתו. מצוה להראות עצמו כעסן ודעתו מיושבת ורוחו נחה. ואל יטיל אימה יתירה.
 
 
-The same goes for fear inside his home: it is a mitzvah to show himself like one who can get angry but whose mind is settled.²⁹⁶, Rambam, ibid. But he should not develop additional fear, but only a moderate amount.²⁹⁷
+The same goes for fear inside his home: it is a mitzvah to show himself like one who can get angry but whose mind is settled.²⁹⁶ But he should not develop additional fear, but only a moderate amount.²⁹⁷
 
 footnotes:
-²⁹⁶ Vilna, Moriah, Me'ah She'arim: נחה, "at rest"; Zilber ed.: נאה, "suited/becoming/handsome."Zilber comments: BT, Shabbat 105b
+²⁹⁶ Vilna, Moriah, Me'ah She'arim: נחה, "at rest"; Zilber ed.: נאה, "suited/becoming/handsome." Zilber comments: BT, Shabbat 105b, Rambam, ibid.
 ²⁹⁷ It is permissible to have authority, but not too much.
 
 
@@ -2985,11 +2984,11 @@ footnotes:
 ואל ישבר כלי בחמתו. אף לא ישחית כל מאומה.
 
 
-He should not smash dishes²⁹⁸ in his anger. He should not destroy anything at all.²⁹⁹ Id. (105b).
+He should not smash dishes²⁹⁸ in his anger. He should not destroy anything at all.²⁹⁹
 
 footnotes:
 ²⁹⁸ Vilna: places asterisk after כליו and footnotes בגדיו, "his clothes."
-²⁹⁹ Makor ha-Yirah: BT, Shabbat
+²⁹⁹ Makor ha-Yirah: BT, Shabbat Id. (105b).
 
 
 
@@ -3006,7 +3005,7 @@ footnotes:
 Let him bend his inclination from anything which he may enjoy, even from idle chatter, for what gain is there in needless words? This is nothing but increasing liability for negligence.³⁰⁰
 
 footnotes:
-³⁰⁰ See M. Avot 4:1. (But the text is slightly different: הכובש את יצרו, not ויכוף את יצרו). and M. Avot 1:5.Makor ha-Yirah: Bava Metzia 32b. To bend his inclination: Pesachim 113b and in הגההת of the Vilna Gaon. Even from idle chatter: Chagigah 5b, Yoma 77a. Rambam ch.2 halachot de'ot halacha 14. "This is nothing but increase of sin..." Prov. 10:19 "where there is much talking, there is no lack of transgressing." JPS. "In many words..." Avot d'Rabbi Natan end of ch. 22.
+³⁰⁰ See M. Avot 4:1. (But the text is slightly different: הכובש את יצרו, not ויכוף את יצרו). and M. Avot 1:5. Makor ha-Yirah: Bava Metzia 32b. To bend his inclination: Pesachim 113b and in הגההת of the Vilna Gaon. Even from idle chatter: Chagigah 5b, Yoma 77a. Rambam ch.2 halachot de'ot halacha 14. "This is nothing but increase of sin..." Prov. 10:19 "where there is much talking, there is no lack of transgressing." JPS. "In many words..." Avot d'Rabbi Natan end of ch. 22.
 
 
 
@@ -3023,7 +3022,7 @@ footnotes:
 **Be** beloved to your brothers and to your fellows.³⁰¹
 
 footnotes:
-³⁰¹ Boldface in Moriah, Me'ah She'arim. Back to second person.Makor ha-Yirah: Berachot 17a, Shabbat 118b. What they said: in all my days I have not transgressed against my friend by my speech. (?)
+³⁰¹ Boldface in Moriah, Me'ah She'arim. Back to second person. Makor ha-Yirah: Berachot 17a, Shabbat 118b. What they said: in all my days I have not transgressed against my friend by my speech. (?)
 
 
 
@@ -3037,12 +3036,12 @@ footnotes:
 ואל תשכב בלילה וקטטה לך עם אדם. אך לך ותרצה אותו עד שיתפייס. ואף אם חטא לך בקש ממנו פיוס. ואל תאמר הן חטא לי. עליו לבא לפייסני. כוף את יצרך ולך אליו. למען לא יגביה לבבך. ותהיה מתועב על פני הבורא שנאמר (משלי טז) תועבת ה' כל גבה לב.
 
 
-You shall not even lie down at night if you have a quarrel with a person. But go and appease him until you both reconcile. But even if he has sinned against you, seek reconciliation from him. Do not say, "see,³⁰² he has sinned against me, it is up to him to reconcile with me," bend your inclination and go to him, so that your heart shall not grow proud and you shall be abominable in the eyes of³⁰³ the Creator. As it is said, "Every proud heart is an abomination to the LORD," (Prov. 16:5).³⁰⁴ 28a. "But even if he has sinned against you…" Yoma 87a, see there.
+You shall not even lie down at night if you have a quarrel with a person. But go and appease him until you both reconcile. But even if he has sinned against you, seek reconciliation from him. Do not say, "see,³⁰² he has sinned against me, it is up to him to reconcile with me," bend your inclination and go to him, so that your heart shall not grow proud and you shall be abominable in the eyes of³⁰³ the Creator. As it is said, "Every proud heart is an abomination to the LORD," (Prov. 16:5).³⁰⁴
 
 footnotes:
 ³⁰² Zilber ed.: הוא חטא לי, "he has sinned against me,"; others, הן חטא לי, "see, (he) has sinned against me."
 ³⁰³ Vilna, על פני הבורא, "in the face of the Creator"; Zilber ed.: בעיני הבורא, "in the eyes of the Creator"; Moriah, Me'ah She'arim: לִפְנֵי הַב, "before the Creator."
-³⁰⁴ Translation mine.Makor ha-Yirah: BT, Megillah
+³⁰⁴ Translation mine. Makor ha-Yirah: BT, Megillah 28a. "But even if he has sinned against you…" Yoma 87a, see there.
 
 
 
@@ -3075,11 +3074,11 @@ footnotes:
 והזהר מן הליצנות. כי היא שניה לעבירות. והיא מעברת את המורא. ומרגלת האדם לעבור. וכל המתלוצץ נופל בגיהנם.
 
 
-Now take care to avoid scoffing, for it is the second of the transgressions. For it transgresses³⁰⁸ against the fear [of Heaven]. And it accustoms a person to transgress. Every one who speaks frivolously falls into the Valley of Death.³⁰⁹ 18b and what is written there. "For it is the second of the transgressions…" Pirkei d'Rabbi Eliezer Zuta. "And it transgresses…" Avot 3:17 שחוק וקלות ראש כו' ומש"כ. "And everyone who speaks frivolously…" Avodah Zarah 18b.
+Now take care to avoid scoffing, for it is the second of the transgressions. For it transgresses³⁰⁸ against the fear [of Heaven]. And it accustoms a person to transgress. Every one who speaks frivolously falls into the Valley of Death.³⁰⁹
 
 footnotes:
 ³⁰⁸ Vilna, Zilber ed.: והיא מעברת את המורא. Moriah, Me'ah She'arim: מַעֲבִירָה אֶת הַמּוֹרָא.
-³⁰⁹ Makor ha-Yirah: BT, Avodah Zarah
+³⁰⁹ Makor ha-Yirah: BT, Avodah Zarah 18b and what is written there. "For it is the second of the transgressions…" Pirkei d'Rabbi Eliezer Zuta. "And it transgresses…" Avot 3:17 שחוק וקלות ראש כו' ומש"כ. "And everyone who speaks frivolously…" Avodah Zarah 18b.
 
 
 
@@ -3093,11 +3092,11 @@ footnotes:
 ושלא להחניף כי לא לפניו חנף יבא.
 
 
-And that he not be hypocritical.³¹⁰ "For a hypocrite shall not come before Him." (Job 13:16)³¹¹ 42a.
+And that he not be hypocritical.³¹⁰ "For a hypocrite shall not come before Him." (Job 13:16)³¹¹
 
 footnotes:
 ³¹⁰ or "flatter," or "deceive."
-³¹¹ Makor ha-Yirah: BT, Sotah
+³¹¹ Makor ha-Yirah: BT, Sotah 42a.
 
 
 
@@ -3111,11 +3110,11 @@ footnotes:
 ושלא לספר לשון הרע כי לכל יש רפואה חוץ מלשון הרע.
 
 
-And that he not tell slander,³¹² for everything has a cure but slander.³¹³ (?) 17b.
+And that he not tell slander,³¹² for everything has a cure but slander.³¹³
 
 footnotes:
 ³¹² לשון הרע, "the evil speech,": malicious gossip.
-³¹³ Makor ha-Yirah: BT, Arachin
+³¹³ Makor ha-Yirah: BT, Arachin (?) 17b.
 
 
 
@@ -3129,10 +3128,10 @@ footnotes:
 ושלא לקבלו שנאמר (שמות כג) לא תשא שמע שוא.
 
 
-And that he not listen to it, as is said, "you must not carry false rumors." (Exod. 23:1).³¹⁴ 118b.
+And that he not listen to it, as is said, "you must not carry false rumors." (Exod. 23:1).³¹⁴
 
 footnotes:
-³¹⁴ Translation following JPS.Makor ha-Yirah: BT, Pesachim
+³¹⁴ Translation following JPS. Makor ha-Yirah: BT, Pesachim 118b.
 
 
 
@@ -3163,10 +3162,10 @@ footnotes:
 ותעבור על מדותיך.
 
 
-You shall turn away from your [own] characteristics.³¹⁶ 17a.
+You shall turn away from your [own] characteristics.³¹⁶
 
 footnotes:
-³¹⁶ Vilna, Zilber ed., Me'ah she'arim: ותעביר (hiphil imperfect); Moriah: וְהַעֲבֵר (hiphil imperative). "Turn away from" as in Ps. 119:37. Note another switch from 3d person to 2d person. Makor ha-Yirah: BT, Rosh Hashanah
+³¹⁶ Vilna, Zilber ed., Me'ah she'arim: ותעביר (hiphil imperfect); Moriah: וְהַעֲבֵר (hiphil imperative). "Turn away from" as in Ps. 119:37. Note another switch from 3d person to 2d person. Makor ha-Yirah: BT, Rosh Hashanah 17a.
 
 
 
@@ -3180,10 +3179,10 @@ footnotes:
 והוי דן את כל אדם לכף זכות. למען יעבירו מן השמים על פשעיך וידונו אותך לכף זכות:
 
 
-Judge everyone in the scale of merit, for the sake that in Heaven they shall overlook your sins and judge you in the scale of merit.³¹⁷ 127b. *Magen Avraham* (?) § 156.
+Judge everyone in the scale of merit, for the sake that in Heaven they shall overlook your sins and judge you in the scale of merit.³¹⁷
 
 footnotes:
-³¹⁷ i.e., give everyone the benefit of the doubt, so that God will give you the benefit of the doubt. Makor ha-Yirah: M. Avot 1:6, BT Shabbat
+³¹⁷ i.e., give everyone the benefit of the doubt, so that God will give you the benefit of the doubt. Makor ha-Yirah: M. Avot 1:6, BT Shabbat 127b. Magen Avraham (?) § 156.
 
 
 
@@ -3197,11 +3196,11 @@ footnotes:
 אם אתה אצל בני אדם שאתה חייב כבודם. כגון אביך ואמך כבדם ותירא מהם.
 
 
-**If**³¹⁸ you are with people that you are obligated to honor such as your father and your mother honor them and be fearful of them.³¹⁹ § 240.
+**If**³¹⁸ you are with people that you are obligated to honor such as your father and your mother honor them and be fearful of them.³¹⁹
 
 footnotes:
 ³¹⁸ Boldface in Vilna. Moriah, Me'ah She'arim: וְאִם אַתָּה , "but if..." or "now if..." or "and if..."
-³¹⁹ כבדם ותירא מהם. The structure is not exactly parallel.Makor ha-Yirah: BT Kiddushin 31b; Shulchan Aruch, Yoreh De'ah
+³¹⁹ כבדם ותירא מהם. The structure is not exactly parallel. Makor ha-Yirah: BT Kiddushin 31b; Shulchan Aruch, Yoreh De'ah § 240.
 
 
 
@@ -3215,10 +3214,10 @@ footnotes:
 ולא תשב במקומם.
 
 
-And you shall not sit in their place.³²⁰ in their place (emph. mine)
+And you shall not sit in their place.³²⁰
 
 footnotes:
-³²⁰ Mainly speaking in a literal sense.Makor ha-Yirah: Id. Yoreh De'ah Ibid. And see, in the gemara also (איתא נמי) do not stand
+³²⁰ Mainly speaking in a literal sense. Makor ha-Yirah: Id. Yoreh De'ah Ibid. And see, in the gemara also (איתא נמי) do not stand in their place (emph. mine)
 
 
 
@@ -3232,12 +3231,12 @@ footnotes:
 ולא תסתור את דבריהם. אם אמרו דבר אפילו ידעת כי אינו כן אל תאמר לא כן היה.
 
 
-And you shall not contradict³²¹ their words, if they say something, even if you know that it is not³²² so. Do not say, "it was not so."³²³ 11.
+And you shall not contradict³²¹ their words, if they say something, even if you know that it is not³²² so. Do not say, "it was not so."³²³
 
 footnotes:
 ³²¹ Following Moriah, Me'ah She'arim: וְלֹא תִסְתּוֹר אֶת דִבְרֵיהֶם (qal: impf) "do not contradict"; Vilna, Zilber ed.: ולא תסתיר (hiphil: impf) "do not hide"
 ³²² Vilna, Zilber ed.: כי אינו כן. Moriah, Me'ah She'arim: כִּי אֵינֶנּוּ כֵן.
-³²³ Makor ha-Yirah: Ibid. and Ibid. 32b. And Shulchan Aruch ibid. se'if
+³²³ Makor ha-Yirah: Ibid. and Ibid. 32b. And Shulchan Aruch ibid. se'if 11.
 
 
 
@@ -3254,7 +3253,7 @@ footnotes:
 And if they have a word with a person, do not compromise between them.³²⁴
 
 footnotes:
-³²⁴ Following Sifra introd.: שני כתובים המכחישים...ויכריע ביניהם. Because this has ויכריע ביניהם. I.e., while generally peacemaking is commendable and commanded, when your own parents or someone else that you are obligated to honor is one of the parties to the dispute, you may not mediate because you should be showing favor to your parents (or whoever it is).Makor ha-Yirah: BT Kiddushin 31b; Shulchan Aruch, Yoreh De’ah § 240. From the the language of our rabbi it appears that he agrees with the opinion of (R. Menahem ha-Meiri) which is brought in the Tur (ibid.) that even to say something like the words of the father is forbidden. And see in the Beit Yosef where it is also explained this way. Also according to Rashi. What the halakhic decisors and Rashi adopted for the matter it is a negative law just so: if there is a division in his own words, it is also forbidden to harmonize them, according to the meaning of our rabbi.
+³²⁴ Following Sifra introd.: שני כתובים המכחישים...ויכריע ביניהם. Because this has ויכריע ביניהם. I.e., while generally peacemaking is commendable and commanded, when your own parents or someone else that you are obligated to honor is one of the parties to the dispute, you may not mediate because you should be showing favor to your parents (or whoever it is). Makor ha-Yirah: BT Kiddushin 31b; Shulchan Aruch, Yoreh De’ah § 240. From the the language of our rabbi it appears that he agrees with the opinion of (R. Menahem ha-Meiri) which is brought in the Tur (ibid.) that even to say something like the words of the father is forbidden. And see in the Beit Yosef where it is also explained this way. Also according to Rashi. What the halakhic decisors and Rashi adopted for the matter it is a negative law just so: if there is a division in his own words, it is also forbidden to harmonize them, according to the meaning of our rabbi.
 
 
 
@@ -3351,12 +3350,12 @@ footnotes:
 ומה שיעשה להם דרך כבוד יעשה. כי יש מאכיל אביו פיסיוני (מין עוף יקר) וטורדו מן העולם. ומטחינו ברחים ומביאו לחיי העולם הבא.
 
 
-And whatever he may do for them, let it be by way of honoring them. For one [person] may feed his father pheasant³³⁰ and drive him out of the world³³¹ but someone else may make his father grind in the mill and bring him into everlasting life in the world-to-come (BT, Kiddushin 31a).³³² 74.
+And whatever he may do for them, let it be by way of honoring them. For one [person] may feed his father pheasant³³⁰ and drive him out of the world³³¹ but someone else may make his father grind in the mill and bring him into everlasting life in the world-to-come (BT, Kiddushin 31a).³³²
 
 footnotes:
 ³³⁰ Vilna, פיסיוני, others, פַסיוני . According to Jastrow this is a variant spelling.
 ³³¹ I.e., makes him desperate. translation following Jastrow.
-³³² Zilber comment: Ibid 31a, Shulchan Aruch
+³³² Zilber comment: Ibid 31a, Shulchan Aruch 74.
 
 
 
@@ -3387,11 +3386,11 @@ footnotes:
 ולא ידבר על מעשיהם בשום ענין. אפילו זרק ארנקי לים או לאור בפניו לא יכלימנו.
 
 
-And he should not³³⁴ speak of their deeds in any matter, even if he throws his money-bag into the sea or into the fire in front of him, do not rebuke him.³³⁵ 31a.
+And he should not³³⁴ speak of their deeds in any matter, even if he throws his money-bag into the sea or into the fire in front of him, do not rebuke him.³³⁵
 
 footnotes:
 ³³⁴ Zilber ed., ושלו ידבר "and that he not speak,"; others, ולא ידבר, "and he should not speak."
-³³⁵ Jastrow, BT, Kiddushin
+³³⁵ Jastrow, BT, Kiddushin 31a.
 
 
 
@@ -3440,11 +3439,11 @@ footnotes:
 והם שמחלו על כבודם כבודם מחול.
 
 
-And they that wipe out their honor³³⁹ -- their honor is wiped out.³⁴⁰ 32a.
+And they that wipe out their honor³³⁹ -- their honor is wiped out.³⁴⁰
 
 footnotes:
 ³³⁹ Zilber ed. appears to have כבידם, probably a typo or a technical issue of copying.
-³⁴⁰ Makor ha-Yirah: BT, Kiddushin
+³⁴⁰ Makor ha-Yirah: BT, Kiddushin 32a.
 
 
 
@@ -3492,11 +3491,11 @@ footnotes:
 ועמוד מפניהם. ואף מפני הזקנים שאינם חכמים. ובטל רצונך מפני רצונם.
 
 
-And stand up before them, even before elders that are not sages³⁴³. and nullify your will before their will.³⁴⁴ 2:4, "…nullify your will before His will…"
+And stand up before them, even before elders that are not sages³⁴³ and nullify your will before their will.³⁴⁴
 
 footnotes:
-³⁴³ as in the Biblical precept, מפני סיבה תקום (Lev. 19:32) Found today on Israeli buses meaning "please give this seat to the elderly."Makor ha-Yirah: Kiddushin 32b, SA Yoreh De'ah 244:71. And "even before elders who are not sages…" Kiddushin 33a, SA ibid. The comment discusses chiddur mitzvah
-³⁴⁴ A paraphrase of M. Avot
+³⁴³ as in the Biblical precept, מפני סיבה תקום (Lev. 19:32) Found today on Israeli buses meaning "please give this seat to the elderly." Makor ha-Yirah: Kiddushin 32b, SA Yoreh De'ah 244:71. And "even before elders who are not sages…" Kiddushin 33a, SA ibid. The comment discusses chiddur mitzvah.
+³⁴⁴ A paraphrase of M. Avot 2:4, "…nullify your will before His will…"
 
 
 
@@ -3529,11 +3528,11 @@ footnotes:
 אל תרדוף אחר ישיבת עמי הארץ ולצים. כי מהם לא תלמוד חכמה כי אם דברי רקים ולצון.
 
 
-**Do not** seek out³⁴⁸ a gathering of ignoramuses or scoffers because from them you shall not learn wisdom but only empty words and scoffing.³⁴⁹ 3:14, "Rabbi Dosa b. Hircanus says…" Scoffers: see BT Pesachim 113a.
+**Do not** seek out³⁴⁸ a gathering of ignoramuses or scoffers because from them you shall not learn wisdom but only empty words and scoffing.³⁴⁹
 
 footnotes:
 ³⁴⁸ more literally, "pursue after"
-³⁴⁹ Makor ha-Yirah: M. Avot
+³⁴⁹ Makor ha-Yirah: M. Avot 3:14, "Rabbi Dosa b. Hircanus says…" Scoffers: see BT Pesachim 113a.
 
 
 
@@ -3547,10 +3546,10 @@ footnotes:
 אך רדוף אחר החכמים כי מהם תלמוד חכמה.
 
 
-But seek out the sages because from them you shall learn wisdom. ³⁵⁰ 6:9, ארי=אמר רבי יוסי בן קיסמא.
+But seek out the sages because from them you shall learn wisdom. ³⁵⁰
 
 footnotes:
-³⁵⁰ Zilber comment: M. Avot
+³⁵⁰ Zilber comment: M. Avot 6:9, ארי=אמר רבי יוסי בן קיסמא.
 
 
 
@@ -3564,11 +3563,11 @@ footnotes:
 ואל תהי בז לדברי אחיך. ואל תלעג לשום אדם.
 
 
-And do not be contemptuous of the words of your brother, and do not mock any³⁵¹ person.³⁵² 4:3.
+And do not be contemptuous of the words of your brother, and do not mock any³⁵¹ person.³⁵²
 
 footnotes:
 ³⁵¹ "a single person" would have resonance today when so many people have trouble finding their "soul-mate." Do not mock a single person, i.e. a person who is single.
-³⁵² Makor ha-Yirah: M. Avot
+³⁵² Makor ha-Yirah: M. Avot 4:3.
 
 
 
@@ -3582,11 +3581,11 @@ footnotes:
 אל תמנע טוב מבעליו. אם שאלך אדם על טובה שבעולם או דבר מצוה אל תמנענו מלעשותה. אך אם אין דעתך על הדבר אמור לו עשה כחכמתך.
 
 
-**Do not**³⁵³ withhold good from one who deserves it (Prov. 3:27).³⁵⁴ 77a. If a person asks you for a favor or for a mitzvah, do not refuse to do it. But if you have no knowledge about the matter, say to him "do according to your wisdom."
+**Do not**³⁵³ withhold good from one who deserves it (Prov. 3:27).³⁵⁴ If a person asks you for a favor or for a mitzvah, do not refuse to do it. But if you have no knowledge about the matter, say to him "do according to your wisdom."
 
 footnotes:
 ³⁵³ Boldface in Moriah, Me'ah She'arim.
-³⁵⁴ Makor ha-Yirah: the verse is in Prov. 3. [However, none of the other editions have the citation.] And see BT Bava Metzia
+³⁵⁴ Makor ha-Yirah: the verse is in Prov. 3. [However, none of the other editions have the citation.] And see BT Bava Metzia 77a.
 
 
 
@@ -3600,14 +3599,14 @@ footnotes:
 והיה רגיל בצדקה כפי כחך. ולכל הפחות שעבד עצמך לבורא לתת כופר נפשך חק קבוע בכל שבוע פרוטה או מחצה. כי אפילו עני המתפרנס מן הצדקה יש לו לעשות צדקה.
 
 
-Be accustomed to giving as much *tzedakah* as you can at the very least³⁵⁵ discipline yourself to ransom your soul.³⁵⁶ for one’s own salvation. A fixed law: every week a *pruta* or a half.³⁵⁷ For even³⁵⁸ a poor person who is supported from *tzedakah* must give *tzedakah*.³⁵⁹
+Be accustomed to giving as much *tzedakah* as you can at the very least³⁵⁵ discipline yourself to ransom your soul.³⁵⁶ A fixed law: every week a *pruta* or a half.³⁵⁷ For even³⁵⁸ a poor person who is supported from *tzedakah* must give *tzedakah*.³⁵⁹
 
 footnotes:
 ³⁵⁵ Zilber says something about הפחות שבמטבעות, "the smallest coins," so perhaps R. Yonah is saying that giving even the smallest coins to tzedakah causes oneself to prosper! Zilber "even giving the smallest coins on 2d and 5th (Monday and Thursday) fulfills his obligation.
-³⁵⁶ לבורא לתת כופר נפשך. One might need to rely on tzedakah
+³⁵⁶ לבורא לתת כופר נפשך. One might need to rely on tzedakah for one’s own salvation.
 ³⁵⁷ Rhymed mnemonic in original.
 ³⁵⁸ Vilna abbreviates אפי'=אפילו.
-³⁵⁹ לעשות צדקה, perhaps, "do justly."Makor ha-Yirah: even a poor person… BT Gittin 7b, SA,YD 248:1
+³⁵⁹ לעשות צדקה, perhaps, "do justly." Makor ha-Yirah: even a poor person… BT Gittin 7b, SA,YD 248:1
 
 
 
@@ -3655,14 +3654,14 @@ footnotes:
 ואל תקפוץ ידך מהלוות לעני בשעת דחקו. כי גדול המלוה יותר מן העושה צדקה. וצדקתו עומדת לעד. כי איננו חסר בדבר. ויחשוב כי לכמה הוא מלוה בלא רבית.
 
 
-And do not close your hand³⁶². from lending to³⁶³ the poor at their most urgent time. For greater is the one who lends³⁶⁴ than the one who gives *tzedakah*, and his righteousness endures forever. For he does not lose the principal, and he should consider for how many gentiles³⁶⁵ he lends without interest.³⁶⁶
+And do not close your hand³⁶² from lending to³⁶³ the poor at their most urgent time. For greater is the one who lends³⁶⁴ than the one who gives *tzedakah*, and his righteousness endures forever. For he does not lose the principal, and he should consider for how many gentiles³⁶⁵ he lends without interest.³⁶⁶
 
 footnotes:
-³⁶² As opposed to פותח את ידך ומסביע לכל חי רצון from Ashrei
+³⁶² As opposed to פותח את ידך ומסביע לכל חי רצון from Ashrei.
 ³⁶³ The verb לוה in the hifil can also mean to escort (the dead), but context here indicates it means to lend money at interest. Zilber ed.: מלהלוות; others מהלוות. Zilber ed. may be a misprint or typo.
 ³⁶⁴ Vilna: כי גדול המלוה[לעני]יותר מן העושה, "for greater is the one who lends [to the poor] than one who gives…" This halachah is reminiscent of the Chinese proverb, "Give a man a fish and he'll eat for a day; teach him how to fish and he'll eat forever."
 ³⁶⁵ Vilna, Zilber ed. גוים; Moriah, Me'ah She'arim: נָכְרִים. See above.
-³⁶⁶ Referring to lending in the ordinary course of business: advancing the cost in order to keep a customer. This is not necessarily referring to moneylending.Makor ha-Yirah: BT, Yevamot 63a. "For the one who lends is greater…" Shabbat 63a, Sukkah 49b; SA 249:6.And know that lending is a positive mitzvah greater than any in the 613 by any counting of the mitzvot. Even for a rich person when he does not have … it fulfills a positive mitzvah as explained in Sukkah 49 and SA ibid. But the poor person takes precedence. And see the words of our rabbi in peirush to avot…
+³⁶⁶ Referring to lending in the ordinary course of business: advancing the cost in order to keep a customer. This is not necessarily referring to moneylending. Makor ha-Yirah: BT, Yevamot 63a. "For the one who lends is greater…" Shabbat 63a, Sukkah 49b; SA 249:6. And know that lending is a positive mitzvah greater than any in the 613 by any counting of the mitzvot. Even for a rich person when he does not have … it fulfills a positive mitzvah as explained in Sukkah 49 and SA ibid. But the poor person takes precedence. And see the words of our rabbi in peirush to avot…
 
 
 
@@ -3676,11 +3675,11 @@ footnotes:
 ואם יקשה בעיניו להלוותו בלא משכון ילוונו במשכון. ויקבע לו זמן להלואתו. ובתוך ימי ההלואה לא יקראהו לעשות מלאכתו או כל דבר. אם לא יתן לו שכרו משלם. שנראה כרבית.
 
 
-But if it should be difficult in his eyes to lend without collateral, let him lend with collateral and set for him a time to pay it back.³⁶⁷ But during the term of the loan he is not to call upon him to do his labor or any thing if he will not pay him his complete salary, since it would be seen as interest.³⁶⁸ 64b; SA YD 166.
+But if it should be difficult in his eyes to lend without collateral, let him lend with collateral and set for him a time to pay it back.³⁶⁷ But during the term of the loan he is not to call upon him to do his labor or any thing if he will not pay him his complete salary, since it would be seen as interest.³⁶⁸
 
 footnotes:
 ³⁶⁷ Vilna: להלואתו; Zilber ed.: להלוואתו; Moriah, Me'ah She'arim: לְהַלְוַאַתוֹ. Makor ha-Yirah: …that he is not obligated to lend to him for an unlimited time…
-³⁶⁸ Makor ha-Yirah: "…he shall not call upon him…" BT, Bava Metzia
+³⁶⁸ Makor ha-Yirah: "…he shall not call upon him…" BT, Bava Metzia 64b; SA YD 166.
 
 
 
@@ -3736,12 +3735,11 @@ footnotes:
 ואל תזכור שם שמים לבטלה. כי המזכיר שם שמים לבטלה ראוי לנדותו. ואף לא לצורך במקום מטונף.
 
 
-**Do not** mention the name of Heaven in vain, for anyone who takes the name of Heaven in vain should be excommunicated.³⁷⁹ (BT, *Nedarim* 7b) And not even of necessity [should one mention the Divine Name] in a filthy place.³⁸⁰ 12(b?)
-Makor ha-Yirah: BT, *Chullin* 94a.
+**Do not** mention the name of Heaven in vain, for anyone who takes the name of Heaven in vain should be excommunicated.³⁷⁹ (BT, *Nedarim* 7b) And not even of necessity [should one mention the Divine Name] in a filthy place.³⁸⁰
 
 footnotes:
 ³⁷⁹ ראוי לנדותו pi'el of נדה = banish, excommunicate. Such a person is appropriate for being banned or shunned.
-³⁸⁰ Vilna: ואף (לא) לצורך [לא] במקום מטונף. Zilber ed.: ואף לא לצורך במקום מטונף. "And not even for need in a defiled place." Moriah, ואף שלא לצורך בְמָקוֹם מְטֻנָּף, "and not even of necessity in a defiled place." (Note that it is pointed as "in a place" and not בִּמְקוֹם, "instead of.") Me'ah She'arim: ואף שלא לצורך [ולא] בְמָקוֹם מְטֻנָּף, "and not even of necessity, nor in a defiled place."Makor ha-Yirah: And to the matter of a defiled place, see BT Shabbat
+³⁸⁰ Vilna: ואף (לא) לצורך [לא] במקום מטונף. Zilber ed.: ואף לא לצורך במקום מטונף. "And not even for need in a defiled place." Moriah, ואף שלא לצורך בְמָקוֹם מְטֻנָּף, "and not even of necessity in a defiled place." (Note that it is pointed as "in a place" and not בִּמְקוֹם, "instead of.") Me'ah She'arim: ואף שלא לצורך [ולא] בְמָקוֹם מְטֻנָּף, "and not even of necessity, nor in a defiled place." Makor ha-Yirah: And to the matter of a defiled place, see BT Shabbat 12(b?) Makor ha-Yirah: BT, Chullin 94a.
 
 
 
@@ -3773,10 +3771,10 @@ footnotes:
 וכן לא ישבע בתורה ולא באמת כי השם נקרא אמת וה' אלהים אמת (ירמיה י).
 
 
-And thus he should not swear on the Torah nor on truth, for God is called Truth: "But the lord is a true God," (Jer. 10:10).³⁸³ 14b. "and not on truth…" Shabbat 55a, Sanhedrin 65a. And see in Ba'al ha-Turim on Num.11:16.
+And thus he should not swear on the Torah nor on truth, for God is called Truth: "But the lord is a true God," (Jer. 10:10).³⁸³
 
 footnotes:
-³⁸³ Translation following Koren. See also the final paragraph of the recitation of the Sh'ma in the siddur: ה' אלוהיכם אמת, "the Lord your God is true."Makor ha-Yirah: BT, Nedarim
+³⁸³ Translation following Koren. See also the final paragraph of the recitation of the Sh'ma in the siddur: ה' אלוהיכם אמת, "the Lord your God is true." Makor ha-Yirah: BT, Nedarim 14b. "and not on truth…" Shabbat 55a, Sanhedrin 65a. And see in Ba'al ha-Turim on Num.11:16.
 
 
 
@@ -3790,11 +3788,11 @@ footnotes:
 ולא יקלל חברו בשם. אף לא עצמו [באמרו] כה יעזרני השם.
 
 
-And he should not curse his fellow by the Name, nor even himself³⁸⁴ by saying, "so help me God."³⁸⁵ 35a.
+And he should not curse his fellow by the Name, nor even himself³⁸⁴ by saying, "so help me God."³⁸⁵
 
 footnotes:
 ³⁸⁴ Vilna, Zilber ed.: אף לו עצמו [באמרו] כה יעזרני השם. "nor even himself [by his statement] 'so help me God.'" Moriah, Me'ah She'arim: אף לו עצמו כה יעזרני השם
-³⁸⁵ An oath which is certainly popular in our time and place.Makor ha-Yirah: BT, Shevuot
+³⁸⁵ An oath which is certainly popular in our time and place. Makor ha-Yirah: BT, Shevuot 35a.
 
 
 
@@ -3808,14 +3806,14 @@ footnotes:
 ואל ישמע (שום) [שם] טומאה על שפתיך כמו שמות הקדשים יעקרו ויהרסו. וכשתזכירם לצורך בפני הגויים אמור בשפה רפה ובכובד ראש.
 
 
-And let no impure name³⁸⁶ be heard upon your lips like the names of the Sodomites,³⁸⁷ may they be uprooted and destroyed!³⁸⁸ 63b; SA YD § 147:1. But when you must mention them in front of the gentiles³⁸⁹ speak in an undertone and with solemnity.³⁹⁰ 21b
+And let no impure name³⁸⁶ be heard upon your lips like the names of the Sodomites,³⁸⁷ may they be uprooted and destroyed!³⁸⁸ But when you must mention them in front of the gentiles³⁸⁹ speak in an undertone and with solemnity.³⁹⁰
 
 footnotes:
 ³⁸⁶ Vilna:  טומאה [שום] (שם) ואל ישמע "and let no impure (name) [no impure thing] be heard…" Zilber ed.: ואל ישמע שום טומאה. "and let no impure thing…" Moriah, Me'ah She'arim: ואל יִשָׁמַע שֵׁם טֻמְאָה, "and let no impure name be heard…"
-³⁸⁷ Vilna, Zilber ed.: כגון שמות עכו"ם = עובדי כוכבים ומזלות "such as the names of worshippers of stars and constellations… (i.e., idol worshippers)." Moriah, Me'ah She'arim, שׁמוֹת הַקְּדֵשִׁים. "The names of the Sodomites…"From the root ק-ד-ש, to be consecrated, set apart. In Biblical Hebrew, a קָדֵשׁ is a consecrated person, i.e., a cultic prostitute. In Rabbinic Hebrew, it has come to be associated with the sinners of Sodom. It would seem that from קָדוֹשׁ, holy, to קָדֵשׁ, a cultic whore, is not such a far distance. R. Yonah is making reference to the dregs of society, outcasts such as whores who are not to be mentioned in polite conversation.
-³⁸⁸ Makor ha-Yirah: BT Sanhedrin
+³⁸⁷ Vilna, Zilber ed.: כגון שמות עכו"ם = עובדי כוכבים ומזלות "such as the names of worshippers of stars and constellations… (i.e., idol worshippers)." Moriah, Me'ah She'arim, שׁמוֹת הַקְּדֵשִׁים. "The names of the Sodomites…" From the root ק-ד-ש, to be consecrated, set apart. In Biblical Hebrew, a קָדֵשׁ is a consecrated person, i.e., a cultic prostitute. In Rabbinic Hebrew, it has come to be associated with the sinners of Sodom. It would seem that from קָדוֹשׁ, holy, to קָדֵשׁ, a cultic whore, is not such a far distance. R. Yonah is making reference to the dregs of society, outcasts such as whores who are not to be mentioned in polite conversation.
+³⁸⁸ Makor ha-Yirah: BT Sanhedrin 63b; SA YD § 147:1.
 ³⁸⁹ Vilna, Zilber ed.: הכותי; Moriah, Me'ah She'arim: הגוים. See above.
-³⁹⁰ Translation following Jastrow, after BT, Mo'ed Katon
+³⁹⁰ Translation following Jastrow, after BT, Mo'ed Katon 21b
 
 
 
@@ -3829,11 +3827,11 @@ footnotes:
 וכל דבר נבול וצד דבר ערוה לא ישמע על פיך. כגון להזכיר זונה. או כל דבר נבלה. כי שוחה עמוקה פי זרות (משלי כב). מעמיקים לו גיהנם והופכים לו גזר דין של שבעים שנה לרעה. ואף השומעים ושותקים ונהנים בשמיעה ואינם הולכים משם. נכשלים בדבר.
 
 
-And any lascivious talk³⁹¹ or kind of sexually immoral speech shall not be heard upon your mouth, such as mentioning a prostitute or any obscene thing.³⁹² 32a. See above. For "the mouth of a forbidden woman is a deep pit," (Prov. 22:14).³⁹³ These deepen *gehinnom* for him and it is appropriate that he should be liable for³⁹⁴ a [divine] decree of seventy years for punishment³⁹⁵ (BT *Shabbat* 33a). And even those who hear and are silent but enjoy hearing and do not leave from there come to grief on the matter.³⁹⁶
+And any lascivious talk³⁹¹ or kind of sexually immoral speech shall not be heard upon your mouth, such as mentioning a prostitute or any obscene thing.³⁹² For "the mouth of a forbidden woman is a deep pit," (Prov. 22:14).³⁹³ These deepen *gehinnom* for him and it is appropriate that he should be liable for³⁹⁴ a [divine] decree of seventy years for punishment³⁹⁵ (BT *Shabbat* 33a). And even those who hear and are silent but enjoy hearing and do not leave from there come to grief on the matter.³⁹⁶
 
 footnotes:
 ³⁹¹ וכל דבר נבול וצד דבר ערוה לא ישמע על פיך. Following Jastrow, ניבול פה = lascivious talk.
-³⁹² Makor ha-Yirah: BT, Shabbat
+³⁹² Makor ha-Yirah: BT, Shabbat 32a. See above.
 ³⁹³ Translation following JPS. Lit., "…a strange woman…"
 ³⁹⁴ והופכים לו גזר דין.
 ³⁹⁵ לרעה. Vilna, Zilber ed. include the abbreviation רח"ל (=רואה חוב לעצמו?) ("he sees an obligation for himself,"?)
@@ -3870,11 +3868,11 @@ footnotes:
 ואל תביא עצמך לידי חשד להיות נקי מה' ומישראל. פן יכשלו בני אדם על ידך שיחשדוך הבריות. מחול לכל החושדים לך.
 
 
-And do not bring yourself into suspicion, being clean from God⁴⁰⁰ and from Israel, lest people should come to grief by your hand, since [God's] creations suspected you.⁴⁰¹ 83(b?) ,פ"ג ה"בYebamot 24b. "Lest they come to grief…" BT *Shabbat* 149b. Anyone whose fellow is punished on his account… and for this reason our Rabbi (mesik?) pardon all who suspect you, and see above #59 (which has to do with not lengthening public prayers for fear of being suspected as a scoffer). Pardon all who suspect you.⁴⁰²
+And do not bring yourself into suspicion, being clean from God⁴⁰⁰ and from Israel, lest people should come to grief by your hand, since [God's] creations suspected you.⁴⁰¹ Pardon all who suspect you.⁴⁰²
 
 footnotes:
 ⁴⁰⁰ Vilna, Zilber ed. abbreviate ה'; Moriah, Me'ah She'arim resolve הַשֵׁם "the Name," i.e., God.
-⁴⁰¹ This is something like an early statement of fiduciary duty: the equitable need to act with clean hands and to avoid even the appearance of impropriety.Makor ha-Yirah: BT Shekalim
+⁴⁰¹ This is something like an early statement of fiduciary duty: the equitable need to act with clean hands and to avoid even the appearance of impropriety. Makor ha-Yirah: BT Shekalim 83(b?) ,פ"ג ה"בYebamot 24b. "Lest they come to grief…" BT Shabbat 149b. Anyone whose fellow is punished on his account… and for this reason our Rabbi (mesik?) pardon all who suspect you, and see above #59 (which has to do with not lengthening public prayers for fear of being suspected as a scoffer).
 ⁴⁰² Vilna, Zilber ed.: מחול לכל החושדים לך. Moriah, Me'ah She'arim: מְחוֹל לכל החוֹשׁדים בְּךָ. (binyan qal: imperative.)
 
 
@@ -3889,11 +3887,11 @@ footnotes:
 ואל תעשה שום דבר מאוס בפני חבירך.
 
 
-**Do not**⁴⁰³ kill a louse or do a single loathsome thing in front of your fellow.⁴⁰⁴ 5a.
+**Do not**⁴⁰³ kill a louse or do a single loathsome thing in front of your fellow.⁴⁰⁴
 
 footnotes:
 ⁴⁰³ Boldface in Moriah, Me'ah She'arim.
-⁴⁰⁴ Minor textual variances in the spelling of "your fellow." Makor ha-Yirah: BT Chagigah
+⁴⁰⁴ Minor textual variances in the spelling of "your fellow." Makor ha-Yirah: BT Chagigah 5a.
 
 
 
@@ -3907,11 +3905,11 @@ footnotes:
 ואם עשו אחרים לפניך ונמאסת מחול להם ואל יכשלו על ידך.
 
 
-But if others do so in front of you and you were filled with loathing⁴⁰⁵ 24. pardon them that they should not come to grief by your hand.⁴⁰⁶ 28a.
+But if others do so in front of you and you were filled with loathing⁴⁰⁵ pardon them that they should not come to grief by your hand.⁴⁰⁶
 
 footnotes:
-⁴⁰⁵ Jastrow translates נמאס as "be repulsive, be loathsome," but in context it makes more sense to say that if you were disgusted by your fellow's behavior in front of you, forgive him. See BT Yevamot
-⁴⁰⁶ Makor ha-Yirah: It seems to me (כנ"ל) #222, and see BT Megillah
+⁴⁰⁵ Jastrow translates נמאס as "be repulsive, be loathsome," but in context it makes more sense to say that if you were disgusted by your fellow's behavior in front of you, forgive him. See BT Yevamot 24.
+⁴⁰⁶ Makor ha-Yirah: It seems to me (כנ"ל) #222, and see BT Megillah 28a.
 
 
 
@@ -3939,15 +3937,15 @@ If you have found spittle lying on the ground, pick it up and take it away or co
 והזהר שלא ימצא טינוף על בגדיך או שומן או כל דבר מאוס. כי המתלכלך ואינו נזהר בנקיות משניא אוהביו של מקום לבריות. שנאמר (משלי ח) כל משנאי אהבו מות אל תקרי משנאי אלא משניאי. ויראי השם שאינם משמרים עצמם בנקיות אומרים רואיהם כמה לומדי תורה מאוסים נמצא שם שמים מתחלל על ידיהם.
 
 
-And take care that filth shall not be found upon your clothes or fat,⁴⁰⁷ or any loathsome thing. For one who soils himself⁴⁰⁸ and is not careful with cleanliness causes the lovers of God, the [divine] creations to hate and is worthy of the death penalty.⁴⁰⁹ As is said, "All they who hate me love death," (Prov. 8:36). Do not read *m'sanai*, "they who hate," but rather *mas'ni'ai*, "they who cause hate."⁴¹⁰ And people who see God-fearers who do not keep themselves in cleanliness say,⁴¹¹ 114a, and see BT *Ta'anit* 28a. “How many learners of Torah are filthy!” and the result is -- the Name of Heaven is desecrated by them?⁴¹², in that R. Yonah seems to be turning the lash on his own. Religious people of all stripes can seem self-righteous and off-putting, but here R. Yonah admits that those who learn Torah can go around filthy and causing disgust, therefore defiling God's image (God's brand name, as it were). I think of the ugly stereotype of the foul-smelling charedi Jew.
+And take care that filth shall not be found upon your clothes or fat,⁴⁰⁷ or any loathsome thing. For one who soils himself⁴⁰⁸ and is not careful with cleanliness causes the lovers of God, the [divine] creations to hate and is worthy of the death penalty.⁴⁰⁹ As is said, "All they who hate me love death," (Prov. 8:36). Do not read *m'sanai*, "they who hate," but rather *mas'ni'ai*, "they who cause hate."⁴¹⁰ And people who see God-fearers who do not keep themselves in cleanliness say,⁴¹¹ “How many learners of Torah are filthy!” and the result is -- the Name of Heaven is desecrated by them?⁴¹²
 
 footnotes:
 ⁴⁰⁷ שומן, שֻׁמָּן.
 ⁴⁰⁸ Negrin ed.: כל ת"ח=תלמיד חכם. Any Torah scholar who soils himself and is not careful with cleanliness...
 ⁴⁰⁹ Vilna: ( חיי"מ (=חייב מיתה Others חייב מיתה.
 ⁴¹⁰ This is an especially difficult post-rabbinic idiom to translate, first because the wordplay is lost in English, but also because the verb שׂנא does not occur in the hiphil binyan according to Jastrow, Holladay, and Brown-Driver-Briggs.
-⁴¹¹ אומרים רואיהם. Hebrew unclear. Makor ha-Yirah: BT Shabbat
-⁴¹² An unusual and fascinating halachah
+⁴¹¹ אומרים רואיהם. Hebrew unclear. Makor ha-Yirah: BT Shabbat 114a, and see BT Ta'anit 28a.
+⁴¹² An unusual and fascinating halachah, in that R. Yonah seems to be turning the lash on his own. Religious people of all stripes can seem self-righteous and off-putting, but here R. Yonah admits that those who learn Torah can go around filthy and causing disgust, therefore defiling God's image (God's brand name, as it were). I think of the ugly stereotype of the foul-smelling charedi Jew.
 
 
 
@@ -3961,13 +3959,13 @@ footnotes:
 אל תשקץ נפשך בהשהות נקביך. והמשהה נקביו בגדולים ובקטנים עובר שתים (ויקרא יא) אל תשקצו (דברים כג). ולא יראה בך ערות דבר.
 
 
-**Do not**⁴¹³ make your soul detestable by delaying⁴¹⁴ your openings. The one who delays his openings in the large and in the small transgresses two⁴¹⁵ [negative commandments]: "you shall not make yourselves abominable," (Lev. 11:43) and "that He see no unclean thing in you," (Deut. 23:15).⁴¹⁶ or *d'oraita.*]
+**Do not**⁴¹³ make your soul detestable by delaying⁴¹⁴ your openings. The one who delays his openings in the large and in the small transgresses two⁴¹⁵ [negative commandments]: "you shall not make yourselves abominable," (Lev. 11:43) and "that He see no unclean thing in you," (Deut. 23:15).⁴¹⁶
 
 footnotes:
 ⁴¹³ Boldface in Moriah only.
 ⁴¹⁴ בהשהות. i.e., go to the bathroom when you feel the urge. big: little :: anus: urethra.
 ⁴¹⁵ Vilna, Zilber ed.: שתים; Moriah, Me'ah She'arim: בִּשְׁתַּיִם.
-⁴¹⁶ Makor ha-Yirah: BT Makkot 16b, SA Orach Chayyim 3:16. [he discusses why it transgresses two -- there's something about whether it's an issur d'rabbanan
+⁴¹⁶ Makor ha-Yirah: BT Makkot 16b, SA Orach Chayyim 3:16. [he discusses why it transgresses two -- there's something about whether it's an issur d'rabbanan or d'oraita.]
 
 
 
@@ -3981,7 +3979,7 @@ footnotes:
 לא תאמר שום נחוש כי לא נחש ביעקב ולא קסם בישראל. (במדבר כג). ובכמה מקומות הזהירה תורה (דברים יח) לא ימצא (מנחש) [וגו' ומנחש] (ויקרא יט) לא תנחשו. ואין לנו שום סימן אלא מה שאמרו חכמינו ז"ל. ואם יש לו לאדם לעשות מצוה כגון (להחזר) [לחזור על] מסכתא או להשיב בנו אל הספר לא יאמר אמתין עד ראש חודש או עד הפסח. כי כל יום וכל עת טוב להתחיל ולעשות במצות. ומי שאינו מקפיד לעולם לא יקפידו עמו. אך המקפידים השטן עומד על ימינם לשטנם. להחזיקם בטעותם.
 
 
-You shall not say a word of soothsaying, for "Lo, there is no augury in Jacob, no divining in Israel," (Num. 23:23).⁴¹⁷ In how many places does our Torah⁴¹⁸ warn "there shall not be found among you…or a soothsayer," (Deut. 18:10).⁴¹⁹ "You shall not practice divination or soothsaying," (Lev. 19:26).⁴²⁰ And we are not to make any sign but only what our sages of blessed memory have said.⁴²¹ And if a person has to do a *mitzvah* such as to return to the tractate [of the Talmud] or to make his son return to the book, he should not say "I shall wait until the new moon⁴²² or until Pesach," for every day and at every time it is good to begin to do *mitzvot*. And, one who does not lose his temper: they should never lose their tempers with him. But the ones who lose their tempers: the Accuser⁴²³ stands upon their right and their left, strengthening them in their error.⁴²⁴ 66a. "But only what our sages have said…" BT *Chullin* 95b. "But if a person has to do a mitzvah…" see SA YD 179:72. "But the ones who lose their temper:…" BT *Pesachim* 110b
+You shall not say a word of soothsaying, for "Lo, there is no augury in Jacob, no divining in Israel," (Num. 23:23).⁴¹⁷ In how many places does our Torah⁴¹⁸ warn "there shall not be found among you…or a soothsayer," (Deut. 18:10).⁴¹⁹ "You shall not practice divination or soothsaying," (Lev. 19:26).⁴²⁰ And we are not to make any sign but only what our sages of blessed memory have said.⁴²¹ And if a person has to do a *mitzvah* such as to return to the tractate [of the Talmud] or to make his son return to the book, he should not say "I shall wait until the new moon⁴²² or until Pesach," for every day and at every time it is good to begin to do *mitzvot*. And, one who does not lose his temper: they should never lose their tempers with him. But the ones who lose their tempers: the Accuser⁴²³ stands upon their right and their left, strengthening them in their error.⁴²⁴
 
 footnotes:
 ⁴¹⁷ Translation following JPS.
@@ -3991,7 +3989,7 @@ footnotes:
 ⁴²¹ Vilna, Zilber ed.: ואין לנו לשום שום סימן אלא מה שאמרו חכמינו ז"ל. Moriah: ואין לנו לָשׂוּם שׁוּם סימן אלא...חֲכָמֵנוּ זִכְרוֹנָם לִבְרָכָה. Me'ah She'arim: ואין לנו לָשִׂים שׁוּם סימן אלא...חֲכָמֵנוּ זכרונם לברכה.
 ⁴²² Vilna, Zilber ed.: ר"ח...במצות; Moriah, Me'ah She'arim: ראש-חודש...מִצְוֹת.
 ⁴²³ השׂטן, the accusing angel of the Book of Job, which has come to be called Satan in our culture.
-⁴²⁴ Makor ha-Yirah: BT Sanhedrin
+⁴²⁴ Makor ha-Yirah: BT Sanhedrin 66a. "But only what our sages have said…" BT Chullin 95b. "But if a person has to do a mitzvah…" see SA YD 179:72. "But the ones who lose their temper:…" BT Pesachim 110b
 
 
 
@@ -4005,11 +4003,11 @@ footnotes:
 אל תתכבד בקלון חבירך.
 
 
-**Do not**⁴²⁵ elevate yourself at the expense of the degradation of your fellow.⁴²⁶ 28a; Rambam ch. 6 *halachot de'ot, halachah* 3 and in ch. 4 (ובפ"ד) from *halachot teshuva* 4...
+**Do not**⁴²⁵ elevate yourself at the expense of the degradation of your fellow.⁴²⁶
 
 footnotes:
 ⁴²⁵ Boldface in Moriah, Me'ah She'arim.
-⁴²⁶ Translation following Gen. Rabbah s. 1 (Jastrow).Makor ha-Yirah: BT Megillah
+⁴²⁶ Translation following Gen. Rabbah s. 1 (Jastrow). Makor ha-Yirah: BT Megillah 28a; Rambam ch. 6 halachot de'ot, halachah 3 and in ch. 4 (ובפ"ד) from halachot teshuva 4...
 
 
 
@@ -4023,10 +4021,10 @@ footnotes:
 ואל תרים זרועך על שום אדם להכותו. כי הסוטר לועו של חבירו כאלו סוטר לועו של שכינה שנאמר (איוב לח) וזרוע רמה תשבר. וראוי הוא להקבר חי שנאמר (שם כב) ואיש זרוע לו הארץ. ואפילו בהרמת יד נקרא רשע שנאמר (שמות ב) ויאמר לרשע למה תכה רעך. על כן יש לו לאדם להזהר מאוד מלהכות. אם לא בנו הקטן או תלמידו שהוא מוכיחו.
 
 
-And you shall not raise your arm against any man to strike him, for the one who slaps a Jew’s face is as if he slaps the face of the Shekhinah,⁴²⁷ 58b). [as is said, "it is a snare for a man to rashly declare, 'it is holy,'" (Prov. 20:25)⁴²⁸ and his hand be cut off.⁴²⁹] As is said, "the upraised arm is broken," (Job 38:15).⁴³⁰ And he is fitting to be buried alive, as is said, "the mighty man, who has the earth," (Job 22:8).⁴³¹ And even when he raises his hand he is called wicked, as in "he said to the wicked one, why do you smite your fellow?" (Exod. 2:13). Therefore a person must take much care to avoid striking, if it is not his minor child or his student who he is rebuking.⁴³²
+And you shall not raise your arm against any man to strike him, for the one who slaps a Jew’s face is as if he slaps the face of the Shekhinah,⁴²⁷ [as is said, "it is a snare for a man to rashly declare, 'it is holy,'" (Prov. 20:25)⁴²⁸ and his hand be cut off.⁴²⁹] As is said, "the upraised arm is broken," (Job 38:15).⁴³⁰ And he is fitting to be buried alive, as is said, "the mighty man, who has the earth," (Job 22:8).⁴³¹ And even when he raises his hand he is called wicked, as in "he said to the wicked one, why do you smite your fellow?" (Exod. 2:13). Therefore a person must take much care to avoid striking, if it is not his minor child or his student who he is rebuking.⁴³²
 
 footnotes:
-⁴²⁷ Lit., who slap's a Jew's jaw is as if he slapped the jaw of the Shekhinah (Jastrow, BT Sanhedrin
+⁴²⁷ Lit., who slap's a Jew's jaw is as if he slapped the jaw of the Shekhinah (Jastrow, BT Sanhedrin 58b).
 ⁴²⁸ Meaning of the proof-text is unclear, but it seems to be a play on לועו, "his jaw" and ילע, "declare."
 ⁴²⁹ It is not appropriate to rush to judgment as to what he believes is holy and to strike someone over it. One that does so should be severely punished.
 ⁴³⁰ Brackets in Moriah, Me'ah She'arim; Vilna, Zilber ed. omit the proof-text and following phrase.
@@ -4059,11 +4057,11 @@ footnotes:
 אל תלבין פני חבירך ברבים. כי המלבין פני חבירו דם יחשב לו דם שפך. תדע דאזיל סומקא ואתי חיורא. ואין לו חלק לעולם הבא. ונוח לו לאדם שיפיל עצמו לתוך כבשן האש ואל ילבין פני חבירו ברבים.
 
 
-You shall not whiten the face of your fellow in public, for one who whitens his fellow's face, it is considered blood, spilled blood, (as) you know: the red color (of the face) disappears and the white takes its place⁴³³ 58b (translation and citation following Jastrow). Vilna, Zilber ed.: תדע דעזיל סומקא ואתי חיורא; Moriah: סֻמְקָא. Me'ah She'arim: סֻמָּקָא. and he has no share in the world-to-come. And it would be better for that man that he should throw himself down into a fiery furnace than to whiten his fellow's face in public. (BT *Berachot* 43b)⁴³⁴ 58b; Rambam hilchot de'ot:8. "Better for him…" BT *Bava Metzia* 59a; "he has no share…"ibid., M. *Avot* 3:13. (But 3:11 in some eds.).
+You shall not whiten the face of your fellow in public, for one who whitens his fellow's face, it is considered blood, spilled blood, (as) you know: the red color (of the face) disappears and the white takes its place⁴³³ and he has no share in the world-to-come. And it would be better for that man that he should throw himself down into a fiery furnace than to whiten his fellow's face in public. (BT *Berachot* 43b)⁴³⁴
 
 footnotes:
-⁴³³ Targ. Gen. 30:35, BT Bava Metzia
-⁴³⁴ Makor ha-Yirah: Bava Metzia
+⁴³³ Targ. Gen. 30:35, BT Bava Metzia 58b (translation and citation following Jastrow). Vilna, Zilber ed.: תדע דעזיל סומקא ואתי חיורא; Moriah: סֻמְקָא. Me'ah She'arim: סֻמָּקָא.
+⁴³⁴ Makor ha-Yirah: Bava Metzia 58b; Rambam hilchot de'ot:8. "Better for him…" BT Bava Metzia 59a; "he has no share…"ibid., M. Avot 3:13. (But 3:11 in some eds.).
 
 
 
@@ -4077,11 +4075,11 @@ footnotes:
 אך אם הוכח הוכחת אדם בסתר כמה פעמים לא קבל. מותר לביישו ולהלבין פניו עד שיקבל. וכל שיש בידו להוכיח [האדם העובר עבירה] ואינו מוכיח (אדם עובר) העבירה בראשו. ואם הוכיח אז נפשו הציל.
 
 
-But if you have strongly rebuked a person in private a few times but he does not accept [it], it is permitted to put him to shame and whiten his face and hate him and pursue him until he does accept [it]. And anyone who is in a position to rebuke the one who commits a transgression but does not rebuke the transgressor, the transgression is on his head.⁴³⁵ But if he does rebuke, then it saves his life.⁴³⁶ and *בין אדם למקום.*
+But if you have strongly rebuked a person in private a few times but he does not accept [it], it is permitted to put him to shame and whiten his face and hate him and pursue him until he does accept [it]. And anyone who is in a position to rebuke the one who commits a transgression but does not rebuke the transgressor, the transgression is on his head.⁴³⁵ But if he does rebuke, then it saves his life.⁴³⁶
 
 footnotes:
 ⁴³⁵ Vilna: וכל מי שיש בידו להוכיח [האדם העובר עבירה] ואינו מוכיח (אדם עובר) העבירה בראשו. Translation following Vilna for best understanding. Zilber ed., Moriah, Me'ah She'arim: וכל מי שיש בידו להוכיח ואינו מוכיח אדם עובר, העבירה בראשו. "and whoever is in a position to rebuke and does not rebuke a man who transgresses, the transgression is on his head."
-⁴³⁶ Zilber's comment here discusses sins בין אדם להברו
+⁴³⁶ Zilber's comment here discusses sins בין אדם להברו and בין אדם למקום.
 
 
 
@@ -4095,11 +4093,11 @@ footnotes:
 אל תתיחד עם שום אשה אפילו בתך או אחותך אפילו פנויה חוץ מאשתך ואפילו היא נדה ואמך.
 
 
-**Do not** be alone with any woman, even your daughter or your sister, and even⁴³⁷ an unmarried woman, other than your wife, even if she is ritually impure [due to menstruation] and your mother.⁴³⁸ 37a SA אח"ע 23. And as our rabbi wrote: even your daughter.
+**Do not** be alone with any woman, even your daughter or your sister, and even⁴³⁷ an unmarried woman, other than your wife, even if she is ritually impure [due to menstruation] and your mother.⁴³⁸
 
 footnotes:
 ⁴³⁷ Perhaps "especially."
-⁴³⁸ Makor ha-Yirah: BT Kiddushin 81b. "Even a niddah…" BT Sanhedrin
+⁴³⁸ Makor ha-Yirah: BT Kiddushin 81b. "Even a niddah…" BT Sanhedrin 37a SA אח"ע  23. And as our rabbi wrote: even your daughter.
 
 
 
@@ -4181,11 +4179,11 @@ footnotes:
 ואסור לו להסתכל אפילו באצבע קטנה של אשה לזון עיניו מן הערוה. וכל המרצה מעות לאשה מידו לידה כדי להסתכל בה אפילו קבל תורה כמשה רבינו מידו של הקב"ה לידו לא ינקה מדינה של גיהנם.
 
 
-And it is forbidden for him⁴⁴⁵ even to gaze at the little finger of a woman to derive pleasure from the sight. And anyone who pays money to a woman by counting coins from his hand to her hand in order to gaze at her,⁴⁴⁶ 61a, *Eruvin* 18b. even [though] he [might] have received the Torah at Sinai like our Teacher Moses from the hand of the Holy One Blessed be He, will not be cleared from the sentence of *Gehinnom*.⁴⁴⁷
+And it is forbidden for him⁴⁴⁵ even to gaze at the little finger of a woman to derive pleasure from the sight. And anyone who pays money to a woman by counting coins from his hand to her hand in order to gaze at her,⁴⁴⁶ even [though] he [might] have received the Torah at Sinai like our Teacher Moses from the hand of the Holy One Blessed be He, will not be cleared from the sentence of *Gehinnom*.⁴⁴⁷
 
 footnotes:
 ⁴⁴⁵ Vilna, Zilber ed.: ואסור לו להסתכל; Moriah, Me'ah She'arim: ואסור (לו) להסתכל.
-⁴⁴⁶ Translation following Jastrow, BT Berachot
+⁴⁴⁶ Translation following Jastrow, BT Berachot 61a, Eruvin 18b.
 ⁴⁴⁷ Zilber ed.: מדינו של גיהנם; others מִדִינָהּ של גיהנם
 
 
@@ -4223,7 +4221,7 @@ footnotes:
 
 footnotes:
 ⁴⁵¹ Boldface in Moriah, Me'ah She'arim.
-⁴⁵² אל תַּהֲדוֹק. But be engaged in the study for the sake of improving your heart.Makor ha-Yirah: According to the Vilna Gaon and others, all study should be for the deed and for making some fence. He should not budge from the book until the learning has made some listing in his heart to add to the fear of the Lord. I have seen the marvelous teaching... so in the middle of the learning permission is granted to a person to break off for a short time “before” his heart is covered with the fear of the Lord since he accepts it upon himself before the start of learning. And in his words is hidden the entire secret of the acceptance of the Torah.
+⁴⁵² אל תַּהֲדוֹק. But be engaged in the study for the sake of improving your heart. Makor ha-Yirah: According to the Vilna Gaon and others, all study should be for the deed and for making some fence. He should not budge from the book until the learning has made some listing in his heart to add to the fear of the Lord. I have seen the marvelous teaching... so in the middle of the learning permission is granted to a person to break off for a short time “before” his heart is covered with the fear of the Lord since he accepts it upon himself before the start of learning. And in his words is hidden the entire secret of the acceptance of the Torah.
 
 
 
@@ -4237,10 +4235,10 @@ footnotes:
 ואל תהרוג כנה על השולחן כי הוא נקרא מזבח. ואל תדבר בשעת ברכת המזון:
 
 
-Nor kill a louse on the table, for it is called an altar.⁴⁵³ 55a. At the time the Temple was standing the altar atoned for Israel, but now a man's table atones for him. [Jastrow: ref. to Ez. 41:22] And do not speak during the Grace after Meals.
+Nor kill a louse on the table, for it is called an altar.⁴⁵³ And do not speak during the Grace after Meals.
 
 footnotes:
-⁴⁵³ Makor ha-Yirah: (At this point the formatting of Makor ha-Yirah looks different. It may just be a publishing error, but it may be something more substantive.) BT Berachot
+⁴⁵³ Makor ha-Yirah: (At this point the formatting of Makor ha-Yirah looks different. It may just be a publishing error, but it may be something more substantive.) BT Berachot 55a. At the time the Temple was standing the altar atoned for Israel, but now a man's table atones for him. [Jastrow: ref. to Ez. 41:22]
 
 
 
@@ -4275,11 +4273,11 @@ footnotes:
 הוי זהיר בברכת הלבנה בכל חדש בזמנה. משיאותו לאורה ועד רובו של חדש. כי אלמלא לא זכו ישראל אלא להקביל פני אביהם שבשמים בכל חדש וחדש דיים.
 
 
-Take⁴⁵⁹care in [reciting] the blessing of the new moon each month at its [proper] time from when they enjoy its light until the fullness of the moon, for if Israel were to merit nothing but to greet their Father in heaven only once a month, it would be enough for them⁴⁶⁰ 41b. Alfasi, end of the chapter of morning prayer. SA OC § 426: (seems long but comprehensible. is it me or is there a substantive change to the makor ha-yirah here?) (BT Sanhedrin 42a).
+Take⁴⁵⁹care in [reciting] the blessing of the new moon each month at its [proper] time from when they enjoy its light until the fullness of the moon, for if Israel were to merit nothing but to greet their Father in heaven only once a month, it would be enough for them⁴⁶⁰ (BT Sanhedrin 42a).
 
 footnotes:
 ⁴⁵⁹ Boldface in Moriah only.
-⁴⁶⁰ Makor ha-Yirah: BT, Sanhedrin
+⁴⁶⁰ Makor ha-Yirah: BT, Sanhedrin 41b. Alfasi, end of the chapter of morning prayer. SA OC § 426: (seems long but comprehensible. is it me or is there a substantive change to the makor ha-yirah here?)
 
 
 
@@ -4324,15 +4322,15 @@ footnotes:
 התנאה במצוה כפי כחך. והדור מצוה עד שליש במצוה. כגון מצא אתרוג בי"ב פרוטות ומצא אחר הדור ממנו יוסיף עד י"ח פרוטות ליקח ההדור.
 
 
-**Enjoy**⁴⁶² the *mitzvot*⁴⁶³ to the most of your ability. And adorn the mitzvah up to one-third of the [value of the] mitzvah. For example, if he found⁴⁶⁴ an *etrog* for 12 prutas⁴⁶⁵ for 12 coins…" (number abbreviated 10+2); אתרוג בשתים-עשרה פרוטות " …*etrog* for 12 *prutas." (*number written out in full). and he found another one more beautiful than it, he should add up to 18 prutas⁴⁶⁶. to get the more beautiful one.⁴⁶⁷ 133b. And what is written, "adorn the mitzvah…" BT Bava Kamma 9b, SA OC § 656:1 (71?) (he goes on at some length, citing the Gaon of Vilna).
+**Enjoy**⁴⁶² the *mitzvot*⁴⁶³ to the most of your ability. And adorn the mitzvah up to one-third of the [value of the] mitzvah. For example, if he found⁴⁶⁴ an *etrog* for 12 prutas⁴⁶⁵ and he found another one more beautiful than it, he should add up to 18 prutas⁴⁶⁶ to get the more beautiful one.⁴⁶⁷
 
 footnotes:
 ⁴⁶² Boldface in Moriah, Me'ah She'arim.
 ⁴⁶³ Vilna, Zilber ed.: במצוה, "the commandment." Moriah, Me'ah She'arim: בַמִּצְוֹת; "the commandments."
 ⁴⁶⁴ Zilber ed.: מצאו, "if they found"; Others מצא, "if he found."
-⁴⁶⁵ Vilna, Zilber ed.: אתרוג בי"ב מנה, "…etrog
-⁴⁶⁶ Vilna, Zilber ed.: י"ח מנה , 18 coins. Moriah, Me'ah She'arim: שמונה-עשרה פרוטות, eighteen prutas
-⁴⁶⁷ Makor ha-Yirah: BT Shabbat
+⁴⁶⁵ Vilna, Zilber ed.: אתרוג בי"ב מנה, "…etrog for 12 coins…" (number abbreviated 10+2); אתרוג בשתים-עשרה פרוטות " …etrog for 12 prutas." (number written out in full).
+⁴⁶⁶ Vilna, Zilber ed.: י"ח מנה , 18 coins. Moriah, Me'ah She'arim: שמונה-עשרה פרוטות, eighteen prutas.
+⁴⁶⁷ Makor ha-Yirah: BT Shabbat 133b. And what is written, "adorn the mitzvah…" BT Bava Kamma 9b, SA OC § 656:1 (71?) (he goes on at some length, citing the Gaon of Vilna).
 
 
 
@@ -4346,10 +4344,10 @@ footnotes:
 מצוה שאין לה דורש תדרשנה. ואל תהי קלה בעיניך לא מצוה ולא עבירה.
 
 
-A *mitzvah* that has no interpretation: interpret it. And let it not be a light thing in your eyes, neither the *mitzvah*, nor the transgression.⁴⁶⁸ 63a 'at the time they bring in the dispersed (? -- פזר)…' "Let it not be a light thing…" M. *Avot* 2:1, 4:2.
+A *mitzvah* that has no interpretation: interpret it. And let it not be a light thing in your eyes, neither the *mitzvah*, nor the transgression.⁴⁶⁸
 
 footnotes:
-⁴⁶⁸ Makor ha-Yirah: BT Berachot
+⁴⁶⁸ Makor ha-Yirah: BT Berachot 63a 'at the time they bring in the dispersed (? -- פזר)…' "Let it not be a light thing…" M. Avot 2:1, 4:2.
 
 
 
@@ -4363,13 +4361,13 @@ footnotes:
 ואל תברח מעשות מצוה לא בשביל יראת הפסד ולא מפני פחד עונש הגוף. כי כדאי היא המצוה לשמרך מכל היזק. ואם ח"ו יארע לך היזק. נאמן הוא בעל מלאכתך שימלא חסרונך שחסרת בעבורו.
 
 
-You shall not flee from doing a mitzvah neither for fear of monetary⁴⁶⁹ loss nor because of fear of physical pain.⁴⁷⁰ For the *mitzvah* is worth it⁴⁷¹ to protect you from all danger. And if, God forbid,⁴⁷² (initials) ח"ו, as in Vilna, Zilber ed. some damages should befall you, the master of your labor⁴⁷³ is faithful to repay the loss that you incurred on its behalf.
+You shall not flee from doing a mitzvah neither for fear of monetary⁴⁶⁹ loss nor because of fear of physical pain.⁴⁷⁰ For the *mitzvah* is worth it⁴⁷¹ to protect you from all danger. And if, God forbid,⁴⁷² some damages should befall you, the master of your labor⁴⁷³ is faithful to repay the loss that you incurred on its behalf.
 
 footnotes:
 ⁴⁶⁹ Vilna, Zilber ed.: לא בשביל יראת הפסד ממון ולא, "neither for fear of monetary loss nor…"; Moriah, Me'ah She'arim: לֹא בִשְׁבִיל יִרְאַת הֶפְסֵד ולא, "neither for fear of loss nor…" Translation follows Vilna, Zilber ed. for clarity.
 ⁴⁷⁰ פחד עונש הגוף. lit., "fear of punishment of the body." This is not just respect but outright fear. Not literal punishment, but the discomfort and risk associated with it.
 ⁴⁷¹ Vilna, Zilber ed.: כי כדאי היא המצוה. "for the mitzvah is worth it..."; Moriah, Me'ah She'arim: כִּי כְדָאִית הִיא הַמִּצְוָה
-⁴⁷² Moriah: חס ושלום; Me'ah She'arim: חס וחלילה. Both roughly mean "God forbid," and the discrepancy is probably due to guessing what the mss. meant when it gave rashei teivot
+⁴⁷² Moriah: חס ושלום; Me'ah She'arim: חס וחלילה. Both roughly mean "God forbid," and the discrepancy is probably due to guessing what the mss. meant when it gave rashei teivot (initials) ח"ו, as in Vilna, Zilber ed.
 ⁴⁷³ בעל מלאכתך, the master of your labor, i.e. God -- The One who commanded you to do the thing that resulted in loss will repay your loss.
 
 
@@ -4384,8 +4382,7 @@ footnotes:
 בצאתך לדרך צא בכי טוב. והזהר בתפלת הדרך וזו היא. יה"ר מלפניך ה' או"א שתוליכנו לשלום ותצעידנו לשלום וסמכנו (לשלום) ותצילנו מכף אויב ואורב בדרך ותנחנו אל מחוז חפצנו בשלום ותחזירנו לביתנו לשלום כי אתה שומע תפלה בא"י שומע תפלה. וצריך לאמרה אפילו אם אינו רוצה ללכת כ"א פרסה. ובתוך מהלך פרסה. וכן אם שכח לאמרה ונזכר לאחר שהלך פרסה אומר בלי חתימת ברכה.
 
 
-**When you go on your**⁴⁷⁴ way, go without any harm being done.⁴⁷⁵ And take care with [reciting] the Wayfarer's Prayer, and this is it: "May it be your will⁴⁷⁶, our god and god of our fathers,⁴⁷⁷ that you lead us in safety and direct us in safety, and support us in peace.⁴⁷⁸ And that you save us from the hand of all foes and those lying in wait on the road. And may you bring us to rest to the safe harbor of our desire in peace, and may you return us to our homes in peace, for you are the One who hears prayer. Blessed are You, the eternal, who hears prayer."⁴⁷⁹ And he must say it even if he does not want to go, except⁴⁸⁰ if he is only going a *parasang*.⁴⁸¹ [And he must say it] within walking a *parasang*.⁴⁸² And the same if he forgot to say it and remembered after walking more than a *parasang*, [but] he says it without the seal of the blessing.⁴⁸³" clause.
-Makor ha-Yirah: BT, Bava Kamma 60b. "And take care to say the Wayfarer's..." BT *Berachot* 29b. SA OC § 110:4.
+**When you go on your**⁴⁷⁴ way, go without any harm being done.⁴⁷⁵ And take care with [reciting] the Wayfarer's Prayer, and this is it: "May it be your will⁴⁷⁶, our god and god of our fathers,⁴⁷⁷ that you lead us in safety and direct us in safety, and support us in peace.⁴⁷⁸ And that you save us from the hand of all foes and those lying in wait on the road. And may you bring us to rest to the safe harbor of our desire in peace, and may you return us to our homes in peace, for you are the One who hears prayer. Blessed are You, the eternal, who hears prayer."⁴⁷⁹ And he must say it even if he does not want to go, except⁴⁸⁰ if he is only going a *parasang*.⁴⁸¹ [And he must say it] within walking a *parasang*.⁴⁸² And the same if he forgot to say it and remembered after walking more than a *parasang*, [but] he says it without the seal of the blessing.⁴⁸³
 
 footnotes:
 ⁴⁷⁴ Boldface in Moriah, Me'ah She'arim.
@@ -4397,7 +4394,7 @@ footnotes:
 ⁴⁸⁰ Vilna, וצריך לאמרה אפילו אם אינו רוצה ללכת כ"א פרסה, Zilber ed.: וצריך לאמרה אפילו אם אינו רוצה ללכת כי אם פרסה. Moriah, Me'ah She'arim: וצריך לאמרָהּ אפילו אם אינו רוצה ללכת אֶלָּא . פַרְסָה Despite the variance, they say substantively the same thing. Translation following Vilna, Zilber ed.
 ⁴⁸¹ Or, a "Persian mile" (Jastrow).
 ⁴⁸² Zilber ed. omits ובתוך מהלך פרסה.
-⁴⁸³ That is, the final "baruch atah...
+⁴⁸³ That is, the final "baruch atah..." clause. Makor ha-Yirah: BT, Bava Kamma 60b. "And take care to say the Wayfarer's..." BT Berachot 29b. SA OC § 110:4.
 
 
 
@@ -4429,12 +4426,12 @@ footnotes:
 ולא תעבור על המכסים. אל תעמוד במקום סכנה ותסמוך על נס. אך תירא תמיד פן יגרום החטא וזכור ליעקב אבינו ויירא.. ויצר לו.
 
 
-And do not cross the toll-collectors⁴⁸⁶ and get arrested⁴⁸⁷and put your dignity and your life at risk.⁴⁸⁸ 13:2). Apparently tax farmers were feared above all other brigands. It is related to יראה as well. You shall not stand in a place of danger and rely upon a miracle, but always fear lest it cause you to sin. But remember our father Jacob, "Then Jacob was greatly afraid and distressed…" (Gen. 32:8). Do not annoy [even] a gentile child for the gentiles⁴⁸⁹ bear grudges.⁴⁹⁰
+And do not cross the toll-collectors⁴⁸⁶ and get arrested⁴⁸⁷and put your dignity and your life at risk.⁴⁸⁸ You shall not stand in a place of danger and rely upon a miracle, but always fear lest it cause you to sin. But remember our father Jacob, "Then Jacob was greatly afraid and distressed…" (Gen. 32:8). Do not annoy [even] a gentile child for the gentiles⁴⁸⁹ bear grudges.⁴⁹⁰
 
 footnotes:
 ⁴⁸⁶ Vilna, Zilber ed.: המכסים. (this could be read as מֹכֵּסִים, tax collectors). Moriah, Me'ah She'arim: הַמֻּכְסָנִין. Heb. unc. According to Jastrow, revenue farmers, publicans, custom-collectors are considered robbers by Jewish law.
 ⁴⁸⁷ Vilna: ותתּפש ותשת. Zilber ed.: ותשת , Hebrew unclear. Moriah, Me'ah She'arim, וְתִתָּפֵשׂ וְתָשִׂים , "and get arrested and put..."
-⁴⁸⁸ יראתך ונפשך על קרן הצבי. Lit, "your fear and your soul upon the horn of the deer." I.e., following Jastrow, put them where they cannot be reclaimed. (See M. Kethubot
+⁴⁸⁸ יראתך ונפשך על קרן הצבי. Lit, "your fear and your soul upon the horn of the deer." I.e., following Jastrow, put them where they cannot be reclaimed. (See M. Kethubot 13:2). Apparently tax farmers were feared above all other brigands. It is related to יראה as well.
 ⁴⁸⁹ All four eds.: גוי קטן...הגוים. None uses a euphemism here.
 ⁴⁹⁰ Makor ha-Yirah: BT Pesachim 114. "Do not stand…" BT Shabbat 32a. "Do not harass…" BT Pesachim 113a.
 
@@ -4458,7 +4455,7 @@ footnotes:
 ⁴⁹³ Vilna, Zilber ed.: אשה ערומה טובעת בנהר, "a naked woman drowning in a river,"; Moriah, Me'ah She'rim omit the word ערומה, "naked," perhaps not wanting to include the phrase “naked woman” in a religious text. What an amazing dictum from this paragon of stern morality! This is akin to R. Bachyah Ibn Pakuda, the eleventh-century Babylonian philosopher saying that this is more than just fulfilling the nuts and bolts, but also that there are greater duties afoot.
 ⁴⁹⁴ וכיוצא בזה
 ⁴⁹⁵ lit., “saying to strike…”
-⁴⁹⁶ "Do not go as a talebearer among your people; neither shall you stand by the blood of your neighbor" (Lev. 19:16) I.e., you will avoid the punishment for talebearing because you were fulfilling the mitzvah not to stand by the blood of your neighbor.Makor ha-Yirah: BT, Sotah 21b, “Who is pious? One who שוטה…” “If you hear of a man…” in the gemara ibid but see Rambam ch.1 laws of the murderer 14.
+⁴⁹⁶ "Do not go as a talebearer among your people; neither shall you stand by the blood of your neighbor" (Lev. 19:16) I.e., you will avoid the punishment for talebearing because you were fulfilling the mitzvah not to stand by the blood of your neighbor. Makor ha-Yirah: BT, Sotah 21b, “Who is pious? One who שוטה…” “If you hear of a man…” in the gemara ibid but see Rambam ch.1 laws of the murderer 14.
 
 
 
@@ -4472,7 +4469,7 @@ footnotes:
 אל תשבח אשה ביפיה בפני חבירך פן על ידך יחמדנה וכתיב. לא תחמוד קרי ביה לא תחמיד וכן קרי ביה לא תחמד. אל תקשט נפשך ותלך בין הנשים כדי שיתאוו לך. ואל תרבה שיחה עמהן אפילו עם אשתך.
 
 
-Do not praise a woman for her beauty in front of your fellow, lest you should make him desire her; when the verse, “you shall not covet,” (Exod. 20:16)⁴⁹⁷ can be read “you shall not covet” and also be read ⁴⁹⁸ “you shall not cause coveting.”⁴⁹⁹ Do not flirt with the women⁵⁰⁰ in order to seize them with desire for you.⁵⁰¹ And do not increase conversation with them,⁵⁰² 1:5. Zilber ed.: ואל תרבה שיחה עמה, “and do not increase chatter with her...”; Others, עמהן, “with them.” even with your wife.
+Do not praise a woman for her beauty in front of your fellow, lest you should make him desire her; when the verse, “you shall not covet,” (Exod. 20:16)⁴⁹⁷ can be read “you shall not covet” and also be read ⁴⁹⁸ “you shall not cause coveting.”⁴⁹⁹ Do not flirt with the women⁵⁰⁰ in order to seize them with desire for you.⁵⁰¹ And do not increase conversation with them,⁵⁰² even with your wife.
 
 footnotes:
 ⁴⁹⁷ Exod. 20:14 in JPS and Koren. It cannot be an error because both pointed eds. have this cite.
@@ -4480,7 +4477,7 @@ footnotes:
 ⁴⁹⁹ Vilna: .וכתיב לא תחמוד. קרי ביה לא תחמיד וכן קרי ביה לא תחמד (This gives the form of the verb, in the qal in the original Biblical commandment, in the hiphil and in the piel. Jastrow lists the piel as synonymous with the qal, and lists no meaning in the hiphil). Zilber ed.: וכתוב לא תחמוד קרי ביה לא תחמוד וכן קרי ביה לא תחמד. “And the verse ‘you shall not covet’ can be read ‘you shall not covet,’ and can also be read you shall not make covet.’” (giving the verb in the qal form twice and the piel form once). Translation generally follows Zilber ed. for ease of understanding. Moriah: וּכְתִיב (שמות כ טז) לֹא תַחְמוֹד, קְרִי בֵהּ לֹא תַחְמִיד, וְכֵן קְרִי בֵהּ לֹא תְחַמֵד. Puts קְרִי in the imperative: “read it:...”. Me’ah She’arim: identical to Moriah but points קְרֵי.
 ⁵⁰⁰ Vilna, Zilber ed.: אל תקשט נפשך ותלך בין הנשים. Moriah, Me’ah She’arim: אַל תְקַשֵׁט עַצְמְךָ
 ⁵⁰¹ Vilna, Zilber ed.: כדי שתתאוינה לך; Moriah, Me’ah She’arim: כְּדֵי שֶׁיִּתְאַוּוּ לָךְ
-⁵⁰² M. Avot
+⁵⁰² M. Avot 1:5. Zilber ed.: ואל תרבה שיחה עמה, “and do not increase chatter with her...”; Others, עמהן, “with them.”
 
 
 
@@ -4494,11 +4491,11 @@ footnotes:
 וזה רבוי שיחה. כאותו ששאל לברוריה באי זה דרך נלך ללוד. אמרה גלילי שוטה היה לך לומר באי זה ללוד.
 
 
-Now this⁵⁰³ is increase of conversation: like the one that asked of Beruriah [the wife of Rabbi Meir, a Talmudic sage]: “By which road do we go to Lod?” She said to him, “Stupid Galilean! You should have asked me, “which to Lod?!”⁵⁰⁴ which R. Yonah quotes here, “the one” who was unfortunate enough to wind up on the wrong side of her quick mind and sharp tongue by asking her the question using more than the absolutely fewest words required was none other than R. Yosei the Galilean.
+Now this⁵⁰³ is increase of conversation: like the one that asked of Beruriah [the wife of Rabbi Meir, a Talmudic sage]: “By which road do we go to Lod?” She said to him, “Stupid Galilean! You should have asked me, “which to Lod?!”⁵⁰⁴
 
 footnotes:
 ⁵⁰³ Vilna, Zilber ed.: וזהו; Moriah, Me’ah She’arim: וְזֶה
-⁵⁰⁴ Beruriah was the wife of Rabbi Meir, a Talmudic sage of the Tannaitic era. While not herself a rabbi, she is sometimes called the only female Sage in Talmudic literature. In the mishna
+⁵⁰⁴ Beruriah was the wife of Rabbi Meir, a Talmudic sage of the Tannaitic era. While not herself a rabbi, she is sometimes called the only female Sage in Talmudic literature. In the mishna which R. Yonah quotes here, “the one” who was unfortunate enough to wind up on the wrong side of her quick mind and sharp tongue by asking her the question using more than the absolutely fewest words required was none other than R. Yosei the Galilean.
 
 
 
@@ -4512,13 +4509,13 @@ footnotes:
 ולא יעיין בבגדי צבע שלהן ואפילו שטוחין על הכותל. כללו של דבר כל מה שיוכל להתרחק מהן ממשאן וממתנן ודבורן יתרחק. כי תמיד יצר הרע בוער כאש להחטיא האדם. לכן צריך האדם להיות כל שעה יועץ תחבולות לעשות מלחמה עמו.
 
 
-Nor should he look at their dyed clothes, even those stretched out on the wall [to dry]. The rule of the matter: whatever a man⁵⁰⁵ can do to distance himself from [women] and their business transactions⁵⁰⁶ and their speech, he should do to distance himself. For the evil inclination is forever burning like a fire to cause man to sin.⁵⁰⁷ Therefore a man must always be a military advisor to make war with the evil inclination.⁵⁰⁸ 30b; *Yebamot* 63b
+Nor should he look at their dyed clothes, even those stretched out on the wall [to dry]. The rule of the matter: whatever a man⁵⁰⁵ can do to distance himself from [women] and their business transactions⁵⁰⁶ and their speech, he should do to distance himself. For the evil inclination is forever burning like a fire to cause man to sin.⁵⁰⁷ Therefore a man must always be a military advisor to make war with the evil inclination.⁵⁰⁸
 
 footnotes:
 ⁵⁰⁵ While in general this text has rendered אדם”person,” R. Yonah clearly here means men specifically because he is talking about how they should behave around women.
 ⁵⁰⁶ כל מה שיכול האדם להתרחק מהן וממשאן וממתנן that is, from their משא ומתן, their business dealings.
 ⁵⁰⁷ Vilna, Zilber ed.: להחטיא האדם; Moriah, Me’ah She’arim: לְהַחֲטִיא אֶת הָאָדָם. The pointed eds. correct the text to include the direct object marker.
-⁵⁰⁸ צריך האדם להיות כל שעה יועץ תחבולות לעשות מלחמה עם יצר הרע. Or, “a man must always be seeking the advice of councils to make war with the evil appetite.”Makor ha-Yirah: … BT Kiddushin
+⁵⁰⁸ צריך האדם להיות כל שעה יועץ תחבולות לעשות מלחמה עם יצר הרע. Or, “a man must always be seeking the advice of councils to make war with the evil appetite.” Makor ha-Yirah: … BT Kiddushin 30b; Yebamot 63b
 
 
 
@@ -4532,12 +4529,11 @@ footnotes:
 אל תשבח אדם בפני שונאו שמתקנא בו ומתוך שבחו בא לידי גנותו. ואל תגנהו בפני אוהבו.
 
 
-**Do not**⁵⁰⁹ praise anyone in front of his enemy, since it makes him incensed against him and in the praise cause him to speak of his shortcomings,⁵¹⁰ 16a.
-Zilber comment gives the same cite, plus BT *Bava Batra* 164b. and do not put him to shame in front of his friend.⁵¹¹
+**Do not**⁵⁰⁹ praise anyone in front of his enemy, since it makes him incensed against him and in the praise cause him to speak of his shortcomings,⁵¹⁰ and do not put him to shame in front of his friend.⁵¹¹
 
 footnotes:
 ⁵⁰⁹ Boldface in Moriah, Me’ah She’arim.
-⁵¹⁰ Which would be evil speech or talebearing. Translation following Jastrow, BT Arakhin
+⁵¹⁰ Which would be evil speech or talebearing. Translation following Jastrow, BT Arakhin 16a. Zilber comment gives the same cite, plus BT Bava Batra 164b.
 ⁵¹¹ אוהבו. More literally, “his lover,” but seems to be used here as the opposite of “his enemy.”
 
 
@@ -4606,10 +4602,10 @@ footnotes:
 כללו של דבר כל דבר המסור ללבך שאין אדם מבחין למה אתה מתכוין לטובה או לרעה נאמר בו ויראת מאלהיך המכיר מחשבתך.
 
 
-The rule of the matter: anything that is entrusted to your heart⁵¹⁸ 32b, *Bava Metzia* 58b. that a person cannot distinguish for what you intend, [whether] for good or for evil, on this it is said: “You shall fear your God,” (Lev. 19:14) the One who knows your thoughts.
+The rule of the matter: anything that is entrusted to your heart⁵¹⁸ that a person cannot distinguish for what you intend, [whether] for good or for evil, on this it is said: “You shall fear your God,” (Lev. 19:14) the One who knows your thoughts.
 
 footnotes:
-⁵¹⁸ Translation following Jastrow. BT Kiddushin
+⁵¹⁸ Translation following Jastrow. BT Kiddushin 32b, Bava Metzia 58b.
 
 
 
@@ -4662,13 +4658,13 @@ footnotes:
 ואל תשבח שום גוי לא בחן ולא ביופיו ולא במעשיו. וכשתראה גוי עושה טובה או נאמנות או צדקה דאג. כי חסד לאמים חטאת לישראל. ואל תדינם לכף זכות אם לא בפניהם מפני דרכי שלום.
 
 
-And do not praise any gentile⁵²⁶ neither by grace, nor by beauty, but rather⁵²⁷ by his deeds. And when you see a gentile doing good, or righteousness, or dealing faithfully -- worry! for grace for the nations of the world is sin for Israel. And do not give them the benefit of the doubt⁵²⁸ (except in front of them for the sake of peace).⁵²⁹ 20a...SA YD § 151:14. (etc.) “and when you see gentiles doing good…” BT Bava Batra 10b. “And do not judge them in the scale of merit…” (etc.) “except in front of them…” this is not a prohibition except d’Rabbanan.
+And do not praise any gentile⁵²⁶ neither by grace, nor by beauty, but rather⁵²⁷ by his deeds. And when you see a gentile doing good, or righteousness, or dealing faithfully -- worry! for grace for the nations of the world is sin for Israel. And do not give them the benefit of the doubt⁵²⁸ (except in front of them for the sake of peace).⁵²⁹
 
 footnotes:
 ⁵²⁶ Vilna: כותי; others גוי. See above.
 ⁵²⁷ Vilna: אלא במעשיו, “…but only by his deeds.” Zilber ed.: ולא במעשיו, “…nor by his deeds.” Moriah, Me’ah She’arim: [ולא] (אלא). (“but only...”) [“neither”] “by his deeds.”
 ⁵²⁸ Lit., “and do not judge them in the scale of merit.”
-⁵²⁹ Makor ha-Yirah: BT Avodah Zarah
+⁵²⁹ Makor ha-Yirah: BT Avodah Zarah 20a...SA YD § 151:14. (etc.) “and when you see gentiles doing good…” BT Bava Batra 10b. “And do not judge them in the scale of merit…” (etc.) “except in front of them…” this is not a prohibition except d’Rabbanan.
 
 
 
@@ -4687,7 +4683,7 @@ Now: do not give ink to gentile scribes⁵³⁰ who write the Names of impurity 
 footnotes:
 ⁵³⁰ Vilna: סופר כותי; Zilber ed.: אומות העולם “of the nations of the world,” Moriah, Me’ah She’arim: אֻמוֹת-הָעוֹלָם
 ⁵³¹ Vilna, Zilber ed.: הכותבים שמות הטואמה ופסוליה “the ones who write the names of impurity and its nullities”; Moriah, Me’ah She’arim: …שׂמוֹת הַטֻמְאָה וּפְסִילֵיהֶם, “...the names of impurity and their nullities. I.e., what seems to be divine, but the nullities associated with it are idolatry.
-⁵³² עוברי עבירה, lit., “who transgress transgressions.”Zilber’s comment mentions Rashi on BT Avodah Zarah 55a
+⁵³² עוברי עבירה, lit., “who transgress transgressions.” Zilber’s comment mentions Rashi on BT Avodah Zarah 55a
 
 
 
@@ -4721,13 +4717,13 @@ footnotes:
 אם אתה רוצה לשכור פועלים ומצאת עניים יהיו עניים בני ביתך. ואך אל תבזה אותם. אך דרך כבוד תצוה להם. ותשלם שכרם משלם. ואל תדחם בלך ושוב. כי הרבה לאוין יש בדבר. ואליו הוא נושא את נפשו.
 
 
-If you want to hire workers and you have found poor ones, let them be as members of your own family. And you shall surely not disdain them; you shall only command them in a manner of respect; and pay them their wages in full, neither shall you press them in saying, “go and come back”⁵³⁷ for there are many negative [commandments]⁵³⁸ about the matter⁵³⁹ and to it He may take his life in payment.⁵⁴⁰ 1:5; BT Bava Metzia 60b. SA YD § 249, §251. “ואל תדחם בלך ושוב” Bava Metzia 110b
+If you want to hire workers and you have found poor ones, let them be as members of your own family. And you shall surely not disdain them; you shall only command them in a manner of respect; and pay them their wages in full, neither shall you press them in saying, “go and come back”⁵³⁷ for there are many negative [commandments]⁵³⁸ about the matter⁵³⁹ and to it He may take his life in payment.⁵⁴⁰
 
 footnotes:
 ⁵³⁷ ואל תדחם בלך ושוב.
 ⁵³⁸ unpointed eds. give Rabbinic plural לאוין; pointed eds. give Biblical plural לאוים.
 ⁵³⁹ Such as not to oppress the poor.
-⁵⁴⁰ Lit., “he lifts up his soul.” Vilna: ואליו הוא נושא את נפשו (שלומין). “…his soul ([in] payment).” Zilber ed.: ואליו הוא נושא את נפשו. Moriah: …אֶת נַפְשׁוֹ שִׁלּוּמִים. “his soul [in] payment.” Me’ah She’arim: אֶת נַפְשׁוֹ. Makor ha-Yirah: M. Avot
+⁵⁴⁰ Lit., “he lifts up his soul.” Vilna: ואליו הוא נושא את נפשו (שלומין). “…his soul ([in] payment).” Zilber ed.: ואליו הוא נושא את נפשו. Moriah: …אֶת נַפְשׁוֹ שִׁלּוּמִים. “his soul [in] payment.” Me’ah She’arim: אֶת נַפְשׁוֹ. Makor ha-Yirah: M. Avot 1:5; BT Bava Metzia 60b. SA YD § 249, §251. “ואל תדחם בלך ושוב” Bava Metzia 110b
 
 
 
@@ -4741,12 +4737,12 @@ footnotes:
 אל תשב בין העומדים ואל תעמוד בין היושבים. אל תישן בין הערים ואל תהי ער בין הישנים. ולא שמח בין העצבים ולא עצב בין השמחים. כללו של דבר אל ישנה אדם מן המנהג. אך הכל יהיה לטובה וביראת שמים. שאם רואה לצים אל יתלוצץ כמותם.
 
 
-**Do not**⁵⁴¹ sit among the standing nor stand among the sitting; do not sleep among the waking nor be awake among the sleeping. Do not rejoice among the sorrowful nor be sorrowful among those who rejoice. The rule of the matter: a person should not differ from the custom; however, all will be for good and fear of heaven⁵⁴² if one should see scoffers, he shall not join in their scoffery.⁵⁴³ ch. 10 (?); BT *Ketubot* 17a
+**Do not**⁵⁴¹ sit among the standing nor stand among the sitting; do not sleep among the waking nor be awake among the sleeping. Do not rejoice among the sorrowful nor be sorrowful among those who rejoice. The rule of the matter: a person should not differ from the custom; however, all will be for good and fear of heaven⁵⁴² if one should see scoffers, he shall not join in their scoffery.⁵⁴³
 
 footnotes:
 ⁵⁴¹ Boldface in Moriah, Me’ah She’arim.
 ⁵⁴² Vilna, Zilber ed. abbreviate ובירש"ם; Moriah, Me’ah She’arim resolve וביראת-שמים.
-⁵⁴³ Makor ha-Yirah: Masekhet Kallah
+⁵⁴³ Makor ha-Yirah: Masekhet Kallah ch. 10 (?); BT Ketubot 17a
 
 
 
@@ -4795,10 +4791,10 @@ footnotes:
 ואם שמעת ששבחוך בני אדם דאג והצטער בדבר.
 
 
-Now if you hear that people have praised you, worry and apologize about the matter.⁵⁴⁷ 6:2*.*
+Now if you hear that people have praised you, worry and apologize about the matter.⁵⁴⁷
 
 footnotes:
-⁵⁴⁷ Makor ha-Yirah: M. Avot
+⁵⁴⁷ Makor ha-Yirah: M. Avot 6:2.
 
 
 
@@ -4812,12 +4808,11 @@ footnotes:
 אל תפרוש מן הצבור כי לא תקבל שכר עמהם. ואם תפרוש ב' מלאכים המלוים לו לאדם מניחין ידיהם אל ראשו ואומרים פלוני שפירש מן הצבור אל יראה בנחמת צבור. אם מנוך צבור פרנס אל תתגאה עליהם.
 
 
-Do not separate yourself from the community, for you shall not receive a reward with them.⁵⁴⁸ And if you separate, the two accompanying angels that every person has set their hands upon his head and say, “So-and-so, who separated from the community, shall not see the comfort of that community.”⁵⁴⁹, rabbinical ordination, setting that person apart in the realm above as he separated himself in the world below.
-Makor ha-Yirah: BT *Ta’anit* 11a; Shulchan Aruch, Orach Chaim § 574:5. If the community has elected you leader, do not lord it over them.⁵⁵⁰
+Do not separate yourself from the community, for you shall not receive a reward with them.⁵⁴⁸ And if you separate, the two accompanying angels that every person has set their hands upon his head and say, “So-and-so, who separated from the community, shall not see the comfort of that community.”⁵⁴⁹ If the community has elected you leader, do not lord it over them.⁵⁵⁰
 
 footnotes:
 ⁵⁴⁸ Zilber ed. המעם, probably a typographical error; Others, עמהם, “with them.”
-⁵⁴⁹ Second person/third person confusion in original. “The comfort of that community,” i.e., its reward for its righteousness. The angels placing their hands upon the head of the transgressor is a strange, inverted version of s’michah
+⁵⁴⁹ Second person/third person confusion in original. “The comfort of that community,” i.e., its reward for its righteousness. The angels placing their hands upon the head of the transgressor is a strange, inverted version of s’michah, rabbinical ordination, setting that person apart in the realm above as he separated himself in the world below. Makor ha-Yirah: BT Ta’anit 11a; Shulchan Aruch, Orach Chaim § 574:5.
 ⁵⁵⁰ Zilber ed. omits this clause, but the next halachah seems to depend on it.
 
 
@@ -4832,10 +4827,10 @@ footnotes:
 אל תטיל עליהם אימה שלא לש"ש. וסבול טרחם. כגדול פרנס הדור.
 
 
-And do not put fear over them that is not for the sake of heaven. And bear their troubles, for the reward of a great leader of the generation.⁵⁵¹ 17a.
+And do not put fear over them that is not for the sake of heaven. And bear their troubles, for the reward of a great leader of the generation.⁵⁵¹
 
 footnotes:
-⁵⁵¹ Translation following Moriah: וּסְבוֹל טָרְחָם, כִּי גָדוֹל [שְׂכַר] פַּרְנַס הַדּוֹר. Others: כי גדול פרנס הדור.Makor ha-Yirah: BT Rosh Hashanah
+⁵⁵¹ Translation following Moriah: וּסְבוֹל טָרְחָם, כִּי גָדוֹל [שְׂכַר] פַּרְנַס הַדּוֹר. Others: כי גדול פרנס הדור. Makor ha-Yirah: BT Rosh Hashanah 17a.
 
 
 
@@ -4849,11 +4844,11 @@ footnotes:
 ואם אתה סופר אל תחסר אות או תיבה או תיתר לחתום שמך בראש.
 
 
-**Now, if** you are a [Torah] scribe, do not omit a letter or a word or add⁵⁵². to sign your name at the top.⁵⁵³ 13a. “to seal…”
+**Now, if** you are a [Torah] scribe, do not omit a letter or a word or add⁵⁵² to sign your name at the top.⁵⁵³
 
 footnotes:
-⁵⁵² תְיַתֵּר: piel: impf: 2ms: יתר According to Jastrow this root does not occur in the piel
-⁵⁵³ Makor ha-Yirah: BT Eruvin
+⁵⁵² תְיַתֵּר: piel: impf: 2ms: יתר According to Jastrow this root does not occur in the piel.
+⁵⁵³ Makor ha-Yirah: BT Eruvin 13a. “to seal…”
 
 
 
@@ -4867,11 +4862,11 @@ footnotes:
 אם אתה שכיר ללמד תורה הזהר בשעת מלאכתך מלעשות מלאכה אחרת אף לא שום דבר כי ברגע יטעו תלמידיך ולא תשמע ומלאכתך מלאכת רמיה. ורמיה בארור. ואף לא לענות ולדבר לשום אדם. ולמוד מאבא חלקיה ז"ל.
 
 
-And if you are hired to teach Torah take care when you are at your work not to do any other work, not even any other thing, for the moment your students shall err but you shall not hear, your work [is] a work of cheating, and cursed chearting.⁵⁵⁴ Not even to answer or speak to anyone, and learn from Abba Hilkiyah, of blessed memory (BT *Ta’anit* 23a).⁵⁵⁵ 8b. [He also mentions the Ta’anit 23a cite]. Abba Hilkiyah is a grandson of the famous Talmudic figure Choni the Circle-drawer, who like his grandfather saves teh community from drought by praying for rain to fall. In the aggadah cited in the Talmud, he displays exemplary humility and piety.
+And if you are hired to teach Torah take care when you are at your work not to do any other work, not even any other thing, for the moment your students shall err but you shall not hear, your work [is] a work of cheating, and cursed chearting.⁵⁵⁴ Not even to answer or speak to anyone, and learn from Abba Hilkiyah, of blessed memory (BT *Ta’anit* 23a).⁵⁵⁵
 
 footnotes:
 ⁵⁵⁴ ומלאכתך רְמִיָּה ורמיה בארור
-⁵⁵⁵ Makor ha-Yirah: BT Bava Batra
+⁵⁵⁵ Makor ha-Yirah: BT Bava Batra 8b. [He also mentions the Ta’anit 23a cite]. Abba Hilkiyah is a grandson of the famous Talmudic figure Choni the Circle-drawer, who like his grandfather saves teh community from drought by praying for rain to fall. In the aggadah cited in the Talmud, he displays exemplary humility and piety.
 
 
 
@@ -4885,12 +4880,12 @@ footnotes:
 אל תשכן באהליך ספר חומש נביאים וכתובים שאינו מוגה אם ידעת להגיהו.
 
 
-**There shall not dwell in your home**⁵⁵⁶ a book of Torah, Prophets, and Writings⁵⁵⁷, the Hebrew Bible. that has not been corrected if you know how to correct it.⁵⁵⁸].
+**There shall not dwell in your home**⁵⁵⁶ a book of Torah, Prophets, and Writings⁵⁵⁷ that has not been corrected if you know how to correct it.⁵⁵⁸
 
 footnotes:
 ⁵⁵⁶ Boldface in Moriah, Me’ah She’arim; lit. “you shall not cause to dwell in your tent.”
-⁵⁵⁷ I.e., a copy of the Tanakh (= Torah, Nevi’im, Ketuvim)
-⁵⁵⁸ Books at the time were handwritten manuscripts susceptible to scribal errors.Makor ha-Yirah: BT Ketubot 19b; “There shall not dwell in your house a book…” SA YD top of § 279. [about needing to place the book in a genizah
+⁵⁵⁷ I.e., a copy of the Tanakh (= Torah, Nevi’im, Ketuvim), the Hebrew Bible.
+⁵⁵⁸ Books at the time were handwritten manuscripts susceptible to scribal errors. Makor ha-Yirah: BT Ketubot 19b; “There shall not dwell in your house a book…” SA YD top of § 279. [about needing to place the book in a genizah].
 
 
 
@@ -4907,7 +4902,7 @@ footnotes:
 And do not allow your home [to be] without a railing for the steps.⁵⁵⁹
 
 footnotes:
-⁵⁵⁹ ואל תַּנִּיחַ ביתך בלא מַעֲקֶה למדרגות.Makor ha-Yirah: [“What our Rabbi innovates that the steps require a railing that is not mentioned in the decisors, is simple, is not different from a hole in the courtyard that is decided in Sifrei and decided in the Rambam and the SA, § 427, “that a fence is obligated.”]
+⁵⁵⁹ ואל תַּנִּיחַ ביתך בלא מַעֲקֶה למדרגות. Makor ha-Yirah: [“What our Rabbi innovates that the steps require a railing that is not mentioned in the decisors, is simple, is not different from a hole in the courtyard that is decided in Sifrei and decided in the Rambam and the SA, § 427, “that a fence is obligated.”]
 
 
 
@@ -4921,12 +4916,12 @@ footnotes:
 ואל תגדל כלב רע או שום מזיק. כללו של דבר הסר מביתך כל היזק וכל מכשול.
 
 
-Nor shall you raise a dangerous dog⁵⁶⁰ or anything else that causes damage in the midst of your home. The rule of the matter: remove from your home⁵⁶¹ every danger and every stumbling-block.⁵⁶² 15b, SA (YD) § 409*.*
+Nor shall you raise a dangerous dog⁵⁶⁰ or anything else that causes damage in the midst of your home. The rule of the matter: remove from your home⁵⁶¹ every danger and every stumbling-block.⁵⁶²
 
 footnotes:
 ⁵⁶⁰ R. Yonah specifies כלב רע. The Shulchan Aruch will later ban all dogs.
 ⁵⁶¹ הָסֵר מביתך: hiphil: impv: 2ms: סור
-⁵⁶² Makor ha-Yirah: BT Baba Kamma
+⁵⁶² Makor ha-Yirah: BT Baba Kamma 15b, SA (YD) § 409.
 
 
 
@@ -4954,10 +4949,10 @@ footnotes:
 ואל תשאל שום דבר שלא ברשות כי השואל שלא מדעת גזלן הוא.
 
 
-You shall not borrow any thing without permission, for one who borrows without knowledge is a robber.⁵⁶³ 88a; SA (YD) § 359:5.
+You shall not borrow any thing without permission, for one who borrows without knowledge is a robber.⁵⁶³
 
 footnotes:
-⁵⁶³ Makor ha-Yirah: BT Baba Batra
+⁵⁶³ Makor ha-Yirah: BT Baba Batra 88a; SA (YD) § 359:5.
 
 
 
@@ -4971,10 +4966,10 @@ footnotes:
 ואל תשאיל לאחרים בלא רשות מי ששאלת ממנו.
 
 
-And do not lend [it] to others without permission from whom you borrowed it.⁵⁶⁴ 29a; SA (YD) § 342.
+And do not lend [it] to others without permission from whom you borrowed it.⁵⁶⁴
 
 footnotes:
-⁵⁶⁴ Makor ha-Yirah: BT Baba Metzia
+⁵⁶⁴ Makor ha-Yirah: BT Baba Metzia 29a; SA (YD) § 342.
 
 
 
@@ -4988,12 +4983,12 @@ footnotes:
 ואם נתן לך אדם דבר להשתמש בו אל תמכרנו שלא ברשותו. או אם נתן לך דמים ליקח טלית אל תקח בהם חלוק. כי המשנה מדעת בעה"ב גזלן הוא.
 
 
-Now if a person has given you something to use, do not sell it without his permission. Or if he has given you payment⁵⁶⁵ to buy a tallit [katan] do not buy an undershirt with it, for the one who deviates from the consent of the master of the house⁵⁶⁶ is a robber.⁵⁶⁷ 78b.
+Now if a person has given you something to use, do not sell it without his permission. Or if he has given you payment⁵⁶⁵ to buy a tallit [katan] do not buy an undershirt with it, for the one who deviates from the consent of the master of the house⁵⁶⁶ is a robber.⁵⁶⁷
 
 footnotes:
 ⁵⁶⁵ דָּמִים
 ⁵⁶⁶ Vilna abbreviates בעה"ב (= בעל הבית); others spell the phrase out in full.
-⁵⁶⁷ Zilber commments: BT Baba Metzia
+⁵⁶⁷ Zilber commments: BT Baba Metzia 78b.
 
 
 
@@ -5007,10 +5002,10 @@ footnotes:
 כלל גדול בתורה דעלך סני לחברך לא תעבד.
 
 
-The greatest rule in the Torah: That which is hateful to you, do not do to your neighbor.⁵⁶⁸ 31a.
+The greatest rule in the Torah: That which is hateful to you, do not do to your neighbor.⁵⁶⁸
 
 footnotes:
-⁵⁶⁸ Quoted in Aramaic. Makor ha-Yirah: BT Shabbat
+⁵⁶⁸ Quoted in Aramaic. Makor ha-Yirah: BT Shabbat 31a.
 
 
 
@@ -5062,13 +5057,13 @@ footnotes:
 ובמקום מטונף בבית הכסא יחשוב חשבונות. וזה הדבר יסיר מלבו מחשבת טהרה במקום טנופות. ואחרי טהרתו ישוב למחשבתו הראשונה. אך יהיה זהיר בעבודת הבורא. וזה נקרא ערום ביראה.
 
 
-And instead⁵⁷⁵ of being soiled in the bathroom let him⁵⁷⁶ think of punishment and reward⁵⁷⁷ for this is the thing that will remove from his heart thoughts of pollution and replace them with thoughts of purity. And after his purity⁵⁷⁸ blessing. let him return to his prior thoughts, how⁵⁷⁹ he should be strict in the service of the Creator,⁵⁸⁰ this [one] is called deliberate in the fear [of Heaven].⁵⁸¹
+And instead⁵⁷⁵ of being soiled in the bathroom let him⁵⁷⁶ think of punishment and reward⁵⁷⁷ for this is the thing that will remove from his heart thoughts of pollution and replace them with thoughts of purity. And after his purity⁵⁷⁸ let him return to his prior thoughts, how⁵⁷⁹ he should be strict in the service of the Creator,⁵⁸⁰ this [one] is called deliberate in the fear [of Heaven].⁵⁸¹
 
 footnotes:
 ⁵⁷⁵ Zilber ed.: במקום; others וּבמקום.
 ⁵⁷⁶ Another shift from second person to third person.
 ⁵⁷⁷ חשבונות; or, “accountability.”
-⁵⁷⁸ i.e., after washing his hands and saying the אשר יצר
+⁵⁷⁸ i.e., after washing his hands and saying the אשר יצר blessing.
 ⁵⁷⁹ Zilber ed.: היאך; others אֵיך.
 ⁵⁸⁰ Vilna, Zilber ed.: בעבודת הבורא ית’ (=יתבורך) (in the service of the the Creator, may He be blessed.) Moriah, Me’ah She’arim: הַבּוֹרֵא.
 ⁵⁸¹ ערוּם ביראה; (Jastrow: considers in what manner he can best serve the Lord.)
@@ -5118,10 +5113,10 @@ Put on your pants and do the entire order which we have said with [regard to] th
 ואם תוכל לא תאכל לא בימות החמה ולא. בימות הגשמים עד לאחר תפלת הערב. כמו שדרשו חז"ל ואותי השלכת אחרי גוך כו' אם לא תאכל בעוד היום גדול שיעור ג' פרסאות.
 
 
-Now, if you are able, you shall not eat before the evening prayer, neither on days of heat nor on days of rain,⁵⁸⁵,” “nine months of winter and three months of hell.”) as our sages, may their memory be for a blessing,⁵⁸⁶ expounded [in BT *Berachot* 10b,⁵⁸⁷ from the verse] “and me, you have cast behind your back,” (1 Kings 14:9) for after you become haughty shall you accept the Kingdom of Heaven?⁵⁸⁸ If you do not eat for the rest of the day the measure increases threefold.⁵⁸⁹
+Now, if you are able, you shall not eat before the evening prayer, neither on days of heat nor on days of rain,⁵⁸⁵ as our sages, may their memory be for a blessing,⁵⁸⁶ expounded [in BT *Berachot* 10b,⁵⁸⁷ from the verse] “and me, you have cast behind your back,” (1 Kings 14:9) for after you become haughty shall you accept the Kingdom of Heaven?⁵⁸⁸ If you do not eat for the rest of the day the measure increases threefold.⁵⁸⁹
 
 footnotes:
-⁵⁸⁵ Perhaps referring to the hot and rainy seasons of the Spanish climate. (But that would be practically all the time: “nueve meses del invierno y tres meses del infierno
+⁵⁸⁵ Perhaps referring to the hot and rainy seasons of the Spanish climate. (But that would be practically all the time: “nueve meses del invierno y tres meses del infierno,” “nine months of winter and three months of hell.”)
 ⁵⁸⁶ Vilna, Zilber ed.: רז"ל. Moriah: רַבּוֹתֵינוּ ז"ל (=זכרונם לברכה). Me’ah She’arim: רַבּוֹתֵינוּ.
 ⁵⁸⁷ Vilna gives BT Berachot 6b, probably a typographical error (י and ו confusion).
 ⁵⁸⁸ Vilna, Zilber ed.: וכו’ לאחר שנתגאה זה קבל עליו מלכות שמים. (“after this one has become haughty he takes the Kingdom of Heaven upon himself”) (Vilna places a period after זה). Moriah, Me’ah She’arim: לְאַחַר שֶׁנִּּּּּּּּּתְגָּיתָ תְּקַבֵּל עֹל מַלְכוּת-שָׁמַיִם (“after you have become haughty shall you take the up the yoke of Kingdom of Heaven”). Translation follows Me’ah She’arim which places a question mark after the phrase indicating a rhetorical question.
@@ -5164,11 +5159,10 @@ footnotes:
 ויתן מטתו בין צפון לדרום.
 
 
-Now let him put his bed between north to south.⁵⁹⁹ and Abraham (Micah 7:20); North being associated with evil (Jeremiah 1:14). So that when he sits up in bed he shall face south and not north. See AMEN (XIV) line 24.
-Makor ha-Yirah: BT *Berachot* 5b, SA (OC) § 3:6. And the opinion of our master is like the opinion of the Rambam in ch. 7 from Laws of the House...[]...even if he does not have his wife with him he must be strict about this.
+Now let him put his bed between north to south.⁵⁹⁹
 
 footnotes:
-⁵⁹⁹ ויתן מטתו בין צפון לדרום. May have mystical signficance, “South” being associated with Hesed
+⁵⁹⁹ ויתן מטתו בין צפון לדרום. May have mystical signficance, “South” being associated with Hesed and Abraham (Micah 7:20); North being associated with evil (Jeremiah 1:14). So that when he sits up in bed he shall face south and not north. See AMEN (XIV) line 24. Makor ha-Yirah: BT Berachot 5b, SA (OC) § 3:6. And the opinion of our master is like the opinion of the Rambam in ch. 7 from Laws of the House...[]...even if he does not have his wife with him he must be strict about this.
 
 
 
@@ -5185,7 +5179,7 @@ footnotes:
 Then let him take off his left [shoe] first and afterwards his right [shoe].⁶⁰⁰
 
 footnotes:
-⁶⁰⁰ Moriah, Me’ah She’arim: ויחלוץ (מנעליו) של שמאל.Makor ha-Yirah: See above, #20.
+⁶⁰⁰ Moriah, Me’ah She’arim: ויחלוץ (מנעליו) של שמאל. Makor ha-Yirah: See above, #20.
 
 
 
@@ -5219,10 +5213,10 @@ footnotes:
 ואל יישן פרקדן פן ישים ידו על הערוה.
 
 
-Now he must not sleep lying on his back in case he should placed his hand upon the nakedness.⁶⁰⁵ 13b; *Niddah* 14a and there Rashi writes another reason. SA Even ha’Ezer § 23:3 and there the reason is not to come into the hands of difficulty (קשוי).
+Now he must not sleep lying on his back in case he should placed his hand upon the nakedness.⁶⁰⁵
 
 footnotes:
-⁶⁰⁵ used, like in its classical usage in Leviticus, as a euphemism for genitals.Makor ha-Yirah: BT, Berachot
+⁶⁰⁵ used, like in its classical usage in Leviticus, as a euphemism for genitals. Makor ha-Yirah: BT, Berachot 13b; Niddah 14a and there Rashi writes another reason. SA Even ha’Ezer § 23:3 and there the reason is not to come into the hands of difficulty (קשוי).
 
 
 
@@ -5236,10 +5230,10 @@ footnotes:
 ואם יש לו אשה יהיה צנוע. ויזהר מדבר עמה נבלה. כי אף שיחה בטלה שבין איש לאשתו על הכל יבא למשפט.
 
 
-And if he has a wife, he should be modest and strict not to speak with her obscenely, for even idle chatter that is between a man and his wife, all of it is judged.⁶⁰⁶ 5b
+And if he has a wife, he should be modest and strict not to speak with her obscenely, for even idle chatter that is between a man and his wife, all of it is judged.⁶⁰⁶
 
 footnotes:
-⁶⁰⁶ על הכול בא במשפט. Zilber: BT Chaggigah
+⁶⁰⁶ על הכול בא במשפט. Zilber: BT Chaggigah 5b
 
 
 
@@ -5253,10 +5247,10 @@ footnotes:
 ובשעת בעילה אל יהרהר באשה אחרת כי כמעט עושה בניו ממזרים.
 
 
-And during intercourse he must not fantasize about another woman for it nearly makes his children bastards.⁶⁰⁷ 20b.
+And during intercourse he must not fantasize about another woman for it nearly makes his children bastards.⁶⁰⁷
 
 footnotes:
-⁶⁰⁷ If Shmuely Boteach has not seen this halakhah, he should. Makor ha-Yirah: BT Nedarim
+⁶⁰⁷ If Shmuely Boteach has not seen this halakhah, he should. Makor ha-Yirah: BT Nedarim 20b.
 
 
 
@@ -5270,12 +5264,12 @@ footnotes:
 ואל יכוף אשתו לדבר מצוה אלא יפייסנה.
 
 
-He must not force⁶⁰⁸ his wife in the matter of a *mitzvah*;⁶⁰⁹ rather he should persuade her.⁶¹⁰ 100b. SA OC § 240:9.
+He must not force⁶⁰⁸ his wife in the matter of a *mitzvah*;⁶⁰⁹ rather he should persuade her.⁶¹⁰
 
 footnotes:
 ⁶⁰⁸ ואל יכוף
 ⁶⁰⁹ By the context of this halahcha in the book, i.e., פרו ורבו. That is, he should not force his wife to have sex even for purposes of procreation.
-⁶¹⁰ Makor ha-Yirah: BT Eruvin
+⁶¹⁰ Makor ha-Yirah: BT Eruvin 100b. SA OC § 240:9.
 
 
 
@@ -5289,11 +5283,11 @@ footnotes:
 ואל ישמש עמה סמוך לוסתה עונה אחת ולא ביום.
 
 
-Nor should he couple with her half the day⁶¹¹ before her regular date of menstruation and not on the day of it.⁶¹² 18b, SA YD § 184:2. “And not on the day [of it]…” BT, *Niddah* 17b. [There is something about using the light of the candle; perhaps play on לשמש]
+Nor should he couple with her half the day⁶¹¹ before her regular date of menstruation and not on the day of it.⁶¹²
 
 footnotes:
 ⁶¹¹ עונה אחת
-⁶¹² Makor ha-Yirah: BT Shevuot
+⁶¹² Makor ha-Yirah: BT Shevuot 18b, SA YD § 184:2. “And not on the day [of it]…” BT, Niddah 17b. [There is something about using the light of the candle; perhaps play on לשמש]
 
 
 
@@ -5325,12 +5319,12 @@ footnotes:
 ויתכוין בשעת מעשה לשם מצוה ושיהיו לו בנים שילכו בדרכי השם ולא יתכוין להנאתו.
 
 
-300.⁶¹⁵ Now, let him intend when doing the deed⁶¹⁶ [that it be] for the sake of a mitzvah: that he should have children who will walk in the ways of the Lord; let him not intend to enjoy it.⁶¹⁷ 13a. And to continue with the language of our Rabbi, it appears according to the opinion of the Kabbalists, when having sex (תשמיש) he should be careful to avoid a wanton emission of seed. It does not appear here that Zilber is talking about mainstream halakhah.
+300.⁶¹⁵ Now, let him intend when doing the deed⁶¹⁶ [that it be] for the sake of a mitzvah: that he should have children who will walk in the ways of the Lord; let him not intend to enjoy it.⁶¹⁷
 
 footnotes:
 ⁶¹⁵ Zilber ed. omits the line number 300. This appears to be line 300.
 ⁶¹⁶ .ויתכון בשעת מעשה Again, according to the context of the passage, the “deed” referred to is sexual intercourse.
-⁶¹⁷ Makor ha-Yirah: BT Niddah
+⁶¹⁷ Makor ha-Yirah: BT Niddah 13a. And to continue with the language of our Rabbi, it appears according to the opinion of the Kabbalists, when having sex (תשמיש) he should be careful to avoid a wanton emission of seed. It does not appear here that Zilber is talking about mainstream halakhah.
 
 
 
@@ -5394,14 +5388,14 @@ footnotes:
 וישלים פרשיותיו עם הצבור בכל שבוע שנים מקרא ואחד תרגום. ואם אין לו תרגום יקרא שנים מקרא ואחד לעז. וטוב יותר מלאמר ג"פ המקרא. כי התרגום היה להבין המקרא למי שאינו בקי כ"ש לעז פירוש שהוא לשון הלעזות.
 
 
-Let him complete his weekly Torah portions with the community,⁶²² twice in the original and once in [Aramaic] translation.⁶²³ But if he does not have an Aramaic translation he may read twice in the original and once in the vernacular⁶²⁴ which is even better than reading three times⁶²⁵ in the original for the Aramaic translation was for one who was not well-versed; how much the more so is the vernacular commentary for those who speak the vernacular.⁶²⁶ 8a; SA OC § 285. “And if he has no targum…” see :2, :42(?)
+Let him complete his weekly Torah portions with the community,⁶²² twice in the original and once in [Aramaic] translation.⁶²³ But if he does not have an Aramaic translation he may read twice in the original and once in the vernacular⁶²⁴ which is even better than reading three times⁶²⁵ in the original for the Aramaic translation was for one who was not well-versed; how much the more so is the vernacular commentary for those who speak the vernacular.⁶²⁶
 
 footnotes:
 ⁶²² הצבור. Lit., “the public.”
 ⁶²³ Traditional Bibles are published with Rabbinic commentaries and Targum Onkelos, a translation into Aramaic from the Geonic period in Babylonia.
 ⁶²⁴ לעז.
 ⁶²⁵ Vilna, Zilber ed.: ג"פ Moriah, Me’ah She’arim resolve the abbreviation: שָׁלֹשׁ פְּעָמִים, “three times.”
-⁶²⁶ Makor ha-Yirah: BT Berachot
+⁶²⁶ Makor ha-Yirah: BT Berachot 8a; SA OC § 285. “And if he has no targum…” see :2, :42(?)
 
 
 
@@ -5415,10 +5409,10 @@ footnotes:
 והמקרא יקרא בנגינותיו כי הקורא בלא זמרה התורה חוגרת שק.
 
 
-Now, let him chant the Torah with its tropes, for if one reads it without its melody, the Torah puts on sackcloth.⁶²⁷ 32a.
+Now, let him chant the Torah with its tropes, for if one reads it without its melody, the Torah puts on sackcloth.⁶²⁷
 
 footnotes:
-⁶²⁷ Makor ha-Yirah: BT Megillah
+⁶²⁷ Makor ha-Yirah: BT Megillah 32a.
 
 
 
@@ -5432,14 +5426,14 @@ footnotes:
 ובערב שבת יטרח לסעודת שבת. ואפילו יש לו כמה עבדים יטרח הוא בעצמו לכבוד שבת הנקרא כלה ומלכה. ושקולה כנגד כל המצות. וישתדל בתקוני שבת. כי הא דרבא מלח שבוטא.
 
 
-**And on the eve**⁶²⁸ of the Sabbath,⁶²⁹ he should prepare for the Sabbath meal.⁶³⁰ And even if he has several servants, he should prepare it by himself⁶³¹ for the honor of the Sabbath, which is called “bride” and “queen” and its value is equal to all the other *mitzvot* on the scale. And let him strive [to complete] Sabbath preparations for this is the thing [Raba] salted a *shibbuta* himself (for the Sabbath). (BT *Shabbat* 119a).⁶³² was probably a mullet. Citation appears in Moriah and in Zilber comment, but there, he has Shabbat 109, without a folio.
+**And on the eve**⁶²⁸ of the Sabbath,⁶²⁹ he should prepare for the Sabbath meal.⁶³⁰ And even if he has several servants, he should prepare it by himself⁶³¹ for the honor of the Sabbath, which is called “bride” and “queen” and its value is equal to all the other *mitzvot* on the scale. And let him strive [to complete] Sabbath preparations for this is the thing [Raba] salted a *shibbuta* himself (for the Sabbath). (BT *Shabbat* 119a).⁶³²
 
 footnotes:
 ⁶²⁸ Boldface in Moriah, Me’ah She’arim.
 ⁶²⁹ Vilna, וב"ש; others: ובערב שבת.
 ⁶³⁰ לִסְעוּדַת-שבת.
 ⁶³¹ The halakhah is about making one’s sabbath preparation on one’s own, as opposed to delegating the tasks.
-⁶³² Translation following Jastrow, and according to him a Shibbuta
+⁶³² Translation following Jastrow, and according to him a Shibbuta was probably a mullet. Citation appears in Moriah and in Zilber comment, but there, he has Shabbat 109, without a folio.
 
 
 
@@ -5470,13 +5464,13 @@ footnotes:
 ולא יאכל בע"ש מן המנחה ולמעלה פן יפסיד סעודת שבת. וסמוך לערב יערוך שולחן וכסא ומנורה. ויכין הכל כוסות וקערות.
 
 
-Now, he should not eat on Sabbath eve⁶³⁴ from Minchah onwards, in case he should spoil⁶³⁵ the Sabbath evening meal. And right before evening he should set the table, chair⁶³⁶ and candelabra and put all of the cups and dishes in their proper place.⁶³⁷ 38b; SA OC § 249:2 “And close to erev…” Gemara, Id.; SA OC § 262.
+Now, he should not eat on Sabbath eve⁶³⁴ from Minchah onwards, in case he should spoil⁶³⁵ the Sabbath evening meal. And right before evening he should set the table, chair⁶³⁶ and candelabra and put all of the cups and dishes in their proper place.⁶³⁷
 
 footnotes:
 ⁶³⁴ Vilna, Zilber ed.: בע"ש; Moriah, Me’ah She’arim: בְּעֶרֶב-שָׁבַּת.
 ⁶³⁵ פן יפסיד
 ⁶³⁶ Vilna, Zilber ed.: וכסא; Moriah, Me’ah She’arim: כִּסֵּא
-⁶³⁷ Makor ha-Yirah: BT Gittin
+⁶³⁷ Makor ha-Yirah: BT Gittin 38b; SA OC § 249:2 “And close to erev…” Gemara, Id.; SA OC § 262.
 
 
 
@@ -5490,10 +5484,10 @@ footnotes:
 ויהיה זהיר ליין לקדוש היום.
 
 
-And let him be strict with the wine for the Sanctification of the Day.⁶³⁸. Makor ha-Yirah: BT *Pesachim* 106b; SA OC § 271.
+And let him be strict with the wine for the Sanctification of the Day.⁶³⁸
 
 footnotes:
-⁶³⁸ קידוש היום. The special Sabbath evening Kiddush
+⁶³⁸ קידוש היום. The special Sabbath evening Kiddush. Makor ha-Yirah: BT Pesachim 106b; SA OC § 271.
 
 
 
@@ -5574,12 +5568,12 @@ Then let him add from the profane up to the holy.
 ועם חשכה ימשמש בבגדיו. וידליק בעוד השמש בראש האילנות.
 
 
-With⁶⁴⁶ [onset of] darkness let him examine⁶⁴⁷ his clothes and let him light [candles] while the sun is still upon the top of the trees.⁶⁴⁸ 35b.
+With⁶⁴⁶ [onset of] darkness let him examine⁶⁴⁷ his clothes and let him light [candles] while the sun is still upon the top of the trees.⁶⁴⁸
 
 footnotes:
 ⁶⁴⁶ Vilna, Zilber ed., ואם, “if”; Moriah, Me’ah She’arim, וְעִם , “with” (perhaps a textual emendation.) Translation follows pointed eds.
 ⁶⁴⁷ יְמַשְׁמֵשׁ , or, “feel,” “touch,” “handle,” “manipulate,” “search.” Perhaps to make sure they are not soiled or that there are no coins or anything in the pockets such that carrying them would violate the Sabbath.
-⁶⁴⁸ Technically, one lights Shabbat candles eighteen minutes prior to sundown. R. Yonah says a man should light the candles. He does not assume his audience consists of married men.Makor ha-Yirah: BT Shabbat
+⁶⁴⁸ Technically, one lights Shabbat candles eighteen minutes prior to sundown. R. Yonah says a man should light the candles. He does not assume his audience consists of married men. Makor ha-Yirah: BT Shabbat 35b.
 
 
 
@@ -5593,12 +5587,12 @@ footnotes:
 קדש היום יתפלל של שבת וינוח ויתענג ויסיר מלבו כל אנחה וכל מחשבה. כאלו כל מלאכתו עשויה.
 
 
-**He sanctifies**⁶⁴⁹ the day⁶⁵⁰. Tense in original shifts to perfect: קדש היום. and he should pray [the order of prayers of] the Sabbath; then he should rest and enjoy himself. And he should banish from his heart all groaning and all thoughts, as if all his work were done.⁶⁵¹.
+**He sanctifies**⁶⁴⁹ the day⁶⁵⁰ and he should pray [the order of prayers of] the Sabbath; then he should rest and enjoy himself. And he should banish from his heart all groaning and all thoughts, as if all his work were done.⁶⁵¹
 
 footnotes:
 ⁶⁴⁹ Boldface in Moriah.
-⁶⁵⁰ i.e., he recites the Sabbath evening kiddush
-⁶⁵¹ Zilber’s comment refers to the Mechilta
+⁶⁵⁰ i.e., he recites the Sabbath evening kiddush. Tense in original shifts to perfect: קדש היום.
+⁶⁵¹ Zilber’s comment refers to the Mechilta.
 
 
 
@@ -5629,10 +5623,10 @@ footnotes:
 ויאכל שלש סעודות.
 
 
-And he should eat three meals.⁶⁵³ (third meal) Saturday afternoon before sundown.
+And he should eat three meals.⁶⁵³
 
 footnotes:
-⁶⁵³ Three meals during the course of the Sabbath: Friday evening dinner, Saturday afternoon lunch, and Se’udah Shlisheet
+⁶⁵³ Three meals during the course of the Sabbath: Friday evening dinner, Saturday afternoon lunch, and Se’udah Shlisheet (third meal) Saturday afternoon before sundown.
 
 
 
@@ -5666,7 +5660,7 @@ footnotes:
 Prior reckonings are permitted.⁶⁵⁵
 
 footnotes:
-⁶⁵⁵ חשבונות שעברו מותר. I.e., to be spoken of during Shabbat, but not current accounting.Makor ha-Yirah: SA __ § 307:6 and see there for what is called “prior reckonings.”
+⁶⁵⁵ חשבונות שעברו מותר. I.e., to be spoken of during Shabbat, but not current accounting. Makor ha-Yirah: SA __ § 307:6 and see there for what is called “prior reckonings.”
 
 
 
@@ -5697,11 +5691,11 @@ footnotes:
 ואל יפסיע פסיעה גסה אם לא ללכת לדבר מצוה. ולא שום טורח אל יעשה.
 
 
-Let him not march with hasty steps⁶⁵⁷ 10b if not to go to do a mitzvah, and no manner of preparation let him not do.⁶⁵⁸ 6b.
+Let him not march with hasty steps⁶⁵⁷ if not to go to do a mitzvah, and no manner of preparation let him not do.⁶⁵⁸
 
 footnotes:
-⁶⁵⁷ Translation following Jastrow, BT Ta’anit
-⁶⁵⁸ Double negative in the original. Makor ha-Yirah: BT Berachot
+⁶⁵⁷ Translation following Jastrow, BT Ta’anit 10b
+⁶⁵⁸ Double negative in the original. Makor ha-Yirah: BT Berachot 6b.
 
 
 
@@ -5729,16 +5723,15 @@ Let him not speak of loved ones that died, or any manner of grief of the soul. T
 ויוסיף מן החול על הקדש. ואל יוציא דמעה מעיניו. וישמרהו כהלכותיו ע"פ רבותינו ע"ה. במוצ"ש יבדיל בתפלה ועל הכוס.
 
 
-323a.⁶⁵⁹ Now let him add from the profane upon the holy.⁶⁶⁰ 33a; SA §§ 294, 296. and let no tear come forth from his eyes. But let him keep it according to the laws taught by our Sages, may peace be upon them.⁶⁶¹
-b. **On Saturday evening**⁶⁶² let him make a separation with prayer and over the cup.⁶⁶³, the ritual separation of the sacred time of Shabbat from the profane time of the rest of the week, which includes a candle with multiple wicks, aromatic spices, and a cup of wine. 
-Makor ha-Yirah: BT *Berachot* 33a.
+323a.⁶⁵⁹ Now let him add from the profane upon the holy.⁶⁶⁰ and let no tear come forth from his eyes. But let him keep it according to the laws taught by our Sages, may peace be upon them.⁶⁶¹
+b. **On Saturday evening**⁶⁶² let him make a separation with prayer and over the cup.⁶⁶³
 
 footnotes:
 ⁶⁵⁹ Zilber ed. accidentally numbers #323 twice.
-⁶⁶⁰ Makor ha-Yirah: BT Berachot
+⁶⁶⁰ Makor ha-Yirah: BT Berachot 33a; SA §§ 294, 296.
 ⁶⁶¹ Vilna, Zilber ed.: וישמרהו כהלכותיו ע"פ רבותינו ע"ה. Moriah, Me’ah She’arim: …על פי רבותינו עליהם השלום.
 ⁶⁶² Vilna, Zilber ed.: במוצ"ש; Moriah, Me’ah She’arim: .במוצָאֵי שבת Lit., “On the going-out of Shabbat,” i.e., Saturday after nightfall, already יום ראשון, the first day of the Jewish week. Boldface in Moriah.
-⁶⁶³ I.e., make havdalah
+⁶⁶³ I.e., make havdalah, the ritual separation of the sacred time of Shabbat from the profane time of the rest of the week, which includes a candle with multiple wicks, aromatic spices, and a cup of wine. Makor ha-Yirah: BT Berachot 33a.
 
 
 
@@ -5752,12 +5745,12 @@ footnotes:
 לא הבדיל בתפלה ובא לעשות צרכיו (מלאכה האסורה בשבת) קודם שיבדיל. יברך בא"י אמ"ה המבדיל כו' ויעשה צרכיו.
 
 
-If he did not separate with prayer and he must attend to his needs⁶⁶⁴ prior to separating, let him bless [as follows]: “You are blessed, ETERNAL our God, ruler of the universe, who separates between sacred and profane,”⁶⁶⁵ then let him take care of his needs. ⁶⁶⁶ in the name of *Rosh* (Asheri) that he needs to say it with the Name and Kingship” I.e., not just בא"י but also אמ"ה.
+If he did not separate with prayer and he must attend to his needs⁶⁶⁴ prior to separating, let him bless [as follows]: “You are blessed, ETERNAL our God, ruler of the universe, who separates between sacred and profane,”⁶⁶⁵ then let him take care of his needs. ⁶⁶⁶
 
 footnotes:
 ⁶⁶⁴ .ובא לעשות צרכיו Perhaps, “it comes that he must take care of his needs…”
 ⁶⁶⁵ Vilna, Zilber ed. abbreviate the blessing: בא"י המבדיל וכו’ ויעשה. Moriah, Me’ah She’arim resolve it in full.
-⁶⁶⁶ Makor ha-Yirah: “The Tur
+⁶⁶⁶ Makor ha-Yirah: “The Tur in the name of Rosh (Asheri) that he needs to say it with the Name and Kingship” I.e., not just בא"י but also אמ"ה.
 
 
 
@@ -5775,7 +5768,7 @@ Then he should set his table on Saturday night, even though he only needs to eat
 
 footnotes:
 ⁶⁶⁷ A halachic standard for the smallest amount of bread one must eat in order to say the Birkat ha’Mazon.
-⁶⁶⁸ Vilna, Zilber ed., Moriah: המלך. Me’ah She’arim: המלכה, “the queen,” probably a textual emendation, but this is the usual personification of Shabbat. To personify Shabbat as a King is more unusual.Zilber: BT Shabbat 119b.
+⁶⁶⁸ Vilna, Zilber ed., Moriah: המלך. Me’ah She’arim: המלכה, “the queen,” probably a textual emendation, but this is the usual personification of Shabbat. To personify Shabbat as a King is more unusual. Zilber: BT Shabbat 119b.
 ⁶⁶⁹ Boldface in Moriah, Me’ah She’arim, but Zilber ed. does not even assign a new line number. Vilna, Zilber ed.: .ובע"ש וי"ט ינהג כמו שאמרנו “And on Sabbath eve and festival eve let him conduct himself as we have said.” Moriah, Me’ah She’arim: ובערב יום טוב יִנהַג כמוֹ שאמרנו בערב-שבת. “And on festival eve let him conduct himself as we said about Sabbath eve.”
 ⁶⁷⁰ Zilber ed.: יוציא. Others: יֵצֵא
 
@@ -5791,10 +5784,10 @@ footnotes:
 משנכנס אב ממעטין בשמחה.
 
 
-When [the Hebrew month of] Av enters, joy decreases.⁶⁷¹ 26:2. SA OC § 551.
+When [the Hebrew month of] Av enters, joy decreases.⁶⁷¹
 
 footnotes:
-⁶⁷¹ Due to the mournful nature of the fast of the 9th of Av. Vilna, Zilber ed.: ממעטין; Moriah, Me’ah She’arim: מְמַעֲטִים.Makor ha-Yirah: M. Ta’anit
+⁶⁷¹ Due to the mournful nature of the fast of the 9th of Av. Vilna, Zilber ed.: ממעטין; Moriah, Me’ah She’arim: מְמַעֲטִים. Makor ha-Yirah: M. Ta’anit 26:2. SA OC § 551.
 
 
 
@@ -5887,7 +5880,7 @@ footnotes:
 ויתפלל בכל יום כפי צחות לשונו על כל חולי בנ"י שיתרפאו. ועל הבריאים שלא יחלו. ושינצלו מכל נזק. ושיציל הקב"ה את בנ"י מכל רו"ר. ומדקדוקי עניות. ומכל מיני פורעניות המתרגשות ובאות לעולם. ושיתיר כל אסירי עמו. ושיתיר כל חבלי היולדות. ועל חשוכי בנים שיתן להם זרע טוב וכשר. ועל אותם שיש להם בנים שיהיו ביראת ה'. ועל כולם שישמור הקב"ה שארית תורתו. וינקום את נקמתם במהרה בימינו. ועל עם הקדש שישובו בתשובה שלימה. ויקבלם ויחזירם בתשובה שלימה לפניו.
 
 
-**So let him pray**⁶⁸⁷ every day as beautifully as he can⁶⁸⁸ for all of the ill of the holy nation that they may be healed, and for all the healthy ones that they may not fall ill⁶⁸⁹ and that they may be saved from all damage. And that the Holy One, Blessed be He,⁶⁹⁰ may save his people Israel⁶⁹¹ from all enemies⁶⁹² and from evil spirits⁶⁹³ and from the sufferings of poverty and from all kinds of divine punishments which rush to enter the world,⁶⁹⁴ and that He may free all the captives of His people and that He may untie the bonds of the women in the throes of birth⁶⁹⁵ and that He may bring back to the fear of Him all those forcibly seized by the Nations.⁶⁹⁶ And for all those lacking children⁶⁹⁷ 28a. that He may give them good and kosher seed. And for those that have them, that they may live in fear of the Lord. And for all of them, that the Holy One, Blessed be He,⁶⁹⁸ may guard the remnant of His people.⁶⁹⁹ And that He may execute their judgment speedily and in our days. And for the holy people, let them return in complete repentance, that he may receive them and take them back in complete repentance before Him.
+**So let him pray**⁶⁸⁷ every day as beautifully as he can⁶⁸⁸ for all of the ill of the holy nation that they may be healed, and for all the healthy ones that they may not fall ill⁶⁸⁹ and that they may be saved from all damage. And that the Holy One, Blessed be He,⁶⁹⁰ may save his people Israel⁶⁹¹ from all enemies⁶⁹² and from evil spirits⁶⁹³ and from the sufferings of poverty and from all kinds of divine punishments which rush to enter the world,⁶⁹⁴ and that He may free all the captives of His people and that He may untie the bonds of the women in the throes of birth⁶⁹⁵ and that He may bring back to the fear of Him all those forcibly seized by the Nations.⁶⁹⁶ And for all those lacking children⁶⁹⁷ that He may give them good and kosher seed. And for those that have them, that they may live in fear of the Lord. And for all of them, that the Holy One, Blessed be He,⁶⁹⁸ may guard the remnant of His people.⁶⁹⁹ And that He may execute their judgment speedily and in our days. And for the holy people, let them return in complete repentance, that he may receive them and take them back in complete repentance before Him.
 
 footnotes:
 ⁶⁸⁷ Boldface in Moriah, Me’ah She’arim.
@@ -5900,7 +5893,7 @@ footnotes:
 ⁶⁹⁴ Translation following Jastrow and JT Ber. V 8d.
 ⁶⁹⁵ ושיתיר את כל חבלי היולדות. BT Shabbat 32a, M. Sotah I:5
 ⁶⁹⁶ Vilna: בידי עמים; Zilber ed. בידי גוים, Moriah, Me’ah She’arim: ביד גוים. That is bring Jewish children taken from their parents and raised as Christians (such as the later case of Edgardo Mortara) and forced converts back to Judaism.
-⁶⁹⁷ Translation following Jastrow and BT Ervuin
+⁶⁹⁷ Translation following Jastrow and BT Ervuin 28a.
 ⁶⁹⁸ As above, Vilna, zilber ed. abbreviate הקב"ה, Moriah, Me’ah She’arim resolve.
 ⁶⁹⁹ Vilna, Zilber ed. שישמור שארית תורתו, “that He may guard the remnant of his Torah.” Moriah, Me’ah She’arim: שישמור שארית (תורתו) [עמו]. The emended version makes more sense.
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5882, License: CC-BY)
 
-Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5810)
+Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 5810)
 
 # Siftei Chakhamim — part 2 of 2
 

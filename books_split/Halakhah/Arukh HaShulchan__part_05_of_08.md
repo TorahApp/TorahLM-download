@@ -16,9 +16,26 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
 # Arukh HaShulchan — part 5 of 8
+
+###### Arukh HaShulchan, Yoreh De'ah 270:1
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:1](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:1)
+
+
+**דיני כתיבת ספר תורה • ובו י"ז סעיפים**
+מצות עשה על כל אחד מישראל לכתוב לו ספר תורה משלו, אף על פי שהניחו לו אבותיו ספר תורה, שנאמר: "ועתה כתבו לכם את השירה הזאת" (סנהדרין כא ב). כלומר: כתבו לכם תורה שיש בה שירה זו, לפי שאין כותבין את התורה פרשיות פרשיות (רמב"ם הלכות תפילין ומזוזה וספר תורה). ואי אפשר לומר דהמצוה הוא רק על השירה בלבד, אלא דהכי פירושו: כתבו לכם כל התורה כולה עד גמר השירה, וגם "וזאת הברכה" נכללת בכלל השירה. ונראה דקיימא לן דאם לא כן הייתי אומר דאין המצוה בכתיבה רק עד "האזינו", שבשם גמר המצות והתוכחות, אבל מ"האזינו" עד סופה אין שם רק דברי נבואה בעתידות. קא משמע לן דצריך לכתוב עד סופה ממש. ולכן אמר "כתבו לכם" – אפילו השירה הזאת (נראה לי). וספר תורה שחסר אות אחת פסולה. (כל זה בארנו לפי פירוש הרמב"ם. ולעניות דעתי נראה דהשירה היא התורה, ולפעמים כוונתה רק על השירה בלבד, כדמוכחי קראי שמתחיל "כתבו לכם את השירה הזאת וכו' ויכתב משה את השירה הזאת וכו' וילמדה את בני ישראל. ויהי ככלות משה לכתב את דברי התורה הזאת וכו' עד תמם וכו' לקוח את ספר התורה הזה וכו' וידבר משה וכו' את דברי השירה הזאת עד תמם". והרי מקודם כתיב "וילמדה את בני ישראל". אלא ראשונה קאי אשירה, והשנייה על כל התורה. לכך כתיב "עד תמם" כמו מקודם בדברי התורה. דהתורה היא שירת העולם, ויש שירות פרטיות: שירת הים, שירת האזינו. ודייק ותמצא קל.) (ובנדרים לח משמע להדיא כן, עיין שם.)
+
+
+###### Arukh HaShulchan, Yoreh De'ah 270:2
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:2](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:2)
+
+
+איתא במנחות (מנחות ל א): הלוקח ספר תורה מן השוק – כחוטף מצוה מן השוק. כתבו – מעלה עליו הכתוב כאילו קבלו מהר סיני. ואם הגיה אות אחת – מעלה עליו כאילו כתבו. ופירש רש"י (בחוטף) [כחוטף] מצוה – ומצוה עבד; אבל אי כתב – הוה מצוה יתירא טפי. עד כאן לשונו. ובתוספות כתבו: אם הגיה אות אחת בספר תורה שלקח מן השוק – לא נחשב עוד כחוטף מצוה. שהיתה אצל חבירו בעבירה, שהיה משהה ספר שאינו מוגה. ומעלינן על זה כאילו כתבו. עד כאן לשונם. ולמדנו מדברי רבותינו דגם בלוקח ספר תורה יצא ידי מצות כתיבת ספר תורה, אלא שבכתיבה הוה מצוה יתירא טפי. ואם הגיה אות אחת – הוה ככתבו ממש. ולפי זה ביכולת לצאת ידי חובת מצוה זו בקניית ספר תורה מאחרים.
+
 
 ###### Arukh HaShulchan, Yoreh De'ah 270:3
 
@@ -27228,12 +27245,12 @@ footnotes:
 הרמב"ם ז"ל בפ"י כתב דארוסה אסורה עד שיביא אותה לתוך ביתו ויתיחד עמה ויפרישנה לו, ויחוד זה הוא הנקרא "כניסה לחופה" והוא הנקרא נשואין בכל מקום, והבא על ארוסתו לשם נשואין אחר שקידשה משיערה בה קנאה ונעשית נשואה והרי היא אשתו לכל דבר. כיון שנכנסה הארוסה לחופה ה"ז מותרת לבא עליה בכל עת שירצה והרי היא אשתו גמורה לכל דבר, משתכנס לחופה נקראת נשואה אע"פ שלא נבעלה והוא שתהיה ראויה לבעילה, אבל אם היתה נדה אע"פ שנכנסה לחופה ונתייחד עמה לא גמרו הנשואים והרי היא כארוסה עדיין, עכ"ל.
 
 
-The Rambam³⁰ is a compendium known as the *Mishne Torah*., may his memory be for a blessing, wrote in Chapter 10
+The Rambam³⁰, may his memory be for a blessing, wrote in Chapter 10
 One’s betrothed is prohibited (to him) until he brings her into his hosue and (there) has “yiḥud” with her, thereby formally setting her apart for him. This “yiḥud” is called taking her into the “ḥupah” and is universally recognized as (legal) marriage. (In the case of) one who has intercourse with his betrothed for the sake of marriage after he has betrothed her - she is considered married from the moment of initial sexual (genital) contact; she is then his wife in all matters.
 From the moment when the betrothed enters into the “ḥupah”, it is permissable (for him) to have intercourse with her whenever he wishes: for behold, she is his wife completely, in every respect. And after she has entered the “ḥupah”, she is called “married” (i.e. their marriage is recognized [acknowledged] from the moment when she enters the “ḥupah”), even though he may not have had intercourse with her; provided, that is, that she is fit (permissable) for having intercourse (she is not menstruating at the time). But, if she was menstruating (at the time), even though she entered into the “ḥupah” and he may have been alone with her (“yiḥud”), the marriage is not completed, and, hence, she is still (to be considered) as betrothed.
 
 footnotes:
-³⁰ Moses ben Maimon (1135-1204), Egypt. Considered to be the greatest scholar of post-Talmudic times. His magnum opus
+³⁰ Moses ben Maimon (1135-1204), Egypt. Considered to be the greatest scholar of post-Talmudic times. His magnum opus is a compendium known as the Mishne Torah.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:4
@@ -27264,11 +27281,11 @@ This is what he (the Rambam) wrote: “If he has intercourse with her for the sa
 [illegible] (see above) is merely to take her to his house, for if such were the case, there would be no need for intercourse - “yiḥud” alone would suffice. Rather, he certainly holds, that since the sages decided that with “yiḥud” subsequent to the preparations (see above) she is considered married, and the “yiḥud” is only a preparation for (an act of) intercourse, how much the less is any preparation required for the intercourse proper.
 It is possible that there is no need for witnesses to the “yiḥud” (leading) to this intercourse, for this intercourse is not similar to intercourse for the sake of betrothal which requires witnesses; for it (intercourse) is the first stage in his acquisition (of her).
 Intercourse (for the sake of) marriage can be compared to intercourse (with) a “ybamah”³¹.
-And also (the case of) such an intercourse (i.e. for marriage) is more lenient than intercourse for (the sake of) betrothal, for in that (latter) case, complete intercourse is required, according to the opinions of the Rif³² is the earliest medieval major compendium. and the Rambam, as it is written in Chapter 33 paragraph 4. However, (in the case of) intercourse for (the sake of) marriage, the Rambam has written that (mere) sexual-genital contact suffices (his source is yebamot 55b. As the Rif wrote there, and see the Rin to Chapter 1, they are questionning the version in the Gemara.) Intercourse for (the sake of) marriage of “ḥupah”, since it is revealed for all (too see their entering the chamber together), behold, they are like witnesses, as it is written in Chapter 149, and see what is written in Chapter 26, paragraph 5.
+And also (the case of) such an intercourse (i.e. for marriage) is more lenient than intercourse for (the sake of) betrothal, for in that (latter) case, complete intercourse is required, according to the opinions of the Rif³² and the Rambam, as it is written in Chapter 33 paragraph 4. However, (in the case of) intercourse for (the sake of) marriage, the Rambam has written that (mere) sexual-genital contact suffices (his source is yebamot 55b. As the Rif wrote there, and see the Rin to Chapter 1, they are questionning the version in the Gemara.) Intercourse for (the sake of) marriage of “ḥupah”, since it is revealed for all (too see their entering the chamber together), behold, they are like witnesses, as it is written in Chapter 149, and see what is written in Chapter 26, paragraph 5.
 
 footnotes:
 ³¹ A childless widow who has a brother-in-law. The brother-in-law may marry her with intercourse alone, without a preceding ceremony. (Later, the rabbis instituted a ceremony in this case, also.).
-³² Isaac of Fez (1013 - 1103), North Africa. His Malakhot
+³² Isaac of Fez (1013 - 1103), North Africa. His Malakhot is the earliest medieval major compendium.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:6
@@ -27326,10 +27343,10 @@ footnotes:
 ורבינו הרמ"א כתב די"א שהחופה הוא שפורסים סודר על ראשם בשעת הברכה, עכ"ל. ודחו דיעה זו [ע' חמ"ח סק"ז], אמנם כוונת דיעה זו הוא כעין מנהגינו שמעמידין כלונסאות ויריעה פרוסה עליהם ונקראת בלשון בני אדם "חופה" ומעמידין במקום מיוחד כמו בחצר ביהכ"נ וכדומה לזה ומכניסין תחתיה החתן והכלה והשושבינים ושם אומרים הברכות.
 
 
-Our rabbi, the Remah³⁵., wrote; “There are those who say that the ‘ḥupah’ is when they spread a cloth over their heads at the time of the benediction.” This view has been rejected (cf. *Ḥelkat Meḥokek*, Chapter 107), but the intention (purpose) of this opinion is that, similarly to our custom, they place beams with a curtain spread over them, and in ordinary language this is called a “ḥupah”. It is positioned in a special place, e.g. in the synagogue courtyard (see below and Chapter 3) or a similar place, (whereupon) the groom and the bride are led under it with their “friends” (grooms’ men, attendants), and there they recite the benedictions.
+Our rabbi, the Remah³⁵, wrote; “There are those who say that the ‘ḥupah’ is when they spread a cloth over their heads at the time of the benediction.” This view has been rejected (cf. *Ḥelkat Meḥokek*, Chapter 107), but the intention (purpose) of this opinion is that, similarly to our custom, they place beams with a curtain spread over them, and in ordinary language this is called a “ḥupah”. It is positioned in a special place, e.g. in the synagogue courtyard (see below and Chapter 3) or a similar place, (whereupon) the groom and the bride are led under it with their “friends” (grooms’ men, attendants), and there they recite the benedictions.
 
 footnotes:
-³⁵ Moses ben Israel Isserles (1530 - 1572), Poland. Ashkenazi commentator to the Sefardi-oriented Shulḥan Arukh
+³⁵ Moses ben Israel Isserles (1530 - 1572), Poland. Ashkenazi commentator to the Sefardi-oriented Shulḥan Arukh.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:10
@@ -27359,11 +27376,11 @@ footnotes:
 
 He (the Rmah) also wrote:
 The custom is widespread now: to call the “ḥupah” that place where a spread curtain is brought in (placed) on (four) poles, under which the bride and groom are led in public and he betrothes her there, and the benedictions of betrothal and marriage are pronounced; after which they are led to their house and they eat together in a private place. This is the customary “ḥupah” nowadays.
-According to this (then), the basic completion of the “ḥupah” is their eating together in a private place, for this is (like) “yiḥud”. Therefore, others should be prevented from going there (to the private place with them) *(Bayit* *Ḥadash*³⁷.). Not even one person should enter there, for if such were the case (if someone else was with them), the “yiḥud” would not be fitting for (an act of) intercourse. Hence, (care must be taken to) prevent anyone from entering there, so it can be a complete “yiḥud” (*Bet Shmuel*³⁸, Chapter 105).
+According to this (then), the basic completion of the “ḥupah” is their eating together in a private place, for this is (like) “yiḥud”. Therefore, others should be prevented from going there (to the private place with them) *(Bayit* *Ḥadash*³⁷). Not even one person should enter there, for if such were the case (if someone else was with them), the “yiḥud” would not be fitting for (an act of) intercourse. Hence, (care must be taken to) prevent anyone from entering there, so it can be a complete “yiḥud” (*Bet Shmuel*³⁸, Chapter 105).
 In our time, since we do not have the custom of the groom and the bride eating together in one room where no one can enter (there); on the contrary, (since) all the attendants and members of the bridal party are there, (we) must know (exactly) what now constitutes the “ḥupah” which makes her (the bride) married (officially).
 
 footnotes:
-³⁷ Rabbi Joel Sirkhes (1561 - 1640), Poland. Commentary on the Tur
+³⁷ Rabbi Joel Sirkhes (1561 - 1640), Poland. Commentary on the Tur.
 ³⁸ Rabbi Samuel ben Uri Phoebus (17th century), Germany. Commentary on Even HaEzer.
 
 
@@ -27375,12 +27392,12 @@ footnotes:
 ומצאתי לאחד מהראשונים שכתב בזה וז"ל: נ"ל שהדברים כך הם, האב מוסר בתו תחלה לחתנו להיות לו לאשה עם אחוזת מריעיו וזהו הנקרא נשואין, ואחר שהיתה עומדת יום או יומים להכין צרכי סעודה ומלבושין היה מייחד בית אחת לשמוח שם עם שושביניו ואוהביו ולעשות סעודה כדי לבעול בלילה, והיו מכניסין שם הכלה, ואותו בית המתוקן לכך הוא הנקרא חופה והוא מה שאמרו בירושלמי "לא סוף דבר לחופה אלא לבית שיש שם חופה" כלומר שאע"פ שעדיין לא הושיבו באפריון אלא בבית שיש שם אפריון מיד אוכלת בתרומה, ועל כן אני אומר שהחופה שלנו היא הכנסת הכלה שאנו מכניסים לבית שיש בו סדינים המצויירים. והנה משעת נשואין דהיינו משעת מסירת האב לבעל הוא יורשה, אבל אינו מטמא לה ואינו מיפר נדריה עד שתכנס לחופה, ומשתכנס לחופה הרי היא כאשתו לכל דבר אלא שאסור לבא עליה עד שיברך ז' ברכות, וכן אם בא עליה אחר נשואין בלא חופה לא קנאה לדברים הללו, דכל שלא ע"י חופה כזנות חשיבה וכו', עכ"ל. [הובא בשער המלך בקונטרס חופת חתנים].
 
 
-I found that one of the “Rishonim”³⁹. wrote:
+I found that one of the “Rishonim”³⁹ wrote:
 It appears to me that the things are as follows (thus): the father delivers his daughter first to his son-in-law amidst a group of his friends to be his wife; this is what is called marriage. After she has stood (stayed) one or two days, preparing the necessities for meals and dress, a house would be especially designated for (them) to rejoice there with the wedding guests and friends, and to make a meal, so that (in that house) they can have intercourse that night - there they bring in the bride; that house which has been prepared for his purpose is called a “ḥupah”. This is what is said in the Jerusalem Talmud: “The “ḥupah” is not an end in and of itself, rather (it is) a house wherein is a “ḥupah”, that is to say, that even though they have not yet placed (her) in the (marriage) litter, rather in a house wherein there is a litter, she immediately eats of the ‘Trumah’”. (If she is the wife of a Cohen, she now has the privilege of eating the “Trumah” - offering).
 Therefore (based on this) I say that our (idea of) “ḥupah” is the bringing of the bride when we lead her into a house where there are embroidered sheets; behold, the (exact) time of marriage in this case is the time of the father’s delivering (her) to the husband. He (the groom) may (now) inherit her, but he may not be defiled because of her, nor does he have the right to annul her vows, until she enters the “ḥupah”. And once she enters the “ḥupah.”, she is (considered) as his wife in all matters, except that he is forbidden from having intercourse with her until he recites the seven benedictions. And if he does have intercourse with her after the marriage but without the “ḥupah” (i.e. without the benedictions), he has not properly acquired her with respect to these matters. For whenever (he lives with her without the “ḥupah”) it is considered a lewd act. (Quoted in the *Shulḥan Arukh* of Shneor Zalman in the commentary on *Ḥafets Ḥayyim*.)⁴⁰
 
 footnotes:
-³⁹ Lit. “the first ones” or “the earlier ones”. Those rabbinical authorities whose decisions preceded the Shulḥan Arukh
+³⁹ Lit. “the first ones” or “the earlier ones”. Those rabbinical authorities whose decisions preceded the Shulḥan Arukh.
 ⁴⁰ Rabbi Shneor Zalman ben Baruch of Liady (1747-1812). Leader of the rational Ḥasidic movement known as ḤaBaD.
 
 
@@ -27489,32 +27506,5 @@ But, all “ḥupot” except for those which are only “preparations” to poi
 There is one who says that it is correct that, at the time when he betrothes (sanctifies) her (i.e. during the ceremony itself), in our custom this betrothal comes at the time of the “ḥupah”, the groom and the bride should not stand under the spread curtain on poles that is the “ḥupah”, rather, they should stand in front of it. Only afterwards, when they begin to recite the seven benedictions, do they stand under the “ḥupah” (*Bayit Ḥadash*); the principle being that the “ḥupah” should not precede the betrothal.
 We have not seen anyone cocerned about this (matter); for behold, according to what the major authorities wrote, that the essence of the “ḥupah” is when they (the couple) eat together after (the ceremony) in a private place, certainly there can be no concern about this (*Bayit* *Ḥadash*).
 And even according to our custom, there is no concern for this, for we have already explained that our “ḥupah” is (derived from) their accepting the fact that, for them, this is the “ḥupah” and the completion of the marriage (ceremony), making her his wife completely. This is after they have completed (reciting) the seven benedictions, as it is written: “for then is the completion of the ‘ḥupah’ ”, not before. The result is that, when the betrothal precedes the “ḥupah”, which precedes the benediction, there is no “ḥupah” for betrothal (lit. on this). And (with regards to) the fact that the “preparations” for marriage precede the betrothal; there is no concern at all on this (matter).
-
-
-###### Arukh HaShulchan, Even HaEzer 55:21
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21)
-
-
-כיון דארוס וארוסה אסורים ביחוד, לכן כתב רבינו הרמ"א דארוס שהוא עם ארוסתו בבית אחד מברכין ז' ברכות פן יתייחדו, עכ"ל. ואע"ג דברכות בלא חופה לאו כלום היא, מ"מ לפמ"ש הרמב"ם דבכוונתו לשם נשואין א"צ חופה לכן מברכין ז' ברכות דאז פשיטא אם יבא עליה יתכוין לנשואין ולא שביק התירא ואכל איסורא, ועוד דלהפוסקים דהברכות מעכבות בהכרח לברך להם [ב"ש סק"א], ועוד כיון דשוהין יחד בבית זמן רב הוי כחצר של שניהם ויחוד דידהו הוי נשואין ומותרת לו אחר הברכה [חמ"ח סק"א]. וכ"ז לפי מנהגם שכבר נתקדשה, אבל לפי מנהגינו שהקדושין הם בעת החופה לא מהני הברכות שהרי לא נתקדשה עדיין, ולכן יש להמשודך להתרחק א"ע ממשודכתו עד זמן החתונה.
-
-
-Since one who betrothes and his betrothed are prohibited to have “yiḥud”, therefore, wrote our rabbi, the Remah: “one who betrothes, when he is with his betrothed in one house (i.e. in private), he must recite the seven benedictions, lost they have ‘yiḥud’ ”. And even though the benedictions without “ḥupah” do not constitute anything (officially) anyhow according to what the Rambam wrote. “(if) his intention is for the sake of marriage there is no need for a ‘ḥupah’ ” - therefore, they should recite the seven benedicitons, for then it is obvious that if he has intercourse with her, his intention is for marriage; “One will not let stand what is permitted and eat what is forbidden” (Avodah Zarah 39b).
-In addition, (we cite) the Halakhic authorities, that (the omission of) the benedictions hinders (the validity of the marriage); it is necessary to recite the benedictions for them (*Bet Shmuel*, Note #1).
-In addition, since they have stayed together in the house for a long period of tine, it becomes like a courtyard (i.e. an extension of their house) for the two of then, and their (this) “yiḥud” is a (valid) marriage; she is permissable to hin (for intercourse) after the benediction (*Ḥelkat Meḥokek*, Note #1).
-All this (the above) is according to their custom, that she is already betrothed (from before). But, according to our custom, where the betrothal is at the time of the “ḥupah”, the benedictions (in this case) do not count, for behold, he has not yet betrothed her. Therefore, he must keep himself far away from his fiancee, until the time of the wedding.
-
-
-###### Arukh HaShulchan, Even HaEzer 55:22
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22)
-
-
-כבר כתבנו בשם הרמב"ם דהמארס את האשה ובירך ברכת חתנים ולא נתייחד עמה בביתו עדיין ארוסה היא, שאין ברכת חתנים עושה הנשואים אלא כניסה לחופה, עכ"ל. אמנם אם יבא עליה לשם נשואין שפיר דמי כמ"ש, וכוונת הרמב"ם באם שלא יבא עליה ולא יתייחדו מיד, הברכות לבטלה [ע' חמ"ח סקי"א].
-
-
-We have already written in the name of the Rambam:
-(In the case of) one who betrothes a woman and recites the groom’s benedictions, but does not have “yiḥud” with her in his house - she is still considered only betrothed, for the groom’s benediction does not constitute marriage, only entrance into the “ḥupah” (does).
-However, if he has intercourse with her for the sake of marriage, it is all right (i.e. she is then considered married) as it is written: “the Rambam’s intention is (to show) that if he doess not have intercourse with her, or (if) they do not have ‘yiḥud’ immediately, the benedictions are voided” (see *Ḥelkat Meḥokek*, Note #11).
 
 

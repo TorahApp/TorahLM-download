@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 22)
 רבי יוחנן בן נורי אומר אף הקרמית חייבת בחלה רבי ישמעאל בר' יוסי אומר משם אביו איזהו חלוט הנותן קמח לתוך חמין המעיסה חמין לתוך קמח וחכ"א אחד זו ואחד זו הנעשית באילפס ובקדירה פטורה הנעשית בתנור חייבת.
 
 
-Rabbi Yochanan ben Nuri says, even *keramit** renders one liable in challah. Rabbi Yishmael son of Rabbi Yosei says in the name of his father, what is *chalut* (see Hal. 1:6)? Flour poured into hot [water]. And *ma'aiseh*? Hot [water] into flour. And the Sages say, either this one or that one, [if] it is made with a stew-pot or a boiling pot, it is exempt. In the oven, it is liable.
+Rabbi Yochanan ben Nuri says, even *keramit*¹ renders one liable in challah. Rabbi Yishmael son of Rabbi Yosei says in the name of his father, what is *chalut* (see Hal. 1:6)? Flour poured into hot [water]. And *ma'aiseh*? Hot [water] into flour. And the Sages say, either this one or that one, [if] it is made with a stew-pot or a boiling pot, it is exempt. In the oven, it is liable.
+
+footnotes:
+¹ i.e., a type of wild wheat normally used as animal feed, but which can be used for human consumption if necessary (see Pes. 35a:11)
 
 
 ###### Tosefta Challah 1:2
@@ -40,7 +43,10 @@ Rabbi Yochanan ben Nuri says, even *keramit** renders one liable in challah. Rab
 המלוי של ישראל ופועלי נכרים עושין בתוכו חייב בחלה המלוי של נכרים ופועלי ישראל עושין בתוכו פטור מן החלה העושה עיסה לרבים חייב בחלה העושה עיסה לאכלה בצק חייב בחלה.
 
 
-[With respect to] provisions belonging to a Jew, or [a store belonging to a Jew with] Gentile workers who work inside of it, it is liable in challah. Provisions belonging to a Gentile, or [a store belonging to a Gentile with] Jewish workers who work inside of it, it is exempt from challah. One who makes starter dough for the masses is liable in challah. One who makes [starter] dough* [intended] for eating as risen dough, it is liable in challah.
+[With respect to] provisions belonging to a Jew, or [a store belonging to a Jew with] Gentile workers who work inside of it, it is liable in challah. Provisions belonging to a Gentile, or [a store belonging to a Gentile with] Jewish workers who work inside of it, it is exempt from challah. One who makes starter dough for the masses is liable in challah. One who makes [starter] dough¹ [intended] for eating as risen dough, it is liable in challah.
+
+footnotes:
+¹ עיסה, as opposed to בצק ("risen dough"); except where otherwise indicated, the term "dough" will refer to עיסה
 
 
 ###### Tosefta Challah 1:3
@@ -51,7 +57,10 @@ Rabbi Yochanan ben Nuri says, even *keramit** renders one liable in challah. Rab
 קמח קלוי שגבלו ועשאו עיסה חייב בחלה עיסת ארנונא חייבת בחלה מפני שחייב באחריותה עד שעה שימסור עיסת מעשר שני בירושלים חייבת בחלה ספק מדומע חייב בחלה דברי ר"מ ור' יוסי פוטר וחכ"א מדומע פטור מן החלה ספק מדומע נאכל משום דמע וחייב בחלה.
 
 
-Parched flour that was rounded and made into dough is liable in challah. Dough that was taxed is liable in challah because [the owner] is liable for that which he is responsible, until the moment that he hands it over [to the taxing authorities]. Second tithe in Jerusalem is liable in challah. Doubtful *medumma** is liable in challah, the words of Rabbi Meir. And Rabbi Yosei exempts it and the Sages say, *medumma* is exempt from challah, but doubtful *medumma* is eaten [by the Kohanim] on account of *dema* (i.e., the potential terumah within the mixture), and is liable in challah.
+Parched flour that was rounded and made into dough is liable in challah. Dough that was taxed is liable in challah because [the owner] is liable for that which he is responsible, until the moment that he hands it over [to the taxing authorities]. Second tithe in Jerusalem is liable in challah. Doubtful *medumma*¹ is liable in challah, the words of Rabbi Meir. And Rabbi Yosei exempts it and the Sages say, *medumma* is exempt from challah, but doubtful *medumma* is eaten [by the Kohanim] on account of *dema* (i.e., the potential terumah within the mixture), and is liable in challah.
+
+footnotes:
+¹ i.e., unconsecrated produce that may have been mixed with terumah
 
 
 ###### Tosefta Challah 1:4
@@ -186,7 +195,12 @@ One who removes leaven from dough from which challah has not been raised up (i.e
 קב מכאן וקב מכאן וקב חדש באמצע קב מכאן וקב מכאן וקב שעורים באמצע הרי אלו מצטרפין הוסיפו עליהן קב מכאן [וקב מכאן] וקב של אשה אחרת באמצע וקב מכאן וקב מכאן וקב דבר שנטלה חלתו באמצע הרי אלו מצטרפין קב מכאן וקב מכאן וקב הנכרי באמצע קב מכאן וקב מכאן וקב אורז באמצע קב מכאן וקב מכאן וקב [מרובה] באמצע אין מצטרפין קב חטין וקב שעורין וקב כוסמין הרי אלו מצטרפין כשהוא תורם תורם מכל אחד ואחד שאין תורמין ממין על שאינו מינו חצי קב חטים וחצי קב שעורים וחצי קב כוסמין נוטל מן הכוסמין אמר ראב"י הנוטל חלה מן הקב למה הוא דומה לתורם תבואה שלא הביאה שליש שאין תרומתו תרומה חזרו לומר לא כך ולא כך שהרי הקב הזה [מצטרף הוא] עם אחרים.
 
 
-A *kav* on one side, and a *kav* on the other side, and a *kav* of new grain in the middle; a *kav* on this side, and a *kav* on that side, and a *kav* of barley in the middle, behold, they combine together [to form a quantity of dough that is liable in challah]. [The Sages then] added to [the list]: A *kav* on this side, and a *kav* on that side, and a *kav* from another woman in the middle; or a *kav* on this side and a *kav* on that side, and a *kav* of something whose challah had already been removed in the middle, behold, these combine together. A *kav* on this side, and a *kav* on that said, and a *kav* of a Gentile in the middle; a *kav* on this side, and a *kav* on that side, and *kav* of rice in the middle; a *kav* on this side, and a *kav* on that side, and a *kav* of terumah* in the middle, these do not combine together. A *kav* of wheat and a *kav* of barley and a *kav* of spelt in the middle, behold, these combine*, [but] when he takes terumah, he takes terumah from each and every one [separately], for one does not take terumah from one species on behalf of a different species. Half a *kav* of wheat and half a *kav* of barley and half a *kav* of spelt, he removes challah from the spelt [on behalf of all three]. Said Rabbi Eliezer ben Yaakov, one who removes challah from a *kav* (i.e., less than the minimum quantity to render dough liable), to whom is he similar? To one who takes terumah from produce that has not grown to [at least] a third [of its expected size], for his terumah is not terumah. *And the Sages say, [he is similar] to one who takes terumah from fruits that did not complete their work, for his terumah is not terumah (Ter. 1:10). They went back and said, neither this nor that; for behold, this *kav* is able to combine with others.
+A *kav* on one side, and a *kav* on the other side, and a *kav* of new grain in the middle; a *kav* on this side, and a *kav* on that side, and a *kav* of barley in the middle, behold, they combine together [to form a quantity of dough that is liable in challah]. [The Sages then] added to [the list]: A *kav* on this side, and a *kav* on that side, and a *kav* from another woman in the middle; or a *kav* on this side and a *kav* on that side, and a *kav* of something whose challah had already been removed in the middle, behold, these combine together. A *kav* on this side, and a *kav* on that said, and a *kav* of a Gentile in the middle; a *kav* on this side, and a *kav* on that side, and *kav* of rice in the middle; a *kav* on this side, and a *kav* on that side, and a *kav* of terumah¹ in the middle, these do not combine together. A *kav* of wheat and a *kav* of barley and a *kav* of spelt in the middle, behold, these combine², [but] when he takes terumah, he takes terumah from each and every one [separately], for one does not take terumah from one species on behalf of a different species. Half a *kav* of wheat and half a *kav* of barley and half a *kav* of spelt, he removes challah from the spelt [on behalf of all three]. Said Rabbi Eliezer ben Yaakov, one who removes challah from a *kav* (i.e., less than the minimum quantity to render dough liable), to whom is he similar? To one who takes terumah from produce that has not grown to [at least] a third [of its expected size], for his terumah is not terumah. ³And the Sages say, [he is similar] to one who takes terumah from fruits that did not complete their work, for his terumah is not terumah (Ter. 1:10). They went back and said, neither this nor that; for behold, this *kav* is able to combine with others.
+
+footnotes:
+¹ תרומה not מרובה (see Lieberman)
+² i.e., the spelt combines with the wheat to render it liable in challah, and also combines with the barley to render it liable (Lieberman)
+³ The following sentence ("And the Sages say...") appears in MS Erfurt but not in the printed version.
 
 
 ###### Tosefta Challah 2:4

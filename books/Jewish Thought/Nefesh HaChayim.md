@@ -43,12 +43,12 @@ footnotes:
 ואנכי במה אקדם. נער אנכי לא ידעתי דבר שיוחקו מלי בספר. ואף כי לא בי הוא לכוין לב במה אחל. אם כה אומר להשמיע תהלות דברים שנאמרו ביראת ה' לחיים. ותכליתם. הלא דבר שפתים אך למחסור* בדבר אשר עין בעין יראו. ויהיו נדברים בין יראי ה' אשר קרבת אלהים יחפצון. וכל קוראי ספרו אשר יקראוהו באמת. לעומתו יאמרו ברוך שחלק מחכמתו ליראיו:
 
 
-And I, how shall I start? I am a young man. I don’t know any reason that my words should be set down in a book. And it’s even that I don’t have it within me to choose a direction of how I should start, other than to praise what is stated in the book *Yir’aht H’ La-chayyim*⁶. and their purpose, because excess speech only results in loss[*⁷] when dealing with things that are clearly apparent to the eye, and when discussed between those who fear God-*H’*, who desire to grow close to God-*Elohi”m*. And anyone who reads his book—who reads it sincerely⁸ 145:18—regarding him is said “blessed is He who distributed His wisdom to those who fear Him”.
+And I, how shall I start? I am a young man. I don’t know any reason that my words should be set down in a book. And it’s even that I don’t have it within me to choose a direction of how I should start, other than to praise what is stated in the book *Yir’aht H’ La-chayyim*⁶ and their purpose, because excess speech only results in loss[*⁷] when dealing with things that are clearly apparent to the eye, and when discussed between those who fear God-*H’*, who desire to grow close to God-*Elohi”m*. And anyone who reads his book—who reads it sincerely⁸—regarding him is said “blessed is He who distributed His wisdom to those who fear Him”.
 
 footnotes:
-⁶ This is the original title of the collection of essays that we now call the Neffesh Ha-chayyim
+⁶ This is the original title of the collection of essays that we now call the Neffesh Ha-chayyim.
 ⁷ The asterisk denotes that the following annotation addresses this text. All of the annotations were authored by Rav Chayyim other than the ones in this introduction and the long one between Gates 1 and 2. Those were authored by Rav Chayyim’s son, the compiler and editor of the Neffesh Ha-chayyim, the fine scholar Reb Itzele.
-⁸ Paraphrasing T’hillim
+⁸ Paraphrasing T’hillim 145:18
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 3
@@ -81,11 +81,11 @@ And if I should seek to state the correct amount of praise for the honor of my f
 ומי כל בשר אשר לא שמע קל משרוקיתא. שבחא דעבד בארעא. וחסנא ותוקפא איתיהיבת ליה באורייתא קשוט ועובדין טבון וקשוט דעבד. התקנת ברבו יתירא להחויא כמצביי' בחילא דאלהא דשמיא:
 
 
-Is there anyone who hasn’t had his attention drawn to note⁹—Lit.: heard the whistling sound the praiseworthy acts that he did in the land, and the strength and power given him in the true Torah, and good and truthful acts that he performed—how additional greatness was awarded him¹⁰—Ref.: *Daniel* 4:33, as if he stands among God’s legions in heaven?
+Is there anyone who hasn’t had his attention drawn to note⁹ the praiseworthy acts that he did in the land, and the strength and power given him in the true Torah, and good and truthful acts that he performed—how additional greatness was awarded him¹⁰, as if he stands among God’s legions in heaven?
 
 footnotes:
-⁹ Heb.: ah-sheir lo sha-ma kawl mahs-roo-keeta
-¹⁰ Aram.: hawt-k’naht b’r’voo yateera
+⁹ Heb.: ah-sheir lo sha-ma kawl mahs-roo-keeta—Lit.: heard the whistling sound
+¹⁰ Aram.: hawt-k’naht b’r’voo yateera—Ref.: Daniel 4:33
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 6
@@ -133,12 +133,12 @@ And it’s not surprising that he earned merit for himself and enabled the publi
 וכד היה כבר עשרים וחמש. הוה גמיר בכלא תלמודא. ופוסקים ראשונים ואחרונים. והיה לומד תורה עם אחיו הגאון וצדיק דמי לבר אלהין מוה' שלמר זלמן נ"ע* ומה טוב ונעים היה שבת אחים גם יחד בתורה ועבודה. ושניהם כאחד למדו תורה מהרב הדומה למלאך ה' צבאות עיר וקדיש מן שמיא רבינו הגדול רשכב"ה הגאון מרנא ורבנא אליהו החסיד זצוק"ל מק"ק ווילנא. והוא ז"ל האציל מרוחו עליהם. רוח חכמה וכו'. אשרי עין ראתה כל אלה. הרואים ראו ושמחו. והשומעים למשמע אזן תאבה נפש:
 
 
-By the time he was twenty-five he had completed the entire Talmud, and early and late *po-skim*, and he would learn Torah with his brother—the genius who is like the residents of heaven—our teacher Rav Shlomo Zalman[*] (his resting place is in Eden). How pleasant was the joining of brothers together¹³ 133:1 in Torah and service. The two of them, as one, learned Torah from the rabbi who resembles God-*YHV”H-Tz’va-ote*’s angel, spiritual guardian and holy from heaven, our great rabbi, the rabbi of all who live in exile, the genius, our master and teacher Eliyahu, the pious (may the memory of the righteous and holy be a blessing) of the holy community of Vilna. And he (OBM) emanated from his spirit-*Ruakh* upon them a spirit-*Ruakh* of wisdom¹⁴… . Fortunate is the eye that saw all of this¹⁵, regarding those who witnessed the service in the *Beit Ha-mikdash*. Those who saw, looked and rejoiced. And those who heard with their ears, their souls-*Neffesh* craved more.
+By the time he was twenty-five he had completed the entire Talmud, and early and late *po-skim*, and he would learn Torah with his brother—the genius who is like the residents of heaven—our teacher Rav Shlomo Zalman[*] (his resting place is in Eden). How pleasant was the joining of brothers together¹³ in Torah and service. The two of them, as one, learned Torah from the rabbi who resembles God-*YHV”H-Tz’va-ote*’s angel, spiritual guardian and holy from heaven, our great rabbi, the rabbi of all who live in exile, the genius, our master and teacher Eliyahu, the pious (may the memory of the righteous and holy be a blessing) of the holy community of Vilna. And he (OBM) emanated from his spirit-*Ruakh* upon them a spirit-*Ruakh* of wisdom¹⁴… . Fortunate is the eye that saw all of this¹⁵. Those who saw, looked and rejoiced. And those who heard with their ears, their souls-*Neffesh* craved more.
 
 footnotes:
-¹³ Paraphrasing T’hillim
+¹³ Paraphrasing T’hillim 133:1
 ¹⁴ Paraphrasing Bamidbar 11:17
-¹⁵ Paraphrasing the Yom Kippur Mahkhzore
+¹⁵ Paraphrasing the Yom Kippur Mahkhzore, regarding those who witnessed the service in the Beit Ha-mikdash
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 10
@@ -149,10 +149,10 @@ footnotes:
 הגהה: ונודע ביהודה וגדול שמו בישראל. וקצות דרכו בקדש. הנם כתובים על ספר תולדות האדם ח"א וח"ב שחבר הרב המובהק הדרשן הגדול מהו' יחזקאל פייוויל מ"מ דקרתא רבתי ווילנא, ועוד ח"ג אצלו בכתובים. ואבא מארי ז"ל היה גדול בשנים מאחיו הגאון מוהר"ש זלמן נ"ע ז' שנים וט' ימים, ונולד שנת תק"ט יו"ט שני של חג השבועות יום שנתנה תורה לישראל, ונתעלה מאתנו בן ע"ב ביום חנינותו י"ד סיון ה' לסדר ויהי בנסע הארון. שנת כל הכתוב לחיים:
 
 
-**Annotation:***And he is famous in Judah and known as a genius among Israel*¹⁶ 76:2*. A short description of his holy ways are recorded in the book* Tole-dote Ha-ahdahm, *parts one and two, authored by the Rav-par-excellence, the great preacher, our teacher Yechezkel Feivel (preacher of correctness) from the great city Vilna. And he still has the third part in manuscript form. My father, my master (OBM) was older than his brother the genius, our teacher Rav Shlomo Zalman (his resting place is in Eden) by seven years and nine days, and was born in 5509, the second day of the holiday of Shavuot, the day that the Torah was given to Israel, and ascended from among us at the age of 72 on the day he was freed, the 14th day of Sivan during the week that* B’ha-ah-lote-kha *is read, in the year 5581.*
+**Annotation:***And he is famous in Judah and known as a genius among Israel*¹⁶*. A short description of his holy ways are recorded in the book* Tole-dote Ha-ahdahm, *parts one and two, authored by the Rav-par-excellence, the great preacher, our teacher Yechezkel Feivel (preacher of correctness) from the great city Vilna. And he still has the third part in manuscript form. My father, my master (OBM) was older than his brother the genius, our teacher Rav Shlomo Zalman (his resting place is in Eden) by seven years and nine days, and was born in 5509, the second day of the holiday of Shavuot, the day that the Torah was given to Israel, and ascended from among us at the age of 72 on the day he was freed, the 14th day of Sivan during the week that* B’ha-ah-lote-kha *is read, in the year 5581.*
 
 footnotes:
-¹⁶ Paraphrasing T’hillim
+¹⁶ Paraphrasing T’hillim 76:2
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 11
@@ -163,11 +163,11 @@ footnotes:
 ויותר מלמודו היה גדול שמושו ששמש את רבו החסיד נ"ע. ובימים הרבים שעמד לפניו. אנהיר ליה שבילי דאורייתא בנגלה ונתיבות פליאות בנסתר הוא הוא דחזא רבי' מקמי'* וגליה ליה מסכתא ונהירו דחכמתא. וקימים אשר למד לפניו באימה וביראה ברתת ובזיע. מן נהר דינור דהוה נגיד ונפיק מן קדמוהי. כן כאשר לימד והודיע לבניו ותלמידיו הימים אשר עמד לפניו. אימתיה דרביה הוה עליה במורא נפלאה כאלו עומד לפניו במרום. וכאשר פתח בשמעתתא ודכיר שמי' דרבי'. הוי מרתע כלא גופיה וזיוהי שנין עלוהי מאש המתלקחת בלבבו בהגיגו דרכי צדקתו וחסידותו וטהרת קדושתו. ואור תורתו נקנית לו. באשר היה כחו יפה בהמעלות שהתורה נקנית בהם. ומאדרת אליהו התלבש ענוה ויראה:
 
 
-And beyond his learning, greater still was his service to his teacher (his resting place is in Eden). During the long period that he waited upon him, he illuminated to him the paths of revealed Torah and the wondrous paths in the recondite—this [emphatic] being the “seeing your Teacher before you”[*]. And the sections of the Talmud were revealed to him and wisdom shined brightly for him. And to him it seemed as only a short time that he learned before him in reverence and awe/fear, with trembling and great physical effort. From the River Dinoor¹⁷ he would draw and then take his leave. In that same way he taught and informed his children and students about the great oceans that stood before him. Reverence for his teacher was upon him as a wondrous awe/fear, as if he was standing before him in the heavens. And when he began discussions of halakha and recalled the name of his teacher, his entire body would tremble and his appearance would change dramatically as a result of the flashing fire in his heart/ minds when he would think about his ways of righteousness and piousness, and his purity of holiness. And he acquired the light of Torah because his powers were strong in the qualities by which Torah is acquired. And from Eliyahu’s mantle¹⁸—Referring to the prophet Eliyahu’s mantle which he cast upon Elisha when God selected him to be a prophet (*M’lakhim Alef* 19:19). he donned humility and awe/fear.
+And beyond his learning, greater still was his service to his teacher (his resting place is in Eden). During the long period that he waited upon him, he illuminated to him the paths of revealed Torah and the wondrous paths in the recondite—this [emphatic] being the “seeing your Teacher before you”[*]. And the sections of the Talmud were revealed to him and wisdom shined brightly for him. And to him it seemed as only a short time that he learned before him in reverence and awe/fear, with trembling and great physical effort. From the River Dinoor¹⁷ he would draw and then take his leave. In that same way he taught and informed his children and students about the great oceans that stood before him. Reverence for his teacher was upon him as a wondrous awe/fear, as if he was standing before him in the heavens. And when he began discussions of halakha and recalled the name of his teacher, his entire body would tremble and his appearance would change dramatically as a result of the flashing fire in his heart/ minds when he would think about his ways of righteousness and piousness, and his purity of holiness. And he acquired the light of Torah because his powers were strong in the qualities by which Torah is acquired. And from Eliyahu’s mantle¹⁸ he donned humility and awe/fear.
 
 footnotes:
 ¹⁷ After death, souls immerse in the River Dinoor—a river of fire—to purify themselves. Reb Itzele likens Rav Chayyim’s learning with the Vilna Gaon to drawing from that river of fire.
-¹⁸ Heb.: ah-deh-ret eliyahu
+¹⁸ Heb.: ah-deh-ret eliyahu—Referring to the prophet Eliyahu’s mantle which he cast upon Elisha when God selected him to be a prophet (M’lakhim Alef 19:19).
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 12
@@ -178,10 +178,10 @@ footnotes:
 הגהה: ואולי ענין הנאמר בעירובין (י"ג ב') ואלו חזיתיה מקמיה כו' והיו עיניך ראות את מוריך. הוא כענין הכתוב (שמות ל״ג:כ״ג) וראיתי את אחורי ופני לא יראו. עפ"י מדרש שמות פ"ג אקי"ק אשר אקי"ק ע"ש מעשי אני נקרא (וסוף פרטי המעשים כלולים במחשבה הקדומה) ולזאת נקראת המחשבה פנים. שקודמת, והמעשה מאוחרת, ובמחשבה עצמה יש מחשבה קדומה וכוללת, והיא פנימית ומחשבה מאוחרת המתפשטת מהפנימית לדבור או למעשה. (והוא דעת המתפשט בפנימית המידות) והיא היא הנכרת מתוך מעשה או דבר המאוחר בעקימת שפתיו דהוי מעשה. אבל פנימית המחשבה הקדומה. א"א להביאה בדיבור כענין דבש וחלב תחת לשונך (עי' חגיגה י"ג א') והוא דעת העליון כענין לא קאים אינש אדעתיה דרבי' (עבודת כוכבים ו' ע"ב) ואינה נתפסת להתלמיד אלא בהארת פנים של רבו לתלמיד חכם ומבין מדעתו וכל זה הוא במחשבות שבלב איש אבל בו ית"ש אשר לא מחשבותי מחשבותיכם כתיב (ישעיה נ"ה) כללות מחשבתו לית מחשבה תפיסא בשום אופן, אף לעליונים, ורק מחשבתו המתפשטת לקיום מעשיו נכרת ממעשיו לכל נביא ונביא כפי מדרגתו וזהו וראית את אחורי את לרבות המחשבה המתפשטת לקיום המעשה ונכרת ע"י כח מעשיו ונקראת ע"ש המעשה ופני לא יראו אף ע"י כח מעשיו המאוחרים אל הקודם. (וכהוראת מלת יראו בצירי):
 
 
-**Annotation:***Perhaps this matter that is mentioned in* Eruvin *13b: “...and if your eyes could see before you... ‘and your eyes will behold your teacher’” (Yeshayahu 30:20) is like the matter mentioned in the verse (*Sh’mote *33: 23) “and you will see my back, but my face may not be seen”. It can be interpreted per* Midrash Sh’mote*, chapter 3 on “I will be what I will be”—My names reflect My actions (and all of the details of the final outcome were included in the initial conception in thought). For that reason the initial conception in thought is called “face”, for it precedes. And the action comes later. And even within the conception in thought itself there’s the initial and overall/abstract [thought] which is hidden internally, and [also] the later thought that flows from the internal which is expressed as speech or action. (This is the knowledge that unfolds within the personality characteristics*¹⁹—which can also be understood as the lower seven s’feerote.*.) And it [emphatic] is recognized as the effect of action or in speech (which is action). But the earlier internal thought is impossible to express as speech, as in the context of “honey and milk under your tongue” (refer to* Chageega *13a [for more details]). And that is the supernal knowledge, as per the context of “a person can’t understand his teacher…” (*Avoda Za-ra *6b): that a student can’t grasp it unless his teacher illuminates the subject to a scholar who is then capable of understanding on his own. All of this are about thoughts in a person’s heart/mind, but in reference to Him (blessed be His name), for whom “My thoughts are not your thoughts” (Yeshayahu 55:8)—no one can conceive in any manner the general form of His thoughts, even supernal beings. And it’s only His thoughts that unfold to accomplish His actions that are recognizable from His action by each prophet depending on their level. And this is “and you shall observe* et *my back”, the “*et*” meaning to include the thought that unfolds to accomplish the action. And it is recognizable via the power of His actions, and it is described relative to the action. “And you will not see My face”—even via the powers of His actions, which come later than what precedes them, (and per the lessons about the word* yeir-oo*).*
+**Annotation:***Perhaps this matter that is mentioned in* Eruvin *13b: “...and if your eyes could see before you... ‘and your eyes will behold your teacher’” (Yeshayahu 30:20) is like the matter mentioned in the verse (*Sh’mote *33: 23) “and you will see my back, but my face may not be seen”. It can be interpreted per* Midrash Sh’mote*, chapter 3 on “I will be what I will be”—My names reflect My actions (and all of the details of the final outcome were included in the initial conception in thought). For that reason the initial conception in thought is called “face”, for it precedes. And the action comes later. And even within the conception in thought itself there’s the initial and overall/abstract [thought] which is hidden internally, and [also] the later thought that flows from the internal which is expressed as speech or action. (This is the knowledge that unfolds within the personality characteristics*¹⁹*.) And it [emphatic] is recognized as the effect of action or in speech (which is action). But the earlier internal thought is impossible to express as speech, as in the context of “honey and milk under your tongue” (refer to* Chageega *13a [for more details]). And that is the supernal knowledge, as per the context of “a person can’t understand his teacher…” (*Avoda Za-ra *6b): that a student can’t grasp it unless his teacher illuminates the subject to a scholar who is then capable of understanding on his own. All of this are about thoughts in a person’s heart/mind, but in reference to Him (blessed be His name), for whom “My thoughts are not your thoughts” (Yeshayahu 55:8)—no one can conceive in any manner the general form of His thoughts, even supernal beings. And it’s only His thoughts that unfold to accomplish His actions that are recognizable from His action by each prophet depending on their level. And this is “and you shall observe* et *my back”, the “*et*” meaning to include the thought that unfolds to accomplish the action. And it is recognizable via the power of His actions, and it is described relative to the action. “And you will not see My face”—even via the powers of His actions, which come later than what precedes them, (and per the lessons about the word* yeir-oo*).*
 
 footnotes:
-¹⁹ Heb.: mee-dote
+¹⁹ Heb.: mee-dote—which can also be understood as the lower seven s’feerote.
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 13
@@ -206,11 +206,11 @@ footnotes:
 עוד מדרך הענוה האמיתית. שיהיו כל עניני הגוף נבזה ונמאס בעיניו באמת. עד שלאפס ותהו יחשבו מבלי הרגיש לא ענג ולא נגע. ורק בדרכי ה' יגבהו. שיהא לבם פתוח לתורה ועבודה וקדושה. ואך בה' ישמחו כי ישיתו לבם מדור נאה לו ית"ש. ככתוב (ישעי' כט). ויספו ענוים בה' שמחה. וכמאמר הרגיל תמיד בפינו בעמדנו בתפלה לאמר ולמקללי נפשי תדום ונפשי כעפר לכל תהיה. ואח"כ פתח לבי בתורתך ואחרי מצותיך תרדוף נפשי. הן כל מכירי כבוד מר אבא הגאון ז"ל. המה יעידו ויגידו מענותנותו הגדולה. אשר אם היה נעלב לא העליב. והיה שפל רוח בפני כל אדם. ובתענוגי הגוף. אף למעוטא דמעוטא היה חושש. ושם דרכיו לבלי הרגיש תענוג. ואף כי הגיעו ימי הזקנה שנתייסר ביסורים של אהבה במאדו ונפשו קבלם בשמחה ובצהלת פנים. מבלי הוציא אנחה (כמאמר חז"ל (ברכות סב ע"א) קבלה דיסורי שתיקותא) ודעתיה הוה בדיחא עליה כל שני דקביל עליה יסורים. ורק ע"ז היה מצטער אותו צדיק על שהוכרח לכלכל גופו לפי מחלהו. ובמסתרים היו עיניו יורדים טיף טיף. (ועיני ראו ולא זר). ועם כי לבו היה דוי ע"ז. היה שמח ביסוריו הממעטים לו הרגש התענוג. עד שלא שם לבו לא לענג ולא לנגע:
 
 
-Additionally, among the ways of genuine humility are to genuinely despise and be repulsed by anything that has to do with the physical, to the point that they are considered as being nothingness and void, and not to experience any pleasure or attachment. And also to regard highly only God’s ways, so that their heart/minds would be open to Torah and service and holiness, so that they would rejoice only in God and so that they would prepare their heart/ minds to be a pleasant dwelling place for Him (blessed be His name), as is written (Yeshayahu 29:19): “The meek will increase their joy in God-*YHV”H*”, and per the verse that is often upon our lips when we stand in prayer saying: “And to those who curse me, may my soul-*Neffesh* be silent, and may my soul-*Neffes*h be like dust to all.” And further on: “Make my heart/mind receptive to your Torah and then my soul-*Neffesh* will pursue your commandments”. So too, anyone who knew my honored father the genius (OBM) can testify and tell of his great humility, that he would be offended rather than be offending, and was lowly in spirit before everyone. And regarding physical pleasures—he would be careful to absolutely minimize them, and he set about his ways without feeling pleasure. And even when old age arrived and he was afflicted with afflictions-of-love²¹ in his property and his soul-*Neffesh*, he accepted them with joy and a jubilant expression, without expressing sighs (as our sages state [Berakhot 62a] about those who accept affictions in silence), and he was in a happy frame of mind all those years when he accepted afflictions. And that righteous man only regretted that he had to support his physical needs responding to his illness. And behind closed doors his eyes would drop tears (and my eyes witnessed this, not a stranger). And even though his heart/mind was pained over it, he happily accepted his affliction that allowed him to minimize his perception of physical pleasure, to the extent that he paid no mind to pleasure or wounds²²—Reb Itzele expresses these opposing physical states using two words spelled with the same three letters: *ayin*, *nun* and*-gimmel*..
+Additionally, among the ways of genuine humility are to genuinely despise and be repulsed by anything that has to do with the physical, to the point that they are considered as being nothingness and void, and not to experience any pleasure or attachment. And also to regard highly only God’s ways, so that their heart/minds would be open to Torah and service and holiness, so that they would rejoice only in God and so that they would prepare their heart/ minds to be a pleasant dwelling place for Him (blessed be His name), as is written (Yeshayahu 29:19): “The meek will increase their joy in God-*YHV”H*”, and per the verse that is often upon our lips when we stand in prayer saying: “And to those who curse me, may my soul-*Neffesh* be silent, and may my soul-*Neffes*h be like dust to all.” And further on: “Make my heart/mind receptive to your Torah and then my soul-*Neffesh* will pursue your commandments”. So too, anyone who knew my honored father the genius (OBM) can testify and tell of his great humility, that he would be offended rather than be offending, and was lowly in spirit before everyone. And regarding physical pleasures—he would be careful to absolutely minimize them, and he set about his ways without feeling pleasure. And even when old age arrived and he was afflicted with afflictions-of-love²¹ in his property and his soul-*Neffesh*, he accepted them with joy and a jubilant expression, without expressing sighs (as our sages state [Berakhot 62a] about those who accept affictions in silence), and he was in a happy frame of mind all those years when he accepted afflictions. And that righteous man only regretted that he had to support his physical needs responding to his illness. And behind closed doors his eyes would drop tears (and my eyes witnessed this, not a stranger). And even though his heart/mind was pained over it, he happily accepted his affliction that allowed him to minimize his perception of physical pleasure, to the extent that he paid no mind to pleasure or wounds²².
 
 footnotes:
 ²¹ Heb.: yee-soo-rei ah-ha-va
-²² Heb.: l’oh-neg v’lo l’neh-ga
+²² Heb.: l’oh-neg v’lo l’neh-ga—Reb Itzele expresses these opposing physical states using two words spelled with the same three letters: ayin, nun and-gimmel.
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 15
@@ -235,10 +235,10 @@ footnotes:
 עיקר הענוה. שלא להרגיש מעשיו הטובים שפעל. וערך מעלותיו שהשיג. וכל אשר יגדלו פעולותיו ומעלותיו ושכלו ירבה להכיר גדולתו ית"ש. כן רוח האלקים תוסיף תת כח הרגש חסרונו. ותדמים הרגש עצמות מעלותיו. וכשרואה שמתיקר בעיני אנשים לכבדו מצטמק ורע עליו המעשה* ומחשב לו חסרונותיו להקטין עצמו לבלתי רום לבבו. (כמו שמצינו ברב (יומא פז א') כד הוה הזי אמבוה כו'):
 
 
-A central feature of humility is not to be moved by one’s good actions nor by the merit of the high standing that one has achieved. And to the extent that one’s actions and standing grow great, his intellect increasingly recognizes God’s (blessed be His name) greatness. In a similar way the spirit-*Ruakh* of God-*Elohi”m* increases his ability to be aware of his lack of abilities, and silences the sensation of the greatness of his own standing. And when he observes that others find it valuable to honor him, it’s too much²⁴—paraphrasing Shabbat 37b and the behavior is repugnant to him[*], and reminds him of his lack of abilities, and to belittle himself so that his heart/mind doesn’t become proud (as we found in the case of Rav—*Yoma* 87a—when he saw large groups of people following him to honor him).
+A central feature of humility is not to be moved by one’s good actions nor by the merit of the high standing that one has achieved. And to the extent that one’s actions and standing grow great, his intellect increasingly recognizes God’s (blessed be His name) greatness. In a similar way the spirit-*Ruakh* of God-*Elohi”m* increases his ability to be aware of his lack of abilities, and silences the sensation of the greatness of his own standing. And when he observes that others find it valuable to honor him, it’s too much²⁴ and the behavior is repugnant to him[*], and reminds him of his lack of abilities, and to belittle himself so that his heart/mind doesn’t become proud (as we found in the case of Rav—*Yoma* 87a—when he saw large groups of people following him to honor him).
 
 footnotes:
-²⁴ Heb.: mitz-ta-meik
+²⁴ Heb.: mitz-ta-meik—paraphrasing Shabbat 37b
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 17
@@ -271,13 +271,13 @@ And anyone who didn’t witness how my honored father-the-genius (OBM) behaved w
 היה אוהב תוכחת מוסר. וכל דבריו היו כאש. והוה להיט מפומיה שלהבת י"ק באהבה. ורשפי אש ביראה. וכל אזן שמעה היה נמס לבבו כהמס דונג. ונמשך אחרי מיליו דחסדאין באגדתא דהוה דריש בפרקיה. ומענותנותי' לא מלאו לבו להוכיח לברייתא. והוכיח במישור לעצמו בכל דבריו. והיה כבא ללמד ונמצא למד* ורובי מוסריו היו להשפיל גבהות הלב:
 
 
-He loved ethical admonition²⁵, and all of his words were like fire. They flamed from his mouth [like] the flame of God-*Y”H* with love, and flashes of fire with awe/fear²⁶. Anyone who heard them, his hearts/minds melted like liquefying wax, and they were drawn after his charming words²⁷ of *Aggad’ta* that he would expound from time to time. And as a result of his humility he didn’t find the courage to admonish others—he honestly admonished himself with all his words. And when he started to teach, the result was that he learned[*]. The majority of his admonishments were to reduce inflated ego²⁸ xxviii.
+He loved ethical admonition²⁵, and all of his words were like fire. They flamed from his mouth [like] the flame of God-*Y”H* with love, and flashes of fire with awe/fear²⁶. Anyone who heard them, his hearts/minds melted like liquefying wax, and they were drawn after his charming words²⁷ of *Aggad’ta* that he would expound from time to time. And as a result of his humility he didn’t find the courage to admonish others—he honestly admonished himself with all his words. And when he started to teach, the result was that he learned[*]. The majority of his admonishments were to reduce inflated ego²⁸.
 
 footnotes:
 ²⁵ Heb.: toe-kh’khote moosar
 ²⁶ Paraphrasing Shir Hashirim 8:6
 ²⁷ Paraphrasing Gittin 7a
-²⁸ Heb.: l’hahsh-peel gahv-hoot ha-lev
+²⁸ Heb.: l’hahsh-peel gahv-hoot ha-lev xxviii
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 20
@@ -288,10 +288,10 @@ footnotes:
 הגהה: ואולי כן כוונת הכתוב (ישעיה נ) ה' אלהים נתן לי לשון למודים וגו' יעיר לי אזן לשמוע כלמודים היינו שה' ית"ש נתן לי לשון למודים בתוכחת מוסר לאחריני. והוא ית"ש העיר אזנו שילמד גם הוא מוסר לעצמו. כלימודים שמלמד לאחריני:
 
 
-²⁹, the Ariza”l’s writings and other sources not normally permitted to be taught in public.**Annotation:***And maybe this was the intention of the verse* (Yeshayahu 50:4): *“God-ADN”Y God-YHV”H has granted me a tongue able to teach… He arouses my ear to be able to hear what the students perceive.” Meaning that God-H’ (blessed be His name) gave me the ability to teach mussar to others. And He (blessed be His name) aroused his ear so that he also could teach himself mussar, like the lessons that he teaches to others.*
+²⁹**Annotation:***And maybe this was the intention of the verse* (Yeshayahu 50:4): *“God-ADN”Y God-YHV”H has granted me a tongue able to teach… He arouses my ear to be able to hear what the students perceive.” Meaning that God-H’ (blessed be His name) gave me the ability to teach mussar to others. And He (blessed be His name) aroused his ear so that he also could teach himself mussar, like the lessons that he teaches to others.*
 
 footnotes:
-²⁹ In this paragraph and the next Reb Itzele explains how Rav Chayyim permitted himself to include direct quotes from the Zohar
+²⁹ In this paragraph and the next Reb Itzele explains how Rav Chayyim permitted himself to include direct quotes from the Zohar, the Ariza”l’s writings and other sources not normally permitted to be taught in public.
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 21
@@ -302,15 +302,15 @@ footnotes:
 ועם כי רובי דבריו בדרשותיו היו עומדים ברומו של עולם. מיוסדים ע"פ זוהר וכתבי האר"י ז"ל (כאשר המבינים הבינו בדברים). הוא ז"ל מענות צדקתו. הלבישם והפשיטם וגנזם. לבל יגדיל דבריו כדורש בנסתרות. להמתיקם כדבש וחלב תחת לשונו. וכבשם תחת לבושו מלדורשן להדיא בהמון. ורבים שלא מלאו כריסם בתלמוד. להטהר ממעשיהם ברוח נכון ביראת ה'. לבל יכשלו בהבלי חבלי השוא.
 
 
-And while most of what he stated in his teachings was among the most profound, based on the *Zohar* and the writings of the Ariza”l (as those who understood were able to glean), he, out of his humble righteousness, clothed them, simplified them³⁰—Reb Itzele employs a play on words here: *Hil-be-shahm* means “he clothed them”, while *hifsheetahm* has two possible meanings. In the context of clothes it means “unclothed them”. But the word could also be understood as being derived from the root word *pa-shoot* (simple), with *hifsheetahm* meaning “he simplified them”. and hid them—avoiding expounding the concealed parts of Torah in public³¹—It is prohibited to expound the secrets of the Torah in public.—so as to:
+And while most of what he stated in his teachings was among the most profound, based on the *Zohar* and the writings of the Ariza”l (as those who understood were able to glean), he, out of his humble righteousness, clothed them, simplified them³⁰ and hid them—avoiding expounding the concealed parts of Torah in public³¹—so as to:
 • sweeten them like honey and milk under his tongue, and like perfume under their garments,
-• not expound them in public to the masses and to the crowds who hadn’t filled their bellies with *Talmud*³² 246:4, citing the RaMBa”M (in *Sefer Ha-ma-da,* at the end of chapter 4 of *Hilkhote Y’sodei Ha-Torah*) states that one should not study the recondite parts of Torah until one’s belly is filled with knowledge of what is prohibited and what is permitted, and the laws pertaining to the *mitzvote* (i.e., *Talmud* and *poskim*). Reb Itzele may be referring here to the Chassidim whose study halls Rav Chayyim said held books of *Mussar* and didn’t even have a full set of *Talmud*.,
+• not expound them in public to the masses and to the crowds who hadn’t filled their bellies with *Talmud*³²,
 • to [motivate them to] purify their behaviors with proper attitudes of awe/fear of God-*H’* so that they shouldn’t be caused to fail by the vanities of the world of falsehood.
 
 footnotes:
-³⁰ Heb.: hil-be-shahm v’hifsheetahm
-³¹ Heb.: l’vahl yahgdeel d’va-rav k’doe-reish ba-nistarote
-³² The R’MA in Yoreh Dei-ah
+³⁰ Heb.: hil-be-shahm v’hifsheetahm—Reb Itzele employs a play on words here: Hil-be-shahm means “he clothed them”, while hifsheetahm has two possible meanings. In the context of clothes it means “unclothed them”. But the word could also be understood as being derived from the root word pa-shoot (simple), with hifsheetahm meaning “he simplified them”.
+³¹ Heb.: l’vahl yahgdeel d’va-rav k’doe-reish ba-nistarote—It is prohibited to expound the secrets of the Torah in public.
+³² The R’MA in Yoreh Dei-ah 246:4, citing the RaMBa”M (in Sefer Ha-ma-da, at the end of chapter 4 of Hilkhote Y’sodei Ha-Torah) states that one should not study the recondite parts of Torah until one’s belly is filled with knowledge of what is prohibited and what is permitted, and the laws pertaining to the mitzvote (i.e., Talmud and poskim). Reb Itzele may be referring here to the Chassidim whose study halls Rav Chayyim said held books of Mussar and didn’t even have a full set of Talmud.
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 22
@@ -321,17 +321,17 @@ footnotes:
 ולפי הוראת השעה שהיה נראה לו להוציא איזה דברים מבלי הצפינם. היה קורא ע"ע לא המדרש עיקר אלא המעשה (וממילא נשמע כוונתו על סיפא דמשנה זו וכל המרבה דברים כו' (לשון רבי המלך) שממלל מלין לצד עלאה להגדילם בעיני השומעים (ועיין מדרש שמואל שם):
 
 
-But when the situation demanded it he would say things without concealing them. He’d declare to himself: “the main thing is not study, but rather the practice”³³. And it seems that he was referring to the last part of this *Mishna*: “…and one who speaks excessively…³⁴” (these being the words of my teacher, the king³⁵)—that he cites esoteric sources directly³⁶paraphrasing *Daniel* 7:25,³⁷ so as to impress those who hear them³⁸ (literally: in the eyes of those who hear)—Here Reb Itzele makes a reference to the experience of synesthesia during the giving of the Torah at Sinai, where Israel “saw the thunder and the flames” (Shemot 20:15). to take them seriously.³⁹ and the writings of the Ariza”l in the highest esteem. By doing so, he would be able to limit to a minimum what he needed to say. Refer to *Midrash Shmuel* comments on that [for more details]⁴⁰, near the end of his commentary on this section of Mishna Avot, he quotes Rav Yosef ben Nakh-mee-ahsh: “‘for the body’: for the uneducated masses who are called ‘body’.”.
+But when the situation demanded it he would say things without concealing them. He’d declare to himself: “the main thing is not study, but rather the practice”³³. And it seems that he was referring to the last part of this *Mishna*: “…and one who speaks excessively…³⁴” (these being the words of my teacher, the king³⁵)—that he cites esoteric sources directly³⁶,³⁷ so as to impress those who hear them³⁸ to take them seriously.³⁹ Refer to *Midrash Shmuel* comments on that [for more details]⁴⁰.
 
 footnotes:
 ³³ Mishna Avot 1:17
 ³⁴ This concludes with “…causes sin.”
 ³⁵ Who is Reb Itzele referring to here?
-³⁶ Heb.: sheh-m’ma-leil mee-leen l’tzahd ma-ah-la—
+³⁶ Heb.: sheh-m’ma-leil mee-leen l’tzahd ma-ah-la—paraphrasing Daniel 7:25
 ³⁷ And as concisely and as powerfully relevant as he was able
-³⁸ Heb.: b’ei-nei ha-shome-im
-³⁹ Rav Chayyim veered from his normal practice of hiding the deep meanings of what he taught only when the seriousness of how badly people were behaving demanded that he teach using the sources directly. And then he would remind himself that what is critical is how people behave and not the teachings that are used to teach them, and that in certain dire situations it is justified to publicly teach what is not normally taught in public. This was especially so when addressing the Chassidim, who held the Zohar
-⁴⁰ In Rav di Uzeda’s Midrash Shmuel
+³⁸ Heb.: b’ei-nei ha-shome-im (literally: in the eyes of those who hear)—Here Reb Itzele makes a reference to the experience of synesthesia during the giving of the Torah at Sinai, where Israel “saw the thunder and the flames” (Shemot 20:15).
+³⁹ Rav Chayyim veered from his normal practice of hiding the deep meanings of what he taught only when the seriousness of how badly people were behaving demanded that he teach using the sources directly. And then he would remind himself that what is critical is how people behave and not the teachings that are used to teach them, and that in certain dire situations it is justified to publicly teach what is not normally taught in public. This was especially so when addressing the Chassidim, who held the Zohar and the writings of the Ariza”l in the highest esteem. By doing so, he would be able to limit to a minimum what he needed to say.
+⁴⁰ In Rav di Uzeda’s Midrash Shmuel, near the end of his commentary on this section of Mishna Avot, he quotes Rav Yosef ben Nakh-mee-ahsh: “‘for the body’: for the uneducated masses who are called ‘body’.”
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 23
@@ -342,12 +342,12 @@ footnotes:
 בכל דרכיו. היה ממעט כבוד עצמו להרבות כבוד שמים. הן במילי דצבורא. בפרט בעניני הכלל. מודעת שהשליך נפשו מנגד ועסק הרבה יתר על כדי כחו. ואף כי זקן היה. היו ידיו אמונה. עד בא השמש. ואף ככלות כח רח"ל גם על משכבו בחליו. רעיוניו סליקו. ועיניו היו נשואות השמימה. לשתף שם שמים בצערא דהכלל והפרט. בגנוחי ואנחות בשברון מתנים. ואנחותיו הרבות בזה היו שוברות כל גוף השומע. (והיה רגיל להוכיח אותי על שראה שאינני משתתף בצערא דאחרינא. וכה היה דברו אלי תמיד שזה כל האדם לא לעצמו נברא. רק להועיל לאחריני ככל אשר ימצא בכחו לעשות). ודן והורה. אוהב שלום. ורודף שלום. אוהב את הבריות וקרבן לתורה*:
 
 
-In everything he did he would minimize his own honor so as to increase heaven’s honor, in public affairs and specifically in matters of general concern. It’s well known that he cast his own life aside⁴¹ and engaged himself to the extreme limits of his abilities. Even when he was old, he acted reliably to the end⁴²Paraphrasing Exodus 17:12 where Moses reliably held his hands aloft during the battle with Amalek all night long, until the sun rose the next morning.. And even when his energies were depleted (may the Merciful save us), even on his bed during his illness, he contemplated the future⁴³Paraphrasing *Daniel* 2:29, and he would be gazing heavenward to associate heaven’s Name with the suffering of the masses and the individuals, with groans and the sighs of extreme exertion, and his many sighs would distress all who heard them. (He would regularly reprove me about not being involved with the sufferings of others, and he would always tell me that man was not created to care only for himself, but rather to be helpful to others to the maximum extent of his abilities.) He would offer judgment and instruct; a lover of peace and a seeker of peace. He loved all beings and brought them closer to Torah.[*]
+In everything he did he would minimize his own honor so as to increase heaven’s honor, in public affairs and specifically in matters of general concern. It’s well known that he cast his own life aside⁴¹ and engaged himself to the extreme limits of his abilities. Even when he was old, he acted reliably to the end⁴². And even when his energies were depleted (may the Merciful save us), even on his bed during his illness, he contemplated the future⁴³, and he would be gazing heavenward to associate heaven’s Name with the suffering of the masses and the individuals, with groans and the sighs of extreme exertion, and his many sighs would distress all who heard them. (He would regularly reprove me about not being involved with the sufferings of others, and he would always tell me that man was not created to care only for himself, but rather to be helpful to others to the maximum extent of his abilities.) He would offer judgment and instruct; a lover of peace and a seeker of peace. He loved all beings and brought them closer to Torah.[*]
 
 footnotes:
 ⁴¹ Paraphrasing Shoftim 9:17
-⁴² Heb.: ha-ya ya-dahv ehmoona ahd bo ha-sheh-mehsh—
-⁴³ Aram.: ra-ai-yo-nahv sleekoo—
+⁴² Heb.: ha-ya ya-dahv ehmoona ahd bo ha-sheh-mehsh—Paraphrasing Exodus 17:12 where Moses reliably held his hands aloft during the battle with Amalek all night long, until the sun rose the next morning.
+⁴³ Aram.: ra-ai-yo-nahv sleekoo—Paraphrasing Daniel 2:29
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 24
@@ -358,11 +358,11 @@ footnotes:
 הגהה: וכגוונא שהורגלנו להציע תפלת שהע"ה (מ"א ח' כ"ז) כי האמנם ישב אלקים על הארץ ד"מ שכמו שקרוב להאמין שאיש חסד עם כי הוא עתיר נכסין וגדול כבודו לאדירי עם בחכמה וגבורה ועושר יבחר לו מקום לישב בשפל ולהיות את נדכאים ארץ מליחה לא מקום זרע ומים אין לשתות למען יוכל גמול כל מיני חסדים טובים כחפץ לבו רק להיטיב בכל מילי דמיטב ככל החזיון הזה אמר שהע"ה שם יאמן נא דבריך כו' כי האמנם (ל' אמונת אומן) ישב אלקים על הארץ שתמצא ידך לגמול כל חסדים טובים אשר יחטא איש לרעהו תעשה חסד בגבורה להציל עשוק מיד עושקו איש אשר יסיג גבול רעהו תשיבהו על אדמתו כי יצמאו למים ונתת להם מטר רעב כי יהיה ונתת לחם לקצירי ומריעי תעלה ארוכה לכל נגוע לבב תחבוש לעצבותו ומלאה הארץ דרכי טובך להטיב בכל מיני הטבה:
 
 
-**Annotation:***In that same vein we had the habit of expressing King Shlomo’s prayer (*M’lakhim Alef *8:27): “If only God-*Elohi”m *would truly dwell on Earth”*⁴⁴*—that You should deign to bestow all possible compassion. If a person should sin against another, [may You] act compassionately within the framework of compassionate justice to save the oppressed from the hand of his oppressor; to return a man’s property from the one who took it; if they are thirsty for water, provide them with rain; if there be starvation, provide food; to the ill and sickly*⁴⁵ (see *Rosh Ha-shanna* 16a and *N’darim* 49b) *provide healing; to anyone who is heartsick, attend to their melancholy. And the land will be filled with Your good ways in order to bestow goodness in all possible ways.*
+**Annotation:***In that same vein we had the habit of expressing King Shlomo’s prayer (*M’lakhim Alef *8:27): “If only God-*Elohi”m *would truly dwell on Earth”*⁴⁴*—that You should deign to bestow all possible compassion. If a person should sin against another, [may You] act compassionately within the framework of compassionate justice to save the oppressed from the hand of his oppressor; to return a man’s property from the one who took it; if they are thirsty for water, provide them with rain; if there be starvation, provide food; to the ill and sickly*⁴⁵ *provide healing; to anyone who is heartsick, attend to their melancholy. And the land will be filled with Your good ways in order to bestow goodness in all possible ways.*
 
 footnotes:
 ⁴⁴ This sentence is an actual quote of the start of Shlomo Ha-mellekh’s prayer to God when the construction of the Temple was completed. The rest of the annotation is a paraphrased condensation of the remainder of the prayer.
-⁴⁵ Aram.: l’k’tzeeree u-m’eeree
+⁴⁵ Aram.: l’k’tzeeree u-m’eeree (see Rosh Ha-shanna 16a and N’darim 49b)
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 25
@@ -373,10 +373,10 @@ footnotes:
 וזה היה דרך למודו בקדש מעודו. הן בתורה. והן בדרכי ה' הישרים שהיה מורה. הניח כבוד עצמו. ובחר לו ללמד באשר ייטב להם לאחריני. אשר כקטן כגדול ישמעון. בכל רובי תורותיו אשר זכה וזכה את הרבים. לא הניח ידו מלהגיד לבני עירו אחר תפלת השחר פרשה מסדרא דשבוע יום יום. וכל הנכנסין לביהמ"ד יצאו מלא דבר כאשר כ"א קלט לפי דרכו. אוהבי הפשט קלטו עומק פשוטו במקרא. ודורשי הרשומים. דרוש דרשו ממה שלקחה אזנם. מה שנזרקה מפיו מדי דברו בקצרה. וכל השומעים שמחו במתק שפתיו אשר ברור מללו כקורא הפרשה לפני תשב"ר. וכ"כ היתה מצוה זו חביבה בעיניו שהניח כל דבריו בקדש והוה רהיט לבי מדרשא בעוד שכל הצבור מתפללין וקטן וגדול שם הוא וחדותא שלימתא הוה חדי מינה. באמרו בלאגמורי דבר הצריך תלמוד. לאו כולי עלמא גמירי. וזאת התורה כל אפיין שוין באבנתא. ומטיב לכולם. ועלץ לבו בזה. ילמדו ענוים דרכו:
 
 
-This was the way he taught holiness from when he was very young. Whether it was related to Torah or any of the other pathways of God that he would teach, he would set aside his own honor and decide to teach whatever would benefit others, children or adults, drawing from the reservoir of Torah that he merited, and by which he enabled the public to gain merit. He never ceased teaching those who lived in his town, after morning prayers, daily, something about the weekly Torah reading. All who entered the study hall exited full of his words, each one retaining according his ability. Those who loved learning the plain meaning of the text absorbed his deep understanding of the plain meaning of Scripture. And those who expounded commentaries were able to expound based on what they heard him say in his concise statements. All who heard him rejoiced in the sweetness of his words which were so clear it was as if he were reciting the section before very young children learning from their teacher. Fulfilling this *mitzva* was so dear to him that he would finish his prayers and would rush off to the study hall while the rest of the congregation were still praying, young and old. And he expressed perfect joy when he taught something that required teaching, something that few had learned. And this Torah, all of it was equal in value, and beneficial to all. And his heart/mind would rejoice in it. Let the humble learn from his ways⁴⁶ 25:9.
+This was the way he taught holiness from when he was very young. Whether it was related to Torah or any of the other pathways of God that he would teach, he would set aside his own honor and decide to teach whatever would benefit others, children or adults, drawing from the reservoir of Torah that he merited, and by which he enabled the public to gain merit. He never ceased teaching those who lived in his town, after morning prayers, daily, something about the weekly Torah reading. All who entered the study hall exited full of his words, each one retaining according his ability. Those who loved learning the plain meaning of the text absorbed his deep understanding of the plain meaning of Scripture. And those who expounded commentaries were able to expound based on what they heard him say in his concise statements. All who heard him rejoiced in the sweetness of his words which were so clear it was as if he were reciting the section before very young children learning from their teacher. Fulfilling this *mitzva* was so dear to him that he would finish his prayers and would rush off to the study hall while the rest of the congregation were still praying, young and old. And he expressed perfect joy when he taught something that required teaching, something that few had learned. And this Torah, all of it was equal in value, and beneficial to all. And his heart/mind would rejoice in it. Let the humble learn from his ways⁴⁶.
 
 footnotes:
-⁴⁶ Paraphrasing T’hillim
+⁴⁶ Paraphrasing T’hillim 25:9
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 26
@@ -387,14 +387,14 @@ footnotes:
 ומודעת שלבו ראה הרבה חכמה. והגדיל תורה. והוסיף עבודה. וממעשיו המרובים. אף חכמתו נתקיימה לו בכל מדע. לחדש חדושי תורה בגפ"ת המתוקים מדבש (והנם בכתובים פסקי פסקי מה שכתבו תלמידיו. כי לא הוה ניחא ליה לכתוב על ספר בעצמו כל דבר שאינו הלכה למעשה) והרבה להשיב מנעוריו ועד שיבה לכל גדולי רבני מדינתינו וגאוני זמנינו. וכולם נקבעו הלכה למעשה. (ועם כי בעו"ה המון גנזי שו"ת שגנזם. נשרפו בעו"ה באש ששולח ממרום יום ד' י"ד אייר בשנת תקע"ה. ונשרפה ר"ל כחצי העיר וגם הוא היה מהם שהיו בתיו לאכול אש. ורק על בית אולפנא דידי'. רחמי ה' מתלקחת בתוך האש שאכלה סביביו וקצותיו והוא נשאר כאוד מוצל מאש. וגם הספרים נצולו. ברוך שעשה נס במקום הזה. אמנם הרבה מהם נשארו ביד התלמידים שהעתיקו להם. והרבה מבדרן בעלמא. ה' יהא עוזר לאספם ולחברם יחד).
 
 
-And it’s understood that his heart/mind witnessed much wisdom⁴⁷, and he enlarged the Torah⁴⁸ and contributed effort. As a result of his many actions, his wisdom was expressed⁴⁹, paraphrasing Avot 3:11: “Anyone whose fear of sin has priority over his wisdom, his wisdom will endure.” in every field of knowledge, to create novel understandings of Torah in *G’mara*, RaSh”Y’s commentary and *Tosafote* that are sweeter than honey (and this is despite that in the fragments that his students recorded they wrote that he wasn’t comfortable authoring a book that wasn’t related to applied *Halakha*). And he responded generously, from his youth until his old age, to all of the great rabbis of our nation and the geniuses of our time, and they were all accepted as applied *Halakha*. (And it’s due to our sins that most of the responsa that he stored away were destroyed by fire— due to our sins—in the fire that was sent from heaven on Wednesday, the 14th of Iyar in the year 5575, and nearly half the city was burned—may the Merciful save us—and his home was among those that the fire claimed. And only his teaching hall⁵⁰—God’s mercies flamed within the fire that consumed around it and at its edges—and it remained, like a brand saved from the fire⁵¹ 3:2. And the books also survived—blessed be He who performed a miracle in this place. However, many of them remained with the students who were copying them for themselves, and many are scattered around the world⁵². May God assist those who collect and compile them.)
+And it’s understood that his heart/mind witnessed much wisdom⁴⁷, and he enlarged the Torah⁴⁸ and contributed effort. As a result of his many actions, his wisdom was expressed⁴⁹ in every field of knowledge, to create novel understandings of Torah in *G’mara*, RaSh”Y’s commentary and *Tosafote* that are sweeter than honey (and this is despite that in the fragments that his students recorded they wrote that he wasn’t comfortable authoring a book that wasn’t related to applied *Halakha*). And he responded generously, from his youth until his old age, to all of the great rabbis of our nation and the geniuses of our time, and they were all accepted as applied *Halakha*. (And it’s due to our sins that most of the responsa that he stored away were destroyed by fire— due to our sins—in the fire that was sent from heaven on Wednesday, the 14th of Iyar in the year 5575, and nearly half the city was burned—may the Merciful save us—and his home was among those that the fire claimed. And only his teaching hall⁵⁰—God’s mercies flamed within the fire that consumed around it and at its edges—and it remained, like a brand saved from the fire⁵¹. And the books also survived—blessed be He who performed a miracle in this place. However, many of them remained with the students who were copying them for themselves, and many are scattered around the world⁵². May God assist those who collect and compile them.)
 
 footnotes:
 ⁴⁷ Paraphrasing Kohelet 1:16
 ⁴⁸ Paraphrasing Yeshayahu 42:21
-⁴⁹ Heb.: chokh-ma-toe nit-ka-yeh-met
+⁴⁹ Heb.: chokh-ma-toe nit-ka-yeh-met, paraphrasing Avot 3:11: “Anyone whose fear of sin has priority over his wisdom, his wisdom will endure.”
 ⁵⁰ The Volozhin Yeshiva
-⁵¹ Paraphrasing Z’kharya
+⁵¹ Paraphrasing Z’kharya 3:2
 ⁵² Presumably with Rav Chayyim’s respondents.
 
 
@@ -417,16 +417,16 @@ And though my father (OBM) intended to gather them, he never, however, directed 
 וניתי ספר ונחזי ענותנותי'. שהניח דעתו מחבורים גדולים. והמעיט עצמו למיהב דעתי' על הקונטרסים הללו המעטים ונמוכים לפי ערכו הגבוה. כי מודעת שדבר ה' היתה אל אליהו חסידא נ"ע. ונגלו לו תעלומות חכמה. כאשר כבר יצא אור דבריו בדפוס. ועוד עשר ידות לו בנסתרות בכתובים כמו שהאריך מר אבא הגאון נ"ע בהקדמתו לספרא דצניעותא. (ושמעתי ממר אבא הגאון ז"ל. שכל כתבי הקדש בנסתרות ממרן אלי' ז"ל. נכתבו קודם שהגיע לארבעים כי מאז בינה יתירה התוספת ליה שלא היה הזמן מספיק להכתב כל מה שנגלה לו). ומר אבא ז"ל קלט סלת מכל בית נכאות רבו ז"ל. להבין מדעתו ראשי פרקים פנימיות דרך עץ החיים להאר"י ז"ל. והיו חקוקים על לוח לבו. ומענותנותיה שייף ועייל מעט מזעיר בקונטרסים הללו. ופתח כמחט סדקית למי שלבו פתוח לפתוח פתח כפתחו של אולם. וברוחב בינתו חקק וחצב הדברים שקלן והמירן וצרפם לדרך התורה ועבודה ויראת ה'. להורות הדרך ילכו. והמעשה אשר יעשון. וכאשר מעודו נפשו אותה לזכות את הרבים בדבר השוה לכל נפש. כן היתה מגמת נפשו קשורה בזה בחד קטירא בעלותה למרום:
 
 
-Bring a book and observe his modesty, for he set aside his own opinions in favor of the great texts, and played himself down so as to set down his understanding in these few concise essays, lowly in comparison to his very high worth. It’s well known that God’s word came to Eliyahu the pious⁵³ (may his soul-*Neshama* rest in Eden), and the concealed aspects of wisdom were revealed to him—his illuminating words have already been published. And he had command of ten times⁵⁴ more of the recondite texts, as my father the genius (OBM—may his soul-*Neshama* rest in Eden) described at length in his introduction to the *Sifra D’tznee-oota*. (And my father, the genius (OBM) told me that all of our teacher Eliyahu’s writings on the recondite aspects of Torah were written before he reached the age of forty, for then he received an additional measure of *Beena* ⁵⁵ and no longer had the time to record all that was revealed to him.) And my father (OBM) collected the finely refined flour from all of his teacher’s (OBM) treasure houses⁵⁶ (perfumery) while perhaps implying *beit n’khote* (treasure house), so as to understand, based on his own efforts, the hints to the hidden meanings of the Ari’s (OBM) *Derekh Etz Chayyim*⁵⁷., and they were engraved on the most immediately accessible parts of his heart/mind. In his humility, he spread and inserted the tiniest amount into these essays. And he created an opening the size of the eye of a needle, which for one whose heart is open, is an entrance to a great hall. With the breadth of his understanding he engraved and quarried⁵⁸Reb Itzele here uses descriptors from the meditative text *Sefer Y’tzeera* these words. He weighed them, converted them and refined them towards the way of Torah and service and fear/awe of God, so as to teach the path on which they should walk and what they should do. All along his soul-*Neffesh* desired to provide merit for the masses by creating something suitable for all people. Truthfully, his soul-*Neffesh*’s mission was still single-minded when it ascended to the heavens.⁵⁹ for two purposes: to help the masses learn how to behave, and also to provide an acceptable entrance to the recondite aspects of Torah for those whose hearts are open to that potential.
+Bring a book and observe his modesty, for he set aside his own opinions in favor of the great texts, and played himself down so as to set down his understanding in these few concise essays, lowly in comparison to his very high worth. It’s well known that God’s word came to Eliyahu the pious⁵³ (may his soul-*Neshama* rest in Eden), and the concealed aspects of wisdom were revealed to him—his illuminating words have already been published. And he had command of ten times⁵⁴ more of the recondite texts, as my father the genius (OBM—may his soul-*Neshama* rest in Eden) described at length in his introduction to the *Sifra D’tznee-oota*. (And my father, the genius (OBM) told me that all of our teacher Eliyahu’s writings on the recondite aspects of Torah were written before he reached the age of forty, for then he received an additional measure of *Beena* ⁵⁵ and no longer had the time to record all that was revealed to him.) And my father (OBM) collected the finely refined flour from all of his teacher’s (OBM) treasure houses⁵⁶, so as to understand, based on his own efforts, the hints to the hidden meanings of the Ari’s (OBM) *Derekh Etz Chayyim*⁵⁷, and they were engraved on the most immediately accessible parts of his heart/mind. In his humility, he spread and inserted the tiniest amount into these essays. And he created an opening the size of the eye of a needle, which for one whose heart is open, is an entrance to a great hall. With the breadth of his understanding he engraved and quarried⁵⁸ these words. He weighed them, converted them and refined them towards the way of Torah and service and fear/awe of God, so as to teach the path on which they should walk and what they should do. All along his soul-*Neffesh* desired to provide merit for the masses by creating something suitable for all people. Truthfully, his soul-*Neffesh*’s mission was still single-minded when it ascended to the heavens.⁵⁹
 
 footnotes:
 ⁵³ The Vilna Gaon
 ⁵⁴ Paraphrasing Shmuel Bet 19:44
 ⁵⁵ Ref.: Ahvote 5:25
-⁵⁶ Reb Itzele seems to make a play on words here, using the phrase beit n’kha-ote
-⁵⁷ This is the book that is now known as the Etz Chayyim
-⁵⁸ Heb.: cha-kahk v’cha-tzahv—
-⁵⁹ In this paragraph Reb Itzele seems to say that Rav Chayyim wrote the Neffesh Ha-chayyim
+⁵⁶ Reb Itzele seems to make a play on words here, using the phrase beit n’kha-ote (perfumery) while perhaps implying beit n’khote (treasure house)
+⁵⁷ This is the book that is now known as the Etz Chayyim.
+⁵⁸ Heb.: cha-kahk v’cha-tzahv—Reb Itzele here uses descriptors from the meditative text Sefer Y’tzeera
+⁵⁹ In this paragraph Reb Itzele seems to say that Rav Chayyim wrote the Neffesh Ha-chayyim for two purposes: to help the masses learn how to behave, and also to provide an acceptable entrance to the recondite aspects of Torah for those whose hearts are open to that potential.
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 29
@@ -448,12 +448,12 @@ And one who didn’t observe his strength and humility on the day when he was ta
 וטרם לקח אותו אלהים. אותיום אזעיר גרמיה וקמיט פניו בנמיכת קול ורוח ממללא מנשמת חיים. וכה היו דבריו ז"ל. אף ברי יטריח להדפיס הקונטרסים חיש מהר. ואתה בני ידעת. שאף שללמוד לא זכיתי. זכוני מן השמים ללמד לאחריני. ולעשות קיום לת"ת כן אם שלא זכיתי ליראה את ה'*. אולי אזכה מן השמים. שיתקבלו דברי בקונטרסים הללו. להשריש יראת ה' ותורה ועבודה זכה בלב ישרי לב המבקשים דרכי ה'. אלה הדברים אשר דבר לי:
 
 
-Before God-*Elohi”m* took him, on that same day he pulled himself together⁶⁰This phrase is difficult to translate. Reb Itzele seems to have used an initial *alef* preceding an Aramic word as a reflexive indicator—doing something to oneself. *Z’eer* could be translated as compact, draw together, or young. So the first word of the phrase could mean “caused himself to be compacted”, or “rejuvenated”. *Gahrmei* could be translated as “his bones” or “himself”. So I’ve translated it as “pulled himself together”. It might also have been translated as “revived himself”. I’ve guessed as to its meaning. and set his face with a quiet voice, a speaking soul-*Ruakh*⁶¹ in Bereshit 2:7, arising from a living soul-*Neshama*. And this is what he (OBM) said: “*Ahf B’ree*⁶²—The name of the angel responsible for rain. Rav Chayyim refers to his son by this most affectionate name. will make an effort to publish the essays quickly. And you, my son, know that although I did not merit to learn⁶³, heaven rewarded me to teach others, and to cause involvement with Torah to persist. Truly, even if I didn’t merit holding God in fear/awe[*] perhaps heaven will consider me meritorious enough to accept my words in these essays, so that they cause fear/awe of God and unsullied service to take root in the hearts/minds of those upright hearts/minds who seek God’s ways⁶⁴.” These are the words that he spoke to me.
+Before God-*Elohi”m* took him, on that same day he pulled himself together⁶⁰ and set his face with a quiet voice, a speaking soul-*Ruakh*⁶¹, arising from a living soul-*Neshama*. And this is what he (OBM) said: “*Ahf B’ree*⁶² will make an effort to publish the essays quickly. And you, my son, know that although I did not merit to learn⁶³, heaven rewarded me to teach others, and to cause involvement with Torah to persist. Truly, even if I didn’t merit holding God in fear/awe[*] perhaps heaven will consider me meritorious enough to accept my words in these essays, so that they cause fear/awe of God and unsullied service to take root in the hearts/minds of those upright hearts/minds who seek God’s ways⁶⁴.” These are the words that he spoke to me.
 
 footnotes:
-⁶⁰ Heb.: ahz-eer gahrmei—
-⁶¹ Paraphrasing Onkeloos’s translation of neffesh chaya
-⁶² Heb.: ahf bree
+⁶⁰ Heb.: ahz-eer gahrmei—This phrase is difficult to translate. Reb Itzele seems to have used an initial alef preceding an Aramic word as a reflexive indicator—doing something to oneself. Z’eer could be translated as compact, draw together, or young. So the first word of the phrase could mean “caused himself to be compacted”, or “rejuvenated”. Gahrmei could be translated as “his bones” or “himself”. So I’ve translated it as “pulled himself together”. It might also have been translated as “revived himself”. I’ve guessed as to its meaning.
+⁶¹ Paraphrasing Onkeloos’s translation of neffesh chaya in Bereshit 2:7
+⁶² Heb.: ahf bree—The name of the angel responsible for rain. Rav Chayyim refers to his son by this most affectionate name.
 ⁶³ Rav Chayyim, though a truly great scholar, considered his level of knowledge to be small.
 ⁶⁴ Paraphrasing Divrei Ha-yamim 1 16:10
 
@@ -466,11 +466,11 @@ footnotes:
 הגהה: ומי שידע שמענותנותו היה נחשב בעיניו עוד ליהיר לא נפלאת היא מה שנדמה לו שלא הבין יראת ה'. כענין מאמר חז"ל (ברכות ל"ג ב') אטו יראה מלתא זוטרתי היא וכו' אין לגבי משה מלתא זוטרתי היא. משל לאדם שמבקשים ממנו כלי גדול ויש לו דומה עליו ככלי קטן. קטן ואין לו דומה עליו ככלי גדול. והענין שכל מי שהוא עניו יותר אינו מרגיש ענותנותו ואדרבה נחשב בעיניו למתיהר ואת חביריו מחשיב לענוים. ומשרע"ה העניו מאוד מכל האדם. ודאי הי' מחזיק עצמו למתיהר ואת כל ישראל החזיק לענוים נגדו וזהו לגבי משה שהי' עניו ביותר והחזיק את ישראל לענוים אמר שאצלם יראה מלתא זוטרתי כי היא עקב ענוה כמאמרם ז"ל מה שעשתה חכמה וכו' עשתה ענוה עקב לסוליתה ורק לגבי דידי' נחשב לו יראה לדבר גדול מחמת שנחשב בעיניו ליהיר עוד ואולי לזאת מביא הגמ' משל השני מכלי קטן ואין לו למען דרוש תיבת מעמך שבקרא:
 
 
-**Annotation:***And anyone who knew that because of his humility he still considered himself to be conceited, won’t be surprised that he perceived himself as not understanding fear/awe of God-*H’*. This is per our sages (OBM) statement (Berakhot 33b): “Is fear/awe*⁶⁵ an insignificant matter?” *an insignificant small matter? … Yes! For Moshe Rabbeinu it was an insignificant matter. This is analogous to the case of someone from whom a large utensil is demanded, and he has it available. For him the large utensil is considered to be just like a small one. But if a small utensil is demanded from someone who doesn’t have one, even that small utensil is considered to be like a large one.” And the situation is that someone who is greatly humble doesn’t perceive his humility. On the contrary, he considers himself conceited, and he considers his peers to be humble. And Moshe Rabbeinu, who was more humble than any other person, it’s certain that he considered himself to be conceited while considering all the rest of Israel, in comparison, to be humble. And this [verse]*⁶⁶ 10:12 *is in the context of Moshe who was exceedingly humble and considered Israel to be humble. He stated that for them fear/awe was an insignificant matter, for it is the effect of humility, as they (OBM) stated “what wisdom accomplished… humility accomplished; it’s the result of a precursor”. It was only in reference to himself that he perceived fear/awe as a significant matter, because he perceived himself as conceited still. And maybe it’s for that reason that the* G’mara *brings the second metaphor about one who lacks even a small utensil, so as to expound the word in the text “from you”*⁶⁷*.*
+**Annotation:***And anyone who knew that because of his humility he still considered himself to be conceited, won’t be surprised that he perceived himself as not understanding fear/awe of God-*H’*. This is per our sages (OBM) statement (Berakhot 33b): “Is fear/awe*⁶⁵ *an insignificant small matter? … Yes! For Moshe Rabbeinu it was an insignificant matter. This is analogous to the case of someone from whom a large utensil is demanded, and he has it available. For him the large utensil is considered to be just like a small one. But if a small utensil is demanded from someone who doesn’t have one, even that small utensil is considered to be like a large one.” And the situation is that someone who is greatly humble doesn’t perceive his humility. On the contrary, he considers himself conceited, and he considers his peers to be humble. And Moshe Rabbeinu, who was more humble than any other person, it’s certain that he considered himself to be conceited while considering all the rest of Israel, in comparison, to be humble. And this [verse]*⁶⁶ *is in the context of Moshe who was exceedingly humble and considered Israel to be humble. He stated that for them fear/awe was an insignificant matter, for it is the effect of humility, as they (OBM) stated “what wisdom accomplished… humility accomplished; it’s the result of a precursor”. It was only in reference to himself that he perceived fear/awe as a significant matter, because he perceived himself as conceited still. And maybe it’s for that reason that the* G’mara *brings the second metaphor about one who lacks even a small utensil, so as to expound the word in the text “from you”*⁶⁷*.*
 
 footnotes:
-⁶⁵ Our editions of Berakhot have “Is fear/awe of heaven
-⁶⁶ The perspective of the cited verse in D’varim
+⁶⁵ Our editions of Berakhot have “Is fear/awe of heaven an insignificant matter?”
+⁶⁶ The perspective of the cited verse in D’varim 10:12
 ⁶⁷ Heb.: mei-eemkha
 
 
@@ -482,10 +482,10 @@ footnotes:
 ואחרי הדברים האלה. הלא דמוע תדמע עין כל הירא את דבר ה'. כאשר יכניס בלבו דברים הללו היוצאים מן הלב בעקב ענוה ויראת ה' לחיים. ואם האדם הגדול בתורה. ועמלו היה בתורה. כל ימיו עשה נ"ר ליוצרו. נדמה לו שאין בו יראת ה'. אנן מה נעני אבתריה:
 
 
-After hearing these words, wouldn’t anyone who is in fear/awe of God cry tears, when these words that came from the heart/mind pierce the heart/ mind, as the final product of humility and awe/fear of God for life⁶⁸—This is what Reb Itzele entitled this collection of essays. It might be translated variously as “Chayyim’s fear/awe of God” (where “Chayyim” refers to his father), “Fear/awe of God to Enable Life” or “Fear/awe of God for the Living”.? And if the person is great in Torah, and his effort was in Torah, and all his life he gave pleasure to his Former, it will seem to him as if he has no awe/fear of God. And if he said that, what could we say⁶⁹ about ourselves?
+After hearing these words, wouldn’t anyone who is in fear/awe of God cry tears, when these words that came from the heart/mind pierce the heart/ mind, as the final product of humility and awe/fear of God for life⁶⁸? And if the person is great in Torah, and his effort was in Torah, and all his life he gave pleasure to his Former, it will seem to him as if he has no awe/fear of God. And if he said that, what could we say⁶⁹ about ourselves?
 
 footnotes:
-⁶⁸ Heb.: v’yir-aht hashem l’chayyim
+⁶⁸ Heb.: v’yir-aht hashem l’chayyim—This is what Reb Itzele entitled this collection of essays. It might be translated variously as “Chayyim’s fear/awe of God” (where “Chayyim” refers to his father), “Fear/awe of God to Enable Life” or “Fear/awe of God for the Living”.
 ⁶⁹ Paraphrasing Berakhot 31a
 
 
@@ -508,13 +508,13 @@ And I am at fault that I haven’t rushed to fulfill my father’s words, to qui
 (ונענשתי ע"ז כפליים בפרי בטני על חטאת נפשי. א' שלשנה האחרת י"ד סיון תקפ"ב יום פטירת מר אבא ז"ל. נולד לי בן זכר והכנסתיו לברית. ונקרא על שם נפש החיים. ואיננו כי לקח אותו אלהים ביום שלישי למילה. ושנה זו ה' כסליו יום ש"ק היה פרשה ויצא יצא ממני הדר כבן שמונה יפה תואר נחמד ואהוב. וכבר היה יודע לישא וליתן בגמרא כמר שמחה נפתלי הערץ. צדיק הוא ה' כי פיהו מריתי. והוא רחום יכפר עון. ולא יוסיף לדאבה עוד).
 
 
-(And I have been punished two-fold via my children for this mortal sin. First, the following year, on the fourteenth of Sivan 5582, the day that my father (OBM) passed away, a son was born to me, and I entered him into the covenant via circumcision. He was named after the *Neffesh Ha-chayyim*. And he is no longer with us for God-*Elohi”m* took him on the third day after his circumcision. And this year, on the fifth of Kislev, on the holy Shabbat, *parsha va-yeitzei*, my splendor left me⁷⁰, an eight-year old son, handsome, lovely and beloved. He already knew how to give and take about *G’mara* like an adult: Simkha Naftali Hertz⁷¹. “God is righteous, for his words I have disobeyed.”⁷² “And nevertheless, He is merciful and is forgiving of iniquity.”⁷³ 78:38 “And they will not continue to agonize any longer.”⁷⁴)
+(And I have been punished two-fold via my children for this mortal sin. First, the following year, on the fourteenth of Sivan 5582, the day that my father (OBM) passed away, a son was born to me, and I entered him into the covenant via circumcision. He was named after the *Neffesh Ha-chayyim*. And he is no longer with us for God-*Elohi”m* took him on the third day after his circumcision. And this year, on the fifth of Kislev, on the holy Shabbat, *parsha va-yeitzei*, my splendor left me⁷⁰, an eight-year old son, handsome, lovely and beloved. He already knew how to give and take about *G’mara* like an adult: Simkha Naftali Hertz⁷¹. “God is righteous, for his words I have disobeyed.”⁷² “And nevertheless, He is merciful and is forgiving of iniquity.”⁷³ “And they will not continue to agonize any longer.”⁷⁴)
 
 footnotes:
 ⁷⁰ Paraphrasing Eikhah 1:6
 ⁷¹ His name
 ⁷² Eikhah 1:18
-⁷³ T’hillim
+⁷³ T’hillim 78:38
 ⁷⁴ Yirmiyahu 31:11
 
 
@@ -555,11 +555,11 @@ footnotes:
 וגם לקבץ כל השו"ת ולסדרם. לקרותם בשם נשמת חיים. כי בדבריו נותן נשמה ותבונה למבינים כענין ונשמת מי יצא ממך (איוב כ״ו:ד׳). (וקונטרסים הללו קראתים נפש החיים כחתימתו של מר אבא ז"ל בתשובותיו וכל מכתביו) ברם לית אתר פנוי לזה מרובי הטרדות והעבודה המוטלת עלי. ה' ירחיב. ובגין דא לדא אשתהי עד האידנא. ואם שגיתי ה' יכפר. (וגם הוו לי דעת קדושי' תרי הגאונים הגדולים אשר בק"ק ווילנא יע"א. שהסכמתם שלא לאחר המוקדם בדעת כבוד מר אבא הגאון נ"ע. עדי יוקבצו השו"ת דאתבדרן בעלמא):
 
 
-And I also intended to assemble his responsa and to organize them, and to entitle them soul-*Nishmaht Chayyim*, for with his words he would provide soul-*Neshama* and deep understanding⁷⁸ to those capable of understanding, as per the verse (*Ee-yove* 26:4): “Whose breath issued from you?” (And I entitled these essays *Neffesh Ha-chayyim*, as my father (OBM) signed his responsa and all his letters.) But there was no space left unoccupied⁷⁹ 70 due to the many responsibilities and tasks that were incumbent upon me (may God expand them). And for those reasons I was delayed until now. And if I erred, may God atone. (And two great geniuses who are in the holy congregation of Volozhin—may God-*Elohi”m* shield them—offered me their opinions that they agreed with me that I shouldn’t delay what my respected father—the genius (may he rest in Eden)—wanted done first until after assembling the responsa that were scattered around the world.)
+And I also intended to assemble his responsa and to organize them, and to entitle them soul-*Nishmaht Chayyim*, for with his words he would provide soul-*Neshama* and deep understanding⁷⁸ to those capable of understanding, as per the verse (*Ee-yove* 26:4): “Whose breath issued from you?” (And I entitled these essays *Neffesh Ha-chayyim*, as my father (OBM) signed his responsa and all his letters.) But there was no space left unoccupied⁷⁹ due to the many responsibilities and tasks that were incumbent upon me (may God expand them). And for those reasons I was delayed until now. And if I erred, may God atone. (And two great geniuses who are in the holy congregation of Volozhin—may God-*Elohi”m* shield them—offered me their opinions that they agreed with me that I shouldn’t delay what my respected father—the genius (may he rest in Eden)—wanted done first until after assembling the responsa that were scattered around the world.)
 
 footnotes:
 ⁷⁸ Heb.: t’voona
-⁷⁹ Paraphrasing Tikkoonei Zohar
+⁷⁹ Paraphrasing Tikkoonei Zohar 70
 
 
 ###### Nefesh HaChayim, An Introduction by the Author's Son 38
@@ -570,11 +570,11 @@ footnotes:
 ועתה אחרי שמן השמים עוררוני לעשות רצון צדיק כבוד מר אבא הגאון נ"ע יהא רעוא להפיק רצון יראי ה' המתאווים לתורת חיים. ויהי נועם ה' לכונן מעשי ידינו להוציא לאור מה שהנם עוד בכתובי'. ומשמיא יאמצו כח ב"ד הרב המופלג מבקש מטמוני יראת ה' כש"ת מוה' אברהם שמחה שי' שטרח ויגע בפעולת צדיק לחיים בעסק הדפסת הקונטרסים האלו. והטיבה ה' לטובים שהטיבו מטובם לסייע. והמתעסקים בגופם כולם ישאו ברכה מה'. וזכותי' דכבוד מר אבא הגאון זללה"ה יהוי בסעדא דכל החפצים לעשות רצונו הטוב. להביא עליהם ברכת טוב ומטיב:
 
 
-And now, after heaven aroused me to do the will of my righteous and respected father (the genius—may he rest in Eden), may it be Your will to attract the desire of those who fear/awe God, who yearn for the Torah of life⁸⁰. May God find it pleasant to confirm our handiwork⁸¹ 90:17 so as to bring to light what was until now only in manuscripts. May heaven strengthen the powers (with heaven’s assistance) of the very fine rabbi, the one who seeks the concealed aspects of fear/awe of God, the crown of Torah, our teacher Avraham Simkha (may he live on), who toiled and labored in righteousness for life⁸² involved in the publication of these essays. And may God treat in a goodly way those who, out of their goodness, contributed to help. And may those who physically assisted receive blessing from God. And may the merit of my respected father, the genius (may his memory be a blessing in the life of the world-to-come) assist all those who carry out his goodly will, so as to bring them a blessing of good and still more good.
+And now, after heaven aroused me to do the will of my righteous and respected father (the genius—may he rest in Eden), may it be Your will to attract the desire of those who fear/awe God, who yearn for the Torah of life⁸⁰. May God find it pleasant to confirm our handiwork⁸¹ so as to bring to light what was until now only in manuscripts. May heaven strengthen the powers (with heaven’s assistance) of the very fine rabbi, the one who seeks the concealed aspects of fear/awe of God, the crown of Torah, our teacher Avraham Simkha (may he live on), who toiled and labored in righteousness for life⁸² involved in the publication of these essays. And may God treat in a goodly way those who, out of their goodness, contributed to help. And may those who physically assisted receive blessing from God. And may the merit of my respected father, the genius (may his memory be a blessing in the life of the world-to-come) assist all those who carry out his goodly will, so as to bring them a blessing of good and still more good.
 
 footnotes:
 ⁸⁰ Alternately: who yearn for Chayyim’s Torah
-⁸¹ Paraphrasing T’hillim
+⁸¹ Paraphrasing T’hillim 90:17
 ⁸² Alternately: in righteousness for Chayyim
 
 
@@ -617,11 +617,11 @@ Yitzkhak, the son of the genius, the author, our teacher, the Rav Chayyim (may h
 כתיב ויברא אלקים את האדם בצלמו בצלם אלקים ברא אותו וכן כתיב כי בצלם אלקים עשה את האדם.
 
 
-It is written (Bereshit 1:27): “God-*Elohi”m*⁸⁴ [thus] created man with His *tzellem*⁸⁵, often translated as “in His image”. For the moment we leave it untranslated, as Rav Chayyim immediately addresses its meaning.; with the *tzellem* of God-*Elohi”m*, He created him.”⁸⁶ And it is also written (Bereshit 9:6): “... for with the *tzellem* of God-*Elohi”m* He made man.”
+It is written (Bereshit 1:27): “God-*Elohi”m*⁸⁴ [thus] created man with His *tzellem*⁸⁵; with the *tzellem* of God-*Elohi”m*, He created him.”⁸⁶ And it is also written (Bereshit 9:6): “... for with the *tzellem* of God-*Elohi”m* He made man.”
 
 footnotes:
 ⁸⁴ While the English translation of all these names is usually rendered simply as “God,” in Hebrew God has many names, each of which denotes a specific Godly attribute or way of manifesting in the world. We will therefore include the Hebrew form of the Name, for later in the text the author will address the meanings of a few specific Names.
-⁸⁵ Heb.: b’tzalmo
+⁸⁵ Heb.: b’tzalmo, often translated as “in His image”. For the moment we leave it untranslated, as Rav Chayyim immediately addresses its meaning.
 ⁸⁶ Translations of text from the Tanakh are rendered by the translator with assistance from a range of popular English language translations including Rabbi Aryeh Kaplan’s “The Living Torah” (Maznaim, New York/Jerusalem, 1981), “The Stone Edition” (Mesorah Publications, Brooklyn 1998), the Jewish Publication Society (Philadelphia, 2003), and the Soncino Books of the Bible (Rev. Dr. A. Cohen, editor—The Soncino Press, London, 1949)
 
 
@@ -644,11 +644,11 @@ This is a reference to the deep inner meaning of *tzellem*, it being one of the 
 והוא כי מלת צלם ודמות כאן אינו כמשמעו כי כתוב מפורש (ישעי' מ') ומה דמות תערכו לו. אלא פירושו דמיון מה באיזה דבר. כמו דמיתי לקאת מדבר כי לא נעשו לו כנפים וחרטום ולא נשתנה צורתו לצורת הקאת רק שנדמה אז במקרה פעולותיו שהיה נע ונד כמו הקאת מדבר שהוא צפור בודד ומעופף ממקום למקום. כ"ה לפי הפשטנים הראשונים ז"ל.
 
 
-The use of the words *tzellem*⁸⁷ here simply as “image”, though it has a much more complex and technical definition. and *d’moot*⁸⁸likeness”. are not per their simple meanings, for it is explicitly written (Yeshayahu 40:18): “And what likeness will you compare unto Him.” Rather, their meanings imply a similarity in some feature, as in (Tehillim 102:7): “I am like a desert pelican.” It’s not that he was given wings and a beak, and not that his physical appearance was transformed into a pelican, but rather that he is described in that instance by his actions, that he wandered from place to place like the pelican in the desert (a lone bird that flies from place to place). This is per the early plain-text commentators (OBM).
+The use of the words *tzellem*⁸⁷ and *d’moot*⁸⁸ are not per their simple meanings, for it is explicitly written (Yeshayahu 40:18): “And what likeness will you compare unto Him.” Rather, their meanings imply a similarity in some feature, as in (Tehillim 102:7): “I am like a desert pelican.” It’s not that he was given wings and a beak, and not that his physical appearance was transformed into a pelican, but rather that he is described in that instance by his actions, that he wandered from place to place like the pelican in the desert (a lone bird that flies from place to place). This is per the early plain-text commentators (OBM).
 
 footnotes:
-⁸⁷ We translate tzellem
-⁸⁸ We translate d’moot as “
+⁸⁷ We translate tzellem here simply as “image”, though it has a much more complex and technical definition.
+⁸⁸ We translate d’moot as “likeness”.
 
 
 ###### Nefesh HaChayim, Gate I 1:4
@@ -670,10 +670,10 @@ And so this is what is meant by *tzellem*: that the one resembles the other in s
 אמנם להבין ענין אומרו בצלם אלקים דיקא. ולא שם אחר. כי שם אלקים ידוע פירושו שהוא מורה שהוא ית"ש בעל הכחות כולם כמ"ש בטור א"ח סימן ה'.
 
 
-However, to understand why He specifically stated “in the image of God-*Elohi”m*” and not some other name, it is because the meaning of the name *Elohi”m* is well understood, that it implies that He (blessed be His name) is the Master of All Powers, as explained in the *Toor*, *Orakh Chayyim*, *siman* 5.⁸⁹ (formally known as the *Arba-ah Toorim*), authored by Rabbi Yaakov ben Asher, is an early code of Jewish Law.
+However, to understand why He specifically stated “in the image of God-*Elohi”m*” and not some other name, it is because the meaning of the name *Elohi”m* is well understood, that it implies that He (blessed be His name) is the Master of All Powers, as explained in the *Toor*, *Orakh Chayyim*, *siman* 5.⁸⁹
 
 footnotes:
-⁸⁹ The Toor
+⁸⁹ The Toor (formally known as the Arba-ah Toorim), authored by Rabbi Yaakov ben Asher, is an early code of Jewish Law.
 
 
 ###### Nefesh HaChayim, Gate I 2:2
@@ -695,11 +695,11 @@ The matter of why He (blessed be He) is called “Master of All Powers,” is be
 אבל הוא ית"ש כמו בעת בריאת העולמות כולם בראם והמציאם הוא יתברך יש מאין בכחו הב"ת {הבלתי תכלית} כן מאז כל יום וכל רגע ממש כל כח מציאותם וסדרם וקיומם, תלוי רק במה שהוא ית"ש משפיע בהם ברצונו יתברך כל רגע כח ושפעת אור חדש. ואלו היה הוא ית' מסלק מהם כח השפעתו אף רגע אחת כרגע היו כולם לאפס ותהו.
 
 
-In contrast, He (blessed be His name), as during the time when all of the worlds were created,⁹⁰ or *Ariza”l)*. The Ariza”l describes four accessible worlds, one above (so to speak) the other, through which God’s influence flows. This lowest physical world is referred to as the World of Action (Heb.: *olahm ha-ahseeya)*. Above this world is the World of Formation (Heb.: *olahm ha-y’tzeera*). Above that is the World of Creation (Heb.: *olahm ha-breeya*) and above that is the World of Emanation (Heb.: *olahm ha-ahtzeeloot*). What is above/before the World of Emanation is generally inaccessible and is considered to be beyond discussion, except in rare and constrained circumstances. created and materialized them ex nihilo, with His infinite powers. So it continues since then, every day and truly every moment: all of the powers that make them exist, structure them and sustain them are dependent only on what He (blessed be He) impresses upon them via His will at each moment, via the power and the influence of newly created light.⁹¹). In explanation, Rabbi Yosef Chayyim of Baghdad (also known as the Ben Ish Chai), in the second forward to his book *Da-at U-t’voona* states: “However, it being true that you’ll find that in the books of the Kabbalists that they assign the name ‘light’ to the activities of the *Ein Sofe* and the *s’feerote*, it is not because they are really light. Rather it’s only because of the limitation of our intellect while it is still clothed in the physicality of the body to grasp the true nature and the essence of the spiritual, and so it is impossible to describe spiritual actions as they are, so as to assign them a sufficiently descriptive name; for that reason they assigned it the name ‘light’, for it is the most precious of the perceivable.” Also, the *g’matria* (the sum of the number values of the letters) of the word *Ore* (light) is the same as *Ein Sof* (“Without End”, a way we refer to the One infinite source of all creation). And if He (blessed be He) removed the power of His influence for even one moment, in that moment everything would revert to nothingness and chaos.
+In contrast, He (blessed be His name), as during the time when all of the worlds were created,⁹⁰ created and materialized them ex nihilo, with His infinite powers. So it continues since then, every day and truly every moment: all of the powers that make them exist, structure them and sustain them are dependent only on what He (blessed be He) impresses upon them via His will at each moment, via the power and the influence of newly created light.⁹¹ And if He (blessed be He) removed the power of His influence for even one moment, in that moment everything would revert to nothingness and chaos.
 
 footnotes:
-⁹⁰ When the author speaks of worlds, he uses the context described by Rabbi Yitzkhak Luria (who is referred to as the Ari Ha-kadosh
-⁹¹ Rav Chayyim, in accordance with the convention of the Ariza”l, uses the word “light” (Heb.: ore
+⁹⁰ When the author speaks of worlds, he uses the context described by Rabbi Yitzkhak Luria (who is referred to as the Ari Ha-kadosh or Ariza”l). The Ariza”l describes four accessible worlds, one above (so to speak) the other, through which God’s influence flows. This lowest physical world is referred to as the World of Action (Heb.: olahm ha-ahseeya). Above this world is the World of Formation (Heb.: olahm ha-y’tzeera). Above that is the World of Creation (Heb.: olahm ha-breeya) and above that is the World of Emanation (Heb.: olahm ha-ahtzeeloot). What is above/before the World of Emanation is generally inaccessible and is considered to be beyond discussion, except in rare and constrained circumstances.
+⁹¹ Rav Chayyim, in accordance with the convention of the Ariza”l, uses the word “light” (Heb.: ore). In explanation, Rabbi Yosef Chayyim of Baghdad (also known as the Ben Ish Chai), in the second forward to his book Da-at U-t’voona states: “However, it being true that you’ll find that in the books of the Kabbalists that they assign the name ‘light’ to the activities of the Ein Sofe and the s’feerote, it is not because they are really light. Rather it’s only because of the limitation of our intellect while it is still clothed in the physicality of the body to grasp the true nature and the essence of the spiritual, and so it is impossible to describe spiritual actions as they are, so as to assign them a sufficiently descriptive name; for that reason they assigned it the name ‘light’, for it is the most precious of the perceivable.” Also, the g’matria (the sum of the number values of the letters) of the word Ore (light) is the same as Ein Sof (“Without End”, a way we refer to the One infinite source of all creation).
 
 
 ###### Nefesh HaChayim, Gate I 2:4
@@ -737,11 +737,11 @@ footnotes:
 וענין התמזגותם כל רגע הם התתר"ף צרופי השם ב"ה על פי השתנות נקודותיהם תתר"ף רגעי השעה וכן משתנים עוד כל שעה לצרופים אחרים וגם אין מדת יום שוה למדת לילה לא כל יום דומה לחבירו שלפניו ואחריו כלל. ז"ש המחדש כו' מעשה בראשית דיקא:
 
 
-*And the matter of their combining in every instant, they are the one-thousand and eighty permutations of the Name (blessed be He), according to the variation in their punctuation*⁹⁵. Hebrew words have four parts: the letters themselves (*o-tee-yote)*, their punctuation (*n’koo-dote*), their trup (*ta-ahmim*), and the crowns upon select letters (*tahgim*). In the Torah scroll, only the letters and crowns are included in the written text; the punctuation and trup are not. *during the one-thousand and eighty divisions of the hour.*⁹⁶. *And they vary even more so each hour to still other permutations, and also that the quality of the day is not equivalent to the quality of the night, no day resembles the one before or after it in any way. That is why it is specifically written “who actualizes… the event of creation.”*
+*And the matter of their combining in every instant, they are the one-thousand and eighty permutations of the Name (blessed be He), according to the variation in their punctuation*⁹⁵ *during the one-thousand and eighty divisions of the hour.*⁹⁶ *And they vary even more so each hour to still other permutations, and also that the quality of the day is not equivalent to the quality of the night, no day resembles the one before or after it in any way. That is why it is specifically written “who actualizes… the event of creation.”*
 
 footnotes:
-⁹⁵ Heb.: n’koo-doe-tei-hem
-⁹⁶ For halakhic purposes, the hour is split into 1080 parts called cha-la-kim
+⁹⁵ Heb.: n’koo-doe-tei-hem. Hebrew words have four parts: the letters themselves (o-tee-yote), their punctuation (n’koo-dote), their trup (ta-ahmim), and the crowns upon select letters (tahgim). In the Torah scroll, only the letters and crowns are included in the written text; the punctuation and trup are not.
+⁹⁶ For halakhic purposes, the hour is split into 1080 parts called cha-la-kim.
 
 
 ###### Nefesh HaChayim, Gate I 2:7
@@ -778,11 +778,11 @@ footnotes:
 אמנם כולם אין הכח שלהם מעצמם רק ממה שקבע בהם הוא ית' כח וגבורה להיות מושלים וכו' לכן נקרא הוא ית"ש: אלקי האלקים וכן כתיב כי גדול ה' מכל האלהים. השתחוו לו כל אלהים. וגם העובדי כוכבים קוראים אותו יתברך אלהא דאלהין
 
 
-*Truly, none of them have intrinsic power, only what was made permanent within them by Him (blessed be He), so that they should have the power and the constrained strength*⁹⁹ *to be rulers… . Therefore He (blessed be His name) is called “*Eloh”ei ha-elohim*”*¹⁰⁰ of the *elohim* *(Tehillim 136:2), and so it also written (*Sh’mote *18:11): “For God-*YHV”H *is greater than all the* elohim*”, “bow before Him all the* elohim*” (Tehillim 97:7), and the pagans too call Him (blessed be He) the “*Elohi”m *of the* elohim*” (*Daniel *2:47).*
+*Truly, none of them have intrinsic power, only what was made permanent within them by Him (blessed be He), so that they should have the power and the constrained strength*⁹⁹ *to be rulers… . Therefore He (blessed be His name) is called “*Eloh”ei ha-elohim*”*¹⁰⁰ *(Tehillim 136:2), and so it also written (*Sh’mote *18:11): “For God-*YHV”H *is greater than all the* elohim*”, “bow before Him all the* elohim*” (Tehillim 97:7), and the pagans too call Him (blessed be He) the “*Elohi”m *of the* elohim*” (*Daniel *2:47).*
 
 footnotes:
 ⁹⁹ Heb.: ko-akh u’g’voora
-¹⁰⁰ Lit: the Elohi”m
+¹⁰⁰ Lit: the Elohi”m of the elohim
 
 
 ###### Nefesh HaChayim, Gate I 2:10
@@ -818,11 +818,11 @@ footnotes:
 כן בדמיון זה כביכול ברא הוא יתברך את האדם והשליטו על רבי רבוון כחות ועולמות אין מספר. ומסרם בידו שיהא הוא המדבר והמנהיג אותם עפ"י כל פרטי תנועות מעשיו ודבוריו ומחשבותיו וכל סדרי הנהגותיו הן לטוב או להיפך ח"ו.
 
 
-According to this model, He (blessed be He), as it were,¹⁰². This word is used when we attempt to explain God’s actions in a human context, and realize our descriptive limitations. created man and appointed him to rule over the multitude of powers and numberless worlds, and assigned them to him so that he should be their spokesman and govern them via all the minute details of his actions, speech, thoughts,¹⁰³, soul-*Ruakh* and soul-*Neshama*. and the larger scale aspects of his behavior,¹⁰⁴ whether for good, or (heaven forefend) for the opposite.
+According to this model, He (blessed be He), as it were,¹⁰² created man and appointed him to rule over the multitude of powers and numberless worlds, and assigned them to him so that he should be their spokesman and govern them via all the minute details of his actions, speech, thoughts,¹⁰³ and the larger scale aspects of his behavior,¹⁰⁴ whether for good, or (heaven forefend) for the opposite.
 
 footnotes:
-¹⁰² Heb.: ki’v’ya-khol
-¹⁰³ Rav Chayyim here describes three ways that man affects the worlds. From lower to higher they are: actions, speech and thoughts. He addresses each of them in some detail in chapters 12 through 14. As Rav Chayyim discusses in chapter 15, they correspond to the inner aspects of soul-Neffesh
+¹⁰² Heb.: ki’v’ya-khol. This word is used when we attempt to explain God’s actions in a human context, and realize our descriptive limitations.
+¹⁰³ Rav Chayyim here describes three ways that man affects the worlds. From lower to higher they are: actions, speech and thoughts. He addresses each of them in some detail in chapters 12 through 14. As Rav Chayyim discusses in chapter 15, they correspond to the inner aspects of soul-Neffesh, soul-Ruakh and soul-Neshama.
 ¹⁰⁴ Heb.: v’khol sidrei hanha-go-tahv
 
 
@@ -860,10 +860,10 @@ And the opposite (heaven forefend) [is also true, that] via his negative actions
 זהו ויברא אלקים את האדם בצלמו בצלם אלקים גו'. כי בצלם אלקים עשה וגו'. שכמו שהוא ית' שמו הוא האלקים בעל הכחות הנמצאים בכל העולמות כולם. ומסדרם ומנהיגם כל רגע כרצונו כן השליט רצונו יתברך את האדם שיהא הוא הפותח והסוגר של כמה אלפי רבואות כחות ועולמות עפ"י כל פרטי סדרי הנהגותיו בכל עניניו בכל עת ורגע ממש כפי שרשו העליון של מעשיו ודבוריו ומחשבותיו כאלו הוא ג"כ הבעל כח שלהם כביכול.
 
 
-This is what is meant by (Bereshit 1:27): “And God-*Elohi”m* created man with His image. In the image of God-*Elohi”m*...”, and (Bereshit 9:6) “for God-*Elohi”m* made man...”—for just as He (blessed be His name) is the *Elohi”m*, Master of the powers found in the totality of all the worlds, and organizes and governs them each instant per His will, so too did His (blessed be He) will rule that man should be the enabler and disabler¹⁰⁷—literally the “opener and closer” of many multitudes of powers and worlds via all of the detailed patterns of his large scale behavior, in every situation, literally in every instant and moment, according to his supernal root,¹⁰⁸ which includes his actions, speech and thought, as if he too is the master of their power, as it were.
+This is what is meant by (Bereshit 1:27): “And God-*Elohi”m* created man with His image. In the image of God-*Elohi”m*...”, and (Bereshit 9:6) “for God-*Elohi”m* made man...”—for just as He (blessed be His name) is the *Elohi”m*, Master of the powers found in the totality of all the worlds, and organizes and governs them each instant per His will, so too did His (blessed be He) will rule that man should be the enabler and disabler¹⁰⁷ of many multitudes of powers and worlds via all of the detailed patterns of his large scale behavior, in every situation, literally in every instant and moment, according to his supernal root,¹⁰⁸ which includes his actions, speech and thought, as if he too is the master of their power, as it were.
 
 footnotes:
-¹⁰⁷ Heb.: ha-po-tei-ahkh v’ha-so-geir
+¹⁰⁷ Heb.: ha-po-tei-ahkh v’ha-so-geir—literally the “opener and closer”
 ¹⁰⁸ Rav Chayyim here mentions in passing that we are not only our physical bodies: we have a root in the upper worlds. He elaborates on this theme in the following chapters.
 
 
@@ -926,12 +926,12 @@ And this is the law of man—each person in Israel should not say in his heart/m
 אמנם יבין וידע ויקבע במחשבות לבו. שכל פרטי מעשיו ודבוריו ומחשבותיו כל עת ורגע. לא אתאבידו ח"ו. ומה רבו מעשיו ומאד גדלו ורמו. שכל א' עולה כפי שרשה לפעול פעולתה בגבהי מרומים בעולמות וצחצחות האורות העליונים.
 
 
-Truthfully, one should understand and know and fix in his heart/mind’s¹¹². Literally: his heart, but with the connotation of having both cognitive and emotional functions, and so we render it as heart/mind. thoughts, that every detail of his actions, speech and thoughts, in each instant and moment, are not for naught (heaven forefend). And how many are his actions and how great and exalted, that each one rises according to its root,¹¹³ to effect its result at the loftiest heights, in the worlds and highest levels of the heavenly lights [*].¹¹⁴. *Tzakhtza-khote* may refer to the only partially accessible world of *Ah-dahm Kadmone*, which is above the world of *Ahtzeeloot*.
+Truthfully, one should understand and know and fix in his heart/mind’s¹¹² thoughts, that every detail of his actions, speech and thoughts, in each instant and moment, are not for naught (heaven forefend). And how many are his actions and how great and exalted, that each one rises according to its root,¹¹³ to effect its result at the loftiest heights, in the worlds and highest levels of the heavenly lights [*].¹¹⁴
 
 footnotes:
-¹¹² Heb.: leebo
+¹¹² Heb.: leebo. Literally: his heart, but with the connotation of having both cognitive and emotional functions, and so we render it as heart/mind.
 ¹¹³ Rav Chayyim states here that each of our actions, spoken words and thoughts has a connection to a “root” located in the upper worlds, and that its effect in the upper worlds is based on that root.
-¹¹⁴ Heb.: ba-o-la-mote v’tzahkh-tza-khote ha-o-rote ha-elyoneem
+¹¹⁴ Heb.: ba-o-la-mote v’tzahkh-tza-khote ha-o-rote ha-elyoneem. Tzakhtza-khote may refer to the only partially accessible world of Ah-dahm Kadmone, which is above the world of Ahtzeeloot.
 
 
 ###### Nefesh HaChayim, Gate I 4:3
@@ -942,11 +942,11 @@ footnotes:
 הגהה: וקרוב לשמוע שגם זה בכלל כוונתם ז"ל באבות דע מה למעלה ממך. ר"ל עם כי אינך רואה בעיניך הענינים הנוראים הנעשים ממעשיך. אבל תדע נאמנה. כי כל מה שנעשה למעלה בעולמות העליונים גבוהי גבוהים. הכל ממך הוא על פי מעשיך לאן נוטים. על פיהם יצאו ויבואו:
 
 
-**Annotation:***And it’s likely that this too is included in their (OBM) intention in* Ahvote *(2:1) “know what is above you”,*¹¹⁵ *as if to say that your eyes don’t see the awesome situations caused by your actions. However, know reliably that all that is caused above in the higher worlds, highest of the highest, all is “from you”, according to inclination of your actions—by their commands*¹¹⁶ . Literally “their mouths”. *they go and come.*¹¹⁷
+**Annotation:***And it’s likely that this too is included in their (OBM) intention in* Ahvote *(2:1) “know what is above you”,*¹¹⁵ *as if to say that your eyes don’t see the awesome situations caused by your actions. However, know reliably that all that is caused above in the higher worlds, highest of the highest, all is “from you”, according to inclination of your actions—by their commands*¹¹⁶ *they go and come.*¹¹⁷
 
 footnotes:
 ¹¹⁵ Heb.: meem-kha
-¹¹⁶ Heb.: pee-hem
+¹¹⁶ Heb.: pee-hem . Literally “their mouths”.
 ¹¹⁷ Alluding to Bamidbar 27:21
 
 
@@ -1016,10 +1016,10 @@ footnotes:
 ובזוהר שלח קס"א סוף ע"א ת"ח כד ברא קב"ה ב"נ בעלמא אתקין לי' כגוונא עלאה יקירא ויהב לי' חילי' ותוקפי' באמצעיתא דגופא דתמן שרי' לבא כו'. כג"ד אתקין קוב"ה עלמא ועביד ליה חד גופא כו' ולבא שארי באמצעיתא כו' דהוא תוקפא דכלא וכלא ביה תליין כו'. וההיכל לבית קה"ק דתמן שכינה וכפורת וכרובים וארון והכא הוא לבא דכל ארעא ועלמא ומהכא אתזנו כו' ע"ש באורך.
 
 
-In the *Zohar* (*Sh’lakh* 161a, end of page): “Come see that when the Holy One (blessed be He) created man in the world, He designed him according to a lofty and glorious plan, and gave him His power and driving force via his body in which therein rests his heart/mind. By this plan the Holy One (blessed be He) organized the world and made it one body. And the heart/mind that resides in the center, it is the driving force of everything and on it everything depends, and the hall in which resides the interior of the Holy of Holies, wherein is found the *Sh’kheena*,¹²⁴ (literally: “The Indwelling”—feminine gender) is God’s perceivable manifestation into this world. the ark cover, the cherubs and the ark. And here is the heart/mind of the entire earth and the world, and from there they are nourished.” (Refer to the source for the complete quote.)
+In the *Zohar* (*Sh’lakh* 161a, end of page): “Come see that when the Holy One (blessed be He) created man in the world, He designed him according to a lofty and glorious plan, and gave him His power and driving force via his body in which therein rests his heart/mind. By this plan the Holy One (blessed be He) organized the world and made it one body. And the heart/mind that resides in the center, it is the driving force of everything and on it everything depends, and the hall in which resides the interior of the Holy of Holies, wherein is found the *Sh’kheena*,¹²⁴ the ark cover, the cherubs and the ark. And here is the heart/mind of the entire earth and the world, and from there they are nourished.” (Refer to the source for the complete quote.)
 
 footnotes:
-¹²⁴ The Sh’kheena
+¹²⁴ The Sh’kheena (literally: “The Indwelling”—feminine gender) is God’s perceivable manifestation into this world.
 
 
 ###### Nefesh HaChayim, Gate I 4:9
@@ -1030,12 +1030,12 @@ footnotes:
 א"כ בעת אשר יתור האדם לחשוב בלבבו מחשבה אשר לא טהורה בניאוף ר"ל. הרי הוא מכניס זונה סמל הקנאה בבית ק"הק העליון נורא בעולמות העליונים הקדושים ח"ו. ומגביר ר"ל כחות הטומאה והס"א בבית ק"הק העליון. הרבה יותר ויותר ממה שנגרם התגברות כח הטומאה ע"י טיטוס בהציעו זונה בבית ק"הק במקדש מטה.
 
 
-This being so, at the moment when a man strays to think in his hearts/minds¹²⁵ 6:5, the first paragraph of the Sh’ma. [plural] a thought that isn’t pure, related to adultery (God save us), he introduces a prostitute, the symbol of envy¹²⁶ in the house of the heavenly Holy of Holies, dreadful, in the holy, lofty worlds (heaven forefend), and increasing (God save us) the power of impurity and the “other side”¹²⁷ (“other side”) refers to the powers that oppose holiness in the world. in the house of the heavenly Holy of Holies, much more and even more than what the powers of impurity caused by Titus when he installed a prostitute in the interior of the Holy of Holies in the earthly Temple.
+This being so, at the moment when a man strays to think in his hearts/minds¹²⁵ [plural] a thought that isn’t pure, related to adultery (God save us), he introduces a prostitute, the symbol of envy¹²⁶ in the house of the heavenly Holy of Holies, dreadful, in the holy, lofty worlds (heaven forefend), and increasing (God save us) the power of impurity and the “other side”¹²⁷ in the house of the heavenly Holy of Holies, much more and even more than what the powers of impurity caused by Titus when he installed a prostitute in the interior of the Holy of Holies in the earthly Temple.
 
 footnotes:
-¹²⁵ Echoing D’varim
+¹²⁵ Echoing D’varim 6:5, the first paragraph of the Sh’ma.
 ¹²⁶ Heb.: kin-ah
-¹²⁷ The term sitra akh-ra
+¹²⁷ The term sitra akh-ra (“other side”) refers to the powers that oppose holiness in the world.
 
 
 ###### Nefesh HaChayim, Gate I 4:10
@@ -1046,10 +1046,10 @@ footnotes:
 וכן כל חטא ועון אשר כל איש ישראל מכני' בלבו ח"ו אש זרה. בכעס או שארי תאוות רעות ר"ל: הלא הוא ממש כענין הכתוב (ישעיהו ס״ד:י׳) בית קדשנו ותפארתנו אשר וגו' היה לשריפת אש. הרחמן ית"ש יצילנו.
 
 
-And so it is with every sin that a person in Israel inserts into his heart/mind (heaven forefend), an unauthorized fire,¹²⁸ (unauthorized fire) is a reference to Aharon’s sons Nahdahv and Ahvihu who died as a result of bringing unauthorized fire (see *Va-yikra* 10:1–3). via expressions of anger or other evil desires (may the Merciful save us), surely it is exactly as the matter about which is written (Yeshayahu 64:10): “Our Temple of holiness and beauty, where our fathers praised You, became a raging fire,” the Merciful One (blessed be His name) save us.
+And so it is with every sin that a person in Israel inserts into his heart/mind (heaven forefend), an unauthorized fire,¹²⁸ via expressions of anger or other evil desires (may the Merciful save us), surely it is exactly as the matter about which is written (Yeshayahu 64:10): “Our Temple of holiness and beauty, where our fathers praised You, became a raging fire,” the Merciful One (blessed be His name) save us.
 
 footnotes:
-¹²⁸ Heb.: eish za-ra
+¹²⁸ Heb.: eish za-ra (unauthorized fire) is a reference to Aharon’s sons Nahdahv and Ahvihu who died as a result of bringing unauthorized fire (see Va-yikra 10:1–3).
 
 
 ###### Nefesh HaChayim, Gate I 4:11
@@ -1082,12 +1082,12 @@ And this is what God said to *Yechezkel* (43:7): “[this is] my throne’s plac
 ואמרו ז״ל בפ' איזהו מקומן (זבחים נ״ד ב') מ״ד כו' וכי מה ענין נויות אצל רמה אלא שהיו יושבין ברמה ועוסקין בנויו של עולם כו'. ז״ש בתנחומא ר״פ פקודי שהוא שקול נגד בריאת העולם. ומונה שם כסדרן כלל הענייני' שהיו בבריאה שהמה היו ג״כ במשכן. ולכן אמר הכתוב בבצלאל ואמלא אותו רוח אלקים בחכמה ובתבונה ובדע' כי באלו הג״ד נבראו העולמות כמ״ש (משלי ג׳:י״ט) ה' בחכמה יסד ארץ כונן שמים בתבונה וגו' וע' זוהר פקודי רכ״א א' ושם רל״א ב' ובז״ח תרומה ל״ה ע״ג ע״ש באורך. ולכן אמרו ז״ל (ברכות נ״ה א') יודע היה בצלאל לצרף אותיות שנבראו בהם שמים וארץ.
 
 
-*And the sages (OBM) said in Chapter* Ei-zeh-hu M’komahn (Z’vahkhim *54:2): “why is it written ‘and he and Shmuel traveled and settled in Na-yote... in Ra-ma’? What is the matter of the relationship between Na-yote and Ra-ma? It’s that they settled in Ra-ma*¹²⁹ *and occupied themselves with the world’s beauty.*¹³⁰ *And what is written in* Tahn-khooma *(at the beginning of* P’koodei*) that it is equal in importance to the creation of the world, and it enumerates there, in order, the general cases that occurred during creation, that they occurred also in the [construction of the] Tabernacle, and therefore the text wrote about B’tzal-el: “and I will fill him [with] the spirit-*Ruakh *of* Elohi”m*, with wisdom, understanding and knowledge” (*Sh’mote *31:3). For with these three items the worlds were created, as is written (*Mishlei *3:19) “*YHV”H *with wisdom founded the earth, established the heavens with understanding, [with knowledge the depths were split]…”. And refer to* Zohar *(*P’koodei *221a and 231b) and in* Zohar Cha-dash *(*T’rooma *35c)—refer there at length. And therefore the sages (OBM,* B’ra-khote *55a) stated that B’tzal-el knew*¹³¹—using the term used for intimate knowledge *to refine/combine*¹³² *the letters with which the heavens and earth were created.*
+*And the sages (OBM) said in Chapter* Ei-zeh-hu M’komahn (Z’vahkhim *54:2): “why is it written ‘and he and Shmuel traveled and settled in Na-yote... in Ra-ma’? What is the matter of the relationship between Na-yote and Ra-ma? It’s that they settled in Ra-ma*¹²⁹ *and occupied themselves with the world’s beauty.*¹³⁰ *And what is written in* Tahn-khooma *(at the beginning of* P’koodei*) that it is equal in importance to the creation of the world, and it enumerates there, in order, the general cases that occurred during creation, that they occurred also in the [construction of the] Tabernacle, and therefore the text wrote about B’tzal-el: “and I will fill him [with] the spirit-*Ruakh *of* Elohi”m*, with wisdom, understanding and knowledge” (*Sh’mote *31:3). For with these three items the worlds were created, as is written (*Mishlei *3:19) “*YHV”H *with wisdom founded the earth, established the heavens with understanding, [with knowledge the depths were split]…”. And refer to* Zohar *(*P’koodei *221a and 231b) and in* Zohar Cha-dash *(*T’rooma *35c)—refer there at length. And therefore the sages (OBM,* B’ra-khote *55a) stated that B’tzal-el knew*¹³¹ *to refine/combine*¹³² *the letters with which the heavens and earth were created.*
 
 footnotes:
 ¹²⁹ Literally “a high place”. RaSh”Y explained: to determine from the Torah the place for the Holy Temple.
 ¹³⁰ Heb.: noy-o
-¹³¹ Heb.: ya-da
+¹³¹ Heb.: ya-da—using the term used for intimate knowledge
 ¹³² Heb.: l’tzareif
 
 
@@ -1113,10 +1113,10 @@ footnotes:
 לזאת הרי כי ודאי עיקר ענין הקדש והמקדש ושריית שכינתו ית' הוא האדם שאם יתקדש עצמו כראוי בקיום המצות כולן שהם תלויין ג״כ בשורשן העליון בפרקי אברי השיעור קומה כביכול של כלל כל העולמות כולם. (וע' זוהר תרומה קס״ב ב' ואת המשכן תעשה גו'. הא הכא רזא דיחודא כו' עש״ה) אז הוא עצמו המקדש ממש ובתוכו ה' ית״ש. כמ״ש (ירמיה ז') היכל ה' היכל ה' המה. וכמאמרם ז״ל. ושכנתי בתוכם בתוכו לא נאמר אלא בתוכם כו'
 
 
-*For this reason, definitely the focal point of holiness and the Holy Temple, and the appearance in a particular place of the* Sh’kheena, *is man. For if he makes himself as holy as is possible by fulfilling all of the commandments (for they are also dependent on their upper roots, in the components of the organs/limbs of the Stature,*¹³⁴—the Stature is a description of the structure of creation in a manner that corresponds to the various parts of man’s upright form. *so to speak, of the entirety of all the worlds taken together, and refer to* Zohar T’rooma *162b “and you shall make the Tabernacle… this is the secret of the unity…”,—refer there in depth), then he becomes the actual Holy Temple, and within him is* YHV”H *(blessed be He), as is written (*Yirmiya *7:4):” They [emphatic—three times] are the abode of* YHV”H*. And as they (OBM) said: “and I will dwell within them”—it does not say “among them” but rather “within them.”*
+*For this reason, definitely the focal point of holiness and the Holy Temple, and the appearance in a particular place of the* Sh’kheena, *is man. For if he makes himself as holy as is possible by fulfilling all of the commandments (for they are also dependent on their upper roots, in the components of the organs/limbs of the Stature,*¹³⁴ *so to speak, of the entirety of all the worlds taken together, and refer to* Zohar T’rooma *162b “and you shall make the Tabernacle… this is the secret of the unity…”,—refer there in depth), then he becomes the actual Holy Temple, and within him is* YHV”H *(blessed be He), as is written (*Yirmiya *7:4):” They [emphatic—three times] are the abode of* YHV”H*. And as they (OBM) said: “and I will dwell within them”—it does not say “among them” but rather “within them.”*
 
 footnotes:
-¹³⁴ Heb.: Shee-oor koma
+¹³⁴ Heb.: Shee-oor koma—the Stature is a description of the structure of creation in a manner that corresponds to the various parts of man’s upright form.
 
 
 ###### Nefesh HaChayim, Gate I 4:16
@@ -1200,10 +1200,10 @@ footnotes:
 ובזה יובן הכתוב וייצר ה' אלקים את האדם עפר גו' ויפח באפיו נשמת חיים ויהי האדם לנפש חיה. ופשוטו של מקרא ודאי הוא כתרגומו והוה באדם לרוח ממללא. ור"ל שכאשר היה הגוף לבדו היה עדיין עפר ממש בלא שום חיות ותנועה: וכאשר נופח בו נשמת חיים. אז נעשה איש חי להתנועע ולדבר. ועיין רמב"ן בפי' התורה.
 
 
-And from this will be understood what is written (Bereshit 2:7): “And God-*Elohi”m* formed man [from] dust..., and blew into his nostrils the soul-*Neshama*¹³⁸ is the lowest part; it animates the body, allowing movement and action. The *Ruakh* is the next higher part; it relates to speaking. The *Neshama* is next higher; it relates to thought. They are rooted in successively higher spiritual worlds. Whenever a term is translated with the generic term “soul” we will also include the specific Hebrew term. of life, and man became a living soul-*Neffesh*.” The plain meaning of the text is definitely according to his translation: “and it was within man a speaking soul-*Ruakh*”, desiring to convey that when he was just a body, he was still actually dust without any life or movement. And when the soul-*Neshama* of life was blown within him, then he became a living person able to move about and speak. Refer to Nakhmanides’¹³⁹ commentary on the Torah.
+And from this will be understood what is written (Bereshit 2:7): “And God-*Elohi”m* formed man [from] dust..., and blew into his nostrils the soul-*Neshama*¹³⁸ of life, and man became a living soul-*Neffesh*.” The plain meaning of the text is definitely according to his translation: “and it was within man a speaking soul-*Ruakh*”, desiring to convey that when he was just a body, he was still actually dust without any life or movement. And when the soul-*Neshama* of life was blown within him, then he became a living person able to move about and speak. Refer to Nakhmanides’¹³⁹ commentary on the Torah.
 
 footnotes:
-¹³⁸ Man’s soul consists of multiple parts. The Neffesh
+¹³⁸ Man’s soul consists of multiple parts. The Neffesh is the lowest part; it animates the body, allowing movement and action. The Ruakh is the next higher part; it relates to speaking. The Neshama is next higher; it relates to thought. They are rooted in successively higher spiritual worlds. Whenever a term is translated with the generic term “soul” we will also include the specific Hebrew term.
 ¹³⁹ Nakhmanides is Rabbi Moshe ben Nakhman (the RaMBa”N).
 
 
@@ -1265,10 +1265,10 @@ Refer to the *Zohar* (Bereshit 20a): “And all worlds..., above and below, from
 ובא"ז רצ"א ב' וכלהו נהורין אחידן נהורא דא בנהורא דא ונהורא דא בנהורא דא ונהרין דא בדא כו'. נהורא דאתגליא אקרי לבושא דמלכא נהורא דלגו לגו כו' ע"ש.
 
 
-And in the *Idra*¹⁴² is a portion of the *Zohar* (*Zoota* 291b): “And all of the lights grasp each other, this light to that light, and that light to that light, and they radiate one to the other... the light that is revealed is called the “garment of the King,” and the light that is within all... .” Refer to the source there.
+And in the *Idra*¹⁴² (*Zoota* 291b): “And all of the lights grasp each other, this light to that light, and that light to that light, and they radiate one to the other... the light that is revealed is called the “garment of the King,” and the light that is within all... .” Refer to the source there.
 
 footnotes:
-¹⁴² The Idra
+¹⁴² The Idra is a portion of the Zohar
 
 
 ###### Nefesh HaChayim, Gate I 5:5
@@ -1279,12 +1279,12 @@ footnotes:
 ופרטות הענין מבואר בע"ח שער פנימיות וחיצוניות דרוש ב' ובפע"ח בהקדמת שער השבת פ"ז ופ"ח ובשער השבת פכ"ד. שחיצוניות של כל פרצוף ועולם מתפשט ומתלבש בהפרצוף והעולם שתחתיו ונעשה לו לפנימיות ונשמה.
 
 
-And the details of the matter are described in the *Etz Chayyim*¹⁴³ was authored by Rabbi Chayyim Vittal, the Ariza”l’s primary student and principle compiler of the Ariza”l’s teachings. It contains the Ariza”l’s teachings. (*Sha-ar P’nimiyoot V’khitzoniyut, Drush Bet*), and in the *Pri Etz Chayyim*¹⁴⁴ is one of the texts written by Rabbi Chayyim Vittal that contains the Ariza”l’s teachings related to rituals and holidays. in the introduction to the *Sha-ar Ha-shabbat* (chapters 7 and 8) and in *Sha-ar Ha-shabbat* (chapter 24), that the exterior of each *Partzoof*¹⁴⁵s*,* (faces/aspects/presentations/ recognized features) [Heb.: *partzoofim*]. The concise English terms are inadequate so we will use the Hebrew. and world flows down and clothes itself with the world below it, and becomes its interior and soul-*Neshama.*
+And the details of the matter are described in the *Etz Chayyim*¹⁴³ (*Sha-ar P’nimiyoot V’khitzoniyut, Drush Bet*), and in the *Pri Etz Chayyim*¹⁴⁴ in the introduction to the *Sha-ar Ha-shabbat* (chapters 7 and 8) and in *Sha-ar Ha-shabbat* (chapter 24), that the exterior of each *Partzoof*¹⁴⁵ and world flows down and clothes itself with the world below it, and becomes its interior and soul-*Neshama.*
 
 footnotes:
-¹⁴³ The Etz Chayyim
-¹⁴⁴ The Pri Etz Chayyim
-¹⁴⁵ In the Ariza”l’s description of the worlds’ components, each world is comprised of five partzoof
+¹⁴³ The Etz Chayyim was authored by Rabbi Chayyim Vittal, the Ariza”l’s primary student and principle compiler of the Ariza”l’s teachings. It contains the Ariza”l’s teachings.
+¹⁴⁴ The Pri Etz Chayyim is one of the texts written by Rabbi Chayyim Vittal that contains the Ariza”l’s teachings related to rituals and holidays.
+¹⁴⁵ In the Ariza”l’s description of the worlds’ components, each world is comprised of five partzoofs, (faces/aspects/presentations/ recognized features) [Heb.: partzoofim]. The concise English terms are inadequate so we will use the Hebrew.
 
 
 ###### Nefesh HaChayim, Gate I 5:6
@@ -1295,14 +1295,14 @@ footnotes:
 וכל העולמות נכללים ונחלקים לד' כידוע. שהן האופנים והחיות. וכסא כבודו. ואצילות קדשו יתב'.
 
 
-And all the worlds are comprised of and split into four¹⁴⁶), Formation (*Y’tzeera*), Creation (*B’reeya*) and Emanation (*Ahtzeeloot*)., as is known. They are: *Ophanim*,¹⁴⁷ (plural, literally “wheels”) are spiritual beings in the world of *Ahseeya*. *Chayyot*,¹⁴⁸ (plural, literally “living creatures”) are spiritual beings in the world of *Y’tzeera*. the Throne of Glory,¹⁴⁹. and Emanation of His holiness¹⁵⁰. (blessed be He).
+And all the worlds are comprised of and split into four¹⁴⁶, as is known. They are: *Ophanim*,¹⁴⁷ *Chayyot*,¹⁴⁸ the Throne of Glory,¹⁴⁹ and Emanation of His holiness¹⁵⁰ (blessed be He).
 
 footnotes:
-¹⁴⁶ According to the Ariza”l, there are four worlds that are accessible to human consciousness. This does not limit the possibility of the existence of yet others that are inaccessible. Another set of names for the four worlds (from lower to upper) are Action (Heb.: Ahseeya
-¹⁴⁷ The Ophanim
-¹⁴⁸ The Chayyot
-¹⁴⁹ The “Throne of Glory” refers to the world of B’reeya
-¹⁵⁰ The “emanation of His holiness” refers to the world of Ahtzeeloot
+¹⁴⁶ According to the Ariza”l, there are four worlds that are accessible to human consciousness. This does not limit the possibility of the existence of yet others that are inaccessible. Another set of names for the four worlds (from lower to upper) are Action (Heb.: Ahseeya), Formation (Y’tzeera), Creation (B’reeya) and Emanation (Ahtzeeloot).
+¹⁴⁷ The Ophanim (plural, literally “wheels”) are spiritual beings in the world of Ahseeya.
+¹⁴⁸ The Chayyot (plural, literally “living creatures”) are spiritual beings in the world of Y’tzeera.
+¹⁴⁹ The “Throne of Glory” refers to the world of B’reeya.
+¹⁵⁰ The “emanation of His holiness” refers to the world of Ahtzeeloot.
 
 
 ###### Nefesh HaChayim, Gate I 5:7
@@ -1313,11 +1313,11 @@ footnotes:
 ונשמת כל אחד הוא העולם שעליו. כמ"ש (יחזקאל א׳:כ״א) ובהנשא החיות גו' ינשאו האופנים לעומתם כי רוח החיה באופנים. בלכתם ילכו ובעמדם יעמודו וגו'. והחיות ג"כ מתנהגים ע"י עולם הכסא שעליהם כמשארז"ל שהכסא נושא את נושאיו. ובז"ח יתרו מעשה מרכבה ל"ג א' דחיות נטלין לדנטלין לון כו' כרסייא קדישא נטול לחיו'.
 
 
-And the soul of each one is the world that is above it, as is written (Yechezkel 1:19): “And when the *Chayyot* alighted..., the *Ophanim* would rise by their effect, because the soul-*Ruakh* of the *Chayya* is in the *Ophanim*— when they travel, so do they, and when they stop, so do they... .” And the *Chayyot* also are guided by the world of the Throne above them, as the sages (OBM) said that the Throne lifts those who transport it. And in the *Zohar Chaddash*¹⁵¹ is part of the *Zohar* (*Yitro*, in the description of the Vehicle Event,¹⁵²—This refers to the first chapter of *Yechezkel*, one of the two key mystical narratives in the Torah, often translated as “the Account of the Chariot.” We translate it here as “the Vehicle Event” because the term “chariot,” while evocative, is archaic and doesn’t convey the key sense of a *merkava* being a form of transport. We do the same for the *Ma’aseh Bereshit* (the initial chapters of *Bereshit*) in referring to it as “the Creation Event.” The Vehicle Event is a description of the structure of the worlds that comprise creation and that are potentially accessible to human consciousness. 33a): “the *Chayyot* lift up those who transport it..., and the holy Throne lifts up the *Chayyot*.”
+And the soul of each one is the world that is above it, as is written (Yechezkel 1:19): “And when the *Chayyot* alighted..., the *Ophanim* would rise by their effect, because the soul-*Ruakh* of the *Chayya* is in the *Ophanim*— when they travel, so do they, and when they stop, so do they... .” And the *Chayyot* also are guided by the world of the Throne above them, as the sages (OBM) said that the Throne lifts those who transport it. And in the *Zohar Chaddash*¹⁵¹ (*Yitro*, in the description of the Vehicle Event,¹⁵² 33a): “the *Chayyot* lift up those who transport it..., and the holy Throne lifts up the *Chayyot*.”
 
 footnotes:
-¹⁵¹ Zohar Chaddash
-¹⁵² Heb.: Ma’aseh Merkava
+¹⁵¹ Zohar Chaddash is part of the Zohar
+¹⁵² Heb.: Ma’aseh Merkava—This refers to the first chapter of Yechezkel, one of the two key mystical narratives in the Torah, often translated as “the Account of the Chariot.” We translate it here as “the Vehicle Event” because the term “chariot,” while evocative, is archaic and doesn’t convey the key sense of a merkava being a form of transport. We do the same for the Ma’aseh Bereshit (the initial chapters of Bereshit) in referring to it as “the Creation Event.” The Vehicle Event is a description of the structure of the worlds that comprise creation and that are potentially accessible to human consciousness.
 
 
 ###### Nefesh HaChayim, Gate I 5:8
@@ -1328,10 +1328,10 @@ footnotes:
 ונשמת החיים של הכסא. הוא סוד שרש העליון של כללות נשמות ישראל יחד שהוא יותר גבוה ומאד נעלה גם מהכסא. שהוא האדם שעל הכסא כמ"ש שם ועל דמות הכסא וגו'.
 
 
-And the living soul-*Neshama* of the Throne is the secret of the supernal root of the entirety of souls-*Neshama* of Israel together-as-a-whole,¹⁵³ of Israel. In some texts (e.g., *Tanya*) it is described as being below the Throne, but here Rav Chayyim makes clear that it is the soul-*Neshama* of the Throne, and therefore originates at the level above the Throne, in the world of *Ahtzeeloot*. for it is much higher and raised far above even the Throne, for He is the Man above the Throne, as is written there “and on the likeness of the Throne... [*].”
+And the living soul-*Neshama* of the Throne is the secret of the supernal root of the entirety of souls-*Neshama* of Israel together-as-a-whole,¹⁵³ for it is much higher and raised far above even the Throne, for He is the Man above the Throne, as is written there “and on the likeness of the Throne... [*].”
 
 footnotes:
-¹⁵³ The collective soul-Neshama
+¹⁵³ The collective soul-Neshama of Israel. In some texts (e.g., Tanya) it is described as being below the Throne, but here Rav Chayyim makes clear that it is the soul-Neshama of the Throne, and therefore originates at the level above the Throne, in the world of Ahtzeeloot.
 
 
 ###### Nefesh HaChayim, Gate I 5:9
@@ -1394,10 +1394,10 @@ footnotes:
 (ודעת לנבון נקל. שכן הוא הענין גם בשורש הדברים למעלה בסוד האדם העליון כביכול. ע' אד"ר קמ"א ב' בפסוק וייצר ה' אלקים את האדם גו' על סוד האדם העליון. וסיים וכל דא למה בגין לאשתלפא ולעיילא בי' סתים דסתימא עד סופא דכל סתימין. הה"ד ויפח באפיו נשמת חיים נשמתא דכל חיי דעילא ותתא תליין מההוא נשמתא ומתקיימין בה. ויהי האדם לנפש חיה לאתרקא ולעיילא בתקונין כג"ד ולאשלפא לההיא נשמתא מדרגא לדרגא עד סופא דכל דרגין. בגין דיהוי ההיא נשמתא משתכחא בכלא ומתפשט' בכלא כו' ע"ש):
 
 
-*(And a wise man will understand this easily, that it is also the same situation (metaphorically) in the root of things above, according to the secret of the “supernal man”.*¹⁵⁸ that Rav Chayyim cites here. *Refer to the* Idra Rabba *141:2 in the verse: “And God-*YHV”H/ Elohi”m *formed the man...” (Bereshit 2:7) regarding the secret of the “supernal man”. And it concluded with: “And all this, why? To exclude and include within it the most hidden of the hidden, to the extreme of all the hidden, that it is written: ‘And He breathed into his nostrils a breath [soul-*Neshama*] of life’, a soul-*Neshama *upon which the existence of all the upper [plural] and lower [plural] are dependent upon that soul, and are sustained from it [fem.]. “And the man became a living soul-*Neffesh*”, to be influenced by and to enter into the rectifications in this manner, and to draw that specific soul-*Neshama *from level to level until the last of all levels, so that soul-*Neshama *would be present in all and flow into/through all”, refer there.)*
+*(And a wise man will understand this easily, that it is also the same situation (metaphorically) in the root of things above, according to the secret of the “supernal man”.*¹⁵⁸ *Refer to the* Idra Rabba *141:2 in the verse: “And God-*YHV”H/ Elohi”m *formed the man...” (Bereshit 2:7) regarding the secret of the “supernal man”. And it concluded with: “And all this, why? To exclude and include within it the most hidden of the hidden, to the extreme of all the hidden, that it is written: ‘And He breathed into his nostrils a breath [soul-*Neshama*] of life’, a soul-*Neshama *upon which the existence of all the upper [plural] and lower [plural] are dependent upon that soul, and are sustained from it [fem.]. “And the man became a living soul-*Neffesh*”, to be influenced by and to enter into the rectifications in this manner, and to draw that specific soul-*Neshama *from level to level until the last of all levels, so that soul-*Neshama *would be present in all and flow into/through all”, refer there.)*
 
 footnotes:
-¹⁵⁸ For some information regarding the secret of the “supernal man”, see the section of the Idra
+¹⁵⁸ For some information regarding the secret of the “supernal man”, see the section of the Idra that Rav Chayyim cites here.
 
 
 ###### Nefesh HaChayim, Gate I 5:14
@@ -1479,11 +1479,11 @@ So the essential point of the matter, is that He (blessed be His name), after He
 ובפ' תזריע מ"ח א' תאנא כיון דנברא אדם כו'. ובריש פר' במדבר ר"א פתח ויברא אלקים את האדם בצלמו וגו' ת"ח כו'. ובאד"ר קל"ה א' כמראה אדם כו'. ושם בד' קמ"א סוף ע"א דיוקנא דכליל כל דיוקנין כו'. וברע"מ פ' פנחס רל"ח ב' ויאמר אלקים נעשה אדם כו' עד והיינו נעשה אדם בצלמנו כו'. וכן אמרו זה הלשון יותר באורך בתז"ח פ"ט ע"א ע"ש. ובז"ח יתרו במעשה מרכבה ל"ב ע"ג דיוקנא דאדם דדא איהו דיוקנא דכליל כל דיוקנין כו'. ושם דף ל"ג ריש ע"א. ושם בשה"ש נ"ח ב' ויאמר אלקים נעשה אדם בצלמנו כו'. ע"ש היטב בכל המקומות הנז'. וע' בע"ח שער הצלם פ"א ובלק"ת פ' תשא ופ' האזינו.
 
 
-And in *parshat Tazria* (48a): “We learn that once man was created... .” And in the beginning of *parshat B’midbar*: “Rabbi Abba began: ‘And God-*Elohi”m* created man with His image’—Come see...”. And in the *Idra Rabba* (135a): “Like the appearance of man... .” And there on page 141a at the end: “the likeness that includes all of the likenesses... .” And in the *Raa-ya M’hemna*¹⁶² (“Faithful Shepherd”) is a part of the *Zohar*. in *parshat Pinkhas* (238b) and so they said in this language more at length in the *Tikkoonei Zohar Chaddash* (89a), see the reference there. And in the *Zohar Chaddash Yitro* in the Vehicle Event (32c): “Man’s likeness is that likeness that includes all the likenesses... .” And there on page 33a (top). And there in Shir Hashirim (58b): “And God-*Elohi”m* said: We will make man in Our image... .” (Research all the citations we mentioned well.) And see the *Etz Chayyim, Sha-ar Ha-tzellem* (chapter 1), and in the *Likutei Torah*¹⁶³ was written by Rabbi Chayyim Vittal and contains (along with the *Etz Chayyim* and the Eight Gates) some of the Ariza”l’s key teachings., *parshat Teesa* and in *parshat Ha-ah-zeenu*
+And in *parshat Tazria* (48a): “We learn that once man was created... .” And in the beginning of *parshat B’midbar*: “Rabbi Abba began: ‘And God-*Elohi”m* created man with His image’—Come see...”. And in the *Idra Rabba* (135a): “Like the appearance of man... .” And there on page 141a at the end: “the likeness that includes all of the likenesses... .” And in the *Raa-ya M’hemna*¹⁶² in *parshat Pinkhas* (238b) and so they said in this language more at length in the *Tikkoonei Zohar Chaddash* (89a), see the reference there. And in the *Zohar Chaddash Yitro* in the Vehicle Event (32c): “Man’s likeness is that likeness that includes all the likenesses... .” And there on page 33a (top). And there in Shir Hashirim (58b): “And God-*Elohi”m* said: We will make man in Our image... .” (Research all the citations we mentioned well.) And see the *Etz Chayyim, Sha-ar Ha-tzellem* (chapter 1), and in the *Likutei Torah*¹⁶³, *parshat Teesa* and in *parshat Ha-ah-zeenu*
 
 footnotes:
-¹⁶² The Raa-ya M’hemna
-¹⁶³ The Likutei Torah V’Ta-ahmei Ha-Mitzvot
+¹⁶² The Raa-ya M’hemna (“Faithful Shepherd”) is a part of the Zohar.
+¹⁶³ The Likutei Torah V’Ta-ahmei Ha-Mitzvot was written by Rabbi Chayyim Vittal and contains (along with the Etz Chayyim and the Eight Gates) some of the Ariza”l’s key teachings.
 
 
 ###### Nefesh HaChayim, Gate I 6:5
@@ -1545,11 +1545,11 @@ footnotes:
 והענין מבואר למבין בע"ח שער קליפת נוגה פ"ב אלא שקיצר שם בענין. ועיין היטב בגלגולים פ"א. וזשרז"ל (שבת קמו א) כשבא נחש על חוה הטיל בה זוהמא. ר"ל בתוכה ממש.
 
 
-*And the matter is clear to one who understands the* Etz Chayyim*,* sha-ar Kleepaht Noga¹⁶⁷ *(chapter 2), however there he was very concise. Refer carefully in* Gilgoolim¹⁶⁸, of the Ariza”l*,* *(chapter1), and what our rabbis (OBM) stated (*Shabbat *146a*): *“When the serpent came upon Eve, it injected her with pollution”, wishing to convey “actually within her”.*
+*And the matter is clear to one who understands the* Etz Chayyim*,* sha-ar Kleepaht Noga¹⁶⁷ *(chapter 2), however there he was very concise. Refer carefully in* Gilgoolim¹⁶⁸ *(chapter1), and what our rabbis (OBM) stated (*Shabbat *146a*): *“When the serpent came upon Eve, it injected her with pollution”, wishing to convey “actually within her”.*
 
 footnotes:
 ¹⁶⁷ Glowing husks
-¹⁶⁸ Sha-ar Ha-gilgoolim
+¹⁶⁸ Sha-ar Ha-gilgoolim, of the Ariza”l,
 
 
 ###### Nefesh HaChayim, Gate I 6:10
@@ -1648,10 +1648,10 @@ footnotes:
 וזהו ענין הד' שמתו בעטיו של נחש (פ' במה אשה) שאף שלא היה להם חטא עצמם כלל. עכ"ז הוצרכו למיתה מחמת התערובת הראשון של הרע ע"י חטא אד"הר מעצת הנחש.
 
 
-*And this is the matter of the four who died because of the serpent’s counsel*¹⁶⁹170 *Sha-ar Ha-yikhoodim* (Gate of the Unifications) is one of the Ariza”l’s works, but is not currently included in the standard collections of the Ariza”l’s writings. Current editions of the book include only the third section (*Sha-ar Tikkoonei Ah-vonote*) and fourth section (*Sha-ar N’vooah V’ruakh Ha-kodesh)* of the book known as *Pri Etz Chayyim*. In Rav Chayyim’s time, it apparently also included the second section, which is called *Sha-ar Ha-mitzvote*; that is the section Rav Chayyim references. (The edition of the *Pri Etz Chayyim* found in the standard collections includes only the first section: *Sha-ar Ha-t’feela*.) *(*Shabbat *55b), that even though they themselves didn’t sin at all, even so they had to die as a result of the initial admixture of evil caused by the sin of Adam because of the serpent’s counsel.*
+*And this is the matter of the four who died because of the serpent’s counsel*¹⁶⁹ *(*Shabbat *55b), that even though they themselves didn’t sin at all, even so they had to die as a result of the initial admixture of evil caused by the sin of Adam because of the serpent’s counsel.*
 
 footnotes:
-¹⁶⁹ Heb.: b’etyo shel na-khash
+¹⁶⁹ Heb.: b’etyo shel na-khash170 Sha-ar Ha-yikhoodim (Gate of the Unifications) is one of the Ariza”l’s works, but is not currently included in the standard collections of the Ariza”l’s writings. Current editions of the book include only the third section (Sha-ar Tikkoonei Ah-vonote) and fourth section (Sha-ar N’vooah V’ruakh Ha-kodesh) of the book known as Pri Etz Chayyim. In Rav Chayyim’s time, it apparently also included the second section, which is called Sha-ar Ha-mitzvote; that is the section Rav Chayyim references. (The edition of the Pri Etz Chayyim found in the standard collections includes only the first section: Sha-ar Ha-t’feela.)
 
 
 ###### Nefesh HaChayim, Gate I 6:19
@@ -1684,10 +1684,10 @@ And so all of the commandments are connected to and dependent upon the source of
 ובזוהר תרומה קס"ה ב' פקודי אורייתא כלהו שייפין ואברין ברזא דלעילא. וכד מתחברן כלהו כחד כדין כלהו סלקן לרזא חד. ושם בד' קס"ה ב' בהאי שמא כלילן תרי"ג פקודי אורייתא דאינון כללא דכל רזין עלאין ותתאין כו'. וכלהו פקודין כלהו שייפין ואברין לאתחזאה בהו רזא דמהימנותא. מאן דלא ישגח ולא אסתכל ברזין דפקודי אורייתא. לא ידע ולא אסתכל היך מתתקנן שייפין ברזא עלאה. שייפין דגופא כלהו מתתקנן על רזא דפקודי אורייתא ע"ש. וכ"כ הארי"זל בשער היחודים פ"ב.
 
 
-And in *Zohar T’rooma* (165b):“The Torah’s commandments are all limbs/organs of the body according to the lofty secret, and when they are bound together as one they all amount to one secret.” And there on page 165b: “In that Name are integrated the 613 commandments that are the principles of all the secrets, lofty and lowly... and all the commandments are parts and limbs to display through them the secret of faith/reliability. One who does not watch and observe the secrets of the Torah’s commandments, doesn’t know and doesn’t observe how the limbs are mended according to the lofty secret: the limbs of the body are all mended by way of the secret of the Torah’s commandments.” Refer there [for more detail]. And so wrote the Ariza”l in the *Sha-ar Ha-yikhoodim*¹⁷⁰ (Gate of the Unifications) is one of the Ariza”l’s works, but is not currently included in the standard collections of the Ariza”l’s writings. Current editions of the book include only the third section (*Sha-ar Tikkoonei Ah-vonote*) and fourth section (*Sha-ar N’vooah V’ruakh Ha-kodesh)* of the book known as *Pri Etz Chayyim*. In Rav Chayyim’s time, it apparently also included the second section, which is called *Sha-ar Ha-mitzvote*; that is the section Rav Chayyim references. (The edition of the *Pri Etz Chayyim* found in the standard collections includes only the first section: *Sha-ar Ha-t’feela*.), chapter two.
+And in *Zohar T’rooma* (165b):“The Torah’s commandments are all limbs/organs of the body according to the lofty secret, and when they are bound together as one they all amount to one secret.” And there on page 165b: “In that Name are integrated the 613 commandments that are the principles of all the secrets, lofty and lowly... and all the commandments are parts and limbs to display through them the secret of faith/reliability. One who does not watch and observe the secrets of the Torah’s commandments, doesn’t know and doesn’t observe how the limbs are mended according to the lofty secret: the limbs of the body are all mended by way of the secret of the Torah’s commandments.” Refer there [for more detail]. And so wrote the Ariza”l in the *Sha-ar Ha-yikhoodim*¹⁷⁰, chapter two.
 
 footnotes:
-¹⁷⁰ Sha-ar Ha-yikhoodim
+¹⁷⁰ Sha-ar Ha-yikhoodim (Gate of the Unifications) is one of the Ariza”l’s works, but is not currently included in the standard collections of the Ariza”l’s writings. Current editions of the book include only the third section (Sha-ar Tikkoonei Ah-vonote) and fourth section (Sha-ar N’vooah V’ruakh Ha-kodesh) of the book known as Pri Etz Chayyim. In Rav Chayyim’s time, it apparently also included the second section, which is called Sha-ar Ha-mitzvote; that is the section Rav Chayyim references. (The edition of the Pri Etz Chayyim found in the standard collections includes only the first section: Sha-ar Ha-t’feela.)
 
 
 ###### Nefesh HaChayim, Gate I 6:22
@@ -1698,7 +1698,7 @@ footnotes:
 ובעשות האדם רצון קונו ית"ש ומקיים באיזה אבר וכח שבו אחת ממצות ה'. התיקון נוגע לאותו עולם וכח העליון המקבילו. לתקנו. או להעלותו. או להוסיף אור וקדושה על קדושתו מחפץ ורצון העליון ית"ש. כפי ערך ואופן עשייתו. ולפי רוב ההזדככות וטהרת קדושת מחשבתו בעת עשיית המצוה המצטרפת לטובה למעשה העקרית. וכפי ערך מדרגת אותו העולם והכח עליון. ומשם נמשך הקדושה וחיות גם על אותו הכח של האדם * שבו קיים מצות בוראו המכוונ' נגדו.
 
 
-¹⁷¹) and conjunctive (*and*) clauses typographically. And when man performs his Master’s (blessed be His name) will, and fulfills one of God’s commandments with a specific limb and the power within it, the mending that is caused relates to that world or lofty power that receives it, to:
+¹⁷¹ And when man performs his Master’s (blessed be His name) will, and fulfills one of God’s commandments with a specific limb and the power within it, the mending that is caused relates to that world or lofty power that receives it, to:
 • mend it or to uplift it, or
 • to add light and holiness upon its holiness from the lofty desire and will (blessed be His name), according to:
 • the quality and manner of the performance, and
@@ -1707,7 +1707,7 @@ footnotes:
 From there the holiness and life-force is directed also on that power of man [*] corresponding to it, with which he fulfilled his Creator’s commandment.¹⁷²
 
 footnotes:
-¹⁷¹ This very long sentence is difficult to parse. I’ve attempted to make it clearer by separating out the disjunctive (or
+¹⁷¹ This very long sentence is difficult to parse. I’ve attempted to make it clearer by separating out the disjunctive (or) and conjunctive (and) clauses typographically.
 ¹⁷² Rav Chayyim says that performance of a mitzva mends the root of the mitzva in the upper worlds, and also mends the corresponding power or limb/organ within the person who performed the mitzva.
 
 
@@ -1887,10 +1887,10 @@ And when he:
 2. added upon them is the enormity of the purity and holiness of the thought, thus he mends all of the worlds and lofty structures, and he becomes:
 3. a vehicle for them with all of his powers and limbs, and
 4. they are made holy from their supernal holiness, and
-5. God’s glory¹⁸³) is used in the Torah to denote God’s perceivable manifestation in a specific place in the physical world, as when the Tabernacle was completed and God’s glory manifested in it (Shemot 40:34). hovers over him always.
+5. God’s glory¹⁸³ hovers over him always.
 
 footnotes:
-¹⁸³ The term “God’s glory” (Heb.: k’vode ha-Shem
+¹⁸³ The term “God’s glory” (Heb.: k’vode ha-Shem) is used in the Torah to denote God’s perceivable manifestation in a specific place in the physical world, as when the Tabernacle was completed and God’s glory manifested in it (Shemot 40:34).
 
 
 ###### Nefesh HaChayim, Gate I 6:37
@@ -1949,10 +1949,10 @@ footnotes:
 הגהה: וזהו פשטות ענין הכתוב נעשה אדם לשון רבים. ר"ל שכולם יתנו כח וחלק בבנינו שיהא כולל ומשותף מכולם. כמבואר פירושו באורך בתז"ח פ"ט א' וברע"מ פנחס רי"ט ב'. וכ"כ רח"ו ז"ל בשער הקדושה ח"ג שער ב' ובלק"ת פרשה תשא ופרשה האזינו ע"ש.
 
 
-**Annotation:***And this is the plain meaning of this matter in the text (Bereshit 1:26): “let us make man”—using a plural syntax, wishing to convey that all of them should donate their power and material to construct him, so that he should integrate and be comprised of all of them, as is explained in his lengthy commentary in* Tikkoonei Zohar Chaddash *(86a) and in* Raa-ya M’hemna Pinkhas *219b. Rav Chayyim Vittal (OBM) also wrote thusly in* Sha-ar Ha-k’doosha¹⁸⁶), appears to be the text we know as *Sha-ahrei K’doosha*. That text is divided up into *chalakim* and *sh’arim* per the citation, and the contents of section 3, sha-ar 2 corresponds well to Rav Chayyim’s current context. Concurring with this conclusion, in a footnote for this citation, Issachar Dov Rubin’s edition of the *Neffesh* Ha-chayyim brings text from *Sha-ahrei K’doosha*. *(*khelek three, sha-ar *2), and in* Likutei Torah *(*parsha Teesa*) and* parsha Ha-ahzeenu*, refer there.*
+**Annotation:***And this is the plain meaning of this matter in the text (Bereshit 1:26): “let us make man”—using a plural syntax, wishing to convey that all of them should donate their power and material to construct him, so that he should integrate and be comprised of all of them, as is explained in his lengthy commentary in* Tikkoonei Zohar Chaddash *(86a) and in* Raa-ya M’hemna Pinkhas *219b. Rav Chayyim Vittal (OBM) also wrote thusly in* Sha-ar Ha-k’doosha¹⁸⁶ *(*khelek three, sha-ar *2), and in* Likutei Torah *(*parsha Teesa*) and* parsha Ha-ahzeenu*, refer there.*
 
 footnotes:
-¹⁸⁶ From the context, the cited text (Sha-ar Ha-k’doosha
+¹⁸⁶ From the context, the cited text (Sha-ar Ha-k’doosha), appears to be the text we know as Sha-ahrei K’doosha. That text is divided up into chalakim and sh’arim per the citation, and the contents of section 3, sha-ar 2 corresponds well to Rav Chayyim’s current context. Concurring with this conclusion, in a footnote for this citation, Issachar Dov Rubin’s edition of the Neffesh Ha-chayyim brings text from Sha-ahrei K’doosha.
 
 
 ###### Nefesh HaChayim, Gate I 6:42
@@ -1963,12 +1963,12 @@ footnotes:
 וז"ש בב"ר פ"ח ויאמר אלקים נעשה אדם במי נמלך. ר"י בשם ר"ל אמר במלאכת השמים והארץ נמלך רשב"נ אמר במעשה כל יום ויום נמלך: ובקהלת רבה סימן ב' פסוק י"א את אשר כבר עשוהו אין כתיב כאן עשהו אלא עשוהו. כביכול הקב"ה ובית דינו נמנו על כל אבר ואבר משלך ומעמידך על תיקונך. וא"ת שתי רשויות הן והלא כבר נאמר הוא עשך ויכוננך. והוא מבואר:
 
 
-*And what is written in* Bereshit Rabba*, parsha 8: “‘And God-*Elohi”m *said, let Us make man’ (Bereshit 1:26)—Over whom was He declared Sovereign? Rabbee Yehoshua stated in the name of Rabbee Leivee: ‘Over the labor of heaven and earth was He declared Sovereign’. Rabbee Shmuel bar Nakhman stated: ‘In the labor of creating each day was He declared Sovereign’.” And in* Kohelet Rabba *(*perek 2*,* pasuk 12*): “‘that which was already completed in him?’ (Kohelet 2:12)—It’s not written here ‘He completed’, but rather ‘completed*¹⁸⁷ *in him*¹⁸⁸*’, as if to say that the Holy One (blessed be He) and His court were appointed over each and every of your organs/limbs, and sets you up in the way you were designed. And if you should assert that there are two domains*¹⁸⁹—two gods that share ultimate power*, did it not already state (Devarim 32:6): ‘has He not created you and established you?’”—thus it is explained.*
+*And what is written in* Bereshit Rabba*, parsha 8: “‘And God-*Elohi”m *said, let Us make man’ (Bereshit 1:26)—Over whom was He declared Sovereign? Rabbee Yehoshua stated in the name of Rabbee Leivee: ‘Over the labor of heaven and earth was He declared Sovereign’. Rabbee Shmuel bar Nakhman stated: ‘In the labor of creating each day was He declared Sovereign’.” And in* Kohelet Rabba *(*perek 2*,* pasuk 12*): “‘that which was already completed in him?’ (Kohelet 2:12)—It’s not written here ‘He completed’, but rather ‘completed*¹⁸⁷ *in him*¹⁸⁸*’, as if to say that the Holy One (blessed be He) and His court were appointed over each and every of your organs/limbs, and sets you up in the way you were designed. And if you should assert that there are two domains*¹⁸⁹*, did it not already state (Devarim 32:6): ‘has He not created you and established you?’”—thus it is explained.*
 
 footnotes:
 ¹⁸⁷ Heb.: ah-sa-hoo
 ¹⁸⁸ Heb.: ah-soo-hoo
-¹⁸⁹ Heb.: shtei r’shoo-yote
+¹⁸⁹ Heb.: shtei r’shoo-yote—two gods that share ultimate power
 
 
 ###### Nefesh HaChayim, Gate I 7:1
@@ -2040,11 +2040,11 @@ And in the portion of the *Zohar parshat T’tza-veh* (184b): “Come and see th
 והוא ענין הכרובים שהיו מעורין כמער איש ולויות פניהם איש אל אחיו ובכרובי שלמה כתיב (ד"ה ב' ג') ופניהם לבית כמו שיתבאר בע"ה:
 
 
-And this is the matter of the cherubs¹⁹², 6:23) in the Holy of Holies. There were other images of cherubs on the walls, worked into the design of the curtains and on certain accessories. who were attached “like the embrace of a man and his wife”¹⁹³ is difficult to translate. Rav Chayyim seems to accept the explanation found in *Yoma* 54a and 54b (see RaSh”Y there) that we use here. (*M’lakhim Alef* 7:36), “their faces pointed to each other” [Shemot 25:20]. And by Shlomo’s cherubs it is written (*Divrei Ha-yamim II* 3:13): “and their faces pointed outward to the walls”, as we’ll describe with God’s help.
+And this is the matter of the cherubs¹⁹² who were attached “like the embrace of a man and his wife”¹⁹³ (*M’lakhim Alef* 7:36), “their faces pointed to each other” [Shemot 25:20]. And by Shlomo’s cherubs it is written (*Divrei Ha-yamim II* 3:13): “and their faces pointed outward to the walls”, as we’ll describe with God’s help.
 
 footnotes:
-¹⁹² The two cherubs stood atop the Ark of the Covenant’s cover. Shlomo Ha-Meh-lekh added a second pair of large cherubs standing on the floor (per RaSh”Y, M’lakhim Aleph
-¹⁹³ This verse in M’la-khim
+¹⁹² The two cherubs stood atop the Ark of the Covenant’s cover. Shlomo Ha-Meh-lekh added a second pair of large cherubs standing on the floor (per RaSh”Y, M’lakhim Aleph, 6:23) in the Holy of Holies. There were other images of cherubs on the walls, worked into the design of the curtains and on certain accessories.
+¹⁹³ This verse in M’la-khim is difficult to translate. Rav Chayyim seems to accept the explanation found in Yoma 54a and 54b (see RaSh”Y there) that we use here.
 
 
 ###### Nefesh HaChayim, Gate I 8:1
@@ -2055,11 +2055,11 @@ footnotes:
 הנה רז״ל אמרו בענין הכרובים (ב״ב צ״ט א') כיצד הן עומדין. ר״י ור״א. ח״א פניהם איש אל אחיו. וחד אמר פניהם לבית. ולמאן דאמר פניהם איש אל אחיו הכתיב ופניהם לבית. לא קשיא כאן בזמן שישראל עושין רצונו של מקום כאן בזמן שאין ישראל עושין רצונו של מקום וע' רש״י. ולמ״ד פניהם לבית הכתיב ופניהם איש אל אחיו. דמצדדי אצדודי. ר״ל קצת לבית וקצת זה לזה. וע' רש״י ז״ל והא ליכא לתרוצי כדלעיל כאן בזמן שישראל עושין כו'. דכיון דעיקר עשיית כרובים פניהם לבית. לא היה להם לעשותו לסימן שאין ישראל עושין רצונו של מקום. וכ״כ תוס' שם דמסתמא העמידום תחלה לפי מה שהיו עושין רש״מ ולכאורה אכתי תקשי למה העמידום תחלה כרובי שלמה פניהם מצודדין ולא איש אל אחיו ממש.
 
 
-And so the sages (OBM) stated in the context of the cherubs¹⁹⁴) in the Tabernacle and later in Solomon’s Temple. (*Bava Batra* 99:1): “How were they situated? Rabbi Yokhanan and Rabbi Elazar—one said that they faced each other and one said they faced outward. For the one who said that they faced each other, how does he reconcile it being written ‘and they faced outwards’? It’s not a difficulty. Here it’s when Israel does God’s-*Ma-kome*¹⁹⁵ literally means “place” or “space.” It implies that God is the space of Creation. See Gate 3 for a discussion of this. will, and there it’s when they do not do God’s-*Ma-kome* will.” (Refer to RaSh”Y¹⁹⁶ [for more details].) And the one who said that they faced outwards, that it’s written that they faced each other means that they faced to the side, intending to convey: a little to each other and a little outwards—refer to RaSh”Y (OBM). And here it’s impossible to explain it as above (e.g., “here it’s when Israel does...”), that because the essential fact is that they made them face outwards, they shouldn’t have done that, it being a sign that Israel were not doing God’s-*Ma-kome* will. And this is what Tosafote¹⁹⁷ wrote there in the commentary beginning with the words “to the side”¹⁹⁸, that plainly they set them up initially as if they were doing God’s-*Ma-kome* will. Seemingly that would question as to why they initially set Shlomo’s cherubs up to face to the side and not facing each other directly.
+And so the sages (OBM) stated in the context of the cherubs¹⁹⁴ (*Bava Batra* 99:1): “How were they situated? Rabbi Yokhanan and Rabbi Elazar—one said that they faced each other and one said they faced outward. For the one who said that they faced each other, how does he reconcile it being written ‘and they faced outwards’? It’s not a difficulty. Here it’s when Israel does God’s-*Ma-kome*¹⁹⁵ will, and there it’s when they do not do God’s-*Ma-kome* will.” (Refer to RaSh”Y¹⁹⁶ [for more details].) And the one who said that they faced outwards, that it’s written that they faced each other means that they faced to the side, intending to convey: a little to each other and a little outwards—refer to RaSh”Y (OBM). And here it’s impossible to explain it as above (e.g., “here it’s when Israel does...”), that because the essential fact is that they made them face outwards, they shouldn’t have done that, it being a sign that Israel were not doing God’s-*Ma-kome* will. And this is what Tosafote¹⁹⁷ wrote there in the commentary beginning with the words “to the side”¹⁹⁸, that plainly they set them up initially as if they were doing God’s-*Ma-kome* will. Seemingly that would question as to why they initially set Shlomo’s cherubs up to face to the side and not facing each other directly.
 
 footnotes:
-¹⁹⁴ Two cherubs stood atop the Ark of the Covenant’s cover (the Kaporet
-¹⁹⁵ The appellation Ma-kome
+¹⁹⁴ Two cherubs stood atop the Ark of the Covenant’s cover (the Kaporet) in the Tabernacle and later in Solomon’s Temple.
+¹⁹⁵ The appellation Ma-kome literally means “place” or “space.” It implies that God is the space of Creation. See Gate 3 for a discussion of this.
 ¹⁹⁶ RaSh”Y is Rabbi Shlomo Yitzkhaki (11th Century), one of the foremost of the early commentators on TaNa”Kh and Talmud.
 ¹⁹⁷ Tosafote is a collection of rabbinic commentaries on the Talmud, beginning in roughly the 12th century.
 ¹⁹⁸ Aram.: d’mitz-doddi
@@ -2099,10 +2099,10 @@ It seems surprising to explain the text “you shall gather in your grain...” 
 אבל הענין. כי ודאי שאין דעת ר' ישמעאל שיהא הרשות נתונה לאדם לפרוש ח״ו אף זמן מועט מעסק התורה. ולעסוק בפרנסה ויהי' בטל אותו העת מעסק התורה לגמרי ח״ו. אמנם רמזו ר״י בלשונו הק' הנהג בהן מנהג ד״א. ר״ל עמהן עם הד״ת. היינו שגם באותו העת ושעה מועטת שאתה עוסק בפרנסה כדי הצורך וההכרח לחיות נפש. עכ״פ ברעיוני מחשבתך תהא מהרהר רק בד״ת.
 
 
-Rather the matter is, that Rabbee Yishmael’s view is definitely not that permission is given to a person to separate himself (heaven forefend) even a short time from being involved with Torah²⁰¹ . See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim., to be involved [instead] with earning a living, during which time he would be completely lacking involvement with Torah (heaven forefend). However, Rabbi Yishmael hinted in his holy statement: “behave in them per the ways of the world,” to imply “with them” i.e., with the words of Torah—that at the same brief moment and time that you occupy yourself with earning a living to the extent necessary to stay alive, even so, in your thoughts you should be preoccupied only with the words of Torah.
+Rather the matter is, that Rabbee Yishmael’s view is definitely not that permission is given to a person to separate himself (heaven forefend) even a short time from being involved with Torah²⁰¹, to be involved [instead] with earning a living, during which time he would be completely lacking involvement with Torah (heaven forefend). However, Rabbi Yishmael hinted in his holy statement: “behave in them per the ways of the world,” to imply “with them” i.e., with the words of Torah—that at the same brief moment and time that you occupy yourself with earning a living to the extent necessary to stay alive, even so, in your thoughts you should be preoccupied only with the words of Torah.
 
 footnotes:
-²⁰¹ Heb.: ei-sek ba-torah
+²⁰¹ Heb.: ei-sek ba-torah . See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim.
 
 
 ###### Nefesh HaChayim, Gate I 8:5
@@ -2113,10 +2113,10 @@ footnotes:
 וכן רבא אמר לתלמידיו ביומי ניסן ותשרי לא תתחזו קמאי דיקא. שלא לבא לבית מדרשו. אבל ודאי שתלמידי רבא לא היו בטלים ח״ו לגמרי מעסק התורה גם בביתם באלו הימים.
 
 
-And so did Ravah say to his students²⁰² 35b: during the months of Nissan and Tishrei they shouldn’t appear before him, shouldn’t come to his Beit Midrash, but certainly Ravah’s students weren’t completely lacking involvement with Torah (heaven forefend) when at their homes during those periods.
+And so did Ravah say to his students²⁰²: during the months of Nissan and Tishrei they shouldn’t appear before him, shouldn’t come to his Beit Midrash, but certainly Ravah’s students weren’t completely lacking involvement with Torah (heaven forefend) when at their homes during those periods.
 
 footnotes:
-²⁰² B’ra-khote
+²⁰² B’ra-khote 35b
 
 
 ###### Nefesh HaChayim, Gate I 8:6
@@ -2152,11 +2152,11 @@ And the verse “and you shall gather in your grain...” is found in the contex
 הגהה: ולכן בפ' ראשונה של ק"ש כתיב ובכל מאדך. ובפ' והיה לא כתיב ובכל מאדכם. כי פ' שמע כולה בלשון יחיד נאמרה. ויחיד שאפשר לו. הוא צריך לקיים לא ימוש ספר התורה הזה מפיך דברים ככתבן ממש. לכן נאמר ובכל מאדך פי' בכל ממונך כמ"ש במשנה סוף ברכות. ר"ל שלא לעסוק בפרנסה כלל.
 
 
-**Annotation:***And for that reason in the first paragraph of the* kree-aht sh’ma *it’s written “and with all your [singular] resources*²⁰⁴*”, and in parsha “v’ha-ya”*²⁰⁵ is the second paragraph of the *kree-aht sh’ma*. *it doesn’t say “and with all your [plural] resources”, because the* parsha *of* sh’ma *is stated totally in the singular, and an individual who is capable, is required to fulfill “this document of Torah shall not cease from your mouth” (Yehoshua 1:8)—these words are to be taken literally. For that reason it’s stated “and with all your [singular] resources”, defined as with all your financial means, as is stated in* Mishna *at the end of* B’rakhote*, intending to convey that one shouldn’t be involved in earning a living at all.*
+**Annotation:***And for that reason in the first paragraph of the* kree-aht sh’ma *it’s written “and with all your [singular] resources*²⁰⁴*”, and in parsha “v’ha-ya”*²⁰⁵ *it doesn’t say “and with all your [plural] resources”, because the* parsha *of* sh’ma *is stated totally in the singular, and an individual who is capable, is required to fulfill “this document of Torah shall not cease from your mouth” (Yehoshua 1:8)—these words are to be taken literally. For that reason it’s stated “and with all your [singular] resources”, defined as with all your financial means, as is stated in* Mishna *at the end of* B’rakhote*, intending to convey that one shouldn’t be involved in earning a living at all.*
 
 footnotes:
 ²⁰⁴ Heb.: m’oh-deh-kha
-²⁰⁵ V’ha-ya
+²⁰⁵ V’ha-ya is the second paragraph of the kree-aht sh’ma.
 
 
 ###### Nefesh HaChayim, Gate I 8:9
@@ -2203,10 +2203,10 @@ And also relating to the context relative to which our sages (may their memory b
 ובזוהר תרומה קנ"ב ב' אימתי איהו ברחמי. א"ל בשעתא דכרובים מהדרן כו' ומסתכלן אנפין באנפין. כיון דאינון כרובי' מסתכלין אנפין באנפין כדין כל גוונין מתתקנן כו'. כמה דמסדרין ישראל תקונייהו לגבי קוב"ה הכי קיימא כולא והכי אתסדר כו'.
 
 
-And in *T’rooma* 152b: “When is she in compassion? He said: during the time when the cherubs turn back... and stare face-to-face, so that when the cherubs stare face-toface, then all of the colors²⁰⁷ addresses the meanings of colors when they appear in dreams. When the *Malkhut* (referring to the Throne in this case) appears in the color of *t’khei-let* (the blue/purple color used for *tzitzit*/fringes and in the *Mishkan*/Tabernacle), this implies capital judgment. When the cherubs turn to face each other, the *t’khei-let* changes to another color, implying a tendency away from judgment. are rectified... just as Israel organizes all of their rectifications toward the Holy One (blessed be He), so everything occurs. And in this way all is put in order... .”
+And in *T’rooma* 152b: “When is she in compassion? He said: during the time when the cherubs turn back... and stare face-to-face, so that when the cherubs stare face-toface, then all of the colors²⁰⁷ are rectified... just as Israel organizes all of their rectifications toward the Holy One (blessed be He), so everything occurs. And in this way all is put in order... .”
 
 footnotes:
-²⁰⁷ Colors: This section of the Zohar
+²⁰⁷ Colors: This section of the Zohar addresses the meanings of colors when they appear in dreams. When the Malkhut (referring to the Throne in this case) appears in the color of t’khei-let (the blue/purple color used for tzitzit/fringes and in the Mishkan/Tabernacle), this implies capital judgment. When the cherubs turn to face each other, the t’khei-let changes to another color, implying a tendency away from judgment.
 
 
 ###### Nefesh HaChayim, Gate I 8:13
@@ -2231,10 +2231,10 @@ footnotes:
 והנה דור המדבר שזכו להיות מאוכלי שלחן גבוה לחם מן השמים דבר יום ביומו. ושמלתם לא בלתה מעליהם. ולא היו צריכים לשום עסק פרנסה בעולם כלל. לד"ה לא מקרו עושין רצונו של מקום אא"כ היו מסתכלין כלפי מעלה ביושר גמור ומשעבדין את לבם רק לתורה ועבודה ויראתו ית"ש יומם ולילה לא ימוש מפיהם דברים ככתבן ממש בלי נטות אל הצד כלל אף שעה קלה לעסק פרנסה. וכמאמרם ז"ל לא ניתנה תורה אלא לאוכלי מן. לכן העמידו אז את הכרובים לפי מה שהיו עושין רצונו של מקום פניהם איש אל אחיו ממש. להראות כי ישר יחזו פנימו ית' פנים בפנים עם עם קדושו.
 
 
-And we know that the generation of the desert, who merited to dine from an exalted table on bread from the heavens each day in turn, and their clothing didn’t wear out upon them, and who didn’t require any involvement with earning a living in the world at all, everyone agreed that they were not referred to as performing God’s-*Ma-kome* will unless they were staring upwards with absolute sincerity, and subjugated their hearts/minds only to Torah and service to God, and awe/fear of Him (blessed be His name), day and night it would not depart their mouths, the words exactly as written, without veering off to the side in any manner, even a single hour for the sake of earning a living. And as the sages (OBM) said in *M’khilta*²⁰⁹ is part of the midrashic literature. (*B’sha-lakh* 17 and others): “The Torah was not given to any except those who ate the *mahn*²¹⁰. For that reason they set the cherubs in place according to how they performed God’s-*Ma-kome* will—directly face-to-face—to show that they perceived His (blessed be He) face directly, face-to-face with His holy nation.”
+And we know that the generation of the desert, who merited to dine from an exalted table on bread from the heavens each day in turn, and their clothing didn’t wear out upon them, and who didn’t require any involvement with earning a living in the world at all, everyone agreed that they were not referred to as performing God’s-*Ma-kome* will unless they were staring upwards with absolute sincerity, and subjugated their hearts/minds only to Torah and service to God, and awe/fear of Him (blessed be His name), day and night it would not depart their mouths, the words exactly as written, without veering off to the side in any manner, even a single hour for the sake of earning a living. And as the sages (OBM) said in *M’khilta*²⁰⁹ (*B’sha-lakh* 17 and others): “The Torah was not given to any except those who ate the *mahn*²¹⁰. For that reason they set the cherubs in place according to how they performed God’s-*Ma-kome* will—directly face-to-face—to show that they perceived His (blessed be He) face directly, face-to-face with His holy nation.”
 
 footnotes:
-²⁰⁹ The Mekhilta
+²⁰⁹ The Mekhilta is part of the midrashic literature.
 ²¹⁰ Manna
 
 
@@ -2388,10 +2388,10 @@ Also, the ascent of the angel’s essence to its level, so as to connect to the 
 ורק האדם לבד הוא המעלה והמקשר ומייחד את העולמות והאורות בכח מעשיו. מחמת שהוא כלול מכולם. ואז גם המלאך משיג עליה ותוספות קדושה על קדושתו אשר בא בכח מעשה האדם. מפני שגם הוא כלול בהאדם. (ועי' כעין זה בע"ח שער העיבורים ריש פ"ד):
 
 
-Only man alone, he is the one who elevates and connects and unifies the worlds and the lights via the power of his actions, because he integrates them all, and then the angel too achieves an ascent and an increase in holiness over his holiness. That happens as a result of man’s actions, because he [the angel] too is included in man. (Refer to something similar to this in the *Etz Chayyim*, *Sha-ar Ha-iburim*, at the beginning of chapter 4²¹⁵ discusses how when a sage passes on to the next world, angels often accompany the soul, appearing as if they are transporting the soul, while in fact it is the other way around, that the soul transports the angels upward.).)
+Only man alone, he is the one who elevates and connects and unifies the worlds and the lights via the power of his actions, because he integrates them all, and then the angel too achieves an ascent and an increase in holiness over his holiness. That happens as a result of man’s actions, because he [the angel] too is included in man. (Refer to something similar to this in the *Etz Chayyim*, *Sha-ar Ha-iburim*, at the beginning of chapter 4²¹⁵).)
 
 footnotes:
-²¹⁵ This section of the Etz Chayyim
+²¹⁵ This section of the Etz Chayyim discusses how when a sage passes on to the next world, angels often accompany the soul, appearing as if they are transporting the soul, while in fact it is the other way around, that the soul transports the angels upward.
 
 
 ###### Nefesh HaChayim, Gate I 10:7
@@ -2424,10 +2424,10 @@ And this is also the matter of our father Yaakov’s (peace be upon him) vision 
 וזהו הטעם שהמלאכים המקדישים בשמי מרום ממתינים מלשלש קדושתם עד אחר שאנו משלשים קדושה למטה (כנ"ל פ"ו בהגה"ה) אף שקדושתם למעלה מקדושתנו. לא שהם חולקים כבוד לישראל אלא שאין בכחם ויכולתם כלל מצד עצמם לפתוח פיהם להקדיש ליוצרם. עד עליית קול קדושת ישראל אליהם מלמטה.
 
 
-And this is the reason that the angels who sanctify [God’s name] in the heights of the heavens wait to say the three-fold Sanctification²¹⁶—the three-fold Sanctification that begins with the words: “Holy, holy, holy... .” until after we below say the three-fold Sanctification (as was discussed on Chapter 6 in the Annotations²¹⁷) even though their holiness is higher than our holiness. It’s not that they render honor to Israel [by waiting], but rather that it is not in their power to, by themselves, to open their mouths to sanctify their Former until the sound of Israel’s Sanctification rises to them from below.
+And this is the reason that the angels who sanctify [God’s name] in the heights of the heavens wait to say the three-fold Sanctification²¹⁶ until after we below say the three-fold Sanctification (as was discussed on Chapter 6 in the Annotations²¹⁷) even though their holiness is higher than our holiness. It’s not that they render honor to Israel [by waiting], but rather that it is not in their power to, by themselves, to open their mouths to sanctify their Former until the sound of Israel’s Sanctification rises to them from below.
 
 footnotes:
-²¹⁶ Heb.: K’doosha
+²¹⁶ Heb.: K’doosha—the three-fold Sanctification that begins with the words: “Holy, holy, holy... .”
 ²¹⁷ Heb.: ha-ga-hote
 
 
@@ -2464,10 +2464,10 @@ footnotes:
 ועיין בפע"ח בכל פ"ג משער חזרת העמידה מבואר שם כוונת ענין אמירת הקדושה שהוא העלאת והתקשרות עולמות עליונים להוסיף בהם עי"ז תוספת קדושה ואור (ואולי מזה יצא מנהגן של ישראל שנוהגים להעלות עצמן בעת אמירת הקדושה). וזה אין בכח שום מלאך ושרף לעשותו בעצמו תחלה כנ"ל. לזאת לא יפתח פיו עד עלית הבל פיהם של קדושת ישראל קבוצי מטה.
 
 
-And refer to the *Pri Etz Chayyim* in all of Chapter 3, from the Gate of the Repetition of the Ahmeeda, it’s explained there the intention of the matter of the saying of the Sanctification, that it is the elevation and interconnection of the upper worlds, to cause an increase in them via this addition of holiness and supernal light. (And it’s possible that from this resulted the custom in Israel to elevate themselves at the moment when they say the Sanctification²¹⁹, it is currently a custom to rise from a full-footed position to tip-toes and then back down again..) And it is not in the power of any angel or seraph to start it by itself, as we said above. For this reason it does not open its mouth until the utterance from the mouths of Israel’s Sanctification ascends from those who are gathered below.
+And refer to the *Pri Etz Chayyim* in all of Chapter 3, from the Gate of the Repetition of the Ahmeeda, it’s explained there the intention of the matter of the saying of the Sanctification, that it is the elevation and interconnection of the upper worlds, to cause an increase in them via this addition of holiness and supernal light. (And it’s possible that from this resulted the custom in Israel to elevate themselves at the moment when they say the Sanctification²¹⁹.) And it is not in the power of any angel or seraph to start it by itself, as we said above. For this reason it does not open its mouth until the utterance from the mouths of Israel’s Sanctification ascends from those who are gathered below.
 
 footnotes:
-²¹⁹ During certain parts of the K’doosha
+²¹⁹ During certain parts of the K’doosha, it is currently a custom to rise from a full-footed position to tip-toes and then back down again.
 
 
 ###### Nefesh HaChayim, Gate I 11:5
@@ -2478,10 +2478,10 @@ footnotes:
 ואלו היו כל ישראל מסוף העולם ועד סופו שותקים ח"ו מלומר קדושה. ממילא בהכרח היו גם המה נשתקים מלהקדיש קדושתם. ועיין בזוהר בלק ק"צ ע"ב וזש"ה (יחזקאל א׳:כ״ד) בעמדם תרפינה כנפיהם ר"ל כשישראל למטה עומדים שותק' ממילא תרפינה כנפיהם של המוני מעלה כי ענין אמירת קדושתם הוא גם בכנפיהם. וכמאמרם ז"ל (חגיגה י"ג ב') כתוב א' אומר וכו' הי מנייהו אמעטו אר"ח א"ר אותן שאומרות בהן שירה כו' ועיין ז"ח בראשית י"ג ריש ע"ב קול המולה כו' אלא ששם פי' כנפיהם לשון כנופיא:
 
 
-And if it would happen that all of Israel, from one extreme end of the world to the other, were silent (heaven forefend) from saying the Sanctification, automatically they too would be absolutely silenced from sanctifying their Sanctification. And refer to the *Zohar Ba-lahk* (190b). And this is what the prophet said (Yechezkel 1:24 and 25): “when they stood, their wings would stop,” saying that when Israel below stand silent, automatically the wings of the multitudes above are silenced, for the matter of their saying the Sanctification is also with their wings. And per the sages’ (OBM) words (Chagigah 13b): “one source says... which one of them²²⁰ (6:2-3) says that angels have six wings while another in *Yechezkel* (1:6) says they have four. In Chagigah this is reconciled by saying the smaller number was after the Temple was destroyed, silencing one set of wings. The Talmud discusses which pair of wings was lost. was excluded? Rav Cha-nahn-el said in the name of Rav: “those with which they say song... .” And refer *Zohar Chaddash Bereshit* (13b, top): “(Yechezkel 1:24) ‘a noise of tumult... ‘”—that there however, they explained the word “wings” using another word root meaning “gang.”
+And if it would happen that all of Israel, from one extreme end of the world to the other, were silent (heaven forefend) from saying the Sanctification, automatically they too would be absolutely silenced from sanctifying their Sanctification. And refer to the *Zohar Ba-lahk* (190b). And this is what the prophet said (Yechezkel 1:24 and 25): “when they stood, their wings would stop,” saying that when Israel below stand silent, automatically the wings of the multitudes above are silenced, for the matter of their saying the Sanctification is also with their wings. And per the sages’ (OBM) words (Chagigah 13b): “one source says... which one of them²²⁰ was excluded? Rav Cha-nahn-el said in the name of Rav: “those with which they say song... .” And refer *Zohar Chaddash Bereshit* (13b, top): “(Yechezkel 1:24) ‘a noise of tumult... ‘”—that there however, they explained the word “wings” using another word root meaning “gang.”
 
 footnotes:
-²²⁰ One verse in Y’shaya
+²²⁰ One verse in Y’shaya (6:2-3) says that angels have six wings while another in Yechezkel (1:6) says they have four. In Chagigah this is reconciled by saying the smaller number was after the Temple was destroyed, silencing one set of wings. The Talmud discusses which pair of wings was lost.
 
 
 ###### Nefesh HaChayim, Gate I 11:6
@@ -2492,11 +2492,11 @@ footnotes:
 ולזאת המון צבאות מעלה כתות כתות יש אחת אומרת קדוש והם השרפים כמ"ש בהיכלות דבראשית ופקודי בהיכלא תניינא שם מ"ב א' ושם רמ"ז סוף ע"א וכמ"ש (ישעי' ו') שרפים עומדים ממעל לו וגו' וקרא זה אל זה ואמר קדוש גו'. והשנית לעומתם משבחים ואומרים ברוך. והם האופנים וחיות כמשרז"ל ר"פ ג"ה והאיכא ברוך ברוך אופנים הוא דאמרי לי' וכמו שסדרו אנשי כנה"ג בקדושת יוצר שכל כת מקדשת כפי מקורה ושרשה בהעולמות.
 
 
-And for this reason, the multitude of hosts above, are divided into groups. One says “Holy,” and those are the *seraphim*, as is written in the *Heikhalot* of Bereshit and *P’koodei*, in the second *Heikhal* there (42a, and there in 247a, end), and as is written (Yeshayahu 6:2): “*Seraphim* stand above Him... ,” “And one calls to the other and says: ‘Holy’... .” And a second group, opposite, praise and say: ‘Blessed’²²¹The Sanctification consists of a first part that begins “Holy, holy, holy... ,” a second part: “Blessed is the glory of God-*YHV”H* from His place,” and a third part that begins: “God-*YHV”H* will reign forever... .”, and they are the *Ophanim* and the *Chayyot*, as our sages (OBM) wrote (Chullin 91a) at the beginning of the chapter *Gid Ha-na-sheh*: “Is there ‘*Ba-rookh*?’ *Ba-rookh*— the *Ophanim* are the ones who say it.” And as the Notables of the Great Assembly composed in the Sanctification of *Yotzeir*²²² is part of the morning prayer service, found between *Bor-khoo* and the recitation of the *Sh’ma*. It begins after the *Bor-khoo* with the blessing that includes the words: “...forms the light” [Heb.: *yotzeir or*]. For details about its significance see the relevant section in siddur *Chemdat Yisrael*, edited by R. Shmuel Vittal, son of R. Chayyim Vittal. Also see the Ariza”l’s *Sha-ar Ha-kavvanot*, (*Inyan Kavvanat Chazzarat Ha-Ahmeeda, D’roosh Bet, Gimmel* and *Dalet*), where he describes the meaning and function of each of the prayer service’s sanctifications in its place., that each group sanctifies according to its source and root in the worlds.
+And for this reason, the multitude of hosts above, are divided into groups. One says “Holy,” and those are the *seraphim*, as is written in the *Heikhalot* of Bereshit and *P’koodei*, in the second *Heikhal* there (42a, and there in 247a, end), and as is written (Yeshayahu 6:2): “*Seraphim* stand above Him... ,” “And one calls to the other and says: ‘Holy’... .” And a second group, opposite, praise and say: ‘Blessed’²²¹, and they are the *Ophanim* and the *Chayyot*, as our sages (OBM) wrote (Chullin 91a) at the beginning of the chapter *Gid Ha-na-sheh*: “Is there ‘*Ba-rookh*?’ *Ba-rookh*— the *Ophanim* are the ones who say it.” And as the Notables of the Great Assembly composed in the Sanctification of *Yotzeir*²²², that each group sanctifies according to its source and root in the worlds.
 
 footnotes:
-²²¹ Heb.: ba-rookh—
-²²² The Sanctification of Yotzeir
+²²¹ Heb.: ba-rookh—The Sanctification consists of a first part that begins “Holy, holy, holy... ,” a second part: “Blessed is the glory of God-YHV”H from His place,” and a third part that begins: “God-YHV”H will reign forever... .”
+²²² The Sanctification of Yotzeir is part of the morning prayer service, found between Bor-khoo and the recitation of the Sh’ma. It begins after the Bor-khoo with the blessing that includes the words: “...forms the light” [Heb.: yotzeir or]. For details about its significance see the relevant section in siddur Chemdat Yisrael, edited by R. Shmuel Vittal, son of R. Chayyim Vittal. Also see the Ariza”l’s Sha-ar Ha-kavvanot, (Inyan Kavvanat Chazzarat Ha-Ahmeeda, D’roosh Bet, Gimmel and Dalet), where he describes the meaning and function of each of the prayer service’s sanctifications in its place.
 
 
 ###### Nefesh HaChayim, Gate I 11:7
@@ -2507,11 +2507,11 @@ footnotes:
 אבל ישראל קבוצי מטה אומרים שניהם קדוש וברוך להיותם כוללים כל המקורות והשרשים יחד: וזהו ג"כ ענין אמירת פרק שירה שאמרו ז"ל כל האומר פרק שירה בכל יום כו' שע"י אמירת האדם אותו שהוא כולל כל הכחות כולם הוא נותן כח להמלאכים והשרים של כל אלו הבריות שיאמרו אלו השירות ועי"ז הם מושכים חיותם ושפעם להשפיע בכל התחתונים. וע' בזה בלק"ת בטע"מ פ' ואתחנן:
 
 
-In contrast, Israel, those who are gathered below, say both: “Holy” and “Blessed”, inasmuch as they integrate together all the sources and roots. And this is also the context of the saying of the *Perek Sheera*²²³, that our sages (OBM) said: “All who say *Perek Sheera*²²⁴ (Chapter of Song) is the section of the liturgy that describes how each creation praises its Creator in its own manner. each day... ,” that when a person says it, that he integrates *all* [emphatically] of the powers, he gives power to the angels and the angels-assigned-to-all-the-creations²²⁵ so that they may say these songs, and via this they draw their life force and flow so as to influence in all the lower beings. You can research this further in the *Likootei Torah V’ta-ahmei Ha-mitzvote*, in the section on *V’et-kha-nan*.
+In contrast, Israel, those who are gathered below, say both: “Holy” and “Blessed”, inasmuch as they integrate together all the sources and roots. And this is also the context of the saying of the *Perek Sheera*²²³, that our sages (OBM) said: “All who say *Perek Sheera*²²⁴ each day... ,” that when a person says it, that he integrates *all* [emphatically] of the powers, he gives power to the angels and the angels-assigned-to-all-the-creations²²⁵ so that they may say these songs, and via this they draw their life force and flow so as to influence in all the lower beings. You can research this further in the *Likootei Torah V’ta-ahmei Ha-mitzvote*, in the section on *V’et-kha-nan*.
 
 footnotes:
 ²²³ Chapter of Song
-²²⁴ Perek Sheera
+²²⁴ Perek Sheera (Chapter of Song) is the section of the liturgy that describes how each creation praises its Creator in its own manner.
 ²²⁵ Heb.: sarim
 
 
@@ -2589,10 +2589,10 @@ And that the sages (OBM) said (in Mishna Avot): “All Israel, there is for them
 וכן עונש הגיהנם ענינו גם כן שהחטא עצמו הוא עונשו. כמ"ש (משלי ה׳:כ״ב) עונותיו ילכדונו את הרשע ובחבלי חטאתו יתמך. תיסרך רעתך גו' (ירמיהו ב׳:י״ט) כמו שנתבאר שכאשר האדם עושה אחת ממצו' ה' אשר לא תעשנ' הפגם והחורבן נרשם ח"ו תיכף למעלה בשרשו.
 
 
-And so too the punishment of *Gehinnom*²³³ (lit.: Valley of Hinnom) is a name used for the spiritual location used for repentance via a kind of suffering or intense embarrassment. Colloquially it is called Hell., its explanation is the same: that the sin itself is his punishment, and as is written (Mishlei 5:22): “His sins will trap him and in the ropes of his sins will he be held,” and (Yirmiyahu 2:19): “Your own wickedness will afflict you,” as will be explained, that when a person performs one of God’s commandments that shouldn’t be done, the defect and the destruction is recorded (heaven forefend) immediately above, at its root.
+And so too the punishment of *Gehinnom*²³³, its explanation is the same: that the sin itself is his punishment, and as is written (Mishlei 5:22): “His sins will trap him and in the ropes of his sins will he be held,” and (Yirmiyahu 2:19): “Your own wickedness will afflict you,” as will be explained, that when a person performs one of God’s commandments that shouldn’t be done, the defect and the destruction is recorded (heaven forefend) immediately above, at its root.
 
 footnotes:
-²³³ Gehinnom
+²³³ Gehinnom (lit.: Valley of Hinnom) is a name used for the spiritual location used for repentance via a kind of suffering or intense embarrassment. Colloquially it is called Hell.
 
 
 ###### Nefesh HaChayim, Gate I 12:7
@@ -2603,10 +2603,10 @@ footnotes:
 ולעומת זה אמלאה החריבה הוא מקים ומגביר כחות וחיילי הטומאה והקליפות. הרחמן ית"ש יצילנו.
 
 
-And in contrast to this (Yechezkel 26:2) “I will be filled for it has been destroyed,” [when a person sins] he sets upright and emboldens powers and legions of the defiled and the *kleepote*²³⁴ (“shells” or “husks”) are the remnants of the *kei-leem* (containers, vessels) that were broken at the time of creation, when they could not contain the “light” that was placed within them. They are associated with the world of impurity, and derive their sustenance by drawing light from sources of holiness, acting as a kind of parasite on the holiness in the world., may the Merciful (blessed be His name) save us.
+And in contrast to this (Yechezkel 26:2) “I will be filled for it has been destroyed,” [when a person sins] he sets upright and emboldens powers and legions of the defiled and the *kleepote*²³⁴, may the Merciful (blessed be His name) save us.
 
 footnotes:
-²³⁴ The kleepote
+²³⁴ The kleepote (“shells” or “husks”) are the remnants of the kei-leem (containers, vessels) that were broken at the time of creation, when they could not contain the “light” that was placed within them. They are associated with the world of impurity, and derive their sustenance by drawing light from sources of holiness, acting as a kind of parasite on the holiness in the world.
 
 
 ###### Nefesh HaChayim, Gate I 12:8
@@ -2639,11 +2639,11 @@ And from there he draws also upon himself the spirit-*Ruakh* of impurity that wr
 כי עצמות חיותן הוא רק מפגם החטא וההריסה שגרם בכחות והעולמות הקדושים. שמזה נמשך להם שפע חיות ונצוצי אור מועט דרך צנורות ארחות עקלקלות כענין אמלאה החרבה וכיון שקיבל דינו על ידיהם חיל בלע ויקיאנו ונפסק חיותם ממילא וכלים מאליהם. וזהו הענין שהגיהנם נקרא עלוקה שהעלוקה מוצצה הדמים הרעים ומזה היא מתה תיכף כן הוא ענין הגיהנם כנ"ל:
 
 
-*For the essence of their existence is only from the sin’s blemish and the damage that it caused in the holy powers and the worlds, that from this is drawn to them a minimal amount of vital energy and sparks of light via long, crooked pipes, as in the context of “I will be filled for it has been destroyed” (Megilah 6a), and because he received his judgment from them, “he swallowed wealth and vomited it out*²³⁵*”, and the flow of life was stopped and in this case, naturally perish. This is the context in which* Gehinnom *is called “leech*²³⁶ Leeches were used in medical treatments to suck out the bad humors responsible for illness.*” (*Eiruvin *19a), for the leech sucks out the bad bloods and as a result it [fem.] dies immediately; so it is with* Gehinnom *as mentioned above.*
+*For the essence of their existence is only from the sin’s blemish and the damage that it caused in the holy powers and the worlds, that from this is drawn to them a minimal amount of vital energy and sparks of light via long, crooked pipes, as in the context of “I will be filled for it has been destroyed” (Megilah 6a), and because he received his judgment from them, “he swallowed wealth and vomited it out*²³⁵*”, and the flow of life was stopped and in this case, naturally perish. This is the context in which* Gehinnom *is called “leech*²³⁶*” (*Eiruvin *19a), for the leech sucks out the bad bloods and as a result it [fem.] dies immediately; so it is with* Gehinnom *as mentioned above.*
 
 footnotes:
 ²³⁵ Iyyov 20:15
-²³⁶ Heb.: ah-loo-ka.
+²³⁶ Heb.: ah-loo-ka. Leeches were used in medical treatments to suck out the bad humors responsible for illness.
 
 
 ###### Nefesh HaChayim, Gate I 12:11
@@ -2766,11 +2766,11 @@ Here it warns man, that because he is currently in this lowly world and doesn’
 הגהה: ולפי סדר הד' עולמות אבי"ע הי' ראוי לומר תחלה לשון בריאה ואח"כ יצירה.
 
 
-**Annotation:***And according to the ordering of the four worlds ABY”A*²⁴⁴, *B’reeya*, *Y’tzeera*, *Ahseeya**, it would have been correct to first state the phrase about Creation-*B’reeya *and afterwards Formation-*Y’tzeera²⁴⁵ first and Creation-*B’reeya* second..
+**Annotation:***And according to the ordering of the four worlds ABY”A*²⁴⁴*, it would have been correct to first state the phrase about Creation-*B’reeya *and afterwards Formation-*Y’tzeera²⁴⁵.
 
 footnotes:
-²⁴⁴ ABY”A is an acronym for the four worlds of Ahtzeeloot
-²⁴⁵ The verse from Amos reverses the order of the worlds, Formation-Y’tzeera
+²⁴⁴ ABY”A is an acronym for the four worlds of Ahtzeeloot, B’reeya, Y’tzeera, Ahseeya
+²⁴⁵ The verse from Amos reverses the order of the worlds, Formation-Y’tzeera first and Creation-B’reeya second.
 
 
 ###### Nefesh HaChayim, Gate I 13:4
@@ -2797,11 +2797,11 @@ footnotes:
 כי מודעת שהעולמו' נשתלשלו בהדרג' ממדרגה למדרגה. וכל שנשתלשל וירד יותר למטה נתעבה יותר. וכללות העולמות הם נחלקים לד' חלוקות שונים בערך מעלתם. (לבד הצחצחות העליונים שאין לכנותם אפי' בשם אצילות)
 
 
-*For it’s understood that the worlds unfolded in step-wise fashion, from level to level, and what unfolded and descended further down became more dense*²⁴⁹ (alt.: denser, thicker, more physical, more perceptible)*. And the totality of the worlds can be split into four divisions, differing according to their level (exclusive of the supernal “transparent crystals*²⁵⁰, entities that exist in the perhaps infinite number of worlds that are beyond our perception here in the lowest of the four perceivable worlds.*” that may not be named even with the name Emanation-*Ahtzeeloot)*.*
+*For it’s understood that the worlds unfolded in step-wise fashion, from level to level, and what unfolded and descended further down became more dense*²⁴⁹*. And the totality of the worlds can be split into four divisions, differing according to their level (exclusive of the supernal “transparent crystals*²⁵⁰*” that may not be named even with the name Emanation-*Ahtzeeloot)*.*
 
 footnotes:
-²⁴⁹ Heb.: ah-va
-²⁵⁰ Heb.: tzakh-tza-khote
+²⁴⁹ Heb.: ah-va (alt.: denser, thicker, more physical, more perceptible)
+²⁵⁰ Heb.: tzakh-tza-khote, entities that exist in the perhaps infinite number of worlds that are beyond our perception here in the lowest of the four perceivable worlds.
 
 
 ###### Nefesh HaChayim, Gate I 13:6
@@ -2812,13 +2812,13 @@ footnotes:
 ועולם הראשון מהד' שהאציל הוא ית"ש אשר אנו יכולין לכנותו בשם נקרא אצילות ואצילות פי שנים לו. לשון חבור כמו אצלו ולשון התפשטות רוחני כמו ויאצל מן הרוח (וכמו אצילי ידיו שהם מחוברים בגוף תמיד וגם התחלת התפשטות ידיו) כי עולם האצילות הוא הכל אלקות גמור כמ"ש בהקדמת התיקונים באצילות איהו וגרמוהי חד כו' ובע"ח שער דרושי אבי"ע פ"ז ובריש שער ציור עולמות אבי"ע בהקדמת הרח"ו. ובשער השתלשלות הי"ס פ"ג. ובשער הצלם פ"א. ובשער השמות פ"א. ובשער סדר אבי"ע פ"ב וריש פ"ג ע"ש. ונקרא אין דלית מחשבה תפיסא מהות ההתאצלות והחבור דאיהו וחיוהי וגרמוהי חד.
 
 
-*And the first world of the four that He (blessed be His name) emanated, that we are able to name, is called Emanation-*Ahtzeeloot*. And “Ahtzeeloot” has two meanings: as an expression of connection*²⁵¹ *as in “with Him”*²⁵²*, and as an expression of spiritual extension*²⁵³*, as in (B’midbar 11:25): “and He extended some of the spirit-*Ruakh, *(and as in (Yechezkel 13:18): “his armpits”, that are connected to the body at all times and also the place where the emanation of his arms begin). For the world of Emanation-*Ahtzeeloot *is [masc.] completely absolute Godliness*²⁵⁴, where there is absolutely not even a hint of physicality, and perhaps not even one of time or space.*, and as is stated in the introduction to the* Tikkoonim*, in* Ahtzeeloot*: “He and what He causes are one…”, and in the* Etz Chayyim*,* Sha-ar Hishtal’sh’loot Ha-yood S’feerote *chapter 3, and in* Sha-ar Ha-tzellem *chapter 1, and in* Sha-ar Ha-shei-mote *chapter 1, and in* Sha-ar ABY”A *chapter 2 and the beginning of chapter 3, refer there. And it is called “Nothingness”*²⁵⁵ *because no thought can grasp the true nature of the emanation and the connection, because He and His life force and His effect are one.*
+*And the first world of the four that He (blessed be His name) emanated, that we are able to name, is called Emanation-*Ahtzeeloot*. And “Ahtzeeloot” has two meanings: as an expression of connection*²⁵¹ *as in “with Him”*²⁵²*, and as an expression of spiritual extension*²⁵³*, as in (B’midbar 11:25): “and He extended some of the spirit-*Ruakh, *(and as in (Yechezkel 13:18): “his armpits”, that are connected to the body at all times and also the place where the emanation of his arms begin). For the world of Emanation-*Ahtzeeloot *is [masc.] completely absolute Godliness*²⁵⁴*, and as is stated in the introduction to the* Tikkoonim*, in* Ahtzeeloot*: “He and what He causes are one…”, and in the* Etz Chayyim*,* Sha-ar Hishtal’sh’loot Ha-yood S’feerote *chapter 3, and in* Sha-ar Ha-tzellem *chapter 1, and in* Sha-ar Ha-shei-mote *chapter 1, and in* Sha-ar ABY”A *chapter 2 and the beginning of chapter 3, refer there. And it is called “Nothingness”*²⁵⁵ *because no thought can grasp the true nature of the emanation and the connection, because He and His life force and His effect are one.*
 
 footnotes:
 ²⁵¹ Heb.: l’shon chee-boor
 ²⁵² Heb.: etz-lo
 ²⁵³ Heb.: l’shon hit-pash-toot roo-kha-nee
-²⁵⁴ Heb.: Eh-lo-koot ga-moor
+²⁵⁴ Heb.: Eh-lo-koot ga-moor, where there is absolutely not even a hint of physicality, and perhaps not even one of time or space.
 ²⁵⁵ Heb.: Ayin
 
 
@@ -2911,10 +2911,10 @@ And in *Zohar Ehmore* (105a): “For there isn’t a single word... and one whos
 וכן מבואר במקומו' רבות בתיקו' ומכל דבור וקול והבל דאו' או דצלותא נבראים כמה מלאכים קדושים. ובהיפך בדבור אשר לא טוב ח"ו הוא בונה רקיעים ועולמות של שוא לס"ם ר"ל וגורם ח"ו הריסת וחורבן העולמו' סדרי המרכבה הקדושה הנוגעים לשורש הדבור.
 
 
-And that’s how it’s explained in many places in the *Tikkoonim*, that from each spoken word or sound or breath²⁵⁸), wordless sounds (*kol*), and the unvoiced breath (*heh-vel*). of Torah or prayer are created a number of holy angels. And so too the opposite, with each bad utterance (heaven forefend) he constructs heavens and worlds of worthlessness for S”M²⁵⁹ (heaven save us) and causes (may the Merciful save us) ruin and destruction of the worlds, the design of the holy Vehicle, that are pertinent to the root of speech.
+And that’s how it’s explained in many places in the *Tikkoonim*, that from each spoken word or sound or breath²⁵⁸ of Torah or prayer are created a number of holy angels. And so too the opposite, with each bad utterance (heaven forefend) he constructs heavens and worlds of worthlessness for S”M²⁵⁹ (heaven save us) and causes (may the Merciful save us) ruin and destruction of the worlds, the design of the holy Vehicle, that are pertinent to the root of speech.
 
 footnotes:
-²⁵⁸ Rav Chayyim divides what is emitted from a person’s mouth into three categories: word speech (deeboor
+²⁵⁸ Rav Chayyim divides what is emitted from a person’s mouth into three categories: word speech (deeboor), wordless sounds (kol), and the unvoiced breath (heh-vel).
 ²⁵⁹ S”M is an abbreviation for the name of the angel that is responsible for the world of impurity.
 
 
@@ -2973,11 +2973,11 @@ And thus, does it make sense that two people should perform the same sin, and be
 כמ"ש בתקונים סוף תמ"ג מאן דפגם לתתא פגים לעילא לאתר דאתגזר נשמתי' ושם בת"ע קכ"ג א' וכד בר נש עביד חובין כפום ההוא בר נש הכי סליק חובי' לאתר דאתגזר נשמתי' כו' ועונשי' איהו סגי כפום דרגי' וכ"כ האריז"ל בשער היחודים ריש תיקון עונות. ובפע"ח בהקדמת שער השבת פ"א ובגלגולים ואינו דומה המטנף חצר המלך למטנף פלטין של מלך וכ"ש הכסא או בגדי תפארתו וכ"ש הכתר.
 
 
-As we learned in the *Tikkoonim* (at the end of *Tikkoon* 43): “One who blemishes below also blemishes above to the place from where his soul-*Neshama* is quarried²⁶¹ refers here to the Quarry of Souls (Heb.: *makh-tzahv ha-n’sha-mote*), the common source of all souls in Israel..” And also there (*Tikkoon* 70, 123:1): “And when man performs sins, relative to that person does his sin rise to the source from where his soul-*Neshama* is quarried... and his punishment is adjusted according to his level.” And so also wrote the Ariza”l in *Sha-ar Ha-yikhoodim*²⁶² of *Sha-ar Ha-yeekhoodim*. The most commonly available editions of *Sha-ar Ha-yeekhoodim* are comprised of the third and fourth *ah-nafim* of the *Pri Etz Chayyim*. The second *ah-naf* (referenced earlier) is not usually included there, but can be found as part of a manuscript in Yeshiva University’s Gottesman Library., and the beginning of the section on rectifying sins²⁶³, and in the *Pri Etz Chayyim* in the introduction to the chapter on Shabbat (chapter 11) and in *Gilgulim*. We can not compare one who sullies the courtyard of the king to one who sullies the palace; how much more so the throne, or the robes of splendor, and even more so the crown.
+As we learned in the *Tikkoonim* (at the end of *Tikkoon* 43): “One who blemishes below also blemishes above to the place from where his soul-*Neshama* is quarried²⁶¹.” And also there (*Tikkoon* 70, 123:1): “And when man performs sins, relative to that person does his sin rise to the source from where his soul-*Neshama* is quarried... and his punishment is adjusted according to his level.” And so also wrote the Ariza”l in *Sha-ar Ha-yikhoodim*²⁶², and the beginning of the section on rectifying sins²⁶³, and in the *Pri Etz Chayyim* in the introduction to the chapter on Shabbat (chapter 11) and in *Gilgulim*. We can not compare one who sullies the courtyard of the king to one who sullies the palace; how much more so the throne, or the robes of splendor, and even more so the crown.
 
 footnotes:
-²⁶¹ Quarrying is the process by which stone is mined from its source in a rock formation in the Earth. The Tikkoonim
-²⁶² This reference can be found at the very beginning of third ah-naf
+²⁶¹ Quarrying is the process by which stone is mined from its source in a rock formation in the Earth. The Tikkoonim refers here to the Quarry of Souls (Heb.: makh-tzahv ha-n’sha-mote), the common source of all souls in Israel.
+²⁶² This reference can be found at the very beginning of third ah-naf of Sha-ar Ha-yeekhoodim. The most commonly available editions of Sha-ar Ha-yeekhoodim are comprised of the third and fourth ah-nafim of the Pri Etz Chayyim. The second ah-naf (referenced earlier) is not usually included there, but can be found as part of a manuscript in Yeshiva University’s Gottesman Library.
 ²⁶³ Heb.: tikkoon ah-vo-note
 
 
@@ -3099,10 +3099,10 @@ And thought, it is in the category of the *Neshama*. She teaches man knowledge a
 וכי יפלא. הלא שם נשמה פירושו הוא נשימה. והרי נראה לעין שנשימת האדם הוא ההבל העולה מהלב ממטה למעלה. וגם כי הרי הוא בחי' אור חוזר ואינו בחי' עליונה.
 
 
-And it might surprise you. After all the word “Soul-*Neshama*’s” meaning is “breath”, and in this way it appears to the eye that a person’s breath is a gaseous flow that arises from the heart, from below to above. And also in this way it is the characteristic of “returning light”²⁶⁹ (returning light) implies that light originating above descended below, arrived at its destination and then returned to a point higher than its lowest point. Returning light has a lower quality than direct light. and not a feature of higher spirituality.
+And it might surprise you. After all the word “Soul-*Neshama*’s” meaning is “breath”, and in this way it appears to the eye that a person’s breath is a gaseous flow that arises from the heart, from below to above. And also in this way it is the characteristic of “returning light”²⁶⁹ and not a feature of higher spirituality.
 
 footnotes:
-²⁶⁹ The term ore chozeir
+²⁶⁹ The term ore chozeir (returning light) implies that light originating above descended below, arrived at its destination and then returned to a point higher than its lowest point. Returning light has a lower quality than direct light.
 
 
 ###### Nefesh HaChayim, Gate I 15:2
@@ -3215,11 +3215,11 @@ And other than him, no other man earned her. Only the brightness of the sparks o
 וע' רע"מ נשא קכ"ג ב' ויפח באפיו נשמת חיים דא איהי דיוקנא דעל ב"נ כו'. ובז"ח רות ס"ד ע"ג ואי זכי כו' כדין נחתא עלי' רבו יתיר מלעילא כו'. אתער עלי' מלעילא אתערו קדישא ושרי' עלי' דב"נ וסחרא לי' מכל סטרין. וההוא אתערו דשריא עלי' מאתר עלאה הוא ומאי שמי' נשמה שמיה ע"ש.
 
 
-And refer to the *Raa-ya M’hemna*, *Nahso* 123b: “And He exhaled into his nostrils the breath of life”—This is the image²⁷⁶ that is above the man… . And in *Zohar Chaddash*, *Root* 64, *ahmood* 3: “If he is worthy… then an extra measure of greatness descends upon him from above…, from over him awakens an awakening of holiness, and it settles upon him and surrounds him on all sides. And that same awakening that settles upon him, it originates from a lofty place, and what is her name? *Neshama* is her name.” Refer there [for more details].²⁷⁷ doesn’t enter within man, but rather, if earned, appears to one who can perceive it as sparkling lights above and around him. The only exceptions were First Adam and Moshe Rabbeinu.
+And refer to the *Raa-ya M’hemna*, *Nahso* 123b: “And He exhaled into his nostrils the breath of life”—This is the image²⁷⁶ that is above the man… . And in *Zohar Chaddash*, *Root* 64, *ahmood* 3: “If he is worthy… then an extra measure of greatness descends upon him from above…, from over him awakens an awakening of holiness, and it settles upon him and surrounds him on all sides. And that same awakening that settles upon him, it originates from a lofty place, and what is her name? *Neshama* is her name.” Refer there [for more details].²⁷⁷
 
 footnotes:
 ²⁷⁶ Aram.: d’yoke-na
-²⁷⁷ Rav Chayyim emphasizes that the Neshama
+²⁷⁷ Rav Chayyim emphasizes that the Neshama doesn’t enter within man, but rather, if earned, appears to one who can perceive it as sparkling lights above and around him. The only exceptions were First Adam and Moshe Rabbeinu.
 
 
 ###### Nefesh HaChayim, Gate I 15:11
@@ -3288,14 +3288,14 @@ footnotes:
 והמשכילים יבינו. שכן הוא הענין גם בשרשו העליון. שרק בחינה התחתונה של אם הבנים סוד נשמת חיים עלאה. היא נכנסת ומתפשטת בפנימיות האדם העליון בסוד תוספת אחר התיקון ע"י מעשי התחתונים הרצויים.
 
 
-And the intellectuals will understand that this situation also holds in his supernal root, that only the lowest part of the “mother of the children”²⁸⁶—the secret of the supernal *Neshama* of life²⁸⁷—she enters and spreads out within the Supernal Man²⁸⁸, the entirety of creation which has the form (so to speak) of an upright man. via the secret of “temporary addition”²⁸⁹, after being rectified by way of the desired actions of those in the lower worlds.²⁹⁰ to specific parts of the upper worlds.
+And the intellectuals will understand that this situation also holds in his supernal root, that only the lowest part of the “mother of the children”²⁸⁶—the secret of the supernal *Neshama* of life²⁸⁷—she enters and spreads out within the Supernal Man²⁸⁸ via the secret of “temporary addition”²⁸⁹, after being rectified by way of the desired actions of those in the lower worlds.²⁹⁰
 
 footnotes:
 ²⁸⁶ Heb.: eim ha-ba-nim
 ²⁸⁷ Heb.: nishmaht chayyim
-²⁸⁸ “Supernal Man” here refers to the shiur koma ha-kollel
+²⁸⁸ “Supernal Man” here refers to the shiur koma ha-kollel, the entirety of creation which has the form (so to speak) of an upright man.
 ²⁸⁹ Heb.: toe-seh-fet
-²⁹⁰ Rav Chayyim refers to the process by which those in the lower worlds effect a temporary addition of the aspect of Neshama
+²⁹⁰ Rav Chayyim refers to the process by which those in the lower worlds effect a temporary addition of the aspect of Neshama to specific parts of the upper worlds.
 
 
 ###### Nefesh HaChayim, Gate I 16:2
@@ -3370,10 +3370,10 @@ And by this will be understood their (OBM) intention in *Sh’mote Rabba*, secti
 ורמזו עוד בלשונם הק' שהמשילו לתינוק הבא מבית הספר דוקא. הודיעו נאמנה שאין מבוא בעולם להשיג בחי' נצוצי אור הנשמה. אם לא ע"י העסק והעיון והתבוננות בתה"ק בקדושה כי שניהם ממקור א' באים כידוע למבין:
 
 
-And they provided further hints in their holy phrasing, that the metaphor they used was a young child who comes specifically from school. They reliably informed us that there is no worldly entrance to attain the aspect of the sparks of the light of the Soul-*Neshama* if not via the engagement and in-depth study and reflection in the holy Torah, from within a state of holiness, for the two of them originate from a single source³⁰⁵. Here Rav Chaim sets the stage for presenting the nature of Torah and the necessity of and irreplaceable need for involvement with Torah. It’s *only* via involvement with Torah that one can merit the connection to soul-*Neshama.*, as is known to one who understands.
+And they provided further hints in their holy phrasing, that the metaphor they used was a young child who comes specifically from school. They reliably informed us that there is no worldly entrance to attain the aspect of the sparks of the light of the Soul-*Neshama* if not via the engagement and in-depth study and reflection in the holy Torah, from within a state of holiness, for the two of them originate from a single source³⁰⁵, as is known to one who understands.
 
 footnotes:
-³⁰⁵ The two being the Torah and the sparks of the Soul-Neshama
+³⁰⁵ The two being the Torah and the sparks of the Soul-Neshama. Here Rav Chaim sets the stage for presenting the nature of Torah and the necessity of and irreplaceable need for involvement with Torah. It’s only via involvement with Torah that one can merit the connection to soul-Neshama.
 
 
 ###### Nefesh HaChayim, Gate I 16:7
@@ -3409,11 +3409,11 @@ footnotes:
 ולכן נשבחו יתברך בתפלתינו שהוא חי העולמים. כי כל כוונת לבנו בכל התפלות והבקשות אסור להיות רק ליחודו של עולם הוא א"ס ב"ה. אמנם לא מצד עצמותו יתב' לבד בבחי' היותו מופרש מהעולמות. אלא מצד התחברותו ית' ברצונו הפשוט להעולמות והסותרו בהם להחיותם. וזהו כלל שורש ענין העבודה והמצות כולם. וזה לבד כל השגתינו. וע' לקמן בשער ב' פ"ד ופ"ה הענין באורך. וכל חיותם וקיומם של העולמות כולם. הוא רק ע"י התורה הק' כשישראל עוסקים בה. שהיא נהירו דכל עלמין ונשמתא וחיותא דכלהון. ואלו הי' העולם מקציהו ועד קציהו פנוי אף רגע א' מעסק והתבוננות בתוה"ק. היו חוזרים כל העולמות לתהו ובהו כמ"ש ז"ל בשביל התורה וכו' כמ"ש וחיי עולם נטע בתוכנו. כי מקור שורשה העליון היא למעלה מכל העולמות. לכן בה תלוי החיות של כולם.
 
 
-*Therefore we praise Him (blessed be He) in our prayers that He is the “Life of the Worlds”*³⁰⁷*, for the whole intention of our hearts in all of our prayers and supplications, are forbidden towards any but the Unity of the Universe, He being the Infinite*-Ein Sofe (*blessed be He). However, not only from the perspective of His essence (blessed be He), in the sense of His being separate from the worlds, but rather from the perspective of His attachment (blessed be He) via His simple will to the worlds and his concealment within them to vivify them. This is the general principle regarding worship and all of the commandments. This is all that we can grasp.*³⁰⁸towards both the *essence* (so to speak) of *Ein Sofe* which is separate and apart from the worlds, and the *Chei Olahmim* which is the Ein Sofe connected to the worlds, hidden within them (so to speak) to sustain them. *And refer further on in this work in Gate Two, chapters four and five for the topic at length. The entire existence and sustenance of all the worlds are only the effect of the holy Torah when Israel is engaged with her, that she illuminates all the worlds and is their soul-*Neshama *and the vivifying force for all of them. And if the universe, from one end to the other, was empty even for one moment from engagement with and in-depth study of the holy Torah, all the worlds would return to chaos and emptiness, as they (OBM) said: “For the sake of Torah…”, and as they wrote: “and He planted eternal life within us”, for the source of her heavenly root is above all of the worlds, therefore all of their existences depends on her*³⁰⁹*.*
+*Therefore we praise Him (blessed be He) in our prayers that He is the “Life of the Worlds”*³⁰⁷*, for the whole intention of our hearts in all of our prayers and supplications, are forbidden towards any but the Unity of the Universe, He being the Infinite*-Ein Sofe (*blessed be He). However, not only from the perspective of His essence (blessed be He), in the sense of His being separate from the worlds, but rather from the perspective of His attachment (blessed be He) via His simple will to the worlds and his concealment within them to vivify them. This is the general principle regarding worship and all of the commandments. This is all that we can grasp.*³⁰⁸ *And refer further on in this work in Gate Two, chapters four and five for the topic at length. The entire existence and sustenance of all the worlds are only the effect of the holy Torah when Israel is engaged with her, that she illuminates all the worlds and is their soul-*Neshama *and the vivifying force for all of them. And if the universe, from one end to the other, was empty even for one moment from engagement with and in-depth study of the holy Torah, all the worlds would return to chaos and emptiness, as they (OBM) said: “For the sake of Torah…”, and as they wrote: “and He planted eternal life within us”, for the source of her heavenly root is above all of the worlds, therefore all of their existences depends on her*³⁰⁹*.*
 
 footnotes:
 ³⁰⁷ Heb.: chei oh-la-meem
-³⁰⁸ Rav Chayyim says that our prayers are directed only toward the Infinite-Ein Sofe—
+³⁰⁸ Rav Chayyim says that our prayers are directed only toward the Infinite-Ein Sofe—towards both the essence (so to speak) of Ein Sofe which is separate and apart from the worlds, and the Chei Olahmim which is the Ein Sofe connected to the worlds, hidden within them (so to speak) to sustain them.
 ³⁰⁹ The principle is that what is higher provides the sustenance for what is below. Torah is above all the worlds and so is the source of the sustenance for all the worlds below.
 
 
@@ -3477,10 +3477,10 @@ And in this way they merited to attain secrets of the inner Soul-*Neshama* of th
 והוא שאמר בכ"מ במ"ר זיין הי' להם בסיני ושם המפורש חקוק עליו שהוא ההשגה עליונה בנשמתא וסתרין דאוריי' שמא מפרש: כי כן היה הענין אז למעלה בשרשו העליון. כנ"ל בפ' העבר סוד בעטרה שעטרה לו אמו. ודרשו ע"ז בחזית ביום חתונתו זה סיני וביום שמחת לבו אלו ד"ת. וזהו בעטרה כו' הם הכתרים הנ"ל שהיו בסיני. חיי המלך. וע' בע"ח שער הכללים סוף פ"ה:
 
 
-And this is what they stated in a number of places in *Midrash Rabba*: “They had armor at Sinai, and the ineffable Name was engraved upon it”—that is the high attainment in the *Neshama*, and the secret of the Torah is the ineffable Name. That’s how it was then, above in its supernal root, as we mentioned in the last chapter, the secret of “the crown with which his mother crowned him” (Shir Hashirim 3:11). And they expounded upon this in *Chazeeta*³¹⁴ is another name for *Midrash Shir Ha-Shirrim*.: “‘on the day he was wed’ is Sinai, and ‘the day his heart was joyous’—these are the words of Torah.” And the phrase “with the crown”… these are the crowns we mentioned above that were at Sinai, the regal life force. And refer to the *Etz Chayyim*, *Sha-ar Ha-k’lalim*, end of chapter 5.
+And this is what they stated in a number of places in *Midrash Rabba*: “They had armor at Sinai, and the ineffable Name was engraved upon it”—that is the high attainment in the *Neshama*, and the secret of the Torah is the ineffable Name. That’s how it was then, above in its supernal root, as we mentioned in the last chapter, the secret of “the crown with which his mother crowned him” (Shir Hashirim 3:11). And they expounded upon this in *Chazeeta*³¹⁴: “‘on the day he was wed’ is Sinai, and ‘the day his heart was joyous’—these are the words of Torah.” And the phrase “with the crown”… these are the crowns we mentioned above that were at Sinai, the regal life force. And refer to the *Etz Chayyim*, *Sha-ar Ha-k’lalim*, end of chapter 5.
 
 footnotes:
-³¹⁴ Chazeeta
+³¹⁴ Chazeeta is another name for Midrash Shir Ha-Shirrim.
 
 
 ###### Nefesh HaChayim, Gate I 17:1
@@ -3516,14 +3516,14 @@ footnotes:
 והענין כי ידוע בסדר השתלשלות העולמות שהבחי' העליונה שבכל עולם מתקשר עם הבחי' התחתונה של העולם שעליו. ועיין זוהר ויקרא י' ע"ב דכלהו עלמין מתקשרן דא בדא ודא בדא כהאי שלשלת דאתקשר דא בדא. וכידוע בכתבי האריז"ל שחיצונית מלכות של כל עולם ופרצוף. נעשה פנימיות כתר להעולם או הפרצוף שתחתיו. (היינו שבקבלת האדם עול. מלכותו יתב'. להעלות כל מעשיו ודבוריו ומחשבותיו בתורה ומצות למדרגה יותר גבוה. מזה נעשה לו רצון פנימי לשעבד מוחו ודבורו ומעשיו בתו"מ). בסוד כתר מלכות.
 
 
-And the matter is, that it’s known in the process of the unfolding of the worlds, that the uppermost part in each world is connected to the lowermost part of the world above it. And refer to *Zohar Va-yikra* 10b: “that all the worlds are connected, this one to that and that one to this, like the links of a chain are connected one to the other.” And as is known from the writings of the Ariza”l, the outer aspect of *Mahl-khoot*³¹⁶ of each world and *partzoof*³¹⁷ becomes the innermost aspect of the *Ketter*³¹⁸ to the world or *partzoof* below it—that is, as a result of a person accepting the yoke of His (blessed be His name) kingship, raising all of his actions, speech and thoughts in Torah and mitzvote to a still higher level, from that is created an inner will³¹⁹ to subjugate his mind, words and actions to Torah and mitzvote in the secret of *Ketter Malkhut*³²⁰ of *Malkhut* is the higher-most part of the *s’feera* of *Malkhut*. It arises or activates as a result of one accepting the yoke of heaven. It is the “inner will” that controls and directs his thoughts, speech and actions..
+And the matter is, that it’s known in the process of the unfolding of the worlds, that the uppermost part in each world is connected to the lowermost part of the world above it. And refer to *Zohar Va-yikra* 10b: “that all the worlds are connected, this one to that and that one to this, like the links of a chain are connected one to the other.” And as is known from the writings of the Ariza”l, the outer aspect of *Mahl-khoot*³¹⁶ of each world and *partzoof*³¹⁷ becomes the innermost aspect of the *Ketter*³¹⁸ to the world or *partzoof* below it—that is, as a result of a person accepting the yoke of His (blessed be His name) kingship, raising all of his actions, speech and thoughts in Torah and mitzvote to a still higher level, from that is created an inner will³¹⁹ to subjugate his mind, words and actions to Torah and mitzvote in the secret of *Ketter Malkhut*³²⁰.
 
 footnotes:
 ³¹⁶ Sovereignty, or Kingship, the bottom-most of the ten S’feerote
 ³¹⁷ Literally “face”
 ³¹⁸ Crown, the highermost of the ten S’feerote
 ³¹⁹ Heb.: r’tzone p’neemee
-³²⁰ The Ketter
+³²⁰ The Ketter of Malkhut is the higher-most part of the s’feera of Malkhut. It arises or activates as a result of one accepting the yoke of heaven. It is the “inner will” that controls and directs his thoughts, speech and actions.
 
 
 ###### Nefesh HaChayim, Gate I 17:4
@@ -3534,10 +3534,10 @@ footnotes:
 וכ"ה הענין בג' הבחי' נר"ן של האדם. כי כל בחי' מדבר שבקדושה כלול מעשר בחי' פרטים. שהם הי"ס שלו. והבחי' העליונה של הנפש. נאחזת ומתקשרת עם הבחי' התחתונה העשירית של בחי' הרוח. ובחי' העליונה של הרוח מתקשרת עם בחי' התחתונה של הנשמה. והנשמה ג"כ מתקשרת ומתדבקת בבחי' שורש הנשמה. סוד כנסת ישראל שהיא שורש הכנסיה של כל נשמות כלל ישראל יחד. וכן עז"ה גם בחי' שרש הנשמה ג"כ מתקשרת למעלה מעלה ממדרגה למדרגה עד עצמות א"ס ב"ה.
 
 
-And thusly is the matter of the three aspects *Neffesh*, *Ruakh* and *Neshama* for man: Each aspect of a holy thing is comprised of ten individual parts that are its ten *s’feerote*. And the highest aspect of the *Neffesh* holds onto and is connected with the tenth lowest aspect of the aspect of *Ruakh*, and the uppermost aspect of *Ruakh* connects with the lowest aspect of the *Neshama*, and the *Neshama* too connects and adheres in the *Shoresh ha-Neshama*³²¹”, also known as *Chayyah*, the secret of the *k’nesset yisrael* ³²² she being the root of the general collective of all souls of Israel. And also according to this approach, the aspect of the *Shoresh ha-Neshama* also connects to higher above, from level to level, until the *Ahtzmoot Ein Sofe*³²³ (blessed be He).
+And thusly is the matter of the three aspects *Neffesh*, *Ruakh* and *Neshama* for man: Each aspect of a holy thing is comprised of ten individual parts that are its ten *s’feerote*. And the highest aspect of the *Neffesh* holds onto and is connected with the tenth lowest aspect of the aspect of *Ruakh*, and the uppermost aspect of *Ruakh* connects with the lowest aspect of the *Neshama*, and the *Neshama* too connects and adheres in the *Shoresh ha-Neshama*³²¹, the secret of the *k’nesset yisrael* ³²² she being the root of the general collective of all souls of Israel. And also according to this approach, the aspect of the *Shoresh ha-Neshama* also connects to higher above, from level to level, until the *Ahtzmoot Ein Sofe*³²³ (blessed be He).
 
 footnotes:
-³²¹ Literally “root of the Neshama
+³²¹ Literally “root of the Neshama”, also known as Chayyah
 ³²² Congregation of Israel—the collective of all the souls of all Jews
 ³²³ The “essence” of the Ein Sofe
 
@@ -3564,10 +3564,10 @@ footnotes:
 וכמ"ש בזוהר תרומה קמ"ב ב' כד ההיא רוח סלקא לאתעטרא כו' ההיא נפש מתקשרא בההיא רוח ואתנהירת מניה כו'. ורוח מתקשרא גו ההיא נשמתא. וההוא נשמתא מתקשרא גו סוף מחשבה דאיהי רזא. וההיא נפש אתקשרת גו ההוא רוח עלאה. וההוא רוח אתקשר גו ההיא נשמה עלאה. וההיא נשמה אתקשרת בא"ס וכדין איהו נייחא דכלא וקישורא דכלא עילא ותתא כלא ברזא חדא כו'. וכדין דא איהו נייחא דנפש דלתתא. וע"ד כתיב והיתה נפש אדוני צרורה בצרור החיים את ה' אלקיך.
 
 
-And as is written in the *Zohar* (*T’rooma* 142b): “When that *Ruakh* [fem.] ascends and becomes crowned… that specific *Neffesh* [fem.] connects with that specific *Ruakh* [fem.] and becomes enlightened from it [masc.] …, and the *Ruakh* connects with the specific *Neshama* [fem.], and that *Neshama* [fem.] connects within the extreme limit of thought that is called “secret³²⁵, fem.”. And that specific *Neffesh* [fem.] connects with that lofty *Ruakh* [masc.], and that *Ruakh* [masc.] connects with that specific lofty *Neshama* [fem.], and that specific *Neshama* [fem.] connects in the *Ein Sofe*, and then she is great comfort to all³²⁶ and a connection [is made] between all, above and below, all per the secret of “One”…, and that results in the *Neffesh*’s repose below. And about this is written “and may my lord’s Soul-*Neffesh* be bound in the bundle of life to God-*YHV”H* your lord”.
+And as is written in the *Zohar* (*T’rooma* 142b): “When that *Ruakh* [fem.] ascends and becomes crowned… that specific *Neffesh* [fem.] connects with that specific *Ruakh* [fem.] and becomes enlightened from it [masc.] …, and the *Ruakh* connects with the specific *Neshama* [fem.], and that *Neshama* [fem.] connects within the extreme limit of thought that is called “secret³²⁵”. And that specific *Neffesh* [fem.] connects with that lofty *Ruakh* [masc.], and that *Ruakh* [masc.] connects with that specific lofty *Neshama* [fem.], and that specific *Neshama* [fem.] connects in the *Ein Sofe*, and then she is great comfort to all³²⁶ and a connection [is made] between all, above and below, all per the secret of “One”…, and that results in the *Neffesh*’s repose below. And about this is written “and may my lord’s Soul-*Neffesh* be bound in the bundle of life to God-*YHV”H* your lord”.
 
 footnotes:
-³²⁵ Heb.: sode
+³²⁵ Heb.: sode, fem.
 ³²⁶ Heb.: la-kol
 
 
@@ -3649,12 +3649,12 @@ And that which is written (Yeshayahu 59:2): “For your sins have separated betw
 ע' בע"ח שער כללות אבי"ע ריש פ"א. ובשער היחודים סוף פ"ד ושם פ"א מתקוני עונות. ובלקתנ"ך בישעיה בפ' כי רוח מלפני יעטוף. ובגלגולים ס"פ ל"ה. וכ"כ בכתבי קדשו של רבינו הגדול מוהר"א ז"ל בפי' על ההיכלות בהיכלא תניינא.
 
 
-Refer to the *Etz Chayyim*, *Sha-ar K’la-loot ABY”A*³²⁹, beginning of chapter 1, and in the *Sha-ar Ha-yikhoodim*³³⁰, end of chapter 4, and there chapter 1 in the section addressing the rectification of sins, and in the *Likutei T’Na”Kh* in *Y’shaya* in the verse “for the soul-*Ruakh* that enwraps itself is from Me” (57:16), and in *Gilgoolim*³³¹—Gate of Reincarnations, end of chapter 35. And so it is written in his holy writing from our great rabbi, our teacher Rabbi Eliyahu³³² (OBM), in his commentary on the *Hei-kha-lote*, in the second *Hei-khal*.
+Refer to the *Etz Chayyim*, *Sha-ar K’la-loot ABY”A*³²⁹, beginning of chapter 1, and in the *Sha-ar Ha-yikhoodim*³³⁰, end of chapter 4, and there chapter 1 in the section addressing the rectification of sins, and in the *Likutei T’Na”Kh* in *Y’shaya* in the verse “for the soul-*Ruakh* that enwraps itself is from Me” (57:16), and in *Gilgoolim*³³¹, end of chapter 35. And so it is written in his holy writing from our great rabbi, our teacher Rabbi Eliyahu³³² (OBM), in his commentary on the *Hei-kha-lote*, in the second *Hei-khal*.
 
 footnotes:
 ³²⁹ Gate of Overall Description of ABY”A
 ³³⁰ Gate of Unifications
-³³¹ Sha-ar Ha-gilgoolim
+³³¹ Sha-ar Ha-gilgoolim—Gate of Reincarnations
 ³³² The Vilna Gaon
 
 
@@ -3682,10 +3682,10 @@ footnotes:
 הגהה: היינו שאף אם נפשות ישראל משוקעים ח"ו בתאוות רעות ר"ל עכ"ז יסד רצונו ית"ש להעלות נפשם ע"י בחי' רוחו ית"ש. כענין הכתוב ואני זאת בריתי אתם אמר ה'. רוחי אשר עליך וגו'. לא ימושו וגו'. וכענין יצ"מ. וזהו אנכי ה' אלהיך אשר הוצאתיך מארץ מצרים. וידוע בזוהר שאנכי הוא בחי' כתר. וזהו דרשתם ז"ל (שבת ק"ה א') אנכי אנא נפשי כתבית יהבית. ואמירה נעימה וכו'. והם שני הבחי'. נפש ורוח. והמשכיל יבין:
 
 
-**Annotation A:***That is to say, even if our souls-*Neffesh *are mired (heaven forefend) in evil desires (may the Merciful save us), even so His will (blessed be His name) established to elevate their soul-*Neffesh *via the aspect of His soul-*Ruakh *(blessed be His name), as in the context that is written (Yeshayahu 59:21)*: *“And as for Me, this is My covenant with them, says God-*YHV”H*: My spirit-*Ruakh *that is upon thee… shall not depart…”, and as in the context of the Exodus from Egypt (*Sh’mote *20:2), and this is “and I am God-YHV”H your God-*Elohi”m *who took you out of the land of Egypt”. And it’s known in the* Zohar*, that I-*Ah-no-khee *is the aspect of the crown. This is the commentary of the sages (OBM) (*Shabbat *105a): “The word ‘I-*Ah-no-khee’ *is a* nootrikone³³⁶ is a word formed by appending the first letters of a sequence of words to form a new word. It can serve as a mnemonic device or to encode a deeper meaning. **that *means ‘I, Myself, wrote this and gave it to you*³³⁷ *…’ [and another is] ‘beautiful pronouncement’.” And they are the two aspects of* Neffesh *and* Ruakh*, and the wise will understand.*
+**Annotation A:***That is to say, even if our souls-*Neffesh *are mired (heaven forefend) in evil desires (may the Merciful save us), even so His will (blessed be His name) established to elevate their soul-*Neffesh *via the aspect of His soul-*Ruakh *(blessed be His name), as in the context that is written (Yeshayahu 59:21)*: *“And as for Me, this is My covenant with them, says God-*YHV”H*: My spirit-*Ruakh *that is upon thee… shall not depart…”, and as in the context of the Exodus from Egypt (*Sh’mote *20:2), and this is “and I am God-YHV”H your God-*Elohi”m *who took you out of the land of Egypt”. And it’s known in the* Zohar*, that I-*Ah-no-khee *is the aspect of the crown. This is the commentary of the sages (OBM) (*Shabbat *105a): “The word ‘I-*Ah-no-khee’ *is a* nootrikone³³⁶ **that *means ‘I, Myself, wrote this and gave it to you*³³⁷ *…’ [and another is] ‘beautiful pronouncement’.” And they are the two aspects of* Neffesh *and* Ruakh*, and the wise will understand.*
 
 footnotes:
-³³⁶ A nootreekone
+³³⁶ A nootreekone is a word formed by appending the first letters of a sequence of words to form a new word. It can serve as a mnemonic device or to encode a deeper meaning.
 ³³⁷ Aram.: Ahna nahfshee k’ta-veet y’ha-veet
 
 
@@ -3697,10 +3697,10 @@ footnotes:
 הגהה: היינו רצון הפנימי המכתיר נפש מישראל מצד היראה אינה נפסקת לעולם: וע' רמב"ם סוף פ"ב מהלכות גירושין בדין גט מעושה עד שיאמר רוצה אני שהגט כשר אם הדין נותן שכופין אותו לגרש ופ' שם הטעם דלא מקרי אנוס. כיון שאמית' רצונו לעשות כל המצות אלא שיצרו הוא שתקפו וכיון שהוכה עד שתשש יצרו ואמר רוצה אני כבר גירש לרצונו ע"ש לשונו הק':
 
 
-**Annotation B:***That is to say that the inner will that crowns a* Neffesh *in Israel from the perspective of fear/awe* -yir’ah *is never, ever interrupted. And refer to the RaMBa”M at the end of chapter 2 relating to the ruling in a divorce issued under duress*³³⁸) and re-establishes the connection between the lower part of the *Neffesh* and the *Ruakh* above it. Therefore the divorce is considered valid.*: “…until he says ‘I desire’, for the divorce is deemed legal if the law allows that he can be forced to grant the divorce.” And there they explained the reason that he is not considered “compelled”: his true will is to perform all the commandments, but his evil inclination dominated him. Since he was beaten until his evil inclination weakened and he then said “I desire [to divorce her]”, he divorced by his own will. Refer there for the holy one’s*³³⁹ *phrasing.*
+**Annotation B:***That is to say that the inner will that crowns a* Neffesh *in Israel from the perspective of fear/awe* -yir’ah *is never, ever interrupted. And refer to the RaMBa”M at the end of chapter 2 relating to the ruling in a divorce issued under duress*³³⁸*: “…until he says ‘I desire’, for the divorce is deemed legal if the law allows that he can be forced to grant the divorce.” And there they explained the reason that he is not considered “compelled”: his true will is to perform all the commandments, but his evil inclination dominated him. Since he was beaten until his evil inclination weakened and he then said “I desire [to divorce her]”, he divorced by his own will. Refer there for the holy one’s*³³⁹ *phrasing.*
 
 footnotes:
-³³⁸ The case here deals with divorce. A divorce must be issued by the man’s own free will. If the divorce is issued under duress, the divorce is not legal. Maimonides ruled that a court may physically coerce a man to the point where he issues the divorce, and the divorce is considered legal. Isn’t this a “divorce issued under duress”? The answer is “no” because the court considers a man who refuses to issue a divorce as one who is overcome by his evil inclination. Rav Chayyim seems to be saying that the court’s physical coercion effects his repentence (i.e., the weakening of his evil inclination, which causes a disconnect in his Neffesh
+³³⁸ The case here deals with divorce. A divorce must be issued by the man’s own free will. If the divorce is issued under duress, the divorce is not legal. Maimonides ruled that a court may physically coerce a man to the point where he issues the divorce, and the divorce is considered legal. Isn’t this a “divorce issued under duress”? The answer is “no” because the court considers a man who refuses to issue a divorce as one who is overcome by his evil inclination. Rav Chayyim seems to be saying that the court’s physical coercion effects his repentence (i.e., the weakening of his evil inclination, which causes a disconnect in his Neffesh) and re-establishes the connection between the lower part of the Neffesh and the Ruakh above it. Therefore the divorce is considered valid.
 ³³⁹ RaMBa”M (Maimonides)
 
 
@@ -3712,12 +3712,12 @@ footnotes:
 וכן אם פגם וקלקל ח"ו בחי' הדבור שלו ע"י עונות התלוים בדבור בלה"ר וכיוצא. או שארי עונות התלוים בשרשם בבחי' הרוח. ונתקלקל בזה בחי' הרוח. (והגם שאין בחי' הרוח נכרת כלל. כי לא מצינו בתורה ענין הכרת. רק אצל בחי' הנפש לבד. ונכרתה הנפש ההיא. ונכרתו הנפשות העושות וכיוצא הרבה. וכ"כ בלק"ת פ' בא שם. ובפ"ו מהגלגולים ובסופו שם. עכ"ז ע"י העונות התלויים בשרשם בבחי' הרוח. הוא מקלקלו ופוגמו. ומגביר לעומת זה כח רוח הטומאה ר"ל). מצד שהבחי' העליונה סוד כתר שלו. קשור ודבוק לעולם בבחי' התחתונה של הנשמה כנ"ל. יוכל הוא להתקן ע"י בחי' הנשמה בהרהורי תשובה במחשבת הלב שהוא בחי' הנשמה:
 
 
-And similarly, if he blemished and damaged (heaven forefend) his aspect of speech via sins that are dependent on speech—via evil speech and the like, or the other sins that are dependent in their root on the aspect of *Ruakh*— and the aspect of *Ruakh* is thereby damaged,³⁴⁰ (and even though the aspect of *Ruakh* is never cut off in any way—for we have never found in the Torah the context of cutting off except in relation to the aspect of *Neffesh* alone: “and that *Neffesh* shall be cut off” (Vayikra 22:3), “and the souls-*Neffesh* who commited…” (there, 18:19) and many like that, and so is written in the *Likutei Torah*, *parshat Bo* there, and in chapter six in *Gilgoolim* at its end there—even so, via all sins that are dependent on their roots in the aspect of *Ruakh*, he damages and blemishes them, and the power of the impure *Ruakh* dominates (may the Merciful save us)), from the perspective that the uppermost aspect (the secret of its *Ketter*) is connected and attached forever in the lower aspect of the *Neshama* as we described above, it³⁴¹ [male] is able to be rectified via the aspect of *Neshama*, with the stirrings of repentance in the thoughts of the heart/mind, it being the aspect of *Neshama*³⁴² is rectified via speech, which is an expression of *Ruakh*. A blemish of the *Ruakh* is rectified via thought, which is an expression of the *Neshama*..
+And similarly, if he blemished and damaged (heaven forefend) his aspect of speech via sins that are dependent on speech—via evil speech and the like, or the other sins that are dependent in their root on the aspect of *Ruakh*— and the aspect of *Ruakh* is thereby damaged,³⁴⁰ (and even though the aspect of *Ruakh* is never cut off in any way—for we have never found in the Torah the context of cutting off except in relation to the aspect of *Neffesh* alone: “and that *Neffesh* shall be cut off” (Vayikra 22:3), “and the souls-*Neffesh* who commited…” (there, 18:19) and many like that, and so is written in the *Likutei Torah*, *parshat Bo* there, and in chapter six in *Gilgoolim* at its end there—even so, via all sins that are dependent on their roots in the aspect of *Ruakh*, he damages and blemishes them, and the power of the impure *Ruakh* dominates (may the Merciful save us)), from the perspective that the uppermost aspect (the secret of its *Ketter*) is connected and attached forever in the lower aspect of the *Neshama* as we described above, it³⁴¹ [male] is able to be rectified via the aspect of *Neshama*, with the stirrings of repentance in the thoughts of the heart/mind, it being the aspect of *Neshama*³⁴².
 
 footnotes:
 ³⁴⁰ The original structure of this paragraph is convoluted, and appears as a very long sentence with a lengthy embedded parenthetical. To make it clearer, I’ve broken out the parenthetical with an indentation. I suggest first reading the paragraph without the indented section, and then to include it in a second reading.
 ³⁴¹ Ruakh
-³⁴² Rav Chayyim says that a blemish of the Neffesh
+³⁴² Rav Chayyim says that a blemish of the Neffesh is rectified via speech, which is an expression of Ruakh. A blemish of the Ruakh is rectified via thought, which is an expression of the Neshama.
 
 
 ###### Nefesh HaChayim, Gate I 18:10
@@ -3728,10 +3728,10 @@ footnotes:
 אבל בחי' הנשמה. אינה נפגמת כלל לעולם. כי מקור שרשה הוא מעול' המשומר ממגע זרים. ודבוקה לעולם בשורש הנשמה כידוע שהם רעין דלא מתפרשין לעלמין ואין מעשי האדם מגיעים עדיה כלל לקלקל ח"ו. ואם האדם חוטא במחשבה אשר לא טובה ח"ו. הוא גורם רעה לעצמו לבד. שיסתלק ויתעלם ממנו ניצוצי אור הנשמה. אבל לא שהיא נפגמת ח"ו.
 
 
-However the aspect of the *Neshama* is never blemished in any way, for the wellspring of her root is forever protected from foreign influence, and is forever attached in the *root of the Neshama*, as is known; for they are companions who are never separated for all eternity³⁴³ and *Eema*, the two *partzoofim* referred to by the first two letters of the Tetragrammaton. They also correspond to the s’feerote of *Chokhma* and *Beena*, and also to the *Neshama* and the *root of the Neshama*., and the actions of man do not reach them in any way to damage them (heaven forefend). And if man should sin in a thought that is not good (heaven forefend), he causes evil to himself alone, that the sparks of the soul-*Neshama* should depart and be hidden from him, but not that it is blemished (heaven forefend).
+However the aspect of the *Neshama* is never blemished in any way, for the wellspring of her root is forever protected from foreign influence, and is forever attached in the *root of the Neshama*, as is known; for they are companions who are never separated for all eternity³⁴³, and the actions of man do not reach them in any way to damage them (heaven forefend). And if man should sin in a thought that is not good (heaven forefend), he causes evil to himself alone, that the sparks of the soul-*Neshama* should depart and be hidden from him, but not that it is blemished (heaven forefend).
 
 footnotes:
-³⁴³ The companions referred to here are Abba
+³⁴³ The companions referred to here are Abba and Eema, the two partzoofim referred to by the first two letters of the Tetragrammaton. They also correspond to the s’feerote of Chokhma and Beena, and also to the Neshama and the root of the Neshama.
 
 
 ###### Nefesh HaChayim, Gate I 19:1
@@ -3742,13 +3742,13 @@ footnotes:
 וזהו ענין הכתוב (משלי י"ח) רוח איש יכלכל מחלהו ורוח נכאה מי ישאנה. ר"ל המחלה וחלאת העון של בחי' הנפש (שסתם רוב העונות מצויות בבחי' הנפש. שהיא התחתונה הקרובה אל הס"א רגליה יורדות מות. וכמ"ש ונפש כי תחטא. החטאים האלה בנפשותם והרבה כיוצא. וע' ע"ח שער העקודים סוף פ"ה ופע"ח שער ק"ש שעל המטה פ"ח). יכולה היא להתקן וגם לעלות ע"י בחי' הרוח כנ"ל. ואם הרוח נכאה שפגם וקלקל בחי' רוחו ע"י עונות התלוים בבחי' הרוח. אז מי ישאנה תיקונו הוא ע"י בחי' הנשמה שנקראת מ"י כידוע בזוהר:
 
 
-And this is the subject of the text (Mishlei 18:14): “The spirit-*Ruakh* of man will sustain his infirmity, but a beaten down spirit-*Ruakh*—who can bear her?”—meaning that the illness and sickness of the sin related to the aspect of *Neffesh* (Plainly, the majority of the sins are found in the quality of the *Neffesh*, for it [fem.] is the bottom-most, closest to the “other side³⁴⁴”, “her legs descend [to] death” (Mishlei 5:5). And as is written (Vayikra 5:1) “and if the soul-*Neffesh* shall sin…”, “those who sinned in their soul-*Neffesh”* (Bamidbar 17:3) and many others like these. And refer to the *Etz Chayyim*, *Sha-ar Ha-ahkoodim*, end of chapter 5, and the *Pri Etz Chayyim*, *Sha-ar Kri-at Sh’ma Sheh-al Ha-meeta*, chapter 8.) it is possible for it³⁴⁵ to be rectified and even to rise to a higher level by the quality of *Ruakh*, as we described above. And if the *Ruakh* is beaten down, because he blemished and damaged his quality of *Ruakh* via sins that are dependent on the aspect of *Ruakh*, then “who can bear her”³⁴⁶? His rectification is by way of the aspect of *Neshama* that is called “who³⁴⁷ and *yud* together (pronounced *mee*), with a g’matria of fifty, signifying *Beena*.” as is known in the *Zohar*.
+And this is the subject of the text (Mishlei 18:14): “The spirit-*Ruakh* of man will sustain his infirmity, but a beaten down spirit-*Ruakh*—who can bear her?”—meaning that the illness and sickness of the sin related to the aspect of *Neffesh* (Plainly, the majority of the sins are found in the quality of the *Neffesh*, for it [fem.] is the bottom-most, closest to the “other side³⁴⁴”, “her legs descend [to] death” (Mishlei 5:5). And as is written (Vayikra 5:1) “and if the soul-*Neffesh* shall sin…”, “those who sinned in their soul-*Neffesh”* (Bamidbar 17:3) and many others like these. And refer to the *Etz Chayyim*, *Sha-ar Ha-ahkoodim*, end of chapter 5, and the *Pri Etz Chayyim*, *Sha-ar Kri-at Sh’ma Sheh-al Ha-meeta*, chapter 8.) it is possible for it³⁴⁵ to be rectified and even to rise to a higher level by the quality of *Ruakh*, as we described above. And if the *Ruakh* is beaten down, because he blemished and damaged his quality of *Ruakh* via sins that are dependent on the aspect of *Ruakh*, then “who can bear her”³⁴⁶? His rectification is by way of the aspect of *Neshama* that is called “who³⁴⁷” as is known in the *Zohar*.
 
 footnotes:
 ³⁴⁴ Heb.: sitra ahkhra
 ³⁴⁵ The Neffesh
 ³⁴⁶ Heb.: mee yi-sa-ehna
-³⁴⁷ The Hebrew letters mem
+³⁴⁷ The Hebrew letters mem and yud together (pronounced mee), with a g’matria of fifty, signifying Beena.
 
 
 ###### Nefesh HaChayim, Gate I 19:2
@@ -3759,10 +3759,10 @@ footnotes:
 ואיש תבונות יבין שכלל הדברים הנ"ל בענין הג' בחי' נר"ן של האדם. הם ג"כ עז"ה גם בשורשם העליון של אלו הג' בחי'. שהם קוב"ה ושכינתי'. ואם הבנים. שעונות התחתונים גורמים לשכינת עוזינו רז' דנפש דלעיל'. שנודדת מהתקשרות' העליון בסוד גלות. (היינו כשנפשות ישראל משוקעים בתאות רעות ח"ו).
 
 
-And an intelligent person will understand that the general principle is as we discussed above on the subject of the three qualities of man: *Neffesh*, *Ruakh* and *Neshama* of man. They also use the same process, in the supernal roots of these three qualities, who are the Holy One (blessed be He), the *Sh’kheena* and the Mother of the Children³⁴⁸] refers to the *partzoof* of *Eema* (mother), or in the context of the *s’feerote*: *Beena*. The “Holy One Blessed Be He” refers to the *partzoof* of *Z’eir Anpeen*, or in the context of the *s’feerote*: *Tif-ehret.* The *Sh’kheena* refers to the *partzoof* of *Nookva d’Z’eir Anpeen*, or in the context of the *s’feerote*: *Malkhoot*., that the sins of the lower beings cause the *Sh’kheena* of our Powerful One, the secret of the upper *Neffesh*, to wander from her heavenly relationship, according to the secret of exile³⁴⁹ (this is when the souls-*Neffesh* of Israel are anchored in the depths of evil desires, heaven forefend).
+And an intelligent person will understand that the general principle is as we discussed above on the subject of the three qualities of man: *Neffesh*, *Ruakh* and *Neshama* of man. They also use the same process, in the supernal roots of these three qualities, who are the Holy One (blessed be He), the *Sh’kheena* and the Mother of the Children³⁴⁸, that the sins of the lower beings cause the *Sh’kheena* of our Powerful One, the secret of the upper *Neffesh*, to wander from her heavenly relationship, according to the secret of exile³⁴⁹ (this is when the souls-*Neffesh* of Israel are anchored in the depths of evil desires, heaven forefend).
 
 footnotes:
-³⁴⁸ “Mother of the Children” [Heb.: eim ha-ba-neem
+³⁴⁸ “Mother of the Children” [Heb.: eim ha-ba-neem] refers to the partzoof of Eema (mother), or in the context of the s’feerote: Beena. The “Holy One Blessed Be He” refers to the partzoof of Z’eir Anpeen, or in the context of the s’feerote: Tif-ehret. The Sh’kheena refers to the partzoof of Nookva d’Z’eir Anpeen, or in the context of the s’feerote: Malkhoot.
 ³⁴⁹ Heb.: ga-loot
 
 
@@ -3834,10 +3834,10 @@ But the component called upper *Ruakh* is never separated (heaven forefend) from
 אמנם בבחי' הנשמה. שהוא סוד המוחין. ג"ר דילי' כנ"ל בפט"ו. שם אין מעשה התחתונים מגיעים כלל לקלקלם או לפוגמם ח"ו. אלא שיכולים לגרום במעשיהם הסתלקותם הימנו ח"ו כידוע בע"ח שהם באים בסוד תוספת לבד ותלוים במעשי התחתונים כי הם באים מהתפשטות בחי' התחתונה של אם הבנים בו כידוע. וכמש"ה כונן שמים בתבונה. והוא עולם המשומר ממגע זרים כידוע:
 
 
-However, in the aspect of soul-*Neshama,* which is the secret of the brains—his three heads as we discussed in chapter 19—none of the results of the activities of those in the lower worlds arrive there at all to damage or blemish (heaven forefend). Rather, as a result of their activity they can cause withdrawal from them (heaven forefend), as is known in the *Etz Chayyim*, for they come only as a [conditional] addition and are dependent on the actions of those in the lower worlds. For they result, as is known, from the unfolding downward of the lowest component of “the Mother of the Children³⁶⁰—*Beena*, the lowest component of which is the *Malkhoot* of *T’voona*.”, and as the text states (Kohelet 3:19): “establishes heaven with intelligence”—and it [male]³⁶¹ is a world that is guarded from contact with outsiders, as is known.
+However, in the aspect of soul-*Neshama,* which is the secret of the brains—his three heads as we discussed in chapter 19—none of the results of the activities of those in the lower worlds arrive there at all to damage or blemish (heaven forefend). Rather, as a result of their activity they can cause withdrawal from them (heaven forefend), as is known in the *Etz Chayyim*, for they come only as a [conditional] addition and are dependent on the actions of those in the lower worlds. For they result, as is known, from the unfolding downward of the lowest component of “the Mother of the Children³⁶⁰”, and as the text states (Kohelet 3:19): “establishes heaven with intelligence”—and it [male]³⁶¹ is a world that is guarded from contact with outsiders, as is known.
 
 footnotes:
-³⁶⁰ Heb.: eim ha-ba-neem
+³⁶⁰ Heb.: eim ha-ba-neem—Beena, the lowest component of which is the Malkhoot of T’voona.
 ³⁶¹ The world of Abba
 
 
@@ -3904,10 +3904,10 @@ And the Master of All (blessed be He), based on his enormous positive desire to 
 לזאת הפליא עצה ית"ש וקבע הג' מדרגות נר"ן שכל אחד מהם תתקשר בחי' הראשונה שלה העליונה בבחי' התחתונה של המדרגה שעליה כענין השלשלת שכל טבעת ממנה קצה העליון שלה נאחזת ונכנסת תוך קצה התחתון של הטבעת שעליה וע"י כן גם אם יכרת הנפש ותפול לעמקי כחות הטומאה ח"ו. יכולה היא לתקן ולעלות ע"י התקשרות בחי' עליונות שלה בבחי' הרוח. וכן עד"ז בקלקול ופגם הרוח כנ"ל.
 
 
-And therefore, He (blessed be His name) had wondrous inspiration, and made permanent the three levels of soul-*Neffesh*, soul-*Ruakh* and soul-*Neshama*, so that each one of them should have her first part, the uppermost part of that aspect connected to the lowermost of the level above her, like a chain, so that for each link in it [fem.], the uppermost edge is held by and passes through the lowermost edge of the link that’s above it [fem.]. In that way, even if the soul-*Neffesh* should be cut off and fall to the depths of the powers of *toom’ah*³⁶²” implies that there exists a realm of unholiness (or impurity), below (so to speak) the realm of holiness above. (heaven forefend), it [fem.] will be able to be rectified and to ascend via the connection of its [fem.] higher parts to the quality of soul-*Ruakh*. And it will happen in the same way in the situation where the aspect of soul-*Ruakh* is blemished, as we described above.
+And therefore, He (blessed be His name) had wondrous inspiration, and made permanent the three levels of soul-*Neffesh*, soul-*Ruakh* and soul-*Neshama*, so that each one of them should have her first part, the uppermost part of that aspect connected to the lowermost of the level above her, like a chain, so that for each link in it [fem.], the uppermost edge is held by and passes through the lowermost edge of the link that’s above it [fem.]. In that way, even if the soul-*Neffesh* should be cut off and fall to the depths of the powers of *toom’ah*³⁶² (heaven forefend), it [fem.] will be able to be rectified and to ascend via the connection of its [fem.] higher parts to the quality of soul-*Ruakh*. And it will happen in the same way in the situation where the aspect of soul-*Ruakh* is blemished, as we described above.
 
 footnotes:
-³⁶² The phrase “depths of the powers of toom’ah
+³⁶² The phrase “depths of the powers of toom’ah” implies that there exists a realm of unholiness (or impurity), below (so to speak) the realm of holiness above.
 
 
 ###### Nefesh HaChayim, Gate I 19:14
@@ -3918,10 +3918,10 @@ footnotes:
 וז"ש שם אלא הריני משתף את שמי הגדול בהם. שהג' דרגין נר"ן ושרש הנשמה. מקור שרשם הוא מהד' אותיות השם הגדול ית"ש:
 
 
-This is what was said there: “that I will include My great name within them”, that the three levels *NR”N*³⁶³, *Ruakh* and *Neshama* and the soul-*root-of-Neshama*—the wellspring of their source—are from the four letters of the great name (blessed be His name).
+This is what was said there: “that I will include My great name within them”, that the three levels *NR”N*³⁶³ and the soul-*root-of-Neshama*—the wellspring of their source—are from the four letters of the great name (blessed be His name).
 
 footnotes:
-³⁶³ Neffesh
+³⁶³ Neffesh, Ruakh and Neshama
 
 
 ###### Nefesh HaChayim, Gate I 20:1
@@ -3933,12 +3933,12 @@ footnotes:
 
 
 (The explanation of the details of the process of their rectification and their connection to each other via repentance)
-For when a person blemished the aspect of his soul-*Neffesh*, or even if he caused (heaven forefend) all [lower] nine of her *s’feerote* to be interrupted from or cut off from [the *s’feera* of ] *Chokhma* and below, from her connection that was described previously, it then plummets to the fathomless depths of the *kleepote*³⁶⁴ (husks or shells). (heaven forefend). Then, as a result of sincere verbal confession originating in the depths of the heart, via the expression of his lips (the soul-*Neffesh* component of the soul-*Ruakh*³⁶⁵ consists of the *Neffesh*-of-the-*Neffesh*, the *Ruakh*-of-the-*Neffesh*, the *Neshama-*of-the-*Neffesh* and the *root-of-Neshama*-of-the-*Neffesh*. So it is too with *Ruakh* and the others components of the general overall soul.), [it] awakens via the sound of his words what is on high and even higher, and causes extra holiness to be emanated from Him (blessed be His name), first to the soul-*root-of-the-Neshama*, and from there to his soul-*Neshama* and soul-*Ruakh*. And the soul-*Ruakh* shines his great light that is being impressed upon him also upon the component of the soul-*Neffesh*, from the perspective of the connection that still remains between them (as we mentioned above), to obliterate and utterly consume³⁶⁶ (ref: Yechezkel 24:10) the powers of evil and the levels of unholiness/impurity³⁶⁷, and to free from imprisonment all of her components, and to return them and to re-connect them as before with the component of soul-*Ruakh*.
+For when a person blemished the aspect of his soul-*Neffesh*, or even if he caused (heaven forefend) all [lower] nine of her *s’feerote* to be interrupted from or cut off from [the *s’feera* of ] *Chokhma* and below, from her connection that was described previously, it then plummets to the fathomless depths of the *kleepote*³⁶⁴ (heaven forefend). Then, as a result of sincere verbal confession originating in the depths of the heart, via the expression of his lips (the soul-*Neffesh* component of the soul-*Ruakh*³⁶⁵), [it] awakens via the sound of his words what is on high and even higher, and causes extra holiness to be emanated from Him (blessed be His name), first to the soul-*root-of-the-Neshama*, and from there to his soul-*Neshama* and soul-*Ruakh*. And the soul-*Ruakh* shines his great light that is being impressed upon him also upon the component of the soul-*Neffesh*, from the perspective of the connection that still remains between them (as we mentioned above), to obliterate and utterly consume³⁶⁶ the powers of evil and the levels of unholiness/impurity³⁶⁷, and to free from imprisonment all of her components, and to return them and to re-connect them as before with the component of soul-*Ruakh*.
 
 footnotes:
-³⁶⁴ The realm below of unholiness/impurity (mentioned in the last chapter), is referred to here as the realm of the kleepote
-³⁶⁵ Each component of the general overall soul is composed of the same components as the general overall soul. So the component that we refer to as soul-Neffesh
-³⁶⁶ Heb.: u’le-ha-seim
+³⁶⁴ The realm below of unholiness/impurity (mentioned in the last chapter), is referred to here as the realm of the kleepote (husks or shells).
+³⁶⁵ Each component of the general overall soul is composed of the same components as the general overall soul. So the component that we refer to as soul-Neffesh consists of the Neffesh-of-the-Neffesh, the Ruakh-of-the-Neffesh, the Neshama-of-the-Neffesh and the root-of-Neshama-of-the-Neffesh. So it is too with Ruakh and the others components of the general overall soul.
+³⁶⁶ Heb.: u’le-ha-seim (ref: Yechezkel 24:10)
 ³⁶⁷ Just as the realm of holiness has levels upon levels (so to speak), the realm of unholiness/impurity also has levels upon levels.
 
 
@@ -3950,14 +3950,14 @@ footnotes:
 וכן אם פגם וקלקל בחי' רוחו ח"ו. בדבורים אשר לא טובים או בשאר עונות התלויים בבחי' הרוח. וביטול תורה כנגד כולם. והגביר לעומת זה כח רוח הטומאה ר"ל. ואז גם נפשו אינה שלימה כמקדם. כי היא מקבלת שפע חיותה ואורה ע"י הרוח כידוע. הנה ע"י החרטה אמיתית בלב ומתמרמר על גודל חטאו. כענין צעק לבם אל ה'. ומהרהר הרהורי תשובה במחשבה שהיא משכן נצוצי אור הנשמה. (והוא מלכות דתבונה) מעורר ג"כ עד לעילא להשפיע תחלה תוספת קדושה ואור על שרש הנשמה. ומשם לנשמתו והיא מבהקת זיו אורה שנשפע עליה. גם על בחי' הרוח. וזבחי אלקים רוח נשברה ושובר כח רוח הטומאה שהגביר בעונו. ומטהר בחי' רוחו הקדוש להתקשר בבחי' הנשמה כבתחלה. ומשם ממילא יושפע גם על נפשו להשלימ' בשלימות' הראשון:
 
 
-And similarly, if he blemished and damaged the component of his soul-*Ruakh* (heaven forefend) with spoken words that are not good, or with other sins dependent on the component of soul-*Ruakh* (and outweighing them all is the wasting of time that could have been spent learning Torah³⁶⁸), and the power of the soul-*Ruakh* of the side of unholiness/impurity overcame it in this case (may the Merciful save us), then the component of his soul-*Neffesh* also isn’t complete as it was before, for she receives the flow of life-sustaining energy and her light via the soul-*Ruakh*, as is known. In this case, via sincere regret in the heart/ mind, and experiencing bitterness about the enormity of his sin (as in the context of “their heart screamed out to God-*ADN”Y* (Eikhah 2:18)), and via pondering on stirrings of repentance in his thinking mind³⁶⁹ (which is the dwelling place of the sparks³⁷⁰ of the light of the soul-*Neshama*—and this is the *Malkhoot* of *T’voona*³⁷¹ of *T’voona* is the lowest *s’feera* of the bottom half of *Beena*.), he similarly creates an arousal above to first cause to flow extra holiness and light on the soul*-root-of-Neshama*, and from there to the soul-*Neshama*. And she shines the brilliance of her light that is flowing upon her upon the component of soul-*Ruakh* also (“God-*Elohi”m* desires a broken spirit-*Ruakh* as a sacrifice”³⁷² 51:19), and it shatters the power of the soul-*Ruakh* of unholiness/impurity that previously dominated as a result of his sin, and purifies the component of his soul-*Ruakh* of holiness to re-connect with the component of the soul-*Neshama* as it was previously. From there, obviously it will influence also upon his soul-*Neffesh* to restore her to her initial state of perfection.
+And similarly, if he blemished and damaged the component of his soul-*Ruakh* (heaven forefend) with spoken words that are not good, or with other sins dependent on the component of soul-*Ruakh* (and outweighing them all is the wasting of time that could have been spent learning Torah³⁶⁸), and the power of the soul-*Ruakh* of the side of unholiness/impurity overcame it in this case (may the Merciful save us), then the component of his soul-*Neffesh* also isn’t complete as it was before, for she receives the flow of life-sustaining energy and her light via the soul-*Ruakh*, as is known. In this case, via sincere regret in the heart/ mind, and experiencing bitterness about the enormity of his sin (as in the context of “their heart screamed out to God-*ADN”Y* (Eikhah 2:18)), and via pondering on stirrings of repentance in his thinking mind³⁶⁹ (which is the dwelling place of the sparks³⁷⁰ of the light of the soul-*Neshama*—and this is the *Malkhoot* of *T’voona*³⁷¹), he similarly creates an arousal above to first cause to flow extra holiness and light on the soul*-root-of-Neshama*, and from there to the soul-*Neshama*. And she shines the brilliance of her light that is flowing upon her upon the component of soul-*Ruakh* also (“God-*Elohi”m* desires a broken spirit-*Ruakh* as a sacrifice”³⁷²), and it shatters the power of the soul-*Ruakh* of unholiness/impurity that previously dominated as a result of his sin, and purifies the component of his soul-*Ruakh* of holiness to re-connect with the component of the soul-*Neshama* as it was previously. From there, obviously it will influence also upon his soul-*Neffesh* to restore her to her initial state of perfection.
 
 footnotes:
 ³⁶⁸ Heb.: vee-tool Torah
 ³⁶⁹ Heb.: makh-sha-va
 ³⁷⁰ “Sparks” are glimmerings of light (so to speak), miniscule revelations of a larger light source.
-³⁷¹ The Mal-khoot
-³⁷² T’hillim
+³⁷¹ The Mal-khoot of T’voona is the lowest s’feera of the bottom half of Beena.
+³⁷² T’hillim 51:19
 
 
 ###### Nefesh HaChayim, Gate I 20:3
@@ -3985,10 +3985,10 @@ footnotes:
 ולכן אמרו ז"ל (שבת קי"ט ב') כל העונה אמן יש"ר מברך בכל כחו. קורעים לו גזר דינו. ואפי' יש בו שמץ של עכומ"ז מוחלי' לו.
 
 
-Therefore, they (OBM) said (Shabbat 119:2): “All who answer ‘May the great Name be blessed’³⁷⁷. with all his strength, the writ of judgment is torn up. And even if he has within him a scintilla of [the sin of] foreign worship, he is pardoned.”
+Therefore, they (OBM) said (Shabbat 119:2): “All who answer ‘May the great Name be blessed’³⁷⁷ with all his strength, the writ of judgment is torn up. And even if he has within him a scintilla of [the sin of] foreign worship, he is pardoned.”
 
 footnotes:
-³⁷⁷ This is the communal response to the Kaddish
+³⁷⁷ This is the communal response to the Kaddish.
 
 
 ###### Nefesh HaChayim, Gate I 20:5
@@ -4026,10 +4026,10 @@ When man intends, with the holiness of his thoughts, via the verbalization of th
 הגהה: ואמרם ז"ל בכל כחו. סובל ב' פירושי'. או בכל כחו של העונה. או שיתברך השם י"ה בכל כחותיו. כענין ועתה יגדל נא כח אדני.
 
 
-**Annotation:***And what they (OBM) stated “with all his power” bears two explanations: either (1) the full power of the one who answers, or (2) that the name Y”H should be blessed with all His powers, as in the context of “and now, please, may the power of God-*YHV”H *be enlarged”* [B’midbar *14:17*]*.*³⁸¹ should descend on the name *Y”H*.
+**Annotation:***And what they (OBM) stated “with all his power” bears two explanations: either (1) the full power of the one who answers, or (2) that the name Y”H should be blessed with all His powers, as in the context of “and now, please, may the power of God-*YHV”H *be enlarged”* [B’midbar *14:17*]*.*³⁸¹
 
 footnotes:
-³⁸¹ Here in the second explanation, R. Chayyim seems to be saying that the full powers of the Ein Sofe
+³⁸¹ Here in the second explanation, R. Chayyim seems to be saying that the full powers of the Ein Sofe should descend on the name Y”H.
 
 
 ###### Nefesh HaChayim, Gate I 20:8
@@ -4040,12 +4040,12 @@ footnotes:
 אמנם ב' הפרושים המה בחדא מחתא. ששרש מקור שפע קדושה והברכות. הוא בשם י"ה וממנו משתלשל ומתמלא עולם הבריאה הוא עולם המחשבה ממילוי הה"י שלשם י"ה ביו"ד. ומעולם הבריאה מתמלא עולם היצירה הוא שרש התחלת הדבור והגיון הלב. ממילוי הה"א באלף. ומעולם היצירה מתמלא עולם העשיה הוא עולם המעשה. ממילוי אות ה' שבשם י"ה באו' ה'.
 
 
-*However, these two explanations go together*³⁸²*, for the root of the source of holy influence and blessings is part of the name* Y”H³⁸³*, and from it [the world of* Ahtzeeloot*] the world of* B’reeya *unfolds and is filled out; it being the world of thought, from the* meelui³⁸⁴ is a letter-wise expansion of a word, achieved by spelling out each of the individual letters in the word. For example, if a word started with the letter alef, the alef would be expanded to *alef-lamed-fei*. Some letters, like the letter *hei*, have alternate spellings: *hei-yud*, *hei-alef* or *hei-hei*. The first would be called *meelui yudin* because the *hei* is expanded with the letter *yud*, while the second would be called *meelui alfin* because it is expanded using the letter *alef*; similarly the third would be called *meelui hei-in*.*of* hei *of the name* Y”H *using* yud*. And from the world of* B’reeya *is filled out the world of* Y’tzeera*, it being the root of the beginnings of speech and the stirrings in the heart, from the* meelui *of* hei *using* alef*. And from the world of* Y’tzeera *is filled out the world of Ahseeya, it being the world of action, from the* meelui *of the letter* hei *that’s in the name of Y”H using the letter* hei*.*
+*However, these two explanations go together*³⁸²*, for the root of the source of holy influence and blessings is part of the name* Y”H³⁸³*, and from it [the world of* Ahtzeeloot*] the world of* B’reeya *unfolds and is filled out; it being the world of thought, from the* meelui³⁸⁴*of* hei *of the name* Y”H *using* yud*. And from the world of* B’reeya *is filled out the world of* Y’tzeera*, it being the root of the beginnings of speech and the stirrings in the heart, from the* meelui *of* hei *using* alef*. And from the world of* Y’tzeera *is filled out the world of Ahseeya, it being the world of action, from the* meelui *of the letter* hei *that’s in the name of Y”H using the letter* hei*.*
 
 footnotes:
 ³⁸² Heb.: b’kha-da mahkh-ta
 ³⁸³ Namely, the Y in the name Y”H, which corresponds to the world of Ahtzeeloot
-³⁸⁴ A meelui
+³⁸⁴ A meelui is a letter-wise expansion of a word, achieved by spelling out each of the individual letters in the word. For example, if a word started with the letter alef, the alef would be expanded to alef-lamed-fei. Some letters, like the letter hei, have alternate spellings: hei-yud, hei-alef or hei-hei. The first would be called meelui yudin because the hei is expanded with the letter yud, while the second would be called meelui alfin because it is expanded using the letter alef; similarly the third would be called meelui hei-in.
 
 
 ###### Nefesh HaChayim, Gate I 20:9
@@ -4056,11 +4056,11 @@ footnotes:
 והן המה שורש הנר"ן של אדם. שהם כל כחותיו של העונה. וכל כחותיו של השם י"ה היינו כל מלואיו. וזהו י' ה"א שם י"ה רבא מברך וכו' וע' תוספות ברכות ג' ע"א ד"ה ועונין וכו':
 
 
-*And they [fem., emphatic] are the root of the NR”N of man, them being all of the powers of the One -who-answers, and all the powers of the name* Y”H -*namely all of its* meeluim—*and that is “*y’hei³⁸⁵ (spelled *yud, hei, alef*) is the first word of the response to the first part of the *Kaddish* discussed here. Rav Chayyim seems to be saying that the three letters of this word refer to the three *meeluin* (using *yud*, *alef* and *hei*) taken together as one. If we add up the three different *meeluim* of the name *Y”H* [1: *yud-vav-dalet* and *heh-yud* (35); 2: *yud-vav-dalet* and *heh-alef* (26); 3: *yud-vav-dalet* and *heh-heh* (30), we arrive at 91, the *yikhud* of the name *YHV”H* and *ADN”Y*.*” the name [where “name” is spelled* shin*-*mem*]* Y”H³⁸⁶ (spelled *shin-mem-yud-hei*)—into two words: name (Heb.: *sheim*, spelled *shin-mem*) and one of God’s names *Y”H* (not pronounced, spelled *yud-hei*). In so doing, he provides an alternate to the plain meaning of the response, changing it from “may His great name be blessed” to “may the great name *Y”H* be blessed”. **rabba m’vo-rakh*…”. Refer to the* Tosafote *in* Brakhote *3:1 that starts with “and they respond…”.*
+*And they [fem., emphatic] are the root of the NR”N of man, them being all of the powers of the One -who-answers, and all the powers of the name* Y”H -*namely all of its* meeluim—*and that is “*y’hei³⁸⁵*” the name [where “name” is spelled* shin*-*mem*]* Y”H³⁸⁶ **rabba m’vo-rakh*…”. Refer to the* Tosafote *in* Brakhote *3:1 that starts with “and they respond…”.*
 
 footnotes:
-³⁸⁵ The Aramaic word y’hei
-³⁸⁶ Here Rav Chayyim breaks up the second word of the response—sh’mei
+³⁸⁵ The Aramaic word y’hei (spelled yud, hei, alef) is the first word of the response to the first part of the Kaddish discussed here. Rav Chayyim seems to be saying that the three letters of this word refer to the three meeluin (using yud, alef and hei) taken together as one. If we add up the three different meeluim of the name Y”H [1: yud-vav-dalet and heh-yud (35); 2: yud-vav-dalet and heh-alef (26); 3: yud-vav-dalet and heh-heh (30), we arrive at 91, the yikhud of the name YHV”H and ADN”Y.
+³⁸⁶ Here Rav Chayyim breaks up the second word of the response—sh’mei (spelled shin-mem-yud-hei)—into two words: name (Heb.: sheim, spelled shin-mem) and one of God’s names Y”H (not pronounced, spelled yud-hei). In so doing, he provides an alternate to the plain meaning of the response, changing it from “may His great name be blessed” to “may the great name Y”H be blessed”.
 
 
 ###### Nefesh HaChayim, Gate I 20:10
@@ -4085,12 +4085,12 @@ footnotes:
 ומשם המשיך אח"ז על רוחו ונפשו. לטהר כל אבריו מראשו ועד רגליו. ע"ד והיה עקב תשמעון וגו' מצות שאדם דש בעקביו. והוא הפרסות של נפש הבהמית וז"ש (ברבה ויקרא פ"ב וקהלת ז') שתפוח עקבו היה מכהה וכו':
 
 
-And from there, after that he drew [it] upon his soul-*Ruakh* and soul-*Neffesh*, to purify all of the limbs/organs of his body, from his head until his feet, per the context of “and it will be when *to the heel* you will attend”³⁸⁸ (Devarim 7:12), commandments that a person repeatedly visits³⁸⁹ with his heels, and those are the hooves of the animal soul-*Neffesh b’heimeet*³⁹⁰ (lit.: animal soul-*Neffesh*) typically refers to the soul-*Neffesh* of the soul-*Neffesh*, essentially the lowest part of the soul-*Neffesh*. This part of the soul-*Neffesh* animates the physical body.. And this is what is stated (in *Va-yikra Rabba* 2 and in Kohelet 7) that the ball of his heel would eclipse [the sphere of the solar disc] [*].
+And from there, after that he drew [it] upon his soul-*Ruakh* and soul-*Neffesh*, to purify all of the limbs/organs of his body, from his head until his feet, per the context of “and it will be when *to the heel* you will attend”³⁸⁸ (Devarim 7:12), commandments that a person repeatedly visits³⁸⁹ with his heels, and those are the hooves of the animal soul-*Neffesh b’heimeet*³⁹⁰. And this is what is stated (in *Va-yikra Rabba* 2 and in Kohelet 7) that the ball of his heel would eclipse [the sphere of the solar disc] [*].
 
 footnotes:
 ³⁸⁸ Heb.; v’haya eikev tish-m’oon
 ³⁸⁹ Heb.: dahsh
-³⁹⁰ Neffesh b’heimeet
+³⁹⁰ Neffesh b’heimeet (lit.: animal soul-Neffesh) typically refers to the soul-Neffesh of the soul-Neffesh, essentially the lowest part of the soul-Neffesh. This part of the soul-Neffesh animates the physical body.
 
 
 ###### Nefesh HaChayim, Gate I 20:12
@@ -4101,12 +4101,12 @@ footnotes:
 הגהה: וז"ש דוד המע"ה. תורת ה' תמימה משיבת נפש. שע"י עסק האדם בתורת ה' והיא תמימה אצלו כראוי. היא משיבת נפש האדם לשורשה בשלימותה. וסיים שם גם עבדך נזהר בהם בשמרם עקב רב. ונזהר מלשון יזהירו וכו'. היינו שע"י ששמר כל המצות המכוונים נגד כל אברי האד' נזדכך נפשו וגופו. עד שגם בעקבו הי' אור וזהר רב. בענין תפוח עקיבו של אדה"ר היה מכהה וכו'.
 
 
-**Annotation:***And this is what King Dovid (OBM) stated (T’hillim 19), “God’s-*YHV”H *Torah is perfect, restoring the soul-*Neffesh*”—that when he is involved with God’s Torah, when he makes it [fem.] as perfect as it deserves to be, it [fem.] completely restores man’s soul-*Neffesh *[connection] to its root. He closed there (Tehillim 19) [with]: “also, when your servant is scrupulous in them, in observing them, there is great reward”*³⁹¹*. The word “scrupulous*³⁹². The root *zayin-heh-reish* here is taken to mean taking care.*” is derived from the phrase for “they will shine”*³⁹³. Rav Chayyim uses here the alternate meaning of the root *zayin-hei-reish*, which means shining.*; that is, in keeping all the commandments (each of which corresponds to a specific part of the first Adam’s body), his soul-*Neffesh *and body were refined, until even in his heel there was great light and brilliance, per the context of “the ball of the First Adam’s heel would eclipse… [the solar disc]” (*Va-yikra Rabba *2).*
+**Annotation:***And this is what King Dovid (OBM) stated (T’hillim 19), “God’s-*YHV”H *Torah is perfect, restoring the soul-*Neffesh*”—that when he is involved with God’s Torah, when he makes it [fem.] as perfect as it deserves to be, it [fem.] completely restores man’s soul-*Neffesh *[connection] to its root. He closed there (Tehillim 19) [with]: “also, when your servant is scrupulous in them, in observing them, there is great reward”*³⁹¹*. The word “scrupulous*³⁹²*” is derived from the phrase for “they will shine”*³⁹³*; that is, in keeping all the commandments (each of which corresponds to a specific part of the first Adam’s body), his soul-*Neffesh *and body were refined, until even in his heel there was great light and brilliance, per the context of “the ball of the First Adam’s heel would eclipse… [the solar disc]” (*Va-yikra Rabba *2).*
 
 footnotes:
 ³⁹¹ Lit.: “also, when your servant is scrupulous in them, in observing them a great heel”
-³⁹² Heb.: nizhar
-³⁹³ Heb.: yazhiroo
+³⁹² Heb.: nizhar. The root zayin-heh-reish here is taken to mean taking care.
+³⁹³ Heb.: yazhiroo. Rav Chayyim uses here the alternate meaning of the root zayin-hei-reish, which means shining.
 
 
 ###### Nefesh HaChayim, Gate I 20:13
@@ -4117,20 +4117,20 @@ footnotes:
 ופנימיות הענין גם עבדך נזהר וגו' עקב רב. כי תכלית עלייתה של מדת דהמע"ה בשרש שרשה העליון. הוא ברד"לא. שהוא מל' דאדם קדמאה. שורש נשמת אדם הראשון. וכענין הכתוב (ד"ה א' י"ז) מי אני ה' גו' כי הביאתני עד הלם (ואין הלם אלא מלכות) ותקטן זא"ת בעיניך אלקים ותדבר על בית עבדך למרחוק וראיתני כתור האדם המעלה ה' אלקים (ובשמואל ב' ז' כ' וזאת תורת האדם). ותור הוא גילופין דאדני. והמשכיל יבין. ולכן השאיר אדה"ר לדוד שבעים שנותיו האחרונים. ז"ת דמ"ל דא"ק. וראוי היה לחיות עוד ל' שנה. להשלים ג"ר דילה. כענין נאם הגבר הקם ע"ל (שמואל ב כ״ג:א׳) והוא ג"כ שורש נשמת משיח שכתוב עליו (ישעיהו נ״ב:י״ג) ירום ונשא וגבה מאד. ודרשו ז"ל ע"ז מאברהם וממשה ומאד"הר (ר"ל אחר החטא). וזהו נאם הגבר הקם על משיח אלקי יעקב: שאז תתגדל ותתעלה כבוד מלכותו ית' במקום שרשה הראשון:
 
 
-*And the inner meaning of the matter of “also, when your servant is scrupulous in them…great heel” [is]the purpose of the ascent of the aspect of King Dovid (OBM)*³⁹⁴], saying that its root in its supernal root is the root of the soul of First Adam, the *malkhoot* of *Ahdam Kadmone*. *in the root of its supernal root, in the* Reisha D’lo It’ya-da³⁹⁵ is the upper most of the three heads of the *s’feera* of *Keter* in the world of *Ahtzeeloot*, extending above into the lowest *s’feera* of *Ahdam Kadmone*. It is also known as *Nookva d’Ahtik Yomin*. (Refer to the *Etz Chayyim*: *Heikhal* 3*, Sha-ar* 1*, Perek* 1 and *Perek* 5, and *Sha-ar* 2 *Perek* 1 and 2 for further details.) *that is the* Malkhut *of* Ahdam Kadmone*, the soul*-root-of-Neshama *of First Adam. And per the context of (*Divrei Ha-yameem *1, 17:16 and 17): “Who am I… that You should have brought me here*³⁹⁶. As described in Shabbat 113b, this refers to sovereignty, per King Dovid’s use of the word *ha-lome* in *Shmuel Bet* 7:18 and its use again in *Root* 2:14. See also *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba* 18: 6.*?” (and “*ha-lome*” is nothing other than sovereignty*³⁹⁷*). “And yet, this was insufficient in Your eyes, O God-*Elohi”m, *so you have spoken of your servant’s household in the distant [future], and you have considered me as befits*³⁹⁸ *a man of exalted stature, O God-*YHV”H-Elohi”m*”, and in (*Shmuel Bet *7:19 and 20): “*v’zote toraht ha-ahdam*”, and* tore³⁹⁹. These are the same letters used in the name *Root* (Ruth), King Dovid’s ancestor. *is a* giloofeen⁴⁰⁰ of a word represents its revealed (*nigleh*) meaning. The *giloofeen* represents its hidden (*nistar)* meaning. A *g’matreeya* is the sum of the numerical-equivalents of the letters in a word, where *alef* is 1, *bet* is 2 and so on. For example, the *g’matreeya* of God’s name *ADN”Y* comes to 65 (*alef* = 1, *dalet* = 4, *nun* = 50 and *yud* = 10). A *giloofeen* is the *g’matreeya* of a *meelui* minus the value of the word’s plain *g’matreeya*. To get the *giloofeen* of *ADN”Y* we first create its *meelui*: *alef* spelled as *alef-lamed-fei, dalet* spelled as *dalet-lamed-tav*, *nun* spelled as *nun-vav-nun*, *yud* spelled as *yud-vav-dalet*. The *g’matreeya* of this *meelui* comes to 671. We then subtract the *g’matreeya* of the plain word: 65. The *giloofeen* comes to 606 (671 minus 65). The *g’matreeya* of *tore* (*tav* = 400, *vav* = 6 and *raish* = 200) also totals 606. The *g’matreeya* of *Root* is also 606 (*reish* is 200, *vav* is 6 and *tav* is 400). *Root* was originally a non-Jew who was obligated only for the seven Noachide commandments. When she converted to Judaism, she obligated herself in an additional 606 commandments, for a total of 613. (Thanks to Rav Meyer Twersky for his assistance in understanding this matter.) *of God*-Adona”i*—the intelligent will understand. Therefore First Adam left over for Dovid his last seventy years*⁴⁰¹ 91b) explains: First Adam was destined to live a full thousand years, while Dovid was destined to die at birth. First Adam donated seventy years of his life so that Dovid could live.*, the lower seven [*s’feerote*] of Malkhut of* Ahdam kadmone*. And he was worthy to have lived another thirty years, to complete his three heads*⁴⁰²: *ketter*, *khokhma* and *beena*, or alternately (depending on context) *khokhma*, *beena* and *da’at*.*, per the context of (*Shmuel Bet*, 23:1): “*n’oom ha-gevver hoo-kahm ol⁴⁰³ (spelled *ayin-lamed*) has a *g’matreeya* of onehundred, hinting at Dovid’s expected lifetime.*”, and he is also the root of the soul-*Neshama *of the Messiah, about whom is written (Yeshayahu 52:13): “*ya-room v’neesa v’ga-va m’ode*”, and they (OBM) commented on this*⁴⁰⁴, on *Tole-dote,* which, in our version, refers to *Avraham*, *Moshe* and the *Mal-ah-chei ha-sha-reit,* rather than *Avraham, Moshe and Adam Ha-reeshone* (First Adam), as Rav Chayyim cites. *from* Avraham*, and from* Moshe *and from* First Adam *(meaning after the sin), and this is (*Shmuel Bet*, 23:1): “*n’oom ha-gevver hoo-kahm ol, m’shee-akh Eh-lo-he”i Yaakov*”, for then the honor of His (blessed be He) kingship will be enlarged and ascend to the original position of its root.*
+*And the inner meaning of the matter of “also, when your servant is scrupulous in them…great heel” [is]the purpose of the ascent of the aspect of King Dovid (OBM)*³⁹⁴ *in the root of its supernal root, in the* Reisha D’lo It’ya-da³⁹⁵ *that is the* Malkhut *of* Ahdam Kadmone*, the soul*-root-of-Neshama *of First Adam. And per the context of (*Divrei Ha-yameem *1, 17:16 and 17): “Who am I… that You should have brought me here*³⁹⁶*?” (and “*ha-lome*” is nothing other than sovereignty*³⁹⁷*). “And yet, this was insufficient in Your eyes, O God-*Elohi”m, *so you have spoken of your servant’s household in the distant [future], and you have considered me as befits*³⁹⁸ *a man of exalted stature, O God-*YHV”H-Elohi”m*”, and in (*Shmuel Bet *7:19 and 20): “*v’zote toraht ha-ahdam*”, and* tore³⁹⁹ *is a* giloofeen⁴⁰⁰ *of God*-Adona”i*—the intelligent will understand. Therefore First Adam left over for Dovid his last seventy years*⁴⁰¹*, the lower seven [*s’feerote*] of Malkhut of* Ahdam kadmone*. And he was worthy to have lived another thirty years, to complete his three heads*⁴⁰²*, per the context of (*Shmuel Bet*, 23:1): “*n’oom ha-gevver hoo-kahm ol⁴⁰³*”, and he is also the root of the soul-*Neshama *of the Messiah, about whom is written (Yeshayahu 52:13): “*ya-room v’neesa v’ga-va m’ode*”, and they (OBM) commented on this*⁴⁰⁴ *from* Avraham*, and from* Moshe *and from* First Adam *(meaning after the sin), and this is (*Shmuel Bet*, 23:1): “*n’oom ha-gevver hoo-kahm ol, m’shee-akh Eh-lo-he”i Yaakov*”, for then the honor of His (blessed be He) kingship will be enlarged and ascend to the original position of its root.*
 
 footnotes:
-³⁹⁴ Here Rav Chayyim mentions the “aspect of King Dovid” [Heb.: meedaht Dovid ha-mellekh
-³⁹⁵ The Reisha D’lo It’ya-da
-³⁹⁶ Heb.: ha-lome
+³⁹⁴ Here Rav Chayyim mentions the “aspect of King Dovid” [Heb.: meedaht Dovid ha-mellekh], saying that its root in its supernal root is the root of the soul of First Adam, the malkhoot of Ahdam Kadmone.
+³⁹⁵ The Reisha D’lo It’ya-da is the upper most of the three heads of the s’feera of Keter in the world of Ahtzeeloot, extending above into the lowest s’feera of Ahdam Kadmone. It is also known as Nookva d’Ahtik Yomin. (Refer to the Etz Chayyim: Heikhal 3, Sha-ar 1, Perek 1 and Perek 5, and Sha-ar 2 Perek 1 and 2 for further details.)
+³⁹⁶ Heb.: ha-lome. As described in Shabbat 113b, this refers to sovereignty, per King Dovid’s use of the word ha-lome in Shmuel Bet 7:18 and its use again in Root 2:14. See also Tahna D’vei Eliyahu, Seder Eliyahu Rabba 18: 6.
 ³⁹⁷ Heb.: malkhoot
 ³⁹⁸ Heb.: k’tore
-³⁹⁹ Spelled tav-vav-reish
-⁴⁰⁰ The g’matreeya
-⁴⁰¹ A midrash (Zohar Bereshit
-⁴⁰² The “three heads” are the three upper s’feerote
-⁴⁰³ The word ol
-⁴⁰⁴ Midrash Tahn-khooma
+³⁹⁹ Spelled tav-vav-reish. These are the same letters used in the name Root (Ruth), King Dovid’s ancestor.
+⁴⁰⁰ The g’matreeya of a word represents its revealed (nigleh) meaning. The giloofeen represents its hidden (nistar) meaning. A g’matreeya is the sum of the numerical-equivalents of the letters in a word, where alef is 1, bet is 2 and so on. For example, the g’matreeya of God’s name ADN”Y comes to 65 (alef = 1, dalet = 4, nun = 50 and yud = 10). A giloofeen is the g’matreeya of a meelui minus the value of the word’s plain g’matreeya. To get the giloofeen of ADN”Y we first create its meelui: alef spelled as alef-lamed-fei, dalet spelled as dalet-lamed-tav, nun spelled as nun-vav-nun, yud spelled as yud-vav-dalet. The g’matreeya of this meelui comes to 671. We then subtract the g’matreeya of the plain word: 65. The giloofeen comes to 606 (671 minus 65). The g’matreeya of tore (tav = 400, vav = 6 and raish = 200) also totals 606. The g’matreeya of Root is also 606 (reish is 200, vav is 6 and tav is 400). Root was originally a non-Jew who was obligated only for the seven Noachide commandments. When she converted to Judaism, she obligated herself in an additional 606 commandments, for a total of 613. (Thanks to Rav Meyer Twersky for his assistance in understanding this matter.)
+⁴⁰¹ A midrash (Zohar Bereshit 91b) explains: First Adam was destined to live a full thousand years, while Dovid was destined to die at birth. First Adam donated seventy years of his life so that Dovid could live.
+⁴⁰² The “three heads” are the three upper s’feerote: ketter, khokhma and beena, or alternately (depending on context) khokhma, beena and da’at.
+⁴⁰³ The word ol (spelled ayin-lamed) has a g’matreeya of onehundred, hinting at Dovid’s expected lifetime.
+⁴⁰⁴ Midrash Tahn-khooma, on Tole-dote, which, in our version, refers to Avraham, Moshe and the Mal-ah-chei ha-sha-reit, rather than Avraham, Moshe and Adam Ha-reeshone (First Adam), as Rav Chayyim cites.
 
 
 ###### Nefesh HaChayim, Gate I 21:1
@@ -4141,13 +4141,13 @@ footnotes:
 וזאת תורת האדם. שבעת עסקו בתורה לשמה. לשמור ולקיים ככל הכתוב בה. מטהר את גופו מראשו ועד רגליו. כמדרשם ז"ל (ברכות י"ו א'). למה נסמכו אהלים לנחלים כו' מה נחלים מעלין את האדם מטומאה לטהרה. אף אהלים מעלין את האדם מכ"ח לכ"ז. וכענין שדרשו ז"ל גבי טהרת הטמאים במקוה. כל בשרו במים מים שכל גופו עולה בהם. כך בד"ת כל גופו של אדם עולה בהם. (ושיערו חכמים אמה על אמה ברום שלש אמות. הן הג' עולמות. ונר"ן. מעשה דבור מחשבה בתורה).
 
 
-And this is the rule for a person, that while he is involved with Torah for its own sake⁴⁰⁵—a central concept of the *Neffesh Ha-chayyim*., being scrupulous and fulfilling all that is written in it [fem.], it purifies his body from head to feet. This is per their (OBM) *midrash* (Berakhot 16a): “Why were [the topics of] rivers and tents located near each other? Just as rivers raise man from impurity to purity⁴⁰⁶, so too tents⁴⁰⁷ raise a person from a state of obligation to a state of credit.” And also per the context about which they (OBM) commented on (Eiruvin 4b) regarding the purification of the impure in the *mikveh*⁴⁰⁸ is a pool of water specifically used for immersion, so as to achieve a state of ritual purity (Heb. *ta-ha-ra*).: “all of his flesh in the water”—waters which by their effect cause his entire body to ascend, so it is with words of Torah, that it causes person’s entire body to ascend by its effect. And the sages assigned value, cubit upon cubit, to a height of three cubits—those are the three worlds and *NR”N*—action, speech and thought—relevant to Torah.
+And this is the rule for a person, that while he is involved with Torah for its own sake⁴⁰⁵, being scrupulous and fulfilling all that is written in it [fem.], it purifies his body from head to feet. This is per their (OBM) *midrash* (Berakhot 16a): “Why were [the topics of] rivers and tents located near each other? Just as rivers raise man from impurity to purity⁴⁰⁶, so too tents⁴⁰⁷ raise a person from a state of obligation to a state of credit.” And also per the context about which they (OBM) commented on (Eiruvin 4b) regarding the purification of the impure in the *mikveh*⁴⁰⁸: “all of his flesh in the water”—waters which by their effect cause his entire body to ascend, so it is with words of Torah, that it causes person’s entire body to ascend by its effect. And the sages assigned value, cubit upon cubit, to a height of three cubits—those are the three worlds and *NR”N*—action, speech and thought—relevant to Torah.
 
 footnotes:
-⁴⁰⁵ Involvement with Torah for its own sake is called Torah lishma
+⁴⁰⁵ Involvement with Torah for its own sake is called Torah lishma—a central concept of the Neffesh Ha-chayyim.
 ⁴⁰⁶ Via ritual immersion
 ⁴⁰⁷ “Tents” refers to the places where Torah is learned.
-⁴⁰⁸ A mikveh
+⁴⁰⁸ A mikveh is a pool of water specifically used for immersion, so as to achieve a state of ritual purity (Heb. ta-ha-ra).
 
 
 ###### Nefesh HaChayim, Gate I 21:2
@@ -4219,10 +4219,10 @@ It’s not that they were commanded and [thus] acting as they did from a legal p
 וזהו ויתהלך חנוך את האלקים. את האלקים התהלך נח. האלקים אשר התהלכו אבותי לפניו. שפי' אלקים בעל הכחות כולם. היינו שהשיגו ענייני הכחות העליונים ותחתונים וחקות שמים וארץ ומשטרם. וסדרי הנהגתם והתקשרותם והרכבתם ע"י כל ענייני מעשי האדם. וע"פ סדר וענין זה היה כל א' מהם מתהלך ומתנהג בכל עניניו. כפי שראה והשיג התקונים העליונים לפי שורש נשמתו:
 
 
-And this is [the meaning of] (Bereshit 5:24): “and Chanokh walked⁴¹¹ (Devarim 30:16). with God-*Elohi”m”, “w*ith God-*Elohi”m* walked Noakh” (c.f. 6:9) and “the God-*Elohi”m* before whom my ancestors walked” (c.f. 48:15). For the definition of *Elohi”m* is “master of all powers”, meaning that they grasped the matters of the upper and lower powers; the statutes of heaven and earth and those who enforce them; and the patterns of their behaviors, relationships and how they are assembled via all the contexts of human actions. According to this pattern and context, each one of them caused himself to act and behave in all his situations, because he saw and grasped the lofty rectifications according to the root of his soul-*Neshama*.
+And this is [the meaning of] (Bereshit 5:24): “and Chanokh walked⁴¹¹ with God-*Elohi”m”, “w*ith God-*Elohi”m* walked Noakh” (c.f. 6:9) and “the God-*Elohi”m* before whom my ancestors walked” (c.f. 48:15). For the definition of *Elohi”m* is “master of all powers”, meaning that they grasped the matters of the upper and lower powers; the statutes of heaven and earth and those who enforce them; and the patterns of their behaviors, relationships and how they are assembled via all the contexts of human actions. According to this pattern and context, each one of them caused himself to act and behave in all his situations, because he saw and grasped the lofty rectifications according to the root of his soul-*Neshama*.
 
 footnotes:
-⁴¹¹ The form of the verb “walk” used in these examples is reflexive and also not literally the walking action, meaning something like “caused himself to follow in the ways of…”, per la-leh-khet b’draw-khav
+⁴¹¹ The form of the verb “walk” used in these examples is reflexive and also not literally the walking action, meaning something like “caused himself to follow in the ways of…”, per la-leh-khet b’draw-khav (Devarim 30:16).
 
 
 ###### Nefesh HaChayim, Gate I 21:8
@@ -4266,12 +4266,12 @@ And from when Moshe came and brought it down to Earth, it is no longer in the he
 והרי חזקיהו המלך שראה ברוה"ק דנפקין מיני' בנין דלא מעלי ולכן לא נסיב איתתא (ברכות י ע"א) וכוונתו לש"ש שלא להרבות רשעי עולם. עכ"ז בא אליו ישעיה בדבר ה' ואמר לו כי מת אתה וגו'. ולא תחיה לעה"ב. משום דלא עסקת בפ"ו. ולא הועיל לו כל עוצם צדקותיו הנוראים להביאו לחיי עוה"ב בשביל שסבר להפטר ממנו' א' מתורת משה אף שכן ראה בהשגת רוח קדשו דיפקון מיני' בנין דלא מעלו וגם שהיה בשב ואל תעשה.
 
 
-And so it was that King Chizkiya who foresaw via ruakh ha-kodesh⁴¹² is the movement of the holy spirit, a level lower than prophecy. that he would have wayward children, and for that reason he didn’t marry (B’rakhote 10a), his intention was for the sake of heaven⁴¹³, not to increase the evil ones in the world. Even so Y’shaya came to him with God’s-YHV”H word (M’lakhim Bet, 20:1): “for you shall die…”, “and you shall not live” in the next world⁴¹⁴) is the “world-to-come”. because you didn’t engage yourself with reproduction. All of his extreme and awesome righteousness didn’t avail to bring him to the life of the next world, because he reasoned that he should free himself from one commandment from Moshe’s Torah, even though he foresaw via his grasp of Ruakh Ha-kodesh that he would have wayward children, and also took into account that it was a [passive] not-doing of a positive commandment⁴¹⁵.
+And so it was that King Chizkiya who foresaw via ruakh ha-kodesh⁴¹² that he would have wayward children, and for that reason he didn’t marry (B’rakhote 10a), his intention was for the sake of heaven⁴¹³, not to increase the evil ones in the world. Even so Y’shaya came to him with God’s-YHV”H word (M’lakhim Bet, 20:1): “for you shall die…”, “and you shall not live” in the next world⁴¹⁴ because you didn’t engage yourself with reproduction. All of his extreme and awesome righteousness didn’t avail to bring him to the life of the next world, because he reasoned that he should free himself from one commandment from Moshe’s Torah, even though he foresaw via his grasp of Ruakh Ha-kodesh that he would have wayward children, and also took into account that it was a [passive] not-doing of a positive commandment⁴¹⁵.
 
 footnotes:
-⁴¹² Ruakh Ha-kodesh
+⁴¹² Ruakh Ha-kodesh is the movement of the holy spirit, a level lower than prophecy.
 ⁴¹³ Heb.: l’sheim sha-my-eem
-⁴¹⁴ The “next world” (Heb.: o-lahm ha-ba
+⁴¹⁴ The “next world” (Heb.: o-lahm ha-ba) is the “world-to-come”.
 ⁴¹⁵ He sought to restrain himself from performing a positive commandment, in contrast to actively doing something proscribed.
 
 
@@ -4294,10 +4294,10 @@ For the reasons behind the commandments and their final effects have not yet bee
 כי התוה"ק אצולה מלמעלה ראש מעל כל ההשגות. ואיך אפשר שיהא הדבר מסור להשגת האדם לשנות מהלכתם וסדר זמנם עפ"י רוחב דעתו והשגתו. וכמו שהשיבו ישעיה לחזקיה בהדי כבשי דרחמנא למה לך מאי דמפקדת אבעי לך למעבד ומאי דניחא קמיה קב"ה לעביד:
 
 
-For the holy Torah is emanated from above the head⁴¹⁶—essentially beyond the highest level accessible to us., beyond all conceptual grasp. How would it be possible for this matter to be placed within a human’s grasp, to change its halakhote and the organization of its times according to the expanse of his knowledge⁴¹⁷? And it’s just as Y’shaya responded to Chizkiya (B’rakhote 10a): “Why are you concerning yourself with the secrets of the Merciful One? What He has commanded you, you should do, and what the Holy One (blessed be He) decides is satisfactory, that is what will happen.”
+For the holy Torah is emanated from above the head⁴¹⁶, beyond all conceptual grasp. How would it be possible for this matter to be placed within a human’s grasp, to change its halakhote and the organization of its times according to the expanse of his knowledge⁴¹⁷? And it’s just as Y’shaya responded to Chizkiya (B’rakhote 10a): “Why are you concerning yourself with the secrets of the Merciful One? What He has commanded you, you should do, and what the Holy One (blessed be He) decides is satisfactory, that is what will happen.”
 
 footnotes:
-⁴¹⁶ Heb.: l’ma’al-ah roshe
+⁴¹⁶ Heb.: l’ma’al-ah roshe—essentially beyond the highest level accessible to us.
 ⁴¹⁷ Heb.: da-ah-toe
 
 
@@ -4345,11 +4345,11 @@ footnotes:
 ומעת שבעונינו פסקה נבואה מישראל אף אם יתאספו כל חכמי ישראל אשר נמסר להם מעשה בראשית ומעשה מרכבה. ויעמיקו השגתם וטוהר שכלם לשנות אף איזה פרט מאיזה מצוה. או להקדים ולאחר זמנה ח"ו לא נאבה ולא נשמע אליהם ואף בב"ק אמרו (ב"מ נ"ט ב') לא בשמים היא:
 
 
-And from the moment that, because of our sins, prophecy ceased in Israel, even if all the sages of Israel to whom were passed the knowledge of the Creation Event and the Vehicle Event⁴¹⁹) and the Vehicle Event (*ma-ahseh mer-ka-va*) are the two primary sources from which the hidden aspects of Torah (Kabbala) are derived. Rav Chayyim is referring to those to whom even the deepest secrets of Torah have been transmitted. would gather and apply their understanding and the purity of their intellect to change even one random detail of one random commandment, or to make the time of its fulfillment earlier or later, we would not accede to them⁴²⁰—See Bereshit 24:5 and 8, *D’varim* 13:9 and *M’lakhim Alef* 20:8 nor heed them. And even in the case of a heavenly voice they stated (Bava M’tzeeya 59b): “it is not in the heavens”.
+And from the moment that, because of our sins, prophecy ceased in Israel, even if all the sages of Israel to whom were passed the knowledge of the Creation Event and the Vehicle Event⁴¹⁹ would gather and apply their understanding and the purity of their intellect to change even one random detail of one random commandment, or to make the time of its fulfillment earlier or later, we would not accede to them⁴²⁰ nor heed them. And even in the case of a heavenly voice they stated (Bava M’tzeeya 59b): “it is not in the heavens”.
 
 footnotes:
-⁴¹⁹ The Creation Event (Heb. ma-ah-seh Bereshit
-⁴²⁰ Heb.: no-veh
+⁴¹⁹ The Creation Event (Heb. ma-ah-seh Bereshit) and the Vehicle Event (ma-ahseh mer-ka-va) are the two primary sources from which the hidden aspects of Torah (Kabbala) are derived. Rav Chayyim is referring to those to whom even the deepest secrets of Torah have been transmitted.
+⁴²⁰ Heb.: no-veh—See Bereshit 24:5 and 8, D’varim 13:9 and M’lakhim Alef 20:8
 
 
 ###### Nefesh HaChayim, Gate I 22:9
@@ -4411,12 +4411,12 @@ Those whom He (blessed be His name) privileged to attain the hidden aspects of o
 הוא כידוע דשרשין הקדמאין דכולא הוא שרש הד' יסודות אש רוח מים עפר. ועיקר הפועלים הם הג' יסודות א"מ"ר נק' בס"י ג' אמות א"מ"ש שהם אמות דכלא. ופעולתם של אלו הג' הוא ע"י יסוד העפר שהוא מתפעל ומקבל מהם.
 
 
-As is known, the primeval root of everything is the root of the four elements⁴²²: fire, wind, water and dust. And the essential active elements are the three elements: fire, water and wind⁴²³., which in the *Sefer Y’tzeera* (3:1) are called the three “mothers”: *aleph*, *mem* and *shin*⁴²⁴ corresponding to air (*ah-veer*), *mem* corresponding to water (*ma-yim*), and *shin* corresponding to fire (*eish*), which are the “mothers”⁴²⁵ of everything. And the actions of these three occur via the element of dust, which is passive and receives from them.
+As is known, the primeval root of everything is the root of the four elements⁴²²: fire, wind, water and dust. And the essential active elements are the three elements: fire, water and wind⁴²³, which in the *Sefer Y’tzeera* (3:1) are called the three “mothers”: *aleph*, *mem* and *shin*⁴²⁴, which are the “mothers”⁴²⁵ of everything. And the actions of these three occur via the element of dust, which is passive and receives from them.
 
 footnotes:
 ⁴²² Heb.: y’so-dote
-⁴²³ Rav Yitzkhak (whom we will henceforth refer to as Reb Itzele) changes the order of the three elements to correspond with the order stated in the Sefer Y’tzeera
-⁴²⁴ Aleph
+⁴²³ Rav Yitzkhak (whom we will henceforth refer to as Reb Itzele) changes the order of the three elements to correspond with the order stated in the Sefer Y’tzeera.
+⁴²⁴ Aleph corresponding to air (ah-veer), mem corresponding to water (ma-yim), and shin corresponding to fire (eish)
 ⁴²⁵ Meaning the female ancestor
 
 
@@ -4439,22 +4439,22 @@ And they are the three letters *yud*, *heh* and *vav* of the Name (blessed be He
 והם מ' דצלם כל א' בכ"ע. והפועלים הם ג' ל' דצלם. ועדיין הם בבחי' השכל והמוחין הג'. ובהתפשטותם אח"ז בלב ובמעשה הם גפ"ג. והוא שרש המדות במלכות דתבונה המתפשטת בז"א ועצם המדות חכמה גבורה תפארת ואחר כך המדות במעשה ממש והם נצח הוד יסוד והוא צ' דצלם.
 
 
-And they are the *mem* of the *tzellem*—each one of them is multiplied by ten⁴²⁶ has a numerical value of forty. Each of the four letters of the Name has a value of ten. Why? In the lowest world of *Ahseeya*, each letter has a value of one. In the next higher world of *Y’tzeera* they have a value of ten. In *B’reeya* they have a value of one hundred. And in the world of *Ah-tzeeloot* they have a value of one thousand. Based on this approach, Reb Itzele is stating that the Ariza”l attributes *tzellem* to the world of *Y’tzeera*.. And the active ones are three, the *lamed*⁴²⁷ has a numerical value of thirty, again assigning a numerical value of ten to each letter in the word *tzellem*. of tzellem. And they are still the aspects of intellect⁴²⁸ and brains⁴²⁹. The *mokhin* are the top three *s’feerote*: *ketter*, *khokhma* and *Beena*. of the three⁴³⁰, the top three (*ketter, chokhma and beena*, or alternately *chokhma, beena and da-aht)* are called the *mo-khin* (brains).. And when they unfold/flow downward after this in the heart/mind⁴³¹implying the lower seven *s’feerote*, which are referred to as the *mee-dote* and in action⁴³², they are three times three⁴³³, *lev* and *ma-ah-seh*, being the root of the *mee-dote*⁴³⁴ refers to the bottom seven of the *s’feerote*. *in the mahl-khoot*⁴³⁵ is the bottom-most of the *s’feerote*. of *t’voona*⁴³⁶ is the lower part of *Beena*. *Beena* is the feminine half of the lower two *mo-khin*, with *Chokh-ma* being the male other half. The lower seven *mee-dote* receive their vitality from the *mahl-khoot* of *t’voona*. that unfolds/flows in *Z’eir Ahnpin*⁴³⁷ is the *partzoof* in the overall/general *shiur koma* that corresponds to the *vav* in the Tetragrammaton, and also to the world of *Y’tzeera*. It can also be described as the male aspect of Providence.; the essential aspect of the *mee-dote*: *khessed, g’voora* and *tif-eh-ret*; and after that the actual *mee-dote* of action: they being *neh-tzakh*, *hode*, *y’sode*. And this is the *tzaddik* of *tzellem*⁴³⁸ has a numerical value of ninety, which corresponds to the nine *s’feerote* mentioned, multiplied by the ten that corresponds to the world of *Y’tzeera*—the world of *Z’eir Ahnpin*. By explaining in this manner, Reb Itzele situates the context of *tzellem* in the world of *Y’tzeera*, per the Ariza”l.*.*
+And they are the *mem* of the *tzellem*—each one of them is multiplied by ten⁴²⁶. And the active ones are three, the *lamed*⁴²⁷ of tzellem. And they are still the aspects of intellect⁴²⁸ and brains⁴²⁹ of the three⁴³⁰. And when they unfold/flow downward after this in the heart/mind⁴³¹ and in action⁴³², they are three times three⁴³³, being the root of the *mee-dote*⁴³⁴ *in the mahl-khoot*⁴³⁵ of *t’voona*⁴³⁶ that unfolds/flows in *Z’eir Ahnpin*⁴³⁷; the essential aspect of the *mee-dote*: *khessed, g’voora* and *tif-eh-ret*; and after that the actual *mee-dote* of action: they being *neh-tzakh*, *hode*, *y’sode*. And this is the *tzaddik* of *tzellem*⁴³⁸*.*
 
 footnotes:
-⁴²⁶ Mem
-⁴²⁷ Lamed
+⁴²⁶ Mem has a numerical value of forty. Each of the four letters of the Name has a value of ten. Why? In the lowest world of Ahseeya, each letter has a value of one. In the next higher world of Y’tzeera they have a value of ten. In B’reeya they have a value of one hundred. And in the world of Ah-tzeeloot they have a value of one thousand. Based on this approach, Reb Itzele is stating that the Ariza”l attributes tzellem to the world of Y’tzeera.
+⁴²⁷ Lamed has a numerical value of thirty, again assigning a numerical value of ten to each letter in the word tzellem.
 ⁴²⁸ Heb.: sei-khel
-⁴²⁹ Heb.: mo-khin
-⁴³⁰ In the Ariza”l’s formulation of the ten s’feerote
-⁴³¹ Heb.: lev—
+⁴²⁹ Heb.: mo-khin. The mokhin are the top three s’feerote: ketter, khokhma and Beena.
+⁴³⁰ In the Ariza”l’s formulation of the ten s’feerote, the top three (ketter, chokhma and beena, or alternately chokhma, beena and da-aht) are called the mo-khin (brains).
+⁴³¹ Heb.: lev—implying the lower seven s’feerote, which are referred to as the mee-dote
 ⁴³² Heb.: ma-ah-seh
-⁴³³ Three elements each at the three levels of mo-khin
-⁴³⁴ Mee-dote
-⁴³⁵ Mahl-khoot
-⁴³⁶ T’voona
-⁴³⁷ Z’eir Ahnpin
-⁴³⁸ The letter tzaddik
+⁴³³ Three elements each at the three levels of mo-khin, lev and ma-ah-seh
+⁴³⁴ Mee-dote refers to the bottom seven of the s’feerote.
+⁴³⁵ Mahl-khoot is the bottom-most of the s’feerote.
+⁴³⁶ T’voona is the lower part of Beena. Beena is the feminine half of the lower two mo-khin, with Chokh-ma being the male other half. The lower seven mee-dote receive their vitality from the mahl-khoot of t’voona.
+⁴³⁷ Z’eir Ahnpin is the partzoof in the overall/general shiur koma that corresponds to the vav in the Tetragrammaton, and also to the world of Y’tzeera. It can also be described as the male aspect of Providence.
+⁴³⁸ The letter tzaddik has a numerical value of ninety, which corresponds to the nine s’feerote mentioned, multiplied by the ten that corresponds to the world of Y’tzeera—the world of Z’eir Ahnpin. By explaining in this manner, Reb Itzele situates the context of tzellem in the world of Y’tzeera, per the Ariza”l.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 5
@@ -4465,10 +4465,10 @@ footnotes:
 וע' בזוהר וארא כ"ג ע"ב דהא קב"ה כד ברא עלמא עביד ליה לב"נ בדיוקנא דיליה ואתקין לי' בתקונוי וכו'. אר"ש ת"ח ארבע אינון קדמאי רזא דהימנותא ואינון אבהן דכלהו עלמין ורזא דרתיכא עלאה קדישא. ואינון אש רוח מים עפר. אלין אינון רזא עלאה. ואלין אינון אבהן דכלהו עלמין וכו'. (שם כ"ד ע"א) ת"ח ארמ"ע אלין קדמאין ושרשין דלעילא ותתאין ועלאין עלייהו קיימין ואלין אינון ד' לד' סטרי עלמא וכו'. עפר איהו קר ויבש ועל דא מקבל עליה כלהו. וכלהו עבדי' בי' עבדתיי' ומקבלא מכלהו לאפקא בחילהון.
 
 
-Refer to the *Zohar* (*Va-eira* 23b): “When the Holy One (blessed be He) created the world, He made man based on His *tzellem*, and rectified him with His rectifications… . Rabbee Shimon stated: ‘Come and observe: Four primeval elements are part of the secret of *Ehmoona*⁴³⁹ (literally”faith” or “reliability”) is another name for the world of *Ah-tzeeloot*., and they are the ancestors of all the worlds, and the secret of the supernal holy Vehicle, and they are: fire, wind, water and dust. They are the supernal secret, and they are the precursors of all the worlds…’.” And in *Zohar Va-eira* 24a: “Come observe—Fire, wind, water, dust are the precursors and roots of the supernal, and both those below and above depend on them for their existence, and these four, corresponding to the four winds of the Earth… . Dust is cold and dry, and for that reason receives upon itself all the others, and all of them act through it, and it receives from all the others so as to express via their power.”
+Refer to the *Zohar* (*Va-eira* 23b): “When the Holy One (blessed be He) created the world, He made man based on His *tzellem*, and rectified him with His rectifications… . Rabbee Shimon stated: ‘Come and observe: Four primeval elements are part of the secret of *Ehmoona*⁴³⁹, and they are the ancestors of all the worlds, and the secret of the supernal holy Vehicle, and they are: fire, wind, water and dust. They are the supernal secret, and they are the precursors of all the worlds…’.” And in *Zohar Va-eira* 24a: “Come observe—Fire, wind, water, dust are the precursors and roots of the supernal, and both those below and above depend on them for their existence, and these four, corresponding to the four winds of the Earth… . Dust is cold and dry, and for that reason receives upon itself all the others, and all of them act through it, and it receives from all the others so as to express via their power.”
 
 footnotes:
-⁴³⁹ Ehmoona
+⁴³⁹ Ehmoona (literally”faith” or “reliability”) is another name for the world of Ah-tzeeloot.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 6
@@ -4490,10 +4490,10 @@ And this is what was stated previously, that the essential active ones in the wo
 וכנראה בחוש שהארץ מוציאה צמחים. מהם תולדות אש. כענין ממגד תבואות שמש.
 
 
-And as we perceive with the senses, that the Earth puts forth vegetation, some of them are the effects of fire, as in the context of “and with the bounty of the sun’s crops”⁴⁴⁰ 33:14.
+And as we perceive with the senses, that the Earth puts forth vegetation, some of them are the effects of fire, as in the context of “and with the bounty of the sun’s crops”⁴⁴⁰.
 
 footnotes:
-⁴⁴⁰ D’varim
+⁴⁴⁰ D’varim 33:14
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 8
@@ -4504,11 +4504,11 @@ footnotes:
 ומהם תולדות המים לחים וקרים. כענין וממגד גרש ירחים. ומהם תולדות הרוח. כענין מאוירא קא רבו. זיקא דבתר מטרא כמטרא שמשא דבתר מטרא כתרי מטרי. כידוע שטבע האש והרוח להגביה עוף. ומים יורדין למקום נמוך לעפר. ואם גם יסוד רוח ואש מתקשרים ביסוד המים. וגם המה נותנים שפעם ונמשכים לארץ. אז מתגלה ע"י יסוד העפר כל הצמחים בהתמזגות כל הג"י כראוי.
 
 
-And some of them are the effects of the waters, both moist and cold, as in the context of “and with the bounty of the moon’s yield”. And some of them are the effects of the wind, as in the context of “that it multiplies via the air”⁴⁴¹— “wind after a rainfall is as rainfall itself, and sun after rain is like two rainfalls”⁴⁴² 3b. As is known, it’s the nature of fire and the wind to fly upwards, and water descends to low places, to the dust. And if the elements of wind and fire attach to the element of water, they too contribute their influence and are drawn to the earth. Then via the element of dust all of the varieties of vegetation are revealed when all three elements combine appropriately.
+And some of them are the effects of the waters, both moist and cold, as in the context of “and with the bounty of the moon’s yield”. And some of them are the effects of the wind, as in the context of “that it multiplies via the air”⁴⁴¹— “wind after a rainfall is as rainfall itself, and sun after rain is like two rainfalls”⁴⁴². As is known, it’s the nature of fire and the wind to fly upwards, and water descends to low places, to the dust. And if the elements of wind and fire attach to the element of water, they too contribute their influence and are drawn to the earth. Then via the element of dust all of the varieties of vegetation are revealed when all three elements combine appropriately.
 
 footnotes:
 ⁴⁴¹ Eiruvin
-⁴⁴² Taanit
+⁴⁴² Taanit 3b
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 9
@@ -4668,11 +4668,11 @@ footnotes:
 והענין הוא כמו שצלם פירושו דפוס (עיין פי' רש"י על פסוק בצלמנו כדמותנו) כמו ד"מ מי שמצייר במחשבתו איזה דמות פרטי לעשות סוף המעשה שבמחשבתו. תחילה מעורר שכלו להמציא צלם ודפוס באופן שיוכל להעשות ע"י הצלם הדמות פרטי שרוצה.
 
 
-And the matter is that just as the definition of *tzellem* is “model”⁴⁵⁵, perhaps relating to the classical process of printing using engraved or carved blocks of type, ink and paper. We translate it as “model”, where a model is employed as a reference in creating something else that is just like the model.—see RaSh”Y’s commentary on the verse “with our *tzellem*, per our *d’moot*”—as for example, one who forms a mental image⁴⁵⁶a mental visualization of some specific form⁴⁵⁷, to create an end result according to his mental image. First, he stimulates his mind to bring into existence a *tzellem* and model, in a manner that it will be able to be made—via the *tzellem*—the specific form that he desires.
+And the matter is that just as the definition of *tzellem* is “model”⁴⁵⁵—see RaSh”Y’s commentary on the verse “with our *tzellem*, per our *d’moot*”—as for example, one who forms a mental image⁴⁵⁶ of some specific form⁴⁵⁷, to create an end result according to his mental image. First, he stimulates his mind to bring into existence a *tzellem* and model, in a manner that it will be able to be made—via the *tzellem*—the specific form that he desires.
 
 footnotes:
-⁴⁵⁵ Heb.: Reb Itzele uses the term d’foos
-⁴⁵⁶ Heb.: sheh-m’tza-yeir b’makh-shahv-toe—
+⁴⁵⁵ Heb.: Reb Itzele uses the term d’foos, perhaps relating to the classical process of printing using engraved or carved blocks of type, ink and paper. We translate it as “model”, where a model is employed as a reference in creating something else that is just like the model.
+⁴⁵⁶ Heb.: sheh-m’tza-yeir b’makh-shahv-toe—a mental visualization
 ⁴⁵⁷ Heb.: ei-zeh d’moot pra-tee
 
 
@@ -4685,11 +4685,11 @@ footnotes:
 
 
 And he invents:
-An internal [aspects of the] model, so that by using it the internal aspects of the vessel could be made employing the media⁴⁵⁸—literally “receptacle” that he desires; and also
+An internal [aspects of the] model, so that by using it the internal aspects of the vessel could be made employing the media⁴⁵⁸ that he desires; and also
 An external model that encompasses the external aspects⁴⁵⁹ of the vessel, to delimit the external aspects in their thickness and dimensions according to his will. And the two of them are like one: a single *tzellem* and model. It’s just that this enters into the interior of the vessel to make its interior space according to the correct dimensions; and the other encompasses and surrounds to set its exterior to the correct dimensions.[*] In this way (metaphorically) when the Creator (blessed be His name) desired to create man from dust, which is the vessel that is employed according to His (blessed be His name) will, He first involved *tzellem* and model, out of which that it would be possible to make the person’s *d’moot* in body and limbs/organs, so that using them he could perform specific actions according to His (blessed be He) will. And He created four roots from which he brought into existence the spiritual internal and encompassing *tzellem.*
 
 footnotes:
-⁴⁵⁸ Heb.: beit keebool
+⁴⁵⁸ Heb.: beit keebool—literally “receptacle”
 ⁴⁵⁹ Heb.: dahf-nei
 
 
@@ -4780,10 +4780,10 @@ footnotes:
 כי אף בעולם האצילות ולמעלה כל בחי' מתדבק בפנימיות' למדרג' שעליה. וגם משתלשלת להשפיע קיום למדריגה שלמטה הימנה. וכמו ד"מ טבע האש לכלות כל גשמיות לרוחניות. כידוע ענין הקרבנות ועכ"ז מוליד רוח. וטבע תנועת הרוח להוליד אש. ועכ"ז נכנס בגשם ומקיימו. וטבע המים להמשך אחרי הרוח בתנועה כל דהו. ועכ"ז יורד למקום נמוך לעפר ומצמיח כל מיני גשמים.
 
 
-For it is only in the world of Ahtzeeloot and above⁴⁶⁷ are the worlds of *Ahdam Kadmone* (about which only a little is known) and the endless number of the “worlds of *Ein Sofe*” (about which nothing is known other than their existence) that each aspect adheres itself, via its interior, in its inner aspect to the level above it, and also unfolds/flows down to impress a continued existence to the level that’s below it. And just as, metaphorically, it’s the nature of fire to convert all physicality to spirituality (as is known from the context of sacrifices), even so it results in a wind. And the nature of the motion of wind is to result in fire, but even so it enters into rain and maintains it. And the nature of water is to be drawn after wind with any of its movements, and even so it descends to the low place, to the dust, to cause it to sprout all forms of rain.
+For it is only in the world of Ahtzeeloot and above⁴⁶⁷ that each aspect adheres itself, via its interior, in its inner aspect to the level above it, and also unfolds/flows down to impress a continued existence to the level that’s below it. And just as, metaphorically, it’s the nature of fire to convert all physicality to spirituality (as is known from the context of sacrifices), even so it results in a wind. And the nature of the motion of wind is to result in fire, but even so it enters into rain and maintains it. And the nature of water is to be drawn after wind with any of its movements, and even so it descends to the low place, to the dust, to cause it to sprout all forms of rain.
 
 footnotes:
-⁴⁶⁷ Above the world of Ahtzeeloot
+⁴⁶⁷ Above the world of Ahtzeeloot are the worlds of Ahdam Kadmone (about which only a little is known) and the endless number of the “worlds of Ein Sofe” (about which nothing is known other than their existence)
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 29
@@ -4910,12 +4910,12 @@ And in the heart/mind the element of fire dominates, to elevate his heart/mind i
 וכח האש שבלבבו מעורר יסוד הרוח להוציא כל רוח ממללא דילי' בתורה ותפלה כפי שהבין במוחו והוא קלא דכליל מאש ורוחא ומיא. כמ"ש ברע"מ פ' פנחס ד' רכ"ז ע"ב. קול ה' על המים מסטרא דמיא דאיהו מוחא דתמן סליק בכנפי ריאה. קול ה' חוצב להבות אש מסטרא דלבא כד נפיק מפומא אתקרי דבור ונמצא כל דבורו בתורה ותפלה.
 
 
-And the power of the fire in his hearts/minds arouses the element of wind, to express his entire nature as a speaking being, in Torah and in prayer to the degree that he understands in his intellectual brain⁴⁷². And that is “voice”⁴⁷³—one the three ways that “wind” (*ruakh*) expresses: *hevvel* (vaporous breath), *kol* (non-speech voice) and *dibbur* (speech) which is comprised of fire, wind and water, as is stated in the Raa-ya M’hemna (Pinkhas 227b): “‘God’s voice is over the waters’ (T’hillim 29:3)—From the aspect of water (which is the intellectual brain) it exits to within the two sides of the lungs. ‘The voice of God inscribes with torches of flame’—Considered from the aspect of the heart/mind, when it exits the mouth it’s called speech.” And thus we find that all of his speech is in Torah and prayer.⁴⁷⁴ says that the element of water which expresses in a person’s intellectual mind infuses the lungs and its element of wind. And then it travels from the lungs to the mouth and exits as speech, an expression of the element of fire which ascends as a transmutation of physicality to spirituality.
+And the power of the fire in his hearts/minds arouses the element of wind, to express his entire nature as a speaking being, in Torah and in prayer to the degree that he understands in his intellectual brain⁴⁷². And that is “voice”⁴⁷³ which is comprised of fire, wind and water, as is stated in the Raa-ya M’hemna (Pinkhas 227b): “‘God’s voice is over the waters’ (T’hillim 29:3)—From the aspect of water (which is the intellectual brain) it exits to within the two sides of the lungs. ‘The voice of God inscribes with torches of flame’—Considered from the aspect of the heart/mind, when it exits the mouth it’s called speech.” And thus we find that all of his speech is in Torah and prayer.⁴⁷⁴
 
 footnotes:
 ⁴⁷² Heb.: b’mo-kho
-⁴⁷³ Aram.: ka-la
-⁴⁷⁴ The Raa-ya M’hemna
+⁴⁷³ Aram.: ka-la—one the three ways that “wind” (ruakh) expresses: hevvel (vaporous breath), kol (non-speech voice) and dibbur (speech)
+⁴⁷⁴ The Raa-ya M’hemna says that the element of water which expresses in a person’s intellectual mind infuses the lungs and its element of wind. And then it travels from the lungs to the mouth and exits as speech, an expression of the element of fire which ascends as a transmutation of physicality to spirituality.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 39
@@ -4991,10 +4991,10 @@ Being that the light of the supernal roots, at its root, is very great, for that
 והוא מ"ם דצלם הוא הד' שרשין עלאין. וכל שורש נחלק לעשר בחינות כנודע. והלמ"ד דצלם הוא מקיף דשלש אמות דעבדי עבידתיהון לפי התמזגותן במוחא. והצדי"ק הוא מוחין פנימים לפי השלש אמות שנכנסין בגוף בשלשה כלים מוח ולב וכבד. וזהו מה שמבואר בעץ חיים שצדי"ק מתפשט בכל גוף ז"א בט' פרקין ולמ"ד בחצי ז"א:
 
 
-And it, the *mem* of the *tzellem*, is the four supernal elements. Each element is split into ten aspects (as is known). And the *lamed* of the *tzellem* surrounds the three “mothers” that cause their effects via their combinations in the brain. And the *tzaddik* is the internal brains based on the three “mothers” that enter into the body in the three vessels: brain, heart and liver. And this is what is explained in the *Etz Chayyim*, that the *tzaddik* flows into the entire body of *Z’eir Ahnpin*⁴⁷⁷ is the *pahrtzoof* corresponding to the *vav* of the Tetragrammaton, the Holy One (blessed be He), and the world of *Y’tzeera.* in nine parts, and the *lamed* into half of *Z’eir Ahnpin*.
+And it, the *mem* of the *tzellem*, is the four supernal elements. Each element is split into ten aspects (as is known). And the *lamed* of the *tzellem* surrounds the three “mothers” that cause their effects via their combinations in the brain. And the *tzaddik* is the internal brains based on the three “mothers” that enter into the body in the three vessels: brain, heart and liver. And this is what is explained in the *Etz Chayyim*, that the *tzaddik* flows into the entire body of *Z’eir Ahnpin*⁴⁷⁷ in nine parts, and the *lamed* into half of *Z’eir Ahnpin*.
 
 footnotes:
-⁴⁷⁷ Z’eir Ahnpin
+⁴⁷⁷ Z’eir Ahnpin is the pahrtzoof corresponding to the vav of the Tetragrammaton, the Holy One (blessed be He), and the world of Y’tzeera.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 45
@@ -5123,10 +5123,10 @@ footnotes:
 בכל עצב כגוונא דא יהיה מותר שמאשא טבא דבלבא מתעורר בינה דבמוחא דמינה מתערין דינין להבין דבר מתוך דבר כמה קלקולים גרם במחשבה. דבור ומעשה. ואיך הוא רחוק מה'. ורבה העזובה. וכל מה שמרבה לחפש דרכיו ולחקור מתעוררים גבורות קדושות. ומתמרמר במרירות על נפשו על שנתלבשה, בלבוש. מחשבה. דבור ומעשה אשר לא טובים ומתעורר מיא שבמוחא להוציא דמעה ע"ז. ומתמתקות הגבורות בחסד ה' כשנפתחים שערי דמעה שהמה אות יו"ד משם הוי"ה ב"ה נמתקים הקי"ט דינין שמק"כ צרופי אלקים שכמנין דמעה ושורש הראשון שלו נמתק בשרשו בעינא פקיחא. כמ"ש עיני נגרה ולא תדמה עד ישקיף וירא ה' משמים. ע"כ:
 
 
-*And for every incidence of depression of this sort there will be a further effect, for from the good fire that is in the heart/ mind is aroused the* Beena *that is in the brain, from which is aroused judgment, to derive, by understanding of one thing from another, how many damages he caused with thought, speech and action; and how distant he is from God, and how greatly bereft he is. And to the extent that he enlarges his investigation of his ways and to research them, to that extent arises stern judgments, and he becomes embittered over his soul-*Neffesh *that he clothed it in thought, speech and actions that aren’t good. And he arouses the Water within the brain to cry tears over this, and the judgments are sweetened with God’s compassion. When the gates of tears are opened, which are [emphatic] the letter* yud *from the name* YHV”H *(blessed is He), the 119 judgments (which have the numerical value of “tear”*⁴⁸⁷, which has the *g’matria* (numerical value) of 119*), of the 120 combinations of letters of the name* Elohi”m, *are sweetened. And his first root is sweetened at its root, with an open eye*⁴⁸⁸*, as is written (*Eikha *3:49): “my eye will flow and will not cease… until God looks down and takes notice from the Heavens”. (This completes the citation.)*
+*And for every incidence of depression of this sort there will be a further effect, for from the good fire that is in the heart/ mind is aroused the* Beena *that is in the brain, from which is aroused judgment, to derive, by understanding of one thing from another, how many damages he caused with thought, speech and action; and how distant he is from God, and how greatly bereft he is. And to the extent that he enlarges his investigation of his ways and to research them, to that extent arises stern judgments, and he becomes embittered over his soul-*Neffesh *that he clothed it in thought, speech and actions that aren’t good. And he arouses the Water within the brain to cry tears over this, and the judgments are sweetened with God’s compassion. When the gates of tears are opened, which are [emphatic] the letter* yud *from the name* YHV”H *(blessed is He), the 119 judgments (which have the numerical value of “tear”*⁴⁸⁷*), of the 120 combinations of letters of the name* Elohi”m, *are sweetened. And his first root is sweetened at its root, with an open eye*⁴⁸⁸*, as is written (*Eikha *3:49): “my eye will flow and will not cease… until God looks down and takes notice from the Heavens”. (This completes the citation.)*
 
 footnotes:
-⁴⁸⁷ Heb.: dim’ah
+⁴⁸⁷ Heb.: dim’ah, which has the g’matria (numerical value) of 119
 ⁴⁸⁸ Aram.: b’eina p’keekha
 
 
@@ -5167,10 +5167,10 @@ footnotes:
 כך התורה כלולה מראש עד סוף והוא מה שנאמר בזוהר פרשה אמור צ"ח ע"ב. אורייתא כלא סתים וגליא. כמה דשמא קדישא סתים וגליא בגין דאורייתא כלא שמא קדישא היא ועל דא איהי סתים וגליא.
 
 
-In that way the Torah is fully integrated from beginning to end, this being what is stated in the *Zohar* (*Ehmor* 98b): “The entire Torah is [both] sealed away and revealed⁴⁹²—Reb Itzele uses a number of words for different kinds and degrees of hiddenness. Here he uses *sa-toom*, implying being sealed away from observation and intellectual comprehension. In contrast he uses a single word for being revealed and accessible for observation intellection: *ga-lui.*, just as the holy name is [both] sealed away and revealed, because the entire Torah is God’s holy name, and therefore it is [both] sealed away and revealed.
+In that way the Torah is fully integrated from beginning to end, this being what is stated in the *Zohar* (*Ehmor* 98b): “The entire Torah is [both] sealed away and revealed⁴⁹², just as the holy name is [both] sealed away and revealed, because the entire Torah is God’s holy name, and therefore it is [both] sealed away and revealed.
 
 footnotes:
-⁴⁹² Heb.: sa-toom v’ga-lui
+⁴⁹² Heb.: sa-toom v’ga-lui—Reb Itzele uses a number of words for different kinds and degrees of hiddenness. Here he uses sa-toom, implying being sealed away from observation and intellectual comprehension. In contrast he uses a single word for being revealed and accessible for observation  intellection: ga-lui.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 58
@@ -5181,10 +5181,10 @@ footnotes:
 פי' כמו שהוא ית"ש נקרא אל מסתתר שאף שנבראו העולמות במדריגות רבות. לגבי' אין שום שנוי. ורק לגבי דידן הוא מסתתר שיתראו לעינינו פעולותיו במדריגות שונות ושנשיג אחדותו ית"ש בסתר המדרגה התחתונה.
 
 
-This means that just as He (blessed be His name) is called “God-*Ei”l* who makes Himself hidden”⁴⁹³—*Mis-ta-teir* (hiding Himself) is the second term Reb Itzele used to denote a level of inaccessibility. “Hidden” is not as absolutely sealed away/inaccessible/not perceivable as “sealed away” (*sa-toom*). (Yeshayahu 45:15), even though the worlds were created having many levels, relative to them He didn’t change. It’s only relative to them that He makes Himself hidden, so that it will appear to us that His actions have many levels, and so that we’ll grasp His (blessed be His name) unity from within the hidden-ness of the lowest level.
+This means that just as He (blessed be His name) is called “God-*Ei”l* who makes Himself hidden”⁴⁹³ (Yeshayahu 45:15), even though the worlds were created having many levels, relative to them He didn’t change. It’s only relative to them that He makes Himself hidden, so that it will appear to us that His actions have many levels, and so that we’ll grasp His (blessed be His name) unity from within the hidden-ness of the lowest level.
 
 footnotes:
-⁴⁹³ Heb.: Ei”l mis-ta-teir
+⁴⁹³ Heb.: Ei”l mis-ta-teir—Mis-ta-teir (hiding Himself) is the second term Reb Itzele used to denote a level of inaccessibility. “Hidden” is not as absolutely sealed away/inaccessible/not perceivable as “sealed away” (sa-toom).
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 59
@@ -5228,11 +5228,11 @@ And this is how they (OBM) expounded in Chagigah 12a and *Midrash Rabba* (Beresh
 כעין דרשתם ז"ל שם חגיגה י"ב שאדם הראשון היה גבוה מהארץ עד לרקיע. וחד אמר מסוף העולם ועד סופו וכמאמרם ז"ל דאידי ואידי חד שיעורא הוא (וכמבואר בע"ח דאדם קדמון עובר בכל העולמות) ומבואר בזוהר שהאור נגנז באורייתא.
 
 
-This is similar to how they (OBM) expounded (Chagigah 12a) about “First Adam’s height extending from the ground unto the sky”. And one stated that it meant from one extreme end of the world to the other. And also as they (OBM) stated (Ibid.) that both of those explanations are identical. (And as how in the *Etz Chayyim* it explains that *Ahdam Kadmone* has a presence in all the worlds⁴⁹⁴. And as it is explained in the *Zohar* (and in *Tahn-khooma Noakh* 58c) that the light is hidden within the Torah⁴⁹⁵ says this is specifically the oral Torah..
+This is similar to how they (OBM) expounded (Chagigah 12a) about “First Adam’s height extending from the ground unto the sky”. And one stated that it meant from one extreme end of the world to the other. And also as they (OBM) stated (Ibid.) that both of those explanations are identical. (And as how in the *Etz Chayyim* it explains that *Ahdam Kadmone* has a presence in all the worlds⁴⁹⁴. And as it is explained in the *Zohar* (and in *Tahn-khooma Noakh* 58c) that the light is hidden within the Torah⁴⁹⁵.
 
 footnotes:
 ⁴⁹⁴ Heb.: o-veir b’chol ha-o-lahmote
-⁴⁹⁵ Tahn-khooma
+⁴⁹⁵ Tahn-khooma says this is specifically the oral Torah.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 63
@@ -5350,11 +5350,11 @@ footnotes:
 אבל הבחירה היה בידו. והיה עדן הדמות בכח ולא בפועל. לזאת כתיב נעשה אדם בצלמנו. כדמותנו בכ"ף הדמיון ולכך כתיב אח"כ ויברא אלקים את האד' בצלמו בצל' אלקי' ברא אותו. ולא נזכר דמות'
 
 
-*But the choice was his, and the* d’moot *was in potential and not yet active. For that reason it is written “Let us make man with our* tzellem *and per our* d’moot⁵⁰⁵*”, using the* kaf-*of-similarity*⁵⁰⁶When the letter *kaf* with a cheereek vowel is added at the beginning of a word, it adds a sense that the word that follows is like something else. It’s used that way here in relation to *d’moot*.*. And for that reason, later it’s written: “God-*Elohi”m *created the man with His* tzellem*; with the* tzellem *of God-*Elohi”m *He created him”, and* d’moot *is not mentioned.*
+*But the choice was his, and the* d’moot *was in potential and not yet active. For that reason it is written “Let us make man with our* tzellem *and per our* d’moot⁵⁰⁵*”, using the* kaf-*of-similarity*⁵⁰⁶*. And for that reason, later it’s written: “God-*Elohi”m *created the man with His* tzellem*; with the* tzellem *of God-*Elohi”m *He created him”, and* d’moot *is not mentioned.*
 
 footnotes:
 ⁵⁰⁵ Heb.: ki’d’moo-teinoo
-⁵⁰⁶ Heb.: kaf ha-dim-yone—
+⁵⁰⁶ Heb.: kaf ha-dim-yone—When the letter kaf with a cheereek vowel is added at the beginning of a word, it adds a sense that the word that follows is like something else. It’s used that way here in relation to d’moot.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 72
@@ -5380,12 +5380,12 @@ footnotes:
 וקבלת מ"ש במעשה הוא עיקר נקודה הפנימית שגרמה לו כביכול לצמצם בריאת כל העולמים שיוכל להבראות האדם בעולם העשי'. וכן נאמר בזוהר על מדת מלכותו ית"ש שאיהי שלימו דכל ספיראן ומשלמת הט' בחינות. וזה עשר ולא תשע. וכמבואר בע"ח שעיקר מדת מלכותו ית"ש שתהיה נגדלת להיות בעלת עשר בבחינת פרצוף. ע"כ:
 
 
-*And the acceptance of the sovereignty of heaven via action is the essential aspect of the original intention*⁵⁰⁹—literally “the inner point” *that caused Him (so to speak) to conceal all the worlds, so that man would be able to be created in the world of* Ahseeya*. And this is also stated in the* Zohar *regarding His (blessed be He) quality of Sovereignty*⁵¹⁰*, that it is complete in all of its* s’feerote*, and is the completion of the nine aspects. And this is “ten and not nine*” (Sefer Y’tzeera *1:4). And it’s explained in the* Etz Chayyim *that the key aspect of the characteristic of His (blessed be He) sovereignty is that it will become enlarged to be the “master of ten”*⁵¹¹ has ten component aspects. Until it has ten, it is not complete.*, in the context of becoming a* pahrtzoof*. This ends [the explanation].*
+*And the acceptance of the sovereignty of heaven via action is the essential aspect of the original intention*⁵⁰⁹ *that caused Him (so to speak) to conceal all the worlds, so that man would be able to be created in the world of* Ahseeya*. And this is also stated in the* Zohar *regarding His (blessed be He) quality of Sovereignty*⁵¹⁰*, that it is complete in all of its* s’feerote*, and is the completion of the nine aspects. And this is “ten and not nine*” (Sefer Y’tzeera *1:4). And it’s explained in the* Etz Chayyim *that the key aspect of the characteristic of His (blessed be He) sovereignty is that it will become enlarged to be the “master of ten”*⁵¹¹*, in the context of becoming a* pahrtzoof*. This ends [the explanation].*
 
 footnotes:
-⁵⁰⁹ Heb.: n’koodaht ha-p’neemeet
+⁵⁰⁹ Heb.: n’koodaht ha-p’neemeet—literally “the inner point”
 ⁵¹⁰ Heb.: malkhootoe
-⁵¹¹ A complete pahrtzoof
+⁵¹¹ A complete pahrtzoof has ten component aspects. Until it has ten, it is not complete.
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 74
@@ -5396,13 +5396,13 @@ footnotes:
 (גם הוראת פי' האותיות הוא תחילה צדי"ק במעשה. ואח"כ למ"ד הוא בחי' השכל המקיפין במוחין. ואח"כ המ"ם הוא בחי' נהי"מ דבינה כי אם לבינה תקרא. והוא ענין בן מ' לבינה. ומ' יום של יצירת הולד: והמ"ם סתומה בסוף תיבת אם כידוע שבעיבור היא סתומה. ע"כ).
 
 
-(And the teaching about the explanation of the letters⁵¹²—*tzadiq*, *lamed* and *mem* is: *tzadiq* is first, about action. After that *lamed* is the aspect of the surrounding intellect in the brains. And after that the *mem* is the aspect of the *nehtzakh/hod/y’sode* and *malkhoot* of *beena*—for “only if you call out to understanding⁵¹³—The *s’feera* of *beena* is also known as the *pahrtzoof* of *eema* (“Mother”)” (Mishlei 2:3). This is the context for “age of forty to understanding” and the forty days for the formation of the fetus⁵¹⁴. Their being in the world of Y’tzeera supplies the multiplier of ten.. And as is known, the closed form of the *mem* at the end of the word *eim*⁵¹⁵ (spelled *alef*, *mem*) is Hebrew for “mother”. The form of the letter *mem sofeet (*the letter mem when used at the end of a word) is closed. is because that when she⁵¹⁶ is pregnant she is sealed.)
+(And the teaching about the explanation of the letters⁵¹² is: *tzadiq* is first, about action. After that *lamed* is the aspect of the surrounding intellect in the brains. And after that the *mem* is the aspect of the *nehtzakh/hod/y’sode* and *malkhoot* of *beena*—for “only if you call out to understanding⁵¹³” (Mishlei 2:3). This is the context for “age of forty to understanding” and the forty days for the formation of the fetus⁵¹⁴. And as is known, the closed form of the *mem* at the end of the word *eim*⁵¹⁵ is because that when she⁵¹⁶ is pregnant she is sealed.)
 
 footnotes:
-⁵¹² The three letters of the word tzellem
-⁵¹³ Heb.: kee eim la-beena tikra
-⁵¹⁴ The forty being the four s’feerote
-⁵¹⁵ Eim
+⁵¹² The three letters of the word tzellem—tzadiq, lamed and mem
+⁵¹³ Heb.: kee eim la-beena tikra—The s’feera of beena is also known as the pahrtzoof of eema (“Mother”)
+⁵¹⁴ The forty being the four s’feerote. Their being in the world of Y’tzeera supplies the multiplier of ten.
+⁵¹⁵ Eim (spelled alef, mem) is Hebrew for “mother”. The form of the letter mem sofeet (the letter mem when used at the end of a word) is closed.
 ⁵¹⁶ Beena
 
 
@@ -5425,10 +5425,10 @@ This is what they (OBM) stated (*Sota* 2a), that the assignment of a man’s fir
 ואז סדר המשכתן והזדווגות מזגם הוא המ"ם תחלה הד' שרשין עלאין ואח"כ הלמ"ד המשכת פעולתן שהוא הג' יסודין אר"מ לבד מיסוד העפר. והכל עדיין בבחי' השכלה ומקיף המוחין לבד. ואח"ז מתפשטין במדות ובמעשה גפ"ג והוא צ' כנ"ל. וזהו זיווג הראשון שתלוי רק לפי קדושת אבא ואמא.
 
 
-And then the order of their being drawn and the way they couple in their combinations is: the *mem* first—the four supernal roots. And then the *lamed*—drawing their actions which are the three elements Fire, Wind and Water, excluding the element of Dust. Everything is still in the form of intellection⁵¹⁷ (using the letters *sin* and *kaf*, as in the word *sei-khel*) and what surrounds the brains alone. After that they unfold in *meedote* and in action, three-times-three, and that’s *tzadiq* as we mentioned above. This is for the first mating which is dependent only on the degree of holiness of the father and mother.
+And then the order of their being drawn and the way they couple in their combinations is: the *mem* first—the four supernal roots. And then the *lamed*—drawing their actions which are the three elements Fire, Wind and Water, excluding the element of Dust. Everything is still in the form of intellection⁵¹⁷ and what surrounds the brains alone. After that they unfold in *meedote* and in action, three-times-three, and that’s *tzadiq* as we mentioned above. This is for the first mating which is dependent only on the degree of holiness of the father and mother.
 
 footnotes:
-⁵¹⁷ Heb.: has-ka-la
+⁵¹⁷ Heb.: has-ka-la (using the letters sin and kaf, as in the word sei-khel)
 
 
 ###### Nefesh HaChayim, Reb Itzele's Long Annotation 77
@@ -5559,10 +5559,10 @@ footnotes:
 הנה האהבה שאמר שצריכה להיות בכל לב. הוא פשוט: כי היא ממצות התלויות בלב. וכן ענין האהבה בכל נפש שאמר. היינו אף גם למסור נפשו עליו ית"ש מעוצם נפלאת האהבה לו ית'. וכמ"ש בפ' ראשונה ואהבת את ה' אלקיך בכל לבבך ובכל נפשך גו'.
 
 
-Now the love mentioned, that must be with a complete heart/mind, is simple, for it’s one of the commandments dependent on the heart/mind⁵²³... And so the matter of the love with all your soul-*Neffesh* that was mentioned, this is even to also give up your soul-*Neffesh*⁵²⁴ for Him (blessed be His name) out of the immense, marvelous love of Him (blessed be He). And as was written in the first paragraph⁵²⁵: “And you [singular] shall love God-*YHV”H* your [singular] God-*Elohi”m* with all your [singular] hearts/minds and with all your [singular] soul-*Neffesh*…”.
+Now the love mentioned, that must be with a complete heart/mind, is simple, for it’s one of the commandments dependent on the heart/mind⁵²³. And so the matter of the love with all your soul-*Neffesh* that was mentioned, this is even to also give up your soul-*Neffesh*⁵²⁴ for Him (blessed be His name) out of the immense, marvelous love of Him (blessed be He). And as was written in the first paragraph⁵²⁵: “And you [singular] shall love God-*YHV”H* your [singular] God-*Elohi”m* with all your [singular] hearts/minds and with all your [singular] soul-*Neffesh*…”.
 
 footnotes:
-⁵²³ There are commandments that are dependent on the body and others that are dependent on thought or intention. The latter are referred to as “commandments dependent on the heart” (Heb. mitzvote ha-t’looyote ba-lev
+⁵²³ There are commandments that are dependent on the body and others that are dependent on thought or intention. The latter are referred to as “commandments dependent on the heart” (Heb. mitzvote ha-t’looyote ba-lev..
 ⁵²⁴ I.e., to die for Him
 ⁵²⁵ Meaning the first paragraph of the three paragraphs of the Sh’ma prayer
 
@@ -5680,10 +5680,10 @@ footnotes:
 ולהבין ענין מ"ש הכתוב ובכל נפשכם על עבודת התפלה. צריך לבאר תחלה פי' וענין הברכה כביכול לו ית"ש שמצינו כמה פעמים במקרא וברכת את ה' אלקיך. ברוך ה' לעולם גו'. והרבה כיוצא. וכן בדברי רז"ל מצינו (ברכות ז' ע"א) שאמר כביכול לר"י ישמעאל בני ברכני. וכן כל נוסח מטבע תפלות והברכות כולם שיסדו אנשי כנה"ג. הם פותחים ומסיימים בברוך:
 
 
-And to understand the matter of what the text stated: “…and with all your [plural] soul-*Neffesh*” regarding the service of the prayer, we must first explain the meaning and context of blessing Him (so to speak, blessed be His name) that we’ve noted a few times in the text: “and you shall bless God-*YHV”H*, your God-*Elohi”m*” (D’varim 8:10), “blessed is God forever” (Tehillim 89:53), “bless God-*YHV”H*, oh my soul-*Neffesh*” (Tehillim 103:1), and many others similarly. And also in the statements of our rabbis (OBM) we found (Berakhot 7a) that He said (so to speak) to Rabbee Yishmael: “Yishmael, my child, bless Me”, and so too the entire formulaic wording of all the prayers and blessings that the Notables of the Great Assembly⁵³³) codified the prayer service. Among its members were the last of the prophets. established, all of them begin and end with “blessed”.
+And to understand the matter of what the text stated: “…and with all your [plural] soul-*Neffesh*” regarding the service of the prayer, we must first explain the meaning and context of blessing Him (so to speak, blessed be His name) that we’ve noted a few times in the text: “and you shall bless God-*YHV”H*, your God-*Elohi”m*” (D’varim 8:10), “blessed is God forever” (Tehillim 89:53), “bless God-*YHV”H*, oh my soul-*Neffesh*” (Tehillim 103:1), and many others similarly. And also in the statements of our rabbis (OBM) we found (Berakhot 7a) that He said (so to speak) to Rabbee Yishmael: “Yishmael, my child, bless Me”, and so too the entire formulaic wording of all the prayers and blessings that the Notables of the Great Assembly⁵³³ established, all of them begin and end with “blessed”.
 
 footnotes:
-⁵³³ The Notables of the Great Assembly (Heb. anshei k’nesset ha-g’dolah
+⁵³³ The Notables of the Great Assembly (Heb. anshei k’nesset ha-g’dolah) codified the prayer service. Among its members were the last of the prophets.
 
 
 ###### Nefesh HaChayim, Gate II 2:1
@@ -5694,14 +5694,14 @@ footnotes:
 והענין כי מלת ברוך. אינו לשון תהלה ושבח כמו ששומה בפי ההמון. שהרי כשאמר לר' ישמעאל בני ברכני לא אמר שם שום שבח בברכתו אלא תפלה ובקשת רחמים. וכן בב"מ (קי"ד א') אמרינן וברכך יצא הקדש שא"צ ברכה. ופריך הש"ס ולא והא כתיב ואכלת ושבעת וברכת את ה' כו'.
 
 
-And the matter of the word “blessed⁵³⁴, the first word of most blessings.” is not an expression of attributing glory and giving praise as is commonly accepted among the masses, for when He said to Rabbee Yishmael: “Yishmael, my child, bless me” (Berakhot 7a), he didn’t utter there any praise in his blessing, rather a prayer and a request for mercy⁵³⁵. And in the same context⁵³⁶ in *Bava M’tzee-ah* (114a) they stated: “‘and he will bless you’ (D’varim 24:13)—this excludes *hekdeish* which doesn’t require a blessing”⁵³⁷. And then the Talmud argues that this is not correct, and therefore it is written; “and you shall eat and be satisfied and bless God…” (D’varim 8:10).⁵³⁸ to show that God needs (so to speak) blessing and that the purpose of blessing is not praise. The Talmud is discussing the case of a poor person who receives a loan and deposits a security article with the creditor. If the poor person needs the security article to survive, the creditor must return it, and as a result the poor person blesses the creditor. The Talmud then posits the case of a poor person who is a debtor to the Temple for a *hekdeish* contribution. The text states that in the context of this case, the debtor does not bless God. This might be taken as proof that God doesn’t require blessing. To counter that argument, the Talmud then brings proof from a verse about *birkat ha-ma-zone* (grace after meals) that one must bless God. It then teaches that the Temple need not return a security article for a *hekdeish* contribution, as it doesn’t fall in the category of charity, and that is the reason that no blessing of God occurs.
+And the matter of the word “blessed⁵³⁴” is not an expression of attributing glory and giving praise as is commonly accepted among the masses, for when He said to Rabbee Yishmael: “Yishmael, my child, bless me” (Berakhot 7a), he didn’t utter there any praise in his blessing, rather a prayer and a request for mercy⁵³⁵. And in the same context⁵³⁶ in *Bava M’tzee-ah* (114a) they stated: “‘and he will bless you’ (D’varim 24:13)—this excludes *hekdeish* which doesn’t require a blessing”⁵³⁷. And then the Talmud argues that this is not correct, and therefore it is written; “and you shall eat and be satisfied and bless God…” (D’varim 8:10).⁵³⁸
 
 footnotes:
-⁵³⁴ Heb.: ba-rookh
+⁵³⁴ Heb.: ba-rookh, the first word of most blessings.
 ⁵³⁵ Implying that God wants and needs (so to speak) man’s blessing, and that man effects something important via blessings.
 ⁵³⁶ Heb.: v’khein
 ⁵³⁷ Which would seem to imply that God does not need (so to speak) man’s blessing.
-⁵³⁸ Rav Chayyim brings this case from Bava M’tzee-ah
+⁵³⁸ Rav Chayyim brings this case from Bava M’tzee-ah to show that God needs (so to speak) blessing and that the purpose of blessing is not praise. The Talmud is discussing the case of a poor person who receives a loan and deposits a security article with the creditor. If the poor person needs the security article to survive, the creditor must return it, and as a result the poor person blesses the creditor. The Talmud then posits the case of a poor person who is a debtor to the Temple for a hekdeish contribution. The text states that in the context of this case, the debtor does not bless God. This might be taken as proof that God doesn’t require blessing. To counter that argument, the Talmud then brings proof from a verse about birkat ha-ma-zone (grace after meals) that one must bless God. It then teaches that the Temple need not return a security article for a hekdeish contribution, as it doesn’t fall in the category of charity, and that is the reason that no blessing of God occurs.
 
 
 ###### Nefesh HaChayim, Gate II 2:2
@@ -5723,14 +5723,14 @@ However, the truth is that *ba-rookh*, its meaning is an expression of increase 
 ובזוהר אמר בכ"מ לאמשכא ברכאן כו'. לארקא ברכאן לאוסופי ברכאן. תוספת רבויא דברכאן כו' וע' ברע"מ ריש פ' עקב ע"א וע"ב שברוך אתה הוי"ה פי' כמשמעו לאמשכא ולארקא חיין ממקורא דחיי לשמי' דקב"ה קדישא כו'. וכתיב ואכלת ושבעת וברכת את ה' אלהיך. ואינון ברכאן אריק ב"נ באינון מלין כו' ע"ש באורך.
 
 
-And in the *Zohar* it states in many places “*l’am-sheekha birkha’an*…⁵³⁹”, “*l’a-ra-ka birkha’an*⁵⁴⁰”, “*l’oh-soo-fei birkha’an*⁵⁴¹”, “*toseffet v’ribui birkha’an*…⁵⁴²”. And refer to the *Raa-ya M’hemna* (beginning of *parshat Eikev* 71 and 72), that “*ba-rookh ah-tah YHV”H*⁵⁴³the usual first three words of blessings”, its meaning is to draw forth and cause the flow of life [force] from the Source of Life to the name of the Holy One (blessed be He)⁵⁴⁴… . And it’s written (ibid): “and you shall eat and be satisfied and bless God your God-*Elohi”m*”, and those are blessings that people cause to flow with those words…”. Refer there at length [for more details].
+And in the *Zohar* it states in many places “*l’am-sheekha birkha’an*…⁵³⁹”, “*l’a-ra-ka birkha’an*⁵⁴⁰”, “*l’oh-soo-fei birkha’an*⁵⁴¹”, “*toseffet v’ribui birkha’an*…⁵⁴²”. And refer to the *Raa-ya M’hemna* (beginning of *parshat Eikev* 71 and 72), that “*ba-rookh ah-tah YHV”H*⁵⁴³”, its meaning is to draw forth and cause the flow of life [force] from the Source of Life to the name of the Holy One (blessed be He)⁵⁴⁴… . And it’s written (ibid): “and you shall eat and be satisfied and bless God your God-*Elohi”m*”, and those are blessings that people cause to flow with those words…”. Refer there at length [for more details].
 
 footnotes:
 ⁵³⁹ Aram.: to draw [down] blessings
 ⁵⁴⁰ Aram.: to cause to flow [down] blessings
 ⁵⁴¹ Aram.: to expand blessings
 ⁵⁴² Increase and expansion in blessings
-⁵⁴³ Blessed are You God-YHV”H—
+⁵⁴³ Blessed are You God-YHV”H—the usual first three words of blessings
 ⁵⁴⁴ Rav Chayyim describes here a key part of the foundation of his understanding about God’s relationship with the world. There is a Source of Life from which one can draw from and cause the flow of life to the name of the Holy One (blessed be He).
 
 
@@ -5742,10 +5742,10 @@ footnotes:
 וכ"כ בפע"ח שער הקדישים פ"א ז"ל סוד ברוך בכל מיני רבויין. וכ"ה שם סוף שער הבריאה וספ"ב משער העמידה ובריש פ"ג שם ובשער השבת ריש פי"ב ובשער תפלת ר"ה פ"ג ע"ש וכ"כ הרשב"א ז"ל בענין ישמעאל בני ברכני ע"ש:
 
 
-And so it is written in the *Pri Etz Chayyim*, *Sha-ar Ha-kadishim*, chapter 1, and this is what it says: “The hidden meaning of *ba-rookh* is many kinds of expansion”. And so it is too at the end of the *Sha-ar Ha-b’reeya*, and at the end of chapter two of the *Sha-ar Ha-ahmeeda*⁵⁴⁵ (lit. *standing*) is an alternate name for the primary prayer service, recited thrice daily. It originally consisted of eighteen blessings, accounting for another of its names: *eighteen blessings* (Heb.: *shmo-neh es-rei*). It is also called, simply, *prayer* (Heb.: *t’fee-la*)*.*, and at the beginning of chapter three there, and in the *Sha-ar Ha-shabbat* in the beginning of chapter twelve, and in the *Sha-ar T’feelaht Rosh Ha-shanna*, refer there. And so too wrote the *RaShb”A*⁵⁴⁶ (OBM) in regard to the context of “Yishmael, my child, bless me”. Refer there [for more details].
+And so it is written in the *Pri Etz Chayyim*, *Sha-ar Ha-kadishim*, chapter 1, and this is what it says: “The hidden meaning of *ba-rookh* is many kinds of expansion”. And so it is too at the end of the *Sha-ar Ha-b’reeya*, and at the end of chapter two of the *Sha-ar Ha-ahmeeda*⁵⁴⁵, and at the beginning of chapter three there, and in the *Sha-ar Ha-shabbat* in the beginning of chapter twelve, and in the *Sha-ar T’feelaht Rosh Ha-shanna*, refer there. And so too wrote the *RaShb”A*⁵⁴⁶ (OBM) in regard to the context of “Yishmael, my child, bless me”. Refer there [for more details].
 
 footnotes:
-⁵⁴⁵ Ahmeeda
+⁵⁴⁵ Ahmeeda (lit. standing) is an alternate name for the primary prayer service, recited thrice daily. It originally consisted of eighteen blessings, accounting for another of its names: eighteen blessings (Heb.: shmo-neh es-rei). It is also called, simply, prayer (Heb.: t’fee-la).
 ⁵⁴⁶ Rabbi Shlomo ben Aderet (1235—1310), a Spanish Talmudist who was a student of the RaMBa”N and Rabbeinu Yona.
 
 
@@ -5757,11 +5757,11 @@ footnotes:
 אמנם ענין הברכה לו ית"ש. אין הכוונה לעצמות אדון יחיד ב"ה כביכול. חלילה וחלילה. כי הוא מרומם מעל כל ברכה. אבל הענין כמ"ש בזו' דקב"ה סתים וגליא. כי עצמות א"ס ב"ה סתים מכל סתימין ואין לכנותו ח"ו בשום שם כלל אפילו בשם הוי"ה ב"ה ואפי' בקוצו של יו"ד דבי'.
 
 
-However the context of blessing Him (blessed be His name), the intention is not [aimed] towards the Essence⁵⁴⁷. By “the Essence”, R. Chayyim is hinting at that which is beyond any descriptive name that is based on our perceptions of God’s manifestations in the world. (so to speak) of the One Master (blessed is He), (never! never!), for He is far, far above any blessing. Rather the context is as is stated in the *Zohar* (*Ehmore* 98, and in other places), that the Holy One (blessed be He) is [both] revealed and hidden. For the Essence of the *Ein Sofe* (blessed is He) is the most hidden of the hiddens, and can’t be assigned any name at all, not even the name *YHV”H* (blessed is He), nor even to the top thorn of its letter *Yud*⁵⁴⁸ (the first letter of the name YHV”H), has an upwards pointing apex in the shape of a thorn. If we consider that each letter of the name YHV”H refers to one of the four worlds, with the *Yud* referring to the world of Ahtzeeloot, then the thorn at the top of the *Yud* points to what is above (or before) *Ahtzeeloot*..
+However the context of blessing Him (blessed be His name), the intention is not [aimed] towards the Essence⁵⁴⁷ (so to speak) of the One Master (blessed is He), (never! never!), for He is far, far above any blessing. Rather the context is as is stated in the *Zohar* (*Ehmore* 98, and in other places), that the Holy One (blessed be He) is [both] revealed and hidden. For the Essence of the *Ein Sofe* (blessed is He) is the most hidden of the hiddens, and can’t be assigned any name at all, not even the name *YHV”H* (blessed is He), nor even to the top thorn of its letter *Yud*⁵⁴⁸.
 
 footnotes:
-⁵⁴⁷ Heb.: ahtzmoot
-⁵⁴⁸ The letter Yud
+⁵⁴⁷ Heb.: ahtzmoot. By “the Essence”, R. Chayyim is hinting at that which is beyond any descriptive name that is based on our perceptions of God’s manifestations in the world.
+⁵⁴⁸ The letter Yud (the first letter of the name YHV”H), has an upwards pointing apex in the shape of a thorn. If we consider that each letter of the name YHV”H refers to one of the four worlds, with the Yud referring to the world of Ahtzeeloot, then the thorn at the top of the Yud points to what is above (or before) Ahtzeeloot.
 
 
 ###### Nefesh HaChayim, Gate II 2:6
@@ -5790,12 +5790,12 @@ And what we’re able to grasp to some small degree, and [that] we [can] name an
 1. names that are physically descriptive,
 2. names that are descriptive of relationship,
 3. names that describe behavioral qualities, and
-4. names that describe personality qualities⁵⁵⁰. There are at least four different methods to developing names for things. We can assign a name related to how something appears, or one that’s a description based on its relationship to us, or one that refers to a behavioral quality, or a personality quality., as we’ve encountered in the Torah and in the various expressions of prayer,
-all of them are only from the perspective of His (blessed be He) relationship with the worlds and the powers from the moment of the creation, to set them up, to sustain them, and to control them according to His will (blessed be His name), and those are what are intended by the phrase: “unfolding of the *s’feerote*⁵⁵¹” describes how the worlds are connected and attached, and how “light” flows between and within them.”.
+4. names that describe personality qualities⁵⁵⁰, as we’ve encountered in the Torah and in the various expressions of prayer,
+all of them are only from the perspective of His (blessed be He) relationship with the worlds and the powers from the moment of the creation, to set them up, to sustain them, and to control them according to His will (blessed be His name), and those are what are intended by the phrase: “unfolding of the *s’feerote*⁵⁵¹”.
 
 footnotes:
-⁵⁵⁰ Heb.: t’arim, shei-mote, v’khi-noo-yim, u’mee-dote
-⁵⁵¹ The “unfolding of the s’feerote
+⁵⁵⁰ Heb.: t’arim, shei-mote, v’khi-noo-yim, u’mee-dote. There are at least four different methods to developing names for things. We can assign a name related to how something appears, or one that’s a description based on its relationship to us, or one that refers to a behavioral quality, or a personality quality.
+⁵⁵¹ The “unfolding of the s’feerote” describes how the worlds are connected and attached, and how “light” flows between and within them.
 
 
 ###### Nefesh HaChayim, Gate II 2:8
@@ -5882,10 +5882,10 @@ And in *parshat Pinkhas* (225a): “And He is not referred to as *YHV”H* or an
 ובתקונים ת"ע קכ"א ב' האריך בענין פרקי אברי השיעור קומה כביכול. אמר אח"ז שכל הענין הוא לאחזאה בכל אבר ואבר דגופיה שלטנותיה לאשתמודעא לב"נ איך אתנהיג עלמא וינדע למקרי ליה בכל אבר כדקא יאות ואיך אשתני שמיה לפום ההוא אבר. ואית אבר דאתקרי ביה הו"יה רחמי. ואית אבר דאתקרי ביה אלקים. ואית אבר דאתקרי בי' כו'. אקי"ק אחזי על עלת העלות כו'. דעלת על כל העלות איהו חד בכל שמהן ולא אשתני בכלהו. דשנויין בשמהן אינון ולאו ביה כו' ע"ש. וע' עוד ברע"מ פנחס רנ"ז ב' ורנ"ח א'. וע' בע"ח ריש שער עיגולים ויושר ושם בסוף זה השער ריש המהדורא תנינא ותבין שם ע"פ דברינו:
 
 
-And in the *Tikkoonim* (*Tikkoon* 70, 121b), it dealt at length with the components of the organs/limbs of the Stature⁵⁵⁶; see Gate 1, Chapter 6 (so to speak), [and] stated later that the entire matter is to express His sovereignty via each organ/limb, to inform man how the world is controlled and to know how to communicate with Him using each organ/limb correctly, and how His name changes according to that organ/limb, and that there’s an organ/limb in which He is referred to as *Elohi”m*, and that there’s an organ/ limb in which he is referred to as… . *EHY”H* exhibits and teaches about the essential nature of the Highest of the High…, that the Highest of the High is One in all the names and does not vary in any of them, that the variations are only in the names and not Him. Refer there [for more details]. And refer further to the *Raa-ya M’hemna Pinkhas* 257b and 258a. And refer to the *Etz Chayyim*, at the beginning of *Sha-ar Eegoolim V’yosher*⁵⁵⁷, and also at the end of that *Sha-ar* in the beginning of the second edition⁵⁵⁸, and you’ll understand what is written there according to our exposition.
+And in the *Tikkoonim* (*Tikkoon* 70, 121b), it dealt at length with the components of the organs/limbs of the Stature⁵⁵⁶ (so to speak), [and] stated later that the entire matter is to express His sovereignty via each organ/limb, to inform man how the world is controlled and to know how to communicate with Him using each organ/limb correctly, and how His name changes according to that organ/limb, and that there’s an organ/limb in which He is referred to as *Elohi”m*, and that there’s an organ/ limb in which he is referred to as… . *EHY”H* exhibits and teaches about the essential nature of the Highest of the High…, that the Highest of the High is One in all the names and does not vary in any of them, that the variations are only in the names and not Him. Refer there [for more details]. And refer further to the *Raa-ya M’hemna Pinkhas* 257b and 258a. And refer to the *Etz Chayyim*, at the beginning of *Sha-ar Eegoolim V’yosher*⁵⁵⁷, and also at the end of that *Sha-ar* in the beginning of the second edition⁵⁵⁸, and you’ll understand what is written there according to our exposition.
 
 footnotes:
-⁵⁵⁶ Shiur koma
+⁵⁵⁶ Shiur koma; see Gate 1, Chapter 6
 ⁵⁵⁷ Gate of Sphere-ness and Straightness
 ⁵⁵⁸ Aram.: ha-mahadoora tin-ya-na
 
@@ -5948,10 +5948,10 @@ From the perspective of His (blessed be He) purposeful relationship with the wor
 והמצווה אותנו ומקדשנו הוא עצמותו ית' א"ס ב"ה לבדו הסתום מכל סתימין. לכן תקנו בלשון נסתר אשר קדשנו וצונו:
 
 
-And the One who commands us and sanctifies us, is exclusively His Essence (blessed be He), the *Ein Sofe* (blessed is He), the most hidden of all hiddens,⁵⁶¹. This has the sense of “absolutely sealed in a way that precludes any access”., and therefore they codified it using an expression of hiddenness: “who sanctified us and commanded us”.
+And the One who commands us and sanctifies us, is exclusively His Essence (blessed be He), the *Ein Sofe* (blessed is He), the most hidden of all hiddens,⁵⁶¹, and therefore they codified it using an expression of hiddenness: “who sanctified us and commanded us”.
 
 footnotes:
-⁵⁶¹ Heb.: sa-toom meekol s’teemeen
+⁵⁶¹ Heb.: sa-toom meekol s’teemeen. This has the sense of “absolutely sealed in a way that precludes any access”.
 
 
 ###### Nefesh HaChayim, Gate II 4:1
@@ -6021,10 +6021,10 @@ footnotes:
 הגהה: ומ"ש בכוונות התפלה והברכות לכוין בכל ברכה כוונה מיוחדת לספירה מיוחדת לא ח"ו לעצמות הספירה. כי הוא קיצוץ נטיעות ח"ו.
 
 
-**Annotation:***And what they wrote regarding the intentions of the prayers and blessings, to intend each blessing with a specific intention to a specific* s’feera*, it’s not (heaven forefend) to the essence of that* s’feera*, for that would be uprooting the plantings*⁵⁶⁴, one of whom returned and became an apostate. *(heaven forefend).*
+**Annotation:***And what they wrote regarding the intentions of the prayers and blessings, to intend each blessing with a specific intention to a specific* s’feera*, it’s not (heaven forefend) to the essence of that* s’feera*, for that would be uprooting the plantings*⁵⁶⁴ *(heaven forefend).*
 
 footnotes:
-⁵⁶⁴ The phrase “uprooting the plantings” is applied to someone who undoes all of the good he previously did. The phrase refers to the incident recounted in Chagigah about the four who entered the Pardes
+⁵⁶⁴ The phrase “uprooting the plantings” is applied to someone who undoes all of the good he previously did. The phrase refers to the incident recounted in Chagigah about the four who entered the Pardes, one of whom returned and became an apostate.
 
 
 ###### Nefesh HaChayim, Gate II 4:7
@@ -6035,10 +6035,10 @@ footnotes:
 כי כמו שבענין עבודת הקרבן ארז"ל בבריי' סוף מנחות והוא מהספרי פ' פנחס בא וראה מה כתיב בפ' קרבנות שלא נאמר בהן לא אל ולא אלקים אלא הוי"ה שלא ליתן. פ"פ לבעל הדין לחלוק. וכמ"ש זובח לאלהים יחרם בלתי לה' לבדו. ועיין להלן בש"ג פ"ט.
 
 
-*For just as in the context of the sacrificial service, our rabbis (OBM) stated in the* b’raita *at the end of* M’na-khote *(110a), and it is taken from the* Sifri *(*parshat Pinkhas*): “Come and see what is written in the chapter on sacrificial services, that the name that is mentioned in that context is not God-*Ei”l *and not God-*Elohi”m *but rather God-*YHV”H*, so that an opening should not be given to the accuser to argue.” And as is written (*Sh’mote *22:19), one who brings an offering to* elohi”m⁵⁶⁵ (with a lower case “e”) is an entity other than God. *shall be destroyed, other than to God-*YHV”H *alone.” And refer ahead in Gate 3, chapter 9.*
+*For just as in the context of the sacrificial service, our rabbis (OBM) stated in the* b’raita *at the end of* M’na-khote *(110a), and it is taken from the* Sifri *(*parshat Pinkhas*): “Come and see what is written in the chapter on sacrificial services, that the name that is mentioned in that context is not God-*Ei”l *and not God-*Elohi”m *but rather God-*YHV”H*, so that an opening should not be given to the accuser to argue.” And as is written (*Sh’mote *22:19), one who brings an offering to* elohi”m⁵⁶⁵ *shall be destroyed, other than to God-*YHV”H *alone.” And refer ahead in Gate 3, chapter 9.*
 
 footnotes:
-⁵⁶⁵ This elohi”m
+⁵⁶⁵ This elohi”m (with a lower case “e”) is an entity other than God.
 
 
 ###### Nefesh HaChayim, Gate II 4:8
@@ -6074,10 +6074,10 @@ footnotes:
 וז"ש בתז"ח ד' פ"א ע"ד ואי' למשאל למה מצלאין לקב"ה בכמ' דרגין. זמנין מצלין לי' בספירה ידיעה ובמדה ידיעא. לזמנין צלותא לימינא כו' לזמנין לשמלא כו' לזמנין לעמוד' דאמצעי' כו'. כל צלותא סלקא לדרג' ידיעא. אלא ודאי הוי"ה איהו בכל ספירה וספירה כו'. בזמנא דבעי לרחמא על עלמא סליקת לימינא. ובזמנא דבעי כו'. וכלא לגבי הוי"ה דאיהו בכל אתר כו'. וזשרז"ל בספרי כה' אלקינו בכל קראנו אליו. אליו ולא למדותיו:
 
 
-*And this is what is written in* Tikkoonei Zohar Chaddash *(81d): “And we might question why we pray to various levels of the Holy One (blessed be He), at times to a specific* s’feera *and known quality; at times we pray to the ‘right side’*⁵⁶⁷), the left side is associated with judgment (Heb.: *din*), while the right side is associated with compassion (Heb.: *chessed*), and the center is associated with mercy (Heb.: *ra-kha-mim*, the balance of judgment and compassion).*…, at times to the ‘left side…’, at times to the ‘central column’… each prayer has a destination of a specific level…, moreover, certainly God-*YHV”H *is in each and every* s’feera *…, when He desires to have mercy on the world its destination is to the right, and when He…, and all is intended to the name of* YHV”H *who is everywhere.” And this is what our rabbis (OBM) stated in* Sifri *(on* D’varim *4:7): “…like our God-*Elohi”m *whenever we call to Him”—“To Him” and not to his qualities.*
+*And this is what is written in* Tikkoonei Zohar Chaddash *(81d): “And we might question why we pray to various levels of the Holy One (blessed be He), at times to a specific* s’feera *and known quality; at times we pray to the ‘right side’*⁵⁶⁷*…, at times to the ‘left side…’, at times to the ‘central column’… each prayer has a destination of a specific level…, moreover, certainly God-*YHV”H *is in each and every* s’feera *…, when He desires to have mercy on the world its destination is to the right, and when He…, and all is intended to the name of* YHV”H *who is everywhere.” And this is what our rabbis (OBM) stated in* Sifri *(on* D’varim *4:7): “…like our God-*Elohi”m *whenever we call to Him”—“To Him” and not to his qualities.*
 
 footnotes:
-⁵⁶⁷ In the system of the Zohar as explained by the Ariza”l, from the perspective of the model that describes creation in vertical columns (Heb.: yosher
+⁵⁶⁷ In the system of the Zohar as explained by the Ariza”l, from the perspective of the model that describes creation in vertical columns (Heb.: yosher), the left side is associated with judgment (Heb.: din), while the right side is associated with compassion (Heb.: chessed), and the center is associated with mercy (Heb.: ra-kha-mim, the balance of judgment and compassion).
 
 
 ###### Nefesh HaChayim, Gate II 4:11
@@ -6160,10 +6160,10 @@ And so it is with all the verses: “Bless God-*YHV”H*, oh, my soul-*Neffesh*�
 אמנם להבין עיקרו של ענין התוספת ורבוי ברכה בהעולמות ע"י מעשי האדם ומהות הענין צורך העולמות לזה. הנה רז"ל אמרו (ברכות י' א') הני חמשה ברכי נפשי כנגד מי אמרן דוד. לא אמרן אלא כנגד הקב"ה וכנגד הנשמה * מה הקדוש ב"ה מלא כל העולם אף הנשמה מלאה כל הגוף כו'. וכן אמרו בויקרא רבא פ"ד ודב"ר ספ"ב ובמדרש תהלים מזמור ק"ג ובתקונים ריש תקון י"ג. וכמו שביאר ברע"מ פ' פנחס רנ"ז ב' ורנ"ח א'. ועי' בע"ח שער פנימיות וחיצונות סוף דרוש י"א.
 
 
-However, to understand the essence of the matter of increase and expansion in the worlds by way of man’s actions, and the true nature of the matter of the worlds’ need of it, we find that our Rabbis (OBM) stated (Berakhot 10a): “There are five [statements of] ‘Oh, my soul-*Neffesh* bless…’⁵⁷⁰, a phrase used in *T’hillim*.”. To what was Dovid referring? He was referring to none other than the Holy One (blessed be He) and the soul-*Neshama*. [*] Just as the Holy One (blessed be He) fills the entire universe, similarly, the soul-*Neshama* fills the entire body… .” And this is also what they stated in *Va-yikra Rabba* (*parsha* 4), and *D’varim Rabba* (end of *parsha* 2), and in *Midrash T’hillim* (*Mizmor* 103), and in the *Tikkoonim* (beginning of *tikkoon* 13), and as the *Raa-ya M’hemna* explained (*parshat Pinkhas*, 257b and 258a). And refer to the *Etz Chayyim*, (*Sha-ar P’nee-mee-yoot V’chee-tzo-nee-yoot*⁵⁷¹, at the end of *d’roosh* 11).
+However, to understand the essence of the matter of increase and expansion in the worlds by way of man’s actions, and the true nature of the matter of the worlds’ need of it, we find that our Rabbis (OBM) stated (Berakhot 10a): “There are five [statements of] ‘Oh, my soul-*Neffesh* bless…’⁵⁷⁰”. To what was Dovid referring? He was referring to none other than the Holy One (blessed be He) and the soul-*Neshama*. [*] Just as the Holy One (blessed be He) fills the entire universe, similarly, the soul-*Neshama* fills the entire body… .” And this is also what they stated in *Va-yikra Rabba* (*parsha* 4), and *D’varim Rabba* (end of *parsha* 2), and in *Midrash T’hillim* (*Mizmor* 103), and in the *Tikkoonim* (beginning of *tikkoon* 13), and as the *Raa-ya M’hemna* explained (*parshat Pinkhas*, 257b and 258a). And refer to the *Etz Chayyim*, (*Sha-ar P’nee-mee-yoot V’chee-tzo-nee-yoot*⁵⁷¹, at the end of *d’roosh* 11).
 
 footnotes:
-⁵⁷⁰ Heb.: bor-khee naf-shee
+⁵⁷⁰ Heb.: bor-khee naf-shee, a phrase used in T’hillim.
 ⁵⁷¹ Gate of Interiority and Exteriority
 
 
@@ -6248,10 +6248,10 @@ On the face of it this is amazing, for [it’s written] “To whom can you liken
 והוא ענין השיעור קומה הנזכר בדבריהם ז"ל במדרשים. ועי' בע"ח שער עיגולים ויושר ענף ב' וג' וד' שם ושם בסוף השער בריש מהדורא תנינא. וכתב שם שזה רמז הכתוב ויברא אלקים את האדם בצלמו בצלם אלקים וע' עוד בריש שער הצלם ובשער ציור עולמות אבי"ע שם.
 
 
-And this is the context of the *Shiur Komah* that they (OBM) mention in their statements in the *midrashim*. And refer to the *Etz Chayyim* (in *Sha-ar Eegoolim V’yosher*, *ahnaf* 2 and 3 and 4, and there at the end of the Gate at the beginning of the second edition). And he wrote there that this is hinted at by the text (Bereshit 1:27): “and God-*Elohi”m* created the man in his shape⁵⁷⁵ is variously rendered as “image”, “shape”, “form” and otherwise., in the shape of God-*Elohi”m*…”. And refer further to the beginning of *Sha-ar Ha-tzellem* and in *Sha-ar Tzee-yoor O-la-mote ABY”A* there.
+And this is the context of the *Shiur Komah* that they (OBM) mention in their statements in the *midrashim*. And refer to the *Etz Chayyim* (in *Sha-ar Eegoolim V’yosher*, *ahnaf* 2 and 3 and 4, and there at the end of the Gate at the beginning of the second edition). And he wrote there that this is hinted at by the text (Bereshit 1:27): “and God-*Elohi”m* created the man in his shape⁵⁷⁵, in the shape of God-*Elohi”m*…”. And refer further to the beginning of *Sha-ar Ha-tzellem* and in *Sha-ar Tzee-yoor O-la-mote ABY”A* there.
 
 footnotes:
-⁵⁷⁵ Heb. tzellem
+⁵⁷⁵ Heb. tzellem is variously rendered as “image”, “shape”, “form” and otherwise.
 
 
 ###### Nefesh HaChayim, Gate II 5:9
@@ -6299,13 +6299,13 @@ footnotes:
 ועיין במורה ח"א ובפרטות בפ' כ"ו שם. ובספר עבודת הקודש פרק כ"ו מחלק התכלית. ומה שהשיג על הרמב"ם בפ' ס"ה מזה החלק. ובריש ס' שערי אורה ובפרדס שער הכנויים פ"א. ובשל"ה בהקדמת תולדות אדם:
 
 
-*And refer to the first part of the* Moreh⁵⁷⁸ (“Guide of the Perplexed”).*, specifically there in chapter 26, and in the book* Ah-vo-dat Ha-ko-desh*, chapter 26 from section entitled “*Ha-takhleet*”, and what he gleaned from the RaMBa”M in chapter 65 from this section, and the beginning of the book* Sha-ah-rei Orah⁵⁷⁹ was authored by Rabbi Yosef Gikatilla, a student of Rabbi Avraham Abulafia. *Pardess Reemo-nim* was authored by Rabbi Moshe Cordovero (the RaMa”C), the noted kabbalist who lived in Tz’fat (Safed) and who preceded the Ariza”l. *and in the* Pardes⁵⁸⁰*,* Sha-ar Ha-keenooyim *chapter 1, and in the* Sh’LaH⁵⁸¹ was authored by Rabbi Y’shayahoo Horovitz Ha-Leivee. He is often referred to using the acronym for the title of his book: the Sh’LaH.*, in the preface to* Toldot Ahdam*.*
+*And refer to the first part of the* Moreh⁵⁷⁸*, specifically there in chapter 26, and in the book* Ah-vo-dat Ha-ko-desh*, chapter 26 from section entitled “*Ha-takhleet*”, and what he gleaned from the RaMBa”M in chapter 65 from this section, and the beginning of the book* Sha-ah-rei Orah⁵⁷⁹ *and in the* Pardes⁵⁸⁰*,* Sha-ar Ha-keenooyim *chapter 1, and in the* Sh’LaH⁵⁸¹*, in the preface to* Toldot Ahdam*.*
 
 footnotes:
-⁵⁷⁸ RaMBaM’s (Maimonides’) Mo-reh N’voo-kheem
-⁵⁷⁹ Sha-ah-rei Orah
+⁵⁷⁸ RaMBaM’s (Maimonides’) Mo-reh N’voo-kheem (“Guide of the Perplexed”).
+⁵⁷⁹ Sha-ah-rei Orah was authored by Rabbi Yosef Gikatilla, a student of Rabbi Avraham Abulafia. Pardess Reemo-nim was authored by Rabbi Moshe Cordovero (the RaMa”C), the noted kabbalist who lived in Tz’fat (Safed) and who preceded the Ariza”l.
 ⁵⁸⁰ Pardess Reemo-nim
-⁵⁸¹ The Sh’nei Loo-khote Ha-breet
+⁵⁸¹ The Sh’nei Loo-khote Ha-breet was authored by Rabbi Y’shayahoo Horovitz Ha-Leivee. He is often referred to using the acronym for the title of his book: the Sh’LaH.
 
 
 ###### Nefesh HaChayim, Gate II 5:13
@@ -6338,11 +6338,11 @@ And it’s in common usage by the rabbis (OBM) that man has the physical and fac
 וכמו שענין חבור וקיום נשמת האדם בגופו. הוא ע"י אכילה ושתיה. ובלתם תפרד ותסתלק מהגוף. כן חיבור עצמותו ית' אל העולמות שהן סוד האדם הגדול. כדי להעמידם ולקיימם ולא תגעל נפשו אותם. גזרה רצונו ית' שיהא תלוי בעסק התורה ומעשי המצות ועבודת התפלה של עם סגולה. ובלתם היה הוא יתברך מסלק עצמותו ית' מהם. וכרגע היו חוזרים כלם לאפס ואין.
 
 
-And just as the matter of the joining of the soul to the body and continued existence of the soul-*Neshama* in the body requires eating and drinking, and lacking them it would separate and depart from the body, in the same way, the joining of His essence (blessed be He) with the worlds, which is the secret of the “Great Man”⁵⁸²) refers to *Ahdam Kahdmone* (Primeval Adam), the archetype of the human form whose creation preceded creation of the four worlds., to erect them and sustain them. And so His soul-*Neffesh* won’t reject them, His will decreed that it should be dependent on the treasured nation’s involvement with Torah⁵⁸³—See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim., [their] performing the commandments and the service of prayer. And lacking them, He (blessed be He) would remove his Essence (blessed be He) from them, and instantly all would return to void and nothingness.
+And just as the matter of the joining of the soul to the body and continued existence of the soul-*Neshama* in the body requires eating and drinking, and lacking them it would separate and depart from the body, in the same way, the joining of His essence (blessed be He) with the worlds, which is the secret of the “Great Man”⁵⁸², to erect them and sustain them. And so His soul-*Neffesh* won’t reject them, His will decreed that it should be dependent on the treasured nation’s involvement with Torah⁵⁸³, [their] performing the commandments and the service of prayer. And lacking them, He (blessed be He) would remove his Essence (blessed be He) from them, and instantly all would return to void and nothingness.
 
 footnotes:
-⁵⁸² “Great Man” (Heb.: ha-ahdahm ha-ga-dole
-⁵⁸³ Heb.:b’ei-sek ha-Torah
+⁵⁸² “Great Man” (Heb.: ha-ahdahm ha-ga-dole) refers to Ahdam Kahdmone (Primeval Adam), the archetype of the human form whose creation preceded creation of the four worlds.
+⁵⁸³ Heb.:b’ei-sek ha-Torah—See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim.
 
 
 ###### Nefesh HaChayim, Gate II 6:2
@@ -6452,10 +6452,10 @@ footnotes:
 (כמבואר בע"ח שכל עבודתינו הוא להמשיך מקיפים בהתרחבות אור גדול. יתר על כדי מדת קו אור היושר שהמשיך הוא ית' בעת הבריאה לצורך הכרת חיות וקיום העולמות):
 
 
-*(The* Etz Chayyim *explains that [the purpose of] all of our service is to draw forth the enveloping [energies] as a greatly expanded volume of great light, beyond the baseline of the line of light*⁵⁸⁶, rendered as “linear light”, the inner light that descends in a linear manner from the higher worlds to the lower. This is in contrast to *or eegoolim*, the encompassing light that descends in a spiraling/spherical manner. *that He (blessed be He) drew down at the moment of creation, for the crucial purpose of sustaining and maintaining the worlds.)*
+*(The* Etz Chayyim *explains that [the purpose of] all of our service is to draw forth the enveloping [energies] as a greatly expanded volume of great light, beyond the baseline of the line of light*⁵⁸⁶ *that He (blessed be He) drew down at the moment of creation, for the crucial purpose of sustaining and maintaining the worlds.)*
 
 footnotes:
-⁵⁸⁶ Heb.: Or yosher
+⁵⁸⁶ Heb.: Or yosher, rendered as “linear light”, the inner light that descends in a linear manner from the higher worlds to the lower. This is in contrast to or eegoolim, the encompassing light that descends in a spiraling/spherical manner.
 
 
 ###### Nefesh HaChayim, Gate II 6:11
@@ -6491,11 +6491,11 @@ footnotes:
 ומעין זה זכו ג"כ דור המדבר קודם חטא העגל בענין המן שהפיג גם שאר המאכלים ונבלע באבריהם. כמ"ש רז"ל בפ' יוה"כ (ע"ה ב') אלא מה אני מקיים ויתד תהיה לך גו' לאחר שסרחו. וכן ארז"ל (שבת ל ע"ב) שלע"ל עתידה ארץ ישראל שתוציא כו':
 
 
-*And because of this, the generation of the desert, prior to the sin of the calf, was worthy in the matter of the manna that both replaced the other foodstuffs and was completely assimilated into their limbs/organs*⁵⁸⁸*, as our rabbis (OBM) stated in chapter* Yom Ha-kippurim⁵⁸⁹ 75b *(75b): “Rather, what do I maintain? ‘You should have a shovel…’” (Devarim 23:14)—after they defecated*⁵⁹⁰*. And thus the rabbis (OBM) stated (*Shabbat *30b) that in the future, the land of Israel is destined to produce*⁵⁹¹*…”.*
+*And because of this, the generation of the desert, prior to the sin of the calf, was worthy in the matter of the manna that both replaced the other foodstuffs and was completely assimilated into their limbs/organs*⁵⁸⁸*, as our rabbis (OBM) stated in chapter* Yom Ha-kippurim⁵⁸⁹ *(75b): “Rather, what do I maintain? ‘You should have a shovel…’” (Devarim 23:14)—after they defecated*⁵⁹⁰*. And thus the rabbis (OBM) stated (*Shabbat *30b) that in the future, the land of Israel is destined to produce*⁵⁹¹*…”.*
 
 footnotes:
 ⁵⁸⁸ Rav Chayyim makes the point that while in the desert, Israel was given the commandment to use a shovel to dig a pit outside the camp to bury its stinking excrement, even though at the time they were consuming manna which produced no such excrement.
-⁵⁸⁹ Talmud Bavli, Masekhet Yoma
+⁵⁸⁹ Talmud Bavli, Masekhet Yoma 75b
 ⁵⁹⁰ They didn’t need to defecate when they ate the manna, but only when they ate food that came from outside sources.
 ⁵⁹¹ In the future the Land of Israel will produce fully prepared food and clothing.
 
@@ -6519,12 +6519,12 @@ And this is the context of the text (Mishlei 9:5): “Come and partake of my foo
 ובפ' בלק ר"ב סוף ע"א כי ממנו תאכל ההוא טנרא תקיפא כו'. דהוא זכאה כביכול איהו מפרנס לה ויהיב לה מזונא כו'. בג"כ כי ממנו תאכל ולית מזונא בהאי עלמא אלא ממנו ע"ש. ועיין עוד ברע"מ בהר ק"י ע"א ובפ' פנחס שם רכ"ד ריש ע"ב ובזוהר שם רכ"ה ריש ע"ב בזה.
 
 
-And in *parshat Balak* (202, end of the first folio): “‘From it you will eat’ (D’varim 20:19)—That powerful Rock …, that he who is worthy supports Her⁵⁹² in the world are perceived as having male qualities (e.g., the Holy One Blessed Be He) and female (e.g., the *Sh’kheena*, usually the most immediate source of heavenly providence in the world). Our rabbis (OBM) commonly use a word’s gender to differentiate between the male and female manifestations. In this case the “Her” likely refers to the *Sh’kheena*. (so to speak), and provides food for Her⁵⁹³ will be explained by Rav Chayyim in the next few paragraphs.… . Because of this it states ‘from it you will eat’, and there is no ‘food’ in the world other than what comes from him (from the Torah scholar⁵⁹⁴))”. Refer there [for more details]. And refer too to the *Raa-ya M’hemna* (*B’har* 110a), and in *parshat Pinkhas* there (224, top of second folio), and in the *Zohar* there (225, top of second folio) for this.
+And in *parshat Balak* (202, end of the first folio): “‘From it you will eat’ (D’varim 20:19)—That powerful Rock …, that he who is worthy supports Her⁵⁹² (so to speak), and provides food for Her⁵⁹³… . Because of this it states ‘from it you will eat’, and there is no ‘food’ in the world other than what comes from him (from the Torah scholar⁵⁹⁴)”. Refer there [for more details]. And refer too to the *Raa-ya M’hemna* (*B’har* 110a), and in *parshat Pinkhas* there (224, top of second folio), and in the *Zohar* there (225, top of second folio) for this.
 
 footnotes:
-⁵⁹² The manifestations of the Ein Sof
-⁵⁹³ How the actions, speech and thoughts of the worthy of Israel can (so to speak) provide sustenance for the Sh’kheena
-⁵⁹⁴ Literally “wise student” (Heb. tal-meed cha-kham
+⁵⁹² The manifestations of the Ein Sof in the world are perceived as having male qualities (e.g., the Holy One Blessed Be He) and female (e.g., the Sh’kheena, usually the most immediate source of heavenly providence in the world). Our rabbis (OBM) commonly use a word’s gender to differentiate between the male and female manifestations. In this case the “Her” likely refers to the Sh’kheena.
+⁵⁹³ How the actions, speech and thoughts of the worthy of Israel can (so to speak) provide sustenance for the Sh’kheena will be explained by Rav Chayyim in the next few paragraphs.
+⁵⁹⁴ Literally “wise student” (Heb. tal-meed cha-kham)
 
 
 ###### Nefesh HaChayim, Gate II 6:16
@@ -6535,10 +6535,10 @@ footnotes:
 וכן אמר המגיד להב"י (בפ' בשלח) בענין המן דכל הנבראים צריכים מזון כו'. ואפי' ספירות דאינון נאצלים צריכי כביכול מזונא כו' והא מזונא דספירן איהו תורה ומע"ט דעבדין לתתא. ע"ש באורך.
 
 
-And the *Maggid*⁵⁹⁵ and the *Shulkhan Ah-rookh*, was regularly visited by a heavenly, nonphysical teacher. These teachers are referred to as *maggidim*. The record of the Maggid’s teachings can be found in the book *Maggid Mei-sha-rim*. also stated this to the *Beit Yosef* (*parshat B’sha-lakh*) regarding the manna: “...that all creations require sustenance… . And even *s’feerote*, because they are emanated, need (so to speak) sustenance… . And the sustenance of the *s’feerote* is the Torah and good deeds that are performed below.” Refer there at length [for more details].
+And the *Maggid*⁵⁹⁵ also stated this to the *Beit Yosef* (*parshat B’sha-lakh*) regarding the manna: “...that all creations require sustenance… . And even *s’feerote*, because they are emanated, need (so to speak) sustenance… . And the sustenance of the *s’feerote* is the Torah and good deeds that are performed below.” Refer there at length [for more details].
 
 footnotes:
-⁵⁹⁵ Rav Yosef Caro (OBM), the author of the Beit Yosef
+⁵⁹⁵ Rav Yosef Caro (OBM), the author of the Beit Yosef and the Shulkhan Ah-rookh, was regularly visited by a heavenly, nonphysical teacher. These teachers are referred to as maggidim. The record of the Maggid’s teachings can be found in the book Maggid Mei-sha-rim.
 
 
 ###### Nefesh HaChayim, Gate II 6:17
@@ -6560,14 +6560,14 @@ In the *Raa-ya M’hemna* (*Mishpahtim* 121a): “‘Holy is Israel to God-*YHV�
 והרמ"ק ז"ל רמז הענין בס' אלימה הובאו דבריו בזה בס' שומר אמונים ע"ש. ובתולעת יעקב ובריש ס' דרך אמונה שלו. וזהו ענין מאמרם ז"ל ישראל מפרנסין לאביהם שבשמים:
 
 
-And the RaMa”C hinted at this in the book *Ei-leema*⁵⁹⁶, authored by Rav Moshe Cordovero*. A*nd what he said about this is also cited in the book *Shomeir Ehmoonim*⁵⁹⁷ (also known as *Shomeir Ehmoonim Ha-kahdmone*) was authored by Rav Yosef Irgas (1685 -1730) (refer there [for more details]), and in *To-la-aht Ya’akov*⁵⁹⁸ and at the beginning of his book *Derrekh Emoona*⁵⁹⁹. And this is the context of their (OBM) statement: “Israel supports their Father in heaven⁶⁰⁰.”.
+And the RaMa”C hinted at this in the book *Ei-leema*⁵⁹⁶*. A*nd what he said about this is also cited in the book *Shomeir Ehmoonim*⁵⁹⁷ (refer there [for more details]), and in *To-la-aht Ya’akov*⁵⁹⁸ and at the beginning of his book *Derrekh Emoona*⁵⁹⁹. And this is the context of their (OBM) statement: “Israel supports their Father in heaven⁶⁰⁰”.
 
 footnotes:
-⁵⁹⁶ Ei-lee-ma Rabbatee
-⁵⁹⁷ Shomeir Ehmoonim
+⁵⁹⁶ Ei-lee-ma Rabbatee, authored by Rav Moshe Cordovero
+⁵⁹⁷ Shomeir Ehmoonim (also known as Shomeir Ehmoonim Ha-kahdmone) was authored by Rav Yosef Irgas (1685 -1730)
 ⁵⁹⁸ Authored by Meir ben Y’khezkeil ibn Gabai (1480—ca. 1540).
 ⁵⁹⁹ Also authored by Meir ben Y’khezkeil ibn Gabai (1480—ca. 1540).
-⁶⁰⁰ Heb.: Yisrael m’farn-sim l’ah-vee-hem sheh-ba-sha-ma-yeem
+⁶⁰⁰ Heb.: Yisrael m’farn-sim l’ah-vee-hem sheh-ba-sha-ma-yeem.
 
 
 ###### Nefesh HaChayim, Gate II 7:1
@@ -6603,11 +6603,11 @@ footnotes:
 ובתקונים ת"כ מ"ז ב' ועשה לי מטעמים כאשר אהבת מפקודין דעשה כו'. ופקודין דל"ת פרנסה לס"מ למאן דעבר עלייהו. ואלין הוה קריב עשו ליצחק ואמר לי' יקום אבי ויאכל מציד בנו. וס"מ בגינייהו הוה קריב לשמאלא לאטעמא לקב"ה מחובין דבני' דאינון מאכלין מרירן כו'.
 
 
-And in the *Tikkoonim* (*Tikkoon* 20, 47b): “‘And prepare for me delicious food that I love’—from the positive commandments… . And the negative commandments provide sustenance for *S”M*⁶⁰²), referring to the accusing angel, also known as *Samael,* the Satan who also serves as the angel of death. from the one who trespasses them, and that’s what Eisav would bring to Yitzkhak, and he stated to him: ‘arise my Father so that he may eat from his son’s catch’. And on account of those [sins], *S”M* would approach the left⁶⁰³). to offer a taste of his children’s sins to the Holy One (blessed be He)—they are bitter foods... .”
+And in the *Tikkoonim* (*Tikkoon* 20, 47b): “‘And prepare for me delicious food that I love’—from the positive commandments… . And the negative commandments provide sustenance for *S”M*⁶⁰² from the one who trespasses them, and that’s what Eisav would bring to Yitzkhak, and he stated to him: ‘arise my Father so that he may eat from his son’s catch’. And on account of those [sins], *S”M* would approach the left⁶⁰³ to offer a taste of his children’s sins to the Holy One (blessed be He)—they are bitter foods... .”
 
 footnotes:
-⁶⁰² S”M is an acronym for “fatal poison” (Heb.: sahm mah-vet
-⁶⁰³ “Left” is symbolic of judgment (Heb.: din
+⁶⁰² S”M is an acronym for “fatal poison” (Heb.: sahm mah-vet), referring to the accusing angel, also known as Samael, the Satan who also serves as the angel of death.
+⁶⁰³ “Left” is symbolic of judgment (Heb.: din).
 
 
 ###### Nefesh HaChayim, Gate II 7:4
@@ -6618,11 +6618,11 @@ footnotes:
 וברע"מ פ' פנחס רל"ב סוף ע"א וההוא לב לאו ארחוי כו' בעכירו דעובדין דעמי'. אלא נקיט כל ברירו כו' וכל זכוון וכל עובדין טבין. וכל ההוא עכירו וענופין ולכלוכא דאינון עובדין בישין אנח לכבד דאתמר בי' עשו איש שעיר כו' ונשא השעיר עליו את כל עונותם. וכ"א עוד שם כענין זה בסוף העמוד ע"ש:
 
 
-And in the *Raa-ya M’hemna* (*parshat Pinkhas*, 232, end of first folio ): “And that heart/mind, it’s not its way to desire… the foul parts of his nation’s actions; rather [he] takes all the refined parts…, which are all the merits and all the good deeds. And all of the muddiness and the filthiness and the dirtiness (they being the evil deeds), he sets them aside for the liver⁶⁰⁴, for it states about it: ‘Eisav, a man of *Sa-ir*…’. And this is what is stated: ‘and the he-goat⁶⁰⁵ can be variously interpreted as the place Sa-ir, or as “hairy”, or as “goat.” The *Raa-ya M’hemna* observes that the meanings can be interchanged based on the two contexts of Eisav and the *sa-ir ha-mishta-leiakh* (the scapegoat upon which is confessed the sins of Israel, and that is then sent away to Azazel in the context of the Yom Kippur service). The goat is seen as providing sustenance to the “other side” (the *Sitra Akhra*). shall bear upon itself all of their sins’ (Vayikra 16:20).” And things similar to this can be found there at the end of the folio. Refer there [for more details].
+And in the *Raa-ya M’hemna* (*parshat Pinkhas*, 232, end of first folio ): “And that heart/mind, it’s not its way to desire… the foul parts of his nation’s actions; rather [he] takes all the refined parts…, which are all the merits and all the good deeds. And all of the muddiness and the filthiness and the dirtiness (they being the evil deeds), he sets them aside for the liver⁶⁰⁴, for it states about it: ‘Eisav, a man of *Sa-ir*…’. And this is what is stated: ‘and the he-goat⁶⁰⁵ shall bear upon itself all of their sins’ (Vayikra 16:20).” And things similar to this can be found there at the end of the folio. Refer there [for more details].
 
 footnotes:
 ⁶⁰⁴ The liver here considered to be the organ that filters the blood, passing along the refined blood to the heart, and keeping for itself the detritus that it has filtered out of the blood.
-⁶⁰⁵ “Goat” (Heb.: sei-ir). The word sa-ir
+⁶⁰⁵ “Goat” (Heb.: sei-ir). The word sa-ir can be variously interpreted as the place Sa-ir, or as “hairy”, or as “goat.” The Raa-ya M’hemna observes that the meanings can be interchanged based on the two contexts of Eisav and the sa-ir ha-mishta-leiakh (the scapegoat upon which is confessed the sins of Israel, and that is then sent away to Azazel in the context of the Yom Kippur service). The goat is seen as providing sustenance to the “other side” (the Sitra Akhra).
 
 
 ###### Nefesh HaChayim, Gate II 7:5
@@ -6712,10 +6712,10 @@ footnotes:
 וזה היה ג"כ ענין עבודת פעור וכמ"ש במאמ' התקוני' הנ"ל ופקודין דל"ת פרנס' לס"מ למאן דעב' עלייהו כו' וזהו ענין הכתוב אם רחץ ה' את צואת בנות ציון.
 
 
-And this is also the case of the worship of *P’or*⁶¹¹ was via defecation., and as was stated in the *Tikkoonim* cited above: “and the negative commandments provide sustenance for *S”M* from the one who trespasses them…”. And this is the context of the text (Yeshayahu 4:4): “when God-*Adona”i* washes the daughters of Zion’s excrement…”.
+And this is also the case of the worship of *P’or*⁶¹¹, and as was stated in the *Tikkoonim* cited above: “and the negative commandments provide sustenance for *S”M* from the one who trespasses them…”. And this is the context of the text (Yeshayahu 4:4): “when God-*Adona”i* washes the daughters of Zion’s excrement…”.
 
 footnotes:
-⁶¹¹ The worship of P’or
+⁶¹¹ The worship of P’or was via defecation.
 
 
 ###### Nefesh HaChayim, Gate II 7:12
@@ -6814,10 +6814,10 @@ And now you can envision and understand [emphatically] the matter of the increas
 וראוי לכל איש מעם הקדש אשר לבו חרד שיהיו מעשיו רצוים לפניו ית'. לצרף זאת המחשבה וטוהר הכוונה הרצויה. בעסק התורה. ומעשי המצות כולם להמשיך ולהוסיף ע"י אותו המזון קדושה ואור חדש בהעולמות:
 
 
-And it’s worthwhile for each person of the holy nation, whose heart/mind is anxious that his actions be acceptable before Him (blessed be He), to combine this thought and the purity of the desired intention in the involvement with Torah⁶¹⁷—See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim. and the performance of all the commandments, to draw forth and to increase, by way of that nourishment, a holiness and new light in the worlds.
+And it’s worthwhile for each person of the holy nation, whose heart/mind is anxious that his actions be acceptable before Him (blessed be He), to combine this thought and the purity of the desired intention in the involvement with Torah⁶¹⁷ and the performance of all the commandments, to draw forth and to increase, by way of that nourishment, a holiness and new light in the worlds.
 
 footnotes:
-⁶¹⁷ Heb.: b’ei-sek ha-torah
+⁶¹⁷ Heb.: b’ei-sek ha-torah—See the footnote at the beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim.
 
 
 ###### Nefesh HaChayim, Gate II 9:1
@@ -6853,10 +6853,10 @@ footnotes:
 ובזוהר שם רכ"ו א' וב' ביאר כל סדר הכתוב אכלתי יערי וגו' גם על סדר מטבע התפלה כולה מראשיתה עד סופה ע"ש וכן ברע"מ שם רמ"ד א' פירשו ג"כ על סדר התפלה באופן אחר קצת ע"ש.
 
 
-And in the *Zohar* there (226a and b) it explained the entire arrangement [referred to] in the text: “I ate my honeycomb…” (Shir Hashirim 5:1), also the arrangement of the form of the prayer service in toto, from its beginning until its end, refer there. And too in the *Raa-ya M’hemna* (there 244a) they also explained a little about the arrangement of the prayer service in another way, refer there⁶¹⁹..
+And in the *Zohar* there (226a and b) it explained the entire arrangement [referred to] in the text: “I ate my honeycomb…” (Shir Hashirim 5:1), also the arrangement of the form of the prayer service in toto, from its beginning until its end, refer there. And too in the *Raa-ya M’hemna* (there 244a) they also explained a little about the arrangement of the prayer service in another way, refer there⁶¹⁹.
 
 footnotes:
-⁶¹⁹ I couldn’t find this topic on page 244a in the Raa-ya M’hemna
+⁶¹⁹ I couldn’t find this topic on page 244a in the Raa-ya M’hemna.
 
 
 ###### Nefesh HaChayim, Gate II 9:4
@@ -6867,11 +6867,11 @@ footnotes:
 ושם רמ"א ב' אר"ש על רזא דא אסיר לב"נ לטעום כלום עד דייכול מלכא עלאה ומה איהו צלותא כו' עד דמלכא עלאה אכיל והיינו ג"ר וג' אחרונות. כיון דאיהו אכיל כו'. ע"ש באורך. והכל על הכוונה הנ"ל שהוא המשכת תוספת קדושה וברכה ונהירו לכל עלמין וכמפורש בזוהר ויחי הנ"ל ע"ש היטב. וצריך העובד האמיתי לכוין לזה:
 
 
-And there (241b): “Rabbee Shim’on stated: ‘Based on this secret, a person is forbidden to taste anything until the supernal King eats. And what is it [fem.]? Prayer… . ‘Until the supernal King eats’ – that’s the first three [blessings⁶²⁰ prayer] and the last three. And once he’s eaten… .” Refer there at length [for more details]. And all is per the intention discussed above, that is the drawing forth of an increase in holiness and blessing that radiates to all the worlds, and as is explained in the *Zohar Va-y’khee* that was mentioned above, refer there carefully [for more details]. And the sincere worshipper should intend this⁶²¹ that explains why we don’t eat before we complete prayer, and directs that a person who is sincere about praying should intend in his prayers to draw forth an increase of holiness and blessing so as to nourish all of creation..
+And there (241b): “Rabbee Shim’on stated: ‘Based on this secret, a person is forbidden to taste anything until the supernal King eats. And what is it [fem.]? Prayer… . ‘Until the supernal King eats’ – that’s the first three [blessings⁶²⁰] and the last three. And once he’s eaten… .” Refer there at length [for more details]. And all is per the intention discussed above, that is the drawing forth of an increase in holiness and blessing that radiates to all the worlds, and as is explained in the *Zohar Va-y’khee* that was mentioned above, refer there carefully [for more details]. And the sincere worshipper should intend this⁶²¹.
 
 footnotes:
-⁶²⁰ Of the Ahmeeda
-⁶²¹ Rav Chayyim cites the Zohar
+⁶²⁰ Of the Ahmeeda prayer
+⁶²¹ Rav Chayyim cites the Zohar that explains why we don’t eat before we complete prayer, and directs that a person who is sincere about praying should intend in his prayers to draw forth an increase of holiness and blessing so as to nourish all of creation.
 
 
 ###### Nefesh HaChayim, Gate II 9:5
@@ -6896,11 +6896,11 @@ footnotes:
 וכן פרט וביאר שם כל אברי כלי מבשלי ומעכלי האכילה שבאדם שהמה ג"כ בסדרי פרקי המרכבה עולמות וכחות עליונים מכונים בשמות אותן האברים ממש שהן כלי מבשלי ומבררי הקרבן ע"ש היטב בד' רכ"ד ע"א וד' רל"ד ורל"ה בזוהר וברע"מ שם. ובסוד ד' דרגין דקרבן אשה ריח ניחוח לה'. ג' דרגין אתה ריח ניחוח כסדרן בג' עקרי אברי האכילה כבד לב מוח. אשה בכבד. ריח בלב. ניחוח במוח. (ובביאור ענינם אכ"מ להאריך). שעל ידם מתיישבין הג' בחי' נר"ן שעיקר משכנם הוא בתוך אלו ג' אברים ועוד דרגא עלאה טמירא בחינת נשמתא לנשמתא סוד שרש הושמה הדבוקה כביכול בו יתב' וזהו לה'.
 
 
-*And so in this way they broke down the details and explained all of the utensils used for cooking and digesting functions in the man, that they [emphatic] are identical in the order of the parts of the Vehicle*⁶²³*, supernal worlds and powers called by the names of those actual limbs/organs, that they are the utensils that cook and clarify the sacrificial offering, refer there carefully on page 224a, and page 234 and 235 in* Zohar *and in* Raa-ya M’hemna *there, and in the hidden meaning of the four levels of the sacrificial offering: “a fire offering, a satisfying aroma to God-*YHV”H*” (*Va-yikrah *1:9). “Three levels: fire offering, aroma, satisfying— according to the order in the three key limb/organs of assimilation: liver, heart/mind, brain. ‘Fire offering’—in the liver. “Aroma”—in the heart/mind. And “satisfying”—in the brain.” (This is not the place to address at length the explanation of their context.) They are responsible for settling the three aspects of* NR”N⁶²⁴.*, for the key places where they settle are in these three limbs/organs. And one other still higher level is hidden, the aspect of the soul*-Neshama-of-the-soul-Neshama *that is attached (so to speak) to Him (blessed be He), and this is “to God-*YHV”H*”.*
+*And so in this way they broke down the details and explained all of the utensils used for cooking and digesting functions in the man, that they [emphatic] are identical in the order of the parts of the Vehicle*⁶²³*, supernal worlds and powers called by the names of those actual limbs/organs, that they are the utensils that cook and clarify the sacrificial offering, refer there carefully on page 224a, and page 234 and 235 in* Zohar *and in* Raa-ya M’hemna *there, and in the hidden meaning of the four levels of the sacrificial offering: “a fire offering, a satisfying aroma to God-*YHV”H*” (*Va-yikrah *1:9). “Three levels: fire offering, aroma, satisfying— according to the order in the three key limb/organs of assimilation: liver, heart/mind, brain. ‘Fire offering’—in the liver. “Aroma”—in the heart/mind. And “satisfying”—in the brain.” (This is not the place to address at length the explanation of their context.) They are responsible for settling the three aspects of* NR”N⁶²⁴*, for the key places where they settle are in these three limbs/organs. And one other still higher level is hidden, the aspect of the soul*-Neshama-of-the-soul-Neshama *that is attached (so to speak) to Him (blessed be He), and this is “to God-*YHV”H*”.*
 
 footnotes:
 ⁶²³ Heb.: merkava
-⁶²⁴ NR”N is an acronym for Neffesh, Ruakh, Neshama
+⁶²⁴ NR”N is an acronym for Neffesh, Ruakh, Neshama.
 
 
 ###### Nefesh HaChayim, Gate II 9:7
@@ -6951,11 +6951,11 @@ footnotes:
 והמשכיל יבין מדעתו שלא לחנם הוצרכו לתיקון תחנה קטנה ותפלה קצרה כזו ק"כ זקנים ומהם כמה נביאים. אלא שהמה השיגו ברוח קדשם והשגת נבואתם העליונה ונהירא להו שבילין דכל סדרי בראשית ופרקי המרכבה. לזאת יסדו ותקנו מטבע ברכות והתפלות באלו התיבות דוקא. מאשר ראו והשיגו איזה דרך ישכון אורה של כל תיבה פרטית מהם אשר היא נצרכת מאד לתיקון רבוי עולמות וכחות עליונים וסדור המרכבה. וכמאמרם ז"ל העבודה צורך גבוה.
 
 
-And the wise one will understand on his own that it wasn’t for no reason that the one-hundred-and-twenty elders (and among them a few prophets)⁶²⁸) set the requirement for such a brief supplication and a short prayer such as this. Rather, that they [emphatic] discerned with their Holy Spirit and with the discernment of their supernal prophecy, and all the paths of the designs of the Creation and the parts of the Vehicle shone brightly for them, and because of this they set the foundation of and fixed the form of the blessings and the prayer service using these specific words, because of how they saw and discerned on which path the light of each specific word would rest, how [that word] is extremely necessary to rectify the multitude of worlds and the supernal powers and the assembly of the Vehicle. And as they (OBM) stated (refer to Shabbat 116b, *M’nakhote* 64a): “The service is a lofty necessity”⁶²⁹. Note that it doesn’t state (as one might expect) *l’tzorekh ga-vo-ha* (serves a high purpose), but rather “*is* a lofty necessity”..
+And the wise one will understand on his own that it wasn’t for no reason that the one-hundred-and-twenty elders (and among them a few prophets)⁶²⁸ set the requirement for such a brief supplication and a short prayer such as this. Rather, that they [emphatic] discerned with their Holy Spirit and with the discernment of their supernal prophecy, and all the paths of the designs of the Creation and the parts of the Vehicle shone brightly for them, and because of this they set the foundation of and fixed the form of the blessings and the prayer service using these specific words, because of how they saw and discerned on which path the light of each specific word would rest, how [that word] is extremely necessary to rectify the multitude of worlds and the supernal powers and the assembly of the Vehicle. And as they (OBM) stated (refer to Shabbat 116b, *M’nakhote* 64a): “The service is a lofty necessity”⁶²⁹.
 
 footnotes:
-⁶²⁸ These are the Notables of the Great Assembly (Heb.: Anshei K’nesset Ha-g’dola
-⁶²⁹ Heb.: ha-ah-vo-da tzo-rekh ga-vo-ha
+⁶²⁸ These are the Notables of the Great Assembly (Heb.: Anshei K’nesset Ha-g’dola)
+⁶²⁹ Heb.: ha-ah-vo-da tzo-rekh ga-vo-ha. Note that it doesn’t state (as one might expect) l’tzorekh ga-vo-ha (serves a high purpose), but rather “is a lofty necessity”.
 
 
 ###### Nefesh HaChayim, Gate II 10:4
@@ -6966,11 +6966,11 @@ footnotes:
 וזהו ענין מאמרם ז"ל שהקב"ה מתאוה לתפלתן של צדיקים. ובתנחומא פ' תולדות אמרו ולמה נתעקרו האמהות אר"ל היה הקב"ה מתאוה לתפלתם. ובזוהר תולדות קל"ז א' ת"ח עשרין שנין אשתהי יצחק עם אתתיה ולא אולידת עד דצלי צלותיה בגין דקב"ה אתרעי בצלותהון דצדיקייא כו'. מ"ט בגין דיתרבי ויתוסף רבות קודשא לכל מאן דאצטריך בצלותהון דצדיקייא וכתוב מפורש (משלי ט״ו:ח׳) ותפלת ישרים רצונו:
 
 
-And this is the context of what they (OBM) stated (*Yevamot* 64a): “The Holy One (blessed be He) has a desirous passion for the prayers of the righteous”. And in *Tahn-khooma*, *parshat Tole-dote* they stated: “And why were the Matriarchs childless? Rabbee Leivee stated: ‘The Holy One (blessed be He) had a desirous passion for their⁶³⁰ [masc.] prayers’.” And in *Zohar Tole-dote* 137a: “Come and observe: twenty years Yitzkhak waited with his wife and she didn’t give birth until he prayed his prayer, because the Holy One (blessed be He) desires the prayers of the righteous… . For what reason? So that the extra holiness will multiply and increase for anyone who required the prayers of the righteous.” And it’s stated explicitly (Mishlei 15:8): “but the upright’s prayer is His desire⁶³¹ God’s desire.”.
+And this is the context of what they (OBM) stated (*Yevamot* 64a): “The Holy One (blessed be He) has a desirous passion for the prayers of the righteous”. And in *Tahn-khooma*, *parshat Tole-dote* they stated: “And why were the Matriarchs childless? Rabbee Leivee stated: ‘The Holy One (blessed be He) had a desirous passion for their⁶³⁰ [masc.] prayers’.” And in *Zohar Tole-dote* 137a: “Come and observe: twenty years Yitzkhak waited with his wife and she didn’t give birth until he prayed his prayer, because the Holy One (blessed be He) desires the prayers of the righteous… . For what reason? So that the extra holiness will multiply and increase for anyone who required the prayers of the righteous.” And it’s stated explicitly (Mishlei 15:8): “but the upright’s prayer is His desire⁶³¹”.
 
 footnotes:
 ⁶³⁰ The prayers of the Patriarchs
-⁶³¹ This can be read both that He desires the prayers of the righteous, and also that the prayers of the righteous are
+⁶³¹ This can be read both that He desires the prayers of the righteous, and also that the prayers of the righteous are God’s desire.
 
 
 ###### Nefesh HaChayim, Gate II 10:5
@@ -7025,11 +7025,11 @@ And for this reason, even though our sages (OBM) called the matter of prayer “
 ומ"ש לפני חילו. רמז זה העיקר הגדול של ענין התפלה. שכלל כוונתה הוא. לכוין רק להוסיף כח בקדושה שכמו שהאיש מאנשי החיל משליך כל ענינו וצרכי עצמו מנגד ומוסר נפשו ברצונו רק על כבוד המלך. שיתגדל הכתר מלוכה של אותה המדינה ותנשא מלכותו. כן ראוי מאד להאדם הישר לשום כל כוונתו וטוהר מחשבתו בתפלתו רק להוסיף תת כח בהעולמות הקדושים. ולעורר בקולו הקול העליון לאמשכא מניה ברכאן ונהירו לכלא. להעביר רוח הטומאה מן העולם ויתוקן עולם במלכותו ית"ש. ולא על עניניו וצרכי עצמו כלל.
 
 
-And what is written “before his army” hints at the great fundamental principle of the matter of prayer, that the general principle of its purpose is for us to intend only to add power to holiness, for just as a soldier casts aside all of his concerns and personal needs, and devotes his life willingly only to the honor of the king, that he should capture the crown of that specific [enemy] nation and that his reign should be exalted, so too it’s very fitting⁶³² for the righteous person to apply his entire attention/ intention⁶³³his *ka-va-na)*. *Ka-va-na* refers to a focusing of awareness, either on incoming sensory/memory information, or on the outcome of a thought/speech/physical act. It can be translated, depending on context, variously as *intention* or *attention*. Sometimes it spans both meanings. and clarity of thought⁶³⁴ related to his prayers so as only to increase the strength given to the holy worlds, and to awaken the supernal voice with his voice, and to draw down from it blessings and light to all, and to cause the spirit of impurity to pass away from the world, and to rectify the world in His sovereignty (blessed be His name), and not in any way towards his own concerns or personal needs.
+And what is written “before his army” hints at the great fundamental principle of the matter of prayer, that the general principle of its purpose is for us to intend only to add power to holiness, for just as a soldier casts aside all of his concerns and personal needs, and devotes his life willingly only to the honor of the king, that he should capture the crown of that specific [enemy] nation and that his reign should be exalted, so too it’s very fitting⁶³² for the righteous person to apply his entire attention/ intention⁶³³ and clarity of thought⁶³⁴ related to his prayers so as only to increase the strength given to the holy worlds, and to awaken the supernal voice with his voice, and to draw down from it blessings and light to all, and to cause the spirit of impurity to pass away from the world, and to rectify the world in His sovereignty (blessed be His name), and not in any way towards his own concerns or personal needs.
 
 footnotes:
 ⁶³² Heb.: ra-ui m’ode
-⁶³³ Heb.: ka-va-na-toe (
+⁶³³ Heb.: ka-va-na-toe (his ka-va-na). Ka-va-na refers to a focusing of awareness, either on incoming sensory/memory information, or on the outcome of a thought/speech/physical act. It can be translated, depending on context, variously as intention or attention. Sometimes it spans both meanings.
 ⁶³⁴ Heb.: to-har makh-shav-toe
 
 
@@ -7094,11 +7094,11 @@ footnotes:
 אמנם תכלית הכוונה. צריכה שתהיה רק צורך גבוה. כי במקום שיש חילול שמו ית' כגון צרת כלל ישראל. באמור עם ה' אלה והמה מוכים ומעונים. מחוייבים לבקש ולשפוך שיח לפניו ית"ש על חילול שמו ית'. ואך למען שמו יעשה.
 
 
-However, the purpose of the intention must only be as a lofty necessity⁶³⁸, meaning for the sake of heaven and not one’s own needs, because in a place where there is a desecration of His name⁶³⁹ (lit. a voiding of the name) (blessed be His name), as when the community of Israel is suffering—“when it is said of them: ‘they are God’s nation’” (Yechezkel 36:21)—while they [emphatic] are stricken and tortured, it is incumbent upon them to supplicate and to pour out their hearts/minds before Him (blessed be His name) regarding the desecration of His name (blessed be His name), and to do it only for the sake of His name.
+However, the purpose of the intention must only be as a lofty necessity⁶³⁸, because in a place where there is a desecration of His name⁶³⁹ (blessed be His name), as when the community of Israel is suffering—“when it is said of them: ‘they are God’s nation’” (Yechezkel 36:21)—while they [emphatic] are stricken and tortured, it is incumbent upon them to supplicate and to pour out their hearts/minds before Him (blessed be His name) regarding the desecration of His name (blessed be His name), and to do it only for the sake of His name.
 
 footnotes:
-⁶³⁸ Heb.: tzo-rekh ga-vo-ha
-⁶³⁹ Heb.: chee-lool ha-Shem
+⁶³⁸ Heb.: tzo-rekh ga-vo-ha, meaning for the sake of heaven and not one’s own needs
+⁶³⁹ Heb.: chee-lool ha-Shem (lit. a voiding of the name)
 
 
 ###### Nefesh HaChayim, Gate II 11:7
@@ -7109,10 +7109,10 @@ footnotes:
 וגם היחיד על צערו אף אם אין חילול השם בדבר. יש מקום ג"כ* לבקש לפניו יתברך על גודל הצער של מעלה בזמן שהאדם שרוי בצער למטה. כמאמרם ז"ל במשנה פ"ו דסנהדרין אר"מ בזמן שהאדם מצטער שכינה מה הלשון אומרת קלני מראשי קלני מזרועי.*
 
 
-And so too the individual, regarding his own suffering, even if there is no desecration of the name in the matter, there is an opening⁶⁴⁰ (lit.: a space, or a place) too [*A] to supplicate Him regarding the large amount of supernal suffering that occurs when a person merits suffering in the lower world, as the sages (OBM) stated in the *Mishna*, chapter six of Sanhedrin (46a): “Rabbee Meir stated: ‘When a person regrets, what does the *Sh’kheena* say [fem.]? “I am disgraced by my head; I am disgraced by my arm”’.” [*B]
+And so too the individual, regarding his own suffering, even if there is no desecration of the name in the matter, there is an opening⁶⁴⁰ too [*A] to supplicate Him regarding the large amount of supernal suffering that occurs when a person merits suffering in the lower world, as the sages (OBM) stated in the *Mishna*, chapter six of Sanhedrin (46a): “Rabbee Meir stated: ‘When a person regrets, what does the *Sh’kheena* say [fem.]? “I am disgraced by my head; I am disgraced by my arm”’.” [*B]
 
 footnotes:
-⁶⁴⁰ Heb.: ma-kome
+⁶⁴⁰ Heb.: ma-kome (lit.: a space, or a place)
 
 
 ###### Nefesh HaChayim, Gate II 11:8
@@ -7123,10 +7123,10 @@ footnotes:
 הגהה: ואלו ב' האופנים רמזם התנא שניהם במשנה פ"ג דר"ה. והיה כאשר ירים משה ידו וגבר ישראל גו'. וכי ידיו של משה עושות מלחמ' כו' אלא לומר לך וכו'. כיוצא בדבר אתה אומר וכו'
 
 
-**Annotation A:***And the* Tanna⁶⁴¹ is an author of a mishna. *hinted at these two perspectives in the* Mishna*, third chapter of* Rosh Ha-shanna*: “‘And it would happen, that when Moshe raised his hand, Israel would dominate’ (*Sh’mote *17:11)—Could it be that Moshe’s hands do battle… rather it tells us…you can conclude that the result… .”*
+**Annotation A:***And the* Tanna⁶⁴¹ *hinted at these two perspectives in the* Mishna*, third chapter of* Rosh Ha-shanna*: “‘And it would happen, that when Moshe raised his hand, Israel would dominate’ (*Sh’mote *17:11)—Could it be that Moshe’s hands do battle… rather it tells us…you can conclude that the result… .”*
 
 footnotes:
-⁶⁴¹ A Tanna
+⁶⁴¹ A Tanna is an author of a mishna.
 
 
 ###### Nefesh HaChayim, Gate II 11:9
@@ -7137,12 +7137,12 @@ footnotes:
 הנה האופן האחד הנזכר במקום שיש חילול שמו יתברך אמר שרמז לנו הכתוב במלחמת עמלק שהיה בזה חילול שמו ית'. כידוע מאמרם ז"ל בפסיקתא משל לאמבטי וכו'. וכן אמרו שם שהיה חותך מילות וזרקן כלפי מעלה. ז"ש והי' כאשר ירים משה וכו' וכי ידיו של משה גו' אלא כ"ז שהיו ישראל מסתכלין רק כלפי מעלה לבד. שלא היתה צעקת תפלתם לפניו. ית"ש על צערם אלא רק על חילול שם אביהם שבשמים ית"ש. היו מתגברים גם המה. ואם לאו כו'.
 
 
-*The first perspective that’s mentioned is the situation where there is a desecration of His name (blessed be His name), pointing out that the text hinted to us regarding the war with* Amalek*, that it was a desecration of God’s name (blessed be His name), as is known from what the sages (OBM) stated in* P’sikta⁶⁴² is a midrashic source*: comparing it to a tub of exceedingly hot water*⁶⁴³, that Amalek cooled the fear of the non-Jewish nations’ perception of Israel’s invulnerability due to God’s protection.*… . And truly, they stated there that they amputated their sexual organs and hurled them towards the heavens…*⁶⁴⁴, that Amalek attacked the stragglers who had difficulty keeping up with the main camp, amputated their sexual organs (referring to the covenant of circumcision), and hurled them upwards towards the heavens with impudent cries of “You chose these? Take these!”*. What is written: “‘“And it would happen, that when Moshe raised…”—Could it be that Moshe’s arms…’—rather that while Israel were gazing only towards the heavens—for the cries of their prayers before Him (blessed be His name) were not to relieve their own suffering, but rather exclusively regarding the desecration of the name of their Father in heaven, (blessed be His name)—then they would dominate [the battle]. And when not… .”*
+*The first perspective that’s mentioned is the situation where there is a desecration of His name (blessed be His name), pointing out that the text hinted to us regarding the war with* Amalek*, that it was a desecration of God’s name (blessed be His name), as is known from what the sages (OBM) stated in* P’sikta⁶⁴²*: comparing it to a tub of exceedingly hot water*⁶⁴³*… . And truly, they stated there that they amputated their sexual organs and hurled them towards the heavens…*⁶⁴⁴*. What is written: “‘“And it would happen, that when Moshe raised…”—Could it be that Moshe’s arms…’—rather that while Israel were gazing only towards the heavens—for the cries of their prayers before Him (blessed be His name) were not to relieve their own suffering, but rather exclusively regarding the desecration of the name of their Father in heaven, (blessed be His name)—then they would dominate [the battle]. And when not… .”*
 
 footnotes:
-⁶⁴² P’sikta
-⁶⁴³ See RaSh”Y on Devarim 25:18, quoting Midrash Tahn-khooma
-⁶⁴⁴ See RaSh”Y on Devarim 25:18, quoting Midrash Tahn-khooma
+⁶⁴² P’sikta is a midrashic source
+⁶⁴³ See RaSh”Y on Devarim 25:18, quoting Midrash Tahn-khooma, that Amalek cooled the fear of the non-Jewish nations’ perception of Israel’s invulnerability due to God’s protection.
+⁶⁴⁴ See RaSh”Y on Devarim 25:18, quoting Midrash Tahn-khooma, that Amalek attacked the stragglers who had difficulty keeping up with the main camp, amputated their sexual organs (referring to the covenant of circumcision), and hurled them upwards towards the heavens with impudent cries of “You chose these? Take these!”
 
 
 ###### Nefesh HaChayim, Gate II 11:10
@@ -7252,10 +7252,10 @@ footnotes:
 והוא שדרז"ל בחנה (ברכות ל"א ב') והיא מרת נפש ותתפלל על ה'. שהטיחה דברים כלפי מעלה. ר"ל הגם שהיא עצמה היתה מרת נפש עכ"ז השליכה צערה מנגד ולא אכפת לה להתפלל ע"ז כלל. אלא שהטיחה דברי תפלתה לפניו ית"ש על הצער של מעלה הנעשה מחמת שהיא שרויה עתה בצער.
 
 
-And this is what the sages (OBM) expounded upon by [the story of] Channa (Berakhot 31b): “‘And she was bitter in her soul-*Neffesh*, and prayed to God-*YHV”H*⁶⁵⁰ (lit. “prayed *on* God-*YHV”H*”)’ (Shmuel Aleph 1:10)—that she hurled words towards above, as if to say that even though she herself was bitter in her soul-*Neffesh*, even so, she cast her suffering away and didn’t bother to pray about it at all. Rather, she hurled the words of her prayer before Him (blessed be His name) over the suffering above, caused on account of her now being steeped in suffering.
+And this is what the sages (OBM) expounded upon by [the story of] Channa (Berakhot 31b): “‘And she was bitter in her soul-*Neffesh*, and prayed to God-*YHV”H*⁶⁵⁰’ (Shmuel Aleph 1:10)—that she hurled words towards above, as if to say that even though she herself was bitter in her soul-*Neffesh*, even so, she cast her suffering away and didn’t bother to pray about it at all. Rather, she hurled the words of her prayer before Him (blessed be His name) over the suffering above, caused on account of her now being steeped in suffering.
 
 footnotes:
-⁶⁵⁰ Heb.: hit-pa-leil al YHV”H
+⁶⁵⁰ Heb.: hit-pa-leil al YHV”H (lit. “prayed on God-YHV”H”)
 
 
 ###### Nefesh HaChayim, Gate II 12:5
@@ -7266,11 +7266,11 @@ footnotes:
 ולכן אמרו שם שגם משה הטיח דברי' כלפי מעלה כו' אל תקרי אל ה' אלא על ה'. ולפי פשוטו מי הכריחם לרז"ל לדרוש אל תקרי ולומר שהטיח דברים כלפי מעלה. אמנם למעליותא הוא דדרשו הכי וכמ"ש.
 
 
-And therefore, they stated there (Berakhot 32a): “that Moshe also hurled words towards above…—Don’t read it as⁶⁵¹ ‘towards God-*YHV”H*’ but rather as ‘upon God-*YHV”H*’.” And according to its plain meaning, who forced them (the sages OBM), to expound it using the interpretive device of ‘don’t read it as’ and to state that he hurled words upwards?⁶⁵² had the prerogative to interpret this verse as they saw fit, rather than as the result of a transmitted teaching (a *m’sora*). (Thanks to Rav Pahmer for this insight.) Indeed, they expounded this way so as to compliment him.
+And therefore, they stated there (Berakhot 32a): “that Moshe also hurled words towards above…—Don’t read it as⁶⁵¹ ‘towards God-*YHV”H*’ but rather as ‘upon God-*YHV”H*’.” And according to its plain meaning, who forced them (the sages OBM), to expound it using the interpretive device of ‘don’t read it as’ and to state that he hurled words upwards?⁶⁵² Indeed, they expounded this way so as to compliment him.
 
 footnotes:
 ⁶⁵¹ Heb.: al tikri
-⁶⁵² Rav Chayyim seems to imply here that ChaZa”l
+⁶⁵² Rav Chayyim seems to imply here that ChaZa”l had the prerogative to interpret this verse as they saw fit, rather than as the result of a transmitted teaching (a m’sora). (Thanks to Rav Pahmer for this insight.)
 
 
 ###### Nefesh HaChayim, Gate II 12:6
@@ -7339,10 +7339,10 @@ And the advice offered about this is as the *Maggid* stated to the *Beit Yosef* 
 דוק בדבריו שלא אמר לכוון בכוונת התיבות. כי באמת בעומק פנימיות כוונת התפלה. אין אתנו יודע עד מה. כי גם מה שנתגלה לנו קצת כוונות התפלה מרבותינו הראשונים ז"ל קדישי עליונין. ועד אחרון הרב הקדוש איש אלקים נורא האריז"ל. אשר הפליא הגדיל לעשות כוונות נפלאים. אינם בערך אף כטפה מן הים כלל נגד פנימיות עומק כוונת אנשי כנ"הג מתקני התפלה. שהיו ק"כ זקנים ומהם כמה נביאים.
 
 
-Pay close attention to his words, that he didn’t say to attend to the intention of the words, for in truth, none of us understand the slightest about the depths of the inner meaning of the prayer, for even what has been revealed to us about a few of the intentions of the prayer from our earliest sages (OBM, supernal holy ones), until the recent holy rabbi, man of God-*Elohi”m*, the awe-inspiring Ariza”l, who achieved wonders and greatness authoring incredible intentional-meditations⁶⁵⁴ intentional meditations executed during the recitation of the prayers., are not, in comparison, more than a drop in the ocean relative to the inner depths of the intentions of the Notables of the Great Assembly codifiers of the prayer, who were one-hundred and-twenty elders, among them a few prophets.
+Pay close attention to his words, that he didn’t say to attend to the intention of the words, for in truth, none of us understand the slightest about the depths of the inner meaning of the prayer, for even what has been revealed to us about a few of the intentions of the prayer from our earliest sages (OBM, supernal holy ones), until the recent holy rabbi, man of God-*Elohi”m*, the awe-inspiring Ariza”l, who achieved wonders and greatness authoring incredible intentional-meditations⁶⁵⁴, are not, in comparison, more than a drop in the ocean relative to the inner depths of the intentions of the Notables of the Great Assembly codifiers of the prayer, who were one-hundred and-twenty elders, among them a few prophets.
 
 footnotes:
-⁶⁵⁴ Heb.: ka-va-note,
+⁶⁵⁴ Heb.: ka-va-note, intentional meditations executed during the recitation of the prayers.
 
 
 ###### Nefesh HaChayim, Gate II 13:3
@@ -7353,14 +7353,14 @@ footnotes:
 וכל מבין יבין. דלא איתי אנש על יבשתא שיוכל לתקן תקון נפלא ונורא כזה. לכלול ולגנוז במטבע תפלה קבועה וסדורה בנוסח א'. התקונים של כל העולמות עליונים ותחתונים וסדרי פרקי המרכבה. ושבכל פעם שמתפללין יוגרם תקונים חדשים בסדור העולמות והכחות והמשכת מוחין חדשים אחרים. שמעת שתקנוה עד ביאת הגואל ב"ב לא היה ולא יהיה שום תפלה בפרטות דומה לחברתה שקודם לה ואחריה כלל. דלבושין דלביש בצפרא לא לביש ברמשא ודלביש ברמשא כו' כמ"ש בתקונים תכ"ב. וכן כל יום לחבירו שלפניו ואחריו. ולכן ארז"ל (חגיגה ט' ע"ב וברבה במדבר פ"ט) מעוות לא יוכל לתקון זה שביטל ק"ש כו' או תפלה כו'. וכמ"ש באורך בפע"ח פ"ז משער התפלה ע"ש.
 
 
-And those who are capable of understanding will understand that there’s no one currently in the world who is capable of codifying such a wondrous and awesome rectification⁶⁵⁵. This phrase embodies a fundamental principle of Rav Chayyim’s worldview, and of the other sages who subscribe to the Kabbalah of the Ariza”l. The world, as created, is broken, and it is Man’s God-given purpose to heal the world, to repair what is broken, via the thought-acts, speech-acts and physical-acts defined in the Torah, to ultimately bring the world to wholeness and perfection—“wholeness and perfection” meaning the awareness of God’s one-ness and adherence to and enactment of His will, as expressed in Torah. Each act of repairing is called a *tee-koon* (rectification). The same word is used for thoughtacts (e.g., meditations, cognitions, intellections), speech-acts (e.g., prayers) or physical acts (e.g., physical mitzvote) that cause a rectification. To compose/author, design and codify a thought-act, speech-act or physical-act that achieves t*ee-koon* is *l’tah-kein tee-koon* (to codify a rectification)., to incorporate into and to hide in the formula of the prayer, permanently fixed and configured in a single formula, the rectifications for all the worlds, upper and lower, and the configurations of the components of the Vehicle⁶⁵⁶. As previously described, the Vehicle is a model of Creation, describing the components of the creation, and how the worlds interconnect and interact.. And each occasion of praying causes new rectifications in the configuration of the worlds and the powers, and the drawing down of other new *mo-khin*⁶⁵⁷ are the uppermost aspects of each world, usually corresponding to minds and mind-states (e.g., awarenesses). For example, the three kinds of awarenesses known as *chokhma* (wisdom), *beena* (understanding) and *da’at* (knowledge) are referred to as *gimmel mo-khin* (three minds).. From the moment that it was codified until the coming of the redeemer⁶⁵⁸ (quickly, in our day), there never was and never will be another prayer that, in its details, resembles others that came before and after in any way. “The garments worn in the morning are not worn in the evening, and those worn in the evening…”, as is written in the *Tikkoonim* (*Tikkoon* 22), and so too each day relative to the ones that preceded and follow. And for that reason the sages (OBM) stated (Chagigah 9b, and in *B’midbar Rabba*, chapter 9): “‘what is distorted can not be corrected’ (Kohelet 1:15)—one who missed the *k’ree-at sh’ma*⁶⁵⁹ is the reading of the Sh’ma in its appointed time.… or prayer”; and as is written at length in the *Pri Etz Chayyim*, chapter 7 of *Sha-ar Ha-t’feela*, refer there [for more details].
+And those who are capable of understanding will understand that there’s no one currently in the world who is capable of codifying such a wondrous and awesome rectification⁶⁵⁵, to incorporate into and to hide in the formula of the prayer, permanently fixed and configured in a single formula, the rectifications for all the worlds, upper and lower, and the configurations of the components of the Vehicle⁶⁵⁶. And each occasion of praying causes new rectifications in the configuration of the worlds and the powers, and the drawing down of other new *mo-khin*⁶⁵⁷. From the moment that it was codified until the coming of the redeemer⁶⁵⁸ (quickly, in our day), there never was and never will be another prayer that, in its details, resembles others that came before and after in any way. “The garments worn in the morning are not worn in the evening, and those worn in the evening…”, as is written in the *Tikkoonim* (*Tikkoon* 22), and so too each day relative to the ones that preceded and follow. And for that reason the sages (OBM) stated (Chagigah 9b, and in *B’midbar Rabba*, chapter 9): “‘what is distorted can not be corrected’ (Kohelet 1:15)—one who missed the *k’ree-at sh’ma*⁶⁵⁹… or prayer”; and as is written at length in the *Pri Etz Chayyim*, chapter 7 of *Sha-ar Ha-t’feela*, refer there [for more details].
 
 footnotes:
-⁶⁵⁵ Heb.: l’tah-kein tee-koon nif-lah v’no-ra ka-zeh
-⁶⁵⁶ Heb.: mer-ka-va
-⁶⁵⁷ Mo-khin
+⁶⁵⁵ Heb.: l’tah-kein tee-koon nif-lah v’no-ra ka-zeh. This phrase embodies a fundamental principle of Rav Chayyim’s worldview, and of the other sages who subscribe to the Kabbalah of the Ariza”l. The world, as created, is broken, and it is Man’s God-given purpose to heal the world, to repair what is broken, via the thought-acts, speech-acts and physical-acts defined in the Torah, to ultimately bring the world to wholeness and perfection—“wholeness and perfection” meaning the awareness of God’s one-ness and adherence to and enactment of His will, as expressed in Torah. Each act of repairing is called a tee-koon (rectification). The same word is used for thoughtacts (e.g., meditations, cognitions, intellections), speech-acts (e.g., prayers) or physical acts (e.g., physical mitzvote) that cause a rectification. To compose/author, design and codify a thought-act, speech-act or physical-act that achieves tee-koon is l’tah-kein tee-koon (to codify a rectification).
+⁶⁵⁶ Heb.: mer-ka-va. As previously described, the Vehicle is a model of Creation, describing the components of the creation, and how the worlds interconnect and interact.
+⁶⁵⁷ Mo-khin are the uppermost aspects of each world, usually corresponding to minds and mind-states (e.g., awarenesses). For example, the three kinds of awarenesses known as chokhma (wisdom), beena (understanding) and da’at (knowledge) are referred to as gimmel mo-khin (three minds).
 ⁶⁵⁸ Heb.: Bee-aht ha-go-eil
-⁶⁵⁹ K’ree-at sh’ma
+⁶⁵⁹ K’ree-at sh’ma is the reading of the Sh’ma in its appointed time.
 
 
 ###### Nefesh HaChayim, Gate II 13:4
@@ -7424,10 +7424,10 @@ footnotes:
 אמנם ביאור הכתוב הנ"ל בתחלת דברינו ולעבדו כו' ובכל נפשכם. שעבודת התפלה השלימה צריכה שתהיה עם הנפש. הוא ענין גדול ליודעים ומביני' קצת. וכאשר יתמיד האדם תפלתו בזאת המדרגה שיתבאר אי"ה. יתוסף לו טהרה על טהרתו.
 
 
-However, the explanation of the text discussed above at the beginning of our exposition: “…and to serve him… and with all your [plural] souls-*Neffesh*”, [explaining] that perfect prayer must be performed with the soul-*Neffesh*, is a great matter to those who somewhat know and understand. And when a person is diligent in this spiritual level (that will be explained—with God’s help), his purity [of focus and intention] will continuously grow⁶⁶³. Purity (Heb.: *ta-ha-ra*) has two alternate meanings: ritual purity, in contrast to ritual impurity (Heb.: *toom-ah*), and unsullied physical purity (e.g., “pure gold”). In the current context, Rav Chayyim refers to the latter, implying that a person will progressively refine his spiritual practice of prayer..
+However, the explanation of the text discussed above at the beginning of our exposition: “…and to serve him… and with all your [plural] souls-*Neffesh*”, [explaining] that perfect prayer must be performed with the soul-*Neffesh*, is a great matter to those who somewhat know and understand. And when a person is diligent in this spiritual level (that will be explained—with God’s help), his purity [of focus and intention] will continuously grow⁶⁶³.
 
 footnotes:
-⁶⁶³ Heb.: yit-va-seif ta-ha-ra al ta-ha-ra-toe
+⁶⁶³ Heb.: yit-va-seif ta-ha-ra al ta-ha-ra-toe. Purity (Heb.: ta-ha-ra) has two alternate meanings: ritual purity, in contrast to ritual impurity (Heb.: toom-ah), and unsullied physical purity (e.g., “pure gold”). In the current context, Rav Chayyim refers to the latter, implying that a person will progressively refine his spiritual practice of prayer.
 
 
 ###### Nefesh HaChayim, Gate II 14:2
@@ -7478,11 +7478,11 @@ footnotes:
 ולכן נקרא קרבן כמ"ש בבהיר אמאי אקרי קרבן אלא ע"ש שמקרב הצורות הקדושות כו' ואמרו לריח ניחוח כו' הרוח יורד ומתייחד בצורות הקדושות ההם ומתקרב ע"י הקרבן והיינו דאקרי קרבן עכ"ל. ועיין זוהר ויקרא ריש דף ה' ודף ח' ע"א. וברע"מ פנחס רנ"ו ב' ואתקריאת קרבן ע"ש דאתקריבו בה כו'. ועי' פע"ח פ"ה משער התפלה.
 
 
-*And that’s why it was called “*korban⁶⁶⁷ (commonly translated as “sacrifice”) has as its root *K-R-B,* which means closeness, nearness or innerness.*”, as was stated in the* Bahir⁶⁶⁸ 109*: “Why is it called ‘*korban*’? Because it draws the holy forms near…”. And they stated “‘for a satisfying aroma*⁶⁶⁹*…’ (Vayikra 3:16)—The spirit-*Ruakh *would descend and unite with those holy forms, and draw near via the* korban*, and for that reason it was called* korban*”; this is what it states. And refer to the* Zohar Va-yikra*, top of page 5 and page 8a, and in the* Raa-ya M’hemna*,* Pinkhas *256b: “and it’s called* korban *because they are drawn near by it…”. And refer to the* Pri Etz Chayyim*, chapter 5 in* Sha-ar Ha-t’feela*.*
+*And that’s why it was called “*korban⁶⁶⁷*”, as was stated in the* Bahir⁶⁶⁸*: “Why is it called ‘*korban*’? Because it draws the holy forms near…”. And they stated “‘for a satisfying aroma*⁶⁶⁹*…’ (Vayikra 3:16)—The spirit-*Ruakh *would descend and unite with those holy forms, and draw near via the* korban*, and for that reason it was called* korban*”; this is what it states. And refer to the* Zohar Va-yikra*, top of page 5 and page 8a, and in the* Raa-ya M’hemna*,* Pinkhas *256b: “and it’s called* korban *because they are drawn near by it…”. And refer to the* Pri Etz Chayyim*, chapter 5 in* Sha-ar Ha-t’feela*.*
 
 footnotes:
-⁶⁶⁷ The Hebrew word korban
-⁶⁶⁸ See Bahir
+⁶⁶⁷ The Hebrew word korban (commonly translated as “sacrifice”) has as its root K-R-B, which means closeness, nearness or innerness.
+⁶⁶⁸ See Bahir 109
 ⁶⁶⁹ Heb.: rei-ahkh nee-kho-ahkh
 
 
@@ -7516,11 +7516,11 @@ footnotes:
 וע' ברע"מ ריש פ' עקב שזהו החילוק בין ברכות המצות והנהנין לברכות התפלה. שברכות המצות והנהנין הם המשכת השפע לארקא ברכאן מלמעלה למטה. אבל ברכות התפל"ה הם תיקון העולמות עצמן והתעלותם והתקשרות כל עולם בעולם שמעליו. וע' בפע"ח ריש שער הברכות ובריש פ"ג שם. (ומ"ש עוד שם ברע"מ מעילא לתתא. היינו המשכת השפע ממעלה למטה אחר העמידה. וגם זה הוא מצד שחוזרים ומעלים את העולמות כל א' בשלמעלה הימנו. כמ"ש בפע"ח בספ"ה משער התפלה ובריש שער הקדישים במ"ב ובס"א שם):
 
 
-*And refer to the* Raa-ya M’hemna*, beginning of* parshat Eikev*, that this is the distinction between (1) the blessings associated with the mitzvote and benefits*⁶⁷⁰ *and (2) the blessings that are part of the prayer service. The blessings associated with mitzvote and benefits are the drawing down of the abundance, to bring to earth the blessings from above to below, [while] the blessings of the prayer service are to rectify the worlds themselves and elevate them, and to bind each world to the world above it. Refer to the* Pri Etz Chayyim*, beginning of* Sha-ar Ha-b’ra-khote*, and the beginning of chapter three there. And what is further written there in* Raa-ya M’hemna*: “..and from above to below”—that is the drawing down of the abundance from above to below after the* Ahmeeda*, and this is also from the perspective of returning and elevating the worlds, each one into the one above it, as he wrote in the* Pri Etz Chayyim*, at the end of chapter five of* Sha-ar Ha-t’feela*, and at the beginning of* Sha-ar Ha-kadee-sheem*, in the context of the forty-two [letter name of God] and in the alternate explanation there.*⁶⁷¹ that are used between the sections of the morning prayer service.
+*And refer to the* Raa-ya M’hemna*, beginning of* parshat Eikev*, that this is the distinction between (1) the blessings associated with the mitzvote and benefits*⁶⁷⁰ *and (2) the blessings that are part of the prayer service. The blessings associated with mitzvote and benefits are the drawing down of the abundance, to bring to earth the blessings from above to below, [while] the blessings of the prayer service are to rectify the worlds themselves and elevate them, and to bind each world to the world above it. Refer to the* Pri Etz Chayyim*, beginning of* Sha-ar Ha-b’ra-khote*, and the beginning of chapter three there. And what is further written there in* Raa-ya M’hemna*: “..and from above to below”—that is the drawing down of the abundance from above to below after the* Ahmeeda*, and this is also from the perspective of returning and elevating the worlds, each one into the one above it, as he wrote in the* Pri Etz Chayyim*, at the end of chapter five of* Sha-ar Ha-t’feela*, and at the beginning of* Sha-ar Ha-kadee-sheem*, in the context of the forty-two [letter name of God] and in the alternate explanation there.*⁶⁷¹
 
 footnotes:
 ⁶⁷⁰ Heb.: birkhote ha-mitzvote v’ha-neh-heh-nim
-⁶⁷¹ Rav Chayyim refers here to how the name of forty-two letters is used to elevate and connect one world to the next, as reflected in the kadeeshim
+⁶⁷¹ Rav Chayyim refers here to how the name of forty-two letters is used to elevate and connect one world to the next, as reflected in the kadeeshim that are used between the sections of the morning prayer service.
 
 
 ###### Nefesh HaChayim, Gate II 14:9
@@ -7531,10 +7531,10 @@ footnotes:
 לזאת בעת עומדו להתפלל לפני קונו ית"ש יפשיט גופו מעל נפשו. היינו שיסיר כל רעיוני ההבלים הבאים מכחות הגוף שנחקקו ונתדבקו בנפשו. שלא תהיה עבודת תפלתו רק בהנפש ורעותא עלאה דילי'.
 
 
-For that reason, when he stands to pray before his Possessor⁶⁷². Rav Chayyim uses the term that describes the relationship between the possessor and the object (or person) of possession at the instant when possession takes place. This perhaps implies the relationship that comes into being each time prayer commences., he should slough his body off from his soul-*Neffesh*; that is, that he should remove all ideas of the vanities resulting from the body’s functions, that have been engraved on and attached to his soul-*Neffesh*, so that his prayer service will be performed with only his soul-*Neffesh* and higher will.
+For that reason, when he stands to pray before his Possessor⁶⁷², he should slough his body off from his soul-*Neffesh*; that is, that he should remove all ideas of the vanities resulting from the body’s functions, that have been engraved on and attached to his soul-*Neffesh*, so that his prayer service will be performed with only his soul-*Neffesh* and higher will.
 
 footnotes:
-⁶⁷² Heb.: kono
+⁶⁷² Heb.: kono. Rav Chayyim uses the term that describes the relationship between the possessor and the object (or person) of possession at the instant when possession takes place. This perhaps implies the relationship that comes into being each time prayer commences.
 
 
 ###### Nefesh HaChayim, Gate II 14:10
@@ -7559,10 +7559,10 @@ footnotes:
 ואז יחשב כאלו הוא מסולק מזה העולם. והוא מבני עליה למעלה. עד שגם אחר התפלה יקשה לו מאד להפנות מחשבתו לענייני זה העולם. ויהא בעיניו כאלו נופל ומטפ' ויורד מאגרא רמא לבירא עמיקתא. וכענין חסידי' הראשונים שהיו שוהי' שעה אחת גם אחר התפלה. והוא שכתב ג"כ האריז"ל הטעם ע"ז כדי להשהות עוד המוחין וכו' והוא ענין מאמרם ז"ל (יבמות ק"ה ב') המתפלל צריך שיתן לבו למעל'.
 
 
-And then it will be considered as if he doesn’t exist in this world, and he is one of the residents of the abodes above, to such an extent so that even after prayer, it will be very difficult for him to turn his thoughts to the matters of this world, and it will appear to him as if he falls, and climbs [down], and descends from a great height into a deep pit, per the context of (Berakhot 30a) the early pious ones who would still themselves⁶⁷⁴, pausing from their daily routine, perhaps similar to the practice of *hosh-ka-ta* (stilling the mind’s internal dialogue), and *hi-bo-d’doot* (a meditative technique). for an hour before and an hour after prayer. And this is what the Ariza”l also wrote about the reason for this: “to further still the minds…”. And this is the context in which the sages (OBM) stated (*Yevamot* 105b): “one who prays must position his heart/ mind up high.”
+And then it will be considered as if he doesn’t exist in this world, and he is one of the residents of the abodes above, to such an extent so that even after prayer, it will be very difficult for him to turn his thoughts to the matters of this world, and it will appear to him as if he falls, and climbs [down], and descends from a great height into a deep pit, per the context of (Berakhot 30a) the early pious ones who would still themselves⁶⁷⁴ for an hour before and an hour after prayer. And this is what the Ariza”l also wrote about the reason for this: “to further still the minds…”. And this is the context in which the sages (OBM) stated (*Yevamot* 105b): “one who prays must position his heart/ mind up high.”
 
 footnotes:
-⁶⁷⁴ Heb.: sho-heem
+⁶⁷⁴ Heb.: sho-heem, pausing from their daily routine, perhaps similar to the practice of hosh-ka-ta (stilling the mind’s internal dialogue), and hi-bo-d’doot (a meditative technique).
 
 
 ###### Nefesh HaChayim, Gate II 14:12
@@ -7584,10 +7584,10 @@ And so much will this expand and ignite his love of Him (blessed be He) via the 
 ז"ש כאן ולעבדו כו' ובכל נפשכם. וכן מ"ש חנה ואשפוך את נפשי לפני ה'. והוא מבואר. וכן י"ל מאמרם ז"ל (תענית ח' ע"א) אין תפלתו של אדם נשמעת אא"כ משים נפשו בכפו. היינו להעלות ולדבק בתפלתו את נפשו למעלה. וכפו פי' שרשו מלשון וכפתו לא רעננה (איוב ט״ו:ל״ב):
 
 
-This is why it is stated here: “…and to serve… with all your souls-*Neffesh*”, and also what Channa stated: “and I have poured out my soul-*Neffesh* before God-*YHV”H*”, and it’s clear. And so too we can explain what the sages (OBM) stated (*Ta-ah-neet* 8a): “a person’s prayers aren’t heard unless he places his soul-*Neffesh* in his high branches⁶⁷⁵. In this context, it’s similar to *ka-pote t’marim* (the branches of date palms) in Va-yikra 23:40.”, i.e., to elevate and to attach his soul-*Neffesh* up high with his prayers; and “his high branches” means his source, from the expression (Iyyov 15:32): “…and his canopy⁶⁷⁶ will not flourish”.
+This is why it is stated here: “…and to serve… with all your souls-*Neffesh*”, and also what Channa stated: “and I have poured out my soul-*Neffesh* before God-*YHV”H*”, and it’s clear. And so too we can explain what the sages (OBM) stated (*Ta-ah-neet* 8a): “a person’s prayers aren’t heard unless he places his soul-*Neffesh* in his high branches⁶⁷⁵”, i.e., to elevate and to attach his soul-*Neffesh* up high with his prayers; and “his high branches” means his source, from the expression (Iyyov 15:32): “…and his canopy⁶⁷⁶ will not flourish”.
 
 footnotes:
-⁶⁷⁵ Heb.: ka-po
+⁶⁷⁵ Heb.: ka-po. In this context, it’s similar to ka-pote t’marim (the branches of date palms) in Va-yikra 23:40.
 ⁶⁷⁶ Heb.: chee-pa-toe
 
 
@@ -7599,10 +7599,10 @@ footnotes:
 הגהה: כמ"ש רבינו יונה ז"ל פ' א"ע כ"ה ב' בענין המתפלל צריך שיתן עיניו למטה ולבו למעלה ז"ל הק' שם כלומר שיחשו' בלבו כאלו עומ' בשמים ויסיר מלבו כל תענוגי ע"הז וכל הנאו' הגוף. כענין שאמרו הקדמונים כשתרצה לכוין פשוט גופך מעל נשמתך. ולאחר שיגיע לזו המחשב'. יחשוב גם כן כאלו הוא עומד בבהמ"ק שהוא למטה מפני שעי"ז תהיה תפלתו רצויה יותר לפני המקום מפי מורי הרב נרו. עכ"ל ר"י.
 
 
-**Annnotation:***As Rabbeinu Yona (OBM) wrote (*perek Ein Ome-dim*,* B’rakhote 25b*) in the context of one who prays, that he should focus his eyes downward and his heart/mind upwards, these are his holy words there: “…as if stating that he should mentally visualize*⁶⁷⁷. I’ve rendered this as “mentally visualize”. “*Leebo*” literally means “heart”, but also has the connotation of “mind”. “*Yakh-shove*” implies cognitive activity. Rabbeinu Yona seems to say that one should mentally place oneself as-if in heaven, and as-if in the Beit Ha-mikdash. While one could do this with a mentally conjured attitude alone (without visualization), the Ariza”l’s system of kavvanot uses visualizations, and so I’ve rendered the phrase as visualization. *as if he is in heaven, and he should clear his mind of all the delights of this world and all the pleasures of the body—as per the context that the early ones stated, that when you desire to perform an intentional/attentional act*⁶⁷⁸*, slough your body off from your soul-*Neshama*. And after he arrives at this mental state, he should then simultaneously mentally visualize as-if he is in the earthly Holy Temple*⁶⁷⁹*, because the effect of this will be that his prayers will be more acceptable before the Omnipresent*⁶⁸⁰*. I received these words from my teacher the Rav (may he live and be well).” This completes Rabbeinu Yona’s statement.*
+**Annnotation:***As Rabbeinu Yona (OBM) wrote (*perek Ein Ome-dim*,* B’rakhote 25b*) in the context of one who prays, that he should focus his eyes downward and his heart/mind upwards, these are his holy words there: “…as if stating that he should mentally visualize*⁶⁷⁷ *as if he is in heaven, and he should clear his mind of all the delights of this world and all the pleasures of the body—as per the context that the early ones stated, that when you desire to perform an intentional/attentional act*⁶⁷⁸*, slough your body off from your soul-*Neshama*. And after he arrives at this mental state, he should then simultaneously mentally visualize as-if he is in the earthly Holy Temple*⁶⁷⁹*, because the effect of this will be that his prayers will be more acceptable before the Omnipresent*⁶⁸⁰*. I received these words from my teacher the Rav (may he live and be well).” This completes Rabbeinu Yona’s statement.*
 
 footnotes:
-⁶⁷⁷ Heb.: yakh-shove b’leebo
+⁶⁷⁷ Heb.: yakh-shove b’leebo. I’ve rendered this as “mentally visualize”. “Leebo” literally means “heart”, but also has the connotation of “mind”. “Yakh-shove” implies cognitive activity. Rabbeinu Yona seems to say that one should mentally place oneself as-if in heaven, and as-if in the Beit Ha-mikdash. While one could do this with a mentally conjured attitude alone (without visualization), the Ariza”l’s system of kavvanot uses visualizations, and so I’ve rendered the phrase as visualization.
 ⁶⁷⁸ Heb.: l’kha-vein
 ⁶⁷⁹ Rabbeinu Yona seems to say that during prayer, one’s mental experience of place should be split, with heart/mind in the heavens while visualizing the earthly Holy Temple.
 ⁶⁸⁰ Heb.: Ha-ma-kome
@@ -7641,11 +7641,11 @@ footnotes:
 ומ"ש ובכל נפשכם. ידוע פלוגתת רז"ל בכמה דוכתי בש"ס. לחד מ"ד תיבת כל פי' כולו. ולחד מ"ד פי' מקצת וכל שהוא. וכן הוא הענין כאן שניהם אמיתים. כי כמה בחי' ומדרגות יש בזה כל אדם לפי כח טהרת לבו ומחשבתו שהאדם שכחו יפה בטהרת המחשבה והכוונה יוכל לדבק את כל נפשו מגודל האהבה והתשוקה לו ית"ש וכל א' לפי כחו וגם לפי ענין הכנת טהרת לבו אז. כי גם לא כל העתים שוות באדם בטהרת המחשבה רק זאת ראוי ונכון שעכ"פ יראה שתהא כוונתו רצויה לדבק לו יתב' באהבתו וטהרת לבו מקצת נפשו בכל תיבה. לכ"א הכתוב ובכל נפשכם דלהוי משתמע לתרי אפי כנ"ל כל א' לפי כחו ומדרגתו והכנתו.
 
 
-And what is written: “and with all your [plural] souls-*Neffesh*⁶⁸²”, it’s known that our sages (OBM) had different opinions in several places in the Sha”s (Sanhedrin 78a). One opinion is that the word “*khall*” means “all of”, while another opinion says it means “a part of” and “a very small part of”. So too, in this context, both are accurate. For there are a variety of qualities and levels related to this, with each person [achieving] based on his capacity to tightly focus his heart/mind and thoughts⁶⁸³, implying a clear, unsullied, and focused quality of heart/mind and attention/intention. I translate what would be literally translated as “according to the strength of the purity of heart and thought” as “based on his capacity to tightly focus his heart/ mind and thoughts”.. For a person who is strong in focusing his thought and attention/intention⁶⁸⁴ is able to bind “all of his soul-*Neffesh*”, based on his vast love and yearning for Him (blessed be His name). And each person [achieves] according to his strength—and also according to how well he prepared to tightly focus his heart/mind then, because, again, not every moment is identical regarding a person’s ability to focus his thought. This alone is worthwhile and correct: that in all cases, he should see to it that his attention/intention is sincere⁶⁸⁵, to bind to Him (blessed be He), with his love and focused heart/mind, “a small part of his soul-*Neffesh*” in each word. For that reason the text stated “and with all your [plural] souls-*Neffesh*”, for it can be understood from two perspectives, as discussed previously, each one according to his ability, level and preparation.
+And what is written: “and with all your [plural] souls-*Neffesh*⁶⁸²”, it’s known that our sages (OBM) had different opinions in several places in the Sha”s (Sanhedrin 78a). One opinion is that the word “*khall*” means “all of”, while another opinion says it means “a part of” and “a very small part of”. So too, in this context, both are accurate. For there are a variety of qualities and levels related to this, with each person [achieving] based on his capacity to tightly focus his heart/mind and thoughts⁶⁸³. For a person who is strong in focusing his thought and attention/intention⁶⁸⁴ is able to bind “all of his soul-*Neffesh*”, based on his vast love and yearning for Him (blessed be His name). And each person [achieves] according to his strength—and also according to how well he prepared to tightly focus his heart/mind then, because, again, not every moment is identical regarding a person’s ability to focus his thought. This alone is worthwhile and correct: that in all cases, he should see to it that his attention/intention is sincere⁶⁸⁵, to bind to Him (blessed be He), with his love and focused heart/mind, “a small part of his soul-*Neffesh*” in each word. For that reason the text stated “and with all your [plural] souls-*Neffesh*”, for it can be understood from two perspectives, as discussed previously, each one according to his ability, level and preparation.
 
 footnotes:
 ⁶⁸² Heb.: u-v’khall nahf-sh’khem
-⁶⁸³ Heb.: ko-ahkh ta-ha-raht leebo u-mahkh-shahv-toe
+⁶⁸³ Heb.: ko-ahkh ta-ha-raht leebo u-mahkh-shahv-toe, implying a clear, unsullied, and focused quality of heart/mind and attention/intention. I translate what would be literally translated as “according to the strength of the purity of heart and thought” as “based on his capacity to tightly focus his heart/ mind and thoughts”.
 ⁶⁸⁴ Heb.: sheh-ha-ah-dahm sheh ko-khoe ya-feh b’ta-ha-raht ha-mahkhsha-vah v’ha-ka-va-nah
 ⁶⁸⁵ Heb.: r’tzoo-ya
 
@@ -7658,13 +7658,13 @@ footnotes:
 ועיקר ההכנה לזה הוא לפי הנהגתו כל היום והלילה בתלמוד תורה ומצות. ומדרגת חנה היתה. ששפכה בתפלתה לפניו ית' כל נפשה. לכן אמרה ואשפוך את נפשי כו' ושפיכה פי' לגמרי כידוע בש"ס. (והיינו שלא נשאר לה שום רצון לעניני עה"ז. כי נפש פי' רצון כמ"ש (שמואל א כ׳:ד׳) מה תאמר נפשך ואעשה לך ורצון הכללי קשור בכלל הנפש):
 
 
-And the main preparation for this is based on his practice⁶⁸⁶, a construction of the word *na-hoog*., all day and night, of Torah study and mitzvote⁶⁸⁷. And Channa was on the level that, in her prayer, she poured out before Him (blessed be His name) “all of her soul-*Neffesh*”. Therefore she stated: “and I have poured out my soul-*Neffesh…*”. And “pouring” means completely, as is known in the *Sha”s*. (And it’s that she had no personal desire⁶⁸⁸—personal will; a quality of personally wanting something, that motivates effort towards acquiring or achieving it. remaining related to matters of this world, for “soul-*Neffesh*” means “personal desire”, as is written (Shmuel Aleph 20[:4]): “whatever your soul-*Neffesh* says, that I will do for you”. And the overall quality of personal desire is included in the overall soul-*Neffesh*.)⁶⁸⁹, which is one part (the lowest part) of the overall soul, and the individual parts of the *Neffesh* itself.)
+And the main preparation for this is based on his practice⁶⁸⁶, all day and night, of Torah study and mitzvote⁶⁸⁷. And Channa was on the level that, in her prayer, she poured out before Him (blessed be His name) “all of her soul-*Neffesh*”. Therefore she stated: “and I have poured out my soul-*Neffesh…*”. And “pouring” means completely, as is known in the *Sha”s*. (And it’s that she had no personal desire⁶⁸⁸ remaining related to matters of this world, for “soul-*Neffesh*” means “personal desire”, as is written (Shmuel Aleph 20[:4]): “whatever your soul-*Neffesh* says, that I will do for you”. And the overall quality of personal desire is included in the overall soul-*Neffesh*.)⁶⁸⁹
 
 footnotes:
-⁶⁸⁶ Heb.: hahn-ha-ga-toe
+⁶⁸⁶ Heb.: hahn-ha-ga-toe, a construction of the word na-hoog.
 ⁶⁸⁷ Rav Chayyim asserts that the primary practice that should be used to prepare to achieve a focus of heart/mind, thoughts and intention is Torah study and mitzvote.
-⁶⁸⁸ Heb.: ra-tzone
-⁶⁸⁹ Rav Chayyim begins here to differentiate between the overall Neffesh
+⁶⁸⁸ Heb.: ra-tzone—personal will; a quality of personally wanting something, that motivates effort towards acquiring or achieving it.
+⁶⁸⁹ Rav Chayyim begins here to differentiate between the overall Neffesh, which is one part (the lowest part) of the overall soul, and the individual parts of the Neffesh itself.)
 
 
 ###### Nefesh HaChayim, Gate II 15:3
@@ -7675,10 +7675,10 @@ footnotes:
 והנה כל הנ"ל בענין התפלה שעיקרה שפיכת הנפש לדבקה לו יתב' בכל תיבה היינו שפיכת כלל הנפש לו ית'. בלא כוונה והבחנה בבחי' הפרטי' הכלולי' בנפש. אמנם יש מדרגה יותר גבוה בזה. והוא לכוין בבחי' הפרטים הכלולים בנפש אלא שצריך חינוך להרגיל עצמו ממדרגה למדרגה שאחר שכבר הורגל בתפלתו איזה זמן בענין שפיכת והתדבקות כלל הנפש. אחר זה יעתיק עצמו לכוון בבחינת הפרטים שנפשו כלולה מהם:
 
 
-And so, all that we’ve discussed until now in the context of prayer—whose key feature is pouring out the soul-*Neffesh* to attach to Him (blessed be He) with each word—is the pouring out of the overall soul-*Neffesh* to Him (blessed be He), without attention/intention to, nor distinction between, the parts that make up the soul-*Neffesh*. However, there is another level⁶⁹⁰: that the soul-*Neffesh* itself is comprised of a soul-*Neffesh (Neffesh ha-Neffesh)*, soul-*Ruakh (Ruakh ha-Neffesh)* and soul-*Neshama (Neshama ha-Neffesh)*, and that simultaneously, it is the lowest part of a higher overall structure, consisting of the soul-*Neffesh*, a higher soul-*Ruakh*, and a still higher soul-*Neshama.*, higher in this respect, and that is to attend/intend to the distinct components that make up the soul-*Neffesh* [*], but it takes training to get used to [being/functioning at] one level or the next. For after one is already used to praying for some time in the context of pouring out and attaching the overall soul-*Neffesh*, after that he can change direction to attend/intend to the distinct components that make up his soul-*Neffesh*.
+And so, all that we’ve discussed until now in the context of prayer—whose key feature is pouring out the soul-*Neffesh* to attach to Him (blessed be He) with each word—is the pouring out of the overall soul-*Neffesh* to Him (blessed be He), without attention/intention to, nor distinction between, the parts that make up the soul-*Neffesh*. However, there is another level⁶⁹⁰, higher in this respect, and that is to attend/intend to the distinct components that make up the soul-*Neffesh* [*], but it takes training to get used to [being/functioning at] one level or the next. For after one is already used to praying for some time in the context of pouring out and attaching the overall soul-*Neffesh*, after that he can change direction to attend/intend to the distinct components that make up his soul-*Neffesh*.
 
 footnotes:
-⁶⁹⁰ Rav Chayyim refers to two aspects of the soul-Neffesh
+⁶⁹⁰ Rav Chayyim refers to two aspects of the soul-Neffesh: that the soul-Neffesh itself is comprised of a soul-Neffesh (Neffesh ha-Neffesh), soul-Ruakh (Ruakh ha-Neffesh) and soul-Neshama (Neshama ha-Neffesh), and that simultaneously, it is the lowest part of a higher overall structure, consisting of the soul-Neffesh, a higher soul-Ruakh, and a still higher soul-Neshama.
 
 
 ###### Nefesh HaChayim, Gate II 15:4
@@ -7689,13 +7689,13 @@ footnotes:
 הגהה: וצריך שתדע. שאף בהתפללו במדרגת התקשרות פרטי הנפש זה בזה. לא יניח מקומו מהתקשרות כלל הנפש כי הוא פרט הצריך לכלל. וכלל הצריך לפרט. היינו שקודם התפלה העיקר לקשר כלל נפשו ורצונו המקיפים כלל פרטי כחותיו ורצונותיו להכלל באור ה'. ועל כל תיבה ותיבה שמתפלל ידביק פרטי כחות נר"ן ועפ"י כח התקשרות הכללי יומשך קו אור ישר על כל פרט. שיוכלו כל פרטי רצונו להכלל בהתקשרות כח המקיף הכללי.
 
 
-**Annotation:***And you need to know, that even when he prays at the level of connecting the distinct components of the soul-*Neffesh *to each other, he shouldn’t abandon his practice of connecting the overall soul-*Neffesh*, for this is a specific context that requires the general*⁶⁹¹*, and a general context that requires the specific*⁶⁹²*. That is, that before praying*⁶⁹³ 254, end of chapter 65.*, the key thing is to connect his overall soul-*Neffesh *and his personal desire, [both of] which envelope/surround the totality of the components of his powers and personal desires, so as to be integrated into God’s-*YHV”H *light. And [during prayer,] to each and every word that he prays, he should bind the components of the powers of* NR”N*, and as a result of the strength of the overall connection, a stream of descending light*⁶⁹⁴, in contrast to *or cho-zeir* (returning light) *will be drawn down upon each component, so that each component of his personal-desire will have the ability to be integrated into the connection of the overall enveloping/ surrounding light’s strength.*
+**Annotation:***And you need to know, that even when he prays at the level of connecting the distinct components of the soul-*Neffesh *to each other, he shouldn’t abandon his practice of connecting the overall soul-*Neffesh*, for this is a specific context that requires the general*⁶⁹¹*, and a general context that requires the specific*⁶⁹²*. That is, that before praying*⁶⁹³*, the key thing is to connect his overall soul-*Neffesh *and his personal desire, [both of] which envelope/surround the totality of the components of his powers and personal desires, so as to be integrated into God’s-*YHV”H *light. And [during prayer,] to each and every word that he prays, he should bind the components of the powers of* NR”N*, and as a result of the strength of the overall connection, a stream of descending light*⁶⁹⁴ *will be drawn down upon each component, so that each component of his personal-desire will have the ability to be integrated into the connection of the overall enveloping/ surrounding light’s strength.*
 
 footnotes:
 ⁶⁹¹ Heb.: praht ha-tza-reekh l’khlal
 ⁶⁹² Both are necessary.
-⁶⁹³ Before praying one works on doing one thing; while praying one does something else—both are necessary. Here Rav Chayyim hints at what the Early Pious ones might have been doing when they “paused” for an hour prior to praying. Also see what Rav Azkari says about this in the Sefer Chareidim
-⁶⁹⁴ Heb.: Or ya-shar
+⁶⁹³ Before praying one works on doing one thing; while praying one does something else—both are necessary. Here Rav Chayyim hints at what the Early Pious ones might have been doing when they “paused” for an hour prior to praying. Also see what Rav Azkari says about this in the Sefer Chareidim 254, end of chapter 65.
+⁶⁹⁴ Heb.: Or ya-shar, in contrast to or cho-zeir (returning light)
 
 
 ###### Nefesh HaChayim, Gate II 15:5
@@ -7706,11 +7706,11 @@ footnotes:
 ועי' ע"ח דרושי עגולים ויושר וזהו ענין המבואר שם שקו האור שנמשך מאור א"ס ב"ה לא הגיע עד קצה תחתית המקיף. ועי' במבא שערים פ"ב ויובן ענין המקיפים זה תוך זה הנעשים דרך המשכת קו האור היינו שכל כח פרטי לפי מדרגתו צריך לקשרו בכלל. וגם הכלל הוא לפי ערך הפרט וראשית קו אור המשובח הוא המשכת מחשבה הכללית לליבא אמצעיתא דכל גופא שכל תיבה נמשכת מהבל הלב. והוא מבואר למבין מדעתו:
 
 
-*Refer to the* Etz Chayyim *(*D’roo-shei Ee-goo-lim V’yo-sheir*). And this is the matter that’s explained there, that the stream of light that is drawn from the light of* Ein Sofe *(blessed be He) doesn’t contact the lower edge of the enveloper/surrounder*⁶⁹⁵), it descends a small distance as a straight line towards the bottom of the sphere, and then spreads out as a sphere inside the sphere, before it proceeds to descend once again as a line. This process repeats and repeats. The spheres-within-spheres eventually act as envelopers/surrounders (*orot mei-kee-feem*) while the line acts as an internal element (*orot p’nee-mee-eem*). The result is that the light of Ein Sofe both envelopes/surrounds the contents of the sphere, and inhabits it from within as well. The line never descends so far as to contact the bottom interior edge of the metaphorically spherical void.*. And refer to the* Ma-vo Sh’ah-rim *(chapter 2), and the matter of the surrounders/ envelopers being one within the other will be understood, created as a result of the drawing down of the stream of light. That is, each component’s power at its own level, should be connected to the overall [structure], and also that the overall [structure] depends on the relative value of the component. And the origin of this extra-fine quality stream of light is the drawing of the overall awareness/ thought*⁶⁹⁶—this is accomplished before prayer begins *to the heart/mind, the central focus of the body, for each word is drawn out from the vapor of the heart/ mind*⁶⁹⁷*, and this will be very clear to one who is capable of understanding based on his [experiential] knowledge.*
+*Refer to the* Etz Chayyim *(*D’roo-shei Ee-goo-lim V’yo-sheir*). And this is the matter that’s explained there, that the stream of light that is drawn from the light of* Ein Sofe *(blessed be He) doesn’t contact the lower edge of the enveloper/surrounder*⁶⁹⁵*. And refer to the* Ma-vo Sh’ah-rim *(chapter 2), and the matter of the surrounders/ envelopers being one within the other will be understood, created as a result of the drawing down of the stream of light. That is, each component’s power at its own level, should be connected to the overall [structure], and also that the overall [structure] depends on the relative value of the component. And the origin of this extra-fine quality stream of light is the drawing of the overall awareness/ thought*⁶⁹⁶ *to the heart/mind, the central focus of the body, for each word is drawn out from the vapor of the heart/ mind*⁶⁹⁷*, and this will be very clear to one who is capable of understanding based on his [experiential] knowledge.*
 
 footnotes:
-⁶⁹⁵ Rav Chayyim refers to the Ariza”l’s explanation that when the (metaphorical) stream of the Ein Sofe’s (metaphorical) light is drawn down into the (metaphorical) spherical void created as a result of the (metaphorical) contraction (tzimtzum
-⁶⁹⁶ Heb.: makh-sha-vah ha-k’la-leet
+⁶⁹⁵ Rav Chayyim refers to the Ariza”l’s explanation that when the (metaphorical) stream of the Ein Sofe’s (metaphorical) light is drawn down into the (metaphorical) spherical void created as a result of the (metaphorical) contraction (tzimtzum), it descends a small distance as a straight line towards the bottom of the sphere, and then spreads out as a sphere inside the sphere, before it proceeds to descend once again as a line. This process repeats and repeats. The spheres-within-spheres eventually act as envelopers/surrounders (orot mei-kee-feem) while the line acts as an internal element (orot p’nee-mee-eem). The result is that the light of Ein Sofe both envelopes/surrounds the contents of the sphere, and inhabits it from within as well. The line never descends so far as to contact the bottom interior edge of the metaphorically spherical void.
+⁶⁹⁶ Heb.: makh-sha-vah ha-k’la-leet—this is accomplished before prayer begins
 ⁶⁹⁷ Heb.: mei-hehvel ha-leiv
 
 
@@ -7733,10 +7733,10 @@ For it’s known that a person’s soul-*Neffesh*, from an overall perspective, 
 וגם בכל תיבה יש ג' בחי' מעש' דבור מחשב'. נר"ן והם אותיו' ונקודו' וטעמי' שבה. כמ"ש בהקדמת התקונים ז' ע"ב טעמי אינון נשמתין. ונקודין רוחין. ואתוין נפשין וכ"א שם בריש תס"ז ע"ש.
 
 
-And each word also has within it three qualities: action, speech and thought, *NR”N*, and they are its letters, vowel points, and trup⁶⁹⁸. The trup (*ta-ah-meem*) are the symbols that denote how a word is to be sung, how it is connected to other words, where the emphasis of a word’s pronunciation belongs, and where the middle and end of a sentence are to found., as is written in the introduction to the *Tikkoonim* (7b): “The trup are its soul-*Neshama*, the vowel points its soul-*Ruakh*, and the letters its soul-*Neffesh”* [*]. And it’s also found at the beginning of *Tikkoon* 67. Refer there [for more details].
+And each word also has within it three qualities: action, speech and thought, *NR”N*, and they are its letters, vowel points, and trup⁶⁹⁸, as is written in the introduction to the *Tikkoonim* (7b): “The trup are its soul-*Neshama*, the vowel points its soul-*Ruakh*, and the letters its soul-*Neffesh”* [*]. And it’s also found at the beginning of *Tikkoon* 67. Refer there [for more details].
 
 footnotes:
-⁶⁹⁸ Heb.: oh-tee-yote, n’koo-dote, ta-ah-meem
+⁶⁹⁸ Heb.: oh-tee-yote, n’koo-dote, ta-ah-meem. The trup (ta-ah-meem) are the symbols that denote how a word is to be sung, how it is connected to other words, where the emphasis of a word’s pronunciation belongs, and where the middle and end of a sentence are to found.
 
 
 ###### Nefesh HaChayim, Gate II 16:3
@@ -7747,11 +7747,11 @@ footnotes:
 הגהה: ואף שבכתבי האריז"ל מחלקם לד' בחי' ט' נ' ת' א' כידוע. הכל א'. ועיקרם הם רק ג' בחי' שרשיים. כי בכל ס' התקונים מחלקם רק לג' בחי' ט' נ' א' לבד. ולא נזכרו בו ענין התגין של כל האותיות רק הג' זיונין של שעטנ"ז ג"ץ שהם ענין בפ"ע.
 
 
-**Annotation:***And despite that in the Ariza”l’s writings he splits them into four aspects:* T’*,* N’*,* T’*,* A’⁶⁹⁹ (trup), *n’koo-dote* (vowel points)*, ta-geem* (crowns)*, oh-tee-yote* (letters) *(as is known), the two perspectives are saying the same thing, their main point being just the three fundamental qualities, for in the entire text of the* Tikkoonim *they are split into only three qualities (trup, vowel points and letters) alone. And the matter of the crowns of the letters are not mentioned at all therein, with the exception of the three* zayins *used on the letters* ShATNe”Z G”Tz⁷⁰⁰ and *tza-deek**, and they are a matter unto themselves.*
+**Annotation:***And despite that in the Ariza”l’s writings he splits them into four aspects:* T’*,* N’*,* T’*,* A’⁶⁹⁹ *(as is known), the two perspectives are saying the same thing, their main point being just the three fundamental qualities, for in the entire text of the* Tikkoonim *they are split into only three qualities (trup, vowel points and letters) alone. And the matter of the crowns of the letters are not mentioned at all therein, with the exception of the three* zayins *used on the letters* ShATNe”Z G”Tz⁷⁰⁰*, and they are a matter unto themselves.*
 
 footnotes:
-⁶⁹⁹ The four initial letters of ta-ah-meem
-⁷⁰⁰ The seven letters shin, ayin, tet, nun, zayin, gimel
+⁶⁹⁹ The four initial letters of ta-ah-meem (trup), n’koo-dote (vowel points), ta-geem (crowns), oh-tee-yote (letters)
+⁷⁰⁰ The seven letters shin, ayin, tet, nun, zayin, gimel and tza-deek
 
 
 ###### Nefesh HaChayim, Gate II 16:4
@@ -7773,10 +7773,10 @@ footnotes:
 האותיות הם בחי' מעשה כי מציאת אותיות גרידא בלא נקודות א"א שיהיו אלא בבחי' מעש' היינו מעש' הכתיב' כמו שה' כתובי' בס"ת בלא נקודות. כי בדבו' א"א להוציא' מהפ' אם לא ע"י צירוף הנקודות אליהם. לכן האותיות לבד בלא נקודות נקראים בח' נפש (היינו עם התגין כמ"ש בהג"ה) שהוא בחי' מעשה כידוע.
 
 
-The letters—they are the aspect of action⁷⁰¹ and the soul-*Neffesh.*, for if there are only letters lacking vowel points, it’s impossible that they could be anything other than the aspect of action. It is specifically the act of writing, just as they are written in the Torah scroll without vowel points, for in the case of speech it’s impossible to utter them without linking the vowel points to them. For that reason, the letters alone without vowel points, are considered as the aspect of soul-*Neffesh* (specifically with the crowns, as we wrote in the annotation), for it is the aspect of action, as is known.
+The letters—they are the aspect of action⁷⁰¹, for if there are only letters lacking vowel points, it’s impossible that they could be anything other than the aspect of action. It is specifically the act of writing, just as they are written in the Torah scroll without vowel points, for in the case of speech it’s impossible to utter them without linking the vowel points to them. For that reason, the letters alone without vowel points, are considered as the aspect of soul-*Neffesh* (specifically with the crowns, as we wrote in the annotation), for it is the aspect of action, as is known.
 
 footnotes:
-⁷⁰¹ The letters are associated with action. Action is associated with the world of Ahseeya
+⁷⁰¹ The letters are associated with action. Action is associated with the world of Ahseeya and the soul-Neffesh.
 
 
 ###### Nefesh HaChayim, Gate II 16:6
@@ -7787,11 +7787,11 @@ footnotes:
 והנקודות הם בחי' רוח שלהם. כנ"ל שהנקודות באים עם האותיות ע"י הדבו' של האדם שהוא בחי' רוח. וכמו שעיקר חיות האדם ע"י בחי' הרוח שבו. שבצאת ממנו הרוח הוא מת אף שחלק מנפשו נשאר בו עדיין כידוע. כן עיקר חיות תנועו' האותיות הם הנקודו'. שבלתם א"א להוצי' האותיות מהפה. וכמ"ש בכ"מ בתקונים והמשכילים אלין נקודי. יזהירו דנהרין באתוון.
 
 
-The vowel points—they are their⁷⁰² aspect of soul-*Ruakh*, as previously described. For the vowel points occur with the letters when a person uses speech, it being the aspect of soul-*Ruakh*⁷⁰³ and the soul-*Ruakh*.. And just as the key part of a person’s life force is via the aspect of soul-*Ruakh* that is within him, and when it leaves him he dies, even though a part of his soul-*Neffesh* still remains within him (as is known), so too, the key part of the life force of the function of the letters is the vowel points, for without them it is impossible to utter the letters with the mouth, and as is written in a few places in the *Tikkoonim* that [the word]: “and the intelligent ones⁷⁰⁴”, employs the vowel points of [the word] “shining⁷⁰⁵” that illuminate upon the letters.
+The vowel points—they are their⁷⁰² aspect of soul-*Ruakh*, as previously described. For the vowel points occur with the letters when a person uses speech, it being the aspect of soul-*Ruakh*⁷⁰³. And just as the key part of a person’s life force is via the aspect of soul-*Ruakh* that is within him, and when it leaves him he dies, even though a part of his soul-*Neffesh* still remains within him (as is known), so too, the key part of the life force of the function of the letters is the vowel points, for without them it is impossible to utter the letters with the mouth, and as is written in a few places in the *Tikkoonim* that [the word]: “and the intelligent ones⁷⁰⁴”, employs the vowel points of [the word] “shining⁷⁰⁵” that illuminate upon the letters.
 
 footnotes:
 ⁷⁰² “Their” means “the letters’”.
-⁷⁰³ The vowel points are associated with speech. Speech is associated with the world of Y’tzeera
+⁷⁰³ The vowel points are associated with speech. Speech is associated with the world of Y’tzeera and the soul-Ruakh.
 ⁷⁰⁴ Heb.: v’ha-mahs-kee-leem
 ⁷⁰⁵ Heb.: yahz-hee-roo
 
@@ -7804,10 +7804,10 @@ footnotes:
 והטעמים של התיבו' הם בחי' המחשבה וכוונת הלב. שהוא בחי' הנשמה כידוע. כי הם תנועות והנהגת הנקודות והאותיות ונטייתם לאיזה צד שהוא דבר התלוי במחשבה בשכל.
 
 
-And the word’s trup—they are the aspect of thought and the attention/intention of the heart/mind, that is the aspect of soul-*Neshama*⁷⁰⁶ and the soul-*Neshama* as is known. For they are the melodies⁷⁰⁷ of and behavior of the vowel points and letters, and their being inclined in any specific direction, a matter dependent upon thought in the intelligent mind.
+And the word’s trup—they are the aspect of thought and the attention/intention of the heart/mind, that is the aspect of soul-*Neshama*⁷⁰⁶ as is known. For they are the melodies⁷⁰⁷ of and behavior of the vowel points and letters, and their being inclined in any specific direction, a matter dependent upon thought in the intelligent mind.
 
 footnotes:
-⁷⁰⁶ The trup is associated with thought. Thought is associated with the world of B’ree-ya
+⁷⁰⁶ The trup is associated with thought. Thought is associated with the world of B’ree-ya and the soul-Neshama
 ⁷⁰⁷ Heb.: t’noo-ote
 
 
@@ -7819,11 +7819,11 @@ footnotes:
 ובז"ח שה"ש נ"ז ע"ד תורי זהב אינון תנועי דטעמי כו' בגין דאינון אתיין מרישא דמלכא למיהב דעתא וסכלתנו לאתוון כלהו. וע"ש עוד בענין הג' בחי' ט' נ' א' באורך.
 
 
-And in *Zohar Chaddash* (Shir Hashirim 57d⁷⁰⁸): “‘golden turtle-doves’ (Shir Hashirim 1:11)—they are the melodies of the trup…, because they originate in the head of the King, to impart knowledge and insight⁷⁰⁹, as translated by Onkeloos from the Hebrew *da-aht oo-tvoonah (Sh’mote* 31:3) to all the letters.” And [for more details] refer further there in the context of the three aspects of *T’*, *N’* and *A’* at length.
+And in *Zohar Chaddash* (Shir Hashirim 57d⁷⁰⁸): “‘golden turtle-doves’ (Shir Hashirim 1:11)—they are the melodies of the trup…, because they originate in the head of the King, to impart knowledge and insight⁷⁰⁹ to all the letters.” And [for more details] refer further there in the context of the three aspects of *T’*, *N’* and *A’* at length.
 
 footnotes:
 ⁷⁰⁸ This appears in the Bar Ilan responsa at 20b.
-⁷⁰⁹ Aram.: da-ah-ta oo-sookh-l’tahnoo
+⁷⁰⁹ Aram.: da-ah-ta oo-sookh-l’tahnoo, as translated by Onkeloos from the Hebrew da-aht oo-tvoonah (Sh’mote 31:3)
 
 
 ###### Nefesh HaChayim, Gate II 16:9
@@ -7834,10 +7834,10 @@ footnotes:
 ושם ד' נ"ח ע"ג תנועה דטעמי דאינון תקונא ושלימו בדעתא וסוכ"לתנו למנדע ידיעה כו' כלהו מטלניהון בחכמתא ובסכלתנו כו'. תנועי דאיהו שלימו דכלא אן אינון בב"נ. אלא רזא דא כו' לגו סוכלתנו ומדע כו' הן בזקיפו הן למיזל כו' כלא איהו מנדע וסכלתנו כו' ע"ש.
 
 
-And in the same cited source (58c)⁷¹⁰ and the intellect.: “The melodies of the trup, which are the rectification and perfection of the knowledge and insight to know knowledge…, all of their journeys are in wisdom and insight⁷¹¹… . Their melodies which are the perfection of everything—where do they they manifest in man? Rather this secret… within him it’s insight and knowing…, whether they are standing, whether walking…, all of it is knowledge and insight… .” Refer there [for more details].
+And in the same cited source (58c)⁷¹⁰: “The melodies of the trup, which are the rectification and perfection of the knowledge and insight to know knowledge…, all of their journeys are in wisdom and insight⁷¹¹… . Their melodies which are the perfection of everything—where do they they manifest in man? Rather this secret… within him it’s insight and knowing…, whether they are standing, whether walking…, all of it is knowledge and insight… .” Refer there [for more details].
 
 footnotes:
-⁷¹⁰ This citation confirms that the trup are associated with the soul-Neshama
+⁷¹⁰ This citation confirms that the trup are associated with the soul-Neshama and the intellect.
 ⁷¹¹ Aram.: b’khokh-ma-ta oo-v’sookh-l’tahnoo
 
 
@@ -7849,10 +7849,10 @@ footnotes:
 ולכן נקראים טעמים. כמו שהטעם והפי' של כל ענין כהוא השכל הנסתר שבענין שמתוכו יוכל האדם להבינו במחשבתו.
 
 
-And for that reason they are called *ta-ah-meem*⁷¹² can be literally translated as “meanings” or “reasons”., just as the reason⁷¹³ behind and the explanation of each matter is the intelligence hidden in the matter, from which a person is able to understand it in his thoughts.
+And for that reason they are called *ta-ah-meem*⁷¹², just as the reason⁷¹³ behind and the explanation of each matter is the intelligence hidden in the matter, from which a person is able to understand it in his thoughts.
 
 footnotes:
-⁷¹² Ta-ah-meem
+⁷¹² Ta-ah-meem can be literally translated as “meanings” or “reasons”.
 ⁷¹³ Heb.: ta-ahm
 
 
@@ -7953,10 +7953,10 @@ footnotes:
 ואף שבשער א' פ"כ נתבאר. שאם פגם או הכרית ח"ו בחי' נפשו. והוריד כל ט' ספירותיה במצולות הרע. ע"י תשובתו הוא מאציל וממשיך קדושה ואור עליון מלעילא על בחי' נשמתו תחלה. וממנה נמשך על רוחו. ואז הרוח מבהיק מזיו האור כגדול הנשפע עליו גם על הנפש. ועי"ז היא מתעלת מעמקי הרע להתקשר בבחי' הרוח כמקדם. וכן עד"ז כאשר נפגם הרוח ח"ו כמש"ש. וכידוע בדברי האריז"ל שלתיקון איזה פרצוף ובחי'. צריך להמשיך אורות ומוחין חדשים מלעילא לעילא דרך כל הפרצופי' והמדרגות כולם עד אותו הפרצוף והבחי' שצריך לתקנו. שאליו נמשכו המוחין.
 
 
-*And even though in Gate 1, chapter 20 was explained that if he blemished or cut off (heaven forefend) the aspect of his soul-*Neffesh*, and lowered all nine of its* s’feerote *into the depths of evil, his repentance emanates and directs holiness and supernal light from above, first upon the aspect of his soul-*Neshama*, and from her it is directed upon his soul-*Ruakh*, and then the soul-*Ruakh *shines, as a result of the brilliance of the great light that impresses upon him, also upon the soul-*Neffesh*. And as a result, it is raised from the depths of evil, to connect with the aspect of soul-*Ruakh *as before, And so too, in this manner, when the soul-*Ruakh *is blemished (heaven forefend), as is written there and as is known in the Ariza”l’s writings, to rectify an aspect or component one must draw down the lights and new “brains”*⁷¹⁸. The three upper s’feerote are called *mo-khin*. *from way on high, following the sequence of all the aspects and levels, until arriving at that specific aspect or component that must be corrected, for to it [male] are the brains directed.*
+*And even though in Gate 1, chapter 20 was explained that if he blemished or cut off (heaven forefend) the aspect of his soul-*Neffesh*, and lowered all nine of its* s’feerote *into the depths of evil, his repentance emanates and directs holiness and supernal light from above, first upon the aspect of his soul-*Neshama*, and from her it is directed upon his soul-*Ruakh*, and then the soul-*Ruakh *shines, as a result of the brilliance of the great light that impresses upon him, also upon the soul-*Neffesh*. And as a result, it is raised from the depths of evil, to connect with the aspect of soul-*Ruakh *as before, And so too, in this manner, when the soul-*Ruakh *is blemished (heaven forefend), as is written there and as is known in the Ariza”l’s writings, to rectify an aspect or component one must draw down the lights and new “brains”*⁷¹⁸ *from way on high, following the sequence of all the aspects and levels, until arriving at that specific aspect or component that must be corrected, for to it [male] are the brains directed.*
 
 footnotes:
-⁷¹⁸ Heb.: mo-khin
+⁷¹⁸ Heb.: mo-khin. The three upper s’feerote are called mo-khin.
 
 
 ###### Nefesh HaChayim, Gate II 16:19
@@ -8049,10 +8049,10 @@ footnotes:
 ומאז לא זכה עליה שום אד' בעודו בזה העולם. וחנוך כשהגיע לזאת המדרגה וירש מעלתו של אד"הר כמ"ש בז"ח תרומה ל"ה ע"ג ושם בשה"ש נ"ד ע"ד ע"ש וברע"מ קדושים פ"ג ובמתניתין ס"פ ואתחנן כמו שפירשם האריז"ל בפ' בראשית בדרוש אדה"ר ובגלגולים פי"ח ע"ש וכמ"ש שם פל"ה. לא הוה יכיל עלמא למסבלי' והוכרח להסתלק מזה העולם. וכן אליהו נסתלק מזה העולם כשהשיג קצת מאותה הזיהרא עלאה כמ"ש בפי"ט מהגלגולים וכמ"ש בזוהר ויגש ר"ט ריש ע"ב א"ל קב"ה כו' ועלמא לא יכיל למסבלך עם בני נשא. ואנחנו מקוים להשיגה אחר התחי' אי"ה שיערה עלינו רוח ממרום.
 
 
-And since then, no other person merited achieving it [fem.] while he was still in this world. And *Chanokh*, when he arrived at this level and inherited First Adam’s characteristic spiritual level (as is written in the *Zohar Chaddash*, *T’rooma* 35c; and there in Shir Hashirim 54d, refer there; and in the *Raa-ya M’hemna*, *K’doshim*, chapter 83; and in the *mishna*, at the end of *parshat Va-etkhanahn*; as the Ariza”l explained them in *parshat Bereshit* in *D’roosh Ahdam Ha-reeshone*; and in *Gilgoolim*, chapter 18, refer there; and as is written there in chapter 35: “the world could not endure him”), it was necessary for him to leave this world. And so too Eliyahu left this world when he achieved a small amount of that supernal brilliance, as is written chapter 19 of the *Gilgoolim*, and as is written in the *Zohar Va-yee-gosh* (209b, top): “The Holy One (blessed be He) said to him… the world can’t endure that you should co-exist with other people.” And we hope to achieve it after resurrection (if it be God’s will), that spirit-*Ruakh* should pour down⁷²⁵ (c.f., Yeshayahu 32:15) upon us from the heavenly heights.
+And since then, no other person merited achieving it [fem.] while he was still in this world. And *Chanokh*, when he arrived at this level and inherited First Adam’s characteristic spiritual level (as is written in the *Zohar Chaddash*, *T’rooma* 35c; and there in Shir Hashirim 54d, refer there; and in the *Raa-ya M’hemna*, *K’doshim*, chapter 83; and in the *mishna*, at the end of *parshat Va-etkhanahn*; as the Ariza”l explained them in *parshat Bereshit* in *D’roosh Ahdam Ha-reeshone*; and in *Gilgoolim*, chapter 18, refer there; and as is written there in chapter 35: “the world could not endure him”), it was necessary for him to leave this world. And so too Eliyahu left this world when he achieved a small amount of that supernal brilliance, as is written chapter 19 of the *Gilgoolim*, and as is written in the *Zohar Va-yee-gosh* (209b, top): “The Holy One (blessed be He) said to him… the world can’t endure that you should co-exist with other people.” And we hope to achieve it after resurrection (if it be God’s will), that spirit-*Ruakh* should pour down⁷²⁵ upon us from the heavenly heights.
 
 footnotes:
-⁷²⁵ Heb.: yei-ah-reh
+⁷²⁵ Heb.: yei-ah-reh (c.f., Yeshayahu 32:15)
 
 
 ###### Nefesh HaChayim, Gate II 17:6
@@ -8077,11 +8077,11 @@ footnotes:
 וזאת הבחינה הנעלמה. הוא בחי' צרופי האותיות של התיבה. שהוא שורש נשמת האותיו' וכח רוחניותיהם בשרשם העליון. ואמיתת מהות סדרי צרופם בשרש' העליון אינו מושג לנו עתה. אחר שאין אנחנו משיגי' עתה. בחי' שורש הנשמה. ואחר התחי' נתבונן בינה בסוד סדרי צרופי האותיו' בשורש קדושתם. והוא שאמרו בזוה' בהעלותך קנ"ב א' אורייתא כו' ולעלמא דאתי זמינין לאסתכלא בנשמתא לנשמתא דאורייתא:
 
 
-And this, the recondite component, is the aspect of all the permutations of the letters in the word⁷²⁷, it [male] being the root of the soul*-Neshama* of the letters, and their spiritual power in their supernal root.⁷²⁸ (i.e., the *chayya*) that word springs from. And we are currently unable to perceive the veracity of the true nature of the various permutations in their supernal root, being that we can’t currently perceive the aspect of the soul-*root-of-the-Neshama*. And after the resurrection we will contemplate the understanding that is within the secret of the letter permutations in the root of their holiness. And that is what is mentioned in the *Zohar B’ha-ah-lote-kha* 152a: “Torah… and in the world-to-come, we will be invited to gaze at the soul-*Neshama* of the soul-*Neshama* that’s in the Torah.”
+And this, the recondite component, is the aspect of all the permutations of the letters in the word⁷²⁷, it [male] being the root of the soul*-Neshama* of the letters, and their spiritual power in their supernal root.⁷²⁸ And we are currently unable to perceive the veracity of the true nature of the various permutations in their supernal root, being that we can’t currently perceive the aspect of the soul-*root-of-the-Neshama*. And after the resurrection we will contemplate the understanding that is within the secret of the letter permutations in the root of their holiness. And that is what is mentioned in the *Zohar B’ha-ah-lote-kha* 152a: “Torah… and in the world-to-come, we will be invited to gaze at the soul-*Neshama* of the soul-*Neshama* that’s in the Torah.”
 
 footnotes:
 ⁷²⁷ Heb.: tzei-roo-fei ha-o-tee-yote
-⁷²⁸ Rav Chayyim seems to say that the taking-together of all the permutations of the letters that make up a word, are the root of the soul-Neshama
+⁷²⁸ Rav Chayyim seems to say that the taking-together of all the permutations of the letters that make up a word, are the root of the soul-Neshama (i.e., the chayya) that word springs from.
 
 
 ###### Nefesh HaChayim, Gate II 17:8
@@ -8148,10 +8148,10 @@ footnotes:
 והנה אחר שכבר הורגל וסדור' לו תפלתו בהתקשרות הג' בחי' נר"ן שבכללות נפשו ע"י האותיות ונקודות וטעמים שבכל תיבה כמש"ל פט"ז. יתעצם בטוהר מחשבתו וכוונתו. לדבק אח"ז כל הג' בחי' נר"ן בבחי'. נשמתא לנשמתא הנ"ל שהוא שורש נשמתו. ע"י צרופי האותיות של התיבה בשורש קדושתם העליון.
 
 
-And so we find, after one’s prayer is well-practiced and structured in connecting the three aspects of *NR”N* that are in his overall soul-*Neffesh*, using the letters, vowel points, and trup in each word (as was explained above in chapter 16), he should make a great effort, with his single-minded thought and intention, to, after this, attach all three aspects of *NR”N* to the component of the soul-*Neshama*-of-the-soul-*Neshama* mentioned above (it being his soul-*root-of-Neshama*) [*], using the letter permutations of the words in their holy supernal root.⁷³⁵.
+And so we find, after one’s prayer is well-practiced and structured in connecting the three aspects of *NR”N* that are in his overall soul-*Neffesh*, using the letters, vowel points, and trup in each word (as was explained above in chapter 16), he should make a great effort, with his single-minded thought and intention, to, after this, attach all three aspects of *NR”N* to the component of the soul-*Neshama*-of-the-soul-*Neshama* mentioned above (it being his soul-*root-of-Neshama*) [*], using the letter permutations of the words in their holy supernal root.⁷³⁵
 
 footnotes:
-⁷³⁵ In this final chapter Rav Chayyim explains a deeper level of prayer practice, the level of shedding the physical (Heb.: hitpahsh-toot ha-gahsh-meeyoot)
+⁷³⁵ In this final chapter Rav Chayyim explains a deeper level of prayer practice, the level of shedding the physical (Heb.: hitpahsh-toot ha-gahsh-meeyoot).
 
 
 ###### Nefesh HaChayim, Gate II 18:2
@@ -8176,12 +8176,12 @@ footnotes:
 ולכן תקנו שתיכף אחר העמידה ימסור נפשו ורוחו ונשמתו לגמרי למית' בפסוק אליך ה' נפשי אשא. ולהעלותם עם הנר"ן של ג' העולמות ולכולל' יחד במ"ל דאצי' כמ"ש בפע"ח ספ"ז משער התפלה. והוא עיקר כוונת כל נפילת אפי' הנז' בתור'. כמ"ש בזוהר קרח קע"ו ב' הנז"ל בפנים. ת"ח משה ואהרן מסרו גרמייהו למיתה. במה בגין דכתי' ויפלו על פניהם ויאמרו אל אלהי הרוחות כו' ובכל אתר נפילת אנפין לההוא אתר הוי כו'. אלהי הרוחות דאיהו אתר דנשמתין דעלמא וכל נשמתין תמן סלקין ומתמן אתיין ולכן צריך לכוין ברעותא דלבא כאלו נפטר מן העולם לגמרי כמ"ש בזוהר ס"פ במדבר ובריש פ' ואתחנן. ועיין היטב בפע"ח בכל פ"ב משער נפילת אפים והבן. ועיין עוד שם בפ"ג ופ"ד ובלק"ת פ' שלח ע"ש:
 
 
-**Annotation:***And for that reason they codified, that immediately after the* Ahmeeda*, he should completely dedicate his soul-*Neffesh*, soul-*Ruakh*, and soul-*Neshama *to be as if he is ready to die, as in the verse “I raise my soul-*Neffesh *to you, God-*YHV”H*”, and to cause them to ascend with the* NR”N *of the three worlds, and to integrate them into the* Malkhut of Ahtzeeloot*, as is written in the* Pri Etz Chayyim*, at the end of chapter 7 in* Sha-ar Ha-t’feela*. And this is the crux of the intention of every “falling on the face*⁷³⁷*” mentioned in the Torah, as is written in the* Zohar Korakh *176 that we mentioned previously in the context of: “Come observe that Moshe and Aharone prepared themselves for death. How do we know this? Because it’s written ‘they fell on their faces and they stated “God-*Ei”l, *the God-*Elohi”m *of the souls-*Ruakh⁷³⁸*…”’. And in all cases falling on the face is towards that place…, God-*Elohi”m *of the souls*-Ruakh— *that is the place of the souls-*Neshama *of the world; to there all the souls-*Neshama *depart, and from there they arrive. And therefore we require that the focus of the heart/mind must be as if one has expired completely from the world,”*⁷³⁹ (alternately, *Elohe”i Ha-roo-khote*) and return there at death. During the part of the prayer service following the *Ahmeeda*, that we refer to as *n’fee-laht ah-pie-yeem* (falling on the face), one should be prepared to give up one’s individual soul and return to that place. *as is written in the* Zohar *at the end of* parshat B’midbar *and the beginning of* parshat Va-et-kha-nahn*. And refer carefully to the* Pri Etz Chayyim *in all of Chapter 2 of* Sha-ar N’fee-laht Ah-pie-yeem*, and you will understand. And refer further there in Chapter 3 and Chapter 4 and in* Lee-koo-tei Torah, Parshat Sh’lakh. *Refer there [for more details].*
+**Annotation:***And for that reason they codified, that immediately after the* Ahmeeda*, he should completely dedicate his soul-*Neffesh*, soul-*Ruakh*, and soul-*Neshama *to be as if he is ready to die, as in the verse “I raise my soul-*Neffesh *to you, God-*YHV”H*”, and to cause them to ascend with the* NR”N *of the three worlds, and to integrate them into the* Malkhut of Ahtzeeloot*, as is written in the* Pri Etz Chayyim*, at the end of chapter 7 in* Sha-ar Ha-t’feela*. And this is the crux of the intention of every “falling on the face*⁷³⁷*” mentioned in the Torah, as is written in the* Zohar Korakh *176 that we mentioned previously in the context of: “Come observe that Moshe and Aharone prepared themselves for death. How do we know this? Because it’s written ‘they fell on their faces and they stated “God-*Ei”l, *the God-*Elohi”m *of the souls-*Ruakh⁷³⁸*…”’. And in all cases falling on the face is towards that place…, God-*Elohi”m *of the souls*-Ruakh— *that is the place of the souls-*Neshama *of the world; to there all the souls-*Neshama *depart, and from there they arrive. And therefore we require that the focus of the heart/mind must be as if one has expired completely from the world,”*⁷³⁹ *as is written in the* Zohar *at the end of* parshat B’midbar *and the beginning of* parshat Va-et-kha-nahn*. And refer carefully to the* Pri Etz Chayyim *in all of Chapter 2 of* Sha-ar N’fee-laht Ah-pie-yeem*, and you will understand. And refer further there in Chapter 3 and Chapter 4 and in* Lee-koo-tei Torah, Parshat Sh’lakh. *Refer there [for more details].*
 
 footnotes:
 ⁷³⁷ Heb.: n’fee-laht ah-pie-yeem
 ⁷³⁸ Heb.: Ei”l elohe”i ha-roo-khote
-⁷³⁹ Rav Chayyim’s citation states that all of of Israel’s souls descend at birth from the place called K’nesset Yisrael
+⁷³⁹ Rav Chayyim’s citation states that all of of Israel’s souls descend at birth from the place called K’nesset Yisrael (alternately, Elohe”i Ha-roo-khote) and return there at death. During the part of the prayer service following the Ahmeeda, that we refer to as n’fee-laht ah-pie-yeem (falling on the face), one should be prepared to give up one’s individual soul and return to that place.
 
 
 ###### Nefesh HaChayim, Gate II 18:4
@@ -8192,10 +8192,10 @@ footnotes:
 לכן קבעו אנשי כנה"ג לומר קודם התחלת תפלת העמידה הפסוק אדני שפתי תפתח. כי מי שזוכה למדרגה זו בעת התפלה. הרי מהתקשרות המחשבה זו יוכל להיות גופו כאבן דומם וכאלם לא יפתח פיו. רק שהוא ית' יפתח שפתיו לדבר לפניו תיבות התפלה. ולכן אמר שם אדני דוקא שהוא סוד כנסת ישראל הנ"ל. ועיין בפע"ח סוף שער הבריאה בענין זה הפסוק קודם התפלה שארז"ל עליו שהוא כתפלה אריכתא (ברכות דף ד' ע"ב). וזשרז"ל המתפלל צריך שיתן לבו למעל' וכעין שפי' ר' יונה ז"ל שם. וכן חסידים הראשונים שהיו שוהי' שעה א' וכו' כדי שיכוונו את לבם למקו'. והוא מבואר:
 
 
-For that reason the Notables of the Great Assembly codified to say, before the beginning of the saying of the *Ahmeeda* prayer, the verse “God-*Adona”i,* open my lips”, for whoever merits this level during the moment of prayer, as a result of this connection of the thinking mind, his body could be like an inanimate stone and like a mute who can’t say a word. It is only He (blessed be He) who will open his lips to recite before Him the words of the prayer. And for that reason it used the name *A-D-N-Y* specifically, for it is the secret of *K’nesset Yisrael* mentioned previously*.* And refer to the *Pri Etz Chayyim*, at the end of *Sha-ar Ha-bree-ya*, in the context of this verse before the prayer, about which the sages (OBM) stated that it is considered as one long prayer (Berakhot 4b)⁷⁴⁰, is not considered a separation between the preceding blessing of redemption (*g’oola*) and the *Ahmeeda*.. And this is why the sages (OBM) stated (Yevamot 105b): “One who prays must direct his heart/mind upwards”, and per the way that Rabbeinu Yonah (OBM) explained it there. And so too the Early Pious Ones⁷⁴¹ would pause for an hour… to focus their heart/minds to God-*Ma-kome*, (Berakhot 4b), and it’s clear⁷⁴².
+For that reason the Notables of the Great Assembly codified to say, before the beginning of the saying of the *Ahmeeda* prayer, the verse “God-*Adona”i,* open my lips”, for whoever merits this level during the moment of prayer, as a result of this connection of the thinking mind, his body could be like an inanimate stone and like a mute who can’t say a word. It is only He (blessed be He) who will open his lips to recite before Him the words of the prayer. And for that reason it used the name *A-D-N-Y* specifically, for it is the secret of *K’nesset Yisrael* mentioned previously*.* And refer to the *Pri Etz Chayyim*, at the end of *Sha-ar Ha-bree-ya*, in the context of this verse before the prayer, about which the sages (OBM) stated that it is considered as one long prayer (Berakhot 4b)⁷⁴⁰. And this is why the sages (OBM) stated (Yevamot 105b): “One who prays must direct his heart/mind upwards”, and per the way that Rabbeinu Yonah (OBM) explained it there. And so too the Early Pious Ones⁷⁴¹ would pause for an hour… to focus their heart/minds to God-*Ma-kome*, (Berakhot 4b), and it’s clear⁷⁴².
 
 footnotes:
-⁷⁴⁰ The sages stated that this verse, said just before the Ahmeeda
+⁷⁴⁰ The sages stated that this verse, said just before the Ahmeeda, is not considered a separation between the preceding blessing of redemption (g’oola) and the Ahmeeda.
 ⁷⁴¹ Heb.: chassidim rishonim
 ⁷⁴² Rav Chayyim seems to be saying that it’s clear that this is what they were doing during the hour before prayer: first, connecting the three lower worlds together, and finally, connecting them to the fourth world.
 
@@ -8222,10 +8222,10 @@ footnotes:
 ובאמירת פרשיות הקרבנות עד ב"ש. יכוין להעלות כל בחי' הנפשות דעשיה שהוא הפנימיות דעשי'. לכללם ברוחו' דיצירה. ויכלול גם נפשו עמהם לקשר' ברוחו. ומב"ש עד ברכו' ק"ש יכלול כל הנפשין דעשיה והרוחין דיצירה וגם בחי' נפשו ורוחו בנשמתין דבריאה. ומברכות ק"ש עד העמידה יכלול ויעלה כל הנר"ן דבי"ע ונר"ן שלו עמהם לכוללם יחד בשורש הנשמה ושורש הכנסיה של כלל נשמות ישראל יחד.
 
 
-*And while reciting the paragraphs of the sacrifices until* Ba-rookh Sheh-ah-mar*, he should intend to cause the components of the souls-*Neffesh *of* Ahseeya *to ascend, which is the inner aspect of* Ahseeya*, to integrate them with the souls-*Ruakh *of* Y’tzeera*. And he should also integrate his soul-*Neffesh *with them, to connect them with his soul-*Ruakh*. And from* Ba-rookh Sheh-ah-mar *until the blessings of the* K’ree-aht Sh’ma*, he should integrate all of the souls-*Neffesh *of* Ahseeya *and the souls-*Ruakh *of* Y’tzeera*, and also the components of his own soul-*Neffesh *and soul-*Ruakh*, with the soul-*Neshama *of* B’reeya*. And from the blessings of the* K’ree-aht Sh’ma *until the* Ahmeeda*, he should integrate and cause to ascend all of the* NR”N *of* BY”A⁷⁴⁴, *Y’tzeera* and *Ahseeya* **(*and his own* NR”N *along with them) to integrate them together into the soul-*root-of-the-Neshama *and the root of the gathering of the overall souls of Israel all together.*
+*And while reciting the paragraphs of the sacrifices until* Ba-rookh Sheh-ah-mar*, he should intend to cause the components of the souls-*Neffesh *of* Ahseeya *to ascend, which is the inner aspect of* Ahseeya*, to integrate them with the souls-*Ruakh *of* Y’tzeera*. And he should also integrate his soul-*Neffesh *with them, to connect them with his soul-*Ruakh*. And from* Ba-rookh Sheh-ah-mar *until the blessings of the* K’ree-aht Sh’ma*, he should integrate all of the souls-*Neffesh *of* Ahseeya *and the souls-*Ruakh *of* Y’tzeera*, and also the components of his own soul-*Neffesh *and soul-*Ruakh*, with the soul-*Neshama *of* B’reeya*. And from the blessings of the* K’ree-aht Sh’ma *until the* Ahmeeda*, he should integrate and cause to ascend all of the* NR”N *of* BY”A⁷⁴⁴ **(*and his own* NR”N *along with them) to integrate them together into the soul-*root-of-the-Neshama *and the root of the gathering of the overall souls of Israel all together.*
 
 footnotes:
-⁷⁴⁴ B’reeya
+⁷⁴⁴ B’reeya, Y’tzeera and Ahseeya
 
 
 ###### Nefesh HaChayim, Gate II 18:7
@@ -8379,10 +8379,10 @@ footnotes:
 אבל העולמות כולם כל עיקר התהוות מציאותם כל רגע הוא רק מאתו ית"ש. ואלו היה מסלק רצונו יתב' מלהוות אותם כל רגע היו לאין ואפס ממש.
 
 
-But all of the worlds, the primary cause of their continued existence in each instant proceeds exclusively from Him (blessed be His name), and if He would remove His (blessed be He) Will from bringing them into existence anew in each instant, they would actually be a nil and nothingness⁷⁵³, in this very instant, and if He would remove the will for it to continue to exist, it would be a nil and nothingness..
+But all of the worlds, the primary cause of their continued existence in each instant proceeds exclusively from Him (blessed be His name), and if He would remove His (blessed be He) Will from bringing them into existence anew in each instant, they would actually be a nil and nothingness⁷⁵³.
 
 footnotes:
-⁷⁵³ Rav Chayyim seems to be very careful here with his use of tenses. He seems to say that the continued maintenance of all of creation is happening now
+⁷⁵³ Rav Chayyim seems to be very careful here with his use of tenses. He seems to say that the continued maintenance of all of creation is happening now, in this very instant, and if He would remove the will for it to continue to exist, it would be a nil and nothingness.
 
 
 ###### Nefesh HaChayim, Gate III 2:3
@@ -8404,13 +8404,13 @@ And only because no created being, not even the highest of the high, has the pow
 הגהה: ודרך דרש נוכל להעמיס בפסוקי (איוב כ״ח:י״ב) והחכמה מאין תמצא. שהחכמה הגדולה על כל חכמה המושגת מאתו ית'. הוא החכמה הנפלאה שמאין תמצא כל רגע מציאות. ואיזה מקום בינה היינו שאין במציאות איזה שכל שנוכל לכנות שהשכל ההוא הוא מקום מוכשר שתחול עליו בינה להבין כח הנפלא הזה. וסיים והוא ידע את מקומה:
 
 
-**Annotation A:***Using the method of homiletic interpretation*⁷⁵⁴*, we can derive from the series of verses starting with “And wisdom*⁷⁵⁵*, where can it be found” (*Ee-yove *28:12), that the greatest of all wisdoms that can be grasped from Him (blessed be He) is the marvelous wisdom that it’s from nothingness that the existence of each instant originates. “And which is the place-*Ma-kome *of understanding*⁷⁵⁶*”, implies that nowhere in existence is there a faculty of rational mind*⁷⁵⁷) with rational mind. *Chokh-ma* and *Bee-na* are two of the three s’feerote in the “head”. *Bee-na* is incapable of grasping the marvelous wisdom of whence existence originates. *Sei-khel* is the Hebrew word that we translate as “rational mind”. *to which we could point, where that is the place-*ma-kome *that has the capacity to accept upon it the quality of rational understanding to understand this marvelous power. And it concludes (28:23): “but He knows its place”.*
+**Annotation A:***Using the method of homiletic interpretation*⁷⁵⁴*, we can derive from the series of verses starting with “And wisdom*⁷⁵⁵*, where can it be found” (*Ee-yove *28:12), that the greatest of all wisdoms that can be grasped from Him (blessed be He) is the marvelous wisdom that it’s from nothingness that the existence of each instant originates. “And which is the place-*Ma-kome *of understanding*⁷⁵⁶*”, implies that nowhere in existence is there a faculty of rational mind*⁷⁵⁷ *to which we could point, where that is the place-*ma-kome *that has the capacity to accept upon it the quality of rational understanding to understand this marvelous power. And it concludes (28:23): “but He knows its place”.*
 
 footnotes:
 ⁷⁵⁴ Heb.: deh-rehkh d’rahsh
 ⁷⁵⁵ Heb.: chokh-ma
 ⁷⁵⁶ Heb.: bee-na
-⁷⁵⁷ Rav Chayyim seems to identify “understanding” (Heb. bee-na
+⁷⁵⁷ Rav Chayyim seems to identify “understanding” (Heb. bee-na) with rational mind. Chokh-ma and Bee-na are two of the three s’feerote in the “head”. Bee-na is incapable of grasping the marvelous wisdom of whence existence originates. Sei-khel is the Hebrew word that we translate as “rational mind”.
 
 
 ###### Nefesh HaChayim, Gate III 2:5
@@ -8435,15 +8435,15 @@ For despite that:
 הגהה: גם המשילוהו יתב' בבחי' מקום. שכמו שהמקום ע"י מתקיים הכלי אף אם אינו שוה בערך עם הכלי. וגם המקום אף אם ע"י מתקיימים כמה וכמה כלים שונים זה מזה. אין גורמים עי"ז שום שינוי בהמקום. והמקום מקיים וסובל כולם בהשואה אחת. כך הוא ית"ש מקיים כל העולמות אף שאין ערך כלל בינו ית' וביניהם. דאף כ"ע אוכמא איהו לגבי' דא"ס. וגם אם כי נראה לנו שנויים משנויים שונים מצד הבריאה מדרגות שונות זו מזו. ואף כי נמצאים גם כחות הטומאה והס"א בכל מדרגותם. והקיום של כולם הוא רק ממנו ית' לבד. עכ"ז לית בי' שנוי ית"ש דאיהו לא אשתני ומצדו ית' הוא מקיימם בדמיון מקום. ואם כי דבר זה אין בשום שכל להשיג איך ומה והוא פלאי. לזה המליצו חז"ל הנה מקום אתי אתראי טפלה לי פי' שלית מחשב' תפיסא איך הוא בבחי' מקום בלי שינוי. רק הוא ית' לבדו המשיג עצמותו משיג איך הוא מקומן דכולהו עלמין בלי שנוי. כענין והוא ידע את מקומה. וזהו אתי דייקא. כענין לבא לפומא לא גליא:
 
 
-**Annotation B:***Another reason they described Him (blessed be He) using the term place-*Ma-kome*, is because space enables an object to exist, even if it*⁷⁵⁸ *is not equal in value to the object. And also, space allows for many different objects to exist—by existing they don’t cause any change in the space, and the space enables their existence and tolerates all of them equally. So too does He (blessed be He) enable the existence of all the worlds, even if there is no equivalence in value between Him (blessed be He) and them, for even the supernal crown*⁷⁵⁹, referring to the highest world *is like darkness in comparison to the* Ein Sofe*. Also, even though it appears to us that within creation there are tremendous variations, levels that differ one from another, and even if there are also powers of impurity and the “other side*⁷⁶⁰*” in all of their levels, and their continued existence proceeds only from Him (blessed be He), even so it does not change Him (blessed be His name), for He does not change. From His perspective He enables their existence in a manner similar to the metaphor of space.*
-*And being that it is impossible for any rational mind to grasp how and what, and it being so incredible, for this reason the sages (OBM) intervened regarding “behold a place-*Ma-kome *with me*⁷⁶¹*” (*Sh’mote *33:21): “My place is an incidental attribute to Me”, meaning that no thought can capture how He exhibits the quality of immutable space. Only He alone can grasp His essential nature, grasp how He is the immutable space in which all the worlds exist, as in the context of “and He knows its [fem.] place” (*Ee-yove *28:23). And this is specifically what “with Me” means, as in the matter when the heart/mind does not reveal to the mouth*⁷⁶²—when a matter experienced by the heart/mind is beyond rational verbal description.*.*
+**Annotation B:***Another reason they described Him (blessed be He) using the term place-*Ma-kome*, is because space enables an object to exist, even if it*⁷⁵⁸ *is not equal in value to the object. And also, space allows for many different objects to exist—by existing they don’t cause any change in the space, and the space enables their existence and tolerates all of them equally. So too does He (blessed be He) enable the existence of all the worlds, even if there is no equivalence in value between Him (blessed be He) and them, for even the supernal crown*⁷⁵⁹ *is like darkness in comparison to the* Ein Sofe*. Also, even though it appears to us that within creation there are tremendous variations, levels that differ one from another, and even if there are also powers of impurity and the “other side*⁷⁶⁰*” in all of their levels, and their continued existence proceeds only from Him (blessed be He), even so it does not change Him (blessed be His name), for He does not change. From His perspective He enables their existence in a manner similar to the metaphor of space.*
+*And being that it is impossible for any rational mind to grasp how and what, and it being so incredible, for this reason the sages (OBM) intervened regarding “behold a place-*Ma-kome *with me*⁷⁶¹*” (*Sh’mote *33:21): “My place is an incidental attribute to Me”, meaning that no thought can capture how He exhibits the quality of immutable space. Only He alone can grasp His essential nature, grasp how He is the immutable space in which all the worlds exist, as in the context of “and He knows its [fem.] place” (*Ee-yove *28:23). And this is specifically what “with Me” means, as in the matter when the heart/mind does not reveal to the mouth*⁷⁶²*.*
 
 footnotes:
 ⁷⁵⁸ The space
-⁷⁵⁹ Heb.: ketter el-yone
+⁷⁵⁹ Heb.: ketter el-yone, referring to the highest world
 ⁷⁶⁰ Aram.: sitra akhra
 ⁷⁶¹ Heb.: hee-nei ma-kome ee-tee
-⁷⁶² Aram.: lee-ba l’fooma lo galya
+⁷⁶² Aram.: lee-ba l’fooma lo galya—when a matter experienced by the heart/mind is beyond rational verbal description.
 
 
 ###### Nefesh HaChayim, Gate III 2:7
@@ -8538,10 +8538,10 @@ footnotes:
 וע' רוקח בסוף שורש קדושת היחוד ז"ל הבורא אינו צריך למקום ומכון כי היה קדם כל היות ואין קירות והקורות חוצצין לפניו כי לא היה בורא דבר שהוא מזיק כנגדו:
 
 
-Refer to the *Ro-kei-ahkh* at the end of *Shoresh K’doo-shaht Ha-yee-khood*: “The Creator doesn’t require physical space or place, because He was before all existence, and no walls or columns⁷⁶⁶ (Rabbi Elozor ben Yehuda, circa 4920-4998/1160-1238 C.E., author of *Seifer Ha-Ro-kei-ahkh*, Worms) employs the unusual word *ha-ko-rote*. The singular of this word (*ha-ko-ra*) is used in 2 *M’lakhim Bet* 6:5, in the context of the prophet Elisha enabling the retrieval of a borrowed metal tool that was lost under water. The tool was being used to fell a tree trunk (*ha-ko-ra*). In the current text the word is used in an architectural context, hence I translate the word as “columns”. separate Him, for he would not create anything that would limit Him.”
+Refer to the *Ro-kei-ahkh* at the end of *Shoresh K’doo-shaht Ha-yee-khood*: “The Creator doesn’t require physical space or place, because He was before all existence, and no walls or columns⁷⁶⁶ separate Him, for he would not create anything that would limit Him.”
 
 footnotes:
-⁷⁶⁶ The Ro-kei-ahkh
+⁷⁶⁶ The Ro-kei-ahkh (Rabbi Elozor ben Yehuda, circa 4920-4998/1160-1238 C.E., author of Seifer Ha-Ro-kei-ahkh, Worms) employs the unusual word ha-ko-rote. The singular of this word (ha-ko-ra) is used in 2 M’lakhim Bet 6:5, in the context of the prophet Elisha enabling the retrieval of a borrowed metal tool that was lost under water. The tool was being used to fell a tree trunk (ha-ko-ra). In the current text the word is used in an architectural context, hence I translate the word as “columns”.
 
 
 ###### Nefesh HaChayim, Gate III 3:1
@@ -8585,10 +8585,10 @@ And this is also included in their (OBM) statement that He (blessed be He) is th
 אמנם כבר הקדמנו בתחלת דברינו. שהמשילו דבריהם ז״ל כגחלי אש. שיהא זהיר מאד בגחלתן שלא ליכנס להתבונן ולחקור יותר מדאי. בדברים שאין הרשות נתונה להתבונן הרבה ויכוה ח״ו. וכ״ה זה הענין הנורא. אין הדבר אמור אלא לחכם ומבין מדעתו פנימיות הענין בשיעורא דלבא לבד ברצוא ושוב. להלהיב בזה טוהר לבו לעבודת התפלה. אבל רב ההתבוננות בזה הוא סכנה עצומה. וע״ז נאמר בס״י ואם רץ לבך שוב למקום כמש״ל פ״ב וכמ״ש אי״ה להלן פרק ו'.
 
 
-However, in our introduction at the beginning of our discourse, [we stated] that their (OBM) words were likened to fiery embers, that one should be exceedingly careful with their embers, not to engage in contemplating and researching them excessively, in matters for which permission is not granted to contemplate a lot, and be burned (heaven forefend). And so too is this awesome matter, the matter is intended only for one who is wise and capable of understanding based on his own knowledge⁷⁶⁷—Literally, a wise person who understands based on his own knowledge. This carefully chosen phrase uses the names of the three parts of the head: *chohkma*, *beena* and *da’aht*, implying a mature, refined, balanced and integrated personality. the inner dimensions of the matter, educating the heart/mind solely by momentarily considering it and then withdrawing⁷⁶⁸, and in this way to enflame the purity of his heart/mind toward the service of prayer, while excessive contemplation of this matter is an enormous danger, and regarding this the *Seifer Y’tzeera* states: “If your heart/ mind runs⁷⁶⁹, return to the place⁷⁷⁰”, as I previously wrote in chapter 2, and as I will write (God willing) further on in chapter 6.
+However, in our introduction at the beginning of our discourse, [we stated] that their (OBM) words were likened to fiery embers, that one should be exceedingly careful with their embers, not to engage in contemplating and researching them excessively, in matters for which permission is not granted to contemplate a lot, and be burned (heaven forefend). And so too is this awesome matter, the matter is intended only for one who is wise and capable of understanding based on his own knowledge⁷⁶⁷ the inner dimensions of the matter, educating the heart/mind solely by momentarily considering it and then withdrawing⁷⁶⁸, and in this way to enflame the purity of his heart/mind toward the service of prayer, while excessive contemplation of this matter is an enormous danger, and regarding this the *Seifer Y’tzeera* states: “If your heart/ mind runs⁷⁶⁹, return to the place⁷⁷⁰”, as I previously wrote in chapter 2, and as I will write (God willing) further on in chapter 6.
 
 footnotes:
-⁷⁶⁷ Heb.: Cha-kham u-may-veen me-da-ah-toe
+⁷⁶⁷ Heb.: Cha-kham u-may-veen me-da-ah-toe—Literally, a wise person who understands based on his own knowledge. This carefully chosen phrase uses the names of the three parts of the head: chohkma, beena and da’aht, implying a mature, refined, balanced and integrated personality.
 ⁷⁶⁸ Heb.: b’rah-tzoe vah-shove
 ⁷⁶⁹ Heb.: eem rahtz leeb-kha
 ⁷⁷⁰ Heb.: la ma-kome
@@ -8658,10 +8658,10 @@ footnotes:
 ולהשב הדבר על מכונו. נבאר מאמר קדישין רז"ל שמבואר בע"ח לוקח מהתקוני' בכ"מ. שהוא ית"ש ממלא כל עלמין בהשוואה גמורה. והרי מצינו שגם בעולמות העליונים כל עולם חלוק ומשונה מחבירו בבחי' שונים. בענין התחברותו ית' אליה'. וכמ"ש בהקדמת התקונים דעשר ספי' דאצילו' מלכא בהון איהו וגרמי' חד בהון אינון וחייהון חד בהון מה דלאו הכי בע"ס דבריאה דלאו אינון ואיהו חד וכו'.
 
 
-To start with a firm foundation, we’ll explain the statement of the holy rabbis (OBM), as explained in the *Etz Chayyim* based on a few sections of the *Tikkoonim*, that He (blessed be His name) fills all worlds in a perfectly uniform manner. Yet we find that even in the supernal worlds that each world is divided from and different from the other worlds in various ways with regard to how He (blessed be He) relates to them. And as is stated in the introduction to the *Tikkoonim* (page 3b): “The ten *s’feerote* that have within them the emanation of the King⁷⁷⁷ from the world of *Ahtzeeloot*, He and His essence are one in them, they and their life force are one in them, which is not the case for the ten *s’feerote* of *B’reeya* where they and He are not one. …”
+To start with a firm foundation, we’ll explain the statement of the holy rabbis (OBM), as explained in the *Etz Chayyim* based on a few sections of the *Tikkoonim*, that He (blessed be His name) fills all worlds in a perfectly uniform manner. Yet we find that even in the supernal worlds that each world is divided from and different from the other worlds in various ways with regard to how He (blessed be He) relates to them. And as is stated in the introduction to the *Tikkoonim* (page 3b): “The ten *s’feerote* that have within them the emanation of the King⁷⁷⁷, He and His essence are one in them, they and their life force are one in them, which is not the case for the ten *s’feerote* of *B’reeya* where they and He are not one. …”
 
 footnotes:
-⁷⁷⁷ Meaning the ten s’feerote
+⁷⁷⁷ Meaning the ten s’feerote from the world of Ahtzeeloot
 
 
 ###### Nefesh HaChayim, Gate III 4:2
@@ -8693,10 +8693,10 @@ footnotes:
 וע' היטב בסוף ס' ארבע מאות שקל כסף בענין ידיעתו ית"ש מקודם במעשי האדם. שחילק הארי"זל בזה בין העולמות. ויתר על כן שמצינו כמה מקראות כמו אל עליון. יושב בשמים. אשר אלמלא מקרא כתוב א"א לאומרם. וכן מנו רז"ל עשר קדושות. וג' מחנות מקודשות. זו למעלה מזו: אבל אמיתת הענין. הט אזנך ולבך תשיב ותלך לבטח:
 
 
-And attend well to the end of the book *Arba Mei-ote Shekkel Kessef*⁷⁸⁶ is one of the books of the Ariza”l’s teachings. on the topic of His (blessed be His name) knowledge of man’s actions before they occur, that the Ariza”l made distinctions between the worlds in this matter, for example (Bereshit 14:19) “supernal God-*Ei”l*⁷⁸⁷” and (Tehillim 2:4) “*residing in the heavens*⁷⁸⁸”, that if the text had not written them, we would have been prohibited to state them. And in the same manner, the sages (OBM) listed ten levels of holiness⁷⁸⁹ [of places within the land of Israel] and three levels of holiness [of the encampments in the desert], one above the other, but the truth of the matter, consider what you’re hearing, and you’ll apply your heart/ mind, and you’ll proceed securely.
+And attend well to the end of the book *Arba Mei-ote Shekkel Kessef*⁷⁸⁶ on the topic of His (blessed be His name) knowledge of man’s actions before they occur, that the Ariza”l made distinctions between the worlds in this matter, for example (Bereshit 14:19) “supernal God-*Ei”l*⁷⁸⁷” and (Tehillim 2:4) “*residing in the heavens*⁷⁸⁸”, that if the text had not written them, we would have been prohibited to state them. And in the same manner, the sages (OBM) listed ten levels of holiness⁷⁸⁹ [of places within the land of Israel] and three levels of holiness [of the encampments in the desert], one above the other, but the truth of the matter, consider what you’re hearing, and you’ll apply your heart/ mind, and you’ll proceed securely.
 
 footnotes:
-⁷⁸⁶ The Arba Mei-ote Shekkel Kessef
+⁷⁸⁶ The Arba Mei-ote Shekkel Kessef is one of the books of the Ariza”l’s teachings.
 ⁷⁸⁷ Heb.: Ei”l el-yone
 ⁷⁸⁸ Heb.: Yo-sheiv ba-sha-my-eem
 ⁷⁸⁹ Heb.: Esser k’doo-shote
@@ -8710,10 +8710,10 @@ footnotes:
 כי מבואר בכ"מ בזוהר. שאדון יחיד א"ס ב"ה ממלא כל עלמין וסובב כל עלמין. והיינו שמצדו ית' נקרא בבחי' ממלא כל עלמין. ומצדנו כפי אשר נצטוינו בתוה"ק בענין הנהגותינו בתורה ומצות. וכפי השגתנו בחוש. נקרא ית"ש בבחי' סובב כל עלמין. שבחי' ממלא כל עלמין הוא כבוד אלהים הסתר דבר מצדנו:
 
 
-For it is explained in a few places in the *Zohar*, that the Sole Master, the *Ein Sofe* (blessed be He), permeates all worlds and surrounds all worlds, that is, from His (blessed be He) perspective He is called by the phrase “permeates all worlds”, while from our perspective (as we are commanded in our holy Torah regarding how we behave relating to Torah and mitzvote and based on what we can perceive via the senses), He (blessed be He) is called by the phrase “surrounds all worlds”, for the quality of permeating all worlds is, from our perspective, a recondite topic related to God’s-*Elohi”m* glory⁷⁹⁰. The word is sometimes used to denote God’s manifestation in the physical universe, as in (Shemot 33:18): “Show me now Your glory”, and (Shemot 40:34): “…and the glory of God-*YHV”H* filled the tabernacle.”.
+For it is explained in a few places in the *Zohar*, that the Sole Master, the *Ein Sofe* (blessed be He), permeates all worlds and surrounds all worlds, that is, from His (blessed be He) perspective He is called by the phrase “permeates all worlds”, while from our perspective (as we are commanded in our holy Torah regarding how we behave relating to Torah and mitzvote and based on what we can perceive via the senses), He (blessed be He) is called by the phrase “surrounds all worlds”, for the quality of permeating all worlds is, from our perspective, a recondite topic related to God’s-*Elohi”m* glory⁷⁹⁰.
 
 footnotes:
-⁷⁹⁰ Heb.: ka-vode
+⁷⁹⁰ Heb.: ka-vode. The word is sometimes used to denote God’s manifestation in the physical universe, as in (Shemot 33:18): “Show me now Your glory”, and (Shemot 40:34): “…and the glory of God-YHV”H filled the tabernacle.”
 
 
 ###### Nefesh HaChayim, Gate III 4:5
@@ -8796,13 +8796,13 @@ footnotes:
 אבל עכ"ז הן הן גבורותיו ונוראותיו ית"ש. שאעפ"כ צמצם כביכול כבודו ית' שיוכל להמצא ענין מציאות עולמות וכחות ובריות נבראים ומחודשים בבחי' שונים וענינים מחולקים וחילוקי מקומות שונים מקומות קדושים וטהורים. ולהיפך טמאים ומטונפים והוא הבחי' אשר מצדינו. היינו שהשגתנו אינה משגת בחוש רק ענין מציאותם כמו שהם נראים שעפ"י זאת הבחי' נבנו כל סדרי חיוב הנהגתינו שנצטווינו מפיו ית' חק ולא יעבור.
 
 
-But even considering this,⁷⁹³ these [emphatic] are His (blessed be His name) heroic and awesome [works]:⁷⁹⁴ that even so, He hid (so to speak) His (blessed be He) glory so that it would be possible to actualize the matter of the existence of the worlds, and the powers, and created beings, both newly created and renewed, having different qualities and diverse situations, and distributed in different locations—places that are holy and pure, and the opposite: impure and filthy. And this is our perspective, namely, that our ability to perceive using our senses is limited to the realities as they appear, and on this perspective is built the system that mandates our behavior,⁷⁹⁵ as we were commanded directly,⁷⁹⁶ literally “from His mouth” by Him (blessed be He), it being immutable law.
+But even considering this,⁷⁹³ these [emphatic] are His (blessed be His name) heroic and awesome [works]:⁷⁹⁴ that even so, He hid (so to speak) His (blessed be He) glory so that it would be possible to actualize the matter of the existence of the worlds, and the powers, and created beings, both newly created and renewed, having different qualities and diverse situations, and distributed in different locations—places that are holy and pure, and the opposite: impure and filthy. And this is our perspective, namely, that our ability to perceive using our senses is limited to the realities as they appear, and on this perspective is built the system that mandates our behavior,⁷⁹⁵ as we were commanded directly,⁷⁹⁶ by Him (blessed be He), it being immutable law.
 
 footnotes:
 ⁷⁹³ That from His perspective nothing changes whether or not He creates the universe.
 ⁷⁹⁴ The creation of the worlds are His heroic and awesome acts.
 ⁷⁹⁵ Heb.: sid-rei chee-yoov hahn-hah-gah-tei-noo
-⁷⁹⁶ Heb.: mee-peev
+⁷⁹⁶ Heb.: mee-peev literally “from His mouth”
 
 
 ###### Nefesh HaChayim, Gate III 5:2
@@ -8975,13 +8975,13 @@ And for that reason, we are obligated to know and to fix in our heart/minds a fi
 והוא ג"כ א' מהטעמים שאחר יחוד פסוק ראשון דק"ש אומרים בשכלמ"ו והוא כמ"ש להלן בפ' י"א שענין יחוד פ' ראשון בתיבת אחד היינו לכוין שאדון יחיד ב"ה הוא אחד בכל העולמו' והבריו' כולם אחדות פשוט כמשמעו וכולם נחשבים לאין ואין עוד מלבדו יתברך לגמרי ושלא נבא להתבונן חלילה על מהות הענין איך ומה. לזאת אנחנו אומרים אח"ז ברוך שכמל"ו שיתבאר שם שהכוונה הוא על הבחי' שמצד השגתנו שמתראה מציאות עולמות ובריות מחודשים ברצונו יתברך הצריכים להתברך מאתו והוא המולך עליהם זהו ב"ש כבוד מלכותו וכו'. (וזהו הענין שפסוק ראשון נקרא בזוהר יחודא עלאה ופסוק בשכמל"ו נקרא יחודא תתאה. והוא מבואר):
 
 
-And this is also one of the reasons that after the unification⁸⁰⁴ in the first verse of the *kree-aht sh’ma* ⁸⁰⁵ is the verse (Devarim 6:4) that translates as “Hear o’ Israel, God-*YHV”H* is our God-*Elohi”m*, God-*YHV”H* is one”. we say “Blessed be the name of the glory of His sovereignty forever and ever”. And this is (as we will discuss later in chapter 11) that the matter of the unification in the first verse is in the word “one”; namely to intend that the Sole Master (blessed be He), is one in each and all of the worlds and creations, a simple unity, just as it sounds. And all of them are considered as nothingness, and there is absolutely nothing other than Him (blessed be He). And we shouldn’t come to contemplate—(absolutely not!)—the true nature of this matter, how and what. And for that reason we say after it “Blessed be the name of the glory of His sovereignty forever and ever”, so that it should be clear in saying that, that our intention is the matter as seen from our perspective: that it exhibits the existence of worlds and creations that are renewed by His Will (blessed be He), that need to be blessed from Him, and that He is sovereign over them—this being the “Blessed be the name of the glory of His sovereignty…”. (And this is the context in which the Zohar calls the first verse the Supernal Unification⁸⁰⁶ literally Upper Unification, and the verse “Blessed be the name of the glory of His sovereignty forever and ever” is called the Lower Unification⁸⁰⁷, literally Lower Unification. And now it’s clear why.)
+And this is also one of the reasons that after the unification⁸⁰⁴ in the first verse of the *kree-aht sh’ma* ⁸⁰⁵ we say “Blessed be the name of the glory of His sovereignty forever and ever”. And this is (as we will discuss later in chapter 11) that the matter of the unification in the first verse is in the word “one”; namely to intend that the Sole Master (blessed be He), is one in each and all of the worlds and creations, a simple unity, just as it sounds. And all of them are considered as nothingness, and there is absolutely nothing other than Him (blessed be He). And we shouldn’t come to contemplate—(absolutely not!)—the true nature of this matter, how and what. And for that reason we say after it “Blessed be the name of the glory of His sovereignty forever and ever”, so that it should be clear in saying that, that our intention is the matter as seen from our perspective: that it exhibits the existence of worlds and creations that are renewed by His Will (blessed be He), that need to be blessed from Him, and that He is sovereign over them—this being the “Blessed be the name of the glory of His sovereignty…”. (And this is the context in which the Zohar calls the first verse the Supernal Unification⁸⁰⁶, and the verse “Blessed be the name of the glory of His sovereignty forever and ever” is called the Lower Unification⁸⁰⁷. And now it’s clear why.)
 
 footnotes:
 ⁸⁰⁴ A unification is an action (physical, speech or thought) that asserts God’s unity.
-⁸⁰⁵ The kree-aht sh’ma
-⁸⁰⁶ Aram.: yee-khoo-da ee-la-ah,
-⁸⁰⁷ Aram.: yee-khoo-da ta-ta-ah
+⁸⁰⁵ The kree-aht sh’ma is the verse (Devarim 6:4) that translates as “Hear o’ Israel, God-YHV”H is our God-Elohi”m, God-YHV”H is one”.
+⁸⁰⁶ Aram.: yee-khoo-da ee-la-ah, literally Upper Unification
+⁸⁰⁷ Aram.: yee-khoo-da ta-ta-ah, literally Lower Unification
 
 
 ###### Nefesh HaChayim, Gate III 7:1
@@ -8992,14 +8992,14 @@ footnotes:
 ואלו הב' בחי' הנ"ל שמצדו יתברך ומצדנו הן הן עצמן ענין הצמצום והקו הנזכר בדברי האריז"ל. ואשר מבואר שם שמצד הצמצום לא יצדק בו שום שינוי וחילוק מקום מעלה ומטה פנים ואחור. רק השואה גמורה אמתית. וכל עניני השינוים וחילוק המקומות וכל השמות וכנויים כולם נאמרים רק מצד בחי' הקו וע' בריש ס' אוצרות חיים ומודעת שכל דברי האריז"ל בנסתרות משל הם ופנימיות ענין הצמצום והקו. הכוונה על אלו הב' בחי' הנ"ל שהן בעצם בחי' א' וענין א' לגמרי.
 
 
-And these two contexts mentioned above, from His (blessed be He) perspective and from ours, they [emphatic] themselves are the matter of the *tzimtzoom*⁸⁰⁸The Torah speaks in terms that people can understand. In the parts of Torah we call Kabbalah (*Torat Che”N*), it employs a temporal/spatial metaphor to model the process of creation. This model is called *tzimtzoom*, which we translate hereafter as “the Constraining”. We must keep in mind at all times that the Constraining is a model that necessarily has severe deficiencies. It serves only to give us a very minimal ability to think about and discuss what is fundamentally beyond thought and words. Existence as we experience it implies an underlying structure of time and space. As Rav Chayyim has discussed so far in this Gate, *Ein Sofe* is emphatically not a being and not within time and space—the universe is not *Ein Sofe*’s place; rather, *Ein Sofe* is time and space’s place. From the *Ein Sofe*’s perspective (so to speak) there is no creation, no time and no space; everything now is just as it was before creation. This is so at odds with our experience that it’s exceedingly difficult for us to grasp how the infinite distance between the *Ein Sofe*’s perspective and ours could be bridged. The Ariza”l, at the beginning of the *Etz Chayyim*, provides us with a description that can be considered a model of the process of creation, the process that bridges the infinite distance. With an exceedingly keen awareness of its deficiencies, he builds the model upon what he acknowledges is a fundamentally deficient temporal/spatial metaphor, describing the *Ein Sofe* as an infinite, uniformly distributed presence (so to speak). Speaking as-if from our perspective, he describes how at a certain moment (so to speak), a perfect sphere (so to speak) within that presence was modified (so to speak), creating a sphere within which the presence was no longer perceptible. and the *kahv*⁸⁰⁹literally *line*. In the context of the plumbing metaphor used by the Ariza”l it might be translated as *pipe*, while in the context of an electrical/electronic/optics metaphor it might be translated as *wire*, or *optical fiber* or *cable,* or *beam of directed energy*. In this era of information and communication theory, a better rendering might be *channel*. I chose to translate it hereafter as *Channel*. (We continue with the description of the model.) A Channel was made to extend from the top outside surface of the sphere into the sphere, extending not quite to the bottom inner opposite surface of the sphere. As it enters the sphere, the Channel descends and spreads out in specifically defined ways. The Channel provides a way for the light of *Ein Sofe* to enter (so to speak) the sphere in a very tightly controlled and constrained manner. mentioned in the Ariza”l’s writings. And it is explained there that from the perspective of the Constraining there’s no justification for asserting any variation or difference in place, above and below, front and back⁸¹⁰, only an absolutely genuine uniformity. All the matters of the variations and differences between places, and all the names and appellations, are all applied solely from the perspective of the Channel⁸¹¹. Refer to the beginning of the book *O-tz’rote Chayyim*⁸¹² is an early part of Rabbi Chayyim Vittals’ writings, compiled by Rav Yaakov Tzemakh, that were incorporated into the *Etz Chayyim* by Rav Moshe Papirsh. It is considerably shorter than the *Etz Chayyim,* which is a compilation of various versions and sources. [for more detail]. Know that everything that the Ariza”l wrote regarding these recondite topics are only metaphors, and the inner meaning of the matter of the Constraining and the Channel, the intention regarding these two contexts as mentioned above, is that they are, in essence, completely one context and one matter.
+And these two contexts mentioned above, from His (blessed be He) perspective and from ours, they [emphatic] themselves are the matter of the *tzimtzoom*⁸⁰⁸ and the *kahv*⁸⁰⁹ mentioned in the Ariza”l’s writings. And it is explained there that from the perspective of the Constraining there’s no justification for asserting any variation or difference in place, above and below, front and back⁸¹⁰, only an absolutely genuine uniformity. All the matters of the variations and differences between places, and all the names and appellations, are all applied solely from the perspective of the Channel⁸¹¹. Refer to the beginning of the book *O-tz’rote Chayyim*⁸¹² [for more detail]. Know that everything that the Ariza”l wrote regarding these recondite topics are only metaphors, and the inner meaning of the matter of the Constraining and the Channel, the intention regarding these two contexts as mentioned above, is that they are, in essence, completely one context and one matter.
 
 footnotes:
-⁸⁰⁸ Heb.: tzimtzoom—
-⁸⁰⁹ Heb.: kahv—
+⁸⁰⁸ Heb.: tzimtzoom—The Torah speaks in terms that people can understand. In the parts of Torah we call Kabbalah (Torat Che”N), it employs a temporal/spatial metaphor to model the process of creation. This model is called tzimtzoom, which we translate hereafter as “the Constraining”. We must keep in mind at all times that the Constraining is a model that necessarily has severe deficiencies. It serves only to give us a very minimal ability to think about and discuss what is fundamentally beyond thought and words. Existence as we experience it implies an underlying structure of time and space. As Rav Chayyim has discussed so far in this Gate, Ein Sofe is emphatically not a being and not within time and space—the universe is not Ein Sofe’s place; rather, Ein Sofe is time and space’s place. From the Ein Sofe’s perspective (so to speak) there is no creation, no time and no space; everything now is just as it was before creation. This is so at odds with our experience that it’s exceedingly difficult for us to grasp how the infinite distance between the Ein Sofe’s perspective and ours could be bridged. The Ariza”l, at the beginning of the Etz Chayyim, provides us with a description that can be considered a model of the process of creation, the process that bridges the infinite distance. With an exceedingly keen awareness of its deficiencies, he builds the model upon what he acknowledges is a fundamentally deficient temporal/spatial metaphor, describing the Ein Sofe as an infinite, uniformly distributed presence (so to speak). Speaking as-if from our perspective, he describes how at a certain moment (so to speak), a perfect sphere (so to speak) within that presence was modified (so to speak), creating a sphere within which the presence was no longer perceptible.
+⁸⁰⁹ Heb.: kahv—literally line. In the context of the plumbing metaphor used by the Ariza”l it might be translated as pipe, while in the context of an electrical/electronic/optics metaphor it might be translated as wire, or optical fiber or cable, or beam of directed energy. In this era of information and communication theory, a better rendering might be channel. I chose to translate it hereafter as Channel. (We continue with the description of the model.) A Channel was made to extend from the top outside surface of the sphere into the sphere, extending not quite to the bottom inner opposite surface of the sphere. As it enters the sphere, the Channel descends and spreads out in specifically defined ways. The Channel provides a way for the light of Ein Sofe to enter (so to speak) the sphere in a very tightly controlled and constrained manner.
 ⁸¹⁰ “Above and below” and “front and back” are prototypical examples of variations in place.
 ⁸¹¹ I.e., from our perspective.
-⁸¹² The O-tz’rote Chayyim
+⁸¹² The O-tz’rote Chayyim is an early part of Rabbi Chayyim Vittals’ writings, compiled by Rav Yaakov Tzemakh, that were incorporated into the Etz Chayyim by Rav Moshe Papirsh. It is considerably shorter than the Etz Chayyim, which is a compilation of various versions and sources.
 
 
 ###### Nefesh HaChayim, Gate III 7:2
@@ -9010,11 +9010,11 @@ footnotes:
 כי באור מלת צמצום כאן אינו לשון סילוק והעתק ממקום למקום להתכנס ולהתחבר עצמו אל עצמו כביכול להמציא מקום פנוי ח"ו אלא כענין שאמרו בב"ר ס"פ מ"ה וצמצמה פניה ולא ראתה המלך. ובאיכה רבתי בריש א"ב דאני הגבר הלכה וצמצמה פניה אחר העמוד שפירושו שם לשון הסתר וכיסוי (עיין בערוך ערך צמצם). כן כאן מלת צמצום היינו הסתר וכסוי.
 
 
-For the definition of the word “Constraining” here, is not a way of referring to leaving a space, or transporting from place to place, to cause Himself to enter and to cause Himself to connect to Himself (so to speak), to actualize a vacant space (heaven forefend). Rather the matter is as stated in *Bereshit Rabba*, at the end of *parsha* 45: “She constrained her presence⁸¹³—literally “her face” and she did not perceive the King”. And in *Eikha Rabbatee* at the beginning of the alphabetic section “*ah-nee ha-gevver*”: “She went and constrained her presence behind the column”, whose explanation there is: using the language of being hidden and covered (refer to the *Ahrookh* in the entry for *Tz-M-Tz-M*⁸¹⁴.). So too here [is found] the word Constraining, namely, being hidden and covered.
+For the definition of the word “Constraining” here, is not a way of referring to leaving a space, or transporting from place to place, to cause Himself to enter and to cause Himself to connect to Himself (so to speak), to actualize a vacant space (heaven forefend). Rather the matter is as stated in *Bereshit Rabba*, at the end of *parsha* 45: “She constrained her presence⁸¹³ and she did not perceive the King”. And in *Eikha Rabbatee* at the beginning of the alphabetic section “*ah-nee ha-gevver*”: “She went and constrained her presence behind the column”, whose explanation there is: using the language of being hidden and covered (refer to the *Ahrookh* in the entry for *Tz-M-Tz-M*⁸¹⁴). So too here [is found] the word Constraining, namely, being hidden and covered.
 
 footnotes:
-⁸¹³ Heb.: pa-neh-ha
-⁸¹⁴ The four Hebrew letters tzaddik, mem, tzaddik, mem
+⁸¹³ Heb.: pa-neh-ha—literally “her face”
+⁸¹⁴ The four Hebrew letters tzaddik, mem, tzaddik, mem.
 
 
 ###### Nefesh HaChayim, Gate III 7:3
@@ -9036,10 +9036,10 @@ And the intention is that His unity (blessed be His name), in the aspect of His 
 והשגתנו מה שאנחנו משיגים מציאת השתלשלות עולמות זה למעלה מזה בבחי' שונים מכנים אנחנו. בשם קו שהוא כעין קו המשתלשל: וז"ש האריז"ל שמצד הצמצום היינו מצד עצמות אחדותו יתב' שבהעולמות המלא את כל. אשר אף שמאתנו הוא מצומצם ומוסתר. אבל בבחי' עצמותו. לא יצדק ענין מעלה ומטה. רק מצד הקו היינו מצד השגתנו שאנחנו מצדנו משיגים סדר העולמות דרך השתלשלות כעין קו יצדק מצדנו מעלה ומטה.
 
 
-And our conception of what we are able to grasp, of the extending/unfolding⁸¹⁵—this word has the sense of something that is rooted above and then extends, unfolds, stretches, extrudes, unwinds, or radiates progressively only in one direction, in this case downward. An example would be an extension ladder based firmly on the ground that opens up progressively by extending upwards. Its root word implies relevance to the structure of a chain. We translate it as “extends/unfolds”. of the worlds one above the other in various qualities, is what we refer to as “Channel”, which is similar to a channel that extends/unfolds. And this is what the Ariza”l stated, that from the perspective of the Constraint—namely from the perspective of His (blessed be He) essential unity in the worlds that permeates everything—from our perspective He appears to be constrained and concealed, while from the perspective of His essence it’s incorrect to attribute “above and below”. It’s only from the perspective of the Channel—namely, from the perspective of our perception that we, from our perspective, grasp the structure of the worlds using the metaphor of an extending/unfolding like a channel—that our perspective [that there exist qualities of] above and below is correct.
+And our conception of what we are able to grasp, of the extending/unfolding⁸¹⁵ of the worlds one above the other in various qualities, is what we refer to as “Channel”, which is similar to a channel that extends/unfolds. And this is what the Ariza”l stated, that from the perspective of the Constraint—namely from the perspective of His (blessed be He) essential unity in the worlds that permeates everything—from our perspective He appears to be constrained and concealed, while from the perspective of His essence it’s incorrect to attribute “above and below”. It’s only from the perspective of the Channel—namely, from the perspective of our perception that we, from our perspective, grasp the structure of the worlds using the metaphor of an extending/unfolding like a channel—that our perspective [that there exist qualities of] above and below is correct.
 
 footnotes:
-⁸¹⁵ Heb.: hish-tahl-sh’loot
+⁸¹⁵ Heb.: hish-tahl-sh’loot—this word has the sense of something that is rooted above and then extends, unfolds, stretches, extrudes, unwinds, or radiates progressively only in one direction, in this case downward. An example would be an extension ladder based firmly on the ground that opens up progressively by extending upwards. Its root word implies relevance to the structure of a chain. We translate it as “extends/unfolds”.
 
 
 ###### Nefesh HaChayim, Gate III 7:5
@@ -9076,10 +9076,10 @@ And also, our perception of the revelation of His (blessed be He) light in this 
 וזהו ענין החלל ומקום פנוי שהזכיר ז"ל ושכלל ענין הצמצו' הי' להתגלו' הכלים היינו שגזרה רצונו מטעם הכמוס אתו יתב' להסתיר אור אחדות עצמותו יתב' בזה המקום שיעור עמידת העולמות והבריות כולם הסתר עצום להמציא עי"ז ענין נפלא כזה שיתרא' ויושג מציאות עולמות וכחות אין מספר דרך הדרגה והשתלשלות ולהאיר בהם התגלות אורו יתב' אור דק בשיעור ודקדוק עצום ודרך מסכים אין קץ. ועד שיוכלו להמצא דרך השתלשלות ומסכים עצומים גם מקומות אשר אינם טהורים וכחות הטומאה והרע והקליפות בשפל המדרגות התחתונים. ונראה ומתדמה כאלו ח"ו הוא חלל פנוי מאור אחדות עצמותו ית"ש. ואין אנחנו משיגים רק רשימה דקה מועטת ואור מועט כעין קו ד"מ עד שבהגיעו דרך סדר ההדרגות והמסכים הרבים אל הכחות תחתוני התחתונים כחות הטומאה והרע. אין התגלות אורו יתברך ניכר כלל להשגתנו וז"ש שם שהקו האור לא הגיע עד קצה התחתון ולא נדבק בתחתיתו ועי"ז ימצא בחי' מעלה ומטה כו' ע"ש והוא מבוא' למבין.
 
 
-And this is the matter of the void and the vacant place that the sages (OBM) mentioned, and that the point of the matter of the Constraint was for the revelation of the containers. Namely, that His Will decreed, for reasons hidden with him, to conceal the light of oneness of His essence (blessed be He) within that space, the space where the worlds and creatures exist, to actualize in that way this wondrous situation, so that the existence of worlds and powers should appear and be perceived via a process of levels and extension/unfolding, and to illuminate them with revelation of His (blessed be He) light as a subtle light, with exquisite control and care, via an infinite number of attenuating partitions, until it is possible—thanks to the extension/unfolding and incredible attenuating partitions— that there should even be places that are not pure, and powers of impurity, and evil and husks, at the depths of the lowest levels, so that it appears and seems as if it is (heaven forefend) a void that is vacant of the light of oneness of His essence (blessed be His name). And we are unable to perceive anything but a very slight, subtle impression⁸¹⁸. This is an impression made (as if ) by something that was once there and subsequently departed, leaving only a subtle impression of it having been there. and minimal amount of light like in the form of a Channel (as a metaphor), until when it finally arrives via the structure of levels and many attenuating dividers at the lowest of the lowest powers, the powers—the power of impurity and evil—we don’t perceive the revelation of His light (blessed be He) at all. And this is what was stated that the Channel of light does not extend to the bottom inner surface [of the sphere] and does not contact its bottom surface, and in this way are actualized qualities of “above and below”, refer there. And it is now explained to one who can understand.
+And this is the matter of the void and the vacant place that the sages (OBM) mentioned, and that the point of the matter of the Constraint was for the revelation of the containers. Namely, that His Will decreed, for reasons hidden with him, to conceal the light of oneness of His essence (blessed be He) within that space, the space where the worlds and creatures exist, to actualize in that way this wondrous situation, so that the existence of worlds and powers should appear and be perceived via a process of levels and extension/unfolding, and to illuminate them with revelation of His (blessed be He) light as a subtle light, with exquisite control and care, via an infinite number of attenuating partitions, until it is possible—thanks to the extension/unfolding and incredible attenuating partitions— that there should even be places that are not pure, and powers of impurity, and evil and husks, at the depths of the lowest levels, so that it appears and seems as if it is (heaven forefend) a void that is vacant of the light of oneness of His essence (blessed be His name). And we are unable to perceive anything but a very slight, subtle impression⁸¹⁸ and minimal amount of light like in the form of a Channel (as a metaphor), until when it finally arrives via the structure of levels and many attenuating dividers at the lowest of the lowest powers, the powers—the power of impurity and evil—we don’t perceive the revelation of His light (blessed be He) at all. And this is what was stated that the Channel of light does not extend to the bottom inner surface [of the sphere] and does not contact its bottom surface, and in this way are actualized qualities of “above and below”, refer there. And it is now explained to one who can understand.
 
 footnotes:
-⁸¹⁸ Heb.: r’shee-ma
+⁸¹⁸ Heb.: r’shee-ma. This is an impression made (as if ) by something that was once there and subsequently departed, leaving only a subtle impression of it having been there.
 
 
 ###### Nefesh HaChayim, Gate III 7:8
@@ -9133,15 +9133,15 @@ And for that reason research into and contemplation of the true nature of the ma
 והאריז"ל אשר הורשה והפליא לגלות סודות עמוקים ורמים. כבר פי' הוא ז"ל שפנימיות כוונת הכתוב למן היום אשר ברא אלהים אדם וכו' הוא על עולם אדם קדמאה. וגם בענין א"ק כתב שאין אנחנו רשאין לדבר ולחקור בענין עצמות פנימיותו. רק באורות היוצאים ממנו לבד וגם זאת רק מאורות דס"ג שבו ואילך ולא באורות ע"ב שבו. כ"ש שלא הורשינו להתבונן חלילה במהות ענין הצמצום כפי אשר הוא מצדו יתב' ורק בענין הקו היינו בהשתלשלות העולמות שכפי השגתנו בזה הוא שהעמיק הרחיב הדבור. אבל בענין הצמצום דבר בו ברצוא ושוב ולא דיבר במהות ענינו בפרטות. ועי' בריש ספר אוצרות חיים ד' ב' ריש ע"ג. ולא גילהו רק מציאותו דרך כלל לבד לחכם ומבין מדעתו. מטעם שודאי ראוי להאדם הישר חכם לבב הקבוע כל הימים בת"ת ומצות אשר נאמנה את אל רוחו לידע מציאות זה הענין הנורא דרך כלל שאדון יחיד ית"ש מלא את כל ואין עוד מלבדו ית' להלהיב מזה טוהר קדושת מחשבתו לעבודת התפלה לכוין לבו באימה ויראה ורתת למקום הוא מקומו של עולם. (ומקומו של עולם הוא הוא כוונת ענין הצמצום. והוא מבואר כנ"ל).
 
 
-And the Ariza”l, who was permitted and amazingly revealed deep and lofty secrets, he (OBM) has already explained that the inner aspect of the intention of the verse “the early days that preceded you, from the day when God created man…”, is about the world of Primeval Adam⁸²¹. The world called Primeval Adam (Heb.: *ah-dahm kahd-mone*), is the world from which the four worlds *ABY”A* were created. Only a very limited amount of information is available to us about this world and the process by which the lower four worlds were created. And about what is known there is some ambiguity.. And also, in the matter of Primeval Adam he wrote that we are not permitted to discuss and research the matter of the essence of its inner aspect, but only the energies⁸²² literally “lights” that it emits; and of those, only from the energies of S”G⁸²³ (S) and *gimmel* (G), taken together, have the numerical value of 63 (*sahmekh* is 60 and *gimmel* is 3). Pronounced *sahg*, S”G refers to the sum of the numerical values of the letters of the Tetragrammaton when the four individual letters are spelled out as: *yud-vav-daled* (20), *heh-yud* (15), *vav-aleph-vav* (13), *heh-yud* (15). This is referred to as *mee-lui yood-een v’ahl-feen*, and generally refers to the *s’feera* of *Beena*. Above S”G is A”B (pronounced *ahb*, with a numerical value of 72). Below it are M”H (pronounced *ma*, with a numerical value of 45*)* and B”N (pronounced *bahn*, with a numerical value of 52). within it and below, but not the energies of A”B within it⁸²⁴. And also this: that we are not permitted to contemplate— absolutely not!—the nature of the matter of the Constraint as it is from His (blessed be He) perspective, but only the matter of the Channel, namely in the extension/ unfolding of the worlds according to our ability to grasp. Regarding that he deeply expounded expansively, but regarding the matter of the Constraint, he addressed it in the manner of “running and returning”⁸²⁵, and he did not discuss the nature of the matter in detail. And refer to the beginning of the *O-tz’rote Chayyim*, page 2, top of *ahmood* 3 [for more detail on this matter].⁸²⁶ And he did not reveal it, revealing only the facts in a general way to a wise person who could understand on his own, because it is definitely worthwhile for the righteous person who is of wise heart, who devotes all of his time to learning Torah and mitzvote, and whose soul-*Ruakh* is faithful to God-*Ei”l*, to:
+And the Ariza”l, who was permitted and amazingly revealed deep and lofty secrets, he (OBM) has already explained that the inner aspect of the intention of the verse “the early days that preceded you, from the day when God created man…”, is about the world of Primeval Adam⁸²¹. And also, in the matter of Primeval Adam he wrote that we are not permitted to discuss and research the matter of the essence of its inner aspect, but only the energies⁸²² that it emits; and of those, only from the energies of S”G⁸²³ within it and below, but not the energies of A”B within it⁸²⁴. And also this: that we are not permitted to contemplate— absolutely not!—the nature of the matter of the Constraint as it is from His (blessed be He) perspective, but only the matter of the Channel, namely in the extension/ unfolding of the worlds according to our ability to grasp. Regarding that he deeply expounded expansively, but regarding the matter of the Constraint, he addressed it in the manner of “running and returning”⁸²⁵, and he did not discuss the nature of the matter in detail. And refer to the beginning of the *O-tz’rote Chayyim*, page 2, top of *ahmood* 3 [for more detail on this matter].⁸²⁶ And he did not reveal it, revealing only the facts in a general way to a wise person who could understand on his own, because it is definitely worthwhile for the righteous person who is of wise heart, who devotes all of his time to learning Torah and mitzvote, and whose soul-*Ruakh* is faithful to God-*Ei”l*, to:
 1. Know the facts of this awesome matter in a general way, that the Sole Master (blessed be His name) permeates everything and there is nothing other than He (blessed be He),
 2. To ignite from this the clarity of his thoughts’ holiness toward the service of prayer⁸²⁷,
 3. To direct his heart/mind into dread and awe and trembling towards the *Ma-kome*, He being the universe’s place, (and being the place of the universe is [emphatic] the point of the matter of the Constraint, this having been explained above).
 
 footnotes:
-⁸²¹ Heb.: oh-lahm ah-dahm kahd-ma-ah
-⁸²² Heb.: o-rote,
-⁸²³ In Hebrew, the two letters sa-mehkh
+⁸²¹ Heb.: oh-lahm ah-dahm kahd-ma-ah. The world called Primeval Adam (Heb.: ah-dahm kahd-mone), is the world from which the four worlds ABY”A were created. Only a very limited amount of information is available to us about this world and the process by which the lower four worlds were created. And about what is known there is some ambiguity.
+⁸²² Heb.: o-rote, literally “lights”
+⁸²³ In Hebrew, the two letters sa-mehkh (S) and gimmel (G), taken together, have the numerical value of 63 (sahmekh is 60 and gimmel is 3). Pronounced sahg, S”G refers to the sum of the numerical values of the letters of the Tetragrammaton when the four individual letters are spelled out as: yud-vav-daled (20), heh-yud (15), vav-aleph-vav (13), heh-yud (15). This is referred to as mee-lui yood-een v’ahl-feen, and generally refers to the s’feera of Beena. Above S”G is A”B (pronounced ahb, with a numerical value of 72). Below it are M”H (pronounced ma, with a numerical value of 45) and B”N (pronounced bahn, with a numerical value of 52).
 ⁸²⁴ A”B is above and also within S”G.
 ⁸²⁵ “Running and returning” implies just touching upon the matter and then retreating from it.
 ⁸²⁶ Due to the length of this complex sentence, I broke it up into numbered sections.
@@ -9189,10 +9189,10 @@ And he will also be very fearful and apprehensive about trespassing (heaven fore
 והוא ענין חילול ה' הנא' בכ"מ כעין שפי' בזוהר פסוק מחלליה וכו' שהוא לשון חלל ופניית מקום. כן הענין כאן שמראה ח"ו כאלו המקום שעומד בו הוא חלול פנוי ממנו ית' ואינו חושש מלעבור על מצותיו יתב' וכענין זה מאמרם ז"ל (ספ"ק דקדושין) כל העובר עבירה בסתר כאלו דוחק רגלי השכינה:
 
 
-And this is the context of [the phrase] “hollowing out God-*YHV”H”*⁸²⁸, literally “hollowing out God”. The phrase is usually translated as “desecrating God’s name” or “profaning God’s name”. that’s mentioned in many places. For example as the Zohar explained on the verse “one who desecrates…” that it is a term for hollowing and vacating a space, vacant of Him (blessed be He). This is the situation here, that he displays behavior as if (heaven forefend) the place where he stands is hollow, vacant of Him (blessed be He), and he doesn’t hesitate from transgressing His (blessed be He) commandments. And also for example their statement (OBM, end of the first chapter of *Kiddushin*): “Anyone who transgresses an offense while in concealment is as if he crushes the *Sh’kheena’s* feet.”
+And this is the context of [the phrase] “hollowing out God-*YHV”H”*⁸²⁸ that’s mentioned in many places. For example as the Zohar explained on the verse “one who desecrates…” that it is a term for hollowing and vacating a space, vacant of Him (blessed be He). This is the situation here, that he displays behavior as if (heaven forefend) the place where he stands is hollow, vacant of Him (blessed be He), and he doesn’t hesitate from transgressing His (blessed be He) commandments. And also for example their statement (OBM, end of the first chapter of *Kiddushin*): “Anyone who transgresses an offense while in concealment is as if he crushes the *Sh’kheena’s* feet.”
 
 footnotes:
-⁸²⁸ Heb.: chee-lool ha-shem
+⁸²⁸ Heb.: chee-lool ha-shem, literally “hollowing out God”. The phrase is usually translated as “desecrating God’s name” or “profaning God’s name”.
 
 
 ###### Nefesh HaChayim, Gate III 8:7
@@ -9254,11 +9254,11 @@ And this is (Devarim, ibid) “And you shall know this day and take to your hear
 וזו היתה כל ענין העכומ"ז של דורות הראשונים מימי דור אנוש שאז התחילו בעולם ענין העכומ"ז כמ"ש אז הוחל לקר' בשם ה'. שהיו עובדים לכחות הכוכבים והמזלות כל א' לכוכב ומזל מיוחד שבירר לעצמו. לא שחשב כל א' שאותו הכוכב הוא אלוה שברא את כל. שהרי מעולם היה שומה בפיהם של העכומ"ז לקרותו ית"ש אלהא דאלהין כמו שאמרו ז"ל. וכן אמר מלאכי הנביא בתוכחתו לישראל כי ממזרח שמש ועד מבואו גדול שמי בגוים כו' כי גדול שמי בגוים אמר ה' צבאות אלא שתחלת טעות דור אנוש היה. שחשבו בשבוש דעתם. כי רם ה' ועל השמים כבודו ואין כבודו להשגיח על ברואי זה העולם השפל. ולכן חשבו שהסיר הוא יתברך השגחתו מהם ומסרם לכחות הגלגלים והמזלות שהמה ינהיגו זה העולם כרצונם והיה נחשב אצלם חולין ואיסור גמור וחוצפה גדולה נגדו יתברך להתפלל לשמו הנכבד והנורא לבקש מאתו צרכיהם השפלים. לזאת השתעבדו עצמם וכיונו כל עניני עבודתם ובקשתם לכחות הכוכבים והמזלות (ואופן עשייתם העכומ"ז. וזיבוחם וקטורם אליה עי' בתקון ס"ו).
 
 
-And this was the whole context for the foreign worship⁸³² of the early generations, beginning in the age of the generation of Eh-noshe, that then they initiated in the world the matter of foreign worship, as is stated (Bereshit 4:26): “then the name of God-*YHV”H* became profaned”, that they would worship the powers of the stars and cosmological entities⁸³³, translated variously as constellations, fates, fortunes. Sometimes the singular form of his word— *ma-zahl*—refers variously to a physical cosmological entity, to a spiritual entity responsible for that cosmological entity, or to a person’s prospects for success., each one to a specific star or a cosmological entity that he selected for himself. It’s not that each one thought that specific star to be the deity who created everything, for from long ago it was generally accepted by the nations to call Him (blessed be His name) the “God-*Elohi”m* of gods-*elohim*” (*Daniel* 2:47), as the sages (OBM) stated. And Malachi the prophet said so too in his rebuke of Israel (Malachi 1:11): “For from the rising of the sun to its setting, My name is great among the nations…, for My name is great among the nations, says God-*YHV”HTz’va-ote*”. But rather the start of the error of the generation of Eh-noshe was, using faulty reasoning, that God was elevated and His glory was far above the heavens and that it was not honorable for Him to monitor the creations in this lowly world. And for that reason they thought that He (blessed be He) cancelled his supervision of them, and transferred it to the powers and planets and cosmological entities, that they [emphatic] should manage the world as they willed. They considered it a mundane matter and that it is absolutely prohibited and a tremendous conceit against Him (blessed be He) to pray to His honored and awesome name, to request their lowly needs from Him, and for this reason they limited themselves, and focused all the aspects of their worship and their requests to the powers of the stars and cosmological entities. (And for a description of how they manufactured the object of foreign worship, and how they sacrificed and offered incense to it [fem.], refer to *Tikkoon* 66.)
+And this was the whole context for the foreign worship⁸³² of the early generations, beginning in the age of the generation of Eh-noshe, that then they initiated in the world the matter of foreign worship, as is stated (Bereshit 4:26): “then the name of God-*YHV”H* became profaned”, that they would worship the powers of the stars and cosmological entities⁸³³, each one to a specific star or a cosmological entity that he selected for himself. It’s not that each one thought that specific star to be the deity who created everything, for from long ago it was generally accepted by the nations to call Him (blessed be His name) the “God-*Elohi”m* of gods-*elohim*” (*Daniel* 2:47), as the sages (OBM) stated. And Malachi the prophet said so too in his rebuke of Israel (Malachi 1:11): “For from the rising of the sun to its setting, My name is great among the nations…, for My name is great among the nations, says God-*YHV”HTz’va-ote*”. But rather the start of the error of the generation of Eh-noshe was, using faulty reasoning, that God was elevated and His glory was far above the heavens and that it was not honorable for Him to monitor the creations in this lowly world. And for that reason they thought that He (blessed be He) cancelled his supervision of them, and transferred it to the powers and planets and cosmological entities, that they [emphatic] should manage the world as they willed. They considered it a mundane matter and that it is absolutely prohibited and a tremendous conceit against Him (blessed be He) to pray to His honored and awesome name, to request their lowly needs from Him, and for this reason they limited themselves, and focused all the aspects of their worship and their requests to the powers of the stars and cosmological entities. (And for a description of how they manufactured the object of foreign worship, and how they sacrificed and offered incense to it [fem.], refer to *Tikkoon* 66.)
 
 footnotes:
 ⁸³² Heb.: ha-ah-vo-da za-ra
-⁸³³ Heb.: ma-za-lote
+⁸³³ Heb.: ma-za-lote, translated variously as constellations, fates, fortunes. Sometimes the singular form of his word— ma-zahl—refers variously to a physical cosmological entity, to a spiritual entity responsible for that cosmological entity, or to a person’s prospects for success.
 
 
 ###### Nefesh HaChayim, Gate III 9:4
@@ -9269,10 +9269,10 @@ footnotes:
 והיו יודעים ג"כ להשביע המלאכים הממונים על המזלות. לדעת טוב ורע ושישפיעו להם עי"ז טובות והנאות עה"ז מכחם שנתמנו עליו מאדון כל ית"ש. ומעטים יחידי סגלה היו שהכירו וידעו באמת. שאף שהוא ית"ש מגביהי לשבת. עכ"ז הוא משפילי לראות בשמים ובארץ.
 
 
-And they also knew how to coerce⁸³⁴, literally “to bind with oaths”. the angels appointed over the cosmological entities to know good and evil, and that they should in that way direct beneficial influences and the pleasures of this world to them, using their powers appointed to them from the Master of All (blessed be His name). And only a few of them, gifted individuals, recognized and honestly knew that He (blessed be His name), even though He is “enthroned on high”, still “He descends to look upon the heavens and the earth” (Tehillim 113:5,6).
+And they also knew how to coerce⁸³⁴ the angels appointed over the cosmological entities to know good and evil, and that they should in that way direct beneficial influences and the pleasures of this world to them, using their powers appointed to them from the Master of All (blessed be His name). And only a few of them, gifted individuals, recognized and honestly knew that He (blessed be His name), even though He is “enthroned on high”, still “He descends to look upon the heavens and the earth” (Tehillim 113:5,6).
 
 footnotes:
-⁸³⁴ Heb.: l’hahsh-bee-ah
+⁸³⁴ Heb.: l’hahsh-bee-ah, literally “to bind with oaths”.
 
 
 ###### Nefesh HaChayim, Gate III 9:5
@@ -9316,11 +9316,11 @@ And some didn’t even intend their worship to the flow of pleasures of this wor
 ומהם שהתדבקו לעבודת איזה אנשים כדי להמשיך השפעת אמונת אמון ועניני עתידות. וזהו הכל עכומ"ז גמורה. ובכלל לא יהיה לך אלהים אחרים כמ"ש הכל הרמב"ן ז"ל בפירושו על התורה שם. ועיין לק"ת ס"פ נח בענין דור הפלגה:
 
 
-And there were some who attached themselves to the worship of certain people, so as to draw upon the influence of the cult of Amon⁸³⁵ and matters regarding predicting the future. And all of that is absolutely foreign worship, included in “you shall not have any other gods-*elohi”m*” (Shemot 20:3), as the RaMBa”N (OBM) exhaustively wrote in his commentary on the Torah there. And refer to *Likutei Torah*⁸³⁶ is one of the books containing the Ariza”ls teachings., end of *parshaht Noakh*, in the matter of the generation of the dispersion⁸³⁷.
+And there were some who attached themselves to the worship of certain people, so as to draw upon the influence of the cult of Amon⁸³⁵ and matters regarding predicting the future. And all of that is absolutely foreign worship, included in “you shall not have any other gods-*elohi”m*” (Shemot 20:3), as the RaMBa”N (OBM) exhaustively wrote in his commentary on the Torah there. And refer to *Likutei Torah*⁸³⁶, end of *parshaht Noakh*, in the matter of the generation of the dispersion⁸³⁷.
 
 footnotes:
 ⁸³⁵ Amon is an Egyptian deity.
-⁸³⁶ The Likootei Torah
+⁸³⁶ The Likootei Torah is one of the books containing the Ariza”ls teachings.
 ⁸³⁷ Heb.: dore ha-hahf-la-ga
 
 
@@ -9332,11 +9332,11 @@ footnotes:
 ואפילו להשתעבד ולהתדבק באיזה עבודה לבחי' רוה"ק שבאיזה אדם נביא ובעל רוה"ק. גם זה נקרא עכומ"ז ממש. כמו שמצינו בנבוכדנצר שהשתחוה לדניאל. ג"כ לא בעבור שהחזיקו לאלוה בורא כל. אלא שכיון בהשתחויתו להשתעבד ולהתדבק לרוח הקדש שבו. כמ"ש (דניאל ב׳:מ״ו) באדין מלכא נבוכדנצ' נפל על אנפוהי ולדניאל סגיד ומנחה ונחחין וכו' מן קשוט די אלהכון הוא אלם אלהין כו' וגלה רזין. די יכלת למגלא רזא דנה ושם (סי' ד') ועד אחרין על קדמי דניאל כו' ודי רוח אלהין קדישין בי' וכו'. ורז"ל אמרו (סנהדרין צ"ג א') הטעם שלא היה דניאל בעת ציווי ההשתחוי' לצל' שאמר דניאל איזיל מהכא דלא לקיים בי פסילי אלהיהם תשרפון. ונ"נ אמר ג"כ יזיל דניאל מהכא דלא לימרו קליי' לאלהי' בנורא. וע' ז"ח רות ס' ע"ב. ובב"ר פ' ל"ו ובתנחומא ר"פ ויחי וכן אתה מוצ' בדניאל וכו' מה כתיב באדין מלכא נבוכדנצ' וכו' ומנחה ונחחין אמר לנסכא לי' אבל דניאל לא קיבל למה שכשם שנפרעין מעובדי עכומ"ז כך נפרעין מהעכומ"ז עצמה. וכן אמרו שם זה הטע' גם על יעקב אבינו ע"ה שלא רצה ליקבר במצרים הרי שקראו ז"ל ענין זה עכומ"ז. אף שהכוונה היתה לרוח אלהין קדישין דבי'.
 
 
-And even to devote oneself in service and to attach oneself in a kind of worship of the quality of the Holy Spirit-*Ruakh*⁸³⁸ in a person who is a prophet or one who is the master of the Holy Spirit, this too is definitely considered foreign worship, as we found by Nebuchadnezzar, when he bowed to Daniel. Not because he considered him to be the creator of everything, but rather, by his bowing, he intended to bind himself and to attach himself to the Holy Spirit-*Ruakh* within him, as is written (*Daniel* 2:46): “Then King Nebuchadnezzar fell upon his face and prostrated himself to Daniel; and with offering and incense…, in truth I know that your God is the God over gods…, and Revealer of secrets, since you were able reveal this secret”. And there (4:5) “finally there came before me Daniel …, and in whom is the spirit of the Holy God…”. And our sages (OBM) stated (Sanhedrin 93a) that the reason that why Daniel wasn’t present when the commandment to bow to the statue was issued was because Daniel said “I will leave here so as to not fulfill through me ‘you shall burn the physical representations of their gods’”. And Nebuchadnezzar also said: “Daniel should leave here so no one should say that he destroyed his own God in fire”. And refer to the *Zohar Chaddash* (*Root* 60b, and in *Bereshit Rabba* (*parsha* 96), and in *Tahn-khooma* (beginning of *parshaht Va’y’khee*). And you also find this in Daniel…⁸³⁹” (an ellipsis) here., what is written: “then King Nebuchadnezzar… and with offering and incense he wished to exalt him”, but Daniel didn’t accept. Why? Just as one separates oneself from those involved with foreign worship, in the same way one separates oneself from the foreign worship itself. And so they cited this reason there in relation to our ancestor Yaakov (OBM), who didn’t want to be buried in Egypt, for they (OBM) called this matter foreign worship, even though the intention was to the Holy Spirit of God-*Elohi”m* within him.
+And even to devote oneself in service and to attach oneself in a kind of worship of the quality of the Holy Spirit-*Ruakh*⁸³⁸ in a person who is a prophet or one who is the master of the Holy Spirit, this too is definitely considered foreign worship, as we found by Nebuchadnezzar, when he bowed to Daniel. Not because he considered him to be the creator of everything, but rather, by his bowing, he intended to bind himself and to attach himself to the Holy Spirit-*Ruakh* within him, as is written (*Daniel* 2:46): “Then King Nebuchadnezzar fell upon his face and prostrated himself to Daniel; and with offering and incense…, in truth I know that your God is the God over gods…, and Revealer of secrets, since you were able reveal this secret”. And there (4:5) “finally there came before me Daniel …, and in whom is the spirit of the Holy God…”. And our sages (OBM) stated (Sanhedrin 93a) that the reason that why Daniel wasn’t present when the commandment to bow to the statue was issued was because Daniel said “I will leave here so as to not fulfill through me ‘you shall burn the physical representations of their gods’”. And Nebuchadnezzar also said: “Daniel should leave here so no one should say that he destroyed his own God in fire”. And refer to the *Zohar Chaddash* (*Root* 60b, and in *Bereshit Rabba* (*parsha* 96), and in *Tahn-khooma* (beginning of *parshaht Va’y’khee*). And you also find this in Daniel…⁸³⁹, what is written: “then King Nebuchadnezzar… and with offering and incense he wished to exalt him”, but Daniel didn’t accept. Why? Just as one separates oneself from those involved with foreign worship, in the same way one separates oneself from the foreign worship itself. And so they cited this reason there in relation to our ancestor Yaakov (OBM), who didn’t want to be buried in Egypt, for they (OBM) called this matter foreign worship, even though the intention was to the Holy Spirit of God-*Elohi”m* within him.
 
 footnotes:
 ⁸³⁸ Heb.: ruakh ha-kodesh
-⁸³⁹ It’s not clear to me why Rav Chayyim used a “v’chu
+⁸³⁹ It’s not clear to me why Rav Chayyim used a “v’chu” (an ellipsis) here.
 
 
 ###### Nefesh HaChayim, Gate III 9:10
@@ -9347,12 +9347,12 @@ footnotes:
 וי"ל עפ"ז הכתוב לא יהיה לך אלהים אחרים על פני. ר"ל שלא לכוין ח"ו בשום דבר לאיזה בחי' וכח פרטי אפי' אם יהיה אותו הכח בחי' פני היינו אפי' לפרט רו"הק שבאיזה אדם או פרט בחי' הקדושה שבאיזה כח עליון שבעליונים וכענין מאמרם ז"ל (ר"ה כ"ד ב') על לא תעשון אתי אפי' דמות שמשי המשמשין לפני במרום כגון אופנים ושרפים וחיות הקדש.
 
 
-And it could be said, based on this verse (Shemot 20:3): “You shall have no other Gods-*Elohi”m* before my face⁸⁴⁰, literally, “before my face” or “in place of my face”, and commonly translated as “before me”.”, intending to convey that one should not focus worship (heaven forefend) on any object, to any aspect or subsidiary power, even if that power is the aspect of “my face”. Namely, even to the specific incidence of the Holy Spirit in any person, or a specific aspect of holiness that’s in any supernal power occurring in the supernal realms, as over the matter of their (OBM) statement on (*Rosh Ha-shanna* 24b) on “thou shall not make beside me⁸⁴¹” (Shemot 20:23), even the likeness of my servants who serve before me on high, for example the *ophanim* and *seraphim* and the holy living beings⁸⁴². The ophanim, seraphim and holy living beings are all what we commonly refer to as the angels of specific worlds..
+And it could be said, based on this verse (Shemot 20:3): “You shall have no other Gods-*Elohi”m* before my face⁸⁴⁰”, intending to convey that one should not focus worship (heaven forefend) on any object, to any aspect or subsidiary power, even if that power is the aspect of “my face”. Namely, even to the specific incidence of the Holy Spirit in any person, or a specific aspect of holiness that’s in any supernal power occurring in the supernal realms, as over the matter of their (OBM) statement on (*Rosh Ha-shanna* 24b) on “thou shall not make beside me⁸⁴¹” (Shemot 20:23), even the likeness of my servants who serve before me on high, for example the *ophanim* and *seraphim* and the holy living beings⁸⁴².
 
 footnotes:
-⁸⁴⁰ Heb.: ahl pa-nai
+⁸⁴⁰ Heb.: ahl pa-nai, literally, “before my face” or “in place of my face”, and commonly translated as “before me”.
 ⁸⁴¹ Heb.: lo ta-ah-soon ee-tee
-⁸⁴² Heb.: chayyote ha-kodesh
+⁸⁴² Heb.: chayyote ha-kodesh. The ophanim, seraphim and holy living beings are all what we commonly refer to as the angels of specific worlds.
 
 
 ###### Nefesh HaChayim, Gate III 9:11
@@ -9415,10 +9415,10 @@ For that reason, every place that the Torah commands regarding the matter of sac
 ולפי דרכנו בענין הב' בחי' הנ"ל שמצדו יתב' ומצדנו שנתבאר. יבואר עוד הפרש וחילוק שבין הב' שמות ה' ואלקים. כי שם אלקים פי' בעל הכחות כולם. וקצת ביאור ענינו עי' בריש שער א'. וביותר ביאור ענין בעל הכחות. כי כל כח מהתחתון שבתחתונים עד העליון שבעליונים המשכת קיומו וחיותו הוא ע"י הכח שלמעלה הימנו שהוא נשמתו המתפשט בפנימיותו. וכידוע בדברי האריז"ל שהאור ופנימיות נשמת כל כח ועולם הוא עצמו החיצוניות של הכח והעולם שעליו. וכן הולך ע"ז הסדר גבוה מעל גבוה. בין בכללות הכחות.
 
 
-And in accordance with our approach to the matter of the two aspects we mentioned—from His (blessed be He) perspective and from ours, as was described— will be explained another distinction and difference between the two names God-*YHV”H* and God-*Elohi”m*. For the name God-*Elohi”m*’s definition is Master of All Powers. (For a part of the explanation of its context, refer to the beginning of Gate 1.) And continuing in the explanation of the matter of Master of All Powers, each power, from the lowest of the terrestrials until the highest of the supernals, its continued existence and vitality is derived from the power above it that is its soul-*Neshama*, which permeates within it. And as is known in the Ariza”l’s statements, the light and the inner aspect of the soul-*Neshama* of each power and world is itself the exterior of the power and world that is above it. And so it goes according to this process, higher and higher, whether in the general context of the powers⁸⁴⁷”..
+And in accordance with our approach to the matter of the two aspects we mentioned—from His (blessed be He) perspective and from ours, as was described— will be explained another distinction and difference between the two names God-*YHV”H* and God-*Elohi”m*. For the name God-*Elohi”m*’s definition is Master of All Powers. (For a part of the explanation of its context, refer to the beginning of Gate 1.) And continuing in the explanation of the matter of Master of All Powers, each power, from the lowest of the terrestrials until the highest of the supernals, its continued existence and vitality is derived from the power above it that is its soul-*Neshama*, which permeates within it. And as is known in the Ariza”l’s statements, the light and the inner aspect of the soul-*Neshama* of each power and world is itself the exterior of the power and world that is above it. And so it goes according to this process, higher and higher, whether in the general context of the powers⁸⁴⁷.
 
 footnotes:
-⁸⁴⁷ The second part of the “whether” phrase seems to be missing. The complete phrase perhaps read: “whether in the general context of the powers or the specific
+⁸⁴⁷ The second part of the “whether” phrase seems to be missing. The complete phrase perhaps read: “whether in the general context of the powers or the specific”.
 
 
 ###### Nefesh HaChayim, Gate III 10:2
@@ -9429,10 +9429,10 @@ footnotes:
 כי כללי כל הברואים וכחות התחתונים. הם מהתמזגות הד' יסודות. ושרש הד' יסודות הם מהד' מלאכים הנקראים ד' מחנות שכינה שסימנם א' ר' ג' מ' ן. והד' מלאכים אלו שרשם מד' חיות המרכבה שהם כללי כל שורשי נפשות כל הברואים התחתונים. שכל האלפי רבויי מיני החיות שרש נפשותם משתלשל מן פני ארי' שבמרכבה. ונפשות כל מיני הבהמות משתלשלים מפני שור. ושל כל מיני העופות מפני נשר. וכמ"ש בזוהר פנחס ר"מ ע"ב רזא דקרבנין כו' פני שור אתפשט לבעירי רוחא מני' וכו' ע"ש.
 
 
-For the totality of all of the terrestrial creations and powers are an amalgamation of the four fundamental elements, and the root of the four fundamental elements are in the four angels that are called the four camps of the *Sh’kheena*, symbolized by A, R, G, MN⁸⁴⁸, which translates as “crimson”.. And the four angels have their sources in the Vehicle’s four living beings⁸⁴⁹, who are, in turn, the totality of all the roots of the souls-*Neffesh* of all the terrestrial creations. For all the myriad varieties of wild animals, the root of their souls-*Neffesh* flows from the face of the lion in the Vehicle. And the souls-*Neffesh* of all varieties of domesticated animals flow from the face of the ox, and those of all varieties of birds from the face of the eagle. And as is stated in the *Zohar* (*Pinkhas* 240b): “The hidden aspect of the sacrifices…, the face of the ox extends soul-*Ruakh* to the domesticated animals from him”—refer there [for more details].
+For the totality of all of the terrestrial creations and powers are an amalgamation of the four fundamental elements, and the root of the four fundamental elements are in the four angels that are called the four camps of the *Sh’kheena*, symbolized by A, R, G, MN⁸⁴⁸. And the four angels have their sources in the Vehicle’s four living beings⁸⁴⁹, who are, in turn, the totality of all the roots of the souls-*Neffesh* of all the terrestrial creations. For all the myriad varieties of wild animals, the root of their souls-*Neffesh* flows from the face of the lion in the Vehicle. And the souls-*Neffesh* of all varieties of domesticated animals flow from the face of the ox, and those of all varieties of birds from the face of the eagle. And as is stated in the *Zohar* (*Pinkhas* 240b): “The hidden aspect of the sacrifices…, the face of the ox extends soul-*Ruakh* to the domesticated animals from him”—refer there [for more details].
 
 footnotes:
-⁸⁴⁸ The four symbols taken together spell out the word ahr-gamahn
+⁸⁴⁸ The four symbols taken together spell out the word ahr-gamahn, which translates as “crimson”.
 ⁸⁴⁹ Heb.: ahr-ba chayyote ha-mehr-ka-va
 
 
@@ -9564,11 +9564,11 @@ And from that moment onward, for the duration of eternity, His utterance is posi
 לכן בכל העשר מאמרות לא נזכר רק שם אלקים שאותו המאמר הוא בעל הכחות של אותו הדבר וכל המינים שבו שנבראו בו. שהוא נפשם המתפשט בפנימיות כל פרטי חלקיהם. רק שעתה טח עינינו מראות בעיני הבשר איך ובאיזה אופן דבורו ית' מתפשט בהם.
 
 
-Therefore, for all of the ten utterances, no name is mentioned other than God-*Elohi”m*, because that statement is the “Master of Powers” for that object, and all the species within it that were created using it⁸⁵³, that it is their soul-*Neffesh* that permeates the interior of the pieces of its components. It is only that in this moment “our eyes are weakened, prevented from perceiving”⁸⁵⁴ (Yeshayahu 44:18) with physical eyes how and in what manner His utterance (blessed be He) extends/unfolds within them.
+Therefore, for all of the ten utterances, no name is mentioned other than God-*Elohi”m*, because that statement is the “Master of Powers” for that object, and all the species within it that were created using it⁸⁵³, that it is their soul-*Neffesh* that permeates the interior of the pieces of its components. It is only that in this moment “our eyes are weakened, prevented from perceiving”⁸⁵⁴ with physical eyes how and in what manner His utterance (blessed be He) extends/unfolds within them.
 
 footnotes:
 ⁸⁵³ With that name
-⁸⁵⁴ Heb.: takh ei-nei-noo mir’ote
+⁸⁵⁴ Heb.: takh ei-nei-noo mir’ote (Yeshayahu 44:18)
 
 
 ###### Nefesh HaChayim, Gate III 11:4
@@ -9637,10 +9637,10 @@ footnotes:
 אבל שם העצם הוי"ה ב"ה מורה על הבחי' והענין כפי אשר הוא מצדו יתברך שנתבאר למעלה (ואף שגם שם הוי"ה ב"ה נקרא ג"כ מצד התחברותו יתב' ברצונו להעולמות. כי עצמות אדון יחיד א"ס ב"ה בבחי' היותו מופשט מהעולמות לא אתרמיז בשום שם כלל. אעפ"כ העולמות המה בטלים ומבוטלים במציאות נגדו יתברך מצד זה השם הנכבד. והוא מעין הבחי' כפי אשר מצדו יתב'). ולכן נקרא שם העצם שם המיוחד ב"ה:
 
 
-But the essential name God-*YHV”H* (blessed be He) informs us about the aspect and context as it is from His (blessed be He) perspective, that was explained above. (And this is so even though the name God-*YHV”H* is applied from the perspective of His (blessed be He) relationship per His Will to the worlds, for [relative to] the essence of the Sole Master, *Ein Sofe* (blessed be He), being bare of the worlds, there’s no hint to any name whatsoever. Even so, the worlds are [emphatic] actually completely null and nullified relative to Him (blessed be He). From the perspective of this honored name, this resembles the situation according to how it is from His (blessed be He) perspective.) And for that reason the essential name is called the “Unique Name” (blessed be He).⁸⁵⁶ is from God’s perspective, as previously explained, and (2) although this name is from God’s perspective, it is also from that perspective relative to the worlds that He created—it is *not* from *Ein Sofe*’s perspective, which has no name and relative to which everything is absolutely nullified, and (3) that this name therefore is unique and special because it serves to point to God’s relationship to the worlds from a Godly perspective in which, somehow, the worlds are *not* rendered null. The nature of this unique perspective represented by this special name is not discussed here.
+But the essential name God-*YHV”H* (blessed be He) informs us about the aspect and context as it is from His (blessed be He) perspective, that was explained above. (And this is so even though the name God-*YHV”H* is applied from the perspective of His (blessed be He) relationship per His Will to the worlds, for [relative to] the essence of the Sole Master, *Ein Sofe* (blessed be He), being bare of the worlds, there’s no hint to any name whatsoever. Even so, the worlds are [emphatic] actually completely null and nullified relative to Him (blessed be He). From the perspective of this honored name, this resembles the situation according to how it is from His (blessed be He) perspective.) And for that reason the essential name is called the “Unique Name” (blessed be He).⁸⁵⁶
 
 footnotes:
-⁸⁵⁶ This paragraph was unusually difficult to translate. It can be understood as saying that: (1) the name YHV”H
+⁸⁵⁶ This paragraph was unusually difficult to translate. It can be understood as saying that: (1) the name YHV”H is from God’s perspective, as previously explained, and (2) although this name is from God’s perspective, it is also from that perspective relative to the worlds that He created—it is not from Ein Sofe’s perspective, which has no name and relative to which everything is absolutely nullified, and (3) that this name therefore is unique and special because it serves to point to God’s relationship to the worlds from a Godly perspective in which, somehow, the worlds are not rendered null. The nature of this unique perspective represented by this special name is not discussed here.
 
 
 ###### Nefesh HaChayim, Gate III 11:10
@@ -9726,7 +9726,7 @@ footnotes:
 וזהו הענין שדרשו ז"ל (חולין ז' ב') על פסוק כי ה' הוא האלקים אין עוד מלבדו אר"ח אפילו כשפים. כי כל עניני פעולות הכשפים נמשך מהכחות הטומאה של המרכבה טמאה. והוא ענין חכמת הכשוף שהיו הסנהדרין צריכין לידע. היינו חכמת שמות הטומאה וידיעת עניני כחות המרכבה טמאה בשמותיהם. שע"י יפעלו בעלי הכשופים פעולות וענינים משונים כשמשביעין כחות הטומאה בבחי' הטוב שבו שישפיע בתוכו חיות לעשות נפלאות היפך סדר כחות הטבעי' והמזלות. ועיין ע"ח שער קליפת נגה ריש פ"ד.
 
 
-And this is the context within which they (OBM) expounded (*Chullin* 7b) on the verse “that God-*YHV”H* is the God-*Elohi”m*, there is none other than Him⁸⁵⁹” (D’varim 4:39): “Rabbee Chaneena stated: even sorceries.” For the entire context for acts of sorcery is drawn from the powers of impurity of the impure Vehicle⁸⁶⁰Rav Chayyim here again asserts the existence of a a spiritual structure of impurity that mirrors the spiritual structure of holiness. From the writings of the Ariza”l we learn that this mirroring only persists up to specific levels, and beyond that level there is only holiness., and that is the matter of the wisdom of sorcery about which the members of the Sanhedrin⁸⁶¹ were required to have intimate knowledge, namely:
+And this is the context within which they (OBM) expounded (*Chullin* 7b) on the verse “that God-*YHV”H* is the God-*Elohi”m*, there is none other than Him⁸⁵⁹” (D’varim 4:39): “Rabbee Chaneena stated: even sorceries.” For the entire context for acts of sorcery is drawn from the powers of impurity of the impure Vehicle⁸⁶⁰, and that is the matter of the wisdom of sorcery about which the members of the Sanhedrin⁸⁶¹ were required to have intimate knowledge, namely:
 1. the wisdom relating to the names of impurity, and
 2. the knowledge of the contexts of the powers of the impure Vehicle, and
 3. their names by which the masters of sorcery perform acts, and
@@ -9735,7 +9735,7 @@ Refer to the *Etz Chayyim, Sha-ar Kleepaht Noga*, at the beginning of chapter 4 
 
 footnotes:
 ⁸⁵⁹ Later commentators might translate this as “there is nothing other than Him”, as Rav Chayyim relates below.
-⁸⁶⁰ Heb.: merkahva ha-t’mei-ah—
+⁸⁶⁰ Heb.: merkahva ha-t’mei-ah—Rav Chayyim here again asserts the existence of a a spiritual structure of impurity that mirrors the spiritual structure of holiness. From the writings of the Ariza”l we learn that this mirroring only persists up to specific levels, and beyond that level there is only holiness.
 ⁸⁶¹ The Sanhedrin was the highest judiciary court while the Temple was in existence.
 
 
@@ -9795,11 +9795,11 @@ And this is what the Talmud relates there about this: “…how there was a cert
 ופריך והאר"י למה נקרא שמן כשפים שמכחישין פמליא של מעלה. שאני ר"ח דנפיש זכותיה. ודאי שלא היה מחזיק עצמו ר' חנינא דנפיש זכותי' כ"כ מתורתו ומעשיו הטובים המרובים עד שבעבורם היה סמוך לבו שלא ישלוט בו פעולת הכשפים. אבל הענין כמש"ל כיון שבאמת אין בכחות המרכבה טמאה שום כח מעצמם חלילה. אלא שהוא יתב' קבע כחם למעלה מכחות טבעי הכוכבים ומזלות כדי שעל ידי זה יהא ביכולתם לעשות פעולות אף גם לשנות סדרי טבעי המזלות. ובלתו יתב' הם אפס ותהו.
 
 
-The text then makes an attempt to refute this assertion: “But Rabbee Yokhanan stated: ‘Why are they called sorceries?⁸⁶⁴ Because they contradict the heavenly retinue⁸⁶⁵—implying that Rabbee Yokhanan is not exempt from the effects of sorcery.’—Rabbee Chaneena was different [from the norm], for he had a great degree of merit.” Certainly, he (Rabbee Chaneena) did not consider himself as having a great degree of merit by virtue of his Torah and his many good acts, with the result that because of them he was comfortable that acts of sorcery would have no effect on him. Rather the situation is as I described above, that in any case, in truth, the powers of the impure Vehicle don’t have any power of their own (heaven forbid). It’s rather that He (blessed be He) designated that their powers are above the natural powers of the astronomical entities and guiding powers, so that because of this it’s within their abilities to act, even also to change the natural order of the guiding powers. But without Him they are nil and nothingness.
+The text then makes an attempt to refute this assertion: “But Rabbee Yokhanan stated: ‘Why are they called sorceries?⁸⁶⁴ Because they contradict the heavenly retinue⁸⁶⁵’—Rabbee Chaneena was different [from the norm], for he had a great degree of merit.” Certainly, he (Rabbee Chaneena) did not consider himself as having a great degree of merit by virtue of his Torah and his many good acts, with the result that because of them he was comfortable that acts of sorcery would have no effect on him. Rather the situation is as I described above, that in any case, in truth, the powers of the impure Vehicle don’t have any power of their own (heaven forbid). It’s rather that He (blessed be He) designated that their powers are above the natural powers of the astronomical entities and guiding powers, so that because of this it’s within their abilities to act, even also to change the natural order of the guiding powers. But without Him they are nil and nothingness.
 
 footnotes:
 ⁸⁶⁴ Heb.: k’sha-feem
-⁸⁶⁵ Heb.: makh-khee-sheen pa-mahl-ya shel ma-a-la
+⁸⁶⁵ Heb.: makh-khee-sheen pa-mahl-ya shel ma-a-la—implying that Rabbee Yokhanan is not exempt from the effects of sorcery.
 
 
 ###### Nefesh HaChayim, Gate III 12:7
@@ -9917,11 +9917,11 @@ But Moshe Rabbeinu (peace be upon him), his prophetic ability was in the context
 ז"ש וידבר אלהים אל משה ויאמר אליו אני הוי"ה. הודיעו עצם בחי' השגת נבואתו שגם השם אלהים אצלו הכל בחי' הוי"ה. כענין הכתוב כי ה' הוא האלהים אין עוד מלבדו. ומאז ואילך לא נזכר אצלו אלא וידבר ה' ויאמר ה'. וזהו ולא קם נביא וכו' אשר ידעו הוי"ה פא"פ {פנים אל פנים} . וז"ש בתיקון כ"ו ולגבי אבהן לא אתחזיא אלא במנעלים כו' אבל לגבי משה בלא כסויא כלל ורזא דמלא וארא אל אברהם וכו' עכ"ל:
 
 
-This is what is written (Shemot 6:2): “God-*Elohi”m* spoke to Moshe and said to him: “I am God-*YHV”H*”. He informed him about the essence of the quality of his prophetic perception, that even the name God-*Elohi”m*, for him everything had the quality of God-*YHV”H*, as in the context of the verse (D’varim 4:35): “For God-*YHV”H* is the God-*Elohi”m*, there is nothing other than Him”. And from that point on nothing else is mentioned in relation to him other than “and God-*YHV”H* spoke” and “and God-*YHV”H* said”. And this is (D’varim 34:10): “And never again has there arisen a prophet… whom God-*YHV”H* had known face to face”, and what is written in *Tikkoon* 26⁸⁶⁸ and *chaleetza*.: “Concerning the Patriarchs He did not appear to them except wearing shoes,⁸⁶⁹—the garments that cover the lowermost extremities of the body., while concerning Moshe, it’s without any garments at all. And this is the secret of the verse: ‘and I appeared to Avraham’…”. This concludes its words.
+This is what is written (Shemot 6:2): “God-*Elohi”m* spoke to Moshe and said to him: “I am God-*YHV”H*”. He informed him about the essence of the quality of his prophetic perception, that even the name God-*Elohi”m*, for him everything had the quality of God-*YHV”H*, as in the context of the verse (D’varim 4:35): “For God-*YHV”H* is the God-*Elohi”m*, there is nothing other than Him”. And from that point on nothing else is mentioned in relation to him other than “and God-*YHV”H* spoke” and “and God-*YHV”H* said”. And this is (D’varim 34:10): “And never again has there arisen a prophet… whom God-*YHV”H* had known face to face”, and what is written in *Tikkoon* 26⁸⁶⁸: “Concerning the Patriarchs He did not appear to them except wearing shoes,⁸⁶⁹, while concerning Moshe, it’s without any garments at all. And this is the secret of the verse: ‘and I appeared to Avraham’…”. This concludes its words.
 
 footnotes:
-⁸⁶⁸ In the context of a discussion of yiboom
-⁸⁶⁹ Heb.: min-ah-leem
+⁸⁶⁸ In the context of a discussion of yiboom and chaleetza.
+⁸⁶⁹ Heb.: min-ah-leem—the garments that cover the lowermost extremities of the body.
 
 
 ###### Nefesh HaChayim, Gate III 13:6
@@ -9958,11 +9958,11 @@ For dirt and ash, from all perspectives, still appears to have the existence of 
 הגהה: וענין עפר ואפר הוא כענין כוונת פרה אדומה שיוכללו הפ"ר דינין במקור שרשם באלף שהוא כח הפשוט של כל האותיות. וענין החילוק בין עפר לאפר כענין החילוק בין כתנות עור לאור:
 
 
-**Annotation:***And the matter of dirt and ash is as per the context of the intention of the red heifer*⁸⁷² The ashes of the red heifer (*pa-ra ah-doo-ma—*see Bamidbar 19) are used to purify from the state of ritual impurity associated with death, caused by powers of judgment. The root of the Hebrew word for heifer is *par*, spelled *pei reish*, with a *g’matria* of two hundred and eighty, the number of powers of judgment. *Ei-fer* (ashes) is written *alef, pei, reish*, the same as *par* with the addition of an initial *alef*, which has a *g’matria* of one. The one is the root of the judgments. Rav Chayyim seems to be saying that the correct use of the ashes re-integrates the two hundred and eighty judgments into their root (the *alef*).*, that the two hundred and eighty judgments should be re-integrated into their root in the* alef*, that being the plain power of all the letters. And the matter of the difference between* ah-far *and* ei-fer *is like the difference between* koot-note ore *and* or⁸⁷³ is a reference to the garments that God made for Ah-dahm and Cha-va in the Garden of Eden (Bereshit 3:21). *Ore*, written with an initial *ayin*, means skin or leather. Rabbee Mei-eer says (cited in *Bereshit Rabba* 20:12) that it should be read, rather, that God made for them garments of light (rather than leather )—light is written as *or*, with an *alef* instead of an *ayin*. Rav Chayyim says here that the difference between dirt (*ah-far*, written with an *ayin*) and ashes (*ei-fer*, written with an *alef*) is like the difference between *ore* and *or*. For more details see *Etz Chayyim*, *sha-ar* 49 (*Sha-ar Kleepaht Noga)*, chapters 3 and 4.*.*
+**Annotation:***And the matter of dirt and ash is as per the context of the intention of the red heifer*⁸⁷²*, that the two hundred and eighty judgments should be re-integrated into their root in the* alef*, that being the plain power of all the letters. And the matter of the difference between* ah-far *and* ei-fer *is like the difference between* koot-note ore *and* or⁸⁷³*.*
 
 footnotes:
-⁸⁷² Heb.: ka-va-naht pa-ra ah-doo-ma.
-⁸⁷³ Koot-note ore
+⁸⁷² Heb.: ka-va-naht pa-ra ah-doo-ma. The ashes of the red heifer (pa-ra ah-doo-ma—see Bamidbar 19) are used to purify from the state of ritual impurity associated with death, caused by powers of judgment. The root of the Hebrew word for heifer is par, spelled pei reish, with a g’matria of two hundred and eighty, the number of powers of judgment. Ei-fer (ashes) is written alef, pei, reish, the same as par with the addition of an initial alef, which has a g’matria of one. The one is the root of the judgments. Rav Chayyim seems to be saying that the correct use of the ashes re-integrates the two hundred and eighty judgments into their root (the alef).
+⁸⁷³ Koot-note ore is a reference to the garments that God made for Ah-dahm and Cha-va in the Garden of Eden (Bereshit 3:21). Ore, written with an initial ayin, means skin or leather. Rabbee Mei-eer says (cited in Bereshit Rabba 20:12) that it should be read, rather, that God made for them garments of light (rather than leather )—light is written as or, with an alef instead of an ayin. Rav Chayyim says here that the difference between dirt (ah-far, written with an ayin) and ashes (ei-fer, written with an alef) is like the difference between ore and or. For more details see Etz Chayyim, sha-ar 49 (Sha-ar Kleepaht Noga), chapters 3 and 4.
 
 
 ###### Nefesh HaChayim, Gate III 13:9
@@ -9973,10 +9973,10 @@ footnotes:
 וז"ש בשמות רבה פי"א יצחק אמר למשה אני גדול ממך שפשטתי צוארי כו' וראיתי את פני השכינה. א"ל משה אני נתעליתי יותר ממך שאתה ראית פני השכינה וכהו עינך כו' אבל אני הייתי מדבר עם השכינה פנים בפנים ולא כהו עיני. ומבואר למבין. וע' מ"ש הרח"ו ז"ל בס' הגלגולים בפי. מאמרם ז"ל אברהם אברהם יעקב יעקב פסיק טעמא. ומשה משה לא פסיק טעמא. שהוא על ענין הפסק וחציצה מועטת מענין הגוף ע"ש:
 
 
-And what was written in *Sh’mote Rabba* (chapter 11): “Yitzkhak said to Moshe: ‘I am greater than you in that I offered my neck… and I saw the face of the *Sh’kheena*.’ Moshe responded: ‘I was raised higher than you, because you saw the face of the *Sh’kheena* and your eyes were dimmed…, but I spoke with the *Sh’kheena* face to face and my eyes were not dimmed’.” This is clear to one who understands. And refer to what Rav Chayyim Vittal (OBM) wrote in *Seifer Ha-gilgulim*, in the commentary on their (OBM) statement (*Sh’mote Rabba* 2): “‘Avraham, Avraham’ and ‘Yaakov, Yaakov’, have a *p’sik*⁸⁷⁴ is one of the *ta-ah-meem* (the trup marks that are an integral part of the Torah’s text that inform how to read the text). It denotes a break between words. between them, and ‘Moshe Moshe’ does not have a *p’sik* between them”, this being about the matter of the tiny separation and obstruction relating to the body, refer there [for more details].
+And what was written in *Sh’mote Rabba* (chapter 11): “Yitzkhak said to Moshe: ‘I am greater than you in that I offered my neck… and I saw the face of the *Sh’kheena*.’ Moshe responded: ‘I was raised higher than you, because you saw the face of the *Sh’kheena* and your eyes were dimmed…, but I spoke with the *Sh’kheena* face to face and my eyes were not dimmed’.” This is clear to one who understands. And refer to what Rav Chayyim Vittal (OBM) wrote in *Seifer Ha-gilgulim*, in the commentary on their (OBM) statement (*Sh’mote Rabba* 2): “‘Avraham, Avraham’ and ‘Yaakov, Yaakov’, have a *p’sik*⁸⁷⁴ between them, and ‘Moshe Moshe’ does not have a *p’sik* between them”, this being about the matter of the tiny separation and obstruction relating to the body, refer there [for more details].
 
 footnotes:
-⁸⁷⁴ A p’sik
+⁸⁷⁴ A p’sik is one of the ta-ah-meem (the trup marks that are an integral part of the Torah’s text that inform how to read the text). It denotes a break between words.
 
 
 ###### Nefesh HaChayim, Gate III 14:1
@@ -9998,11 +9998,11 @@ And for that reason Moshe our Teacher (peace be upon him) was prepared at all ti
 הגהה: והוא ג"כ אחד מהטעמים. מה שיעקב אבינו ע"ה אמ' בשכמל"ו ומשרע"ה לא אמרו כמאמרם ז"ל (פסחים נ"ו א) כי ענין שבח בשכמל"ו משמע שיש ג"כ מציאות כחות ועולמות וכמש"ל פי"א ע"ש. ולכן אמרו יעקב אבינו ע"ה שהוא כפי מדרגתו וכנ"ל. אמנם מדרגת והשגת משרע"ה כפי שביארנו הוא ג"כ עצם ענין היחוד דתיבת אחד דק"ש כפי שנתבא' שם לכן הוא לא אמר בשכמל"ו ביחודו ית"ש:
 
 
-**Annotation:***And this is also one of the reasons why Yaakov Ahveenu (peace be upon him) said “Blessed be the name of the glory of His sovereignty forever and ever”*⁸⁷⁵*, and Moshe Rabbeinu didn’t say that*⁸⁷⁶, he continued immediately into *v’ahavta.**, as they (OBM) discussed (*P’sakhim *56a). For the context of the praise “Blessed be the name of the glory of His sovereignty forever and ever” implies that there is a reality to the powers and the worlds, as I wrote previously in chapter 11. And for that reason Yaakov Ahveenu (peace be upon him) stated that, because it is in accordance with his level, as we mentioned previously. In contrast, Moshe Rabbeinu’s (peace be upon him) level and grasp, as we explained, is also the core of the matter of the unification of the word “one” of the* Kree-aht Sh’ma*, as was explained there, and for that reason he did not say “Blessed be the name of the glory of His sovereignty forever and ever” when he unified Him (blessed be His name).*
+**Annotation:***And this is also one of the reasons why Yaakov Ahveenu (peace be upon him) said “Blessed be the name of the glory of His sovereignty forever and ever”*⁸⁷⁵*, and Moshe Rabbeinu didn’t say that*⁸⁷⁶*, as they (OBM) discussed (*P’sakhim *56a). For the context of the praise “Blessed be the name of the glory of His sovereignty forever and ever” implies that there is a reality to the powers and the worlds, as I wrote previously in chapter 11. And for that reason Yaakov Ahveenu (peace be upon him) stated that, because it is in accordance with his level, as we mentioned previously. In contrast, Moshe Rabbeinu’s (peace be upon him) level and grasp, as we explained, is also the core of the matter of the unification of the word “one” of the* Kree-aht Sh’ma*, as was explained there, and for that reason he did not say “Blessed be the name of the glory of His sovereignty forever and ever” when he unified Him (blessed be His name).*
 
 footnotes:
 ⁸⁷⁵ After hearing the Sh’ma
-⁸⁷⁶ After Moshe Rabbeinu said the Sh’ma
+⁸⁷⁶ After Moshe Rabbeinu said the Sh’ma, he continued immediately into v’ahavta.
 
 
 ###### Nefesh HaChayim, Gate III 14:3
@@ -10066,12 +10066,12 @@ However, even so, it’s worthy for every person who truly fears/stands-in-awe-o
 ועכ"פ לפרקים. כי באמת לא כל העתים שוות בענין טהרת הלב. ובפרט בדורות הללו כמעט בלתי אפשר להתפלל בתמידות בזאת המדרגה הגבוה. וכבר אמר ר"א יכולני לפטור כל העולם מדין תפלה. אעפ"כ העובד הטהור הרואה ומסתכל תמיד בטהרת לבו על כל עניניו שיהיו לרצון לפני אדון כל ית"ש. יוכל להגיע שיתפלל עכ"פ לפרקים בזאת המדרגה:
 
 
-In any event, [he should accomplish this level] from time to time. For in truth not all moments are equal regarding the purity of the heart/mind. And specifically in these generations it’s nearly impossible to always pray at this high level. And Rabbee Elazar⁸⁸² already stated⁸⁸³ 65a: “I have the ability to exempt the entire world from the judgment of prayer…”⁸⁸⁴ has a slightly different wording.. Even so, the worshipper-inpurity who visualizes and gazes always in the purity of his heart/mind regarding all of his matters, that they should be accepted before the Master of All (blessed be His name), can, in any event, from time to time, come to pray at this high level.
+In any event, [he should accomplish this level] from time to time. For in truth not all moments are equal regarding the purity of the heart/mind. And specifically in these generations it’s nearly impossible to always pray at this high level. And Rabbee Elazar⁸⁸² already stated⁸⁸³: “I have the ability to exempt the entire world from the judgment of prayer…”⁸⁸⁴. Even so, the worshipper-inpurity who visualizes and gazes always in the purity of his heart/mind regarding all of his matters, that they should be accepted before the Master of All (blessed be His name), can, in any event, from time to time, come to pray at this high level.
 
 footnotes:
 ⁸⁸² Rabbee Elazar ben Ah-zarya
-⁸⁸³ Eruvin
-⁸⁸⁴ Our version of the Talmud Bavli Eruvin
+⁸⁸³ Eruvin 65a
+⁸⁸⁴ Our version of the Talmud Bavli Eruvin has a slightly different wording.
 
 
 ###### Nefesh HaChayim, Gate III 14:8
@@ -10082,13 +10082,13 @@ footnotes:
 ועתה מבואר כונתם ז"ל במאמרם שהמתפלל צריך שיכוון את לבו למקום. וכן מאמרם ז"ל באבות וכשאתה מתפלל אל תעש וכו' אלא רחמים ותחנונים לפני המקום ב"ה. שצריך ליזהר בנפשו מאוד שלא לכוון ולשום מגמת לבו בתפלתו ח"ו לשום ספי' אפי' מהנאצלים. ולא זו בלבד שלא לכוון לשום ספי' וכח עליון לבד כי הוא עבודה ללא אלקי אמת וקיצוץ נטיעות ח"ו אלא שגם ראוי ונכון שיבטל ברצונו ביטול גמור כל הכחות עליונים ותחתונים וגם כל כחותיו כאלו אינם במציאות. (ולא זו בלבד בענין התפלה. אלא שגם העסק בתורה שתתקיים אצלו כראוי. ג"כ צריכה שתהיה ע"פי זאת המדרגה. כענין מאמרם (סוטה כ"א ע"ב) אין ד"ת מתקיימין אלא במי שמשים עצמו כמי שאינו) ולכוון ולהדביק טהרת לבו בתפלתו רק למקומו של עולם הוא יחידו של עולם א"ס ב"ה הממלא כל העולם והעולמות כולם ולית אתר פנוי מני'.
 
 
-And now it’s clear what their (OBM) intention was when they stated⁸⁸⁵ 31a, that one who prays should intend his heart/mind to God-*Ma-kome*. And so too what they (OBM) stated in Avot⁸⁸⁶: “And when you pray, don’t make…, but rather [beg for] compassion and [offer] supplications before the God-*Ma-kome* (blessed be He).” They intended to convey that he should be exceedingly careful about his soul-*Neffesh*; that he shouldn’t focus nor aim his prayers (heaven forefend) towards any *s’feera*, even those that were emanated⁸⁸⁷. And not only that, he shouldn’t intend towards any *s’feera* or supernal power by itself, for that is a worship to not-a-true-god and a heresy (heaven forefend). But also that it’s worthy and correct that he should nullify with his will a complete nullification of all the powers, supernal and terrestrial, and also all his own power, as though they don’t exist. (And not only with regards to prayer, but also that his involvement with Torah⁸⁸⁸—See the footnote at the very beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim. should be fulfilled by him correctly, also that it should be according to this level, as the matter of their statement (OBM) (*Sota* 21b): “Words of Torah are not sustained except in one who consciously perceives himself as if he doesn’t exist”.) And he should intend and cause that the purity of his heart/mind in his prayer be adhered only to the God-*Ma-kome* of the Universe, He the universe’s Unique One, *Ein Sofe* (blessed be He), who permeates the entire universe and all the worlds, and there is no place vacant of Him.
+And now it’s clear what their (OBM) intention was when they stated⁸⁸⁵, that one who prays should intend his heart/mind to God-*Ma-kome*. And so too what they (OBM) stated in Avot⁸⁸⁶: “And when you pray, don’t make…, but rather [beg for] compassion and [offer] supplications before the God-*Ma-kome* (blessed be He).” They intended to convey that he should be exceedingly careful about his soul-*Neffesh*; that he shouldn’t focus nor aim his prayers (heaven forefend) towards any *s’feera*, even those that were emanated⁸⁸⁷. And not only that, he shouldn’t intend towards any *s’feera* or supernal power by itself, for that is a worship to not-a-true-god and a heresy (heaven forefend). But also that it’s worthy and correct that he should nullify with his will a complete nullification of all the powers, supernal and terrestrial, and also all his own power, as though they don’t exist. (And not only with regards to prayer, but also that his involvement with Torah⁸⁸⁸ should be fulfilled by him correctly, also that it should be according to this level, as the matter of their statement (OBM) (*Sota* 21b): “Words of Torah are not sustained except in one who consciously perceives himself as if he doesn’t exist”.) And he should intend and cause that the purity of his heart/mind in his prayer be adhered only to the God-*Ma-kome* of the Universe, He the universe’s Unique One, *Ein Sofe* (blessed be He), who permeates the entire universe and all the worlds, and there is no place vacant of Him.
 
 footnotes:
-⁸⁸⁵ Brakhote
+⁸⁸⁵ Brakhote 31a
 ⁸⁸⁶ Avot 2:18
 ⁸⁸⁷ In the highest world of Ahtzeeloot
-⁸⁸⁸ Heb.: ha-ei-sek ba-Torah
+⁸⁸⁸ Heb.: ha-ei-sek ba-Torah—See the footnote at the very beginning of Gate 4 for a discussion of what “involvement with Torah” means to Rav Chayyim.
 
 
 ###### Nefesh HaChayim, Gate III 14:9
@@ -10145,10 +10145,10 @@ With your own eyes you’ll see that to the extent that you familiarize yourself
 אמנם השמר והזהר מאד שלא תזוח דעתך עליך ותתנשא לבבך מאשר אתה עובד את בוראך בטהרת המחשבה. ובהשקפה ראשונה לא תרגיש כ"כ בהתנשאות לבך מזה. וצריך אתה לפשפש ולמשמש בזה מאד.
 
 
-However, be very wary and careful that your knowledge shouldn’t make you arrogant so that your hearts/ minds become haughty as a result of your serving your Creator with purity of thought⁸⁹¹—Rav Chayyim here seems to equate purity of the heart/mind with purity of thought. Purity of thought is a state of clear focusing of thought, without distraction, per Rav Chayyim’s earlier instructions.. At first examination you won’t sense the haughtiness arising from this, and you should scrutinize and examine this very carefully.
+However, be very wary and careful that your knowledge shouldn’t make you arrogant so that your hearts/ minds become haughty as a result of your serving your Creator with purity of thought⁸⁹¹. At first examination you won’t sense the haughtiness arising from this, and you should scrutinize and examine this very carefully.
 
 footnotes:
-⁸⁹¹ Heb.: ta-ha-raht ha-makh-sha-va
+⁸⁹¹ Heb.: ta-ha-raht ha-makh-sha-va—Rav Chayyim here seems to equate purity of the heart/mind with purity of thought. Purity of thought is a state of clear focusing of thought, without distraction, per Rav Chayyim’s earlier instructions.
 
 
 ###### Nefesh HaChayim, Chapters 1:4
@@ -10159,12 +10159,12 @@ footnotes:
 וכתוב מפורש תועבת ה' כל גבה לב (משלי י"ו). שאף אם לא יתראה ההתנשאות לעיני ב"א רק במחשבת הלב לבד בעיני עצמו היא תועבה ממש לפניו יתב'. כידוע שהיא השרש והשאור שבעיסה לכל המדות רעות. ואמרו (סוטה דף ד' ע"ב) שכל המתייהר כאלו בנה במה. ושכינה מיללת עליו וכאלו דוחק רגליו ית"ש שקובל עליו ואומר אין אני והוא יכולין לדור כאחד (שם ה' ע"א) וקצר המצע מהשתרע. ואוי לו לבן המגרש את אביו בזרוע מבית פלטין של אביו. והפליגו בה ז"ל מאד עד שאמרו שם שהוא כאלו עוכומ"ז וכפר בעיקר וכאלו בא על כל העריות. ואמרו (פסחים ר"פ אלו דברים) כל המתייהר אם חכם חכמתו מסתלקת הימנו.
 
 
-And it’s written explicitly: “Every haughty heart/mind is an abomination to G-d/*YHV”H*” (Mishlei 16:5), even if the haughtiness is not visible to other people, but only in the thoughts of his own heart/mind, in his own eyes, it is really an abomination before Him (blessed be He), as is known that it is the root and the source of fermentation⁸⁹² of all bad character traits. And they stated (*Sota* 4b) that anyone who is haughty is as if he built a *ba-ma*⁸⁹³ and the *Sh’kheena* wails over him, and it’s as if he shoves away His legs (blessed be He), and complains about him stating: “He and I can’t live together as one⁸⁹⁴ have “He and I can’t live together in the world”” (*Sota* 5a) and the mattress will be too short to allow stretching out⁸⁹⁵. Woe to the child who elbows his father out from his father’s palace. And they (OBM) went so far even to the extent that they stated there that it is as if he is worshiping idols and is a heretic, and as if he had all of the forbidden sexual relations. And they stated (*P’sakhim* 66b): “Anyone who is haughty, if he is wise, his wisdom departs him”.
+And it’s written explicitly: “Every haughty heart/mind is an abomination to G-d/*YHV”H*” (Mishlei 16:5), even if the haughtiness is not visible to other people, but only in the thoughts of his own heart/mind, in his own eyes, it is really an abomination before Him (blessed be He), as is known that it is the root and the source of fermentation⁸⁹² of all bad character traits. And they stated (*Sota* 4b) that anyone who is haughty is as if he built a *ba-ma*⁸⁹³ and the *Sh’kheena* wails over him, and it’s as if he shoves away His legs (blessed be He), and complains about him stating: “He and I can’t live together as one⁸⁹⁴” (*Sota* 5a) and the mattress will be too short to allow stretching out⁸⁹⁵. Woe to the child who elbows his father out from his father’s palace. And they (OBM) went so far even to the extent that they stated there that it is as if he is worshiping idols and is a heretic, and as if he had all of the forbidden sexual relations. And they stated (*P’sakhim* 66b): “Anyone who is haughty, if he is wise, his wisdom departs him”.
 
 footnotes:
 ⁸⁹² Heb.: s’or ba-eesa
 ⁸⁹³ A platform used for idol worship
-⁸⁹⁴ Our editions of Sota
+⁸⁹⁴ Our editions of Sota have “He and I can’t live together in the world”
 ⁸⁹⁵ Isaiah 28:20
 
 
@@ -10216,10 +10216,10 @@ footnotes:
 וכן האדם העוסק בתורת ה' אפילו שלא לשמה אם כי ודאי שעדין אינו במדרגה הגבוה האמיתית אמנם חלילה וחלילה לבזותו אפי' בלב ואדרבה כל איש ישראל מחוייב גם לנהוג בו כבוד כמ"ש בשמאלה עושר וכבוד ודרז"ל (שבת ס"ג) למשמאילים בה כו'.
 
 
-In the same way, one who is involved with G-d’s Torah, even if not for its own sake, even though he is not yet at a genuinely high level, even so it is absolutely [emphatic] forbidden to denigrate him, even in the heart/mind. And the opposite is true, that all of Israel are required to behave respectfully toward him, as is written (Mishlei 3:16): “…at its left side, wealth and respect”. And the sages (OBM, Shabbat 63a) explained it as “those who make it secondary”⁸⁹⁹—literally: those who use their left hands for it.
+In the same way, one who is involved with G-d’s Torah, even if not for its own sake, even though he is not yet at a genuinely high level, even so it is absolutely [emphatic] forbidden to denigrate him, even in the heart/mind. And the opposite is true, that all of Israel are required to behave respectfully toward him, as is written (Mishlei 3:16): “…at its left side, wealth and respect”. And the sages (OBM, Shabbat 63a) explained it as “those who make it secondary”⁸⁹⁹.
 
 footnotes:
-⁸⁹⁹ Heb.: la-mahs-m’eelim ba
+⁸⁹⁹ Heb.: la-mahs-m’eelim ba—literally: those who use their left hands for it
 
 
 ###### Nefesh HaChayim, Chapters 2:4
@@ -10255,10 +10255,10 @@ footnotes:
 כמבו' ומוכח להדי' מגמ' דערכין (ט"ז ע"ב) בעא מיניה ר"י ברי' דרשב"פ תוכחה לשמה וענוה שלא לשמה הי מנייהו עדיפא וא"ל מי לא מודית דענוה לשמה עדיפא דאמר מר ענוה גדולה מכולן שלא לשמה נמי עדיפא דאר"י א"ר לעולם יעסוק אדם בתורה ובמצות אפי' שלא לשמה שמתוך שלא לשמה בא לשמה. וממילא נשמע דכוותה נמי בעסק התורה מי לא מודית דתורה לשמה ודאי דעדיפא ממצות לשמה שהרי משנה שלימה שנינו ות"ת כנגד כולם.
 
 
-As explained and proven plainly from the *G’mara Ah-rakhin* (16b): “Rabbee Yehuda the son of Rabbee Shim’on ben Pazi⁹⁰¹ actually says: *Rabbee Yehuda the son of Rabbee Shim’on*. See the *Sheeta M’koo-beh-tzet* there. inquired: ‘Which of the two is preferable: rebuke for its own sake or humility not for its own sake?’ And he said to him: ‘Who would not agree that humility for its own sake is [most] preferable? For the master stated that humility is the greatest of them all. Then even when it’s not for its own sake it is preferable, because Rabbee Yehuda stated in the name of Rav: “A person should always involve himself with Torah and mitzvote, even when not for its own sake, because from doing it not for its own sake, he will eventually come to doing it for its own sake”.’” And thus it tells us that for the case of involvement with Torah, who wouldn’t agree that Torah not for its own sake is definitely preferable to commandments performed for their own sake, for we learned an entire *mishna* (*Pei-ah* 1:1): “…and *talmud* Torah is equivalent to them all”.
+As explained and proven plainly from the *G’mara Ah-rakhin* (16b): “Rabbee Yehuda the son of Rabbee Shim’on ben Pazi⁹⁰¹ inquired: ‘Which of the two is preferable: rebuke for its own sake or humility not for its own sake?’ And he said to him: ‘Who would not agree that humility for its own sake is [most] preferable? For the master stated that humility is the greatest of them all. Then even when it’s not for its own sake it is preferable, because Rabbee Yehuda stated in the name of Rav: “A person should always involve himself with Torah and mitzvote, even when not for its own sake, because from doing it not for its own sake, he will eventually come to doing it for its own sake”.’” And thus it tells us that for the case of involvement with Torah, who wouldn’t agree that Torah not for its own sake is definitely preferable to commandments performed for their own sake, for we learned an entire *mishna* (*Pei-ah* 1:1): “…and *talmud* Torah is equivalent to them all”.
 
 footnotes:
-⁹⁰¹ Our editions of Ah-ra-khin
+⁹⁰¹ Our editions of Ah-ra-khin actually says: Rabbee Yehuda the son of Rabbee Shim’on. See the Sheeta M’koo-beh-tzet there.
 
 
 ###### Nefesh HaChayim, Chapters 2:7
@@ -10302,11 +10302,11 @@ And also, truthfully, when beginning to establish a study regimen, it’s almost
 ולזה אמרו (פסחים נ' ע"ב) לעולם יעסוק אדם בתורה ובמצות אפי' שלא לשמה אמרם לעולם ר"ל בקביעות היינו שבתחלת למודו אינו מחויב רק שילמוד בקביעות תמיד יומם ולילה.
 
 
-And for that reason they stated (*P’sakhim* 50b): “A person should forever⁹⁰² be involved with the Torah and the commandments, even if not for their own sake.” They stated “forever” intending to convey “a fixed regimen”⁹⁰³. The central question arises here what Rav Chayyim intended by “a fixed regimen” for someone who is starting on the path of “Torah for its own sake” . Did he intend by this phrase that one should have a study schedule of so-many-hours each day and each night from which one never deviates, or does he intend that one should study literally continuously, from the moment one arises in the morning until one retires to sleep at night? The *Ruakh Ha-chayyim* (2:2) (a compilation of Rav Chayyim’s teachings on the Mishna Avot assembled by his students), describes “a fixed regimen” as being a fixed schedule of spending half of his time, both day and night, studying Torah in the *beit ha-midrash*., meaning that when he is just starting, he isn’t required to do more than constantly learn with a fixed regimen⁹⁰⁴, day and night.
+And for that reason they stated (*P’sakhim* 50b): “A person should forever⁹⁰² be involved with the Torah and the commandments, even if not for their own sake.” They stated “forever” intending to convey “a fixed regimen”⁹⁰³, meaning that when he is just starting, he isn’t required to do more than constantly learn with a fixed regimen⁹⁰⁴, day and night.
 
 footnotes:
 ⁹⁰² Heb.: l’olam
-⁹⁰³ Heb.” b’kvee-oot
+⁹⁰³ Heb.” b’kvee-oot. The central question arises here what Rav Chayyim intended by “a fixed regimen” for someone who is starting on the path of “Torah for its own sake” . Did he intend by this phrase that one should have a study schedule of so-many-hours each day and each night from which one never deviates, or does he intend that one should study literally continuously, from the moment one arises in the morning until one retires to sleep at night? The Ruakh Ha-chayyim (2:2) (a compilation of Rav Chayyim’s teachings on the Mishna Avot assembled by his students), describes “a fixed regimen” as being a fixed schedule of spending half of his time, both day and night, studying Torah in the beit ha-midrash.
 ⁹⁰⁴ Heb.: b’kvee-oot ta-meed
 
 
@@ -10384,11 +10384,11 @@ And so too, even if we should observe that for his entire life—from his youth 
 וכמה זהירות יתירה צריך האדם להזהר בענינים כאלו וכיוצא בהם. וכבר ארז"ל (סוכה נ"ב א') כל הגדול מחבירו יצרו גדול הימנו כי היצר מתהפך בתחבלותיו לכל אדם כפי ענינו ומדרגתו בתורה ועבודה שאם הוא רואה שכפי גובה מדרגתו של האדם אם ישיאוהו שיניח מקומו ומדרגתו לעשות בפועל איזה עון וחטא חמור או קל שלא יאבה לו הוא מתחפש להתדמות אל האדם כיצר טוב לסמות שכלו להטיל ארס ולהטעותו באותו האופן והמדרגה עצמה שהאדם דבוק בה שמראה לו בה איזה דרך הנראה להאדם בהשקפה ראשונה שהוא עצת יצרו הטוב להדריכו בדרך יותר גבוה כפי שמראה לו פנים וסימני טהרה והאדם נופל ברשתו כמהר צפור אל פח בלי התבוננו' רב ולא ידע כי בנפשו הוא ורגליו יורדות מות ח"ו:
 
 
-And a person must exercise extra vigilance in these matters and others like them. And the sages already stated (*Sukka* 52a): “One who is greater than his fellow, his inclinations⁹⁰⁵—urges both for good and for evil are also greater”, for the evil inclination schemes contrarily in all people, each according to his context and level regarding Torah and service⁹⁰⁶—both in his involvement with Torah, and his performance of mitzvote and prayer. So if it observes, relative to the high degree of a person’s level, that if it attempts to lead him to ruin by getting him to leave his place and level, to go do some iniquity or sin, serious or trivial, that he won’t give in, then it searches for ways to appear to the person as the good inclination, to blind his intellect, to inject poison, to cause him to err in that exact characteristic and degree itself to which the person is attached, and seeks to show in some way that, at first glance, it is the recommendation of his good inclination, to guide him to an even higher path[*]. It displays in that recommendation aspects and features of purity. And the person quickly falls into its trap, as a bird hurries into a snare without any extended contemplation, and doesn’t realize that its life is in danger and that it is descending towards death (heaven forefend).
+And a person must exercise extra vigilance in these matters and others like them. And the sages already stated (*Sukka* 52a): “One who is greater than his fellow, his inclinations⁹⁰⁵ are also greater”, for the evil inclination schemes contrarily in all people, each according to his context and level regarding Torah and service⁹⁰⁶. So if it observes, relative to the high degree of a person’s level, that if it attempts to lead him to ruin by getting him to leave his place and level, to go do some iniquity or sin, serious or trivial, that he won’t give in, then it searches for ways to appear to the person as the good inclination, to blind his intellect, to inject poison, to cause him to err in that exact characteristic and degree itself to which the person is attached, and seeks to show in some way that, at first glance, it is the recommendation of his good inclination, to guide him to an even higher path[*]. It displays in that recommendation aspects and features of purity. And the person quickly falls into its trap, as a bird hurries into a snare without any extended contemplation, and doesn’t realize that its life is in danger and that it is descending towards death (heaven forefend).
 
 footnotes:
-⁹⁰⁵ Heb.: yitzro
-⁹⁰⁶ Heb.: torah v’ah-vodah
+⁹⁰⁵ Heb.: yitzro—urges both for good and for evil
+⁹⁰⁶ Heb.: torah v’ah-vodah—both in his involvement with Torah, and his performance of mitzvote and prayer
 
 
 ###### Nefesh HaChayim, Chapters 4:2
@@ -10439,10 +10439,10 @@ footnotes:
 אמנם אם תזכה להבחין בעיני שכל עפ"י התורה. תבין ותמצא שזה כל ענינו להראות להאדם טלפיו בסימני טהרה שדרכו בקודש ורגליו יורדות מות ר"ל.
 
 
-However, if you should merit to discern the matter using your intelligence in accordance with the Torah, you’ll understand and find that this is what it does all the time: presenting to a person that all is kosher⁹⁰⁹, literally “its hooves having the marks of purity” as if it is proceeding in holiness, while his legs descend into realms of death, may the Merciful save us!
+However, if you should merit to discern the matter using your intelligence in accordance with the Torah, you’ll understand and find that this is what it does all the time: presenting to a person that all is kosher⁹⁰⁹ as if it is proceeding in holiness, while his legs descend into realms of death, may the Merciful save us!
 
 footnotes:
-⁹⁰⁹ Heb.: t’la-fahv b’seema-nei tahara
+⁹⁰⁹ Heb.: t’la-fahv b’seema-nei tahara, literally “its hooves having the marks of purity”
 
 
 ###### Nefesh HaChayim, Chapters 4:6
@@ -10475,10 +10475,10 @@ And once your inclination gets you used to fixing in your heart/mind not to be c
 וגם הרי הוא הריסת כל התורה בכללה ר"ל אם ח"ו נאבה לו להטות אזן לחלק שפתיו בדרכו זה. והגע עצמך כגון אם יטריד אדם עצמו לילה הראשונה של פסח בכונת אכילת כזית מצה. שתהא האכילה בקדושה וטהרה ודביקות. וימשיך ההכנה כל הלילה עד שיומשך זמן האכילה עד לאחר שעלה השחר או לאחר נ"ה. הרי כל טהרת מחשבתו פיגול הוא לא ירצה. ומי שאכל הכזית מצה בזמנה אף בלא קדושה וטהרה יתירה. הרי קיים מצות עשה הכתובה בתורה ותבא עליו ברכה. וכהנה רבות אשר אם לא נכוין לבנו לחוש לעשו' כל המצות במועדם ובזמנם. וכי מאי נפקותא בין זה למי שהיה תוקע שופר בכוונה עצומה בליל ראשון של פסח במקום מצות אכילת כזית מצה. ואוכל הכזית מצה בר"ה. ומתענה בעיה"כ. וביוה"כ נוטל לולב במקום מצות עינוי. ואיה מקום לתורה.
 
 
-And also, this would result in the destruction of the entire Torah (may the Merciful save us) if (heaven forefend) we yield⁹¹⁰See the footnote about this word in Gate 1, Chapter 22. to lend an ear to its smooth talk on this matter. And introspect on the matter, that if a person would expend serious effort on the first night of *Pesakh* regarding the intention of eating an olive-sized piece of matza, so that the eating should be in holiness, purity and attachment, and he stretches out the preparation the entire night, until the time of the eating stretches out to after sunrise, or after dawn, the result is that all of his purity of thought is an abomination, and rejected. And one who ate the olive-sized piece of matza in its designated time, even without extra holiness or purity, lo, he fulfilled the positive commandment that’s written in the Torah, and a blessing will come upon him. And there are many other situations like this, that if we don’t intend to be careful about all of the commandments in their proper periods and designated times, what would be the difference between one who blew the shofar with awesome intention on the first night of *Pesakh*, instead of the commandment of eating an olive-sized amount of matza? Or one who eats the olive-sized amount of matza on *Rosh Ha-shanna*. Or one who fasts on the eve of *Yom Kippur* while on *Yom Kippur* he takes the *lulav* instead of observing the commandment of fasting. And what will be Torah’s place?
+And also, this would result in the destruction of the entire Torah (may the Merciful save us) if (heaven forefend) we yield⁹¹⁰ to lend an ear to its smooth talk on this matter. And introspect on the matter, that if a person would expend serious effort on the first night of *Pesakh* regarding the intention of eating an olive-sized piece of matza, so that the eating should be in holiness, purity and attachment, and he stretches out the preparation the entire night, until the time of the eating stretches out to after sunrise, or after dawn, the result is that all of his purity of thought is an abomination, and rejected. And one who ate the olive-sized piece of matza in its designated time, even without extra holiness or purity, lo, he fulfilled the positive commandment that’s written in the Torah, and a blessing will come upon him. And there are many other situations like this, that if we don’t intend to be careful about all of the commandments in their proper periods and designated times, what would be the difference between one who blew the shofar with awesome intention on the first night of *Pesakh*, instead of the commandment of eating an olive-sized amount of matza? Or one who eats the olive-sized amount of matza on *Rosh Ha-shanna*. Or one who fasts on the eve of *Yom Kippur* while on *Yom Kippur* he takes the *lulav* instead of observing the commandment of fasting. And what will be Torah’s place?
 
 footnotes:
-⁹¹⁰ Heb.: no-veh—
+⁹¹⁰ Heb.: no-veh—See the footnote about this word in Gate 1, Chapter 22.
 
 
 ###### Nefesh HaChayim, Chapters 4:9
@@ -10525,11 +10525,11 @@ footnotes:
 וברור הוא דלאו לענין לכתחל' ולמצו' בעלמ' הוא דאגמרוהו אלא גם לעכוב' דיעבד שאם הרהר תיבות התפלה בלב לבד לא יצא י״ח תפלה כלל ואם עדיין לא עבר הזמן צריך להתפלל פעם אחרת בחתוך שפתים כל תיבה ואם עברה זמנה צריך להתפלל שתים תפלה שאחריה כדין מי שלא התפלל כל עיקר כמו שהעיר ע״ז המ״א בס' ק״א ס״ק ב' בראיות נכונות שהמה כדאי להכריע בצדק דבהרהור התפלה בלבו לא יצא י״ח.
 
 
-And it’s evident that it’s not a matter of it teaching the best way to do it for the general case of commandments⁹¹², but rather it’s required even after the fact; for if he only thought the words of prayer in his heart/mind, he did not fulfill the obligation of prayer. And if the designated time for that prayer has not yet passed, he must pray a second time, pronouncing each word. And if the designated time has passed, the next time he prays twice⁹¹³ twice., as per the rule of one who missed a prayer, as the *Magen Avraham* illuminated (*siman* 101, *s’if kattan* 2) with solid proofs that are adequate to rightly prove that via thoughts of prayer alone he has not fulfilled his obligation.
+And it’s evident that it’s not a matter of it teaching the best way to do it for the general case of commandments⁹¹², but rather it’s required even after the fact; for if he only thought the words of prayer in his heart/mind, he did not fulfill the obligation of prayer. And if the designated time for that prayer has not yet passed, he must pray a second time, pronouncing each word. And if the designated time has passed, the next time he prays twice⁹¹³, as per the rule of one who missed a prayer, as the *Magen Avraham* illuminated (*siman* 101, *s’if kattan* 2) with solid proofs that are adequate to rightly prove that via thoughts of prayer alone he has not fulfilled his obligation.
 
 footnotes:
 ⁹¹² But that if he didn’t do it the best way, he still has fulfilled the commandment
-⁹¹³ He has to pray the Ahmeeda
+⁹¹³ He has to pray the Ahmeeda twice.
 
 
 ###### Nefesh HaChayim, Chapters 5:4
@@ -10540,12 +10540,12 @@ footnotes:
 וידוע בזוהר וכתבי האריז״ל שענין התפל' הוא תיקון העולמות והתעלות פנימיותם כ״ל בחי' נר״ן שבהם ממטה למעלה והוא ע״י התדבקות והתקשרות נפש האדם ברוחו ורוחו בנשמתו כמ״ש בע״ה לעיל סוף שער ב' ע״ש והם נקשרים ע״י עקימת ותנועת שפתיו בחתוך תיבות התפלה שהוא בחינת המעשה שבדבור כמשרז״ל עקימת שפתיו הוי מעשה ובפ' כל כתבי (שבת קי״ט ב') אמרו מנין שהדבור כמעשה שנאמר כו' והוא בחי' הנפש שבדבור וההבל והקול שהוא הדבור עצמו הוא בחי' רוח שבה וכוונת הלב בהתיבות בעת אמירתם הוא בחי' הנשמה שבדבור.
 
 
-And it’s known in the *Zohar* and the Ariza”l’s writings that the context for prayer is the rectification of the worlds⁹¹⁴, and causing the ascension of their inner aspects, all of the qualities of their soul-*Neffesh*, soul-*Ruakh* and soul-*Neshama* that are within them, from below to above. And this is done by attaching and connecting a person’s soul-*Neffesh* to his soul-*Ruakh*, and his soul-*Ruakh* to his soul-*Neshama*, as we learned at the end of Gate 2 (refer there). And they are connected by the bending and movement of his lips when he pronounces the words of prayer, which is speech’s physical aspect⁹¹⁵, as our rabbis (OBM) stated (Sanhedrin 65b): “the bending of the lips⁹¹⁶) rather than lips. is the physical action”. And in chapter *Kol Kitvei* (Shabbat 119b) they stated: “How do we know that speech is comparable to a physical action? For it’s stated…”. And this⁹¹⁷ is the aspect of soul-*Neffesh* in speech. And the motion of the air and the sound that is the speech itself is its aspect of soul-*Ruakh*. And the intention of the heart/mind in the words while saying them, that is the aspect of the soul-*Neshama* that’s in speech.
+And it’s known in the *Zohar* and the Ariza”l’s writings that the context for prayer is the rectification of the worlds⁹¹⁴, and causing the ascension of their inner aspects, all of the qualities of their soul-*Neffesh*, soul-*Ruakh* and soul-*Neshama* that are within them, from below to above. And this is done by attaching and connecting a person’s soul-*Neffesh* to his soul-*Ruakh*, and his soul-*Ruakh* to his soul-*Neshama*, as we learned at the end of Gate 2 (refer there). And they are connected by the bending and movement of his lips when he pronounces the words of prayer, which is speech’s physical aspect⁹¹⁵, as our rabbis (OBM) stated (Sanhedrin 65b): “the bending of the lips⁹¹⁶ is the physical action”. And in chapter *Kol Kitvei* (Shabbat 119b) they stated: “How do we know that speech is comparable to a physical action? For it’s stated…”. And this⁹¹⁷ is the aspect of soul-*Neffesh* in speech. And the motion of the air and the sound that is the speech itself is its aspect of soul-*Ruakh*. And the intention of the heart/mind in the words while saying them, that is the aspect of the soul-*Neshama* that’s in speech.
 
 footnotes:
 ⁹¹⁴ Here Rav Chayyim summarizes the purpose of prayer.
 ⁹¹⁵ Heb.: b’kheenaht ha-ma-ah-seh b’deeboor
-⁹¹⁶ Our editions of Sanhedrin use the word that translates as mouth (Heb.: peev
+⁹¹⁶ Our editions of Sanhedrin use the word that translates as mouth (Heb.: peev) rather than lips.
 ⁹¹⁷ The physical movement of the mouth
 
 
@@ -10557,11 +10557,11 @@ footnotes:
 לזאת לא יצא י״ח ענין התפלה במחשבה והרהור התיבות בלב לבד כי איך אפשר להגיע להתקשר בבתי' הנשמה אם לא ילך בסדר המדרגות ממטה למעלה שיתקשר הנפש של הדבור שהוא תנועת השפתים ברוח של הדבור שהוא ההבל והקול ואח״כ יתקשרו גם שניהם בנשמה שהוא המחשבה והכונה שבלב וכשהתפלל רק במחשבה לבד לא הועילה תפלתו ולא תיקן כלום. אמנם כשהתפלל בקול וחתוך אותיות הדבור לבד אעפ״י שלא צירף המחשבה וכונת הלב אליה הגם שודאי אינה במדרגה שלימה וגבוה כראוי ואינה יכולה לעלות לעולם המחשבה עולם הנשמה כיון שחסר ממנה בחי' מחשבת האדם עכ״ז אינה לריק ח״ו ויוצא בה י״ח כי עכ״פ הרי העלה וקישר נפשו ברוחו ועול' הנפש בעול' הרוח.
 
 
-For that reason, one doesn’t fulfill the obligation of prayer via thinking and mental visualization of the words in the heart/mind alone. For how is it possible to connect to the aspect of soul-*Neshama* if he doesn’t proceed according to the order of the levels from lower to upper, that speech’s soul-*Neffesh* (which is the movement of the lips) should connect with speech’s soul-*Ruakh* (which is the breath and the sound of the voice), and afterwards those two would be connected to the soul-*Neshama* (which is the thought and intention in the heart/mind)? And if he should pray in his thoughts alone, his prayer is ineffective and he didn’t rectify anything⁹¹⁸. In contrast, when he prays verbally and pronounces the words alone, even if he didn’t partner it with the heart/mind’s thought and intention, even though it is certainly not at a high level of perfection, and can’t ascend to the world of thought (the world of the soul-*Neshama*, being that it lacked the aspect of human thought), even so it is not for naught (heaven forefend). And done in that way he still fulfills his obligation, because in any event he has caused his soul-*Neffesh* to ascend, connecting his soul-*Neffesh* with his soul-*Ruakh*, and the world of the soul-*Neffesh* with the world of the soul-*Ruakh*⁹¹⁹ and *Ruakh* by simply verbalizing the prayers, even without thought or intention, though not ideal, still fulfills the basic requirements of prayer. And especially note that he states that by connecting our soul-*Neffesh* to our soul-*Ruakh* we cause the world of the soul-*Neffesh* to connect to the world of the soul-*Ruakh*..
+For that reason, one doesn’t fulfill the obligation of prayer via thinking and mental visualization of the words in the heart/mind alone. For how is it possible to connect to the aspect of soul-*Neshama* if he doesn’t proceed according to the order of the levels from lower to upper, that speech’s soul-*Neffesh* (which is the movement of the lips) should connect with speech’s soul-*Ruakh* (which is the breath and the sound of the voice), and afterwards those two would be connected to the soul-*Neshama* (which is the thought and intention in the heart/mind)? And if he should pray in his thoughts alone, his prayer is ineffective and he didn’t rectify anything⁹¹⁸. In contrast, when he prays verbally and pronounces the words alone, even if he didn’t partner it with the heart/mind’s thought and intention, even though it is certainly not at a high level of perfection, and can’t ascend to the world of thought (the world of the soul-*Neshama*, being that it lacked the aspect of human thought), even so it is not for naught (heaven forefend). And done in that way he still fulfills his obligation, because in any event he has caused his soul-*Neffesh* to ascend, connecting his soul-*Neffesh* with his soul-*Ruakh*, and the world of the soul-*Neffesh* with the world of the soul-*Ruakh*⁹¹⁹.
 
 footnotes:
 ⁹¹⁸ Rav Khayyim again states that the purpose of prayer is to effect rectification.
-⁹¹⁹ Rav Khayyim states that connection of the worlds of Neffesh
+⁹¹⁹ Rav Khayyim states that connection of the worlds of Neffesh and Ruakh by simply verbalizing the prayers, even without thought or intention, though not ideal, still fulfills the basic requirements of prayer. And especially note that he states that by connecting our soul-Neffesh to our soul-Ruakh we cause the world of the soul-Neffesh to connect to the world of the soul-Ruakh.
 
 
 ###### Nefesh HaChayim, Chapters 5:6
@@ -10586,11 +10586,11 @@ footnotes:
 ובפ' במדבר ק״כ ע״ב אמרו דרך כלל דעקרא דצלותא תליא בעובדא בקדמיתא ולבתר במילולא דפומא דוקא ע״ש סדרן.
 
 
-And in *parshat B’midbar* (120b) they stated in a general way⁹²¹ 120b. that the primary aspect of prayer⁹²² (rectification of the worlds) depends initially on the actions that a person does, and then only afterwards on the specific words that he says (refer there as to the procedure).
+And in *parshat B’midbar* (120b) they stated in a general way⁹²¹ that the primary aspect of prayer⁹²² depends initially on the actions that a person does, and then only afterwards on the specific words that he says (refer there as to the procedure).
 
 footnotes:
-⁹²¹ Rav Chayyim here paraphrases Zohar B’midbar
-⁹²² The primary aspect being the process of tikkoon ha-o-lamote
+⁹²¹ Rav Chayyim here paraphrases Zohar B’midbar 120b.
+⁹²² The primary aspect being the process of tikkoon ha-o-lamote (rectification of the worlds)
 
 
 ###### Nefesh HaChayim, Chapters 5:8
@@ -10612,12 +10612,12 @@ And in *Idra Zoota* (294b): “Whatever a person thinks, and whatever a person c
 ודרך כלל אמרו בזוהר אמור ק״ה א' מאן דאמר דלא בעיא עובדא בכולא או מלי לאפקא לון ולמעבד קלא בהו תיפח רוחי' ר״ל ולא הצריכו רז״ל ענין הכוונה לעכובא אלא בברכת אבות לבד.
 
 
-And as a general case they stated in *Zohar Emor* (105a): “Anyone who says that no action is required, nor to express words vocally, may their soul-*Ruakh* explode⁹²³” (may the Merciful save us). And our sages (OBM) didn’t require intention in order to fulfill the obligation⁹²⁴ other than for *Birkaht Ahvote*⁹²⁵..
+And as a general case they stated in *Zohar Emor* (105a): “Anyone who says that no action is required, nor to express words vocally, may their soul-*Ruakh* explode⁹²³” (may the Merciful save us). And our sages (OBM) didn’t require intention in order to fulfill the obligation⁹²⁴ other than for *Birkaht Ahvote*⁹²⁵.
 
 footnotes:
 ⁹²³ Aram.: teepahkh rookhei
 ⁹²⁴ Of prayer
-⁹²⁵ The opening blessing of the Ahmeeda
+⁹²⁵ The opening blessing of the Ahmeeda.
 
 
 ###### Nefesh HaChayim, Chapters 5:10
@@ -10717,13 +10717,13 @@ footnotes:
 עוד זאת יוכל יצרך להתחפש באמור לך שכל עיקר העבודה הוא שיהיה רק לשם שמים וגם עון וחטא למצוה יחשב אם הוא לשם שמים לתיקון איזה ענין ורחמנא לבא בעי וגדולה עבירה לשמה וכהנה רבות ראיות גם יראה לך פנים לאמר כי כן צוותי לילך בעקבי אבותיך הקדושים וכל הצדיקים הראשונים שהיו קודם שניתנה התורה. שעיקר דרך עבודתם לו יתב' היתה שכל מעשיהם ודבורם ומחשבתם וכל עניניהם בעולם היה בדבקות וטהרת מחשבתם לשם שמים ופנו למעלה לתיקון והעלא' ויחוד העולמות וכחות העליונים באיזה מעשה שתהיה ובאיזה אופן ובאיזה זמן שיהיה ולא במעשים ומצות קבועים וסדורים שיהיו חק ולא יעבור כמו יעקב אבינו ע"ה בענין צאן לבן והמקלות. וכן אמר המגיד להב"י בענין חנוך שהיה תופר מנעלים ובכל זמנא דמעייל מחטא בסנדלא הוה משבח לקב"ה ע' מגיד משרים פ' מקץ.
 
 
-Furthermore, your [evil] inclination could camouflage itself by saying to you that the essential aspect of worship is that it should be only for heaven’s sake, and also that a transgression and a sin will be considered a commandment if it is done for heaven’s sake, for the rectification of some matter—citing “the Merciful desires the heart/mind”⁹³³) (Sanhedrin 106b), and “a sin for its own sake is greater” (*Nazir* 23b, *Ho-ra-yote* 10b), and many other proofs like that. It will also try to convince you by saying that you were commanded thusly, to walk in the footsteps of your holy ancestors and all the early pious ones who lived before the Torah was given, all of whose actions, speech and thoughts, and all their interactions in the world were with attachment, and the purity of their thoughts was for the sake of Heaven. And they faced upwards to cause the worlds and supernal power to be rectified, to ascend and be unified, in every situation that occurred, and in every way and in every moment, and not via actions and commandments that are permanent and designed to be immutable law, as exhibited in the case of our patriarch Yaakov (OBM) in the situation of Lavan and the sticks⁹³⁴. And so said the Maggid⁹³⁵. to the Beit Yosef⁹³⁶ commentary on the *Toor*, and the *Shoolkhan Ahrookh.* regarding Cha-nokh, that he was stitching shoes, and with every stitch of the needle he praised the Holy One (blessed be He)—refer to the *Ma-geed Meisharim*, *parshat Meekeitz*.
+Furthermore, your [evil] inclination could camouflage itself by saying to you that the essential aspect of worship is that it should be only for heaven’s sake, and also that a transgression and a sin will be considered a commandment if it is done for heaven’s sake, for the rectification of some matter—citing “the Merciful desires the heart/mind”⁹³³ (Sanhedrin 106b), and “a sin for its own sake is greater” (*Nazir* 23b, *Ho-ra-yote* 10b), and many other proofs like that. It will also try to convince you by saying that you were commanded thusly, to walk in the footsteps of your holy ancestors and all the early pious ones who lived before the Torah was given, all of whose actions, speech and thoughts, and all their interactions in the world were with attachment, and the purity of their thoughts was for the sake of Heaven. And they faced upwards to cause the worlds and supernal power to be rectified, to ascend and be unified, in every situation that occurred, and in every way and in every moment, and not via actions and commandments that are permanent and designed to be immutable law, as exhibited in the case of our patriarch Yaakov (OBM) in the situation of Lavan and the sticks⁹³⁴. And so said the Maggid⁹³⁵ to the Beit Yosef⁹³⁶ regarding Cha-nokh, that he was stitching shoes, and with every stitch of the needle he praised the Holy One (blessed be He)—refer to the *Ma-geed Meisharim*, *parshat Meekeitz*.
 
 footnotes:
-⁹³³ Our editions of Sanhedrin have “the Holy One (blessed be He) desires the heart/mind” (ha-KB”H leeba ba-ee
+⁹³³ Our editions of Sanhedrin have “the Holy One (blessed be He) desires the heart/mind” (ha-KB”H leeba ba-ee)
 ⁹³⁴ Bereshit 30:25—43
-⁹³⁵ The spiritual being who taught Rav Yosef Karo, and whose teachings are recorded in the book Ma-geed Meisharim
-⁹³⁶ Rav Yosef Karo was the author of both the Beit Yosef
+⁹³⁵ The spiritual being who taught Rav Yosef Karo, and whose teachings are recorded in the book Ma-geed Meisharim.
+⁹³⁶ Rav Yosef Karo was the author of both the Beit Yosef commentary on the Toor, and the Shoolkhan Ahrookh.
 
 
 ###### Nefesh HaChayim, Chapters 7:2
@@ -10734,11 +10734,11 @@ footnotes:
 ואף שארז"ל האבות קיימו כל התורה. וכן אמרו בו קרא רבה פ"ב מלמד שלמד נח תורה לא שהיו מצווים ועושים והי' להם ההלכה והדין כך אלא כמש"ל סוף שער א' שהמה קיימו את התורה מחמת שהשיגו בנפלאות השגתם תקוני העולמות וסדרי הכחות העליונים אשר יתקנו בכל מצוה ומצוה אבל היה ג"כ הרשות נתונה להם לעבדו גם במעשים וענינים אחרים לבד המצות ואף גם לעבור על איזה מצוה שלא כתורה כפי שראו והשיגו כזה הענין והמעשה הפרטית הוא נצרך אז לתיקון העולמות (וע' מזה בסוף ס' האמונו' לרש"ט וכן הביא שם כן בשם רבינו חושיאל גאון ז"ל רק שקיצר מאד בענין כדרכם בקודש של כל הראשונים ז"ל שהעלימו והסתירו מאד כל הענינים).
 
 
-And though our sages (OBM) stated that the Patriarchs fulfilled the entire Torah⁹³⁷ 82a, and similarly they stated in *Va-yikra Rabba* (chapter 2⁹³⁸, *parsha* 2, *siman* 10) deriving that Noakh learned Torah, it’s not that they were commanded and then responded, and that they had the specific Halakha and the prescribed law⁹³⁹. Rather it’s as I wrote previously at the end of Gate 1 (chapter 21), that they fulfilled the Torah as a result of their grasping via their wondrous understanding of how the worlds are rectified, and [also] the arrangement of the supernal powers that are rectified with each and every commandment. However they were also given permission to worship Him even using other actions and situations beside the commandments. And they could even transgress a specific commandment, not doing per the Torah’s prescribed actions, according to their own perception and grasp that this situation and specific behavior was necessary then to rectify the worlds. (And on this matter refer to the book *Sefer Ha-eh-moonote* by Rav Sheim Tov, and similarly he cited there in the name of Rabbeinu Chooshiel Gaon (OBM), only that he greatly condensed his account in accordance with the Rishonim’s (OBM) manner in matters of holiness, that they greatly concealed and hid these matters.)
+And though our sages (OBM) stated that the Patriarchs fulfilled the entire Torah⁹³⁷, and similarly they stated in *Va-yikra Rabba* (chapter 2⁹³⁸) deriving that Noakh learned Torah, it’s not that they were commanded and then responded, and that they had the specific Halakha and the prescribed law⁹³⁹. Rather it’s as I wrote previously at the end of Gate 1 (chapter 21), that they fulfilled the Torah as a result of their grasping via their wondrous understanding of how the worlds are rectified, and [also] the arrangement of the supernal powers that are rectified with each and every commandment. However they were also given permission to worship Him even using other actions and situations beside the commandments. And they could even transgress a specific commandment, not doing per the Torah’s prescribed actions, according to their own perception and grasp that this situation and specific behavior was necessary then to rectify the worlds. (And on this matter refer to the book *Sefer Ha-eh-moonote* by Rav Sheim Tov, and similarly he cited there in the name of Rabbeinu Chooshiel Gaon (OBM), only that he greatly condensed his account in accordance with the Rishonim’s (OBM) manner in matters of holiness, that they greatly concealed and hid these matters.)
 
 footnotes:
-⁹³⁷ See RaSh”Y on Bereshit 26:5, Yuma 28b and Kiddushin
-⁹³⁸ See Va-yikra Rabba
+⁹³⁷ See RaSh”Y on Bereshit 26:5, Yuma 28b and Kiddushin 82a
+⁹³⁸ See Va-yikra Rabba, parsha 2, siman 10
 ⁹³⁹ Heb.: ha-halakha v’ha-din
 
 
@@ -10855,14 +10855,14 @@ footnotes:
 
 
 Additionally, I desired to include the following in the range of the book’s contents:
-1. the tremendous obligation of involvement with Torah⁹⁴². I translate this as “involvement with Torah”, implying that there is an active and intentional element, rather than it being incidental. Rav Chayyim, as it will be seen in this Gate, understands “involvement with Torah” to be constant active engagement with the Torah’s actual words and ideas, and not the performance of *mitzvote*, peripheral involvement with Torah, Jewish life in general, or other activities that promote Jewish life. that’s incumbent upon each person of Israel day and night, and
+1. the tremendous obligation of involvement with Torah⁹⁴² that’s incumbent upon each person of Israel day and night, and
 2. to expand a bit in words about the greatness of:
 a. the Torah’s splendorous honor and high degree⁹⁴³; and of
 b. the righteous person who is involved with and attends deeply⁹⁴⁴ to it [fem.]⁹⁴⁵, the Torah of compassion being on his tongue so as to gratify his Former and Creator (blessed be His name); and of
 c. the person of knowledge who expends effort to support it [fem.], and nourish it [fem.] and to reinforce its [fem.] condition, even after so long for Israel, during which the involvement with the holy Torah was denigrated in each successive generation.
 
 footnotes:
-⁹⁴² Heb.: ei-sek ha-Torah
+⁹⁴² Heb.: ei-sek ha-Torah. I translate this as “involvement with Torah”, implying that there is an active and intentional element, rather than it being incidental. Rav Chayyim, as it will be seen in this Gate, understands “involvement with Torah” to be constant active engagement with the Torah’s actual words and ideas, and not the performance of mitzvote, peripheral involvement with Torah, Jewish life in general, or other activities that promote Jewish life.
 ⁹⁴³ Heb.: g’doolaht y’kar tif-ahr-ta u-ma-ah-la-ta shel Torah
 ⁹⁴⁴ Heb.: v’ho-geh
 ⁹⁴⁵ With “her” being the Torah
@@ -10887,13 +10887,13 @@ And lo, now, in these generations, due to our many sins, it has fallen very far.
 וגם כמה מאותן אשר קרבת אלהים יחפצון. המה בחרו לעצמם לקבוע כל עיקר לימודם בספרי יראה ומוסר כל הימים. בלא קביעות עיקר העסק בתוה"ק במקראות והלכות מרובות. ועדן לא ראו מאורות מימיהם ולא נגה עליהם אור התורה. ה' יסלח להם. כי כוונתם לשמי'. אבל לא זו הדרך ישכון בם אור התורה:
 
 
-And also some of those who desire to come close to God-*Elohi”m*⁹⁴⁶ (Yeshayahu 58:2). This verse is used in the context of people who may be sincere about growing close to God but who take the wrong path. By using this verse, Rav Chayyim may be establishing a context in which a desire to approach and grow close to a just God requires truly understanding and integrating into ourselves the foundations of justice, which are the written Torah and the laws that are derived from it., they [emphatic] chose for themselves to make their steady practice, the core of their studies, books that cultivate awe/fear and teach ethical guidance⁹⁴⁷ all their days, without making a steady practice—the core of their involvement—with our holy Torah, in scripture and myriad laws⁹⁴⁸ Rav Chayyim begins here to define what he considers to be the key features of involvement with Torah (*ei-sek ha-Torah*). He seems to take as a given that involvement with Torah primarily means the learning of texts, and then putting what’s learned into practice. His central focus here is the definition of what constitutes Torah. He specifically uses two words: *mikra-ote* and *ha-la-khote*. *Mikra* usually refers to the *Choomahsh* (the five books of Moses), but often includes the entire written Torah. *Ha-la-kha* usually refers to the texts that derive the Torah’s laws from the *Mikra* or other sources; this is usually taken to be the oral Torah, which is *Sha”s* (*Mishna* and *G’mara*) and *Po-skim* (rabbinic responsa). Also refer to Nechemyah 8:8, where *mikra* means reading from a book (there specifically the *Choomahsh*) and *Bava Batra*, *perek* 1 (*yikh-n’soo*) and *perek* 8 (*kahtahn b’koolahm rabban yokhanan ben zakai, amroo ahlahv*…).. And in their entire lives they have not yet seen the sources of light in the heavens⁹⁴⁹, this being the word that is used for the Sun and the Moon and the stars in the sky. Literally, “the illuminators”., and the light of Torah⁹⁵⁰ has not touched upon them (may God forgive them, for their intention is towards heaven), but this is not the path by which the light of Torah will dwell within them.
+And also some of those who desire to come close to God-*Elohi”m*⁹⁴⁶, they [emphatic] chose for themselves to make their steady practice, the core of their studies, books that cultivate awe/fear and teach ethical guidance⁹⁴⁷ all their days, without making a steady practice—the core of their involvement—with our holy Torah, in scripture and myriad laws⁹⁴⁸. And in their entire lives they have not yet seen the sources of light in the heavens⁹⁴⁹, and the light of Torah⁹⁵⁰ has not touched upon them (may God forgive them, for their intention is towards heaven), but this is not the path by which the light of Torah will dwell within them.
 
 footnotes:
-⁹⁴⁶ Heb.: kirvaht elohi”m yakh-p’tzoon
+⁹⁴⁶ Heb.: kirvaht elohi”m yakh-p’tzoon (Yeshayahu 58:2). This verse is used in the context of people who may be sincere about growing close to God but who take the wrong path. By using this verse, Rav Chayyim may be establishing a context in which a desire to approach and grow close to a just God requires truly understanding and integrating into ourselves the foundations of justice, which are the written Torah and the laws that are derived from it.
 ⁹⁴⁷ Heb.: sifrei yir-ah u-moo-sar
-⁹⁴⁸ Heb.: b’mikra-ote va-ha-la-khote m’roo-bote.
-⁹⁴⁹ Heb.: m’oh-rote
+⁹⁴⁸ Heb.: b’mikra-ote va-ha-la-khote m’roo-bote. Rav Chayyim begins here to define what he considers to be the key features of involvement with Torah (ei-sek ha-Torah). He seems to take as a given that involvement with Torah primarily means the learning of texts, and then putting what’s learned into practice. His central focus here is the definition of what constitutes Torah. He specifically uses two words: mikra-ote and ha-la-khote. Mikra usually refers to the Choomahsh (the five books of Moses), but often includes the entire written Torah. Ha-la-kha usually refers to the texts that derive the Torah’s laws from the Mikra or other sources; this is usually taken to be the oral Torah, which is Sha”s (Mishna and G’mara) and Po-skim (rabbinic responsa). Also refer to Nechemyah 8:8, where mikra means reading from a book (there specifically the Choomahsh) and Bava Batra, perek 1 (yikh-n’soo) and perek 8 (kahtahn b’koolahm rabban yokhanan ben zakai, amroo ahlahv…).
+⁹⁴⁹ Heb.: m’oh-rote, this being the word that is used for the Sun and the Moon and the stars in the sky. Literally, “the illuminators”.
 ⁹⁵⁰ The light of Torah is mentioned many times in this Gate. See footnote 91 in Gate 1, Chapter 2.
 
 
@@ -10916,11 +10916,11 @@ And the truth is that books that cultivate awe/fear are like all the righteous w
 וכאשר ארכו הימים. הנה כן דרכו של היצר מעולם להתקנא בעם ה' אלה. כאשר המה דורכים בדרך ה' כראוי. להטיל בהם ארס. עד שכמה מהתלמידים שמו כל קביעותם ועסקם רק בפלפולה של תורה לבד ולא זולת כלל. ושנינו במשנתינו אם אין יראה אין חכמה. ועוד הרבה מאמרי רז"ל מזה כמו שיובא להלן פ"ד אי"ה. לזאת התעוררו עצמם כמה מגדוליהם עיני העדה אשר דרכם בקדש לשקוד על תקנת כלל אחינו בית ישראל. ליישר ההדורים ולגדור פרצותם. להרים המכשול מדרך עם ה'. ומלאו את ידם לבוא בתוכחות במוסרים ומדות. וחברו ספרי יראה להישיר לב העם. להיותם עוסקים בתורה הקדוש' ובעבוד' ביראת ה' טהורה.
 
 
-And as the ages passed, it being the manner of the [evil] inclination, from of old, to be envious of God’s nation when they [emphatic] are treading on the path of God in the way it deserves, it injected poison into them, causing some of the students to focus all of their regular practice and involvement only in hair-splitting intellectualism⁹⁵¹ and nothing else but that⁹⁵²). And we learned in our *Mishna*⁹⁵³: “If there’s no awe/fear, there’s no wisdom”, and there are many other statements of our sages (OBM) like this, as we’ll bring in chapter 4, G-d willing. For that reason, some of their great ones, the eyes of the community—those whose path in holiness was to be assiduous in correcting the collective of our siblings, the house of Israel—awakened themselves to remove the obstacles and seal the breeches, to lift the barrier from the path of God’s nation. They occupied themselves with rebukes and ethical guidance and character traits, and they authored books of awe/fear to straighten out the nation’s heart/ mind so that they would be involved in the holy Torah and in worship with a pure awe/fear of God.
+And as the ages passed, it being the manner of the [evil] inclination, from of old, to be envious of God’s nation when they [emphatic] are treading on the path of God in the way it deserves, it injected poison into them, causing some of the students to focus all of their regular practice and involvement only in hair-splitting intellectualism⁹⁵¹ and nothing else but that⁹⁵². And we learned in our *Mishna*⁹⁵³: “If there’s no awe/fear, there’s no wisdom”, and there are many other statements of our sages (OBM) like this, as we’ll bring in chapter 4, G-d willing. For that reason, some of their great ones, the eyes of the community—those whose path in holiness was to be assiduous in correcting the collective of our siblings, the house of Israel—awakened themselves to remove the obstacles and seal the breeches, to lift the barrier from the path of God’s nation. They occupied themselves with rebukes and ethical guidance and character traits, and they authored books of awe/fear to straighten out the nation’s heart/ mind so that they would be involved in the holy Torah and in worship with a pure awe/fear of God.
 
 footnotes:
 ⁹⁵¹ Heb.: pil-pool
-⁹⁵² Lacking the quality of awe/fear (yir-ah
+⁹⁵² Lacking the quality of awe/fear (yir-ah)
 ⁹⁵³ Mishna Avot 3:21
 
 
@@ -10943,11 +10943,11 @@ However every intelligent person whose intellect operates honestly will understa
 והן עתה בדורות הללו בעוה"ר נהפוך הוא. הגבוה השפל. שכמה וכמה שמו כל עיקר קביעת לימודם רוב הימים רק בספרי יראה ומוסר. באמרם כי זה כל האדם בעולמו לעסוק בהם תמיד. כי המה מלהיבים הלבבות אשר אז יכנע לבבו להכניע ולשבר היצר מתאוותיו. ולהתיישר במדות טובות. וכתר תורה מונח בקרן זוית. ובעיני ראיתי בפלך א' שכ"כ התפשט אצלם זאת. עד שברוב בתי מדרשם אין בהם רק ספרי מוסר לרוב. ואפי' ש"ס א' שלם אין בו. וטח עיניהם מראות מהבין והשכיל לבותם. אשר לא זו הדרך בחר בו ה' כי לא ירצה. ועוד מעט בהמשך הזמן יוכלו להיות ח"ו ללא כהן מורה. ותורה מה תהא עליה:
 
 
-And so it came to be in these generations, because of our many sins, it became inverted. What was high was caused to fall, and some put the primary steady practice of their learning for most of their days only in books of fear/awe and ethical guidance, asserting that the whole purpose of man in his world is to always be involved with them, because they ignite the heart/minds, that then his heart/mind will submit and cause the [evil] inclination to surrender and subdue its desires, and become righteous via good character traits. And the Torah’s crown was set down in the corner. And with my own eyes I’ve seen in one province, that so much has this spread for them, until in most of their study halls there’s nothing in them but a vast number of books of ethical guidance, and it doesn’t have even one complete set of *Sha”s*. And their eyes are prevented from seeing⁹⁵⁴, their heart/minds from understanding and intellectually knowing, that this is not the path that God chose*,* that it will not be accepted. And in a little while, as time passes, it could happen (heaven forefend) that they will be without a teacher⁹⁵⁵ literally: “without a priest teacher”. And Torah—what will become of it?
+And so it came to be in these generations, because of our many sins, it became inverted. What was high was caused to fall, and some put the primary steady practice of their learning for most of their days only in books of fear/awe and ethical guidance, asserting that the whole purpose of man in his world is to always be involved with them, because they ignite the heart/minds, that then his heart/mind will submit and cause the [evil] inclination to surrender and subdue its desires, and become righteous via good character traits. And the Torah’s crown was set down in the corner. And with my own eyes I’ve seen in one province, that so much has this spread for them, until in most of their study halls there’s nothing in them but a vast number of books of ethical guidance, and it doesn’t have even one complete set of *Sha”s*. And their eyes are prevented from seeing⁹⁵⁴, their heart/minds from understanding and intellectually knowing, that this is not the path that God chose*,* that it will not be accepted. And in a little while, as time passes, it could happen (heaven forefend) that they will be without a teacher⁹⁵⁵. And Torah—what will become of it?
 
 footnotes:
 ⁹⁵⁴ Ref: Yeshayahu 44:18
-⁹⁵⁵ Heb.: l’lo ko-hein mo-reh,
+⁹⁵⁵ Heb.: l’lo ko-hein mo-reh, literally: “without a priest teacher”
 
 
 ###### Nefesh HaChayim, Gate IV 1:8
@@ -10972,12 +10972,12 @@ footnotes:
 ותחלה אשים דברתי בענין עסק התורה לשמה מהו ענין לשמה. כי גם זה פרי חטאת לכמה המונעים עצמן מעסק התורה הקדושה בחשבם כי ענין לשמה פי' בדביקות גדול בלי הפסק.
 
 
-And first, I’ll focus my words⁹⁵⁷. Ref.: Iyyov 5:8. on the matter of involvement with Torah for its own sake⁹⁵⁸. Literally “Torah for the name [fem.]” or “Torah for its name [fem.]”. We translate it as “Torah for its own sake”. *Torah lishma* is the primary theme of Gate 4.—what “for its own sake” means—for this too is connected to a horrible misunderstanding⁹⁵⁹, ref: *Meekha* 6:7: *pree vitnee, cha-taht nahfshee,* denoting the horribly mistaken idea that the sacrifice of a child could atone for a transgression, for there are some who halt themselves from involvement with the holy Torah because they think that the definition of the matter of “for its own sake” is “with a great attachment⁹⁶⁰, without interruption”.
+And first, I’ll focus my words⁹⁵⁷ on the matter of involvement with Torah for its own sake⁹⁵⁸—what “for its own sake” means—for this too is connected to a horrible misunderstanding⁹⁵⁹, for there are some who halt themselves from involvement with the holy Torah because they think that the definition of the matter of “for its own sake” is “with a great attachment⁹⁶⁰, without interruption”.
 
 footnotes:
-⁹⁵⁷ Heb.: ah-seem divrahtee
-⁹⁵⁸ Heb.: Torah lishma
-⁹⁵⁹ Heb.: pree cha-taht
+⁹⁵⁷ Heb.: ah-seem divrahtee. Ref.: Iyyov 5:8.
+⁹⁵⁸ Heb.: Torah lishma. Literally “Torah for the name [fem.]” or “Torah for its name [fem.]”. We translate it as “Torah for its own sake”. Torah lishma is the primary theme of Gate 4.
+⁹⁵⁹ Heb.: pree cha-taht, ref: Meekha 6:7: pree vitnee, cha-taht nahfshee, denoting the horribly mistaken idea that the sacrifice of a child could atone for a transgression
 ⁹⁶⁰ Heb.: b’d’veikoot ga-dole
 
 
@@ -11065,10 +11065,10 @@ footnotes:
 ובמשלי רבתא פ"י אר"י בא וראה כמה קשה יום הדין שעתיד הקב"ה לדון את כל העולם כולו כו'. בא מי שיש בידו מקרא ואין בידו משנה הקב"ה הופך את פניו ממנו ומצירי גיהנם מתגברין בו כו'. והם נוטלין אותו ומשליכין אותו לגיהנם. בא מי שיש בידו שני סדרים או שלשה הקב"ה א"ל בני כל ההלכות למה לא שנית אותם כו'. בא מי שיש בידו הלכות א"ל בני תורת כהנים למה לא שנית שיש בו כו'. בא מי שיש בידו ת"כ הקב"ה א"ל בני חמשה חומשי תורה למה לא שנית שיש בהם קריאת שמע תפלין ומזוזה. בא מי שיש בידו חמשה חומשי תורה אמר ליה הקב"ה למה לא למדת הגדה כו'. בא מי שיש בידו הגדה הקב"ה א"ל בני תלמוד למה לא למדת כו'. בא מי שיש בידו תלמוד הקב"ה א"ל בני הואיל ונתעסקת בתלמוד צפית במרכבה כו'. כסא כבודי האיך הוא עומד כו'. חשמל האיך הוא עומד. ובכמה פנים הוא מתהפך כו' ע"ש באורך:
 
 
-And in *Mishlei Rabbta*, chapter 10: “Rabbee Yishmael stated: ‘Observe how trying the Day of Judgment is, for in the future the Holy One (blessed be He) will judge the entire world…, one who comes and who has *mikra* at hand but doesn’t have *mishna* at hand, the Holy One (blessed be He) turns His face away from him and the jailers of *Gehinnom* overcome him…, and they take him and cast him into *Gehinnom*. One who comes and has at hand two or three *sidras*⁹⁶⁵ is one of the six parts of the *Mishna*., the Holy One (blessed be He) says to him: ‘My child, why didn’t you learn all the legal discussions?’ One who has the legal discussions at hand comes before Him, He says to him: ‘The law of the *Kohanim*, why didn’t you learn that, for there is within it…’. One who has the law of the *Kohanim* at hand, the Holy One (blessed be He) says to him: ‘My child, why didn’t you learn the five books of Torah, for within them are the reading of the *Sh’ma*, *t’fillin* and *m’zooza*?’ One who has the five books of Torah at hand comes, the Holy One (blessed be He) says to him: ‘Why didn’t you learn the midrashic stories⁹⁶⁶…?’ One who has the midrashic stories at hand comes, the Holy One (blessed be He) says to him: ‘Why didn’t you learn the derivations of the oral law⁹⁶⁷…? One who has the derivations of the oral law at hand comes, the Holy One (blessed be He) says to him: ‘You availed and involved yourself with the derivations of the oral law; did you delve into the Vehicle⁹⁶⁸…? My throne of glory—describe its structure…, *khashmal*—describe its structure, and in how many directions does it turn itself…”—refer there at length [for more details].
+And in *Mishlei Rabbta*, chapter 10: “Rabbee Yishmael stated: ‘Observe how trying the Day of Judgment is, for in the future the Holy One (blessed be He) will judge the entire world…, one who comes and who has *mikra* at hand but doesn’t have *mishna* at hand, the Holy One (blessed be He) turns His face away from him and the jailers of *Gehinnom* overcome him…, and they take him and cast him into *Gehinnom*. One who comes and has at hand two or three *sidras*⁹⁶⁵, the Holy One (blessed be He) says to him: ‘My child, why didn’t you learn all the legal discussions?’ One who has the legal discussions at hand comes before Him, He says to him: ‘The law of the *Kohanim*, why didn’t you learn that, for there is within it…’. One who has the law of the *Kohanim* at hand, the Holy One (blessed be He) says to him: ‘My child, why didn’t you learn the five books of Torah, for within them are the reading of the *Sh’ma*, *t’fillin* and *m’zooza*?’ One who has the five books of Torah at hand comes, the Holy One (blessed be He) says to him: ‘Why didn’t you learn the midrashic stories⁹⁶⁶…?’ One who has the midrashic stories at hand comes, the Holy One (blessed be He) says to him: ‘Why didn’t you learn the derivations of the oral law⁹⁶⁷…? One who has the derivations of the oral law at hand comes, the Holy One (blessed be He) says to him: ‘You availed and involved yourself with the derivations of the oral law; did you delve into the Vehicle⁹⁶⁸…? My throne of glory—describe its structure…, *khashmal*—describe its structure, and in how many directions does it turn itself…”—refer there at length [for more details].
 
 footnotes:
-⁹⁶⁵ A sidra
+⁹⁶⁵ A sidra is one of the six parts of the Mishna.
 ⁹⁶⁶ Heb.: ha-ga-da
 ⁹⁶⁷ Heb.: talmood
 ⁹⁶⁸ Heb.: tzee-pee-ta ba-mehr-ka-va
@@ -11097,10 +11097,10 @@ footnotes:
 אבל האמת כי ענין לשמה פירש לשם התורה. והענין כמו שפירש הרא"ש ז"ל על מאמר ר"א בר' צדוק (נדרים נ"א א') עשה דברים לשם פעלן ודבר בהן לשמן. ז"ל עשה דברים לשם פעלן. לשמו של הקב"ה שפעל הכל למענהו. ודבר בהן לשמן. כל דבורך ומשאך בד"ת יהיה לשם התורה כגון לידע ולהבין ולהוסיף לקח ופלפול ולא לקנטר ולהתגאות עכ"ל.
 
 
-But the truth is that the matter of “for its own sake” means for the sake of the Torah. And the matter is as the Ro”sh⁹⁷¹. (OBM) explained on the statement by Rabbee Elazar b’rebbee Tza-doke (*N’darim* 62a): “‘Do things for the sake of their Maker’—For the Holy One’s (blessed be He) name, who did all of it for His own sake. ‘And discuss them for their own sake’—All of your discussions and give and take about the words of Torah should be for the Torah’s sake, for example to know and to understand, to increase even more the lessons learned, and to make the effort to have an even deeper understanding, and not to provoke others, nor for egotistical reasons.” This concludes his words.
+But the truth is that the matter of “for its own sake” means for the sake of the Torah. And the matter is as the Ro”sh⁹⁷¹ (OBM) explained on the statement by Rabbee Elazar b’rebbee Tza-doke (*N’darim* 62a): “‘Do things for the sake of their Maker’—For the Holy One’s (blessed be He) name, who did all of it for His own sake. ‘And discuss them for their own sake’—All of your discussions and give and take about the words of Torah should be for the Torah’s sake, for example to know and to understand, to increase even more the lessons learned, and to make the effort to have an even deeper understanding, and not to provoke others, nor for egotistical reasons.” This concludes his words.
 
 footnotes:
-⁹⁷¹ The Ro”sh is Rabbi Asher ben Y’khiel, the author of the Toor
+⁹⁷¹ The Ro”sh is Rabbi Asher ben Y’khiel, the author of the Toor.
 
 
 ###### Nefesh HaChayim, Gate IV 3:2
@@ -11125,11 +11125,11 @@ footnotes:
 וכוונתו ז"ל מבואר היינו כי עשיית המצוה ודאי שצריכה להיות למצוה מן המובחר בדביקות ומחשבה טהורה שבטהורות כפי שכלו והשגתו. כדי שיתקלס עילאה לגרום תיקוני העולמות וכחות וסדרים העליונים. זהו לשם פעלן כי כל פעל ה' למענהו וארז"ל לקילוסו.
 
 
-And his (OBM) intention is clear, specifically, that the performance of the commandment must certainly be as fulfillment of the commandment to the highest possible degree of perfection, with attachment and the purest of the pure of thought, according to his intellect and ability, so that the praise ascends to cause the rectification of the worlds and the powers and the supernal structures. This is what “for the sake of their Maker” means, for “all of God’s-*YHV”H* actions are for His sake” (Mishlei 16:4). And the sages (OBM) stated: “as praise for Him⁹⁷³”.⁹⁷⁴ should be done with the highest possible perfection and attachment (*d’veikoot*). The effect is to cause the greatest possible rectification of the worlds. Involvement with Torah perhaps has another purpose.
+And his (OBM) intention is clear, specifically, that the performance of the commandment must certainly be as fulfillment of the commandment to the highest possible degree of perfection, with attachment and the purest of the pure of thought, according to his intellect and ability, so that the praise ascends to cause the rectification of the worlds and the powers and the supernal structures. This is what “for the sake of their Maker” means, for “all of God’s-*YHV”H* actions are for His sake” (Mishlei 16:4). And the sages (OBM) stated: “as praise for Him⁹⁷³”.⁹⁷⁴
 
 footnotes:
 ⁹⁷³ Heb.: l’kee-loo-so
-⁹⁷⁴ The performance of the mitzvote
+⁹⁷⁴ The performance of the mitzvote should be done with the highest possible perfection and attachment (d’veikoot). The effect is to cause the greatest possible rectification of the worlds. Involvement with Torah perhaps has another purpose.
 
 
 ###### Nefesh HaChayim, Gate IV 3:4
@@ -11190,10 +11190,10 @@ footnotes:
 אמנם ודאי דא"א לומר שא"צ לענין עסק התורה שום טוהר המחשבה ויראת ה' חלילה. שהרי משנה שלימה שנינו אם אין יראה אין חכמה. ואמרו (יומא ע"ב ב') מ"ד למה זה מחיר ביד כסיל לקנות חכמה ולב אין אוי להם לת"ח שעוסקים בתורה ואין בהם י"ש כו'. ובשמות רבה פ"מ כל מי שהוא יודע ואין בידו יראת חטא אין בידו כלום שקפליות של תורה ביראת חטא.
 
 
-However, it’s certain that it’s impossible to say that the matter of involvement with Torah does not require any purity of thought and fear/awe of God (heaven forbid), for after all, we learned an entire *mishna*: “If there’s no fear/awe, there’s no wisdom”. And they stated (Yoma 72b): “Why is it written (Mishlei 17:16): ‘Why is there money in the hands of a fool to purchase wisdom, though he lacks a heart’? Woe to them, Torah scholars⁹⁷⁷ lit.: “students of the wise” (students of the sages), who involve themselves with Torah but don’t have within them fear/awe of heaven.” And in *Sh’mote Rabba* (chapter 40): “Anyone who knows but hasn’t achieved fear of sin hasn’t achieved anything, for the integration of Torah occurs by way of fear of sin.”
+However, it’s certain that it’s impossible to say that the matter of involvement with Torah does not require any purity of thought and fear/awe of God (heaven forbid), for after all, we learned an entire *mishna*: “If there’s no fear/awe, there’s no wisdom”. And they stated (Yoma 72b): “Why is it written (Mishlei 17:16): ‘Why is there money in the hands of a fool to purchase wisdom, though he lacks a heart’? Woe to them, Torah scholars⁹⁷⁷, who involve themselves with Torah but don’t have within them fear/awe of heaven.” And in *Sh’mote Rabba* (chapter 40): “Anyone who knows but hasn’t achieved fear of sin hasn’t achieved anything, for the integration of Torah occurs by way of fear of sin.”
 
 footnotes:
-⁹⁷⁷ Heb.: tal-mee-dei cha-kha-meem,
+⁹⁷⁷ Heb.: tal-mee-dei cha-kha-meem, lit.: “students of the wise” (students of the sages)
 
 
 ###### Nefesh HaChayim, Gate IV 4:2
@@ -11226,10 +11226,10 @@ And in *parshat B’har* (108a): “What is the ‘yoke of heaven’ other than 
 ואמרו עוד כל שיראת חטאו קודמת לחכמתו חכמתו מתקיימת. כי יראת ה' תחלה היא עיקר הקיום של חכמת התורה. וכמשרז"ל (שבת ל"א ע"א) אר"ל מ"ד והיה אמונת עתך כו' אמונת זה סדר זרעים כו'. חשיב שם בזה הפסוק כל הש"ס ומסיים ואפ"ה יראת ה' היא אוצרו. דמה הכתוב את התורה לרב תבואות. והוראה לאוצר המחזיק בו המון תבואות ומשתמרים בתוכו. שיראת ה' היא האוצר לחכמת התוה"ק שעל ידה תתקיים אצל האדם. ואם לא הכין לו האדם תחלה אוצר היראה הרי רב תבואות התורה כמונח ע"פ השדה למרמס רגל השור והחמור ח"ו שאינה מתקיימת אצלו כלל.
 
 
-And furthermore they stated (Avot 3:11): “Anyone whose fear/awe precedes his wisdom, his wisdom is preserved”, for fear/awe of God comes first; it is the essence of the preservation of the wisdom of Torah. And as our rabbis (OBM) stated (Shabbat 31a): “Reish La-keesh stated: Why is it written (Yeshayahu 33:6): ‘faithfulness to your charge…’? ‘Faithfulness’—this is *Seder Z’ra-im*…⁹⁷⁸ of the *Mishna*..” In this verse is the entire *Sha”s*, and even so it concludes “fear/ awe is his storehouse.” The text likened the Torah to a vast amount of grain, and fear/awe to the storehouse that holds within it a massive amount of grain that are guarded within it. For fear/awe of God is the storehouse for the wisdom of the holy Torah, that by its agency it is preserved in that person’s domain. And if he didn’t first prepare for himself a storehouse of fear/awe, then the vast amounts of the grain of Torah are as if left in the field to be trampled by the legs of the ox and the donkey (heaven forefend), so that is not preserved in his domain at all.
+And furthermore they stated (Avot 3:11): “Anyone whose fear/awe precedes his wisdom, his wisdom is preserved”, for fear/awe of God comes first; it is the essence of the preservation of the wisdom of Torah. And as our rabbis (OBM) stated (Shabbat 31a): “Reish La-keesh stated: Why is it written (Yeshayahu 33:6): ‘faithfulness to your charge…’? ‘Faithfulness’—this is *Seder Z’ra-im*…⁹⁷⁸.” In this verse is the entire *Sha”s*, and even so it concludes “fear/ awe is his storehouse.” The text likened the Torah to a vast amount of grain, and fear/awe to the storehouse that holds within it a massive amount of grain that are guarded within it. For fear/awe of God is the storehouse for the wisdom of the holy Torah, that by its agency it is preserved in that person’s domain. And if he didn’t first prepare for himself a storehouse of fear/awe, then the vast amounts of the grain of Torah are as if left in the field to be trampled by the legs of the ox and the donkey (heaven forefend), so that is not preserved in his domain at all.
 
 footnotes:
-⁹⁷⁸ This verse ends “fear/awe of God is her storehouse”. This verse is read as referring to the six s’darim
+⁹⁷⁸ This verse ends “fear/awe of God is her storehouse”. This verse is read as referring to the six s’darim of the Mishna.
 
 
 ###### Nefesh HaChayim, Gate IV 4:5
@@ -11273,10 +11273,10 @@ For the father who gives out shares of grain to his children, he gives each one 
 כן הוא ית"ש ידו פתוחה כביכול להשפיע תמיד לכל איש מעם סגולתו רב חכמה ובינה יתירה. ושתתקיים אצלם ויקשרם על לוח לבם. להשתעשע אתם בבואם לעולם המנוחה ותלמודם בידם.
 
 
-So is it with Him (blessed be His name): His hand (so to speak) is open to always impress upon each person of his treasured nation much wisdom and boundless understanding, so that they should preserve it in their domains, and bind it to the most accessible part of their heart/mind⁹⁷⁹Literally: “upon the tablets of their heart/minds”. *Loo-ahkh* is the same word used in “two tablets of the covenant”, where “tablet” means a surface that can be seen and read. I interpret this phrase to refer to the most accessible part of the heart/mind., for them to enjoy when they arrive in the world of repose⁹⁸⁰, having what they learned available to them.
+So is it with Him (blessed be His name): His hand (so to speak) is open to always impress upon each person of his treasured nation much wisdom and boundless understanding, so that they should preserve it in their domains, and bind it to the most accessible part of their heart/mind⁹⁷⁹, for them to enjoy when they arrive in the world of repose⁹⁸⁰, having what they learned available to them.
 
 footnotes:
-⁹⁷⁹ Heb.: v-yik-sh’reim al loo-ahkh lee-bahm—
+⁹⁷⁹ Heb.: v-yik-sh’reim al loo-ahkh lee-bahm—Literally: “upon the tablets of their heart/minds”. Loo-ahkh is the same word used in “two tablets of the covenant”, where “tablet” means a surface that can be seen and read. I interpret this phrase to refer to the most accessible part of the heart/mind.
 ⁹⁸⁰ Heb.: l’o-lahm ha-m’noo-kha
 
 
@@ -11310,11 +11310,11 @@ And if a person didn’t prepare even a small storehouse, that he doesn’t have
 וע"ז אמר הכתוב (תהילים קי״א:י׳) ראשית חכמה יראת ה'. וכמבואר בהקדמת הזוהר ז' ב' ר"ח פתח ראשית חכמה יראת ה' כו' האי קרא הכי מבעי לי' סוף חכמה כו'. אלא איהי ראשית לאעלא לגו דרגא דחכמתא עלאה כו'. תרעא קדמאה לחכמה עלאה יראת ה' איהי כו' ע"ש.
 
 
-And regarding this the text (Tehillim 111:10) stated: “The beginning of wisdom is fear/awe of God-*YHV”H*”. And as it’s written in the introduction to the *Zohar* (7b): “Rabbee Cheeya began: ‘The beginning of wisdom is fear/ awe of God-*YHV”H*…’—This text should have stated ‘the end result of wisdom is…’⁹⁸¹. Rather, it [fem.] is the first to enter within the level of supernal wisdom…, the first gate to the supernal wisdom is fear/awe of God-*YHV”H*⁹⁸² of *Malkhoot*, the lowest *s’feera*. We get this from the verse (Mishlei 31:30): “*ee-sha yir-aht YHV”H, hee tit-ha-lahl*” (a woman who fears/is-in-awe of God-*YHV”H*, she shall be praised), which refers to *Malkhoot*. When we begin to approach *Chokhma* from below to draw spiritual energy from it, the first *s’feera* we encounter is *Malkhoot*..” Refer there [for more details].
+And regarding this the text (Tehillim 111:10) stated: “The beginning of wisdom is fear/awe of God-*YHV”H*”. And as it’s written in the introduction to the *Zohar* (7b): “Rabbee Cheeya began: ‘The beginning of wisdom is fear/ awe of God-*YHV”H*…’—This text should have stated ‘the end result of wisdom is…’⁹⁸¹. Rather, it [fem.] is the first to enter within the level of supernal wisdom…, the first gate to the supernal wisdom is fear/awe of God-*YHV”H*⁹⁸².” Refer there [for more details].
 
 footnotes:
 ⁹⁸¹ Rabbee Cheeya suggests that perhaps fear/awe of God arises only after wisdom is acquired.
-⁹⁸² Rabbee Cheeya asserts that fear/awe of God is the first manifestation of, and the initial entry way into supernal wisdom. We can interpret the verse such that awe/fear of God refers to the s’feera
+⁹⁸² Rabbee Cheeya asserts that fear/awe of God is the first manifestation of, and the initial entry way into supernal wisdom. We can interpret the verse such that awe/fear of God refers to the s’feera of Malkhoot, the lowest s’feera. We get this from the verse (Mishlei 31:30): “ee-sha yir-aht YHV”H, hee tit-ha-lahl” (a woman who fears/is-in-awe of God-YHV”H, she shall be praised), which refers to Malkhoot. When we begin to approach Chokhma from below to draw spiritual energy from it, the first s’feera we encounter is Malkhoot.
 
 
 ###### Nefesh HaChayim, Gate IV 5:7
@@ -11448,10 +11448,10 @@ For that reason King Dovid (OBM) stated (Tehillim 119:72): “The Torah of Your 
 ולזאת ראוי להאדם להכין עצמו כל עת קודם שיתחיל ללמוד. להתחשב מעט עם קונו ית"ש בטהרת הלב ביראת ה'. ולהטהר מעונותיו בהרהורי תשובה. כדי שיוכל להתקשר ולהתדבק בעת עסקו בתוה"ק בדבורו ורצונו ית"ש. וגם יקבל ע"ע לעשות ולקיים ככל הכתוב בתורה שבכתב ובע"פ ואשר יראה ויבין דרכו והנהגתו מתוה"ק. וכן כשרוצה לעיין בדבר הלכה. ראוי להתפלל שיזכהו ית' לאסוקי שמעתא אליבא דהלכתא. לכוין לאמיתה של תורה:
 
 
-And this being so, it’s worthwhile for a person to prepare himself each time, before starting to learn, to consider his Owner (blessed be His name) for a while in purity of heart, in fear/awe of God, and to become purified from his sins by reflecting upon repentance, so that he will be able to connect and attach during his involvement with the holy Torah, to His (blessed be His name) words and will, and will also accept upon himself to perform and to fulfill according to all that is written in the written and oral Torah, and what he will perceive and understand of His way from our holy Torah. And in the same way, when he wants to focus on words of law, it’s worthwhile to pray that He (blessed be He) should grant him the merit to bring the matter to a proper halakhic conclusion⁹⁸⁸ (ref.: Yoma 26a), to intend towards the Torah’s truth.⁹⁸⁹
+And this being so, it’s worthwhile for a person to prepare himself each time, before starting to learn, to consider his Owner (blessed be His name) for a while in purity of heart, in fear/awe of God, and to become purified from his sins by reflecting upon repentance, so that he will be able to connect and attach during his involvement with the holy Torah, to His (blessed be His name) words and will, and will also accept upon himself to perform and to fulfill according to all that is written in the written and oral Torah, and what he will perceive and understand of His way from our holy Torah. And in the same way, when he wants to focus on words of law, it’s worthwhile to pray that He (blessed be He) should grant him the merit to bring the matter to a proper halakhic conclusion⁹⁸⁸, to intend towards the Torah’s truth.⁹⁸⁹
 
 footnotes:
-⁹⁸⁸ Aram.: l’ah-so-kei sh’mahta ahleeba d’hilkha-ta
+⁹⁸⁸ Aram.: l’ah-so-kei sh’mahta ahleeba d’hilkha-ta (ref.: Yoma 26a)
 ⁹⁸⁹ Rav Chayyim here differentiates between the general learning of Torah and the specific learning of halakha.
 
 
@@ -11477,11 +11477,11 @@ footnotes:
 ולכן סמך אצלו הברייתא תני דבי ר"י מערב אדם קב חומטין בכור של תבואה ואינו חושש. והוא דין מדיני גזל ואונאה אשר מקומו בס' נזיקין ומאי שייטי' הכא. אמנם הורונו בזה. שכמו במו"מ הגם שנראה כגזל ואונאה. אמנם כיון שהקב עפר הוא השימור והקיום של כל הכור תבואה אינו חושש משום גזל. כן רשאי האדם להפסיק ולבטל זמן מועט מהלימוד. להתבונן מעט ביראת ה'. ואינו חושש בזה. משום ביטול תורה כיון שהוא הגורם שתתקיים אצלו חכמה התורה:
 
 
-And for that reason he brought in support of it the *b’raita*: “The academy of Rabbee Yishmael taught: ‘A person may mix up to a *kav* of salty minerals⁹⁹¹—The salty mineral acts as a preservative. into a *koor* of wheat and not be concerned about it’”, this being a law in the context of the laws of theft and fraud whose place is in *Seder N’zikin*⁹⁹², one of the six major divisions of the Talmud, includes the laws governing damages and recompense.. What relevance does it have here? However, we are taught by this that just as in business, that even though it might be thought of as theft and fraud, however being that the *kav* of minerals acts as a safeguard and preservative for the *koor* of grain, there’s no concern about it being considered as theft, so too a person is allowed to take a break and waste a small amount of time from learning, to contemplate fear/awe of God for a short while, and he shouldn’t worry about this as disruption of the Torah⁹⁹³, because its result is the preservation of the wisdom of Torah in his domain.
+And for that reason he brought in support of it the *b’raita*: “The academy of Rabbee Yishmael taught: ‘A person may mix up to a *kav* of salty minerals⁹⁹¹ into a *koor* of wheat and not be concerned about it’”, this being a law in the context of the laws of theft and fraud whose place is in *Seder N’zikin*⁹⁹². What relevance does it have here? However, we are taught by this that just as in business, that even though it might be thought of as theft and fraud, however being that the *kav* of minerals acts as a safeguard and preservative for the *koor* of grain, there’s no concern about it being considered as theft, so too a person is allowed to take a break and waste a small amount of time from learning, to contemplate fear/awe of God for a short while, and he shouldn’t worry about this as disruption of the Torah⁹⁹³, because its result is the preservation of the wisdom of Torah in his domain.
 
 footnotes:
-⁹⁹¹ Heb.: kav chome-teen
-⁹⁹² Seder N’zeekeen
+⁹⁹¹ Heb.: kav chome-teen—The salty mineral acts as a preservative.
+⁹⁹² Seder N’zeekeen, one of the six major divisions of the Talmud, includes the laws governing damages and recompense.
 ⁹⁹³ Heb.: beetool Torah
 
 
@@ -11518,10 +11518,10 @@ Just as in the matter of having the [availability of a] storehouse precede the g
 ולא כיונו רז"ל במאמרם הנ"ל אין לו להקב"ה כו' אלא אוצר של י"ש בלבד. אל אותה היראה שבתוכה מונחים המון תבואות. מקרא משנה והלכות ושארי עניני התורה. שהיראה היא אוצרם הטוב ומשמר' שיתקיימו אצלו. ערוכים ושנונים בפיו וחרותים על לוח לבו. כמו שמוכח ומוכרח ממ"ש עוד אין לו להקב"ה בעולמו אלא ד"א של הלכה בלבד.
 
 
-Our sages (OBM) didn’t intend by the statement mentioned above (“The Holy One (blessed be He) doesn’t have for himself… anything other than only a supply of fear/awe of heaven”) anything other than the specific fear/awe that within it is placed huge quantities of grains: *mikra*, *mishna* and *halakhote* and the rest of the Torah’s matters, for which fear/awe is their excellent storehouse. It ensures that they will be preserved in his domain, in good order and readily available, and engraved on the most accessible part of his heart/mind⁹⁹⁵; literally “engraved on the tablet of his heart/mind”, as is proven and necessarily derived from what is written: “The Holy One (blessed be He) doesn’t have for Himself in His world other than only four cubits of law”.
+Our sages (OBM) didn’t intend by the statement mentioned above (“The Holy One (blessed be He) doesn’t have for himself… anything other than only a supply of fear/awe of heaven”) anything other than the specific fear/awe that within it is placed huge quantities of grains: *mikra*, *mishna* and *halakhote* and the rest of the Torah’s matters, for which fear/awe is their excellent storehouse. It ensures that they will be preserved in his domain, in good order and readily available, and engraved on the most accessible part of his heart/mind⁹⁹⁵, as is proven and necessarily derived from what is written: “The Holy One (blessed be He) doesn’t have for Himself in His world other than only four cubits of law”.
 
 footnotes:
-⁹⁹⁵ Heb.: va-kha-roo-tim ahl loo-ahkh leebo
+⁹⁹⁵ Heb.: va-kha-roo-tim ahl loo-ahkh leebo; literally “engraved on the tablet of his heart/mind”
 
 
 ###### Nefesh HaChayim, Gate IV 8:4
@@ -11532,12 +11532,12 @@ footnotes:
 (וכידוע בשרש דבר ענין ב' הבחי' של תורה ויראת ה' במדות העליונים. שבחי' היראה ל"ל מגרמה כלום. כי היא נקי' באה רק שהיא אוצר בית קיבול השפע עליון מבחינ' התורה. וכמ"ש וה' בהיכל קדשו. וע' בתיקונים ת"ב וג').
 
 
-(And as is known at the root of the issue, the matter of the two qualities of Torah and fear/awe of God are among the supernal virtues⁹⁹⁶, referring to the *partzufim* of *Ze’er Anpin* and *Nookva*. The aspect of fear/awe has nothing of its [fem.] own, for it [fem.] appears on the scene unencumbered⁹⁹⁷, which we render as “unencumbered” but could also be rendered as “poor”, “bare” or “clean”.. It [fem.] is only the storehouse, the receiving place, for the supernal abundance from the quality of Torah. And as is written (*Chabakook* 2:20): “and God-*YHV”H* is in His holy abode”, and refer to the *Tikkoonim*, *Tikkoon* 2 and 3⁹⁹⁸ 2 and 3..)
+(And as is known at the root of the issue, the matter of the two qualities of Torah and fear/awe of God are among the supernal virtues⁹⁹⁶. The aspect of fear/awe has nothing of its [fem.] own, for it [fem.] appears on the scene unencumbered⁹⁹⁷. It [fem.] is only the storehouse, the receiving place, for the supernal abundance from the quality of Torah. And as is written (*Chabakook* 2:20): “and God-*YHV”H* is in His holy abode”, and refer to the *Tikkoonim*, *Tikkoon* 2 and 3⁹⁹⁸.)
 
 footnotes:
-⁹⁹⁶ Heb.: ba-mee-dote ha-el-yo-neem
-⁹⁹⁷ Heb.: n’kee-ya
-⁹⁹⁸ Rav Chayyim draws on the Vilna Gaon’s commentary on Tikkoonim
+⁹⁹⁶ Heb.: ba-mee-dote ha-el-yo-neem, referring to the partzufim of Ze’er Anpin and Nookva
+⁹⁹⁷ Heb.: n’kee-ya, which we render as “unencumbered” but could also be rendered as “poor”, “bare” or “clean”.
+⁹⁹⁸ Rav Chayyim draws on the Vilna Gaon’s commentary on Tikkoonim 2 and 3.
 
 
 ###### Nefesh HaChayim, Gate IV 8:5
@@ -11603,10 +11603,10 @@ And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba*, *perek* 18:12: “‘And 
 ובשעת העסק והעיון בתורה. ודאי שא"צ אז לענין הדביקות כלל. כנ"ל שבהעסק ועיון לבד הוא דבוק ברצונו ודבורו יתב' והוא יתב' ורצונו ודבורו חד.
 
 
-And during the involvement with and concentrated study of Torah, it’s certain that there’s no need then for the matter of attachment at all, as discussed previously. For via the involvement and concentrated study themselves is he attached to His (blessed be He) will and words, and He (blessed be He) and His will are identical.⁹⁹⁹. The involvement with *mitzvote* ideally requires attachment (*d’veikoot*), while involvement with Torah is itself attachment—no special intention or attention is necessary to achieve attachment.
+And during the involvement with and concentrated study of Torah, it’s certain that there’s no need then for the matter of attachment at all, as discussed previously. For via the involvement and concentrated study themselves is he attached to His (blessed be He) will and words, and He (blessed be He) and His will are identical.⁹⁹⁹
 
 footnotes:
-⁹⁹⁹ This is the difference between the involvement with Torah and the performance of other mitzvote
+⁹⁹⁹ This is the difference between the involvement with Torah and the performance of other mitzvote. The involvement with mitzvote ideally requires attachment (d’veikoot), while involvement with Torah is itself attachment—no special intention or attention is necessary to achieve attachment.
 
 
 ###### Nefesh HaChayim, Gate IV 10:2
@@ -11642,19 +11642,17 @@ And even greater than this is found in *parshat B’sha-lakh* 60a: “And we lea
 וגם כי שרשה העליון של התורה הקדושה הוא בעליון שבהעולמות הנקראים עולמות הא"ס. סוד המלבוש הנעלם הנזכר בסתרי פליאות חכמה מתורת רבינו האריז"ל. שהוא ראשית סוד אותיות התורה הקדושה. וכמ"ש ה' קנני ראשית דרכו קדם מפעליו מאז. וז"ש ז"ל שקדמה לעולם היינו גם מכל העולמות כולם. שהרי אמרו בב"ר פ"א שקדמה לכסא הכבוד. והאמת שקדמה כביכול גם לעולם האצילות יתב' כנ"ל. אלא שהאצילות נקר' אין ומסוד הכסא מתחיל סוד השיעור קומה כביכול לכן אמרו שקדמה לכסא הכבוד.
 
 
-And also that the supernal root of the holy Torah is the most supernal of the worlds that are called the “worlds of *Ein Sofe*”¹⁰⁰¹, the secret of the concealed garment¹⁰⁰² that is mentioned in the recondite wonders of wisdom from the Torah of our rabbi the Ariza”l, that is “beginning”¹⁰⁰³, the secret of the letters of the holy Torah. And as is written (Mishlei 8:22): “God-*YHV”H* made me, the beginning of His path, before any of His works from of old”. And this is what those (OBM) stated, that it pre-existed the world, namely even before all of the worlds in totality. For after all, they stated in *Bereshit Rabba parsha* 1, that it pre-existed the throne of glory¹⁰⁰⁴ is called the “world of the throne”. Rav Chayyim is saying here that Torah pre-existed the world of *B’reeya*.. And the truth is that it’s as if it pre-existed even the world of *Ahtzeeloot*¹⁰⁰⁵. (blessed be) as mentioned previously, but the *Ahtzeeloot* is called Nothingness¹⁰⁰⁶. From the secret of the throne begins the secret of, so to speak, the Stature¹⁰⁰⁷. For that reason they stated that it pre-existed the throne of glory¹⁰⁰⁸, which is the world of the throne of glory, which is the starting point for the Stature (the *shee-oor ko-ma*). And also, that in some way, it even preexisted the world of *Ahtzeeloot*, which is known as Nothingness (*ayin*). We would think that if *Ahtzeeloot* is called Nothingness, then it is essentially beyond language to assert that anything (even Torah) pre-existed it, for Nothingness can not be said to exist.
- Even so, Rav Chayyim states at the beginning of this paragraph that the supernal root of Torah is in the “most supernal of the worlds that are called the worlds of Ein *Sofe*.” What are the “worlds of *Ein Sofe*”?
- In the Etz Chayyim, *hei-khal ah-dahm kahd-mone*, *sha-ar bet*, *ah-nahf bet*, Rav Chayyim Vittal states that there are a countless number of worlds between the *Ein Sofe* and the highest of the supernal worlds that are accessible to man. The highest accessible world that we can discuss only with great trepidation and with vastly incomplete knowledge is the “world” of Primeval Adam (*o-lahm ah-dahm kahd-mone*). Presumably, the source of Torah is even above that. Language and thought fail to be adequate for the task of addressing this topic..
+And also that the supernal root of the holy Torah is the most supernal of the worlds that are called the “worlds of *Ein Sofe*”¹⁰⁰¹, the secret of the concealed garment¹⁰⁰² that is mentioned in the recondite wonders of wisdom from the Torah of our rabbi the Ariza”l, that is “beginning”¹⁰⁰³, the secret of the letters of the holy Torah. And as is written (Mishlei 8:22): “God-*YHV”H* made me, the beginning of His path, before any of His works from of old”. And this is what those (OBM) stated, that it pre-existed the world, namely even before all of the worlds in totality. For after all, they stated in *Bereshit Rabba parsha* 1, that it pre-existed the throne of glory¹⁰⁰⁴. And the truth is that it’s as if it pre-existed even the world of *Ahtzeeloot*¹⁰⁰⁵ (blessed be) as mentioned previously, but the *Ahtzeeloot* is called Nothingness¹⁰⁰⁶. From the secret of the throne begins the secret of, so to speak, the Stature¹⁰⁰⁷. For that reason they stated that it pre-existed the throne of glory¹⁰⁰⁸.
 
 footnotes:
 ¹⁰⁰¹ Heb.: o-la-mote Ein Sofe
 ¹⁰⁰² Heb.: ha-mahl-boosh ha-neh-eh-lahm
 ¹⁰⁰³ Heb.: reisheet
-¹⁰⁰⁴ The world of B’reeya
-¹⁰⁰⁵ Rav Chayyim seems to say that in some sense, the Torah even pre-existed the world of Ahtzeeloot
+¹⁰⁰⁴ The world of B’reeya is called the “world of the throne”. Rav Chayyim is saying here that Torah pre-existed the world of B’reeya.
+¹⁰⁰⁵ Rav Chayyim seems to say that in some sense, the Torah even pre-existed the world of Ahtzeeloot.
 ¹⁰⁰⁶ Heb.: ayin
 ¹⁰⁰⁷ Heb.: shee-oor ko-ma
-¹⁰⁰⁸ Rav Chayyim seems to be saying the sages said that the Torah pre-existed the world of B’reeya
+¹⁰⁰⁸ Rav Chayyim seems to be saying the sages said that the Torah pre-existed the world of B’reeya, which is the world of the throne of glory, which is the starting point for the Stature (the shee-oor ko-ma). And also, that in some way, it even preexisted the world of Ahtzeeloot, which is known as Nothingness (ayin). We would think that if Ahtzeeloot is called Nothingness, then it is essentially beyond language to assert that anything (even Torah) pre-existed it, for Nothingness can not be said to exist. Even so, Rav Chayyim states at the beginning of this paragraph that the supernal root of Torah is in the “most supernal of the worlds that are called the worlds of Ein Sofe.” What are the “worlds of Ein Sofe”? In the Etz Chayyim, hei-khal ah-dahm kahd-mone, sha-ar bet, ah-nahf bet, Rav Chayyim Vittal states that there are a countless number of worlds between the Ein Sofe and the highest of the supernal worlds that are accessible to man. The highest accessible world that we can discuss only with great trepidation and with vastly incomplete knowledge is the “world” of Primeval Adam (o-lahm ah-dahm kahd-mone). Presumably, the source of Torah is even above that. Language and thought fail to be adequate for the task of addressing this topic.
 
 
 ###### Nefesh HaChayim, Gate IV 10:5
@@ -11727,10 +11725,10 @@ And for that reason they stated in the *Zohar*: “The Torah illuminates all the
 והענין כי העולמות הולכים על סדר ההשתלשלות וההדרגה שכל עולם היותר עליון וגבוה הוא נשמתו וחיותו וקיומו ואורו של העולם שתחתיו לבד. אמנם יתרון עולם האצילות על ג' עולמות בי"ע. שהוא מתפשט ומאיר לכל הג' עולמות בי"ע שתחתיו. ע' בע"ח שער פנימיות וחיצונות דרוש ב' ושם ריש דרוש ח' וריש דרוש י' ובשער דרושי אבי"ע פ"ז ובשער השמות פ"א ובשער קליפת נגה פ"א. שכולו אלקות גמור. כמ"ש בהקדמת התיקונים דע"ס דאצילות מלכא בהון איהו וגרמיה חד בהון איהו וחיוהי חד בהון מה דלאו הכי בע"ס דבריאה דלאו אינון ואיהו חד לאו אינון וגרמיהון חד.
 
 
-And the matter is, that the worlds proceed according to the order in which they unfolded and gradually descended, that each world that is above and higher, it alone is the soul-*Neshama*, and the life-force, and the maintaining force, and the light of the world below it. However, the world of *Ahtzeeloot* has an additional quality over the three worlds *B’reeya*, *Y’tzeera*, *Ahseeya*, in that it extends and illuminates to all three of the worlds *B’reeya*, *Y’tzeera*, *Ahseeya* that are below it¹⁰¹² explains that while each world is nourished and maintained by the world immediately above it, the world of *Ahtzeeloot* is exceptional, and performs those functions for all three worlds below it.. Refer to the *Etz Chayyim*, *Sha’ar P’nee-mee-yoot V’khee-tzo-nee-yoot*, *d’roosh bet*; and there at the beginning of *d’roosh chet* and the beginning of *d’roosh yud*; and in *Sha’ar D’rooshei ABY”A*, chapter 7; and in *Sha’ar Ha-shei-mote*, chapter 1; and in *Sha’ar Klee-paht Noga*, chapter 1. It is godliness in its entirety, as is written in the introduction to the *Tikkoonim*, that the King is within the ten *s’feerote* of *Ahtzeeloot*—He and His essence are identical in it, He and His sustenance are identical in it—which is not the case in the ten *s’feerote* of *B’reeya*, where they and He are not identical, He and their essence are not identical.
+And the matter is, that the worlds proceed according to the order in which they unfolded and gradually descended, that each world that is above and higher, it alone is the soul-*Neshama*, and the life-force, and the maintaining force, and the light of the world below it. However, the world of *Ahtzeeloot* has an additional quality over the three worlds *B’reeya*, *Y’tzeera*, *Ahseeya*, in that it extends and illuminates to all three of the worlds *B’reeya*, *Y’tzeera*, *Ahseeya* that are below it¹⁰¹². Refer to the *Etz Chayyim*, *Sha’ar P’nee-mee-yoot V’khee-tzo-nee-yoot*, *d’roosh bet*; and there at the beginning of *d’roosh chet* and the beginning of *d’roosh yud*; and in *Sha’ar D’rooshei ABY”A*, chapter 7; and in *Sha’ar Ha-shei-mote*, chapter 1; and in *Sha’ar Klee-paht Noga*, chapter 1. It is godliness in its entirety, as is written in the introduction to the *Tikkoonim*, that the King is within the ten *s’feerote* of *Ahtzeeloot*—He and His essence are identical in it, He and His sustenance are identical in it—which is not the case in the ten *s’feerote* of *B’reeya*, where they and He are not identical, He and their essence are not identical.
 
 footnotes:
-¹⁰¹² The Etz Chayyim
+¹⁰¹² The Etz Chayyim explains that while each world is nourished and maintained by the world immediately above it, the world of Ahtzeeloot is exceptional, and performs those functions for all three worlds below it.
 
 
 ###### Nefesh HaChayim, Gate IV 10:11
@@ -11741,10 +11739,10 @@ footnotes:
 ולכן התורה הק' ששורשה העליון הנעלם הוא למעלה מעלה גם מאצילות קדשו יתב' כנ"ל וקב"ה ואורייתא כלא חד. היא הנפש והחיות ונהירו ושרשא דעלמין כלהו. שכמו שבעת הבריאה בה נאצלו ונבראו כולה. כן מאז היא נשמתם וחיותם וקיומם על סדר מצבם. ובלתי שפעת אורה בהם כל רגע ממש להאירם להחיותם ולקיימם. היו חוזרים כולם לתהו ובהו ממש:
 
 
-For that reason, the holy Torah, whose supernal hidden root is exceedingly high above even the emanation of His holiness¹⁰¹³Since the Torah’s origin is above even the world of *Ahtzeeloot*, *it* is the source of sustenance and illumination for all of the worlds below it, including Ahtzeeloot. (blessed be He) as mentioned above, and the Holy One (blessed be He) and the Torah are completely identical—it [fem.] is the soul-*Neffesh* and the sustenance and the illumination and the root of all the worlds. It being that just as at the time of the creation, within it [fem.] were emanated and created all of them, so too since then it [fem.] is their soul-*Neshama*, sustenance, maintaining force according to how they are situated. And lacking the influence of its [fem.] light within them, literally in every instant, to illuminate them, sustain them and maintain them, they would all return to literal nothingness and chaos.
+For that reason, the holy Torah, whose supernal hidden root is exceedingly high above even the emanation of His holiness¹⁰¹³ (blessed be He) as mentioned above, and the Holy One (blessed be He) and the Torah are completely identical—it [fem.] is the soul-*Neffesh* and the sustenance and the illumination and the root of all the worlds. It being that just as at the time of the creation, within it [fem.] were emanated and created all of them, so too since then it [fem.] is their soul-*Neshama*, sustenance, maintaining force according to how they are situated. And lacking the influence of its [fem.] light within them, literally in every instant, to illuminate them, sustain them and maintain them, they would all return to literal nothingness and chaos.
 
 footnotes:
-¹⁰¹³ Heb.: mei-ah-tzee-loot kahd-sho—
+¹⁰¹³ Heb.: mei-ah-tzee-loot kahd-sho—Since the Torah’s origin is above even the world of Ahtzeeloot, it is the source of sustenance and illumination for all of the worlds below it, including Ahtzeeloot.
 
 
 ###### Nefesh HaChayim, Gate IV 11:1
@@ -11755,11 +11753,11 @@ footnotes:
 ולזאת עיקר חיותם ואורם וקיומם של העולמות כולם על נכון. הוא רק כשאנחנו עוסקים בה כראוי. כי קב״ה ואורייתא וישראל כולא חד. שכ״א מישראל שרש נשמתו העליונ' מדובק ונאחז באות א' מהתורה והיו לאחדים ממש.
 
 
-And consequently, the primary component of their sustenance and illumination and maintenance of all the worlds certainly is only when we are involved with it correctly¹⁰¹⁴ which only rectifies the worlds to a degree that’s dependent on level of attachment., for the Holy One (blessed be He) and the Torah and Israel are all identical (refer to *Zohar parshat Ah-kha-rei* 73a), that every individual of Israel, the root of his supernal soul-*Neshama* is adhered and clutches to one letter of the Torah, and they become a literal unity.¹⁰¹⁵, the Ariza”l and midrashic sources, Rav Chayyim continues to develop his primary theme, extending the one-ness of God and Torah to include Israel. The root of each Jewish person’s supernal soul-*Neshama* is inherently connected to one letter of the Torah; they are joined to each other and become a unity. Since the Torah is the root of all creation, it is the collective of Israel which is ultimately responsible for sustaining all of creation via involvement with Torah.
+And consequently, the primary component of their sustenance and illumination and maintenance of all the worlds certainly is only when we are involved with it correctly¹⁰¹⁴, for the Holy One (blessed be He) and the Torah and Israel are all identical (refer to *Zohar parshat Ah-kha-rei* 73a), that every individual of Israel, the root of his supernal soul-*Neshama* is adhered and clutches to one letter of the Torah, and they become a literal unity.¹⁰¹⁵
 
 footnotes:
-¹⁰¹⁴ Here Rav Chayyim states his primary thesis about the nature of involvement with Torah. Since Torah is the source of creation’s existence, it is our involvement with Torah that sustains, illuminates and maintains all of creation. This is in contrast to attachment during the performance of mitzvote,
-¹⁰¹⁵ Again drawing on Zohar
+¹⁰¹⁴ Here Rav Chayyim states his primary thesis about the nature of involvement with Torah. Since Torah is the source of creation’s existence, it is our involvement with Torah that sustains, illuminates and maintains all of creation. This is in contrast to attachment during the performance of mitzvote, which only rectifies the worlds to a degree that’s dependent on level of attachment.
+¹⁰¹⁵ Again drawing on Zohar, the Ariza”l and midrashic sources, Rav Chayyim continues to develop his primary theme, extending the one-ness of God and Torah to include Israel. The root of each Jewish person’s supernal soul-Neshama is inherently connected to one letter of the Torah; they are joined to each other and become a unity. Since the Torah is the root of all creation, it is the collective of Israel which is ultimately responsible for sustaining all of creation via involvement with Torah.
 
 
 ###### Nefesh HaChayim, Gate IV 11:2
@@ -11786,10 +11784,10 @@ footnotes:
 והרעותא היא ראשית הכל אלהות גמור כביכול. מעולמות א״ס כנזכר שם בפ' נח ס״ה א' ופקודי רס״ח ב' אר״ש ארימית כו' דכד רעותא עלאה כו' וכל אינון נהורין מרזא דמחשבה עלאה ולתתא כלהו אקרון א״ס. ע״ש היטב ובהגהת הרח״ו ז״ל שם ובע״ח שער עיגולי' ויושר ריש ענף ד' ובשער השתלשלות הי״ס ריש ענף ב'. ולכ״א בראשית בשביל התורה שנקראת ראשית ובשביל ישראל שנקראו ראשית.
 
 
-And the will is the beginning of everything, absolute godliness (so to speak), from the worlds of *Ein Sofe*¹⁰¹⁹. Rav Chayyim again refers to the worlds of *Ein Sofe*, as he did in chapter 10., as mentioned there in *parshat Noakh* (65a) and *P’koodei* (268b): “Rabbee Shim’on stated: ‘I raised my…, when the supernal will…, all of these illuminations from the hidden aspect of the supernal and terrestrial thought are all called *Ein Sofe*’.” Refer there carefully [for more details]. And in Rav Chayyim Vittal’s (OBM) annotation there, and in the *Etz Chayyim*, *Sha’ar Ee-goolim V’yosher*, *ah-nahf daled*, and in *Sha’ar Hish-tal-sh’loot Ha-yood S’feerote*, beginning of *ah-nahf bet*. And it is for that reason they stated: “‘*Bereshit*’¹⁰²⁰— For the sake of the Torah that is called *reisheet*¹⁰²¹ and for the sake of Israel who are called *reisheet*.”
+And the will is the beginning of everything, absolute godliness (so to speak), from the worlds of *Ein Sofe*¹⁰¹⁹, as mentioned there in *parshat Noakh* (65a) and *P’koodei* (268b): “Rabbee Shim’on stated: ‘I raised my…, when the supernal will…, all of these illuminations from the hidden aspect of the supernal and terrestrial thought are all called *Ein Sofe*’.” Refer there carefully [for more details]. And in Rav Chayyim Vittal’s (OBM) annotation there, and in the *Etz Chayyim*, *Sha’ar Ee-goolim V’yosher*, *ah-nahf daled*, and in *Sha’ar Hish-tal-sh’loot Ha-yood S’feerote*, beginning of *ah-nahf bet*. And it is for that reason they stated: “‘*Bereshit*’¹⁰²⁰— For the sake of the Torah that is called *reisheet*¹⁰²¹ and for the sake of Israel who are called *reisheet*.”
 
 footnotes:
-¹⁰¹⁹ Heb.: mei-o-lah-mote ein sofe
+¹⁰¹⁹ Heb.: mei-o-lah-mote ein sofe. Rav Chayyim again refers to the worlds of Ein Sofe, as he did in chapter 10.
 ¹⁰²⁰ “In the beginning…”
 ¹⁰²¹ “beginning”
 
@@ -11831,10 +11829,10 @@ footnotes:
 ומאז שנשתלשלה וירדה כביכול ממקור שרשה הנעלם לזה העולם כמאמרם ז״ל בא משה והורידה לארץ. כל חיותם וקיומם של כל העולמות הוא רק ע״י הבל פינו והגיונינו בה.
 
 
-And from the time when it unfolded and descended (so to speak) from the wellspring of its concealed source into this world—as they (OBM) stated¹⁰²⁵ 19:7, which refers to the *Sh’kheena* rather than the Torah, and states: “Moshe came and brought it down below”. The phrase “brought it down to the earth” (Heb.: “*la-ah-retz”*) is not used.: “Moshe came and brought it down to the earth”—the entire life force and sustenance of all the worlds is the result only of the vapors from our mouths¹⁰²⁶ and our intellectual efforts¹⁰²⁷ relative to it [fem.].
+And from the time when it unfolded and descended (so to speak) from the wellspring of its concealed source into this world—as they (OBM) stated¹⁰²⁵: “Moshe came and brought it down to the earth”—the entire life force and sustenance of all the worlds is the result only of the vapors from our mouths¹⁰²⁶ and our intellectual efforts¹⁰²⁷ relative to it [fem.].
 
 footnotes:
-¹⁰²⁵ In early editions there is no record of Rav Chayyim supplying a citation for this quotation. Later editions add a citation for Bereshit Rabba
+¹⁰²⁵ In early editions there is no record of Rav Chayyim supplying a citation for this quotation. Later editions add a citation for Bereshit Rabba 19:7, which refers to the Sh’kheena rather than the Torah, and states: “Moshe came and brought it down below”. The phrase “brought it down to the earth” (Heb.: “la-ah-retz”) is not used.
 ¹⁰²⁶ Heb.: heh-vel peenoo
 ¹⁰²⁷ Heb.: v’hehg-yo-nei-noo ba
 
@@ -11858,10 +11856,10 @@ And the truth, without any doubt at all, is that if the entire world, from one e
 לכן אנו מברכים עליה וחיי עולם נטע בתוכנו. כענין הנטיעה שנטיעתה כדי לעשות פרי להרבות טובה. כן אם אנו מחזיקים בתוה״ק בכל כחנו כראוי. אנו מנחילין חיי עד וממשיכים משרשה הנעלם למעלה מכל העולמות. תוספות קדושה וברכה ואור גדול בכל העולמות. ז״ש במשלי רבתא פ״ב מכל משמר נצור לבך שלא תברח מד״ת למה כי ממנו תוצאו' חיים ללמדך שמד״ת יוצאין חיים לעולם.
 
 
-For that reason, we make the blessing upon it [fem.]: “and the life of the world did You plant among us”¹⁰²⁸—This would usually be translated as ‘and everlasting life did You instill in us”. Rav Chayyim interprets this verse to convey that the Torah is literally the force that sustains the life of the worlds., per the matter of planting, that its planting is to make fruit so as to increase good. So too, if we hold fast onto the holy Torah with all of our power properly, we inherit everlasting lives, and draw from its concealed source above all the worlds expansions of holiness and blessing and great light in all the worlds. This is what is written in *Mishlei Rabbata*, *parsha* 2: “More than you guard any thing, safeguard your heart” (Mishlei 4:23), so that it should not flee from words of Torah. Why? “Because from it [come] the results of life”, to teach you that from words of Torah result life for the world.
+For that reason, we make the blessing upon it [fem.]: “and the life of the world did You plant among us”¹⁰²⁸, per the matter of planting, that its planting is to make fruit so as to increase good. So too, if we hold fast onto the holy Torah with all of our power properly, we inherit everlasting lives, and draw from its concealed source above all the worlds expansions of holiness and blessing and great light in all the worlds. This is what is written in *Mishlei Rabbata*, *parsha* 2: “More than you guard any thing, safeguard your heart” (Mishlei 4:23), so that it should not flee from words of Torah. Why? “Because from it [come] the results of life”, to teach you that from words of Torah result life for the world.
 
 footnotes:
-¹⁰²⁸ Heb.: v’kha-yei o-lahm nah-tah b’toe-khei-noo
+¹⁰²⁸ Heb.: v’kha-yei o-lahm nah-tah b’toe-khei-noo—This would usually be translated as ‘and everlasting life did You instill in us”. Rav Chayyim interprets this verse to convey that the Torah is literally the force that sustains the life of the worlds.
 
 
 ###### Nefesh HaChayim, Gate IV 11:9
@@ -11872,12 +11870,12 @@ footnotes:
 וגם לבנות הנהרסות בתיקונים גדולים. לקשר ולייחד ולהשלים העליונים עם התחתונים. וכל העלמין שקילין ונהירין כחדא. כמאמרם ז״ל בפ' חלק (סנהדרין צ״ט ב') אר״א כל העוסק בתורה לשמה כאלו עושה שלום בפמליא של מעלה ובפמליא של מטה שנא' או יחזק במעוזי יעשה שלום לי בו' רב אמר כאלו בנה פלטרין של מעלה ופלטרין של מטה שנא' ואשים דברי בפיך וכו' לנטוע שמים וליסוד ארץ.
 
 
-And also to build the demolished with great rectifications¹⁰²⁹—and also binds the worlds together and unifies them., to connect and unify and to perfect the supernals with the terrestrials, and all the worlds are balanced¹⁰³⁰ and illuminate as one, as they (OBM) stated in *Perek Cheilek* (99b): “Rabbee Alexandri stated: ‘Anyone who involves himself with Torah for its own sake, it is as if he makes peace¹⁰³¹—In our current versions of Sanhedrin, chapter 11 (which is entitled *Cheilek*), we find an alternate reading: instead of “it is as if he makes peace“ (*k’eeloo o-seh sha-lome)* is written “promotes peace” (Heb.: *mei-sim sha-lome*). among the hosts above and among the hosts below, for it’s stated (Yeshayahu 27:5) “or let him take hold of My strength, that he may make peace with me…”¹⁰³²’. Rav stated: ‘It is as if he built a palace above and a palace below, for it is written: (Yeshayahu 51:16): “And I will place My words in your mouth… to plant the heavens and to lay the foundations of the earth”’.”
+And also to build the demolished with great rectifications¹⁰²⁹, to connect and unify and to perfect the supernals with the terrestrials, and all the worlds are balanced¹⁰³⁰ and illuminate as one, as they (OBM) stated in *Perek Cheilek* (99b): “Rabbee Alexandri stated: ‘Anyone who involves himself with Torah for its own sake, it is as if he makes peace¹⁰³¹ among the hosts above and among the hosts below, for it’s stated (Yeshayahu 27:5) “or let him take hold of My strength, that he may make peace with me…”¹⁰³²’. Rav stated: ‘It is as if he built a palace above and a palace below, for it is written: (Yeshayahu 51:16): “And I will place My words in your mouth… to plant the heavens and to lay the foundations of the earth”’.”
 
 footnotes:
-¹⁰²⁹ Involvement with Torah also accomplishes great rectifications— like the performance of mitzvote
+¹⁰²⁹ Involvement with Torah also accomplishes great rectifications— like the performance of mitzvote—and also binds the worlds together and unifies them.
 ¹⁰³⁰ Heb.: sh’kee-lin
-¹⁰³¹ Heb.: k’eeloo o-seh sha-lome
+¹⁰³¹ Heb.: k’eeloo o-seh sha-lome—In our current versions of Sanhedrin, chapter 11 (which is entitled Cheilek), we find an alternate reading: instead of “it is as if he makes peace“ (k’eeloo o-seh sha-lome) is written “promotes peace” (Heb.: mei-sim sha-lome).
 ¹⁰³² The verse continues: “yea, let him make peace with Me”, repeating the phrase. Rav Chayyim interprets the repeating of the phrase as referring to the hosts above and the hosts below.
 
 
@@ -11972,14 +11970,14 @@ And even more so, regarding true Torah innovations that are newly developed by p
 כמ"ש בהקדמת הזוהר ד"ד ע"ב ר"ש פתח ואשים דברי בפיך כמה אית ליה לב"נ לאשתדלא באורייתא יממא וליליא. בגין דקב"ה ציית לקליהון דאינון דמתעסקי באורייתא. ובכל מלה דאתחדש באורייתא על ידא דההוא דאשתדל באורייתא עביד רקיעא חדא. תנן בההוא שעתא דמלה דאורייתא אתחדש מפומיה דב"נ ההיא מלה סלקא ואתעתדת קמיה דקב"ה נטיל לההוא מלה ונשיק לה ועטר לה בשבעין עטרין גליפין ומחקקן. ומלה דחכמתא דאתחדשא סלקא ויתבא על רישא כו' וטסא מתמן ושטאת בשבעין אלף עלמין וסליקת לגבי עתיק יומין כו'. וההיא מלה סתימא דחכמתא דאתחדשת הכא כד סלקא אתחברת באינון מלין דעתיק יומין וסלקא ונחתא בהדייהו ועאלת בתמניסר עלמין גניזין דעין לא ראתה כו' נפקין מתמן שאטן ואתיין מליאן ושלימן ואתעתדו קמיה ע"י. בההיא שעתא ארח עתיק יומין בההיא מלה וניחא. קמיה מכלא. נטיל לההיא מלה ואעטר לה בש"ע אלף עטרין. ההיא מלה טסת וסלקא ונחתא ואתעבידת רקיעא חדא. וכן כל מלה ומלה דחכמתא אתעבדין רקיעין קיימין בקיומא שלים קמי ע"י והוא קרי לון שמים חדשים כו' סתימין דרזין דחכמתא עלאה. וכל אלין שאר מילין דאורייתא דמתחדשין. קיימין קמי קב"ה וסלקין ואתעבידו ארצות החיים ונחתין ומתעטרין כו' ואתחדש ואתעביד כלא ארץ חדשה מההיא מלה דאתחדש באורייתא. וע"ד כתיב כי כאשר השמים החדשים כו' אשר אני עושה כו' עשיתי לא כתיב אלא עושה דעביד תדיר ואינון חידושין ורזין דאורייתא. וע"ו כתיב ואשים דברי בפיך כו' לנטוע שמים וליסוד ארץ כו'. אר"א מהו ובצל ידי כסיתיך א"ל כו' והשתא דהאי מלה סלקא ואתעטרא וקיימא קמי קב"ה. איהו חפי על ההיא מלה וכסי על ההוא בר נש כו' עד דאתעביד מההיא מלה שמים חדשים וארץ חדשה כו'. ולאמר לציון עמי אתה כו' אל תקרא עמי אלא עמי למהוי שותפא עמי מה אנא במלולא דילי עבדית שמים וארץ כו' אוף הכי את. זכאין אינון דמשתדלין באורייתא.
 
 
-As is written in the introduction to the *Zohar* (4b): “Rabbee Shimon began: ‘And I placed My words in your mouth’ (Yeshayahu 51:16)—How valuable is it for a person to labor in the Torah day and night, for the Holy One (blessed be He) pays attention to the voices¹⁰³⁵ of those who involve themselves with Torah, and from every word that they innovate in Torah by laboring in the Torah is made a single heaven. We learned that at the moment that words of Torah are innovated from a person’s mouth, that utterance ascends and is crowned before the Holy One (blessed be He), and the Holy One (blessed be He) takes that utterance and kisses it and crowns it with seventy¹⁰³⁶ explains that the seventy crowns come from the bottom seven *s’feerote*, each of which consists of ten *s’feerote*. carved and engraved crowns, and the wise utterance that was innovated ascends and alights upon the head…, and from there it flies and glides in seventy-thousand¹⁰³⁷ of the *partzoof* of *Arikh Anpin*, in whose world (Ahtzeeloot) each *s’feera* is counted as a thousand. worlds and ascends to the Ancient of Days¹⁰³⁸… . And that same sealed wise utterance that was innovated here, when it ascends, is connected to the utterances of the Ancient of Days, and then it ascends and descends with them, and enters into the eighteen worlds that have been hidden, that no eye has ever seen…, and they leave there and roam and arrive whole and complete, and testify before the Ancient of Days. Then the Ancient of Days hosts that word and it is welcomed before Him in all aspects. He takes that word and crowns it with three-hundred and seventy thousand¹⁰³⁹ explains that the three-hundred come from the top three of the ten *s’feerote*, while the seventy comes from the bottom seven. And in the world of *Ah-tik Yo-min* (Ahtzeeloot) each *s’feera* counts as a thousand. crowns. And that word roams and ascends and descends and becomes one heaven. And so it is that each and every wise word becomes heavens that exist in complete fulfillment before the Ancient of Days. And He calls them “the new heavens”…, recondite secrets of the supernal wisdom, and all the rest of the words of Torah that are innovated stand before the Holy One (blessed be He) and ascend and become the Lands of Life¹⁰⁴⁰, and descend and are crowned…, and they are renewed and all of it becomes a new land from that specific utterance that was innovated in the Torah. And about this is written (Yeshayahu 66:22): ‘For just as the new heavens and the new earth that I am making will endure before me…’—It does not say ‘I made’ but rather ‘am making’, that He makes it now from those innovations and secrets of the Torah. And about this it is written: ‘I will place my words in your mouth… to plant the heavens and place the foundations of the earth…’. Rabbee Elazar stated: ‘What does “and with the shade of My hand I covered you” mean?’ He answered him…, and right now when that word ascends and is crowned and stands before the Holy One (blessed be He), He drapes over that word and covers that person… until from that word is made new heavens and a new earth… . ‘And to state to Zion: you are My nation…’—Don’t read it as “My nation”¹⁰⁴¹ but rather as “with me”¹⁰⁴², to make you my partner, that just as I made the heavens and the earth with my words…, you do so too. Fortunate are those who labor in the Torah.”
+As is written in the introduction to the *Zohar* (4b): “Rabbee Shimon began: ‘And I placed My words in your mouth’ (Yeshayahu 51:16)—How valuable is it for a person to labor in the Torah day and night, for the Holy One (blessed be He) pays attention to the voices¹⁰³⁵ of those who involve themselves with Torah, and from every word that they innovate in Torah by laboring in the Torah is made a single heaven. We learned that at the moment that words of Torah are innovated from a person’s mouth, that utterance ascends and is crowned before the Holy One (blessed be He), and the Holy One (blessed be He) takes that utterance and kisses it and crowns it with seventy¹⁰³⁶ carved and engraved crowns, and the wise utterance that was innovated ascends and alights upon the head…, and from there it flies and glides in seventy-thousand¹⁰³⁷ worlds and ascends to the Ancient of Days¹⁰³⁸… . And that same sealed wise utterance that was innovated here, when it ascends, is connected to the utterances of the Ancient of Days, and then it ascends and descends with them, and enters into the eighteen worlds that have been hidden, that no eye has ever seen…, and they leave there and roam and arrive whole and complete, and testify before the Ancient of Days. Then the Ancient of Days hosts that word and it is welcomed before Him in all aspects. He takes that word and crowns it with three-hundred and seventy thousand¹⁰³⁹ crowns. And that word roams and ascends and descends and becomes one heaven. And so it is that each and every wise word becomes heavens that exist in complete fulfillment before the Ancient of Days. And He calls them “the new heavens”…, recondite secrets of the supernal wisdom, and all the rest of the words of Torah that are innovated stand before the Holy One (blessed be He) and ascend and become the Lands of Life¹⁰⁴⁰, and descend and are crowned…, and they are renewed and all of it becomes a new land from that specific utterance that was innovated in the Torah. And about this is written (Yeshayahu 66:22): ‘For just as the new heavens and the new earth that I am making will endure before me…’—It does not say ‘I made’ but rather ‘am making’, that He makes it now from those innovations and secrets of the Torah. And about this it is written: ‘I will place my words in your mouth… to plant the heavens and place the foundations of the earth…’. Rabbee Elazar stated: ‘What does “and with the shade of My hand I covered you” mean?’ He answered him…, and right now when that word ascends and is crowned and stands before the Holy One (blessed be He), He drapes over that word and covers that person… until from that word is made new heavens and a new earth… . ‘And to state to Zion: you are My nation…’—Don’t read it as “My nation”¹⁰⁴¹ but rather as “with me”¹⁰⁴², to make you my partner, that just as I made the heavens and the earth with my words…, you do so too. Fortunate are those who labor in the Torah.”
 
 footnotes:
 ¹⁰³⁵ Aram.: le-kaw-lei-hoon
-¹⁰³⁶ The Ma-toke Me-d’vash
-¹⁰³⁷ The seventy-thousand comes from the lower seven s’feerote
+¹⁰³⁶ The Ma-toke Me-d’vash explains that the seventy crowns come from the bottom seven s’feerote, each of which consists of ten s’feerote.
+¹⁰³⁷ The seventy-thousand comes from the lower seven s’feerote of the partzoof of Arikh Anpin, in whose world (Ahtzeeloot) each s’feera is counted as a thousand.
 ¹⁰³⁸ Heb.: Ah-teek Yo-min
-¹⁰³⁹ The Ma-toke Me-d’vash
+¹⁰³⁹ The Ma-toke Me-d’vash explains that the three-hundred come from the top three of the ten s’feerote, while the seventy comes from the bottom seven. And in the world of Ah-tik Yo-min (Ahtzeeloot) each s’feera counts as a thousand.
 ¹⁰⁴⁰ Heb.: ar-tzote ha-khayyim
 ¹⁰⁴¹ Heb.: ah-mee
 ¹⁰⁴² Heb.: ee-mee
@@ -12004,11 +12002,11 @@ And in *parshat V-y’khee* (243, top of first folio) is written: “‘The mand
 ובת"דא סא"ר פי"ח ועל הנחל יעלה על שפתו מזה ומזה כל עץ מאכל ופי' שם כל זה הכתוב על ד"ת ואומר שם מהו לחדשיו יבכר למחדשי תורה שמחדשין את התורה בכל יום תמיד. לבן שהוא בכור כו' שמחדש ד"ת שהכל שמחין בו כו' שמחה מתחדש לו לאביו בכל יום כו'. ובכל מקום שמחדשין תורה שבישיבת ב"הכ ובישיבת ב"המד שמחה מתחדש להקב"ה בכל יום תמיד כו' ע"ש:
 
 
-And in *Tahna D’vei Eliyahu* (*Seder Eliyahu Rabba*, chapter 18, page 84a¹⁰⁴³): “‘Along the banks of the stream will grow every type of food tree’ (Yechezkel 47:12)—And the text explains fully there that this refers to words of Torah. And it states there: ‘What is “and those who innovate/renew, He treats as a first-born”¹⁰⁴⁴. While *la-kha-da-shav* is often translated as “every new month”, *Tahna D’vei Eliyahu* interprets it as “to those who innovate/renew”. And while *y’va-keir* is related to the word *b’khore* (first-born), and in its usage here is usually translated as “it offers new fruit”, *Tahna D’vei Eliyahu* renders it as “treats as a first-born”. So according to this understanding, the phrase translates as “and those who innovate/renew, He treats as a first-born”.? It refers to those who innovate/ renew Torah, who innovate/renew the Torah each day continuously, to a son who is first born…, who innovates/ renews words of Torah that gladden everyone therewith…, a gladness that he renews for his Father each day…, …and to any place that they innovate/renew Torah, for when learning in the synagogue and when learning in the study hall, a joy is renewed for the Holy One (blessed be He), each day, continuously…’.” Refer there [for more details].
+And in *Tahna D’vei Eliyahu* (*Seder Eliyahu Rabba*, chapter 18, page 84a¹⁰⁴³): “‘Along the banks of the stream will grow every type of food tree’ (Yechezkel 47:12)—And the text explains fully there that this refers to words of Torah. And it states there: ‘What is “and those who innovate/renew, He treats as a first-born”¹⁰⁴⁴? It refers to those who innovate/ renew Torah, who innovate/renew the Torah each day continuously, to a son who is first born…, who innovates/ renews words of Torah that gladden everyone therewith…, a gladness that he renews for his Father each day…, …and to any place that they innovate/renew Torah, for when learning in the synagogue and when learning in the study hall, a joy is renewed for the Holy One (blessed be He), each day, continuously…’.” Refer there [for more details].
 
 footnotes:
 ¹⁰⁴³ The page number is for the Lewin-Epstein edition (Jerusalem, 1978), corresponding to page 93 of the Meir Friedmann edition that is based on manuscript Vatican MS 31.
-¹⁰⁴⁴ Heb.: la-kha-da-shahv y’va-keir
+¹⁰⁴⁴ Heb.: la-kha-da-shahv y’va-keir. While la-kha-da-shav is often translated as “every new month”, Tahna D’vei Eliyahu interprets it as “to those who innovate/renew”. And while y’va-keir is related to the word b’khore (first-born), and in its usage here is usually translated as “it offers new fruit”, Tahna D’vei Eliyahu renders it as “treats as a first-born”. So according to this understanding, the phrase translates as “and those who innovate/renew, He treats as a first-born”.
 
 
 ###### Nefesh HaChayim, Gate IV 13:1
@@ -12091,14 +12089,14 @@ And also, all the worlds and the creations are then in a state of extraordinary 
 ובזוהר ויקהל רי"ז א' פתח ואמר אז נדברו יראי ה' כו' אז דברו מבעי ליה מאי נדברו. אלא נדברו לעילא מכל אינון רתיכין קדישין וכל אינון חיילין קדישין. בגין דאינון מלין קדישין סלקין לעילא וכמה אינון דמקדמי ונטלי לון קמי מלכא קדישא ומתעטרין בכמה עטרין באינון נהורין עלאין וכולהו נדברו מקמי מלכא עלאה. מאן חמי חדוון מאן חמי תושבחן דסלקין בכל אינון רקיעין קמי מלכא קדישא. ומלכא קדישא מסתכל בהו ואתעטר בהו ואינון סלקין על רישיה והוו עטרא ונחתין ויתבין על חיקי' לגו בתוקפיה ומתמן על רישי'. וע"ד אמרה אורייתא ואהיה שעשועים יום יום והייתי לא כתיב אלא ואהיה בכל זמן ובכל עידן. דמלין עלאין סלקין קמיה ע"כ.
 
 
-And in *Zohar Va-yahk-heil* (217a): “…began and said: ‘then those who fear God-*YHV”H* were spoken¹⁰⁴⁷ to one another…’ (Malachi 3:16). It should have said ‘then they spoke¹⁰⁴⁸’. Why does it say ‘were spoken’? It’s that those holy vehicles¹⁰⁴⁹—a vehicle moves something from one place to another. In this case, the words of Torah are moved from the lower worlds into the upper ones. were spoken above, all of those holy hosts, as an effect of the holy words that ascend heavenward. And how many of them proceed before them and carry them before the holy King, and are crowned in a number of crowns via those supernal lights, and all are spoken before the supernal King. Who has seen the joy? Who has seen the praises that ascend to all those heavens before the holy King. And the holy King gazes at them and crowns them, and they ascend upon His head and become a crown, and then descend and rest in His bosom inside His power, and from there they ascend upon His head. And regarding this the Torah stated: ‘And I become¹⁰⁵⁰—in the present tense a source of delight each and every day’.” And it doesn’t state ‘and I became’¹⁰⁵¹in the past tense but rather ‘and I become’, at every moment and in every instant that supernal words ascend before Him.” (This completes the quote.)
+And in *Zohar Va-yahk-heil* (217a): “…began and said: ‘then those who fear God-*YHV”H* were spoken¹⁰⁴⁷ to one another…’ (Malachi 3:16). It should have said ‘then they spoke¹⁰⁴⁸’. Why does it say ‘were spoken’? It’s that those holy vehicles¹⁰⁴⁹ were spoken above, all of those holy hosts, as an effect of the holy words that ascend heavenward. And how many of them proceed before them and carry them before the holy King, and are crowned in a number of crowns via those supernal lights, and all are spoken before the supernal King. Who has seen the joy? Who has seen the praises that ascend to all those heavens before the holy King. And the holy King gazes at them and crowns them, and they ascend upon His head and become a crown, and then descend and rest in His bosom inside His power, and from there they ascend upon His head. And regarding this the Torah stated: ‘And I become¹⁰⁵⁰ a source of delight each and every day’.” And it doesn’t state ‘and I became’¹⁰⁵¹ but rather ‘and I become’, at every moment and in every instant that supernal words ascend before Him.” (This completes the quote.)
 
 footnotes:
 ¹⁰⁴⁷ Heb.: nid-b’roo
 ¹⁰⁴⁸ Heb.: dibroo
-¹⁰⁴⁹ Aram.: ra-ti-khin
-¹⁰⁵⁰ Heb.: va-eh-heh-yeh
-¹⁰⁵¹ Heb.: v’ha-yee-tee—
+¹⁰⁴⁹ Aram.: ra-ti-khin—a vehicle moves something from one place to another. In this case, the words of Torah are moved from the lower worlds into the upper ones.
+¹⁰⁵⁰ Heb.: va-eh-heh-yeh—in the present tense
+¹⁰⁵¹ Heb.: v’ha-yee-tee—in the past tense
 
 
 ###### Nefesh HaChayim, Gate IV 14:3
@@ -12186,10 +12184,10 @@ footnotes:
 והנה המברך מתברך. ומברכתם של העולמות יבורך גם האדם העוסק בה כראוי לאמיתה הגורם לכ"ז. וכבוד ה' חופף עליו כל היום ומשיג לנשמה אצולה ממקום קדוש. לפי ערך גודל עסקו ודיבוקו בה כמ"ש אדם מקדש עצמו מלמטה מקדשין אותו מלמעלה. מעט מקדשין אותו הרבה.
 
 
-And it is so, that the one who blesses is blessed. And as a result of the blessings of the worlds, the person will also be blessed, the one who involves himself with it [fem.] as she in fact deserves, the one who is the cause of all this. And God’s glory protects him from above¹⁰⁵⁷—This reference is found in *D’varim* 33:12, the blessing that Moshe gave to Binyamin. all day and he attains a soul-*Neshama* that is emanated from a holy place, relative to the great value of his involvement with and attachment to it [fem.], as they stated (Yoma 39a): “[When] a person sanctifies himself from below, they sanctify him from above; a small amount, they sanctify him greatly”.
+And it is so, that the one who blesses is blessed. And as a result of the blessings of the worlds, the person will also be blessed, the one who involves himself with it [fem.] as she in fact deserves, the one who is the cause of all this. And God’s glory protects him from above¹⁰⁵⁷ all day and he attains a soul-*Neshama* that is emanated from a holy place, relative to the great value of his involvement with and attachment to it [fem.], as they stated (Yoma 39a): “[When] a person sanctifies himself from below, they sanctify him from above; a small amount, they sanctify him greatly”.
 
 footnotes:
-¹⁰⁵⁷ Heb.: cho-feif ah-lahv kol ha-yome
+¹⁰⁵⁷ Heb.: cho-feif ah-lahv kol ha-yome—This reference is found in D’varim 33:12, the blessing that Moshe gave to Binyamin.
 
 
 ###### Nefesh HaChayim, Gate IV 15:2
@@ -12200,15 +12198,15 @@ footnotes:
 ובהקדמת הזוהר י"ב ב' פקודא חמישאה כו' בהאי קרא אית תלת פקודין וכו'. וחד למלעי באורייתא לאשתדלא בה ולאפשא בכל יומא לתקנא נפשי' ורוחי'. דכיון דב"נ אתעסק באורייתא אתתקן בנשמתא אחרא קדישא דכתיב שרץ נפש חיה נפש דההיא חיה קדישא נו' וכד אשתדל באורייתא בההוא רחישו דרחיש בה זכי לההיא נפש חיה ולמהדר כמלאכין קדישין כו'. דא אורייתא דאקרי מים ישרצון ויפקון ריחשא דנפש חיה מאתר דההיא חיה ומשכין לה לתתא כמ"דא. וע"ד אמר דוד לב טהור ברא לי אלקים למלעי באורייתא וכדין ורוח נכון חדש בקרבי:
 
 
-And in the introduction to the *Zohar* (12b): “‘The fifth *mitzva*…’—In this text there are three *mitzvote*…, and one is to be involved with Torah and to labor in it each day to rectify his soul-*Neffesh* and soul-*Ruakh*, for the reason that the person who is involved with Torah is rectified with a different holy soul-*Neshama*, for it’s written ‘teeming living creatures’¹⁰⁵⁸. Onkeloos translates *sheh-retz* as *rah-khash* (making sounds)*.*, a soul-*Neffesh* from the holy soul-*Chai-ya*¹⁰⁵⁹ is the fourth aspect of the human soul, above the soul-*Neshama*, the *root-of-the-Neshama,* and corresponds to the part related to the world of *Ahtzeeloot*.… . And when he is involved with Torah, via the sounds that he makes during Torah study¹⁰⁶⁰ he merits the soul-*Neffesh Chai-ya*¹⁰⁶¹ explains the *Neffesh Chai-ya* as being the soul-*Neshama* of *Ahtzeeloot*, which is the *par-tzoof* of *Beena*. and to become like the holy angels… . This is the Torah that is called ‘water’. They¹⁰⁶² will multiply and produce the sound of the ‘soul-*Neffesh Chai-ya*’ in the *Chai-ya*’s place, and draw it downward, as we learned. And about this Dovid said: ‘A pure heart did God-*Elohi”m* create for me’—to be involved with Torah. And then: ‘and an upright soul-*Ruakh* renew within me’.”¹⁰⁶³ can be summarized as: via involvement with the Torah and development of new insights from its study, a new soul is drawn down from the *Chai-ya* which is in *Beena*, the world of *Ahtzeeloot*, rectifying the original soul-*Neffesh* and soul-*Chai-ya*.
+And in the introduction to the *Zohar* (12b): “‘The fifth *mitzva*…’—In this text there are three *mitzvote*…, and one is to be involved with Torah and to labor in it each day to rectify his soul-*Neffesh* and soul-*Ruakh*, for the reason that the person who is involved with Torah is rectified with a different holy soul-*Neshama*, for it’s written ‘teeming living creatures’¹⁰⁵⁸, a soul-*Neffesh* from the holy soul-*Chai-ya*¹⁰⁵⁹… . And when he is involved with Torah, via the sounds that he makes during Torah study¹⁰⁶⁰ he merits the soul-*Neffesh Chai-ya*¹⁰⁶¹ and to become like the holy angels… . This is the Torah that is called ‘water’. They¹⁰⁶² will multiply and produce the sound of the ‘soul-*Neffesh Chai-ya*’ in the *Chai-ya*’s place, and draw it downward, as we learned. And about this Dovid said: ‘A pure heart did God-*Elohi”m* create for me’—to be involved with Torah. And then: ‘and an upright soul-*Ruakh* renew within me’.”¹⁰⁶³
 
 footnotes:
-¹⁰⁵⁸ Heb.: sheh-retz neffesh chai-ya
-¹⁰⁵⁹ The soul-Chai-ya
+¹⁰⁵⁸ Heb.: sheh-retz neffesh chai-ya. Onkeloos translates sheh-retz as rah-khash (making sounds).
+¹⁰⁵⁹ The soul-Chai-ya is the fourth aspect of the human soul, above the soul-Neshama, the root-of-the-Neshama, and corresponds to the part related to the world of Ahtzeeloot.
 ¹⁰⁶⁰ Aram.: r’khee-shoo d’ra-kheesh ba
-¹⁰⁶¹ The Ma-toke M’dvash
+¹⁰⁶¹ The Ma-toke M’dvash explains the Neffesh Chai-ya as being the soul-Neshama of Ahtzeeloot, which is the par-tzoof of Beena.
 ¹⁰⁶² The insights of Torah study
-¹⁰⁶³ This section of the Zohar
+¹⁰⁶³ This section of the Zohar can be summarized as: via involvement with the Torah and development of new insights from its study, a new soul is drawn down from the Chai-ya which is in Beena, the world of Ahtzeeloot, rectifying the original soul-Neffesh and soul-Chai-ya.
 
 
 ###### Nefesh HaChayim, Gate IV 15:3
@@ -12270,11 +12268,11 @@ footnotes:
 ובזוהר ויחי רמ״ב סוף ע״א יששכר חמור גרם. כו' פתח ואמר לדוד ה'. אורי כו' כמה חביבין אינון מלין דאורייתא. כמה חביבין אינון דמשתדלי באורייתא קמי קב״ה. דכל מאן דאשתדל באורייתא לא דחיל מפגעי עלמא. נטיר הוא לעילא נטיר הוא לתתא. ולא עוד אלא דכפיית לכל פגיעי דעלמא ואחית לון לעימקא דתהום רבה. ת״ח בשעתא דעאל ליליא כו' כד אתער רוח צפון ואתפליג ליליא אתערותא קדישא אתער בעלמא כו'. זכאה חולקיה דההוא בר נש דאיהו קאים בההיא שעתא ואשתדל באורייתא. כיון דאיהו פתח באורייתא כל אינון זינין בישין אעיל לון בנוקבא דתהום רבה כו'. בג״כ יששכר דאשתדלותיה באורייתא כפית ליה לחמור ונחית ליה כו' דאיהו סליק לנזקא עלמא ושוי מדורי' בין המשפתים כו'.
 
 
-And in *Zohar Va-y’khee* (245a): “‘Yissa-khar is a strongboned donkey’—He began and stated: ‘Of Dovid: God-*YHV”H* is my light…’—How pleasant are the words of Torah, how pleasant are those who involve themselves with Torah before the Holy One (blessed be He), for anyone who involves himself with Torah has no fear of the scourges of the world; he is protected above and he is protected below. And not only that, but he ties up the world’s scourges and forces them to descend to the depths of a great abyss. Observe: when night comes…, when the north wind awakens and splits the night¹⁰⁶⁷, an arousal of holiness awakens in the world… . Fortunate is the lot of that man who arises at that hour and involves himself with Torah. As a result of his starting with Torah, all of these varieties of harmful entities, he makes them enter the portals of the great abyss…, as a result of Yissa-khar who was involved with Torah, he ties up the donkey and forces it to descend…—for it would have ascended to cause damage to the world—and causes it take up residence in the piles of garbage…’.”¹⁰⁶⁸ here, which asserts that by learning Torah one causes the forces of evil to descend out of the world.
+And in *Zohar Va-y’khee* (245a): “‘Yissa-khar is a strongboned donkey’—He began and stated: ‘Of Dovid: God-*YHV”H* is my light…’—How pleasant are the words of Torah, how pleasant are those who involve themselves with Torah before the Holy One (blessed be He), for anyone who involves himself with Torah has no fear of the scourges of the world; he is protected above and he is protected below. And not only that, but he ties up the world’s scourges and forces them to descend to the depths of a great abyss. Observe: when night comes…, when the north wind awakens and splits the night¹⁰⁶⁷, an arousal of holiness awakens in the world… . Fortunate is the lot of that man who arises at that hour and involves himself with Torah. As a result of his starting with Torah, all of these varieties of harmful entities, he makes them enter the portals of the great abyss…, as a result of Yissa-khar who was involved with Torah, he ties up the donkey and forces it to descend…—for it would have ascended to cause damage to the world—and causes it take up residence in the piles of garbage…’.”¹⁰⁶⁸
 
 footnotes:
 ¹⁰⁶⁷ At midnight
-¹⁰⁶⁸ Rav Chayyim quotes the Zohar
+¹⁰⁶⁸ Rav Chayyim quotes the Zohar here, which asserts that by learning Torah one causes the forces of evil to descend out of the world.
 
 
 ###### Nefesh HaChayim, Gate IV 15:8
@@ -12346,10 +12344,10 @@ And this is the judgment recorded in *halakha* in the *Sha”s*, that Torah scho
 ושם ר"ה בר"ח שדא כרגא ארבנן. א"ל רנב"י עברת אדאורייתא אדנביאים אדכתובים דכתיב כו'. כמש"ש דרבנן לא צריכי נטירותא.
 
 
-And also cited there: “Rav Huna bar Rav Chisda¹⁰⁷¹ 8a has a slightly different text: “*Rav Nakhman bar Rav Chisda rah-ma karga ah-ra-ba-nan…*”. levied a head tax on the rabbis. Rav Nakhman bar Yitzkhak said: ‘You have transgressed a precept of the Torah, or the Prophets and of the Writings, for it is written…’.” As they stated there, the rabbis do not need human protection.
+And also cited there: “Rav Huna bar Rav Chisda¹⁰⁷¹ levied a head tax on the rabbis. Rav Nakhman bar Yitzkhak said: ‘You have transgressed a precept of the Torah, or the Prophets and of the Writings, for it is written…’.” As they stated there, the rabbis do not need human protection.
 
 footnotes:
-¹⁰⁷¹ Our version of the Talmud on Bava Batra
+¹⁰⁷¹ Our version of the Talmud on Bava Batra 8a has a slightly different text: “Rav Nakhman bar Rav Chisda rah-ma karga ah-ra-ba-nan…”.
 
 
 ###### Nefesh HaChayim, Gate IV 16:5
@@ -12483,11 +12481,11 @@ footnotes:
 ובמדרש תהלים מזמור י״ט ותקופתו כו' ואין נסתר מחמתו כו' ר״י ורשב״ל אמרי תרוייהו אין גיהנם לע״ל אלא השמש הזו היא מלהטת את הרשעים שנאמר הנה היום בא בוער כתנור והיו כל זדים כו' ולהט אותם כו' אבל לעתיד לבא מי נסתר מחמתו מי שהוא עוסק בתורה מה כתיב אחריו תורת ה' תמימה כו' וכן הוא אומר אין חשך ואין צלמות להסתר שם פועלי און ומי נסתר מי שהוא עוסק בתורה כו' ע״ש. וק״ו מאלישע אחר. שאמרו (חגיגה ט״ו ב') לא מידן נדייני' משום דגמיר אורייתא.
 
 
-And in *Midrash T’hillim* (*Mizmor* 19:7): “and its season..., and nothing escapes its scorching heat”—Rabbee Yanai and Rabbee Shimon ben Lakish both said: ‘In the future there will be no Gehinnom other than this sun, and it will incinerate the evil ones, for it stated (Malachi 3:19): “Lo, the day comes burning like a furnace, and all the scoundrels… and incinerate them… .” But in the future, who will be hidden from its heat? One who is involved with Torah. What is written subsequently? ‘God’s-*YHV”H* Torah is perfect… .’ And he also states there: ‘There is no darkness, nor shadow of death where evildoers can be concealed’ (*Ee-yove* 34:22). And who is concealed? One who is involved in Torah… .” Refer there [for more details]. And it’s a simple deduction from *Elisha Ahkheir*¹⁰⁸⁴, where they stated (Chagigah 15b): “We cannot execute a judgment of Gehinnom against him because he is learned in Torah.”¹⁰⁸⁵— Our version of Chageega has a slightly different wording: *law meidan lee-dai-nei mee-shoom d’ah-sahk b’o-rai-ta*—“We can’t execute a judgment against him because he was involved in Torah”. No mention of Gehinnom is made but it is implicit as indicated by the following phrase. And rather than “learned in Torah” we have “involved in Torah.”
+And in *Midrash T’hillim* (*Mizmor* 19:7): “and its season..., and nothing escapes its scorching heat”—Rabbee Yanai and Rabbee Shimon ben Lakish both said: ‘In the future there will be no Gehinnom other than this sun, and it will incinerate the evil ones, for it stated (Malachi 3:19): “Lo, the day comes burning like a furnace, and all the scoundrels… and incinerate them… .” But in the future, who will be hidden from its heat? One who is involved with Torah. What is written subsequently? ‘God’s-*YHV”H* Torah is perfect… .’ And he also states there: ‘There is no darkness, nor shadow of death where evildoers can be concealed’ (*Ee-yove* 34:22). And who is concealed? One who is involved in Torah… .” Refer there [for more details]. And it’s a simple deduction from *Elisha Ahkheir*¹⁰⁸⁴, where they stated (Chagigah 15b): “We cannot execute a judgment of Gehinnom against him because he is learned in Torah.”¹⁰⁸⁵
 
 footnotes:
 ¹⁰⁸⁴ Rabbee Elisha ben Abuya, after his heresy, was referred to as Elisha Ah-kheir (Elisha the Other).
-¹⁰⁸⁵ Heb.: law meidan nee-dahn-ya mee-shoom d’gawmeer o-rai-ta
+¹⁰⁸⁵ Heb.: law meidan nee-dahn-ya mee-shoom d’gawmeer o-rai-ta— Our version of Chageega has a slightly different wording: law meidan lee-dai-nei mee-shoom d’ah-sahk b’o-rai-ta—“We can’t execute a judgment against him because he was involved in Torah”. No mention of Gehinnom is made but it is implicit as indicated by the following phrase. And rather than “learned in Torah” we have “involved in Torah.”
 
 
 ###### Nefesh HaChayim, Gate IV 17:4
@@ -12526,10 +12524,10 @@ footnotes:
 וכמאמרם ז״ל ע״פ ארך ימים בימינה כו' למימינים בה ארך ימים וכ״ש עושר וכבוד. והוא בשני העולמים. עושר וכבוד בע״הז וארך ימים לע״הב. שעיקר האורך ימים הכוונה לעולם שכולו ארוך כמ״ש רז״ל בכמה דוכתי ובזוהר וישב ק״צ ריש ט״א ע״ש:
 
 
-And [it’s also] per their (OBM) statement (Shabbat 63a) on the verse “long life on her right side…” (Mishlei 3:16): “Long life to those who act skillfully towards her¹⁰⁸⁸, literally to those who act right-handedly towards her, perhaps referring to those who involve themselves with Torah for its sake and not their own (per RaSh”Y)., and all the more so wealth and honor.” And this is in two worlds: wealth and honor in this world and long life in the next world. For the key feature of “long life”, its intention is to the world that is everlasting, as the sages (OBM) stated in various places, and in *Zohar Va-yeishev* (190, top of first folio), refer there [for more details].
+And [it’s also] per their (OBM) statement (Shabbat 63a) on the verse “long life on her right side…” (Mishlei 3:16): “Long life to those who act skillfully towards her¹⁰⁸⁸, and all the more so wealth and honor.” And this is in two worlds: wealth and honor in this world and long life in the next world. For the key feature of “long life”, its intention is to the world that is everlasting, as the sages (OBM) stated in various places, and in *Zohar Va-yeishev* (190, top of first folio), refer there [for more details].
 
 footnotes:
-¹⁰⁸⁸ Heb.: la-mai-mee-neem ba
+¹⁰⁸⁸ Heb.: la-mai-mee-neem ba, literally to those who act right-handedly towards her, perhaps referring to those who involve themselves with Torah for its sake and not their own (per RaSh”Y).
 
 
 ###### Nefesh HaChayim, Gate IV 17:7
@@ -12604,11 +12602,11 @@ footnotes:
 ובזוהר ויקהל ר' ע״א בגין דכד ב״נ עסיק באורייתא קב״ה קאים תמן כו'. ואשתזיב ב״נ מתלת דינין. מדינא דהאי עלמא. ומדינא דמ״המ דלא יכיל לשלטאה עלי' ומדינא דגיהנם. וכשרז״ל בפ' מעלת התורה. ובבמדבר רבה פט״ז. ובחזית בפסוק מי זאת עולה כו'. ובתנחומא פ' עקב א״ת חרות אלא חירות שאין לך בן חורין אלא מי שעוסק בתלמוד תורה ופי' ז״ל חירות ממלאך המות. וכן אמרו בפ״ד דמכות (י' ע״א) שדברי תורה קולטין ממ״המ. ובזוהר פ' חיי בד' הנ״ל חירו בעלמא דין חירו דמה״מ דלא יכול לשלטאה עלוי. והכי הוא ודאי דאי אדם הוה אתדביק באילנא דחיי דאיהו אוריית' לא גרים מותא לי' ולכל עלמא. ובג״כ כד יהיב קב״ה אורייתא לישראל מה כתיב בה חרות על הלוחות כו'. וק״בה אמר אני אמרתי אלקים אתם כו'. וע״ד כל מאן דאשתדל באורייתא לא יכיל לשלטאה עלוי ההוא חויא בישא דאחשיך עלמא:
 
 
-And in *Zohar Va-yahk-heil* (200a): “Because when a person is involved with Torah, the Holy One (blessed be He) stands there…, and saves the person from three judgments: from judgment in this world, from judgment of the angel of death who isn’t able to have any control over him, and from judgment of Gehinnom.” And as the sages (OBM) stated in *Perek Ma-ah-laht Ha-Torah* (Avot chapter 6), and in *B’midbar Rabba* (chapter 16), and in *Chazeeta* on the verse “Who is she who ascends…”. And in *Tahn-khooma parshat Eikev*: “Don’t read it as ‘engraved’, but rather as ‘free’”—For no one is a free person other than one who is involved with learning Torah. And the sages explained: “‘freedom’—from the angel of death.”¹⁰⁹² (*Kee Teesa* 41), *Va-yikra Rabba* (*M’tzora* 18) and others. And they also said this in chapter four¹⁰⁹³ is found in chapter two. of *Ma-kote* (10a) that words of Torah provide refuge from the angel of death. And in *Zohar parshat Cha-yei* (on the page mentioned previously¹⁰⁹⁴): “Freedom in this world, freedom from all… . Freedom from the angel of death, so that he has no ability to rule over him. And so it is clear that if First Adam would have attached himself to the tree of life, that is Torah, he would not have caused death for himself and for the entire world. And for that reason, when the Holy One (blessed be He) gave the Torah to Israel, what’s written there? ‘Engraved on the tablets…’. And the Holy One (blessed be He) Himself stated (Tehillim 82:6): ‘I had taken you for divine beings and descendants of the Most High, all of you… .’ And therefore, anyone who involves himself with Torah, that evil serpent who darkens the world has no ability to rule over him.”
+And in *Zohar Va-yahk-heil* (200a): “Because when a person is involved with Torah, the Holy One (blessed be He) stands there…, and saves the person from three judgments: from judgment in this world, from judgment of the angel of death who isn’t able to have any control over him, and from judgment of Gehinnom.” And as the sages (OBM) stated in *Perek Ma-ah-laht Ha-Torah* (Avot chapter 6), and in *B’midbar Rabba* (chapter 16), and in *Chazeeta* on the verse “Who is she who ascends…”. And in *Tahn-khooma parshat Eikev*: “Don’t read it as ‘engraved’, but rather as ‘free’”—For no one is a free person other than one who is involved with learning Torah. And the sages explained: “‘freedom’—from the angel of death.”¹⁰⁹² And they also said this in chapter four¹⁰⁹³ of *Ma-kote* (10a) that words of Torah provide refuge from the angel of death. And in *Zohar parshat Cha-yei* (on the page mentioned previously¹⁰⁹⁴): “Freedom in this world, freedom from all… . Freedom from the angel of death, so that he has no ability to rule over him. And so it is clear that if First Adam would have attached himself to the tree of life, that is Torah, he would not have caused death for himself and for the entire world. And for that reason, when the Holy One (blessed be He) gave the Torah to Israel, what’s written there? ‘Engraved on the tablets…’. And the Holy One (blessed be He) Himself stated (Tehillim 82:6): ‘I had taken you for divine beings and descendants of the Most High, all of you… .’ And therefore, anyone who involves himself with Torah, that evil serpent who darkens the world has no ability to rule over him.”
 
 footnotes:
-¹⁰⁹² Sh’mote Rabba
-¹⁰⁹³ This is likely a printer error, as folio10a of Ma-kote
+¹⁰⁹² Sh’mote Rabba (Kee Teesa 41), Va-yikra Rabba (M’tzora 18) and others.
+¹⁰⁹³ This is likely a printer error, as folio10a of Ma-kote is found in chapter two.
 ¹⁰⁹⁴ 131b
 
 
@@ -12646,11 +12644,11 @@ footnotes:
 וזשרז"ל (פסחים נ' ע"ב) כתיב עד שמים חסדך. וכתיב מעל שמים חסדך. ל"ק כאן בעוסקים לשמה כאן בעוסקים שלא לשמה.
 
 
-And this is what our sages (OBM) state (*P’sakhim* 50b): “It is written: ‘for great *until* heavens is Your compassion’ (Tehillim 57:11). And it is [also] written: ‘for great *above* heavens is Your compassion’ (Tehillim 108:5).” It’s not a question¹⁰⁹⁷This phrase is not found in our editions. Instead we have *ha kei-tzad* (*when is this?*).. Here it’s regarding those who are involved¹⁰⁹⁸—Our editions have *ba-oh-sin* (do it). in it for its own sake, and here it’s regarding those who are involved in it not for its own sake.”
+And this is what our sages (OBM) state (*P’sakhim* 50b): “It is written: ‘for great *until* heavens is Your compassion’ (Tehillim 57:11). And it is [also] written: ‘for great *above* heavens is Your compassion’ (Tehillim 108:5).” It’s not a question¹⁰⁹⁷. Here it’s regarding those who are involved¹⁰⁹⁸ in it for its own sake, and here it’s regarding those who are involved in it not for its own sake.”
 
 footnotes:
-¹⁰⁹⁷ Heb.: lo kahsh-ya—
-¹⁰⁹⁸ Heb.: ba-oh-skim
+¹⁰⁹⁷ Heb.: lo kahsh-ya—This phrase is not found in our editions. Instead we have ha kei-tzad (when is this?).
+¹⁰⁹⁸ Heb.: ba-oh-skim—Our editions have ba-oh-sin (do it).
 
 
 ###### Nefesh HaChayim, Gate IV 18:4
@@ -12785,11 +12783,11 @@ And for that reason is stated in *Tahna D’vei Eliyahu* (*Rabba*, chapter 18) t
 ובפ' בלק ר"ב א' ת"ח כמה חביבין אינון דמשתדלי באוריי' קמי' קב"ה. דאפי' בזמנא דדינא תלי' בעלמא ואתיהיב רשו למחבלא לחבלא. קב"ה פקידי לי' עלווייהו על אינון דקא משתדלי באורייתא. והכי א"ל קב"ה כי תצור אל עיר בגין חוביהון סגיאין כו' תא ואפקיד לך על בני ביתי. לא תשחית את עצה דא ת"ח דאיהו במתא דאיהו אלנא דחיי אילנא דיהיב איבין. את עצה ההוא דיהיב עיטא למתא כו' ואוליף לון אורחא דיהכון בה. וע"ד לא תשחית את עצה. לנדוח עליו גרזן לנדחא עלי' דינא ולא לאושטא עלי' חרבא מלהטא כו'. כי האדם עץ השדה דא אקרי אדם דאשתמודע עילא ותתא כו'. וכל דא פקיד קב"ה על אינון דמשתדלי באורייתא כו' ע"ש באורך:
 
 
-And in *parshat Ba-lahk* (202a): “Observe how well appreciated are those who involve themselves with Torah before the Holy One (blessed be He), for even when judgment is hanging over the world and permission is granted the destroyer to destroy, the Holy One (blessed be He) commands them regarding those who are involved with Torah and thus said the Holy One (blessed be He) (D’varim 20:19): ‘When you besiege a city…’, because of their many sins…, come and I’ll command you regarding the members of my household. ‘Do not cut down its trees’—This is the Torah scholar in that city, the tree of life that brings forth fruits. ‘Its trees’¹¹⁰⁰, its [fem.] trees are those who advise¹¹⁰¹, advice (a homonym) the inhabitants of the city…, and who teach them the path upon which they should walk, and for that reason [it is written] ‘do not cut down its trees, by wielding an axe against them’, to wield judgment upon him and not to extend a flaming sword over him… . ‘For is a tree of the field the man?’—This one is called ‘man’ who is known above and below… . And all these commands of the Holy One (blessed be He) regarding those who are involved with Torah… .” Refer there at length [for more details].
+And in *parshat Ba-lahk* (202a): “Observe how well appreciated are those who involve themselves with Torah before the Holy One (blessed be He), for even when judgment is hanging over the world and permission is granted the destroyer to destroy, the Holy One (blessed be He) commands them regarding those who are involved with Torah and thus said the Holy One (blessed be He) (D’varim 20:19): ‘When you besiege a city…’, because of their many sins…, come and I’ll command you regarding the members of my household. ‘Do not cut down its trees’—This is the Torah scholar in that city, the tree of life that brings forth fruits. ‘Its trees’¹¹⁰⁰ are those who advise¹¹⁰¹ the inhabitants of the city…, and who teach them the path upon which they should walk, and for that reason [it is written] ‘do not cut down its trees, by wielding an axe against them’, to wield judgment upon him and not to extend a flaming sword over him… . ‘For is a tree of the field the man?’—This one is called ‘man’ who is known above and below… . And all these commands of the Holy One (blessed be He) regarding those who are involved with Torah… .” Refer there at length [for more details].
 
 footnotes:
-¹¹⁰⁰ Heb.: ei-tza
-¹¹⁰¹ Heb.: also ei-tza
+¹¹⁰⁰ Heb.: ei-tza, its [fem.] trees
+¹¹⁰¹ Heb.: also ei-tza, advice (a homonym)
 
 
 ###### Nefesh HaChayim, Gate IV 20:1
@@ -12800,12 +12798,12 @@ footnotes:
 והוא הבן יקיר מבני פלטרין דמלכא. מבני היכלא דמלכא אשר לו לבדו הרשות נתונה בכל עת לחפש בגנזי דמלכא קדישא. וכל השערים העליונים פתוחים לפניו. כמאמרם ז"ל (סוטה מ"ט א') כל העוסק בתורה מתוך דוחק כו' ר' אחא ב"ח אומר אף אין הפרגוד ננעל בפניו שנא' ולא יכנף עוד מוריך.
 
 
-And he is the precious child among the residents of the King’s palace, among those in the King’s hall, in that only he is given permission at all times to search in the holy King’s treasury. And all of the supernal gates are open before him, per their (OBM) statement (*Sota* 49a): “Anyone¹¹⁰² say: “any Torah scholar who…”. who involves himself with Torah, while being situated in adversity¹¹⁰³… . Rabbee Ah-kha bar Cha-neena says: Even the barrier¹¹⁰⁴, which is a curtain. This refers to the barrier that is perceived to separate us from the heavenly court. is not locked before him, for it states (Yeshayahu 30:20): ‘Your Teacher will no longer be cloaked’.”
+And he is the precious child among the residents of the King’s palace, among those in the King’s hall, in that only he is given permission at all times to search in the holy King’s treasury. And all of the supernal gates are open before him, per their (OBM) statement (*Sota* 49a): “Anyone¹¹⁰² who involves himself with Torah, while being situated in adversity¹¹⁰³… . Rabbee Ah-kha bar Cha-neena says: Even the barrier¹¹⁰⁴ is not locked before him, for it states (Yeshayahu 30:20): ‘Your Teacher will no longer be cloaked’.”
 
 footnotes:
-¹¹⁰² Our editions of Sota
+¹¹⁰² Our editions of Sota say: “any Torah scholar who…”.
 ¹¹⁰³ The quote continues: “…his prayer is heeded”.
-¹¹⁰⁴ Heb.: par-gode
+¹¹⁰⁴ Heb.: par-gode, which is a curtain. This refers to the barrier that is perceived to separate us from the heavenly court.
 
 
 ###### Nefesh HaChayim, Gate IV 20:2
@@ -12915,10 +12913,10 @@ footnotes:
 ובתד״א סא״ר פ״ד אמר ושמא תאמר הואיל ונכנס משה לבית עולמו שמא בטל ממנו אותו הכתר של מאור פנים. ת״ל ולא קם נביא כו'. פנים אל פנים מה אור פנים שלמעלה קיים לעולם ולעולמי עולמים כך מאור פניו של משה נכנס עמו לבית עולמו כו'. ולא משה בלבד אלא כל תלמיד חכם שעוסק בתורה מקטנותו ועד זקנותו ומת. באמת לא מת אלא הוא עדיין בחיים לעולם ולעולמי עולמים שנאמר והיתה נפש אדני צרורה בצרור החיים את ה' אלהיך. מקיש הת״ח הצדיק אל אלהים מה אלקים יהא שמו הגדול מבורך חי וקים כו'. כך ת״ח שעסק בתורה כל ימיו ומת הרי הוא בחיים ועדיין לא מת והוא חי לעולם כו'. והיכן הוא נשמתו תחת כסא הכבוד ע״כ.
 
 
-And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba* (chapter 4) he stated: “Lest you say that as a result of Moses’ entering his eternal abode, his crown of having an illuminating countenance expired, the text comes to teach us (D’varim 33:10) ‘No prophet has arisen… face to face’. Just as the illuminated face that is above exists for ever and ever, so too did Moses’ illuminating face enter with him into his eternal abode. … And not only Moses, but rather any student of the sages who involves himself with Torah from his youth through his old age and then dies, in truth he does not die, but rather he is still living, forever and ever, for it is stated (Shmuel Aleph 25:29): ‘… and my master’s soul-*Neffesh* will be bound in the bundle of life with God-*YHV”H* your God-*Elohi”m*’, comparing the righteous wise student to God-*Elohi”m*¹¹¹⁷ are not found in our editions., that just as God-*Elohi”m* (may His name be blessed) is alive and continuing…, so too the wise student who involved himself with Torah all his days and then died, we conclude that he is alive and has not yet died, and he lives forever… . And where is his soul-*Neshama*? Beneath the throne of Glory.” (This concludes the quote.)
+And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba* (chapter 4) he stated: “Lest you say that as a result of Moses’ entering his eternal abode, his crown of having an illuminating countenance expired, the text comes to teach us (D’varim 33:10) ‘No prophet has arisen… face to face’. Just as the illuminated face that is above exists for ever and ever, so too did Moses’ illuminating face enter with him into his eternal abode. … And not only Moses, but rather any student of the sages who involves himself with Torah from his youth through his old age and then dies, in truth he does not die, but rather he is still living, forever and ever, for it is stated (Shmuel Aleph 25:29): ‘… and my master’s soul-*Neffesh* will be bound in the bundle of life with God-*YHV”H* your God-*Elohi”m*’, comparing the righteous wise student to God-*Elohi”m*¹¹¹⁷, that just as God-*Elohi”m* (may His name be blessed) is alive and continuing…, so too the wise student who involved himself with Torah all his days and then died, we conclude that he is alive and has not yet died, and he lives forever… . And where is his soul-*Neshama*? Beneath the throne of Glory.” (This concludes the quote.)
 
 footnotes:
-¹¹¹⁷ The words “comparing the righteous wise student to God-Elohi”m”
+¹¹¹⁷ The words “comparing the righteous wise student to God-Elohi”m” are not found in our editions.
 
 
 ###### Nefesh HaChayim, Gate IV 21:3
@@ -12959,10 +12957,10 @@ footnotes:
 והוא הוא סוד האור שנברא ביום ראשון שגנזו הקב״ה לצדיקים. וכ״א בזוהר בראשית מ״ז א' ר״א פתח מה רב טובך אשר צפנת כו'. ת״ח קוב״ה ברא לב״נ בעלמא ואתקין ליה למהוי שלים בפולחנא ולאתתקנא ארחוי בגין דיזכי לנהורא עלאה דגניז קוב״ה לצדיקייא כד״א עין לא ראתה כו'. יעשה למחכה לו ובמה זכה בר נש לההוא נהורא באורייתא כו'.
 
 
-And this [emphatic] is the secret of the light that was created on the first day of creation, that the Holy One (blessed be He) hid away for the righteous. And thus it is written in the *Zohar* (Bereshit 47a): “Rabbee Eliezer began: ‘How great is the goodness that You have hidden away…¹¹²² 31:20’—Come observe: the Holy One (blessed be He) created man in this world and designed him so that he should be perfected via his service, and that he should refine his ways so that he should merit the supernal light that the Holy One (blessed be He) hid away for the righteous, as is written: ‘no eye has beheld it… . He will do it for the one who awaits Him’. And how will a person merit this light? Via Torah.”
+And this [emphatic] is the secret of the light that was created on the first day of creation, that the Holy One (blessed be He) hid away for the righteous. And thus it is written in the *Zohar* (Bereshit 47a): “Rabbee Eliezer began: ‘How great is the goodness that You have hidden away…¹¹²²’—Come observe: the Holy One (blessed be He) created man in this world and designed him so that he should be perfected via his service, and that he should refine his ways so that he should merit the supernal light that the Holy One (blessed be He) hid away for the righteous, as is written: ‘no eye has beheld it… . He will do it for the one who awaits Him’. And how will a person merit this light? Via Torah.”
 
 footnotes:
-¹¹²² T’hillim
+¹¹²² T’hillim 31:20
 
 
 ###### Nefesh HaChayim, Gate IV 21:6
@@ -12973,10 +12971,10 @@ footnotes:
 וארז״ל (חגיגה י״ד א') אשר קמטו ולא עת נהר יוצק יסודם אלו ת״ח שמקמטין שינה מעיניהם בעו״הז הקב״ה מגלה להם סוד לע״הב שנאמר נהר יוצק יסודם. והם הטעמי תורה הגנוזים שהם האור העליון הגנוז:
 
 
-And our sages (OBM) stated (Chagigah 14a): “‘…for those who did not spare effort, and the time has not come for a river¹¹²³, a cognate for the Aramaic *n’heera*, which means light. to cast their foundations’ (*Ee-yove* 2:16)—These are the students of the wise who restrain their eyes from sleep in this world. The Holy One (blessed be He) reveals a secret to them in the world-to-come, for it is stated: ‘a river to cast their foundations’, and these are the hidden reasons underlying Torah, they being the hidden supernal light.”
+And our sages (OBM) stated (Chagigah 14a): “‘…for those who did not spare effort, and the time has not come for a river¹¹²³ to cast their foundations’ (*Ee-yove* 2:16)—These are the students of the wise who restrain their eyes from sleep in this world. The Holy One (blessed be He) reveals a secret to them in the world-to-come, for it is stated: ‘a river to cast their foundations’, and these are the hidden reasons underlying Torah, they being the hidden supernal light.”
 
 footnotes:
-¹¹²³ Heb.: na-har
+¹¹²³ Heb.: na-har, a cognate for the Aramaic n’heera, which means light.
 
 
 ###### Nefesh HaChayim, Gate IV 21:7
@@ -13049,11 +13047,11 @@ footnotes:
 וגם הוא משולח ונעזב ח"ו לכחות הדין של הס"א שיהיו יכולין לשלוט עליו. כמשרז"ל בפ"ק דברכות (ה' א') שכל מי שאפשר לו לעסוק בתורה ואינו עוסק הקדוש ב"ה מביא עליו יסורין מכוערין ועוכרין אותו שנאמר החשיתי מטוב וכאבי נעכר. ומאבד טובה הרבה ממנו ומכל העולם כי הכריע ח"ו את עצמו ואת כל העולם לכף חוב. כמאמרם ז"ל בדברי' רבה רפ"ד שמעו ואל תגבהו שמעו לד"ת כו'. ואל תגבהו אל תגביהו את הטובה מלבא לעולם. וכן אמרו בפ"ק דבתרא (ח' ע"א) שאין פורענות באה לעולם אלא בשביל עמי הארץ. ואם ח"ו יבא פורענות על איזה אדם או מדינה אפילו בקצת העולם דין גרמא דילי' ח"ו. הרחמן ית"ש יצילנו.
 
 
-And also, he is cast off and left to the judgmental powers of the Other Side¹¹²⁷, so that they are able to have power over him, as the sages (OBM) stated in the first chapter of Berakhot (5a): “That anyone who has the opportunity to be involved with Torah and does not, the Holy One (blessed be He) visits upon him ugly afflictions, and he becomes fouled, as is stated (Tehillim 39:3): ‘I was silent in the face of good, and my pains made me ugly’.” And he causes the loss of a great good from himself and the entire world, for he tipped the scales of justice (heaven forefend) to the side of owing a debt for himself and the entire world. As the sages (OBM) stated in the *D’vraim Rabba*, at the beginning of *parsha* 4:2: “‘Hear… and don’t be haughty’ (*Yirmiyahu* 13:15)—Hear the words of Torah… . ‘And don’t be haughty’—Don’t prevent the good¹¹²⁸ in this context translates as “do not hold it aloft so that it can’t enter”. from entering the world.” And as they stated in the first chapter in *Batra* (8a): “That calamities only happen because of the ignorant. And if (heaven forefend) a calamity should befall an individual or a nation, even at the farthest reaches of the world, he caused it himself¹¹²⁹”—may the Merciful (blessed be His name) save us!
+And also, he is cast off and left to the judgmental powers of the Other Side¹¹²⁷, so that they are able to have power over him, as the sages (OBM) stated in the first chapter of Berakhot (5a): “That anyone who has the opportunity to be involved with Torah and does not, the Holy One (blessed be He) visits upon him ugly afflictions, and he becomes fouled, as is stated (Tehillim 39:3): ‘I was silent in the face of good, and my pains made me ugly’.” And he causes the loss of a great good from himself and the entire world, for he tipped the scales of justice (heaven forefend) to the side of owing a debt for himself and the entire world. As the sages (OBM) stated in the *D’vraim Rabba*, at the beginning of *parsha* 4:2: “‘Hear… and don’t be haughty’ (*Yirmiyahu* 13:15)—Hear the words of Torah… . ‘And don’t be haughty’—Don’t prevent the good¹¹²⁸ from entering the world.” And as they stated in the first chapter in *Batra* (8a): “That calamities only happen because of the ignorant. And if (heaven forefend) a calamity should befall an individual or a nation, even at the farthest reaches of the world, he caused it himself¹¹²⁹”—may the Merciful (blessed be His name) save us!
 
 footnotes:
 ¹¹²⁷ Aram.: sitra ahkhra
-¹¹²⁸ The phrase al tig-b’hoo
+¹¹²⁸ The phrase al tig-b’hoo in this context translates as “do not hold it aloft so that it can’t enter”.
 ¹¹²⁹ Aram.: dein g’ra-ma dee-lei
 
 
@@ -13076,14 +13074,14 @@ And if he had previously been involved with it [fem.] and then separated from it
 כמ"ש בזוהר תרומה קנ"ה ב' פתח ר"א ואמר עת לעשות לה' הפרו תורתך בכל זמנא דאורייתא מתקיימ' בעלמא וב"נ משתדלין בה. כביכול קב"ה חדי בעובדי ידוי וחדי בעלמין כולהו ושמיא וארעא קיימי בקיומייהו כו'. ובשעתא דישראל מתבטלין מאוריי' כביכול תשש חיליה וכדין עת לעשות לה' אינון בני עלמ' צדיקיא דאשתארון אית לון לחגרא חרצין ולמעבד עובדין דכשראן בגין דקב"ה יתתקף בהו בצדיקייא כו'. מ"ט בגין דהפרו תורתך ולא משתדלי בה בני עלמא כדקא יאות כו'. והכי בזמנא דישראל משתדלו באורייתא ההוא עת מהימנותא מתתקנא בתקונהא ומתקשטא בשלימותא כדקא יאות. ובזמנא דישראל מתבטלי מאורייתא ההוא עת לאו איהו בתקונהא ולא אשתכח' בשלימו ולא בנהורא. הה"ד עת לעשות לה' מאי לעשות כו'. אוף הכי עת לעשות אשתאר בלא תקונא ובלא שלימו. מ"ט משום דהפרו תורתך בגין דאתבטלו ישראל לתתא מפתגמי אורייתא. בגין דההוא עת הכי קיימא או סלקא או נחתא בגינהון דישראל.
 
 
-As is written in *Zohar T’rooma* (155b): “Rabbee Cheeya began and stated: ‘For it is a time to act for God-*YHV”H—*they have breached your Torah’ (Tehillim 119:126)—Whenever the Torah is preserved in the world and people involve themselves with it [fem.], it’s as if the Holy One (blessed be He) is pleased with His handiwork, and pleased with the entire world, and both the heavens and earth are maintained in their existence… . But when Israel disrupts its relationship with Torah, it’s as if it lessens His power…, and then it is ‘a time to act for God-*YHV”H*’. And those in the world who are the remaining righteous ones must gird themselves to perform good deeds so that the Holy One (blessed be He) will be strengthened through them, the righteous… . For what reason? Because they “breached your Torah” and the people of the world do not involve themselves with it correctly… . And when Israel involves itself with Torah…, at that moment the reliable One¹¹³⁰ is rectified in Her rectifications¹¹³¹, and is ornamented in Her perfection¹¹³² correctly. And when Israel disrupts its involvement with Torah, at that moment She is not in a rectified state and is not in a state of perfection, and not in the light. Then, about that is written: “It is a time to act for God-*YHV”H*”. What is “to act…”? Here too it is “a time to act”, [because] She remains unrectified and imperfect. Why? It’s because “they have breached your Torah”, because Israel below¹¹³³, the Israel that is in this lowest, physical world. This contrasts with the Israel that manifests in the upper worlds. disrupted their relationship with the words of Torah. Because in each moment She is in the middle, and is either elevated by or descends based on Israel’s behavior.”¹¹³⁴’s relationship to the world depends on the character of Israel’s involvement with Torah.
+As is written in *Zohar T’rooma* (155b): “Rabbee Cheeya began and stated: ‘For it is a time to act for God-*YHV”H—*they have breached your Torah’ (Tehillim 119:126)—Whenever the Torah is preserved in the world and people involve themselves with it [fem.], it’s as if the Holy One (blessed be He) is pleased with His handiwork, and pleased with the entire world, and both the heavens and earth are maintained in their existence… . But when Israel disrupts its relationship with Torah, it’s as if it lessens His power…, and then it is ‘a time to act for God-*YHV”H*’. And those in the world who are the remaining righteous ones must gird themselves to perform good deeds so that the Holy One (blessed be He) will be strengthened through them, the righteous… . For what reason? Because they “breached your Torah” and the people of the world do not involve themselves with it correctly… . And when Israel involves itself with Torah…, at that moment the reliable One¹¹³⁰ is rectified in Her rectifications¹¹³¹, and is ornamented in Her perfection¹¹³² correctly. And when Israel disrupts its involvement with Torah, at that moment She is not in a rectified state and is not in a state of perfection, and not in the light. Then, about that is written: “It is a time to act for God-*YHV”H*”. What is “to act…”? Here too it is “a time to act”, [because] She remains unrectified and imperfect. Why? It’s because “they have breached your Torah”, because Israel below¹¹³³ disrupted their relationship with the words of Torah. Because in each moment She is in the middle, and is either elevated by or descends based on Israel’s behavior.”¹¹³⁴
 
 footnotes:
 ¹¹³⁰ I.e., the Sh’kheena
 ¹¹³¹ From the actions of those below in this world
 ¹¹³² From above.
-¹¹³³ Aram.: Yisrael l’ta-ta
-¹¹³⁴ This Zohar seems to state that the Sh’kheena
+¹¹³³ Aram.: Yisrael l’ta-ta, the Israel that is in this lowest, physical world. This contrasts with the Israel that manifests in the upper worlds.
+¹¹³⁴ This Zohar seems to state that the Sh’kheena’s relationship to the world depends on the character of Israel’s involvement with Torah.
 
 
 ###### Nefesh HaChayim, Gate IV 22:6
@@ -13105,13 +13103,13 @@ And it’s as if he distances himself from Him (blessed be He), as is written in
 והשמירה העליונה של הקדושה סר מעליו ואשתמודע וניכר לכחות הדין אשר הגביר בעצמו שיוכלו לשלוט עליו. בין בחייו כמשרז"ל בפ"ק דברכות המובא לעיל. וכ"א שם (ס"ג א') ובמשלי רבתא ר"פ כ"ד א"ר טוביה א"ש כל המרפה עצמו מד"ת אינו יכול לעמוד ביום צרה שנאמר התרפית ביום צרה צר כחכה. ובפ' שתי הלחם (צ"ע ב') כל המשמר את התורה נשמתו משתמרת וכל שאינו משמר את התורה כו'. ואמרו במדרש תהלים מזמור נ"ז אמר הקב"ה לישראל אם שמרת את התורה אני אשמור אותך שנאמר אם שמור תשמרון כו'.
 
 
-And the supernal shield of holiness leaves him, and he becomes available to and recognized by the powers of judgment that he himself caused to become dominant, and now they can rule over him, both during his lifetime¹¹³⁵, as our sages (OBM) stated in the first chapter of Berakhot cited above. And it’s also found there (63a), and in *Mishlei Rabta* at the beginning of chapter 24: “Rabbee Tovia¹¹³⁶ stated: ‘Anyone who applies himself weakly to words of Torah is unable to withstand the day of misfortune, because it says (Mishlei 24:10): “If you were weak in a day of affliction, your strength will become limited”’.” And in *Perek Shtei Ha-leh-khem* (*M’nakhote* 99b): “Anyone who safeguards the Torah¹¹³⁷, his soul-*Neshama* is safeguarded. And anyone who does not safeguard the Torah…”. And in *Midrash T’hillim* (*Mizmor* 57¹¹³⁸.): “The Holy One (blessed be He) said to Israel: ‘If you safeguard the Torah, I will safeguard you, for it states (D’varim 11:22): “…if you will safeguard [emphatic]…”’.”
+And the supernal shield of holiness leaves him, and he becomes available to and recognized by the powers of judgment that he himself caused to become dominant, and now they can rule over him, both during his lifetime¹¹³⁵, as our sages (OBM) stated in the first chapter of Berakhot cited above. And it’s also found there (63a), and in *Mishlei Rabta* at the beginning of chapter 24: “Rabbee Tovia¹¹³⁶ stated: ‘Anyone who applies himself weakly to words of Torah is unable to withstand the day of misfortune, because it says (Mishlei 24:10): “If you were weak in a day of affliction, your strength will become limited”’.” And in *Perek Shtei Ha-leh-khem* (*M’nakhote* 99b): “Anyone who safeguards the Torah¹¹³⁷, his soul-*Neshama* is safeguarded. And anyone who does not safeguard the Torah…”. And in *Midrash T’hillim* (*Mizmor* 57¹¹³⁸): “The Holy One (blessed be He) said to Israel: ‘If you safeguard the Torah, I will safeguard you, for it states (D’varim 11:22): “…if you will safeguard [emphatic]…”’.”
 
 footnotes:
 ¹¹³⁵ It seems as if this phrase is a fragment and should read “both during this lifetime and after his expiration from this world”. Rav Chayyim addresses “in this lifetime” immediately here. He deals with “after his expiration from this world” in the next chapter.
 ¹¹³⁶ See [Visotzy 1983, Ph.D. thesis, JTS] for variations in this text.
 ¹¹³⁷ Our editions have “his Torah”.
-¹¹³⁸ I could not find this quote in our editions of the Midrash Shokheir Tov
+¹¹³⁸ I could not find this quote in our editions of the Midrash Shokheir Tov.
 
 
 ###### Nefesh HaChayim, Gate IV 22:8
@@ -13148,11 +13146,11 @@ And they stated in *Va-yikra Rabba* (*parsha* 35:6) and in *D’varim Rabba* (at
 ובפתיחתא איכה ובתד"א סא"ר פי"ח אימתי המלכות גוזרת גזירה וגזירתה מצלחת בשעה שישראל משליכין ד"ת לארץ הה"ד וצבא תנתן על התמיד בפשע בפשעה של תורה. כ"ז שישראל משליכין ד"ת לארץ המלכו' היא גוזרת ומצלחת שנא' ותשלך אמת ארצה וגו'. אין אמת אלא תורה. אם השלכת ד"ת לארץ מיד הצליחה המלכות הה"ד ועשתה והצליחה.
 
 
-¹¹⁴¹ And in the *P’teekh-ta Eikha*¹¹⁴², *Eikha P’teekha-ta* 2 and in *Tahna D’vei Eliyahu* (*Seder Eliyahu Rabba*, chapter 18): “Under what circumstances can the hostile government¹¹⁴³ issue a decree¹¹⁴⁴ and it succeeds? It’s when Israel casts the words of Torah to the ground. And this is what’s written (*Daniel* 8:12): ‘An army¹¹⁴⁵ will be assigned over the discontinuation of the daily offering, because of sin’—‘An army’ is a hostile government… . ‘Because of sin’ is the sin related to Torah. Whenever Israel casts the words of Torah to the ground, the government issues decrees and they succeed, for it is written: ‘It will throw truth to the ground…’. ‘Truth’ is none other than Torah… . If you throw the words of Torah to the ground, immediately the hostile government succeeds, and this is what is written: ‘…and it will achieve and prosper’.”
+¹¹⁴¹ And in the *P’teekh-ta Eikha*¹¹⁴² and in *Tahna D’vei Eliyahu* (*Seder Eliyahu Rabba*, chapter 18): “Under what circumstances can the hostile government¹¹⁴³ issue a decree¹¹⁴⁴ and it succeeds? It’s when Israel casts the words of Torah to the ground. And this is what’s written (*Daniel* 8:12): ‘An army¹¹⁴⁵ will be assigned over the discontinuation of the daily offering, because of sin’—‘An army’ is a hostile government… . ‘Because of sin’ is the sin related to Torah. Whenever Israel casts the words of Torah to the ground, the government issues decrees and they succeed, for it is written: ‘It will throw truth to the ground…’. ‘Truth’ is none other than Torah… . If you throw the words of Torah to the ground, immediately the hostile government succeeds, and this is what is written: ‘…and it will achieve and prosper’.”
 
 footnotes:
 ¹¹⁴¹ This paragraph is not found in many editions, including 1837 and 1873, but is in the 1824 first edition.
-¹¹⁴² Midrash Rabba
+¹¹⁴² Midrash Rabba, Eikha P’teekha-ta 2
 ¹¹⁴³ Heb.: ha-mahl-khoot
 ¹¹⁴⁴ A decree against Judaism
 ¹¹⁴⁵ Heb.: tza-va
@@ -13199,11 +13197,11 @@ And in *Tahn-khooma B’sha-lahkh*: “Just as it’s impossible…, so too it�
 וכן אחר פטירתו מזה העולם. אמרו (ב"ב ע"ט א') כל המרפה עצמו מד"ת נופל בגיהנם כו'. ואמרו שם עוד כל הפורש עצמו מד"ת ועוסק בדברי שיחה אש אוכלתו כו'.
 
 
-And so too, after his expiration from this world, they stated (*Bava Batra* 79a): “Anyone who slackens his effort towards words of Torah, falls into *Gehinnom*…”¹¹⁴⁶ (79a) has “Anyone who separates himself from words of Torah, falls into *Gehinnom*”.. And they furthermore continued there: “Anyone who separates himself from words of Torah, and involves himself with words of conversation, fire consumes him…”¹¹⁴⁷ (79a) has “Anyone who separates himself from words of Torah, fire consumes him”..
+And so too, after his expiration from this world, they stated (*Bava Batra* 79a): “Anyone who slackens his effort towards words of Torah, falls into *Gehinnom*…”¹¹⁴⁶. And they furthermore continued there: “Anyone who separates himself from words of Torah, and involves himself with words of conversation, fire consumes him…”¹¹⁴⁷.
 
 footnotes:
-¹¹⁴⁶ Our edition of Bava Batra
-¹¹⁴⁷ Our edition of Bava Batra
+¹¹⁴⁶ Our edition of Bava Batra (79a) has “Anyone who separates himself from words of Torah, falls into Gehinnom”.
+¹¹⁴⁷ Our edition of Bava Batra (79a) has “Anyone who separates himself from words of Torah, fire consumes him”.
 
 
 ###### Nefesh HaChayim, Gate IV 23:2
@@ -13225,11 +13223,11 @@ And in *Mishlei Rabbati* (*parsha* 10): “‘One who abandons reproof goes astr
 ובזוהר ויקרא כ"ה ב' אר"ש זכאין אינון מארי דנשמתא מארי דאורייתא בני פולחנא דמלכא קדישא. ווי לאינון חייבין דלא זכאן לאתדבקא במאריהון. ולא זכאן באורייתא. דכל מאן דלא זכי באורייתא לא זכי לא ברוח ולא בנשמה. ואתדבקותא דלהון בההוא סטרא דזינין בישין. והאי לית לי' חולקא דקדושה. ווי לי' כד יפוק מהאי עלמא דהא אשתמודע הוא לגבי אינון זינין בישין מארי חציפותא תקיפי ככלבי שלוחי דנורא דגיהנם דלא מרחמא עלייהו כו'.
 
 
-And in *Zohar Va-yikra* (25b): “Rabbee Shimon stated: ‘Fortunate are those who are masters of the soul-*Neshama*¹¹⁴⁸., masters of the Torah, in the service of the holy King. Woe to those guilty ones who don’t merit to cleave to their Master, and don’t merit Torah, for anyone who doesn’t merit Torah doesn’t merit to receive a soul-*Ruakh*¹¹⁴⁹. According to the Zohar, one who doesn’t involve himself with Torah is limited to having a soul-*Neffesh*, and can’t achieve the level of soul-*Ruakh*, nor soul-*Neshama*., nor a soul-*Neshama*, and his cleaving is to that aspect of the evil kinds, and he has no portion in holiness. Woe to him when he leaves this world, for he becomes available and known to those evil aspects, masters of overwhelming insolence like a dog, messengers of the fires of *Gehinnom*, who will have no mercy upon him’.”
+And in *Zohar Va-yikra* (25b): “Rabbee Shimon stated: ‘Fortunate are those who are masters of the soul-*Neshama*¹¹⁴⁸, masters of the Torah, in the service of the holy King. Woe to those guilty ones who don’t merit to cleave to their Master, and don’t merit Torah, for anyone who doesn’t merit Torah doesn’t merit to receive a soul-*Ruakh*¹¹⁴⁹, nor a soul-*Neshama*, and his cleaving is to that aspect of the evil kinds, and he has no portion in holiness. Woe to him when he leaves this world, for he becomes available and known to those evil aspects, masters of overwhelming insolence like a dog, messengers of the fires of *Gehinnom*, who will have no mercy upon him’.”
 
 footnotes:
-¹¹⁴⁸ The portion of the soul that corresponds to the world of B’reeya
-¹¹⁴⁹ The part of the soul that corresponds to the world of Y’tzeera
+¹¹⁴⁸ The portion of the soul that corresponds to the world of B’reeya.
+¹¹⁴⁹ The part of the soul that corresponds to the world of Y’tzeera. According to the Zohar, one who doesn’t involve himself with Torah is limited to having a soul-Neffesh, and can’t achieve the level of soul-Ruakh, nor soul-Neshama.
 
 
 ###### Nefesh HaChayim, Gate IV 23:4
@@ -13254,11 +13252,11 @@ footnotes:
 ולא עוד אלא שתחילת דינו של אדם בבאו למשפט לפניו יתב' הוא על ד"ת. כמ"ש בספ"ק דקדושין ובפ"ק דסנהדרין (ז' א') א"ר המנונ' אין תחלת דינו של אדם אלא על ד"ת שנאמר פוטר מים ראשית מדון כו':
 
 
-And furthermore, the first thing he is judged upon when he arrives to be judged before Him (blessed be He) is about words of Torah, as is written at the end of the first chapter of *Kiddushin* (40b) and in the first chapter of Sanhedrin (7a): “Rav Hahmnoona stated: ‘The initial judgment is regarding words of Torah, for it’s stated (Mishlei 17:14): ‘Exempting oneself from water¹¹⁵¹, interpreting *po-teir* as “exempting oneself”, and again using water as a metaphor for Torah is the commencement of judgment¹¹⁵², interpreting *ma-doan* as being derived from *din* (judgment)’.”
+And furthermore, the first thing he is judged upon when he arrives to be judged before Him (blessed be He) is about words of Torah, as is written at the end of the first chapter of *Kiddushin* (40b) and in the first chapter of Sanhedrin (7a): “Rav Hahmnoona stated: ‘The initial judgment is regarding words of Torah, for it’s stated (Mishlei 17:14): ‘Exempting oneself from water¹¹⁵¹ is the commencement of judgment¹¹⁵²’.”
 
 footnotes:
-¹¹⁵¹ Heb.: po-teir ma-yim
-¹¹⁵² Heb.: rei-sheet ma-doan
+¹¹⁵¹ Heb.: po-teir ma-yim, interpreting po-teir as “exempting oneself”, and again using water as a metaphor for Torah
+¹¹⁵² Heb.: rei-sheet ma-doan, interpreting ma-doan as being derived from din (judgment)
 
 
 ###### Nefesh HaChayim, Gate IV 23:6
@@ -13543,11 +13541,11 @@ For that reason, since then, all of what enlivens and sustains all of the worlds
 ואם ח"ו עסקנו בה ברפיון. מתקמט ומתמעט הקדושה ואור העליון של התורה מכל העולמות. כל אחד לפי ערכו הולך וחסר רותתים ורפויים ח"ו. ואם ח"ו היינו כולנו מניחים ומזניחים אותה מלהתעסק בה מכל וכל. גם העולמות כולם כרגע היו מתבטלים מכל וכל ח"ו:
 
 
-But if (heaven forefend), our involvement with it is weak, the holiness and the supernal light of Torah becomes distorted and lessened¹¹⁷² to all the worlds, each one goes on lacking what it needs, shivering¹¹⁷³, written with two *tav*s, rather than *tet*s as is common usage and weakened (heaven forefend). And if (heaven forefend) every one of us would neglect it [fem.] and abandon involving ourselves with it [fem.] in any way, the worlds too would in an instant be disrupted in every way (heaven forefend).
+But if (heaven forefend), our involvement with it is weak, the holiness and the supernal light of Torah becomes distorted and lessened¹¹⁷² to all the worlds, each one goes on lacking what it needs, shivering¹¹⁷³ and weakened (heaven forefend). And if (heaven forefend) every one of us would neglect it [fem.] and abandon involving ourselves with it [fem.] in any way, the worlds too would in an instant be disrupted in every way (heaven forefend).
 
 footnotes:
 ¹¹⁷² Heb.: mit-ka-meit oo-mit-ma-eit
-¹¹⁷³ Heb.: ro-t’tim
+¹¹⁷³ Heb.: ro-t’tim, written with two tavs, rather than tets as is common usage
 
 
 ###### Nefesh HaChayim, Gate IV 26:4
@@ -13649,10 +13647,10 @@ footnotes:
 ואמרו האוחז ס"ת ערום נקבר ערום מאותה מצוה. גם אסרו לטלטלה ממקום למקום. ואף מבי כנישתא לבי כנישתא אסרו בזוהר פ' אחרי ע"ג ב' לטלטלה ע"ש. מטעם שהיא לעולם בקדושתה הראשונה עומדת.
 
 
-And they stated (Megilah 32a) that one who holds a Torah scroll bare-handed is buried bare of that *mitzva*¹¹⁸⁰ he was doing when he held the Torah bare-handed. They even prohibited carrying it from place to place. And the *Zohar* (*Ah-kharei* 73b) even prohibited carrying it from one synagogue to another synagogue, (refer there [for more details]), based on the reason that it remains forever in its initial holiness.
+And they stated (Megilah 32a) that one who holds a Torah scroll bare-handed is buried bare of that *mitzva*¹¹⁸⁰. They even prohibited carrying it from place to place. And the *Zohar* (*Ah-kharei* 73b) even prohibited carrying it from one synagogue to another synagogue, (refer there [for more details]), based on the reason that it remains forever in its initial holiness.
 
 footnotes:
-¹¹⁸⁰ Bare of the mitzva
+¹¹⁸⁰ Bare of the mitzva he was doing when he held the Torah bare-handed
 
 
 ###### Nefesh HaChayim, Gate IV 27:5
@@ -13726,11 +13724,11 @@ footnotes:
 ולזאת אף היא דרך ירידתה והשתלשלותה ממדרגה למדרגה ומעולם לעולם. צמצמה עצמה להתלבש בכל עולם לדבר מעניני אותו העולם. כפי ענין וערך אותו העול' כדי שיוכל לסבול קדושתה ואורה. עד שברדתה לבא לזה העולם. נתלבשה ג"כ לדבר בערכי ועניני זה העולם וספורין דהאי עלמא כדי שיוכל זה העולם לסבול קדושת אורה. אמנם אם שהיא מדברת בתחתונים. רומזת היא בהם גופי תורה וענינים פנימים ופנימים לפנימים. גבוה מעל גבוה עד אין תכלית.
 
 
-And to that end, in the process of lowering its level and unfolding downward from level to level and from world to world, it hid itself, clothed itself in each world to address the matters of that world according that world’s contexts and values, so that the world should be able to withstand the Torah’s holiness and light. When it finally descended to arrive in this world, it also clothed itself to address the values and contexts of this world using stories about this world, so that this world should be able to withstand its holiness and light. However, even though it seems to address matters of these lower worlds, with the stories it hints at the primary matters¹¹⁸⁵ of Torah, and interior matters, and those that are even deeper within the interior, higher and higher without end.¹¹⁸⁶ (*p’shat*, *remmez*, *droosh*, *sode*).
+And to that end, in the process of lowering its level and unfolding downward from level to level and from world to world, it hid itself, clothed itself in each world to address the matters of that world according that world’s contexts and values, so that the world should be able to withstand the Torah’s holiness and light. When it finally descended to arrive in this world, it also clothed itself to address the values and contexts of this world using stories about this world, so that this world should be able to withstand its holiness and light. However, even though it seems to address matters of these lower worlds, with the stories it hints at the primary matters¹¹⁸⁵ of Torah, and interior matters, and those that are even deeper within the interior, higher and higher without end.¹¹⁸⁶
 
 footnotes:
 ¹¹⁸⁵ Heb.: goofei Torah
-¹¹⁸⁶ Rav Chayyim states that the seemingly mundane stories of the Torah hide deeper meaning, as the stories, words and letters are the outer “clothing” that hides/shields the aspects of the Torah’s inner supernal holiness and light. These include the many aspects of PRD”S
+¹¹⁸⁶ Rav Chayyim states that the seemingly mundane stories of the Torah hide deeper meaning, as the stories, words and letters are the outer “clothing” that hides/shields the aspects of the Torah’s inner supernal holiness and light. These include the many aspects of PRD”S (p’shat, remmez, droosh, sode).
 
 
 ###### Nefesh HaChayim, Gate IV 28:2
@@ -13763,11 +13761,11 @@ And for that reason it’s often stated in the *Zohar* that the Torah is both �
 (ולא כמו שראיתי בספר כתוב מאחד שחקר על הענין מפני מה קוראים לחכמת הקבלה בשם נסתר. הלא מי שמבין בהם אצלו הם נגלים. ולאנשים שאינם יודעים ומבינים. הלא יש שגם פשוטו של מקרא אינם יודעים לפרש ואצלו. גם הפשוטו של מקרא דרכו נסתרה מהם. ותירץ שם מה שתירץ).
 
 
-(And it’s not as I saw written in a book by one who researched the matter, about why the wisdom of the *Kabbala* is called “concealed”¹¹⁸⁷. Isn’t it the case that for one who understands them they’re revealed? And for people who do not know and understand it’s also the case that they can’t explain even the plain meaning of the text, and for them even the plain meaning of the text is hidden from them. And there he took the position that he took.¹¹⁸⁸ (concealed) because its knowledge is concealed within the plain text of the Torah. Refer to the *Lehshem Sh’vo V’ahkh-la-ma, droosh 5, siman 7, ote 8*)
+(And it’s not as I saw written in a book by one who researched the matter, about why the wisdom of the *Kabbala* is called “concealed”¹¹⁸⁷. Isn’t it the case that for one who understands them they’re revealed? And for people who do not know and understand it’s also the case that they can’t explain even the plain meaning of the text, and for them even the plain meaning of the text is hidden from them. And there he took the position that he took.¹¹⁸⁸)
 
 footnotes:
 ¹¹⁸⁷ Heb.: nistar
-¹¹⁸⁸ Rav Chayyim seems to say that the wisdom of the Kabbala is called nistar
+¹¹⁸⁸ Rav Chayyim seems to say that the wisdom of the Kabbala is called nistar (concealed) because its knowledge is concealed within the plain text of the Torah. Refer to the Lehshem Sh’vo V’ahkh-la-ma, droosh 5, siman 7, ote 8
 
 
 ###### Nefesh HaChayim, Gate IV 28:5
@@ -13846,10 +13844,10 @@ footnotes:
 כמ"ש בזוהר בהעלותך קנ"ב א' אורייתא אית לה גופא כו' טפשין דעלמא לא מסתכלי אלא בההוא לבושא כו'. אינון דידעין יתיר לא מסתכלן בלבושא אלא כגופא דאיהו תחות ההוא לבושא. חכימין עבדי דמלכא עלאה אינון דקיימו בטורא דסיני לא מסתכלי אלא בנשמתא דאיהי עקרא דכלא אורייתא ממש. ולעלמא דאתי זמינין לאסתכלא בנשמתא דנשמתא דאורייתא. וכמ"ש היו עיניך רואות את מוריך ולא יכנף עוד מוריך.
 
 
-As is written in *Zohar B’ha-a-lote-kha* (152a): “The Torah has a body…, the world’s fools only gaze upon that clothing…, those who know more don’t gaze upon the clothes but rather upon the body which is under the clothes. The wise, servants of the supernal King, those who stood at Mount Sinai gaze only upon the soul-*Neshama* which is the actual core of the entire Torah, and in the future they will come to gaze upon the soul-*Neshama* of-the-soul-*Neshama* that is within the Torah.” And as is written (Yeshayahu 30:20): “And your own eyes will behold your Teacher” and “and your Teacher will no longer be hidden behind His garment”¹¹⁹⁶..
+As is written in *Zohar B’ha-a-lote-kha* (152a): “The Torah has a body…, the world’s fools only gaze upon that clothing…, those who know more don’t gaze upon the clothes but rather upon the body which is under the clothes. The wise, servants of the supernal King, those who stood at Mount Sinai gaze only upon the soul-*Neshama* which is the actual core of the entire Torah, and in the future they will come to gaze upon the soul-*Neshama* of-the-soul-*Neshama* that is within the Torah.” And as is written (Yeshayahu 30:20): “And your own eyes will behold your Teacher” and “and your Teacher will no longer be hidden behind His garment”¹¹⁹⁶.
 
 footnotes:
-¹¹⁹⁶ Rav Chayyim reverses the order of these two phrases relative to their order in Y’shaya
+¹¹⁹⁶ Rav Chayyim reverses the order of these two phrases relative to their order in Y’shaya.
 
 
 ###### Nefesh HaChayim, Gate IV 28:11
@@ -13919,10 +13917,10 @@ footnotes:
 וכן ידוע בזוהר שהתרי"ג מצוות הם מכוונים נגד התרי"ג איברים וגידים שבאדם. ובעשות האדם אחת ממצות ה' כראוי מתקדש על ידה אותו האבר המכוון נגדה ומחיה אותו. או אם בא ונזדמן לידו אחת ממצות ה' אשר לא תעשינה ונמנע ופירש ולא עשאה. אשר עליו ארז"ל (בירושלמי פ"ק דקידושין) ישב אדם ולא עבר עבירה נותנין לו שכר כעושה מצוה. נטהר ונתקדש ג"כ אותו הגיד הפרטי המכוון נגדה ומחיה אותו כמש"ה אלא המצות אשר יעשה אותם האדם וחי בהם שאז הוא נקרא איש חי.
 
 
-And similarly, it is known from the *Zohar*, that the six-hundred-and-thirteen *mitzvote* correspond to the six-hundred-and-thirteen limbs/organs and sinews in the human body, and when a person performs one of God’s *mitzvote* correctly, that specific corresponding limb/organ is sanctified by it and is enlivened by it. Or, if he comes to have the opportunity to control and separate himself¹¹⁹⁹, he rectifies the corresponding sinew. so as to not do one of God’s negative *mitzvote*, about which our rabbis (OBM) stated (*Talmud Yerushalmi*, first chapter of *Kiddushin*): “If a person did not act and did not transgress a transgression, he is rewarded as if he performed a [positive] *mitzva*”, that specific corresponding sinew is purified and sanctified also, and it is enlivened by it. As the verse states (Vayikra 18:5), that these are the *mitzvote* “that a person shall carry out that he should live by them”, for then he is called a “living person¹²⁰⁰”.
+And similarly, it is known from the *Zohar*, that the six-hundred-and-thirteen *mitzvote* correspond to the six-hundred-and-thirteen limbs/organs and sinews in the human body, and when a person performs one of God’s *mitzvote* correctly, that specific corresponding limb/organ is sanctified by it and is enlivened by it. Or, if he comes to have the opportunity to control and separate himself¹¹⁹⁹ so as to not do one of God’s negative *mitzvote*, about which our rabbis (OBM) stated (*Talmud Yerushalmi*, first chapter of *Kiddushin*): “If a person did not act and did not transgress a transgression, he is rewarded as if he performed a [positive] *mitzva*”, that specific corresponding sinew is purified and sanctified also, and it is enlivened by it. As the verse states (Vayikra 18:5), that these are the *mitzvote* “that a person shall carry out that he should live by them”, for then he is called a “living person¹²⁰⁰”.
 
 footnotes:
-¹¹⁹⁹ Rav Chayyim seems to be saying that by actively controlling himself and not allowing himself to transgress one of the negative mitzvote
+¹¹⁹⁹ Rav Chayyim seems to be saying that by actively controlling himself and not allowing himself to transgress one of the negative mitzvote, he rectifies the corresponding sinew.
 ¹²⁰⁰ Heb.: ish chai
 
 
@@ -13934,10 +13932,10 @@ footnotes:
 אמנם כשהאדם עוסק בתורה כתיב בה ולכל בשרו מרפא. וכמ"ש (ערובין נ"ד א') חש בראשו יעסוק בתורה. שנאמר כי לוית חן הם לראשך. חש בגרונו יעסוק בתורה שנאמר כו'. חש בבני מעיו יעסוק בתורה כו'. חש בכל גופו יעסוק בתורה שנאמר ולכל בשרו מרפא. וכ"ה בויקרא רבה פי"ב ובתנחומא יתרו ובמדרש תהלים מזמור י"ט. שע"י עסק התורה מתקדשים ומזדככים כל אבריו וגידיו וכחותיו כולם. ולכן אמרו ות"ת כנגד כולם.
 
 
-However, when a person is involved with Torah, it’s written (Mishlei 4:22): “and it heals his entire flesh”. And as they stated (Eiruvin 54a): “one who feels pain in his head should involve himself with Torah, for it states: ‘for they are a gracious adornment for your head’ (Mishlei 1:9). One who feels pain in his throat should involve himself with Torah, for it says… . One who feels pain in his stomach should involve himself with Torah… . One who feels pain in his entire body should involve himself with Torah, for it says ‘and it heals his entire flesh’.” And so it is in *Va-yikra Rabba* (*parsha* 12), and in *Tahn-khooma Yitro*, and in *Midrash T’hillim* (*Mizmor* 19), that via involvement with Torah, *all* of his limbs/organs and sinews and powers are sanctified and clarified, and for that reason they stated (*Pei-ah* 1): “and the study of Torah corresponds to them all”¹²⁰¹—This quote from *Pei-ah* is normally translated as meaning that the study of Torah is equivalent to the performance of all the other *mitzvote*. Here Rav Chayyim seems to understand the phrase to mean that while each *mitzva* corresponds to a single limb/organ or sinew, the study of Torah corresponds to them all..
+However, when a person is involved with Torah, it’s written (Mishlei 4:22): “and it heals his entire flesh”. And as they stated (Eiruvin 54a): “one who feels pain in his head should involve himself with Torah, for it states: ‘for they are a gracious adornment for your head’ (Mishlei 1:9). One who feels pain in his throat should involve himself with Torah, for it says… . One who feels pain in his stomach should involve himself with Torah… . One who feels pain in his entire body should involve himself with Torah, for it says ‘and it heals his entire flesh’.” And so it is in *Va-yikra Rabba* (*parsha* 12), and in *Tahn-khooma Yitro*, and in *Midrash T’hillim* (*Mizmor* 19), that via involvement with Torah, *all* of his limbs/organs and sinews and powers are sanctified and clarified, and for that reason they stated (*Pei-ah* 1): “and the study of Torah corresponds to them all”¹²⁰¹.
 
 footnotes:
-¹²⁰¹ Heb.: v’talmood torah k’negged koolam
+¹²⁰¹ Heb.: v’talmood torah k’negged koolam—This quote from Pei-ah is normally translated as meaning that the study of Torah is equivalent to the performance of all the other mitzvote. Here Rav Chayyim seems to understand the phrase to mean that while each mitzva corresponds to a single limb/organ or sinew, the study of Torah corresponds to them all.
 
 
 ###### Nefesh HaChayim, Gate IV 29:4
@@ -13948,10 +13946,10 @@ footnotes:
 וכן להיפוך ח"ו עון ביטול תורה הוא ג"כ כנגד כולם. כי בעברו על אחת ממצות ה'. נפגם רק אותו האבר או הגיד לבד המכוון נגדה. שהחיות של הקדושה ואור העליון סוד שם הוי"ה ית' השורה על כל אבר מסתלקת הימנו ח"ו. ומותא דס"א שריה בי' ר"ל. ונעשה בעל מום חסר מאותו אבר. אבל בעון ביטול תורה ח"ו הוא פוגם את כל אבריו וגידיו וכל כתותיו כולם. וחיות הקדושה של כל גופו מסתלקת והוא נעשה תיכף כמת ממש שאין לו שום חיות ח"ו. כמ"ש כי הוא חייך וכו'.
 
 
-And so too the opposite (heaven forefend): the sin of ignoring Torah¹²⁰². This is a critical term. As with the term *ei-sek ba-Torah* which I translate it as “involvement with Torah”, I translate *bittul torah* as “ignoring Torah”, an active, conscious act. It implies that a person is actively *not* involved with the words and ideas of Torah. It’s not an incidental or an unconscious act, and it applies only to the context of “involvement with Torah”. also corresponds to all of them, for when one transgresses one of God’s *mitzvote*, only the limb/ organ that corresponds to it is blemished, that the life force of holiness and the supernal light, the secret of the name YHV”H (blessed be He) that settles upon each limb/organ leaves him (heaven forefend), and the death of the Other Side settles within him (may the Merciful save us), and he becomes blemished, missing that limb/organ. But as the result of ignoring Torah (heaven forefend), he blemishes all of his limbs/organs and sinews, and all of his powers, and his body’s holy life force departs, and immediately becomes as an actual corpse that has no life force (heaven forefend), as it states (D’varim 30:20): “For He is your life…”.
+And so too the opposite (heaven forefend): the sin of ignoring Torah¹²⁰² also corresponds to all of them, for when one transgresses one of God’s *mitzvote*, only the limb/ organ that corresponds to it is blemished, that the life force of holiness and the supernal light, the secret of the name YHV”H (blessed be He) that settles upon each limb/organ leaves him (heaven forefend), and the death of the Other Side settles within him (may the Merciful save us), and he becomes blemished, missing that limb/organ. But as the result of ignoring Torah (heaven forefend), he blemishes all of his limbs/organs and sinews, and all of his powers, and his body’s holy life force departs, and immediately becomes as an actual corpse that has no life force (heaven forefend), as it states (D’varim 30:20): “For He is your life…”.
 
 footnotes:
-¹²⁰² Heb.: bittul torah
+¹²⁰² Heb.: bittul torah. This is a critical term. As with the term ei-sek ba-Torah which I translate it as “involvement with Torah”, I translate bittul torah as “ignoring Torah”, an active, conscious act. It implies that a person is actively not involved with the words and ideas of Torah. It’s not an incidental or an unconscious act, and it applies only to the context of “involvement with Torah”.
 
 
 ###### Nefesh HaChayim, Gate IV 29:5
@@ -13962,11 +13960,11 @@ footnotes:
 וכשארז"ל (עכומ"ז ג' ע"ב) מ"ד ותעשה אדם כדגי הים למה נמשלו ב"א לדגי הים לומר לך מה דגים שבים כיון שפורשין מן המים מיד מתים כך ב"א כיון שפורשין מן התורה מיד מתים. (כך היא גרסת הילקוט חבקוק רמז תקס"ב על פסוק הנ"ל). וברע"מ ס"פ שמיני מה נוני ימא חיותן במיא אוף ת"ח מארי מתני' חיותייהו באורייתא ואי אתפרשו מנה מיד מתים.
 
 
-And as the sages (OBM) stated (Avoda Zara 3b)¹²⁰³ have a slightly different wording.: “Why is it written (*Chabakook* 1:14) ‘You have made man like the fish of the sea…’? Why are people likened to the fish of the sea? To state that just as the fish of the sea immediately die when they are separated from water, so too people, when they separate from the Torah, immediately die.” (This is the interpretation of the *Yalkoot Chabakook*¹²⁰⁴, *Cha-ba-kook*, chapter 1, allusion 562 on the above mentioned verse.) And in the *Raa-ya M’hemna*, near the end of *parshat Shmini*: “Just as the fish of the sea must live in water, and if they are separated from it they immediately die, so too scholars, masters of the *Mishna*, their lives are in Torah, and if they are separated from the Torah, they immediately die”.
+And as the sages (OBM) stated (Avoda Zara 3b)¹²⁰³: “Why is it written (*Chabakook* 1:14) ‘You have made man like the fish of the sea…’? Why are people likened to the fish of the sea? To state that just as the fish of the sea immediately die when they are separated from water, so too people, when they separate from the Torah, immediately die.” (This is the interpretation of the *Yalkoot Chabakook*¹²⁰⁴, allusion 562 on the above mentioned verse.) And in the *Raa-ya M’hemna*, near the end of *parshat Shmini*: “Just as the fish of the sea must live in water, and if they are separated from it they immediately die, so too scholars, masters of the *Mishna*, their lives are in Torah, and if they are separated from the Torah, they immediately die”.
 
 footnotes:
-¹²⁰³ Our editions of the Talmud Avoda Za-ra
-¹²⁰⁴ Yalkoot Shim-o-nee
+¹²⁰³ Our editions of the Talmud Avoda Za-ra have a slightly different wording.
+¹²⁰⁴ Yalkoot Shim-o-nee, Cha-ba-kook, chapter 1
 
 
 ###### Nefesh HaChayim, Gate IV 29:6
@@ -14095,11 +14093,11 @@ And not only that, but even that holiness and the enlivening forces and lights o
 ודאי שגם העסק בתורה לבד בלי קיום המצות כלל ח"ו. גם כן אין כלום כמשרז"ל (יבמות ק"ט) כל האומר אין לו אלא תורה אף תורה אין לו. ובפ"ב דברכות (י"ז א') מרגלא בפומיה דרבא תכלית חכמה תשובה ומע"ט שלא יהא אדם קורא ושונה ובועט באביו וברבו כו' ללומדיהם לא נאמר אלא לעושיהם.
 
 
-It’s also certain that one who is involved with Torah alone, without performing any *mitzvote* at all (heaven forefend), also has nothing, as our rabbis (OBM) stated (Yevamot 109b): “Anyone who asserts that he has nothing but Torah¹²⁰⁹, he does not even have Torah¹²¹⁰ have the word *ah-feeloo* rather than *ahf*.”. And in chapter 2 of Berakhot (17a): “Rava often repeated: ‘The purpose of wisdom is repentance and good deeds, so that a person does not read¹²¹¹ and learn¹²¹² and [then] kick his father and teacher …¹²¹³, …it doesn’t state ‘to those who learn it’ but rather ‘to their practitioners’.”¹²¹⁴
+It’s also certain that one who is involved with Torah alone, without performing any *mitzvote* at all (heaven forefend), also has nothing, as our rabbis (OBM) stated (Yevamot 109b): “Anyone who asserts that he has nothing but Torah¹²⁰⁹, he does not even have Torah¹²¹⁰”. And in chapter 2 of Berakhot (17a): “Rava often repeated: ‘The purpose of wisdom is repentance and good deeds, so that a person does not read¹²¹¹ and learn¹²¹² and [then] kick his father and teacher …¹²¹³, …it doesn’t state ‘to those who learn it’ but rather ‘to their practitioners’.”¹²¹⁴
 
 footnotes:
 ¹²⁰⁹ There should be an ellipsis added here, as Rav Chayyim deleted a few words from his quote.
-¹²¹⁰ For the word “even” our editions of Yevamot
+¹²¹⁰ For the word “even” our editions of Yevamot have the word ah-feeloo rather than ahf.
 ¹²¹¹ Torah
 ¹²¹² Mishna
 ¹²¹³ Our editions of Berakhot have “his father and his mother and his teacher”
@@ -14229,10 +14227,10 @@ And also those serious sins for which sacrifices do not atone, involvement with 
 ובזוהר צו ל״ה א' ת״ח כו' וע״ד מאן דלעי באורייתא לא אצטריך לא לקרבנין ולא לעלוון דהא אורייתא עדיף מכלא וקשורא דמהימנותא דכלא. וע״ד כתיב דרכיה דרכי נועם וכו' וכתיב שלום רב לאוהבי תורתך ואין למו מכשול.
 
 
-And in *Zohar Tzav* (35a): “Come and observe…, because of that, one who labors in Torah doesn’t need sacrifices nor offerings, for the Torah is better than all of them and connects all the parts of *ehmoona*¹²²³ of *Ah-tzeeloot* are called *ehmoona* (lit.: reliable, faithful).. And regarding this it is written (Mishlei 3:7): ‘…and her paths are all paths of pleasantness’. And it’s written (Tehillim 119:165): ‘Great peace will come to those who love your Torah, and they will have no obstacles’.”
+And in *Zohar Tzav* (35a): “Come and observe…, because of that, one who labors in Torah doesn’t need sacrifices nor offerings, for the Torah is better than all of them and connects all the parts of *ehmoona*¹²²³. And regarding this it is written (Mishlei 3:7): ‘…and her paths are all paths of pleasantness’. And it’s written (Tehillim 119:165): ‘Great peace will come to those who love your Torah, and they will have no obstacles’.”
 
 footnotes:
-¹²²³ The partzufim
+¹²²³ The partzufim of Ah-tzeeloot are called ehmoona (lit.: reliable, faithful).
 
 
 ###### Nefesh HaChayim, Gate IV 31:6
@@ -14271,13 +14269,13 @@ footnotes:
 ואמרו עוד בפ״ב דברכות (י״ו א') ובתד״א סא״ר פכ״ה למה נסמכו אהלים לנחלים דכתיב כנחלים נטיו וכו' כאהלים נטע ה' כו' לומר לך מה נחלים מעלין את האדם מטומאה לטהרה אף אהלים מעלים את האדם מכף חובה לכף זכות. ובפ״יח שם שפכי כמים לבך כו' מה מים הללו מקוה טהרה הן לישראל ולכל אשר נברא בעולם כו' כך ד״ת מקוה טהרה הן לישראל בכל מקומות מושבותיהם. בא וראה כמה גדולה כחה של תורה שמטהרת את פושעי ישראל בזמן שעושין תשובה אפי' מעבוד' כוכבי' שבידם שנאמר וזרקתי עליכם מים טהורים וטהרתם כו' ע״ש.
 
 
-And that stated furthermore in the second chapter of Berakhot (16a) and in *Tahna D’vei Eliyahu*, *Seder Eliya Rabba* (chapter 25¹²²⁶.): “Why are brooks¹²²⁷ mentioned in close proximity to tents¹²²⁸. Tents are used here as a metaphor for Torah study halls. This verse in Bamidbar actually uses the word *k’ah-haw-lim*, which translates as “like aloes”, while the *G’mara* comments on it as if it were written as *k’o-haw-lim* which translates as “like tents”. Perhaps, the *G’mara*’s reference to tents is to the previous verse (24:5) in Bamidbar (see *Torah T’mima*, *Tosafote RA”Sh*)., as is written (Bamidbar 24:6): ‘stretching out like brooks…, like tents pitched by God-*YHV”H’?* To tell you that just as streams raise a person from a state of spiritual impurity to spiritual purity, so too tents raise a person from a state of obligation to a state of merit.” And there¹²²⁹, *Seder Eliya Rabba* in chapter 18: “‘Pour your heart out like water’—Just as those waters are a pure immersion pool for Israel and to everything created in the world…, so too the words of Torah are a pure immersion pool for Israel wherever they settle. Come and observe how great is Torah’s power, that it spiritually purifies the sinners of Israel when they repent, even from their acts of idol worship, for it states (Yechezkel 37:25): ‘And I will sprinkle pure water upon you, and you shall be purified…’.” Refer there [for more details].”
+And that stated furthermore in the second chapter of Berakhot (16a) and in *Tahna D’vei Eliyahu*, *Seder Eliya Rabba* (chapter 25¹²²⁶): “Why are brooks¹²²⁷ mentioned in close proximity to tents¹²²⁸, as is written (Bamidbar 24:6): ‘stretching out like brooks…, like tents pitched by God-*YHV”H’?* To tell you that just as streams raise a person from a state of spiritual impurity to spiritual purity, so too tents raise a person from a state of obligation to a state of merit.” And there¹²²⁹ in chapter 18: “‘Pour your heart out like water’—Just as those waters are a pure immersion pool for Israel and to everything created in the world…, so too the words of Torah are a pure immersion pool for Israel wherever they settle. Come and observe how great is Torah’s power, that it spiritually purifies the sinners of Israel when they repent, even from their acts of idol worship, for it states (Yechezkel 37:25): ‘And I will sprinkle pure water upon you, and you shall be purified…’.” Refer there [for more details].”
 
 footnotes:
-¹²²⁶ I’m unable to find this reference in the Tahna D’vei Eliyahu
+¹²²⁶ I’m unable to find this reference in the Tahna D’vei Eliyahu.
 ¹²²⁷ Heb.: n’kha-lim
-¹²²⁸ Heb.: k’o-haw-lim
-¹²²⁹ In Tahna D’vei Eliyahu
+¹²²⁸ Heb.: k’o-haw-lim. Tents are used here as a metaphor for Torah study halls. This verse in Bamidbar actually uses the word k’ah-haw-lim, which translates as “like aloes”, while the G’mara comments on it as if it were written as k’o-haw-lim which translates as “like tents”. Perhaps, the G’mara’s reference to tents is to the previous verse (24:5) in Bamidbar (see Torah T’mima, Tosafote RA”Sh).
+¹²²⁹ In Tahna D’vei Eliyahu, Seder Eliya Rabba
 
 
 ###### Nefesh HaChayim, Gate IV 31:9
@@ -14302,10 +14300,10 @@ footnotes:
 ובזוהר ויקרא כ״א א' כד ב״נ אתרחיק מאורייתא רחיק הוא מקב״ה. ומאן דקריב לאורייתא קריב לי' קב״ה בהדי'. כי על כל פשעים תכסה אהבת התורה כמ״ש בתד״א סא״ר פ״ג ע״ז הפסוק. וכן אמרו (פתיח' איכה) המאור שבה מחזירו למוטב. ובפ' החליל (סוכה נ״ב ב') אם פגע בך מנוול זה משכהו לב״המד אם אבן הוא נימוח וכו'. וכעין זה אמרו בתנחומא פ' האזינו ע״ש. ובב״ר פכ״ב אם בא יצרך להשחיקך שמחהו בד״ת. ובמדרש תהלים סוף מזמור ל״ד אם עמד עליך יצ״הר האכילהו לחמה של תורה כו'.
 
 
-And in *Zohar Va-yikra* (21a): “When a person distances himself from the Torah, he is far from the Holy One (blessed be He). And one who comes closer to the Torah, the Holy One (blessed be He) brings him closer to Him.” For the love of Torah will cover up all sins¹²³¹), as is written in *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba* (chapter 3) on this verse (Mishlei 10:12)¹²³². And so too they wrote in *P’tee-kha-ta Eikha* (2): “The lamp with which he is returned to good condition”. And in *Perek Heh-kha-leel* (*Sukka* 52b): “If that revolting one¹²³³ engages you, drag him to the study hall; if he is a stone, he will dissolve... .” And they said something similar to this in *Tahn-khooma*, *parshat Ha-ah-zeenu*, refer there [for more details]. And in *Bereshit Rabba* (*parsha* 22): “If your inclination comes to wear you down, entertain him with words of Torah”. And in *Midrash T’hillim* (end of *Mizmor* 34): “If the evil inclination waits for you, feed him the bread of Torah.”
+And in *Zohar Va-yikra* (21a): “When a person distances himself from the Torah, he is far from the Holy One (blessed be He). And one who comes closer to the Torah, the Holy One (blessed be He) brings him closer to Him.” For the love of Torah will cover up all sins¹²³¹, as is written in *Tahna D’vei Eliyahu*, *Seder Eliyahu Rabba* (chapter 3) on this verse (Mishlei 10:12)¹²³². And so too they wrote in *P’tee-kha-ta Eikha* (2): “The lamp with which he is returned to good condition”. And in *Perek Heh-kha-leel* (*Sukka* 52b): “If that revolting one¹²³³ engages you, drag him to the study hall; if he is a stone, he will dissolve... .” And they said something similar to this in *Tahn-khooma*, *parshat Ha-ah-zeenu*, refer there [for more details]. And in *Bereshit Rabba* (*parsha* 22): “If your inclination comes to wear you down, entertain him with words of Torah”. And in *Midrash T’hillim* (end of *Mizmor* 34): “If the evil inclination waits for you, feed him the bread of Torah.”
 
 footnotes:
-¹²³¹ This phrase (“for the love of Torah covers all sins”) is Rav Chayyim’s variation on Mishlei 10:12: “and love covers all sins” (v-al-kawl p’sha-in t’kha-she ah-ha-va
+¹²³¹ This phrase (“for the love of Torah covers all sins”) is Rav Chayyim’s variation on Mishlei 10:12: “and love covers all sins” (v-al-kawl p’sha-in t’kha-she ah-ha-va)
 ¹²³² That love is none other than Torah
 ¹²³³ Referring to the evil inclination
 
@@ -14367,10 +14365,10 @@ And everything stems from the reason mentioned previously: that the holy Torah�
 והענין הוא כמש"ל (בשער א' פ"כ) טעם מאמר' ז"ל שכל העונה אמן יש"ר בכל כחו מוחלין לו על כל עונותיו ע"ש. כן הענין שע"י עסק התורה כראוי. הוא מעורר שרשה העליון. להאציל ולהשפיע שפעת אור עליון וקדושה על העולמות כולם. ורשפיה רשפי אש שלהבת נורא לגרש ולכלות כל הטומאות והזוהמות שגרם במעשיו בכל העולמות להתקדש ולהאיר עוד בקדושה העליונה להתקשר יחד א' בחבירו. וכל הפגמים מתמלאים וכל הקלקולים נתקנים וכל ההריסות מתבנים. והשמחה וחדותא יתירתא ואור העליון מתרבה בכל העולמות.
 
 
-And the matter is as I wrote previously (in Gate 1, chapter 20) regarding the reason why they (OBM) stated (Shabbat 119b) that anyone who answers “May the great Name be blessed”¹²³⁷part of the kaddish with all his strength is pardoned for all his sins—refer there [for more details]. In the same manner serious involvement with Torah awakens its supernal root to emanate and influence the abundant overflowing of its supernal light and holiness on all the worlds. Its sparks are sparks of fire, an awesome flame that expels and disintegrates all of the spiritual impurities and filths that he caused by his actions in all the worlds, so that they become holy and are able to be more illuminated by the supernal holiness, to connect one to the others. And all the blemishes/gaps are filled in, and all that were damaged are repaired, and all that was destroyed is rebuilt, and the joy and the great delight and the supernal light expands in all the worlds.
+And the matter is as I wrote previously (in Gate 1, chapter 20) regarding the reason why they (OBM) stated (Shabbat 119b) that anyone who answers “May the great Name be blessed”¹²³⁷ with all his strength is pardoned for all his sins—refer there [for more details]. In the same manner serious involvement with Torah awakens its supernal root to emanate and influence the abundant overflowing of its supernal light and holiness on all the worlds. Its sparks are sparks of fire, an awesome flame that expels and disintegrates all of the spiritual impurities and filths that he caused by his actions in all the worlds, so that they become holy and are able to be more illuminated by the supernal holiness, to connect one to the others. And all the blemishes/gaps are filled in, and all that were damaged are repaired, and all that was destroyed is rebuilt, and the joy and the great delight and the supernal light expands in all the worlds.
 
 footnotes:
-¹²³⁷ Aram.: y’hei shmei rabba m’vawrakh…—
+¹²³⁷ Aram.: y’hei shmei rabba m’vawrakh…—part of the kaddish
 
 
 ###### Nefesh HaChayim, Gate IV 32:3
@@ -14428,10 +14426,10 @@ And to the degree that a person is connected to and attached to His (blessed be 
 ובמדרש תהלים במזמור תמניא אפי בלבי צפנתי אמרתך למען לא אחטא לך אין יצ"הר שולט אל התורה ומי שהתורה בלבו אין יצר הרע שולט בו ולא נוגע בו.
 
 
-And in *Midrash T’hillim*, in *Mizmor* 119¹²³⁹ eight times”, called thusly because in that psalm each letter of the alphabet is used to start a verse eight times.: “In my heart I stored your word, so that I might not sin unto you”—The evil inclination does not dominate relative to the Torah, and one who has the Torah in his heart, the evil inclination can’t dominate him and can’t touch him.
+And in *Midrash T’hillim*, in *Mizmor* 119¹²³⁹: “In my heart I stored your word, so that I might not sin unto you”—The evil inclination does not dominate relative to the Torah, and one who has the Torah in his heart, the evil inclination can’t dominate him and can’t touch him.
 
 footnotes:
-¹²³⁹ Literally “Mizmor
+¹²³⁹ Literally “Mizmor eight times”, called thusly because in that psalm each letter of the alphabet is used to start a verse eight times.
 
 
 ###### Nefesh HaChayim, Gate IV 32:8
@@ -14442,13 +14440,13 @@ footnotes:
 ובתד"א סא"ז רפט"ז ובאבות דר"נ אמר רשב"י כל הנותן ד"ת על לבו מעבירין ממנו עשרה דברים קשים. הרהורי עבירה. הרהורי חרב. הרהורי שטות. הרהורי יצר הרע. הרהורי זנות. הרהורי אשה רעה. הרהורי עבודת כוכבים. הרהורי עול בשר ודם. הרהורי דברים בטלים.
 
 
-And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Zoota* (beginning of chapter 16) and in *Ahvote D’rabbee Nattan*: “Rabbee Shimon bar Yokhai stated: ‘Anyone who keeps words of Torah in mind,¹²⁴⁰ he is relieved of ten intensely difficult¹²⁴¹ things: anxiety about his transgression¹²⁴², anxiety about violent threat to his life¹²⁴³, literally “sword”, anxiety about oppression from government¹²⁴⁴, anxiety about foolish things¹²⁴⁵, anxiety about succumbing to the evil impulse¹²⁴⁶, anxiety about wrong sexual behavior¹²⁴⁷, anxiety about an evil wife¹²⁴⁸, anxiety about idolatry, anxiety about mortality¹²⁴⁹, anxiety about wasting time¹²⁵⁰… ’.”
+And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Zoota* (beginning of chapter 16) and in *Ahvote D’rabbee Nattan*: “Rabbee Shimon bar Yokhai stated: ‘Anyone who keeps words of Torah in mind,¹²⁴⁰ he is relieved of ten intensely difficult¹²⁴¹ things: anxiety about his transgression¹²⁴², anxiety about violent threat to his life¹²⁴³, anxiety about oppression from government¹²⁴⁴, anxiety about foolish things¹²⁴⁵, anxiety about succumbing to the evil impulse¹²⁴⁶, anxiety about wrong sexual behavior¹²⁴⁷, anxiety about an evil wife¹²⁴⁸, anxiety about idolatry, anxiety about mortality¹²⁴⁹, anxiety about wasting time¹²⁵⁰… ’.”
 
 footnotes:
 ¹²⁴⁰ Heb.: kol ha-no-tein divrei torah al leebo
 ¹²⁴¹ Heb.: d’varim ka-shim
 ¹²⁴² Heb.: hir-hoo-rei ah-vei-ra
-¹²⁴³ Heb.: hir-hoo-rei cheh-rev
+¹²⁴³ Heb.: hir-hoo-rei cheh-rev, literally “sword”
 ¹²⁴⁴ Heb.: hir-hoo-rei mal-khoot
 ¹²⁴⁵ Heb.: hir-hoo-rei shtoot
 ¹²⁴⁶ Heb.: hir-hoo-rei yeitzer ha-ra
@@ -14466,10 +14464,10 @@ footnotes:
 ומלבשתו ענוה ויראת ה' על פניו וכל מדה נכונה. ואינו מתיירא מפתויי יצרו בעניני הנאות העולם ותענוגותיו. כי יצרו מסור בידו לכל אשר יחפוץ יענו. ובעצתה תנחהו ותעמידהו בקרן אורה ועל כל דרכיו נגה אור התורה עד שגם כל עניני זה העולם הם אצלו בענין טוב במדה ובמשקל כראוי. כמאמרם ז"ל (קדושין ל' ע"ב) ושמתם סם תם נמשלה תורה כסם חיים. משל לאדם שהכה את בנו מכה גדולה והניח לו רטיה על מכתו ואמר לו בני כל זמן שרטי' זו על מכתך אכול מה שהנאתך ושתה מה שהנאתך ואין אתה מתייר' ואם אתה מעביר' ה"ה מעלה נומי, כך אמר הקדוש ברוך הוא בני בראתי יצ"הר בראתי לו תורה תבלין אם אתם עוסקין בתורה אין אתם נמסרים בידו שנאמר הלא אם תטיב שאת ואם אין אתם עוסקין בתורה אתם נמסרים בידו שנאמר לפתח חטאת רובץ.
 
 
-And modesty clothes him, and fear/awe of God is apparent on his face, and all of his personality characteristics are upright, and he doesn’t fear being seduced by his inclination in matters of the pleasures of the world and their enjoyment, because he has control of his inclination. He leads it in whichever direction he desires, and based on its advice he will guide it, and it will place him in a beam of its lights, and on everything he does the Torah’s light glows, until everything in this world for him is also in a good situation, in proper measure and balanced, as it should be. As they (OBM) stated (*Kidooshin* 30b): “‘And you shall place…’¹²⁵¹—The *Talmud* explains that the word *sahm-tahn* can be explained as the combination of two words: *sahm*— meaning “medication”, and *tahm*—meaning “perfect”. (D’varim 11)—perfect medicine¹²⁵². Torah is likened to a life-preserving medication. A parable is brought about a man who struck his son, wounding him greatly. He put a dressing on his wound and said to him: ‘My son—for as long as this dressing is on your wound, eat whatever pleases you and drink whatever pleases you, and you needn’t worry. But if you remove it, lo—infections will arise¹²⁵³.’ Thus said the Holy One (blessed be He): ‘My children—I created the evil inclination. I created the Torah as an antidote. If you involve yourselves with the Torah, you are not handed into its power, for it is stated: “If you improve yourself, you will be uplifted”. But if you do not involve yourselves with the Torah, you are handed into its power, for it is stated: “Sin crouches at the door”.”
+And modesty clothes him, and fear/awe of God is apparent on his face, and all of his personality characteristics are upright, and he doesn’t fear being seduced by his inclination in matters of the pleasures of the world and their enjoyment, because he has control of his inclination. He leads it in whichever direction he desires, and based on its advice he will guide it, and it will place him in a beam of its lights, and on everything he does the Torah’s light glows, until everything in this world for him is also in a good situation, in proper measure and balanced, as it should be. As they (OBM) stated (*Kidooshin* 30b): “‘And you shall place…’¹²⁵¹ (D’varim 11)—perfect medicine¹²⁵². Torah is likened to a life-preserving medication. A parable is brought about a man who struck his son, wounding him greatly. He put a dressing on his wound and said to him: ‘My son—for as long as this dressing is on your wound, eat whatever pleases you and drink whatever pleases you, and you needn’t worry. But if you remove it, lo—infections will arise¹²⁵³.’ Thus said the Holy One (blessed be He): ‘My children—I created the evil inclination. I created the Torah as an antidote. If you involve yourselves with the Torah, you are not handed into its power, for it is stated: “If you improve yourself, you will be uplifted”. But if you do not involve yourselves with the Torah, you are handed into its power, for it is stated: “Sin crouches at the door”.”
 
 footnotes:
-¹²⁵¹ Heb.: v’sahm-tem
+¹²⁵¹ Heb.: v’sahm-tem—The Talmud explains that the word sahm-tahn can be explained as the combination of two words: sahm— meaning “medication”, and tahm—meaning “perfect”.
 ¹²⁵² Heb.: sahm-tahm
 ¹²⁵³ Heb.: ma-ah-lah noomi
 
@@ -14590,10 +14588,10 @@ And for that reason we were commanded via a fearsome warning from Him (blessed b
 ובתד"א סא"ז פי"ג אמר וישתדל אדם בעצמו בד"ת שד"ת הן משולים בלחם ובמים כו'. ללמדך שכשם שא"א לו לאדם לעמוד בלא לחם ובלא מים כו א"א לו לאדם לעמוד בלא תורה שנאמר לא ימוש ספר התורה הזה מפיך וגו'. וכן אמרו בתנחומא פ' תבא בפ' והיה אם שמוע ובפ' האזינו ובמדרש תהלים מזמור א'.
 
 
-And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Zoota* (chapter 13) he said¹²⁵⁷. that a person should personally make an effort in words of Torah, because words of Torah are likened to food and water…, to teach you that just as a person can’t survive without food and water, so too it’s impossible for a person to survive without Torah, for it is stated: “This book of the Torah shall not cease from your mouth… .” And so too they stated in *Tahn-khooma*, *parshat Ta-vo*, on the verse: “and it will come to pass if you hearken…” (Shemot 11:13), and in *parshat Ha-ah-zeenu*, and in *Midrash T’hillim* (*Mizmor* 1).
+And in *Tahna D’vei Eliyahu*, *Seder Eliyahu Zoota* (chapter 13) he said¹²⁵⁷ that a person should personally make an effort in words of Torah, because words of Torah are likened to food and water…, to teach you that just as a person can’t survive without food and water, so too it’s impossible for a person to survive without Torah, for it is stated: “This book of the Torah shall not cease from your mouth… .” And so too they stated in *Tahn-khooma*, *parshat Ta-vo*, on the verse: “and it will come to pass if you hearken…” (Shemot 11:13), and in *parshat Ha-ah-zeenu*, and in *Midrash T’hillim* (*Mizmor* 1).
 
 footnotes:
-¹²⁵⁷ This is a paraphrasing with slight wording changes from the text in the Tahna D’vei Eliyahu
+¹²⁵⁷ This is a paraphrasing with slight wording changes from the text in the Tahna D’vei Eliyahu.
 
 
 ###### Nefesh HaChayim, Gate IV 33:3
@@ -14640,10 +14638,10 @@ And in *Zohar Va-yei-tzei* (152a): Fortunate are Israel, for the Holy One (bless
 וכמה צריך האדם לתקוע ולקבוע זה הענין הנורא במחשבות לבו בל תמוט. שכל האדם וחייו הוא רק אותו העת שהוא דבוק בתו"הק. וכשמסלק ופורש עצמו הימנו לעסוק בנויו של זה העולם החשוך ה"ה מסור ביד יצרו. ולמה לו חיים. כי כבר נטבע במים הזדונים ר"ל ונשקע בעמקי מצולות הרע ונחשב כמת ממש גם בעודו בזה העולם. הולך מדחי אל דחי צלמות ולא סדרים ולא ידע כי בנפשו הוא. ולזאת התורה עצמה אמריה תאמר וחוטאי חומס נפשו וכמ"ש השמר לך ושמור נפשך מאד פן תשכח את הדברים כו' וכמאמרם ז"ל ע"ז (מנחות צ"ט ב') משל לאדם שמסר צפור דרור לעבדו א"ל כמדומה אתה שאם אתה מאבדה. איסר אני נוטל ממך נשמתך אני נוטל ממך. וכידוע מאמרם ז"ל ע"ז בדברי' רבה רפ"ד שאמר הקב"ה לאדם נרי בידך ונרך בידי אם שמרת את נרי אני משמר את נרך ואם לא שמרת את נרי כו' ע"ש. וכ"ה בתנחומא פ' תשא ובמדרש תהלים מזמור ז' ע"ש:
 
 
-And how much must the person cause this matter to be inserted into and made permanent in his heart/mind’s thoughts, unceasing, for the entirety of the man and his life [exist] only for that moment when he is connected to our holy Torah. But when he removes and separates himself from it to involve himself with the pleasures of this dim world, as a result he becomes subject to his [evil] inclination. And why [then] should he continue living, for he’s already drowning in the malicious waters - may the Merciful save us! - and submerged in the profound depths of evil, and considered as truly dead, even while he is still in this world, moving along from bad to worse, [in the] shadow of death and chaos , and he won’t discern that his life is at risk. For that reason the Torah itself states (and you can see for yourself): “…but one who sins against me does violence to his soul-*Neffesh*” (Mishlei 8:36). And as it is written (D’varim 4:9): “Only guard yourself and guard your soul-*Neffesh* lest you forget the things… .” And as the sages (OBM) wrote regarding this (*M’nakhote* 99b): “This is likened to a person who gave a swallow¹²⁵⁹—Rav Chayyim cites a *G’mara* that likens the Torah to a captured bird, normally free, that is given to a servant to tend, and which if he neglects, may cost him his life. to his servant. He told him: ‘Don’t think that if it dies in your care that I will claim a monetary value from you; your soul-*Neffesh* I will claim from you’.” And as is well known, their (OBM) statement about this in *D’varim Rabba*, at the beginning of *parsha* 4, that the Holy One (blessed be He) said to Adam: “My lamp is in your hands, and your lamp is in my hands. If you safeguard my lamp I will safeguard your lamp. But if you don’t safeguard my lamp…”—refer there [for more details]. And similarly it is written *Tahn-khooma, parshat Teesa*, and in *Midrash T’hillim* (*Mizmor* 7)—refer there [for more details].
+And how much must the person cause this matter to be inserted into and made permanent in his heart/mind’s thoughts, unceasing, for the entirety of the man and his life [exist] only for that moment when he is connected to our holy Torah. But when he removes and separates himself from it to involve himself with the pleasures of this dim world, as a result he becomes subject to his [evil] inclination. And why [then] should he continue living, for he’s already drowning in the malicious waters - may the Merciful save us! - and submerged in the profound depths of evil, and considered as truly dead, even while he is still in this world, moving along from bad to worse, [in the] shadow of death and chaos , and he won’t discern that his life is at risk. For that reason the Torah itself states (and you can see for yourself): “…but one who sins against me does violence to his soul-*Neffesh*” (Mishlei 8:36). And as it is written (D’varim 4:9): “Only guard yourself and guard your soul-*Neffesh* lest you forget the things… .” And as the sages (OBM) wrote regarding this (*M’nakhote* 99b): “This is likened to a person who gave a swallow¹²⁵⁹ to his servant. He told him: ‘Don’t think that if it dies in your care that I will claim a monetary value from you; your soul-*Neffesh* I will claim from you’.” And as is well known, their (OBM) statement about this in *D’varim Rabba*, at the beginning of *parsha* 4, that the Holy One (blessed be He) said to Adam: “My lamp is in your hands, and your lamp is in my hands. If you safeguard my lamp I will safeguard your lamp. But if you don’t safeguard my lamp…”—refer there [for more details]. And similarly it is written *Tahn-khooma, parshat Teesa*, and in *Midrash T’hillim* (*Mizmor* 7)—refer there [for more details].
 
 footnotes:
-¹²⁵⁹ Heb.: tzee-por d’ror
+¹²⁵⁹ Heb.: tzee-por d’ror—Rav Chayyim cites a G’mara that likens the Torah to a captured bird, normally free, that is given to a servant to tend, and which if he neglects, may cost him his life.
 
 
 ###### Nefesh HaChayim, Gate IV 34:1
@@ -14681,13 +14679,13 @@ And they further stated there: “How do we know that when even one person sits 
 ובזוהר בלק ר"ב א' פתח ואמר כחי תצור אל עיר כו' לא תשחית את עצה דא ת"ח דאיהו אילנא דחיי כי ממנו תאכל וכי ההוא מחבלא אכיל מניה. לא אלא כי ממנו תאכל ההוא טינרא תקיפא ההיא דכל רוחין תקיפין קדישין נפקין מנה דלית הנאה ותיאובתא לרוח קודשא בהאי עלמא אלא אורייתא דהוא זכאה כביכול איהו מפרנס לה ויהיב לה מזונא בהאי עלמא יתיר מכל קרבנין דעלמא כו'. ומיומא דאתחריב בי' מקדשא ובטלו קרבנין לית לי' לקב"ה אלא אינון מלין דאורייתא ואורייתא דאתחדשת בפומי'. בג"כ כי ממנו תאכל ולית מזונא בהאי עלמא אלא ממנו ואינון דכוותי' כו'. כי האדם עץ השדה דא אקרי אדם דאשתמודע עילא ותתא. עץ השדה אילנא רברבא ותקיף דההיא שדה אשר ברכו ה' דסמיך עלי'. אילן דאשתמודע לההוא שדה תדיר.
 
 
-And in *Zohar Ba-lahk* (202a): “He began and stated: ‘When you lay siege to a city…, do not destroy its trees’ (D’varim 20:19)—This is a Torah scholar, for he is the tree of life… . ‘…For from it you shall eat’—Is the one who would destroy it the [same] one who eats from it?¹²⁶³ asks if the one who lays siege to the city and would cut down the trees is the same one who would eat of and benefit from those trees. No, rather ‘for from it you shall eat’ refers to the hard stone¹²⁶⁴, Heb.: *tzoor chazak*) refers to the source of the holy souls. That source is called Stone, for the souls are (so to speak) quarried from it. It is also called the Quarry of Souls (*mahkh-tzav ha-n’shamote*). [*Matoke Mi’d’vash*] from which all the powerful, holy souls-*Ruakh* originate, for the Holy Spirit¹²⁶⁵ has no pleasure nor desire in this world other than from the Torah of that righteous one. He (so to speak) supports her and gives her nourishment in this world, more than all the sacrifices in the world. And from the day that the Holy Temple was destroyed and the sacrifices ceased, the Holy One (blessed be He) has nothing other than the words of Torah, and the Torah that is renewed in his mouth. As a result of this ‘for from it you shall eat’, and He has no other nourishment in this world other than from him and others like him… . ‘For man is the tree of the field’—The man we are discussing is known above and below as ‘tree of the field’, a great and strong tree of that ‘field that was blessed by God-*YHV”H*’¹²⁶⁶. The Torah scholar is the one who supports and maintains the *Sh’kheena* in this world, and is therefore known to the *Sh’kheena*. [*Matoke Mi’d’vash*], attributing to him that he is the tree that is always known to that field.”
+And in *Zohar Ba-lahk* (202a): “He began and stated: ‘When you lay siege to a city…, do not destroy its trees’ (D’varim 20:19)—This is a Torah scholar, for he is the tree of life… . ‘…For from it you shall eat’—Is the one who would destroy it the [same] one who eats from it?¹²⁶³ No, rather ‘for from it you shall eat’ refers to the hard stone¹²⁶⁴ from which all the powerful, holy souls-*Ruakh* originate, for the Holy Spirit¹²⁶⁵ has no pleasure nor desire in this world other than from the Torah of that righteous one. He (so to speak) supports her and gives her nourishment in this world, more than all the sacrifices in the world. And from the day that the Holy Temple was destroyed and the sacrifices ceased, the Holy One (blessed be He) has nothing other than the words of Torah, and the Torah that is renewed in his mouth. As a result of this ‘for from it you shall eat’, and He has no other nourishment in this world other than from him and others like him… . ‘For man is the tree of the field’—The man we are discussing is known above and below as ‘tree of the field’, a great and strong tree of that ‘field that was blessed by God-*YHV”H*’¹²⁶⁶, attributing to him that he is the tree that is always known to that field.”
 
 footnotes:
-¹²⁶³ The Zohar
-¹²⁶⁴ The phrase “hard stone” (Aram.: teenra takeefa
+¹²⁶³ The Zohar asks if the one who lays siege to the city and would cut down the trees is the same one who would eat of and benefit from those trees.
+¹²⁶⁴ The phrase “hard stone” (Aram.: teenra takeefa, Heb.: tzoor chazak) refers to the source of the holy souls. That source is called Stone, for the souls are (so to speak) quarried from it. It is also called the Quarry of Souls (mahkh-tzav ha-n’shamote). [Matoke Mi’d’vash]
 ¹²⁶⁵ The Sh’kheena
-¹²⁶⁶ The field again being the Sh’kheena
+¹²⁶⁶ The field again being the Sh’kheena. The Torah scholar is the one who supports and maintains the Sh’kheena in this world, and is therefore known to the Sh’kheena. [Matoke Mi’d’vash]
 
 
 ###### Nefesh HaChayim, Gate IV 34:4
@@ -14698,10 +14696,10 @@ footnotes:
 וזהו ג"כ המכוון הפנימי במאמרם ז"ל בפ"ק דתענית (ז' ע"א) מ"ד כי האדם עץ השדה כו' כי ממנו תאכל כו' אם ת"ח הגון הוא ממנו תאכל כו' ואם לאו כו'.
 
 
-And this is also the inner intention when they (OBM) stated in the first chapter of *Ta-ah-neet* (7a): “Why was it written ‘for a person is the tree of the field…, for from it you shall eat’? If he is a proper Torah scholar, then ‘from it/him¹²⁶⁷ can apply to both an object and a person. you may eat’. And if not… .”
+And this is also the inner intention when they (OBM) stated in the first chapter of *Ta-ah-neet* (7a): “Why was it written ‘for a person is the tree of the field…, for from it you shall eat’? If he is a proper Torah scholar, then ‘from it/him¹²⁶⁷ you may eat’. And if not… .”
 
 footnotes:
-¹²⁶⁷ The Hebrew word mee-mehnu
+¹²⁶⁷ The Hebrew word mee-mehnu can apply to both an object and a person.
 
 
 ###### Nefesh HaChayim, Gate IV 34:5
@@ -14712,10 +14710,10 @@ footnotes:
 ובזוהר וישלח קע"ד ב' והיך יתתקף ב"נ בי' בקב"ה יתקיף באורייתא. דכל מאן דאתתקף באורייתא אתתקף באילנא דחיי. וכביכול יהיב תוקפא לכ"י לאתתקפא. ואי הוא יתרפי מה כתיב התרפית אי איהו אתרפי מן אוריי' ביום צרה צר כחכה ביומא דייתי לי' עקו כביכול דחיק לה לשכינתא דאיהי חילא דעלמא.
 
 
-And in *Zohar Va-yishlakh* (174b): “How does someone strengthen the Holy One (blessed be He)? He strengthens via the Torah, for anyone who strengthens via the Torah strengthens the tree of life, and he (so to speak) strengthens the *K’nesset Yisrael*¹²⁶⁸ is the sum total of all the souls of Israel, again the Quarry of Souls, the *Sh’kheena*, who is also called *ko* (the Hebrew letters *kaf* and *heh*) the last two letters of the word we translated as “your strength” (Heb. *ko-kheh-kha)* [*Matoke Mi-d’vash*] to be stronger. And what if he weakens his effort? That’s what is written (Mishlei 24:10): ‘If you were weak…’, that’s if he weakened his effort related to Torah, then ‘in the day of tribulation your strength will be constrained’—on the day that tribulation comes, it will be (so to speak) that he pushes the *Sh’kheena* away, she who is the source of strength in the world.”
+And in *Zohar Va-yishlakh* (174b): “How does someone strengthen the Holy One (blessed be He)? He strengthens via the Torah, for anyone who strengthens via the Torah strengthens the tree of life, and he (so to speak) strengthens the *K’nesset Yisrael*¹²⁶⁸ to be stronger. And what if he weakens his effort? That’s what is written (Mishlei 24:10): ‘If you were weak…’, that’s if he weakened his effort related to Torah, then ‘in the day of tribulation your strength will be constrained’—on the day that tribulation comes, it will be (so to speak) that he pushes the *Sh’kheena* away, she who is the source of strength in the world.”
 
 footnotes:
-¹²⁶⁸ The K’nesset Yisrael
+¹²⁶⁸ The K’nesset Yisrael is the sum total of all the souls of Israel, again the Quarry of Souls, the Sh’kheena, who is also called ko (the Hebrew letters kaf and heh) the last two letters of the word we translated as “your strength” (Heb. ko-kheh-kha) [Matoke Mi-d’vash]
 
 
 ###### Nefesh HaChayim, Gate IV 34:6

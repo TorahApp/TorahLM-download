@@ -51,7 +51,12 @@ Originally (see Dem. 1:1), vinegar from Judea was exempt because it was presumed
 [הברכות] והסייפות בגנה חייבות בבקעה פטורות אלו הן [הברכות] עד שלא יושיבו שומא הסייפות משיקפלו המוקצעות רבי אלעאי אמר משום ר' אליעזר [הבכרות] לעולם חייבות מפני שהן משתמרות.
 
 
-The early-ripeners* as well as the late-ripeners* from the garden are liable [but] from the plains are exempt. These are the early-ripeners: [Those that grow] until someone [is sent to] sit and watch them*. [And these are the] late-ripeners: [Those that grow] from [when] the harvesters come with their cutting tools [see Minchat Yitzchak loc. cit.]. Rabbi Ilai says in the name of Rabbi Eliezer, the early-ripeners are always liable because they are watched over.
+The early-ripeners¹ as well as the late-ripeners² from the garden are liable [but] from the plains are exempt. These are the early-ripeners: [Those that grow] until someone [is sent to] sit and watch them³. [And these are the] late-ripeners: [Those that grow] from [when] the harvesters come with their cutting tools [see Minchat Yitzchak loc. cit.]. Rabbi Ilai says in the name of Rabbi Eliezer, the early-ripeners are always liable because they are watched over.
+
+footnotes:
+¹ הבכרות not הברכות ("the blessings") (see MSS Vienna and Erfurt, GR"A)
+² הסייפות, see Minchat Bikkurim
+³ שומר not שומא ("estimate")
 
 
 ###### Tosefta Demai 1:4
@@ -62,7 +67,10 @@ The early-ripeners* as well as the late-ripeners* from the garden are liable [bu
 כזיב עצמה פטורה מן הדמאי חזקת ארץ ישראל חייב עד שיודע שהוא פטור חזקת חו"ל פטור עד שיודע [לך] שהוא חייב חזקת בעלי בתים ישראל שבסוריא אין מפרישין עליהן דמאי ואם בידוע שרוב הפירות שלהן הרי אלו חייבין.
 
 
-[Produce purchased in] Cheziv* alone is exempt from Demai. [But] the presumption is that [produce purchased elsewhere in] the Land of Israel is liable, unless it is known that it is exempt. [Conversely] the presumption is that [produced purchased] outside the Land of Israel is exempt until it is known that it is liable. It is presumed that [one who purchases produce from] Jewish landowners in Syria need not separate on their account, but if it is known that the majority of the produce is theirs (i.e., grown on their land), behold, it it is liable.
+[Produce purchased in] Cheziv¹ alone is exempt from Demai. [But] the presumption is that [produce purchased elsewhere in] the Land of Israel is liable, unless it is known that it is exempt. [Conversely] the presumption is that [produced purchased] outside the Land of Israel is exempt until it is known that it is liable. It is presumed that [one who purchases produce from] Jewish landowners in Syria need not separate on their account, but if it is known that the majority of the produce is theirs (i.e., grown on their land), behold, it it is liable.
+
+footnotes:
+¹ =Achziv, a border town in northern Israel, cf. Dem. 1:3
 
 
 ###### Tosefta Demai 1:5
@@ -84,7 +92,13 @@ The early-ripeners* as well as the late-ripeners* from the garden are liable [bu
 היה מוכר פירות בשביעית ואמר של ערב שביעית הן חייב במעשר וחייב בביעור [היה מוכר פירות בערב שביעית ואמר של מוצאי שביעית הן פטור מן המעשר ופטור מן הביעור] [כל דבר ששתיקתו פטורה נאמן להחמיר לפיכך פירושו להקל פטור].
 
 
-[Someone who] was selling produce during Shevi'it* and said that they [were grown] just before [the start of] Shevi'it, [that produce is] liable for tithing and for Bi'ur*. [Someone who] was selling produce right after Shevi'it* and said that it [was grown] after Shevi'it, [that produce] is exempt from tithing and exempt from Bi'ur. [The rule is that in a situation where] a matter about which an exemption [is derived from] a person's silence, his stringency is [also] believed; and therefore, his assertion of leniency [is also believed and renders the produce] exempt.*
+[Someone who] was selling produce during Shevi'it¹ and said that they [were grown] just before [the start of] Shevi'it, [that produce is] liable for tithing and for Bi'ur². [Someone who] was selling produce right after Shevi'it³ and said that it [was grown] after Shevi'it, [that produce] is exempt from tithing and exempt from Bi'ur. [The rule is that in a situation where] a matter about which an exemption [is derived from] a person's silence, his stringency is [also] believed; and therefore, his assertion of leniency [is also believed and renders the produce] exempt.⁴
+
+footnotes:
+¹ the seventh year of the agriculture cycle, when fields must lie fallow
+² i.e., the act of publicly renouncing and only then reacquiring ownership over produce grown during Shevi'it
+³ מוצאי שביעית not שביעית ערב ("just before Shevi'it") (see MS Erfurt)
+⁴ See Y. Dem. VI.8.2.
 
 
 ###### Tosefta Demai 1:7
@@ -95,7 +109,10 @@ The early-ripeners* as well as the late-ripeners* from the garden are liable [bu
 פירות ארץ ישראל שרבו על פירות חוצה לארץ הרי אלו חייבין פירות חו"ל שרבו על פירות ארץ ישראל הרי אלו פטורין דברי רבי מאיר וחכ"א [אף] דברים התדירין כגון האגוזים ודורמסקניות [ופסלקאות] פטורין ושאר כל הדברים חייבין א"ר נראין דברי רבי מאיר בדבר שאינו קבוע ודברי חכמים בדבר הקבוע.
 
 
-Produce [grown in] the Land of Israel that is greater [in proportion] than produce [from] outside the Land [of Israel], behold, those are liable [in the laws of Demai]. Produce [grown] outside the Land [of Israel] that is greater [in proportion] than produce [from] the Land of Israel, behold, those are exempt, the words of Rabbi Meir. And the Sages say, [produce that is] consistently [brought from outside the Land of Israel], such as Damascene plums* and walnuts is exempt, and everything else is liable. Rebbi said, the words of Rabbi Meir appear [preferable] in regards to [produce] that is not constant (i.e., not consistently imported), and the words of the Sages [appear preferable] in regards to [produce that is] constant.
+Produce [grown in] the Land of Israel that is greater [in proportion] than produce [from] outside the Land [of Israel], behold, those are liable [in the laws of Demai]. Produce [grown] outside the Land [of Israel] that is greater [in proportion] than produce [from] the Land of Israel, behold, those are exempt, the words of Rabbi Meir. And the Sages say, [produce that is] consistently [brought from outside the Land of Israel], such as Damascene plums¹ and walnuts is exempt, and everything else is liable. Rebbi said, the words of Rabbi Meir appear [preferable] in regards to [produce] that is not constant (i.e., not consistently imported), and the words of the Sages [appear preferable] in regards to [produce that is] constant.
+
+footnotes:
+¹ דורמסקניות, see Ber. 39a
 
 
 ###### Tosefta Demai 1:8
@@ -106,7 +123,10 @@ Produce [grown in] the Land of Israel that is greater [in proportion] than produ
 הלוקח מן החמרת בצור ומן המוגירות בצידן [פטור] מן המוגירות בצור ומן החמרת בצידן [חייב] ר' יוסי בר' יהודה אומר הלוקח מן המוגירות בצור ואין צריך לומר מן החמרת מחמר אחד בצור חייב [ר' יהודה] אומר חמרת היורדת לכזיב חייב מפני שחזקתו מן הגליל וחכ"א הרי היא בחזקת פטורה עד שתיודע לך מהיכן היא.
 
 
-[One who] purchases [produce] from a caravan in Tyre or from the stores* in Zidon is exempt [from the laws of Demai], [but one who purchases] from the stores in Tyre or from a caravan in Zidon is liable. Rabbi Yosei son of Rabbi Yehudah says, [one who] buys from the stores in Tyre -- and there is no need to say "from a caravan" but [even from] a single donkey-driver in Tyre -- is liable. Rabbi Yehudah says, [produce purchased from] a caravan coming down to Cheziv is liable because the presumption is that it is from the Galilee [and thus is carrying produce grown in Israel, which must be tithed]. And the Sages say, behold, it is presumed exempt until it is known [with certainty] from where it came.
+[One who] purchases [produce] from a caravan in Tyre or from the stores¹ in Zidon is exempt [from the laws of Demai], [but one who purchases] from the stores in Tyre or from a caravan in Zidon is liable. Rabbi Yosei son of Rabbi Yehudah says, [one who] buys from the stores in Tyre -- and there is no need to say "from a caravan" but [even from] a single donkey-driver in Tyre -- is liable. Rabbi Yehudah says, [produce purchased from] a caravan coming down to Cheziv is liable because the presumption is that it is from the Galilee [and thus is carrying produce grown in Israel, which must be tithed]. And the Sages say, behold, it is presumed exempt until it is known [with certainty] from where it came.
+
+footnotes:
+¹ מוגירות, see Jastrow
 
 
 ###### Tosefta Demai 1:9
@@ -117,7 +137,13 @@ Produce [grown in] the Land of Israel that is greater [in proportion] than produ
 הלוקח מן הספינה ביפו ומן הספינה בקסרי חייב ר' יהודה אומר כיפת הישוב וכיפת אנטיפרס ושוק של פטרוס בראשונה היו דמאי מפני שחזקתן מהר המלך עכשיו רבותינו אמרו כל עיירות הכותים שעל יד הדרך [כגון] התבואה והקטניות שלהן דמאי מפני שהן של ישראל [משתמשין ביהודה] ושאר כל פירותיהן ודאי.
 
 
-[One who] purchases [produce] from a boat [docked] in Jaffa or from a boat [docked] in Caesarea* is liable [in the laws of Demai]. Rabbi Yehudah says, [all produce purchased from] the archway of the Yishuv and the archway of Antipatris and the marketplace of Patros originally was [considered] Demai, because there was a presumption that it was grown in the King's Mountain*. [But] now, our rabbis have held that [with respect to] all Samaritan towns that are by the side of the "Road"*, their grains and their legumes are [considered] Demai because they are of Israel, but the remainder of their produce is [considered] certainly untithed.*
+[One who] purchases [produce] from a boat [docked] in Jaffa or from a boat [docked] in Caesarea¹ is liable [in the laws of Demai]. Rabbi Yehudah says, [all produce purchased from] the archway of the Yishuv and the archway of Antipatris and the marketplace of Patros originally was [considered] Demai, because there was a presumption that it was grown in the King's Mountain². [But] now, our rabbis have held that [with respect to] all Samaritan towns that are by the side of the "Road"³, their grains and their legumes are [considered] Demai because they are of Israel, but the remainder of their produce is [considered] certainly untithed.⁴
+
+footnotes:
+¹ alternatively, ציפורי = Tzippori/Sepphoris (see MS Erfurt)
+² cf. Y. Dem. V.8.6
+³ הדרך (per Lieberman here, the "Road" was the major thoroughfare running from from Judea to the Galilee)
+⁴ משתמשין ביהודה ("used in Judea") is stricken per the GR"A.
 
 
 ###### Tosefta Demai 1:10
@@ -139,7 +165,10 @@ Produce [grown in] the Land of Israel that is greater [in proportion] than produ
 הלוקח פירות לאכילה ונמלך למכרן לא ימכרנו לנכרי ולא יאכילם לבהמת אחרים ולא לבהמת עצמו אא"כ עושה כיוצא בו מי שנפלו לו פירות בירושה או שנתנו במתנה לא ימכרם לנכרי ולא יאכילם לבהמת אחרים ולא לבהמת עצמו אא"כ עישר.
 
 
-One who purchases produce in order to eat it, and [instead] decides to sell it, shall not sell it to a Gentile, and shall not feed it to livestock [belonging to] others, nor to his own livestock, unless he tithes it*. In the same way, someone who inherited produce or received it as a gift shall not sell it to a Gentile, and shall not feed it to livestock [belonging to] others, nor to his own livestock, unless he tithes it.
+One who purchases produce in order to eat it, and [instead] decides to sell it, shall not sell it to a Gentile, and shall not feed it to livestock [belonging to] others, nor to his own livestock, unless he tithes it¹. In the same way, someone who inherited produce or received it as a gift shall not sell it to a Gentile, and shall not feed it to livestock [belonging to] others, nor to his own livestock, unless he tithes it.
+
+footnotes:
+¹ עישר not עושה (see GR"A)
 
 
 ###### Tosefta Demai 1:12
@@ -150,7 +179,10 @@ One who purchases produce in order to eat it, and [instead] decides to sell it, 
 לוקחין שדה זרועה מן הנכרי בין [לפני] [שצימחה] ובין עד שלא צימחה וכן מישראל במוצאי שביעית ואינו חושש לוקחין זרע אחד דבר שזרעו כלה ואחד דבר שאין זרעו כלה.
 
 
-One may purchase a planted field from a Gentile between [the time] when [the crops first] sprout until [the time] they cease sprouting, and so too from a Jew after Shevi'it, and [need] not be concerned. One may purchase one type of seed that disappears (i.e., disintegrates after being planted) and another type of seed that does not disappear [after being planted].*
+One may purchase a planted field from a Gentile between [the time] when [the crops first] sprout until [the time] they cease sprouting, and so too from a Jew after Shevi'it, and [need] not be concerned. One may purchase one type of seed that disappears (i.e., disintegrates after being planted) and another type of seed that does not disappear [after being planted].¹
+
+footnotes:
+¹ See Y. Dem. I.3.2.
 
 
 ###### Tosefta Demai 1:13
@@ -216,7 +248,12 @@ A Jew may rent out his livestock to a Gentile and agree with him [that the Genti
 הלוקח יין [ליתן] לתוך המורייס ויין לעשותו אילנתות וכרשינין לעשותן טחינין חייב בדמאי ואצ"ל בודאי הן עצמן פטורין מן הדמאי הלוקח יין ושמן ליתן ע"ג חטטין [וכרשינין לעשותן טחינין] חייב בדמאי ור"ש בן אלעזר פוטר וכן היה ר"ש בן אלעזר אומר הלוקח כרשינין לעשותן טחינין פטור מן הדמאי הלוקח יין ליתן [לתוך הקילור] וקמח לעשותו מלוגמא [ורטיה] פטור מן הדמאי וחייב בודאי והן עצמן פטורין מן הודאי.
 
 
-One who buys wine to pour inside fish brine, or wine to prepare *aluntit**, or vetch to make into powder is liable in Demai, and needless to say, [liable in] certainly untithed [produce]. [However], these [mixtures] themselves are exempt from Demai. One who buys wine or oil to apply to scabs is liable in Demai, but Rabbi Shimon ben Elazar exempts it. And this is what Rabbi Shimon ben Elazar said: "One who buys vetch to make into powder is exempt from Demai; one who buys wine to pour inside collyrium*; or flour to make a poultice or a plaster, [all these are] exempt from Demai but liable as to certainly untithed produce. [However], these [mixtures] themselves are exempt from [the laws pertaining to] certainly untithed produce."*
+One who buys wine to pour inside fish brine, or wine to prepare *aluntit*¹, or vetch to make into powder is liable in Demai, and needless to say, [liable in] certainly untithed [produce]. [However], these [mixtures] themselves are exempt from Demai. One who buys wine or oil to apply to scabs is liable in Demai, but Rabbi Shimon ben Elazar exempts it. And this is what Rabbi Shimon ben Elazar said: "One who buys vetch to make into powder is exempt from Demai; one who buys wine to pour inside collyrium²; or flour to make a poultice or a plaster, [all these are] exempt from Demai but liable as to certainly untithed produce. [However], these [mixtures] themselves are exempt from [the laws pertaining to] certainly untithed produce."³
+
+footnotes:
+¹ אילנתות, a mixture of old wine, pure water and balsam (see Jastrow; Y. Dem. I.3.16)
+² an eye-salve (see Shab. 8:1 re: הַקִּילוֹר)
+³ Note: The second instance of וכרשינין לעשותן טחינין ("vetch to make into powder") is omitted, following the GR"A.
 
 
 ###### Tosefta Demai 1:19
@@ -238,7 +275,12 @@ One who buys flour for [tanning] animal hides is exempt from Demai (cf. Dem. 1:3
 שמן ערב ב"ש מחייבין וב"ה פוטרין א"ר נתן לא היו ב"ה פוטרין אלא בשל פלייטון בלבד אחרים אומרים משום ר' נתן מחייבין היו ב"ה בשמן וורד תשלומי תרומה וחומשה וחומש חומשה מותר העומר ושתי הלחם ולחם הפנים ושירי מנחות ותוספת הבכורים ר"ש בן יהודה אומר משום ר"ש ב"ש מחייבין וב"ה פוטרין וכולן שקרא שם למעשר [שני] עליהן מה שעשה עשוי.
 
 
-[With respect to] spiced oils*, Bet Shammai holds [the mixture] liable and Bet Hillel exempts it (cf. Dem. 1:3). Rabbi Natan says, "Bet Hillel did not exempt [tithing spiced oils] except as to balsam oil." Others say in the name of Rabbi Natan, "Bet Hillel rendered liable rose oil." [With respect to] replacements for heave offerings, or repayments of the value [of the produce] plus a fifth*, or the surplus of the omer [offered on the 16th of Nissan], or the two loaves [from the new wheat offered on Shavuot], or the showbreads, or the leftovers of the grain offerings [after the priests have offered the required handful]" (see Bava Kamma 110b:14), Rabbi Shimon ben Yehudah says in the name of Rabbi Shimon, "Bet Shammai rendered liable and Bet Hillel exempted [these agricultural gifts]." And anyone who designates [any of these agricultural gifts] for second tithe, what he has done is done*.
+[With respect to] spiced oils¹, Bet Shammai holds [the mixture] liable and Bet Hillel exempts it (cf. Dem. 1:3). Rabbi Natan says, "Bet Hillel did not exempt [tithing spiced oils] except as to balsam oil." Others say in the name of Rabbi Natan, "Bet Hillel rendered liable rose oil." [With respect to] replacements for heave offerings, or repayments of the value [of the produce] plus a fifth², or the surplus of the omer [offered on the 16th of Nissan], or the two loaves [from the new wheat offered on Shavuot], or the showbreads, or the leftovers of the grain offerings [after the priests have offered the required handful]" (see Bava Kamma 110b:14), Rabbi Shimon ben Yehudah says in the name of Rabbi Shimon, "Bet Shammai rendered liable and Bet Hillel exempted [these agricultural gifts]." And anyone who designates [any of these agricultural gifts] for second tithe, what he has done is done³.
+
+footnotes:
+¹ שמן ערב (aromatics made with spices typically subject to tithing)
+² i.e., the payment for which someone who consumes Terumah unwittingly is liable (see Ter. 6:1)
+³ i.e., there is no punishment but the Sages do not approve
 
 
 ###### Tosefta Demai 1:21
@@ -249,7 +291,11 @@ One who buys flour for [tanning] animal hides is exempt from Demai (cf. Dem. 1:3
 [כפת] המרחץ פטורה מן הודאי ואין צריך לומר מן הדמאי ר' שמעון בן גמליאל אומר אף אינו מטמא טומאת [משקה].
 
 
-Resin used with oil in the bathroom* is exempt from [the status of] certainly untithed produce, and needless to say, from [the status of] Demai. Rabban Shimon ben Gamaliel says, "Moreover, it is not rendered impure [through contact with] impure liquids."*" see GR"A
+Resin used with oil in the bathroom¹ is exempt from [the status of] certainly untithed produce, and needless to say, from [the status of] Demai. Rabban Shimon ben Gamaliel says, "Moreover, it is not rendered impure [through contact with] impure liquids."²
+
+footnotes:
+¹ כפת המרחץ ( (see Jastrow)
+² alt., "impure foods" see GR"A
 
 
 ###### Tosefta Demai 1:22
@@ -274,7 +320,11 @@ The oil that the weaver smears on his fingers is liable (Dem. 1:4), [but the oil
 אורז במקומו מותר שבתחילת אנטכיא ר' אליעזר בר' יוסי אומר אורז [שבתחילת] אנטכיא מותר הוא עד בורו.
 
 
-Rice in its place (i.e., wherever it grows) is permitted [without tithing] in the harbor/suburb area* of Antioch. Rabbi Eliezer son of Rabbi Yosei says, "Rice in the harbor/suburb area of Antioch is permitted until Borek."*
+Rice in its place (i.e., wherever it grows) is permitted [without tithing] in the harbor/suburb area¹ of Antioch. Rabbi Eliezer son of Rabbi Yosei says, "Rice in the harbor/suburb area of Antioch is permitted until Borek."²
+
+footnotes:
+¹ see Jastrow re חולת אנטכיא, following the GR"A
+² בורק not בורו ("its pit") (see GR"A and cf. Dem. 2:1)
 
 
 ###### Tosefta Demai 2:2
@@ -285,7 +335,11 @@ Rice in its place (i.e., wherever it grows) is permitted [without tithing] in th
 המקבל עליו ארבעה דברים מקבלין אותו להיות חבר שלא ליתן תרומות ומעשרות לעם הארץ ושלא יעשה טהרות אצל עם הארץ ושיהא אוכל חולין בטהרה.
 
 
-One takes upon himself four obligations that are placed on him to be a "chaver" (see Dem. 2:3): (1) he does not sell terumah or ma'aser to an am ha'aretz*, (2) he does not engage in taharot* at the home of an am ha'aretz, and (3) he [only] eats unconsecrated meat in a [state of] ritual cleanliness. [Note: The GR"A adds "(4) he does not sell [Demai] to an am ha'aretz."]
+One takes upon himself four obligations that are placed on him to be a "chaver" (see Dem. 2:3): (1) he does not sell terumah or ma'aser to an am ha'aretz¹, (2) he does not engage in taharot² at the home of an am ha'aretz, and (3) he [only] eats unconsecrated meat in a [state of] ritual cleanliness. [Note: The GR"A adds "(4) he does not sell [Demai] to an am ha'aretz."]
+
+footnotes:
+¹ lit., "the people of the land," signifying a Jew who is not scrupulous in his or her observance, especially the laws of purity and tithing
+² i.e., the preparation of foods requiring one to be in a state of ritual purity
 
 
 ###### Tosefta Demai 2:3
@@ -318,7 +372,10 @@ An am ha'aretz that takes upon himself all of the obligations [of being a] chave
 גר שקבל עליו כל דברי התורה ונחשד על דבר אחד אפילו על התורה כולה הרי הוא כישראל מומר.
 
 
-A convert [others have Gentile = גוי] that takes upon himself all the obligations of the Torah, and is suspected about one of them, and even [?] about the entire Torah, behold, he is [considered to be] like a Jewish apostate.*
+A convert [others have Gentile = גוי] that takes upon himself all the obligations of the Torah, and is suspected about one of them, and even [?] about the entire Torah, behold, he is [considered to be] like a Jewish apostate.¹
+
+footnotes:
+¹ Note: The Erfurt Manuscript contains a large gap with hash marks at "אפילו ... על התורה כולה" = "even ... about the entire Torah", indicating missing words. Compare Bekh. 30b:3.
 
 
 ###### Tosefta Demai 2:6
@@ -329,7 +386,10 @@ A convert [others have Gentile = גוי] that takes upon himself all the obligat
 עם הארץ שקבל עליו כל דברי חבירות חוץ מדבר אחד אין מקבלין אותו גר שקבל עליו כל דברי תורה חוץ מדבר אחד אין מקבלין אותו ר' יוסי בר' יהודה אומר אפילו דבר קטן מדקדוקי סופרים.
 
 
-An am ha'aretz who takes upon himself all the obligations of being a a chaver except for one of them, we do not accept him. A convert [others have Gentile (גוי)] who takes upon himself all the obligations of the Torah except for one of them, we do not accept him. Rabbi Yosei son of Rabbi Yehudah says, [that is true] even if it is a small thing from [among the] fine points in rabbinic enactments*.
+An am ha'aretz who takes upon himself all the obligations of being a a chaver except for one of them, we do not accept him. A convert [others have Gentile (גוי)] who takes upon himself all the obligations of the Torah except for one of them, we do not accept him. Rabbi Yosei son of Rabbi Yehudah says, [that is true] even if it is a small thing from [among the] fine points in rabbinic enactments¹.
+
+footnotes:
+¹ דקדוקי סופרים (see Jastrow)
 
 
 ###### Tosefta Demai 2:7
@@ -340,7 +400,10 @@ An am ha'aretz who takes upon himself all the obligations of being a a chaver ex
 כהן שקבל עליו כל עבודת כהונה חוץ מדבר אחד אין מקבלין אותו בן לוי שקבל עליו כל עבודת לויה חוץ מדבר אחד אין מקבלין אותו שנאמר (ויקרא ז׳:ל״ג) המקריב את דם השלמים וגו' אין לי אלא זריקת דם והקטר חלבים מנין ליציקות ובלילות תנופות והגשות הקמיצות והקטרות המליקות והקבלות והזאות והשקאת סוטה ועריפת עגלה וטהרת מצורע ונשיאות כפים מבפנים ומבחוץ ת"ל (שם) בני אהרן כל עבודה שהיא בבני אהרן [אמר ר"ש] יכול אין דוחין אותן אלא ממתנות מקדש בלבד מנין אף ממתנות גבולין ת"ל (דברים י״ח:ד׳) ראשית דגנך [תירושך ויצהרך] וגו' מפני מה (שם) כי בו בחר ה' כל המקבל עליו שירות יש לו במתנות כל שאין מקבל עליו שירות אין לו במתנות בזמן שהכהנים עושין רצונו של מקום מה נאמר בהם (ויקרא ו׳:י׳) חלקם נתתי אותה מאשי משלהן הן נוטלין ואין נוטלין משלי ובזמן שאין עושין רצונו של מקום מה נאמר בהם (מלאכי א׳:י׳) מי גם בכם ויסגור דלתים וגו'.
 
 
-A Kohen who takes upon himself all the ritual obligations of the priesthood, except for one thing, we do not accept him. A Levite who takes upon himself all the Levitical obligations except for one thing, we do not accept him, as it is written (Lev. 7:33), "he who offers the blood of the peace-offering, and the fat [of the peace-offering] from among the sons of Aaron shall get the right thigh as his portion." [With reference to Kohanim (following Steinsaltz to Hul. 132b:15 to Hul. 133a:2)], I have only derived [that a Kohen does not share in the priestly gifts] only [if he does not believe in the validity of] sprinkling blood and burning of fats [on the altar]. How do we know [that they are also obligated in the rites of] the pouring [of oil onto the minchah-offering], the mixing [the ingredients together], the waving and bringing [the meal offering to the corner of the altar], the removing the handful and burning [on the altar], cutting [the neck of bird-sacrifices], receiving and sprinkling [the blood], the Sotah ceremony, the breaking the red heifer's [neck], and purifying the metzora [= leper], and the lifting the hands [to bless the people] inside and outside [the Temple]? As the Torah teaches (Lev. 7:33) "[among the] sons of Aaron," that is [to say] "all the rites" that are incumbent upon the sons of Aaron. Said Rabbi Shimon, you might think [lit. "it can be"] we don't prohibit them except from partaking in the priestly gifts within the Temple; how do we know [we also prohibit them partaking in priestly gifts given] in the countryside*? As the Torah teaches (Deut. 18:4), "You shall also give him the first fruits of your new grain [and wine and oil, and the first shearing of your sheep]." Because [as it says, Deut. 18:5], "For the LORD your God has chosen him [etc.]"; thus, everyone who takes upon himself the service, he receives the gifts. All those who do not take upon themselves the service, he does not receive the gifts. During the time that the Kohanim do the will [of their Father in heaven (see GR"A)], what it says about them (Lev. 6:10), "I have given it as their portion from My offerings by fire." What is theirs, they take, and they do not take what is mine. And during the time that they do not do His will, what is said about them (Mal. 1:10), "If only you would lock My doors[, and not kindle fire on My altar to no purpose! I take no pleasure in you—said the LORD of Hosts—and I will accept no offering from you.]"
+A Kohen who takes upon himself all the ritual obligations of the priesthood, except for one thing, we do not accept him. A Levite who takes upon himself all the Levitical obligations except for one thing, we do not accept him, as it is written (Lev. 7:33), "he who offers the blood of the peace-offering, and the fat [of the peace-offering] from among the sons of Aaron shall get the right thigh as his portion." [With reference to Kohanim (following Steinsaltz to Hul. 132b:15 to Hul. 133a:2)], I have only derived [that a Kohen does not share in the priestly gifts] only [if he does not believe in the validity of] sprinkling blood and burning of fats [on the altar]. How do we know [that they are also obligated in the rites of] the pouring [of oil onto the minchah-offering], the mixing [the ingredients together], the waving and bringing [the meal offering to the corner of the altar], the removing the handful and burning [on the altar], cutting [the neck of bird-sacrifices], receiving and sprinkling [the blood], the Sotah ceremony, the breaking the red heifer's [neck], and purifying the metzora [= leper], and the lifting the hands [to bless the people] inside and outside [the Temple]? As the Torah teaches (Lev. 7:33) "[among the] sons of Aaron," that is [to say] "all the rites" that are incumbent upon the sons of Aaron. Said Rabbi Shimon, you might think [lit. "it can be"] we don't prohibit them except from partaking in the priestly gifts within the Temple; how do we know [we also prohibit them partaking in priestly gifts given] in the countryside¹? As the Torah teaches (Deut. 18:4), "You shall also give him the first fruits of your new grain [and wine and oil, and the first shearing of your sheep]." Because [as it says, Deut. 18:5], "For the LORD your God has chosen him [etc.]"; thus, everyone who takes upon himself the service, he receives the gifts. All those who do not take upon themselves the service, he does not receive the gifts. During the time that the Kohanim do the will [of their Father in heaven (see GR"A)], what it says about them (Lev. 6:10), "I have given it as their portion from My offerings by fire." What is theirs, they take, and they do not take what is mine. And during the time that they do not do His will, what is said about them (Mal. 1:10), "If only you would lock My doors[, and not kindle fire on My altar to no purpose! I take no pleasure in you—said the LORD of Hosts—and I will accept no offering from you.]"
+
+footnotes:
+¹ see Y. Chal. IV.4.17
 
 
 ###### Tosefta Demai 2:8
@@ -362,7 +425,12 @@ And everyone who [attempts to] return among these, we don't ever accept them bac
 הבא לקבל עליו אם היה נוהג מתחלה בצינעא מקבלין אותו ואחר כך מלמדין ואם לאו מלמדין אותו ואחר כך מקבלין אותו ומלמדין אותו והולכין ומקבלין לכנפים ואחר כך מקבלין לטהרות [אם] אמר איני מקבל עלי אלא לכנפים בלבד מקבלין אותו קבל עליו לטהרות ולא קבל עליו לכנפים אף על הטהרות אינו נאמן עד מתי מקבלין ב"ש אומרים למשקין שלשים יום לכסות שנים עשר חודש ובה"א זה וזה לשלשים יום.
 
 
-[With respect to one who] comes to take upon himself [the obligations of a chaver]*, if he had always [lit. "from the beginning"] acted modestly, we accept him, and afterwards we teach him [the strictures applicable to the chaverim], and if not, we teach him first, and afterwards we accept him. [Rabbi Shimon says, either way we accept him first and then we teach him (added per the GR"A)], and we lead him (i.e., impart the halachot on him) like so: [First] we accept him regarding "wings"*, and after than we accept him regarding "purities"*. And if [at that point] he said, "I don't take this (i.e., "purities") upon myself, but only "wings," we still accept him. If he takes upon himself "purities" but does not take upon himself "wings," then he is not [considered] trustworthy. How long until we accept him [as a chaver]? Beit Shammai say, 30 days as to [matters of impurity involving] liquids, 12 months as to [the impurity of] clothing. And Beit Hillel say, 30 days for both.
+[With respect to one who] comes to take upon himself [the obligations of a chaver]¹, if he had always [lit. "from the beginning"] acted modestly, we accept him, and afterwards we teach him [the strictures applicable to the chaverim], and if not, we teach him first, and afterwards we accept him. [Rabbi Shimon says, either way we accept him first and then we teach him (added per the GR"A)], and we lead him (i.e., impart the halachot on him) like so: [First] we accept him regarding "wings"², and after than we accept him regarding "purities"³. And if [at that point] he said, "I don't take this (i.e., "purities") upon myself, but only "wings," we still accept him. If he takes upon himself "purities" but does not take upon himself "wings," then he is not [considered] trustworthy. How long until we accept him [as a chaver]? Beit Shammai say, 30 days as to [matters of impurity involving] liquids, 12 months as to [the impurity of] clothing. And Beit Hillel say, 30 days for both.
+
+footnotes:
+¹ see Minchat Yitzchak
+² the ritual washing of hands before eating, see Y. Dem. II.3.7)
+³ the preparation and consumption of food in a state of purity
 
 
 ###### Tosefta Demai 2:10
@@ -373,7 +441,10 @@ And everyone who [attempts to] return among these, we don't ever accept them bac
 הבא לקבל עליו אפילו תלמיד חכם צריך לקבל עליו אבל חכם היושב בישיבה אין צריך לקבל עליו שכבר קבל עליו משעה שישב אבא שאול אומר אף ת"ח אין צריך לקבל עליו ולא עוד אלא אף אחרים מקבלין בפניו חבורה אין בניו ועבדיו צריכין לקבל בפני חבורה אלא מקבלין בפניו חבורה ר"ש בן גמליאל אומר אינו דומה חבר שקלקל לבן חבר שקלקל.
 
 
-[With respect to one who] comes to take upon himself [the obligations of a chaver], even [if he is] a Torah scholar, he needs to [formally, i.e., before another chaver] take it upon himself, but a scholar who studies (lit. "sits") in the rabbinic academy ("Yeshiva"), there is no need to for him to [formally] take it upon himself, because he already [implicitly] took it upon himself from the moment that he began studying [at the academy]. Abba Shaul says, "Even a Torah scholar does not need to take it upon himself [formally], and not only that, but even others may take it upon themselves before him" (i.e., he is worthy of having others make their formal declaration to him). One who [formally] accepts [the yoke of being a chaver] before a chavurah (i.e., a committee of chaverim), there is no need for his sons or his workers to accept in front of a chavurah, but they can accept it in front of him*. Rabban Shimon ben Gamaliel says, there is no similarity between a wayward chaver and the wayward son of a chaver.
+[With respect to one who] comes to take upon himself [the obligations of a chaver], even [if he is] a Torah scholar, he needs to [formally, i.e., before another chaver] take it upon himself, but a scholar who studies (lit. "sits") in the rabbinic academy ("Yeshiva"), there is no need to for him to [formally] take it upon himself, because he already [implicitly] took it upon himself from the moment that he began studying [at the academy]. Abba Shaul says, "Even a Torah scholar does not need to take it upon himself [formally], and not only that, but even others may take it upon themselves before him" (i.e., he is worthy of having others make their formal declaration to him). One who [formally] accepts [the yoke of being a chaver] before a chavurah (i.e., a committee of chaverim), there is no need for his sons or his workers to accept in front of a chavurah, but they can accept it in front of him¹. Rabban Shimon ben Gamaliel says, there is no similarity between a wayward chaver and the wayward son of a chaver.
+
+footnotes:
+¹ בפניו not בפניו חבורה ("in front of his chavurah (i.e., fellowship of chaverim)") (see MS Erfurt here)
 
 
 ###### Tosefta Demai 2:11
@@ -384,7 +455,10 @@ And everyone who [attempts to] return among these, we don't ever accept them bac
 בן חבר שהיה הולך אצל אבי אמו עם הארץ אין אביו חושש שמא מאכילו [בטהרות אם יודע שמאכילו בטהרות הרי זה אסור] ובגדיו טמאים מדרס.
 
 
-The son of a chaver that goes to the home of his maternal grandfather, who is an am ha'aretz, his father should not be concerned about whether they will feed him food [requiring] ritual purity. But if he knows [with certainty] that they will feed him food [requiring] ritual purity [and thus, that the food will not be ritually pure], it is forbidden, and his clothing are considered to have incurred the impurity of *midras** (one who experiences an unnatural genital discharge) imparts to an object by treading, standing, sitting or lying upon it.
+The son of a chaver that goes to the home of his maternal grandfather, who is an am ha'aretz, his father should not be concerned about whether they will feed him food [requiring] ritual purity. But if he knows [with certainty] that they will feed him food [requiring] ritual purity [and thus, that the food will not be ritually pure], it is forbidden, and his clothing are considered to have incurred the impurity of *midras*¹.
+
+footnotes:
+¹ i.e., the impurity that a zav (one who experiences an unnatural genital discharge) imparts to an object by treading, standing, sitting or lying upon it
 
 
 ###### Tosefta Demai 2:12
@@ -406,7 +480,10 @@ The son of a chaver that goes to the home of his maternal grandfather, who is an
 לא יאמר אדם חבר לעם הארץ הולך ככר זו ותן לפלוני חבר שאין משלחין טהרות ביד עם הארץ חבר שאמר לו עם הארץ הולך ככר זו והולך לפלוני ע"ה לא יתן לו שאין מוסרין טהרות לעם הארץ.
 
 
-A chaver should not say to an am ha'aretz, "Take this loaf of bread and give it to such-and-such chaver," for we do not send Tahorot (i.e., food that requires a state of purity) in the hand of an am ha'aretz. A chaver that said to an am ha'aretz, "Take this loaf of bread and take it to such-and-such am ha'aretz," we do not allow it, as Tahorot are not permitted to an am ha'aretz.*
+A chaver should not say to an am ha'aretz, "Take this loaf of bread and give it to such-and-such chaver," for we do not send Tahorot (i.e., food that requires a state of purity) in the hand of an am ha'aretz. A chaver that said to an am ha'aretz, "Take this loaf of bread and take it to such-and-such am ha'aretz," we do not allow it, as Tahorot are not permitted to an am ha'aretz.¹
+
+footnotes:
+¹ See Y. Dem. III.1.10.
 
 
 ###### Tosefta Demai 2:14
@@ -442,7 +519,11 @@ A chaver should not say to an am ha'aretz, "Take this loaf of bread and give it 
 העיד רבי יוסי בן המשולם משום ר' נתן אחיו משום ר' אלעזר חסמא שאין עושין טהרות לעם הארץ לא יעשה לו [עיסתו של תרומה] בטהרה אבל עושה לו עיסתו של חולין בטהרה מפריש ממנה חלה ונותן [לתוך כפישה] ועם הארץ בא ונוטל זו וזו לא יעשה לו [זיתים של תרומה] בטהרה אבל עושה לו זיתים של חולין בטהרה מפריש מהן תרומה ונותן לתוך כליו של חבר ועם הארץ בא ונוטל את שתיהן.
 
 
-Rabbi Yosei ben HaMeshullam testified in the name of Rabbi Natan his brother in the name Rabbi Elazar Hisma, that we [chaverim] do not make Tahorot for an am ha'aretz. [In addition], do not make him Terumah dough in purity (i.e., if the am ha'aretz is a Kohen). But one can make him ritually pure but unconsecrated dough in a state of purity, separate Challah (i.e. the Kohen's portion of the dough) from it, and give it to him inside a *k'fisha** and an am ha'aretz can come and take this and that [the *k'fisha* and the dough]. Do not make him ritually pure Terumah olives*, but one can make him ritually pure but unconsecrated olives, separate from them the priestly portion, and give to him inside a vessel of a chaver, and the am ha'aretz can come and take both of them [the olives and the vessel].
+Rabbi Yosei ben HaMeshullam testified in the name of Rabbi Natan his brother in the name Rabbi Elazar Hisma, that we [chaverim] do not make Tahorot for an am ha'aretz. [In addition], do not make him Terumah dough in purity (i.e., if the am ha'aretz is a Kohen). But one can make him ritually pure but unconsecrated dough in a state of purity, separate Challah (i.e. the Kohen's portion of the dough) from it, and give it to him inside a *k'fisha*¹ and an am ha'aretz can come and take this and that [the *k'fisha* and the dough]. Do not make him ritually pure Terumah olives², but one can make him ritually pure but unconsecrated olives, separate from them the priestly portion, and give to him inside a vessel of a chaver, and the am ha'aretz can come and take both of them [the olives and the vessel].
+
+footnotes:
+¹ כפישה (an inverted basket of twigs or on a tray, which would not be susceptible to impurity) (see Jastrow)
+² i.e., olives that have been set aside and consecrated to a Kohen, presumably, even if the am ha'aretz himself is a Kohen) (see Tos. Terumot 9:10; Y. Ter. XI.3.3
 
 
 ###### Tosefta Demai 3:2
@@ -464,7 +545,10 @@ Similarly, we do not give the priestly portion [to anyone] except to a Kohen who
 תרומת חבר ותרומת עם הארץ שנתערבה כופין את עם הארץ למכור את חלקו [וחולק כהן עם] ישראל ישראל עם כהן כותי במקום כותי מפני שהוא כמציל מידו אבל לא בארץ מפני שמחזיקין בכהונה אף בארץ ישראל מקום שמכירין בו שהוא כותי מותר לחלוק הימנו.
 
 
-The priestly portion of a chaver and the priestly portion of an am ha'aretz that got mixed up together, we compel the am ha'aretz to sell his portion. A Kohen (lit., "Jewish Priest") [can] share [the priestly portion] with a Samaritan Priest within Samaritan territory, because he is like one who delivers from his hand.* However, this is not done in the Land [of Israel], lest [the Samaritans] have presumptions on (i.e., believe themselves entitled to the privileges of) the priesthood [in the Land of Israel]. But in the Land of Israel, in a place that they know him (i.e., the Samaritan Priest (perhaps implying that the population is diverse in that locale)), it is permitted to share with him.
+The priestly portion of a chaver and the priestly portion of an am ha'aretz that got mixed up together, we compel the am ha'aretz to sell his portion. A Kohen (lit., "Jewish Priest") [can] share [the priestly portion] with a Samaritan Priest within Samaritan territory, because he is like one who delivers from his hand.¹ However, this is not done in the Land [of Israel], lest [the Samaritans] have presumptions on (i.e., believe themselves entitled to the privileges of) the priesthood [in the Land of Israel]. But in the Land of Israel, in a place that they know him (i.e., the Samaritan Priest (perhaps implying that the population is diverse in that locale)), it is permitted to share with him.
+
+footnotes:
+¹ Per Lieberman, otherwise the entire priestly portion would go to the Samaritan, so in essence by taking a portion, the Jew is "delivering" part of the Terumah from the hand of the Samaritan.
 
 
 ###### Tosefta Demai 3:4
@@ -475,7 +559,10 @@ The priestly portion of a chaver and the priestly portion of an am ha'aretz that
 אוכל כהן ישראל עם כהן כותי בזמן שעושה בטומאה אבל בזמן שעושה בטהרה הרי זה לא יאכל עמו מפני שמאכילו בשר בכור טהור ומשקה אותו יין רבעי טהור.
 
 
-A Jewish Priest [can] eat with a Samaritan Priest when [the food is] made in [a state of] impurity, but when [it is] made in [a state of] purity, behold, he does not eat it with him, because he feeds him the meat of an unblemished first-born [calf], and has him drink wine from a [ritually] pure fourth[-year vineyard].*
+A Jewish Priest [can] eat with a Samaritan Priest when [the food is] made in [a state of] impurity, but when [it is] made in [a state of] purity, behold, he does not eat it with him, because he feeds him the meat of an unblemished first-born [calf], and has him drink wine from a [ritually] pure fourth[-year vineyard].¹
+
+footnotes:
+¹ See Deut. 15:22 and Lev. 19:24, and discussions at Bekh. 5:2 (also Bekh. 32b:10) re: first-born calf, and Ter. 3:9 and Y. Peah VII.5.2 re: fourth-year vineyard.
 
 
 ###### Tosefta Demai 3:5
@@ -497,7 +584,12 @@ Originally they (i.e., the Sages) said that [as to] a chaver that becomes a tax 
 חבר שהיה חוכר מעם הארץ עיקרי תאנים ודליות של ענבים מעשר ונותנין לו ואין נותן לו אלא משלו.
 
 
-A chaver that leases from an am ha'aretz* fig trees or vineyards*, he tithes and gives him [his portion], but he does not give him [anything] but what is his [portion].*
+A chaver that leases from an am ha'aretz¹ fig trees or vineyards², he tithes and gives him [his portion], but he does not give him [anything] but what is his [portion].³
+
+footnotes:
+¹ i.e., the chaver works the land and shares in the produce (see Dem. 6:1)
+² literally, "fig roots or vine branches" (cf. Sifra Shemini Ch. 12:2)
+³ Note: Since the am ha'aretz presumably will not tithe, the chaver tithes the entire harvest before splitting up the remainder, as opposed to splitting up everything and then tithing, since in the latter case the chaver will need to take all the tithes out of his own portion and thus wind up with less.
 
 
 ###### Tosefta Demai 3:7
@@ -530,7 +622,10 @@ A chaver should not serve [as a waiter] at the wedding feast of an am ha'aretz o
 חבר שהיה יושב במשתאו של עם הארץ ובסעודתו של ע"ה אפילו רואין אותו נוטל ואוכל מיד נוטל ושותה מיד אין לו חזקה למעשרות שמא עישר בלבו היה בנו מיסב אצלו מעשר עליו אחר אין מעשר עליו בני במקום אחר מעשר עליו.
 
 
-[In contrast,] a chaver that was sitting [as a guest] at the wedding feast of an am ha'aretz -- and even if we see him take and eat food immediately, it is not presumed to have been tithed, as he may have tithed "in his heart"*. [But in the case that] his son was dining next to him, he [must] tithe for him. [But] if thee is someone else [dining next to him], he does not tithe for him. [And if] his son was sitting in another place [not next to his father, the father still] tithes for him.
+[In contrast,] a chaver that was sitting [as a guest] at the wedding feast of an am ha'aretz -- and even if we see him take and eat food immediately, it is not presumed to have been tithed, as he may have tithed "in his heart"¹. [But in the case that] his son was dining next to him, he [must] tithe for him. [But] if thee is someone else [dining next to him], he does not tithe for him. [And if] his son was sitting in another place [not next to his father, the father still] tithes for him.
+
+footnotes:
+¹ i.e., by making a mental stipulation by giving tithes in exchange for what he ate when he returns home (see Dem. 7:1 Y. Dem. II.2.7)
 
 
 ###### Tosefta Demai 3:10
@@ -563,7 +658,11 @@ An am ha'aretz that was working in the store of a chaver, even though the chaver
 היה הוא נאמן ואשתו אין נאמנת לוקחין ממנו ואין מתארחין אצלו ואע"פ שאמרו הרי הוא כשרוי עם הנחש בכפיפה אשתו נאמנת והוא אינו נאמן מתארחין אצלו ואין לוקחין הימנו הוא נאמן ואחד מבניו נאמן ואחת משפחתו נאמנת לוקחין ואוכלין על פיהן ועושין לו ואוכל בשביעית ובטהרות אינן רשאין לעשות כן.
 
 
-[If a man] was trustworthy but his wife was not trustworthy, we may purchase [produce] from him but we may not be guests at his house, and [that is so] even though the [Sages] said, behold, he is like one who dwells with a snake in a wicker basket (i.e., his wife will control what is served and he will not interfere). [If] his wife is trustworthy but he is not trustworthy, we may be guests and his house, but we may not purchase [produce] from them. [If] he is trustworthy and one of his sons is trustworthy, or one of his (male) servants is trustworthy*, or one of his female servants is trustworthy, we purchase [produce] and we eat [their produce at their homes] on their word [that their produce is tithed] and we prepare food for them. [But] during Shevi'it (the seventh year of the agricultural cycle, when fields must lie fallow) as as to Taharot (foods requiring preparation in a state of ritual purity), we are not allowed to do that (i.e., trust them at their word).*
+[If a man] was trustworthy but his wife was not trustworthy, we may purchase [produce] from him but we may not be guests at his house, and [that is so] even though the [Sages] said, behold, he is like one who dwells with a snake in a wicker basket (i.e., his wife will control what is served and he will not interfere). [If] his wife is trustworthy but he is not trustworthy, we may be guests and his house, but we may not purchase [produce] from them. [If] he is trustworthy and one of his sons is trustworthy, or one of his (male) servants is trustworthy¹, or one of his female servants is trustworthy, we purchase [produce] and we eat [their produce at their homes] on their word [that their produce is tithed] and we prepare food for them. [But] during Shevi'it (the seventh year of the agricultural cycle, when fields must lie fallow) as as to Taharot (foods requiring preparation in a state of ritual purity), we are not allowed to do that (i.e., trust them at their word).²
+
+footnotes:
+¹ see Lieberman, ואחד מעבדיו נאמן
+² Note: Unlike a chaver, one who is "only" trustworthy is only trusted in regards to tithing, but not as to whether produce was grown during Shevi'it, or in matters of Taharot (see, e.g., Dem. 2:2, Dem. 2:3, Dem. 3:4).
 
 
 ###### Tosefta Demai 3:13
@@ -596,7 +695,11 @@ The sages did not obligate bakers to separate [from Demai produce] any more than
 אלו דברים הנמכרין בגסה מיני תבואה וקטניות [דרכו לימדד בדקה] דברי ר' מאיר וחכ"א דברים שדרכן לימדד בדקה ומדדן בגסה משפיעה ומוכרן [דמים אם מדדן בדקה הרי זה חייב רבי נחמיה אומר הנמכר בדקה הרי הוא בדקה בגסה הרי הוא בגסה] ר' ישמעאל בר' יוחנן בן ברוקה אומר הנמכר בדקה הרי זה חייב אפילו לא מכר לו אלא סאה ורובע צריך לעשר את הרובע [ר"ש ב"ג אומר משום רבי יוסי קליעה של שום וסלי תאנים וסלי ענבים וקופה של ירק] לימין במדה גסה מלימין ולמטה במדה דקה ובלח הין [במדה] גסה מהין ולמטה [במדה דקה וכן היה רבן שמעון בן גמליאל אומר משום ר' יוסי קליעה של שום הרי הוא במדה גסה].
 
 
-These are the things that are sold in bulk: [all] types of grain. And beans are typically measured in small [quantities], the words of Rabbi Meir. But the Sages say, even things that are typically measured in small [quantities] and are [then] measured in large [quantities], these may be [measured] in abundance and sold as Demai [without first tithing]. [But] if they are measured in small [quantities], behold, these are liable [in the laws of Demai (and he must tithe them first)]. Rabbi Nehemiah says, [with regards to] the sale in small [quantities], behold it is like small [quantities], and in large [quantities], behold, it is like large [quantities] (i.e., all produce sold in bulk is treated the same, and all produce sold in small quantities is treated the same, without regard to what is "typical"). Rabbi Yishmael son of Rabbi Yochanan son of Berokah says, one who sells in small [quantities], behold, he is liable [to tithe] even if he sold [a quantity as small as] as a seah and a quarter (cf. Dem. 2:5), he needs to tithe the quarter (i.e. 20 percent of the whole, reflecting first and second tithes). Rabban Shimon ben Gamaliel says in the name of Rabbi Yosei, baskets of figs and baskets of grapes and bushels of vegetables (see Dem. 2:5) [sold for at at least ] a nummus* [are considered] a large quantity, and from a nummus and lower [is considered] a small quantity. And for moist [produce], a hin [and upward] [is considered] a large quantity and from a hin and lower [is considered] a small quantity. And so it happened that Rabban Shimon ben Gamaliel said in the name of Rabbi Yosei, [as to] a K'liyah (=triple-thread, per Jastrow) of garlic, behold, that is [considered] a large quantity.*
+These are the things that are sold in bulk: [all] types of grain. And beans are typically measured in small [quantities], the words of Rabbi Meir. But the Sages say, even things that are typically measured in small [quantities] and are [then] measured in large [quantities], these may be [measured] in abundance and sold as Demai [without first tithing]. [But] if they are measured in small [quantities], behold, these are liable [in the laws of Demai (and he must tithe them first)]. Rabbi Nehemiah says, [with regards to] the sale in small [quantities], behold it is like small [quantities], and in large [quantities], behold, it is like large [quantities] (i.e., all produce sold in bulk is treated the same, and all produce sold in small quantities is treated the same, without regard to what is "typical"). Rabbi Yishmael son of Rabbi Yochanan son of Berokah says, one who sells in small [quantities], behold, he is liable [to tithe] even if he sold [a quantity as small as] as a seah and a quarter (cf. Dem. 2:5), he needs to tithe the quarter (i.e. 20 percent of the whole, reflecting first and second tithes). Rabban Shimon ben Gamaliel says in the name of Rabbi Yosei, baskets of figs and baskets of grapes and bushels of vegetables (see Dem. 2:5) [sold for at at least ] a nummus¹ [are considered] a large quantity, and from a nummus and lower [is considered] a small quantity. And for moist [produce], a hin [and upward] [is considered] a large quantity and from a hin and lower [is considered] a small quantity. And so it happened that Rabban Shimon ben Gamaliel said in the name of Rabbi Yosei, [as to] a K'liyah (=triple-thread, per Jastrow) of garlic, behold, that is [considered] a large quantity.²
+
+footnotes:
+¹ לימין, a type of coin (see Jastrow)
+² Presumably, several heads of garlic were tied together and sold in this fashion.
 
 
 ###### Tosefta Demai 3:16
@@ -651,7 +754,10 @@ A chaver that was selling [produce] in abundance and [which] was tithed, and he 
 גבאי קופה אין גובין ומכריזין ביום טוב כדרך שגובין ומכריזין בחול אבל גובין בצנעא בתוך חיקן ומחלקין על כל שכונה ושכונה.
 
 
-[In the case of] collectors for the communal fund, they don't collect [produce] or distribute it on Yom Tov [a holiday when work is prohibited] in they way they collect and distribute it on non-sacred days, but they collect discreetly, put it into their lap, and divide it to each and every neighborhood individually.*
+[In the case of] collectors for the communal fund, they don't collect [produce] or distribute it on Yom Tov [a holiday when work is prohibited] in they way they collect and distribute it on non-sacred days, but they collect discreetly, put it into their lap, and divide it to each and every neighborhood individually.¹
+
+footnotes:
+¹ see Mishneh Torah, Rest on a Holiday 4:26
 
 
 ###### Tosefta Demai 3:21
@@ -676,7 +782,10 @@ A chaver that was selling [produce] in abundance and [which] was tithed, and he 
 הלוקח ירק מן השוק הרי זה בורר כל היום כולו ואינו חושש משגמר בלבו אסור להחזיר אין יכול מפני שצריך לעשר ולעשר אין יכול מפני שמחסר [מנין] וליטול אחד ולהניח אחד אין יכול שמא יבא אחד [ויטול] ונמצא מעשר מן המתוקן על שאינו מתוקן.
 
 
-[With respect to] one who buys vegetables from an outdoor market, behold, this one spends the entire day [deciding what produce to] select, and we need not be concerned; [however] it is forbidden for him to make up his mind [while holding the produce before purchasing it (Dem. 3:2)], [since] he cannot return it, because he needs to tithe; nor can he tithe it, because [if he returns it to the seller after tithing] it will be deficient in quantity; nor can he take just one [item] with him* and leave one behind, lest another [buyer] comes and buys [the returned item], and [unwittingly] tithes already-tithed produce in exchange for untithed produce.
+[With respect to] one who buys vegetables from an outdoor market, behold, this one spends the entire day [deciding what produce to] select, and we need not be concerned; [however] it is forbidden for him to make up his mind [while holding the produce before purchasing it (Dem. 3:2)], [since] he cannot return it, because he needs to tithe; nor can he tithe it, because [if he returns it to the seller after tithing] it will be deficient in quantity; nor can he take just one [item] with him¹ and leave one behind, lest another [buyer] comes and buys [the returned item], and [unwittingly] tithes already-tithed produce in exchange for untithed produce.
+
+footnotes:
+¹ i.e., constituting Terumah (see Lieberman)
 
 
 ###### Tosefta Demai 4:2
@@ -720,7 +829,12 @@ If one finds produce on the road and picks it up in order to eat it, and then de
 ודאי שתקנו דמאי ודמאי שתקנו ודאי לא עשה ולא כלום [דברי רבי יעקב ר' יוסי אומר ודאי שתקנו דמאי לא עשה כלום] דמאי שתקנו ודאי מעשרותיו מעשרות ותרומתו אין תרומה שאין תרומה אחר תרומה.
 
 
-Certainly untithed produce that was tithed (lit., "fixed") as Demai*, or Demai that was tithed as certainly untithed produce (and thus took Terumah from the whole), he has done nothing*, the words of Rabbi Ya'akov (alt., "Rabbi Meir," per MS Erfurt). Rabbi Yosei says, [as to] certainly untithed produce that was tithed as Demai, nothing has happened, [but as to] Demai that was tithed as certainly untithed produce, its tithes are [considered valid] tithes, but its Terumah is not [valid] Terumah, as one may not separate Terumah after Terumah [has already been taken].* is presumed to have separated Terumah, separating Terumah here would result in two Terumahs taken from the same produce (see Minchat Yitzchak here).
+Certainly untithed produce that was tithed (lit., "fixed") as Demai¹, or Demai that was tithed as certainly untithed produce (and thus took Terumah from the whole), he has done nothing², the words of Rabbi Ya'akov (alt., "Rabbi Meir," per MS Erfurt). Rabbi Yosei says, [as to] certainly untithed produce that was tithed as Demai, nothing has happened, [but as to] Demai that was tithed as certainly untithed produce, its tithes are [considered valid] tithes, but its Terumah is not [valid] Terumah, as one may not separate Terumah after Terumah [has already been taken].³
+
+footnotes:
+¹ i.e., the owner thought it was Demai so he only took out Terumah of tithes (Dem. 2:4), per Minchat Yitzchak)
+² i.e., the tithe is not effective and the status remains as it was
+³ Note: Since even an am ha'aretz is presumed to have separated Terumah, separating Terumah here would result in two Terumahs taken from the same produce (see Minchat Yitzchak here).
 
 
 ###### Tosefta Demai 4:6
@@ -753,7 +867,10 @@ The entire city sells tithed produced but one [merchant sells] untithed produce,
 פירות לא הלכו בהן חכמים [לא] אחר הטעם ולא אחר הריח ולא אחר המראה ולא אחר הדמים אלא אחר הרוב בלבד.
 
 
-As for fruits, the Sages did not consider either smell, or looks, or taste, or value, but only plurality*.
+As for fruits, the Sages did not consider either smell, or looks, or taste, or value, but only plurality¹.
+
+footnotes:
+¹ i.e., if fruits are mixed, the obligation of tithing follows the status of the group which forms a plurality (see Y. Dem. II.1.8)
 
 
 ###### Tosefta Demai 4:9
@@ -764,7 +881,16 @@ As for fruits, the Sages did not consider either smell, or looks, or taste, or v
 זיתים [משיחסום] בבד ובבודידה דברי ר"מ וחכ"א אין הבד והבודידה שוין לא בעיר ולא במדינה רבו בעיר ולא רבו במדינה בעיר מותר במדינה אסור. רבו במדינה ולא רבו בעיר במדינה מותר בעיר אסור. רבו בהר ולא רבו בבקעה בהר מותר ובבקעה אסור. רבו בבקעה ולא רבו בהר בבקעה מותר ובהר אסור. רבו לחנוני ולא רבו לבעל הבית לחנוני מותר לבעל הבית אסור. רבו לבעל הבית ולא רבו לחנוני לבעל הבית מותר ולחנוני אסור. זה הכלל כל שרבו לו מותר לא רבו לו אסור רבו ונתמעטו חזר השוק ליושנו א"ר יוסי מעשה שנכנס [גורן א'] של פול במירק ובאו ושאלו את רבי עקיבה והתיר להן את השוק אמר לו [רבי] נתמעטו [חוזר] השוק ליושנו ר' שמעון אומר אפילו לא נכנס אלא גורן אחד בעיר הנחתומין מותרין מפני שהן רצין אחר החדש.
 
 
-As for olives, [their status for purposes of Demai] is determined from the time they are made into oil*, [depending on whether they are pressed] in the larger olive press or in the smaller olive press*, the words of Rabbi Meir. But the Sages say, neither [all] larger olive presses nor [all] smaller olive presses are comparable, either in the towns or in the provinces. The majority in the towns is not [like] the majority in the provinces; what is permitted [to buy, sell, or consume without tithing] in the towns is prohibited in the provinces*. [Conversely,] the majority in the provinces is not like the majority in the towns; what is permitted in the provinces is prohibited in the towns. The majority in the mountains is not like the majority in the valleys; what is permitted in the mountains is prohibited in the valleys. [Conversely,] the majority in the valleys is not like the majority in the mountains; what is permitted in the valleys may be prohibited in the mountains. The majority [of produce sold by] the store-owner is not like the majority [sold by] the homeowner; what is permitted [to sell without tithing] for the storeowner is forbidden for the homeowner. [Conversely,] the majority [of produce sold by] the homeowner is not like the majority [sold by] the store-owner; what is permitted for the homeowner it forbidden for the store-owner. And this is the general rule: Whenever [foreign produce] forms the majority of it (i.e., of all produce of that species), it is permitted [to buy, sell, or consume without tithing], [and whenever foreign produce does] not form the majority of it, it is forbidden [to do so without tithing]. If [the foreign produce] formed the majority, and it diminished, the marketplace returns it to its former status*. Rabbi Yosei said, it so happened that a "threshing floor['s worth] of beans" entered Meron [from outside the Land of Israel], and they came and asked Rabbi Akiva, and he permitted them to [go to] the marketplace*. They [then] said to him, "Rabbi, it diminished" (i.e., the foreign beans are now the minority) and he said to them*, "The marketplace has returned to its former status" (i.e., all produce is again deemed Demai). Rabbi Shimon says, even if only a single "threshing floor" [of foreign produce] entered a city [and did not form a majority], the bakers are permitted [to sell it without first separating Demai (see Dem. 2:4)] because they "run after the new."* produce against *all domestic* produce of that variety.
+As for olives, [their status for purposes of Demai] is determined from the time they are made into oil¹, [depending on whether they are pressed] in the larger olive press or in the smaller olive press², the words of Rabbi Meir. But the Sages say, neither [all] larger olive presses nor [all] smaller olive presses are comparable, either in the towns or in the provinces. The majority in the towns is not [like] the majority in the provinces; what is permitted [to buy, sell, or consume without tithing] in the towns is prohibited in the provinces³. [Conversely,] the majority in the provinces is not like the majority in the towns; what is permitted in the provinces is prohibited in the towns. The majority in the mountains is not like the majority in the valleys; what is permitted in the mountains is prohibited in the valleys. [Conversely,] the majority in the valleys is not like the majority in the mountains; what is permitted in the valleys may be prohibited in the mountains. The majority [of produce sold by] the store-owner is not like the majority [sold by] the homeowner; what is permitted [to sell without tithing] for the storeowner is forbidden for the homeowner. [Conversely,] the majority [of produce sold by] the homeowner is not like the majority [sold by] the store-owner; what is permitted for the homeowner it forbidden for the store-owner. And this is the general rule: Whenever [foreign produce] forms the majority of it (i.e., of all produce of that species), it is permitted [to buy, sell, or consume without tithing], [and whenever foreign produce does] not form the majority of it, it is forbidden [to do so without tithing]. If [the foreign produce] formed the majority, and it diminished, the marketplace returns it to its former status⁴. Rabbi Yosei said, it so happened that a "threshing floor['s worth] of beans" entered Meron [from outside the Land of Israel], and they came and asked Rabbi Akiva, and he permitted them to [go to] the marketplace⁵. They [then] said to him, "Rabbi, it diminished" (i.e., the foreign beans are now the minority) and he said to them⁶, "The marketplace has returned to its former status" (i.e., all produce is again deemed Demai). Rabbi Shimon says, even if only a single "threshing floor" [of foreign produce] entered a city [and did not form a majority], the bakers are permitted [to sell it without first separating Demai (see Dem. 2:4)] because they "run after the new."⁷
+
+footnotes:
+¹ משיעסום not משיחסום ("from the time their descent is traced") (see GR"A)
+² בד/בודידה (see Sheviit 8:6)
+³ i.e., the majority of certain species of produce in the towns is generally imported and not subject to tithes, while the majority of that same species sold in the provinces is grown in the Land of Israel and thus treated as Demai (see Y. Dem. II.1.8, and Mishneh Torah, Tithes 13:12)
+⁴ חזר...ליושנ (see Sanhedrin 19a:12)
+⁵ i.e., to purchase the beans without tithing them as Demai, since the foreign beans formed the majority (see Minchat Yitzchak here)
+⁶ אמר להם (following GR"A)
+⁷ In other words, bakers only purchase new produce, so they need not measure new foreign produce against all domestic produce of that variety.
 
 
 ###### Tosefta Demai 4:10
@@ -775,7 +901,10 @@ As for olives, [their status for purposes of Demai] is determined from the time 
 מצרפין פירות חוצה לארץ על פירות הארץ כדי שירבו על פירות [הארץ] לפוטרן מן המעשרות מצרפין פירות חוצה לארץ על פירות שניה כדי שירבו על פירות שלישית לפוטרן מן מעשר שני מצרפין מפירות חוצה לארץ על פירות שלישית כדי שירבו על פירות רביעית לפוטרן מן המעשר [עני] מצרפין פירות ערב שביעית כדי שירבו על פירות שביעית לפטרן מן הביעור מצרפין [מפירות] חוצה לארץ על פירות שביעית כדי שירבו על פירות מוצאי שביעית לפוטרן מן המעשרות.
 
 
-They may combine produce [grown] outside the Land of Israel with produce [grown] inside the Land of Israel so that they form the majority over [Demai produce grown] in the Land of Israel in order to exempt them from tithes. They may combine produce [grown] outside the Land of Israel with second-year produce (i.e., produce grown in the second year of the agricultural cycle), in order that they form the majority over third-year produce to exempt them from the second tithe. They may combine from produce [grown] outside the Land of Israel with third-year produce in order that they form the majority over fourth-year produce to exempt them from the poor man's tithe*. They may combine produce [grown] immediately before Shevi'it in order that they form the majority over produce [grown during] Shevi'it, to exempt them from removal (see Sheviit 7:1). They [may] combine produce [grown] outside the Land of Israel with Shevi'it produce in order that they form the majority over produce [grown] immediately after Shevi'it in order to exempt them from tithes.
+They may combine produce [grown] outside the Land of Israel with produce [grown] inside the Land of Israel so that they form the majority over [Demai produce grown] in the Land of Israel in order to exempt them from tithes. They may combine produce [grown] outside the Land of Israel with second-year produce (i.e., produce grown in the second year of the agricultural cycle), in order that they form the majority over third-year produce to exempt them from the second tithe. They may combine from produce [grown] outside the Land of Israel with third-year produce in order that they form the majority over fourth-year produce to exempt them from the poor man's tithe¹. They may combine produce [grown] immediately before Shevi'it in order that they form the majority over produce [grown during] Shevi'it, to exempt them from removal (see Sheviit 7:1). They [may] combine produce [grown] outside the Land of Israel with Shevi'it produce in order that they form the majority over produce [grown] immediately after Shevi'it in order to exempt them from tithes.
+
+footnotes:
+¹ alt., "from tithes" (MS Erfurt)
 
 
 ###### Tosefta Demai 4:11
@@ -797,7 +926,10 @@ If he said to him, "Sell me aged wine," and he said to him, "[This is from] last
 חזקת תגר בכל מקום דמאי ואחד הנכרי ואחד הישראל ואחד הכותי במה דברים אמורים בזמן שמביאין לו מישראל אבל מביאין לו מן הנכרי ומן הכותי חזקתו ודאי איזהו תגר כל שהביא ושנה ושלש.
 
 
-[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time***<b>.**</b>
+[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time¹**<b>.**</b>
+
+footnotes:
+¹ וְשָׁנָה, וְשִׁלֵּשׁ (see Shab. 61a:16)
 
 
 ###### Tosefta Demai 4:13
@@ -808,7 +940,12 @@ If he said to him, "Sell me aged wine," and he said to him, "[This is from] last
 הלוקח מן התגר [ואומר] זה מתוקן וזה אינו מתוקן ודאי זה אינו מעשר מוציא עליו שני מעשרות לפוטרן מן התרומה שאין תרומה אחר תרומה.
 
 
-One who purchases [produce] from the merchant and he (the merchant) says, "This [produce] is in order* and that [produce] is not in order," [it is all deemed] certainly untithed. [If he says,] "This is not tithed," one removes from it two tithes, and it is exempt from Terumah,* as there is no Terumah after Terumah*.
+One who purchases [produce] from the merchant and he (the merchant) says, "This [produce] is in order¹ and that [produce] is not in order," [it is all deemed] certainly untithed. [If he says,] "This is not tithed," one removes from it two tithes, and it is exempt from Terumah,² as there is no Terumah after Terumah³.
+
+footnotes:
+¹ מתוקן, i.e., Terumah and tithes have been separated and it is ready for consumption
+² ופטורה מן התרומה not לפוטרן מן התרומה ("in order to exempt it from Terumah") (see Minchat Yitzchak)
+³ i.e., since the merchant is presumed to have already separated Terumah
 
 
 ###### Tosefta Demai 4:14
@@ -819,7 +956,11 @@ One who purchases [produce] from the merchant and he (the merchant) says, "This 
 המפקיד פירות אצל עם הארץ ה"ז בחזקתן למעשרות ולשביעית אם היו של טבל עושה אותן תרומה ומעשר על מקום אחר וקורא שם לתרומה ומעשר שבהן אם היו של מעשר טבל עושה אותן תרומת מעשר [על מקום] אחר או קורא שם לתרומת מעשר שבהן אם היו של מע"ש מחללן על המעות [והמעות] מחללן על השני אלו נטלתים והנחתי לך ישנים תחתיהן מתוקנין תחתיהן אם אתה מאמינו שנטל מאמינו שנתן ואם אי אתה מאמינו שנתן אל תאמינו שנטל בד"א בזמן שהניח ובא ומצא [את] אותו המין שהניח אבל הניח עגרון ומצא קסרי או קסרי ומצא עגרון הרי זה חושש להן משום מעשרות ומשום שביעית.
 
 
-[If someone] left produce at the place of an am ha'aretz, behold, it is presumed [to retain its previous status] for tithing and for Shevi'it*. If it was untithed, he may take Terumah and tithes from it on behalf of [produce] in another place, and he designates the Terumah and tithes that are in it. If it was tithes from [previously] untithed produce, he may take Terumah and tithes from it on behalf of [produce] in another place, and he designates the Terumah and tithes that are in it. If it was [produce of] second tithe, he may exchange it for money, and exchange the money for second tithe [in Jerusalem]. [If the am ha'aretz said], "I took [your produce] and left you old [produce or] tithed [produce]": If you believe that he took it, you are entitled to believe that he left [old or tithed produce in its place], but if you do not believe that he left [old or tithed produce], you are not entitled to believe that he took it [in the first place]. *In what case does this apply?* To a situation where the [chaver] came and found the same type [of produce] that he exchanged; however, if he left higher-quality [produce]* and found lower-quality [produce], or [he left] lower-quality [produce] and found higher-quality [produce], behold, he should be concerned on its account with respect to tithes and seventh-year produce.
+[If someone] left produce at the place of an am ha'aretz, behold, it is presumed [to retain its previous status] for tithing and for Shevi'it¹. If it was untithed, he may take Terumah and tithes from it on behalf of [produce] in another place, and he designates the Terumah and tithes that are in it. If it was tithes from [previously] untithed produce, he may take Terumah and tithes from it on behalf of [produce] in another place, and he designates the Terumah and tithes that are in it. If it was [produce of] second tithe, he may exchange it for money, and exchange the money for second tithe [in Jerusalem]. [If the am ha'aretz said], "I took [your produce] and left you old [produce or] tithed [produce]": If you believe that he took it, you are entitled to believe that he left [old or tithed produce in its place], but if you do not believe that he left [old or tithed produce], you are not entitled to believe that he took it [in the first place]. *In what case does this apply?* To a situation where the [chaver] came and found the same type [of produce] that he exchanged; however, if he left higher-quality [produce]² and found lower-quality [produce], or [he left] lower-quality [produce] and found higher-quality [produce], behold, he should be concerned on its account with respect to tithes and seventh-year produce.
+
+footnotes:
+¹ see Dem. 3:4, cf. Y. Maas. V.1.8
+² עגרון (see Jastrow)
 
 
 ###### Tosefta Demai 4:15
@@ -885,7 +1026,10 @@ They [may] store Terumah (i.e., the portion set aside for a Kohen, which must re
 טוחנין ומרקידין אצל אוכלי שביעית ואצל עושין בטומאה אבל אין טוחנין לא לאוכלי שביעית ולא לעושין בטומאה.
 
 
-They [may bring their grain to be] milled or sifted* at the place of those that eat seventh-year produce, and at the place of those who eat their own produce in a state of impurity (ibid.), but they may not mill [produce] for those who eat seventh-year produce or those who eat their own produce in a state of impurity.
+They [may bring their grain to be] milled or sifted¹ at the place of those that eat seventh-year produce, and at the place of those who eat their own produce in a state of impurity (ibid.), but they may not mill [produce] for those who eat seventh-year produce or those who eat their own produce in a state of impurity.
+
+footnotes:
+¹ מרקידין; alternatively, מפקידין ("stored") (see Git. 61b.1)
 
 
 ###### Tosefta Demai 4:21
@@ -918,7 +1062,10 @@ A person gives [his produce] to his neighbor to cook a dish for him, or dough to
 נותן אדם לפונדקית תבשיל לבשל לו ומנחת הקדרה בפניו אם מנערת אפילו בין הנכרי אינו חושש.
 
 
-[If] a person gives an innkeeper a dish to cook for him, and she puts down the pot in front of him, and empties out its contents,* even [if she is a] Gentile, there is no need for concern.
+[If] a person gives an innkeeper a dish to cook for him, and she puts down the pot in front of him, and empties out its contents,¹ even [if she is a] Gentile, there is no need for concern.
+
+footnotes:
+¹ ומנערת בה (MS Vienna)
 
 
 
@@ -1009,7 +1156,10 @@ One who says to someone who is not trustworthy as to tithes, "Buy me [produce] f
 היה עומד בתוך סיעה של בני אדם ואמר מי כאן נאמן מי כאן מעשר אמר לו אחד [אני] נאמן מעשר הוא הרי זה נאמן אמר לו שהוא מעשר בפניו נאמן שלא בפניו אין נאמן בד"א בזמן שאין מכיר שם אדם אבל אם היה מכיר שם אדם לא יטול אלא מן המומחה [בד"א בזמן שלא שהה שם שלשים יום אבל שהה שם שלשים יום לא יטול אלא מן המומחה] בד"א בתרומות ומעשרות אבל בשביעית ובטהרות אין נאמן.
 
 
-[If someone] was among a group of people traveling together, and said, "Who here is trustworthy?" [or] "Who here tithes?" (Dem. 4:6), and one said to him, "I am trustworthy" [or] "He (i.e., another person) tithes" (alt., "I am *not* trustworthy" [or] "he tithes" (MS Vienna)), behold, this one is believed. [If] he said to him, "He tithes" in front of him (i.e., in front of the person who he claims tithes), he is believed, and if not in front of him, he is not believed. *In what case does this apply?* In a situation that [the traveler] does not know anyone there, but if he did know someone there, he should not take from anyone except an expert*. *In what [other] case does this apply?* In a situation where he has not stayed there for 30 days, but [if] he has stayed there for 30 days, he should not take from anyone other than a specialist. *In what [other] case does this apply?* With respect to terumah and tithes [he may rely on an unverified statement of trustworthiness], but with respect to [the laws of] seventh-year produce and [whether foods were prepared in a state of] purity, he is not believed.
+[If someone] was among a group of people traveling together, and said, "Who here is trustworthy?" [or] "Who here tithes?" (Dem. 4:6), and one said to him, "I am trustworthy" [or] "He (i.e., another person) tithes" (alt., "I am *not* trustworthy" [or] "he tithes" (MS Vienna)), behold, this one is believed. [If] he said to him, "He tithes" in front of him (i.e., in front of the person who he claims tithes), he is believed, and if not in front of him, he is not believed. *In what case does this apply?* In a situation that [the traveler] does not know anyone there, but if he did know someone there, he should not take from anyone except an expert¹. *In what [other] case does this apply?* In a situation where he has not stayed there for 30 days, but [if] he has stayed there for 30 days, he should not take from anyone other than a specialist. *In what [other] case does this apply?* With respect to terumah and tithes [he may rely on an unverified statement of trustworthiness], but with respect to [the laws of] seventh-year produce and [whether foods were prepared in a state of] purity, he is not believed.
+
+footnotes:
+¹ מכיר, i.e., one who has a reputation for knowing and upholding halachah (see Avodah Zarah 39b:6)
 
 
 ###### Tosefta Demai 5:9
@@ -1053,7 +1203,10 @@ One who purchases from a poor person, and so too a poor person to whom they gave
 [הלוקח מן הפלטר מעשר מכל דפוס ודפוס ואם היה מביאן וצוברן לפניו נוטל מעשר מכל קישות וקישות ומכל אגודה ואגודה ומכל תמרה ותמרה] הלוקח מן חנוני וחזר ולקח ממנו שניה אע"פ שמכיר את החבית שהיא היא לא יעשר מזה על זה.
 
 
-One who purchases from a merchant tithes from each and every [bread] mold *, and if [the merchant] was bringing [vegetables from various farmers] and gathering them before [the purchaser], he takes tithes from each and every cucumber and from each and every bunch [of vegetables], and from each and every date. One who purchases from a shopkeeper, and goes back and takes from him a second time, even though he recognizes the barrel [of wine], he may not tithe from this [purchase] on behalf of that [prior purchase] (see Dem. 5:6).
+One who purchases from a merchant tithes from each and every [bread] mold ¹, and if [the merchant] was bringing [vegetables from various farmers] and gathering them before [the purchaser], he takes tithes from each and every cucumber and from each and every bunch [of vegetables], and from each and every date. One who purchases from a shopkeeper, and goes back and takes from him a second time, even though he recognizes the barrel [of wine], he may not tithe from this [purchase] on behalf of that [prior purchase] (see Dem. 5:6).
+
+footnotes:
+¹ מכל דפוס ודפוס (see Menachot 94a:11)
 
 
 ###### Tosefta Demai 5:13
@@ -1064,7 +1217,11 @@ One who purchases from a merchant tithes from each and every [bread] mold *, and
 הלוקח מן הסיטון ונמלך להחזיר [לא] יחזיר בד"א בשל דמאי אבל בשל ודאי הרי זה אסור לקח הימנו באיסר ירק באיסר גלוסקין באיסר רימונין ונמלך להחזיר לא יחזיר עד שהוא מתקנן בשל דמאי ואצ"ל בשל ודאי.
 
 
-One who purchases from a wholesaler and decides to return [what he purchased] may not return it*. *In what case does this apply?* In the case of Demai, but in the case of certainly untithed produce, behold, it is forbidden. [If] he purchased from him an *issar** of vegetables, [or] an *issar* of loaves, [or] an *issar* of pomegranates, and decided to return them, he may not return them, unless he tithes (lit. "fixes") them in the case of Demai, and needless to say, in the case of certainly untithed produce.
+One who purchases from a wholesaler and decides to return [what he purchased] may not return it¹. *In what case does this apply?* In the case of Demai, but in the case of certainly untithed produce, behold, it is forbidden. [If] he purchased from him an *issar*² of vegetables, [or] an *issar* of loaves, [or] an *issar* of pomegranates, and decided to return them, he may not return them, unless he tithes (lit. "fixes") them in the case of Demai, and needless to say, in the case of certainly untithed produce.
+
+footnotes:
+¹ alt., "may return it" (GR"A)
+² a unit of money equal to 1/24 of a dinar
 
 
 ###### Tosefta Demai 5:14
@@ -1097,7 +1254,10 @@ Vegetables of chullin that are cooked in untithed oil, behold, this is forbidden
 אומר אדם לחבירו [ולפועליו] צאו ואכלו בדינר זה ושתו בדינר זה ואינו חושש לא משום מעשרות ולא משום שביעית ולא משום יין נסך אבל אם אמר צאו ואכלו את הככר ואני נותן דמיה צאו ושתו רביעית ואני נותן דמיה הרי זה חושש משום שביעית ומשום מעשרות ומשום יין נסך.
 
 
-[If] a man says to his fellow* or to his workers, "Go and eat [what I purchased with] this *dinar*," or "Drink [what I purchased] with this *dinar*," [they should] not be concerned about [whether he is careful about] tithes or about *shevi'it*, or about the wine of libation [of a Gentile], but if he said, "Go and eat this loaf of bread and I will pay for it," or "Go and drink this *revi'it* [of wine] and I will pay for it," behold, he is suspected as to *shevi'it* and tithes and as to the wine of libation.
+[If] a man says to his fellow¹ or to his workers, "Go and eat [what I purchased with] this *dinar*," or "Drink [what I purchased] with this *dinar*," [they should] not be concerned about [whether he is careful about] tithes or about *shevi'it*, or about the wine of libation [of a Gentile], but if he said, "Go and eat this loaf of bread and I will pay for it," or "Go and drink this *revi'it* [of wine] and I will pay for it," behold, he is suspected as to *shevi'it* and tithes and as to the wine of libation.
+
+footnotes:
+¹ alternatively, לחמוריו ("to his donkey-driver") (MS Erfurt)
 
 
 ###### Tosefta Demai 5:17
@@ -1108,7 +1268,10 @@ Vegetables of chullin that are cooked in untithed oil, behold, this is forbidden
 הנותן צמר לצבע נכרי אינו חושש שמא צבעו בחומץ של יין נסך אם בא לבית החשבון אסור.
 
 
-One who gives wool to a Gentile dyer, there is no concern that he may have dyed it using the vinegar of libation wine [used in idolatry], but if they entered into extensive calculations*, it is prohibited.
+One who gives wool to a Gentile dyer, there is no concern that he may have dyed it using the vinegar of libation wine [used in idolatry], but if they entered into extensive calculations¹, it is prohibited.
+
+footnotes:
+¹ i.e., regarding the specific cost of the ingredients of the dye (see Minchat Yitzchak here)
 
 
 ###### Tosefta Demai 5:18
@@ -1119,7 +1282,10 @@ One who gives wool to a Gentile dyer, there is no concern that he may have dyed 
 לא יתן אדם תרומת ביתו לשומר ביתו ולא בכורי צאנו לרועה צאנו אם נתן להם שכרן רצה נותן להם לשם טובה לא יתן ישראל בהמתו לטבח כהן לשחוט ולא לרועה כהן לרעות לו אא"כ נותן להם שכרן.
 
 
-A person does not give the terumah of his wine vat* to the [Kohen] guardian of his wine vat, and not the first-born sheep of his flock to the [Kohen] shepherd of his flock. If he has paid them their wage, [if] he wanted, he may give it to them as a favor. An Israelite does not give his livestock to a Kohen butcher to slaughter, and not to a Kohen shepherd to shepherd for him, unless he pays them their wage.
+A person does not give the terumah of his wine vat¹ to the [Kohen] guardian of his wine vat, and not the first-born sheep of his flock to the [Kohen] shepherd of his flock. If he has paid them their wage, [if] he wanted, he may give it to them as a favor. An Israelite does not give his livestock to a Kohen butcher to slaughter, and not to a Kohen shepherd to shepherd for him, unless he pays them their wage.
+
+footnotes:
+¹ גיתו not ביתו ("his house") (see MS Erfurt)
 
 
 ###### Tosefta Demai 5:19
@@ -1185,7 +1351,10 @@ We do not redeem the second tithe in an expensive place for an inexpensive price
 מעשרין משל ישראל על של כותי ומשל כותי על של ישראל [ומשל ישראל על של נכרי ומשל נכרי על של ישראל] ומן הכל על הכל דברי רבי מאיר רבי יהודה ורבי יוסי ורבי שמעון אומרים [מעשרין] משל ישראל על של ישראל ומשל כותים על של כותים [ומשל נכרים על של נכרים] אבל לא משל ישראל על של כותים ולא משל כותים על של ישראל [ולא משל נכרים על של ישראל ולא משל ישראל על של נכרים] א"ר שמעון שזורי מעשה שנתערבו לי פירות טבלין באתי ושאלתי את ר' טרפון אמר לי צא וקח פירות מן השוק ועשר עליהן ר"א אוסר אף משל כותים כשם שעשו פירות ישראל דמאי אחר רובן ואין [תורמים] ומעשרין מזה על זה כך עשו פירות כותים ודאי אחר רובן ואין [תורמים] ומעשרין מזה על זה.
 
 
-We may tithe [certainly untithed produce] from a Jew on behalf of [produce bought from] a Samaritan [which is also certainly untithed]; and [certainly untithed produce] from a Samaritan on behalf of [certainly untithed produce bought from] a Jew (Dem. 5:9); and [following the same formula] from a Jew on behalf of a non-Jew; and of a non-Jew on behalf of a Jew, and of everyone on behalf of everyone else, the word of Rabbi Meir. [But] Rabbi Yehudah, and Rabbi Yosei, and Rabbi Shimon say, we may tithe [certainly untithed produce] from a Jew on behalf of [certainly untithed produce from] another Jew; from a Samaritan on behalf of another Samaritan, and from a Gentile on behalf of another Gentile; but not from a Jew on behalf of a Samaritan, and not from a Samaritan on behalf of a Jew, and not from a Gentile on behalf of a Jew, and not from a Jew on behalf of a Gentile. Said Rabbi Shimon Shezuri, it so happened that my untithed produce got mixed up [with tithed produce], and I came and asked Rabbi Tarfon [what to do]. He told me, go and buy produce from the market and tithe it on behalf of them (i.e., the mixed-up produce). Rabbi Eliezer says*, with respect to produce from a Samaritan, just as they convert a Jew's produce into Demai following their majority, and one may not take terumah or tithes from one on behalf the other, so too a Samaritan's produce are tithed as certainly untithed produce following their majority, and one may not take terumah or tithe one on behalf of the other.
+We may tithe [certainly untithed produce] from a Jew on behalf of [produce bought from] a Samaritan [which is also certainly untithed]; and [certainly untithed produce] from a Samaritan on behalf of [certainly untithed produce bought from] a Jew (Dem. 5:9); and [following the same formula] from a Jew on behalf of a non-Jew; and of a non-Jew on behalf of a Jew, and of everyone on behalf of everyone else, the word of Rabbi Meir. [But] Rabbi Yehudah, and Rabbi Yosei, and Rabbi Shimon say, we may tithe [certainly untithed produce] from a Jew on behalf of [certainly untithed produce from] another Jew; from a Samaritan on behalf of another Samaritan, and from a Gentile on behalf of another Gentile; but not from a Jew on behalf of a Samaritan, and not from a Samaritan on behalf of a Jew, and not from a Gentile on behalf of a Jew, and not from a Jew on behalf of a Gentile. Said Rabbi Shimon Shezuri, it so happened that my untithed produce got mixed up [with tithed produce], and I came and asked Rabbi Tarfon [what to do]. He told me, go and buy produce from the market and tithe it on behalf of them (i.e., the mixed-up produce). Rabbi Eliezer says¹, with respect to produce from a Samaritan, just as they convert a Jew's produce into Demai following their majority, and one may not take terumah or tithes from one on behalf the other, so too a Samaritan's produce are tithed as certainly untithed produce following their majority, and one may not take terumah or tithe one on behalf of the other.
+
+footnotes:
+¹ אוסר not אומר (MS Erfurt)
 
 
 ###### Tosefta Demai 5:25
@@ -1196,7 +1365,10 @@ We may tithe [certainly untithed produce] from a Jew on behalf of [produce bough
 רשב"ג אומר במקום שעשו פירות כותים [דמאי] כגון ירק שבכפר עותני מעשר מהן על הטבלין אבל לא מן הטבלין עליהן. בד"א בלוקח מן השוק אבל המוצא פירות בתוך ביתו או ששילח לו חבירו פירות נוהג בהן דמאי.
 
 
-Rabbi Shimon ben Gamaliel says, in a place where a Samaritan's produce became Demai*, such as the vegetables that are in Kefar Othney, one may tithe from them on behalf of [a Jew's] untithed produce, but [one may not tithe a Jew's] untithed produce on behalf of [a Samaritan's produce]. *In what case does this apply?* When one takes produce from the market, but one who finds produce inside his home [of which we are unsure of the status], or his friend sends it to him [and we do not know if the friend tithed it first], we treat them as Demai.
+Rabbi Shimon ben Gamaliel says, in a place where a Samaritan's produce became Demai¹, such as the vegetables that are in Kefar Othney, one may tithe from them on behalf of [a Jew's] untithed produce, but [one may not tithe a Jew's] untithed produce on behalf of [a Samaritan's produce]. *In what case does this apply?* When one takes produce from the market, but one who finds produce inside his home [of which we are unsure of the status], or his friend sends it to him [and we do not know if the friend tithed it first], we treat them as Demai.
+
+footnotes:
+¹ דמאי; alternatively, ודאי ("certainly untithed") (see GR"A)
 
 
 ###### Tosefta Demai 5:26
@@ -1207,7 +1379,12 @@ Rabbi Shimon ben Gamaliel says, in a place where a Samaritan's produce became De
 ר"ש אומר שלש גזירות בדמאי מעשה שנתכנסו רבותינו לעיירות של כותים שעל יד הירדן והביאו לפניהם ירק קפץ ר' עקיבה ועשרו ודאי אמר לו רבן גמליאל עקיבה היאך מלאך לבך לעבור על דברי חבירך או מי נתן לך רשות לעשר אמר לו וכי הלכה קבעתי בישראל ירק שלי עשרתי אמר לו תדע [לך שקבעת הלכה] בישראל שעשרת ירק שלך כשהלך רבן גמליאל לביניהן עשה תבואות וקטניות דמאי ושאר כל פירותיהן ודאי כשחזר ר' גמליאל לביניהן וראה שנתקלקלו עשה כל פירותיהן ודאי.
 
 
-Rabbi Shimon said, Three decrees [were enacted] as to Demai: It so happened that our rabbis found themselves in the townships of the Samaritans that are near the [road to the] Jordan, and [the Samaritans] brought vegetables before them. Rabbi Akiva jumped up and tithed them as certainly untithed produce. Rabban Gamaliel said to him, "Akiva! How did your heart induce you to contradict the opinion of your colleagues?* Or who gave you permission to tithe?" He said to him, "Is the law thus established in Israel?" He said to him, "I [merely] tithed my own vegetables."* He said to him, "You should know that you established a law in Israel when you tithed your vegetables." When Rabban Gamaliel walked amongst them, he rendered their grain-produce and legume-produce Demai, and the rest of their produce certainly untithed. But when Rabban Gamaliel* returned to them and saw that they had ruined [the tithe], he rendered all of their produce certainly untithed.
+Rabbi Shimon said, Three decrees [were enacted] as to Demai: It so happened that our rabbis found themselves in the townships of the Samaritans that are near the [road to the] Jordan, and [the Samaritans] brought vegetables before them. Rabbi Akiva jumped up and tithed them as certainly untithed produce. Rabban Gamaliel said to him, "Akiva! How did your heart induce you to contradict the opinion of your colleagues?¹ Or who gave you permission to tithe?" He said to him, "Is the law thus established in Israel?" He said to him, "I [merely] tithed my own vegetables."² He said to him, "You should know that you established a law in Israel when you tithed your vegetables." When Rabban Gamaliel walked amongst them, he rendered their grain-produce and legume-produce Demai, and the rest of their produce certainly untithed. But when Rabban Gamaliel³ returned to them and saw that they had ruined [the tithe], he rendered all of their produce certainly untithed.
+
+footnotes:
+¹ i.e., as the Sages had previously held that the produce of Samaritans is treated only as Demai, such that terumah need not be removed (Minchat Yitzchak)
+² i.e., he was being stringent on himself, but did not intend to establish the law for others (Minchat Yitzchak).
+³ alt., "Rabban Shimon ben Gamaliel" (MS Erfurt)
 
 
 ###### Tosefta Demai 5:27
@@ -1232,7 +1409,10 @@ Rabbi Shimon said, Three decrees [were enacted] as to Demai: It so happened that
 המקבל שדה מן [הנכרי מעשר] ונותן לו אמר רשב"ג מה אם ירצה [הנכרי הזה שלא לעשר פירותיו] אלא חולק ונותן לו [בפניו].
 
 
-One who receives a field from a Gentile (i.e., to perform work on in exchange for a share of the yield) tithes [first] and [then] gives [the Gentile's portion] to him (but see Dem. 6:1). Said Rabban Shimon ben Gamaliel, "What if this Gentile [does not agree and] wants that the produce not be tithed [first]? [In this case,] rather [the Jew should] divide [the produce first] and give it to him directly*.
+One who receives a field from a Gentile (i.e., to perform work on in exchange for a share of the yield) tithes [first] and [then] gives [the Gentile's portion] to him (but see Dem. 6:1). Said Rabban Shimon ben Gamaliel, "What if this Gentile [does not agree and] wants that the produce not be tithed [first]? [In this case,] rather [the Jew should] divide [the produce first] and give it to him directly¹.
+
+footnotes:
+¹ although here the Jew would only be able to take tithes from his own portion, resulting in his share being smaller than the Gentile's share
 
 
 ###### Tosefta Demai 6:2
@@ -1276,7 +1456,10 @@ One who hires a field from a Samaritan, [first] tithes and [then] gives [the Sam
 לא יאמר ישראל לכותי ולנכרי ולמי שאינו נאמן על המעשרות הילך מאתים זוז ושקול תחתי מן האוצר אלא אומר לו פוטרני מן האוצר וכן לא יאמר אדם לחבירו הילך מאתים זוז ועול תחתי לאומנות אלא אומר לו פוטרני מן האומנות.
 
 
-A Jew [should] not say to a Samaritan or to a Gentile or to someone who is not trustworthy as to tithing (cf. Y. Dem. VI.8.10), "here you have 200 *zuz* and pay for me to the treasury," but he [may] say to him, "free me from the treasury" (ibid., Guggenheimer tr.). Likewise, a man [should] not say to his friend, "here you have 200 *zuz* and pay the *leiturgia*"*, but he [may] say to him, "free me from the *leiturgia*.”
+A Jew [should] not say to a Samaritan or to a Gentile or to someone who is not trustworthy as to tithing (cf. Y. Dem. VI.8.10), "here you have 200 *zuz* and pay for me to the treasury," but he [may] say to him, "free me from the treasury" (ibid., Guggenheimer tr.). Likewise, a man [should] not say to his friend, "here you have 200 *zuz* and pay the *leiturgia*"¹, but he [may] say to him, "free me from the *leiturgia*.”
+
+footnotes:
+¹ אומנות, i.e., obligations forced upon private citizens by the government, including providing food and wine to officials or troops, see ibid.
 
 
 ###### Tosefta Demai 6:6
@@ -1298,7 +1481,10 @@ One who receives a field from a Jew (i.e., to perform work on in exchange for a 
 ישראל שקבל שדה מחבירו לקצור שבלין כרמו לבצור בענבים זיתיו למסוק בזיתים נותן לו כמות שהן שדהו לקצור בחטין כרמו לבצור ביין זיתיו למסוק בשמן מעשר ונותן לו.
 
 
-A Jew that receives a field from his friend (i.e., to perform work on in exchange for a share of the yield) to harvest husks of grain, [or] a vineyard to gather in grapes, [or] an olive [orchard] to ascend [to gather] the olives, gives [his friend his portion] as they are (i.e., without separating tithes or Terumah). [But if he receives] a field [from his friend] to harvest wheat, a vineyard to harvest for wine, [or] an olive [orchard] to to ascend [to gather] for oil, he tithes first and then gives [his friend his portion.*
+A Jew that receives a field from his friend (i.e., to perform work on in exchange for a share of the yield) to harvest husks of grain, [or] a vineyard to gather in grapes, [or] an olive [orchard] to ascend [to gather] the olives, gives [his friend his portion] as they are (i.e., without separating tithes or Terumah). [But if he receives] a field [from his friend] to harvest wheat, a vineyard to harvest for wine, [or] an olive [orchard] to to ascend [to gather] for oil, he tithes first and then gives [his friend his portion.¹
+
+footnotes:
+¹ Note: In the former case, the products are in their unfinished state and not yet subject to tithing.  However, if the case of a worker who takes his wages in the form of the finished product (threshed wheat grain, wine, or oil), this is after the obligation of tithes started (see Y. Dem. VI.1.6, Guggenheimer tr.).
 
 
 ###### Tosefta Demai 6:8
@@ -1309,7 +1495,10 @@ A Jew that receives a field from his friend (i.e., to perform work on in exchang
 העיד רבי יוסי בן המשולם משום ר' נתן אחיו שאמר משום ר' אלעזר בן חסמא המקבל שדה אבותיו מן הנכרי למוסקו לזיתים נותן לו כמות שהן.
 
 
-Rabbi Yosei ben HaMeshullam testified in the name of his brother Rabbi Nathan, who said in the name of Rabbi Eliezer ben Hasma (alt., "R. Eliezer Hasma"), "If one rented from a Gentile a field which had formerly belonged to his fathers [for a share in the produce], he gives him (i.e., the Gentile his portion) as they are (i.e., without separating tithes or Terumah)."*
+Rabbi Yosei ben HaMeshullam testified in the name of his brother Rabbi Nathan, who said in the name of Rabbi Eliezer ben Hasma (alt., "R. Eliezer Hasma"), "If one rented from a Gentile a field which had formerly belonged to his fathers [for a share in the produce], he gives him (i.e., the Gentile his portion) as they are (i.e., without separating tithes or Terumah)."¹
+
+footnotes:
+¹ But see Dem. 6:2 ("he [first] separates tithes and [then] gives it to him").
 
 
 ###### Tosefta Demai 6:9
@@ -1342,7 +1531,10 @@ They [a chaver and an am ha'aretz] inherited from their father who was a chaver,
 חבר ומי שאינו נאמן על המעשרות שלקחו פירות שירשו או שנשתתפו רשאי שיאמר לו טול אתה חטין ואני שעורין אתה יין ואני שמן שכל דבר שמותר למוכרו דמאי רשאי לעשות כן לקחו גדיש של תבואה עביט של ענבים ומעטן של זיתים זה מעשר את שלו וזה מעשר את שלו אם לקחו ואח"כ שתפו צריך לעשר על הכל זה הביא [שהרי] שבלין שלו וזה הביא [שהרי] שבלין שלו זה הביא סלי זיתים משלו וזה הביא סלי זיתים משלו זה הביא סלי ענבים משלו וזה הביא סלי ענבים משלו או שבצרו את כרמיהם בתוך גת אחת אחד מעשר ואחד שאינו מעשר המעשר מעשר את שלו ודאי וחצי חלקו של חבירו דמאי.
 
 
-A chaver and someone who is not trustworthy as to tithes that took produce that they had [jointly] inherited, or as to which they were partners, [the chaver] has the right to say to [the untrustworthy one], "You take the wheat, and I the barley," [or] "You the wine, and I the oil"; indeed [as to] any item [of produce] that one is permitted to sell as Demai, one may act in such a way. [As to] a pile of grain, a vessel of grapes, or a vat of olives*, each one tithes his own. If they [each] took [their own portion] and afterwards became partners (e.g., to sell the resulting wheat, wine, or oil), [the chaver] needs to tithe everything. If this one brought his own early ears [of wheat] (Y. Dem. VI.1.7, Guggenheimer tr.), and that one brought his won early ears, [or] this one brought his own baskets of olives, and that one brought his own baskets of olives, [or] this one brought his own baskets of grapes, and that one brought his own baskets of grapes, or they collected [grapes of] their vineyards inside a single winepress (see Dem. 6:7), one who tithes and who does not tithe, the one who tithes [should] tithe his portion as certainly untithed produce, and half of the portion of his friend as Demai.
+A chaver and someone who is not trustworthy as to tithes that took produce that they had [jointly] inherited, or as to which they were partners, [the chaver] has the right to say to [the untrustworthy one], "You take the wheat, and I the barley," [or] "You the wine, and I the oil"; indeed [as to] any item [of produce] that one is permitted to sell as Demai, one may act in such a way. [As to] a pile of grain, a vessel of grapes, or a vat of olives¹, each one tithes his own. If they [each] took [their own portion] and afterwards became partners (e.g., to sell the resulting wheat, wine, or oil), [the chaver] needs to tithe everything. If this one brought his own early ears [of wheat] (Y. Dem. VI.1.7, Guggenheimer tr.), and that one brought his won early ears, [or] this one brought his own baskets of olives, and that one brought his own baskets of olives, [or] this one brought his own baskets of grapes, and that one brought his own baskets of grapes, or they collected [grapes of] their vineyards inside a single winepress (see Dem. 6:7), one who tithes and who does not tithe, the one who tithes [should] tithe his portion as certainly untithed produce, and half of the portion of his friend as Demai.
+
+footnotes:
+¹ see Jastrow re: מַעֲטֵן, i.e., where olives are packed until they form a viscid mass
 
 
 ###### Tosefta Demai 6:12
@@ -1353,7 +1545,10 @@ A chaver and someone who is not trustworthy as to tithes that took produce that 
 גר ונכרי שירשו את אביהן נכרי רשאי שיאמר לו טול [אתה] צלמים ואני כלים אתה יין ואני פירות אונקלוס הגר חלק מאחיו והחמיר על עצמו הוליך חלקו לים המלח ירשו את המרחץ רשאי שיאמר לו תהא שבת בחלקך וחול בחלקי.
 
 
-A convert and a Gentile that inherited from their Gentile father, [the convert] has the right to say to [the Gentile], "You take the idols and I [will take] the utensils," [or] "You the wine and I the fruits" (cf. Dem. 6:10). Onkelos the Convert divided [his Gentile father's inheritance] with his [Gentile] brothers, and was stringent on himself. He cast his portion into the Dead Sea. If they inherited a thermal bath*, [the convert] has the right to say to [the Gentile], "Let it be your portion on Shabbat, and my portion on the weekdays."
+A convert and a Gentile that inherited from their Gentile father, [the convert] has the right to say to [the Gentile], "You take the idols and I [will take] the utensils," [or] "You the wine and I the fruits" (cf. Dem. 6:10). Onkelos the Convert divided [his Gentile father's inheritance] with his [Gentile] brothers, and was stringent on himself. He cast his portion into the Dead Sea. If they inherited a thermal bath¹, [the convert] has the right to say to [the Gentile], "Let it be your portion on Shabbat, and my portion on the weekdays."
+
+footnotes:
+¹ מרחץ (see Avodah Zarah 3:4)
 
 
 ###### Tosefta Demai 6:13
@@ -1444,7 +1639,10 @@ A Kohen or a Levite who sold the produce of their field to a Yisrael, [as to any
 ישראל שקבל מעות מכהן ליקח בהן פירות למחצית שכר אמר לו פחתו או הותירו הרי הן שלי מעשרות שלך [אסור] כהן שקבל מעות [מישראל] ליקח בהן פירות למחצית שכר אמר לו פחתו או הותירו הרי הן [שלי מעשרות שלך] אם נתן לו שכרו מותר ואם לאו אסור.
 
 
-A Yisrael that received money from a Kohen to purchase produce with it [in exchange for] half the profits [from the resale], [and] he said to him, "if they (i.e., their value) go down or up, it is on my account, and the tithes are yours" -- this is permitted*. A Kohen that received money from a Yisrael to purchase produce with it [in exchange for] half the profits, [and] he said to him, "if they go down or up, it is on my account, and the tithes are yours," if he gave him his [portion of the] profits, it is permitted, and if not, it is forbidden.
+A Yisrael that received money from a Kohen to purchase produce with it [in exchange for] half the profits [from the resale], [and] he said to him, "if they (i.e., their value) go down or up, it is on my account, and the tithes are yours" -- this is permitted¹. A Kohen that received money from a Yisrael to purchase produce with it [in exchange for] half the profits, [and] he said to him, "if they go down or up, it is on my account, and the tithes are yours," if he gave him his [portion of the] profits, it is permitted, and if not, it is forbidden.
+
+footnotes:
+¹ following Y. Dem. VI.4.4 and GR"A
 
 
 ###### Tosefta Demai 7:7
@@ -1477,7 +1675,10 @@ A Yisrael that received a field from a Kohen [as a sharecropper], the Terumah go
 הנותן שדהו בקבלה לכותי [ולנכרי ולמי שאינו נאמן על המעשרות] אע"פ שאינו רשאי לעשות כן אע"פ שלא בא לעונת המעשרות צריך לעשר על ידו משבאו לעונת מעשר הנותן שדהו בקבלה לעם הארץ עד שלא באו לעונת המעשרות צריך לעשר על ידו משבאו לעונת המעשרות [אין] צריך לעשר [על ידו] כיצד הוא עושה עומד על הגורן ונוטל ואינו חושש [למה] שאכלו שאין אחריות לרמאין.
 
 
-[In the case of] one who gives his field for [for purposes of] being sharecropped by a Samaritan or a Gentile*, or to someone who is not trustworthy as to tithes, even though he is not permitted to do so, even though [the produce is still premature and] not yet subject to tithes (see Peah 4:8), he needs to tithe it himself when it [ripens and] becomes subject to tithes. [In the case of] one who gives his field for [purposes of] being sharecropped by an am ha'aretz, until the time that [the produce] becomes subject to tithes, he needs to (but see GR"A, "he does not need to") tithe it himself, [and] when it does become subject to tithes, there is no need for him to (but see GR"A, "he needs to") tithe it himself. How [does he do this]? He stands on the threshing floor, and takes [the tithes]. And we are not concerned that someone may have eaten [some of the produce before it reached the threshing floor], as we are not responsible for deceivers.
+[In the case of] one who gives his field for [for purposes of] being sharecropped by a Samaritan or a Gentile¹, or to someone who is not trustworthy as to tithes, even though he is not permitted to do so, even though [the produce is still premature and] not yet subject to tithes (see Peah 4:8), he needs to tithe it himself when it [ripens and] becomes subject to tithes. [In the case of] one who gives his field for [purposes of] being sharecropped by an am ha'aretz, until the time that [the produce] becomes subject to tithes, he needs to (but see GR"A, "he does not need to") tithe it himself, [and] when it does become subject to tithes, there is no need for him to (but see GR"A, "he needs to") tithe it himself. How [does he do this]? He stands on the threshing floor, and takes [the tithes]. And we are not concerned that someone may have eaten [some of the produce before it reached the threshing floor], as we are not responsible for deceivers.
+
+footnotes:
+¹ so MS Erfurt and printed versions, but see GR"A (striking "or a Gentile")
 
 
 ###### Tosefta Demai 7:10
@@ -1499,7 +1700,10 @@ A Kohen who sold a field to a Yisrael on the condition that the tithes are his f
 ישראל שקבל שדה מכהן אמר לו ע"מ שהמעשרות שלי ארבע או חמש שנים מותר לעולם אסור שאין כהן עושה כהן וכן בן לוי שהיה חייב מעות לישראל לא יהא גובה מאחרים ומפריש עליו שאין לוי עושה לוי.
 
 
-A Yisrael who received his field from a Kohen* his field to a Kohen"), [and the Yisrael] said to him [that the sale is] on the condition that "the tithes are mine for four or five years," that is permitted. [But if he said] "forever," that is forbidden, since no Kohen can make a Kohen (i.e., a non-Kohen cannot obtain a permanent right to tithes, thereby becoming like a Kohen). And likewise the son of a Levite that owed money to a Yisrael, he may not separate on his account [and take his portion of tithes as recompense], for no Levite can make a Levite (see Y. Git. III.7.2).
+A Yisrael who received his field from a Kohen¹, [and the Yisrael] said to him [that the sale is] on the condition that "the tithes are mine for four or five years," that is permitted. [But if he said] "forever," that is forbidden, since no Kohen can make a Kohen (i.e., a non-Kohen cannot obtain a permanent right to tithes, thereby becoming like a Kohen). And likewise the son of a Levite that owed money to a Yisrael, he may not separate on his account [and take his portion of tithes as recompense], for no Levite can make a Levite (see Y. Git. III.7.2).
+
+footnotes:
+¹ but see MS Erfurt and Y. Dem. VI.2.13 ("A Yisrael who sold his field to a Kohen")
 
 
 ###### Tosefta Demai 7:12
@@ -1546,7 +1750,10 @@ A Kohen who sold his field to a Yisrael, and said to him, "[I am selling you my 
 חמשה שאמרו לאחד צא והבא לנו עשר גלוסקין עשר אגודות של ירק הביא לכל אחד ואחד בפני עצמו [חברין שבהן] אין צריכין לעשר אלא על חלקן בלבד הביא להן מעורבין חבירין שבהן צריכין לעשר על הכל נתנו לו אחת יתירה ר' יהודה אומר לשליח ר' [יוסי] אומר לאמצע.
 
 
-[If] five said to one, "Go and bring us ten loaves of bread" [or] "[Go and bring us] ten bunches of vegetables," [and] he brings each one to his face (i.e., he brings that person what was purchased with that person's money), [then the] chaverim that are among them (i.e., among the purchasers) do not need to tithe except for their own portions. [But if] he brings them mixed together [so that he cannot tell which produce was purchased with which money], [then] the chaverim that are among them need to tithe on everything. If they gave him one in addition (i.e., the seller delivered one more item than was ordered, e.g., a baker's dozen), Rabbi Yehudah says, "It belongs to the messenger," and Rabbi Yosei says, "It is in the middle"*.
+[If] five said to one, "Go and bring us ten loaves of bread" [or] "[Go and bring us] ten bunches of vegetables," [and] he brings each one to his face (i.e., he brings that person what was purchased with that person's money), [then the] chaverim that are among them (i.e., among the purchasers) do not need to tithe except for their own portions. [But if] he brings them mixed together [so that he cannot tell which produce was purchased with which money], [then] the chaverim that are among them need to tithe on everything. If they gave him one in addition (i.e., the seller delivered one more item than was ordered, e.g., a baker's dozen), Rabbi Yehudah says, "It belongs to the messenger," and Rabbi Yosei says, "It is in the middle"¹.
+
+footnotes:
+¹ i.e., they all divide it, see Y. Dem. VI.8.6 (רִבִּי יוֹסֵי אוֹמֵר שֶׁל שְׁנֵיהֶן
 
 
 ###### Tosefta Demai 8:3
@@ -1557,7 +1764,11 @@ A Kohen who sold his field to a Yisrael, and said to him, "[I am selling you my 
 המזמין את חבירו שיאכל אצלו והוא אין מאמינו על המעשרות אומר מערב שבת מה שאני עתיד להפריש מחר הרי הוא מעשר זה מעשר עשוי עליו] ושאר מעשר סמוך לו זה שעשיתי מעשר עשוי תרומת מעשר עליו מעשר שני בצפונו או בדרומו ומחלל על המעות א"ר יהודה היאך זה מעשר דבר שלא בא לתוך ידו מודה ר' יהודה בהולך ולוקח ממקום שלקח זה מזגו את הכוס אמר מה שאני עתיד לשייר בשולי הכוס ה"ז מעשר ושאר מעשר סמוך לו זה שעשיתי מעשר עשוי תרומת מעשר עליו מעשר שני [בצפון או בדרום] ומחולל על המעות.
 
 
-One who invites his friend to eat at his place, and [the friend] does not trust [the host] as to tithes, [the friend] says (i.e., makes the following declaration of intent) on Sabbath Eve (see Dem. 7:1, Kulp tr.): "What I will separate (alt., "What I will eat," see Lieberman) tomorrow, behold, it is tithes, and this [produce] is tithes for it, and what is nearest to it shall be the rest of the tithe. That which I made tithe will become *terumat ma'aser**, terumah taken from the entire produce for the whole, and the second tithe is to the north or to the south and it shall be exchanged for money." Said Rabbi Yehudah, "How is it that he can tithe something that has not come into his hand?" [But] Rabbi Yehudah concedes that he can go back and buy from the place that [the host] bought [the produce that will be served on Shabbat, and take tithes from that in exchange for what he will eat on Shabbat]. [If] they poured him a cup [of Demai wine], he says, "What I will leave at the bottom of the cup shall be tithe, and what is nearest to it shall be the rest of the tithe. That which I made tithe shall become *terumat ma'aser* for the whole, and second tithe is at the mouth of the cup, and it is exchanged for money."*
+One who invites his friend to eat at his place, and [the friend] does not trust [the host] as to tithes, [the friend] says (i.e., makes the following declaration of intent) on Sabbath Eve (see Dem. 7:1, Kulp tr.): "What I will separate (alt., "What I will eat," see Lieberman) tomorrow, behold, it is tithes, and this [produce] is tithes for it, and what is nearest to it shall be the rest of the tithe. That which I made tithe will become *terumat ma'aser*¹ for the whole, and the second tithe is to the north or to the south and it shall be exchanged for money." Said Rabbi Yehudah, "How is it that he can tithe something that has not come into his hand?" [But] Rabbi Yehudah concedes that he can go back and buy from the place that [the host] bought [the produce that will be served on Shabbat, and take tithes from that in exchange for what he will eat on Shabbat]. [If] they poured him a cup [of Demai wine], he says, "What I will leave at the bottom of the cup shall be tithe, and what is nearest to it shall be the rest of the tithe. That which I made tithe shall become *terumat ma'aser* for the whole, and second tithe is at the mouth of the cup, and it is exchanged for money."²
+
+footnotes:
+¹ i.e., terumah taken from the Levite's portion of tithes, as opposed to terumah gedolah, terumah taken from the entire produce
+² See Dem. 7:2, Kulp tr.
 
 
 ###### Tosefta Demai 8:4
@@ -1590,7 +1801,10 @@ One who purchases [one hundred *logs* of] wine from Samaritans on Sabbath Eve [t
 היו לו תאנים של טבל בתוך ביתו והוא בבית המדרש או בשדה אומר שני תאנים שאני עתיד להפריש הרי הן תרומה ועשר הבאות אחריהן מעשר ראשון ותשע הבאות אחריהן מעשר שני היו דמאי אומר מה שאני עתיד להפריש מחר הרי הוא מעשר ושאר מעשר סמוך לו זה שעשיתי מעשר עשוי תרומת מעשר עליו מעשר שני [בצפון או בדרום] ומחולל על המותר.
 
 
-One who had untithed figs inside his house, and he was in the house of study or in the field [may] declare, "Two figs that I will separate in the future, behold, they are terumah, and the ten that are closest to them are first tithe, and the nine that are closest to those are second tithe." [If] they were demai, he [may] declare, "What I will separate tomorrow, behold, it is tithe, and the remainder of the tithe is that which is next to it. That which I made tithe is [now] made *terumat ma'aser* on behalf of it (i.e., the remainder), and the second tithe is to the north or south of it, and it shall be exchanged for money*").
+One who had untithed figs inside his house, and he was in the house of study or in the field [may] declare, "Two figs that I will separate in the future, behold, they are terumah, and the ten that are closest to them are first tithe, and the nine that are closest to those are second tithe." [If] they were demai, he [may] declare, "What I will separate tomorrow, behold, it is tithe, and the remainder of the tithe is that which is next to it. That which I made tithe is [now] made *terumat ma'aser* on behalf of it (i.e., the remainder), and the second tithe is to the north or south of it, and it shall be exchanged for money¹.
+
+footnotes:
+¹ ומחולל על הַמָּעוֹת (see MS Erfurt and Dem. 7:5), not ומחולל על המותר ("and it shall be exchanged for the permitted")
 
 
 ###### Tosefta Demai 8:7
@@ -1612,7 +1826,11 @@ He takes terumah and *terumat ma'aser* and places it in a concealed location, an
 לא יטיף [אדם שמן] לא לתוך נר חדש ולא לתוך המדורה ולא לתוך דבר המאביד [אבל קורא שם לתרומת מעשר שבה עד שלא תגיע לארץ] כיוצא בו מי שהיו לו עשר חביות של מעשר טבל טמא [ושל מעשר טבל טהור] ראה אחת מהן שנשפכה או שנתגלתה אומר הרי זו עשוייה תרומת מעשר על תשע אלו בשמן אסור מפני [נכסי] כהן ואם אמר הרי זו תרומת מעשר לא אמר כלום.
 
 
-A person should not drip oil inside a new candelabrum, and not inside a bonfire, and not inside any damaging agents, unless* he designates the *terumat ma'aser* that is in it before it [the oil] reaches the earth. Likewise, one who had ten casks of impure, untithed wine*, or of pure unithted [wine], and he sees that one of them spilled or was exposed, he [should] say, "Behold, I am making this *terumat ma'aser* on these nine [other casks]. But with regard to oil, he may not do this because of the Kohen's loss, and if he said, "Behold, this is *terumat ma'aser* [etc.]," he has not said anything.
+A person should not drip oil inside a new candelabrum, and not inside a bonfire, and not inside any damaging agents, unless¹ he designates the *terumat ma'aser* that is in it before it [the oil] reaches the earth. Likewise, one who had ten casks of impure, untithed wine², or of pure unithted [wine], and he sees that one of them spilled or was exposed, he [should] say, "Behold, I am making this *terumat ma'aser* on these nine [other casks]. But with regard to oil, he may not do this because of the Kohen's loss, and if he said, "Behold, this is *terumat ma'aser* [etc.]," he has not said anything.
+
+footnotes:
+¹ אֶלָּא אִם כֵּן (see MS Erfurt) not אבל ("but")
+² see Bava Kamma 115b:7 with Minchat Bikkurim here
 
 
 ###### Tosefta Demai 8:9
@@ -1645,7 +1863,10 @@ One who gives too much in tithes, his tithes are in good order but his produce i
 הקורא שם לשולי חבית לא ישתה מפיה לפיה לא ישתה משוליה מפני שהמשקין מעורבין אבל הקורא שם לשולי מגורה אוכל מפיה לפיה אוכל משוליה.
 
 
-One who designates the dregs [at the bottom of] a barrel [of wine as terumah and tithes], he is forbidden from drinking from the mouth [of that barrel of wine). [One who designates the wine that is at] the mouth [of the barrel as terumah and tithes], he is forbidden from drinking from the dregs [of the barrel], because liquids become mixed [and therefore, he consecrates the entire barrel by designating any part of it as terumah and tithes]. But one who designates the "dregs" of a storeroom* [of grain] may eat from the "mouth" [of the storeroom], [and one who designates] the "mouth" [of the storeroom] may eat from the "dregs" [since dry produce does not mix together].
+One who designates the dregs [at the bottom of] a barrel [of wine as terumah and tithes], he is forbidden from drinking from the mouth [of that barrel of wine). [One who designates the wine that is at] the mouth [of the barrel as terumah and tithes], he is forbidden from drinking from the dregs [of the barrel], because liquids become mixed [and therefore, he consecrates the entire barrel by designating any part of it as terumah and tithes]. But one who designates the "dregs" of a storeroom¹ [of grain] may eat from the "mouth" [of the storeroom], [and one who designates] the "mouth" [of the storeroom] may eat from the "dregs" [since dry produce does not mix together].
+
+footnotes:
+¹ מגורה; alternatively,  קדרה ("pot") (see MS Erfurt)
 
 
 ###### Tosefta Demai 8:12
@@ -1656,7 +1877,10 @@ One who designates the dregs [at the bottom of] a barrel [of wine as terumah and
 היו לפניו שתי כלכלות של טבל בזו מאה ובזו מאה נטלה תרומתן ואומר מעשרות זו בזו הראשונה מעושרת [של זו בזו ושל זו בזו אין הראשונה מעושרת] נוטל שני תאנים שני עישורין ועשורו של עישור מעשרותיהן מעשרות כלכלה בחברתה קורא שם נוטל עשרים תאנים מאיזה מהן שירצה בזו מאה ובזו מאתים [אם מקטנה הוא נוטל נוטל אחת עשרה ואם מגדולה נוטל נוטל את כולה לא השלים בזו מאה ובזו אלף אם מקטנה הוא נוטל נוטל חמש עשר ואם מגדולה הוא נוטל נוטל את כל הששים] מכאן ואילך לפי החשבון.
 
 
-There were before him two baskets of tevel (i.e., untithed produce, Dem. 7:6): In this [basket] one hundred and in that [basket] one hundred. He took terumah from both of them, and [then] says, "the tithes from this one are in that one," the first [basket] is thus tithed. [If he says,] "[the tithes from] this one are in that one, and [the tithes from] that one are in this one," the first one is not tithed. He [thus] takes two figs [and] two tenths, and a tenth of a tenth. [If he said,] "The tithes of each basket are in the the other [basket]," he has [properly] designated [the tithes of both baskets], [and] he takes twenty figs from whichever one of them he desires [as tithes]. [If there are] one hundred in this [basket] and two hundred in [that basket], then if he takes [tithes] of the smaller [basket out of the larger basket], he takes out eleven, and if he takes [tithes] of the larger [basket out of the smaller basket], he takes it all out [and] he [still] has not fulfilled [his obligation]. [If there are] one hundred in this one and one thousand in that one, then if he takes [tithes] of the smaller [basket out of the larger basket], he takes out fifteen, and if from the larger [basket out of the smaller basket] he takes out all sixty from this one and afterwards [finishes taking] according to the calculation.*
+There were before him two baskets of tevel (i.e., untithed produce, Dem. 7:6): In this [basket] one hundred and in that [basket] one hundred. He took terumah from both of them, and [then] says, "the tithes from this one are in that one," the first [basket] is thus tithed. [If he says,] "[the tithes from] this one are in that one, and [the tithes from] that one are in this one," the first one is not tithed. He [thus] takes two figs [and] two tenths, and a tenth of a tenth. [If he said,] "The tithes of each basket are in the the other [basket]," he has [properly] designated [the tithes of both baskets], [and] he takes twenty figs from whichever one of them he desires [as tithes]. [If there are] one hundred in this [basket] and two hundred in [that basket], then if he takes [tithes] of the smaller [basket out of the larger basket], he takes out eleven, and if he takes [tithes] of the larger [basket out of the smaller basket], he takes it all out [and] he [still] has not fulfilled [his obligation]. [If there are] one hundred in this one and one thousand in that one, then if he takes [tithes] of the smaller [basket out of the larger basket], he takes out fifteen, and if from the larger [basket out of the smaller basket] he takes out all sixty from this one and afterwards [finishes taking] according to the calculation.¹
+
+footnotes:
+¹ Note: The commentators note that the instructions for the larger baskets appear to have been switched through scribal error, such that "he takes it all out [and] he [still] has not fulfilled [his obligation]" properly refers to the basket of 1000, and "he takes out all sixty from this one" refers to the basket of 200, and further amend 60 (ששים) to 30 (שלשים), i.e., 10 percent of the whole (and see Y. Dem. VII.6.6).
 
 
 ###### Tosefta Demai 8:13
@@ -1700,5 +1924,8 @@ Someone who had two barrels [of wine] -- one of impure *ma'aser tevel* (tithes s
 מי שהיו לו שתי חביות אחת של מעשר טבל טמא ואחת של חולין טהורין מביא שני לגינין וממלא מזו כדי תרומת מעשר [עליה] ומזה כדי תרומת מעשר הולך אצל הראשון ואומר אם זה מין טמא אין בדברי כלום ואם זה מין טהור עשוי כדי תרומת מעשר [עליה] והולך אצל השני ואומר אם זה מין טמא אין בדברי כלום ואם זה מין טהור עשוי כדי תרומת מעשר עליה קורא שם לראשון וחוזר וקורא שם לשני נמצאו חביות מתוקנות והלגינין אחד של מעשר טבל טמא ואחד של חולין טהורים שותה מזה וטובל ושותה מזה וטובל [שתה משניהן כאחת צריך טבילה] באחרונה.
 
 
-Someone who had two barrels [of wine] -- one of impure (alt. "pure," per MS Erfurt) *ma'aser tevel* and one of pure unconsecrated [wine] -- he brings two small vessels and fills from this one the appropriate quantity of *terumat ma'aser* on behalf of that one, and from that one *terumat ma'aser* on behalf of this one.* He then goes to the first [vessel], and says, "If this one is impure, I have not said anything, and if this one is from the pure [barrel] I am making [this vessel] *terumat ma'aser* on the other [vessel]." He then goes to the [second] vessel, and says, "If this is from the impure [barrel], I have not said anything, and if it is from the pure [barrel], I am making [this vessel] *terumat ma'aser* on the other [vessel]. " He designates the first, and he returns and and designated the second, and consequently both barrels [are deemed] tithed, and one vessel is of impure *ma'aser tevel*, and the other of pure unconsecrated [wine]. [A Kohen may] drink from this one and immerse himself, and [then] drink from the other one and immerse himself, and [then] drink from both of them at once, and he needs to immerse himself one last time.
+Someone who had two barrels [of wine] -- one of impure (alt. "pure," per MS Erfurt) *ma'aser tevel* and one of pure unconsecrated [wine] -- he brings two small vessels and fills from this one the appropriate quantity of *terumat ma'aser* on behalf of that one, and from that one *terumat ma'aser* on behalf of this one.¹ He then goes to the first [vessel], and says, "If this one is impure, I have not said anything, and if this one is from the pure [barrel] I am making [this vessel] *terumat ma'aser* on the other [vessel]." He then goes to the [second] vessel, and says, "If this is from the impure [barrel], I have not said anything, and if it is from the pure [barrel], I am making [this vessel] *terumat ma'aser* on the other [vessel]. " He designates the first, and he returns and and designated the second, and consequently both barrels [are deemed] tithed, and one vessel is of impure *ma'aser tevel*, and the other of pure unconsecrated [wine]. [A Kohen may] drink from this one and immerse himself, and [then] drink from the other one and immerse himself, and [then] drink from both of them at once, and he needs to immerse himself one last time.
+
+footnotes:
+¹ translation here follows see GR"A
 

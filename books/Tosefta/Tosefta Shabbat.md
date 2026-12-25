@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 24)
 ארבע רשויות לשבת רשות היחיד רשות הרבים איזהו רשות היחיד חריץ שעמוק עשרה ורוחב ארבעה וכן גדר שגבוה עשרה ורוחב ארבעה זו היא רשות היחיד גמורה איזו היא רה"ר סרטיא ופלטיא ומבואות המפולשין זו היא רה"ר גמורה אין מוציאין מרה"י זו לרה"ר זו ואין מכניסין מרשות הרבים זו לרשות היחיד זו ואם הוציא והכניס בשוגג חייב חטאת במזיד ענוש כרת ונסקל אחד המוציא ואחד המכניס ואחד המושיט ואחד הזורק חייב.
 
 
-[There are] four domains for purposes of the Sabbath. A private domain and a public domain* (**כרמלית**), and an exempt domain (**מקום פטור**) (see GR"A): What is a private domain? A furrow that is ten [handbreadths] deep and four wide, and so too a fence that is ten high and four wide: that is a full-fledged private domain. What is a public domain? A highway and a large plaza, and alleyways that are open at both ends: that is a full-fledged public domain. They may not carry out from this private domain to that public domain, and they may not carry into this pubic domain from that private domain, and if one carried out or carried in unwittingly, he is liable for a sin-offering. Intentionally, he is punished with excision and is stoned. It is the same whether one carries out or carries in or extends [his hand holding an object] or throws [an object] -- he is liable.
+[There are] four domains for purposes of the Sabbath. A private domain and a public domain¹: What is a private domain? A furrow that is ten [handbreadths] deep and four wide, and so too a fence that is ten high and four wide: that is a full-fledged private domain. What is a public domain? A highway and a large plaza, and alleyways that are open at both ends: that is a full-fledged public domain. They may not carry out from this private domain to that public domain, and they may not carry into this pubic domain from that private domain, and if one carried out or carried in unwittingly, he is liable for a sin-offering. Intentionally, he is punished with excision and is stoned. It is the same whether one carries out or carries in or extends [his hand holding an object] or throws [an object] -- he is liable.
+
+footnotes:
+¹ alt., "A private domain, a public domain, a carmelit (כרמלית), and an exempt domain (מקום פטור) (see GR"A)
 
 
 ###### Tosefta Shabbat 1:2
@@ -73,7 +76,10 @@ In the same way that they break off for the recitation of the Shema (see Shab. 1
 לא יצא החייט במחטו [ע"ש סמוך לחשיכה] שמא ישכח ויצא ולא נגר בקיסם [שבצוארו] ולא צבע בדוגמא [שבאזנו] ולא שולחני בדינר שבאזנו ולא סורק במשיחה [שבצוארו אם] יצאו כולן פטורין דברי ר"מ רי"א אומן דרך אומנותו חייב ושאר כל אדם פטורין הסוחר לא יצא בכסות המקופלת ומונחת על כתיפו לרה"ר ואם יצא ה"ז חייב לא יצא אדם במעות הצרורין לו בסדינו לרה"ר ואם יצא הרי זה חייב.
 
 
-A tailor should not go out with his needle on Erev Shabbat* close to dusk, lest he forget and and go out [into the public domain]. Nor should a carpenter [go out] with the wood chip [used for measuring] that is around his neck, nor the dyer with his samples that are around his ear, nor the moneychanger with the dinar that is around his ear, nor the wool-comber with the cord [used for tying wool bundles] that is around his neck, but if they did go out, all of them are exempt, the words of Rabbi Meir. Rabbi Yehuda says, a craftsman [who carries an object] in the typical manner of his craft is liable, and all other people are exempt. A peddler should not go out with the clothing [that he is selling] folded and laid upon his shoulders into the public domain, and if he did go out [in this way], behold, he is liable. A person should not go out with money wrapped in his kerchief into the public domain, and if he did go out, behold, he is liable.
+A tailor should not go out with his needle on Erev Shabbat¹ close to dusk, lest he forget and and go out [into the public domain]. Nor should a carpenter [go out] with the wood chip [used for measuring] that is around his neck, nor the dyer with his samples that are around his ear, nor the moneychanger with the dinar that is around his ear, nor the wool-comber with the cord [used for tying wool bundles] that is around his neck, but if they did go out, all of them are exempt, the words of Rabbi Meir. Rabbi Yehuda says, a craftsman [who carries an object] in the typical manner of his craft is liable, and all other people are exempt. A peddler should not go out with the clothing [that he is selling] folded and laid upon his shoulders into the public domain, and if he did go out [in this way], behold, he is liable. A person should not go out with money wrapped in his kerchief into the public domain, and if he did go out, behold, he is liable.
+
+footnotes:
+¹ The phrase "Erev Shabbat" (Sabbath Eve) as used in the Mishnah and Tosefta generally refers to Friday afternoon before Shabbat commences.
 
 
 ###### Tosefta Shabbat 1:6
@@ -95,7 +101,11 @@ They may go out with tefillin at dusk and read from Holy Scriptures at dusk, but
 אר"ש בן אלעזר בא וראה עד היכן פרצה טהרה שלא [גזרו] הראשונים לומר לא יאכל טהור עם הנדה שהראשונים לא היו אוכלין עם הנדות אלא אמרו לא יאכל הזב עם הזבה מפני הרגל עבירה [שבית] שמאי אומרים לא יאכל זב פרוש עם זב עם הארץ וב"ה מתירין.
 
 
-Said Rabbi Shimon ben Elazar, come and see to what extent ritual purity was widespread [in Israel*], for the earlier [generations of Sages] did not institute a decree saying, "A pure man should not eat together with a menstruant," for the earlier ones would [certainly] not eat together with menstruants; rather, they [went further and] said, "A zav should not eat together with a zavah" (Shab. 1:3), in order not to accustom him to sin. Similarly, Beit Shammai say, "A zav who is a Pharisee should not eat together with a zav who is an am ha'aretz," but Beit Hillel allow it.*
+Said Rabbi Shimon ben Elazar, come and see to what extent ritual purity was widespread [in Israel¹], for the earlier [generations of Sages] did not institute a decree saying, "A pure man should not eat together with a menstruant," for the earlier ones would [certainly] not eat together with menstruants; rather, they [went further and] said, "A zav should not eat together with a zavah" (Shab. 1:3), in order not to accustom him to sin. Similarly, Beit Shammai say, "A zav who is a Pharisee should not eat together with a zav who is an am ha'aretz," but Beit Hillel allow it.²
+
+footnotes:
+¹ בישראל (MS Erfurt)
+² In the Bavli (Shab. 13a:2), the opinion of Beit Shammai is presented as that of the Sages.
 
 
 ###### Tosefta Shabbat 1:8
@@ -106,7 +116,10 @@ Said Rabbi Shimon ben Elazar, come and see to what extent ritual purity was wide
 אלו מן ההלכות שאמרו בעליית חנניה בן חזקיהו בן [גרון] כשעלו לבקרו נמנו ורבו ב"ש על ב"ה ושמונה עשר דבר גזרו בו ביום והיה אותו היום קשה להם לישראל כיום שנעשה בו העגל רא"א בו ביום גדשו סאה ר' יהושע אומר בו ביום מחקו סאה [שכל זמן שהמדה מלאה אדם נותן לתוכה לסוף מוציאה מה שבתוכה] בו ביום אמרו כל המטלטלין מביאין את הטומאה בעובי המרדע ונמנו ורבו ב"ש על ב"ה בו ביום אמרו השוכח כלים תחת הצינור בע"ש עם חשיכה ונמנו ורבו ב"ש על ב"ה.
 
 
-These are among the halachot that were stated in the upper chamber of Chananiah ben Chizkiyahu ben Gurion when they went up to visit him. They took a vote, and Beit Shammai outnumbered Beit Hillel, and [the Sages] decreed eighteen matters on that very day. And that was as hard on them, on Israel, as the day on which the golden calf was made. Rabbi Eliezer says, that very day, they overfilled the measure [of laws]. Rabbi Yehoshua says, that very day, they abolished the measure, for whenever a measure is being filled, a person places [additional items] inside of it [in order to fill it], [and when it surpasses] the brim, he takes out that which is inside of it. That very day, they stated, "Any movable object conveys impurity if it is as thick as an ox goad" (Kel. 17:8), and they voted, and Beit Shammai outnumbered Beit Hillel. That very day, they stated, "One who forgets his vessels under a drainpipe on Erev Shabbat at dusk,"* and they voted, and Beit Shammai outnumbered Beit Hillel.
+These are among the halachot that were stated in the upper chamber of Chananiah ben Chizkiyahu ben Gurion when they went up to visit him. They took a vote, and Beit Shammai outnumbered Beit Hillel, and [the Sages] decreed eighteen matters on that very day. And that was as hard on them, on Israel, as the day on which the golden calf was made. Rabbi Eliezer says, that very day, they overfilled the measure [of laws]. Rabbi Yehoshua says, that very day, they abolished the measure, for whenever a measure is being filled, a person places [additional items] inside of it [in order to fill it], [and when it surpasses] the brim, he takes out that which is inside of it. That very day, they stated, "Any movable object conveys impurity if it is as thick as an ox goad" (Kel. 17:8), and they voted, and Beit Shammai outnumbered Beit Hillel. That very day, they stated, "One who forgets his vessels under a drainpipe on Erev Shabbat at dusk,"¹ and they voted, and Beit Shammai outnumbered Beit Hillel.
+
+footnotes:
+¹ Per Minchat Bikkurim and Minchat Yitzchak, this decree does not strictly refer to the Sabbath, but to any day of the week, and corresponds to the rule at Mishnah Mikvaot 4:1 that a vessel left under a drainpipe renders the water "drawn water," which invalidates a mikveh (see Shab. 16b:7)
 
 
 ###### Tosefta Shabbat 1:9
@@ -128,7 +141,10 @@ Said Beit Shammai to Beit Hillel, "Do you not concede that meat and eggs may not
 בש"א אין מוכרים לנכרי ולא טוענים עמו ולא מגביהים עליו אלא כדי שיגיע למקום קרוב וב"ה מתירין איזהו מקום קרוב עד שיגיע לבית הסמוך לחומה ר"ע אומר כדי שיצא מן הפתח וקדש עליו היום אמר [ר"א ברבי] צדוק של בית ר"ג היו מוליכין כלי לבן שלהן לכובס נכרי שלשה ימים קודם לשבת וצבועים בע"ש לפי דרכנו למדנו שהלבנים קשים לכבסן יותר מן הצבועים.
 
 
-Beit Shammai say, [Jews] may not [stop to] sell to a Gentile, nor load [an animal] with him, nor lift [a burden] onto him (i.e., his shoulders), unless there is enough [time] for him to arrive to a near place [before Shabbat], but Beit Hillel permits it. What is a "near place"? Until he arrives at a house adjacent to the [city] wall.* Rabbi Akiva says, enough time for him to go out from the entrance [of his house] and sanctify the day upon it. Said Rabbi Elazar b'Rabbi Tzadok, those of the house of Rabban Gamaliel would carry white garments to a Gentile launderer three days before Shabbat, and colored [garments even] on Erev Shabbat. And incidentally we learned that white [garments] are more difficult to launder than colored ones.
+Beit Shammai say, [Jews] may not [stop to] sell to a Gentile, nor load [an animal] with him, nor lift [a burden] onto him (i.e., his shoulders), unless there is enough [time] for him to arrive to a near place [before Shabbat], but Beit Hillel permits it. What is a "near place"? Until he arrives at a house adjacent to the [city] wall.¹ Rabbi Akiva says, enough time for him to go out from the entrance [of his house] and sanctify the day upon it. Said Rabbi Elazar b'Rabbi Tzadok, those of the house of Rabban Gamaliel would carry white garments to a Gentile launderer three days before Shabbat, and colored [garments even] on Erev Shabbat. And incidentally we learned that white [garments] are more difficult to launder than colored ones.
+
+footnotes:
+¹ Alt., "Until he arrives at his own house, the words of Beit Shammai. And Beit Hillel say, until he arrives at a house adjacent to the [city] wall." (Minchat Yitzchak.)
 
 
 ###### Tosefta Shabbat 1:11
@@ -721,7 +737,11 @@ They may handle a new lamp but not an old lamp (i.e., due to it being repulsive)
 ר' נהוראי אומר אין לך אדם בכל הכרכים מתון [יתר מסדומיים] וכן מצינו שחזר לוט על כל המקומות ולא מצא מתונה כסדום שנא' (בראשית י״ג:י״ב) אברם ישב בארץ [כנען] וגו' [ר"ש בן גמליאל] אומר אין לך בכל עממין מתון יותר מאמוריים וכן מצינו שהאמינו במקום [דגלו] לאפריקי ונתן להם המקום ארץ שיפה כארצם והיתה א"י [נקרית] על שמן.
 
 
-Rabbi Nehorai says, you cannot find a person in any city more deliberate [in judgment] than the Sodomites, and thus we find that Lot went everywhere and did not find any place that was as deliberate as Sodom, as it is said (Gen. 13:12), "Avram settled in the land of Canaan, [and Lot settled in the cities of the plain and pitched his tent near Sodom."* Rabbi Shimon ben Gamaliel says, you cannot find any people more deliberate among the nations than the Amorites, and thus we find that He supported them in the place that He removed them (גלו), to Africa, and the Place gave them a land that was as beautiful as their land, and the Land of Israel was called by their name*
+Rabbi Nehorai says, you cannot find a person in any city more deliberate [in judgment] than the Sodomites, and thus we find that Lot went everywhere and did not find any place that was as deliberate as Sodom, as it is said (Gen. 13:12), "Avram settled in the land of Canaan, [and Lot settled in the cities of the plain and pitched his tent near Sodom."¹ Rabbi Shimon ben Gamaliel says, you cannot find any people more deliberate among the nations than the Amorites, and thus we find that He supported them in the place that He removed them (גלו), to Africa, and the Place gave them a land that was as beautiful as their land, and the Land of Israel was called by their name²
+
+footnotes:
+¹ Per Lieberman, this does not mean that Sodom was actually deliberate in judgment. Rather, compared with all the other cities on the plain (which were much worse), it was the most deliberate.
+² i.e., "the Land of the Amorite" (see Amos 2:10) (Lieberman).
 
 
 

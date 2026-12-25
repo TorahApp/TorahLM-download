@@ -28,10 +28,10 @@ Version (En): Covenant and Conversation Family Edition, Maggid Books, 2023 (Segm
 *The Israelites, slaves in Egypt for more than two hundred years, were about to go free…. On the brink of their release, Moshe, the leader of the Jews, gathered them together and prepared to address them. He might have spoken about freedom. He could have given a stirring address about the promised land to which they were travelling, the “land flowing with milk and honey.” Or he might have prepared them for the journey that lay ahead, the long march across the wilderness.*
 *Instead, Moshe delivered a series of addresses that seemed to make no sense in the context of that particular moment. He presented a new idea, revolutionary in character, whose implications remain challenging even now. He spoke about children, and the distant future, and the duty to pass on memory to generations yet unborn…. **About to gain their freedom, the Israelites were told that they had to become a nation of educators.***
 *Freedom, Moshe suggested, is won, not on the battlefield, nor in the political arena, but in the human imagination and will. To defend a land, you need an army. But to defend freedom, you need education. You need families and schools to ensure that your ideals are passed on to the next generation, and never lost, or despaired of, or obscured. The citadels of liberty are houses of study. Its heroes are teachers, its passion is education and the life of the mind. Moshe realised that a people achieves immortality not by building temples or mausoleums, but by engraving their values on the hearts of their children, and they on theirs, and so on until the end of time.*
-*The Israelites built living monuments – monuments to life – and became a people dedicated to bringing new generations into being and handing on to them the heritage of the past. **Their great institutions were the family and education via the conversation between the generations**.*¹, 33–34.
+*The Israelites built living monuments – monuments to life – and became a people dedicated to bringing new generations into being and handing on to them the heritage of the past. **Their great institutions were the family and education via the conversation between the generations**.*¹
 
 footnotes:
-¹ A Letter in the Scroll
+¹ A Letter in the Scroll, 33–34.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 2
@@ -47,11 +47,11 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/3)
 
 
-Early on in *A Letter in the Scroll*,²**arguably the book in which Rabbi Sacks *zt”l* most clearly articulated his philosophy of Judaism, he wrote about the value of education in Judaism and Jewish civilisation. This theme permeated his work across the many mediums through which he impacted the world, from books to *parasha*commentary, from his frequent articles and broadcasts in the media to his speeches in the House of Lords. It was clear to him that “for Jews, education is not just what we know. It’s *who we are*.”³ in *Letters to the Next Generation.*
+Early on in *A Letter in the Scroll*,²**arguably the book in which Rabbi Sacks *zt”l* most clearly articulated his philosophy of Judaism, he wrote about the value of education in Judaism and Jewish civilisation. This theme permeated his work across the many mediums through which he impacted the world, from books to *parasha*commentary, from his frequent articles and broadcasts in the media to his speeches in the House of Lords. It was clear to him that “for Jews, education is not just what we know. It’s *who we are*.”³
 
 footnotes:
 ² Published in the United Kingdom under the title Radical Then, Radical Now.
-³ Letter 4: Jewish Education,
+³ Letter 4: Jewish Education, in Letters to the Next Generation.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 4
@@ -263,10 +263,10 @@ The last word goes to my teacher and Rav, Rabbi Lord Jonathan Sacks *zt”l*. No
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/29](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/29)
 
 
-*Leaders see the destination, begin the journey, and leave behind them those who will continue it. That is enough to endow a life with immortality.*⁴Beginning the Journey,”**in*Lessons in Leadership,*23.
+*Leaders see the destination, begin the journey, and leave behind them those who will continue it. That is enough to endow a life with immortality.*⁴
 
 footnotes:
-⁴ “Ĥayei Sara:
+⁴ “Ĥayei Sara: Beginning the Journey,” in Lessons in Leadership, 23.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 30

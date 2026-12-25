@@ -29,12 +29,12 @@ Version (En): The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncin
 הכל חייבים בציצית רבי שמעון פוטר בנשים מפני שהזמן גרמא כל קטן שהוא יודע להתעטף בציצית אביו עושה לו ציצית טלית שהוא מכסה ראשו ורובו חייבת בציצית:
 
 
-All¹ are subject to the obligation of *zizith*. R. Simeon exempts women since [the commandment of *zizith*] is a positive commandment which is dependent on a fixed time.² is restricted to day-time. Any minor who knows how to wrap himself with a *ṭallith*³, but applied to the shawl to which it is attached. [Cf. the wording of the benediction connected with the performance of the commandment in P.B., p. 14, where ‘fringed garment’ is simply *zizith* in the Heb.] should be provided with it by his father. A *ṭallith* which is [long enough to] cover one’s head and the greater part of the body is subject to *zizith*.
+All¹ are subject to the obligation of *zizith*. R. Simeon exempts women since [the commandment of *zizith*] is a positive commandment which is dependent on a fixed time.² Any minor who knows how to wrap himself with a *ṭallith*³ should be provided with it by his father. A *ṭallith* which is [long enough to] cover one’s head and the greater part of the body is subject to *zizith*.
 
 footnotes:
 ¹ Even women.
-² From which women are exempt. The duty of wearing zizith
-³ lit. zizith
+² From which women are exempt. The duty of wearing zizith is restricted to day-time.
+³ lit. zizith, but applied to the shawl to which it is attached. [Cf. the wording of the benediction connected with the performance of the commandment in P.B., p. 14, where ‘fringed garment’ is simply zizith in the Heb.]
 
 
 ###### Tractate Tzitzit 1:2
@@ -45,20 +45,20 @@ footnotes:
 וסדין ב״ש פוטרין וב״ה מחייבין אפיקרסין פטורה ור׳ עקיבא אומר חייבת טלית כפולה חייבת בציצית ר׳ שמעון פוטר טלית שכולה תכלת חייבת בציצית כר שעשאו סדין וסדין שעשאו טלית הרי אלו חייבין כסות הלילה ופרסי המטה הרי אלו פטורין מן הציצית והטריגון והפילגס ופוכלתרין וארביקוה ואנטנה הרי אלו פטורין זה הכלל כל שאין לו ארבע כנפים פטור מן הציצית:
 
 
-As regards a [linen] sheer, Beth Shammai exempt it [from *zizith*],⁴ in a linen garment are forbidden as *mingled stuff, wool and linen together* (Deut. 22, 11). but Beth Hillel declare it liable.⁵ is superseded by the commandment of *zizith*, since the prohibition in Deut. is immediately followed (in verse 12) by the commandment of *twisted cords* or *zizith*. The juxtaposition of the two commandments indicates that the latter supersedes the former. An undergarment is exempt, but R. ‘Aḳiba holds that it is liable. A [double-sized] *ṭallith* that is folded over is subject to *zizith*, but R. Simeon exempts it.⁶ would not be in their proper place, in the four corners, but in the middle of the sheet. A *ṭallith* consisting entirely of blue wool is subject to *zizith*.⁷ does not exempt it from *zizith* although one *thread of blue* (Num. 25, 39) in each of the four *zizith* is sufficient. A bolster converted into a sheet or a sheet converted into a *ṭallith* is subject to *zizith*. A night garment and bed-curtains⁸ are exempt from *zizith*.⁹ (*ibid.*), which rules out garments worn during the night. A toga,¹⁰ with Jastrow. V has *ṭrigon* which means ‘a triangular [cloak]’. [It was oval in shape and therefore did not require *zizith;* cf. Krauss, *Talmudische Archäologie*, I, p. 611, n. 589.] a travelling cloak,¹¹ which Jastrow emends to *pinolës* (the Greek *phainoles*). [It is the *paenula* worn by Roman slaves; Krauss, *op. cit.* I, p. 170.] shawls fastened at the shoulder,¹², which Jastrow reads as *pibolaṭorin*, the Latin *fibulatorium*. a cloak worn on the head,¹³. [Krauss *loc. cit.* identifies it with *saga Nervica*, a garment of various materials and in different colours.) and an *’anṭenah*¹⁴, a kind of Roman toga. are exempt. This is the general rule: Any [garment] that is without four corners is exempt from *zizith*.
+As regards a [linen] sheer, Beth Shammai exempt it [from *zizith*],⁴ but Beth Hillel declare it liable.⁵ An undergarment is exempt, but R. ‘Aḳiba holds that it is liable. A [double-sized] *ṭallith* that is folded over is subject to *zizith*, but R. Simeon exempts it.⁶ A *ṭallith* consisting entirely of blue wool is subject to *zizith*.⁷ A bolster converted into a sheet or a sheet converted into a *ṭallith* is subject to *zizith*. A night garment and bed-curtains⁸ are exempt from *zizith*.⁹ A toga,¹⁰ a travelling cloak,¹¹ shawls fastened at the shoulder,¹² a cloak worn on the head,¹³ and an *’anṭenah*¹⁴ are exempt. This is the general rule: Any [garment] that is without four corners is exempt from *zizith*.
 
 footnotes:
-⁴ Because woollen zizith
-⁵ In their view the prohibition of wearing mingled stuff
-⁶ Since if it should happen to be unfolded, the zizith
-⁷ The blue texture of the ṭallith
+⁴ Because woollen zizith in a linen garment are forbidden as mingled stuff, wool and linen together (Deut. 22, 11).
+⁵ In their view the prohibition of wearing mingled stuff is superseded by the commandment of zizith, since the prohibition in Deut. is immediately followed (in verse 12) by the commandment of twisted cords or zizith. The juxtaposition of the two commandments indicates that the latter supersedes the former.
+⁶ Since if it should happen to be unfolded, the zizith would not be in their proper place, in the four corners, but in the middle of the sheet.
+⁷ The blue texture of the ṭallith does not exempt it from zizith although one thread of blue (Num. 25, 39) in each of the four zizith is sufficient.
 ⁸ Or, ‘covers’.
-⁹ In the commandment it is stated, That ye may look upon it
-¹⁰ Reading ṭoga’
-¹¹ In V pilgas
-¹² In V pokaltorin
-¹³ In V ’arbiḳwah
-¹⁴ According to Jastrow possibly a corruption of the Greek tebenna
+⁹ In the commandment it is stated, That ye may look upon it (ibid.), which rules out garments worn during the night.
+¹⁰ Reading ṭoga’ with Jastrow. V has ṭrigon which means ‘a triangular [cloak]’. [It was oval in shape and therefore did not require zizith; cf. Krauss, Talmudische Archäologie, I, p. 611, n. 589.]
+¹¹ In V pilgas which Jastrow emends to pinolës (the Greek phainoles). [It is the paenula worn by Roman slaves; Krauss, op. cit. I, p. 170.]
+¹² In V pokaltorin, which Jastrow reads as pibolaṭorin, the Latin fibulatorium.
+¹³ In V ’arbiḳwah. [Krauss loc. cit. identifies it with saga Nervica, a garment of various materials and in different colours.)
+¹⁴ According to Jastrow possibly a corruption of the Greek tebenna, a kind of Roman toga.
 
 
 ###### Tractate Tzitzit 1:3
@@ -108,12 +108,12 @@ footnotes:
 הציצית ניתנה בתוך ג׳ אצבעות של כנף יתר מכאן פסולה ניתנה בפתיל פסולה בין טפח לפתיל כשרה ר׳ אליעזר בן יעקב פוסל קצצה וחיברה כשרה ר״מ פוסל עשאה בפני עצמה כשרה :
 
 
-[Each] *zizith* is inserted [in a hole] within three finger-[breadths] of [each] corner; farther away than this is invalid If it was inserted in the border, it is invalid; if between a handbreadth [from the edge] and the border, it is valid. R. Eliezer b. Jacob declares it to be invalid. [If a strip less than three finger-breadths in length]¹⁷ was cut off [from a *ṭallith*]¹⁸ (Rashi *ad loc.*). and then rejoined to it, [the *ṭallith*] is valid. R. Meir declares it to be invalid.¹⁹ within three finger-breadths from the corner, one might use a hanging thread left from the sewing as one of the four threads required for the *zizith*. But that would render the entire fringe invalid, since all the threads have to be made specifically for the purpose of the commandment, whereas the hanging thread was one ready made (cf. Men. Sonc. ed., p. 248, nn. 1f.). [If the detached part] was made into [a smaller *ṭallith*] on its own, it is valid.
+[Each] *zizith* is inserted [in a hole] within three finger-[breadths] of [each] corner; farther away than this is invalid If it was inserted in the border, it is invalid; if between a handbreadth [from the edge] and the border, it is valid. R. Eliezer b. Jacob declares it to be invalid. [If a strip less than three finger-breadths in length]¹⁷ was cut off [from a *ṭallith*]¹⁸ and then rejoined to it, [the *ṭallith*] is valid. R. Meir declares it to be invalid.¹⁹ [If the detached part] was made into [a smaller *ṭallith*] on its own, it is valid.
 
 footnotes:
 ¹⁷ So according to Men. 41a (Sonc. ed., pp. 247f.).
-¹⁸ That had no zizith
-¹⁹ His reason being that, as it is proper to insert zizith
+¹⁸ That had no zizith (Rashi ad loc.).
+¹⁹ His reason being that, as it is proper to insert zizith within three finger-breadths from the corner, one might use a hanging thread left from the sewing as one of the four threads required for the zizith. But that would render the entire fringe invalid, since all the threads have to be made specifically for the purpose of the commandment, whereas the hanging thread was one ready made (cf. Men. Sonc. ed., p. 248, nn. 1f.).
 
 
 ###### Tractate Tzitzit 1:7
@@ -124,10 +124,10 @@ footnotes:
 הלוקח טלית מן העובד כוכבים ומן הכותי ומצא בה תכלת הרי זו פסולה ומשל ישראל הרי זו בחזקתה:
 
 
-If one buys a *ṭallith* from an idolater or a Samaritan and found blue threads in it, it is invalid;²⁰ blue, which is the only colour that is recognized. but [if a *ṭallith* is bought] from an Israelite, it is presumed to be valid.
+If one buys a *ṭallith* from an idolater or a Samaritan and found blue threads in it, it is invalid;²⁰ but [if a *ṭallith* is bought] from an Israelite, it is presumed to be valid.
 
 footnotes:
-²⁰ The colour might not be that of the ḥillazon
+²⁰ The colour might not be that of the ḥillazon blue, which is the only colour that is recognized.
 
 
 ###### Tractate Tzitzit 1:8
@@ -138,12 +138,12 @@ footnotes:
 טלית שנטלה אחת מציציותיה אוחז בה ויוצא ניטלו שתים מכסה כמין טריגון ניטלו שלש אסור לצאת בה:
 
 
-A *ṭallith*, one of whose *zizith* is missing,²¹ may be worn in public.²² If two *zizith* are missing it may be folded into triangular shape.²³. If three *zizith* are missing, it may not be worn in public.²⁴
+A *ṭallith*, one of whose *zizith* is missing,²¹ may be worn in public.²² If two *zizith* are missing it may be folded into triangular shape.²³ If three *zizith* are missing, it may not be worn in public.²⁴
 
 footnotes:
 ²¹ lit. ‘taken’.
 ²² lit. ‘one takes hold of it and goes out’.
-²³ So covering the missing zizith
+²³ So covering the missing zizith.
 ²⁴ lit. ‘to go out with it’.
 
 
@@ -155,11 +155,11 @@ footnotes:
 אין מתירין ציצית על המת אבא שאול בן בטנית אומר אבא אמר לי כשאמות התיר לו ציציות שיש בה משום קדושה וחכמים אומרים אין בה משום קדושה אלא עושה אותה תכריך למת ומרדעת לחמור:
 
 
-*Ẓizith* [of a *ṭallith* used as a shroud] upon a corpse should not be undone.²⁵ would be an insult to the dead, which is condemned in Prov. 17, 5, *Whoso mocketh the poor blasphemeth his Maker*, and a dead man is the poorest of all. Abba Saul b. Boṭhnith said, ‘My father told me, “When I die, undo the *zizith* [in my *ṭallith*] because they come within the category of holiness”‘.²⁶ is used as a shroud. The Sages said: It does not come within the category of holiness, so one may use it as a shroud for the dead or as a pack-saddle for an ass.
+*Ẓizith* [of a *ṭallith* used as a shroud] upon a corpse should not be undone.²⁵ Abba Saul b. Boṭhnith said, ‘My father told me, “When I die, undo the *zizith* [in my *ṭallith*] because they come within the category of holiness”‘.²⁶ The Sages said: It does not come within the category of holiness, so one may use it as a shroud for the dead or as a pack-saddle for an ass.
 
 footnotes:
-²⁵ The removal of the zizith
-²⁶ And should be undone before the ṭallith
+²⁵ The removal of the zizith would be an insult to the dead, which is condemned in Prov. 17, 5, Whoso mocketh the poor blasphemeth his Maker, and a dead man is the poorest of all.
+²⁶ And should be undone before the ṭallith is used as a shroud.
 
 
 ###### Tractate Tzitzit 1:10
@@ -170,10 +170,10 @@ footnotes:
 הצובע טלית לעצמו אם (לכסות) [לנסות] בה הרי זו פסולה צבעה אפילו ארבעה וחמשה פעמים פסולה שאין צובעין תכלת אלא בחלזון חלזון למה הוא דומה בריאתו דומה לדג וגופו דומה לרקיע ואינו עולה אלא (לשבע) [לשבעים] שנים לפיכך דמיו ביוקר:
 
 
-Should a man dye [the *zizith* of] a *ṭallith* for himself, they are invalid for religious use if he intended to test [the dye].²⁷ must be for the specified purpose of the commandment. The reading ‘to test’ [*lenassoth*] is preferable to the variant ‘to cover himself’ [*lekassoth*]. If he dyed them [with an ordinary dye], even four or five times, they are invalid, since the blue [of the *zizith*] must be dyed only with that of *ḥillazon*.²⁸ What does the *ḥillazon* resemble? In its formation it resembles a fish and [the colour of] its body resembles [the blueness of] the sky. Its appearance is a very rare occurrence²⁹ and consequently it is very costly.
+Should a man dye [the *zizith* of] a *ṭallith* for himself, they are invalid for religious use if he intended to test [the dye].²⁷ If he dyed them [with an ordinary dye], even four or five times, they are invalid, since the blue [of the *zizith*] must be dyed only with that of *ḥillazon*.²⁸ What does the *ḥillazon* resemble? In its formation it resembles a fish and [the colour of] its body resembles [the blueness of] the sky. Its appearance is a very rare occurrence²⁹ and consequently it is very costly.
 
 footnotes:
-²⁷ The dyeing of zizith
+²⁷ The dyeing of zizith must be for the specified purpose of the commandment. The reading ‘to test’ [lenassoth] is preferable to the variant ‘to cover himself’ [lekassoth].
 ²⁸ A species of mollusc.
 ²⁹ lit. ‘it only rises [from the sea] in seventy years’.
 
@@ -186,9 +186,9 @@ footnotes:
 המוצא תכלת אף על פי שהיא שזורה פסולה שאין לוקחין תכלת אלא מן המומחה:
 
 
-If one finds blue [threads], even though they are twined,³⁰ are. they are invalid, since the blue [for *zizith*] may be bought only from a reliable person.³¹ blue may be used.
+If one finds blue [threads], even though they are twined,³⁰ they are invalid, since the blue [for *zizith*] may be bought only from a reliable person.³¹
 
 footnotes:
-³⁰ As zizith
-³¹ Or, ‘expert’, who knows that only ḥillazon
+³⁰ As zizith are.
+³¹ Or, ‘expert’, who knows that only ḥillazon blue may be used.
 

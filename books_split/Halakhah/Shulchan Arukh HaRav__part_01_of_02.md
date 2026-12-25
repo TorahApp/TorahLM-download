@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kehot Publication Society (Segments: 7147, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation (Segments: 75)
+Version (En): Sefaria Community Translation; SECTION 123.1 (Segments: 11)
 
 # Shulchan Arukh HaRav — part 1 of 2
 
@@ -631,9 +631,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 אֲבָל אָסוּר לְהוֹצִיא דִּבְרֵי תּוֹרָה מִפִּיו בְּיָדַיִם מְטֻנָּפוֹת, אֲבָל לְהַרְהֵר בְּדִבְרֵי תּוֹרָה — מֻתָּר. וְאַף־עַל־פִּי־כֵן [אֵין לוֹ לְדַבֵּר וְלֹא אֲפִלּוּ לְהַרְהֵר] בְּדִבְרֵי תּוֹרָה בְּעוֹדוֹ מֻשְׁכָּב עַל מִטָּתוֹ גַּם אִם נָטַל יָדָיו, אֶלָּא יָקוּם וְיַעֲמֹד אוֹ יֵשֵׁב בְּאֵימָה, שֶׁנֶּאֱמַר: "הִכּוֹן לִקְרַאת אֱלֹקֶיךָ יִשְׂרָאֵל":
 
 
-"Y es bueno acostumbrarse a decir inmediatamente al despertar de su sueño: 'Mודה אני לפניך מלך חי וקיים, שהחזרת בי נשמתי בחמלה, רבה אמונתך'(Doy gracias ante Ti, Rey vivo y eterno, que has devuelto mi alma con misericordia; grande es Tu fe), y mediante esto recordará al Señor que está sobre él y se levantará rápidamente. Sin embargo, no se levantará de repente, sino que esperará un poco, hasta que termine esta fórmula mientras aún está acostado o sentado, como se explicará en las leyes de la conducta. Y dado que en esta fórmula no hay ningún nombre de los siete nombres que no se borran, no hay prohibición de decirla antes de lavarse las manos, incluso si ha estado durmiendo en su cama desnudo y probablemente sus manos hayan tocado lugares impuros de su cuerpo, como se explicará en la parte D. Sin embargo, está prohibido sacar palabras de la Torá de su boca con las manos sucias, pero reflexionar sobre las palabras de la Torá está permitido. Y a pesar de eso, no debe hablar ni siquiera reflexionar sobre las palabras de la Torá mientras aún esté acostado en su cama, incluso si se ha lavado las manos, sino que debe levantarse y ponerse de pie o sentarse con temor, como está escrito: 'Prepárate para encontrarte con tu (Título de Hashem)...
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:7
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:7)
@@ -644,9 +641,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 וּמִכָּל מָקוֹם, אִם אֵרַע מִקְרֶה שֶׁאֵין לוֹ מַיִם לִטֹּל יָדָיו שָׁלֹשׁ פְּעָמִים כָּרָאוּי, לְהַעֲבִיר רוּחַ הַטֻּמְאָה, כְּשֶׁמַּשְׁכִּים בַּלַּיְלָה — חָלִילָה לוֹ לִבָּטֵל מִדִּבְרֵי תּוֹרָה עַד שֶׁיָּאִיר הַיּוֹם וְיִטֹּל יָדָיו שָׁלֹשׁ פְּעָמִים, אֶלָּא יִטֹּל מְעַט אוֹ יְנַקֶּה בְּכָל מִידִי דִּמְנַקֵּי, וִיבָרֵךְ וְיִלְמֹד כְּדִין הַתַּלְמוּד וְהַפּוֹסְקִים:
 
 
-"Y aquel que ha dormido con su ropa, dado que es posible que sus manos no hayan tocado lugares impuros de su cuerpo, estas manos son, en general, aptas para mencionar el Nombre en las bendiciones y para hablar palabras de la Torá según la ley del Talmud y los decisores (como se explicará en la señal D). Y no es necesario tocar su ropa antes de lavarse las manos, aunque un espíritu impuro pueda residir en ellas. Solo que no debe tocar alimentos ni bebidas, como se explicará allí. Sin embargo, en el Zohar se es muy estricto y se prohíbe bendecir, estudiar y tocar su ropa, así como caminar cuatro cubits mientras el espíritu de impureza reside en las manos, antes de lavarse las manos por la mañana. Y quien camina cuatro cubits, está sujeto a la pena de muerte, porque al permitir esta impureza en sus manos, ha profanado la santidad del Señor que está sobre él, como sobre todos los siervos del Señor que se santifican con la santidad del Bendito Lugar y Su santa Torá, en una santidad y pureza superiores a la pureza de la masa del pueblo que no ha alcanzado este nivel. Y en cualquier caso, si ocurre que no tiene agua para lavarse las manos tres veces como es debido, para eliminar el espíritu de impureza al amanecer, ¡que no se abstenga de las palabras de la Torá hasta que amanezca y se lave las manos tres veces!, sino que tome un poco o limpie con cualquier medio de limpieza, y bendiga y estudie según la ley del Talmud y los decisores."Tradución libre al Español(*חיים יואל בן אברהם)
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:8)
@@ -654,9 +648,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 
 וּזְמַן חֲצוֹת לַיְלָה הוּא שָׁוֶה בַּקַּיִץ וּבַחֹרֶף, לְעוֹלָם שְׁתֵּים עֶשְׂרֵה שָׁעוֹת אַחַר חֲצִי הַיּוֹם, שֶׁהוּא אֶמְצַע הַלַּיְלָה מַמָּשׁ, וְהִיא "עֵת רָצוֹן" לְמַעְלָה, בְּכָל זְמַן וּבְכָל מָקוֹם. 
 וְאַף שֶׁהַיָּמִים וְהַלֵּילוֹת מִשְׁתַּנִּים לְפִי הָאַקְלִימִים וְרִחוּק הַמְּדִינוֹת זוֹ מִזּוֹ מִמִּזְרָח לְמַעֲרָב — אֵין בְּכָךְ כְּלוּם. וּכְמוֹ זְמַן קְרִיאַת שְׁמַע וּתְפִלָּה וּזְמַן כְּנִיסַת שַׁבָּת וְיוֹם־טוֹב, שֶׁהוּא גַּם כֵּן בְּכָל מְדִינָה וּמְדִינָה לְפִי זְמַן הַיָּמִים וְהַלֵּילוֹת שֶׁלָּהּ. (כִּי "עֵת רָצוֹן" שֶׁלְּמַעְלָה, וְיִחוּדִים עֶלְיוֹנִים שֶׁבִּקְרִיאַת שְׁמַע וּתְפִלָּה, וּקְדֻשַּׁת שַׁבָּת וְיוֹם־טוֹב — הוּא לְמַעְלָה מִגֶּדֶר הַמָּקוֹם וְהַזְּמַן, רַק שֶׁמֵּאִיר לְמַטָּה לְכָל מָקוֹם וּמָקוֹם בִּזְמַנּוֹ הָרָאוּי לוֹ. וְזֶהוּ גַּם כֵּן הַטַּעַם שֶׁשּׁוֹרָה קְדֻשָּׁה עֶלְיוֹנָה בְּחוּץ לָאָרֶץ בְּיוֹם־טוֹב שֵׁנִי שֶׁל גָּלֻיּוֹת. וְלָכֵן גַּם בְּנֵי אֶרֶץ יִשְׂרָאֵל הַבָּאִים לְחוּץ לָאָרֶץ חַיָּבִים בִּקְדֻשַּׁת הַיּוֹם אַף שֶׁדַּעְתָּם לַחֲזֹר, כְּמוֹ שֶׁנִּתְבָּאֵר בְּהִלְכוֹת יוֹם־טוֹב):
-
-
-"Y la medianoche es la misma en el verano y en el invierno, siempre doce horas después del mediodía, que es la medianoche exacta, y es un 'tiempo propicio' celestial, en todo momento y en todo lugar. Y aunque los días y las noches varían según los climas y la distancia entre los países de este a oeste, esto no importa. Al igual que el tiempo de la recitación del Shemá y la oración, y el tiempo de la entrada del Shabat y de las festividades, que también es en cada país según el tiempo de sus días y noches. (Porque el 'tiempo propicio' celestial y las uniones superiores en la recitación del Shemá y la oración, y la santidad del Shabat y las festividades, están más allá de las limitaciones del lugar y el tiempo, solo que iluminan hacia abajo a cada lugar y tiempo en su momento apropiado. Y esta es también la razón por la que una santidad superior reside fuera de la Tierra en el segundo día de festividad de los exiliados. Y por lo tanto, incluso los hijos de la Tierra de Israel que vienen al extranjero están obligados a la santidad del día, aunque sepan que regresarán, como se explica en las leyes de las festividades).".
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:9
@@ -670,9 +661,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 וְטוֹב לוֹמַר בְּשַׁבָּת פָּרָשַׁת לֶחֶם הַפָּנִים:
 
 
-"Es bueno recitar diariamente el pasaje de la Akeidah (el sacrificio de Isaac) para recordar el mérito de los patriarcas, y el pasaje del maná para confiar en el Señor que da el pan "de día en día", y los Diez Mandamientos. Y además, es muy bueno recitar el pasaje de las ofrendas, que son: holocausto, ofrenda pacífica, ofrenda por la culpa, ofrenda por el pecado, ofrenda por el pecado cierta y condicional, ofrenda continua ascendente y descendente, ofrenda libatoria y el resto de las ofrendas, como está escrito en los ordenamientos, para cumplir lo que está escrito: 'Y llenaremos nuestros labios con vacas'. Y como dijeron los sabios sobre el versículo: 'Esta es la Torá para el holocausto, para la ofrenda, para la ofrenda por el pecado...' - 'Todo aquel que se ocupa de la Torá del holocausto...'. Y en cualquier caso, quien tenga corazón para estudiar y comprender, no debe recitar incluso el pasaje de las ofrendas todos los días, sino en secciones, y es suficiente para él recitar el capítulo 'Cuál es su lugar', porque el estudio que lleva a la acción y al conocimiento de la Torá es grande (como está escrito en las leyes del estudio de la Torá). Y si sabe que está obligado a alguna ofrenda, como un holocausto por violar un mandamiento positivo, o por un pensamiento impuro contra un mandamiento negativo, o una ofrenda de gratitud por las cuatro cosas por las cuales se debe dar gracias, debe recitar el pasaje de la ofrenda por la que está obligado inmediatamente. Y cuando recite el pasaje de las ofrendas, debe hacerlo durante el día, que es el tiempo de su ofrenda, y no por la noche. Pero no es necesario recitarlo de pie como el sacerdote que oficiaba de pie, ya que él no es un sacerdote que oficia, sino que al recitarlo, la escritura lo eleva como si el sacerdote hubiera ofrecido por él. Y es bueno recitar en Shabat el pasaje del Pan de la Presencia."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:1
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:1)
@@ -680,9 +668,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 
 **דִּין לְבִישַׁת בְּגָדִים וּבוֹ ו' סְעִיפִים:**
 מִדַּת הַצְּנִיעוּת שִׁבַּח הַכָּתוּב בִּמְקוֹמוֹת רַבּוֹת, וַחֲכָמִים צִוּוּ בָּהּ לְכָל אָדָם: לִהְיוֹת צָנוּעַ בְּכָל אוֹרְחוֹתָיו, וְלֹא לְהִתְנַהֵג בִּפְרִיצוּת, אֲפִלּוּ שֶׁלֹּא בִּפְנֵי הַבְּרִיּוֹת אֶלָּא בֵּינוֹ לְבֵין עַצְמוֹ, כְּמוֹ שֶׁיִּתְבָּאֵר בְּהִלְכוֹת צְנִיעוּת. וַאֲפִלּוּ כְּשֶׁהוּא יְחִידִי בַּלַּיְלָה וּבְחַדְרֵי חֲדָרִים — צָרִיךְ לִנְהֹג בִּצְנִיעוּת וּבֹשֶׁת לִפְנֵי הַקָּדוֹשׁ־בָּרוּךְ־הוּא, אֲשֶׁר "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ", וְ"כַחֲשֵׁיכָה כָּאוֹרָה" לְפָנָיו יִתְבָּרֵךְ. וְלָכֵן לֹא יְגַלֶּה אֶת בְּשָׂרוֹ, וַאֲפִלּוּ מְעַט, כָּל מַה שֶּׁדַּרְכּוֹ לִהְיוֹת מְכֻסֶּה בִּבְגָדִים לְעוֹלָם. וַאֲפִלּוּ כְּשֶׁיָּשֵׁן עַל מִטָּתוֹ בַּלַּיְלָה — יְכַסֶּה כָּל בְּשָׂרוֹ בְּסָדִין. וַאֲפִלּוּ כְּשֶׁנִּכְנָס לְבֵית הַכִּסֵּא לַעֲשׂוֹת צְרָכָיו שֶׁצָּרִיךְ לְגַלּוֹת בְּשָׂרוֹ — לֹא יְגַלֶּה רַק כַּמָּה שֶׁצָּרִיךְ לְבַד, וְלֹא יוֹתֵר עַל הַצֹּרֶךְ אֲפִלּוּ מְעַט, כְּמוֹ שֶׁיִּתְבָּאֵר:
-
-
-"Disposiciones sobre la vestimenta y contiene seis secciones: La medida de la modestia es alabada en las Escrituras en muchos lugares, y los sabios la ordenaron para todo hombre: ser modesto en todos sus caminos y no comportarse con libertinaje, incluso si no está delante de las criaturas sino entre él y sí mismo, como se explicará en las leyes de la modestia. E incluso cuando está solo por la noche y en habitaciones privadas, debe comportarse con modestia y vergüenza ante el Santo, Bendito sea, cuyo "honor llena toda la tierra", y "las tinieblas son como la luz" ante Él, bendito sea. Por lo tanto, no debe revelar su carne, ni siquiera un poco, todo lo que está destinado a estar cubierto por la ropa siempre. E incluso cuando duerme en su cama por la noche, debe cubrir toda su carne con una sábana. E incluso cuando entra al retrete para hacer sus necesidades, lo que requiere revelar su carne, no debe revelar más de lo estrictamente necesario, ni un poco más de lo necesario, como se explicará:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:2
@@ -694,18 +679,12 @@ And this is a great principle in the greatness of the righteous who walk before 
 אֶלָּא אִם כֵּן הוּא בְּבֵית הַמֶּרְחָץ, שֶׁדַּרְכָּן שֶׁל בְּנֵי אָדָם לֵילֵךְ שָׁם עֲרֻמִּים, וְאִי אֶפְשָׁר בְּעִנְיָן אַחֵר, וְאֵין בָּזֶה מִשּׁוּם פְּרִיצוּת. וְכֵן כְּשֶׁרוֹחֵץ בַּנָּהָר, (רַק שֶׁיֵּשׁ לוֹ לִפְשֹׁט וְלִלְבֹּשׁ סָמוּךְ לַנָּהָר כָּל מַה שֶּׁאֶפְשָׁר, בִּכְדֵי שֶׁלֹּא לֵילֵךְ בְּגִלּוּי הַגּוּף שֶׁלֹּא לְצֹרֶךְ). וַאֲפִלּוּ עֶרְוָתוֹ אֵינוֹ צָרִיךְ לְכַסּוֹת בִּירִידָתוֹ לַנָּהָר. וְלֹא עוֹד, אֶלָּא שֶׁהַמְכַסֶּה נִרְאֶה שֶׁהוּא בּוֹשׁ בַּדָּבָר, וּכְאִלּוּ כּוֹפֵר בִּבְרִיתוֹ שֶׁל אַבְרָהָם אָבִינוּ. אַךְ בַּעֲלִיָּתוֹ שֶׁפָּנָיו כְּלַפֵּי הָעָם — יִשְׁחֶה, אוֹ יָשִׂים יָדוֹ כְּנֶגֶד עֶרְוָתוֹ לְכַסּוֹתָהּ, וּבִלְבַד שֶׁלֹּא יִגַּע בָּהּ כְּמוֹ שֶׁיִּתְבָּאֵר. וְכֵן כְּשֶׁרוֹחֵץ בַּמֶּרְחָץ עִם בְּנֵי אָדָם. וְאִם אֶפְשָׁר לוֹ לְכַסּוֹתָהּ מֵעֵינֵיהֶם בַּבֶּגֶד — מַה טּוֹב:
 
 
-Aunque sea por un momento, no por una razón necesaria, debe descubrirse un poco de su carne (y lo mismo con nuestras jóvenes: deben llevar un poco debajo de la sábana para no mostrar sus pies, que siempre deben estar cubiertos en estos países, donde la gente nunca va descalza, ni siquiera en verano). Y también debe tener cuidado al cambiarse de túnica (o sus jóvenes de sábanas) en medio del día o de la noche. A menos que esté en una casa de baños, donde es costumbre que la gente vaya desnuda, y no es posible en ningún otro asunto, y no hay nada de inmodesto en esto. Y lo mismo cuando se bañe en el río, (solo que debe quitarse y ponerse cerca del río lo que sea posible, para no caminar con el cuerpo descubierto innecesariamente). E incluso su desnudez no necesita cubrirse cuando baja al río. Y no solo eso, sino que el que se cubre parece avergonzarse de ello, como si estuviera negando el pacto de nuestro padre Abraham. Pero cuando se acerca y su rostro está hacia la gente, debe nadar o poner su mano sobre su desnudez para cubrirla, pero sólo para no tocarla, como se explicará. Y lo mismo cuando se bañe en la casa de baños con gente. Y si puede cubrirse la desnudez de los ojos con la ropa, es mejor."Análisis de la Traducción por חיים יואל בן אברהם *
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:3
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:3)
 
 
 טוֹב לִזָּהֵר לְדַקְדֵּק בַּחֲלוּקוֹ וְכַיּוֹצֵא בּוֹ לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יַהֲפֹךְ הַפְּנִימִי לַחוּץ וְיֵרָאוּ הַתְּפִירוֹת הַמְגֻנּוֹת וְאִמְרֵי הֶחָלוּק וְיִתְגַּנֶּה בְּעֵינֵי הַבְּרִיּוֹת. וְאִם לֹא נִזְהַר וְהָפַךְ, אִם תַּלְמִיד חָכָם הוּא — צָרִיךְ לְפָשְׁטוֹ וְלַחֲזֹר לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יִהְיֶה בִּכְלַל "מְשַׂנְאַי" חַס וְשָׁלוֹם. וְעַל פִּי הַקַּבָּלָה יֵשׁ לִזָּהֵר מִלִּלְבֹּשׁ שְׁנֵי מַלְבּוּשִׁים יַחַד, מִפְּנֵי שֶׁקָּשֶׁה לְשִׁכְחָה:
-
-
-"Es bueno tener cuidado y prestar atención a la forma de vestirse, para no invertir la prenda y mostrar las costuras interiores o las partes desgastadas de la ropa, y así evitar ser objeto de burla de los demás. Si alguien no presta atención y se equivoca al vestirse, y es un erudito, debe quitarse la prenda y volver a ponérsela correctamente, para no ser incluido entre los "odiadores" (que Dios no lo permita). Según la Cábala, se debe tener cuidado de no usar dos prendas al mismo tiempo, ya que esto puede llevar al olvido."*
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:4
@@ -719,18 +698,12 @@ Aunque sea por un momento, no por una razón necesaria, debe descubrirse un poco
 וְכֵן כְּשֶׁרוֹחֵץ אוֹ סָךְ — יִרְחֹץ אוֹ יָסוּךְ יַד יָמִין תְּחִלָּה. וּכְשֶׁרוֹחֵץ כָּל גּוּפוֹ בַּמֶּרְחָץ — יִרְחֹץ רֹאשׁוֹ תְּחִלָּה, מִפְּנֵי שֶׁהוּא מֶלֶךְ עַל כָּל הָאֵיבָרִים:
 
 
-"Ley sobre la preferencia de la mano derecha: Es una costumbre universal priorizar la mano derecha sobre la izquierda en todos los asuntos, ya que la mano derecha tiene un significado especial en toda la Torá. Esto es evidente en varios rituales, como los sacrificios, donde la mano y el pie derechos se utilizan para acciones específicas en los ritos de purificación y la ceremonia de halitzá. Dado este significado, es costumbre honrar a la mano derecha .Por lo tanto, al ponerse los zapatos, uno debe ponerse primero el zapato derecho. Al quitárselos, uno debe quitarse primero el zapato izquierdo, ya que esto es una señal de honrar a la derecha. Para los zapatos con cordones, uno debe ponerse primero el zapato derecho sin atarlo, luego ponerse el zapato izquierdo y atarlo, y finalmente atarse el zapato derecho. Esto se debe a que cuando se trata de atarse los tefilín, la mano izquierda tiene prioridad, ya que es importante en la Torá para atarse los tefilín. Sin embargo, para los zapatos sin cordones, uno debe ponerse primero el zapato derecho. De manera similar, al vestirse, uno debe ponerse primero la manga derecha. Lo mismo se aplica a los pantalones y calcetines: primero se debe poner el lado derecho. Si hay algún cierre, primero se debe abrochar el lado izquierdo. Además, al lavarse o secarse, primero se debe lavar o secar la mano derecha. Al bañarse todo el cuerpo, primero se debe lavar la cabeza, ya que se considera que es la reina de todos los miembros.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:5
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:5)
 
 
 וְיָקוּם וְיֵלֵךְ בִּכְפִיפַת הָרֹאשׁ מְעַט, וְלֹא בְּקוֹמָה זְקוּפָה וְגָרוֹן נָטוּי, כְּעִנְיָן שֶׁנֶּאֱמַר: "וַתֵּלַכְנָה נְטוּיוֹת גָּרוֹן וּמְשַׂקְּרוֹת עֵינָיִם". וַאֲפִלּוּ פָּחוֹת מֵאַרְבַּע אַמּוֹת — אָסוּר. וְכָל הַמְהַלֵּךְ בְּקוֹמָה זְקוּפָה — כְּאִלּוּ דּוֹחֵק רַגְלֵי הַשְּׁכִינָה, שֶׁנֶּאֱמַר: "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ". וְשִׁעוּר הַזְּקִיפָה — כָּל שֶׁלֹּא יוּכְלוּ עֵינָיו לִרְאוֹת לְמַטָּה בְּסָמוּךְ לְרַגְלָיו, וְצָרִיךְ מֵחֲמַת זֶה לֵילֵךְ בְּנַחַת שֶׁלֹּא יִכָּשֵׁל בַּהֲלִיכָתוֹ. וּמִכָּל מָקוֹם, לֹא יָכֹף קוֹמָתוֹ אוֹ רֹאשׁוֹ יוֹתֵר מִדַּאי, אֶלָּא בְּמִדָּה בֵּינוֹנִית, בִּכְדֵי שֶׁיִּרְאֶה אֶת הַבָּא כְּנֶגְדּוֹ בְּפָנָיו (בְּלִי שֶׁיַּזְקִיף עֵינָיו לְמַעְלָה יוֹתֵר מִדַּאי):
-
-
-“Se debe caminar con la cabeza ligeramente inclinada, no con una postura erguida y el mentón levantado, como se dice: “Y caminaban con cuellos altivos y ojos seductores”. Incluso si uno camina una distancia menor a cuatro codos, se aplica esta prohibición. Quien camina con una postura erguida se considera como si estuviera alejando los pies de la Presencia Divina, como se dice: “Toda la tierra está llena de Su gloria”. La extensión de esta inclinación es tal que uno no debe poder ver directamente debajo de sus pies, y por lo tanto, debe caminar lentamente para evitar tropezar. Sin embargo, uno no debe inclinar la cabeza o el cuerpo excesivamente, sino más bien de manera moderada, para que pueda ver lo que está frente a él (sin levantar excesivamente la vista hacia arriba).
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:6
@@ -757,18 +730,12 @@ However, if he places his hand upon his head to cover it — this is sufficient 
 וְגַם כְּשֶׁיִּכָּנֵס לְבֵית הַכִּסֵּא — יְהֵא צָנוּעַ, וְלֹא יְגַלֶּה בְּשָׂרוֹ אֶלָּא כַּמָּה שֶׁצָּרִיךְ, וּבְעֵת הַצֹּרֶךְ וְלֹא קֹדֶם לָכֵן אֲפִלּוּ רֶגַע. וְלָכֵן לֹא יְגַלֶּה עַצְמוֹ עַד שֶׁיֵּשֵׁב, וְלֹא יְגַלֶּה מִלַּאֲחוֹרָיו כִּי אִם טֶפַח, וּמִלְּפָנָיו טְפָחַיִם, מִשּׁוּם קִלּוּחַ מֵי רַגְלַיִם הַנִּתָּז לְמֵרָחוֹק. וְיֵשׁ גּוֹרְסִים בְּהֵפֶךְ. וּבְאִשָּׁה מִלְּפָנֶיהָ וְלֹא כְלוּם, וּמִלְּאַחֲרֶיהָ טֶפַח, אוֹ טְפָחַיִם לְפִי חִלּוּף הַגִּרְסָאוֹת. וּלְעִנְיַן מַעֲשֶׂה — יֵשׁ לְצַמְצֵם כָּל מַה שֶּׁאֶפְשָׁר:
 
 
-Leyes sobre el uso del baño : Incluso al entrar al baño, se debe ser modesto y no exponer más del cuerpo de lo absolutamente necesario, y sólo en el momento de necesidad, ni siquiera un momento antes. Por lo tanto, no se debe exponer hasta que se esté sentado, y sólo se debe exponer un palmo por detrás y dos palmos por delante, debido a las salpicaduras de agua de los pies que pueden alcanzar una mayor distancia. Hay quienes dicen lo contrario. En el caso de las mujeres, no se debe exponer nada por delante, y un palmo, o dos según las diferentes versiones, por detrás. En la práctica, se debe restringir la exposición tanto como sea posible.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:2)
 
 
 וְלֹא יִכָּנְסוּ שְׁנֵי אֲנָשִׁים יַחַד, אֶלָּא יֵשֵׁב יְחִידִי וְיִסְגֹּר הַדֶּלֶת בַּעֲדוֹ, שֶׁלֹּא יִכָּנֵס אַחֵר לְשָׁם. וְאִם מְפַחֵד לֵישֵׁב יְחִידִי — יַנִּיחַ אַחֵר יָדוֹ עַל רֹאשׁוֹ דֶּרֶךְ חַלּוֹן, אַךְ לֹא יְסַפֵּר עִמּוֹ, שֶׁאֵין מְסַפְּרִים בְּבֵית הַכִּסֵּא מִשּׁוּם צְנִיעוּת. וּלְכָךְ, אִם אִי אֶפְשָׁר לִסְגֹּר הַדֶּלֶת וְאִישׁ אַחֵר רוֹצֶה לִכָּנֵס — יִנְחֲרוּ זֶה לְזֶה, וְלֹא יְדַבְּרוּ. רַק הַנָּשִׁים כְּשֶׁהוֹלְכוֹת לְבֵית הַכִּסֵּא הַקָּבוּעַ לָרַבִּים, כְּמוֹ בֵּית הַכִּסֵּא שֶׁבַּשָּׂדֶה בִּימֵיהֶם, אוֹ בַּחֲצַר בֵּית הַכְּנֶסֶת בִּמְדִינוֹת אֵלּוּ — תִּקְּנוּ חֲכָמִים: לִהְיוֹת נִכְנָסוֹת שְׁתַּיִם יַחַד, אוֹ אֲפִלּוּ יוֹתֵר, וְלִהְיוֹת מְסַפְּרוֹת זוֹ עִם זוֹ שָׁם, כְּדֵי שֶׁיִּשָּׁמַע קוֹלָן מִבַּחוּץ, וְלֹא יִכָּנֵס אִישׁ לְשָׁם וְיִתְיַחֵד עִמָּהֶן:
-
-
-Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar la puerta detrás de ella, para que nadie más pueda entrar. Si una persona tiene miedo de sentarse sola, otra puede ponerle la mano en la cabeza a través de una ventana, pero no debe hablarle, como no se debe hablar en el baño por pudor. Por lo tanto, si no es posible cerrar la puerta y otra persona quiere entrar, deben gruñir entre sí, pero no hablar. Sólo las mujeres, cuando van a un baño público, como un baño de campaña en su época, o en el patio de una sinagoga en estos países, los sabios han dispuesto una disposición: que puedan entrar juntas, o incluso más, y puedan hablar allí entre sí, de modo que su voz se oiga desde afuera, y ningún hombre pueda entrar y estar solo con ellas.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:3
@@ -779,18 +746,12 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּכְשֶׁנִּפְנֶה בְּמָקוֹם מְגֻלֶּה כְּמוֹ בַּשָּׂדֶה — צָרִיךְ לְהִתְרַחֵק עַד שֶׁלֹּא יוּכַל חֲבֵרוֹ לִרְאוֹת אֶת פֵּרוּעוֹ, מַה שֶּׁמְּגַלֶּה מִבְּשָׂרוֹ מִלְּפָנָיו אוֹ מִלְּאַחֲרָיו. וְאֵין צָרִיךְ לְהִתְרַחֵק יוֹתֵר עַד שֶׁלֹּא יִרְאֶנּוּ, אֶלָּא אַף־עַל־פִּי שֶׁרוֹאֵהוּ מֵרָחוֹק — אֵין בְּכָךְ כְּלוּם. וַאֲחוֹרֵי הַגָּדֵר — נִפְנֶה מִיָּד. וְכֵן בֶּחָצֵר אֲחוֹרֵי כֹּתֶל הַבַּיִת. וְאַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אֵין בְּכָךְ כְּלוּם, שֶׁבְּהַשְׁמָעַת קוֹל עִטּוּשׁ שֶׁלְּמַטָּה — אֵין בּוֹ אִסּוּר כְּלָל מִשּׁוּם צְנִיעוּת (אֶלָּא שֶׁהִיא חֶרְפָּה וּבוּשָׁה לְרֹב בְּנֵי אָדָם, וּמִי שֶׁאֵינוֹ מַקְפִּיד — אֵינוֹ מַקְפִּיד. וְכֵן בִּימֵי חַכְמֵי הַתַּלְמוּד — [עַיֵּן סִימָן קג וּבִתְרוּמַת הַדֶּשֶׁן סִימָן טז] — לֹא הָיוּ מַקְפִּידִין עַל זֶה):
 
 
-"Y cuando se vuelvan en un lugar descubierto como en el campo - deben distanciarse hasta que su compañero no pueda ver su desnudez, lo que revela de su carne delante o detrás de él. Y no necesitan distanciarse más hasta que no lo vean, sino que incluso si lo ven de lejos - no hay nada en eso. Y detrás de una cerca - se vuelven inmediatamente. Y así en un patio detrás de la pared de la casa. E incluso si su compañero escucha el sonido de su estornudo hacia abajo - no hay nada en eso, ya que en la emisión del sonido de un estornudo hacia abajo - no hay prohibición en absoluto por causa de la modestia (sino que es una vergüenza y una humillación para la mayoría de la gente, y quien no se preocupa - no se preocupa. Y así en los días de los sabios del Talmud - [ver cap 103 y en Terumot haDeshen cap. 16]
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:4)
 
 
 וּבְכָל הִלְכוֹת צְנִיעוּת שֶׁל בֵּית הַכִּסֵּא — צָרִיךְ לִזָּהֵר בַּלַּיְלָה כְּמוֹ בַּיּוֹם, לְבַד מֵרִחוּק מָקוֹם בַּשָּׂדֶה וְכַיּוֹצֵא בָּהּ, שֶׁבַּלַּיְלָה — אֵין צָרִיךְ לְהִתְרַחֵק כְּלָל, וְיוּכַל לִפָּנוֹת אֲפִלּוּ בִּרְחוֹב הָעִיר. וְאִם יֵשׁ שָׁם אֵיזוֹ קֶרֶן זָוִית — יִפָּנֶה שָׁם. וְהוּא כְּשֶׁאֵין שָׁם אָדָם, אֲבָל כְּשֶׁיֵּשׁ שָׁם אָדָם אֲפִלּוּ נָכְרִי — אָסוּר לִפָּנוֹת בְּפָנָיו, כָּל שֶׁהוּא בְּסָמוּךְ לוֹ עַד שֶׁיּוּכַל לִרְאוֹתוֹ, אֲפִלּוּ אֵינוֹ יָכוֹל לִרְאוֹת אֶת פֵּרוּעוֹ, כִּי מֵאַחַר שֶׁרוֹאֵהוּ מִקָּרוֹב — אֵין זוֹ צְנִיעוּת:
-
-
-...Leyes sobre privacidad y pudor en el alivio al aire libre "Y cuando se hace el baño en un lugar abierto, como un campo, uno debe alejarse lo suficiente para que su compañero no pueda ver la parte expuesta de su cuerpo, ya sea por delante o por detrás. Uno no necesita moverse tan lejos que no pueda ser visto en absoluto, pero incluso si se lo ve desde lejos, no hay problema. Detrás de una cerca, uno puede hacer sus necesidades inmediatamente. De manera similar, en un patio detrás de la pared de una casa. E incluso si su compañero escucha el sonido de su cuerpo haciendo sus necesidades abajo, no hay problema, ya que no hay prohibición contra el sonido de su cuerpo haciendo sus necesidades abajo debido al pudor (aunque es vergonzoso y embarazoso para la mayoría de las personas, y a quien no le molesta, no le molesta. Y en los días de los sabios talmúdicos —[vercap. 103 y en Terumat HaDeshen, capitulo 16]— no eran particulares al respecto).
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:5
@@ -801,9 +762,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְכָל זֶה לִפָּנוֹת, אֲבָל לְהָטִיל מַיִם — הִתִּירוּ אֲפִלּוּ בִּפְנֵי רַבִּים וּבַיּוֹם, מִשּׁוּם חֲשַׁשׁ סַכָּנָה, שֶׁלֹּא יְהֵא עָקָר. וְלָכֵן אָסוּר לוֹ לִנְהֹג צְנִיעוּת וּלְהַמְתִּין, אִם צָרִיךְ לְכָךְ. וּמִכָּל מָקוֹם יֵשׁ לוֹ לְהִסְתַּלֵּק לִצְדָדִים, וַאֲפִלּוּ אִשָּׁה מִבְּנָהּ הַקָּטָן:
 
 
-"Y en todas las leyes de modestia relacionadas con el retrete, se debe tener cuidado tanto de día como de noche, excepto en cuanto a la distancia en un campo y situaciones similares, ya que de noche no es necesario alejarse en absoluto, y uno puede acudir incluso en una calle de la ciudad. Y si hay algún rincón, uno puede acudir allí. Esto es cuando no hay nadie presente, pero si hay alguien, incluso un no judío, está prohibido acudir frente a él, en cualquier lugar cercano donde pueda verlo, incluso si no puede ver sus partes privadas, ya que al ser visto de cerca, esto no es considerado modestia."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:6)
@@ -811,9 +769,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 הַנִּפְנֶה בְּמָקוֹם מְגֻלֶּה שֶׁאֵין בּוֹ מְחִצּוֹת — צָרִיךְ לְכַוֵּן פָּנָיו לַדָּרוֹם וַאֲחוֹרָיו לְצָפוֹן, אוֹ לְהֶפֶךְ. אֲבָל לֹא יִפָּנֶה בַּאֲחוֹרָיו לַמַּעֲרָב וְלֹא לַמִּזְרָח, מִפְּנֵי כְּבוֹד הַשְּׁכִינָה, שֶׁהַשְּׁכִינָה בַּמַּעֲרָב וּפְנֵי הַשְּׁכִינָה לַמִּזְרָח, וּלְכָךְ נִקְרָא מִזְרָח "קֶדֶם" וּמַעֲרָב "אָחוֹר", כְּמוֹ שֶׁכָּתוּב: "אָחוֹר וָקֶדֶם צַרְתָּנִי", וְדָרוֹם נִקְרָא "יָמִין" וְ"תֵימָן". וְאִם נִפְנֶה וַאֲחוֹרָיו לְקֶרֶן מַעֲרָבִית דְּרוֹמִית אוֹ צְפוֹנִית, אוֹ לְקֶרֶן מִזְרָחִית דְּרוֹמִית אוֹ צְפוֹנִית, אִם מְשׁוּכָה כְּלַפֵּי צָפוֹן אוֹ דָּרוֹם יוֹתֵר מִכְּלַפֵּי מִזְרָח אוֹ מַעֲרָב — מֻתָּר, וְאִם לָאו — אָסוּר. 
 וּבְמָקוֹם שֶׁאֶפְשָׁר — טוֹב לִזָּהֵר שֶׁיִּהְיוּ פָּנָיו לַדָּרוֹם וַאֲחוֹרָיו לַצָּפוֹן וְלֹא לְהֶפֶךְ, כְּדֵי שֶׁלֹּא לִפָּנוֹת נֶגֶד יְרוּשָׁלַיִם וְהַמִּקְדָּשׁ, בְּרֹב מְדִינוֹת אֵלּוּ שֶׁהֵן מְשׁוּכוֹת וּנְטוּיוֹת לִצְפוֹן יְרוּשָׁלַיִם יוֹתֵר מִלְּמַעֲרָבָהּ, וְכָל שֶׁכֵּן בִּמְדִינוֹת הַמְכֻוָּנוֹת לִצְפוֹן יְרוּשָׁלַיִם מַמָּשׁ:
-
-
-"El que se alivie en un lugar descubierto sin divisiones, debe dirigir su rostro hacia el sur y su espalda hacia el norte, o viceversa. Pero no debe dirigir su espalda hacia el oeste ni hacia el este, debido al honor de la Shejiná, ya que la Shejiná está en el oeste y su rostro está hacia el este. Por eso, al este se le llama "kedem" (frente) y al oeste "achor" (atrás), como está escrito: "Me has cercado por delante y por detrás". Y al sur se le llama "yamin" (derecha) y "teiman" (sur). Si uno se alivia y su espalda está hacia una esquina suroeste o noroeste, o hacia una esquina sureste o noreste, si está más orientado hacia el norte o sur que hacia el este u oeste, está permitido. Pero si no, está prohibido. En un lugar donde sea posible, es mejor asegurarse de que el rostro esté hacia el sur y la espalda hacia el norte y no al revés, para no estar de espaldas a Jerusalén y al Templo, en la mayoría de estos países que están orientados hacia el norte de Jerusalén más que hacia el oeste, y especialmente en los países que están orientados directamente hacia el norte de Jerusalén."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:7
@@ -826,9 +781,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְכָל זֶה לִפָּנוֹת, אֲבָל לְהָטִיל מַיִם — מֻתָּר בְּכָל עִנְיָן, אֲפִלּוּ לְמַעֲרָב וּמִזְרָח בְּמָקוֹם מְגֻלֶּה:
 
 
-"Y todo esto en un lugar descubierto, pero en un lugar donde haya divisiones, incluso si solo hay una división en el oeste, uno se sienta al lado de la división cerca de ella y dirige su espalda hacia el oeste, hacia la división. Y si está en el este, se sienta a su lado y su espalda hacia el este. Y por lo tanto, no hay que preocuparse en absoluto por los retretes construidos en las casas o en los patios, e incluso si no hay otra división fuera del retrete, sino solo la pared del retrete en sí, se considera como una división. Y hay quienes dicen que ninguna división sirve para esto. Y es mejor temer a sus palabras al principio, en un lugar donde sea posible, para no construir un retrete inicialmente para dirigirse allí al oeste o al este, sino al norte. Y todo esto para orientarse, pero para verter agua está permitido en cualquier caso, incluso al oeste y al este en un lugar descubierto."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:8)
@@ -836,9 +788,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 לֹא יֵשֵׁב וְיִפָּנֶה בִּמְהֵרָה וּבְחֹזֶק, לְפִי שֶׁנִּפְתָּח הַנֶּקֶב בְּחָזְקָה וְנִתָּקִין שִׁנֵּי הַכַּרְכַּשְׁתָּא וְיוֹצֵאת. וְכֵן מִטַּעַם זֶה לֹא יֶאֱנֹס לִדְחֹק אֶת עַצְמוֹ יוֹתֵר מִדַּאי. 
 וְכֵן כְּשֶׁמְּקַנֵּחַ — לֹא יְקַנַּח בַּחֲתִיכַת חֶרֶס שֶׁאֵינָהּ חֲלָקָה וְכַיּוֹצֵא בָּזֶה, פֶּן יְנַתֵּק אוֹ יְנַקֵּב הַכַּרְכַּשְׁתָּא. וּמִטַּעַם זֶה הִתִּירוּ לְטַלְטֵל בְּשַׁבָּת צְרוֹרוֹת, שֶׁהֵם אֲבָנִים דַּקִּים וַחֲלָקִים, לְקַנֵּחַ בָּהֶם, אַף־עַל־פִּי שֶׁהֵם מֻקְצִים, גַּם אִם יֵשׁ לְפָנָיו חֲתִיכַת חֶרֶס שֶׁאֵינָהּ מֻקְצֶה. וְהִתִּירוּ לְהַכְנִיס לְבֵית הַכִּסֵּא אֲבָנִים דַּקִּים הַרְבֵּה עַד כִּמְלֹא הַיָּד, לְקַנֵּחַ בָּהֶן בָּזֶה אַחַר זֶה עַד שֶׁיֵּצֵא הָאַחֲרוֹן נָקִי, וְשׁוּב אָסוּר לְקַנֵּחַ בָּהֶם יוֹתֵר בְּשַׁבָּת. וְכֵן בְּחֹל אֵין צָרִיךְ לְקַנֵּחַ יוֹתֵר, כִּי זֶהוּ סִימָן שֶׁאֵין עוֹד מַמָּשׁוּת צוֹאָה בְּפִי הַטַּבַּעַת, בְּמָקוֹם שֶׁיְּכוֹלָה לִהְיוֹת נִרְאֵית כְּשֶׁהוּא יוֹשֵׁב, מֵאַחַר שֶׁהוּא מְקַנֵּחַ עַצְמוֹ גַּם כֵּן בְּעוֹדוֹ יוֹשֵׁב, וְהַקִּנּוּחַ יָצָא נָקִי. אַךְ מִדַּת חֲסִידוּת לִרְחֹץ פִּי הַטַּבַּעַת בְּמַיִם:
-
-
-"No debe sentarse y aliviarse apresuradamente y con fuerza, ya que el orificio se abriría con fuerza y las hemorroides podrían dañarse o salir. Por esta misma razón, no debe esforzarse por empujar más de lo necesario. Asimismo, al limpiarse, no debe usar un pedazo de cerámica que no sea liso ni nada similar, ya que podría dañar o perforar las hemorroides. Por esta razón, permitieron agitar en Shabat (Sábado) paquetes de piedras pequeñas y lisas para limpiar con ellas, incluso si están destinadas a un uso sagrado, aunque tenga a mano un pedazo de cerámica que no esté destinado a un uso sagrado. Y permitieron introducir en el retrete muchas piedras pequeñas, hasta llenar la mano, para limpiar con ellas una tras otra hasta que la última salga limpia, y luego está prohibido limpiar con ellas nuevamente en Shabat. Y lo mismo aplica en un día laborable, no es necesario limpiar más, ya que esto es una señal de que ya no hay heces en el ano, en un lugar donde podrían ser visibles cuando está sentado, ya que se limpia a sí mismo mientras aún está sentado, y la limpieza sale limpia. Sin embargo, es una medida de piedad lavar el ano con agua."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:9
@@ -849,9 +798,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּמִי שֶׁאֵינוֹ אִסְטְנִיס וּמְקַנֵּחַ בְּאֶצְבְּעוֹתָיו מַמָּשׁ — לֹא יְקַנַּח בְּיַד יָמִין אֶלָּא בִּשְׂמֹאל, מִפְּנֵי שֶׁבְּאֶצְבְּעוֹת יְמִינוֹ קוֹשֵׁר תְּפִלִּין עַל שְׂמֹאלוֹ. וְטוֹב לִזָּהֵר מִלְּקַנֵּחַ בְּאֶצְבַּע אֶמְצָעִית, מִפְּנֵי שֶׁכּוֹרֵךְ עָלֶיהָ הָרְצוּעָה. וְאִטֵּר שֶׁמֵּנִיחַ תְּפִלִּין עַל יָמִין וְקוֹשְׁרָן עָלֶיהָ בִּשְׂמֹאל שֶׁל כָּל אָדָם — יְקַנַּח בְּיָמִין שֶׁל כָּל אָדָם. וְכָל זֶה לְקַנֵּחַ, אֲבָל לְשַׁפְשֵׁף נִיצוֹצוֹת שֶׁל מֵי רַגְלַיִם — מֻתָּר גַּם בְּיָמִין. וְכֵן לַהֲרֹג כִּנָּה:
 
 
-"Y quien no es zurdo y se limpia con sus dedos, no debe limpiarse con la mano derecha sino con la izquierda, porque con los dedos de su mano derecha ata los tefilín en su mano izquierda. Y es mejor tener cuidado de no limpiarse con el dedo medio, porque se enrolla la correa alrededor de él. Y un zurdo que se pone los tefilín en la mano derecha y los ata con la mano izquierda de todos, puede limpiarse con la mano derecha de todos. Y todo esto para limpiarse, pero para sacudir las gotas de agua de los pies está permitido incluso con la mano derecha. Y lo mismo para matar un piojo."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:10)
@@ -859,9 +805,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 הַמֵּטִיל מַיִם מְעֻמָּד וְאִם לֹא יַגְבִּיהַּ הָאַמָּה יִפְּלוּ נִיצוֹצוֹת מֵי רַגְלַיִם הַרְבֵּה עַל רַגְלָיו — מֻתָּר לוֹ לְסַיֵּעַ בַּבֵּיצִים מִלְּמַטָּה לְהַגְבִּיהוֹ. וְאִם נָפְלוּ עַל רַגְלָיו — צָרִיךְ לְשַׁפְשְׁפָם בְּיָדָיו מִיָּד, וְלֹא יֵלֵךְ כָּךְ בֵּין הַבְּרִיּוֹת. אֲבָל לֹא יֹאחַז בָּאַמָּה לְהַגְבִּיהוֹ, שֶׁכָּל הָאוֹחֵז בָּאַמָּה כְּאִלּוּ מֵבִיא מַבּוּל לָעוֹלָם, פֶּן יִתְחַמֵּם וְיוֹצִיא זֶרַע לְבַטָּלָה. אִם לֹא שֶׁאוֹחֵז מֵעֲטָרָה וּלְמַטָּה לְצַד הָאָרֶץ, שֶׁשָּׁם אֵינוֹ מֵבִיא לִידֵי חִמּוּם, אוֹ שֶׁאוֹחֵז בְּמַטְלִית עָבָה שֶׁאֵינָהּ מְחַמֶּמֶת. 
 וּמִי שֶׁהוּא נָשׂוּי, וְאִשְׁתּוֹ עִמּוֹ בָּעִיר וְהִיא טְהוֹרָה — מִן הַדִּין מֻתָּר לוֹ לֶאֱחֹז גַּם מֵעֲטָרָה וּלְמַעְלָה, כִּי מֵאַחַר שֶׁיֵּשׁ לוֹ "פַּת בְּסַלּוֹ" — אֵינוֹ בָּא לִידֵי הִרְהוּר וְחִמּוּם. אַךְ מִדַּת חֲסִידוּת לְהַחֲמִיר. וְגַם מִן הַדִּין לֹא הִתִּירוּ לְנָשׂוּי לֶאֱחֹז אֶלָּא לְהַשְׁתִּין, כְּדֵי שֶׁלֹּא יִפְּלוּ נִיצוֹצוֹת עַל רַגְלָיו, אֲבָל לֹא לְהִתְחַכֵּךְ, אִם לֹא בַּמַּטְלִית עָבָה שֶׁאֵינָהּ מְחַמֶּמֶת כְּלָל:
-
-
-"El que orina de pie y si al no levantar el recipiente suficientemente alto caen muchas gotas de orina sobre sus piernas, se le permite apoyarlo en el suelo para levantarlo. Si cayeron sobre sus piernas, debe sacudirlas con sus manos inmediatamente y no debe caminar así entre la gente. Pero no debe sostener el recipiente para levantarlo, ya que cualquiera que sostenga el recipiente es como si trajera un diluvio al mundo, ya que podría excitarse y derramar semen en vano. A menos que sostenga desde la parte superior hacia abajo, cerca del suelo, donde no causa excitación, o que sostenga una toalla gruesa que no caliente. Si está casado y su esposa está con él en la ciudad y está pura, entonces, por ley, se le permite sostener incluso desde la parte superior, ya que al tener "pan en su canasta" no lo lleva a la tentación o excitación. Sin embargo, es una medida de piedad ser más estricto. Y tampoco, por ley, se permitió a un hombre casado sostener el recipiente excepto para orinar, para que no caigan gotas sobre sus piernas, pero no para frotarse, a menos que sea con una toalla gruesa que no caliente en absoluto."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:11
@@ -875,9 +818,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְיֵשׁ אוֹמְרִים שֶׁאֲפִלּוּ אֵינוֹ יָכוֹל לְהַעֲמִיד עַצְמוֹ פָּחוֹת הַרְבֵּה מִכְּשִׁעוּר הִלּוּךְ פַּרְסָה — אֵין בּוֹ מִשּׁוּם "בַּל תְּשַׁקְּצוּ", כָּל זְמַן שֶׁאֵינוֹ נִצְרָךְ וּמִתְאַוֶּה הַרְבֵּה (בְּעִנְיָן שֶׁאִלּוּ לֹא הָיָה מַעֲמִיד עַצְמוֹ בְּכֹחַ וּמַגְבִּיר כֹּחַ הַמַּחֲזִיק עַל כֹּחַ הַדּוֹחֶה — הָיָה כֹּחַ הַדּוֹחֶה גּוֹבֵר מֵאֵלָיו עַל כֹּחַ הַמַּחֲזִיק, וְעוֹשֶׂה צְרָכָיו בְּלִי שׁוּם סִיּוּעַ דֹּחַק שֶׁיִּדְחֹק הָאָדָם עַצְמוֹ כְּלָל אֲפִלּוּ מְעַט מִזְּעֵר. אֲבָל אִם כֹּחַ הַדּוֹחֶה לֹא הָיָה גּוֹבֵר כָּל כָּךְ עַל כֹּחַ הַמַּחֲזִיק בְּלִי סִיּוּעַ דֹּחַק שֶׁיִּדְחֹק הָאָדָם עַצְמוֹ מְעַט, נִמְצָא כְּשֶׁמַּעֲמִיד עַל עַצְמוֹ וּמוֹנֵעַ מִלִּדְחֹק — אֵינוֹ נִקְרָא מַשְׁהֶה נְקָבָיו, כִּי אֵינוֹ אֶלָּא "שֵׁב וְאַל תַּעֲשֶׂה", וְאֵין בּוֹ מִשּׁוּם "בַּל תְּשַׁקְּצוּ"):
 
 
-"El que retiene sus excrementos, ya sean sólidos o líquidos, transgrede las palabras de los sabios debido a 'no contaminen sus almas'. Sin embargo, los sabios no establecieron sus palabras en detrimento de la dignidad de la persona, como por ejemplo, hasta que encuentre un lugar decente, o en medio de una oración, incluso durante las bendiciones de la Shemá, como se explicará en las leyes de la Shemá y la oración.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 4:1
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:1)
@@ -889,9 +829,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּמִכָּל מָקוֹם, רָאוּי לָחֹש גַּם לַסְּבָרָא הָרִאשׁוֹנָה לְמַעֲשֶׂה, לְחַזֵּר אַחַר מַיִם גַּם לִתְפִלַּת מִנְחָה וְעַרְבִית עַד מִיל, אֲבָל לֹא לְבָרֵךְ, שֶׁסְּפֵק בְּרָכוֹת לְהָקֵל. אַךְ אֵין צָרִיךְ לִטֹּל מִן הַכְּלִי, אֶלָּא יָכוֹל לְשַׁכְשֵׁךְ בְּתוֹכוֹ. וַאֲפִלּוּ אֵינוֹ שָׁלֵם, וַאֲפִלּוּ בַּמַּיִם שֶׁבַּקַּרְקַע, וַאֲפִלּוּ אֵין בָּהֶם רְבִיעִית, וַאֲפִלּוּ מַיִם הַפְּסוּלִים לִנְטִילַת יָדַיִם לַסְּעוּדָה, כִּי מֵאַחַר שֶׁנְּטִילַת יָדַיִם לִתְפִלָּה אֵינָהּ אֶלָּא מִשּׁוּם נִקָּיוֹן — אֵין צָרִיךְ כְּלִי, וְלֹא כֹּחַ נוֹתֵן, וְלֹא מַיִם כְּשֵׁרִים, וְלֹא שְׁאָר דְּבָרִים הַמְעַכְּבִים בִּנְטִילַת יָדַיִם לַסְּעוּדָה. אַךְ צָרִיךְ לִטֹּל עַד הַפֶּרֶק כְּמוֹ לַסְּעוּדָה, דְּהַיְנוּ עַד חִבּוּר הָאֶצְבָּעוֹת לְכַף הַיָּד, לַסְּבָרָא הָרִאשׁוֹנָה שֶׁבְּסוֹף סִימָן קסא. וּכְדֵי לָצֵאת גַּם לַסְּבָרָא הָאַחֲרוֹנָה שָׁם — יִקַּח עוֹד מְעַט מַיִם בְּכַפּוֹ וִישַׁפְשֵׁף כַּפּוֹת הַיָּדַיִם זוֹ בְּזוֹ לְנַקּוֹת, לְקַיֵּם "אֶרְחַץ בְּנִקָּיוֹן כַּפָּי":
 
 
-Leyes de Lavarse las Manos y tiene dos secciones: Los sabios establecieron lavarse las manos con agua cada mañana y recitar la bendición "Al Netilat Yadayim" (Por el lavado de las manos). La razón, según algunas interpretaciones, es para la recitación de la Shemá y la oración matutina, ya que las manos están ocupadas y, por lo general, se ensucian durante el sueño en las partes sucias del cuerpo, como se explicará. Esta práctica se basa en el versículo: "Lavaré con pureza mis manos y circundaré tu altar, oh Señor, para dar gracias con voz".Aunque cuando no se tiene agua, se pueden limpiar las manos con cualquier cosa que limpie, ya que no dice "lavaré con agua" sino "con pureza", como se explicará en el cap 32, de todos modos, es mandamiento buscar agua hasta un cierto límite. Incluso si uno está en el camino, debe retroceder hasta ese límite, como se explicará allí. Y se recita una bendición por este mandamiento, como se recita por todos los mandamientos de las palabras de la Torá. Pero para el estudio de la Torá y la mención de Dios en otras bendiciones, excepto la recitación de la Shemá y la oración, no es necesario buscar agua, sino que basta con limpiar las manos con cualquier cosa que limpie. Por lo tanto, incluso cuando se lava con agua, no recita la bendición.Sin embargo, para la oración de la tarde o la noche, es necesario buscar agua hasta el límite, al igual que para la oración de la mañana, según esta opinión. Y según esta opinión, también se debe recitar la bendición "Al Netilat Yadayim" para la tarde o la noche si las manos no están limpias y necesitan lavarse. Sin embargo, la costumbre actual no es así en todo Israel, ya que solo se bendice "Al Netilat Yadayim" (Por el lavado de las manos) por la mañana, porque así fue la orden de los sabios, lavarse las manos con agua cada mañana y no por la limpieza de las manos para la oración, sino por la razón explicada en el Zohar (parashá Vayeshev) y también mencionada en el Talmud: para eliminar el espíritu de impureza que se posa en las manos, debido a la separación de la santidad del alma del cuerpo durante el sueño, y para santificarse con la santidad del Bendito, mediante el rociado de agua pura del recipiente, como el sacerdote que santifica sus manos del lavatorio, y por eso establecieron la bendición "Aquél que nos santificó...".Y de todos modos, es apropiado seguir también la primera opinión en la práctica, buscando agua hasta un cierto límite también para la oración de la tarde y la noche, pero sin bendecir, ya que en dudas sobre bendiciones se flexibiliza. Sin embargo, no es necesario tomar del recipiente, sino que se puede agitar dentro. E incluso si no está lleno, e incluso en el agua de la tierra, e incluso si no hay un cuarto de log (medida de volumen), e incluso con agua impura para lavarse las manos antes de comer, ya que dado que el lavado de manos para la oración es solo por limpieza, no se necesita un recipiente, ni una fuerza específica, ni agua pura, ni otras cosas que impidan el lavado de manos antes de comer. Sin embargo, es necesario lavar hasta la muñeca, como antes de comer, es decir, hasta la unión de los dedos con la palma de la mano, según la primera opinión al final del código 161. Y para cumplir también con la segunda opinión allí, se tomará un poco más de agua en la mano y se frotarán las palmas de las manos una contra otra para limpiar, cumpliendo así "Lavaré con pureza mis manos".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 4:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:2)
@@ -900,9 +837,6 @@ Leyes de Lavarse las Manos y tiene dos secciones: Los sabios establecieron lavar
 וְגַם בַּתַּלְמוּד הִזְהִירוּ עַל רוּחַ הַטֻּמְאָה זוֹ שֶׁשּׁוֹרָה עַל הַיָּדַיִם, וְאָמְרוּ שֶׁאֵינָהּ עוֹבֶרֶת לְגַמְרֵי עַד שֶׁיִּטֹּל שָׁלֹשׁ פְּעָמִים, בְּסֵרוּגִין. וְגַם הִזְהִירוּ מְאֹד, שֶׁלֹּא לִגַּע בַּיָּד קֹדֶם נְטִילָה: לֹא לָעַיִן, וְלֹא לָאֹזֶן, וְלֹא לַחֹטֶם, וְלֹא לַפֶּה, וְלֹא לְפִי הַטַּבַּעַת, וְלֹא לִמְקוֹם הַקָּזַת דָּם, וְלֹא לָאַמָּה, כְּגוֹן מֵעֲטָרָה וּלְמַטָּה אוֹ לְצֹרֶךְ זִוּוּג, וְלֹא לַמַּיִם שֶׁבַּגִּיגִית הַמּוּכָנִים לִנְטִילַת יָדַיִם לְכָל בְּנֵי בֵּיתוֹ, שֶׁלֹּא יְטַמְּאֵם בְּיָדָיו. וְכֵן יִזָּהֵר מְאֹד בִּשְׁעַת נְטִילַת יָדָיו מֵהַכְּלִי, שֶׁלֹּא יִגַּע בַּמַּיִם תּוֹךְ הַכְּלִי וִיטַמְּאֵם, כִּי אֵין הַמַּיִם מְטַהֲרִים הַיָּדַיִם אֶלָּא בִּשְׁפִיכָה. וְכָל שֶׁכֵּן שֶׁצָּרִיךְ לִזָּהֵר מְאֹד, שֶׁלֹּא לִגַּע קֹדֶם נְטִילָה בְּשׁוּם מַאֲכָל אוֹ מַשְׁקֶה, שֶׁלֹּא לְטַמְּאָם. וְצָרִיךְ לְהַזְהִיר הַנָּשִׁים עַל זֶה בְּיוֹתֵר, כִּי רֹב תִּקּוּן הַמַּאֲכָלִים הוּא עַל יָדָן. 
 אֲבָל לִנְגִיעַת הַנָּכְרִים — אֵין לָחֹש, כִּי רוּחַ טֻמְאָה זוֹ אֵינָהּ מִתְאַוָּה לִשְׁרוֹת אֶלָּא בִּכְלִי שֶׁל קֹדֶשׁ, בִּמְקוֹם קְדֻשָּׁה שֶׁנִּסְתַּלְּקָה מִשָּׁם, שֶׁהֵם גּוּפוֹת יִשְׂרָאֵל, כְּשֶׁהֵם יְשֵׁנִים וְנִשְׁמָתָם הַקְּדוֹשָׁה מִסְתַּלֶּקֶת מִגּוּפָם, וַאֲזַי רוּחַ הַטֻּמְאָה שׁוֹרָה עַל גּוּפָם, וּכְשֶׁהַנְּשָׁמָה חוֹזֶרֶת לַגּוּף — מִסְתַּלֶּקֶת רוּחַ הַטֻּמְאָה מִכָּל הַגּוּף, וְנִשְׁאֶרֶת עַל הַיָּדַיִם בִּלְבַד. 
 וּמִטַּעַם זֶה נָהֲגוּ לְהָקֵל בִּנְגִיעַת הַקְּטַנִּים שֶׁלֹּא הִגִּיעוּ לְחִנּוּךְ, לְפִי שֶׁגְּמַר וְעִקַּר כְּנִיסַת נֶפֶשׁ הַקְּדֻשָּׁה בָּאָדָם, הוּא בִּשְׁלֹשׁ עֶשְׂרֵה שָׁנִים וְיוֹם אֶחָד לַזָּכָר, וּשְׁתֵּים עֶשְׂרֵה לַנְּקֵבָה, שֶׁלָּכֵן נִתְחַיְּבוּ אָז בְּמִצְוֹת מִן הַתּוֹרָה, וְנַעֲשׂוּ בְּנֵי עֳנָשִׁים. וּתְחִלַּת כְּנִיסַת נֶפֶשׁ זוֹ הַקְּדוֹשָׁה הִיא בְּחִנּוּךְ לְתוֹרָה וּלְמִצְוֹת, שֶׁחִיְּבוּ חֲכָמִים לְחַנֵּךְ (גַּם בְּמִצְוַת מִילָה. וְלָכֵן, הַנִּזְהָר מִנְּגִיעַת הַקָּטָן מִיּוֹם הַמִּילָה וְאֵילָךְ — קָדוֹשׁ יֵאָמֶר לוֹ):
-
-
-Y también en el Talmud se advirtió sobre este espíritu de impureza que se posa en las manos, y dijeron que no se va completamente hasta lavarse tres veces, alternando. Y también advirtieron enérgicamente de no tocar con la mano antes de lavarse: ni al ojo, ni al oído, ni a la nariz, ni a la boca, ni al ano, ni al lugar de la sangría, ni al recipiente, como desde la parte superior hacia abajo o para fines de coito, ni al agua del recipiente preparada para lavarse las manos de todos los miembros de la casa, para no contaminarla con sus manos. Y también debe tener mucho cuidado al lavarse las manos del recipiente, para no tocar el agua dentro del recipiente y contaminarla, ya que el agua no purifica las manos sino al derramarse. Y mucho más debe tener cuidado de no tocar ningún alimento o bebida antes de lavarse, para no contaminarlos. Y es necesario advertir a las mujeres sobre esto en mayor medida, ya que la mayoría de la preparación de los alimentos está en sus manos.
 
 
 
@@ -917,18 +851,12 @@ Y también en el Talmud se advirtió sobre este espíritu de impureza que se pos
 יִתְגַּבֵּר כָּאֲרִי לַעֲמֹד בַּבֹּקֶר לַעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ, שֶׁלְּכָךְ נִבְרָא, וּלְכָךְ מַחֲזִיר לוֹ נִשְׁמָתוֹ. וְאַף אִם יְסִיתֶנּוּ יִצְרוֹ לֵאמֹר: עֲדַיִן לֹא שָׂבַעְתָּ מִשְּׁנָתֶךָ — יִתְגַּבֵּר עָלָיו לָקוּם, שֶׁיְּהֵא הוּא מְעוֹרֵר הַשַּׁחַר. וְיַחֲשֹׁב בְּלִבּוֹ לִפְנֵי מִי הוּא שׁוֹכֵב, וְיֵדַע שֶׁמֶּלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא חוֹפֵף עָלָיו, שֶׁנֶּאֱמַר: "הֲלוֹא אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֲנִי מָלֵא נְאֻם ה'", וְאִלּוּ הָיָה שׁוֹכֵב לִפְנֵי מֶלֶךְ בָּשָׂר וָדָם שֶׁעוֹמֵד עָלָיו הָיָה מִתְחַיֵּב בְּנַפְשׁוֹ — קַל וָחֹמֶר לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא. וְלָכֵן יָקוּם מִיָּד בִּזְרִיזוּת לַעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ וְיִתְעַלֶּה. וְאַל יֹאמַר: הִנְנִי שׁוֹכֵב בְּמִטָּתִי וְאֶלְמֹד — אֶלָּא יַעֲמֹד וְיִלְבּשׁ מַלְבּוּשָׁיו, מִשּׁוּם שֶׁנֶּאֱמַר: "הִכּוֹן לִקְרַאת אֱלֹהֶיךָ יִשְׂרָאֵל":
 
 
-Leyes sobre el despertar matutino y tiene 19 secciones: Debes esforzarte como un león para levantarte por la mañana para servir a tu Creador, bendito sea, para lo cual fuiste creado y para lo cual Él te devuelve tu alma. E incluso si tu impulso te incita a decir: "Todavía no te has saciado de tu sueño", debes esforzarte por levantarte, para que seas tú quien despierte al amanecer. Y debes pensar en tu corazón ante quién estás acostado, y saber que el Rey de Reyes, el Santo, bendito sea, está sobre ti, como está escrito: "¿No lleno yo los cielos y la tierra? declara el Señor". Si estuvieras acostado ante un rey de carne y hueso que estuviera sobre ti, estarías en peligro de muerte, ¡cuánto más ante el Rey de Reyes, el Santo, bendito sea! Por lo tanto, levántate inmediatamente con rapidez para servir a tu Creador, bendito sea, y elevarte. Y no digas: "Estoy acostado en mi cama y estudiaré", sino que levántate y vístete, ya que está escrito: "Prepárate para encontrarte con Eloheka(Títulode Hashem), Israel".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:2)
 
 
 וְכֵן יַחְשֹׁב בְּכָל עֲסָקָיו וְעִנְיָנָיו, כִּי אֵין יְשִׁיבַת הָאָדָם וּתְנוּעוֹתָיו וַעֲסָקָיו וְהוּא לְבַדּוֹ בְּבֵיתוֹ כִּישִׁיבָתוֹ וּתְנוּעוֹתָיו וְהוּא לִפְנֵי מֶלֶךְ גָּדוֹל, וְאֵין דִּבּוּרוֹ וְהַרְחָבַת פִּיו כִּרְצוֹנוֹ וְהוּא עִם אַנְשֵׁי בֵּיתוֹ וּקְרוֹבָיו כְּדִבּוּרוֹ בְּמוֹשַׁב הַמֶּלֶךְ. כָּל שֶׁכֵּן כְּשֶׁיָּשִׂים הָאָדָם אֶל לִבּוֹ, שֶׁהַמֶּלֶךְ הַגָּדוֹל, מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא, אֲשֶׁר "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ", עוֹמֵד עָלָיו וְרוֹאֶה בְּמַעֲשָׂיו, כְּמוֹ שֶׁכָּתוּב: "אִם יִסָּתֵר אִישׁ בַּמִּסְתָּרִים וַאֲנִי לֹא אֶרְאֶנּוּ נְאֻם ה'" — מִיָּד יַגִּיעַ אֵלָיו הַיִּרְאָה וְהַהַכְנָעָה מִפַּחַד הַבּוֹרֵא יִתְבָּרֵךְ, וְיֵבוֹשׁ מִמֶּנּוּ תָּמִיד:
-
-
-Y así debe pensar en todos sus asuntos y ocupaciones, que la permanencia del hombre, sus movimientos y sus ocupaciones, y él solo en su casa, no son como su permanencia, sus movimientos y él solo ante un gran rey, y su habla y la apertura de su boca no son como a su antojo cuando está con los miembros de su casa y sus parientes, como su habla en la corte del rey. Mucho más cuando el hombre pone en su corazón que el Gran Rey, el Rey de Reyes, el Santo, bendito sea, cuyo "honor llena toda la tierra", está sobre él y ve sus acciones, como está escrito: "Si un hombre se esconde en lugares secretos y yo no lo veo, declara el Señor" - inmediatamente le llegará el temor y la humildad por el miedo al Creador, bendito sea, y se avergonzará de Él siempre.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:3
@@ -939,18 +867,12 @@ Y así debe pensar en todos sus asuntos y ocupaciones, que la permanencia del ho
 וְלֹא יִתְבַּיֵּשׁ מִפְּנֵי בְּנֵי אָדָם הַמַּלְעִיגִים עָלָיו בַּעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ. וּמִכָּל מָקוֹם, לֹא יַעֲנֶה דִּבְרֵי עַזּוּת כְּנֶגֶד הַמַּלְעִיגִים, שֶׁלֹּא יִקְנֶה קִנְיָן בְּנַפְשׁוֹ לִהְיוֹת עַז פָּנִים אֲפִלּוּ שֶׁלֹּא בִּמְקוֹם עֲבוֹדָתוֹ יִתְבָּרֵךְ:
 
 
-Y no se avergonzará por los hombres que se burlan de él por servir a su Creador, bendito sea. Y de todos modos, no responderá palabras de arrogancia contra los burladores, para no adquirir una propiedad en su alma de ser descarado, incluso si no es en el lugar de su servicio, bendito sea.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:4)
 
 
 וְאִם אֵינוֹ יָכוֹל לְהַשְׁכִּים קֹדֶם אוֹר הַבֹּקֶר — מִכָּל מָקוֹם לֹא יְאַחֵר זְמַן הַתְּפִלָּה שֶׁהַצִּבּוּר מִתְפַּלְלִין:
-
-
-"Y si no puede despertarse antes del amanecer, de todas maneras no debe retrasar el tiempo de la oración en el que la congregación ora."Traducción IA corregido por חיים יואל בן אברהם *
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:5
@@ -962,18 +884,12 @@ Y no se avergonzará por los hombres que se burlan de él por servir a su Creado
 אֲבָל אָסוּר לְהוֹצִיא דִּבְרֵי תּוֹרָה מִפִּיו אִם לֹא נָטַל יָדָיו עֲדַיִן, מִפְּנֵי שֶׁבַּתֵּבוֹת עַצְמָן יֵשׁ בָּהֶן קְדֻשָּׁה. אֲבָל מֻתָּר לְהַרְהֵר בְּדִבְרֵי תּוֹרָה בְּיָדַיִם מְטֻנָּפוֹת:
 
 
-"Es bueno decir inmediatamente al despertar de su sueño: 'Agradezco ante Ti, Rey Vivo y Existente, que me has devuelto mi alma con misericordia, grande es Tu fidelidad'. Y no se necesita para esto lavarse las manos, aunque las manos estén sucias, porque no hay santidad en las palabras de esta fórmula, ya que no contiene ningún nombre (ver código 55) de los nombres que no se borran. Pero está prohibido sacar palabras de la Torá de su boca si no se ha lavado las manos todavía, porque en las propias palabras hay santidad. Sin embargo, está permitido reflexionar sobre las palabras de la Torá con las manos sucias".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:6)
 
 
 הַנֵּעוֹר מִשְּׁנָתוֹ וְעָמַד תֵּכֶף וּמִיָּד עַל רַגְלָיו — הוּא קָרוֹב לְמִיתָה יוֹתֵר מִן הַחַיִּים, אֶלָּא יִשְׁהֶה מְעַט קֹדֶם שֶׁיַּעֲמֹד:
-
-
-"El que se despierta de su sueño y se pone de pie inmediatamente, está más cerca de la muerte que de la vida, sino que debe esperar un poco antes de ponerse de pie."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:7
@@ -984,18 +900,12 @@ Y no se avergonzará por los hombres que se burlan de él por servir a su Creado
 אַף־עַל־פִּי שֶׁמִּדִּין הַתַּלְמוּד אֵין צָרִיךְ לִטֹּל יָדָיו תֵּכֶף וּמִיָּד כְּשֶׁנֵּעוֹר מִשְּׁנָתוֹ, אֶלָּא רַשַּׁאי לְהַלֵּךְ בֵּינְתַיִם, וְכֵן מֻתָּר מִדִּין הַתַּלְמוּד לִגַּע בְּמַלְבּוּשָׁיו קֹדֶם נְטִילַת יָדַיִם — מִכָּל מָקוֹם חַכְמֵי הַזֹּהַר הִזְהִירוּ מְאֹד שֶׁלֹּא לֵילֵךְ אֲפִלּוּ אַרְבַּע אַמּוֹת קֹדֶם נְטִילַת יָדַיִם שַׁחֲרִית, וְכֵן הִזְהִירוּ שֶׁלֹּא לִגַּע בְּמַלְבּוּשָׁיו קֹדֶם נְטִילַת יָדַיִם. וְכָל יְרֵא שָׁמַיִם יַחֲמִיר לְעַצְמוֹ כְּדִבְרֵי הַזֹּהַר. וְכָל מְדַקְדֵּק בְּמַעֲשָׂיו יִזָּהֵר שֶׁמִּיָּד שֶׁנֵּעוֹר מִשְּׁנָתוֹ יִטֹּל יָדָיו אַף־עַל־פִּי שֶׁנִּשְׁאַר מֻשְׁכָּב, וּבָזֶה יִנָּצֵל מֵהוֹצָאַת שִׁכְבַת זֶרַע לְבַטָּלָה:
 
 
-Traducción: חיים יואל בן אברהם "Aunque según la ley talmúdica no es obligatorio lavarse las manos inmediatamente al despertar del sueño, sino que se permite caminar un poco y tocar la ropa antes de lavarse, los sabios del Zohar advirtieron enérgicamente contra caminar ni siquiera cuatro codos antes de lavarse las manos por la mañana, y también advirtieron contra tocar la ropa antes de lavarse las manos. Todo temeroso de Dios se impondrá una norma más estricta siguiendo las palabras del Zohar. Y todo aquel que sea meticuloso en sus acciones tendrá cuidado de lavarse las manos inmediatamente al despertar, incluso si permanece acostado, y de esta manera evitará la pérdida involuntaria de semen."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:8)
 
 
 טוֹב לְהַשְׁכִּים קֹדֶם אוֹר הַבֹּקֶר, לְהִתְחַנֵּן לִפְנֵי בּוֹרְאוֹ. וְטוֹב שֶׁיִּתְחַנֵּן בְּשָׁעוֹת שֶׁמִּשְׁתַּנּוֹת הַמִּשְׁמָרוֹת, שֶׁהֵן: לְסוֹף שְׁלִישׁ הַלַּיְלָה, וּלְסוֹף שְׁנֵי שְׁלִישֵׁי הַלַּיְלָה, וְלִבְסוֹף הַלַּיְלָה, שֶׁבְּאֵלּוּ הַזְּמַנִּים הַקָּדוֹשׁ־בָּרוּךְ־הוּא זוֹכֵר לְחֻרְבַּן בֵּית הַמִּקְדָּשׁ וכו', לָכֵן הַתְּפִלָּה שֶׁיִּתְפַּלֵּל הָאָדָם בְּאוֹתָהּ שָׁעָה עַל הַחֻרְבָּן וְהַגָּלוּת — רְצוּיָה וּקְרוֹבָה לְהִתְקַבֵּל. לָכֵן רָאוּי לְכָל יְרֵא שָׁמַיִם שֶׁיְּהֵא מֵצֵר וְדוֹאֵג בְּאוֹתָהּ שָׁעָה וְלִשְׁפֹּךְ תַּחֲנוּנִים עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ, כְּמוֹ שֶׁכָּתוּב: "קוּמִי רֹנִּי בַלַּיְלָה לְרֹאשׁ אַשְׁמֻרוֹת". וּמִכָּל מָקוֹם הַתּוֹרָה וְהַתְּפִלָּה צָרִיךְ לִהְיוֹת בְּשִׂמְחָה, כְּמוֹ שֶׁכָּתוּב: "עִבְדוּ אֶת ה' בְּשִׂמְחָה". וְיֵשׁ לַעֲסֹק בַּתּוֹרָה שֶׁבְּעַל פֶּה. וְטוֹב לְחַבֵּר יוֹם וָלַיְלָה בְּתוֹרָה אוֹ בִּתְפִלָּה, הֵן בַּבֹּקֶר הֵן בָּעֶרֶב:
-
-
-Traducción: חיים יואל בן אברהם "Es bueno levantarse antes del amanecer para suplicar a su Creador. Y es bueno que uno suplique en las horas en que cambian las guardias, que son: al final del primer tercio de la noche, al final de los dos tercios de la noche y al final de la noche, ya que en estos momentos el Santo, Bendito Sea, recuerda la destrucción del Templo, etc. Por lo tanto, la plegaria que el hombre ofrece en ese momento por la destrucción y el exilio es deseable y cercana a ser aceptada. Por lo tanto, es apropiado que todo temeroso de Dios se aflija y se preocupe en ese momento y derrame súplicas por la destrucción del Templo, como está escrito: "Levántate, canta en la noche al comienzo de las vigilias". Y a pesar de todo, la Torá y la oración deben ser con alegría, como está escrito: "Sirvan al Señor con alegría". Y uno debe ocuparse de la Torá oral. Y es bueno conectar el día y la noche con la Torá o con la oración, tanto por la mañana como por la noche."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:9
@@ -1006,18 +916,12 @@ Traducción: חיים יואל בן אברהם "Es bueno levantarse antes del am
 טוֹב מְעַט תַּחֲנוּנִים בְּכַוָּנָה — מֵהַרְבּוֹת שֶׁלֹּא בְּכַוָּנָה. וְכֵן בְּתַלְמוּד תּוֹרָה. וּמִי שֶׁיֵּשׁ לוֹ לֵב לְהָבִין לִלְמֹד — טוֹב לוֹ לִלְמֹד מִלְּהַרְבּוֹת בְּתַחֲנוּנִים, כִּי תַּלְמוּד תּוֹרָה גָּדוֹל מֵעִיּוּן תְּפִלָּה:
 
 
-Traducción:חיים יואל בן אברהם "Es mejor una pequeña cantidad de súplicas hechas con intención que muchas hechas sin intención. Lo mismo aplica para el estudio de la Torá. Y aquel que tiene un corazón para entender y aprender, es mejor que se dedique más al estudio que a multiplicar las súplicas, ya que el estudio de la Torá es superior a la profundización en la oración."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:10)
 
 
 טוֹב לוֹמַר בְּכָל יוֹם פָּרָשַׁת הָעֲקֵדָה, כְּדֵי לִזְכֹּר זְכוּת הָאָבוֹת לִפְנֵי הַקָּדוֹשׁ־בָּרוּךְ־הוּא, וְגַם כְּדֵי לְהַכְנִיעַ יִצְרוֹ לַעֲבֹדַ[ת] הַשֵּׁם יִתְבָּרֵךְ כְּמוֹ שֶׁמָּסַר יִצְחָק נַפְשׁוֹ; וּפָרָשַׁת הַמָּן, כְּדֵי שֶׁיַּאֲמִין שֶׁכָּל מְזוֹנוֹתָיו בָּאִין לוֹ בְּהַשְׁגָּחָה, שֶׁכֵּן הָיָה בַּמָּן שֶׁהִשְׁגִּיחַ הַקָּדוֹשׁ־בָּרוּךְ־ הוּא לָתֵת לְכָל אֶחָד "עֹמֶר לַגֻּלְגֹּלֶת" לְכָל נַפְשׁוֹת בֵּיתוֹ, כְּמוֹ שֶׁכָּתוּב: "וַיָּמֹדּוּ בָעֹמֶר וְלֹא הֶעְדִּיף הַמַּרְבֶּה וְהַמַּמְעִיט לֹא הֶחְסִיר"; וַעֲשֶׂרֶת הַדִּבְּרוֹת, שֶׁעַל יְדֵי כֵּן יִזְכֹּר מַעֲמַד הַר סִינַי בְּכָל יוֹם וְתִתְחַזֵּק אֱמוּנָתוֹ. וּבִקְּשׁוּ חֲכָמִים לִקְבֹּעַ עֲשֶׂרֶת הַדִּבְּרוֹת בִּקְרִיאַת שְׁמַע, וּבִטְּלוּם מִפְּנֵי הַמִּינִים, שֶׁלֹּא יֹאמְרוּ לְעַמֵּי הָאָרֶץ שֶׁאֵין שְׁאָר תּוֹרָה אֱמֶת, וְתֵדְעוּ שֶׁאֵין קוֹרִין אֶלָּא מַה שֶּׁאָמַר הַקָּדוֹשׁ־בָּרוּךְ־הוּא וְשָׁמְעוּ מִפִּיו בְּסִינַי. לְפִיכָךְ אָסוּר לְאָמְרָם בְּצִבּוּר דֶּרֶךְ קְבִיעוּת בְּכָל יוֹם, אֲפִלּוּ שֶׁלֹּא בְּתוֹךְ בִּרְכוֹת קְרִיאַת שְׁמַע אֶלָּא קֹדֶם "בָּרוּךְ שֶׁאָמַר", רַק כָּל יָחִיד מֻתָּר לִקְרוֹתָם לְעַצְמוֹ. וְלָכֵן אֵין נוֹהֲגִים גַּם כֵּן לְכָתְבָם עַל קוּנְטְרֵס מְיֻחָד לַצִּבּוּר, מִפְּנֵי הַמִּינִים:
-
-
-Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) para recordar la virtud de los patriarcas ante el Santo, Bendito Sea, y también para someter el propio deseo a servir a Dios, Bendito Sea, como Isaac ofreció su vida; y la porción del maná, para creer que todo sustento proviene de la Divina Providencia, ya que el maná fue un ejemplo de cómo el Santo, Bendito Sea, proveyó para cada uno "un omer por cabeza" para todas las almas de su casa, como está escrito: "Y midieron por el omer, y el que recogía mucho no tenía de sobra, y el que recogía poco no le faltaba"; y los Diez Mandamientos, para recordar diariamente el Monte Sinaí y fortalecer la fe. Los sabios intentaron establecer la recitación de los Diez Mandamientos dentro de la Amidá, pero lo eliminaron debido a los herejes, para que no pudieran decir a los gentiles que el resto de la Torá no es verdadera, y para que sepan que solo se recita lo que el Santo, Bendito Sea, dijo y escuchamos de Su boca en el Sinaí. Por lo tanto, está prohibido recitarlos en público de manera regular todos los días, incluso si no es dentro de las bendiciones de la Amidá sino antes de "Bendito sea el que dijo", sino que cada individuo puede recitarlos para sí mismo. Por lo tanto, tampoco es costumbre escribirlos en un folleto separado para la congregación, debido a los herejes.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:11
@@ -1028,18 +932,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 אָמְרוּ חֲכָמִים: כָּל הָעוֹסֵק בְּתוֹרַת עוֹלָה — כְּאִלּוּ הִקְרִיב עוֹלָה, וְכָל הָעוֹסֵק בְּתוֹרַת חַטָּאת — כְּאִלּוּ הִקְרִיב חַטָּאת. לְפִיכָךְ, טוֹב לוֹמַר בְּכָל יוֹם פָּרָשַׁת הָעוֹלָה , וּמִנְחָה, וּשְׁלָמִים, וְתוֹדָה, וְחַטָּאת, וְאָשָׁם וַדַּאי, וְאָשָׁם תָּלוּי, וְקָרְבָּן עוֹלֶה וְיוֹרֵד, דְּהַיְנוּ פָּרָשַׁת "וְשָׁמְעָה קוֹל אָלָה וגו'". וּלְפִי שֶׁכָּל קָרְבָּן הַבָּא בִּנְדָבָה טָעוּן נְסָכִים, לְפִיכָךְ אַחַר עוֹלָה וּשְׁלָמִים וְתוֹדָה — יֹאמַר פָּרָשַׁת נְסָכִים, אֲבָל חַטָּאת וְאָשָׁם אֵין טְעוּנִים נְסָכִים:
 
 
-"Traducción:חיים יואלבן אברהם "Dijeron los sabios: ‘Todo aquel que se ocupa de la Torá de la ofrenda (olah) es como si hubiera ofrecido una ofrenda, y todo aquel que se ocupa de la Torá del pecado (chatat) es como si hubiera ofrecido un pecado’. Por lo tanto, es bueno decir cada día la porción de la ofrenda, de la ofrenda vegetal (mincha), de las ofrendas pacíficas (shlamim), de la ofrenda por agradecimiento (todah), del pecado, de la culpa cierta, de la culpa dudosa, y de la ofrenda que sube y baja, es decir, la porción de ‘Y oirá la voz de la maldición...’. Y debido a que toda ofrenda que se trae voluntariamente requiere una libación, por lo tanto, después de la ofrenda, de las ofrendas pacíficas y de la ofrenda por agradecimiento, se dirá la porción de las libaciones, pero el pecado y la culpa no requieren libaciones."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:12)
 
 
 אִם יוֹדֵעַ שֶׁנִּתְחַיֵּב חַטָּאת — יֹאמַר תְּחִלָּה פָּרָשַׁת חַטָּאת וְאַחַר־כָּךְ פָּרָשַׁת עוֹלָה, מִפְּנֵי שֶׁהַחַטָּאת מְכַפֶּרֶת לְגַמְרֵי עַל אוֹתוֹ עָוֹן שֶׁהִיא בָּאָה עָלָיו, וְהָעוֹלָה הוּא דּוֹרוֹן, וְיֵשׁ לְהַקְדִּים הַכַּפָּרָה קֹדֶם הַדּוֹרוֹן, שֶׁקֹּדֶם שֶׁיִּתְרַצֶּה אֶל הַמֶּלֶךְ — לֹא יְקַבֵּל הַדּוֹרוֹן:
-
-
-"Si sabe que está obligado a una ofrenda por el pecado, dirá primero la porción de la ofrenda por el pecado y después la porción de la ofrenda (olah), porque la ofrenda por el pecado expía completamente el pecado por el cual se ofrece, y la ofrenda es un regalo, y se debe anteponer la expiación al regalo, ya que antes de reconciliarse con el rey, no aceptará el regalo."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:13
@@ -1050,18 +948,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 פָּרָשַׁת הַקָּרְבָּנוֹת — לֹא יֹאמַר אֶלָּא בַּיּוֹם, לְפִי שֶׁאֵין מַקְרִיבִין קָרְבָּן בַּלַּיְלָה. אֲבָל פָּרָשַׁת הַכִּיּוֹר וּפָרָשַׁת תְּרוּמַת הַדֶּשֶׁן כֵּיוָן שֶׁהָיוּ נַעֲשִׂים בַּלַּיְלָה — יָכוֹל לְאָמְרָם קֹדֶם אוֹר הַיּוֹם:
 
 
-"La porción de las ofrendas - no se dirá sino de día, pues no se ofrecían ofrendas de noche. Pero la porción del lavatorio y la porción de la elevación de la ceniza, puesto que se realizaban de noche, puede decirse antes de que amanezca."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:14
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:14)
 
 
 צָרִיךְ לוֹמַר פָּרָשַׁת הַקָּרְבָּנוֹת מְעֻמָּד, וְכֵן "מִזְמוֹר לְתוֹדָה" — דֻּגְמַת הַקְרָבָתָן שֶׁהָיְתָה מְעֻמָּד:
-
-
-"Es necesario decir la porción de las ofrendas de pie, y también el 'Salmo de Acción de Gracias' - siguiendo el modelo de la ofrenda que se hacía de pie."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:15
@@ -1074,18 +966,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 אֲבָל אַחַר פָּרָשַׁת חַטָּאת — לֹא יֹאמַר כֵּן, לְפִי שֶׁאִם אֵין הוּא יוֹדֵעַ בְּבֵרוּר שֶׁעָבַר עֲבֵרָה שֶׁחַיָּבִין עָלֶיהָ חַטָּאת — אֵינוֹ יָכוֹל לְהָבִיא קָרְבָּן, אַף־עַל־פִּי שֶׁבֶּאֱמֶת עָבַר עֲבֵרָה שֶׁחַיָּבִין עָלֶיהָ חַטָּאת, וְאִם הֵבִיא — אֵין מִתְכַּפֵּר לוֹ, אֶלָּא אִם כֵּן הָיְתָה לוֹ תְּחִלָּה יְדִיעָה בְּרוּרָה שֶׁחָטָא, שֶׁנֶּאֱמַר: "אוֹ הוֹדַע אֵלָיו חַטָּאתוֹ". וְיֵשׁ נוֹהֲגִין לוֹמַר גַּם אַחַר פָּרָשַׁת חַטָּאת: "אִם נִתְחַיַּבְתִּי כו'", כִּי שֶׁמָּא נוֹדַע לוֹ שֶׁחָטָא וְחָזַר וְשָׁכַח:
 
 
-"Cuando termine la porción de la ofrenda (olah), dirá: 'Que sea tu voluntad, que esto sea considerado y aceptado ante ti como si hubiera ofrecido una ofrenda'. Y así dirá después de la porción de la ofrenda vegetal (mincha), de las ofrendas pacíficas (shlamim) y de la ofrenda por agradecimiento (todah), porque se ofrecen voluntariamente, incluso si no se está obligado a ellas. Pero no dirá así después de la porción del pecado (chatat), de la culpa cierta y dudosa, y de la ofrenda que sube y baja, porque tal vez no esté obligado a ellas, y esto sería como ofrecer algo común en el santuario, ya que no se ofrecen voluntariamente. Sin embargo, después de la porción de la culpa cierta y dudosa, dirá: 'Si estoy obligado a una culpa cierta o dudosa, que sea tu voluntad que esto sea considerado...', ya que ahora, si no está obligado a ellas, su lectura no es considerada como una ofrenda en absoluto, sino como la lectura de la Torá. Pero después de la porción del pecado, no dirá así, porque si no sabe con certeza que ha cometido una transgresión por la cual se requiere un pecado, no puede traer una ofrenda, aunque en realidad haya cometido una transgresión por la cual se requiere un pecado, y si la trajo, no se le expía, a menos que al principio tuviera un conocimiento claro de que había pecado, como está dicho: "O se le haya revelado su pecado". Y algunos tienen la costumbre de decir también después de la porción del pecado: 'Si estoy obligado...', porque tal vez se dio cuenta de que había pecado y luego lo olvidó."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:16
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:16](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:16)
 
 
 בְּשַׁבָּת וְיוֹם טוֹב — לֹא יֹאמַר "יְהִי רָצוֹן מִלְּפָנֶיךָ שֶׁיְּהֵא זֶה כו'", לְפִי שֶׁאֵין קָרְבְּנוֹת הַיָּחִיד קְרֵבִים בְּשַׁבָּת וְיוֹם טוֹב, אֲבָל הַפָּרָשִׁיּוֹת אֵין הֶפְסֵד לְאָמְרָן כְּקוֹרֵא בַּתּוֹרָה. וּמִכָּל מָקוֹם אִם אֵינוֹ עַם הָאָרֶץ — מוּטָב שֶׁיַּעֲסֹק בְּפָרָשַׁת הַיּוֹם:
-
-
-"En Shabat y Yom Tov (días festivos), no se dirá 'Que sea tu voluntad que esto sea...', ya que no se ofrecen sacrificios individuales en Shabat y Yom Tov, pero no hay ningún perjuicio en recitar las porciones como si estuviera leyendo la Torá. Sin embargo, si no es un am ha'aretz (ignorante de la Torá), es preferible que se ocupe de la porción del día."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:17
@@ -1096,9 +982,6 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 בְּעֶרֶב הַפֶּסַח וּבְחֹל הַמּוֹעֵד שֶׁל פֶּסַח וּבְעֶרֶב יוֹם הַכִּפּוּרִים — לֹא יֹאמַר פָּרָשַׁת תּוֹדָה, מִפְּנֵי שֶׁלֹּא הָיְתָה תּוֹדָה קְרֵבָה בַּיָּמִים הָהֵם, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תכט וְתרד:
 
 
-"En la víspera de Pésaj, durante los días intermedios de Pésaj y en la víspera de Yom Kipur, no se dirá la porción de la ofrenda de agradecimiento, debido a que la ofrenda de agradecimiento no se ofrecía en esos días, como se explicará en los capítulos [סימן] 329 y 340."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:18
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:18](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:18)
@@ -1107,18 +990,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 טוֹב לוֹמַר עִם הַקָּרְבָּנוֹת פָּסוּק: "וְשָׁחַט אֹתוֹ עַל יֶרֶךְ הַמִּזְבֵּחַ צָפֹנָה וגו'", מִפְּנֵי שֶׁיֵּשׁ בַּמִּדְרָשׁ: אָמַר הַקָּדוֹשׁ־בָּרוּךְ־הוּא מֵעִיד אֲנִי עָלַי שָׁמַיִם וָאָרֶץ, בְּשָׁעָה שֶׁקּוֹרִין מִקְרָא זֶה "צָפוֹנָה לִפְנֵי ה'" — אֲנִי זוֹכֵר עֲקֵדַת יִצְחָק בֶּן אַבְרָהָם:
 
 
-"Es bueno decir con las porciones de las ofrendas el versículo: 'Y lo degollará sobre el costado norte del altar, etc.', porque hay un midrash que dice: 'Dijo el Santo, Bendito Sea, que yo mismo atestiguo, por los cielos y la tierra, que en el momento en que se lee este versículo "al norte, delante de Adonai" - Yo recuerdo el sacrificio de Isaac, hijo de Abraham'."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:19
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:19](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:19)
 
 
 יֵשׁ נוֹהֲגִין לוֹמַר פָּרָשַׁת הַכִּיּוֹר, וְאַחַר־כָּךְ פָּרָשַׁת תְּרוּמַת הַדֶּשֶׁן, וְאַחַר־כָּךְ פָּרָשַׁת הַתָּמִיד, וְאַחַר־כָּךְ פָּרָשַׁת מִזְבֵּחַ מִקְטַר קְטֹרֶת, וְאַחַר־כָּךְ פָּרָשַׁת סַמָּנֵי הַקְּטֹרֶת וַעֲשִׂיָּתָן, כִּי כָּךְ הָיָה סֵדֶר הָעֲבוֹדוֹת בַּמִּקְדָּשׁ:
-
-
-Tradución חיים יואל בן אברהם "Hay una costumbre de recitar la porción del lavatorio, y luego la porción de la elevación de la ceniza, luego la porción del sacrificio continuo, luego la porción del altar del incienso, y luego la porción de las especias del incienso y su preparación, porque este era el orden de los servicios en el Templo."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:1
@@ -1130,18 +1007,12 @@ Tradución חיים יואל בן אברהם "Hay una costumbre de recitar la po
 וּמִפְּנֵי שֶׁמְּחֻיָּב הָאָדָם לִהְיוֹת תָּמִיד אֵימַת בּוֹרְאוֹ עָלָיו — יִהְיֶה צָנוּעַ בְּכָל מַעֲשָׂיו, שֶׁהַצְּנִיעוּת וְהַבֹּשֶׁת מְבִיאִין לִידֵי הַכְנָעָה לִפְנֵי הַשֵּׁם יִתְבָּרֵךְ. לְפִיכָךְ, מִי שֶׁיָּשֵׁן עָרֹם בְּלֹא חָלוּק — כְּשֶׁיָּקוּם טוֹב לִזָּהֵר שֶׁלֹּא יֵשֵׁב וְאַחַר־כָּךְ יִלְבַּשׁ חֲלוּקוֹ, שֶׁמִּיָּד כְּשֶׁיֵּשֵׁב הוּא מְגֻלֶּה, אֶלָּא יִקַּח חֲלוּקוֹ וְיַכְנִיס בּוֹ רֹאשׁוֹ וּזְרוֹעוֹתָיו בְּעוֹדֶנּוּ שׁוֹכֵב, וְנִמְצָא כְּשֶׁיָּקוּם הוּא כְּבָר מְכֻסֶּה. וְאַל יֹאמַר: הִנְנִי בְּחַדְרֵי חֲדָרִים מִי רוֹאֵנִי, כִּי הַקָּדוֹשׁ־בָּרוּךְ־הוּא מְלֹא כָל הָעוֹלָם כְּבוֹדוֹ, אֲשֶׁר לְפָנָיו "כַּחֲשֵׁיכָה כָּאוֹרָה":
 
 
-Ley sobre el vestir, con nueve secciones:Debido a que el hombre está obligado a tener siempre el temor de su Creador sobre sí, debe ser modesto en todas sus acciones, ya que la modestia y la vergüenza conducen a la humildad ante [el Creador]. Por lo tanto, quien duerme desnudo sin una bata, al levantarse es bueno que tenga cuidado de no sentarse y luego ponerse la bata, ya que inmediatamente al sentarse queda descubierto, sino que tome su bata e introduzca en ella su cabeza y brazos mientras aún está acostado, y así, al levantarse, ya estará cubierto. Y no diga: "Estoy en mis habitaciones, ¿quién me ve?", porque [el Creador] llena todo el universo con Su gloria, ante quien "las tinieblas son como la luz".Traducción חיים יואל בן אברהם
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:2)
 
 
 וְטוֹב לְכָל אָדָם לְדַקְדֵּק בַּחֲלוּקוֹ לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יַהֲפֹךְ הַפְּנִימִי לַחוּץ, וְיֵרָאוּ הַתְּפִירוֹת הַמְגֻנּוֹת, וְיִתְגַּנֶּה בְּעֵינֵי הַבְּרִיּוֹת. וְאִם לֹא נִזְהַר וְהָפַךְ הַפְּנִימִי לַחוּץ, אִם הוּא תַּלְמִיד חָכָם — צָרִיךְ לְפָשְׁטוֹ וְלַחֲזֹר לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יִהְיֶה בִּכְלַל "כָּל מְשַׂנְאַי אָהֲבוּ מָוֶת", שֶׁיֹּאמְרוּ הַבְּרִיּוֹת: כַּמָּה מְגֻנִּים לוֹמְדֵי תּוֹרָה:
-
-
-Y es bueno para todo hombre ser meticuloso con su bata para vestirla como es debido, a fin de no voltear lo interior hacia afuera, y que se vean las costuras defectuosas, y se haga menospreciable a los ojos de las personas. Y si no tuvo cuidado y volteó lo interior hacia afuera, si es un erudito, debe quitársela y volver a vestirla como es debido, para no estar incluido en "todos mis enemigos aman la muerte", que las personas digan: "Qué descuidados son los estudiosos de la Torá".
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:3
@@ -1152,18 +1023,12 @@ Y es bueno para todo hombre ser meticuloso con su bata para vestirla como es deb
 טוֹב לִזָּהֵר מִלִּלְבֹּשׁ שְׁנֵי מַלְבּוּשִׁים יַחַד בְּבַת אַחַת, מִפְּנֵי שֶׁקָּשֶׁה לְשִׁכְחָה. וְטוֹב שֶׁיָּשִׂים שְׁנֵי צִדֵּי הַמַּלְבּוּשׁ בְּיַד יְמִינוֹ וְיִלְבַּשׁ הַיָּמִין וְאַחַר־כָּךְ הַשְּׂמֹאל, וּלְכַוֵּן: כִּי הַכֹּל נִכְלַל בַּיָּמִין וּמִן הַיָּמִין בָּא לַשְּׂמֹאל:
 
 
-Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad, porque es difícil olvidarlo. Y es bueno que tome los dos lados de la prenda con su mano derecha y se vista la derecha y luego la izquierda, y que intencione: "Porque todo está incluido en la derecha y de la derecha viene a la izquierda".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:4)
 
 
 לְפִי שֶׁמָּצִינוּ שֶׁהַיָּמִין הִיא חֲשׁוּבָה בְּכָל הַתּוֹרָה כֻּלָּהּ: לְעִנְיַן בֹּהֶן יָד וּבֹהֶן רֶגֶל שֶׁל מִלּוּאִים וְשֶׁל מְצֹרָע, וְכֵן לְעִנְיַן חֲלִיצָה — לָכֵן גַּם בִּנְעִילַת מִנְעָלִים צָרִיךְ לִתֵּן חֲשִׁיבוּת לַיָּמִין, וְלִנְעֹל שֶׁל יָמִין תְּחִלָּה. וּלְפִי שֶׁמָּצִינוּ שֶׁבִּקְשִׁירַת תְּפִלִּין חֲשׁוּבָה יַד שְׂמֹאל, שֶׁעָלֶיהָ קוֹשְׁרִין אֶת הַתְּפִלִּין, לָכֵן גַּם כָּאן בִּקְשִׁירַת מִנְעָלִים — צָרִיךְ לִתֵּן חֲשִׁיבוּת לְהַשְּׂמֹאל, וְלָכֵן לֹא יִקְשֹׁר אֶת הַמִּנְעָל שֶׁל יָמִין עַד שֶׁיִּנְעֹל שֶׁל שְׂמֹאל וְיִקְשְׁרֶנּוּ, וְאַחַר־כָּךְ יִקְשֹׁר שֶׁל יָמִין. וּבְמִנְעָלִים שֶׁלָּנוּ שֶׁאֵין בָּהֶם קְשִׁירָה — יִנְעֹל שֶׁל יָמִין תְּחִלָּה, מִפְּנֵי שֶׁאֵין נוֹתְנִים חֲשִׁיבוּת לְהַשְּׂמֹאל אֶלָּא גַּבֵּי קְשִׁירָה בִּלְבַד, דּוּמְיָא דִּקְשִׁירַת תְּפִלִּין:
-
-
-"Dado que encontramos que la derecha es importante en toda la Torá, como en el caso del dedo gordo de la mano y del pie para los leprosos y en el caso del levirato, por lo tanto, también al calzarse los zapatos se debe dar importancia a la derecha y calzar el derecho primero. Y dado que encontramos que en la colocación de los tefilín es importante la mano izquierda, sobre la cual se atan los tefilín, por lo tanto, también aquí en el atado de los zapatos se debe dar importancia a la izquierda, y por lo tanto no debe atar el zapato derecho hasta que se calce el izquierdo y lo ate, y después ate el derecho. Y en los zapatos nuestros que no tienen atadura, se calzará el derecho primero, porque no se le da importancia a la izquierda sino solo en el caso de atar, como en el caso de atar los tefilín."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:5
@@ -1174,18 +1039,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 כְּשֶׁחוֹלֵץ מִנְעָלָיו — חוֹלֵץ שֶׁל שְׂמֹאל תְּחִלָּה, מִפְּנֵי שֶׁזֶּהוּ כְּבוֹדָהּ שֶׁל יָמִין:
 
 
-"Al descalzarse, se descalza el izquierdo primero, porque esto es un honor para la derecha."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:6)
 
 
 כְּשֶׁהוּא רוֹחֵץ אוֹ סָךְ — יִרְחֹץ אוֹ יָסוּךְ שֶׁל יָמִין תְּחִלָּה. וּכְשֶׁהוּא רוֹחֵץ אוֹ סָךְ כָּל גּוּפוֹ — יִרְחֹץ אוֹ יָסוּךְ רֹאשׁוֹ תְּחִלָּה, מִפְּנֵי שֶׁהוּא מֶלֶךְ עַל כָּל הָאֵבָרִים:
-
-
-"Cuando se lava o se seca, se lava o seca la derecha primero. Y cuando se lava o seca todo su cuerpo, se lava o seca la cabeza primero, porque es rey sobre todos los miembros."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:7
@@ -1197,9 +1056,6 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 וְלֹא יֵלֵךְ אַרְבַּע אַמּוֹת בְּגִלּוּי הָרֹאשׁ. וּמִדַּת חֲסִידוּת שֶׁלֹּא יֵלֵךְ אֲפִלּוּ פָּחוֹת מֵאַרְבַּע אַמּוֹת, וְשֶׁלֹּא לֵישֵׁב כְּלָל בְּגִלּוּי הָרֹאשׁ. וַאֲפִלּוּ קְטַנִּים — נָכוֹן לְכַסּוֹת רֹאשָׁם, כִּי הֵיכִי דְּתֶהֱוֵי עָלַיְהוּ אֵימָתָא דִּשְׁמַיָּא:
 
 
-"Y se levantará y caminará con la espalda encorvada, porque está prohibido caminar con la espalda recta, ni siquiera menos de cuatro codos, pues está escrito: 'La tierra está llena de Su gloria', lo que significa que la gloria se extiende y desciende, y el que endereza su espalda parece estar empujando hacia arriba. Y no caminará cuatro codos con la cabeza descubierta. Y una medida de piedad es no caminar ni siquiera menos de cuatro codos, y no sentarse en absoluto con la cabeza descubierta. Incluso los niños deben cubrirse la cabeza, para que tengan temor de los cielos."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:8)
@@ -1208,18 +1064,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 וְאַחַר־כָּךְ יִבְדֹּק נְקָבָיו, שֶׁמָּא יִצְטָרֵךְ לִנְקָבָיו בְּאֶמְצַע הַתְּפִלָּה. אָמְרוּ חֲכָמִים: כָּל הָרוֹצֶה לְקַבֵּל עָלָיו עֹל מַלְכוּת שָׁמַיִם שְׁלֵמָה — יִפָּנֶה וְיִטֹּל יָדָיו, וְאַחַר־כָּךְ יִקְרָא קְרִיאַת שְׁמַע וְיִתְפַּלֵּל. וּלְעוֹלָם יַרְגִּיל אָדָם אֶת עַצְמוֹ לִפָּנוֹת בֹּקֶר וָעֶרֶב, בְּשָׁעָה שֶׁאֵין בְּנֵי אָדָם מְצוּיִין בַּשּׁוּק, כְּדֵי שֶׁלֹּא יִצְטָרֵךְ לְהַרְחִיק. וַאֲפִלּוּ בְּמָקוֹם שֶׁאֵינוֹ צָרִיךְ לְהַרְחִיק, כְּגוֹן שֶׁיֵּשׁ לוֹ בֵּית הַכִּסֵּא בְּבֵיתוֹ — אַף־עַל־פִּי־כֵן יַרְגִּיל אֶת עַצְמוֹ לִפָּנוֹת בֹּקֶר וָעֶרֶב, מִפְּנֵי שֶׁהוּא זְרִיזוּת וּנְקִיּוּת, וּמֵבִיא לִידֵי קְדֻשָּׁה:
 
 
-"Y después de eso, revisará sus necesidades, por si necesitara de sus necesidades en medio de la oración. Dijeron los sabios: 'Todo aquel que quiera aceptar sobre sí el yugo del reino de los cielos en su totalidad, se volverá y se lavará las manos, y después de eso recitará el Shemá y orará'. Y siempre debe acostumbrarse a hacerlo mañana y tarde, a una hora en que no haya mucha gente en la calle, para no tener que caminar mucho. E incluso en un lugar donde no necesite caminar mucho, como si tuviera un retrete en su casa, aun así debe acostumbrarse a hacerlo mañana y tarde, porque es diligencia y limpieza, y conduce a la santidad."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:9
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:9)
 
 
 אָמְרוּ חֲכָמִים: "וּבְשִׁפְלוּת יָדַיִם יִדְלֹף הַבָּיִת", עַל יְדֵי שֶׁאָדָם מִתְעַצֵּל לְכַסּוֹת גּוּפוֹ כָּרָאוּי — "יִדְלֹף הַבָּיִת", יַעֲלֶה גּוּפוֹ חֲטָטִים, מִכָּאן לָמַדְנוּ שֶׁיֵּשׁ לָאָדָם לְכַסּוֹת כָּל גּוּפוֹ. וְאַל יֵלֵךְ יָחֵף. וְעוֹד אָמְרוּ חֲכָמִים: הַמּוֹנֵעַ מִנְעָלִים מֵרַגְלָיו — הֲרֵי הוּא כִּמְנֻדֶּה לַמָּקוֹם. וּלְעוֹלָם יִמְכֹּר אָדָם כָּל מַה שֶּׁיֵּשׁ לוֹ, וְיִקַּח מִנְעָלִים לְרַגְלָיו:
-
-
-"Dijeron los sabios: 'Y por la holgura de las manos se filtrará la casa', a causa de que una persona se vuelve perezosa para cubrir su cuerpo como es debido — 'se filtrará la casa', su cuerpo contraerá enfermedades. De aquí aprendimos que una persona debe cubrir todo su cuerpo. Y no debe andar descalzo. Y además dijeron los sabios: El que se priva de zapatos para sus pies — es como si fuera exiliado del lugar. Y siempre debe vender una persona todo lo que tiene, y comprarse zapatos para sus pies."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:1
@@ -1231,18 +1081,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 בְּכָל פַּעַם שֶׁיִּכָּנֵס לְבֵית הַכִּסֵּא — יֹאמַר לְהַמַּלְאָכִים הַמְלַוִּים אוֹתוֹ: "הִתְכַּבְּדוּ מְכֻבָּדִים כו'". וְעַכְשָׁו לֹא נָהֲגוּ לְאָמְרוֹ, מִפְּנֵי שֶׁאֵין מַחֲזִיקִין אֶת עַצְמֵנוּ לְיִרְאֵי שָׁמַיִם שֶׁהַמַּלְאָכִים מְלַוִּים אוֹתָנוּ:
 
 
-Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al retrete, dirá a los ángeles que lo acompañan: "Hónrense, honrados, etc." Y ahora no se acostumbra a decirlo, porque no nos consideramos temerosos de Dios a quienes los ángeles acompañan.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:2)
 
 
 יְהֵא צָנוּעַ בְּבֵית הַכִּסֵּא, וְלֹא יְגַלֶּה אֶת עַצְמוֹ עַד שֶׁיֵּשֵׁב. וְלֹא יֵלְכוּ שְׁנֵי אֲנָשִׁים בְּיַחַד, כִּי אֵינוֹ מִדֶּרֶךְ הַצְּנִיעוּת. וְאִם מִתְפַּחֵד לֵישֵׁב יְחִידִי — יוּכַל אַחֵר לְהַנִּיחַ יָדוֹ עַל רֹאשׁוֹ דֶּרֶךְ חַלּוֹן. וְלֹא יְדַבֵּר שָׁם, וְיִסְגֹּר הַדֶּלֶת בַּעֲדוֹ, מִשּׁוּם צְנִיעוּת:
-
-
-"Sea modesto en el retrete, y no se descubra hasta que se siente. Y que no vayan dos personas juntas, porque no es de camino de la modestia. Y si tiene miedo de sentarse solo, otro podrá poner su mano sobre su cabeza a través de la ventana. Y no hable allí, y cierre la puerta tras él, por modestia."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:3
@@ -1253,18 +1097,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 אִם רוֹצֶה לְמַשְׁמֵשׁ בְּפִי הַטַּבַּעַת בִּצְרוֹר אוֹ בְּקֵיסָם כְּדֵי לִפְתֹּחַ נְקָבָיו — יְמַשְׁמֵשׁ קֹדֶם שֶׁיֵּשֵׁב, וְלֹא יְמַשְׁמֵשׁ אַחַר שֶׁיֵּשֵׁב, מִפְּנֵי שֶׁקָּשֶׁה לִכְשָׁפִים:
 
 
-"Si quiere examinar el interior de un anillo con un hilo o con un palillo para abrir sus orificios, que lo examine antes de sentarse, y no lo examine después de sentarse, porque es difícil para los hechizos."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:4)
 
 
 אִם הֻצְרַךְ לִפָּנוֹת וְאֵינוֹ יָכוֹל — יֵלֵךְ אַרְבַּע אַמּוֹת וְיֵשֵׁב, וְיַעֲמֹד וְיֵשֵׁב, וְיַעֲמֹד וְיֵשֵׁב עַד שֶׁיִּפָּנֶה, אוֹ יַסִּיחַ דַּעְתּוֹ מִדְּבָרִים אֲחֵרִים:
-
-
-"Si necesita evacuar y no puede, que camine cuatro codos y se siente, y se levante y se siente, y se levante y se siente hasta que pueda evacuar, o que distraiga su mente con otras cosas."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:5
@@ -1275,18 +1113,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 לֹא יִפָּנֶה בַּעֲמִידָה:
 
 
-"No debe evacuar de pie."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:6)
 
 
 לֹא יְגַלֶּה עַצְמוֹ, כִּי אִם: מִלְּאַחֲרָיו — טֶפַח וְלֹא יוֹתֵר, מִשּׁוּם צְנִיעוּת, וּמִלְּפָנָיו — טְפָחַיִם, דְּמִתּוֹךְ שֶׁהוּא דּוֹחֵק אֶת עַצְמוֹ לִגְדוֹלִים הוּא בָּא לִידֵי קְטַנִּים, וְצָרִיךְ טְפָחַיִם מִשּׁוּם קִלּוּחַ מֵי רַגְלַיִם הַנִּתָּזִים לְמֵרָחוֹק. וְאִשָּׁה לֹא תְּגַלֶּה עַצְמָהּ, כִּי אִם: מִלְּאַחֲרֶיהָ — טֶפַח, וּמִלְּפָנֶיהָ — וְלֹא כְלוּם:
-
-
-"No descubrirá su cuerpo, excepto: por detrás, un palmo y no más, por modestia, y por delante, dos palmos, debido a que al esforzarse por expulsar los sólidos, puede salir líquido, y necesita dos palmos para evitar que el agua de los pies salpique lejos. Y una mujer no descubrirá su cuerpo, excepto: por detrás, un palmo, y por delante, nada."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:7
@@ -1297,18 +1129,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 וּכְשֶׁיֵּשֵׁב — יְכַוֵּן שֶׁיִּהְיוּ פָּנָיו לְדָרוֹם וַאֲחוֹרָיו לְצָפוֹן, אוֹ אִפְּכָא. אֲבָל לֹא יֵשֵׁב בֵּין מִזְרָח לְמַעֲרָב, בֵּין שֶׁפָּנָיו לְמִזְרָח בֵּין שֶׁפָּנָיו לְמַעֲרָב, מִפְּנֵי שֶׁהַשְּׁכִינָה בְּמַעֲרָב, לְפִיכָךְ לֹא יַעֲשֶׂה צְרָכָיו לְמַעֲרָב, וְלֹא לְמִזְרָח, מִפְּנֵי שֶׁהוּא כְּנֶגֶד הַמַּעֲרָב. בַּמֶּה דְּבָרִים אֲמוּרִים? בְּמֵסֵךְ אֶת רַגְלָיו, אֲבָל לְהָטִיל מַיִם — מֻתָּר אֲפִלּוּ פָּנָיו לְמַעֲרָב, אַף־עַל־פִּי שֶׁמְּגַלֶּה אֶת עַצְמוֹ מִלְּפָנָיו:
 
 
-"Y cuando se siente, deberá orientarse de modo que su rostro esté hacia el sur y sus espaldas hacia el norte, o viceversa. Pero no se sentará entre el este y el oeste, ya sea con su rostro hacia el este o hacia el oeste, porque la Shekiná está en el oeste, por lo tanto, no hará sus necesidades hacia el oeste, ni hacia el este, porque es opuesto al oeste. ¿A qué se refiere esto? A cubrir sus pies, pero para orinar, está permitido incluso con su rostro hacia el oeste, a pesar de que se descubra por delante."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:8)
 
 
 וַאֲפִלּוּ לְהָסֵךְ רַגְלָיו, אִם יֵשׁ מְחִצָּה לְצַד מַעֲרָב — מֻתָּר לִפָּנוֹת סָמוּךְ לַמְּחִצָּה אִם מַחֲזִיר אֲחוֹרָיו לְמַעֲרָב, וְאִם הַמְּחִצָּה לְצַד מִזְרָח — מַחֲזִיר אֲחוֹרָיו לְמִזְרָח:
-
-
-Incluso para mover sus pies, si hay una partición hacia el lado oeste, está permitido girar cerca de la partición si vuelve su espalda hacia el oeste, y si la partición está hacia el lado este, vuelve su espalda hacia el este:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:9
@@ -1319,18 +1145,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 כְּשֵׁם שֶׁאָסוּר לִפָּנוֹת בֵּין מִזְרָח לְמַעֲרָב — כָּךְ אָסוּר לִישֹׁן בֵּין מִזְרָח לְמַעֲרָב אִם אִשְׁתּוֹ עִמּוֹ בַּמִּטָּה וְדַעְתּוֹ לְשַׁמֵּשׁ, אֶלָּא יְכַוֵּן שֶׁתְּהֵא רֹאשׁ הַמִּטָּה וּמַרְגְּלוֹתֶיהָ זֶה לְצָפוֹן וְזֶה לְדָרוֹם. וְנָכוֹן לְהִזָּהֵר אֲפִלּוּ אֵין אִשְׁתּוֹ עִמּוֹ:
 
 
-"Así como está prohibido girar entre el este y el oeste (durante la oración), de la misma manera está prohibido dormir entre el este y el oeste si su esposa está con él en la cama y tiene la intención de tener relaciones íntimas. En cambio, debe asegurarse de que la cabecera y los pies de la cama estén orientados hacia el norte y hacia el sur respectivamente. Y es recomendable tener cuidado incluso si su esposa no está con él."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:10)
 
 
 מִי שֶׁאִי אֶפְשָׁר לוֹ בְּקַלּוּת לְהָסֵב מִטָּתוֹ בֵּין צָפוֹן לְדָרוֹם — אֵין עָלָיו אִסּוּר לְשַׁמֵּשׁ מִטָּתוֹ בֵּין מִזְרָח לְמַעֲרָב. וְיֵשׁ לִסְמֹךְ עַל סֵפֶר הַזֹּהַר, שֶׁמַּצְרִיךְ שֶׁיְּהֵא דַּוְקָא רֹאשׁ הַמִּטָּה וּמַרְגְּלוֹתֶיהָ זֶה לְמִזְרָח וְזֶה לְמַעֲרָב:
-
-
-"Aquel a quien le resulta difícil mover su cama entre el norte y el sur, no está obligado a cambiar la orientación de su cama de este a oeste para tener relaciones íntimas. Y hay quienes se basan en el Libro del Zohar, que exige específicamente que la cabecera y los pies de la cama estén orientados hacia el este y hacia el oeste respectivamente."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:11
@@ -1341,18 +1161,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 הַמֵּטִיל מַיִם מִן הַצּוֹפִים (פֵּרוּשׁ כָּל מָקוֹם סְבִיבוֹת יְרוּשָׁלַיִם שֶׁיְּכוֹלִין לִרְאוֹת אֶת בֵּית הַמִּקְדָּשׁ מִשָּׁם וּמִשָּׁם וְאֵילָךְ אֵין יְכוֹלִים לִרְאוֹת — נִקְרָא אוֹתוֹ מָקוֹם צוֹפִים) וּלְפָנִים — לֹא יָטִיל וּפָנָיו מַמָּשׁ כְּלַפֵּי הַקֹּדֶשׁ, אֶלָּא יַחֲזִיר פָּנָיו לְצַד אַחֵר מְעַט:
 
 
-"El que arroja agua desde los 'tzofim' (lo cual significa cualquier lugar alrededor de Jerusalén desde el cual se pueda ver el Templo y más allá de ese punto ya no se puede ver, se llama 'tzofim') y en el pasado, no arrojaba el agua con su rostro directamente hacia el lugar sagrado, sino que volteaba un poco su rostro hacia otro lado."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:12)
 
 
 כְּשֶׁנִּפְנֶה בְּמָקוֹם שֶׁאֵין מְחִצָּה מַפְסֶקֶת בֵּינוֹ לְבֵין אָדָם כְּגוֹן בְּבִקְעָה — צָרִיךְ לְהִתְרַחֵק עַד מָקוֹם שֶׁלֹּא יוּכַל חֲבֵרוֹ לִרְאוֹת אֶת מַה שֶּׁמְּגַלֶּה מִבְּשָׂרוֹ בְּשָׁעָה שֶׁנִּפְנֶה. וְאַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אֲפִלּוּ הָכֵי אֵין צָרִיךְ לְהִתְרַחֵק יוֹתֵר. וְאִם יֵשׁ מְחִצָּה מַפְסֶקֶת בֵּינוֹ לִבְנֵי אָדָם, בֵּין שֶׁנִּפְנֶה אֲחוֹרֵי כֹּתֶל בַּיִת, בֵּין שֶׁנִּפְנֶה בְּבִקְעָה אֲחוֹרֵי גָּדֵר — יָכוֹל לִפָּנוֹת מִיָּד סָמוּךְ לַמְּחִצָּה אַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אַף־עַל־פִּי־כֵן אֵין צָרִיךְ לְהִתְרַחֵק כְּלָל:
-
-
-"Cuando uno se vuelve en un lugar donde no hay una división que lo separe de otra persona, como en una hondonada, debe alejarse hasta un punto en el que su compañero no pueda ver lo que revela de su cuerpo al volverse. Y aunque su compañero escuche el sonido de su estornudo, incluso así no necesita alejarse más. Si hay una división que lo separa de otras personas, ya sea que se vuelva detrás de una pared o en una hondonada detrás de una cerca, puede volverse inmediatamente junto a la división, incluso si su compañero escucha el sonido de su estornudo, ya que no necesita alejarse en absoluto." ...
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:13
@@ -1363,18 +1177,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 לֹא יֵשֵׁב וְיִפָּנֶה בִּמְהֵרָה וּבְחֹזֶק, לְפִי שֶׁנִּפְתָּח הַנֶּקֶב בְּחָזְקָה וְנִתָּקִים שִׁנֵּי הַכַּרְכַּשְׁתָּא. וְכֵן מִטַּעַם זֶה, לֹא יֶאֱנֹס לִדְחֹק אֶת עַצְמוֹ יוֹתֵר מִדַּאי:
 
 
-No se sentará ni se girará rápida y fuertemente, ya que la abertura se ha abierto con fuerza y los dientes de la prótesis se han roto. Por esta misma razón, no debe forzar más su empuje.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:14
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:14)
 
 
 לֹא יְקַנַּח אֶת עַצְמוֹ בְּיַד יָמִין, מִפְּנֵי שֶׁבְּיָמִין קוֹשֵׁר אֶת הַתְּפִלִּין עַל הַשְּׂמֹאל, לָכֵן אֵין רָאוּי לְקַנֵּחַ אֶת עַצְמוֹ בָּהּ. וְאִטֵּר יָד — מְקַנֵּחַ בִּשְׂמֹאלוֹ שֶׁהוּא יָמִין שֶׁל כָּל אָדָם. וַאֲפִלּוּ מִי שֶׁעוֹשֶׂה כָּל מַעֲשָׂיו בְּיָמִין אֶלָּא שֶׁכּוֹתֵב בִּשְׂמֹאל — לֹא יְקַנַּח בִּשְׂמֹאל שֶׁכּוֹתֵב בָּהּ, מִפְּנֵי שֶׁבָּהּ קוֹשֵׁר תְּפִלִּין עַל הַיָּמִין, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן כז סָעִיף ט:
-
-
-No se secará a sí mismo con la mano derecha, debido a que con la derecha se atan las tefilín sobre la izquierda, por lo tanto no es apropiado secarse con ella. Y un zurdo se secará con su izquierda, que es la derecha de cualquier persona. E incluso quien realiza todas sus acciones con la derecha excepto que escribe con la izquierda – no se secará con la izquierda con la que escribe, debido a que con ella se atan las tefilín sobre la derecha, como se explicará en el cap. 27, párrafo 9.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:15
@@ -33980,7 +33788,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/398:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/398:4)
 
 
-וַאֲפִלּוּ אִם יֵשׁ מֵאֶמְצָעִית הַיֶּתֶר וְלַקֶּשֶׁת יוֹתֵר מֵאַלְפַּיִם אַמָּה, שֶׁהַיּוֹצֵא מִבֵּיתוֹ שֶׁבְּקֶשֶׁת צָרִיךְ לֵילֵךְ תְּחוּם שָׁלֵם עַד שֶׁיַּגִּיעַ לַיֶּתֶר — אַף עַל פִּי כֵן מוֹדְדִין לוֹ מִן הַיֶּתֶר, לְפִי שֶׁאִם הָיָה רוֹצֶה הָיָה יָכוֹל לְהַלֵּךְ דֶּרֶךְ הַבָּתִּים סְבִיב הַקֶּשֶׁת עַד שֶׁיַּגִּיעַ לְאֶחָד מִן הָרָאשִׁים, וּמִשָּׁם יָכוֹל לְהַלֵּךְ בְּכָל אֹרֶךְ הַיֶּתֶר אֲפִלּוּ לְרֹאשׁ הַשֵּׁנִי, שֶׁהֲרֵי תְּחוּמֵיהֶם נִבְלָעִים זֶה בְּזֶה. וְכֵיוָן שֶׁבְּהֶתֵּר יָכוֹל לְהַלֵּךְ לִמְקוֹם הַיֶּתֶר — שׁוּב אֵין מָקוֹם הֶחָלָק אוֹסֵר עָלָיו, וְרוֹאִים אוֹתוֹ כְּאִלּוּ הוּא מָלֵא בָּתִּים וַחֲצֵרוֹת. וְאִם אֵין מֵאֶמְצָעִית הַיֶּתֶר וְלַקֶּשֶׁת יוֹתֵר מֵאַלְפַּיִם, אֲפִלּוּ יֵשׁ בֵּין ב' הָרָאשִׁים יוֹתֵר מִד' אֲלָפִים אַמָּה — מוֹדְדִין לָהּ מִן הַיֶּתֶר, שֶׁהֲרֵי יָכוֹל לְהַלֵּךְ בְּהֶתֵּר דֶּרֶךְ הַיֶּתֶר מֵרֹאשׁ זֶה לְרֹאשׁ זֶה, כֵּיוָן שֶׁהַיֶּתֶר הוּא מֻבְלָע בִּתְחוּם הַקֶּשֶׁת, וַהֲרֵי זֶה כִּמְהַלֵּךְ דֶּרֶךְ בָּתֵּי הַקֶּשֶׁת*. וְשַׁפִּיר מַקְשֶׁה הָתָם רָבָא מִיּוֹתֵר מֵאַלְפַּיִם דְּהָכָא לְתוֹךְ אַלְפַּיִם דְּהָתָם. וְאַבַּיֵּי אֵינוֹ צָרִיךְ לְתָרֵץ כְּתֵרוּץ רִאשׁוֹן שֶׁל הַתּוֹסְפוֹת שָׁם אֶלָּא כְּתֵרוּץ ב', וַאֲפִלּוּ הָכִי חָשַׁשׁ הַטּוּר לִסְבָרַת תֵּרוּץ הָא' כְּמוֹ שֶׁחָשַׁשׁ לִסְבָרַת תֵּרוּץ הַג', אַף עַל גַּב דְּאֵין צָרִיךְ כְּלָל, אֶלָּא דִּסְבָרָא הוּא, הָכָא נַמִי סְבָרָא הוּא דְּלֵיכָּא לְמֵימַר מָלִי (וּלְפִי זֶה אֲפִלּוּ בְּפָחוֹת מִד' אֲלָפִים אָסוּר לָאֶמְצָעִית, כֵּיוָן דְּלֵיכָּא לְמֵימַר מָלִי, וְלֹא דֶּרֶךְ בָּתִּים לְיֶתֶר, עַיֵּן רַשִׁ"י, וּכְאִלּוּ אֵינָהּ כְּלָל, דְּהַבְלָעַת תְּחוּמִין כְּהַאי גַּוְנָא לָאו מִלְּתָא הִיא. וְרַבָּה בַּר רַב הוּנָא סְבִירָא לֵהּ מָלִי בְּקֶשֶׁת וַאֲפִלּוּ הָכִי אָסוּר בְּד' אֲלָפִים, כְּמוֹ שֶׁצָּרִיךְ לוֹמַר לְתֵרוּץ הַב'). וְדוֹ"ק דְּמֻכְרָח הוּא בְּלָאו הָכִי, דְּאִם לֹא כֵן אַף שֶׁיֵּשׁ לְהָאֶמְצָעִי יוֹתֵר מֵאַלְפַּיִם לִשְׁתְּרֵי מִשּׁוּם מָלִי, אַף דְּלֵיכָּא לְמֵימַר אָתֵי דֶּרֶךְ בָּתִּים. וְאַף לְפִי תֵּרוּץ הָא' וְהַג' עַל כָּל פָּנִים לַחִיצוֹנִים לִשְׁתְּרֵי.:
+וַאֲפִלּוּ אִם יֵשׁ מֵאֶמְצָעִית הַיֶּתֶר וְלַקֶּשֶׁת יוֹתֵר מֵאַלְפַּיִם אַמָּה, שֶׁהַיּוֹצֵא מִבֵּיתוֹ שֶׁבְּקֶשֶׁת צָרִיךְ לֵילֵךְ תְּחוּם שָׁלֵם עַד שֶׁיַּגִּיעַ לַיֶּתֶר — אַף עַל פִּי כֵן מוֹדְדִין לוֹ מִן הַיֶּתֶר, לְפִי שֶׁאִם הָיָה רוֹצֶה הָיָה יָכוֹל לְהַלֵּךְ דֶּרֶךְ הַבָּתִּים סְבִיב הַקֶּשֶׁת עַד שֶׁיַּגִּיעַ לְאֶחָד מִן הָרָאשִׁים, וּמִשָּׁם יָכוֹל לְהַלֵּךְ בְּכָל אֹרֶךְ הַיֶּתֶר אֲפִלּוּ לְרֹאשׁ הַשֵּׁנִי, שֶׁהֲרֵי תְּחוּמֵיהֶם נִבְלָעִים זֶה בְּזֶה. וְכֵיוָן שֶׁבְּהֶתֵּר יָכוֹל לְהַלֵּךְ לִמְקוֹם הַיֶּתֶר — שׁוּב אֵין מָקוֹם הֶחָלָק אוֹסֵר עָלָיו, וְרוֹאִים אוֹתוֹ כְּאִלּוּ הוּא מָלֵא בָּתִּים וַחֲצֵרוֹת. וְאִם אֵין מֵאֶמְצָעִית הַיֶּתֶר וְלַקֶּשֶׁת יוֹתֵר מֵאַלְפַּיִם, אֲפִלּוּ יֵשׁ בֵּין ב' הָרָאשִׁים יוֹתֵר מִד' אֲלָפִים אַמָּה — מוֹדְדִין לָהּ מִן הַיֶּתֶר, שֶׁהֲרֵי יָכוֹל לְהַלֵּךְ בְּהֶתֵּר דֶּרֶךְ הַיֶּתֶר מֵרֹאשׁ זֶה לְרֹאשׁ זֶה, כֵּיוָן שֶׁהַיֶּתֶר הוּא מֻבְלָע בִּתְחוּם הַקֶּשֶׁת, וַהֲרֵי זֶה כִּמְהַלֵּךְ דֶּרֶךְ בָּתֵּי הַקֶּשֶׁת¹:
+
+footnotes:
+¹ מַה שֶּׁאֵין כֵּן בִּסְעִיף ח'. וְשַׁפִּיר מַקְשֶׁה הָתָם רָבָא מִיּוֹתֵר מֵאַלְפַּיִם דְּהָכָא לְתוֹךְ אַלְפַּיִם דְּהָתָם. וְאַבַּיֵּי אֵינוֹ צָרִיךְ לְתָרֵץ כְּתֵרוּץ רִאשׁוֹן שֶׁל הַתּוֹסְפוֹת שָׁם אֶלָּא כְּתֵרוּץ ב', וַאֲפִלּוּ הָכִי חָשַׁשׁ הַטּוּר לִסְבָרַת תֵּרוּץ הָא' כְּמוֹ שֶׁחָשַׁשׁ לִסְבָרַת תֵּרוּץ הַג', אַף עַל גַּב דְּאֵין צָרִיךְ כְּלָל, אֶלָּא דִּסְבָרָא הוּא, הָכָא נַמִי סְבָרָא הוּא דְּלֵיכָּא לְמֵימַר מָלִי (וּלְפִי זֶה אֲפִלּוּ בְּפָחוֹת מִד' אֲלָפִים אָסוּר לָאֶמְצָעִית, כֵּיוָן דְּלֵיכָּא לְמֵימַר מָלִי, וְלֹא דֶּרֶךְ בָּתִּים לְיֶתֶר, עַיֵּן רַשִׁ"י, וּכְאִלּוּ אֵינָהּ כְּלָל, דְּהַבְלָעַת תְּחוּמִין כְּהַאי גַּוְנָא לָאו מִלְּתָא הִיא. וְרַבָּה בַּר רַב הוּנָא סְבִירָא לֵהּ מָלִי בְּקֶשֶׁת וַאֲפִלּוּ הָכִי אָסוּר בְּד' אֲלָפִים, כְּמוֹ שֶׁצָּרִיךְ לוֹמַר לְתֵרוּץ הַב'). וְדוֹ"ק דְּמֻכְרָח הוּא בְּלָאו הָכִי, דְּאִם לֹא כֵן אַף שֶׁיֵּשׁ לְהָאֶמְצָעִי יוֹתֵר מֵאַלְפַּיִם לִשְׁתְּרֵי מִשּׁוּם מָלִי, אַף דְּלֵיכָּא לְמֵימַר אָתֵי דֶּרֶךְ בָּתִּים. וְאַף לְפִי תֵּרוּץ הָא' וְהַג' עַל כָּל פָּנִים לַחִיצוֹנִים לִשְׁתְּרֵי.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 398:5
@@ -35093,9 +34904,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 וְכֵן לוּל שֶׁל תַּרְנְגוֹלִים אֵין צָרִיךְ בְּדִיקָה, שֶׁכָּל חָמֵץ שֶׁהָיָה שָׁם יֵשׁ לִתְלוֹת שֶׁהַתַּרְנְגוֹלִים אֲכָלוּהוּ. 
 (ה) וְכֵן בַּיִת שֶׁהַתַּרְנְגוֹלִים מְצוּיִין בּוֹ אֵין צָרִיךְ בְּדִיקָה בְּקַרְקָעִיתוֹ. בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁסָּמוּךְ לַפֶּסַח, דְּהַיְנוּ כָּל שְׁלֹשִׁים יוֹם לִפְנֵי הַפֶּסַח, נִזְהַר שֶׁלֹּא לֶאֱכֹל חָמֵץ בְּתוֹךְ זֶה הַבַּיִת, אֲבָל אִם לֹא נִזְהַר מִלֶּאֱכֹל בְּתוֹכוֹ חָמֵץ בְּתוֹךְ שְׁלֹשִׁים יוֹם לִפְנֵי הַפֶּסַח — הֲרֵי קַרְקָעִיתוֹ צָרִיךְ בְּדִיקָה כְּדִינָהּ בַּלַּיְלָה לְאוֹר הַנֵּר, דְּכֵיוָן שֶׁאָכְלוּ שָׁם חָמֵץ אִי אֶפְשָׁר שֶׁלֹּא נָפַל שָׁם חָמֵץ עַל הַקַּרְקַע, וַהֲרֵי יֵשׁ כָּאן וַדַּאי חָמֵץ, וְסָפֵק אֲכָלוּהוּ הַתַּרְנְגוֹלִים, וְסָפֵק לֹא אֲכָלוּהוּ, וְאֵין סָפֵק מוֹצִיא מִידֵי וַדַּאי. 
-(ו) אֲבָל כָּל חָמֵץ שֶׁנָּפַל לְתוֹכוֹ זְמַן רַב קֹדֶם פֶּסַח, דְּהַיְנוּ קֹדֶם ל' יוֹם, יֵשׁ בּוֹ שְׁנֵי סְפֵקוֹת לְהָקֵל, שֶׁמָּא אֲכָלוּהוּ (וְשֶׁמָּא לֹא הִכְנִיסוּ לְשָׁם חָמֵץ), וְאִם תִּמְצָא לוֹמַר שֶׁלֹּא אֲכָלוּהוּ הַתַּרְנְגוֹלִים, שֶׁמָּא נִתְעַפֵּשׁ בְּאֹרֶךְ הַזְּמַן אוֹ נִמְאַס עַד שֶׁנִּפְסַל מֵאֲכִילַת כֶּלֶב, וְאֵין צָרִיךְ לְבַעֲרוֹ כְּלָל כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ב* שֶׁחַיָּב אָדָם לִבְדֹּק בְּכָל הַחֲדָרִים שֶׁיֵּשׁ לָחֹשׁ בָּהֶם לְשֶׁמָּא הִכְנִיסוּ לְשָׁם חָמֵץ פַּעַם אַחַת, אַף שֶׁיֵּשׁ כַּמָּה סְפֵקוֹת לְהָקֵל, שֶׁמָּא לֹא הִכְנִיסוּ שָׁם חָמֵץ מֵעוֹלָם, וְאִם תִּמְצָא לוֹמַר הִכְנִיסוּ, שֶׁמָּא חָזְרוּ וּנְטָלוּהוּ כֻּלּוֹ מִשָּׁם וְלֹא נִשְׁתַּיֵּר מִמֶּנּוּ שָׁם כְּלוּם, וְאִם תִּמְצָא לוֹמַר נִשְׁתַּיֵּר מִמֶּנּוּ מְעַט, שֶׁמָּא הָיָה זְמַן רַב קֹדֶם הַפֶּסַח וְנִתְעַפֵּשׁ בְּאֹרֶךְ הַזְּמַן אוֹ נִמְאַס עַד שֶׁנִּפְסַל מֵאֲכִילַת כֶּלֶב — הַיְנוּ לְפִי שֶׁעִקַּר תַּקָּנַת חֲכָמִים שֶׁתִּקְּנוּ לִבְדֹּק וּלְחַפֵּשׂ אַחַר הֶחָמֵץ אֵינָהּ אֶלָּא עַל הַסָּפֵק, שֶׁמָּא יֵשׁ שָׁם חָמֵץ, וּמִן הַתּוֹרָה אֵין לָחֹשׁ כְּלָל לְסָפֵק כָּזֶה, שֶׁכְּלָל גָּדוֹל בַּתּוֹרָה "אֵין מַחֲזִיקִין רֵעוּתָא", כַּמְּבֹאָר בְּיוֹרֶה דֵּעָה סִימָן ל"ט, אֶלָּא שֶׁחֲכָמִים מֵחֲמַת חֹמֶר אִסּוּר הֶחָמֵץ הֶחֱמִירוּ לָחֹשׁ אַף לְסָפֵק כָּזֶה, וְלָכֵן הִתְקִינוּ מִצְוַת הַבְּדִיקָה, וְאִם כֵּן מַה לִּי סָפֵק אֶחָד וּמַה לִּי כַּמָּה סְפֵקוֹת.
-אֲבָל סָפֵק הָרָגִיל מְאֹד, שֶׁרְגִילוּת הִיא שֶׁהַתַּרְנְגוֹלִים וְכַיּוֹצֵא בָּהֶן אוֹכְלִין כָּל מַה שֶּׁמּוֹצְאִין וְהוּא קָרוֹב לְוַדַּאי, אֶלָּא שֶׁסָּפֵק זֶה בִּלְבַד אֵינוֹ יָכוֹל לְהוֹצִיאוֹ מִידֵי וַדַּאי גָּמוּר, דְּהַיְנוּ חֶזְקַת חָמֵץ שֶׁהָיָה שָׁם, שֶׁוַּדַּאי גָּמוּר עָדִיף מִקָּרוֹב לְוַדַּאי, אֲבָל אִם יֵשׁ לְהִסְתַּפֵּק עוֹד סָפֵק אַחֵר, דְּהַיְנוּ שֶׁמָּא נִפְסַל מֵאֲכִילַת כֶּלֶב בְּאֹרֶךְ הַזְּמַן, אַף עַל פִּי שֶׁסָּפֵק זֶה אֵינוֹ קָרוֹב לְוַדַּאי, מִכָּל מָקוֹם עַל יְדֵי סָפֵק זֶה הוּרַע כֹּחוֹ שֶׁל הַוַּדַּאי גָּמוּר, דְּכֵיוָן שֶׁיֵּשׁ לְהִסְתַּפֵּק סָפֵק אַחֵר — הֲרֵי אֵינוֹ וַדַּאי גָּמוּר, וְאֵינוֹ אֶלָּא כְּקָרוֹב לְוַדַּאי שֶׁיֵּשׁ כָּאן חָמֵץ, וְיוּכַל סָפֵק שֶׁל אֲכִילַת תַּרְנְגוֹלִים שֶׁהִיא קָרוֹב לְוַדַּאי לְהוֹצִיא מִידֵי קָרוֹב לְוַדַּאי.
-וְעַיֵּן בְּסִימָן תמ"ד שֶׁאֲפִלּוּ בַּיִת הַצָּרִיךְ בְּדִיקָה בְּקַרְקָעִיתוֹ, אֵין צָרִיךְ לִבְדֹּק וּלְחַפֵּשׂ אֶלָּא אַחַר פֵּרוּרִין גְּדוֹלִים קְצָת, אֲבָל פֵּרוּרִים הַדַּקִּין אֲפִלּוּ רוֹאֶה אוֹתָם מֻנָּחִים עַל גַּבָּיו — אֵין צָרִיךְ לְהַגְבִּיהָם וּלְבַעֲרָם אִם הֵם מֻנָּחִים בִּמְקוֹם דְּרִיסַת רַגְלֵי בְּנֵי אָדָם, שֶׁמֵּאֲלֵיהֶם הֵם מִתְבַּעֲרִים עַל יְדֵי דְּרִיסַת הָרַגְלַיִם, אֶלָּא אִם כֵּן רוֹאֶה אוֹתָם מֻנָּחִים שָׁם לְאַחַר שֶׁהִגִּיעַ שָׁעָה שִׁשִּׁית, שֶׁאָז הוּא חַיָּב לְבַעֲרָם מִן הָעוֹלָם מִיָּד שֶׁיִּרְאֵם עַיֵּן שָׁם]:.
+(ו) אֲבָל כָּל חָמֵץ שֶׁנָּפַל לְתוֹכוֹ זְמַן רַב קֹדֶם פֶּסַח, דְּהַיְנוּ קֹדֶם ל' יוֹם, יֵשׁ בּוֹ שְׁנֵי סְפֵקוֹת לְהָקֵל, שֶׁמָּא אֲכָלוּהוּ (וְשֶׁמָּא לֹא הִכְנִיסוּ לְשָׁם חָמֵץ), וְאִם תִּמְצָא לוֹמַר שֶׁלֹּא אֲכָלוּהוּ הַתַּרְנְגוֹלִים, שֶׁמָּא נִתְעַפֵּשׁ בְּאֹרֶךְ הַזְּמַן אוֹ נִמְאַס עַד שֶׁנִּפְסַל מֵאֲכִילַת כֶּלֶב, וְאֵין צָרִיךְ לְבַעֲרוֹ כְּלָל כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ב¹.
+
+footnotes:
+¹ [וְאַף עַל פִּי שֶׁחַיָּב אָדָם לִבְדֹּק בְּכָל הַחֲדָרִים שֶׁיֵּשׁ לָחֹשׁ בָּהֶם לְשֶׁמָּא הִכְנִיסוּ לְשָׁם חָמֵץ פַּעַם אַחַת, אַף שֶׁיֵּשׁ כַּמָּה סְפֵקוֹת לְהָקֵל, שֶׁמָּא לֹא הִכְנִיסוּ שָׁם חָמֵץ מֵעוֹלָם, וְאִם תִּמְצָא לוֹמַר הִכְנִיסוּ, שֶׁמָּא חָזְרוּ וּנְטָלוּהוּ כֻּלּוֹ מִשָּׁם וְלֹא נִשְׁתַּיֵּר מִמֶּנּוּ שָׁם כְּלוּם, וְאִם תִּמְצָא לוֹמַר נִשְׁתַּיֵּר מִמֶּנּוּ מְעַט, שֶׁמָּא הָיָה זְמַן רַב קֹדֶם הַפֶּסַח וְנִתְעַפֵּשׁ בְּאֹרֶךְ הַזְּמַן אוֹ נִמְאַס עַד שֶׁנִּפְסַל מֵאֲכִילַת כֶּלֶב — הַיְנוּ לְפִי שֶׁעִקַּר תַּקָּנַת חֲכָמִים שֶׁתִּקְּנוּ לִבְדֹּק וּלְחַפֵּשׂ אַחַר הֶחָמֵץ אֵינָהּ אֶלָּא עַל הַסָּפֵק, שֶׁמָּא יֵשׁ שָׁם חָמֵץ, וּמִן הַתּוֹרָה אֵין לָחֹשׁ כְּלָל לְסָפֵק כָּזֶה, שֶׁכְּלָל גָּדוֹל בַּתּוֹרָה "אֵין מַחֲזִיקִין רֵעוּתָא", כַּמְּבֹאָר בְּיוֹרֶה דֵּעָה סִימָן ל"ט, אֶלָּא שֶׁחֲכָמִים מֵחֲמַת חֹמֶר אִסּוּר הֶחָמֵץ הֶחֱמִירוּ לָחֹשׁ אַף לְסָפֵק כָּזֶה, וְלָכֵן הִתְקִינוּ מִצְוַת הַבְּדִיקָה, וְאִם כֵּן מַה לִּי סָפֵק אֶחָד וּמַה לִּי כַּמָּה סְפֵקוֹת. אֲבָל סָפֵק הָרָגִיל מְאֹד, שֶׁרְגִילוּת הִיא שֶׁהַתַּרְנְגוֹלִים וְכַיּוֹצֵא בָּהֶן אוֹכְלִין כָּל מַה שֶּׁמּוֹצְאִין וְהוּא קָרוֹב לְוַדַּאי, אֶלָּא שֶׁסָּפֵק זֶה בִּלְבַד אֵינוֹ יָכוֹל לְהוֹצִיאוֹ מִידֵי וַדַּאי גָּמוּר, דְּהַיְנוּ חֶזְקַת חָמֵץ שֶׁהָיָה שָׁם, שֶׁוַּדַּאי גָּמוּר עָדִיף מִקָּרוֹב לְוַדַּאי, אֲבָל אִם יֵשׁ לְהִסְתַּפֵּק עוֹד סָפֵק אַחֵר, דְּהַיְנוּ שֶׁמָּא נִפְסַל מֵאֲכִילַת כֶּלֶב בְּאֹרֶךְ הַזְּמַן, אַף עַל פִּי שֶׁסָּפֵק זֶה אֵינוֹ קָרוֹב לְוַדַּאי, מִכָּל מָקוֹם עַל יְדֵי סָפֵק זֶה הוּרַע כֹּחוֹ שֶׁל הַוַּדַּאי גָּמוּר, דְּכֵיוָן שֶׁיֵּשׁ לְהִסְתַּפֵּק סָפֵק אַחֵר — הֲרֵי אֵינוֹ וַדַּאי גָּמוּר, וְאֵינוֹ אֶלָּא כְּקָרוֹב לְוַדַּאי שֶׁיֵּשׁ כָּאן חָמֵץ, וְיוּכַל סָפֵק שֶׁל אֲכִילַת תַּרְנְגוֹלִים שֶׁהִיא קָרוֹב לְוַדַּאי לְהוֹצִיא מִידֵי קָרוֹב לְוַדַּאי. וְעַיֵּן בְּסִימָן תמ"ד שֶׁאֲפִלּוּ בַּיִת הַצָּרִיךְ בְּדִיקָה בְּקַרְקָעִיתוֹ, אֵין צָרִיךְ לִבְדֹּק וּלְחַפֵּשׂ אֶלָּא אַחַר פֵּרוּרִין גְּדוֹלִים קְצָת, אֲבָל פֵּרוּרִים הַדַּקִּין אֲפִלּוּ רוֹאֶה אוֹתָם מֻנָּחִים עַל גַּבָּיו — אֵין צָרִיךְ לְהַגְבִּיהָם וּלְבַעֲרָם אִם הֵם מֻנָּחִים בִּמְקוֹם דְּרִיסַת רַגְלֵי בְּנֵי אָדָם, שֶׁמֵּאֲלֵיהֶם הֵם מִתְבַּעֲרִים עַל יְדֵי דְּרִיסַת הָרַגְלַיִם, אֶלָּא אִם כֵּן רוֹאֶה אוֹתָם מֻנָּחִים שָׁם לְאַחַר שֶׁהִגִּיעַ שָׁעָה שִׁשִּׁית, שֶׁאָז הוּא חַיָּב לְבַעֲרָם מִן הָעוֹלָם מִיָּד שֶׁיִּרְאֵם עַיֵּן שָׁם]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 433:26
@@ -35162,8 +34974,11 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁבָּרִי לוֹ עַכְשָׁו בִּזְמַן הַבִּעוּר שֶׁיֵּשׁ וַדַּאי חָמֵץ בְּתוֹךְ הַגַּל, אֲבָל אִם לֹא בָּרִי לוֹ עַכְשָׁו בִּשְׁעַת הַבִּעוּר שֶׁיֵּשׁ בַּגַּל וַדַּאי חָמֵץ, כְּגוֹן חוֹרִים שֶׁבַּכֹּתֶל שֶׁנִּשְׁתַּמֵּשׁ בָּהֶם חָמֵץ, וְאַחַר כָּךְ נָפַל הַכֹּתֶל וְנַעֲשָׂה גַּל, שֶׁיֵּשׁ לְהִסְתַּפֵּק וְלוֹמַר שֶׁמָּא כְּבָר נִטַּל הֶחָמֵץ מֵהַחוֹרִים קֹדֶם שֶׁנָּפַל הַכֹּתֶל, וְלֹא נִשְׁתַּיֵּר מִמֶּנּוּ מְאוּמָה בְּהַחוֹרִים, וְעַכְשָׁו בִּזְמַן הַבִּעוּר אֵין מִן הֶחָמֵץ כְּלוּם בְּתוֹךְ הַגַּל, וּלְפִיכָךְ, אִם כְּבָר בִּטֵּל אֶת הֶחָמֵץ הַזֶּה, אוֹ שֶׁיָּכוֹל עֲדַיִן לְבַטְּלוֹ, שֶׁאַף אִם יֵשׁ עֲדַיִן בְּתוֹךְ הַגַּל אֵינוֹ חַיָּב לְהוֹצִיאוֹ מִשָּׁם וּלְבַעֲרוֹ מִן הַתּוֹרָה אֶלָּא מִדִּבְרֵי סוֹפְרִים — לֹא הִטְרִיחוּהוּ חֲכָמִים לְהוֹצִיאוֹ מִשָּׁם עַל יְדֵי מָרָא וְקַרְדֹּם, כֵּיוָן שֶׁאֶפְשָׁר שֶׁאֵין שָׁם חָמֵץ כְּלָל. 
 וְגַם לֹא הִצְרִיכוּהוּ לִבְדֹּק וּלְחַפֵּשׂ בַּגַּל בַּיָּדַיִם וְלִבְטֹחַ עַל הַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁלֹּא יַזִּיקֶנּוּ עַקְרָב שֶׁשְּׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִין 
 (וְהָא דְּחָיְשִׁינַן לְסַכָּנָה גַּבֵּי חוֹר שֶׁבֵּין יִשְׂרָאֵל לְנָכְרִי, הָתָם שְׁכִיחָא הֶזֵּקָא, וְהֵיכָא דִּשְׁכִיחָא הֶזֵּקָא לֹא סָמְכִינַן אַנִּסָּא אֲפִלּוּ כְּשֶׁעוֹסֵק בְּמִצְוַת הַמָּקוֹם, שֶׁנֶּאֱמַר "וַיֹּאמֶר שְׁמוּאֵל אֵיךְ אֵלֵךְ וְשָׁמַע שָׁאוּל וַהֲרָגָנִי, וַיֹּאמֶר ה' עֶגְלַת בָּקָר תִּקַּח וְגוֹ'". אֲבָל הָכָא לֹא שְׁכִיחָא הֶזֵּקָא, שֶׁמָּא אֵין כָּאן עַקְרָב כְּלָל בַּגַּל, וְאִם תִּמְצָא לוֹמַר יֵשׁ בּוֹ, שֶׁמָּא לֹא יִגַּע בּוֹ בְּיָדָיו כְּשֶׁיִּבְדֹּק וִיחַפֵּשׂ בַּגַּל, וְאִם תִּמְצָא לוֹמַר יִגַּע בּוֹ, שֶׁמָּא לֹא יַזִּיקֶנּוּ, כִּי לֹא יוּכַל מֵחֲמַת שֶׁהוּא מֻטְמָן בַּגַּל, וְאֵין כָּאן אֶלָּא חֲשָׁשָׁא בְּעָלְמָא, וְלֹא חָיְשִׁינַן לָהּ אֶלָּא לְאַחַר שֶׁהִשְׁלִים הַמִּצְוָה כְּמוֹ שֶׁיִּתְבָּאֵר), 
-לְפִי שֶׁחָשׁוּ חֲכָמִים שֶׁמָּא תֹּאבַד לוֹ מַחַט בְּגַל זֶה קֹדֶם בְּדִיקָה זוֹ (שֶׁבִּשְׁעַת הַבְּדִיקָה בְּוַדַּאי לֹא יֹאבַד מִמֶּנּוּ כְּלוּם עַל יְדֵי טִרְדָּתוֹ בַּבְּדִיקָה, שֶׁשְּׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִין לֹא בְּגוּפָם וְלֹא בְּמָמוֹנָם), וְלֹא יִרְצֶה לְחַפֵּשׂ אַחֲרֶיהָ קֹדֶם בְּדִיקָה זוֹ, לְפִי שֶׁיִּתְיָרֵא מֵעַקְרַבִּים הַמְצוּיִין שָׁם, רַק בִּשְׁעַת בְּדִיקָה שֶׁאָז הוּא עוֹסֵק בְּמִצְוָה יְחַפֵּשׂ גַּם אַחַר הַמַּחַט, וְיֵשׁ לָחֹשׁ שֶׁמָּא גַּם אַחַר גְּמַר הַבְּדִיקָה יְחַפֵּשׂ גַּם כֵּן אַחַר הַמַּחַט, וְאָז אֵין עוֹסֵק בְּמִצְוָה כְּלָל וְיוּכַל לָבֹא לִידֵי סַכָּנָה*, כְּמוֹ הָאוֹמֵר "הֲרֵי סֶלַע זוֹ לִצְדָקָה בִּשְׁבִיל שֶׁיִּחְיֶה בְּנִי, אוֹ שֶׁאֶהֱיֶה בֶּן עוֹלָם הַבָּא", דְּהָוֵי צַדִּיק גָּמוּר בַּמִּצְוָה אַף שֶׁמִּתְכַּוֵּן גַּם לַהֲנָאָתוֹ, וְלֹא אָמְרִינַן שֶׁלֹּא לִשְׁמָהּ הוּא עוֹשֶׂה, אֶלָּא קִיֵּם מִצְוַת בּוֹרְאוֹ שֶׁצִּוָּהוּ לַעֲשׂוֹת צְדָקָה, וּמִתְכַּוֵּן בָּהּ אַף לַהֲנָאַת עַצְמוֹ שֶׁיִּחְיֶה בְּנוֹ אוֹ שֶׁיִּהְיֶה בֶּן עוֹלָם הַבָּא].. 
+לְפִי שֶׁחָשׁוּ חֲכָמִים שֶׁמָּא תֹּאבַד לוֹ מַחַט בְּגַל זֶה קֹדֶם בְּדִיקָה זוֹ (שֶׁבִּשְׁעַת הַבְּדִיקָה בְּוַדַּאי לֹא יֹאבַד מִמֶּנּוּ כְּלוּם עַל יְדֵי טִרְדָּתוֹ בַּבְּדִיקָה, שֶׁשְּׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִין לֹא בְּגוּפָם וְלֹא בְּמָמוֹנָם), וְלֹא יִרְצֶה לְחַפֵּשׂ אַחֲרֶיהָ קֹדֶם בְּדִיקָה זוֹ, לְפִי שֶׁיִּתְיָרֵא מֵעַקְרַבִּים הַמְצוּיִין שָׁם, רַק בִּשְׁעַת בְּדִיקָה שֶׁאָז הוּא עוֹסֵק בְּמִצְוָה יְחַפֵּשׂ גַּם אַחַר הַמַּחַט, וְיֵשׁ לָחֹשׁ שֶׁמָּא גַּם אַחַר גְּמַר הַבְּדִיקָה יְחַפֵּשׂ גַּם כֵּן אַחַר הַמַּחַט, וְאָז אֵין עוֹסֵק בְּמִצְוָה כְּלָל וְיוּכַל לָבֹא לִידֵי סַכָּנָה¹. 
 אֲבָל אִם לֹא בִּטְּלוֹ וּכְבָר הִגִּיעַ שָׁעָה שִׁשִּׁית שֶׁאֵין בְּיָדוֹ לְבַטְּלוֹ — חַיָּב הוּא לְפַקֵּחַ (יד) עַל יְדֵי מָרָא וְקַרְדֹּם וְלִבְדֹּק וּלְחַפֵּשׂ שֶׁמָּא יֵשׁ שָׁם מִן הֶחָמֵץ שֶׁנִּשְׁתַּמֵּשׁ בַּחוֹרִין תּוֹךְ ל' יוֹם לִפְנֵי הַפֶּסַח. אֲבָל הֶחָמֵץ שֶׁנִּשְׁתַּמֵּשׁ בָּהֶם קֹדֶם ל' יוֹם יֵשׁ בּוֹ כַּמָּה סְפֵקוֹת לְהָקֵל, שֶׁמָּא נִטַּל כֻּלּוֹ מֵהַחוֹרִים, וְשֶׁמָּא נִתְעַפֵּשׁ בְּאֹרֶךְ זְמַן (וְשֶׁמָּא יֵשׁ עָלָיו גָּבוֹהַּ ג' טְפָחִים שֶׁהוּא כִּמְבֹעָר מִן הַתּוֹרָה), וְאֵין צָרִיךְ לְבַעֲרוֹ אֶלָּא מִדִּבְרֵי סוֹפְרִים, וַחֲכָמִים לֹא הִטְרִיחוּהוּ לְפַקֵּחַ הַגַּל עַל יְדֵי מָרָא וְקַרְדֹּם, כֵּיוָן שֶׁאֵין שָׁם חָמֵץ וַדַּאי:
+
+footnotes:
+¹ [אֲבָל בִּשְׁעַת הַבְּדִיקָה, אֲפִלּוּ מְחַפֵּשׂ גַּם אַחַר הַמַּחַט — הָוֵי לֵיהּ עוֹסֵק בְּמִצְוָה, כְּמוֹ הָאוֹמֵר "הֲרֵי סֶלַע זוֹ לִצְדָקָה בִּשְׁבִיל שֶׁיִּחְיֶה בְּנִי, אוֹ שֶׁאֶהֱיֶה בֶּן עוֹלָם הַבָּא", דְּהָוֵי צַדִּיק גָּמוּר בַּמִּצְוָה אַף שֶׁמִּתְכַּוֵּן גַּם לַהֲנָאָתוֹ, וְלֹא אָמְרִינַן שֶׁלֹּא לִשְׁמָהּ הוּא עוֹשֶׂה, אֶלָּא קִיֵּם מִצְוַת בּוֹרְאוֹ שֶׁצִּוָּהוּ לַעֲשׂוֹת צְדָקָה, וּמִתְכַּוֵּן בָּהּ אַף לַהֲנָאַת עַצְמוֹ שֶׁיִּחְיֶה בְּנוֹ אוֹ שֶׁיִּהְיֶה בֶּן עוֹלָם הַבָּא].
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 433:33
@@ -35459,7 +35274,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:2)
 
 
-אֲבָל אִם הוּא מַנִּיחַ בְּבֵיתוֹ אִשְׁתּוֹ וּבָנָיו וּבְנֵי בֵּיתוֹ הַגְּדוֹלִים שֶׁיֵּשׁ בָּהֶן דַּעַת וִיכֹלֶת לִבְדֹּק כְּכָל מִשְׁפְּטֵי הַבְּדִיקָה שֶׁנִּתְבָּאֲרוּ בְּסִימָן תל"ג — אֵין צָרִיךְ לִבְדֹּק כְּלוּם קֹדֶם יְצִיאָתוֹ, אֶלָּא יְצַוֶּה לְאֶחָד מֵהֶם (ד) וִימַנֶּה אוֹתוֹ שֶׁיִּבְדֹּק וִיבַטֵּל הֶחָמֵץ כְּשֶׁמַּגִּיעַ הַזְּמַן, שֶׁשְּׁלוּחוֹ שֶׁל אָדָם כְּמוֹתוֹ* שֶׁלְּכַתְּחִלָּה טוֹב לְהִזָּהֵר שֶׁלֹּא לַעֲשׂוֹת אִשָּׁה שָׁלִיחַ לִבְדִיקַת חָמֵץ. וְעַיֵּן בְּסִימָן תל"ד שֶׁנָּכוֹן הַדָּבָר שֶׁיְּבַטֵּל גַּם הוּא בְּעַצְמוֹ בַּמָּקוֹם שֶׁהוּא שָׁם כְּשֶׁמַּגִּיעַ זְמַן הַבִּטּוּל, עַיֵּן שָׁם]::
+אֲבָל אִם הוּא מַנִּיחַ בְּבֵיתוֹ אִשְׁתּוֹ וּבָנָיו וּבְנֵי בֵּיתוֹ הַגְּדוֹלִים שֶׁיֵּשׁ בָּהֶן דַּעַת וִיכֹלֶת לִבְדֹּק כְּכָל מִשְׁפְּטֵי הַבְּדִיקָה שֶׁנִּתְבָּאֲרוּ בְּסִימָן תל"ג — אֵין צָרִיךְ לִבְדֹּק כְּלוּם קֹדֶם יְצִיאָתוֹ, אֶלָּא יְצַוֶּה לְאֶחָד מֵהֶם (ד) וִימַנֶּה אוֹתוֹ שֶׁיִּבְדֹּק וִיבַטֵּל הֶחָמֵץ כְּשֶׁמַּגִּיעַ הַזְּמַן, שֶׁשְּׁלוּחוֹ שֶׁל אָדָם כְּמוֹתוֹ¹:
+
+footnotes:
+¹ [וְעַיֵּן בְּסִימָן תל"ב שֶׁלְּכַתְּחִלָּה טוֹב לְהִזָּהֵר שֶׁלֹּא לַעֲשׂוֹת אִשָּׁה שָׁלִיחַ לִבְדִיקַת חָמֵץ. וְעַיֵּן בְּסִימָן תל"ד שֶׁנָּכוֹן הַדָּבָר שֶׁיְּבַטֵּל גַּם הוּא בְּעַצְמוֹ בַּמָּקוֹם שֶׁהוּא שָׁם כְּשֶׁמַּגִּיעַ זְמַן הַבִּטּוּל, עַיֵּן שָׁם]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:3
@@ -35475,7 +35293,7 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:4)
 
 
-וְאַחַר הַבְּדִיקָה טוֹב שֶׁיְּבַטְּלוּ גַּם כֵּן, אַף עַל פִּי שֶׁאֵין בִּטּוּלָם מוֹעִיל כָּל כָּךְ כֵּיוָן שֶׁאֵין הֶחָמֵץ שֶׁלָּהֶם וְהַבַּעַל הַבַּיִת לֹא צִוָּה לָהֶם לְבַטֵּל וְלֹא עָשָׂה אוֹתָם שְׁלוּחִים לְכָךְ,* מִכָּל מָקוֹם יֵשׁ לָחֹשׁ שֶׁמָּא יִשְׁכַּח בַּעַל הַבַּיִת לְבַטֵּל בַּמָּקוֹם שֶׁהוּא, כֵּיוָן שֶׁאֵינוֹ עוֹסֵק שָׁם בִּבְדִיקַת הֶחָמֵץ וּבְבִעוּר הוּא קָרוֹב לְשִׁכְחָה וְלֹא יְבֻטַּל הֶחָמֵץ כְּלָל, וּמוּטָב שֶׁיְּבַטְּלוּ הֵם מִמַּה שֶּׁלֹּא יְבֻטַּל הֶחָמֵץ כְּלָל. וְרָאוּי לְהַזְהִירָם עַל כָּךְ, כְּדֵי לָצֵאת יְדֵי סָפֵק*[וְאַף עַל גַּב דְּמִסְּתָמָא נִיחָא לֵיהּ, מִכָּל מָקוֹם צָרִיךְ הוּא לְגַלּוֹת דַּעְתּוֹ בְּפֵרוּשׁ, וְאִם לָאו — אֵין בִּטּוּל הַשָּׁלִיחַ מוֹעִיל כְּלוּם, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסוֹף סִימָן תל"ד עַיֵּן שָׁם]:*.
+וְאַחַר הַבְּדִיקָה טוֹב שֶׁיְּבַטְּלוּ גַּם כֵּן, אַף עַל פִּי שֶׁאֵין בִּטּוּלָם מוֹעִיל כָּל כָּךְ כֵּיוָן שֶׁאֵין הֶחָמֵץ שֶׁלָּהֶם וְהַבַּעַל הַבַּיִת לֹא צִוָּה לָהֶם לְבַטֵּל וְלֹא עָשָׂה אוֹתָם שְׁלוּחִים לְכָךְ, מִכָּל מָקוֹם יֵשׁ לָחֹשׁ שֶׁמָּא יִשְׁכַּח בַּעַל הַבַּיִת לְבַטֵּל בַּמָּקוֹם שֶׁהוּא, כֵּיוָן שֶׁאֵינוֹ עוֹסֵק שָׁם בִּבְדִיקַת הֶחָמֵץ וּבְבִעוּר הוּא קָרוֹב לְשִׁכְחָה וְלֹא יְבֻטַּל הֶחָמֵץ כְּלָל, וּמוּטָב שֶׁיְּבַטְּלוּ הֵם מִמַּה שֶּׁלֹּא יְבֻטַּל הֶחָמֵץ כְּלָל. וְרָאוּי לְהַזְהִירָם עַל כָּךְ, כְּדֵי לָצֵאת יְדֵי סָפֵק*[וְאַף עַל גַּב דְּמִסְּתָמָא נִיחָא לֵיהּ, מִכָּל מָקוֹם צָרִיךְ הוּא לְגַלּוֹת דַּעְתּוֹ בְּפֵרוּשׁ, וְאִם לָאו — אֵין בִּטּוּל הַשָּׁלִיחַ מוֹעִיל כְּלוּם, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסוֹף סִימָן תל"ד עַיֵּן שָׁם]:*.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:5
@@ -35518,7 +35336,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:9)
 
 
-אֲבָל אִם דַּעְתּוֹ לַחֲזֹר קֹדֶם הַפֶּסַח, אֲפִלּוּ אִם יֵשׁ וַדַּאי חָמֵץ הַרְבֵּה מְאֹד בְּתוֹךְ בֵּיתוֹ — אֵין צָרִיךְ לְבַעֲרוֹ קֹדֶם יְצִיאָתוֹ, אֲפִלּוּ יוֹצֵא בְּתוֹךְ שְׁלֹשִׁים יוֹם, שֶׁהֲרֵי יָכוֹל לְבַעֲרוֹ כְּשֶׁיַּחֲזֹר לְבֵיתוֹ*]:. וְאֵין חוֹשְׁשִׁין שֶׁמָּא יָבֹא לְבֵיתוֹ בְּעֶרֶב פֶּסַח סָמוּךְ לַחֲשֵׁכָה וְלֹא יִהְיֶה לוֹ פְּנַאי לְבַעֵר קֹדֶם יוֹם טוֹב, לְפִי שֶׁמִּן הַסְּתָם כֵּיוָן שֶׁדַּעְתּוֹ לַחֲזֹר קֹדֶם הַפֶּסַח, בְּוַדַּאי יְמַהֵר וְיָחִישׁ חֲזָרָתוֹ וְיַקְדִּים לָבוֹא קֹדֶם י"ד, כְּדֵי שֶׁיּוּכַל לִבְדֹּק חֲדָרָיו בְּלֵיל י"ד כְּתַקָּנַת חֲכָמִים וּלְבַעֵר הֶחָמֵץ בִּזְמַן הַבִּעוּר.
+אֲבָל אִם דַּעְתּוֹ לַחֲזֹר קֹדֶם הַפֶּסַח, אֲפִלּוּ אִם יֵשׁ וַדַּאי חָמֵץ הַרְבֵּה מְאֹד בְּתוֹךְ בֵּיתוֹ — אֵין צָרִיךְ לְבַעֲרוֹ קֹדֶם יְצִיאָתוֹ, אֲפִלּוּ יוֹצֵא בְּתוֹךְ שְׁלֹשִׁים יוֹם, שֶׁהֲרֵי יָכוֹל לְבַעֲרוֹ כְּשֶׁיַּחֲזֹר לְבֵיתוֹ¹. וְאֵין חוֹשְׁשִׁין שֶׁמָּא יָבֹא לְבֵיתוֹ בְּעֶרֶב פֶּסַח סָמוּךְ לַחֲשֵׁכָה וְלֹא יִהְיֶה לוֹ פְּנַאי לְבַעֵר קֹדֶם יוֹם טוֹב, לְפִי שֶׁמִּן הַסְּתָם כֵּיוָן שֶׁדַּעְתּוֹ לַחֲזֹר קֹדֶם הַפֶּסַח, בְּוַדַּאי יְמַהֵר וְיָחִישׁ חֲזָרָתוֹ וְיַקְדִּים לָבוֹא קֹדֶם י"ד, כְּדֵי שֶׁיּוּכַל לִבְדֹּק חֲדָרָיו בְּלֵיל י"ד כְּתַקָּנַת חֲכָמִים וּלְבַעֵר הֶחָמֵץ בִּזְמַן הַבִּעוּר.
+
+footnotes:
+¹ [וְאִם לְאַחַר שֶׁיָּצָא מִבֵּיתוֹ וְהִפְלִיג בַּדֶּרֶךְ נִמְלַךְ שֶׁלֹּא יַחֲזֹר לְבֵיתוֹ קֹדֶם הַפֶּסַח אֶלָּא בְּתוֹךְ הַפֶּסַח — אֵין צָרִיךְ לִשְׁלֹחַ שָׁלִיחַ לְבֵיתוֹ שֶׁיְּבַעֵר הֶחָמֵץ שֶׁבּוֹ, אֲפִלּוּ אִם יֵשׁ שָׁם וַדַּאי חָמֵץ הַרְבֵּה, אֶלָּא דַּי לוֹ בְּבִטּוּל שֶׁיְּבַטֵּל בַּמָּקוֹם שֶׁיִּהְיֶה שָׁם כְּשֶׁיַּגִּיעַ עֶרֶב פֶּסַח, כֵּיוָן שֶׁיָּצָא מִבֵּיתוֹ בְּהֶתֵּר, שֶׁאָז הָיָה בְּדַעְתּוֹ לַחֲזֹר קֹדֶם הַפֶּסַח]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:10
@@ -35604,7 +35425,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:19](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/436:19)
 
 
-בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁמָּצָא חִטִּים מְבֻקָּעוֹת, אָז אָסוּר לוֹ לֵהָנוֹת מֵחִטִּים הַלָּלוּ שֶׁמָּצָא. וְכֵן אִם יָדוּעַ לוֹ בְּבֵרוּר שֶׁיֵּשׁ בְּבוֹר זֶה חִטִּים מְחֻמָּצוֹת חִמּוּץ גָּמוּר, אֲזַי אָסוּר לוֹ לִמְכֹּר כְּלוּם מִן הָאוֹצָר אֲפִלּוּ לְנָכְרִי עַד שֶׁיִּבְרֹר מִמֶּנּוּ הַחִטִּים הַמְחֻמָּצוֹת. אֲבָל מִן הַסְּתָם, שֶׁאֵין יָדוּעַ לוֹ בְּבֵרוּר שֶׁיֵּשׁ חִטִּים מְחֻמָּצוֹת חִמּוּץ גָּמוּר — מֻתָּר לוֹ לִקַּח חִטִּים מִן הָאוֹצָר וְלִמְכֹּר אֲפִלּוּ לְיִשְׂרָאֵל, וְאֵינוֹ חוֹשֵׁשׁ שֶׁמָּא יֵשׁ בְּתוֹכָן חִטִּים מְבֻקָּעוֹת, שֶׁאַף אִם נִתְבַּקְּעוּ מִקְצָתָן קָרוֹב הַדָּבָר לוֹמַר שֶׁאֵין זֶה חִמּוּץ אֶלָּא עִפְּשׁוּת וְהֶפְסֵד, שֶׁכֵּן דֶּרֶךְ הַחִטִּים שֶׁבְּקַרְקָעִית הַבּוֹר וְשֶׁבְּקִירוֹתָיו לְהִתְבַּקֵּעַ מֵחֲמַת עִפּוּשׁ וְהֶפְסֵד, וְאֵינוֹ חָמֵץ כְּלָל, וְגַם יֵשׁ לִתְלוֹת שֶׁלְּאַחַר הַפֶּסַח נִתְחַמְּצוּ, וְכָל סְפֵק חָמֵץ שֶׁעָבַר עָלָיו הַפֶּסַח מֻתָּר בַּהֲנָאָה, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ח.* וּבְסִימָן תנ"ג וּבְסִימָן תס"ז]:
+בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁמָּצָא חִטִּים מְבֻקָּעוֹת, אָז אָסוּר לוֹ לֵהָנוֹת מֵחִטִּים הַלָּלוּ שֶׁמָּצָא. וְכֵן אִם יָדוּעַ לוֹ בְּבֵרוּר שֶׁיֵּשׁ בְּבוֹר זֶה חִטִּים מְחֻמָּצוֹת חִמּוּץ גָּמוּר, אֲזַי אָסוּר לוֹ לִמְכֹּר כְּלוּם מִן הָאוֹצָר אֲפִלּוּ לְנָכְרִי עַד שֶׁיִּבְרֹר מִמֶּנּוּ הַחִטִּים הַמְחֻמָּצוֹת. אֲבָל מִן הַסְּתָם, שֶׁאֵין יָדוּעַ לוֹ בְּבֵרוּר שֶׁיֵּשׁ חִטִּים מְחֻמָּצוֹת חִמּוּץ גָּמוּר — מֻתָּר לוֹ לִקַּח חִטִּים מִן הָאוֹצָר וְלִמְכֹּר אֲפִלּוּ לְיִשְׂרָאֵל, וְאֵינוֹ חוֹשֵׁשׁ שֶׁמָּא יֵשׁ בְּתוֹכָן חִטִּים מְבֻקָּעוֹת, שֶׁאַף אִם נִתְבַּקְּעוּ מִקְצָתָן קָרוֹב הַדָּבָר לוֹמַר שֶׁאֵין זֶה חִמּוּץ אֶלָּא עִפְּשׁוּת וְהֶפְסֵד, שֶׁכֵּן דֶּרֶךְ הַחִטִּים שֶׁבְּקַרְקָעִית הַבּוֹר וְשֶׁבְּקִירוֹתָיו לְהִתְבַּקֵּעַ מֵחֲמַת עִפּוּשׁ וְהֶפְסֵד, וְאֵינוֹ חָמֵץ כְּלָל, וְגַם יֵשׁ לִתְלוֹת שֶׁלְּאַחַר הַפֶּסַח נִתְחַמְּצוּ, וְכָל סְפֵק חָמֵץ שֶׁעָבַר עָלָיו הַפֶּסַח מֻתָּר בַּהֲנָאָה, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ח.¹
+
+footnotes:
+¹ [וְאֵין צָרִיךְ לוֹמַר שֶׁמֻּתָּר לִקַּח חִטִּים מִן הָאוֹצָר וּלְטָחְנָן וּלְאָכְלָם. וַאֲפִלּוּ אִם רָאָה בָּהֶם חִטִּים מְחֻמָּצוֹת חִמּוּץ גָּמוּר — אֵין צָרִיךְ לְהָסִיר קֹדֶם הַטְּחִינָה, שֶׁעַל יְדֵי הַטְּחִינָה מִתְעָרֵב כָּל הַקֶּמַח וְנִבְלָל יָפֶה קֶמַח הֶחָמֵץ בְּתוֹךְ שְׁאָר הַקֶּמַח וּמִתְבַּטֵּל בְּרֹב אוֹ בְּשִׁשִּׁים, עַיֵּן סִימָן תמ"ז וּבְסִימָן תנ"ג וּבְסִימָן תס"ז]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:20
@@ -35613,8 +35437,11 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 יִשְׂרָאֵל שֶׁהָיָה דָּר בְּבַיִת שֶׁל נָכְרִי וְרוֹצֶה לָצֵאת מִמֶּנּוּ לָדוּר בְּבַיִת אַחֵר בְּעִיר זוֹ אוֹ בְּאַחֶרֶת (י) וְהַנָּכְרִי יִכָּנֵס לְבֵיתוֹ קֹדֶם הַפֶּסַח, אֲפִלּוּ הוּא יוֹצֵא בְּתוֹךְ ל' יוֹם לִפְנֵי הַפֶּסַח שֶׁכְּבָר חָל עָלָיו חוֹבַת הַבִּעוּר, אַף עַל פִּי כֵן אֵין צָרִיךְ לִבְדֹּק אֶת בֵּית הַנָּכְרִי שֶׁהוּא יוֹצֵא מִמֶּנָּה. וַאֲפִלּוּ יֵשׁ שָׁם וַדַּאי חָמֵץ הַרְבֵּה אֵין צָרִיךְ לְבַעֲרוֹ מִשָּׁם, שֶׁהֲרֵי יוּכַל לְקַיֵּם מִצְוַת בִּעוּר בְּאוֹתוֹ בַּיִת שֶׁיָּדוּר בּוֹ בְּפֶסַח. וַאֲפִלּוּ אִם יָדוּר בְּבַיִת אַחֵר עִם אָדָם אַחֵר וְאוֹתוֹ אָדָם הוּא הַבַּעַל הַבַּיִת וְיִבְדֹּק אֶת בֵּיתוֹ וִיבַעֵר הֶחָמֵץ בְּעַצְמוֹ, מִכָּל מָקוֹם כֵּיוָן שֶׁאוֹתוֹ בַּעַל הַבַּיִת יִבְדֹּק וִיבַעֵר גַּם הֶחָמֵץ שֶׁנִּשְׁתַּמֵּשׁ זֶה בְּבֵיתוֹ מִיּוֹם בּוֹאוֹ עַד הַפֶּסַח — הֲרֵי אוֹתוֹ בַּעַל הַבַּיִת הוּא שְׁלוּחוֹ שֶׁל זֶה לִבְדֹּק וּלְבַעֵר חֲמֵצוֹ, וּשְׁלוּחוֹ שֶׁל אָדָם כְּמוֹתוֹ, וַהֲרֵי זֶה כְּאִלּוּ בְּעַצְמוֹ בִּעֵר חֲמֵצוֹ. וְעַל חֲמֵצוֹ שֶׁנִּשְׁאַר בְּבֵית הַנָּכְרִי אֵינוֹ עוֹבֵר עָלָיו כְּלוּם אַף אִם יִהְיֶה מֻנָּח שָׁם כָּל יְמֵי הַפֶּסַח, דְּכֵיוָן שֶׁיָּצָא מִבֵּית הַנָּכְרִי וְעָזַב שָׁם חֲמֵצוֹ וְלֹא נְטָלוֹ עִמּוֹ הֲרֵי נִתְיָאֵשׁ מִמֶּנּוּ וְהִפְקִירוֹ, שֶׁהֲרֵי בְּוַדַּאי יִטְּלֶנּוּ הַנָּכְרִי לְעַצְמוֹ. 
-וְלֹא גָּזְרוּ חֲכָמִים שֶׁאֵין בִּטּוּל וְהֶפְקֵר מוֹעִיל לֶחָמֵץ, אֶלָּא כְּשֶׁהֶחָמֵץ לְאַחַר שֶׁהִפְקִירוֹ הוּא מֻנָּח בְּפֶסַח בִּגְבוּל הַמְיֻחָד לְיִשְׂרָאֵל זֶה בַּעַל הֶחָמֵץ, אוֹ בִּגְבוּל הַמְיֻחָד לְיִשְׂרְאֵלִים אֲחֵרִים, אוֹ אֲפִלּוּ בִּגְבוּל הַמְיֻחָד לְנָכְרִי אֶלָּא שֶׁאֵין הַנָּכְרִי יוֹדֵעַ שֶׁהִפְקִירוֹ הַיִּשְׂרָאֵל וְלֹא יִטְּלֶנּוּ לְעַצְמוֹ, אֲבָל כְּשֶׁהַדָּבָר יָדוּעַ שֶׁהַנָּכְרִי יִטְּלֶנּוּ לְעַצְמוֹ כְּשֶׁיִּמְצָאֶנּוּ בִּגְבוּלוֹ*, כֵּיוָן שֶׁאִם הָיָה רוֹצֶה לִטְּלוֹ הָיָה נוֹטְלוֹ, בֵּין שֶׁהָיָה נוֹטְלוֹ מֵחֲמַת שֶׁהוּא יוֹדֵעַ שֶׁנִּתְיָאֵשׁ מִמֶּנּוּ הַיִּשְׂרָאֵל וְהִפְקִירוֹ, וּבֵין שֶׁהָיָה נוֹטְלוֹ מֵחֲמַת שֶׁהוּא תַּקִּיף וְאַלָּם]: — הֲרֵי אֵין לְךָ הֶפְקֵר גָּדוֹל מִזֶּה. 
+וְלֹא גָּזְרוּ חֲכָמִים שֶׁאֵין בִּטּוּל וְהֶפְקֵר מוֹעִיל לֶחָמֵץ, אֶלָּא כְּשֶׁהֶחָמֵץ לְאַחַר שֶׁהִפְקִירוֹ הוּא מֻנָּח בְּפֶסַח בִּגְבוּל הַמְיֻחָד לְיִשְׂרָאֵל זֶה בַּעַל הֶחָמֵץ, אוֹ בִּגְבוּל הַמְיֻחָד לְיִשְׂרְאֵלִים אֲחֵרִים, אוֹ אֲפִלּוּ בִּגְבוּל הַמְיֻחָד לְנָכְרִי אֶלָּא שֶׁאֵין הַנָּכְרִי יוֹדֵעַ שֶׁהִפְקִירוֹ הַיִּשְׂרָאֵל וְלֹא יִטְּלֶנּוּ לְעַצְמוֹ, אֲבָל כְּשֶׁהַדָּבָר יָדוּעַ שֶׁהַנָּכְרִי יִטְּלֶנּוּ לְעַצְמוֹ כְּשֶׁיִּמְצָאֶנּוּ בִּגְבוּלוֹ¹ — הֲרֵי אֵין לְךָ הֶפְקֵר גָּדוֹל מִזֶּה. 
 וְלֹא גָּזְרוּ חֲכָמִים אֶלָּא שֶׁמַּה שֶּׁהָאָדָם מַפְקִיר הֶחָמֵץ בְּפִיו וּבְלִבּוֹ זֶה אֵין מוֹעִיל כְּלוּם, אֲבָל כְּשֶׁהֶחָמֵץ הוּא הֶפְקֵר מֵאֵלָיו, כְּגוֹן שֶׁהִנִּיחוֹ בִּרְשׁוּת הָרַבִּים, אוֹ שֶׁהִנִּיחוֹ בִּרְשׁוּת הַמְיֻחֶדֶת לְנָכְרִי בְּעִנְיָן שֶׁהוּא מֻפְקָר מֵאֵלָיו לְנָכְרִי זֶה בַּעַל הָרְשׁוּת, בְּהֶפְקֵר גָּדוֹל כָּזֶה לֹא גָּזְרוּ חֲכָמִים אִם הִפְקִירוֹ קֹדֶם שָׁעָה שִׁשִּׁית בְּעֶרֶב פֶּסַח, עַיֵּן סִימָן תמ"ה.
+
+footnotes:
+¹ [אַף אִם כְּשֶׁהִגִּיעַ הַפֶּסַח עֲדַיִן לֹא מְצָאוֹ הַנָּכְרִי, אוֹ שֶׁמְּצָאוֹ וְלֹא נְטָלוֹ עֲדַיִן, כֵּיוָן שֶׁאִם הָיָה רוֹצֶה לִטְּלוֹ הָיָה נוֹטְלוֹ, בֵּין שֶׁהָיָה נוֹטְלוֹ מֵחֲמַת שֶׁהוּא יוֹדֵעַ שֶׁנִּתְיָאֵשׁ מִמֶּנּוּ הַיִּשְׂרָאֵל וְהִפְקִירוֹ, וּבֵין שֶׁהָיָה נוֹטְלוֹ מֵחֲמַת שֶׁהוּא תַּקִּיף וְאַלָּם]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:21
@@ -35633,7 +35460,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 וְכָל זֶה (יא) כְּשֶׁהַנָּכְרִי נִכְנַס לְתוֹכוֹ קֹדֶם הַפֶּסַח, שֶׁכְּשֶׁנִּכְנַס הַנָּכְרִי לְבֵיתוֹ נַעֲשָׂה חֲמֵצוֹ שֶׁל יִשְׂרָאֵל הַמֻּנָּח שָׁם הֶפְקֵר מֵאֵלָיו לְנָכְרִי זֶה, שֶׁכְּשֶׁיִּרְצֶה לִטְּלוֹ יִטְּלֶנּוּ. אֲבָל אִם לֹא יִכָּנֵס לְתוֹכוֹ עַד לְאַחַר הַפֶּסַח אוֹ עַד תּוֹךְ הַפֶּסַח אוֹ עַד שֶׁתַּגִּיעַ שָׁעָה שִׁשִּׁית בְּעֶרֶב פֶּסַח, שֶׁאָז אַף אִם נַעֲשָׂה הֶחָמֵץ הֶפְקֵר לְנָכְרִי זֶה בִּכְנִיסָתוֹ לְבֵיתוֹ — אֵין זֶה מוֹעִיל, דְּכֵיוָן שֶׁכְּבָר הִגִּיעַ שָׁעָה שִׁשִּׁית קֹדֶם שֶׁנַּעֲשָׂה הֶפְקֵר מֵאֵלָיו הֲרֵי כְּבָר נִתְחַיֵּב חָמֵץ זֶה בְּבִעוּר מִן הָעוֹלָם לְגַמְרֵי, וְאֵין הֶפְקֵר מוֹעִיל לוֹ עוֹד, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ה. 
-לְפִיכָךְ, חַיָּב הַיִּשְׂרָאֵל לִבְדֹּק בֵּית הַנָּכְרִי שֶׁהוּא יוֹצֵא מִמֶּנּוּ אַף אוֹתָן חֲדָרִים שֶׁאֵין צְרִיכִים בְּדִיקָה כִּי אִם מִדִּבְרֵי סוֹפְרִים, אֲפִלּוּ אִם יָדוּר בְּבַיִת בַּפֶּסַח בְּעִיר זוֹ אוֹ בְּעִיר אַחֶרֶת, שֶׁאַף שֶׁיּוּכַל לְקַיֵּם שָׁם מִצְוַת "תַּשְׁבִּיתוּ", מִכָּל מָקוֹם אִם לֹא יִבְדֹּק וּמְבַעֵר הֶחָמֵץ מִבַּיִת זֶה שֶׁהוּא יוֹצֵא מִמֶּנּוּ — יַעֲבֹר עָלָיו בְּפֶסַח בְּ"בַל יִמָּצֵא" מִדִּבְרֵי סוֹפְרִים, שֶׁגָּזְרוּ שֶׁמַּה שֶּׁהָאָדָם מְבַטֵּל וּמַפְקִיר הֶחָמֵץ בְּפִיו וּבְלִבּוֹ אֵין מוֹעִיל כְּלוּם.*
+לְפִיכָךְ, חַיָּב הַיִּשְׂרָאֵל לִבְדֹּק בֵּית הַנָּכְרִי שֶׁהוּא יוֹצֵא מִמֶּנּוּ אַף אוֹתָן חֲדָרִים שֶׁאֵין צְרִיכִים בְּדִיקָה כִּי אִם מִדִּבְרֵי סוֹפְרִים, אֲפִלּוּ אִם יָדוּר בְּבַיִת בַּפֶּסַח בְּעִיר זוֹ אוֹ בְּעִיר אַחֶרֶת, שֶׁאַף שֶׁיּוּכַל לְקַיֵּם שָׁם מִצְוַת "תַּשְׁבִּיתוּ", מִכָּל מָקוֹם אִם לֹא יִבְדֹּק וּמְבַעֵר הֶחָמֵץ מִבַּיִת זֶה שֶׁהוּא יוֹצֵא מִמֶּנּוּ — יַעֲבֹר עָלָיו בְּפֶסַח בְּ"בַל יִמָּצֵא" מִדִּבְרֵי סוֹפְרִים, שֶׁגָּזְרוּ שֶׁמַּה שֶּׁהָאָדָם מְבַטֵּל וּמַפְקִיר הֶחָמֵץ בְּפִיו וּבְלִבּוֹ אֵין מוֹעִיל כְּלוּם.¹
+
+footnotes:
+¹ [וְאֵימָתַי יִבְדְּקֵם? אִם יוֹצֵא לָדוּר בְּבַיִת בְּעִיר אַחֶרֶת, אוֹ שֶׁהוּא מְפָרֵשׁ לַיָּם, אוֹ יוֹצֵא בְּשַׁיָּרָא — חַיָּב לְבָדְקָהּ בַּלַּיְלָה שֶׁלִּפְנֵי יְצִיאָתוֹ מִבֵּית הַנָּכְרִי אִם הוּא יוֹצֵא מִמֶּנָּה בְּתוֹךְ ל' יוֹם, שֶׁאָז חָל עָלָיו חוֹבַת בִּעוּר. וְאִם הוּא נִכְנַס בְּבַיִת לָדוּר בְּעִיר זוֹ, אֲפִלּוּ הוּא יוֹצֵא מִבֵּית הַנָּכְרִי קֹדֶם ל' יוֹם — הֲרֵי הוּא חַיָּב לְבָדְקָהּ בְּשָׁעָה שֶׁהוּא חַיָּב לִבְדֹּק בֵּיתוֹ שֶׁיָּדוּר בּוֹ בַּפֶּסַח, דְּהַיְנוּ בְּלֵיל י"ד, כְּדֵי שֶׁלֹּא יַעֲבֹר עַל הֶחָמֵץ שֶׁבְּתוֹכָהּ בְּ"בַל יִמָּצֵא" מִדִּבְרֵי סוֹפְרִים]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 436:23
@@ -35989,7 +35819,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/440:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/440:10)
 
 
-אֲבָל אִם לֹא קִבֵּל עָלָיו הַיִּשְׂרָאֵל אַחֲרָיוּת גְּנֵבָה וַאֲבֵדָה בְּאֹנֶס, *, כֵּיוָן שֶׁקִּבֵּל עָלָיו לִשְׁמֹר כְּדֶרֶךְ הַשּׁוֹמְרִים, וְהַמַּפְקִיד סָמַךְ עָלָיו וְלֹא שְׁמָרוֹ בְּעַצְמוֹ]: וַאֲפִלּוּ אִם הַנָּכְרִי הוּא אַלָּם וְיִכְפֵּהוּ לְשַׁלֵּם לוֹ אַף אִם יִגָּנֵב אוֹ יֹאבַד מִמֶּנּוּ בְּאֹנֶס, מִכָּל מָקוֹם כֵּיוָן שֶׁהַיִּשְׂרָאֵל לֹא קִבֵּל עָלָיו אַחֲרָיוּת הָאֹנֶס וְהוּא פָּטוּר מִדִּין תּוֹרָה וּמִדִּין הַמֶּלֶךְ — אֵין הֶחָמֵץ נֶחְשָׁב כְּשֶׁלּוֹ, עַד שֶׁמִּתְחַיֵּב בְּאַחֲרָיוּתוֹ בִּגְזֵלַת הַנָּכְרִי:
+אֲבָל אִם לֹא קִבֵּל עָלָיו הַיִּשְׂרָאֵל אַחֲרָיוּת גְּנֵבָה וַאֲבֵדָה בְּאֹנֶס, ¹ וַאֲפִלּוּ אִם הַנָּכְרִי הוּא אַלָּם וְיִכְפֵּהוּ לְשַׁלֵּם לוֹ אַף אִם יִגָּנֵב אוֹ יֹאבַד מִמֶּנּוּ בְּאֹנֶס, מִכָּל מָקוֹם כֵּיוָן שֶׁהַיִּשְׂרָאֵל לֹא קִבֵּל עָלָיו אַחֲרָיוּת הָאֹנֶס וְהוּא פָּטוּר מִדִּין תּוֹרָה וּמִדִּין הַמֶּלֶךְ — אֵין הֶחָמֵץ נֶחְשָׁב כְּשֶׁלּוֹ, עַד שֶׁמִּתְחַיֵּב בְּאַחֲרָיוּתוֹ בִּגְזֵלַת הַנָּכְרִי:
+
+footnotes:
+¹ [אַף עַל פִּי שֶׁקִּבֵּל עָלָיו לְשָׁמְרוֹ שְׁמִירָה מְעֻלָּה כְּדֶרֶךְ הַשּׁוֹמְרִים, וְאִם יִפְשַׁע בִּשְׁמִירָתוֹ וְלֹא יִשְׁמְרֶנּוּ כְּדֶרֶךְ הַשּׁוֹמְרִים יִתְחַיֵּב לְשַׁלֵּם לוֹ — אֵין זֶה נִקְרָא קַבָּלַת אַחֲרָיוּת לִהְיוֹת הַפִּקָּדוֹן נֶחְשָׁב כְּשֶׁלּוֹ עַל יְדֵי כֵן כֵּיוָן שֶׁקִּבֵּל עָלָיו אַחֲרָיוּתוֹ, אֶלָּא זֶה נִקְרָא קַבָּלַת הַשְּׁמִירָה בִּלְבַד, שֶׁקִּבֵּל עָלָיו שֶׁיִּשְׁמֹר חֲמֵצוֹ שֶׁל נָכְרִי, וְאִם יִפְשַׁע וְלֹא יִשְׁמְרֶנּוּ יָפֶה — חַיָּב לְשַׁלֵּם לוֹ, שֶׁהַפּוֹשֵׁעַ הוּא כְּמַזִּיק בַּיָּדַיִם, כֵּיוָן שֶׁקִּבֵּל עָלָיו לִשְׁמֹר כְּדֶרֶךְ הַשּׁוֹמְרִים, וְהַמַּפְקִיד סָמַךְ עָלָיו וְלֹא שְׁמָרוֹ בְּעַצְמוֹ]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 440:11
@@ -36090,8 +35923,11 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/441:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/441:4)
 
 
-אֲבָל אִם לֹא אָמַר לוֹ הַיִּשְׂרָאֵל "מֵעַכְשָׁו יִהְיֶה כֻּלּוֹ שֶׁלְּךָ", אֶלָּא מִשְׁכְּנוֹ אֶצְלוֹ בִּסְתָם, וְאָמַר לוֹ: "אִם לֹא אֶפְרַע לְךָ לִזְמַן פְּלוֹנִי יִהְיֶה כֻּלּוֹ שֶׁלְּךָ", אַף עַל פִּי שֶׁכְּבָר הִגִּיעַ זְמַן הַפֵּרָעוֹן קֹדֶם הַפֶּסַח וְלֹא פָּרַע לוֹ, וְנִמְצָא שֶׁכְּבָר נֶחְלַט הֶחָמֵץ לְהַנָּכְרִי קֹדֶם הַפֶּסַח, שֶׁהֲרֵי אַף אִם הַיִּשְׂרָאֵל רוֹצֶה לִפְדּוֹתוֹ מִיַּד הַנָּכְרִי לְאַחַר שֶׁעָבַר הַזְּמַן אֵינוֹ יָכוֹל לְהוֹצִיאוֹ מִמֶּנּוּ בַּעַל כָּרְחוֹ בְּדִינֵיהֶם, מִכָּל מָקוֹם כֵּיוָן שֶׁבְּדִינֵי יִשְׂרָאֵל יָכוֹל לִפְדּוֹתוֹ אַף לְאַחַר הַזְּמַן, דְּכֵיוָן שֶׁלֹּא אָמַר לוֹ "מֵעַכְשָׁו יְהֵא שֶׁלְּךָ" — הֲרֵי זֶה אַסְמַכְתָּא בְּעָלְמָא,* וּמֵעוֹלָם לֹא גָּמַר בְּלִבּוֹ לְהַקְנוֹתוֹ לוֹ לַחֲלוּטִין. מַה שֶּׁאֵין כֵּן כְּשֶׁאָמַר לוֹ "מֵעַכְשָׁו", בְּוַדַּאי גָּמַר בְּלִבּוֹ לְהַקְנוֹת לוֹ אִם לֹא יִפְדֶּנּוּ בִּזְמַנּוֹ, מִטַּעַם שֶׁנִּתְבָּאֵר בְּחֹשֶׁן מִשְׁפָּט סִימָן ר"ז, עַיֵּן שָׁם]. וְנִמְצָא שֶׁחָמֵץ זֶה אֵינוֹ קָנוּי לְהַנָּכְרִי מִדִּין תּוֹרָה, שֶׁהֲרֵי הַיִּשְׂרָאֵל יָכוֹל לִפְדּוֹתוֹ מִמֶּנּוּ לְעוֹלָם, וְאֵין לוֹ בּוֹ אֶלָּא שִׁעְבּוּד עַל חוֹבוֹ וְגוּף הֶחָמֵץ הוּא שֶׁל יִשְׂרָאֵל, שֶׁהַנָּכְרִי אֵין קוֹנֶה מַשְׁכּוֹן מִיִּשְׂרָאֵל. 
+אֲבָל אִם לֹא אָמַר לוֹ הַיִּשְׂרָאֵל "מֵעַכְשָׁו יִהְיֶה כֻּלּוֹ שֶׁלְּךָ", אֶלָּא מִשְׁכְּנוֹ אֶצְלוֹ בִּסְתָם, וְאָמַר לוֹ: "אִם לֹא אֶפְרַע לְךָ לִזְמַן פְּלוֹנִי יִהְיֶה כֻּלּוֹ שֶׁלְּךָ", אַף עַל פִּי שֶׁכְּבָר הִגִּיעַ זְמַן הַפֵּרָעוֹן קֹדֶם הַפֶּסַח וְלֹא פָּרַע לוֹ, וְנִמְצָא שֶׁכְּבָר נֶחְלַט הֶחָמֵץ לְהַנָּכְרִי קֹדֶם הַפֶּסַח, שֶׁהֲרֵי אַף אִם הַיִּשְׂרָאֵל רוֹצֶה לִפְדּוֹתוֹ מִיַּד הַנָּכְרִי לְאַחַר שֶׁעָבַר הַזְּמַן אֵינוֹ יָכוֹל לְהוֹצִיאוֹ מִמֶּנּוּ בַּעַל כָּרְחוֹ בְּדִינֵיהֶם, מִכָּל מָקוֹם כֵּיוָן שֶׁבְּדִינֵי יִשְׂרָאֵל יָכוֹל לִפְדּוֹתוֹ אַף לְאַחַר הַזְּמַן, דְּכֵיוָן שֶׁלֹּא אָמַר לוֹ "מֵעַכְשָׁו יְהֵא שֶׁלְּךָ" — הֲרֵי זֶה אַסְמַכְתָּא בְּעָלְמָא,¹ וְנִמְצָא שֶׁחָמֵץ זֶה אֵינוֹ קָנוּי לְהַנָּכְרִי מִדִּין תּוֹרָה, שֶׁהֲרֵי הַיִּשְׂרָאֵל יָכוֹל לִפְדּוֹתוֹ מִמֶּנּוּ לְעוֹלָם, וְאֵין לוֹ בּוֹ אֶלָּא שִׁעְבּוּד עַל חוֹבוֹ וְגוּף הֶחָמֵץ הוּא שֶׁל יִשְׂרָאֵל, שֶׁהַנָּכְרִי אֵין קוֹנֶה מַשְׁכּוֹן מִיִּשְׂרָאֵל. 
 לְפִיכָךְ חָמֵץ זֶה לְאַחַר הַפֶּסַח הוּא אָסוּר בַּהֲנָאָה לְכָל אָדָם מִיִּשְׂרָאֵל, דְּהַיְנוּ שֶׁאָסוּר לְכָל אָדָם לִקְנוֹתוֹ מִן הַנָּכְרִי, שֶׁהֲרֵי הַיִּשְׂרָאֵל בַּעַל הֶחָמֵץ עוֹבֵר עָלָיו בְּ"בַל יִמָּצֵא", וַהֲרֵי דִּינוֹ כִּשְׁאָר חָמֵץ שֶׁל יִשְׂרָאֵל שֶׁעָבַר עָלָיו הַפֶּסַח. אֲבָל יִשְׂרָאֵל בַּעַל הֶחָמֵץ חַיָּב לִפְדּוֹתוֹ מֵהַנָּכְרִי וּלְבַעֲרוֹ מִן הָעוֹלָם לְגַמְרֵי, שֶׁהֲרֵי הוּא חַיָּב לְהַנָּכְרִי מָעוֹת, וְעַל יְדֵי חָמֵץ זֶה הָאָסוּר בַּהֲנָאָה שֶׁנֶּחְלַט בְּיַד הַנָּכְרִי הוּא נִפְטַר מֵחוֹבוֹ, נִמְצָא שֶׁהוּא פּוֹרֵעַ חוֹבוֹ מֵאִסּוּרֵי הֲנָאָה:
+
+footnotes:
+¹ [פֵּרוּשׁ, שֶׁסָּמַךְ בְּדַעְתּוֹ שֶׁבְּוַדַּאי יִפְדֶּנּוּ מִמֶּנּוּ בִּזְמַנּוֹ וְעַל הַסְּמַךְ זֶה אָמַר שֶׁאִם לֹא יִפְדֶּנּוּ בִּזְמַנּוֹ יְהֵא קָנוּי לוֹ לַחֲלוּטִין, וְאִם הָיָה יוֹדֵעַ שֶׁלְּבַסּוֹף לֹא יְהֵא סִפֵּק בְּיָדוֹ לִפְדּוֹתוֹ בִּזְמַנּוֹ לֹא הָיָה אוֹמֵר לוֹ כָּךְ, וְנִמְצָא שֶׁהַקְנָאָתוֹ הָיְתָה בְּטָעוּת וּמֵעוֹלָם לֹא גָּמַר בְּלִבּוֹ לְהַקְנוֹתוֹ לוֹ לַחֲלוּטִין. מַה שֶּׁאֵין כֵּן כְּשֶׁאָמַר לוֹ "מֵעַכְשָׁו", בְּוַדַּאי גָּמַר בְּלִבּוֹ לְהַקְנוֹת לוֹ אִם לֹא יִפְדֶּנּוּ בִּזְמַנּוֹ, מִטַּעַם שֶׁנִּתְבָּאֵר בְּחֹשֶׁן מִשְׁפָּט סִימָן ר"ז, עַיֵּן שָׁם].
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 441:5
@@ -36256,10 +36092,13 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/442:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/442:7)
 
 
-וְכָל זֶה כְּשֶׁיֵּשׁ בַּתַּעֲרֹבֶת מַמָּשׁוּת הֶחָמֵץ אֶלָּא שֶׁנִּבְלַל יָפֶה יָפֶה וְאֵינוֹ נִכָּר, אֲבָל אִם אֵין מַמָּשׁוּת הֶחָמֵץ כְּלוּם בְּתוֹךְ הַתַּעֲרֹבֶת אֶלָּא טַעְמוֹ בִּלְבַד, כְּגוֹן תַּבְשִׁיל שֶׁנִּתְבַּשֵּׁל בִּכְלִי אֶחָד עִם חָמֵץ וְקִבֵּל טַעַם הֶחָמֵץ וְאֵין בּוֹ כְּלוּם מִמַּמָּשׁוֹ, אַף עַל פִּי שֶׁאָסוּר לְאָכְלוֹ מִן הַתּוֹרָה — אֵין צָרִיךְ לְבַעֲרוֹ מִן הַתּוֹרָה, שֶׁהֲרֵי נֶאֱמַר "לֹא יֵרָאֶה לְךָ", וְטַעַם חָמֵץ זֶה הַמֻּבְלָע בַּתַּבְשִׁיל אֵינוֹ נִרְאֶה לְךָ.* מֵחֲמַת שֶׁנִּשְׁתַּנֵּית צוּרָתוֹ עַל יְדֵי הַתַּעֲרֹבֶת]. 
+וְכָל זֶה כְּשֶׁיֵּשׁ בַּתַּעֲרֹבֶת מַמָּשׁוּת הֶחָמֵץ אֶלָּא שֶׁנִּבְלַל יָפֶה יָפֶה וְאֵינוֹ נִכָּר, אֲבָל אִם אֵין מַמָּשׁוּת הֶחָמֵץ כְּלוּם בְּתוֹךְ הַתַּעֲרֹבֶת אֶלָּא טַעְמוֹ בִּלְבַד, כְּגוֹן תַּבְשִׁיל שֶׁנִּתְבַּשֵּׁל בִּכְלִי אֶחָד עִם חָמֵץ וְקִבֵּל טַעַם הֶחָמֵץ וְאֵין בּוֹ כְּלוּם מִמַּמָּשׁוֹ, אַף עַל פִּי שֶׁאָסוּר לְאָכְלוֹ מִן הַתּוֹרָה — אֵין צָרִיךְ לְבַעֲרוֹ מִן הַתּוֹרָה, שֶׁהֲרֵי נֶאֱמַר "לֹא יֵרָאֶה לְךָ", וְטַעַם חָמֵץ זֶה הַמֻּבְלָע בַּתַּבְשִׁיל אֵינוֹ נִרְאֶה לְךָ.¹ 
 וּמִכָּל מָקוֹם, מִדִּבְרֵי סוֹפְרִים אָסוּר לְקַיְּמוֹ בְּפֶסַח אֲפִלּוּ יַצְנִיעֶנּוּ בְּחֶדֶר מְיֻחָד שֶׁאֵינוֹ רָגִיל לֵילֵךְ לְשָׁם, גְּזֵרָה שֶׁמָּא יִשְׁכַּח עַל אִסּוּר חָמֵץ, שֶׁהֲרֵי רָגִיל בּוֹ כָּל הַשָּׁנָה וְיֵלֵךְ וְיֹאכְלֶנּוּ. 
 וְאִם שָׁכַח וְלֹא בִּעֲרוֹ בְּעֶרֶב פֶּסַח וְנִזְכַּר בְּתוֹךְ הַפֶּסַח — צָרִיךְ לְבַעֲרוֹ מִן הָעוֹלָם לְגַמְרֵי. אֲבָל לֹא יְבָרֵךְ עַל בִּעוּר זֶה, כֵּיוָן שֶׁאֵין צָרִיךְ לְבַעֲרוֹ רַק מִשּׁוּם חֲשַׁשׁ תַּקָּלָה שֶׁמָּא יֹאכַל מִמֶּנּוּ, אֲבָל הַבִּעוּר מִצַּד עַצְמוֹ אֵין בּוֹ מִצְוָה — לֹא שַׁיָּךְ לְבָרֵךְ עַל מִצְוַת בִּעוּר. 
 וְאִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ — הֲרֵי הוּא מֻתָּר בַּהֲנָאָה, דְּכֵיוָן שֶׁלֹּא עָבַר עַל אִסּוּר שֶׁל תּוֹרָה בְּמַה שֶּׁהִשְׁהָה אוֹתוֹ עַד לְאַחַר הַפֶּסַח — לֹא קְנָסוּהוּ חֲכָמִים לְאָסְרוֹ בַּהֲנָאָה. וְאַף בַּאֲכִילָה יֵשׁ לְהַתִּיר אִם הוּא בְּעִנְיָן שֶׁיֵּשׁ הֶפְסֵד מְרֻבֶּה אַף אִם לֹא נֶאֱסֹר אוֹתוֹ אֶלָּא בַּאֲכִילָה. וְאִם אֵין בּוֹ הֶפְסֵד מְרֻבֶּה אַף אִם נֶאֱסֹר אוֹתוֹ בַּהֲנָאָה — טוֹב לְהַחֲמִיר וְלֶאֱסֹר אַף בַּהֲנָאָה, כְּדֵי לָחֹשׁ לְדִבְרֵי הָאוֹמְרִים שֶׁכָּל תַּעֲרֹבֶת שֶׁיֵּשׁ בּוֹ טַעַם חָמֵץ, כְּשֵׁם שֶׁאָסוּר מִן הַתּוֹרָה לְאָכְלוֹ בְּתוֹךְ הַפֶּסַח כָּךְ הוּא חַיָּב לְבַעֲרוֹ מִן הַתּוֹרָה, וּלְפִיכָךְ אִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ הֲרֵי הוּא אָסוּר בַּהֲנָאָה, כִּי אִם עַל יְדֵי פִּדְיוֹן אוֹ שֶׁיִּמְכְּרֶנּוּ לְנָכְרִי חוּץ מִדְּמֵי טַעַם חָמֵץ שֶׁבּוֹ, דְּכֵיוָן שֶׁעָבַר עַל אִסּוּר שֶׁל תּוֹרָה קְנָסוּהוּ חֲכָמִים:
+
+footnotes:
+¹ [מַה שֶּׁאֵין כֵּן כְּשֶׁיֵּשׁ מַמָּשׁוּת הֶחָמֵץ בְּתוֹךְ הַתַּעֲרֹבֶת, הֲרֵי גּוּף הֶחָמֵץ נִרְאֶה לָעַיִן, אֶלָּא שֶׁאֵין מַכִּירִין אוֹתוֹ מֵחֲמַת שֶׁנִּשְׁתַּנֵּית צוּרָתוֹ עַל יְדֵי הַתַּעֲרֹבֶת].
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 442:8
@@ -36276,8 +36115,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 זֵעָה הַיּוֹצֵאת מֵחָמֵץ הֲרֵי הִיא כְּעַצְמוֹ שֶׁל חָמֵץ, לְפִיכָךְ יֵין־שָׂרָף הַנַּעֲשֵׂית מִתְּבוּאָה חֲמוּצָה שֶׁקּוֹרִין מאל"ץ — אֵין דִּינוֹ כְּתַעֲרֹבֶת חָמֵץ אֶלָּא כְּמַמָּשׁוֹ שֶׁל חָמֵץ עַצְמוֹ. 
-וְכֵן יֵין־שָׂרָף הַנַּעֲשֶׂה מִשִּׁמְרֵי שֵׁכָר שֶׁל שְׂעוֹרִים אוֹ שֶׁל חִטִּים — דִּינוֹ כְּמַמָּשׁוֹ שֶׁל חָמֵץ עַצְמוֹ, לְפִי שֶׁשֵּׁכָר הַנַּעֲשֶׂה מִשְּׂעוֹרִים אוֹ מֵחִטִּים יֵשׁ בּוֹ כְּזַיִת חָמֵץ בִּכְדֵי שְׁתִיַּת פְּרָס מֵהַשֵּׁכָר, וַהֲלָכָה לְמֹשֶׁה מִסִּינַי הוּא בְּכָל אִסּוּרִין שֶׁבַּתּוֹרָה, שֶׁכָּל כְּזַיִת אִסּוּר שֶׁנִּתְעָרֵב בַּאֲכִילַת פְּרָס מֵהֶתֵּר הֲרֵי כָּל הַפְּרָס שֶׁל הֶתֵּר נִתְהַפֵּךְ לִהְיוֹת כְּגוּפוֹ שֶׁל אִסּוּר עַצְמוֹ, וְכָל הָאוֹכֵל כְּזַיִת מִפְּרָס הַזֶּה, אַף עַל פִּי שֶׁבַּכְּזַיִת הַזֶּה אֵין בּוֹ כְּזַיִת שָׁלֵם שֶׁל אִסּוּר — הֲרֵי הוּא חַיָּב כְּאִלּוּ אָכַל כְּזַיִת שָׁלֵם שֶׁל אִסּוּר, כֵּיוָן שֶׁגּוּף הַהֶתֵּר נַעֲשָׂה אִסּוּר, וְכֵיוָן שֶׁשֵּׁכָר הַזֶּה שֶׁיֵּשׁ בּוֹ חָמֵץ כְּזַיִת בִּכְדֵי שְׁתִיַּת פְּרָס — נַעֲשָׂה כֻּלּוֹ חָמֵץ, וְהַשּׁוֹתֶה כְּזַיִת מִמֶּנּוּ חַיָּב כָּרֵת כְּמוֹ עַל עַצְמוֹ שֶׁל חָמֵץ, לְפִיכָךְ גַּם יֵין־שָׂרָף הַנַּעֲשֶׂה מִשְּׁמָרִים שֶׁל שֵׁכָר זֶה דִּינוֹ כְּעַצְמוֹ שֶׁל חָמֵץ, שֶׁהֲרֵי הַשְּׁמָרִים יֵשׁ בָּהֶן יוֹתֵר חֲמִיצוּת מִבַּשֵּׁכָר עַצְמוֹ, לְפִי שֶׁגּוּף קֶמַח הַשְּׂעוֹרִים אוֹ הַחִטִּים חֲמוּצִים הוּא נִצְלָל לְמַטָּה בַּשְּׁמָרִים.*)
-וְצָרִיךְ לְבַעֲרוֹ מִן הַתּוֹרָה. וְאִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ — הֲרֵי זֶה אָסוּר אֲפִלּוּ בַּהֲנָאָה. וּמִכָּל מָקוֹם, אִם יֵשׁ בָּזֶה הֶפְסֵד גָּדוֹל מְאֹד — יֵשׁ לִסְמֹךְ עַל הָאוֹמְרִים (תוס', רי"ף, רא"ש, ר"ן) שֶׁאֲפִלּוּ אִם יֵשׁ בַּתַּעֲרֹבֶת כְּזַיִת חָמֵץ בִּכְדֵי אֲכִילַת אוֹ שְׁתִיַּת פְּרָס אֶלָּא שֶׁהוּא דָּבָר חָרִיף וְחָזָק שֶׁאִי אֶפְשָׁר לֶאֱכֹל אוֹ לִשְׁתּוֹת פְּרָס מֵהַתַּעֲרֹבֶת אִם לֹא שֶׁיִּשְׁהֶה בֵּינְתַיִם, וְנִמְצָא שֶׁאֵינוֹ אוֹכֵל אוֹ שׁוֹתֶה כְּזַיִת מֵהֶחָמֵץ בִּכְדֵי שִׁעוּר אֲכִילַת אוֹ שְׁתִיַּת פְּרָס מֵהַתַּעֲרֹבֶת, מֻתָּר לְהַשְׁהוֹתוֹ בְּפֶסַח מִן הַתּוֹרָה אִם אֵין הֶחָמֵץ נוֹתֵן טַעַם בַּתַּעֲרֹבֶת וְאֵין נוֹתְנִין בּוֹ אֶת הֶחָמֵץ אֶלָּא לְקִיּוּהָא בְּעָלְמָא (טור), דְּהַיְנוּ לַחֲרִיפוּת וְלַחֲמִיצוּת, וְאֵין צָרִיךְ לְבַעֲרוֹ קֹדֶם הַפֶּסַח אֶלָּא מִדִּבְרֵי סוֹפְרִים (תוס', ר"ן, מ"א). וּלְפִיכָךְ אִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ — הֲרֵי זֶה מֻתָּר בַּהֲנָאָה (ר"ן), כְּמוֹ שֶׁיִּתְבָּאֵר בְּסוֹף סִימָן תמ"ז. וּלְדִבְרֵיהֶם אַף יֵין־שָׂרָף זֶה שֶׁנַּעֲשָׂה מִתְּבוּאָה חֲמוּצָה אוֹ מִשִּׁמְרֵי שֵׁכָר, אַף עַל פִּי שֶׁיֵּשׁ כְּזַיִת חָמֵץ בִּכְדֵי שְׁתִיַּת פְּרָס מֵהַתַּעֲרֹבֶת, מִכָּל מָקוֹם כֵּיוָן שֶׁהַיֵּין־שָׂרָף הוּא דָּבָר חָרִיף וְחָזָק שֶׁאִי אֶפְשָׁר לִשְׁתּוֹת פְּרָס מִמֶּנּוּ בְּלִי הֶפְסֵק שְׁהִיָּה בֵּינְתַיִם, וְאֵין הֶחָמֵץ נוֹתֵן טַעַם בַּתַּעֲרֹבֶת, שֶׁהֲרֵי הַיֵּין־שָׂרָף הַנַּעֲשֶׂה מִמִּינֵי קִטְנִיּוֹת שֶׁקּוֹרִין גְּרִיקֶע אוֹ מִמֵּי דְּבַשׁ טַעֲמוֹ שָׁוֶה לְיֵין־שָׂרָף הַנַּעֲשֶׂה מִתְּבוּאָה חֲמוּצָה, וְאֵין בְּיֵין־שָׂרָף זֶה אֶלָּא כֹּחַ הֶחָמֵץ שֶׁנַּעֲשֶׂה עַל יְדֵי כֵּן חָרִיף וְחָזָק, שֶׁהוּא רַק קִיּוּהָא בְּעָלְמָא, וּלְפִיכָךְ אֵין צָרִיךְ לְבַעֲרוֹ אֶלָּא מִדִּבְרֵי סוֹפְרִים, וְאִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ מֻתָּר בַּהֲנָאָה. וְיֵשׁ לִסְמֹךְ עֲלֵיהֶם בִּמְקוֹם הֶפְסֵד גָּדוֹל מְאֹד, כֵּיוָן שֶׁחָמֵץ שֶׁעָבַר עָלָיו הַפֶּסַח אֵינוֹ אָסוּר אֶלָּא מִדִּבְרֵי סוֹפְרִים לְדִבְרֵי הַכֹּל כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ח, וְיֵשׁ לְהַתִּיר בַּהֲנָאָה, דְּהַיְנוּ שֶׁיִּמְכְּרֶנּוּ לְנָכְרִי. רַק שֶׁיִּזָּהֵר שֶׁיְּהֵא בְּעִנְיָן שֶׁלֹּא יַחֲזֹר הַנָּכְרִי וְיִמְכְּרֶנּוּ לְיִשְׂרָאֵל וְיִשְׁתֶּה מִמֶּנּוּ, וּבִשְׁתִיָּה אָסוּר לְכָל יִשְׂרָאֵל אֲפִלּוּ לְמִי שֶׁאֵין הֶחָמֵץ שֶׁלּוֹ. אֲבָל אִם אֵין שָׁם הֶפְסֵד גָּדוֹל מְאֹד — אֵין לְהַתִּיר אֲפִלּוּ בַּהֲנָאָה]:
+וְכֵן יֵין־שָׂרָף הַנַּעֲשֶׂה מִשִּׁמְרֵי שֵׁכָר שֶׁל שְׂעוֹרִים אוֹ שֶׁל חִטִּים — דִּינוֹ כְּמַמָּשׁוֹ שֶׁל חָמֵץ עַצְמוֹ, לְפִי שֶׁשֵּׁכָר הַנַּעֲשֶׂה מִשְּׂעוֹרִים אוֹ מֵחִטִּים יֵשׁ בּוֹ כְּזַיִת חָמֵץ בִּכְדֵי שְׁתִיַּת פְּרָס מֵהַשֵּׁכָר, וַהֲלָכָה לְמֹשֶׁה מִסִּינַי הוּא בְּכָל אִסּוּרִין שֶׁבַּתּוֹרָה, שֶׁכָּל כְּזַיִת אִסּוּר שֶׁנִּתְעָרֵב בַּאֲכִילַת פְּרָס מֵהֶתֵּר הֲרֵי כָּל הַפְּרָס שֶׁל הֶתֵּר נִתְהַפֵּךְ לִהְיוֹת כְּגוּפוֹ שֶׁל אִסּוּר עַצְמוֹ, וְכָל הָאוֹכֵל כְּזַיִת מִפְּרָס הַזֶּה, אַף עַל פִּי שֶׁבַּכְּזַיִת הַזֶּה אֵין בּוֹ כְּזַיִת שָׁלֵם שֶׁל אִסּוּר — הֲרֵי הוּא חַיָּב כְּאִלּוּ אָכַל כְּזַיִת שָׁלֵם שֶׁל אִסּוּר, כֵּיוָן שֶׁגּוּף הַהֶתֵּר נַעֲשָׂה אִסּוּר, וְכֵיוָן שֶׁשֵּׁכָר הַזֶּה שֶׁיֵּשׁ בּוֹ חָמֵץ כְּזַיִת בִּכְדֵי שְׁתִיַּת פְּרָס — נַעֲשָׂה כֻּלּוֹ חָמֵץ, וְהַשּׁוֹתֶה כְּזַיִת מִמֶּנּוּ חַיָּב כָּרֵת כְּמוֹ עַל עַצְמוֹ שֶׁל חָמֵץ, לְפִיכָךְ גַּם יֵין־שָׂרָף הַנַּעֲשֶׂה מִשְּׁמָרִים שֶׁל שֵׁכָר זֶה דִּינוֹ כְּעַצְמוֹ שֶׁל חָמֵץ, שֶׁהֲרֵי הַשְּׁמָרִים יֵשׁ בָּהֶן יוֹתֵר חֲמִיצוּת מִבַּשֵּׁכָר עַצְמוֹ, לְפִי שֶׁגּוּף קֶמַח הַשְּׂעוֹרִים אוֹ הַחִטִּים חֲמוּצִים הוּא נִצְלָל לְמַטָּה בַּשְּׁמָרִים.¹
+
+footnotes:
+¹ [(הַגָּהָה מֵאָחִיו מַהֲרִי"ל) וְצָרִיךְ לְבַעֲרוֹ מִן הַתּוֹרָה. וְאִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ — הֲרֵי זֶה אָסוּר אֲפִלּוּ בַּהֲנָאָה. וּמִכָּל מָקוֹם, אִם יֵשׁ בָּזֶה הֶפְסֵד גָּדוֹל מְאֹד — יֵשׁ לִסְמֹךְ עַל הָאוֹמְרִים (תוס', רי"ף, רא"ש, ר"ן) שֶׁאֲפִלּוּ אִם יֵשׁ בַּתַּעֲרֹבֶת כְּזַיִת חָמֵץ בִּכְדֵי אֲכִילַת אוֹ שְׁתִיַּת פְּרָס אֶלָּא שֶׁהוּא דָּבָר חָרִיף וְחָזָק שֶׁאִי אֶפְשָׁר לֶאֱכֹל אוֹ לִשְׁתּוֹת פְּרָס מֵהַתַּעֲרֹבֶת אִם לֹא שֶׁיִּשְׁהֶה בֵּינְתַיִם, וְנִמְצָא שֶׁאֵינוֹ אוֹכֵל אוֹ שׁוֹתֶה כְּזַיִת מֵהֶחָמֵץ בִּכְדֵי שִׁעוּר אֲכִילַת אוֹ שְׁתִיַּת פְּרָס מֵהַתַּעֲרֹבֶת, מֻתָּר לְהַשְׁהוֹתוֹ בְּפֶסַח מִן הַתּוֹרָה אִם אֵין הֶחָמֵץ נוֹתֵן טַעַם בַּתַּעֲרֹבֶת וְאֵין נוֹתְנִין בּוֹ אֶת הֶחָמֵץ אֶלָּא לְקִיּוּהָא בְּעָלְמָא (טור), דְּהַיְנוּ לַחֲרִיפוּת וְלַחֲמִיצוּת, וְאֵין צָרִיךְ לְבַעֲרוֹ קֹדֶם הַפֶּסַח אֶלָּא מִדִּבְרֵי סוֹפְרִים (תוס', ר"ן, מ"א). וּלְפִיכָךְ אִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ — הֲרֵי זֶה מֻתָּר בַּהֲנָאָה (ר"ן), כְּמוֹ שֶׁיִּתְבָּאֵר בְּסוֹף סִימָן תמ"ז. וּלְדִבְרֵיהֶם אַף יֵין־שָׂרָף זֶה שֶׁנַּעֲשָׂה מִתְּבוּאָה חֲמוּצָה אוֹ מִשִּׁמְרֵי שֵׁכָר, אַף עַל פִּי שֶׁיֵּשׁ כְּזַיִת חָמֵץ בִּכְדֵי שְׁתִיַּת פְּרָס מֵהַתַּעֲרֹבֶת, מִכָּל מָקוֹם כֵּיוָן שֶׁהַיֵּין־שָׂרָף הוּא דָּבָר חָרִיף וְחָזָק שֶׁאִי אֶפְשָׁר לִשְׁתּוֹת פְּרָס מִמֶּנּוּ בְּלִי הֶפְסֵק שְׁהִיָּה בֵּינְתַיִם, וְאֵין הֶחָמֵץ נוֹתֵן טַעַם בַּתַּעֲרֹבֶת, שֶׁהֲרֵי הַיֵּין־שָׂרָף הַנַּעֲשֶׂה מִמִּינֵי קִטְנִיּוֹת שֶׁקּוֹרִין גְּרִיקֶע אוֹ מִמֵּי דְּבַשׁ טַעֲמוֹ שָׁוֶה לְיֵין־שָׂרָף הַנַּעֲשֶׂה מִתְּבוּאָה חֲמוּצָה, וְאֵין בְּיֵין־שָׂרָף זֶה אֶלָּא כֹּחַ הֶחָמֵץ שֶׁנַּעֲשֶׂה עַל יְדֵי כֵּן חָרִיף וְחָזָק, שֶׁהוּא רַק קִיּוּהָא בְּעָלְמָא, וּלְפִיכָךְ אֵין צָרִיךְ לְבַעֲרוֹ אֶלָּא מִדִּבְרֵי סוֹפְרִים, וְאִם עָבַר עָלָיו הַפֶּסַח וְלֹא בִּעֲרוֹ מֻתָּר בַּהֲנָאָה. וְיֵשׁ לִסְמֹךְ עֲלֵיהֶם בִּמְקוֹם הֶפְסֵד גָּדוֹל מְאֹד, כֵּיוָן שֶׁחָמֵץ שֶׁעָבַר עָלָיו הַפֶּסַח אֵינוֹ אָסוּר אֶלָּא מִדִּבְרֵי סוֹפְרִים לְדִבְרֵי הַכֹּל כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תמ"ח, וְיֵשׁ לְהַתִּיר בַּהֲנָאָה, דְּהַיְנוּ שֶׁיִּמְכְּרֶנּוּ לְנָכְרִי. רַק שֶׁיִּזָּהֵר שֶׁיְּהֵא בְּעִנְיָן שֶׁלֹּא יַחֲזֹר הַנָּכְרִי וְיִמְכְּרֶנּוּ לְיִשְׂרָאֵל וְיִשְׁתֶּה מִמֶּנּוּ, וּבִשְׁתִיָּה אָסוּר לְכָל יִשְׂרָאֵל אֲפִלּוּ לְמִי שֶׁאֵין הֶחָמֵץ שֶׁלּוֹ. אֲבָל אִם אֵין שָׁם הֶפְסֵד גָּדוֹל מְאֹד — אֵין לְהַתִּיר אֲפִלּוּ בַּהֲנָאָה]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 442:10
@@ -36368,9 +36209,12 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/442:19](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/442:19)
 
 
-וְכָל זֶה כְּשֶׁיֵּשׁ בַּחִטִּים הַכְּשֵׁרִים רֹב כְּנֶגֶד הַחֲמוּצִים, אֲבָל אִם הָיָה שָׁוֶה בְּשָׁוֶה — לְדִבְרֵי הַכֹּל אָסוּר לְהַשְׁהוֹתָם בְּפֶסַח.*]: וְאִם (לֹא הוֹסִיף עֲלֵיהֶם כְּלוּם וְ)שָׁכַח וְהִשְׁהָה אוֹתָם עַד לְאַחַר הַפֶּסַח — הֲרֵי הֵן אֲסוּרִין בַּהֲנָאָה, אֶלָּא אִם כֵּן פּוֹדֶה אֶת הָאִסּוּר שֶׁבָּהֶן, אוֹ שֶׁיִּמְכְּרֵם לְנָכְרִי חוּץ מִדְּמֵי אִסּוּר שֶׁבָּהֶן, כְּמוֹ שֶׁנִּתְבָּאֵר לְמַעְלָה. 
+וְכָל זֶה כְּשֶׁיֵּשׁ בַּחִטִּים הַכְּשֵׁרִים רֹב כְּנֶגֶד הַחֲמוּצִים, אֲבָל אִם הָיָה שָׁוֶה בְּשָׁוֶה — לְדִבְרֵי הַכֹּל אָסוּר לְהַשְׁהוֹתָם בְּפֶסַח.¹ וְאִם (לֹא הוֹסִיף עֲלֵיהֶם כְּלוּם וְ)שָׁכַח וְהִשְׁהָה אוֹתָם עַד לְאַחַר הַפֶּסַח — הֲרֵי הֵן אֲסוּרִין בַּהֲנָאָה, אֶלָּא אִם כֵּן פּוֹדֶה אֶת הָאִסּוּר שֶׁבָּהֶן, אוֹ שֶׁיִּמְכְּרֵם לְנָכְרִי חוּץ מִדְּמֵי אִסּוּר שֶׁבָּהֶן, כְּמוֹ שֶׁנִּתְבָּאֵר לְמַעְלָה. 
 רַק שֶׁיִּזָּהֵר לְתַקֵּן בְּעִנְיָן שֶׁלֹּא יַחֲזֹר הַנָּכְרִי וְיִמְכְּרֵם לְיִשְׂרָאֵל אַחֵר, דְּהַיְנוּ שֶׁיִּטְחְנֵם וְיַעֲשֶׂה מֵהֶם פַּת וְיִמְכֹּר הַפַּת לְנָכְרִי חוּץ מִדְּמֵי אִסּוּר שֶׁבּוֹ, אִם הוּא מָקוֹם שֶׁנּוֹהֲגִין אִסּוּר בְּפַת שֶׁל נָכְרִי. וּבִמְקוֹמוֹת שֶׁנּוֹהֲגִין הֶתֵּר — צָרִיךְ לַחְתֹּךְ כָּל הַפַּת לַחֲתִיכוֹת וְאַחַר כָּךְ יִמְכְּרֵם לְנָכְרִי חוּץ מִדְּמֵי אִסּוּר שֶׁבָּהֶם, שֶׁאָסוּר לִקַּח מִנָּכְרִי חֲתִיכוֹת פַּת, כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן קי"ב. 
 וְכֵן בְּכָל מָקוֹם שֶׁנִּתְבָּאֵר שֶׁלְּאַחַר הַפֶּסַח הוּא אָסוּר בַּאֲכִילָה וּמֻתָּר בַּהֲנָאָה — צָרִיךְ לִזָּהֵר כְּשֶׁמּוֹכְרוֹ לְנָכְרִי שֶׁיִּמְכְּרֶנּוּ לוֹ בְּעִנְיָן שֶׁאֵין לָחֹשׁ שֶׁמָּא יַחֲזֹר הַנָּכְרִי וְיִמְכְּרֶנּוּ לְיִשְׂרָאֵל אַחֵר וְיֹאכְלֶנּוּ, עַיֵּן סִימָן תס"ז:
+
+footnotes:
+¹ [וְאָסוּר לְהוֹסִיף עֲלֵיהֶם עוֹד חִטִּים כְּשֵׁרִים וּלְטָחְנָן כְּדֵי שֶׁיִּתְבַּטֵּל הֶחָמֵץ בְּשִׁשִּׁים וְיִהְיֶה מֻתָּר בַּאֲכִילָה בְּפֶסַח, דְּכֵיוָן שֶׁלֹּא נִתְבַּטֵּל הֶחָמֵץ בְּרֹב מֵאֵלָיו — הֲרֵי זֶה מְבַטֵּל אִסּוּר בַּיָּדַיִם. אֲבָל מֻתָּר לְהוֹסִיף עֲלֵיהֶם וּלְטָחְנָן כְּדֵי לְהַשְׁהוֹתָם עַד לְאַחַר הַפֶּסַח, וְאֵין זֶה מְבַטֵּל אִסּוּר, כְּמוֹ שֶׁנִּתְבָּאֵר לְמַעְלָה]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 442:20
@@ -36971,9 +36815,12 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 וּלְעִנְיַן הֲלָכָה, בְּמָקוֹם שֶׁנּוֹהֲגִין כַּסְּבָרָא הָרִאשׁוֹנָה — אֵין לִמְחוֹת בְּיָדָם. אֲבָל בְּמָקוֹם שֶׁאֵין מִנְהָג — יֵשׁ לְהַחֲמִיר כַּסְּבָרָא הָאַחֲרוֹנָה. 
-וּמִכָּל מָקוֹם, יָכוֹל לוֹמַר לְנָכְרִי שֶׁיַּשְׁלִיכֶנָּה לַנָּהָר אוֹ לְבֵית הַכִּסֵּא. וַאֲפִלּוּ בְּשַׁבָּת יָכוֹל לוֹמַר כֵּן, רַק שֶׁלֹּא יַעֲבִירֶנָּה בְּמָקוֹם שֶׁאָסוּר לְטַלְטֵל מִן הַתּוֹרָה. וַאֲפִלּוּ נִתְחַמְּצָה קֹדֶם שֶׁבִּטֵּל חֲמֵצוֹ בְּי"ד שֶׁאֵינוֹ עוֹבֵר עָלָיו מִן הַתּוֹרָה, מִכָּל מָקוֹם מִדִּבְרֵי סוֹפְרִים מִצְוָה לְבַעֲרָהּ, וּכְבָר נִתְבָּאֵר בְּסִימָן ש"ז שֶׁכָּל דָּבָר שֶׁאָסוּר לַעֲשׂוֹתוֹ בְּשַׁבָּת מִדִּבְרֵי סוֹפְרִים מֻתָּר לְנָכְרִי לַעֲשׂוֹתוֹ אִם יֵשׁ בּוֹ צֹרֶךְ מִצְוָה.*, כֵּיוָן שֶׁיֵּשׁ אוֹמְרִים שֶׁיֵּשׁ בִּזְרִיָּה זוֹ מְלָאכָה גְּמוּרָה מִן הַתּוֹרָה, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן שי"ט עַיֵּן שָׁם. וַאֲפִלּוּ נִתְחַמְּצָה בְּתוֹךְ הַפֶּסַח שֶׁיֵּשׁ כָּאן מִצְוַת בִּעוּר מִן הַתּוֹרָה, אַף עַל פִּי כֵן חֲכָמִים הֶעֱמִידוּ דִּבְרֵיהֶם וְלֹא הִתִּירוּ לוֹמַר לְנָכְרִי לַעֲשׂוֹת מְלָאכָה גְּמוּרָה לְצֹרֶךְ שׁוּם מִצְוָה מִמִּצְוֹת הַתּוֹרָה, חוּץ מִמִּצְוַת מִילָה כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן של"א]. 
+וּמִכָּל מָקוֹם, יָכוֹל לוֹמַר לְנָכְרִי שֶׁיַּשְׁלִיכֶנָּה לַנָּהָר אוֹ לְבֵית הַכִּסֵּא. וַאֲפִלּוּ בְּשַׁבָּת יָכוֹל לוֹמַר כֵּן, רַק שֶׁלֹּא יַעֲבִירֶנָּה בְּמָקוֹם שֶׁאָסוּר לְטַלְטֵל מִן הַתּוֹרָה. וַאֲפִלּוּ נִתְחַמְּצָה קֹדֶם שֶׁבִּטֵּל חֲמֵצוֹ בְּי"ד שֶׁאֵינוֹ עוֹבֵר עָלָיו מִן הַתּוֹרָה, מִכָּל מָקוֹם מִדִּבְרֵי סוֹפְרִים מִצְוָה לְבַעֲרָהּ, וּכְבָר נִתְבָּאֵר בְּסִימָן ש"ז שֶׁכָּל דָּבָר שֶׁאָסוּר לַעֲשׂוֹתוֹ בְּשַׁבָּת מִדִּבְרֵי סוֹפְרִים מֻתָּר לְנָכְרִי לַעֲשׂוֹתוֹ אִם יֵשׁ בּוֹ צֹרֶךְ מִצְוָה.¹ 
 בַּמֶּה דְּבָרִים אֲמוּרִים? בְּיוֹם טוֹב רִאשׁוֹן שֶׁהוּא מִן הַתּוֹרָה, אֲבָל בְּיוֹם טוֹב שֵׁנִי שֶׁל גָּלֻיּוֹת שֶׁאֵינוֹ אֶלָּא מִדִּבְרֵי סוֹפְרִים — יֵשׁ לִסְמֹךְ עַל סְבָרָא הָרִאשׁוֹנָה כְּשֶׁנִּתְחַמְּצָה בְּתוֹךְ הַפֶּסַח וְיֵשׁ בָּהּ כְּזַיִת שֶׁעוֹבֵר בְּ"בַל יֵרָאֶה" וּ"בַל יִמָּצֵא" מִן הַתּוֹרָה. וּמִכָּל מָקוֹם, אִם אֶפְשָׁר לוֹ לְהַשְׁלִיכָהּ לְבֵית הַכִּסֵּא אוֹ לַנָּהָר, לֹא יִשְׂרְפֶנָּה וְלֹא יִזְרֶנָּה לָרוּחַ, כְּדֵי לְמַעֵט בְּחִלּוּל יוֹם טוֹב. וְכֵן אִם אֶפְשָׁר עַל יְדֵי נָכְרִי, לֹא יַעֲשֶׂה עַל יְדֵי יִשְׂרָאֵל. 
 וּכְשֶׁהוּא מְבַעֵר עַל יְדֵי נָכְרִי לֹא יְבָרֵךְ, כֵּיוָן שֶׁהוּא בְּעַצְמוֹ אֵינוֹ מְקַיֵּם הַמִּצְוָה. וְעַכְשָׁו אֵין נוֹהֲגִין לְבַעֵר עַל יְדֵי נָכְרִי, אֲפִלּוּ לוֹמַר לוֹ לְהַשְׁלִיכוֹ לַנָּהָר, וַאֲפִלּוּ בְּיוֹם טוֹב שֵׁנִי שֶׁל גָּלֻיּוֹת, לְפִי שֶׁחוֹשְׁשִׁין לְסַכָּנָה, שֶׁלֹּא יֹאמַר הַנָּכְרִי: "כְּשָׁפִים הוּא עוֹשֶׂה לִי":
+
+footnotes:
+¹ [אֲבָל לֹא יֹאמַר לְנָכְרִי לְפָרֵר וְלִזְרוֹת לָרוּחַ אֲפִלּוּ בְּיוֹם טוֹב, כֵּיוָן שֶׁיֵּשׁ אוֹמְרִים שֶׁיֵּשׁ בִּזְרִיָּה זוֹ מְלָאכָה גְּמוּרָה מִן הַתּוֹרָה, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן שי"ט עַיֵּן שָׁם. וַאֲפִלּוּ נִתְחַמְּצָה בְּתוֹךְ הַפֶּסַח שֶׁיֵּשׁ כָּאן מִצְוַת בִּעוּר מִן הַתּוֹרָה, אַף עַל פִּי כֵן חֲכָמִים הֶעֱמִידוּ דִּבְרֵיהֶם וְלֹא הִתִּירוּ לוֹמַר לְנָכְרִי לַעֲשׂוֹת מְלָאכָה גְּמוּרָה לְצֹרֶךְ שׁוּם מִצְוָה מִמִּצְוֹת הַתּוֹרָה, חוּץ מִמִּצְוַת מִילָה כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן של"א].
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 446:7
@@ -37213,8 +37060,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 פְּרוּסַת פַּת שֶׁנָּפַל לְיַיִן צוֹנֵן, אַף עַל פִּי שֶׁנְּטָלָהּ מִשָּׁם קֹדֶם הַפֶּסַח, מִכָּל מָקוֹם יֵשׁ לָחֹשׁ שֶׁמָּא נִתְפָּרְרוּ מִמֶּנּוּ פֵּרוּרִין דַּקִּין וְנִשְׁאֲרוּ בְּתוֹךְ הַיַּיִן, וּלְפִיכָךְ אִם לֹא סִנְּנוּ אֶת הַיַּיִן עַד שֶׁנִּכְנַס הַפֶּסַח — הֲרֵי נִפְלָט טַעַם הַפֵּרוּרִין לְתוֹךְ הַיַּיִן בְּפֶסַח עַל יְדֵי שֶׁנִּכְבְּשׁוּ בְּתוֹכוֹ מֵעֵת לְעֵת, דְּהַיְנוּ מִשָּׁעָה שֶׁנָּפַל לְתוֹכוֹ עַד שָׁעָה שֶׁמְּסַנְּנוֹ בְּתוֹךְ הַפֶּסַח, שֶׁבְּסוֹף הַמֵּעֵת לְעֵת נַעֲשָׂה כִּמְבֻשָּׁל כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן ק"ה, וְאָז הוּא פּוֹלֵט, וְהוֹלֵךְ טַעְמוֹ לְתוֹךְ הַיַּיִן וְנֶאֱסָר כָּל הַיַּיִן אֲפִלּוּ בַּהֲנָאָה, וְאָסוּר לְהַשְׁהוֹתוֹ עַד לְאַחַר הַפֶּסַח. 
 בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁסִּנְּנוֹ בְּתוֹךְ הַפֶּסַח וּמָצָא בּוֹ פֵּרוּרִין דַּקִּין, אֲבָל אִם עֲדַיִן לֹא סִנְּנוֹ — מֻתָּר לְהַשְׁהוֹתוֹ עַד לְאַחַר הַפֶּסַח. וְכֵן מֻתָּר לֵהָנוֹת מִמֶּנּוּ בְּכָל מִינֵי הֲנָאוֹת בְּתוֹךְ הַפֶּסַח, כֵּיוָן שֶׁכְּבָר הֵסִיר מִמֶּנּוּ קֹדֶם הַפֶּסַח אֶת הַפַּת שֶׁנָּפַל לְתוֹכוֹ, וְאֵין בּוֹ אֶלָּא חֲשָׁשׁ בְּעָלְמָא שֶׁמָּא נִשְׁאֲרוּ בּוֹ פֵּרוּרִין, וְדַי לֶאֱסֹר אוֹתוֹ בִּשְׁתִיָּה. וְאִם נִתְעָרֵב מִיַּיִן זֶה לְיַיִן אַחֵר — גַּם הוּא אָסוּר בִּשְׁתִיָּה. 
-וְאִם סִנֵּן אוֹתוֹ* וְלֹא מָצָא שׁוּם פֵּרוּר עַל הַמְסַנֶּנֶת, אַף עַל פִּי כֵן יֵשׁ לָחֹשׁ שֶׁמָּא הָיָה בּוֹ פֵּרוּר דַּק מְאֹד שֶׁאֵינוֹ נִרְגָּשׁ בִּרְאוּת הָעַיִן מֵחֲמַת שֶׁהוּא מְעֹרָב בְּלַחְלוּחִית יַיִן שֶׁעַל פִּי הַמְסַנֶּנֶת, וְנִפְלַט טַעְמוֹ בְּפֶסַח לְתוֹךְ הַיַּיִן.
-וּמִכָּל מָקוֹם, אִם אֵין מֵעֵת לְעֵת מִשָּׁעָה שֶׁנָּפַל הַפַּת לְתוֹךְ הַיַּיִן עַד שָׁעָה שֶׁמְּסַנְּנוֹ בְּתוֹךְ הַפֶּסַח — אֵין לָחֹשׁ שֶׁמָּא נִפְלַט טַעַם הַפֵּרוּרִין לְתוֹךְ הַיַּיִן כְּמוֹ שֶׁהוּא צוֹנֵן. וְאַף עַל פִּי שֶׁיֵּשׁ מַחֲמִירִין בְּחָמֵץ בְּפֶסַח אֲפִלּוּ נִשְׁרָה הֶחָמֵץ בְּצוֹנֵן כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"ז, מִכָּל מָקוֹם כֵּיוָן שֶׁאֵין כָּאן חָמֵץ גָּמוּר אֶלָּא סָפֵק שֶׁמָּא נִשְׁאֲרוּ בּוֹ פֵּרוּרִין דַּקִּין — יֵשׁ לְהָקֵל בַּדָּבָר. וַאֲפִלּוּ אִם כְּשֶׁסִּנְּנוֹ בְּתוֹךְ הַפֶּסַח מָצָא פֵּרוּרִין עַל פִּי הַמְסַנֶּנֶת שֶׁבְּוַדַּאי הָיוּ בְּתוֹךְ הַיַּיִן בְּפֶסַח, מִכָּל מָקוֹם אִם הוּא שְׁעַת הַדְּחָק כְּגוֹן שֶׁהוּא צָרִיךְ לְיַיִן זֶה לְאַרְבַּע כּוֹסוֹת אוֹ לְקִדּוּשׁ וּלְהַבְדָּלָה — יֵשׁ לִסְמֹךְ עַל הָאוֹמְרִים שֶׁחָמֵץ בְּפֶסַח אֵינוֹ אוֹסֵר בְּפָחוֹת מִמֵּעֵת לְעֵת]: קֹדֶם הַפֶּסַח — מֻתָּר לִשְׁתּוֹתוֹ בְּפֶסַח בְּכָל עִנְיָן, אֲפִלּוּ יֵשׁ כַּמָּה יָמִים מִשָּׁעָה שֶׁנָּפַל הַפַּת לְתוֹכוֹ עַד שָׁעָה שֶׁמְּסַנְּנוֹ, שֶׁאַף שֶׁנִּפְלַט טַעַם הַפַּת לְתוֹךְ הַיַּיִן — הֲרֵי כְּבָר נִתְבַּטֵּל בְּשִׁשִּׁים קֹדֶם הַפֶּסַח, וְאֵינוֹ חוֹזֵר וְנֵעוֹר:
+וְאִם סִנֵּן אוֹתוֹ¹ קֹדֶם הַפֶּסַח — מֻתָּר לִשְׁתּוֹתוֹ בְּפֶסַח בְּכָל עִנְיָן, אֲפִלּוּ יֵשׁ כַּמָּה יָמִים מִשָּׁעָה שֶׁנָּפַל הַפַּת לְתוֹכוֹ עַד שָׁעָה שֶׁמְּסַנְּנוֹ, שֶׁאַף שֶׁנִּפְלַט טַעַם הַפַּת לְתוֹךְ הַיַּיִן — הֲרֵי כְּבָר נִתְבַּטֵּל בְּשִׁשִּׁים קֹדֶם הַפֶּסַח, וְאֵינוֹ חוֹזֵר וְנֵעוֹר:
+
+footnotes:
+¹ [וַאֲפִלּוּ אִם סִנְּנוֹ בְּתוֹךְ הַפֶּסַח וְלֹא מָצָא שׁוּם פֵּרוּר עַל הַמְסַנֶּנֶת, אַף עַל פִּי כֵן יֵשׁ לָחֹשׁ שֶׁמָּא הָיָה בּוֹ פֵּרוּר דַּק מְאֹד שֶׁאֵינוֹ נִרְגָּשׁ בִּרְאוּת הָעַיִן מֵחֲמַת שֶׁהוּא מְעֹרָב בְּלַחְלוּחִית יַיִן שֶׁעַל פִּי הַמְסַנֶּנֶת, וְנִפְלַט טַעְמוֹ בְּפֶסַח לְתוֹךְ הַיַּיִן. וּמִכָּל מָקוֹם, אִם אֵין מֵעֵת לְעֵת מִשָּׁעָה שֶׁנָּפַל הַפַּת לְתוֹךְ הַיַּיִן עַד שָׁעָה שֶׁמְּסַנְּנוֹ בְּתוֹךְ הַפֶּסַח — אֵין לָחֹשׁ שֶׁמָּא נִפְלַט טַעַם הַפֵּרוּרִין לְתוֹךְ הַיַּיִן כְּמוֹ שֶׁהוּא צוֹנֵן. וְאַף עַל פִּי שֶׁיֵּשׁ מַחֲמִירִין בְּחָמֵץ בְּפֶסַח אֲפִלּוּ נִשְׁרָה הֶחָמֵץ בְּצוֹנֵן כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"ז, מִכָּל מָקוֹם כֵּיוָן שֶׁאֵין כָּאן חָמֵץ גָּמוּר אֶלָּא סָפֵק שֶׁמָּא נִשְׁאֲרוּ בּוֹ פֵּרוּרִין דַּקִּין — יֵשׁ לְהָקֵל בַּדָּבָר. וַאֲפִלּוּ אִם כְּשֶׁסִּנְּנוֹ בְּתוֹךְ הַפֶּסַח מָצָא פֵּרוּרִין עַל פִּי הַמְסַנֶּנֶת שֶׁבְּוַדַּאי הָיוּ בְּתוֹךְ הַיַּיִן בְּפֶסַח, מִכָּל מָקוֹם אִם הוּא שְׁעַת הַדְּחָק כְּגוֹן שֶׁהוּא צָרִיךְ לְיַיִן זֶה לְאַרְבַּע כּוֹסוֹת אוֹ לְקִדּוּשׁ וּלְהַבְדָּלָה — יֵשׁ לִסְמֹךְ עַל הָאוֹמְרִים שֶׁחָמֵץ בְּפֶסַח אֵינוֹ אוֹסֵר בְּפָחוֹת מִמֵּעֵת לְעֵת]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 447:25
@@ -37402,7 +37251,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 וְכֵן הַדִּין בְּיַיִן מְבֻשָּׁל וּמֵי דְּבַשׁ וְכַיּוֹצֵא בָּהֶן שֶׁנִּתְבַּשְּׁלוּ בִּכְלִי חָמֵץ בֶּן יוֹמוֹ קֹדֶם הַפֶּסַח, שֶׁאָסוּר לִשְׁתּוֹתָן בְּפֶסַח אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן שֶׁל גָּלֻיּוֹת. וַאֲפִלּוּ אִם אֵינוֹ יוֹדֵעַ אִם נִתְבַּשְּׁלוּ בִּכְלִי שֶׁהוּא בֶּן יוֹמוֹ אוֹ בִּכְלִי שֶׁאֵינוֹ בֶּן יוֹמוֹ, וּסְתָם כֵּלִים אֵינָן בְּנֵי יוֹמָן, מִכָּל מָקוֹם מִשּׁוּם חֻמְרַת חָמֵץ יֵשׁ לְהַחֲמִיר וְלָחֹשׁ שֶׁמָּא הָיָה הַכְּלִי בֶּן יוֹמוֹ, וְאֵין לִשְׁתּוֹת שׁוּם מַשְׁקֶה שֶׁנִּתְבַּשֵּׁל בִּסְתָם כְּלִי אֶלָּא אִם כֵּן בְּיָדוּעַ שֶׁאֵינוֹ בֶּן יוֹמוֹ. 
-וְהוּא שֶׁלֹּא יִהְיֶה דָּבָר חָרִיף, אֲבָל אִם הוּא דָּבָר חָרִיף, כְּגוֹן מִרְקַחַת שֶׁנַּעֲשָׂה מִדָּבָר קִיּוּהָא וְחָרִיף — אֵין לְאָכְלוֹ אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, שֶׁהַחֲרִיפוּת מְבַטֵּל אֶת פְּגִימוּת הַטַּעַם שֶׁנִּפְלַט מֵהַכְּלִי שֶׁאֵינוֹ בֶּן יוֹמוֹ וְנַעֲשֶׂה בּוֹ טַעַם לְשֶׁבַח.* בְּחָלָב (צָלוּל) הַנִּמְצָא בְּתוֹךְ הַקֵּבָה שֶׁהוּא חָרִיף וְחָמוּץ וּמַעֲמִידִין בּוֹ גְּבִינוֹת, וְזֶה הֶחָלָב הָיָה מֵעֵת לְעֵת בְּתוֹךְ כְּלִי שֶׁל חָמֵץ, אֲפִלּוּ לֹא הָיָה בֶּן יוֹמוֹ — אָסוּר לֶאֱכֹל גְּבִינָה זוֹ בְּפֶסַח אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, אֶלָּא אִם כֵּן יֵשׁ בֶּחָלָב שֶׁהֶעֱמִיד מִמֶּנּוּ הַגְּבִינָה שִׁשִּׁים כְּנֶגֶד הֶחָלָב שֶׁל קֵיבָה שֶׁהֶעֱמִיד בּוֹ, אוֹ שֶׁיֵּשׁ בּוֹ שִׁשִּׁים כְּנֶגֶד הַכְּלִי שֶׁל חָמֵץ שֶׁחֲלֵב הַקֵּבָה הָיָה בְּתוֹכָהּ מֵעֵת לְעֵת, דְּנִמְצָא שֶׁטַּעַם חָמֵץ שֶׁבַּחֲלֵב הַקֵּבָה נִתְבַּטֵּל בְּשִׁשִּׁים בְּתוֹךְ חֲלֵב הַגְּבִינָה קֹדֶם הַפֶּסַח, וְאֵינוֹ חוֹזֵר וְנֵעוֹר בְּפֶסַח. וְלֹא אָמְרוּ: דָּבָר הַמַּעֲמִיד אֲפִלּוּ בְּאֶלֶף לֹא בָּטֵל, אֶלָּא כְּשֶׁהַדָּבָר הַמַּעֲמִיד הוּא אָסוּר מֵחֲמַת עַצְמוֹ, אֲבָל אִם אֵינוֹ אָסוּר אֶלָּא מֵחֲמַת שֶׁנִּבְלַע בּוֹ אִסּוּר, כְּגוֹן טַעַם חָמֵץ הַבָּלוּעַ בַּחֲלֵב הַקֵּבָה — הֲרֵי הוּא מִתְבַּטֵּל בְּשִׁשִּׁים, כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן פ"ז, שֶׁהֲרֵי אִסּוּר הַבָּלוּעַ אֵינוֹ מַעֲמִיד כְּלָל]: וְכֵן מֵי דְּבַשׁ שֶׁנִּתְבַּשֵּׁל בְּיוֹרָה שֶׁבִּשְּׁלוּ בָּהּ יֵין־שָׂרָף, אֲפִלּוּ יֵשׁ כַּמָּה יָמִים בֵּין ב' הַבִּשּׁוּלִים — אָסוּר לִשְׁתּוֹתוֹ אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, שֶׁהַיֵּין־ שָׂרָף הוּא חָרִיף מְאֹד וּמֵחֲמַת חֲרִיפוּתוֹ אֵין טַעְמוֹ (הַבָּלוּעַ בַּיּוֹרָה) נִפְגָּם אֲפִלּוּ לְאַחַר כַּמָּה יָמִים, וְהוּא נוֹתֵן טַעַם לְשֶׁבַח בְּמֵי דְּבַשׁ, לְפִיכָךְ אֵין לִקַּח בְּיוֹם טוֹב הָאַחֲרוֹן מֵי דְּבַשׁ שֶׁל כָּל הַשָּׁנָה אֶלָּא מִיִּשְׂרָאֵל שֶׁיּוֹדֵעַ שֶׁלֹּא בִּשְּׁלוֹ בְּיוֹרָה שֶׁבִּשֵּׁל בָּהּ יֵין־שָׂרָף, וְגַם נִזְהָר מִלְּהַחְמִיצוֹ בִּשְׁמָרִים שֶׁל שֵׁכָר:
+וְהוּא שֶׁלֹּא יִהְיֶה דָּבָר חָרִיף, אֲבָל אִם הוּא דָּבָר חָרִיף, כְּגוֹן מִרְקַחַת שֶׁנַּעֲשָׂה מִדָּבָר קִיּוּהָא וְחָרִיף — אֵין לְאָכְלוֹ אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, שֶׁהַחֲרִיפוּת מְבַטֵּל אֶת פְּגִימוּת הַטַּעַם שֶׁנִּפְלַט מֵהַכְּלִי שֶׁאֵינוֹ בֶּן יוֹמוֹ וְנַעֲשֶׂה בּוֹ טַעַם לְשֶׁבַח.¹ וְכֵן מֵי דְּבַשׁ שֶׁנִּתְבַּשֵּׁל בְּיוֹרָה שֶׁבִּשְּׁלוּ בָּהּ יֵין־שָׂרָף, אֲפִלּוּ יֵשׁ כַּמָּה יָמִים בֵּין ב' הַבִּשּׁוּלִים — אָסוּר לִשְׁתּוֹתוֹ אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, שֶׁהַיֵּין־ שָׂרָף הוּא חָרִיף מְאֹד וּמֵחֲמַת חֲרִיפוּתוֹ אֵין טַעְמוֹ (הַבָּלוּעַ בַּיּוֹרָה) נִפְגָּם אֲפִלּוּ לְאַחַר כַּמָּה יָמִים, וְהוּא נוֹתֵן טַעַם לְשֶׁבַח בְּמֵי דְּבַשׁ, לְפִיכָךְ אֵין לִקַּח בְּיוֹם טוֹב הָאַחֲרוֹן מֵי דְּבַשׁ שֶׁל כָּל הַשָּׁנָה אֶלָּא מִיִּשְׂרָאֵל שֶׁיּוֹדֵעַ שֶׁלֹּא בִּשְּׁלוֹ בְּיוֹרָה שֶׁבִּשֵּׁל בָּהּ יֵין־שָׂרָף, וְגַם נִזְהָר מִלְּהַחְמִיצוֹ בִּשְׁמָרִים שֶׁל שֵׁכָר:
+
+footnotes:
+¹ [לְפִיכָךְ אִם הֶעֱמִיד גְּבִינָה קֹדֶם הַפֶּסַח בְּחָלָב (צָלוּל) הַנִּמְצָא בְּתוֹךְ הַקֵּבָה שֶׁהוּא חָרִיף וְחָמוּץ וּמַעֲמִידִין בּוֹ גְּבִינוֹת, וְזֶה הֶחָלָב הָיָה מֵעֵת לְעֵת בְּתוֹךְ כְּלִי שֶׁל חָמֵץ, אֲפִלּוּ לֹא הָיָה בֶּן יוֹמוֹ — אָסוּר לֶאֱכֹל גְּבִינָה זוֹ בְּפֶסַח אֲפִלּוּ בְּיוֹם טוֹב הָאַחֲרוֹן, אֶלָּא אִם כֵּן יֵשׁ בֶּחָלָב שֶׁהֶעֱמִיד מִמֶּנּוּ הַגְּבִינָה שִׁשִּׁים כְּנֶגֶד הֶחָלָב שֶׁל קֵיבָה שֶׁהֶעֱמִיד בּוֹ, אוֹ שֶׁיֵּשׁ בּוֹ שִׁשִּׁים כְּנֶגֶד הַכְּלִי שֶׁל חָמֵץ שֶׁחֲלֵב הַקֵּבָה הָיָה בְּתוֹכָהּ מֵעֵת לְעֵת, דְּנִמְצָא שֶׁטַּעַם חָמֵץ שֶׁבַּחֲלֵב הַקֵּבָה נִתְבַּטֵּל בְּשִׁשִּׁים בְּתוֹךְ חֲלֵב הַגְּבִינָה קֹדֶם הַפֶּסַח, וְאֵינוֹ חוֹזֵר וְנֵעוֹר בְּפֶסַח. וְלֹא אָמְרוּ: דָּבָר הַמַּעֲמִיד אֲפִלּוּ בְּאֶלֶף לֹא בָּטֵל, אֶלָּא כְּשֶׁהַדָּבָר הַמַּעֲמִיד הוּא אָסוּר מֵחֲמַת עַצְמוֹ, אֲבָל אִם אֵינוֹ אָסוּר אֶלָּא מֵחֲמַת שֶׁנִּבְלַע בּוֹ אִסּוּר, כְּגוֹן טַעַם חָמֵץ הַבָּלוּעַ בַּחֲלֵב הַקֵּבָה — הֲרֵי הוּא מִתְבַּטֵּל בְּשִׁשִּׁים, כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן פ"ז, שֶׁהֲרֵי אִסּוּר הַבָּלוּעַ אֵינוֹ מַעֲמִיד כְּלָל]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 447:47
@@ -38214,9 +38066,12 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/451:13](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/451:13)
 
 
-אֲבָל אִם נִשְׁתַּמֵּשׁ בָּהֶן חָמֵץ עַל יְדֵי הָאוּר, וְכֵן שְׁאָר כָּל הַכֵּלִים אֲפִלּוּ שֶׁל מִינֵי מַתָּכוֹת שֶׁנִּשְׁתַּמֵּשׁ וְנִבְלָע בָּהֶן חָמֵץ עַל יְדֵי הָאוּר בִּלְבַד שֶׁלֹּא עַל יְדֵי מַשְׁקֶה, כְּגוֹן הַשַּׁפּוּדִים וְהָאַסְכְּלָאוֹת שֶׁצָּלוּ עֲלֵיהֶם מוּלְיְתָא שֶׁל חָמֵץ, שֶׁגּוּף הֶחָמֵץ נוֹגֵעַ בָּהֶן בִּשְׁעַת צְלִיָּתוֹ, וְאֵין בֵּינֵיהֶם שׁוּם מַשְׁקֶה (טוֹפֵחַ) שֶׁיּוֹלִיךְ טַעַם הֶחָמֵץ לְתוֹךְ הַשַּׁפּוּד וְהָאַסְכְּלָה, אֶלָּא עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד נִבְלָע בָּהֶם טַעַם הֶחָמֵץ, לְפִיכָךְ אֵינוֹ נִפְלָט מֵהֶם עַל יְדֵי הַגְעָלָה בְּמַיִם רוֹתְחִים, דִּ"כְבוֹלְעוֹ כָּךְ פּוֹלְטוֹ", וּכְלִי שֶׁנִּבְלָע בּוֹ חָמֵץ עַל יְדֵי מַשְׁקֶה — נִפְלָט מִמֶּנּוּ עַל יְדֵי הַגְעָלָה בְּמַיִם רוֹתְחִים, אֲבָל כָּל כְּלִי שֶׁנִּבְלָע בּוֹ הֶחָמֵץ עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד שֶׁלֹּא עַל יְדֵי מַשְׁקֶה — אֵינוֹ נִפְלָט מִמֶּנּוּ אֶלָּא עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד, דְּהַיְנוּ שֶׁיְּלַבְּנוֹ בָּאוּר יָפֶה יָפֶה עַד שֶׁיִּהְיוּ נִיצוֹצוֹת מְנַתְּזִין מִמֶּנּוּ, אוֹ עַד שֶׁתַּשִּׁיר קְלִפָּתוֹ הָעֶלְיוֹנָה, שֶׁאָז בְּוַדַּאי נִשְׂרָף כָּל הָאִסּוּר הַבָּלוּעַ בְּתוֹכוֹ.* וְאַחַר כָּךְ נַעֲשָׂה אִסּוּר, כְּגוֹן שֶׁנִּצְלָה עֲלֵיהֶם בָּשָׂר לְבַדּוֹ שֶׁהוּא הֶתֵּר וְאַחַר כָּךְ נִבְלָע בָּהֶן חָלָב — הֲרֵי הֵן נִכְשָׁרִין עַל יְדֵי הַגְעָלָה. וְאַף עַל פִּי שֶׁטַּעַם בָּשָׂר הַנִּבְלָע בָּהֶן עַל יְדֵי הָאוּר אֵינוֹ נִפְלָט מֵהֶם לְגַמְרֵי עַל יְדֵי הַגְעָלָה, מִכָּל מָקוֹם אוֹתוֹ מוּעָט טַעַם בָּשָׂר הַבָּלוּעַ מְאֹד בְּתוֹכָם עַד שֶׁאֵינוֹ נִפְלָט מֵהֶם רַק עַל יְדֵי הָאוּר קָלוּשׁ הוּא מְאֹד, וְאֵינוֹ כְּדַאי שֶׁיָּחוּל עָלָיו שֵׁם חָדָשׁ, דְּהַיְנוּ שֵׁם "בָּשָׂר בְּחָלָב", לְפִיכָךְ דַּי לָהֶם בְּהַגְעָלָה כְּדֵי לְהַפְלִיט מֵהֶם עִקַּר טַעַם הַבָּשָׂר עִם עִקַּר טַעַם הֶחָלָב, שֶׁהֵן אֲסוּרִין מֵחֲמַת שֶׁהֵן כְּדַאי לְהִקָּרֵא עֲלֵיהֶם שֵׁם "בָּשָׂר בְּחָלָב", וְהֵן נִפְלָטִין עַל יְדֵי הַגְעָלָה, לְפִי שֶׁאֵינָן בְּלוּעִין מְאֹד, וּמוֹתַר טַעַם הַבָּשָׂר עִם מוֹתַר טַעַם הֶחָלָב שֶׁהֵן בְּלוּעִין מְאֹד הֲרֵי הֵן קְלוּשִׁין מְאֹד, וְאֵינָן כְּדַאי לִהְיוֹת נִקְרָא עֲלֵיהֶן שֵׁם "בָּשָׂר בְּחָלָב", כֵּיוָן שֶׁטַּעַם הַבָּשָׂר הָיָה קָלוּשׁ מְאֹד קֹדֶם שֶׁנִּבְלַע בּוֹ הֶחָלָב — אֵין שֵׁם חָדָשׁ יָכוֹל לָחוּל עַל טַעַם קָלוּשׁ הַזֶּה. מַה שֶּׁאֵין כֵּן כְּשֶׁנִּצְלָה עֲלֵיהֶם חָמֵץ קֹדֶם הַפֶּסַח — אֵין הַגְעָלָה מוֹעֶלֶת לָהֶם לְהַכְשִׁירָן לְפֶסַח. אַף עַל פִּי שֶׁהֶחָמֵץ בְּשָׁעָה שֶׁנִּבְלַע בָּהֶם הָיָה מֻתָּר בַּאֲכִילָה, מִכָּל מָקוֹם כֵּיוָן שֶׁהָיָה עָלָיו שֵׁם חָמֵץ — לֹא נִפְקָע שֵׁם זֶה גַּם מִטַּעַם הַקָּלוּשׁ שֶׁנִּבְלַע מְאֹד בְּתוֹכָם עַל יְדֵי הָאוּר, וּכְשֶׁמַּגִּיעַ הַפֶּסַח מִמֵּילָא נֶאֱסָר טַעַם קָלוּשׁ הַזֶּה שֶׁבְּתוֹכָם, כֵּיוָן שֶׁכְּבָר נִקְרָא עָלָיו שֵׁם חָמֵץ מִשָּׁעָה שֶׁנִּפְלַט וְנִתְפָּרֵשׁ מַמָּשׁוּת הֶחָמֵץ שֶׁנִּצְלָה עֲלֵיהֶם]. 
+אֲבָל אִם נִשְׁתַּמֵּשׁ בָּהֶן חָמֵץ עַל יְדֵי הָאוּר, וְכֵן שְׁאָר כָּל הַכֵּלִים אֲפִלּוּ שֶׁל מִינֵי מַתָּכוֹת שֶׁנִּשְׁתַּמֵּשׁ וְנִבְלָע בָּהֶן חָמֵץ עַל יְדֵי הָאוּר בִּלְבַד שֶׁלֹּא עַל יְדֵי מַשְׁקֶה, כְּגוֹן הַשַּׁפּוּדִים וְהָאַסְכְּלָאוֹת שֶׁצָּלוּ עֲלֵיהֶם מוּלְיְתָא שֶׁל חָמֵץ, שֶׁגּוּף הֶחָמֵץ נוֹגֵעַ בָּהֶן בִּשְׁעַת צְלִיָּתוֹ, וְאֵין בֵּינֵיהֶם שׁוּם מַשְׁקֶה (טוֹפֵחַ) שֶׁיּוֹלִיךְ טַעַם הֶחָמֵץ לְתוֹךְ הַשַּׁפּוּד וְהָאַסְכְּלָה, אֶלָּא עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד נִבְלָע בָּהֶם טַעַם הֶחָמֵץ, לְפִיכָךְ אֵינוֹ נִפְלָט מֵהֶם עַל יְדֵי הַגְעָלָה בְּמַיִם רוֹתְחִים, דִּ"כְבוֹלְעוֹ כָּךְ פּוֹלְטוֹ", וּכְלִי שֶׁנִּבְלָע בּוֹ חָמֵץ עַל יְדֵי מַשְׁקֶה — נִפְלָט מִמֶּנּוּ עַל יְדֵי הַגְעָלָה בְּמַיִם רוֹתְחִים, אֲבָל כָּל כְּלִי שֶׁנִּבְלָע בּוֹ הֶחָמֵץ עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד שֶׁלֹּא עַל יְדֵי מַשְׁקֶה — אֵינוֹ נִפְלָט מִמֶּנּוּ אֶלָּא עַל יְדֵי חֹם הָאֵשׁ בִּלְבַד, דְּהַיְנוּ שֶׁיְּלַבְּנוֹ בָּאוּר יָפֶה יָפֶה עַד שֶׁיִּהְיוּ נִיצוֹצוֹת מְנַתְּזִין מִמֶּנּוּ, אוֹ עַד שֶׁתַּשִּׁיר קְלִפָּתוֹ הָעֶלְיוֹנָה, שֶׁאָז בְּוַדַּאי נִשְׂרָף כָּל הָאִסּוּר הַבָּלוּעַ בְּתוֹכוֹ.¹ 
 וְיֵשׁ חוֹלְקִין עַל זֶה וְאוֹמְרִים שֶׁכָּל הַכֵּלִים שֶׁבָּלְעוּ חָמֵץ קֹדֶם הַפֶּסַח אֲפִלּוּ עַל יְדֵי הָאוּר בִּלְבַד — הֲרֵי הֵן נִכְשָׁרִין עַל יְדֵי הַגְעָלָה, דְּכֵיוָן שֶׁבִּשְׁעַת בְּלִיעָתָן בָּלְעוּ דְּבַר הֶתֵּר וְאַחַר כָּךְ כְּשֶׁמַּגִּיעַ זְמַן אִסּוּרָן כְּבָר אֵין הָאִסּוּר בְּעַיִן אֶלָּא הוּא בָּלוּעַ בְּתוֹכָן, לְפִיכָךְ הֵקֵלּוּ לְהַכְשִׁירָן עַל יְדֵי הַגְעָלָה בִּלְבַד. 
 וְהָעִקָּר כַּסְּבָרָא הָרִאשׁוֹנָה. וַאֲפִלּוּ בְּדִיעֲבַד שֶׁנִּשְׁתַּמֵּשׁ בְּחַמִּין בְּאוֹתָן כֵּלִים הַבְּלוּעִים מֵחָמֵץ עַל יְדֵי הָאוּר בִּלְבַד וְהֻגְעֲלוּ קֹדֶם הַפֶּסַח וְלֹא לִבְּנָם בָּאוּר יָפֶה יָפֶה כַּשִּׁעוּר שֶׁנִּתְבָּאֵר — הֲרֵי חַמִּין הַלָּלוּ אֲסוּרִין בְּפֶסַח. אֶלָּא אִם כֵּן יֵשׁ הֶפְסֵד מְרֻבֶּה אוֹ מְנִיעַת שִׂמְחַת יוֹם טוֹב, שֶׁאָז יֵשׁ לִסְמֹךְ עַל סְבָרָא הָאַחֲרוֹנָה. וְכֵן בְּמָקוֹם שֶׁיֵּשׁ עוֹד צַד אַחֵר לְהָקֵל — יֵשׁ לְצָרֵף גַּם סְבָרָא הָאַחֲרוֹנָה וְלִסְמֹךְ עֲלֵיהֶם לְכַתְּחִלָּה לְהַכְשִׁיר בְּהַגְעָלָה אֶת הַכֵּלִים הַבְּלוּעִים מֵחָמֵץ עַל יְדֵי הָאוּר, וּכְמוֹ שֶׁיִּתְבָּאֵר:
+
+footnotes:
+¹ [וְכֵן הַדִּין בְּכֵלִים שֶׁנִּבְלָע בָּהֶן שְׁאָר אִסּוּרֵי תּוֹרָה אוֹ אִסּוּרֵי דִּבְרֵי סוֹפְרִים עַל יְדֵי הָאוּר בִּלְבַד, שֶׁצָּרִיךְ לְלַבְּנָם יָפֶה יָפֶה כַּשִּׁעוּר שֶׁנִּתְבָּאֵר. אֶלָּא שֶׁבִּשְׁאָר אִסּוּרִין אֵין צָרִיךְ לִבּוּן אֶלָּא כְּשֶׁנִּבְלָע בָּהֶם דְּבַר אִסּוּר, אֲבָל אִם נִבְלָע בָּהֶם עַל יְדֵי הָאוּר דְּבַר הֶתֵּר וְאַחַר כָּךְ נַעֲשָׂה אִסּוּר, כְּגוֹן שֶׁנִּצְלָה עֲלֵיהֶם בָּשָׂר לְבַדּוֹ שֶׁהוּא הֶתֵּר וְאַחַר כָּךְ נִבְלָע בָּהֶן חָלָב — הֲרֵי הֵן נִכְשָׁרִין עַל יְדֵי הַגְעָלָה. וְאַף עַל פִּי שֶׁטַּעַם בָּשָׂר הַנִּבְלָע בָּהֶן עַל יְדֵי הָאוּר אֵינוֹ נִפְלָט מֵהֶם לְגַמְרֵי עַל יְדֵי הַגְעָלָה, מִכָּל מָקוֹם אוֹתוֹ מוּעָט טַעַם בָּשָׂר הַבָּלוּעַ מְאֹד בְּתוֹכָם עַד שֶׁאֵינוֹ נִפְלָט מֵהֶם רַק עַל יְדֵי הָאוּר קָלוּשׁ הוּא מְאֹד, וְאֵינוֹ כְּדַאי שֶׁיָּחוּל עָלָיו שֵׁם חָדָשׁ, דְּהַיְנוּ שֵׁם "בָּשָׂר בְּחָלָב", לְפִיכָךְ דַּי לָהֶם בְּהַגְעָלָה כְּדֵי לְהַפְלִיט מֵהֶם עִקַּר טַעַם הַבָּשָׂר עִם עִקַּר טַעַם הֶחָלָב, שֶׁהֵן אֲסוּרִין מֵחֲמַת שֶׁהֵן כְּדַאי לְהִקָּרֵא עֲלֵיהֶם שֵׁם "בָּשָׂר בְּחָלָב", וְהֵן נִפְלָטִין עַל יְדֵי הַגְעָלָה, לְפִי שֶׁאֵינָן בְּלוּעִין מְאֹד, וּמוֹתַר טַעַם הַבָּשָׂר עִם מוֹתַר טַעַם הֶחָלָב שֶׁהֵן בְּלוּעִין מְאֹד הֲרֵי הֵן קְלוּשִׁין מְאֹד, וְאֵינָן כְּדַאי לִהְיוֹת נִקְרָא עֲלֵיהֶן שֵׁם "בָּשָׂר בְּחָלָב", כֵּיוָן שֶׁטַּעַם הַבָּשָׂר הָיָה קָלוּשׁ מְאֹד קֹדֶם שֶׁנִּבְלַע בּוֹ הֶחָלָב — אֵין שֵׁם חָדָשׁ יָכוֹל לָחוּל עַל טַעַם קָלוּשׁ הַזֶּה. מַה שֶּׁאֵין כֵּן כְּשֶׁנִּצְלָה עֲלֵיהֶם חָמֵץ קֹדֶם הַפֶּסַח — אֵין הַגְעָלָה מוֹעֶלֶת לָהֶם לְהַכְשִׁירָן לְפֶסַח. אַף עַל פִּי שֶׁהֶחָמֵץ בְּשָׁעָה שֶׁנִּבְלַע בָּהֶם הָיָה מֻתָּר בַּאֲכִילָה, מִכָּל מָקוֹם כֵּיוָן שֶׁהָיָה עָלָיו שֵׁם חָמֵץ — לֹא נִפְקָע שֵׁם זֶה גַּם מִטַּעַם הַקָּלוּשׁ שֶׁנִּבְלַע מְאֹד בְּתוֹכָם עַל יְדֵי הָאוּר, וּכְשֶׁמַּגִּיעַ הַפֶּסַח מִמֵּילָא נֶאֱסָר טַעַם קָלוּשׁ הַזֶּה שֶׁבְּתוֹכָם, כֵּיוָן שֶׁכְּבָר נִקְרָא עָלָיו שֵׁם חָמֵץ מִשָּׁעָה שֶׁנִּפְלַט וְנִתְפָּרֵשׁ מַמָּשׁוּת הֶחָמֵץ שֶׁנִּצְלָה עֲלֵיהֶם].
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 451:14
@@ -38946,7 +38801,10 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 
 
 וְכָל זֶה כְּשֶׁמַּגְעִיל בְּעֶרֶב פֶּסַח מִשָּׁעָה ה' וָאֵילָךְ. וְכֵן אֲפִלּוּ בְּכָל יְמוֹת הַשָּׁנָה, אִם מַגְעִיל כְּלִי הַבָּלוּעַ מִשְּׁאָר אִסּוּרֵי תּוֹרָה אוֹ אִסּוּרֵי דִּבְרֵי סוֹפְרִים — צָרִיךְ לִזָּהֵר שֶׁלֹּא יִהְיֶה בֶּן יוֹמוֹ, אוֹ שֶׁיְּהֵא בַּמַּיִם שִׁשִּׁים כְּנֶגְדּוֹ, וְאָז מֻתָּר לְהַגְעִיל אֲפִלּוּ אִם מַגְעִיל כֵּלִים הַבְּלוּעִים מֵאִסּוּר עִם כֵּלִים כְּשֵׁרִים הַבְּלוּעִים מֵחָמֵץ, וַאֲפִלּוּ אִם מַכְנִיס לַיּוֹרָה כְּלִי הַבָּלוּעַ מֵאִסּוּר קֹדֶם שֶׁמַּכְנִיס כֵּלִים הַכְּשֵׁרִים אוֹ שֶׁמַּכְנִיסָן בְּיַחַד בְּבַת אַחַת. 
-אֲבָל אִם מַגְעִיל כְּלֵי הֶחָמֵץ קֹדֶם שָׁעָה ה', אַף אִם הַיּוֹרָה הוּא בֶּן יוֹמוֹ — אֵין צָרִיךְ לְהַגְעִילוֹ תְּחִלָּה, וְכֵן אֵין צָרִיךְ שֶׁיִּהְיֶה בַּמַּיִם שִׁשִּׁים כְּנֶגֶד הַכֵּלִים אַף אִם הֵם בְּנֵי יוֹמָן, דְּכֵיוָן שֶׁהֶחָמֵץ הוּא מֻתָּר עֲדַיִן בַּאֲכִילָה — הֲרֵי יֵשׁ כָּאן ג' נוֹתְנֵי טַעַם שֶׁל הֶתֵּר קֹדֶם שֶׁיָּבֹא לִכְלַל אִסּוּר, דְּהַיְנוּ קֹדֶם שֶׁיַּגִּיעַ זְמַן אִסּוּרוֹ, וּלְפִיכָךְ אֵינוֹ חוֹזֵר וְנֶאֱסָר אַף כְּשֶׁיַּגִּיעַ זְמַן אִסּוּרוֹ, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ז.*, מִטַּעַם הַמְבֹאָר שָׁם. וְאֵין הַדָּבָר דּוֹמֶה לְדָגִים שֶׁנִּתְבַּשְּׁלוּ בִּקְדֵרָה שֶׁל בָּשָׂר שֶׁיֵּשׁ אוֹסְרִים לְאָכְלָם בְּחָלָב, אַף עַל פִּי שֶׁיֵּשׁ ג' נוֹתְנֵי טַעַם: מִן הַבָּשָׂר לַקְּדֵרָה, וּמֵהַקְּדֵרָה לְהָרֹטֶב שֶׁל דָּגִים שֶׁבְּתוֹכָהּ, וּמֵהָרֹטֶב לַדָּגִים, לְפִי שֶׁטַּעַם קָלוּשׁ שֶׁל בָּשָׂר הַמֻּבְלָע בַּדָּגִים יֵשׁ בּוֹ חֲשִׁיבוּת טַעַם קְצָת, כִּי נִבְלַע אֹכֶל בְּאֹכֶל, שֶׁהַדָּגִים רְאוּיִן לַאֲכִילָה וְהַבָּשָׂר נָתַן בָּהֶם טַעַם לִשְׁבָח, לְכָךְ אָסוּר לְאָכְלוֹ בְּחָלָב אִם נִתְבַּשְּׁלוּ בִּקְדֵרָה שֶׁל בָּשָׂר. אֲבָל טַעַם קָלוּשׁ שֶׁל חָמֵץ שֶׁנִּפְלַט מִן הַכֵּלִים אוֹ מִן הַיּוֹרָה וְחוֹזֵר וְנִבְלָע בַּכֵּלִים — אֵינוֹ חָשׁוּב טַעַם כְּלָל כְּשֶׁיַּחֲזֹר וְיִפְלֹט בְּפֶסַח לְתוֹךְ הַתַּבְשִׁיל]:
+אֲבָל אִם מַגְעִיל כְּלֵי הֶחָמֵץ קֹדֶם שָׁעָה ה', אַף אִם הַיּוֹרָה הוּא בֶּן יוֹמוֹ — אֵין צָרִיךְ לְהַגְעִילוֹ תְּחִלָּה, וְכֵן אֵין צָרִיךְ שֶׁיִּהְיֶה בַּמַּיִם שִׁשִּׁים כְּנֶגֶד הַכֵּלִים אַף אִם הֵם בְּנֵי יוֹמָן, דְּכֵיוָן שֶׁהֶחָמֵץ הוּא מֻתָּר עֲדַיִן בַּאֲכִילָה — הֲרֵי יֵשׁ כָּאן ג' נוֹתְנֵי טַעַם שֶׁל הֶתֵּר קֹדֶם שֶׁיָּבֹא לִכְלַל אִסּוּר, דְּהַיְנוּ קֹדֶם שֶׁיַּגִּיעַ זְמַן אִסּוּרוֹ, וּלְפִיכָךְ אֵינוֹ חוֹזֵר וְנֶאֱסָר אַף כְּשֶׁיַּגִּיעַ זְמַן אִסּוּרוֹ, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ז.¹
+
+footnotes:
+¹ [וְעַיֵּן שָׁם שֶׁאַף הָאוֹסְרִים בְּב' נוֹתְנֵי טַעַם מוֹדִים בְּג' נוֹתְנֵי טַעַם, מִטַּעַם הַמְבֹאָר שָׁם. וְאֵין הַדָּבָר דּוֹמֶה לְדָגִים שֶׁנִּתְבַּשְּׁלוּ בִּקְדֵרָה שֶׁל בָּשָׂר שֶׁיֵּשׁ אוֹסְרִים לְאָכְלָם בְּחָלָב, אַף עַל פִּי שֶׁיֵּשׁ ג' נוֹתְנֵי טַעַם: מִן הַבָּשָׂר לַקְּדֵרָה, וּמֵהַקְּדֵרָה לְהָרֹטֶב שֶׁל דָּגִים שֶׁבְּתוֹכָהּ, וּמֵהָרֹטֶב לַדָּגִים, לְפִי שֶׁטַּעַם קָלוּשׁ שֶׁל בָּשָׂר הַמֻּבְלָע בַּדָּגִים יֵשׁ בּוֹ חֲשִׁיבוּת טַעַם קְצָת, כִּי נִבְלַע אֹכֶל בְּאֹכֶל, שֶׁהַדָּגִים רְאוּיִן לַאֲכִילָה וְהַבָּשָׂר נָתַן בָּהֶם טַעַם לִשְׁבָח, לְכָךְ אָסוּר לְאָכְלוֹ בְּחָלָב אִם נִתְבַּשְּׁלוּ בִּקְדֵרָה שֶׁל בָּשָׂר. אֲבָל טַעַם קָלוּשׁ שֶׁל חָמֵץ שֶׁנִּפְלַט מִן הַכֵּלִים אוֹ מִן הַיּוֹרָה וְחוֹזֵר וְנִבְלָע בַּכֵּלִים — אֵינוֹ חָשׁוּב טַעַם כְּלָל כְּשֶׁיַּחֲזֹר וְיִפְלֹט בְּפֶסַח לְתוֹךְ הַתַּבְשִׁיל]:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 452:14
@@ -40002,5 +39860,678 @@ Translation: Shulchan Arukh HaRav, Orach Chayim : Siman 307:30]: "And similarly,
 בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁכָּל מַצּוֹת הַלָּלוּ הֵן מֵעִסָּה אַחַת, שֶׁכְּבָר הָיוּ מֻקָּפוֹת וּמְחֻבָּרוֹת זוֹ לָזוֹ פַּעַם אַחַת בְּעוֹדָם עִסָּה, לְכָךְ הֵקֵלּוּ בָּהֶן חֲכָמִים שֶׁאֵין צָרִיךְ לַחֲזֹר וּלְהַקִּיפָם בִּשְׁעַת הַפְרָשַׁת חַלָּה אִם הִיא חַלַּת חוּצָה לָאָרֶץ. אֲבָל מַצּוֹת הַבָּאוֹת מִב' עִסּוֹת שֶׁהָיָה בָּהֶן שִׁעוּר חַלָּה בְּכָל אַחַת בִּפְנֵי עַצְמָהּ, אִם רוֹצֶה לְהַפְרִישׁ מַצָּה אַחַת עַל כֻּלָּן — צָרִיךְ שֶׁיִּהְיוּ הַמַּצּוֹת שֶׁל עִסָּה הַשֵּׁנִית מֻקָּפוֹת עִם מַצָּה זוֹ בְּשָׁעָה שֶׁמַּפְרִישׁ מִמֶּנָּה עֲלֵיהֶן, דְּכֵיוָן שֶׁלֹּא הָיוּ מֻקָּפוֹת וּמְחֻבָּרוֹת זוֹ עִם זוֹ מֵעוֹלָם — לֹא הֵקֵלּוּ חֲכָמִים בָּהֶן לְהַפְרִישׁ מֵאַחַת עַל חֲבֶרְתָּהּ שֶׁלֹּא מִן הַמֻּקָּף אֲפִלּוּ בְּחוּצָה לָאָרֶץ. אֲבָל כְּשֶׁמַּקִּיפָן זוֹ לָזוֹ — דַּי בְּכָךְ, וְאֵין צָרִיךְ לְצָרְפָם בִּכְלִי, כֵּיוָן שֶׁכְּבָר נִתְחַיְּבוּ בְּחַלָּה בְּעוֹדָם עִסָּה. 
 אֲבָל מַצּוֹת הַבָּאוֹת מֵעִסּוֹת שֶׁלֹּא הָיָה בָּהֶן שִׁעוּר חַלָּה בְּכָל אַחַת בִּפְנֵי עַצְמָהּ וְנָתַן הַמַּצּוֹת בְּתוֹךְ כְּלִי אֶחָד לְצָרְפָם לְשִׁעוּר חַלָּה — אֵין צָרִיךְ לְהַפְרִישׁ מֵהֶן בְּעוֹדָן מִצְטָרְפִין בַּכְּלִי, אֶלָּא יָכוֹל לֶאֱכֹל מֵהֶן וְאַחַר כָּךְ יַפְרִישׁ מֵחֲתִיכַת מַצָּה אַחַת גַּם עַל מַה שֶּׁאָכַל כְּבָר, דְּכֵיוָן שֶׁנִּצְטָרְפוּ הַמַּצּוֹת לְחַלָּה בִּכְלִי אֶחָד — (שֶׁ)הֲרֵי נַעֲשׂוּ כְּמַצָּה אַחַת גְּדוֹלָה שֶׁיֵּשׁ בָּהּ שִׁעוּר חַלָּה, שֶׁמֻּתָּר לֶאֱכֹל מִמֶּנָּה קֹדֶם הַפְרָשַׁת חַלָּה. 
 וְיֵשׁ חוֹלְקִין עַל זֶה וְאוֹסְרִין לֶאֱכֹל מִמַּצּוֹת הַלָּלוּ קֹדֶם הַפְרָשַׁת חַלָּה, לְפִי שֶׁצָּרִיךְ לִתְרֹם מֵהֶן מִן הַמֻּקָּף כֵּיוָן שֶׁלֹּא הָיוּ מְחֻבָּרוֹת זוֹ בָּזוֹ בְּעוֹדָן עִסָּה, וְאַף שֶׁלְּאַחַר כֵּן נִצְטָרְפוּ בִּכְלִי אֶחָד — אֵין צֵרוּף זֶה מוֹעִיל לְחַבְּרָן שֶׁיִּהְיוּ נֶחְשָׁבִין כְּמַצָּה אַחַת מַמָּשׁ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:11
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:11](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:11)
+
+
+וּלְפִי סְבָרָא זוֹ, אִם שָׁכַח לְהַפְרִישׁ חַלָּה מִמַּצּוֹת הַלָּלוּ קֹדֶם יוֹם טוֹב וְנִזְכַּר בְּיוֹם טוֹב, וְאִי אֶפְשָׁר לְהַפְרִישׁ חַלָּה בְּיוֹם טוֹב כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תק"ו — לֹא דַּי בְּמַה שֶּׁיְּשַׁיֵּר מַצָּה אַחַת לְהַפְרִישׁ חַלָּה מִמֶּנָּה לְאַחַר יוֹם טוֹב גַּם עַל מַצּוֹת שֶׁאָכַל בְּיוֹם טוֹב, אֶלָּא צָרִיךְ הוּא לְשַׁיֵּר מְעַט מִכָּל מַצָּה כְּדֵי לִתְרֹם מִן הַמֻּקָּף, אוֹ יַעֲשֶׂה כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תק"ו. 
+אֲבָל לְפִי סְבָרָא הָרִאשׁוֹנָה, דַּי שֶׁיְּשַׁיֵּר מְעַט מִמַּצָּה אַחַת אִם כְּבָר נִצְטָרְפוּ מַצּוֹת הַלָּלוּ בִּכְלִי אֶחָד קֹדֶם יוֹם טוֹב. אֲבָל אִם נִצְטָרְפוּ בְּיוֹם טוֹב — אֵין צָרִיךְ לְשַׁיֵּר מֵהֶם כְּלוּם, אֶלָּא יָכוֹל לְהַפְרִישׁ מֵהֶן חַלָּה בְּיוֹם טוֹב, שֶׁלֹּא אָסְרוּ לְהַפְרִישׁ חַלָּה בְּיוֹם טוֹב אֶלָּא מֵעִסָּה שֶׁנִּלּוֹשָׁה וְנִתְחַיְּבָה בְּחַלָּה מֵעֶרֶב יוֹם טוֹב שֶׁהָיָה אֶפְשָׁר לוֹ לְהַפְרִישָׁהּ מִבְּעוֹד יוֹם, אֲבָל מַצּוֹת הַלָּלוּ שֶׁהָיוּ פְּטוּרוֹת בְּעֶרֶב יוֹם טוֹב וְנִתְחַיְּבוּ בְּיוֹם טוֹב עַל יְדֵי צֵרוּף כְּלִי — מֻתָּר לְהַפְרִישׁ מֵהֶן בְּיוֹם טוֹב, כְּדֶרֶךְ שֶׁמֻּתָּר לְהַפְרִישׁ מֵעִסָּה שֶׁנִּלּוֹשָׁה בְּיוֹם טוֹב. 
+וּלְעִנְיַן פְּסַק הֲלָכָה — הָעִקָּר כַּסְּבָרָא הָרִאשׁוֹנָה, וְאַף עַל פִּי כֵן טוֹב לָחֹשׁ לְכַתְּחִלָּה לַסְּבָרָא הָאַחֲרוֹנָה לִתְרֹם מִמַּצּוֹת הַלָּלוּ מִן הַמֻּקָּף אַף שֶׁהָיוּ מְצֹרָפִין כְּבָר בִּכְלִי. 
+וְטוֹב לְהַחֲמִיר שֶׁאַף שֶׁמַּפְרִישׁ מֵהֶן בְּעוֹדָן מְצֹרָפִין בִּכְלִי — יִזָּהֵר שֶׁיִּגְּעוּ זֶה בָּזֶה, לְפִי שֶׁיֵּשׁ אוֹמְרִים שֶׁאֵין נִקְרָא מִן הַמֻּקָּף אֶלָּא כְּשֶׁנּוֹגְעִין זֶה בָּזֶה, וְיֵשׁ אוֹמְרִים שֶׁאֵינוֹ נִקְרָא מִן הַמֻּקָּף אֶלָּא אִם כֵּן הֵם בְּתוֹךְ כְּלִי אֶחָד אַף עַל פִּי שֶׁאֵינָן נוֹגְעִין זֶה בָּזֶה, וִירֵא שָׁמַיִם יוֹצֵא יְדֵי שְׁנֵיהֶם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:12
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:12)
+
+
+וְאֵין צָרִיךְ לוֹמַר אִם מַצּוֹת הַלָּלוּ בָּאוֹת מִשְּׁתֵי עִסּוֹת שֶׁהָיָה שִׁעוּר חַלָּה בְּכָל אַחַת בִּפְנֵי עַצְמָהּ שֶׁהֵן צְרִיכִין הַקָּפָה מֵעִקַּר הַדִּין בְּשָׁעָה שֶׁמַּפְרִישׁ מֵאַחַת עַל חֲבֶרְתָּהּ, שֶׁטּוֹב לְהַחֲמִיר שֶׁיִּגְּעוּ זֶה בָּזֶה בִּשְׁעַת הַפְרָשָׁה. 
+וַאֲפִלּוּ מַצּוֹת הַבָּאוֹת מֵעִסָּה אַחַת שֶׁהָיָה בָּהּ שִׁעוּר חַלָּה שֶׁלְּדִבְרֵי הַכֹּל אֵין צָרִיךְ לְהַפְרִישׁ מֵהֶן מִן הַמֻּקָּף בְּחוּצָה לָאָרֶץ אֲפִלּוּ לְכַתְּחִלָּה, שֶׁהֲרֵי אָמְרוּ חַלַּת חוּצָה לָאָרֶץ אוֹכֵל וְהוֹלֵךְ וְאַחַר כָּךְ מַפְרִישׁ — אַף עַל פִּי כֵן מִדַּת חֲסִידוּת הוּא לְהַחֲמִיר לְהַפְרִישׁ מֵהֶן מִן הַמֻּקָּף שֶׁיִּגְּעוּ זוֹ בָּזוֹ בְּתוֹךְ הַכְּלִי בִּשְׁעַת הַפְרָשָׁה. וּלְפִיכָךְ אֵין לֶאֱכֹל מֵהֶן קֹדֶם הַפְרָשָׁה, שֶׁהֲרֵי מַה שֶּׁיֹּאכַל לֹא יִהְיֶה מֻקָּף עִם מַה שֶּׁיַּפְרִישׁ, וְכֵן נוֹהֲגִין. עַיֵּן סִימָן ר"ס:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:13
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:13](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:13)
+
+
+וְכָל זֶה לְכַתְּחִלָּה, אֲבָל בְּדִיעֲבַד שֶׁעָבַר וְהִפְרִישׁ שֶׁלֹּא מִן הַמֻּקָּף, אֲפִלּוּ ב' עִסּוֹת שֶׁיֵּשׁ בְּכָל אַחַת בִּפְנֵי עַצְמָהּ שִׁעוּר חַלָּה וְאֵינָן סְמוּכוֹת זוֹ לָזוֹ אֶלָּא זוֹ מֻנַּחַת בְּבַיִת זֶה וְזוֹ מֻנַּחַת בְּבַיִת אַחֵר וְהִפְרִישׁ חַלָּה מֵאַחַת מֵהֶן וְהָיָה בְּדַעְתּוֹ לִפְטֹר בְּחַלָּה זוֹ גַּם אֶת הַשְּׁנִיָּה — הֲרֵי זֶה פְּטוּרָה, וְאֵין צָרִיךְ לַחֲזֹר וּלְהַפְרִישׁ גַּם מִמֶּנָּה, שֶׁלֹּא הִצְרִיכוּ חֲכָמִים לִתְרֹם מִן הַמֻּקָּף אֶלָּא לְכַתְּחִלָּה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:14
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:14)
+
+
+אֲבָל ב' עִסּוֹת שֶׁאֵין בָּהֶן שִׁעוּר חַלָּה בְּכָל אַחַת בִּפְנֵי עַצְמָהּ וְעָבַר וְהִפְרִישׁ מֵהֶן חַלָּה בְּלֹא צֵרוּף כְּלִי, אֲפִלּוּ הָיוּ שְׁתֵּיהֶן סְמוּכוֹת זוֹ לָזוֹ, וַאֲפִלּוּ הָיוּ נוֹגְעוֹת זוֹ בָּזוֹ, אִם לֹא הָיוּ נוֹשְׁכוֹת זוֹ בָּזוֹ — אֵינָן מִצְטָרְפוֹת. וּלְפִיכָךְ אֵין חַלָּה זוֹ שָׁוָה כְּלוּם, כֵּיוָן שֶׁהִפְרִישָׁהּ בְּשָׁעָה שֶׁהָיוּ פְּטוּרוֹת:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:15
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:15](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:15)
+
+
+מִי שֶׁשָּׁכַח וְלֹא הִפְרִישׁ חַלָּה מֵעִסָּה שֶׁל מַצַּת מִצְוָה שֶׁהָיָה בָּהּ שִׁעוּר חַלָּה בִּפְנֵי עַצְמָהּ אוֹ עַל יְדֵי צֵרוּף עִם עִסָּה אַחֶרֶת שֶׁל מַצַּת מִצְוָה וְנִזְכַּר לְאַחַר שֶׁאָפָה מִמֶּנּוּ ג' מַצּוֹת הַצְּרִיכוֹת לוֹ לְסֵדֶר לֵיל שֶׁל פֶּסַח — לֹא יַפְרִישׁ מֵאוֹתָן מַצּוֹת שֶׁצָּרִיךְ לִהְיוֹת שְׁלֵמוֹת עַל הַקְּעָרָה, דְּהַיְנוּ מַצָּה עֶלְיוֹנָה וְתַחְתּוֹנָה, שֶׁהָעֶלְיוֹנָה צְרִיכָה לִהְיוֹת שְׁלֵמָה לְבָרֵךְ עָלֶיהָ "הַמּוֹצִיא", וְהַתַּחְתּוֹנָה צְרִיכָה לִהְיוֹת שְׁלֵמָה לַעֲשׂוֹת מִמֶּנָּה כְּרִיכוֹת עִם הַמָּרוֹר, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תע"ה, אֶלָּא יַפְרִישׁ מֵאוֹתָהּ מַצָּה שֶׁאֵין צְרִיכָה לִהְיוֹת שְׁלֵמָה, דְּהַיְנוּ מַצָּה הָאֶמְצָעִית הַמְזֻמֶּנֶת לִבְצֹעַ מִמֶּנָּה חֲתִיכָה לָאֲפִיקוֹמָן קֹדֶם אֲמִירַת הַהַגָּדָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:16
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:16](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:16)
+
+
+מִי שֶׁהָיוּ לוֹ עִסּוֹת הַרְבֵּה שֶׁהָיָה בָּהֶן שִׁעוּר חַלָּה בְּכָל אַחַת בִּפְנֵי עַצְמָהּ, וְהִפְרִישׁ חַלָּה מִמִּקְצָת הָעִסּוֹת וּמִמִּקְצָתָן לֹא הִפְרִישׁ, וְאָפָה כָּל הָעִסּוֹת בְּיַחַד וְנִתְעָרְבוּ מַצּוֹת הַחַיָּבוֹת עֲדַיִן בְּחַלָּה עִם מַצּוֹת שֶׁנִּפְטְרוּ כְּבָר בְּחִיּוּבָן — אֵינוֹ יָכוֹל לְהַפְרִישׁ מִמַּצָּה אַחַת עַל כֻּלָּן אֲפִלּוּ אִם יַכְנִיס כֻּלָּן לְתוֹךְ כְּלִי אֶחָד וְיִגְּעוּ זֶה בָּזֶה, לְפִי שֶׁיֵּשׁ לָחֹשׁ שֶׁמָּא מַצָּה זוֹ שֶׁהוּא מַפְרִישׁ מִמֶּנָּה הִיא מִמַּצּוֹת שֶׁנִּפְטְרוּ מֵחִיּוּבָן, וְאֵין מַפְרִישִׁין מִן הַפְּטוּר עַל הַחִיּוּב. לְפִיכָךְ, צָרִיךְ הוּא לְהַפְרִישׁ מִכָּל מַצָּה וּמַצָּה בִּפְנֵי עַצְמָהּ, אוֹ יָלוּשׁ עוֹד עִסָּה קְטַנָּה וְיֹאפֶה אוֹתָהּ וִיצָרְפָהּ בִּכְלִי אֶחָד עִם כָּל הַמַּצּוֹת הַלָּלוּ, וְעַל יְדֵי כֵן נִתְחַיְּבָה בְּחַלָּה אַף עַל פִּי שֶׁאֵין בָּהּ כַּשִּׁעוּר, וְיַפְרִישׁ מִמֶּנָּה עַל הַמַּצּוֹת הַחַיָּבוֹת עֲדַיִן. 
+אֲבָל קֹדֶם שֶׁיֹּאפֶה אוֹתָהּ — אֵין לְצָרֵף אוֹתָהּ עִם הַמַּצּוֹת בִּכְלִי אֶחָד כְּדֵי לְהַפְרִישׁ מִמֶּנָּה עֲלֵיהֶן, שֶׁהֲרֵי הַצֵּרוּף עוֹשֶׂה אוֹתָן כְּאִלּוּ הֵן דָּבָר אֶחָד וַחֲתִיכָה אַחַת מַמָּשׁ, וְכֵיוָן שֶׁהִיא עִסָּה וְהֵן מַצּוֹת אֲפוּיוֹת — אֵיךְ אֶפְשָׁר שֶׁיִּצְטָרְפוּ וְיִהְיוּ כַּחֲתִיכָה אַחַת מַמָּשׁ? 
+אֲבָל אִם יֵשׁ בְּעִסָּה זוֹ שִׁעוּר חַלָּה בִּפְנֵי עַצְמָהּ בְּלֹא צֵרוּף כְּלִי — אֵין צָרִיךְ לֶאֱפוֹתָהּ קֹדֶם הַפְרָשַׁת חַלָּה, וְאֵין צָרִיךְ לְצָרְפָהּ בִּכְלִי עִם הַמַּצּוֹת מֵעִקַּר הַדִּין, אֶלָּא יַקִּיפֵם יַחַד וְיַפְרִישׁ מֵעִסָּה זוֹ גַּם עַל הַמַּצּוֹת הַחַיָּבוֹת עֲדַיִן. 
+וְאִם הוּא מַכִּיר מַצָּה אַחַת בִּטְבִיעוּת עַיִן וְיוֹדֵעַ בָּהּ שֶׁהִיא מִמַּצּוֹת הַחַיָּבוֹת — אֵין צָרִיךְ לְכָל זֶה, אֶלָּא מַפְרִישׁ מִמַּצָּה זוֹ עַל כָּל שְׁאָר מַצּוֹת הַחַיָּבוֹת אַף שֶׁאֵינָן מֻקָּפוֹת מֵעִקַּר הַדִּין:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:17
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:17](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:17)
+
+
+אַף עַל פִּי שֶׁאָסוּר לָאָדָם לָלוּשׁ עִסָּתוֹ פָּחוֹת מִכַּשִּׁעוּר כְּדֵי לְפָטְרָהּ מִן הַחַלָּה, מִכָּל מָקוֹם בְּיוֹם טוֹב שֶׁל פֶּסַח הִתִּירוּ לַעֲשׂוֹת כֵּן (עַיֵּן בְּסוֹף סִימָן תנ"ו אֵיךְ לִנְהֹג בָּזֶה), שֶׁאִם יָלוּשׁ כַּשִּׁעוּר וְיַפְרִישׁ מִמֶּנָּה חַלָּה — אֵין לְחַלָּה זוֹ תַּקָּנָה בִּזְמַן הַזֶּה שֶׁאֵין מַאֲכִילִין אוֹתָהּ לַכֹּהֲנִים כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן שכ"ב, וְאִם כֵּן אָסוּר לֶאֱפוֹתָהּ בְּיוֹם טוֹב, כֵּיוָן שֶׁאֵין בַּאֲפִיָּה זוֹ צֹרֶךְ אֹכֶל נֶפֶשׁ, וּלְשָׂרְפָהּ גַּם כֵּן אֵינוֹ יָכוֹל, שֶׁאֵין שׂוֹרְפִין קָדָשִׁים בְּיוֹם טוֹב כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תק"ו, וְאִם יַנִּיחֶנָּה כָּךְ כְּשֶׁהִיא עִסָּה עַד מוֹצָאֵי יוֹם טוֹב וְאָז יִשְׂרְפֶנָּה — יֵשׁ לָחֹשׁ שֶׁמָּא תַּחְמִיץ וְיַעֲבֹר עָלֶיהָ בְּ"בַל יֵרָאֶה" וּ"בַל יִמָּצֵא", וְאַף שֶׁנֶּאֱמַר "לֹא יֵרָאֶה לְךָ", שֶׁלְּךָ אִי אַתָּה רוֹאֶה — אֲבָל אַתָּה רוֹאֶה שֶׁל גָּבוֹהַּ, מִכָּל מָקוֹם חַלָּה זוֹ אֵינָהּ נִקְרֵאת שֶׁל גָּבוֹהַּ אֶלָּא שֶׁלּוֹ, הוֹאִיל וְיֵשׁ לוֹ בָּהּ צַד הֶתֵּר, שֶׁאִם יִתְחָרֵט עַל מַה שֶּׁהִפְרִישׁ אוֹתָהּ לְחַלָּה יִשְׁאַל לְחָכָם וְיַתִּיר לוֹ וְתַחֲזֹר חַלָּה זוֹ לִהְיוֹת חֻלִּין כְּמָה שֶׁהָיְתָה וְיַחֲזֹר וְיַפְרִישׁ חַלָּה אַחֶרֶת:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:18
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:18](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:18)
+
+
+וְאִם אֵרַע שֶׁלָּשׁ שִׁעוּר חַלָּה — לֹא יַפְרִישׁ חַלָּה מִן הָעִסָּה, אֶלָּא יֹאפֶה מִמֶּנָּה מַצּוֹת וְיַפְרִישׁ מִמַּצָּה אַחַת עַל כֻּלָּן. 
+וְאִם אֵינוֹ רוֹצֶה לִבְצֹעַ הַמַּצָּה אֶלָּא רוֹצֶה לֶאֱפוֹת עוּגָה קְטַנָּה לְהַפְרִישׁ אוֹתָהּ לְחַלָּה אַחַר אֲפִיָּתָהּ — צָרִיךְ הוּא לִזָּהֵר קֹדֶם אֲפִיָּתָהּ שֶׁלֹּא יִקְרָא לָהּ שֵׁם חַלָּה אֶלָּא יִקְרָאֶנָּה עוּגָה אוֹ מַצָּה (וְגַם לֹא יִהְיֶה בְּדַעְתּוֹ שֶׁתָּחוּל עָלֶיהָ קְדֻשַּׁת חַלָּה עַד לְאַחַר אֲפִיָּתָהּ), שֶׁאִם קֹדֶם אֲפִיָּתָהּ (הָיָה בְּדַעְתּוֹ שֶׁזּוֹ הִיא חַלָּה מִן הָעִסָּה, וְאֵין צָרִיךְ לוֹמַר אִם) קָרָא לָהּ שֵׁם חַלָּה בְּפִיו — הֲרֵי כְּבָר נִתְקַדְּשָׁה לְחַלָּה, שֶׁהֲרֵי כָּל קְדֻשַּׁת תְּרוּמוֹת וּמַעַשְׂרוֹת הֵן עַל יְדֵי דִּבּוּר (אוֹ אֲפִלּוּ עַל יְדֵי מַחֲשָׁבָה בִּלְבַד), וְאִם כֵּן אָסוּר לוֹ לֶאֱפוֹתָהּ בְּיוֹם טוֹב. 
+אֲבָל כָּל זְמַן שֶׁלֹּא נִתְקַדְּשָׁה לְחַלָּה, אַף עַל פִּי שֶׁיֵּשׁ בְּדַעְתּוֹ בִּשְׁעַת אֲפִיָּה שֶׁיִּקְרָא לָהּ שֵׁם חַלָּה לְאַחַר אֲפִיָּתָהּ, מִכָּל מָקוֹם כֵּיוָן שֶׁבִּשְׁעַת אֲפִיָּתָהּ אֵין בְּדַעְתּוֹ שֶׁיְּהֵא עָלֶיהָ קְדֻשַּׁת חַלָּה, וְאִם הָיָה רוֹצֶה הָיָה יָכוֹל לְהַפְרִישׁ מַצָּה אַחֶרֶת לְחַלָּה וְלֶאֱכֹל עוּגָה זוֹ — נִמְצָא שֶׁיֵּשׁ לוֹ בָּהּ צַד הֶתֵּר אֲכִילָה בִּשְׁעַת אֲפִיָּתָהּ, לְפִיכָךְ הִתִּירוּ לוֹ לֶאֱפוֹתָהּ בְּיוֹם טוֹב אַף שֶׁאֵין כָּאן הֶתֵּר גָּמוּר, שֶׁהֲרֵי בִּשְׁעַת אֲפִיַּת עוּגָה זוֹ יוֹדֵעַ הוּא שֶׁסּוֹפוֹ שֶׁלֹּא לֶאֱכֹל מִמֶּנָּה בְּיוֹם טוֹב, אַף עַל פִּי כֵן הִתִּירוּ לוֹ חֲכָמִים כֵּיוָן שֶׁאִי אֶפְשָׁר בְּעִנְיָן אַחֵר שֶׁיִּהְיֶה בּוֹ הֶתֵּר גָּמוּר. 
+(שֶׁאַף שֶׁאֶפְשָׁר לוֹ שֶׁלֹּא לְהַפְרִישׁ עוּגָה שְׁלֵמָה לְחַלָּה אֶלָּא יַפְרִישׁ חֲתִיכָה מִמַּצָּה אַחַת וּמַה שֶּׁיִּשָּׁאֵר מֵאוֹתָהּ מַצָּה יֹאכַל בְּיוֹם טוֹב, וְנִמְצָא שֶׁאֲפִיַּת אוֹתָהּ הַמַּצָּה הָיָה בָּהּ גַּם צֹרֶךְ אֹכֶל נֶפֶשׁ וְלֹא בִּשְׁבִיל הַחַלָּה בִּלְבַד, מִכָּל מָקוֹם גַּם אִם יַעֲשֶׂה כֵּן אֵין כָּאן הֶתֵּר גָּמוּר אִם הָיָה אֶפְשָׁר בְּעִנְיָן אַחֵר, שֶׁהֲרֵי אָמְרוּ חֲכָמִים: עִסָּה חֶצְיָהּ שֶׁל יִשְׂרָאֵל וְחֶצְיָהּ שֶׁל נָכְרִי אָסוּר לְיִשְׂרָאֵל לֶאֱפוֹתָהּ כֻּלָּהּ בְּיוֹם טוֹב, אַף שֶׁעוֹשֶׂה מִמֶּנָּה כִּכָּר אֶחָד וְאוֹפְאוֹ בְּבַת אַחַת וְנִמְצָא שֶׁיֵּשׁ בַּאֲפִיָּה זוֹ גַּם צֹרֶךְ אֲכִילַת יִשְׂרָאֵל, אַף עַל פִּי כֵן אָסְרוּ חֲכָמִים, הוֹאִיל שֶׁבַּאֲפִיַּת חֶצְיָהּ שֶׁל נָכְרִי אֵין בָּהּ צֹרֶךְ לַאֲכִילַת הַיִּשְׂרָאֵל, שֶׁהֲרֵי יָכוֹל לְחַלֵּק עִם הַנָּכְרִי קֹדֶם הָאֲפִיָּה וְלֶאֱפוֹת חֶלְקוֹ בִּלְבַדּוֹ, אַף כָּאן הוֹאִיל שֶׁבַּאֲפִיַּת חֲתִיכַת הַחַלָּה שֶׁבְּאוֹתָהּ מַצָּה אֵין בָּהּ צֹרֶךְ לַאֲפִיַּת הַשְּׁאָר שֶׁל אוֹתָהּ מַצָּה, שֶׁהֲרֵי אַף אִם הָיָה מַפְרִישׁ הַחַלָּה מֵאוֹתָהּ מַצָּה קֹדֶם אֲפִיָּתָהּ הָיְתָה אוֹתָהּ מַצָּה נֶאֱפֵית יָפֶה כָּל כָּךְ כְּמוֹ שֶׁנֶּאֱפֵית עַכְשָׁו עִם הַחַלָּה, לְפִיכָךְ הָיָה רָאוּי לֶאֱסֹר לֶאֱפוֹתָהּ בְּיוֹם טוֹב, אֶלָּא שֶׁהִתִּירוּ חֲכָמִים כֵּיוָן שֶׁאִי אֶפְשָׁר בְּעִנְיָן אַחֵר). 
+וְאִם שָׁכַח אוֹ עָבַר וְהִפְרִישׁ חַלָּה מֵעִסָּה זוֹ וְקָרָא לָהּ שֵׁם חַלָּה — לֹא יֹאפֶה חַלָּה זוֹ וְלֹא יִשְׂרְפֶנָּה, אֶלָּא יְטִילֶנָּה לְמַיִם צוֹנְנִים בִּשְׁבִיל שֶׁלֹּא תַּחְמִיץ, שֶׁהַצּוֹנְנִים מְעַכְּבִים אוֹתָהּ שֶׁלֹּא תַּחְמִיץ, וּלְמוֹצָאֵי יוֹם טוֹב יִשְׂרְפֶנָּה. וּכְשֶׁרוֹאֶה שֶׁהַמַּיִם מִתְחַמְּמִים קְצָת בְּעָמְדָם בַּבַּיִת — יִזָּהֵר לְהַחֲלִיפָם בְּמַיִם אֲחֵרִים צוֹנְנִים, דְּהַיְנוּ שֶׁיִּשְׁאַב מַיִם הַלָּלוּ מִן הַכְּלִי שֶׁהַחַלָּה מֻנַּחַת שָׁם וְיִשְׁפֹּךְ לְשָׁם מַיִם אֲחֵרִים צוֹנְנִים, אֲבָל לֹא יְטַלְטֵל הַכְּלִי שֶׁהַחַלָּה מֻנַּחַת בּוֹ כְּדֵי לִשְׁפֹּךְ מַיִם הַלָּלוּ מִתּוֹכָהּ, שֶׁכְּלִי זֶה נַעֲשָׂה בָּסִיס לְדָבָר הָאָסוּר בְּטִלְטוּל, דְּהַיְנוּ הַחַלָּה שֶׁהִיא אֲסוּרָה בְּטִלְטוּל לְאַחַר שֶׁקָּרָא לָהּ שֵׁם כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תק"ו (עַיֵּן שָׁם כָּל פְּרָטֵי דִּין זֶה). 
+אֲבָל לְכַתְּחִלָּה לֹא יִקְרָא לָהּ שֵׁם לַחַלָּה בְּעוֹדָהּ עִסָּה וּלְהָטִילָהּ לְמַיִם צוֹנְנִין, גְּזֵרָה שֶׁמָּא לֹא יִזָּהֵר יָפֶה שֶׁיִּהְיוּ הַמַּיִם צוֹנְנִין:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:19
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:19](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:19)
+
+
+וְכָל זֶה כְּשֶׁבַּעַל הַבַּיִת בְּעַצְמוֹ קָרָא לָהּ שֵׁם חַלָּה (אוֹ שְׁאָר כָּל אָדָם שֶׁיֵּשׁ לוֹ רְשׁוּת מִמֶּנּוּ לְהַפְרִישׁ חַלָּה מֵעִסָּתוֹ, שֶׁהֲרֵי הוּא כִּשְׁלוּחוֹ, וְעַל דֶּרֶךְ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן שכ"ח). אֲבָל אִם אָדָם שֶׁאֵין לוֹ רְשׁוּת מִמֶּנּוּ לְהַפְרִישׁ חַלָּה מֵעִסָּתוֹ קָרָא לָהּ שֵׁם חַלָּה — אֵינָהּ חַלָּה כְּלָל, וּמֻתָּר לֶאֱפוֹתָהּ בְּיוֹם טוֹב:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:20
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:20](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:20)
+
+
+וְכָל זֶה בְּחַלַּת אֶרֶץ יִשְׂרָאֵל שֶׁאֵינָהּ נֶאֱכֶלֶת לַכֹּהֲנִים בִּזְמַן הַזֶּה, שֶׁכֻּלָּנוּ טְמֵאֵי מֵתִים וְנִטְמֵאת הַחַלָּה, וַאֲסוּרָה לְהַאֲכִיל אֲפִלּוּ לְכֹהֵן טָהוֹר, וּלְפִיכָךְ אָסוּר לֶאֱפוֹתָהּ בְּיוֹם טוֹב. 
+אֲבָל חַלַּת חוּצָה לָאָרֶץ שֶׁאֵינָהּ אֲסוּרָה אֶלָּא עַל מִי שֶׁטֻּמְאָה יוֹצְאָה עָלָיו מִגּוּפוֹ, כְּגוֹן זָב אוֹ בַּעַל קֶרִי, בֵּין לְאָנְסוֹ בֵּין לִרְצוֹנוֹ, אֲבָל כֹּהֵן הַטָּהוֹר מִזָּב וּמִקֶּרִי, כְּגוֹן כֹּהֵן קָטָן פָּחוֹת מִבֶּן ט' שָׁנִים וְיוֹם אֶחָד שֶׁאֵינוֹ מְטַמֵּא בְּקֶרִי, וְגַם מִן הַסְּתָם לֹא רָאָה זִיבָה כֵּיוָן שֶׁהוּא פָּחוֹת מִבֶּן ט' (אֲבָל אִם יָדוּעַ שֶׁרָאָה זִיבָה אֲפִלּוּ הוּא בֶּן יוֹם אֶחָד טָמֵא), וְכֵן כֹּהֵן גָּדוֹל שֶׁרָאָה קֶרִי אֶלָּא שֶׁטָּבַל לְקִרְיוֹ בְּמ' סְאָה בְּמַיִם כְּשֵׁרִים, עַל דֶּרֶךְ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן ר"א, אַף עַל פִּי שֶׁלֹּא הֶעֱרִיב שִׁמְשׁוֹ — רַשַּׁאי הוּא לֶאֱכֹל חַלַּת חוּצָה לָאָרֶץ. אַף עַל פִּי שֶׁהוּא טָמֵא מִטֻּמְאַת מֵת וּשְׁאָר טֻמְאוֹת, וְגַם הַחַלָּה טְמֵאָה הִיא, אַף עַל פִּי כֵן הֵקֵלּוּ חֲכָמִים בְּחַלַּת חוּצָה לָאָרֶץ, שֶׁאֵינָהּ אֶלָּא לְהֶכֵּר וּלְזִכָּרוֹן שֶׁלֹּא תִּשְׁתַּכַּח תּוֹרַת חַלָּה, כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן שכ"ב, לְפִיכָךְ אִם קָרָא לָהּ שֵׁם בְּיוֹם טוֹב שֶׁל פֶּסַח — רַשַּׁאי לֶאֱפוֹתָהּ אִם יֵשׁ כֹּהֵן קָטָן אוֹ גָּדוֹל שֶׁטָּבַל שֶׁיֹּאכַל מִמֶּנָּה בְּיוֹם טוֹב. 
+וְטוֹב לִזָּהֵר שֶׁיֹּאכַל מִיָּד אַחַר טְבִילָתוֹ, וְלֹא יָטִיל מַיִם בֵּין טְבִילָה לַאֲכִילָה, שֶׁמָּא יָטִיל מַיִם חֲלוּקִים אוֹ עֲכוּרִים שֶׁיֵּשׁ בָּהֶן חֲשַׁשׁ קֶרִי, וִיהֵא אָסוּר לֶאֱכֹל חַלָּה זוֹ עַד שֶׁיַּחֲזֹר וְיִטְבֹּל. וְכָל כֹּהֵן שֶׁהוּא יוֹתֵר מִבֶּן ט' שָׁנִים, אַף עַל פִּי שֶׁהוּא אוֹמֵר שֶׁלֹּא רָאָה קֶרִי — אֵין מַאֲכִילִין לוֹ הַחַלָּה אֶלָּא אִם כֵּן טָבַל, דְּכֵיוָן שֶׁבֶּן ט' בִּיאָתוֹ בִּיאָה — הֲרֵי הוּא בַּחֲזָקָה שֶׁרָאָה קֶרִי:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 457:21
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:21](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/457:21)
+
+
+וְאִם אֵין שָׁם אֶלָּא כֹּהֵן גָּדוֹל שֶׁלֹּא טָבַל לְקִרְיוֹ — יָכוֹל לֶאֱפוֹתָהּ עַל יְדֵי שֶׁיְּבַטְּלֶנָּה בְּרֹב קֹדֶם הָאֲפִיָּה, דְּכֵיוָן שֶׁנִּתְבַּטֵּל בְּרֹב — מֻתֶּרֶת אֲפִלּוּ לְכֹהֵן טָמֵא, כְּמוֹ שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן שכ"ג. 
+(וְכָל זֶה כְּשֶׁכְּבָר קָרָא לָהּ שֵׁם חַלָּה, אֲבָל לְכַתְּחִלָּה אֵין לִקְרוֹת לָהּ שֵׁם חַלָּה בְּעוֹדָהּ עִסָּה אֲפִלּוּ יֵשׁ שָׁם כֹּהֵן טָהוֹר, שֶׁכְּבָר נָהֲגוּ בִּמְדִינוֹת אֵלּוּ שֶׁלֹּא לְהַאֲכִיל חַלָּה לַכֹּהֵן, מִטַּעַם שֶׁנִּתְבָּאֵר בְּיוֹרֶה דֵּעָה סִימָן שכ"ב עַיֵּן שָׁם):
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:1)
+
+
+**זְמַן וְסֵדֶר לִישַׁת מַצַּת הַמִּצְוָה וּבוֹ י"ז סְעִיפִים:**
+נָהֲגוּ כָּל יִשְׂרָאֵל שֶׁלֹּא לָלוּשׁ הַמַּצּוֹת שֶׁל מִצְוָה עַד אַחַר חֲצוֹת הַיּוֹם בְּעֶרֶב פֶּסַח שֶׁהוּא זְמַן הַקְרָבַת הַפֶּסַח, שֶׁמִּצְוַת מַצָּה הֻקְּשָׁה לְמִצְוַת הַפֶּסַח, שֶׁנֶּאֱמַר "עַל מַצּוֹת וּמְרֹרִים יֹאכְלֻהוּ". וּלְפִי שֶׁאֵין הַכֹּל בְּקִיאִים בַּחֲצוֹת הַיּוֹם מַמָּשׁ, לְפִיכָךְ נָכוֹן לְהַמְתִּין חֲצִי שָׁעָה אַחַר חֲצוֹת הַיּוֹם, כִּי כֵן הָיוּ מַמְתִּינִים בִּשְׁחִיטַת הַפֶּסַח שֶׁלֹּא לְשָׁחֳטוֹ עַד לְאַחַר שֵׁשׁ וּמֶחֱצָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:2)
+
+
+וְכָל זֶה אֵינוֹ אֶלָּא מִנְהָג לְכַתְּחִלָּה, אֲבָל מֵעִקַּר הַדִּין אֲפִלּוּ מַצּוֹת מִצְוָה שֶׁנֶּאֱפוּ כַּמָּה חֳדָשִׁים לִפְנֵי הַפֶּסַח — יָכוֹל לָצֵאת בָּהֶן יְדֵי חוֹבָתוֹ לְכַתְּחִלָּה, לְפִי שֶׁלֹּא הֻקְּשָׁה מַצַּת מִצְוָה לְמִצְוַת פֶּסַח אֶלָּא לִזְמַן אֲכִילָתָהּ בִּלְבַד, שֶׁצָּרִיךְ לְאָכְלָהּ קֹדֶם חֲצוֹת הַלַּיְלָה כְּמוֹ הַפֶּסַח שֶׁאֵינוֹ נֶאֱכָל אֶלָּא עַד חֲצוֹת, שֶׁנֶּאֱמַר "עַל מַצּוֹת וּמְרֹרִים יֹאכְלֻהוּ", הֻקְּשָׁה אֲכִילַת מַצָּה לַאֲכִילַת הַפֶּסַח, אֲבָל לְעִנְיַן זְמַן עֲשִׂיָּתָן לֹא הֻקְּשׁוּ כְּלָל, וְיָכוֹל לֶאֱפוֹתָן מִתְּחִלַּת הַשָּׁנָה, וְהוּא שֶׁיֹּאפֶה אוֹתָן לְשֵׁם הַפֶּסַח, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ג. אֲבָל אִם לֹא אֲפָאָן לְשֵׁם הַפֶּסַח — מִן הַסְּתָם לֹא נִזְהַר יָפֶה מֵחָמֵץ בִּשְׁעַת עֲשִׂיָּתָן, לְפִיכָךְ הֵן אֲסוּרִין לְכָל יְמֵי הַפֶּסַח:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:3)
+
+
+וּבִשְׁעַת הַדְּחָק מַעֲמִידִין עַל עִקַּר הַדִּין, כְּגוֹן אוֹתָן שֶׁאוֹפִין מַצּוֹת וְשׁוֹלְחִין לְמֶרְחַקִּים — מֻתָּרִין לֶאֱפוֹת אֲפִלּוּ כַּמָּה חֳדָשִׁים קֹדֶם הַפֶּסַח. וְכֵן הַמְפָרְשִׁים מִיַּבָּשָׁה לַיָּם כַּמָּה חֳדָשִׁים קֹדֶם הַפֶּסַח — אוֹפִין מַצּוֹת קֹדֶם יְצִיאָתָם מִבֵּיתָם, אֲבָל שֶׁלֹּא בִּשְׁעַת הַדְּחָק אֵין לְשַׁנּוֹת הַמִּנְהָג:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:4)
+
+
+וְאִם חָל עֶרֶב פֶּסַח בְּשַׁבָּת — נוֹהֲגִין לָלוּשׁ בְּעֶרֶב שַׁבָּת אַחַר חֲצוֹת הַיּוֹם. וְיֵשׁ נוֹהֲגִין לָלוּשׁ בְּמוֹצָאֵי שַׁבָּת, דְּהַיְנוּ בְּלֵיל יוֹם טוֹב, וְנוֹתְנִין טַעַם לְמִנְהָגָם: לְפִי שֶׁחֲבִיבָה מִצְוָה בִּשְׁעָתָהּ. וְאֵין רָאוּי לִנְהֹג כֵּן, לְפִי שֶׁצָּרִיךְ לְמַהֵר הָאֲכִילָה בְּלֵיל פֶּסַח מִיָּד בִּכְנִיסַת הַלַּיְלָה כְּדֵי שֶׁלֹּא יִשְׁנוּ הַתִּינוֹקוֹת כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תע"ב, וְאִם יִתְעַסֵּק בִּתְחִלַּת הַלַּיְלָה בְּלִישַׁת הַמַּצּוֹת וַאֲפִיָּתָן — בְּוַדַּאי יִשְׁנוּ הַתִּינוֹקוֹת. וְעוֹד, שֶׁהָאוֹפֶה מַצּוֹת בְּיוֹם טוֹב צָרִיךְ לְהִזָּהֵר בְּכַמָּה הֲלָכוֹת: הַאֵיךְ לְהַפְרִישׁ חַלָּה מֵהֶן (שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ז), וְהַאֵיךְ לְנַקּוֹת כְּלֵי הַלִּישָׁה מֵחָמֵץ הַנִּדְבָּק בָּהֶן (שֶׁיִּתְבָּאֵר בְּסִימָן תנ"ט), וְאֵין הַכֹּל בְּקִיאִין בַּהֲלָכוֹת אֵלּוּ וְיָבֹאוּ לִשְׂרֹף הַחַלָּה בְּיוֹם טוֹב וְלִגְרֹד וּלְהָדִיחַ הַכְּלִי עַל יְדֵי יִשְׂרָאֵל (עַיֵּן סִימָן תנ"ט). 
+וְאַף בְּחֹל הַמּוֹעֵד רָאוּי לִנְהֹג שֶׁלֹּא לֶאֱפוֹת מַצּוֹת, אֶלָּא יֹאפֶה הַכֹּל קֹדֶם הַפֶּסַח אִם אֶפְשָׁר לוֹ, מִטַּעַם שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ג:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:5)
+
+
+נוֹהֲגִין בִּמְדִינוֹת אֵלּוּ שֶׁהַג' מַצּוֹת שֶׁל מִצְוָה הֵן נַעֲשִׂין מֵעִשָּׂרוֹן אֶחָד קֶמַח כְּעֵין לַחְמֵי תּוֹדָה, שֶׁהָיוּ ג' חַלּוֹת נַעֲשׂוֹת מֵעִשָּׂרוֹן אֶחָד, שֶׁהֲרֵי הָיוּ בָּהּ שְׁלֹשִׁים חַלּוֹת שֶׁל מַצָּה נַעֲשׂוֹת מֵעֲשָׂרָה עֶשְׂרוֹנִים, נִמְצְאוּ שָׁלֹשׁ חַלּוֹת לְעִשָּׂרוֹן, לְפִיכָךְ אָנוּ עוֹשִׂין גַּם כֵּן ג' מַצּוֹת לְעִשָּׂרוֹן זֵכֶר לְלַחְמֵי תּוֹדָה, שֶׁהַיּוֹצֵא מִבֵּית הָאֲסוּרִין חַיָּב לְהָבִיא תּוֹדָה, וְאָנוּ בְּפֶסַח יָצָאנוּ מִבֵּית הָאֲסוּרִין מִשִּׁעְבּוּד מִצְרַיִם, לְפִיכָךְ אָנוּ עוֹשִׂין זֵכֶר לְלַחְמֵי תּוֹדָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:6
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:6)
+
+
+וּמִי שֶׁיֵּשׁ לוֹ בְּנֵי בַּיִת רַבִּים וְאֵין מַסְפִּיק לוֹ עִשָּׂרוֹן אֶחָד — יָכוֹל לְהוֹסִיף עַל עִשָּׂרוֹן בְּג' מַצּוֹת הַלָּלוּ, דְּהַיְנוּ שֶׁיָּלוּשׁ ב' עִסּוֹת שֶׁאֵין בְּכָל אַחַת מֵהֶן יוֹתֵר מֵעִשָּׂרוֹן, וְיַעֲשֶׂה שְׁתֵּי עִסּוֹת, וּמִשְּׁתֵּיהֶן יַעֲשֶׂה ג' מַצּוֹת, וְאִם בְּכָל אַחַת מֵהֶן בִּפְנֵי עַצְמָהּ אֵין לָהּ עִשָּׂרוֹן מְרֻוָּח — יְצָרֵף שְׁתֵּיהֶן יַחַד עַל דֶּרֶךְ שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ז וְיַפְרִישׁ מֵהֶן חַלָּה, וְאַחַר כָּךְ יַעֲשֶׂה מֵהֶן ג' מַצּוֹת. 
+וְאִם אֵינוֹ יָכוֹל לְהַפְרִישׁ מֵהֶן בְּעוֹדָן עִסָּה מִפְּנֵי מְהִירוּת הַמִּתְעַסְּקִין בָּהֶן — יַעֲשֶׂה מֵהֶן ג' מַצּוֹת וְעוּגָה אַחַת, וְיֹאפֶה אֶת כֻּלָּן, וּלְאַחַר הָאֲפִיָּה יְצָרְפֵם יַחַד בִּכְלִי אֶחָד וְיַפְרִישׁ מִן הָעוּגָה עַל כֻּלָּן. 
+אֲבָל מִי שֶׁאֵין לוֹ בְּנֵי בַּיִת מְרֻבִּים — טוֹב שֶׁיִּקַּח עִשָּׂרוֹן מְרֻוָּח וְיַעֲשֶׂה מִמֶּנּוּ ג' מַצּוֹת וְעוּגָה אַחַת, וְיַחֲזֹר וְיָלוּשׁ עוֹד עִשָּׂרוֹן מְצֻמְצָם וְיַעֲשֶׂה מִמֶּנּוּ ג' מַצּוֹת לְצֹרֶךְ לֵיל שֵׁנִי, וּלְאַחַר שֶׁיֹּאפֶה אֶת כֻּלָּם — יְצָרְפֵם בִּכְלִי וְיַפְרִישׁ מִן הָעוּגָה עַל כֻּלָּם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:7
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:7)
+
+
+וְנוֹהֲגִין לַעֲשׂוֹת בָּהֶן סִימָן אֵיזוֹ מֵהֶן רִאשׁוֹנָה וְאֵיזוֹ מֵהֶן שְׁנִיָּה וְאֵיזוֹ מֵהֶן שְׁלִישִׁית, שֶׁבְּהָרִאשׁוֹנָה עוֹשִׂין בָּהּ מִצְוָה הָרִאשׁוֹנָה, דְּהַיְנוּ בִּרְכַּת "הַמּוֹצִיא", שֶׁבְּרָכָה זוֹ הִיא הַמִּצְוָה הָרִאשׁוֹנָה שֶׁעוֹשִׂין בַּמַּצּוֹת הַלָּלוּ, וּבַשְּׁנִיָּה עוֹשִׂין הַמִּצְוָה הַשְּׁנִיָּה, דְּהַיְנוּ בִּרְכַּת "עַל אֲכִילַת מַצָּה", וּבַשְּׁלִישִׁית עוֹשִׂין מִצְוָה הַשְּׁלִישִׁית, דְּהַיְנוּ הַכְּרִיכָה עִם הַמָּרוֹר. 
+לְפִיכָךְ, כְּשֶׁמַּנִּיחִין אוֹתָן עַל הַקְּעָרָה — יַנִּיחַ אוֹתָן גַּם כֵּן עַל סֵדֶר הַזֶּה: הַשְּׁלִישִׁית לְמַטָּה, וְהַשְּׁנִיָּה עַל גַּבָּהּ, וְהָרִאשׁוֹנָה עַל גַּבֵּי הַשְּׁנִיָּה, כְּדֵי שֶׁלֹּא יִצְטָרֵךְ לְהַעֲבִיר עַל הַמִּצְוֹת. וּמִכָּל מָקוֹם, סֵדֶר זֶה אֵינוֹ מְעַכֵּב שֶׁאַף אִם שִׁנָּה כָּל סִדְרָן, שֶׁהִנִּיחַ הָרִאשׁוֹנָה לְמַטָּה וְהַשְּׁנִיָּה לְמַעְלָה וְהַשְּׁלִישִׁית בָּרִאשׁוֹנָה — אֵין בְּכָךְ כְּלוּם בְּדִיעֲבַד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:8
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:8)
+
+
+וְהַסִּימָנִים שֶׁעוֹשֶׂה בָּהֶן לֹא יַעֲשֶׂה אוֹתָן כְּמִין אוֹתִיּוֹת עַל יְדֵי דְּפוּס אוֹ בְּיָדָיו (מִטַּעַם שֶׁיִּתְבָּאֵר בְּסִימָן ת"ס, וְעוֹד) שֶׁהֲרֵי צָרִיךְ לְשָׁבְרָם בְּיוֹם טוֹב, וְיֵשׁ אוֹסְרִין לִשְׁבֹּר עוּגָה שֶׁיֵּשׁ בָּהּ כְּמִין אוֹתִיּוֹת אַף עַל פִּי שֶׁאֵין מִתְכַּוֵּן לְמָחְקָם אֶלָּא לְאָכְלָם בְּיוֹם טוֹב, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן ש"מ, אֶלָּא עוֹשִׂין סִימָנִין הַלָּלוּ עַל יְדֵי נְקָבִים אוֹ חֲרִיצִין, רַק שֶׁיִּזָהֲרוּ לְמַהֵר מְאֹד בַּעֲשִׂיָּתָן, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן ת"ס עַיֵּן שָׁם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:9
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:9)
+
+
+וְיִזָּהֵר לֶאֱפוֹת הָרִאשׁוֹנָה קֹדֶם הַשְּׁנִיָּה וְהַשְּׁנִיָּה קֹדֶם הַשְּׁלִישִׁית, דְּהַיְנוּ שֶׁיַּכְנִיסֵם לַתַּנּוּר זֶה אַחַר זֶה, שֶׁאִם יֹאפֶה אוֹתָן בְּבַת אַחַת — לֹא הוֹעִיל כְּלוּם בַּסִּימָנִים שֶׁנָּתַן בָּהֶם, דְּכֵיוָן שֶׁגְּמַר עֲשִׂיָּתָם הוּא בְּבַת אַחַת — אֵין לְאַחַת קְדִימָה וּמַעֲלָה עַל חֲבֶרְתָּהּ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:10
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:10)
+
+
+הַמַּצָּה הַשְּׁנִיָּה צְרִיכָה לִהְיוֹת יוֹתֵר גְּדוֹלָה מֵהָרִאשׁוֹנָה וְהַשְּׁלִישִׁית, לְפִי שֶׁמִּמֶּנָּה צָרִיךְ כִּשְׁנֵי זֵיתִים לְכָל אֶחָד מִבְּנֵי בֵּיתוֹ, כְּזַיִת אֶחָד לְבִרְכַּת "עַל אֲכִילַת מַצָּה" וּכְזַיִת אֶחָד לַאֲפִיקוֹמָן:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:11
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:11](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:11)
+
+
+וְאִם נֶאֶבְדָה אַחַת מִמַּצּוֹת הַלָּלוּ — נָכוֹן לֶאֱפוֹת ג' מַצּוֹת אֲפִלּוּ בְּיוֹם טוֹב, כְּדֵי שֶׁיִּהְיֶה לוֹ ג' מַצּוֹת הַנַּעֲשׂוֹת מֵעִשָּׂרוֹן אֶחָד קֶמַח כְּעֵין לַחְמֵי תּוֹדָה לְפִי מִנְהַג מְדִינוֹת אֵלּוּ. וַאֲפִלּוּ אִם יֵשׁ לוֹ שָׁלֹשׁ מַצּוֹת אֲחֵרוֹת שֶׁנַּעֲשׂוּ מִן עִשָּׂרוֹן אֶחָד — אֵין לוֹ לִקַּח אוֹתָן, לְפִי שֶׁיֵּשׁ לָחֹשׁ בָּהֶן שֶׁמָּא נַעֲשׂוּ עַל יְדֵי קְטַנִּים, דְּכֵיוָן שֶׁבִּשְׁעַת עֲשִׂיָּתָן לֹא הָיָה דַּעְתּוֹ עֲלֵיהֶן שֶׁיִּהְיוּ מַצּוֹת מִצְוָה — מִן הַסְּתָם לֹא נִזְהַר בָּהֶם מִקְּטַנִּים וּמִשְּׁאָר הַפְּסוּלִין לְהִתְעַסֵּק בְּמַצּוֹת מִצְוָה, וְנִמְצָא שֶׁיֵּשׁ בָּהֶן סְפֵק פִּסּוּל, לְפִיכָךְ אִי אֶפְשָׁר לִקַּח אוֹתָן לְבִרְכַּת "עַל אֲכִילַת מַצָּה", שֶׁאֲכִילָתָהּ הוּא מִן הַתּוֹרָה, וְסָפֵק שֶׁל תּוֹרָה לְהַחֲמִיר. 
+(אֲבָל מֻתָּר לֶאֱכֹל מֵהֶן אֲפִיקוֹמָן אוֹ לַעֲשׂוֹת מֵהֶן כְּרִיכָה), שֶׁאֲכִילָה זוֹ אֵינָהּ אֶלָּא מִדִּבְרֵי סוֹפְרִים וּסְפֵק דִּבְרֵי סוֹפְרִים לְהָקֵל, וְעַל דֶּרֶךְ שֶׁיִּתְבָּאֵר בְּסִימָן תע"ז:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:12
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:12)
+
+
+אֲבָל אִם נִשְׁבְּרָה אַחַת מִמַּצּוֹת הַלָּלוּ — אֵין צָרִיךְ לִטְרֹחַ וְלֶאֱפוֹת עוֹד אֲפִלּוּ עֲדַיִן לֹא נִכְנַס לֵיל יוֹם טוֹב, אֶלָּא יִקַּח הַשְּׁבוּרָה וְיָשִׂים אוֹתָהּ בָּאֶמְצַע בֵּין הָעֶלְיוֹנָה לַתַּחְתּוֹנָה, שֶׁהָאֶמְצָעִית אֵינָהּ צְרִיכָה לִהְיוֹת שְׁלֵמָה, שֶׁהֲרֵי בּוֹצְעִין מִמֶּנָּה חֲתִיכָה אַחַת לָאֲפִיקוֹמָן קֹדֶם אֲמִירַת הַהַגָּדָה. וְאַף שֶׁלְּכַתְּחִלָּה הִדּוּר מִצְוָה הוּא שֶׁכָּל הַג' מַצּוֹת יִהְיוּ שְׁלֵמוֹת בְּשָׁעָה שֶׁמְּבִיאִין אוֹתָן עַל הַשֻּׁלְחָן, מִכָּל מָקוֹם אֵין מַטְרִיחִין אוֹתוֹ בִּשְׁבִיל כָּךְ לֶאֱפוֹת עוֹד, וַאֲפִלּוּ נִשְׁבְּרָה מַצָּה הַשְּׁלִישִׁית וּכְשֶׁיָּשִׂים אוֹתָהּ בָּאֶמְצַע וְהַשְּׁנִיָּה יָשִׂים לְמַטָּה, נִמְצָא שֶׁיַּעֲשֶׂה מַצָּה הַשְּׁלִישִׁית מִשְּׁנִיָּה, וַהֲרֵי זֶה כְּמוֹרִידָהּ מִקְּדֻשָּׁתָהּ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:13
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:13](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:13)
+
+
+וְיֵשׁ נוֹהֲגִין לֶאֱפוֹת עוֹד ג' מַצּוֹת מֵעִשָּׂרוֹן אֶחָד וְקוֹרִין אוֹתָן מַצּוֹת סְפֵקוֹת, כְּלוֹמַר שֶׁנַּעֲשׂוּ בִּשְׁבִיל סָפֵק, שֶׁמָּא תַּחְמִיץ אוֹ תֹּאבַד אֶחָד מִג' הָרִאשׁוֹנוֹת אֲזַי יִקַּח ג' מַצּוֹת הַלָּלוּ. 
+אֲבָל אִם נִשְׁבְּרָה אַחַת מֵהֶן, אֲפִלּוּ נִשְׁבְּרָה הַשְּׁלִישִׁית וְאִם יִתֵּן אוֹתָהּ בָּאֶמְצַע וְהָאֶמְצָעִית לְמַטָּה הֲרֵי זֶה כְּמוֹרִידָהּ מִקְּדֻשָּׁתָהּ — אַף עַל פִּי כֵן מוּטָב לְהוֹרִידָהּ מִקְּדֻשָּׁתָהּ מִלִּדְחוֹת מַצּוֹת הַלָּלוּ לְגַמְרֵי וְלִקַּח אֶת הַסְּפֵקוֹת, שֶׁהֲרֵי אִי אֶפְשָׁר לוֹ לִדְחוֹת אֶת הַשְּׁבוּרָה בִּלְבַד וְלִקַּח בִּמְקוֹמָהּ מַצָּה אַחֶרֶת מֵהַסְּפֵקוֹת, כֵּיוָן שֶׁלֹּא נַעֲשׂוּ מֵעִשָּׂרוֹן אֶחָד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:14
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:14)
+
+
+וְיֵשׁ נוֹהֲגִין שֶׁאֵין אוֹפִין ג' סְפֵקוֹת מֵעִשָּׂרוֹן אֶחָד, אֶלָּא מֵעִשָּׂרוֹן אֶחָד אוֹפִין ד' מַצּוֹת, דְּהַיְנוּ ג' מַצּוֹת מִצְוָה וּסְפֵקָא אַחַת (וְאַף עַל פִּי שֶׁעוֹשִׂין כְּעֵין לַחְמֵי תּוֹדָה וּבְלַחְמֵי תּוֹדָה לֹא הָיָה אֶלָּא ג' מַצּוֹת לְעִשָּׂרוֹן, מִכָּל מָקוֹם כֵּיוָן שֶׁמַּצָּה הָרְבִיעִית אֵינָהּ נַעֲשֵׂית לְשֵׁם מַצּוֹת מִצְוָה אֶלָּא בִּשְׁבִיל סָפֵק — אֵינָהּ עוֹלָה לַחֶשְׁבּוֹן). וְכֵן אוֹפִין מֵעִשָּׂרוֹן הַשֵּׁנִי לְצֹרֶךְ לֵיל ב'. וּלְפִיכָךְ אִם נִשְׁבְּרָה הַשְּׁלִישִׁית שֶׁל מַצַּת מִצְוָה אֵין עוֹשִׂין אוֹתָהּ אֶמְצָעִית וְהָאֶמְצָעִית לְמַטָּה שֶׁלֹּא יוֹרִידֶנָּה מִקְּדֻשָּׁתָהּ, אֶלָּא דּוֹחִין לְגַמְרֵי אֶת הַשְּׁלִישִׁית הַשְּׁבוּרָה וּמְשִׂימִין בִּמְקוֹמָהּ אֶת הַסְּפֵקָא, שֶׁהֲרֵי הִיא נַעֲשֵׂית מֵעִשָּׂרוֹן אֶחָד עִם הַמַּצּוֹת שֶׁל מִצְוָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:15
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:15](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:15)
+
+
+וְכָל דְּבָרִים אֵלּוּ אֵינָן אֶלָּא מִנְהָג וּזְרִיזוּת לְכַתְּחִלָּה, אֲבָל מֵעִקַּר הַדִּין אֵין צָרִיךְ לִזָּהֵר כְּלָל בְּכָל דְּבָרִים אֵלּוּ שֶׁנִּתְבָּאֲרוּ בְּסִימָן זֶה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:16
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:16](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:16)
+
+
+הַנּוֹהֲגִין לֶאֱפוֹת מַצָּה שֶׁל מִצְוָה בְּלֵיל יוֹם טוֹב כְּשֶׁחָל בְּמוֹצָאֵי שַׁבָּת — יִזָּהֲרוּ שֶׁלֹּא יֹאפוּ אָז הַסְּפֵקוֹת, שֶׁמָּא לֹא יִצְטָרֵךְ לָהֶם, וְנִמְצָא עוֹשֶׂה מְלָאכָה שֶׁלֹּא לְצֹרֶךְ יוֹם טוֹב. וְכֵן יִזָּהֲרוּ שֶׁלֹּא יֹאפֶה בְּלֵיל יוֹם טוֹב רִאשׁוֹן הַמַּצּוֹת הַצְּרִיכוֹת לְלֵיל יוֹם טוֹב שֵׁנִי:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 458:17
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:17](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/458:17)
+
+
+מִי שֶׁלָּשׁ עִסָּה בְּעֶרֶב פֶּסַח סָמוּךְ לַחֲשֵׁכָה וְלֹא הִסְפִּיק לֶאֱפוֹתָהּ עַד שֶׁחֲשֵׁכָה לֵיל יוֹם טוֹב, אִם אֵין דַּעְתּוֹ לֶאֱכֹל מִמֶּנָּה בְּיוֹם טוֹב רִאשׁוֹן אֶלָּא בְּיוֹם טוֹב שֵׁנִי אוֹ בְּחֻלּוֹ שֶׁל מוֹעֵד, שֶׁיֵּשׁ לוֹ מַצּוֹת לְצֹרֶךְ יוֹם טוֹב רִאשׁוֹן — אָסוּר לוֹ לֶאֱפוֹתָהּ בְּיוֹם טוֹב. אַף עַל פִּי שֶׁאִם לֹא יֹאפֶה אוֹתָהּ תַּחְמִיץ וְיַעֲבֹר עָלֶיהָ בְּ"בַל יֵרָאֶה" וּ"בַל יִמָּצֵא", מִכָּל מָקוֹם לֹא יַעֲשֶׂה אִסּוּר בַּיָּדַיִם, וּכְשֶׁיֹּאפֶה אוֹתָהּ יַעֲשֶׂה אִסּוּר בַּיָּדַיִם. לְפִיכָךְ אֵין לוֹ תַּקָּנָה לְהִנָּצֵל מֵאִסּוּר אֶלָּא שֶׁיִּגְמֹר בְּדַעְתּוֹ לֶאֱכֹל בְּיוֹם טוֹב רִאשׁוֹן כְּזַיִת מִכָּל מַצָּה וּמַצָּה שֶׁיֹּאפֶה מֵעִסָּה זוֹ, אוֹ שֶׁיַּאֲכִיל לִקְטַנִּים, וְאָז מֻתָּר לוֹ לֶאֱפוֹתָהּ. 
+וְאַף עַל פִּי שֶׁזּוֹ הִיא הַעֲרָמָה, שֶׁהֲרֵי אֵינוֹ צָרִיךְ כְּלָל לַמַּצּוֹת הַלָּלוּ בְּיוֹם טוֹב רִאשׁוֹן, וְאֵין בְּדַעְתּוֹ לֶאֱכֹל מֵהֶן אֶלָּא כְּדֵי לְהַתִּיר לוֹ אֲפִיָּתָן, אַף עַל פִּי כֵן הִתִּירוּ לוֹ חֲכָמִים לַעֲשׂוֹת כֵּן, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תק"ג וְתק"ז, וְהוּא שֶׁיְּקַיֵּם הַעֲרָמָתוֹ וְיֹאכַל כְּזַיִת מִכָּל מַצָּה וּמַצָּה בְּיוֹם טוֹב רִאשׁוֹן, כְּמוֹ שֶׁיִּתְבָּאֵר שָׁם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:1)
+
+
+**מְקוֹם וְסֵדֶר לִישַׁת הַמַּצּוֹת וּבוֹ ל"ב סְעִיפִים:**
+אֵין לָשִׁין הָעִסָּה שֶׁל פֶּסַח בְּמָקוֹם שֶׁהַשֶּׁמֶשׁ זוֹרֵחַ שָׁם, שֶׁחֹם הַשֶּׁמֶשׁ מְחַמֵּם הָעִסָּה וּבְקַל תּוּכַל לָבוֹא לִידֵי חִמּוּץ. אֲבָל בִּמְקוֹם הַצֵּל — מֻתָּר לָלוּשׁ, אֲפִלּוּ תַּחַת אֲוִיר הָרָקִיעַ אִם אֵינוֹ יוֹם הַמְעֻנָּן, אֲבָל בְּיוֹם הַמְעֻנָּן אָסוּר לָלוּשׁ תַּחַת כָּל אֲוִיר הָרָקִיעַ אֲפִלּוּ בִּמְקוֹם צֵל, לְפִי שֶׁהַחַמָּה בּוֹקַעַת בְּכָל מָקוֹם, וְאֵינָהּ יוֹצְאָה דֶּרֶךְ חַלּוֹן כְּנֶגֶד חַלּוֹנָהּ, שֶׁהֶעָבִים עוֹמְדִים בְּפָנֶיהָ וְהִיא מִתְפַּשֶּׁטֶת עֲלֵיהֶם וּבוֹקַעַת בְּכָל פִּסּוּק שֶׁבָּהֶם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:2)
+
+
+וַאֲפִלּוּ בַּבַּיִת אָסוּר לָלוּשׁ בְּיוֹם הַמְעֻנָּן כְּנֶגֶד חַלּוֹן פָּתוּחַ, אַף עַל פִּי שֶׁהַשֶּׁמֶשׁ לֹא יוּכַל לִזְרֹחַ לְתוֹכוֹ לְעוֹלָם, כְּגוֹן שֶׁהוּא פָּתוּחַ לְרוּחַ צָפוֹן:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:3)
+
+
+וְנָהֲגוּ לִזָּהֵר שֶׁלֹּא לָלוּשׁ כְּנֶגֶד חַלּוֹן פָּתוּחַ אֲפִלּוּ בְּיוֹם שֶׁאֵינוֹ מְעֻנָּן וְגַם הַשֶּׁמֶשׁ לֹא יוּכַל לִזְרֹחַ לְתוֹכוֹ, מִכָּל מָקוֹם יֵשׁ לָחֹשׁ שֶׁמָּא פִּתְאוֹם יִתְכַּסּוּ הַשָּׁמַיִם בְּעָבִים וְיִהְיֶה יוֹם הַמְעֻנָּן וְהוּא לֹא יַרְגִּישׁ בַּדָּבָר שֶׁיָּסִיר מִיָּד אֶת הָעִסָּה מִכְּנֶגֶד הַחַלּוֹן, מַה שֶּׁאֵין כֵּן כְּשֶׁלָּשׁ תַּחַת אֲוִיר הָרָקִיעַ אִם יָבֹאוּ עֲנָנִים וְתִתְכַּסֶּה הַחַמָּה, מִיָּד יַרְגִּישׁ בַּדָּבָר וְיַכְנִיס הָעִסָּה לַבַּיִת מִיָּד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:4)
+
+
+וְכָל זֶה כְּנֶגֶד הַחַלּוֹן מַמָּשׁ, אֲבָל מִן הַצַּד שֶׁל חַלּוֹן — מֻתָּר לָלוּשׁ אֲפִלּוּ אִם הַשֶּׁמֶשׁ זוֹרֵחַ לְתוֹךְ הַחַלּוֹן וְהוּא לָשׁ בַּצֵּל קָרוֹב לִמְקוֹם זְרִיחַת הַשֶּׁמֶשׁ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:5)
+
+
+וְכָל זֶה בְּחַלּוֹן פָּתוּחַ מַמָּשׁ, אֲבָל אִם הוּא סָתוּם בִּזְכוּכִית אַף עַל פִּי שֶׁהַשֶּׁמֶשׁ זוֹרֵחַ שָׁם — מֻתָּר לָלוּשׁ כְּנֶגְדּוֹ (וּמִכָּל מָקוֹם, צָרִיךְ לִזָּהֵר שֶׁלֹּא תְּחַמֵּם הָעִסָּה):
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:6
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:6)
+
+
+יֵשׁ לִזָּהֵר כְּשֶׁמּוֹלִיךְ קֶמַח שֶׁל פֶּסַח בַּיּוֹם, וְכֵן כְּשֶׁמּוֹלִיךְ הַמַּצּוֹת לַתַּנּוּר לֶאֱפוֹתָן בַּיּוֹם — לֹא יוֹלִיכֵם מְגֻלִּין תַּחַת אֲוִיר הָרָקִיעַ אִם הוּא יוֹם הַמְעֻנָּן, וְאֵין צָרִיךְ לוֹמַר שֶׁלֹּא יוֹלִיכֵם מְגֻלִּין בִּמְקוֹם זְרִיחַת הַשֶּׁמֶשׁ, אֶלָּא יְכַסֶּה אוֹתָן בְּמַפָּה. וְאֵין לְכַסּוֹת פְּעָמִים הַרְבֵּה בְּמַפָּה אַחַת, דְּשֶׁמָּא נִדְבַּק בָּהּ מְעַט בָּצֵק וְנִתְחַמֵּץ (כְּשֶׁשָּׁהָה כְּדֵי הִלּוּךְ מִיל) כְּמוֹ שֶׁיִּתְבָּאֵר. 
+וְאִם מוֹלִיכָן בַּלַּיְלָה, אוֹ אֲפִלּוּ בְּבֵין הַשְּׁמָשׁוֹת — אֵין צָרִיךְ לְכַסּוֹתָן כְּלָל (עַיֵּן סִימָן תנ"ה):
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:7
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:7)
+
+
+לֹא יִתְקָרֵב לָלוּשׁ אֵצֶל פִּי הַתַּנּוּר מִפְּנֵי חֹם הַתַּנּוּר שֶׁמְּחַמֵּם הָעִסָּה, אֲבָל מֵאֲחוֹרָיו אוֹ מִצִּדָּיו מֻתָּר לָלוּשׁ. 
+בַּמֶּה דְּבָרִים אֲמוּרִים? בְּתַנּוּר שֶׁאוֹפִין בּוֹ, שֶׁהוּא עָשׂוּי מִלְּבֵנִים עָבִים וְאֵין חֻמּוֹ שׁוֹלֵט חוּץ לְדַפְנוֹתָיו, אֲבָל תַּנּוּר בֵּית הַחֹרֶף שֶׁהֻסַּק — אֵין לָלוּשׁ בְּסָמוּךְ לוֹ מִכָּל צְדָדָיו, לְפִי שֶׁהוּא מַחֲזִיק חֻמּוֹ בְּיוֹתֵר וּמִתְפַּשֵּׁט חֻמּוֹ חוּץ לְדַפְנוֹתָיו. וְאַף בְּרִחוּק מִמֶּנּוּ אִם מַרְגִּישִׁים שָׁם חֹם הַהַסָּקָה — אֵין לָלוּשׁ בְּאוֹתוֹ בַּיִת, עַד שֶׁיִּפְתַּח הַדֶּלֶת וְהַחַלּוֹנוֹת שֶׁיֵּצֵא הַחֹם. לְפִיכָךְ, נָכוֹן שֶׁלֹּא לְהַסִּיק תַּנּוּר בֵּית הַחֹרֶף בּוֹ בַּיּוֹם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:8
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:8)
+
+
+עָבַר וְלָשׁ תַּחַת הַשֶּׁמֶשׁ אוֹ סָמוּךְ לַתַּנּוּר, אִם עַל יְדֵי כֵּן הוּחַמָּה הָעִסָּה — אֲסוּרָה בַּאֲכִילָה, וְאִם לָאו — מֻתֶּרֶת אֲפִלּוּ לָשׁ בְּמֵזִיד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:9
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:9)
+
+
+לְכַתְּחִלָּה אָסוּר לְהָנִיחַ הָעִסָּה בְּלֹא עֵסֶק אֲפִלּוּ רֶגַע אֶחָד, וְכָל זְמַן שֶׁעוֹסְקִין בַּבָּצֵק אֲפִלּוּ כָּל הַיּוֹם כֻּלּוֹ — אֵינוֹ בָּא לִידֵי חִמּוּץ. וְאִם הֵנִיחוּהוּ בְּלֹא עֵסֶק כְּדֵי הִלּוּךְ מִיל — הֲרֵי זֶה חָמֵץ. 
+וְאִם שָׁהָה פָּחוֹת מִמִּיל וְחָזַר וְנִתְעַסֵּק וְחָזַר וְשָׁהָה פָּחוֹת מִמִּיל — אֵין הַשְּׁהִיּוֹת מִצְטָרְפוֹת לִכְדֵי הִלּוּךְ מִיל, שֶׁהָעֵסֶק שֶׁמִּתְעַסֵּק בּוֹ בֵּינְתַיִם מְבַטֵּל אֶת הַחִמּוּץ מְעַט שֶׁהִתְחִיל לְהִתְחַמֵּץ בַּשְּׁהִיָּה הָרִאשׁוֹנָה. 
+בַּמֶּה דְּבָרִים אֲמוּרִים? כְּשֶׁנִּתְעַסֵּק בְּעֵסֶק גָּמוּר, כְּגוֹן בְּעִיטַת הַיָּדַיִם בָּעִסָּה, אוֹ הָרִדּוּד שֶׁמְּרַדְּדִין הַמַּצּוֹת בְּעֵץ עָגֹל, אֲבָל הַנִּקּוּר שֶׁמְּנַקְּרִין הַמַּצּוֹת כְּדֵי שֶׁלֹּא יִתְפְּחוּ — אֵינוֹ נִקְרָא עֵסֶק גָּמוּר לְבַטֵּל הַחִמּוּץ מְעַט שֶׁהִתְחִיל כְּבָר לְהִתְחַמֵּץ בַּשְּׁהִיָּה הָרִאשׁוֹנָה. וּמִכָּל מָקוֹם, נִקְרָא עֵסֶק קְצָת לְעִנְיָן שֶׁאֵין הַמַּצָּה בָּא לִידֵי חָמֵץ בִּשְׁעַת הַנִּקּוּר. 
+אֲבָל מַה שֶּׁנּוֹהֲגִין הֲמוֹן עַם כְּשֶׁרוֹאִין מַצָּה הָעֲשׂוּיָה מֻנַּחַת וְאִי אֶפְשָׁר לֶאֱפוֹתָהּ מִיָּד לְפִי שֶׁעֲדַיִן לֹא גָּרְפוּ הַגֶּחָלִים מִן הַתַּנּוּר אוֹ מִפְּנֵי שֶׁאֵין לָהּ מָקוֹם בַּתַּנּוּר, וּכְדֵי שֶׁלֹּא תָּבוֹא לִידֵי חִמּוּץ מְשַׁפְשְׁפִין בָּהּ בְּיָדַיִם — אֵין זֶה מוֹעִיל כְּלוּם, וְאַדְּרַבָּה הַיָּד מְחַמֶּמֶת אֶת הַבָּצֵק וּמְמַהֵר לְהַחְמִיץ (וּלְכָךְ יֵשׁ לִזָּהֵר שֶׁלֹּא לְהַנִּיחַ הַיָּד עַל הַבָּצֵק שֶׁלֹּא לְצֹרֶךְ), עַיֵּן סִימָן תנ"ו. 
+אֶלָּא כֵּיצַד יַעֲשֶׂה (אִם מִתְיָרֵא שֶׁלֹּא תִּשְׁהֶה שִׁעוּר מִיל חוּץ לַתַּנּוּר וְתַחְמִיץ)? יִשְׁבְּרֶנָּה וְיַעֲשֶׂנָּה חֲתִיכַת בָּצֵק וְיַחֲזֹר וִיתַקְּנָהּ כְּבַתְּחִלָּה, כְּדֵי שֶׁהָעֵסֶק יְבַטֵּל הַחִמּוּץ. 
+וּמִכָּל מָקוֹם, לְכַתְּחִלָּה טוֹב לִזָּהֵר שֶׁלֹּא יָבֹא לִידֵי כָּךְ, שֶׁיֵּשׁ לָחֹשׁ שֶׁמָּא כְּשֶׁיְּתַקְּנָהּ פַּעַם שְׁנִיָּה לֹא יַעֲרֹךְ אוֹתָהּ יָפֶה יָפֶה שֶׁתִּהְיֶה גּוּשׁ מַמָּשׁ, אֶלָּא יִהְיֶה בָּהּ סְדָקִים וּכְפִילוּת, וַהֲרֵי זֶה כְּעֵין מַצָּה כְּפוּלָה שֶׁנּוֹהֲגִין לֶאֱסֹר, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"א. 
+לְפִיכָךְ, יֵשׁ לְהִזָּהֵר לְכַתְּחִלָּה שֶׁלֹּא לְהַתְחִיל לְהַעֲרִיךְ הַמַּצּוֹת וּלְרַדְּדָם עַד שֶׁיַּתְחִילוּ לִגְרֹף הַגֶּחָלִים מִן הַתַּנּוּר כְּדֵי שֶׁיּוּכְלוּ לֶאֱפוֹת מִיָּד. וְגַם מִתְּחִלָּה לֹא יַתְחִילוּ לָלוּשׁ הָעִסָּה עַד זְמַן מָה אַחַר שֶׁהֻסַּק הַתַּנּוּר, בִּכְדֵי שֶׁמִּיָּד אַחַר הַלִּישָׁה יוּכְלוּ לִגְרֹף הַתַּנּוּר וּלְהַתְחִיל לְהַעֲרִיךְ הַמַּצּוֹת וְלֶאֱפוֹתָן מִיָּד. 
+וְכָל זֶה לְכַתְּחִלָּה, אֲבָל בְּדִיעֲבַד אֵין לֶאֱסֹר אֶלָּא אִם כֵּן נִשְׁתַּהָה שִׁעוּר מִיל בְּלֹא עֵסֶק:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:10
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:10)
+
+
+שִׁעוּר מִיל הוּא רְבִיעִית שָׁעָה וְחֵלֶק עֶשְׂרִים, שֶׁהֲרֵי אָמְרוּ חֲכָמִים: מַהֲלַךְ אָדָם בֵּינוֹנִי בְּיוֹם בֵּינוֹנִי, דְּהַיְנוּ בִּימֵי נִיסָן וְתִשְׁרֵי שֶׁהַיּוֹם וְהַלַּיְלָה שָׁוִין, הוּא אַרְבָּעִים מִיל, וְהַיּוֹם י"ב שָׁעוֹת, תְּחַלֵּק הַי"ב שָׁעוֹת לְאַרְבָּעִים מִיל יַגִּיעַ לְכָל מִיל רְבִיעִית שָׁעָה וְחֵלֶק עֶשְׂרִים מִשָּׁעָה, שֶׁהֲרֵי עֶשֶׂר שָׁעוֹת שֶׁכְּשֶׁתְּחַלְּקֵם לְמ' חֲלָקִים יַגִּיעַ לְכָל חֵלֶק רְבִיעִית שָׁעָה, וְהַב' שָׁעוֹת כְּשֶׁתְּחַלְּקֵם לְאַרְבָּעִים חֲלָקִים יַגִּיעַ לְכָל חֵלֶק עֶשְׂרִים מִשָּׁעָה. 
+וְיֵשׁ חוֹלְקִין עַל זֶה וְאוֹמְרִים שֶׁשִּׁעוּר מִיל הוּא שְׁנֵי חֻמְשֵׁי שָׁעָה, לְפִי שֶׁיֵּשׁ אוֹמְרִים שֶׁיְּמֵי נִיסָן וְתִשְׁרֵי שֶׁאָדָם יָכוֹל לַהֲלֹךְ בָּהֶם אַרְבָּעִים מִיל מֵעַמּוּד הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים יֵשׁ בָּהֶם יוֹתֵר מִי"ב שָׁעוֹת בֵּינוֹנִית (פֵּרוּשׁ אוֹתָן שָׁעוֹת שֶׁיֵּשׁ מֵהֶן כ"ד בְּמֵעֵת לְעֵת נִקְרָאִין שָׁעוֹת בֵּינוֹנִית, לְפִי שֶׁיֵּשׁ שָׁעוֹת זְמַנִּיּוֹת שֶׁנִּתְבָּאֵר בְּסִימָן נ"ח), וְאֵינָן נִקְרָאִין יָמִים בֵּינוֹנִים אֶלָּא לְפִי שֶׁמֵּהָנֵץ הַחַמָּה עַד שְׁקִיעָתָהּ הוּא כְּמוֹ מִשְּׁקִיעָתָהּ עַד הֵנֵצָהּ, וּלְפִי זֶה עַל כָּרְחָךְ יֵשׁ מֵהָנֵץ הַחַמָּה עַד שְׁקִיעָתָהּ י"ב שָׁעוֹת בֵּינוֹנִית, שֶׁהֲרֵי הַמֵּעֵת לְעֵת הוּא כ"ד שָׁעוֹת בֵּינוֹנִית, וּמֵהָנֵץ הַחַמָּה עַד שְׁקִיעָתָהּ אֵין אָדָם יָכוֹל לְהַלֵּךְ כִּי אִם שְׁלֹשִׁים מִיל, אִם כֵּן מַגִּיעַ לְכָל מִיל שְׁנֵי חֻמְשֵׁי שָׁעָה, שֶׁהֲרֵי בְּי"ב שָׁעוֹת יֵשׁ בָּהֶם שִׁשִּׁים חֻמְשִׁין, תְּחַלְּקֵם לִשְׁלֹשִׁים חֲלָקִים יַגִּיעַ לְכָל חֵלֶק שְׁנֵי חֻמְשִׁין. 
+וּלְעִנְיַן הֲלָכָה, הָעִקָּר כַּסְּבָרָא הָאַחֲרוֹנָה, וּמִכָּל מָקוֹם, יֵשׁ לְהַחֲמִיר כַּסְּבָרָא הָרִאשׁוֹנָה אִם אֵין שָׁם הֶפְסֵד מְרֻבֶּה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:11
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:11](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:11)
+
+
+לֹא אָמְרוּ חֲכָמִים שִׁעוּר מִיל אֶלָּא כְּשֶׁעֲדַיִן לֹא נִתְחַמֵּם הַבָּצֵק עַל יְדֵי עֵסֶק הַיָּדַיִם, אֲבָל לְאַחַר שֶׁנִּתְחַמֵּם עַל יְדֵי עֵסֶק הַיָּדַיִם, אִם יְנִיחוּהוּ בְּלֹא עֵסֶק — מִיָּד יַחְמִיץ. וְכֵן בְּמָקוֹם חַם, כְּגוֹן סָמוּךְ לְפִי הַתַּנּוּר שֶׁאוֹפִין בּוֹ, אוֹ שֶׁלָּשׁ בְּבַיִת שֶׁהֻסַּק בּוֹ תַּנּוּר בֵּית הַחֹרֶף וּמַרְגִּישִׁין חֻמּוֹ עֲדַיִן, אִם שָׁהָה הַבָּצֵק בְּלֹא עֵסֶק יָכוֹל לָבוֹא לִידֵי חִמּוּץ אֲפִלּוּ בְּפָחוֹת מִשִּׁעוּר מִיל. וְכֵן בְּכָל מָקוֹם שֶׁמַּרְגִּישִׁין בּוֹ חֹם קְצָת, וּלְפִי יִתְרוֹן הַחֲמִימוּת מְמַהֵר הוּא לְהַחְמִיץ, וְצָרִיךְ לָתֵת לֵב לְפִי הָעִנְיָן:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:12
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:12)
+
+
+אִם הִתְחִילוּ לָלוּשׁ ב' עִסּוֹת כְּאַחַת וְהֶחְמִיצָה אַחַת מֵהֶן קֹדֶם שֶׁשָּׁהֲתָה שִׁעוּר מִיל בְּלֹא עֵסֶק, כְּגוֹן שֶׁנִּרְאוּ בָּהּ סִימָנֵי חִמּוּץ שֶׁיִּתְבָּאֵר, בְּיָדוּעַ שֶׁהֶחְמִיצָה גַּם הַשֵּׁנִית אִם שָׁהֲתָה כָּל כָּךְ כְּמוֹ חֲבֶרְתָּהּ. אַף עַל פִּי שֶׁלֹּא שָׁהֲתָה שִׁעוּר מִיל וְגַם לֹא נִרְאוּ בָּהּ סִימָנֵי חִמּוּץ, מִכָּל מָקוֹם כֵּיוָן שֶׁנִּתְחַמְּצָה אַחַת מֵהֶן, בְּיָדוּעַ שֶׁיֵּשׁ שָׁם אֵיזֶה חֲמִימוּת שֶׁמְּמַהֵר לְהַחְמִיץ קֹדֶם שִׁעוּר מִיל:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:13
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:13](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:13)
+
+
+בָּצֵק שֶׁהֶחְמִיץ עַד שֶׁיֵּשׁ בּוֹ סְדָקִים, אֲפִלּוּ לֹא נִתְעָרְבוּ הַסְּדָקִים זֶה בָּזֶה אֶלָּא אֶחָד הוֹלֵךְ הֵנָּה וְאֶחָד הוֹלֵךְ הֵנָּה — הֲרֵי זֶה חָמֵץ גָּמוּר, וְהָאוֹכְלוֹ חַיָּב כָּרֵת. וַאֲפִלּוּ אֵין סְדָקִים נִרְאֶה אֶלָּא בְּמִקְצָת הָעִסָּה — הֲרֵי כָּל הָעִסָּה חָמֵץ גָּמוּר. 
+וְאִם אֵין בּוֹ שׁוּם סֶדֶק אֶלָּא שֶׁהִכְסִיפוּ פָּנָיו (פֵּרוּשׁ מַרְאֶה לָבָן הַנּוֹטֶה לְשַׁחֲרוּת שֶׁקּוֹרִין בלייכלי"ך בְּל"א) כְּאָדָם שֶׁעָמְדוּ שַׂעֲרוֹתָיו מִתּוֹךְ פַּחַד וָרֶתֶת שֶׁפָּנָיו מַכְסִיפִין, דְּהַיְנוּ שֶׁנִּשְׁתַּנֵּית צוּרָתוֹ — הֲרֵי זֶה אָסוּר בַּאֲכִילָה וּבַהֲנָאָה מִדִּבְרֵי סוֹפְרִים כְּחָמֵץ גָּמוּר, וְהוּא נִקְרָא חָמֵץ נֻקְשֶׁה, שֶׁאֵינוֹ רָאוּי לַאֲכִילָה מֵחֲמַת חֲמִיצוּתוֹ שֶׁלֹּא גָּמַר כָּל צָרְכּוֹ (עַיֵּן סִימָן תמ"ב). וְצָרִיךְ לִמְחוֹת בַּהֲמוֹן עַם שֶׁמַּשְׁהִין הָעִסּוֹת עַד שֶׁמַּכְסִיפִין פְּנֵיהֶם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:14
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:14)
+
+
+אִם הָאִשָּׁה שֶׁלָּשָׁה הִיא אוֹפָה בְּעַצְמָהּ, כְּשֶׁתָּבוֹא לָלוּשׁ עוֹד לְאַחַר שֶׁאָפְתָה עִסָּה הָרִאשׁוֹנָה — צְרִיכָה הִיא לְצַנֵּן יָדֶיהָ בְּמַיִם צוֹנְנִין קֹדֶם שֶׁתָּלוּשׁ, לְפִי שֶׁיָּדֶיהָ נִתְחַמְּמוּ מֵחֹם הַתַּנּוּר וּמְחַמְּמִים אֶת הָעִסָּה. וְאִם עָבְרָה וְלֹא צִנְּנָה יָדֶיהָ קֹדֶם הַלִּישָׁה — הַפַּת מֻתֶּרֶת:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:15
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:15](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:15)
+
+
+אִם הָאִשָּׁה שֶׁלָּשָׁה הִיא מְקַטֶּפֶת (פֵּרוּשׁ שֶׁטָּחָה פְּנֵי הַחֲרָרָה בְּמַיִם קֹדֶם הָאֲפִיָּה) — לֹא תְּקַטֵּף בְּאוֹתָן מַיִם שֶׁמְּצַנֶּנֶת בָּהֶם יָדֶיהָ, מִפְּנֵי שֶׁהֵם מִתְחַמְּמִין מֵחֹם יָדֶיהָ וּמַחְמִיצִין אֶת הַחֲרָרָה, אֶלָּא יְהֵא לָהּ כְּלִי אַחֵר מָלֵא מַיִם שֶׁתְּקַטֵּף בָּהֶם. 
+וּבִמְדִינוֹת אֵלּוּ אֵין נוֹהֲגִין כְּלָל לְקַטֵּף הַמַּצּוֹת בְּמַיִם. וּמִכָּל מָקוֹם, אִם אֵרַע כָּךְ — אֵין אוֹסְרִין הַמַּצָּה בַּאֲכִילָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:16
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:16](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:16)
+
+
+אִם לָשׁ אַחַר זְמַן אִסּוּר חָמֵץ, דְּהַיְנוּ מִתְּחִלַּת שָׁעָה שִׁשִּׁית וָאֵילָךְ — צָרִיךְ לִזָּהֵר בַּמַּיִם שֶׁרוֹחֲצִין בָּהֶם הָעֲרֵבָה עִם שְׁאָר הַכֵּלִים שֶׁשִּׁמְּשׁוּ בָּעִסָּה וּבַמַּיִם שֶׁמְּקַטֶּפֶת בָּהֶן וּבַמַּיִם שֶׁמְּצַנֶּנֶת בָּהֶם יָדֶיהָ, שֶׁלֹּא יִשְׁפְּכֵם אֶלָּא בִּמְקוֹם מִדְרוֹן, כְּדֵי שֶׁיִּבָּלְעוּ מְהֵרָה בַּקַּרְקַע. אֲבָל אִם שׁוֹפְכָן שֶׁלֹּא בִּמְקוֹם מִדְרוֹן — יֵשׁ לָחֹשׁ שֶׁמָּא יִתְקַבְּצוּ בְּמָקוֹם אֶחָד וְיַחְמִיצוּ קֹדֶם שֶׁיִּבָּלְעוּ בַּקַּרְקַע, וְנִמְצָא שֶׁיִּהְיֶה חָמֵץ בִּרְשׁוּתוֹ בְּפֶסַח. וַאֲפִלּוּ אִם שׁוֹפְכָן לִרְשׁוּת הָרַבִּים וְנִמְצְאוּ שֶׁיָּצְאוּ מֵרְשׁוּתוֹ קֹדֶם שֶׁנִּתְחַמְּצוּ, מִכָּל מָקוֹם כֵּיוָן שֶׁכְּבָר הִגִּיעַ זְמַן אִסּוּר חָמֵץ — צָרִיךְ הוּא לִזָּהֵר לְכַתְּחִלָּה בְּכָל אֲשֶׁר יֵשׁ לוֹ שֶׁלֹּא יָבוֹאוּ לִידֵי חִמּוּץ כְּלָל:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:17
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:17](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:17)
+
+
+וְלֹא יִשְׁפְּכֵם עַל גַּבֵּי רִצְפַּת אֲבָנִים אֲפִלּוּ הִיא מִדְרוֹן, שֶׁהֲרֵי אֵינָם נִבְלָעִין בַּקַּרְקַע בִּמְהֵרָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:18
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:18](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:18)
+
+
+כְּבָר נִתְבָּאֵר שֶׁלְּכַתְּחִלָּה אָסוּר לְהַשְׁהוֹת הַבָּצֵק בְּלֹא עֵסֶק אֲפִלּוּ פָּחוֹת מִשִּׁעוּר מִיל, לְפִיכָךְ כָּל הַכֵּלִים הַמְשַׁמְּשִׁים בָּעִסָּה, כְּגוֹן הָעֲרֵבוֹת וְהַסַּכִּין שֶׁחוֹתְכִין בּוֹ הָעִסָּה וַעֲצֵי מְגַלְגְּלִין שֶׁמְּרַדְּדִין בָּהֶם הַמַּצּוֹת וְעֵצִים שֶׁמְּנַקְּרִין בָּהֶם הַמַּצּוֹת — צָרִיךְ לִזָּהֵר לְגָרְדָם יָפֶה בֵּין כָּל עִסָּה וְעִסָּה, לְנַקּוֹתָם מִפֵּרוּרֵי בָּצֵק הַנִּדְבָּקִים בָּהֶם. אַף עַל פִּי שֶׁאֵין שׁוֹהִין שִׁעוּר מִיל בֵּין כָּל עִסָּה וְעִסָּה, וְנִמְצָא שֶׁהַבָּצֵק הַדָּבוּק בַּכֵּלִים אֵינוֹ שׁוֹהֶא בְּלֹא עֵסֶק, אַף עַל פִּי כֵן לְכַתְּחִלָּה צָרִיךְ לִזָּהֵר בְּכָךְ. 
+וְאִם אֵין שׁוֹהִין כְּלָל בֵּין עִסָּה לְעִסָּה, אֶלָּא לָשׁ מִיָּד זוֹ אַחַר זוֹ בְּלֹא הֶפְסֵק כְּלָל, וְאֵין הַכֵּלִים פְּנוּיִים מִמְּלַאכְתָּם כְּלָל, וְנִמְצָא שֶׁהַבָּצֵק הַדָּבוּק בַּכֵּלִים אֵינוֹ שׁוֹהֶא כְּלוּם בְּלֹא עֵסֶק — אֵין צָרִיךְ לְגָרְדָם בֵּין עִסָּה לְעִסָּה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:20
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:20](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:20)
+
+
+וְאַחַר גְּמַר לִישַׁת הָעִסּוֹת הַנֶּאֱפוֹת בְּהֶסֵּק תַּנּוּר אֶחָד, כְּשֶׁחוֹזֵר וּמַסִּיקוֹ לֶאֱפוֹת בּוֹ פַּעַם שֵׁנִית — יָדִיחַ כָּל הַכֵּלִים שֶׁשִּׁמְּשׁוּ בָּעִסָּה וִינַגְּבֵם לַחֲזֹר וּלְהִשְׁתַּמֵּשׁ בָּהֶם פַּעַם שֵׁנִית, וְלֹא דַּי לָהֶם בִּגְרִידָה בִּלְבַד כְּמוֹ שֶׁנּוֹהֲגִין הָעוֹלָם, כִּי אִי אֶפְשָׁר לְנַקּוֹתָם לְגַמְרֵי עַל יְדֵי גְרִידָה בִּלְבַד. 
+וְאִם הוּא יוֹם טוֹב שֶׁאָסוּר לְהָדִיחַ כֵּלִים שֶׁאֵין לוֹ צֹרֶךְ לְהִשְׁתַּמֵּשׁ בָּהֶם עוֹד בּוֹ בַּיּוֹם — יְדִיחֵם עַל יְדֵי נָכְרִי, שֶׁהַהֲדָחָה שֶׁלֹּא לְצֹרֶךְ יוֹם טוֹב הִיא שְׁבוּת וְהָאֲמִירָה לְנָכְרִי הוּא שְׁבוּת דִּשְׁבוּת, וּשְׁבוּת דִּשְׁבוּת לֹא גָּזְרוּ בִּמְקוֹם מִצְוָה, דְּהַיְנוּ לְבַעֵר וּלְהַעֲבִיר הֶחָמֵץ הַדָּבוּק בַּכֵּלִים:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:21
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:21](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:21)
+
+
+וְאִם אֵין שָׁם נָכְרִי לְהָדִיחָם — דַּי לוֹ בְּבִטּוּל שֶׁיְּבַטֵּל וְיַפְקִיר הַבָּצֵק הַדָּבוּק בַּכֵּלִים קֹדֶם שֶׁנִּתְחַמֵּץ, שֶׁאָז הוּא עֲדַיִן בִּרְשׁוּתוֹ לְבַטְּלוֹ וּלְהַפְקִירוֹ. וְאַף כְּשֶׁיִּתְחַמֵּץ אַחַר כָּךְ — אֵין צָרִיךְ לְהַעֲבִירוֹ וּלְבַעֲרוֹ אִם בְּכָל כְּלִי וּכְלִי בִּפְנֵי עַצְמוֹ אֵין בּוֹ כְּזַיִת בָּצֵק דָּבוּק, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ב עַיֵּן שָׁם. 
+וּמִכָּל מָקוֹם, לְכַתְּחִלָּה צָרִיךְ הוּא לִזָּהֵר שֶׁלֹּא יָבֹא לִידֵי חִמּוּץ כְּלָל, כְּמוֹ שֶׁנִּתְבָּאֵר לְמַעְלָה. לְפִיכָךְ אִם אֵין שָׁם נָכְרִי — יְטִילֵם לְמַיִם צוֹנְנִים שֶׁהַצּוֹנְנִים מוֹנְעִים מִלְּהַחְמִיץ, וְיִזָּהֵר לְהַכְבִּידָם לְמַטָּה בְּתוֹךְ הַמַּיִם, וְאַל יָצוּפוּ לְמַעְלָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:22
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:22](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:22)
+
+
+וְכָל זֶה כְּשֶׁאֵין דַּעְתּוֹ לַחֲזֹר וְלֶאֱפוֹת עוֹד מַצּוֹת, וְנִמְצָא שֶׁהַכֵּלִים שֶׁשִּׁמְּשׁוּ בָּעִסָּה אֵין לוֹ עוֹד צֹרֶךְ בְּיוֹם טוֹב עַצְמוֹ, וּלְכָךְ אָסוּר לְיִשְׂרָאֵל לְהָדִיחָם. 
+(וְאַף עַל פִּי שֶׁלְּצֹרֶךְ מִצְוַת בִּעוּר חָמֵץ מֻתָּר לְהָדִיחַ כֵּלִים אֲפִלּוּ בְּשַׁבָּת, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ד, מִכָּל מָקוֹם כָּאן כֵּיוָן שֶׁיֵּשׁ תַּקָּנָה שֶׁלֹּא יָבֹא לִידֵי חִמּוּץ כְּלָל — לֹא הִתִּירוּ לְהָדִיחַ כֵּלִים שֶׁאֵין בָּהֶן עוֹד צֹרֶךְ בְּיוֹם טוֹב). 
+אֲבָל כְּשֶׁדַּעְתּוֹ לַחֲזֹר וְלֶאֱפוֹת עוֹד מַצּוֹת פַּעַם שֵׁנִית בְּיוֹם טוֹב עַצְמוֹ — מֻתָּר לְהָדִיחַ כָּל הַכֵּלִים אַחַר אֲפִיָּה הָרִאשׁוֹנָה, כֵּיוָן שֶׁהֵן צְרִיכִין לוֹ עוֹד בְּיוֹם טוֹב עַצְמוֹ. לְפִיכָךְ מֻתָּר לְהָדִיחַ אֶת הָעֲרֵבָה אַף עַל פִּי שֶׁאֵין דַּעְתּוֹ לַחֲזֹר וְלֶאֱפוֹת עוֹד מַצּוֹת בּוֹ בַּיּוֹם, דְּכֵיוָן שֶׁיֵּשׁ לָהּ תּוֹךְ יָכוֹל הוּא לִתֵּן בְּתוֹכָהּ דְּבָרִים אֲחֵרִים בּוֹ בַּיּוֹם, וְנִמְצָא שֶׁהִיא צְרִיכָה לוֹ בְּיוֹם טוֹב עַצְמוֹ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:23
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:23](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:23)
+
+
+אֲבָל אָסוּר לְיִשְׂרָאֵל לִגְרֹד אֶת הָעֲרֵבָה אוֹ שְׁאָר כָּל הַכֵּלִים, אַף עַל פִּי שֶׁדַּעְתּוֹ לַחֲזֹר וְלֶאֱפוֹת בּוֹ בַּיּוֹם וְנִמְצָא שֶׁגְּרִידָה זוֹ הִיא לְצֹרֶךְ יוֹם טוֹב עַצְמוֹ, אַף עַל פִּי כֵן לֹא הִתִּירוּהוּ, לְפִי שֶׁאִסּוּר הַגְּרִידָה הוּא מִפְּנֵי שֶׁהוּא מְמַחֵק הָעֵץ כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן שכ"ג, וּמְחִיקָה אֵין בָּהּ צֹרֶךְ יוֹם טוֹב כְּלָל, שֶׁהֲרֵי אֶפְשָׁר לְהַעֲבִיר הַבָּצֵק מֵהַכֵּלִים בְּלֹא מְחִיקַת הָעֵץ, כְּגוֹן עַל יְדֵי הֲדָחָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:24
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:24](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:24)
+
+
+יֵשׁ לִזָּהֵר לְכַתְּחִלָּה שֶׁלֹּא לִתֵּן הָעֲרֵבָה שֶׁלָּשִׁין בָּהּ עַל גַּבֵּי כַּר אוֹ כֶּסֶת שֶׁל צֶמֶר בִּשְׁעַת הַלִּישָׁה, לְפִי שֶׁהֵן מְחַמְּמִין אֶת הָעֲרֵבָה וְהִיא מְחַמֶּמֶת אֶת הָעִסָּה שֶׁבְּתוֹכָהּ. אֲבָל מֻתָּר לִתֵּן אוֹתָהּ עַל גַּבֵּי בֶּגֶד שֶׁל צֶמֶר אוֹ עַל גַּבֵּי כַּר אוֹ כֶּסֶת שֶׁל עוֹר, לְפִי שֶׁאֵינָן מְחַמְּמִין כָּל כָּךְ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:25
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:25](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:25)
+
+
+אִם הָעִסָּה הִיא רַכָּה מְאֹד שֶׁנָּתְנוּ בָּהּ מַיִם יוֹתֵר מִן הָרָאוּי — אֵין לְהוֹסִיף קֶמַח לְתוֹךְ הַלִּישָׁה כְּדֵי שֶׁתְּהֵא הָעִסָּה כָּרָאוּי, לְפִי שֶׁהַקֶּמַח שֶׁמּוֹסִיפִין יֵשׁ לָחֹשׁ בּוֹ שֶׁמָּא אֵין כֻּלּוֹ נִלּוֹשׁ וְנִגְבָּל יָפֶה עַד שֶׁיִּהְיֶה כֻּלּוֹ בָּצֵק, אֶלָּא נִשְׁאַר מִמֶּנּוּ מְעַט קֶמַח בְּעַיִן בְּתוֹךְ הָעִסָּה, וַאֲפִלּוּ לְאַחַר אֲפִיָּה עוֹדֶנּוּ בְּעַיִן, וְשֶׁמָּא לֹא נִקְלָה אוֹתוֹ קֶמַח יָפֶה (שֶׁהַקֶּמַח שֶׁנִּקְלָה יָפֶה אֵינוֹ בָּא לִידֵי חִמּוּץ כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"ג), וְיֵשׁ לָחֹשׁ שֶׁמָּא יָבֹא לְתוֹךְ הַתַּבְשִׁיל בְּפֶסַח וְיִתְחַמֵּץ. 
+אֶלָּא כֵּיצַד יַעֲשֶׂה? יָלוּשׁ אָדָם אַחֵר עוֹד עִסָּה אַחֶרֶת קְטַנָּה מֵגִּבּוּל קָשֶׁה וִיבֵשׁוּת מַיִם וִיעָרֵב אוֹתָהּ עִם הָעִסָּה הָרַכָּה הַמְלֻחְלֶחֶת שֶׁנִּתּוֹסֵף בָּהּ מַיִם, וִיקַבְּלוּ זוֹ מִזּוֹ וְזוֹ מִזּוֹ לַחְלוּחִית וִיבֵשׁוּת עַד שֶׁיַּגִּיעַ לְמִדָּה בֵּינוֹנִית. אֲבָל אָדָם אֶחָד אֵין לוֹ לָלוּשׁ שְׁתֵּיהֶן כְּאַחַת, שֶׁאִי אֶפְשָׁר לָלוּשׁ שְׁתֵּי עִסּוֹת כְּאַחַת וּלְהִתְעַסֵּק בָּהֶן יָפֶה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:26
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:26](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:26)
+
+
+וּבְדִיעֲבַד שֶׁעָבַר וְהוֹסִיף קֶמַח בָּעִסָּה הָרַכָּה — מֻתֶּרֶת בַּאֲכִילָה. אֶלָּא שֶׁלְּכַתְּחִלָּה יֵשׁ לִזָּהֵר בַּמַּצּוֹת הַלָּלוּ שֶׁלֹּא יָבֹאוּ לְתוֹךְ דָּבָר לַח, שֶׁלֹּא יִתְחַמֵּץ הַקֶּמַח שֶׁבְּתוֹכָן. אֲבָל כְּשֶׁאוֹכְלָן כְּשֶׁהֵן יְבֵשׁוֹת, וְאַף שֶׁלּוֹעֲסָן בְּשִׁנָּיו — אֵין הָרֹק מַחְמִיצוֹ, כֵּיוָן שֶׁאֵין שׁוֹהִין בַּפֶּה שִׁעוּר מִיל. 
+אֲבָל בְּדִיעֲבַד שֶׁעָבַר וְעָשָׂה מֵהֶן תַּבְשִׁיל — מֻתָּר בַּאֲכִילָה, שֶׁהֲרֵי אֵין כָּאן אֶלָּא חֲשָׁשָׁא בְּעָלְמָא, שֶׁמָּא נִשְׁאַר מְעַט קֶמַח בְּעַיִן, וְשֶׁמָּא לֹא נִקְלָה יָפֶה. 
+אֲבָל מַצָּה שֶׁיּוֹדֵעַ שֶׁנִּלּוֹשׁ בְּתוֹכָהּ קֶמַח — יֵשׁ לְהַחֲמִיר אֲפִלּוּ בְּדִיעֲבַד שֶׁעָבַר וּנְתָנָהּ לְתוֹךְ דָּבָר לַח, עַיֵּן סִימָן תס"ג:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:27
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:27](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:27)
+
+
+צָרִיךְ לִזָּהֵר לְהַרְחִיק הַמַּצּוֹת מִן הַקֶּמַח, כִּי הַקֶּמַח הַנִּדְבָּק בָּהֶן בָּא אַחַר כָּךְ לְתוֹךְ הַתַּבְשִׁיל וּמִתְחַמֵּץ. וְלָכֵן אוֹתוֹ הַמּוֹדֵד קֶמַח לְתוֹךְ הָעֲרֵבָה — לֹא יִקְרַב אֶל הָעִסּוֹת עַד שֶׁיְּנַקֶּה מַלְבּוּשָׁיו מִקֶּמַח וְיָדִיחַ יָדָיו תְּחִלָּה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:28
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:28](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:28)
+
+
+הַמְדַקְדְּקִים נוֹהֲגִין לָלוּשׁ בְּסֵפֶל, וְאַחַר כָּל עִסָּה וְעִסָּה יָדִיחַ הַסֵּפֶל וִינַגְּבוֹ בְּמַפָּה, אֶלָּא אִם כֵּן לָשׁ מִיָּד בְּלִי הֶפְסֵק. וְהַמִּנְהָג הַנָּכוֹן לִהְיוֹת לוֹ שְׁנֵי סְפָלִים, לְהַחֲלִיף בֵּין עִסָּה לְעִסָּה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:29
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:29](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:29)
+
+
+אוֹתוֹ שֶׁלָּשׁ הָעִסָּה וְאוֹתָן שֶׁתִּקְּנוּ הַמַּצּוֹת (וְכֵן אוֹתוֹ שֶׁנּוֹתֵן הַקֶּמַח) יָדִיחוּ יְדֵיהֶם בֵּין כָּל עִסָּה וְעִסָּה (אֶלָּא אִם כֵּן מִתְעַסְּקִין מִיָּד בְּלִי הֶפְסֵק כְּלָל):
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:30
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:30](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:30)
+
+
+וְצָרִיךְ לִזָּהֵר לְבַעֵר הַפֵּרוּרִין מֵעַל הַשֻּׁלְחָן אַחַר כָּל עִסָּה וְעִסָּה. וְאִם יֵשׁ בּוֹ נֶקֶב אוֹ סֶדֶק — צָרִיךְ לְסָתְמָן שֶׁלֹּא יִכָּנֵס בָּהֶן בָּצֵק וְיַחְמִיץ שָׁם וְאַחַר כָּךְ יִתְעָרֵב בָּעִסָּה. 
+וּלְפִי שֶׁרֹב הַשֻּׁלְחָנוֹת יֵשׁ בָּהֶם סְדָקִים, לְפִיכָךְ יֵשׁ נוֹהֲגִים לַעֲשׂוֹת הַמַּצָּה עַל הַסָּדִין. וְסָדִין שֶׁעָשׂוּ עָלָיו מַצּוֹת פַּעַם אַחַת, אִם רוֹצֶה לַעֲשׂוֹת עָלָיו פַּעַם ב' — לֹא דַּי לוֹ בַּהֲדָחָה, לְפִי שֶׁהֶחָמֵץ נִדְבַּק בּוֹ, אֶלָּא צָרִיךְ לְכַבְּסוֹ הֵיטֵב. וַאֲפִלּוּ לֹא עָשָׂה מַצּוֹת בַּפַּעַם הָא' אֶלָּא עַל עֵבֶר אֶחָד שֶׁל הַסָּדִין — אֵין לוֹ לְהָפְכוֹ לַעֲשׂוֹת עַל עֵבֶר הַשֵּׁנִי בְּלֹא כִּבּוּס, לְפִי שֶׁהֶחָמֵץ מְבַצְבֵּץ וְיוֹצֵא מֵעֵבֶר עַל עֵבֶר. וְקֹדֶם הַכִּבּוּס צָרִיךְ לְהַתִּיר כָּל הַתְּפִירוֹת שֶׁבּוֹ, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ג, חוּץ מִן הַתְּפִירוֹת שֶׁבָּאִימְרָא שֶׁאֵין צָרִיךְ לְהַתִּיר, לְפִי שֶׁאֵין דֶּרֶךְ לַעֲשׂוֹת מַצּוֹת עַל הָאִימְרָא אֶלָּא בְּאֶמְצַע הַסָּדִין. 
+וְאִם עָבַר וְעָשָׂה עָלָיו מַצּוֹת בְּלֹא כִּבּוּס, אִם הוּא תּוֹךְ הַפֶּסַח — יֵשׁ לְאָסְרָן, כֵּיוָן שֶׁחָמֵץ בְּפֶסַח בְּמַשֶּׁהוּ, וְקָרוֹב לְוַדַּאי שֶׁנִּתְעָרֵב בָּהֶן פֵּרוּר מַשֶּׁהוּ. אַךְ אִם הָפַךְ הַסָּדִין אוֹ שֶׁכִּבְּסוֹ, אַף שֶׁלֹּא הִתִּיר הַתְּפִירוֹת — אֵין לְהַחֲמִיר וְלֶאֱסֹר הַמַּצּוֹת:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:31
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:31](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:31)
+
+
+הָעֲרֵבָה שֶׁלָּשִׁין בָּהּ — יֵשׁ לִזָּהֵר שֶׁלֹּא יִהְיֶה בָּהּ שׁוּם גֻּמָּא וְסֶדֶק שֶׁלֹּא יוּכַל לְנַקְּרָם אַחַר הַלִּישָׁה. וַאֲפִלּוּ עַל שְׂפָתָהּ לֹא יִהְיֶה שׁוּם גֻּמָּא וְסֶדֶק שֶׁלֹּא יוּכַל לְנַקְּרָם, לְפִי שֶׁהַבָּצֵק הַנִּכְנָס שָׁם מִתְחַמֵּץ כְּשֶׁשּׁוֹהֶה שִׁעוּר מִיל, וְאַחַר כָּךְ כְּשֶׁחוֹזֵר וְלָשׁ בָּהּ מִתְעָרֵב בָּצֵק זֶה בָּעִסָּה. וְכֵיצַד יַעֲשֶׂה? אִם יֵשׁ סְדָקִים בָּעֲרֵבָה — יַרְחִיב אוֹתָם כְּרֹחַב אֶצְבַּע אוֹ פָּחוֹת, כְּדֵי שֶׁיּוּכַל לְנַקְּרָם הֵיטֵב, וְאַחַר כָּךְ יִסְתְּמֵם וְיַחֲלִיקֵם לְהַשְׁווֹתָם יָפֶה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 459:32
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:32](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/459:32)
+
+
+וְכֵן הַמַּרְדֶּה שֶׁמַּכְנִיסִין בָּהּ הַפַּת לַתַּנּוּר וּמוֹצִיאִין בָּהּ מִן הַתַּנּוּר תְּהֵא חֲלָקָה בְּלִי שׁוּם סֶדֶק וְגֻמָּא, שֶׁלֹּא יִכָּנֵס לְשָׁם בָּצֵק וְיִתְחַמֵּץ. אֲבָל כְּשֶׁהִיא חֲלָקָה אֵין בָּצֵק מִתְדַּבֵּק בָּהּ כְּלָל, וְלָכֵן אֵין צָרִיךְ לְהָדִיחָהּ כְּלָל אַחַר גְּמַר הָאֲפִיָּה אַף שֶׁצְּרִיכָה לוֹ לַחֲזֹר וְלֶאֱפוֹת בּוֹ פַּעַם אַחֶרֶת:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:1)
+
+
+**דִּינֵי מַצּוֹת הַמִּצְוָה וּבוֹ י"ב סְעִיפִים:**
+כְּבָר נִתְבָּאֵר בְּסִימָן תנ"ג שֶׁאֵין אָדָם יוֹצֵא יְדֵי חוֹבָתוֹ אֶלָּא בְּמַצָּה שֶׁיִּשְׂרָאֵל בֶּן דַּעַת נִתְעַסֵּק בְּלִישָׁתָהּ וַעֲרִיכָתָהּ וַאֲפִיָּתָהּ לְשֵׁם הַפֶּסַח, אֲבָל אִם בְּאֶחָד מֵהָעֲסָקִים הַלָּלוּ נִתְעַסֵּק נָכְרִי אוֹ חֵרֵשׁ שׁוֹטֶה וְקָטָן, [חֵרֵשׁ] דְּהַיְנוּ שֶׁאֵינוֹ שׁוֹמֵעַ וְאֵינוֹ מְדַבֵּר, אוֹ שׁוֹטֶה דְּהַיְנוּ שֶׁמְּאַבֵּד מַה שֶּׁנּוֹתְנִים לוֹ, אוֹ קָטָן דְּהַיְנוּ שֶׁלֹּא הֵבִיא שְׁתֵּי שְׂעָרוֹת, אֲפִלּוּ אִם יִשְׂרָאֵל גָּדוֹל בֶּן דַּעַת עוֹמֵד עֲלֵיהֶם וּמְלַמְּדָם וּמַזְהִירָם שֶׁיִּתְעַסְּקוּ בָּהּ לְשֵׁם הַפֶּסַח — אֵין אָדָם יוֹצֵא בָּהּ, לְפִי שֶׁהַנָּכְרִי אֵינוֹ שׁוֹמֵעַ בְּקוֹל יִשְׂרָאֵל הַמַּזְהִירוֹ וְהוּא עוֹשֶׂה עַל דַּעַת עַצְמוֹ וְאֵינוֹ מִתְכַּוֵּן לְשֵׁם הַפֶּסַח, וְחֵרֵשׁ שׁוֹטֶה וְקָטָן אֵין בָּהֶם דַּעַת לְכַוֵּן לְשֵׁם הַפֶּסַח. וְאַף אִם הֵם אוֹמְרִים בְּפֵרוּשׁ שֶׁמִּתְכַּוְּנִים לְשֵׁם הַפֶּסַח — אֵין כַּוָּנָתָם וּמַחֲשַׁבְתָּם שָׁוָה כְּלוּם, כֵּיוָן שֶׁאֵין בָּהֶם דַּעַת. 
+וְיֵשׁ חוֹלְקִין עַל זֶה וְאוֹמְרִים שֶׁאִם יִשְׂרָאֵל גָּדוֹל בֶּן דַּעַת עוֹמֵד וּמַשְׁגִּיחַ עֲלֵיהֶם שֶׁלֹּא תִּתְחַמֵּץ הָעִסָּה בִּידֵיהֶם, אַף עַל פִּי שֶׁהֵם אֵינָם מִתְכַּוְּנִים לְשֵׁם הַפֶּסַח, שֶׁאֵין צָרִיךְ כְּלָל שֶׁתְּהֵא כַּוָּנַת הַלִּישָׁה לְשֵׁם פֶּסַח, אֶלָּא שֶׁיְּהֵא הַשִּׁמּוּר מֵחִמּוּץ מִלִּישָׁה וָאֵילָךְ לְשֵׁם הַפֶּסַח כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תנ"ג, וְכָאן הֲרֵי יִשְׂרָאֵל בֶּן דַּעַת עוֹמֵד עֲלֵיהֶם וּמַשְׁגִּיחַ עַל הָעִסָּה שֶׁבִּידֵיהֶם וּמְשַׁמְּרָהּ מֵחִמּוּץ לְשֵׁם פֶּסַח. 
+וְהָעִקָּר כַּסְּבָרָא הָרִאשׁוֹנָה. וּמִכָּל מָקוֹם, בִּשְׁעַת הַדְּחָק שֶׁאִי אֶפְשָׁר בְּעִנְיָן אַחֵר, כְּגוֹן זָקֵן אוֹ חוֹלֶה שֶׁאִי אֶפְשָׁר לוֹ לָלוּשׁ וְלֶאֱפוֹת בְּעַצְמוֹ וְהוּא בֵּין הַנָּכְרִים וְאֵין שָׁם יִשְׂרָאֵל — יֵשׁ לִסְמֹךְ עַל סְבָרָא הָאַחֲרוֹנָה. וּמִכָּל מָקוֹם, נָכוֹן הַדָּבָר שֶׁיְּלַמֵּד וְיַזְהִ[י]ר אֶת הַנָּכְרִי שֶׁיַּעֲסֹק בָּהּ לְשֵׁם פֶּסַח, וְגַם הוּא יְסַיֵּעַ קְצָת בְּלִישָׁתָהּ, שֶׁאָז עוֹשֶׂה הַנָּכְרִי עַל דַּעַת הַיִּשְׂרָאֵל הַמְסַיְּעוֹ וְלֹא עַל דַּעַת עַצְמוֹ, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן י"א עַיֵּן שָׁם. 
+וְאִם אֶפְשָׁר לוֹ לִמְצֹא יִשְׂרָאֵל אֲפִלּוּ חֵרֵשׁ שׁוֹטֶה וְקָטָן, מוּטָב שֶׁיַּעֲשׂוּ הֵם שֶׁהֵם שׁוֹמְעִים בְּקוֹלוֹ וְעוֹשִׂין לְדַעְתּוֹ, מִשֶּׁיַּעֲשֶׂה עַל יְדֵי נָכְרִי שֶׁאֵינוֹ שׁוֹמֵעַ בְּקוֹלוֹ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:2)
+
+
+הַנִּקּוּר שֶׁמְּנַקְּרִין הַמַּצּוֹת שֶׁל מִצְוָה — יֵשׁ לְהִסְתַּפֵּק אִם מֻתָּר לַעֲשׂוֹתוֹ עַל יְדֵי נָכְרִי אוֹ עַל יְדֵי חֵרֵשׁ שׁוֹטֶה וְקָטָן. וְטוֹב לְהַחֲמִיר לְכַתְּחִלָּה אֲפִלּוּ יִשְׂרָאֵל בֶּן דַּעַת עוֹמֵד עֲלֵיהֶם וּמַזְהִירָם שֶׁיַּעֲשׂוּ לְשֵׁם הַפֶּסַח. 
+אֲבָל שְׁאָר הַמַּצּוֹת, אַף עַל פִּי שֶׁיִּשְׂרָאֵל קְדוֹשִׁים הֵם וְנָהֲגוּ לַעֲשׂוֹת לָהֶם שִׁמּוּר מֵחִמּוּץ לְשֵׁם הַפֶּסַח, מִכָּל מָקוֹם נוֹהֲגִים לְנַקְּרָם עַל יְדֵי קְטַנִּים, כֵּיוָן שֶׁגַּם גְּדוֹלִים עוֹמְדִים עַל גַּבֵּיהֶם וּמַשְׁגִּיחִין עַל הַמַּצּוֹת שֶׁבִּידֵיהֶם שֶׁלֹּא יָבֹאוּ לִידֵי חִמּוּץ, וְזֶה נִקְרָא שִׁמּוּר גָּמוּר לְפִי סְבָרָא הָאַחֲרוֹנָה שֶׁנִּתְבָּאֵר, עַיֵּן סִימָן תע"ז:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:3)
+
+
+גְּדוֹלֵי הַחֲכָמִים הָיוּ מִשְׁתַּדְּלִין בְּעַצְמָן בְּמַצּוֹת מִצְוָה וְעוֹמְדִין עַל עֲשִׂיָּתָן וּמְזָרְזִין אֶת הָעוֹסְקִין בָּהֶן וּמְסַיְּעִין בַּעֲרִיכָתָן. וְכֵן רָאוּי לְכָל אָדָם לַעֲשׂוֹת לְהִטַּפֵּל הוּא עַצְמוֹ בַּמִּצְוָה, שֶׁכֵּן הוּא בְּכָל הַמִּצְוֹת: "מִצְוָה בּוֹ יוֹתֵר מִבִּשְׁלוּחוֹ":
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:4)
+
+
+וְעַכְשָׁו שֶׁנִּתְקַלְקְלוּ הַדּוֹרוֹת וְרֹב הֲמוֹן עַם אֵין נִזְהָרִין בְּכָל דִּקְדּוּקִים שֶׁדִּקְדְּקוּ חֲכָמִים בִּשְׁמִירַת הַמַּצּוֹת מֵחִמּוּץ — רָאוּי לְכָל אָדָם אַף בִּשְׁאָר הַמַּצּוֹת לַעֲמֹד עַל עֲשִׂיָּתָן, וְלֹא לְהַאֲמִין לְעַמֵּי הָאָרֶץ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:5)
+
+
+הַלָּשׁ עִסָּה אַחַר זְמַן אִסּוּר חָמֵץ — טוֹב שֶׁיֹּאמַר בִּשְׁעַת לִישָׁה: "כָּל פֵּרוּרִין שֶׁיִּפְּלוּ בִּשְׁעַת לִישָׁה וַעֲרִיכָה וְכֵן הַבָּצֵק שֶׁיִּדְבַּק בַּכֵּלִים אֲנִי מְבַטֵּל וּמַפְקִיר אוֹתָם". וּכְשֶׁהוּא אוֹמֵר כֵּן, אַף כְּשֶׁיִּתְחַמְּצוּ הַפֵּרוּרִין — אֵינוֹ עוֹבֵר עֲלֵיהֶם בְּ"בַל יֵרָאֶה" וּ"בַל יִמָּצֵא", אַף אִם יֵשׁ בָּהֶם כְּזַיִת כְּשֶׁיִּתְקַבְּצוּ וְיִתְדַּבְּקוּ יַחַד, כֵּיוָן שֶׁכְּבָר בִּטְּלָם קֹדֶם שֶׁנִּתְחַמְּצוּ, שֶׁאָז הֵם עֲדַיִן בִּרְשׁוּתוֹ לְבַטְּלָן וּלְהַפְקִירָן, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ד. 
+אֲבָל אִם לֹא יְבַטְּלֵם קֹדֶם שֶׁיִּתְחַמְּצוּ — יֵשׁ לָחֹשׁ שֶׁמָּא לֹא יְבַעֲרֵם מִן הָעוֹלָם מִיָּד לְאַחַר שֶׁנִּתְחַמְּצוּ, וְיַעֲבֹר עֲלֵיהֶם בְּ"בַל יֵרָאֶה" וּ"בַל יִמָּצֵא" מִדִּבְרֵי סוֹפְרִים אַף שֶׁאֵין בָּהֶם כְּזַיִת, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תמ"ב. 
+(וְאַף שֶׁנִּתְבָּאֵר בְּסִימָן תל"ד שֶׁהַפֵּרוּרִים אֵין צָרִיךְ לְבַטְּלָם וּלְהַפְקִירָם כְּלָל שֶׁמֵּאֲלֵיהֶם הֵם הֶפְקֵר, הַיְנוּ פֵּרוּרֵי הַפַּת שֶׁאִי אֶפְשָׁר שֶׁיִּתְדַּבְּקוּ יַחַד וְכָל פֵּרוּר בִּפְנֵי עַצְמוֹ אֵינוֹ חָשׁוּב כְּלוּם וּבָטֵל מֵאֵלָיו, אֲבָל פֵּרוּרֵי בָּצֵק כֵּיוָן שֶׁאֶפְשָׁר שֶׁעַל יְדֵי כִּבּוּד הַבַּיִת יִתְקַבְּצוּ וְיִתְדַּבְּקוּ וְיִהְיוּ חֲתִיכָה אַחַת — יֵשׁ בָּהֶן חֲשִׁיבוּת קְצָת וְאֵינָן בְּטֵלִים מֵאֲלֵיהֶם). 
+וּכְשֶׁמְּבַטֵּל הַפֵּרוּרִין יֹאמַר: "הַפֵּרוּרִין יִהְיוּ הֶפְקֵר", אוֹ "אֲנִי מַפְקִירָם", וְלֹא כְּמוֹ שֶׁנּוֹהֲגִים הֲמוֹן עַם לוֹמַר: "פֵּרוּרִין הֶפְקֵר", דְּמַשְׁמַע שֶׁמֵּאֲלֵיהֶם הֵם הֶפְקֵר וְלֹא שֶׁהוּא מַפְקִירָם. וְאַף שֶׁיֵּשׁ מִי שֶׁיִּשְּׁבוּ הַמִּנְהָג, מִכָּל מָקוֹם יוֹתֵר טוֹב לוֹמַר בַּלָּשׁוֹן הַמְבֹרָר יוֹתֵר, וְעַל כָּל פָּנִים שֶׁיֹּאמַר בְּלָשׁוֹן שֶׁמֵּבִין, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תל"ד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:6
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:6)
+
+
+וּלְאַחַר גְּמַר הַלִּישָׁה — צָרִיךְ לְכַבֵּד אֶת הַבַּיִת וְאֶת הַשֻּׁלְחָן שֶׁעָשׂוּ עָלָיו מַצּוֹת וְאֶת מְקוֹם הַלִּישָׁה, כְּדֵי לְבַעֵר אֶת הַפֵּרוּרִין, שֶׁאַף עַל פִּי שֶׁבִּטְּלָם קֹדֶם שֶׁנִּתְחַמְּצוּ, מִכָּל מָקוֹם לְאַחַר שֶׁנִּתְחַמְּצוּ צָרִיךְ הוּא לְבַעֲרָם שֶׁלֹּא יִהְיֶה חָמֵץ בִּרְשׁוּתוֹ בְּפֶסַח, וְהַפֵּרוּרִין שֶׁמּוֹצֵא — יִשְׂרְפֵם, וְלֹא יִדְרְסֵם בְּרַגְלָיו בֶּעָפָר, שֶׁאַף עַל פִּי שֶׁהֵם מִתְבַּעֲרִים בְּכָךְ, מִכָּל מָקוֹם כֵּיוָן שֶׁכְּבָר הִגִּיעַ זְמַן אִסּוּר חָמֵץ — אֵין בִּעוּר חָמֵץ אֶלָּא בִּשְׂרֵפָה לְפִי מִנְהַג מְדִינוֹת אֵלּוּ. לְפִיכָךְ, טוֹב שֶׁמִּיָּד שֶׁהַפֵּרוּרִין נוֹפְלִין לָאָרֶץ קֹדֶם שֶׁיִּתְחַמְּצוּ — יִדְרְסֵם בְּרַגְלָיו בֶּעָפָר כְּדֵי שֶׁיִּתְבַּעֲרוּ מִיָּד, וְלֹא יִצְטָרֵךְ לְשָׂרְפָם אַחַר כָּךְ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:7
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:7)
+
+
+אֵין עוֹשִׂין סְרִיקִין הַמְצֻיָּרִין, דְּהַיְנוּ לְצַיֵּר בַּמַּצּוֹת כְּמִין חַיָּה וָעוֹף, לְפִי שֶׁהוּא שׁוֹהֶא עֲלֵיהֶן לְצַיְּרָן, וּפְעָמִים יָבוֹאוּ לִידֵי חִמּוּץ עַל יְדֵי שְׁהִיָּה זוֹ. וַאֲפִלּוּ הַמַּצּוֹת הֵן רְקִיקִים דַּקִּים שֶׁאֵינָן מְמַהֲרִין לְהַחְמִיץ, אַף עַל פִּי כֵן אָסְרוּ חֲכָמִים. וַאֲפִלּוּ רוֹצֶה לַעֲשׂוֹת הַצִּיּוּר עַל יְדֵי דְּפוּס שֶׁאֵינוֹ שׁוֹהֶה כְּלוּם, אַף עַל פִּי כֵן לֹא חִלְּקוּ חֲכָמִים בִּגְזֵרָתָם, לְפִי שֶׁהָרוֹאֶה שֶׁיֹּאפֶה מַצּוֹת מְצֻיָּרוֹת אֵינוֹ יוֹדֵעַ שֶׁנַּעֲשׂוּ עַל יְדֵי דְּפוּס וְיָבֹא לְהַתִּיר לַעֲשׂוֹת בְּלֹא דְּפוּס:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:8
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:8)
+
+
+אֲבָל הַנִּקּוּר שֶׁמְּנַקְּרִין הַמַּצּוֹת כְּדֵי שֶׁלֹּא יִתְפְּחוּ, אַף עַל פִּי שֶׁעוֹשֶׂה עַל יְדֵי מַסְרֵק וְנַעֲשֶׂה כְּעֵין צִיּוּר עַל הַמַּצָּה, מִכָּל מָקוֹם כֵּיוָן שֶׁאֵינוֹ מִתְכַּוֵּן לְצִיּוּר — הֲרֵי זֶה מֻתָּר. 
+וּמִכָּל מָקוֹם, טוֹב לְמַהֵר לַעֲשׂוֹתוֹ בְּכָל מַה דְּאֶפְשָׁר, שֶׁהֲרֵי כְּשֶׁמְּנַקֵּר מִקְצָתָהּ הָאֶחָד שׁוֹהֶה מִקְצָתָהּ הַשֵּׁנִי בְּלֹא עֵסֶק כְּלָל:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:9
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:9)
+
+
+אִם עָבַר וְעָשָׂה צִיּוּרִין עַל הַמַּצּוֹת — מֻתָּרוֹת בַּאֲכִילָה אִם לֹא שָׁהָה בְּצִיּוּרָן שִׁעוּר חִמּוּץ. וַאֲפִלּוּ לְכַתְּחִלָּה אָדָם יוֹצֵא בָּהֶן יְדֵי חוֹבָתוֹ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:10
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:10)
+
+
+אֵין עוֹשִׂין מַצָּה עָבָה טֶפַח, שֶׁכְּשֶׁהִיא עָבָה כָּל כָּךְ יֵשׁ לָחֹשׁ שֶׁמָּא לֹא יִשְׁלֹט חֹם הָאֵשׁ בְּתוֹכָהּ וְתִתְחַמֵּץ בְּתוֹכָהּ בִּשְׁעַת אֲפִיָּתָהּ. אֲבָל פָּחוֹת מִטֶּפַח אֲפִלּוּ מַשֶּׁהוּ — מֻתָּר לַעֲשׂוֹת לְכַתְּחִלָּה מֵעִקַּר הַדִּין, לְפִי שֶׁחֹם הַתַּנּוּר שׁוֹלֵט בְּתוֹךְ עָבְיוֹ כְּשֶׁאֵין בּוֹ טֶפַח. 
+וּמִכָּל מָקוֹם, טוֹב לַעֲשׂוֹת הַמַּצּוֹת רְקִיקִין דַּקִּין, שֶׁאֵין מְמַהֲרִין לְהַחְמִיץ כָּל כָּךְ כְּמוֹ הָעָבוֹת כְּשֶׁעֲדַיִן הֵן חוּץ לַתַּנּוּר. 
+וְאִם עָבַר וְעָשָׂה מַצּוֹת עָבוֹת טֶפַח אוֹ יוֹתֵר — מֻתָּרוֹת בַּאֲכִילָה. וּמִכָּל מָקוֹם, יֵשׁ לְעַיֵּן בְּתוֹךְ עָבְיָהּ אִם נֶאֱפֵית יָפֶה וְלֹא נִתְחַמְּצָה שָׁם. וְאַף עַל פִּי כֵן טוֹב שֶׁלֹּא לִקַּח אוֹתָהּ לְמַצּוֹת מִצְוָה:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:11
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:11](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:11)
+
+
+אֵין לְהָקֵל בְּמַה שֶּׁהֶחְמִירוּ הַקַּדְמוֹנִים שֶׁלֹּא לַעֲשׂוֹת בְּפֶסַח מִינֵי מוּלְיָתוֹת, שֶׁקּוֹרִין פאנד"ש אוֹ פלאדינ"ש, דְּהַיְנוּ עִסּוֹת מַצּוֹת מְמֻלָּאוֹת בְּבָשָׂר אוֹ בִּגְבִינָה, לְפִי שֶׁבִּשְׁעַת אֲפִיָּה יוֹצֵא לֵחָה מֵהַבָּשָׂר וְהַגְּבִינָה וּמְלַחְלַחַת אֶת הָעִסָּה וּמְעַכֶּבֶת אֲפִיָּתָהּ. וְעוֹד שֶׁלֵּחָה זוֹ דִּינָהּ כְּמֵי פֵּרוֹת שֶׁכְּשֶׁהֵם מִתְעָרְבִים בְּעִסָּה שֶׁנִּלּוֹשָׁה בְּמַיִם הִיא מְמַהֶרֶת לְהַחְמִיץ מִיָּד כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"ב, וְאִם כֵּן יֵשׁ לָחֹשׁ שֶׁמָּא כְּשֶׁיָּצְאָה הַלֵּחָה לְתוֹךְ הָעִסָּה נִתְחַמְּצָה מִיָּד קֹדֶם שֶׁהִסְפִּיק חֹם הָאֵשׁ לִשְׁלֹט בָּהּ לֶאֱפוֹתָהּ. 
+וְכֵן אֵין לִתֵּן בֵּיצִים לְתוֹךְ הַמַּצָּה שֶׁיִּתְאַפֶּה עִמָּהֶם, לְפִי שֶׁהַלֵּחָה הַיּוֹצְאָה מֵהֶם מְעַכֶּבֶת אֲפִיָּתָהּ. וַאֲפִלּוּ בֵּיצָה מְבֻשֶּׁלֶת אֵין לִתֵּן אַף עַל פִּי שֶׁאֵין לֵחָה יוֹצֵאת מִמֶּנָּה, מִכָּל מָקוֹם בִּמְקוֹם הַבֵּיצָה אֵין חֹם הָאֵשׁ שׁוֹלֵט שָׁם וְאֵין נֶאֱפֶה שָׁם יָפֶה. 
+וַאֲפִלּוּ בְּדִיעֲבַד שֶׁשָּׁכַח וְנָתַן אוֹתָהּ בְּתוֹךְ הַמַּצָּה — יֵשׁ לֶאֱסֹר הַמַּצָּה בַּאֲכִילָה וּבַהֲנָאָה, לְפִי מִנְהָגֵנוּ שֶׁאָנוּ אוֹסְרִין מַצָּה שֶׁנִּתְכַּפְּלָה בַּתַּנּוּר, לְפִי שֶׁאֵין חֹם הָאֵשׁ שׁוֹלֵט בִּמְקוֹם הַכֵּפֶל, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תס"א עַיֵּן שָׁם:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 460:12
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/460:12)
+
+
+אֲבָל אִם נָתַן לְתוֹכָהּ זֵרְעוֹנִים אֲפִלּוּ אֵינָם כְּתוּשִׁים — מֻתֶּרֶת בַּאֲכִילָה, לְפִי שֶׁדָּבָר קָטָן כָּזֶה אֵינוֹ מְעַכֵּב אֲפִיָּתָהּ. 
+וּמִכָּל מָקוֹם, לְכַתְּחִלָּה יֵשׁ לִזָּהֵר שֶׁלֹּא לִתֵּן לְתוֹכָהּ אֲפִלּוּ דְּבָרִים קְטַנִּים, אֶלָּא אִם כֵּן הֵם כְּתוּשִׁים, לְפִי שֶׁיֵּשׁ מִי שֶׁאוֹמֵר שֶׁאֲפִלּוּ דְּבָרִים קְטַנִּים מְעַכְּבִים אֶת הָאֲפִיָּה.
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 461:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:1)
+
+
+**דִּינֵי אֲפִיַּת הַמַּצָּה וּבְאֵיזֶה מַצָּה יוֹצֵא יְדֵי חוֹבָתוֹ וּבוֹ כ"ט סְעִיפִים:**
+תַּנּוּר שֶׁאָפוּ בּוֹ חָמֵץ כְּשֶׁרוֹצֶה לֶאֱפוֹת בּוֹ מַצָּה — צָרִיךְ לְהַכְשִׁירוֹ עַל יְדֵי לִבּוּן בָּאוּר, כְּדִין כְּלִי חֶרֶס שֶׁאֵין לוֹ הֶכְשֵׁר אֶלָּא עַל יְדֵי לִבּוּן. לְפִיכָךְ, צָרִיךְ לְהַסִּיקוֹ כָּל כָּךְ עַד שֶׁיִּהְיוּ נִיצוֹצוֹת נִתָּזִין מִמֶּנָּה, שֶׁבְּפָחוֹת מִכֵּן אֵינוֹ נִקְרָא לִבּוּן גָּמוּר, כְּמוֹ שֶׁנִּתְבָּאֵר בְּסִימָן תנ"א. 
+וְצָרִיךְ לִזָּהֵר שֶׁיֵּלְכוּ הַגֶּחָלִים עַל פְּנֵי כֻּלּוֹ (כְּדֵי לְהַכְשִׁיר אֶת כֻּלּוֹ), וְאֵין דַּי לוֹ (לְהַכְשִׁירוֹ) בְּלֶהָבָה בִּלְבַד, לְפִי שֶׁכְּמוֹ שֶׁבְּכָל הַשָּׁנָה כְּשֶׁנֶּאֱפָה חָמֵץ בְּתוֹכוֹ בּוֹלֵעַ מַמָּשׁ עַל יְדֵי גֶּחָלִים (שֶׁמְּפַזְּרִים אוֹתָם עַל גַּבֵּי הַתַּנּוּר קֹדֶם הָאֲפִיָּה) — כָּךְ הוּא פּוֹלְטוֹ עַל יְדֵי גֶּחָלִים. לְפִיכָךְ, אֲפִלּוּ אִם הִסִּיקוּהוּ כַּמָּה פְּעָמִים קֹדֶם הַפֶּסַח — אֵינוֹ מַסְפִּיק לְהַתִּיר לֶאֱפוֹת בּוֹ מַצָּה לְכַתְּחִלָּה, אֶלָּא אִם כֵּן כִּוֵּן לְהַתִּירוֹ לְצֹרֶךְ הַפֶּסַח, כִּי שֶׁמָּא לֹא הָלְכוּ הַגֶּחָלִים עַל פְּנֵי כֻּלּוֹ כָּל זְמַן שֶׁלֹּא נִתְכַּוֵּן לְכָךְ. 
+אֲבָל בְּדִיעֲבַד שֶׁעָבַר וְאָפָה בּוֹ מַצּוֹת — יֵשׁ לְהַתִּירָם בַּאֲכִילָה, דְּכֵיוָן שֶׁהֻסַּק כַּמָּה פְּעָמִים קָרוֹב הַדָּבָר שֶׁהָיוּ גֶּחָלִים עַל פְּנֵי כֻּלּוֹ, פַּעַם בְּמִקְצָת זֶה וּפַעַם בְּמִקְצָת זֶה. אֲבָל אִם לֹא הֻסַּק אֶלָּא פַּעַם אַחַת וְלֹא כִּוֵּן לְהַתִּירוֹ לְצֹרֶךְ הַפֶּסַח עַל יְדֵי הֶסֵּק זֶה וְסָפֵק לָנוּ אִם הָלְכוּ הַגֶּחָלִים עַל פְּנֵי כֻּלּוֹ — יֵשׁ לֶאֱסֹר אֲפִלּוּ בְּדִיעֲבַד:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 461:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:2)
+
+
+יֵשׁ נוֹהֲגִין לְהַטִּיל בַּתַּנּוּר קַרְקַע חֲדָשָׁה כְּדֵי שֶׁלֹּא יִצְטָרְכוּ לְהַכְשִׁירוֹ עַל יְדֵי הֶסֵּק, שֶׁהֶחָמֵץ הַבָּלוּעַ בְּגַגּוֹ וּבְקִירוֹתָיו הוּא נִפְלָט עַל יְדֵי לִבּוּן הַשַּׁלְהֶבֶת כְּשֶׁמַּסִּיקִין אוֹתוֹ לֶאֱפוֹת בּוֹ הַמַּצּוֹת. וּמִנְהָג יָפֶה הוּא. וּבִלְבַד שֶׁיַּטִּילוּ בּוֹ קַרְקַע עָבָה בִּכְדֵי אֶצְבַּע אוֹ יוֹתֵר עַל פְּנֵי כֻּלּוֹ, אֲבָל הֲטָחָה מוּעֶטֶת אֵינָהּ מוֹעֶלֶת כְּלוּם, שֶׁאֵינָהּ מַפְסֶקֶת בִּפְנֵי גִּעוּל חָמֵץ הַבָּלוּעַ בְּקַרְקָעִיתוֹ הַיְשָׁנָה שֶׁלֹּא יֵצֵא לַחוּץ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 461:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:3)
+
+
+כְּשֶׁמַּכְשִׁירוֹ עַל יְדֵי הֶסֵּק — טוֹב וְיָשָׁר הוּא לְגָרְפוֹ וּלְנַקּוֹתוֹ הֵיטֵב אַחַר הַהֶסֵּק וּלְהַמְתִּין עַד שֶׁיִּצְטַנֵּן קְצָת וְאַחַר כָּךְ יַחֲזֹר וְיַסִּיקוּהוּ שֵׁנִית לֶאֱפוֹת בּוֹ הַמַּצּוֹת, שֶׁאִם לֹא יַסִּיקוּהוּ שֵׁנִית אֶלָּא יֹאפֶה בּוֹ מִיָּד לְאַחַר שֶׁגָּרַף הַגֶּחָלִים אַחַר הַהֶסֵּק הָרִאשׁוֹן, וְכֵן אִם לֹא יַמְתִּין בֵּין הֶסֵּק לְהֶסֵּק עַד שֶׁיִּצְטַנֵּן קְצָת — יֵשׁ לָחֹשׁ שֶׁמָּא לֹא יַסִּיקֶנּוּ הֵיטֵב כָּל כָּךְ בַּהֶסֵּק הָרִאשׁוֹן שֶׁמַּסִּיקוֹ לְהַכְשִׁירוֹ, לְפִי שֶׁיִּתְיָרֵא שֶׁלֹּא יִשָּׂרְפוּ הַמַּצּוֹת שֶׁיֹּאפֶה בּוֹ אַחַר הֶסֵּק הָרִאשׁוֹן אוֹ אַחַר הֶסֵּק הַשֵּׁנִי:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 461:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:4)
+
+
+טַפְּקָא שֶׁל חֶרֶס חֲדָשָׁה, דְּהַיְנוּ כְּלִי שֶׁמַּסִּיקִין תַּחְתָּיו מִלְּמַטָּה וְאוֹפִין עַל גַּבָּהּ מִלְמַעְלָה — מֻתָּר לֶאֱפוֹת עָלָיו מַצּוֹת, דְּכֵיוָן שֶׁהָאוּר שׁוֹלֵט תַּחְתָּיו הוּא נִרְתָּח יָפֶה אַף עַל פִּי שֶׁאֵין הַשַּׁלְהֶבֶת עוֹלָה עַל גַּבָּיו, וְהַפַּת נֶאֱפֵית מִיָּד וְאֵינָהּ בָּאָה לִידֵי חִמּוּץ. 
+אֲבָל יֵשׁ לִזָּהֵר לְהַסִּיק תַּחְתָּיו תְּחִלָּה עַד שֶׁיִּהְיֶה מֻרְתָּח הֵיטֵב וְאַחַר כָּךְ יַדְבִּיק הַפַּת עַל גַּבָּיו. וְכֵן כְּשֶׁאוֹפֶה בְּאִלְפָּס בְּלֹא מַשְׁקֶה [יִזָּהֵר] לְהַסִּיק תַּחְתָּיו תְּחִלָּה עַד שֶׁיִּהְיֶה מֻרְתָּח הֵיטֵב וְאַחַר כָּךְ יַדְבִּיק הַפַּת בְּתוֹכָהּ, שֶׁאִם יַדְבִּיק הַפַּת מִתְּחִלָּה וְאַחַר כָּךְ יַרְתִּיחֶנּוּ — יֵשׁ לָחֹשׁ שֶׁמָּא קֹדֶם שֶׁיִּהְיֶה מֻרְתָּח הֵיטֵב תַּחְמִיץ הַפַּת. וַאֲפִלּוּ בְּדִיעֲבַד שֶׁעָבַר וְהִדְבִּיק וְאַחַר כָּךְ הִרְתִּיחַ — נָכוֹן לְהַחֲמִיר שֶׁלֹּא לְאָכְלָהּ בְּפֶסַח אִם אֶפְשָׁר לוֹ:
+
+
+###### Shulchan Arukh HaRav, Orach Chayim 461:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/461:5)
+
+
+אִם שָׂמוּ מַצָּה עַל הַנְּיָר בְּתוֹךְ הַתַּנּוּר לֶאֱפוֹתָהּ עִם הַנְּיָר — אֵין לְהַחֲמִיר בָּהּ בְּדִיעֲבַד, שֶׁבְּוַדַּאי שָׁלַט בָּהּ חֹם הָאוּר דֶּרֶךְ הַנְּיָר וְנֶאֱפֵית בִּמְהֵרָה קֹדֶם שֶׁתַּסְפִּיק לְהִתְחַמֵּץ, אֲבָל לְכַתְּחִלָּה טוֹב לִזָּהֵר שֶׁלֹּא לַעֲשׂוֹת כֵּן:
 
 

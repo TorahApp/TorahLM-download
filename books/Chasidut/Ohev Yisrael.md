@@ -17,7 +17,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ohev Yisrael, Zhitomir, 1863. (Segments: 699, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 13)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 13)
 
 
 ## Title

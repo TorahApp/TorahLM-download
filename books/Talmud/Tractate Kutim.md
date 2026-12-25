@@ -40,12 +40,12 @@ The Samaritans in some of their ways resemble the Gentiles and in some resemble 
 אין מביאין מהן לא קיני זבין ולא קיני זבות ולא קיני יולדות ולא חטאות ולא אשמות אבל מקבלין מידן
 
 
-We do not accept from them for offering [in the Temple] sacrificial birds brought by males with a flux,¹ or sacrificial birds brought by females with a flux,² 29. or sacrificial birds brought by women after childbirth,³ XII, 6, 8. or sin-offerings or trespass-offerings, but we receive from them vows and free-will-offerings.⁴
+We do not accept from them for offering [in the Temple] sacrificial birds brought by males with a flux,¹ or sacrificial birds brought by females with a flux,² or sacrificial birds brought by women after childbirth,³ or sin-offerings or trespass-offerings, but we receive from them vows and free-will-offerings.⁴
 
 footnotes:
 ¹ Lev. 15, 14.
-² ibid.
-³ ibid.
+² ibid. 29.
+³ ibid. XII, 6, 8.
 ⁴ The words ‘vows and free-will offerings’ have dropped out of the printed text and MS.K., but are added by H in agreement with Shek. I, 5 (Sonc. ed., p. 3).
 
 
@@ -114,10 +114,10 @@ footnotes:
 נותנים להם לקט שכחה ופאה ויש להם שכחה ופאה והם נאמנים על הלקט ועל השכחה ועל הפאה בשעתן ועל מעשר עני בשעתו ופירותיהן טבל כפירות עובדי כוכבים ואוסרין את העירוב כעובדי עבודת כוכבים.
 
 
-We give them gleanings, forgotten sheaves and the corner of the field;¹² I, 3, n. 7. they too observe [gleanings], forgotten sheaves and the corner of the field,¹³ and their word can be taken in regard to gleanings, forgotten sheaves and the corner of the field in their season and in regard to the tithe of the poor in its year.¹⁴ Their produce is reckoned as *ṭebel*¹⁵ like the produce of Gentiles, and they make the *‘erub* ineffective like Gentiles.¹⁶
+We give them gleanings, forgotten sheaves and the corner of the field;¹² they too observe [gleanings], forgotten sheaves and the corner of the field,¹³ and their word can be taken in regard to gleanings, forgotten sheaves and the corner of the field in their season and in regard to the tithe of the poor in its year.¹⁴ Their produce is reckoned as *ṭebel*¹⁵ like the produce of Gentiles, and they make the *‘erub* ineffective like Gentiles.¹⁶
 
 footnotes:
-¹² Cf. Gerim
+¹² Cf. Gerim I, 3, n. 7.
 ¹³ And therefore no tithe need be given for them.
 ¹⁴ The tithe of produce was given to the poor in the third and sixth year of the seven-year cycle.
 ¹⁵ i.e. produce from which the heave-offering and tithe have not been separated.
@@ -146,10 +146,10 @@ footnotes:
 ישראל מוהל את הכותי והכותי מוהל את ישראל ר׳ יהודה אומר כותי לא ימול את ישראל שאינו מוהלו אלא לשם הר גריזים.
 
 
-An Israelite may circumcise a Samaritan and a Samaritan can circumcise an Israelite. R. Judah said: A Samaritan may not circumcise an Israelite because he only circumcises him in the name of Mount Gerizim.¹⁸, pp. 170f.).]
+An Israelite may circumcise a Samaritan and a Samaritan can circumcise an Israelite. R. Judah said: A Samaritan may not circumcise an Israelite because he only circumcises him in the name of Mount Gerizim.¹⁸
 
 footnotes:
-¹⁸ The mountain sacred to the Samaritans as the Temple Mount in Jerusalem was to the Jews. [The phrase ‘seems to mean simply, “with the intention of attaching the person to the community of Gerizim” ’ (Montgomery, The Samaritans
+¹⁸ The mountain sacred to the Samaritans as the Temple Mount in Jerusalem was to the Jews. [The phrase ‘seems to mean simply, “with the intention of attaching the person to the community of Gerizim” ’ (Montgomery, The Samaritans, pp. 170f.).]
 
 
 ###### Tractate Kutim 1:10
@@ -177,10 +177,10 @@ footnotes:
 חולץ ליבמתו ונותן גט לאשתו ונאמן הכותי להביא גט ממדינת הים לישראל.
 
 
-He performs *ḥaliẓah* for his sister-in-law and gives a *geṭ* to his wife, and a Samaritan may be relied on to bring a *geṭ*²³. from foreign countries to Israel.
+He performs *ḥaliẓah* for his sister-in-law and gives a *geṭ* to his wife, and a Samaritan may be relied on to bring a *geṭ*²³ from foreign countries to Israel.
 
 footnotes:
-²³ i.e. his word is taken that he witnessed the signing and sealing of the geṭ
+²³ i.e. his word is taken that he witnessed the signing and sealing of the geṭ.
 
 
 ###### Tractate Kutim 1:12
@@ -191,12 +191,12 @@ footnotes:
 אלו דברים שאין מוכרין להם לא נבלות ולא טריפות ולא שקצים ולא רמשים. ולא סנדל של בהמה ולא שמן שנפל לתוכו עכבר ולא שליל אע״פ שישראל אוכלים אותו כוס כוס ושליל אין מוכרין להם מפני ממכר טעות. וכשם שאין מוכרין להם כך אין לוקחין מהם שנא׳ (דברים י״ד:ב׳) כי עם קדוש אתה לה׳ אלהיך
 
 
-These are the things which we do not sell them: animals which died of themselves or have been improperly slaughtered, animals forbidden [to an Israelite] as food,²⁴ reptiles,²⁵ a shoe made from the skin of an animal which died of itself,²⁶ explains that the leather of an animal which died of itself is inferior to that of a healthy animal, and to sell shoes from this leather is false pretences. oil into which a mouse has fallen,²⁷ or [the flesh of] a *koskos*²⁸ or of an embryo. Although Israelites eat a *koskos* and an embryo we do not sell them to the Samaritans, because such a sale would be under false pretences. And just as we do not sell these to them so we do not buy these from them, as it is stated *For thou art a holy people unto the Lord thy God*²⁹—since thou art holy, thou must not make another people holier than thyself.³⁰
+These are the things which we do not sell them: animals which died of themselves or have been improperly slaughtered, animals forbidden [to an Israelite] as food,²⁴ reptiles,²⁵ a shoe made from the skin of an animal which died of itself,²⁶ oil into which a mouse has fallen,²⁷ or [the flesh of] a *koskos*²⁸ or of an embryo. Although Israelites eat a *koskos* and an embryo we do not sell them to the Samaritans, because such a sale would be under false pretences. And just as we do not sell these to them so we do not buy these from them, as it is stated *For thou art a holy people unto the Lord thy God*²⁹—since thou art holy, thou must not make another people holier than thyself.³⁰
 
 footnotes:
 ²⁴ Lest they should sell them to Israelites as fit for consumption.
 ²⁵ Lest they should mix them with things sold to Israelites.
-²⁶ Cf. Ḥul. 94a (Sonc. ed., p. 528, n. 4): ‘The animal may have died through the bite of a serpent and the hide of the animal may thereby have become contaminated’. Rashi ad loc.
+²⁶ Cf. Ḥul. 94a (Sonc. ed., p. 528, n. 4): ‘The animal may have died through the bite of a serpent and the hide of the animal may thereby have become contaminated’. Rashi ad loc. explains that the leather of an animal which died of itself is inferior to that of a healthy animal, and to sell shoes from this leather is false pretences.
 ²⁷ [The oil would thereby become unclean, and in this matter the Samaritans were scrupulous.]
 ²⁸ ‘A כוס כוס’ is added by MS.K. and H. It is the term for an animal which has been hurriedly slaughtered because otherwise it would soon have died naturally.
 ²⁹ Deut. 14, 21.
@@ -248,11 +248,11 @@ footnotes:
 שוה הכותי לישראל לכל נזיקין שבתורה ישראל שהרג את הכותי וכותי שהרג את ישראל שוגג גולה מזיד נהרג שור של ישראל שנגח שור של כותי פטור ושור של כותי שנגח שור של ישראל אם תם הוא משלם חצי נזק ואם מועד משלם נזק שלם [ר״מ אומר שור של כותי שנגח שור של ישראל בין תם בין מועד משלם נזק שלם] ומשלם מן העליה.
 
 
-The Samaritan is on the same footing as an Israelite in regard to all damages mentioned in the Torah. Whether an Israelite kills a Samaritan or a Samaritan kills an Israelite, if he did it by inadvertence he goes into exile [to a City of Refuge], if wilfully he is put to death. If the ox of an Israelite gored the ox of a Samaritan he is exempt from damages;² but should the ox of a Samaritan have gored the ox of an Israelite, if the ox is *tam* he pays half the damage and if it is *mu‘ad*³ (warned) one which had done so and the owner had been warned. he pays the whole damage. R. Meir said: If an ox of a Samaritan gores the ox of an Israelite, whether it is *tam* or *mu‘ad* the owner pays the whole damage and pays from his best possessions.⁴
+The Samaritan is on the same footing as an Israelite in regard to all damages mentioned in the Torah. Whether an Israelite kills a Samaritan or a Samaritan kills an Israelite, if he did it by inadvertence he goes into exile [to a City of Refuge], if wilfully he is put to death. If the ox of an Israelite gored the ox of a Samaritan he is exempt from damages;² but should the ox of a Samaritan have gored the ox of an Israelite, if the ox is *tam* he pays half the damage and if it is *mu‘ad*³ he pays the whole damage. R. Meir said: If an ox of a Samaritan gores the ox of an Israelite, whether it is *tam* or *mu‘ad* the owner pays the whole damage and pays from his best possessions.⁴
 
 footnotes:
 ² i.e. if it was not known to have a tendency to be a gorer.
-³ תם (innocuous) denotes an ox which had not previously gored, mu‘ad
+³ תם (innocuous) denotes an ox which had not previously gored, mu‘ad (warned) one which had done so and the owner had been warned.
 ⁴ [Cf. B.Ḳ. 38b (Sonc. ed., p. 217).]
 
 
@@ -264,11 +264,11 @@ footnotes:
 הגבינים שלהם מותרות רשב״א אומר אם של בעלי בתים מותרות ואם של סיטונים אסורות השלקין והכבשין שלהם שדרכן לעשות בהן יין וחומץ אסורים
 
 
-Their cheeses are permitted. R. Simeon b. Eleazar said: Those of private persons are permitted, but those of wholesalers⁵ are forbidden. Their cooked and preserved vegetables, into which they usually put wine or vinegar,⁶ I, 9, n. 18.] are forbidden.
+Their cheeses are permitted. R. Simeon b. Eleazar said: Those of private persons are permitted, but those of wholesalers⁵ are forbidden. Their cooked and preserved vegetables, into which they usually put wine or vinegar,⁶ are forbidden.
 
 footnotes:
 ⁵ H reads ‘those of the villages’. [The reason is that these cheeses are made for sale, and the makers are not particular to enclose them in skins of ritually clean animals.]
-⁶ [Cf. Gerim
+⁶ [Cf. Gerim I, 9, n. 18.]
 
 
 ###### Tractate Kutim 2:4
@@ -279,11 +279,11 @@ footnotes:
 חולקים כהני ישראל וכהני כותים במקומם מפני שהם כמצילין מידם אבל לא במקום ישראל שלא יחזיקנו בכהונה. כהן כותי שהוא אוכל ומאכיל לישראל בטומאה מותר בטהרה אסור.
 
 
-Israelite priests⁷ share with Samaritan priests in the latters’ districts because they, as it were, rescue [the produce] from their hands, but not in Israelite districts lest [Jews appear to] confirm their priesthood. If a Samaritan priest offers from what he is eating to an Israelite, should [the priest] be unclean it is permissible, but if clean it is forbidden.⁸, and therefore the Israelite may eat what he was eating.
+Israelite priests⁷ share with Samaritan priests in the latters’ districts because they, as it were, rescue [the produce] from their hands, but not in Israelite districts lest [Jews appear to] confirm their priesthood. If a Samaritan priest offers from what he is eating to an Israelite, should [the priest] be unclean it is permissible, but if clean it is forbidden.⁸
 
 footnotes:
 ⁷ About the time of Alexander the Great, the Samaritans built a temple on Mount Gerizim and a number of priests from Jerusalem, including a High Priest, went and ministered there. They were disowned by the Judeans.
-⁸ The Samaritan priest, if unclean, would not eat terumah
+⁸ The Samaritan priest, if unclean, would not eat terumah, and therefore the Israelite may eat what he was eating.
 
 
 ###### Tractate Kutim 2:5
@@ -294,10 +294,10 @@ footnotes:
 אין לוקחים מנחתום כותי במוצאי פסח אלא לאחר ג׳ תנורים ולא מבעלי בתים אלא לאחר ג׳ שבתות ולא מן הכפרים אלא לאחר שלשה עסיות אימתי בזמן שלא עשו מצה עם ישראל או שהקדימו יום אחד אבל אם עשו מצה עם ישראל או שאחרו יום אחד חמצן מותר ור״ש אוסר לפי שאינם יודעים לשמור מצה כישראל.
 
 
-We do not buy [bread] from a Samaritan baker on the outgoing of Passover until after three bakings [have been made], or from private persons until three weeks have passed, or from the villages until after three bakings.⁹] When does this apply? When they have not prepared their unleavened bread together with Israelites or they observed Passover one day earlier; but if they baked their unleavened bread together with Israelites or observed Passover one day later, their leaven is permitted. R. Simeon forbids it because they do not know how to observe the law of unleavened bread like the Israelites.
+We do not buy [bread] from a Samaritan baker on the outgoing of Passover until after three bakings [have been made], or from private persons until three weeks have passed, or from the villages until after three bakings.⁹ When does this apply? When they have not prepared their unleavened bread together with Israelites or they observed Passover one day earlier; but if they baked their unleavened bread together with Israelites or observed Passover one day later, their leaven is permitted. R. Simeon forbids it because they do not know how to observe the law of unleavened bread like the Israelites.
 
 footnotes:
-⁹ H reads ‘makings’ which has the same meaning as ‘bakings’. [As the continuation indicates, the ruling was made because the Samaritan Passover did not always coincide exactly with the Jewish Festival. Cf. Kirchheim ad loc.
+⁹ H reads ‘makings’ which has the same meaning as ‘bakings’. [As the continuation indicates, the ruling was made because the Samaritan Passover did not always coincide exactly with the Jewish Festival. Cf. Kirchheim ad loc.]
 
 
 ###### Tractate Kutim 2:6
@@ -324,11 +324,11 @@ footnotes:
 מפני מה הכותים אסורים לבוא בישראל מפני שנתערבו עם כהני הבמות. רבי ישמעאל אומר גרי צדק היו מתחילתן מפני מה אסורים מפני הממזרות ושאינן מיבמים את הנשואה.
 
 
-Why are Samaritans forbidden to enter the Jewish community? Because they have become mixed up with the priests of the high places. R. Ishmael said: They were originally genuine proselytes. Why, then, are they forbidden? Because of the illegitimate females¹³ and because they do not perform the levirate duty to a married woman.¹⁴ instead. Cf. I, 11.
+Why are Samaritans forbidden to enter the Jewish community? Because they have become mixed up with the priests of the high places. R. Ishmael said: They were originally genuine proselytes. Why, then, are they forbidden? Because of the illegitimate females¹³ and because they do not perform the levirate duty to a married woman.¹⁴
 
 footnotes:
 ¹³ [Since they are a mixed people, they include females who may not have been born to Israelite mothers and in turn their offspring are non-Israelite since their status in this respect depends upon that of the mother.]
-¹⁴ But perform ḥaliẓah
+¹⁴ But perform ḥaliẓah instead. Cf. I, 11.
 
 
 ###### Tractate Kutim 2:8

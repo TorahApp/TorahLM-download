@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer Torat Elohim, Vilna 1879 (Segments: 1786, License: Public Domain)
 
-Version (En): Introductions to Ha'amek Davar. Trans. by Elchanan Greenman, 2019 (Segments: 69)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Introductions to Ha'amek Davar. Trans. by Elchanan Greenman, 2019; Google translate (Segments: 69)
 
 
 ## Introduction to Exodus
@@ -29,11 +29,11 @@ Version (En): Introductions to Ha'amek Davar. Trans. by Elchanan Greenman, 2019 
 זה הספר נקרא בפי בעלי המדרש ספר שמות. כדאיתא בב״ר פ״ג ויהי אור נגד ס׳ שמות כו'. וכן בהרבה מקומות. והרמב״ן סוף הספר קראו ספר הגאולה.
 
 
-This book is commonly referred to by the authors of the Midrash as *Sefer Shemos*, (The Book of Names), as it is [for example] stated in the third *parashah* of *Bereishis Rabbah*, “‘And there was light,’¹ corresponds to *Sefer Shemos*, etc.,” and similarly in many other locations.². And Nachmanides, at the end of his commentary [to *Sefer Shemos*], calls it the *Sefer HaGeulah* (The Book of Redemption).³
+This book is commonly referred to by the authors of the Midrash as *Sefer Shemos*, (The Book of Names), as it is [for example] stated in the third *parashah* of *Bereishis Rabbah*, “‘And there was light,’¹ corresponds to *Sefer Shemos*, etc.,” and similarly in many other locations.² And Nachmanides, at the end of his commentary [to *Sefer Shemos*], calls it the *Sefer HaGeulah* (The Book of Redemption).³
 
 footnotes:
 ¹ Gen. 1:3.
-² The Netziv appears to be referring to the numerous Torah commentaries who refer to the Bok of Exodus as Sefer Shemos
+² The Netziv appears to be referring to the numerous Torah commentaries who refer to the Bok of Exodus as Sefer Shemos.
 ³ Nachmanides concludes his commentary to Exodus with a paean expressing praise to the Eternal for enabling him to complete his commentary to the “Book of Redemption” and to “He who saved him from the hand of him that hated him, and redeemed him from the hand of his enemy.”
 
 
@@ -45,13 +45,13 @@ footnotes:
 זולת רבינו בה״ג בסוף ספרו הקדוש יקראהו ספר שני דקחשיב חמשה חומשי תורה. ספר בראשית. וחומש שני. וספר כהנים. וחומש הפקודים. ומשנה תורה.
 
 
-However, our Teacher the BaHaG⁴, Rabbeinu **Shimon Keira, ~800. [*Halachos Gedolos*is his composition on Halacha. Some sources attribute it to "Rabbeinu **Yehudai Gaon", of the same time period.] towards the end of his holy book⁵. when listing the Five Books of the Torah refers to [*Shemos*] as the “Second Book.” There are five books of the Torah: *Sefer Bereishis*, (Genesis), *Chumash Sheini* (Second Book of the Torah), *Sefer Kohanim* (Book of Priests}, *Chumash HaPekudim* (The Book of Numbers), and *Mishneh Torah* (Repetition of the Torah). We likewise find [Shemos referred to as the “Second Book”] in Tractate *Sotah* 36b: They, [the names of the Twelve Tribes], were not apportioned upon the stones as they were apportioned in the Book of Numbers⁶ but rather as they were apportioned in the Second Book of the Torah. ⁷. The names of the twelve tribes were inscribed upon these stones.
+However, our Teacher the BaHaG⁴ towards the end of his holy book⁵ when listing the Five Books of the Torah refers to [*Shemos*] as the “Second Book.” There are five books of the Torah: *Sefer Bereishis*, (Genesis), *Chumash Sheini* (Second Book of the Torah), *Sefer Kohanim* (Book of Priests}, *Chumash HaPekudim* (The Book of Numbers), and *Mishneh Torah* (Repetition of the Torah). We likewise find [Shemos referred to as the “Second Book”] in Tractate *Sotah* 36b: They, [the names of the Twelve Tribes], were not apportioned upon the stones as they were apportioned in the Book of Numbers⁶ but rather as they were apportioned in the Second Book of the Torah. ⁷
 
 footnotes:
-⁴ Acronym for Ba’al Halachos Gedolos
-⁵ Halachos Gedolos
+⁴ Acronym for Ba’al Halachos Gedolos, Rabbeinu Shimon Keira, ~800. [Halachos Gedolos is his composition on Halacha. Some sources attribute it to "Rabbeinu Yehudai Gaon", of the same time period.]
+⁵ Halachos Gedolos.
 ⁶ More commonly known as “The Book of Numbers.”
-⁷ On the tops of the straps of the Ephod, the garment worn by the High Priest, there were two gold settings, which contained precious stones known as the Avnei Shoham
+⁷ On the tops of the straps of the Ephod, the garment worn by the High Priest, there were two gold settings, which contained precious stones known as the Avnei Shoham. The names of the twelve tribes were inscribed upon these stones.
 
 
 ###### Haamek Davar on Exodus, Introduction to Exodus 3
@@ -62,10 +62,10 @@ footnotes:
 ושותא דמרן זצ״ל ניתן ללמדנו בינה. שלא בחנם שינה השם בזה הספר. והיה לרבינו לקרוא כולם במספר חומש שני ושלישי וכו'. או חומש שמות. או על הענין המסוים שבו כמו יציאת מצרים או מתן תורה. כמו שקורא ספר במדבר. ספר הפקודים וכמש״כ במקומו הטעם.
 
 
-It is no trivial matter that they named this book differently – “from the conversations of our Rabbis we obtain insights.”⁸ 19b, “Even the ordinary talk of scholars needs studying.” Our Rabbis should have [been consistent and had either] listed all five books according to their numeric order, i.e., the Second Book of the Torah, the Third Book, etc.; or [this book] should have been titled the Book of Names or any other name depicting its theme, i.e. “Exodus from Egypt” or the “Giving of the Torah,” just as the Book of *Bamidbar* is called *Sefer HaPekudim*, (“The Book of Numbers”), – the rationale for which will be explained later.⁹
+It is no trivial matter that they named this book differently – “from the conversations of our Rabbis we obtain insights.”⁸ Our Rabbis should have [been consistent and had either] listed all five books according to their numeric order, i.e., the Second Book of the Torah, the Third Book, etc.; or [this book] should have been titled the Book of Names or any other name depicting its theme, i.e. “Exodus from Egypt” or the “Giving of the Torah,” just as the Book of *Bamidbar* is called *Sefer HaPekudim*, (“The Book of Numbers”), – the rationale for which will be explained later.⁹
 
 footnotes:
-⁸ See Avodah Zarah
+⁸ See Avodah Zarah 19b, “Even the ordinary talk of scholars needs studying.”
 ⁹ See Netziv’s Introduction to the Book of Numbers.
 
 
@@ -77,10 +77,10 @@ footnotes:
 אלא בא ללמדנו דזה הספר ביחוד הוא שני לספר ראשית הבריאה כי הוא חלק שני מזה הספר. היינו בו נגמר סדר הבריאה. וכמאמרם ז"ל בראשית בשביל ישראל שנקראו ראשית.
 
 
-In fact, it comes to teach how this book specifically is the second volume to the book describing the beginning of creation; i.e. it is a second section describing the culmination of creation. This is like our Sages of Blessed Memory stated,¹⁰ 3, *Vayikrah Rabbah* 36:4. God created the world for the sake of Israel who are called *reishis*, “first,” as stated “[Israel is holy to the Lord] the **first** of His crop”;¹¹
+In fact, it comes to teach how this book specifically is the second volume to the book describing the beginning of creation; i.e. it is a second section describing the culmination of creation. This is like our Sages of Blessed Memory stated,¹⁰ God created the world for the sake of Israel who are called *reishis*, “first,” as stated “[Israel is holy to the Lord] the **first** of His crop”;¹¹
 
 footnotes:
-¹⁰ Tanchuma Yashan
+¹⁰ Tanchuma Yashan 3, Vayikrah Rabbah 36:4.
 ¹¹ Jer. 2:3. The Midrash understands “first” as meaning “foremost.”
 
 
@@ -92,12 +92,12 @@ footnotes:
 פי' תכלית העולם בכלל. הוא שיהא אומה אחת חלק ה׳ עמו. וזה לא נשלם עד שיצאו ישראל ממצרים ובאו לתכליתם שיהיו ראוים להיות לאור גוים להעמידם על ידיעת אלהי עולם וכמו שביארנו בגוף הספר י״ב נ״א עה״פ יצאו ב״י על צבאותם.
 
 
-The understanding of this is that the purpose of the world’s creation as a whole was for a single nation to become God’s possession, His nation. This did not completely come to fruition until Israel left Egypt, arriving at their purpose when – upon accepting the yoke of the Torah and *mitzvos* – they experienced a transformation of their very being. Also included in this is their function to be fit to be the beacon for the nations, guiding them to recognize the God of the Universe. So have we explained in this same Book the end of the verse: “The children of Israel departed *according to their hosts*” (Ex. 12:51). ¹² may also be translated as “time of service.” See Job 7:1: “Is there no, *tzeva*, appointed time, to man upon earth?” Meaning God has provided each person a designated function to be fulfilled within a predetermined period of time. This is also written in the Book of Isaiah 42:6, “I [the Lord] have formed you,”¹³ [meaning], I have given you a unique form, “and [thus] set you for a covenant of the people, [to be a light of the nations].” See how I have explained this verse in *Herchav Davar* to Gen. 17:4 [how the Jewish Nation was transformed into a different form and thus enabled to be a beacon to the nations].¹⁴ where the Netziv explains that when the Jews do not perform their divine function, they become detestable to the nations of the world. This is similar to animals of a higher form, such as when a horse becomes detestable to people when it is not fulfilling its intended function, i.e., it dies.
+The understanding of this is that the purpose of the world’s creation as a whole was for a single nation to become God’s possession, His nation. This did not completely come to fruition until Israel left Egypt, arriving at their purpose when – upon accepting the yoke of the Torah and *mitzvos* – they experienced a transformation of their very being. Also included in this is their function to be fit to be the beacon for the nations, guiding them to recognize the God of the Universe. So have we explained in this same Book the end of the verse: “The children of Israel departed *according to their hosts*” (Ex. 12:51). ¹² This is also written in the Book of Isaiah 42:6, “I [the Lord] have formed you,”¹³ [meaning], I have given you a unique form, “and [thus] set you for a covenant of the people, [to be a light of the nations].” See how I have explained this verse in *Herchav Davar* to Gen. 17:4 [how the Jewish Nation was transformed into a different form and thus enabled to be a beacon to the nations].¹⁴
 
 footnotes:
-¹² The Netziv ad loc. explains that the verse may be translated as: “The children of Israel departed according to their designated service.” Upon becoming circumcised the Children of Israel became a separate Nation and of a unique form to become a people that would be a lamp unto the nations of the world. The Hebrew word for host, tzeva
+¹² The Netziv ad loc. explains that the verse may be translated as: “The children of Israel departed according to their designated service.” Upon becoming circumcised the Children of Israel became a separate Nation and of a unique form to become a people that would be a lamp unto the nations of the world. The Hebrew word for host, tzeva may also be translated as “time of service.” See Job 7:1: “Is there no, tzeva, appointed time, to man upon earth?” Meaning God has provided each person a designated function to be fulfilled within a predetermined period of time.
 ¹³ Isa. 42:6.
-¹⁴ Isa. reads in full: “I am the Lord; I called you with righteousness and I will strengthen your hand; and I formed you, and I set you for a covenant of the people, for a light of the nations.” The Netziv explains the second half of the verse as follows: “I have formed you,” I have given you a unique and separate form; “and set you for a covenant of the people,” to enhance every nation’s covenant, i.e. pledge to God; “and to be a light for nations,” by how the Jewish people conduct themselves in their daily affairs. According to the Netziv, the Jewish nation not only obtained a new function, but they actually underwent the creation process and became a new ‘species.’ See Sha’ar Yisrael
+¹⁴ Isa. reads in full: “I am the Lord; I called you with righteousness and I will strengthen your hand; and I formed you, and I set you for a covenant of the people, for a light of the nations.” The Netziv explains the second half of the verse as follows: “I have formed you,” I have given you a unique and separate form; “and set you for a covenant of the people,” to enhance every nation’s covenant, i.e. pledge to God; “and to be a light for nations,” by how the Jewish people conduct themselves in their daily affairs. According to the Netziv, the Jewish nation not only obtained a new function, but they actually underwent the creation process and became a new ‘species.’ See Sha’ar Yisrael where the Netziv explains that when the Jews do not perform their divine function, they become detestable to the nations of the world. This is similar to animals of a higher form, such as when a horse becomes detestable to people when it is not fulfilling its intended function, i.e., it dies.
 
 
 ###### Haamek Davar on Exodus, Introduction to Exodus 6
@@ -123,11 +123,11 @@ footnotes:
 נמצא דיציאת מצרים הי' גמר הבריאה או מ"ת כמבואר עוד ברבה בראשית בזכות התורה שנקראת ראשית.
 
 
-Thus the exodus from Egypt was the culmination of creation,¹⁷ or [should we perhaps say] it was the giving of the Torah, as stated in *Midrash Rabbah* to Bereishis,¹⁸ God Created”;*’reishis* referring to the Torah as in the verse, The Lord made me as the *reishis*, first of His way’ (Prov. 8:22).” The word *b’reishis* can also be translated as “with *reishis*.” “[The world was created] in the merit of the Torah, which is called *reishis*.”¹⁹ This is also stated in Tractate *Avodah Zarah* 3a:
+Thus the exodus from Egypt was the culmination of creation,¹⁷ or [should we perhaps say] it was the giving of the Torah, as stated in *Midrash Rabbah* to Bereishis,¹⁸ “[The world was created] in the merit of the Torah, which is called *reishis*.”¹⁹ This is also stated in Tractate *Avodah Zarah* 3a:
 
 footnotes:
 ¹⁷ It was only when the Jewish Nation accepted the Torah, could they be transformed into being a beacon to the nations of the world.
-¹⁸ Gen. 1:1. “’B’reishis
+¹⁸ Gen. 1:1. “’B’reishis God Created”;’reishis referring to the Torah as in the verse, The Lord made me as the reishis, first of His way’ (Prov. 8:22).” The word b’reishis can also be translated as “with reishis.”
 ¹⁹ The Torah was “first,” preceding all creation; it was the ‘blueprint’ used by God in creation.
 
 
@@ -139,10 +139,10 @@ footnotes:
 והיינו כדאיתא בעבודת כוכבים ד״ג ויהי ערב ויהי בקר יום הששי מלמד שהתנה הקב״ה עם מעשה בראשית אם מקבלין ישראל את התורה מוטב ואם לאו אני אחזיר אתכם לתוהו ובוהו.
 
 
-What is conveyed by the phrase, “And there was evening and there was morning *the* sixth day?”²⁰ sixth day” rather than as “*a* sixth day.” This led our sages to read the verse as, “There was evening and there was morning [because of] *the sixth day* [of Sivan],” the date when Israel accepted the Torah. It teaches us that God made a condition with the works of creation, saying: “If Israel accepts my Law it will be well, but if not, I shall reduce you [the world] to a state of chaos and void.”
+What is conveyed by the phrase, “And there was evening and there was morning *the* sixth day?”²⁰ It teaches us that God made a condition with the works of creation, saying: “If Israel accepts my Law it will be well, but if not, I shall reduce you [the world] to a state of chaos and void.”
 
 footnotes:
-²⁰ Gen. 1: 31. Unlike the other five days of creation, the sixth day of creation is referred to as “the
+²⁰ Gen. 1: 31. Unlike the other five days of creation, the sixth day of creation is referred to as “the sixth day” rather than as “a sixth day.” This led our sages to read the verse as, “There was evening and there was morning [because of] the sixth day [of Sivan],” the date when Israel accepted the Torah.
 
 
 ###### Haamek Davar on Exodus, Introduction to Exodus 9
@@ -164,11 +164,11 @@ Thus the giving of the Torah completed creation. It is really the same as the ex
 והרי זה אצל עם ה׳ כמו דעת אנושי ומדות ישרות של תורת האדם. אשר אע״ג שלא הגיע תבל ומלואה לזה השלמות עד אחר זמן רב אחר בריאת שו״א. וגם כהיום יש הרבה בני אדם שלא הגיעו לזה המעלה. מ״מ הדבר מושכל גם לאוה״ע דרק זה הי׳ תכלית מעלת האדם. וכך יש לנו להאמין דאע״ג שלא ניתנה התורה וחקותיה עד אחר יציאת מצרים. וגם עתה יש הרבה מישראל שלא הגיעו לדעת תורה. מ״מ רק התורה היא תכלית מעלת ישראל. שנוצרו לברית עם לאור גוים.
 
 
-The wisdom of the Torah possessed by the Lord’s Nation is similar to human morals and proper character traits (i.e., ethics).²¹ For even though the entire world did not achieve this goal until after a great amount of time following the creation of heaven and earth and similarly even today there are many who have not achieved [the proper] level [of ethics]; nevertheless, it is well-understood even by the nations of the world that this is the purpose of man’s stature. Similarly, we, the Nation of Israel, need to believe that even though the Torah and its statutes were not given until after the exodus from Egypt and, even currently, many Jews have not reached [the level of incorporating] *Daas Torah*²² 90b. It appears once, in *Chullin* 90b, to ask whether a cited opinion on a *halachic*matter was logically necessary from the sources, or the *tanna's* personal opinion as informed by his *da'as Torah*. [being guided by Torah principles]; nevertheless, it is only the Torah that is the ultimate purpose of Israel’s stature. [We] are created for this [purpose], and it is the reason we have been ‘placed [on this earth] for a covenant of the people, to be a light of the nations.’
+The wisdom of the Torah possessed by the Lord’s Nation is similar to human morals and proper character traits (i.e., ethics).²¹ For even though the entire world did not achieve this goal until after a great amount of time following the creation of heaven and earth and similarly even today there are many who have not achieved [the proper] level [of ethics]; nevertheless, it is well-understood even by the nations of the world that this is the purpose of man’s stature. Similarly, we, the Nation of Israel, need to believe that even though the Torah and its statutes were not given until after the exodus from Egypt and, even currently, many Jews have not reached [the level of incorporating] *Daas Torah*²² [being guided by Torah principles]; nevertheless, it is only the Torah that is the ultimate purpose of Israel’s stature. [We] are created for this [purpose], and it is the reason we have been ‘placed [on this earth] for a covenant of the people, to be a light of the nations.’
 
 footnotes:
 ²¹ The Netziv is countering the potential objection that the exodus cannot possibly be the culmination of creation, for a significant number of Jews still do not practice the Torah fully[0].
-²² Chullin
+²² Chullin 90b. It appears once, in Chullin 90b, to ask whether a cited opinion on a halachic matter was logically necessary from the sources, or the tanna's personal opinion as informed by his da'as Torah.
 
 
 ###### Haamek Davar on Exodus, Introduction to Exodus 11
@@ -179,11 +179,11 @@ footnotes:
 נמצא דספר שמות הוא ספר שני להראשון כמו שהמה ענין אחד ובו שני חלקים של ספר הבריאה:
 
 
-It then follows, why the Book of *Shemos* is considered as a second volume to the first book, *Bereishis*, as both Books deal with the same theme; they are the two parts that describe the creation. Consequently, it can also be understood why the first word of *Shemos* is written with a *vav* (and), *v’eileh*, “**And** these are the names.”²³ ([This is an observation] previously noted by the *Midrash Rabbah*).²⁴, 1:2: “Whenever [Scripture] states, ‘And these,’ it adds new praise to those previously mentioned…. ‘And these are the names’ (Ex. 1:1) adds new praise for the seventy souls who are mentioned above (Gen. 50: 8-26), intimating that all of them were righteous.” According to our interpretation the conjunction, “[and],” teaches us of the connection of the two themes and Books to one other.
+It then follows, why the Book of *Shemos* is considered as a second volume to the first book, *Bereishis*, as both Books deal with the same theme; they are the two parts that describe the creation. Consequently, it can also be understood why the first word of *Shemos* is written with a *vav* (and), *v’eileh*, “**And** these are the names.”²³ ([This is an observation] previously noted by the *Midrash Rabbah*).²⁴ According to our interpretation the conjunction, “[and],” teaches us of the connection of the two themes and Books to one other.
 
 footnotes:
 ²³ Ex. 1:1.
-²⁴ Shemos Rabbah
+²⁴ Shemos Rabbah, 1:2: “Whenever [Scripture] states, ‘And these,’ it adds new praise to those previously mentioned…. ‘And these are the names’ (Ex. 1:1) adds new praise for the seventy souls who are mentioned above (Gen. 50: 8-26), intimating that all of them were righteous.”
 
 
 

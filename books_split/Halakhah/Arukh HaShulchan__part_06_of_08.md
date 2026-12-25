@@ -16,9 +16,36 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
 # Arukh HaShulchan — part 6 of 8
+
+###### Arukh HaShulchan, Even HaEzer 55:21
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21)
+
+
+כיון דארוס וארוסה אסורים ביחוד, לכן כתב רבינו הרמ"א דארוס שהוא עם ארוסתו בבית אחד מברכין ז' ברכות פן יתייחדו, עכ"ל. ואע"ג דברכות בלא חופה לאו כלום היא, מ"מ לפמ"ש הרמב"ם דבכוונתו לשם נשואין א"צ חופה לכן מברכין ז' ברכות דאז פשיטא אם יבא עליה יתכוין לנשואין ולא שביק התירא ואכל איסורא, ועוד דלהפוסקים דהברכות מעכבות בהכרח לברך להם [ב"ש סק"א], ועוד כיון דשוהין יחד בבית זמן רב הוי כחצר של שניהם ויחוד דידהו הוי נשואין ומותרת לו אחר הברכה [חמ"ח סק"א]. וכ"ז לפי מנהגם שכבר נתקדשה, אבל לפי מנהגינו שהקדושין הם בעת החופה לא מהני הברכות שהרי לא נתקדשה עדיין, ולכן יש להמשודך להתרחק א"ע ממשודכתו עד זמן החתונה.
+
+
+Since one who betrothes and his betrothed are prohibited to have “yiḥud”, therefore, wrote our rabbi, the Remah: “one who betrothes, when he is with his betrothed in one house (i.e. in private), he must recite the seven benedictions, lost they have ‘yiḥud’ ”. And even though the benedictions without “ḥupah” do not constitute anything (officially) anyhow according to what the Rambam wrote. “(if) his intention is for the sake of marriage there is no need for a ‘ḥupah’ ” - therefore, they should recite the seven benedicitons, for then it is obvious that if he has intercourse with her, his intention is for marriage; “One will not let stand what is permitted and eat what is forbidden” (Avodah Zarah 39b).
+In addition, (we cite) the Halakhic authorities, that (the omission of) the benedictions hinders (the validity of the marriage); it is necessary to recite the benedictions for them (*Bet Shmuel*, Note #1).
+In addition, since they have stayed together in the house for a long period of tine, it becomes like a courtyard (i.e. an extension of their house) for the two of then, and their (this) “yiḥud” is a (valid) marriage; she is permissable to hin (for intercourse) after the benediction (*Ḥelkat Meḥokek*, Note #1).
+All this (the above) is according to their custom, that she is already betrothed (from before). But, according to our custom, where the betrothal is at the time of the “ḥupah”, the benedictions (in this case) do not count, for behold, he has not yet betrothed her. Therefore, he must keep himself far away from his fiancee, until the time of the wedding.
+
+
+###### Arukh HaShulchan, Even HaEzer 55:22
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22)
+
+
+כבר כתבנו בשם הרמב"ם דהמארס את האשה ובירך ברכת חתנים ולא נתייחד עמה בביתו עדיין ארוסה היא, שאין ברכת חתנים עושה הנשואים אלא כניסה לחופה, עכ"ל. אמנם אם יבא עליה לשם נשואין שפיר דמי כמ"ש, וכוונת הרמב"ם באם שלא יבא עליה ולא יתייחדו מיד, הברכות לבטלה [ע' חמ"ח סקי"א].
+
+
+We have already written in the name of the Rambam:
+(In the case of) one who betrothes a woman and recites the groom’s benedictions, but does not have “yiḥud” with her in his house - she is still considered only betrothed, for the groom’s benediction does not constitute marriage, only entrance into the “ḥupah” (does).
+However, if he has intercourse with her for the sake of marriage, it is all right (i.e. she is then considered married) as it is written: “the Rambam’s intention is (to show) that if he doess not have intercourse with her, or (if) they do not have ‘yiḥud’ immediately, the benedictions are voided” (see *Ḥelkat Meḥokek*, Note #11).
+
 
 ###### Arukh HaShulchan, Even HaEzer 55:23
 
@@ -87,7 +114,10 @@ There are some among our rabbis who hold that a betrothed woman has a “Ketubah
 However, the Rosh, may his memory be for a blessing, wrote: “even if he did not write (it) for her, she collects from the mortgaged property because of the ‘Ktnai Bet Din’ ” (a stipulation of the rabbinical court that a woman without a “Ketubah” is still entitled to the benefits of a “Ketubah”) (Ketubot, Chapter 4, paragraph 64). And it appears, in the words of the Rosh in another place, that he is in doubt with respect to this law (ibid. Chapter 5, paragraph 5). And not only this, (but) “even if he wrote (it) for her from the betrothal, and later wrote (it again) for her from the marriage, she foregoes her claim to the mortgaged property from the first (of the two ‘Ketubot’)” (ibid.), and she can only collect from the purchasers that which has been sold since the time of marriage.
 All this is in the matter of “the basic ‘Ketubah’ ”, but in the matter of “the additional ‘Ketubah’ ” everyone agrees that, even if he did write (it) for her, she does not collect from the time of the betrothal, for it is (based on the) general assumption that he only wrote (it) for her in order to marry her.
 The Halakhic authorities wrote that the custom is according to the Rambam, not to let a betrothed woman collect the “Ketubah”, for in all the places where in the Gmara it is clear that a betrothed woman has a “Ketubah”, the Rambam shows that (in those cases indeed) he did actually write (it) for her.
-And, the same is the position of the Geonim44 that, since in the Gemara it is questioned whether or not a betrothed woman has a “Ketubah”, and it is not solved there (Baba Metsia 17a), she does not receive the “Ketubah”.
+And, the same is the position of the Geonim⁴⁴ that, since in the Gemara it is questioned whether or not a betrothed woman has a “Ketubah”, and it is not solved there (Baba Metsia 17a), she does not receive the “Ketubah”.
+
+footnotes:
+⁴⁴ Singular “Gaon”, Lit. “pride”; the title given to the heads of the two rabbinic academies in Babylonia (Sura and Pumbedita). During the Geonic Period” (late sixth to early eleventh centuries), these men were considered the highest religious authorities, and were a strong unifying force for the Jewish community of the Diaspora.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:28
@@ -122,10 +152,10 @@ If he (the one who betrothes) dies, she is not obligated to defile herself becau
 
 
 And it is a similar matter with her inheritance when she (a betrothed woman) dies: he (the one who betrothes) is not eligible for her inheritance, for also in the matter of inheritance is it written: “his near kin”. And since he does not inherit her, he is not obligated to bury her (i.e. provide for her burial). Rather, her father will inherit her and he will bury her. And even if the father does not bury her, he (the father) will (still) inherit her. Even, if there remains no inheritance from her at all, it is not incumbent upon the one who betrothed to bury her or to make any payments (whatsoever).
-And even if she was married to him in a place where he does not inherit her because of the ordinance in Chapter 53⁴⁵ Even HaEzer details all of the rabbinic ordiances and injunctions concerning inheritance upon the death of either member of the betrothed couple., he is not obligated to bury her. And in a place where he inherits half of her dowry, there are those who say that the burial is incumbent upon both of them (the one who betrothed and the father) (*Ḥelkat Meḥokek*). And there are those who say (that the burial is incumbent) upon the husband alone (*Bet Shmuel*).
+And even if she was married to him in a place where he does not inherit her because of the ordinance in Chapter 53⁴⁵, he is not obligated to bury her. And in a place where he inherits half of her dowry, there are those who say that the burial is incumbent upon both of them (the one who betrothed and the father) (*Ḥelkat Meḥokek*). And there are those who say (that the burial is incumbent) upon the husband alone (*Bet Shmuel*).
 
 footnotes:
-⁴⁵ Chapter 53 of Arukh HaShulḥan
+⁴⁵ Chapter 53 of Arukh HaShulḥan Even HaEzer details all of the rabbinic ordiances and injunctions concerning inheritance upon the death of either member of the betrothed couple.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:31
@@ -22414,18 +22444,12 @@ If he accepts testimony of an Arab [i.e. gentile], it is as effective as if he a
 המקלל דיין קבוע עובר בלאו דאלקים לא תקלל נוסף על הלאו של כל ישראל והמקלל אחד מישראל אפילו מקלל לחרש שאינו שומע ואינו מצטער מזה כלל מ"מ עובר בלאו שנאמר לא תקלל חרש כלומר אפילו חרש וכ"ש לאינו חרש ובדיין עובר בשני לאוין מלבד שהוא עלבון כלל התורה אחרי שדנו ד"ת כשמבזה הדיין כמבזה התורה ח"ו ואיסור גדול יש כשמבזה את הדיין באיזה דיבור של גנאי או מקללו באיזה מין קללה שהוא אך מלקות אינו חייב רק כשמקללו בשם או בכינוי ואף בשמות לע"ז שקוראים להקב"ה האומות חייב מלקות בזמן המקדש אם היה בעדים והתראה ואפילו מחל המתקלל אבל בלא התראה או שקילל בלי שם וכינוי או שהקללה באה משלילת הברכה כגון שאמר אל יהי פלוני ברוך לד' או מקלל את המת אינו חייב מלקות אבל איסור גדול יש בזה וכן המקלל את עצמו האיסור כמו מקלל לאחרים ואם חירף לת"ח עונשים אותו והרשות בידם לעשות כשכוונתם לשמים ואף כשחירף לע"ה עונשין אותו כפי ראות עיניהם כשיש יכולת בידם [עתה אין נוהגים דינים אלו]:
 
 
-Qu’il est interdit de maudire un juge ou quiconque – Ce chapitre comporte trois paragraphes: Celui qui maudit un juge attitré transgresse un interdit supplémentaire : « Tu ne maudiras pas un dieu [=juge] » (Exode 22, 27), en plus de l’interdit général concernant tout Israélite. Et celui qui maudit un simple Juif, même s’il s’agit d’un sourd qui n’entend pas et ne souffre donc pas de l’insulte, transgresse tout de même un interdit, comme il est dit : « Tu ne maudiras pas un sourd » (Lévitique 19, 14) — c’est-à-dire : même un sourd, et à plus forte raison quelqu’un qui entend. Quant à celui qui maudit un juge, il transgresse deux interdits, en plus du fait qu’il offense la Torah dans son ensemble, car rabaisser un juge équivaut à mépriser la Torah, à Dieu ne plaise. Il y a une grande interdiction à mépriser un juge, que ce soit par une parole injurieuse ou par n’importe quelle forme de malédiction. Toutefois, on n’est passible de flagellation (malkout) que si l’on a maudit en utilisant le Nom divin ou un substitut du Nom. Même si la malédiction est faite au moyen des noms que les nations attribuent à Dieu (en dehors de la Terre d’Israël), cela entraîne flagellation à l’époque du Temple, à condition qu’il y ait eu des témoins et un avertissement préalable, même si ensuite celui qui a été maudit pardonne. Mais s’il n’y a pas eu d’avertissement, ou si la malédiction a été prononcée sans le Nom divin ou son substitut, ou si la malédiction consiste à nier la bénédiction (par exemple : « Qu’un tel ne soit pas béni par Dieu »), ou si l’on maudit une personne décédée — alors, il n’y a pas de flagellation, mais cela reste une très grande interdiction. De même, celui qui se maudit lui-même est dans l’interdit tout comme celui qui maudit les autres. Et s’il insulte un talmid ḥakham (savant en Torah), on peut le punir, et les sages ont autorité pour agir s’ils le font pour l’honneur du Ciel. Même lorsqu’il insulte un juif ignorant (‘am haarets), il peut être puni selon la gravité des faits, dans la mesure où les autorités en ont la capacité. [De nos jours, ces lois ne sont plus appliquées.]
-
-
 ###### Arukh HaShulchan, Choshen Mishpat 27:2
 
 [https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2)
 
 
 מי שנתחייב עונש מפני שהפקר בב"ד או בשארי ת"ח ורוצים למחול על כבודם הרשות בידם ודווקא כשלא יהיה בזה הפסד בכבוד ד' ותורתו הקדושה כמו אם ימנעו מלהענישו יהיה בזה פירצה לפני ההמון וכיוצא בזה [ג"ז אין נוהג עתה כי אין לנו רשות על זה מהממשלה הרוממה]:
-
-
-Celui qui s’est rendu passible d’une punition en raison d’un mépris exprimé envers un tribunal ou envers des sages peut se voir pardonner si ceux-ci veulent renoncer à leur honneur. Mais cela est permis uniquement s’il n’y a pas, ce faisant, atteinte à l’honneur de Dieu et de Sa sainte Torah — par exemple, si renoncer à punir engendre une brèche dans le respect dû par le public (et autres cas similaires). [Mais cela non plus ne s’applique pas de nos jours, car nous n’avons pas autorité dans ce domaine, en vertu des lois gouvernementales.]
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 27:3
@@ -22435,9 +22459,6 @@ Celui qui s’est rendu passible d’une punition en raison d’un mépris expri
 
 הרבה גדולים צווחו ככרוכיא על מה שמזכירין שם שמים במכתבי חול שכותבים איש לרעהו הן שמזכירים בלה"ק הן בלשון חול או באיזה לשון שהוא כי אח"כ המכתבים מוטלים באשפה ובאים שמות לידי בזיון ועניות ירדה לעולם בהעון הגדול הזה והרי אבותינו קבעו יו"ט כשחדלו מלהזכיר שם שמים בשטרות מפני חששא זו שלמחר זה פורע חובו ומוטל השטר באשפה [ר"ה י"ח:] ולכן כידוע שאצל נשים ועמי הארץ רגיל עון זה לכן יזהר כל אחד שלא להשתמש במכתבים שום דבר של גנאי ובזיון ועון חמור הוא עד מאד ועל כיוצא בזה נאמר כי מכבדי אכבד ובוזי יקלו ולכן טוב לבער מכתבי חול בכבוד ולשורפם אמנם אם ידוע שכתוב בהם שם ה' אסור לשורפם ע"כ יחתוך השמות ויגנזם בכבוד והשומע תבא עליו ברכת טוב אמן ואמן: 
 סליק הלכות דיינים בס"ד
-
-
-De nombreux grands sages ont crié comme des grues à propos de ceux qui mentionnent le Nom divin dans des lettres profanes qu’ils s’échangent, que ce soit en hébreu ou dans une langue étrangère, car ces lettres finissent souvent jetées aux ordures et les Noms saints y sont alors profanés. Ce péché grave a attiré la pauvreté sur le monde. En effet, nos ancêtres avaient institué un jour de fête quand on cessa de mentionner le Nom divin dans les contrats, par crainte que ceux-ci soient jetés après remboursement de la dette, ce qui entraînerait une profanation (Roch Hachana 18b). Il est bien connu que ce péché est fréquent chez les femmes et les personnes ignorantes ; chacun devra donc être vigilant de ne pas utiliser dans ses lettres des expressions indignes ou susceptibles d’entraîner un manque de respect. C’est une faute extrêmement grave. Il est dit à ce propos : « Car ceux qui Me glorifient, Je les glorifierai ; et ceux qui Me méprisent seront méprisés. » Il est donc bon de faire disparaître les lettres profanes de manière honorable, en les brûlant. Toutefois, si l’on sait que le Nom divin y est écrit, il est interdit de les brûler ; on devra découper les parties contenant le Nom et les enterrer avec respect. Et qu’une bonne bénédiction repose sur celui qui agit ainsi. Amen, amen. Fin des lois relatives aux juges, avec l’aide de Dieu.
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 28:1
@@ -27433,5 +27454,13 @@ De nombreux grands sages ont crié comme des grues à propos de ceux qui mention
 
 
 שטר בחת"י הלוה ועדים ג"כ חתומים בו אם אין העדים מעידים על גוף ההלואה אלא מעידים שזו היא חתימתו אין לו דין שטר בעדים אבל כשעדים מעידים על גוף המעשה שכותבים אנחנו מעידים שפלוני לוה מפלוני ובפנינו חתם הלוה א"ע יש לזה כל דין שטר ואינו נאמן לומר פרעתי וגובה ממשועבדים ואפילו כשכל השטר הוא לשון של הלוה שכתוב בו מודה אני הח"מ ולא לשון עדים מ"מ כיון שהעדים חתמו א"ע על גוף המעשה יש לזה כל דין מלוה בשטר בעדים:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:7
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:7](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:7)
+
+
+כתב רבינו הב"י פנקס שחתמו עליו בעלי הדברים והחתימו עד אחד עמהם אינו נאמן לומר פרעתי כל זמן שהפנקס ביד חבירו עכ"ל ויש חולקין בזה דלפי הטעם שנתבאר בסעי' א' דכל שהשטר בלא עדים לא חשש להניחו בידו א"כ גם בפנקס זה לא חשש להניחו בידו כיון שאינו גובה בו ממשועבדים ודיעה ראשונה סוברת דהטעם מה שנאמן לומר פרעתי בשטר בכתב ידו הוא מפני שיכול לומר כיון שאין עדים על השטר שכחתי עליו וטעם זה לא שייך בפנקס תמידי אבל באמת עיקר הטעם היא כמ"ש [ש"ך] אמנם העיקר תלוי לפי ראות עיני הדיינים ולפי המנהג דיש לפעמים ששותפים עושים פנקס לכתחלה לכתוב שם קבלות כל אחד ואחד וכיון שעשוי לכך מתחלה הוה ראיה גמורה וכן יש סוחרים וחנונים שנותנים סחורה בהקפה ויש להם פנקס שמקבל הסחורה כותב בהפנקס בכת"י קבלתי כך וכך סחורה וכשמשלם מוחק מן הפנקס פנקס כזה וודאי דהוה ראיה גמורה וכיוצא בזה צריכים הדיינים להבין דרכי המסחור וערך הבע"ד לפי אמונתם ועשרם ותהיה אז ביכולתם להוציא הדין לאמיתו ואם אין ביכולת לברר זאת ע"פ הבנתם ישבע הנתבע היסת ויפטר:
 
 

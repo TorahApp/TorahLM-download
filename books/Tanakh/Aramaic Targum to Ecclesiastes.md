@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraot Gedolot (Segments: 222, License: Public Domain)
 
-Version (En): Coheleth, trans. by C.D.Ginsburg, London 1861 (Segments: 221)
+Version (En): Coheleth, trans. by C.D.Ginsburg, London 1861; Sefaria Community Translation (Segments: 221)
 
 
 ## Chapter 1

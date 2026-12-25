@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Beeri Edition, Koren, Jerusalem, 2019 (Segments: 2043, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation (Segments: 1947)
+Version (En): Mechilta, translated by Rabbi Shraga Silverstein; Sefaria Community Translation (Segments: 1947)
 
 
 ## Tractate Pischa

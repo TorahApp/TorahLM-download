@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 1054, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 1029)
+Version (En): Or Hachayim, trans. Eliyahu Munk; Sefaria Community Translation (Segments: 1029)
 
 
 ## Chapter 1

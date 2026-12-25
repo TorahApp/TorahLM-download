@@ -29625,7 +29625,7 @@ The bullocks that are burned entirely,
 and the he-goats that are burned entirely,¹⁰⁰
 
 footnotes:
-¹⁰⁰ A bullock was brought as a burnt-offering in one of two cases:It was brought as an atonement when the entire nation sinned unknowingly as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part.A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
+¹⁰⁰ A bullock was brought as a burnt-offering in one of two cases:It was brought as an atonement when the entire nation sinned unknowingly as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part. A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, Ketores (Incense Offering) 271
@@ -31684,7 +31684,7 @@ and in earlier years.
 **Exalted** and sanctified¹²⁹ be His great Name
 
 footnotes:
-¹²⁹ These opening words refer to the fulfillment of Hashem’s prophecy, through Yechezkel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra(One should be very careful to emphasize the letter gimel (ג) when saying the word “yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
+¹²⁹ These opening words refer to the fulfillment of Hashem’s prophecy, through Yechezkel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra (One should be very careful to emphasize the letter gimel (ג) when saying the word “yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, Kaddish d'Rabanan 5
@@ -49808,7 +49808,7 @@ Adonoy is our God,
 Adonoy is One.⁵⁷
 
 footnotes:
-⁵⁷ Devarim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity.—AvudrahamCustomarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
+⁵⁷ Devarim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity.—Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, First Day of Rosh Hashana, Recitation of Shema 9
@@ -49844,7 +49844,7 @@ Whose glorious kingdom
 is forever and ever.⁵⁸
 
 footnotes:
-⁵⁸ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a.When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devarim
+⁵⁸ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devarim
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, First Day of Rosh Hashana, Recitation of Shema 12
@@ -52153,7 +52153,7 @@ Blessed are You, Adonoy,
 Who redeemed⁹² Yisrael.
 
 footnotes:
-⁹² While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt.—Tzelosa d’AvrahamOur faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
+⁹² While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt.—Tzelosa d’Avraham Our faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
 
 
 
@@ -67204,7 +67204,7 @@ Adonoy is our God,
 Adonoy is One.³⁸
 
 footnotes:
-³⁸ Devarim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד“witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity.—AvudrahamCustomarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
+³⁸ Devarim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד“witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity.—Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, Second Day of Rosh Hashana, Recitation of Shema 9
@@ -67240,7 +67240,7 @@ Whose glorious kingdom
 is forever and ever.³⁹
 
 footnotes:
-³⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a.When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devarim
+³⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devarim
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, The Morning Prayers, Second Day of Rosh Hashana, Recitation of Shema 12
@@ -69560,7 +69560,7 @@ Blessed are You, Adonoy,
 Who redeemed⁷³ Yisrael.
 
 footnotes:
-⁷³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt.—Tzelosa d’AvrahamOur faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
+⁷³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt.—Tzelosa d’Avraham Our faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
 
 
 
@@ -85201,7 +85201,7 @@ And also the son of the slave woman will I make into a nation, for he is your of
 footnotes:
 ¹¹ Although Avraham had given them sufficient food and water to reach their destination, Yishmael contracted an illness, and suffering from fever, he consumed all the water (Rashi).
 ¹² According to Targum Yonassan, Hashem had compassion on Yishmael, and heard his voice because of Avraham’s merit. Others say that Yishmael also had merit, since he allowed his father to circumcise him when he was a grown lad of thirteen years.
-¹³ As Hashem was about to spare Yishmael, certain angels argued that he did not deserve miraculous intervention because of the following event that was to occur in the future: When Nebuchadnezzar drove the Jews from Yerushalayim to Babylonia, eighty thousand young kohanim, (priests) fled to the Yishmaelites. They said, “We are brothers, all we ask is some water to quench our thirst. The Yishmaelites first gave them generous helpings of salt fish, saying that it was not good to drink on an empty stomach. Since they were nearly starving, they ate the fish, which made them all the more thirsty. When they asked for water, the Yishmaelites gave them skins filled with air. When they took them to their lips, the pressure exploded their stomachs, killing many of them.The angels said, “The descendants of Yishmael are destined to do such a wicked thing to Your children, killing them with thirst. How can You now save Yishmael, since he himself is also wicked? “I know,” replied the Almighty, “but I judge a person only according to what he is now, and at this point in time, Yishmael doesn’t deserve to die of thirst. See Rashi, Targum Yonassan.
+¹³ As Hashem was about to spare Yishmael, certain angels argued that he did not deserve miraculous intervention because of the following event that was to occur in the future: When Nebuchadnezzar drove the Jews from Yerushalayim to Babylonia, eighty thousand young kohanim, (priests) fled to the Yishmaelites. They said, “We are brothers, all we ask is some water to quench our thirst. The Yishmaelites first gave them generous helpings of salt fish, saying that it was not good to drink on an empty stomach. Since they were nearly starving, they ate the fish, which made them all the more thirsty. When they asked for water, the Yishmaelites gave them skins filled with air. When they took them to their lips, the pressure exploded their stomachs, killing many of them. The angels said, “The descendants of Yishmael are destined to do such a wicked thing to Your children, killing them with thirst. How can You now save Yishmael, since he himself is also wicked? “I know,” replied the Almighty, “but I judge a person only according to what he is now, and at this point in time, Yishmael doesn’t deserve to die of thirst. See Rashi, Targum Yonassan.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Reading of the Torah, Reading of the Torah for the First Day 7
@@ -96134,7 +96134,7 @@ footnotes:
 how you followed Me into the wilderness,⁵⁵
 
 footnotes:
-⁵⁵ Hashem recalls the faith of His people who followed Moshe into the wilderness.—Malbim, Metsudas DovidRashi maintains that the entire verse refers to one period of time. He says that the kindness of our youth was manifested when we followed Him, i.e., His messengers, Moshe and Ahahron, into the wilderness.
+⁵⁵ Hashem recalls the faith of His people who followed Moshe into the wilderness.—Malbim, Metsudas Dovid Rashi maintains that the entire verse refers to one period of time. He says that the kindness of our youth was manifested when we followed Him, i.e., His messengers, Moshe and Ahahron, into the wilderness.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Musaf, First Day of Rosh Hashana, Amidah 497
@@ -113192,7 +113192,7 @@ Who returns His Divine Presence to Tziyon.
 as a burnt-offering and as a sacrifice.³⁷
 
 footnotes:
-³⁷ The burnt-offering refers to the עוֹלַת הַתָּמִיד, the daily communal burnt-offering, while sacrifice refers to the מוּסַף, the additional offerings of the Festivals.—Iyun TefilohAccording to Dover Shalom these two types of offerings can be compared to two kinds of prayers. The truly pious Jew is concerned only with serving his Creator and his prayers are offered entirely to Hashem. He asks nothing for himself. His prayers are similar to a burnt- offering which is consumed in its entirety on Hashem’s altar. Not every Jew is capable of such a lofty degree of Divine service. Many serve Hashem but are conscious of their own personal needs and desires. Their prayer is thus similar to a שְׁלָמִים, peace offering, of which only part is consumed on the altar, the owner also being permitted to eat and enjoy part of it. We pray that both kinds of prayers be pleasing and acceptable to Hashem, as were the sacrifices on the altar.
+³⁷ The burnt-offering refers to the עוֹלַת הַתָּמִיד, the daily communal burnt-offering, while sacrifice refers to the מוּסַף, the additional offerings of the Festivals.—Iyun Tefiloh According to Dover Shalom these two types of offerings can be compared to two kinds of prayers. The truly pious Jew is concerned only with serving his Creator and his prayers are offered entirely to Hashem. He asks nothing for himself. His prayers are similar to a burnt- offering which is consumed in its entirety on Hashem’s altar. Not every Jew is capable of such a lofty degree of Divine service. Many serve Hashem but are conscious of their own personal needs and desires. Their prayer is thus similar to a שְׁלָמִים, peace offering, of which only part is consumed on the altar, the owner also being permitted to eat and enjoy part of it. We pray that both kinds of prayers be pleasing and acceptable to Hashem, as were the sacrifices on the altar.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Musaf, First Day of Rosh Hashana, Avodah 22
@@ -127239,7 +127239,7 @@ footnotes:
 how you followed Me into the wilderness,⁵⁴
 
 footnotes:
-⁵⁴ Hashem recalls the faith of His people who followed Moshe into the wilderness.—Malbim, Metsudas DovidRashi maintains that the entire verse refers to one period of time. He says that the kindness of our youth was manifested when we followed Him, i.e., His messengers, Moshe and Ahahron, into the wilderness.
+⁵⁴ Hashem recalls the faith of His people who followed Moshe into the wilderness.—Malbim, Metsudas Dovid Rashi maintains that the entire verse refers to one period of time. He says that the kindness of our youth was manifested when we followed Him, i.e., His messengers, Moshe and Ahahron, into the wilderness.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Musaf, Second Day of Rosh Hashana, Amidah 452
@@ -143242,7 +143242,7 @@ Who returns His Divine Presence to Tziyon.
 as a burnt-offering and as a sacrifice.²⁴
 
 footnotes:
-²⁴ The burnt-offering refers to the עוֹלַת הַתָּמִיד, the daily communal burnt-offering, while sacrifice refers to the מוּסַף, the additional offerings of the Festivals.—Iyun TefilohAccording to Dover Shalom these two types of offerings can be compared to two kinds of prayers. The truly pious Jew is concerned only with serving his Creator and his prayers are offered entirely to Hashem. He asks nothing for himself. His prayers are similar to a burnt- offering which is consumed in its entirety on Hashem’s altar. Not every Jew is capable of such a lofty degree of Divine service. Many serve Hashem but are conscious of their own personal needs and desires. Their prayer is thus similar to a שְׁלָמִים, peace offering, of which only part is consumed on the altar, the owner also being permitted to eat and enjoy part of it. We pray that both kinds of prayers be pleasing and acceptable to Hashem, as were the sacrifices on the altar.
+²⁴ The burnt-offering refers to the עוֹלַת הַתָּמִיד, the daily communal burnt-offering, while sacrifice refers to the מוּסַף, the additional offerings of the Festivals.—Iyun Tefiloh According to Dover Shalom these two types of offerings can be compared to two kinds of prayers. The truly pious Jew is concerned only with serving his Creator and his prayers are offered entirely to Hashem. He asks nothing for himself. His prayers are similar to a burnt- offering which is consumed in its entirety on Hashem’s altar. Not every Jew is capable of such a lofty degree of Divine service. Many serve Hashem but are conscious of their own personal needs and desires. Their prayer is thus similar to a שְׁלָמִים, peace offering, of which only part is consumed on the altar, the owner also being permitted to eat and enjoy part of it. We pray that both kinds of prayers be pleasing and acceptable to Hashem, as were the sacrifices on the altar.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Musaf, Second Day of Rosh Hashana, Avodah 22
@@ -150437,7 +150437,7 @@ God stands
 in the congregation of the Almighty,³⁶
 
 footnotes:
-³⁶ Assaf was one of the ten composers who contributed to the Book of Tehillim; he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy.The Talmud designates psalm 82 for the third day of the week because on the third day of creation, Hashem in His wisdom revealed the earth and established the world for His chosen “congregation.” This is an allusion to Bereishis 1:9 where we read, “Hashem said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear.”—Maseches Rosh Hashana 31a
+³⁶ Assaf was one of the ten composers who contributed to the Book of Tehillim; he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy. The Talmud designates psalm 82 for the third day of the week because on the third day of creation, Hashem in His wisdom revealed the earth and established the world for His chosen “congregation.” This is an allusion to Bereishis 1:9 where we read, “Hashem said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear.”—Maseches Rosh Hashana 31a
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Musaf, Second Day of Rosh Hashana, Song of the Day 72
@@ -153577,7 +153577,7 @@ And You, Holy One,
 are enthroned upon the praises of Yisrael.¹
 
 footnotes:
-¹ Hashem waits to hear the praises of Yisrael before He listens to the praises of the angels.—Etz YosefHashem waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Yisrael at one time.—Avudraham
+¹ Hashem waits to hear the praises of Yisrael before He listens to the praises of the angels.—Etz Yosef Hashem waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Yisrael at one time.—Avudraham
 
 
 ###### Machzor Rosh Hashanah Ashkenaz Linear, Mincha, Ashrei 75

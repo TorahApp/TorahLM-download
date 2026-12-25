@@ -55,11 +55,11 @@ It is required to leave [a space of] one line on every side [of the text of the 
 
 
 If a hole was made in the place of the script it is unfit for religious use; but if it occurred in the margin it remains fit.
-If the letter *waw* [in a *mezuzah*] was shaped like a *zayin* or *vice versa*, curved letters like straight-lined letters² like the final *kaf.* or *vice versa*, open letters closed³ like the final *mem.* or *vice versa*, or if the shape of its letters had been altered [in any other way], or if it was written in [obsolete] Hebrew, it is unfit for religious use.
+If the letter *waw* [in a *mezuzah*] was shaped like a *zayin* or *vice versa*, curved letters like straight-lined letters² or *vice versa*, open letters closed³ or *vice versa*, or if the shape of its letters had been altered [in any other way], or if it was written in [obsolete] Hebrew, it is unfit for religious use.
 
 footnotes:
-² e.g. an ordinary kaf
-³ An ordinary mem
+² e.g. an ordinary kaf like the final kaf.
+³ An ordinary mem like the final mem.
 
 
 ###### Tractate Mezuzah 1:4
@@ -70,13 +70,13 @@ footnotes:
 בית התבן בית העצים בית האוצר הרי אלו פטורים רפת הבקר פטור אם היו הנשים נאותות בו חייב הצריפים והבורגנין והלקטיות והבורסקיות הרי אלו פטורים מן המזוזה
 
 
-A magazine for straw, a wood-shed [and any] storage room are exempt [from the *mezuzah*].⁴ A stable for cattle is exempt, but if women make use of it⁵ it is liable. Cone-shaped huts,⁶, I, p. 6.] travellers’ stations, field sheds⁷, p. 226, and *Talm. Arch.* I, p. 276, n. 81, reads *hilaḳṭiyoth*. Maimonides understood the term to mean ‘summer-house’, thatched on top and open on the four sides. More probably it was used for stacking hay, etc., where it was dried by the wind.] and tanneries are exempt from *mezuzah*.⁸
+A magazine for straw, a wood-shed [and any] storage room are exempt [from the *mezuzah*].⁴ A stable for cattle is exempt, but if women make use of it⁵ it is liable. Cone-shaped huts,⁶ travellers’ stations, field sheds⁷ and tanneries are exempt from *mezuzah*.⁸
 
 footnotes:
 ⁴ Only dwelling-houses are subject to the obligation.
 ⁵ In which to adorn themselves; but if they use any of the structures for bathing it is exempt (cf. Yoma 11a, Sonc. ed., p. 48; Y.D. CCLXXXVI, §2).
-⁶ [Used by watchers in a field or by hunters; Krauss, Talmudische Archäologie
-⁷ [Krauss, Lehnwörter
+⁶ [Used by watchers in a field or by hunters; Krauss, Talmudische Archäologie, I, p. 6.]
+⁷ [Krauss, Lehnwörter, p. 226, and Talm. Arch. I, p. 276, n. 81, reads hilaḳṭiyoth. Maimonides understood the term to mean ‘summer-house’, thatched on top and open on the four sides. More probably it was used for stacking hay, etc., where it was dried by the wind.]
 ⁸ They are not dwelling-houses.
 
 
@@ -124,13 +124,13 @@ footnotes:
 שערי העיר שערי הרחובות שערי העזרות הרי אלו פטורים ושל הלשכות שהיו במקדש היו פטורות מן המזוזה והלשכה של בית הפרוה שהיתה בית דירה לכהן גדול ז׳ ימים בשנה וסוכות היוצרים הרי אלו חייבות במזוזה ור׳ יוסי פוטר:
 
 
-City gates, the gates of open places¹⁰ and the gates of Temple Courts are exempt.¹¹.] [The doorways of] chambers in the Temple were exempt from *mezuzah*, but the Chamber of the Counsellors,¹², one of the Temple chambers, in agreement with Yoma 10a (Sonc. ed., p. 45). V and H read: *lishkath shel beth happarwah*, ‘the chamber of the Parwah house’, Parwah being the name of its Persian builder (cf. *ibid.* 35a, Sonc. ed., p. 161, n. 6). which served as a residence for the High Priest on seven days in the year,¹³ 2a, Sonc. ed., p. 1). and potters’ booths are subject to *mezuzah*. R. Jose declares them exempt.
+City gates, the gates of open places¹⁰ and the gates of Temple Courts are exempt.¹¹ [The doorways of] chambers in the Temple were exempt from *mezuzah*, but the Chamber of the Counsellors,¹² which served as a residence for the High Priest on seven days in the year,¹³ and potters’ booths are subject to *mezuzah*. R. Jose declares them exempt.
 
 footnotes:
 ¹⁰ Where people assemble for special prayers or to discuss public matters.
-¹¹ [But according to Yoma 11a, Sonc. ed., p. 47, city gates require a mezuzah
-¹² Reading lishkath parhedrin
-¹³ Before the Day of Atonement (cf. ibid.
+¹¹ [But according to Yoma 11a, Sonc. ed., p. 47, city gates require a mezuzah.]
+¹² Reading lishkath parhedrin, one of the Temple chambers, in agreement with Yoma 10a (Sonc. ed., p. 45). V and H read: lishkath shel beth happarwah, ‘the chamber of the Parwah house’, Parwah being the name of its Persian builder (cf. ibid. 35a, Sonc. ed., p. 161, n. 6).
+¹³ Before the Day of Atonement (cf. ibid. 2a, Sonc. ed., p. 1).
 
 
 
@@ -188,11 +188,11 @@ footnotes:
 בתים לפנים זה מזה נותן דרך כניסתו לכולם רבי יהודה אומר אם היה הסולם מטלטל לארבע רוחותיו
 
 
-If a number of rooms have doorways leading from one room to the other,⁶ *mezuzoth* are placed at the entrance of each one of them. R. Judah says: If the ladder is movable on the four sides….⁷ is placed at every side’; but this also does not convey much sense.
+If a number of rooms have doorways leading from one room to the other,⁶ *mezuzoth* are placed at the entrance of each one of them. R. Judah says: If the ladder is movable on the four sides….⁷
 
 footnotes:
 ⁶ lit. ‘rooms within one another’.
-⁷ The sentence is obviously incomplete. H reads: ‘If the ladder is movable a mezuzah
+⁷ The sentence is obviously incomplete. H reads: ‘If the ladder is movable a mezuzah is placed at every side’; but this also does not convey much sense.
 
 
 ###### Tractate Mezuzah 2:5
@@ -328,9 +328,9 @@ One who buys a house from a Gentile or a Samaritan is under the obligation of pu
 
 If one buys a brick-mould from a Gentile, he should not heat it before he had examined it.
 [The scroll in] the *mezuzah* should be examined once in twenty-five years, according to R. Simeon. R. Jacob says: A much longer time [may be allowed to intervene]. Both, however, agree that if it was transferred from one place to another it requires examination.
-In like manner, water-tanks¹², ‘stores’. in a public domain must be examined once in seven years, but those situated in a private domain once in twenty-five years, according to R. Meir; but the Sages say: In either case the general rule is that wherever there is a top cover¹³ instead of V’s *bath*. the examination takes place once in seven years, and where there is no top cover the examination takes place once in twenty-five years.
+In like manner, water-tanks¹² in a public domain must be examined once in seven years, but those situated in a private domain once in twenty-five years, according to R. Meir; but the Sages say: In either case the general rule is that wherever there is a top cover¹³ the examination takes place once in seven years, and where there is no top cover the examination takes place once in twenty-five years.
 
 footnotes:
-¹² lit. ‘machines’. H has mogeroth
-¹³ Reading with H beth
+¹² lit. ‘machines’. H has mogeroth, ‘stores’.
+¹³ Reading with H beth instead of V’s bath.
 

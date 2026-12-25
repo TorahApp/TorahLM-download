@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrkow, 1930 (Segments: 2883, License: unknown)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
-
 # Pardes Yosef — part 1 of 3
 
 ## Introduction
@@ -974,9 +972,6 @@ Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
 
 
 השיאני עי' בהגהות מהר"צ חיות סוטה ד"ט. על רש"י שם נחש נתן עיניו בחוה ובא עליה דכ' הנחש השיאני וכן אי' בשבת דקמ"ו ב'. יבמות ק"ג ב' ע"ז כ"ב בשעה שבא נחש על חוה הטיל בה זוהמא, אולם הלימוד של רש"י מן נחש השיאני לא נמצא שם. ורש"י בשבת פי' ג"כ דמשמע לחז"ל מהא דנחש השיאני כמו שפי' כאן, ועי' מהרש"א שכ' רש"י הוצא דרשה זו מפדר"א ועי' ב"ר ספי"ח הנחש ראה אדם וחוה ונתאוה בה ע"ש:
-
-
-O inovador pode ser visto nas Glosas de Mahara"tz Chayot, Sotá 49a. Sobre Rashi lá, que escreveu "a serpente lançou seus olhos sobre Chavá e veio sobre ela", como está escrito: "a serpente me enganou". E similarmente está explicado em Shabat 146b, Yevamot 103b, e em Az 22 [que] no momento em que a serpente veio sobre Chavá, ela lançou nela impureza. Contudo, a derivação de Rashi de "a serpente me enganou" não aparece lá. E Rashi em Shabat também explica que para os Sábios se aprende disso que "a serpente me enganou", como é explicado aqui. Veja o Maharsha, que escreveu que Rashi tirou esta derivação de PdRE [Pirkei DeRabi Eliezer], e veja B"R [Bereshit Rabá] 18: "a serpente viu Adam e Chavá e desejou ela." Consulte lá.
 
 
 ###### Pardes Yosef, Genesis 3:14:1
