@@ -62,10 +62,10 @@ May the Almighty grant strength to Abraham,
 הַבָּא לְפָרֵשׁ סוֹד יְשַׁעְיָהוּ׃
 
 
-Who intends to explain the book of Isaiah.¹ the Kamez under ע in עמקו—cannot be followed by a quiescent Shva. I. E. ignores this rule, and even finds fault with תֵּשְׁבִי “thou wilt sit,” being read תֵּ־שְׁבִי (Zahoth, On the Metre, No. 17). In the same way he reads עָלְ־תָה instead of עָ־לְתָה “she went up” (ibid. No. 4); וּלְ־שׁוֹ־נִי instead of וּ־לְשׁוֹ־נִי “and my tongue” (ibid. No. 1).
+Who intends to explain the book of Isaiah.¹
 
 footnotes:
-¹ סוֹדוֹת מְאׂד עָמְקוּ וְגָבָהוּיִרְאוּם נְבוֹנֵי לֵב וְיִהְמָהוּ ׃יִתּן אֱלֹהִים עוֹז לְאַבְרָהָםהַבָּא לְפָרֵשׁ סוֹד יְשַׁעְיָהוּ ׃ The printed editions have in the last line סֵפֶר, instead of סוד, the reading presented by a M.S. of the British Museum (Add. 24896). סוד is certainly more correct, since the additional syllable in ספר would spoil the metre. Each line consists of two simple syllables, and one compound (a syllable preceded by a Shva mobile, or by a compound Shva), two simple syllables and one compound, and two simple syllables. This metre is described by I. E. in his Sefer Zahoth, on the metre (No. 11): ב׳ תנועות ויתד, ב׳ תנועות ויתד ׳ וב׳ תנועות (.־־־־, ־־־־, ־־) , and may best be compared with the trimeter iambicus catalecticus of the Greek and Latin Literature. The Shva under the מ in עָמְקוּ is treated in this strophe as a quiescent Shva. This is in contradiction to the well-known rule, that a long vowel, not having the accent—as, e.g.,
+¹ סוֹדוֹת מְאׂד עָמְקוּ וְגָבָהוּ יִרְאוּם נְבוֹנֵי לֵב וְיִהְמָהוּ ׃ יִתּן אֱלֹהִים עוֹז לְאַבְרָהָם הַבָּא לְפָרֵשׁ סוֹד יְשַׁעְיָהוּ ׃  The printed editions have in the last line סֵפֶר, instead of סוד, the reading presented by a M.S. of the British Museum (Add. 24896). סוד is certainly more correct, since the additional syllable in ספר would spoil the metre. Each line consists of two simple syllables, and one compound (a syllable preceded by a Shva mobile, or by a compound Shva), two simple syllables and one compound, and two simple syllables. This metre is described by I. E. in his Sefer Zahoth, on the metre (No. 11): ב׳ תנועות ויתד, ב׳ תנועות ויתד ׳ וב׳ תנועות (.־־־־, ־־־־, ־־) , and may best be compared with the trimeter iambicus catalecticus of the Greek and Latin Literature. The Shva under the מ in עָמְקוּ is treated in this strophe as a quiescent Shva. This is in contradiction to the well-known rule, that a long vowel, not having the accent—as, e.g., the Kamez under ע in עמקו—cannot be followed by a quiescent Shva. I. E. ignores this rule, and even finds fault with תֵּשְׁבִי “thou wilt sit,” being read תֵּ־שְׁבִי (Zahoth, On the Metre, No. 17). In the same way he reads עָלְ־תָה instead of עָ־לְתָה “she went up” (ibid. No. 4); וּלְ־שׁוֹ־נִי instead of וּ־לְשׁוֹ־נִי “and my tongue” (ibid. No. 1).
 
 
 ###### Ibn Ezra on Isaiah, Prelude 5
@@ -154,10 +154,10 @@ footnotes:
 **שמעו [וגו' והאזיני].** יש מלות נגזרות משמות והם פעלים, כמו והאזיני ארץ והטעם הטי אוזן, והנה אין הפרש על דרך הפשט בין שמעו ובין האזינו, והחל לקרוא לעדים שהעיד משה לישראל, כי אבד תאבדון (דברים ד כו) והנה בא העת:
 
 
-והאזיני *And give ear.* Sometimes verbs are derived from nouns, as האזיני, ‘give ear,’ from אׂזֶן ‘ ear.’ .There is in reality no difference between שמע ‘to hear’ and האזן ‘to give ear.’⁹).—Isaiah begins his prophecy, by addressing those witnesses, that have been pointed out to Israel by Moses, when he said I call heaven and earth to witness against you this day, that you shall soon utterly perish (Deut. 4:26); the time, foretold by Moses, had then come.
+והאזיני *And give ear.* Sometimes verbs are derived from nouns, as האזיני, ‘give ear,’ from אׂזֶן ‘ ear.’ .There is in reality no difference between שמע ‘to hear’ and האזן ‘to give ear.’⁹—Isaiah begins his prophecy, by addressing those witnesses, that have been pointed out to Israel by Moses, when he said I call heaven and earth to witness against you this day, that you shall soon utterly perish (Deut. 4:26); the time, foretold by Moses, had then come.
 
 footnotes:
-⁹ By the additional phrase על דרך פשט in reality, the commentator indicates that he rejects the various remarks of the Midrash about the difference between Is. 1:1 and Deut. 32:1, and likewise the distinction drawn between the synonyms שמע and האזן. (See Yalkut ad locum
+⁹ By the additional phrase על דרך פשט in reality, the commentator indicates that he rejects the various remarks of the Midrash about the difference between Is. 1:1 and Deut. 32:1, and likewise the distinction drawn between the synonyms שמע and האזן. (See Yalkut ad locum).
 
 
 ###### Ibn Ezra on Isaiah 1:2:2
@@ -607,10 +607,10 @@ footnotes:
 **כמעט.** דבק עם שריד בעבור טעם המפסיק, כי עיקר גדול הו' לשמור דרך הטעמים:
 
 
-כמעָט֑ *Very small.* Join with שׂריד ‘remnant,’ because of its disjunctive accent; for it is an important rule, that the most careful notice should be taken of the accents.²⁶ the son of Amoz.
+כמעָט֑ *Very small.* Join with שׂריד ‘remnant,’ because of its disjunctive accent; for it is an important rule, that the most careful notice should be taken of the accents.²⁶
 
 footnotes:
-²⁶ The author himself sometimes overlooks this important rule; as, for instance, in his remark to ver. 1, sub voce
+²⁶ The author himself sometimes overlooks this important rule; as, for instance, in his remark to ver. 1, sub voce the son of Amoz.
 
 
 
@@ -709,10 +709,10 @@ footnotes:
 **כי. לראות פני.** כמו לפני, כי אין פני פעולים:
 
 
-לפני═פני *Before me;* it is not the object of לֵרָאוֹח ‘ to be seen.’³² לראות פני, according to this opinion, rejected by I. E., When my face is seen; ‘my face’ is called object, though the nominative case. Comp. I. E. on Exod. 23:15.
+לפני═פני *Before me;* it is not the object of לֵרָאוֹח ‘ to be seen.’³²
 
 footnotes:
-³² פעול, object, is the person or thing to which the action is directed; the verb may be active or passive; e.g.,
+³² פעול, object, is the person or thing to which the action is directed; the verb may be active or passive; e.g., לראות פני, according to this opinion, rejected by I. E., When my face is seen; ‘my face’ is called object, though the nominative case. Comp. I. E. on Exod. 23:15.
 
 
 ###### Ibn Ezra on Isaiah 1:12:2
@@ -1173,10 +1173,10 @@ footnotes:
 **לכן נאום.** הוא שם כמו וינאמו נאום, והאומר נם תחת נאם הוא נם, כי לא יעלם האל"ף:
 
 
-נאום *The word of*. A noun (comp. Jer. 23:31). To use נֻם instead of נאום is a blunder,⁴⁴ נעל ים). for א cannot be omitted.
+נאום *The word of*. A noun (comp. Jer. 23:31). To use נֻם instead of נאום is a blunder,⁴⁴ for א cannot be omitted.
 
 footnotes:
-⁴⁴ This seems to be an attack on those Paytanim who use נם instead of נאם, with omission of א. But in his Moznaim, a grammatical pamphlet, the author adduces several instances in which א is omitted. (See Moznaim sub voce
+⁴⁴ This seems to be an attack on those Paytanim who use נם instead of נאם, with omission of א. But in his Moznaim, a grammatical pamphlet, the author adduces several instances in which א is omitted. (See Moznaim sub voce נעל ים).
 
 
 ###### Ibn Ezra on Isaiah 1:24:2
@@ -1284,10 +1284,10 @@ footnotes:
 ויאמר רבי משה הכהן נ"ע כי השבעה מיני מתכו' לא ימצאו במקר' על לשון רבים, והנה שכח כל בדיליך:
 
 
-בדיליך *Thy tin*. R. Moses Hakkohen remarks, that the names of the seven kinds of metal are not found in the Bible in the plural ; he forgets בדיליך, which is plural; the singular would be בדילֵך .⁴⁷ היחידים, two exceptions: בדיליך ‘thy tin,’ and כספיהם ‘their silver’ (Gen. 42:25). R. Moses Hakkohen does not say the seven kinds of metal, but ועפרת זהב וכסף ונחשת וברזל ובדיל Gold, silver, brass, iron, tin, lead. I. E. makes seven out of these six by applying כסף to silver and mercury (כסף חי)
+בדיליך *Thy tin*. R. Moses Hakkohen remarks, that the names of the seven kinds of metal are not found in the Bible in the plural ; he forgets בדיליך, which is plural; the singular would be בדילֵך .⁴⁷
 
 footnotes:
-⁴⁷ I. E. mentions in his Moznaim, sub voce
+⁴⁷ I. E. mentions in his Moznaim, sub voce היחידים, two exceptions: בדיליך ‘thy tin,’ and כספיהם ‘their silver’ (Gen. 42:25). R. Moses Hakkohen does not say the seven kinds of metal, but ועפרת זהב וכסף ונחשת וברזל ובדיל Gold, silver, brass, iron, tin, lead. I. E. makes seven out of these six by applying כסף to silver and mercury (כסף חי)
 
 
 
@@ -1531,12 +1531,12 @@ footnotes:
 והנה אמר**באחרית הימי'.** והם ימי המשיח שהם אחרית ימי עולם. **והיה וגו'.** והנה לא היו ימים אחרי ישעיהו שלא היו שם מלחמות והנה זה כתוב בספר בן גוריון ובספרי פרס ומדי (נ"א ורומי), כי המלחמה לא שקטה בבית שני ועוד הכתוב העיד ולא ילמדו עוד:
 
 
-This will take place, as the prophet says, *In the last of the days*. That is, in the days of Messiah, which are the last of the days of the world.² Those days have not yet come; for since the days of Isaiah there has never been a period free from war. We learn from Josephus, and the literature of the Persians and Medes,³ that during the whole time of the second temple in Jerusalem war had never ceased. Moreover,⁴.’ the prophet distinctly declares, Neither shall they learn war any more.
+This will take place, as the prophet says, *In the last of the days*. That is, in the days of Messiah, which are the last of the days of the world.² Those days have not yet come; for since the days of Isaiah there has never been a period free from war. We learn from Josephus, and the literature of the Persians and Medes,³ that during the whole time of the second temple in Jerusalem war had never ceased. Moreover,⁴ the prophet distinctly declares, Neither shall they learn war any more.
 
 footnotes:
 ² By The last of the days of the world Ibn Ezra points to the furthermost period of time, the period of the highest degree of perfection and salvation, which will undergo no fresh change, nor suffer any relapse into former imperfections. Such a period, Ibn Ezra says, has not yet come, because war has not yet ceased.
 ³ Another reading for ומרי is רומי and Romans.
-⁴ The meaning is, Even if the records here referred to were not trust-worthy, and if for a certain period war had really ceased, it has been resumed again; while the period of Messiah requires ‘ that war should not be learnt any more
+⁴ The meaning is, Even if the records here referred to were not trust-worthy, and if for a certain period war had really ceased, it has been resumed again; while the period of Messiah requires ‘ that war should not be learnt any more.’
 
 
 ###### Ibn Ezra on Isaiah 2:2:2
@@ -1798,10 +1798,10 @@ footnotes:
 **עיני.** יש עין לשון זכר, והנה הטעם כל אחד מעיני, כמו בנות צעדה עלי שור (בראשית מ"ט כ"ב):
 
 
-עיני *The looks of.* עין ‘eye,’ or ‘ look,’ though generally feminine, is sometimes masculine (as *e.g.* in this verse, since the masculine form שָׁפֵל is joined to עֵינֵי) ; and עֵינֵי ‘ the looks,’ is identical with כל אחד מעיני ‘ each of the looks’; comp. בנות ‘ each of the branches ’ (Gen. 49:22).¹⁸ in עֵינֵי נבהות אדם שָׁפֵל The lofty looks of man shall be humbled) is explained by giving to the plural the meaning one of, or each of.
+עיני *The looks of.* עין ‘eye,’ or ‘ look,’ though generally feminine, is sometimes masculine (as *e.g.* in this verse, since the masculine form שָׁפֵל is joined to עֵינֵי) ; and עֵינֵי ‘ the looks,’ is identical with כל אחד מעיני ‘ each of the looks’; comp. בנות ‘ each of the branches ’ (Gen. 49:22).¹⁸
 
 footnotes:
-¹⁸ The peculiarity of a noun in the plural being joined as nominative to a verb in the singular (as, e.g.,
+¹⁸ The peculiarity of a noun in the plural being joined as nominative to a verb in the singular (as, e.g., in  עֵינֵי נבהות אדם שָׁפֵל The lofty looks of man shall be humbled) is explained by giving to the plural the meaning one of, or each of.
 
 
 ###### Ibn Ezra on Isaiah 2:11:2
@@ -1877,10 +1877,10 @@ footnotes:
 **ועל כל מגדל.** בארמון המלך:
 
 
-*The tower.* The tower on the royal palace.²².)
+*The tower.* The tower on the royal palace.²²
 
 footnotes:
-²² This remark is made in opposition to the opinion of those who refer the tower to the ships. (See Rashi ad locum
+²² This remark is made in opposition to the opinion of those who refer the tower to the ships. (See Rashi ad locum.)
 
 
 
@@ -2173,10 +2173,10 @@ footnotes:
 **ונתתי וגו'.** תי"ו תעלולים נוסף, מגזרת עולל (ישעיהו ס"ו ד'), והנה הוא שם התואר, גם אני אבחר בתעלוליה' (ירמיה ו' י"א) שם:
 
 
-תעלולים *Babes.* The ת is not a radical letter; root עול to be young. Comp. עולל child (Jer. 6:11). העלולים is here an adjective, they that are young,⁵ החכם the wise האיש החכם═, The wise man; העלולים, Young תעלולים אנשים═, Young men. More correctly this word may be explained as an abstract noun, which is used instead of the concrete ; childishness═children. but in chap. 66:4, it is a noun, childishness, delusions.
+תעלולים *Babes.* The ת is not a radical letter; root עול to be young. Comp. עולל child (Jer. 6:11). העלולים is here an adjective, they that are young,⁵
 
 footnotes:
-⁵ The adjective (שם התואר) includes those adjectives which in consequence of the qualified noun being omitted, are treated as nouns; e.g.,
+⁵ The adjective (שם התואר) includes those adjectives which in consequence of the qualified noun being omitted, are treated as nouns; e.g., החכם the wise האיש החכם═, The wise man; העלולים, Young תעלולים אנשים═, Young men. More correctly this word may be explained as an abstract noun, which is used instead of the concrete ; childishness═children. but in chap. 66:4, it is a noun, childishness, delusions.
 
 
 
@@ -3139,10 +3139,10 @@ footnotes:
 **ידידי.** עקרו משולש, ודודי מהשניים:
 
 
-ידידי *My well-beloved.* Root tri-literal דודי .(ידד) *My beloved.* Root bi-literal (דוד). ³ השניים, and Zahoth, on the biliteral verbs.
+ידידי *My well-beloved.* Root tri-literal דודי .(ידד) *My beloved.* Root bi-literal (דוד). ³
 
 footnotes:
-³ I. E. calls the verb ע״ו biliteral, since the ו is never sounded. Compare Moznaim, sub voce
+³ I. E. calls the verb ע״ו biliteral, since the ו is never sounded. Compare Moznaim, sub voce השניים, and Zahoth, on the biliteral verbs.
 
 
 ###### Ibn Ezra on Isaiah 5:1:5
@@ -4203,10 +4203,10 @@ footnotes:
 **בשנת מות.** הקדמונים אמרו שמלת מות צרע', כי בעת שנכנס אל ההיכל להקטיר היה הרעש, גם הוא נכון, ויתכן להיות כמשמעו, כי בשנה שהתנבא מת עזיהו, ואין טענה בימי עזיהו (ישעיהו א' א'), אחר שהיה חדשים, וזאת היא תחלת נבואת ישעיהו:
 
 
-*In the year that King Uzziah died*. Our sages said that died is here used for became a leper;¹ and Talmud Babli Nedarim, 64: There are four persons who, though living, may be counted as dead: the poor, the blind, the leper, the childless. for when Uzziah entered the temple to offer the incense,² the earthquake³ took place. This may be true; but מות can also be taken literally; in that case the death of Uzziah must be placed in the same year in which Isaiah became prophet; no objection can be raised from In the days⁴ of Uzziah (1:1), since even months might have passed between Isaiah’s initiation as prophet and the death of Uzziah. This chapter contains the first prophecy of Isaiah.
+*In the year that King Uzziah died*. Our sages said that died is here used for became a leper;¹ for when Uzziah entered the temple to offer the incense,² the earthquake³ took place. This may be true; but מות can also be taken literally; in that case the death of Uzziah must be placed in the same year in which Isaiah became prophet; no objection can be raised from In the days⁴ of Uzziah (1:1), since even months might have passed between Isaiah’s initiation as prophet and the death of Uzziah. This chapter contains the first prophecy of Isaiah.
 
 footnotes:
-¹ Comp. Rashi, ad locum,
+¹ Comp. Rashi, ad locum, and Talmud Babli Nedarim, 64: There are four persons who, though living, may be counted as dead: the poor, the blind, the leper, the childless.
 ² On that occasion, Uzziah was struck with leprosy (2 Kgs. 15:5, and 2 Chr. 26:20, 2 Chr. 26:21).
 ³ At which, as some believe, Isaiah hinted by the words, And the posts of the door moved. See Rashi on ver. 4. The earthquake, which took place during the reign of King Uzziah, is mentioned Amos 1:1, and Zac. 14:5. Compare also Seder Olam, Amos prophesied before, Isaiah during the earthquake.
 ⁴ In the days (1:1) appears to mean in the midst of the reign of, since ימים sometimes signifies years. Ibn Ezra anticipates this objection and refutes it by referring to the literal meaning of ימים days, which may of course be applied to a part of a year. Thus the words in the days of Uzziah admit the supposition, that Isaiah commenced his prophetical career in the last year of the reign of Uzziah.
@@ -4220,10 +4220,10 @@ footnotes:
 **רם ונשא.** תאר הכסא לא כאשר אמרו רבים, והטעם שהוא למעלה מהחיות כאשר אפרש בספר יחזקאל:
 
 
-*High and lifted up*. Attributes to throne (כסא), not, as many thought, to the Lord. The throne⁵. עולם העליון the highest world, described as spiritual, indivisible, and unchangeable; *b*. עולם התיכון the middle world, or היכל the divine temple, described as being of a mixed nature, containing bodiless forms, and also bodies, but of a pure and unchangeable substance; *c*. עולם השפלות the lowest world, the earth and the fulness thereof, consisting of bodies of all description. The forms and bodies of the middle world are contained in ten spheres : sun, moon, and five planets in seven spheres, the large body of stars in the eighth, the Zodiac in the ninth, the tenth is the throne.—The angels inhabit the middle world. See I. E. on Ps. 8:4, and on Dan. 10:21. is above the Hajoth⁶ as I shall explain on Ezekiel.⁷
+*High and lifted up*. Attributes to throne (כסא), not, as many thought, to the Lord. The throne⁵ is above the Hajoth⁶ as I shall explain on Ezekiel.⁷
 
 footnotes:
-⁵ The throne כסא הכבוד is, according to I. E., the sphere or force (גלגל) that encompasses and moves all the remaining spheres. The whole Universe is divided into three parts; a
+⁵ The throne כסא הכבוד is, according to I. E., the sphere or force (גלגל) that encompasses and moves all the remaining spheres. The whole Universe is divided into three parts; a. עולם העליון the highest world, described as spiritual, indivisible, and unchangeable; b. עולם התיכון the middle world, or היכל the divine temple, described as being of a mixed nature, containing bodiless forms, and also bodies, but of a pure and unchangeable substance; c. עולם השפלות the lowest world, the earth and the fulness thereof, consisting of bodies of all description. The forms and bodies of the middle world are contained in ten spheres : sun, moon, and five planets in seven spheres, the large body of stars in the eighth, the Zodiac in the ninth, the tenth is the throne.—The angels inhabit the middle world. See I. E. on Ps. 8:4, and on Dan. 10:21.
 ⁶ חיות lit. living beings, signify a certain class of angels, frequently mentioned by Ezekiel (1:5, 13, etc.).
 ⁷ The commentary of Ibn Ezra on Ezekiel, promised by underlinehim/underline repeatedly, is not known.
 
@@ -5051,14 +5051,14 @@ footnotes:
 **לכן.** טעם 'הוא' אע"פ שאתם לא תשאלו האות הוא יתננו לכם, והתימה מהאומרים שעל אלהיהם ידבר, והנה האות נתן לאחז ואותו נולד אחרי שנים רבות, ועוד שאמר כי בטרם ידע הנער טוב ורע תעזב האדמ', והנה היתה ארץ אפרים גם דמשק עזובה בשנת שש לחזקיהו, והכתוב אמר מפני שני מלכיה, ורבים השתבשו ואמרו כי עמנואל הוא חזקיה, וזה לא יתכן שאם אמרנו שזאת הנבואה היתה בתחילת מלכות אחז, הנה כל מלכותו שש עשרה שנה וכאשר מת היה חזקיהו בן חמש ועשרים שנה, ואחרים אמרו שהוא בן אחז, ואחרים אמרו שהוא משל למלכות, ואם כן מה טעם לדעת הנער טוב ורע, ומה טעם למהר שלל לקר' אב ואם (ישעיהו ח' ד'). והישר בעיני שעמנואל הוא בן ישעיהו, גם כן מהר שלל, והעד ואקרב אל הנביאה (ישעיהו ח' ג'), גם כן שאר ישוב. וכל אחד מאלה השלשה בנים נקראו [צ"ל נקרא] לאות מה שעתיד להיות, הנה עמנואל שהשם יעזרם ויהיה עמם בצר' שהם עומדים [בה] בעבור שני המלכים, ומהר שלל שבאה עת גלות שומרון, ושאר ישוב ששארית ישראל יעשו תשובה, והנה העד הנאמן על זה הפי', הנה אנכי והילדים אשר נתן לי (ישעיהו ח' י"ח) כמו הילדים אשר חנן אלהים, (בראשית ל"ג ה'), והמפרשים אותם תלמידים יראוני כמוהו במקרא, גם ישעיהו היה לאות ולמופת על מצרים (ישעיהו כ' ג'), ויאמר הגאון כי האות הוא שיהיה זכר, ולפי דעתי שהאות חמאה ודבש יאכל, כי אין מנהג הילדים שיאכלו בעת לדתם:
 
 
-*Therefore the Lord himself* etc. Though you do not ask a sign, He will give it you. It is to me a matter of surprise that there are those who say the prophet here refers to Jesus, since the sign was given to Ahaz, and Jesus was born many years afterwards; besides, the prophet says, For before the child shall know to refuse the evil and choose the good, the land shall be forsaken; but the countries of Ephraim and Syria were wasted in the sixth year of Hezekiah, and¹⁵ it is distinctly said of whose two kings, etc. Many make the mistake of identifying Immanuel with Hezekiah; they cannot be the same, granting even this prophecy to have been uttered at the beginning of the reign of Ahaz; he reigned only sixteen years, and Hezekiah was at the death of Ahaz twenty-five years old. According to others, Immanuel is another son of Ahaz, and others again take the names (Immanuel, Maher Shalal and Shear Yashub) as symbolical of the kingdom; but if so, what meaning would be in the child’s knowing good and evil and in Maher Shalal calling father and mother? (8:4). I think that Immanuel is the son of Isaiah, as well as Maher Shalal; the latter is proved by And I went unto the prophetess, etc. (8:3). Shear Yashub is similarly related to the prophet (ver. 3); each of the three sons received a name that contained some hint at future events; Immanuel implied that God would help them and be with them during the troubles caused by the two kings; Maher Shalal, that the time for the exile of Samaria had arrived; and Shear Yashub, that the remnant of Israel would repent; this explanation is well borne out by the words, Behold, I and the children whom the Lord hath given me, are for signs and for wonders. Comp. The children which the Lord hath graciously given to thy servant (Gen. 33:5).¹⁶ Those that in the former passage regard children as equivalent to pupils must produce us some analogy from Scripture.¹⁷ Isaiah himself was a sign and an example concerning Egypt (20:3).—The Gaon says that the sign consisted in the child being a male child;¹⁸ but in my opinion the sign was that the child was to eat butter and honey; for it is not usual that children eat these things immediately after their birth.¹⁹ after its birth.
+*Therefore the Lord himself* etc. Though you do not ask a sign, He will give it you. It is to me a matter of surprise that there are those who say the prophet here refers to Jesus, since the sign was given to Ahaz, and Jesus was born many years afterwards; besides, the prophet says, For before the child shall know to refuse the evil and choose the good, the land shall be forsaken; but the countries of Ephraim and Syria were wasted in the sixth year of Hezekiah, and¹⁵ it is distinctly said of whose two kings, etc. Many make the mistake of identifying Immanuel with Hezekiah; they cannot be the same, granting even this prophecy to have been uttered at the beginning of the reign of Ahaz; he reigned only sixteen years, and Hezekiah was at the death of Ahaz twenty-five years old. According to others, Immanuel is another son of Ahaz, and others again take the names (Immanuel, Maher Shalal and Shear Yashub) as symbolical of the kingdom; but if so, what meaning would be in the child’s knowing good and evil and in Maher Shalal calling father and mother? (8:4). I think that Immanuel is the son of Isaiah, as well as Maher Shalal; the latter is proved by And I went unto the prophetess, etc. (8:3). Shear Yashub is similarly related to the prophet (ver. 3); each of the three sons received a name that contained some hint at future events; Immanuel implied that God would help them and be with them during the troubles caused by the two kings; Maher Shalal, that the time for the exile of Samaria had arrived; and Shear Yashub, that the remnant of Israel would repent; this explanation is well borne out by the words, Behold, I and the children whom the Lord hath given me, are for signs and for wonders. Comp. The children which the Lord hath graciously given to thy servant (Gen. 33:5).¹⁶ Those that in the former passage regard children as equivalent to pupils must produce us some analogy from Scripture.¹⁷ Isaiah himself was a sign and an example concerning Egypt (20:3).—The Gaon says that the sign consisted in the child being a male child;¹⁸ but in my opinion the sign was that the child was to eat butter and honey; for it is not usual that children eat these things immediately after their birth.¹⁹
 
 footnotes:
 ¹⁵ The following is added to show that The land shall be forsaken, can only refer to Syria and Israel; both kingdoms were successively conquered by Assyria in the time of Ahaz and Hezekiah.
 ¹⁶ This quotation is to prove that the words, the children which the Lord has given me refer to the true children of the prophet, not to pupils, and that they are not used in any other figurative sense.
 ¹⁷ It is hardly necessary to refer to the great many instances, where the listener or reader is addressed as My son, but Ibn Ezra speaks of the whole phrase, children whom the Lord hath given me, and to take that in a figurative sense is not possible without some analogous examples.
 ¹⁸ This was foretold by the prophet (ver. 14).
-¹⁹ If this be the right explanation, the most important point in the sign is omitted from the text, namely, that the child will eat those things immediately
+¹⁹ If this be the right explanation, the most important point in the sign is omitted from the text, namely, that the child will eat those things immediately after its birth.
 
 
 ###### Ibn Ezra on Isaiah 7:14:2
@@ -5362,14 +5362,14 @@ footnotes:
 **בחרט.** כמו ויצר אותו בחרט (שמות ל"ב ד'), צורה יצוקה כדמות אדם, ואחרים אמרו כי גליון יחיד מגליונים, והוא בגד והכתיבה במלאכת רקום, והטעם כי יתנבא לעתיד על גלות שומרון:
 
 
-בחרט *In the form of*.²² Comp. Exod. 32:4. בחרט אנוש. *In the form of a man*. That is, in a form cast in the same way as the figure of a man is cast.¹ Others³ take גליון as the singular to גליונים (3:23) a cloth to which the writing was affixed by embroidery. *Maher-shalal-hash-baz*.² The prophet is told to indicate by these words the fall of Samaria.
+בחרט *In the form of*.²² Comp. Exod. 32:4. בחרט אנוש. *In the form of a man*. That is, in a form cast in the same way as the figure of a man is cast.¹ Others³ take גליון as the singular to גליונים (3:23) a cloth to which the writing was affixed by embroidery. *Maher-shalal-hash-baz*.⁴ The prophet is told to indicate by these words the fall of Samaria.
 
 footnotes:
 ² A. V. With a man’s pen.
 ² A. V. With a man’s pen.
 ¹ According to this explanation we have to imagine the גליוז as a cylindric pillar, on the top of which the words Maher Shalal, etc., were cast in metal.
 ³ This seems to be the opinion adopted by Ibn Ezra, chap. 3:23.
-² The meaning of these four words is: Quick is the spoil, swift the prey, viz. of Samaria, to pass into the conqueror’s hand.
+⁴ The meaning of these four words is: Quick is the spoil, swift the prey, viz. of Samaria, to pass into the conqueror’s hand.
 
 
 
@@ -6051,10 +6051,10 @@ footnotes:
 **כי את עול סבלו.** משקלי השמו' משתני':
 
 
-סבלו *His burden*. The form of the noun varies.⁴, סׂבֶל and סֵבֶל burden.
+סבלו *His burden*. The form of the noun varies.⁴
 
 footnotes:
-⁴ Our attention is very often called to this rule, as if the author protested thereby against the minute distinctions drawn by some synonymists in cases of nouns of the same root but of various grammatical structure; as, e.g.
+⁴ Our attention is very often called to this rule, as if the author protested thereby against the minute distinctions drawn by some synonymists in cases of nouns of the same root but of various grammatical structure; as, e.g., סׂבֶל and סֵבֶל burden.
 
 
 ###### Ibn Ezra on Isaiah 9:3:2
@@ -6160,10 +6160,10 @@ footnotes:
 **למרבה.** דרך דרש הסופרי' כי המ"ם סגור בתוך המלה והיה ראוי להיותו בסוף, רמז לאות השמש ששב הצל לאחור, יתכן היות מרבה שם כמו מעשה, או פועל מהבנין הכבד הנוסף:
 
 
-למרבה Some remark, after the manner of the Midrash,¹¹, when a final Mem is found in the middle of a word; as such instances are too striking to be easily forgotten, any lesson which may be attached to them will probably retain a firm hold upon the memory. that the use of the final Mem in this word hints at the miracle of the sun’s shadow going backward (38:8).¹² מרבה is either a noun, increase, like מְַעַשֶׂה work, or a regular participle Hiphil, causing to increase.
+למרבה Some remark, after the manner of the Midrash,¹¹ that the use of the final Mem in this word hints at the miracle of the sun’s shadow going backward (38:8).¹² מרבה is either a noun, increase, like מְַעַשֶׂה work, or a regular participle Hiphil, causing to increase.
 
 footnotes:
-¹¹ פשט and מדרש (simplicity and research), are the two modes of commentary met with in Hebrew Literature; while the former reads and expounds the Scriptural text before us, the latter does not confine itself to this task, but, introducing extraneous historical, philosophical and moral matter, employs the wording of the text as a framework, or simply as a support to the memory. Notice is, therefore, taken even of the shape of the letters if they deviate in any extraordinary way from their customary form; as, e.g.
+¹¹ פשט and מדרש (simplicity and research), are the two modes of commentary met with in Hebrew Literature; while the former reads and expounds the Scriptural text before us, the latter does not confine itself to this task, but, introducing extraneous historical, philosophical and moral matter, employs the wording of the text as a framework, or simply as a support to the memory. Notice is, therefore, taken even of the shape of the letters if they deviate in any extraordinary way from their customary form; as, e.g., when a final Mem is found in the middle of a word; as such instances are too striking to be easily forgotten, any lesson which may be attached to them will probably retain a firm hold upon the memory.
 ¹² In the Yalkut no mention is made of this explanation. Kimchi gives a Midrash explanation to this final Mem, but different from that cited by Ibn Ezra. Neither of them gives any account of the word, which is certainly one of the many instances of Keri and Ketib; according to the Keri it is read למרבה, according to the Ketib להם רבה ═ לם רבה.
 
 
@@ -6912,10 +6912,10 @@ footnotes:
 **יקד.** כמו ויט שמים וירד:
 
 
-יֵקַד *He* *will kindle*. Comp. וַיֵרַד, And he came down (Ps. 18:10.)¹⁵ in the second syllable of the future Kal; *e.g*., יֵצֵא יֵרֵד, but occasionally Pathah, *e.g*. וַיׅרֵד יֵקֵד.
+יֵקַד *He* *will kindle*. Comp. וַיֵרַד, And he came down (Ps. 18:10.)¹⁵
 
 footnotes:
-¹⁵ Verbs פ״י of this class take as a rule a Zeré
+¹⁵ Verbs פ״י of this class take as a rule a Zeré in the second syllable of the future Kal; e.g., יֵצֵא יֵרֵד, but occasionally Pathah, e.g. וַיׅרֵד יֵקֵד.
 
 
 ###### Ibn Ezra on Isaiah 10:16:3
@@ -7793,13 +7793,13 @@ footnotes:
 **והיה.** שנית, כנגד גאולת מצרים, והנה לאות כי על ימי המשיח ידבר, כי גאולת בית שני לא היתה גאולה שלימה, כי כל השבטים גם כל יהודה לא שבו אל ארצם,****והמפרש על חזקיהו שהתקבצו למלכותו כאשר ראו כי נמלטה ירושלם ומת סנחריב אחרי מות רובי [צ"ל רוב] מחנהו:
 
 
-*The second time*, with regard to the deliverance from Egypt. This verse may be taken as a proof¹² that the prophet in the whole passage refers to the Messianic period; for the restoration during the second temple was not. complete,¹³ since not all the tribes, and not even all the men of Judah, returned to Palestine. He who refers the chapter to Hezekiah finds in this verse the description of the return of the people¹⁴ to Palestine, when they found that Jerusalem had escaped uninjured, and that Sennacherib had died after the loss of the greater part of his army.¹⁵ his men died, but I. E. in his commentaries frequently remarks that כל all, is not to be taken literally. Compare I. E. on Ex. 16:6.
+*The second time*, with regard to the deliverance from Egypt. This verse may be taken as a proof¹² that the prophet in the whole passage refers to the Messianic period; for the restoration during the second temple was not. complete,¹³ since not all the tribes, and not even all the men of Judah, returned to Palestine. He who refers the chapter to Hezekiah finds in this verse the description of the return of the people¹⁴ to Palestine, when they found that Jerusalem had escaped uninjured, and that Sennacherib had died after the loss of the greater part of his army.¹⁵
 
 footnotes:
 ¹² According to the view of the majority of commentators mentioned in the beginning of this chapter. The general redemption of Israel, as predicted in this verse, did not take place in the days of Hezekiah; for the ten tribes remained in exile.
 ¹³ The deliverance of Judah from the Assyrian invasion in the days of Hezekiah did not correspond to the promise given in this and the following verses.
 ¹⁴ In consequence of the Assyrian invasion, a great many of the Israelites seem to have left Palestine, in order to avoid the miseries and dangers of war and foreign occupation.
-¹⁵ This is not quite in accordance with 37:36; there it is said that all
+¹⁵ This is not quite in accordance with 37:36; there it is said that all his men died, but I. E. in his commentaries frequently remarks that כל all, is not to be taken literally. Compare I. E. on Ex. 16:6.
 
 
 
@@ -8382,10 +8382,10 @@ footnotes:
 **הנה [אכזרי].** י"וד אכזרי נוסף כי"וד פנימי (מלכים א' ו' כ"ז):
 
 
-אכזרי *Cruel*. The י is paragogic, as in ¹⁰) not radical but formative; (*b*) not essential but superfluous. פנימי inner (1 Kings 6:27).
+אכזרי *Cruel*. The י is paragogic, as in ¹⁰ פנימי inner (1 Kings 6:27).
 
 footnotes:
-¹⁰ The י in פנימי is not of the same kind as that in אכזרי, as stated by I. E. himself (Moznaim, On the Hirek); in his commentary on Lev. 16:21, he quotes פנימי as an instance of an adjective with יו״ד להתיחס, a formative י to indicate relation. In his Safah Berurah (p. 29), however, he quotes פנימי and אכזרי as two instances of the paragogic יו״ד נוסף) י). This discrepancy seems to have its origin in the use of the word נוסף additional in two different meanings, (a
+¹⁰ The י in פנימי is not of the same kind as that in אכזרי, as stated by I. E. himself (Moznaim, On the Hirek); in his commentary on Lev. 16:21, he quotes פנימי as an instance of an adjective with יו״ד להתיחס, a formative י to indicate relation. In his Safah Berurah (p. 29), however, he quotes פנימי and אכזרי as two instances of the paragogic יו״ד נוסף) י). This discrepancy seems to have its origin in the use of the word נוסף additional in two different meanings, (a) not radical but formative; (b) not essential but superfluous.
 
 
 ###### Ibn Ezra on Isaiah 13:9:2
@@ -8757,10 +8757,10 @@ footnotes:
 **באלמנותיו.** יש אומר כי פירושו כמו בארמנותיו, כמו וידע אלמנותיו (יחזקאל י"ט ז') ולא יתכן שיתחלף אות באות לבד מאותיות אה"וי, וכן פירושו וענה שם כל אחד מהאיים עם אלמנותיו:
 
 
-באלמנותיו According to some the same as בארמנותיו in his palaces; comp. Ez. 19:7; but as the letters—with the exception of אׄ הׄ וֹ יׄ—do not interchange;²⁷, Moznaim, *sub voce* המתהפכים. it is better to explain the expression thus : And every one of the vultures will sing with his widows.
+באלמנותיו According to some the same as בארמנותיו in his palaces; comp. Ez. 19:7; but as the letters—with the exception of אׄ הׄ וֹ יׄ—do not interchange;²⁷ it is better to explain the expression thus : And every one of the vultures will sing with his widows.
 
 footnotes:
-²⁷ This rule is not only not always home in mind by I. E., but often directly contradicted, as e.g.
+²⁷ This rule is not only not always home in mind by I. E., but often directly contradicted, as e.g., Moznaim, sub voce המתהפכים.
 
 
 ###### Ibn Ezra on Isaiah 13:22:4
@@ -9199,11 +9199,11 @@ footnotes:
 **ואתה.** הקדמונים אמרו כי אחרי מות נבוכדנצר נסחב מקברו, כי היו אומרים אנשי ממלכתו שמא לא מת ועוד ישוב כאשר שב בראשונה. גם זה נכון, והאמת כי זה הפסוק על נבוכדנצר הוא, כי הוא תחלת מלכות בבל על ישראל, והעד הכינו לבניו מטבח:
 
 
-There is an old tradition that when Nebuchadnezzar had died, and was buried, he was dragged out of his grave again, because the people of his kingdom were in doubt whether he really was dead, and feared he might again return to them as he had done before.¹⁷, and Dan. iv. This is perhaps really the fact; there is at least no doubt, that this verse refers to Nebuchadnezzar, who was the first of the Babylonian kings that reigned over Israel. This we may infer also from the words Prepare slaughter for his sons (ver. 21).¹⁸, etc., was not to begin with the king addressed here, but with one of his descendants.
+There is an old tradition that when Nebuchadnezzar had died, and was buried, he was dragged out of his grave again, because the people of his kingdom were in doubt whether he really was dead, and feared he might again return to them as he had done before.¹⁷ This is perhaps really the fact; there is at least no doubt, that this verse refers to Nebuchadnezzar, who was the first of the Babylonian kings that reigned over Israel. This we may infer also from the words Prepare slaughter for his sons (ver. 21).¹⁸
 
 footnotes:
-¹⁷ See Rashi ad locum
-¹⁸ The question seems to be, whether this prophecy (verses 4—20) refers to Nebuchadnezzar, the first Babylonian tyrant that ruled over the Jews, whose fate, according to tradition, was just that described in verses 18—20, or to his grandson (according to I. E.) Belshazzar, the last king of Babylon, who was slam (Dan. 5:30), and most probably not buried with the honours of a king. I. E. is in favour of the former, because the extinction of the dynasty predicted in the words, Prepare slaughter for his children
+¹⁷ See Rashi ad locum, and Dan. iv.
+¹⁸ The question seems to be, whether this prophecy (verses 4—20) refers to Nebuchadnezzar, the first Babylonian tyrant that ruled over the Jews, whose fate, according to tradition, was just that described in verses 18—20, or to his grandson (according to I. E.) Belshazzar, the last king of Babylon, who was slam (Dan. 5:30), and most probably not buried with the honours of a king. I. E. is in favour of the former, because the extinction of the dynasty predicted in the words, Prepare slaughter for his children, etc., was not to begin with the king addressed here, but with one of his descendants.
 
 
 ###### Ibn Ezra on Isaiah 14:19:2
@@ -9306,10 +9306,10 @@ footnotes:
 **ערים.** אויבי' כמו ויהי עריך (שמואל א' כ"ח ט"ז), והטעם כי יעורר שנאה בכל העולם והנה הטעם ומלאו שלא ימלאו, וי"א אחר שלא ירשו הם הארץ יתיישב העולם:
 
 
-ערים Enemies.²² עיר═ציר messenger; ארע ═ ארץ earth. A. V., Cities. Comp. ערך thine enemy (1 Sam. 28:16). ומלאו וגו׳ *Nor fill*, etc. For they would stir up hatred everywhere; ולא מלאו═ומלאו. According to others : the face of the world will then be filled with cities, because the Babylonian kings will no longer be the masters of the earth.
+ערים Enemies.²² Comp. ערך thine enemy (1 Sam. 28:16). ומלאו וגו׳ *Nor fill*, etc. For they would stir up hatred everywhere; ולא מלאו═ומלאו. According to others : the face of the world will then be filled with cities, because the Babylonian kings will no longer be the masters of the earth.
 
 footnotes:
-²² צרים═ערים. The interchange of צ and ע is especially noticed in comparing Hebrew words with the corresponding Chaldæan ones, e.g.
+²² צרים═ערים. The interchange of צ and ע is especially noticed in comparing Hebrew words with the corresponding Chaldæan ones, e.g. עיר═ציר messenger; ארע ═ ארץ earth. A. V., Cities.
 
 
 
@@ -9723,10 +9723,10 @@ footnotes:
 **כל זקן גדועה.** שם כמו וחבולתו חוב (יחזקאל י"ח ז'):
 
 
-גרועה *A cutting*. It is a noun, (not a participle); comp. חבלתו חוב his pledge for the debt⁹ חבלתו בחוב═חבלתו חוב, or by extending the force of the preposition before בל ראשיו, and referring it also to כל זקן. (Ez. 18:7).
+גרועה *A cutting*. It is a noun, (not a participle); comp. חבלתו חוב his pledge for the debt⁹ (Ez. 18:7).
 
 footnotes:
-⁹ גרועה can be participle passive fem. Kal of גדע to cut, or a noun like גבורה victory. (Ex. 32:18); the former is rejected, probably because וקן is masculine. It is, however, not clear why reference is made to Ez. 18:7; if it were only to prove the existence of a form פְּעוּלָה for nouns, better examples could be given, and even from the book of Isaiah itself; עזובה (6:12) is declared by I. E. to be a noun; and ובחברתו And with his stripes (53:5) is certainly nearer and more similar to גְּדוּעָה than is חֲבֹלָתוֹ. The quotation is perhaps intended to be an example for the omission of the preposition ב before כל וקן. This ellipsis is explained by I. E. in two ways; by assuming that the preposition is sometimes omitted, e.g.
+⁹ גרועה can be participle passive fem. Kal of גדע to cut, or a noun like גבורה victory. (Ex. 32:18); the former is rejected, probably because וקן is masculine. It is, however, not clear why reference is made to Ez. 18:7; if it were only to prove the existence of a form פְּעוּלָה for nouns, better examples could be given, and even from the book of Isaiah itself; עזובה (6:12) is declared by I. E. to be a noun; and ובחברתו And with his stripes (53:5) is certainly nearer and more similar to גְּדוּעָה than is חֲבֹלָתוֹ. The quotation is perhaps intended to be an example for the omission of the preposition ב before כל וקן. This ellipsis is explained by I. E. in two ways; by assuming that the preposition is sometimes omitted, e.g. חבלתו בחוב═חבלתו חוב, or by extending the force of the preposition before בל ראשיו, and referring it also to כל זקן.
 
 
 ###### Ibn Ezra on Isaiah 15:2:6
@@ -10692,10 +10692,10 @@ footnotes:
 **והיה.** בתחלה:
 
 
-*And it shall be*, the first time.⁶, that of King Phul.
+*And it shall be*, the first time.⁶
 
 footnotes:
-⁶ I. E. does not here explain the repetition of והיה as a poetical figure; because two different periods are here clearly indicated; the gathering of the standing corn at the beginning of the harvest, and the gathering of the ears from the field at the end of the harvest. The two invasions referred to by I. E. are probably the two principal ones of Tiglath Pileser and Shalmaneser. There were, in fact, other invasions, e.g.
+⁶ I. E. does not here explain the repetition of והיה as a poetical figure; because two different periods are here clearly indicated; the gathering of the standing corn at the beginning of the harvest, and the gathering of the ears from the field at the end of the harvest. The two invasions referred to by I. E. are probably the two principal ones of Tiglath Pileser and Shalmaneser. There were, in fact, other invasions, e.g., that of King Phul.
 
 
 ###### Ibn Ezra on Isaiah 17:5:2
@@ -11245,7 +11245,7 @@ footnotes:
 בזאו *They have spoiled*. א is to replace the second ז of the root which is omitted; comp. דליו they are thin⁸ (Prov. 26:7). This is the explanation of R. Moses Hakkohen.
 
 footnotes:
-⁸ Root דלל to be poor. דללו ═ דליו as בזזו ═ בואו.8a I. E. himself is of opinion that בָּזוּ ═ בזאו. See Moznaim, sub voce, המתחלפים, and Zahoth, On the Numerals, sub voce עשרים.
+⁸ Root דלל to be poor. דללו ═ דליו as בזזו ═ בואו. 8a I. E. himself is of opinion that בָּזוּ ═ בזאו. See Moznaim, sub voce, המתחלפים, and Zahoth, On the Numerals, sub voce עשרים.
 
 
 ###### Ibn Ezra on Isaiah 18:2:9
@@ -11829,10 +11829,10 @@ footnotes:
 **אגמי נפש.** האגמים ששם נפשות הדגים:
 
 
-אנמי נפש *The ponds for fish*. Ponds containing the lives (נפש) of the fish.¹⁷., עֹשֵֹ֖י שֶֹכֶ֥ר אַנְמֵי־נָ֑פֶשֹ.
+אנמי נפש *The ponds for fish*. Ponds containing the lives (נפש) of the fish.¹⁷
 
 footnotes:
-¹⁷ This explanation is against the accents, which require שכר rather to be joined to עשי than to the following word. According to I. E. שכר together with נפש אנמי is one expression, the object to עשי; the latter should therefore have a disjunctive accent, e.g
+¹⁷ This explanation is against the accents, which require שכר rather to be joined to עשי than to the following word. According to I. E. שכר together with נפש אנמי is one expression, the object to עשי; the latter should therefore have a disjunctive accent, e.g., עֹשֵֹ֖י שֶֹכֶ֥ר אַנְמֵי־נָ֑פֶשֹ.
 
 
 
@@ -12045,11 +12045,11 @@ footnotes:
 **עיר ההרס.** שם עיר, והתמה מהמחליף ה"א בחי"ת:
 
 
-עיר ההרס²³ The name of a town. It is surprising how people can confound ה with ח ²⁴..(ההרס with החרס)
+עיר ההרס²³ The name of a town. It is surprising how people can confound ה with ח ²⁴.(ההרס with החרס)
 
 footnotes:
 ²³ A. V., The city of destruction.
-²⁴ The Targum has besides the literal translation of עיר ההרס, namely  דעתידא למחרב קרתא city of destruction, also the name בית שמש, the city of the sun, the origin of which some find in the reading of עיר החרס, instead of עיר ההרס. As to חרס sun, comp. Job 9:7. See Rashi, ad locum
+²⁴ The Targum has besides the literal translation of עיר ההרס, namely  דעתידא למחרב קרתא city of destruction, also the name בית שמש, the city of the sun, the origin of which some find in the reading of עיר החרס, instead of עיר ההרס. As to חרס sun, comp. Job 9:7. See Rashi, ad locum.
 
 
 
@@ -12092,10 +12092,10 @@ footnotes:
 **ורב.** גדול כמו על כל רב ביתו (אסתר א' ח'):
 
 
-ורב *And a great one*.²⁷: a deliverer who is also a great man; a great deliverer. It would be a more natural explanation to take רב as participle of ריב to plead; a helper and a defender. Comp. רב chief (Est. 1:8)
+ורב *And a great one*.²⁷ Comp. רב chief (Est. 1:8)
 
 footnotes:
-²⁷ According to I. E. מושיע ורב may be explained as ἐν διà δυoῖν
+²⁷ According to I. E. מושיע ורב may be explained as ἐν διà δυoῖν: a deliverer who is also a great man; a great deliverer. It would be a more natural explanation to take רב as participle of ריב to plead; a helper and a defender.
 
 
 
@@ -12685,11 +12685,11 @@ footnotes:
 **וראה.** הטעם אם ראה רכב צמד פרשים או רכב חמור או רכב גמל יקשיב וירבה להקשיב מה שמועה בפיהם:
 
 
-וראה וגו׳ *When he sees*¹⁵¹⁵ordinate, but the former is subordinate, and the latter is the principal sentence. *a chariot with a couple of horsemen, a chariot of asses*, *or* *a chariot of camels*, *he will hearken* *diligently* to learn what news they have to tell.
+וראה וגו׳ *When he sees*¹⁵¹⁵A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-¹⁶ordinate, but the former is subordinate, and the latter is the principal sentence. *a chariot with a couple of horsemen, a chariot of asses*, *or* *a chariot of camels*, *he will hearken* *diligently* to learn what news they have to tell.
 
 footnotes:
 ¹⁵ A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-ordinate, but the former is subordinate, and the latter is the principal sentence.
-¹⁵ A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-16A. V., And.
+¹⁶ A. V., And.
 
 
 
@@ -12768,10 +12768,10 @@ footnotes:
 **שבר.** המשבר לארץ, כמו אשר ילדה אותה ללוי (במדבר כ"ו נ"ט):
 
 
-*He hath broken*. There is no noun in the text to which the pronoun he could refer; comp. אשר ילדה אותה ללוי whom she had born unto Levi (Num. 26:59).²⁰, .יָלְדָה הַיוֹלֶדֶת ,שִׁבֵּר הַמְּשַׁבֵּ־
+*He hath broken*. There is no noun in the text to which the pronoun he could refer; comp. אשר ילדה אותה ללוי whom she had born unto Levi (Num. 26:59).²⁰
 
 footnotes:
-²⁰ The use of the third person singular active for the passive, is explained by supplying the participle active contained in the verb of the phrase; e.g.
+²⁰ The use of the third person singular active for the passive, is explained by supplying the participle active contained in the verb of the phrase; e.g., .יָלְדָה הַיוֹלֶדֶת ,שִׁבֵּר הַמְּשַׁבֵּ־
 
 
 
@@ -12886,10 +12886,10 @@ footnotes:
 ובאה מלת **אתיו** זרה ויתכן שנקמץ האל"ף בעבור שהוא מהגרון:
 
 
-אתיו *Come*. The word is irregular, the regular form is אְַתוּ; the א has a Zere,²⁷, here, in אֵתָיוּ by Zere. probably because of its guttural character.
+אתיו *Come*. The word is irregular, the regular form is אְַתוּ; the א has a Zere,²⁷ probably because of its guttural character.
 
 footnotes:
-²⁷ The text has נקמץ, the Zere being also called Kamez katan.—א being a guttural, it cannot have a simple Sheva, which the regular form requires; comp. שְׁלָחוּ send. Usually, the simple Sheva is then replaced by a compound one, by Chateph-Pathah, Chateph-Segol, or Chateph-Kamez exceptionally by a vowel, as, e.g.
+²⁷ The text has נקמץ, the Zere being also called Kamez katan.—א being a guttural, it cannot have a simple Sheva, which the regular form requires; comp. שְׁלָחוּ send. Usually, the simple Sheva is then replaced by a compound one, by Chateph-Pathah, Chateph-Segol, or Chateph-Kamez exceptionally by a vowel, as, e.g., here, in אֵתָיוּ by Zere.
 
 
 ###### Ibn Ezra on Isaiah 21:12:5
@@ -13236,7 +13236,7 @@ footnotes:
 
 footnotes:
 ⁵ I. E. refers this prophecy to Nebuchadnezzar, and not to Sennacherib; because the siege described here, is to end in the fall of Jerusalem (ver. 14 ); this was in fact the result of the siege of Nebuchadnezzar, while Sennacherib was, by a miraculous destruction of his army, compelled to leave Palestine altogether.
-⁶ This statement is perhaps based on Jer. 25:25, 49:34 ff., where the collapse of the power of Elam is predicted; and Ezek. 32:24-25, where the extinction of the power of Elam is mentioned as an accomplished fact. Elam, according to I. E., conquered by Nebuchadnezzar, might be expected to refuse to join him in an expedition against Palestine.7 The Hebrew text has the words אפילו שחם בעלי מדינות though they are in possession of provinces; they have no sense; for why should the inhabitants of Kir in that case not join Nebuchadnezzar? even if we join the following קיר with this phrase: though they are in possession of the provinces of Kir, it is impossible to find any sense in it. If, however, we add רחוקות distant, as is done in the translation, all difficulty is at once removed. קיר אפילו שהם בעלי מדינות רחוקות even Kir, that is a distant country, or, even the inhabitants of Kir, that live in distant countries, and must find an expedition against Jerusalem very hard and troublesome, etc.
+⁶ This statement is perhaps based on Jer. 25:25, 49:34 ff., where the collapse of the power of Elam is predicted; and Ezek. 32:24-25, where the extinction of the power of Elam is mentioned as an accomplished fact. Elam, according to I. E., conquered by Nebuchadnezzar, might be expected to refuse to join him in an expedition against Palestine. 7 The Hebrew text has the words אפילו שחם בעלי מדינות though they are in possession of provinces; they have no sense; for why should the inhabitants of Kir in that case not join Nebuchadnezzar? even if we join the following קיר with this phrase: though they are in possession of the provinces of Kir, it is impossible to find any sense in it. If, however, we add רחוקות distant, as is done in the translation, all difficulty is at once removed. קיר אפילו שהם בעלי מדינות רחוקות even Kir, that is a distant country, or, even the inhabitants of Kir, that live in distant countries, and must find an expedition against Jerusalem very hard and troublesome, etc.
 
 
 ###### Ibn Ezra on Isaiah 22:6:2
@@ -13805,10 +13805,10 @@ footnotes:
 **משא צור.** צור היא על הים ונבוכדנצר תפשה:
 
 
-*Tyre*. A town near the sea; it was conquered by Nebuchadnezzar.¹. 10:11). As to the first siege, it is distinctly stated by Josephus that it was not successful; the result of the second is not mentioned, and some infer from Ez. 29:18, that Nebuchadnezzar did not conquer Tyre. But whether conquered or not, the distress and misery which so long a siege must have entailed upon the inhabitants of Tyre, the loss they sustained in wealth and territories, fully corresponds with the humiliation predicted by Isaiah, Jeremiah and Ezekiel. I. E. refers this chapter to the second and not to the first siege, very likely because the Chaldæans are mentioned in it, according to his interpretation, as the conquerors of Assyria (ver. 13).
+*Tyre*. A town near the sea; it was conquered by Nebuchadnezzar.¹
 
 footnotes:
-¹ Tyre was besieged five years by Shalmaneser, about 720 B.C. (Joseph. Antiq. 9:14), and thirteen years by Nebuchadnezzar, 583—570 (ib
+¹ Tyre was besieged five years by Shalmaneser, about 720 B.C. (Joseph. Antiq. 9:14), and thirteen years by Nebuchadnezzar, 583—570 (ib. 10:11). As to the first siege, it is distinctly stated by Josephus that it was not successful; the result of the second is not mentioned, and some infer from Ez. 29:18, that Nebuchadnezzar did not conquer Tyre. But whether conquered or not, the distress and misery which so long a siege must have entailed upon the inhabitants of Tyre, the loss they sustained in wealth and territories, fully corresponds with the humiliation predicted by Isaiah, Jeremiah and Ezekiel. I. E. refers this chapter to the second and not to the first siege, very likely because the Chaldæans are mentioned in it, according to his interpretation, as the conquerors of Assyria (ver. 13).
 
 
 ###### Ibn Ezra on Isaiah 23:1:2
@@ -14505,11 +14505,11 @@ footnotes:
 **והארץ חנפה.** תורות, שקול הדעת שכל בני אדם משתוי' בו:
 
 
-תורות *The laws*. The laws which are dictated by common sense, in which all agree.¹⁰¹⁰ are generally distinguished by saying that the former refers to those laws which society would make even without revelation; the latter, to such laws as would not be made without direct command in Scripture. This distinction is not applicable here, because the prophet speaks in this passage of laws that concern all nations. The explanation, however, given here by I. E., does not agree with his remark on Gen. 26:5, where תורה is explained to refer to the law of circumcision. What I. E. means by the laws contained in the natural order of things or by the covenant of the universe is more clearly stated in his commentary on Gen. 26:5, namely, שילך אדם אחרי מעשיו Man shall follow the ways of God displayed in his works. Comp. I. E. on Lev. 19:19.
+תורות *The laws*. The laws which are dictated by common sense, in which all agree.¹⁰¹⁰חּוֹרה and חֹק¹¹ are generally distinguished by saying that the former refers to those laws which society would make even without revelation; the latter, to such laws as would not be made without direct command in Scripture. This distinction is not applicable here, because the prophet speaks in this passage of laws that concern all nations. The explanation, however, given here by I. E., does not agree with his remark on Gen. 26:5, where תורה is explained to refer to the law of circumcision. What I. E. means by the laws contained in the natural order of things or by the covenant of the universe is more clearly stated in his commentary on Gen. 26:5, namely, שילך אדם אחרי מעשיו Man shall follow the ways of God displayed in his works. Comp. I. E. on Lev. 19:19.
 
 footnotes:
 ¹⁰ חּוֹרה and חֹק are generally distinguished by saying that the former refers to those laws which society would make even without revelation; the latter, to such laws as would not be made without direct command in Scripture. This distinction is not applicable here, because the prophet speaks in this passage of laws that concern all nations. The explanation, however, given here by I. E., does not agree with his remark on Gen. 26:5, where תורה is explained to refer to the law of circumcision. What I. E. means by the laws contained in the natural order of things or by the covenant of the universe is more clearly stated in his commentary on Gen. 26:5, namely, שילך אדם אחרי מעשיו Man shall follow the ways of God displayed in his works. Comp. I. E. on Lev. 19:19.
-¹⁰ חּוֹרה and חֹק11A. V., Changed.
+¹¹ A. V., Changed.
 
 
 ###### Ibn Ezra on Isaiah 24:5:2
@@ -15507,10 +15507,10 @@ Thy *walls*. The pronoun refers to Moab.
 **השח השפיל.** בלא דבק וי"ו כמו כרע שכב נפל (שופטים ה' כ"ז), וטעם 'השח' כי כבר השח בבוא סנחריב:
 
 
-השח השפיל *He brought down*, *he laid low*.¹⁷, Rashi: towers, Kimchi: the wrists, R. Jonah: the multitude, A. V., the spoils. Asyndeton; comp. כרע שכב נפל He bowed, he fell, he lay down (Judg. 5:27). The past is used here because the action was already completed in the time of Sennacherib.¹⁷
+השח השפיל *He brought down*, *he laid low*.¹⁷ Asyndeton; comp. כרע שכב נפל He bowed, he fell, he lay down (Judg. 5:27). The past is used here because the action was already completed in the time of Sennacherib.¹⁷
 
 footnotes:
-¹⁷ It is strange that I. E. does not state what the meaning of the word is; the context admits of many meanings, as may be seen from a comparison of the various renderings of the word, e.g.
+¹⁷ It is strange that I. E. does not state what the meaning of the word is; the context admits of many meanings, as may be seen from a comparison of the various renderings of the word, e.g., Rashi: towers, Kimchi: the wrists, R. Jonah: the multitude, A. V., the spoils.
 ¹⁷ A. V., He shall bring low, lay low. I. E. refers this prophecy to the period of the war of Gog and Magog, while Moab was to receive her punishment long before that period, in the days of Sennacherib.
 
 
@@ -15543,10 +15543,10 @@ footnotes:
 השם ישית החומות וחיל החומה:
 
 
-חומות וחל *For walls and bulwarks*. חֵל הַחוֹמוֹת ═ חֵל the fence of the walls.³. Note 2; on 21:11, Note 22.
+חומות וחל *For walls and bulwarks*. חֵל הַחוֹמוֹת ═ חֵל the fence of the walls.³
 
 footnotes:
-³ See I. E. on 15:1 and ibid
+³ See I. E. on 15:1 and ibid. Note 2; on 21:11, Note 22.
 
 
 
@@ -15602,12 +15602,12 @@ footnotes:
 בי"ת 'ביה' משרת כמשפט:
 
 
-ביה *In the Lord*. ב is a preposition, and has its usual meaning.⁵, גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.⁵, גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.⁵, גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.
+ביה *In the Lord*. ב is a preposition, and has its usual meaning.⁵⁵⁵
 
 footnotes:
-⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g.
-⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g.
-⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g.
+⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g., גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.
+⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g., גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.
+⁵ The name of God consists of the four letters ו ,ה ,י, and ה; the name יה of half that number; in ביה the ב is prepositive; but some take it as part of the name, believing that new names of God are formed by combining the word יה with any letters of the alphabet; e.g., גיה ,ביה ,איה, and so on. In his commentary on the book of Psalms (68:5), I. E. rejects this opinion, but without giving the explanation which is promised here.
 
 
 ###### Ibn Ezra on Isaiah 26:4:3
@@ -15668,7 +15668,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/26:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/26:6:2)
 
 
-**פעמי.** כמי רגלי, כי שלש פעמים כמו רגלים (שמות כ"ד י"ד וי"ד):
+**פעמי.** כמי רגלי, כי שלש פעמים כמו רגלים (שמות כ"ג י"ד וי"ז):
 
 
 רגלי ═ פעמי feet. Comp. פעמים (Ex. 23:14) ═ רגלים (ibid. 17) times.
@@ -16098,10 +16098,10 @@ footnotes:
 **חבי.** יש אומרים כי בא כדרך בעלי הה"א באחרונה, כי ימצא עם לשון נקבה כמו וחטאת עמך (שמות ה' ט"ז), ורבי יהודה המדקדק נ"ע אמר כי חבי שם על משקל שבי (ישעיהו כ' ד'), והראשון הוא האמת:
 
 
-חבי Some explain this word as a regular form of a verb (חבה) ל״ה; the feminine form חבי is used, because עם is sometimes feminine; comp. וחטאת עמך And thy people sinneth (Ex. 5:16). R. Jehudah, the Grammarian, says,²³ חבה. that חבי is a noun like שבי captivity. The first explanation is the right one.
+חבי Some explain this word as a regular form of a verb (חבה) ל״ה; the feminine form חבי is used, because עם is sometimes feminine; comp. וחטאת עמך And thy people sinneth (Ex. 5:16). R. Jehudah, the Grammarian, says,²³ that חבי is a noun like שבי captivity. The first explanation is the right one.
 
 footnotes:
-²³ See two treatises on verbs containing feeble and double letters, of R. Jehuda Hayug, of Fez, etc., ed. by John W. Nutt, M.A., sub voce
+²³ See two treatises on verbs containing feeble and double letters, of R. Jehuda Hayug, of Fez, etc., ed. by John W. Nutt, M.A., sub voce חבה.
 
 
 
@@ -16408,11 +16408,11 @@ footnotes:
 **הבאים.** בימים הבאים, ויחסר בי"ת כאילו אמר בהבאים, ויש אומרים כי טעמו הבנים:
 
 
-.¹⁹בהבאים ═ הבאים In future. According to some: the children.²⁰ generations. הדורות הבאים ═ הבאים
+.¹⁹בהבאים ═ הבאים In future. According to some: the children.²⁰
 
 footnotes:
 ¹⁹ Literally: In coming days. בימים הבאים═בהבאים ═ הבאים
-²⁰ Literally: The coming sc.
+²⁰ Literally: The coming sc. generations. הדורות הבאים ═ הבאים
 
 
 ###### Ibn Ezra on Isaiah 27:6:2
@@ -16650,7 +16650,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:11:1)
 
 
-**ביבש קצירה.** כמו וטל ילין בקצירי (איוב כ" י"ט):
+**ביבש קצירה.** כמו וטל ילין בקצירי (איוב כ"ט י"ט):
 
 
 קצירה *The bough*³⁰ *thereof.* Comp. בקצירי In my branch (Job. 29:19).
@@ -17054,10 +17054,10 @@ footnotes:
 **גמולי מחלב.** הוא סמוך ומוכרת כמו השכוני באהלים (שופטים ח' י"א):
 
 
-גמולי *Those that are weaned*. This form can be both the absolute state of the noun as well as the construct; comp. השכוני באהלים they that dwell in tents (Judg. viii., 11).⁸ Note 2.
+גמולי *Those that are weaned*. This form can be both the absolute state of the noun as well as the construct; comp. השכוני באהלים they that dwell in tents (Judg. viii., 11).⁸
 
 footnotes:
-⁸ I. E. means to say that the plural in the absolute state has sometimes the ending ־ֵי; but he is not of opinion that the two forms of the noun for the absolute and construct state are used promiscuously. Comp. I. E. on 15:1, and ibid.
+⁸ I. E. means to say that the plural in the absolute state has sometimes the ending ־ֵי; but he is not of opinion that the two forms of the noun for the absolute and construct state are used promiscuously. Comp. I. E. on 15:1, and ibid. Note 2.
 
 
 ###### Ibn Ezra on Isaiah 28:9:4
@@ -18651,10 +18651,10 @@ footnotes:
 לא השתנה מ"ם **מעוז** בעבור שהוא מפעל הכפל:
 
 
-במעוז *In the strength of.* מ retains its vowel, although the word is in the construct state, because of the second and third letter of the root being the same.³ מָעוֹז strength, root מָקוֹם :עזז place, root קום; in the construct state, however, they differ; the former retains the Kamez under מ, the latter changes it into Sheva.
+במעוז *In the strength of.* מ retains its vowel, although the word is in the construct state, because of the second and third letter of the root being the same.³
 
 footnotes:
-³ Root עזז,—Nouns with a preformative מ, derived from verbs עיע and עיו are alike, e.g.,
+³ Root עזז,—Nouns with a preformative מ, derived from verbs עיע and עיו are alike, e.g., מָעוֹז strength, root מָקוֹם :עזז place, root קום; in the construct state, however, they differ; the former retains the Kamez under מ, the latter changes it into Sheva.
 
 
 
@@ -18979,10 +18979,10 @@ footnotes:
 **פתע** גם **פתאום** קרובים. כטעם אדמת עפר:
 
 
-לפתע פתאם *Suddenly at an instant.* The two words have nearly the same meaning; comp. אדמת עפר the dust of the earth (Dan. 12:12).¹⁸ קדש הקדשים the most holy; so also לפתע פתאם most suddenly.
+לפתע פתאם *Suddenly at an instant.* The two words have nearly the same meaning; comp. אדמת עפר the dust of the earth (Dan. 12:12).¹⁸
 
 footnotes:
-¹⁸ This construction, the combination of two similar nouns, the one in the genitive governed by the other, is met with more frequently than I. E. seems to suppose. It expresses a kind of superlative, e. g.,
+¹⁸ This construction, the combination of two similar nouns, the one in the genitive governed by the other, is met with more frequently than I. E. seems to suppose. It expresses a kind of superlative, e. g., קדש הקדשים the most holy; so also לפתע פתאם most suddenly.
 
 
 
@@ -20186,10 +20186,10 @@ footnotes:
 ולמ"ד **ולשרים** לא ידעתי לו טעם, וכמוהו והשלישי לאבשלום (דברי הימים א' ג' ב'), למן היום (שמות ט' י"ח):
 
 
-ולשרים *And princes*. The ל has no meaning as far as I know. Comp. לאבשלום (1 Chr. 3:2), למן (Ex. 9:18).¹ Is. 31:1; 1 Sam. 15:22; Deut. 24:5; 1 Chr. 29:6; Ezr. 1:5; Gen. 1:15; or the predicate, *e.g.,* 1 Chr. 1:13; 21:12; 2 Chr. 3:12; 5:12; Jer. 30:12, 15.
+ולשרים *And princes*. The ל has no meaning as far as I know. Comp. לאבשלום (1 Chr. 3:2), למן (Ex. 9:18).¹
 
 footnotes:
-¹ Comp. Sepher Harikmah, 100:6: ל is used sometimes to indicate the subject; e.g.,
+¹ Comp. Sepher Harikmah, 100:6: ל is used sometimes to indicate the subject; e.g., Is. 31:1; 1 Sam. 15:22; Deut. 24:5; 1 Chr. 29:6; Ezr. 1:5; Gen. 1:15; or the predicate, e.g., 1 Chr. 1:13; 21:12; 2 Chr. 3:12; 5:12; Jer. 30:12, 15.
 
 
 
@@ -21222,10 +21222,10 @@ footnotes:
 **מלך וגו'.** אלה דברי הנביא, כאומר יזכור יהודה בבא מלאכי מלך אשור לקחת מס מחזקיהו, כי כל אוצרות בית השם נתן, והעניש כל יהודה, והיו אומר מי ילך עמנו משרי חזקיה אל מלך אשור במס זה, הוא מלך ביופיו תחזינה עיניך תראינה ארץ מרחקים כי אשור רחוק' מירוש':
 
 
-*Thine eyes shall see the king,* etc. The prophet brings these words back to the memory of Judah;¹⁷ הסופר the secretary, that wrote down how much each had to contribute, and who was to carry the tribute to the king of Assyria; comp. ver. 18 and 22. The words of this verse were, as distinctly stated by I. E., addressed to Judah by the Assyrian officers. when the messengers of the king of Assyria came for the tribute, and Hezekiah, after having delivered up all the treasures of the temple, imposed besides a tax on Judah for that purpose, they said, who of the princes of Hezekiah will come with us, to bring this tribute to the king of Assyria? thine eyes shall see the king in his beauty; they shall behold the land that is far off, the land of Assyria, that is far from Jerusalem.
+*Thine eyes shall see the king,* etc. The prophet brings these words back to the memory of Judah;¹⁷
 
 footnotes:
-¹⁷ The Hebrew text has the words אלה דברי הנביא כאומר יזכור יהודה lit., These are the words of the prophet, as if he said, that Judah should remember. The remark of I. E. on ver. 15 begins likewise with the phrase אלה דברי הנביא these are the words of the prophet. This introduction is there an essential part of the explanation, since part of the preceding verse was assigned to the people; but this verse does not require an introduction of this kind. A comparison of this remark with ידבר בנפשו (ver. 18) leads to the suggestion, that instead of הנביא another word, signifying the messenger, or the officer, is to be read, as, e.g.,
+¹⁷ The Hebrew text has the words אלה דברי הנביא כאומר יזכור יהודה lit., These are the words of the prophet, as if he said, that Judah should remember. The remark of I. E. on ver. 15 begins likewise with the phrase אלה דברי הנביא these are the words of the prophet. This introduction is there an essential part of the explanation, since part of the preceding verse was assigned to the people; but this verse does not require an introduction of this kind. A comparison of this remark with ידבר בנפשו (ver. 18) leads to the suggestion, that instead of הנביא another word, signifying the messenger, or the officer, is to be read, as, e.g., הסופר the secretary, that wrote down how much each had to contribute, and who was to carry the tribute to the king of Assyria; comp. ver. 18 and 22. The words of this verse were, as distinctly stated by I. E., addressed to Judah by the Assyrian officers. when the messengers of the king of Assyria came for the tribute, and Hezekiah, after having delivered up all the treasures of the temple, imposed besides a tax on Judah for that purpose, they said, who of the princes of Hezekiah will come with us, to bring this tribute to the king of Assyria? thine eyes shall see the king in his beauty; they shall behold the land that is far off, the land of Assyria, that is far from Jerusalem.
 
 
 
@@ -22977,12 +22977,12 @@ footnotes:
 **כי (אותי) השלכת אחרי גוך.** דרך משל, כבן אדם שלא יראה מה שיש אחריו, כי ידענו שאין גו לבורא הגויות, הנה ראיה על אשר אמרו קדמונינו שבעבור חטא שעשה היה מת בקוצר שנים, והם העתיקו כי המת קודם חמשים ושתים שנה הנו בכרת, ועל זה עצב כי לא ידע עבר עבירה שהוא חייב שימות בכרת, על כן אמר זכר נא את אשר התהלכתי לפניך והטוב בעיניך עשיתי, והנה הזכיר המחשבה והמעשה, והקדמונים אמרו כי לא התעסק במצות פריה:
 
 
-*For thou hast cast all my sins behind thy back.* A figure taken from man, that does not see, what is behind his back; for we know, that God, the Creator of all bodies, has no body. This verse proves the assertion of some authorities, that in consequence of a sin committed by him, Hezekiah should have died earlier; and since, as they otherwise stated, he who dies before his fifty-second year suffers the punishment כָּרְת to be cut off,³³: He who dies in the fiftieth year of his life, dies by the punishment of כָּרֵת; he who dies in the fifty-second year enjoys a death like that of the prophet Samuel. he was grieved, that he should be punished with כָּרְת, not being conscious of having committed a sin deserving it; he says therefore: Remember now, how I have walked before Thee, and have done what is good in Thine eyes (ver. 3); he mentions two things, the thought and the practice.³⁴ Tradition says, that he had not yet obeyed the commandment to marry.³⁵.
+*For thou hast cast all my sins behind thy back.* A figure taken from man, that does not see, what is behind his back; for we know, that God, the Creator of all bodies, has no body. This verse proves the assertion of some authorities, that in consequence of a sin committed by him, Hezekiah should have died earlier; and since, as they otherwise stated, he who dies before his fifty-second year suffers the punishment כָּרְת to be cut off,³³ he was grieved, that he should be punished with כָּרְת, not being conscious of having committed a sin deserving it; he says therefore: Remember now, how I have walked before Thee, and have done what is good in Thine eyes (ver. 3); he mentions two things, the thought and the practice.³⁴ Tradition says, that he had not yet obeyed the commandment to marry.³⁵
 
 footnotes:
-³³ Comp. I. E. on Gen. 17:14; and Talm. Bab. Moed. Katan. 28a
+³³ Comp. I. E. on Gen. 17:14; and Talm. Bab. Moed. Katan. 28a: He who dies in the fiftieth year of his life, dies by the punishment of כָּרֵת; he who dies in the fifty-second year enjoys a death like that of the prophet Samuel.
 ³⁴ I. E. refers the words how I have walked before Thee to the fulfilment of the duties of the heart, because they are followed by in truth and with a perfect heart.
-³⁵ Comp. Talm. Bab. Berachoth 10a
+³⁵ Comp. Talm. Bab. Berachoth 10a.
 
 
 
@@ -23169,12 +23169,12 @@ footnotes:
 ואלה הנחמות הראשונות מחצי הספר על דעת רבי משה הכהן על בית שני, ולפי דעתי הכל על גלותינו, רק יש בתוך הספר דברי גלות בבל לזכר, כי כורש ששלח הגולה, ואולם באחרית הספר דברים הם לעתיד כאשר אפרש, ודע כי מעתיקי המצות ז"ל אמרו כי ספר שמואל כתבו שמואל והוא אמת עד וימת שמואל (שמואל א' כ"ה א'), והנה דברי הימים יוכיח ששם דור אחר דור לבני זרובבל, והעד מלכים יראו וקמו שרים וישתחוו (ישעיהו מ"ט ז'), ויש להשיב כאשר ישמעו שם הנביא, ואם איננו, והמשכיל יבין:
 
 
-These first comforting promises, with which the second part of the book of Isaiah begins, refer, as R. Moses Hakkohen believes, to the restoration of the temple by Zerubbabel; according to my opinion to the coming redemption from our present exile; prophecies concerning the Babylonian exile are introduced only as an illustration,² showing how Cyrus, who allowed the captive Jews to return to Jerusalem,³ …. About the last section of the book there is no doubt, that it refers to a period yet to come, as I shall explain.⁴ 49:24, 51:1, 52:1, 11.—It must be borne in mind, that the opinion of the orthodox, that the book of Samuel was written by Samuel, is correct as regards the first part, till the words And Samuel died (1 Sam. 25:1); this remark is confirmed by the fact that the book of Chronicles contains the names (of the descendants of David) in genealogical order down to Zerubbabel.⁵—The words Kings shall see⁶ and arise, princes and shall worship (49:7) support this view,⁷ though they might also be explained as follows: Kings and princes will arise, etc., when they hear the name of the prophet, even after his death. The reader will adopt the opinion which recommends itself most to his judgment.
+These first comforting promises, with which the second part of the book of Isaiah begins, refer, as R. Moses Hakkohen believes, to the restoration of the temple by Zerubbabel; according to my opinion to the coming redemption from our present exile; prophecies concerning the Babylonian exile are introduced only as an illustration,² showing how Cyrus, who allowed the captive Jews to return to Jerusalem,³ …. About the last section of the book there is no doubt, that it refers to a period yet to come, as I shall explain.⁴—It must be borne in mind, that the opinion of the orthodox, that the book of Samuel was written by Samuel, is correct as regards the first part, till the words And Samuel died (1 Sam. 25:1); this remark is confirmed by the fact that the book of Chronicles contains the names (of the descendants of David) in genealogical order down to Zerubbabel.⁵—The words Kings shall see⁶ and arise, princes and shall worship (49:7) support this view,⁷ though they might also be explained as follows: Kings and princes will arise, etc., when they hear the name of the prophet, even after his death. The reader will adopt the opinion which recommends itself most to his judgment.
 
 footnotes:
 ² The word לזכר is here used in the same sense as in the well-known Talmudical phrase אע״פי שאין ראיה לדבר זכר לדבר although there is no convincing proof for the statement, there is still some support for it. I. E. is of opinion that the prophecies concerning the redemption from the Babylonian exile are mentioned in this part of the book, not for their own sake, but only to strengthen the faith of Israel in those prophecies which refer to the Messianic period; that the fulfilment of the former may support the hope for the fulfilment of the latter. This remark of I. E. is based on the assumption that the prophecies contained in the second part of Isaiah were announced either after the redemption from the Babylonian exile, or at least immediately before the fall of Babylon, when the coming events could already be foreseen by every one.
 ³ The Hebrew text seems to be defective, as may be inferred from the incomplete sentence כי כורש ששלח הנולה. For Cyrus, who set free those in exile; the context demands the complement was appointed for that mission by the Almighty long before.
-⁴ I. E. nowhere fully explains this point; he only hints at it here and there, e.g.,
+⁴ I. E. nowhere fully explains this point; he only hints at it here and there, e.g., 49:24, 51:1, 52:1, 11.
 ⁵ 1 Chr. 3:1—19; ver. 20 is the commencement of a new pedigree, according to I. E. The Chronicles are supposed to have been written in the time of Zerubbabel; and from the fact that the generations after Zerubbabel, are not mentioned, I. E. concludes that the historian, even in books which are believed to be written by the dictation of the holy, prophetical spirit, does not anticipate the history of days to come. The latter part of the first book of Samuel, relating what has happened after the death of Samuel, could not have been written by the prophet Samuel himself. In a similar way, the second part of the book of Isaiah, which contains allusions to events that took place long after the death of Isaiah, as to historical facts, is, according to I. E., not written by the same prophet.
 ⁶ Supply according to I. E., the prophet as object to the verb will see; usually the fulfilment of the divine promise is understood.
 ⁷ I. E. is of opinion that in chapter xlix. the prophet speaks of himself, who, ill treated, despised, and mocked at, when proclaiming the word of the Lord, is assured by the Almighty that he will yet be honoured by kings and princes, who will witness the fulfilment of his prophecies, and testify to their truth. The events referred to in these chapters having taken place during the reign of Cyrus, the prophet consequently lived at that time. But I. E. does not deny the possibility of referring the promised compensation to the honour and acknowledgment given by posterity to the name and memory of the prophet; in that case the verse quoted would contain no proof whatever for the opinion of I. E. Both views being admissible, it is strange that I. E. gives such importance to this proof, as to refer to it repeatedly in his commentary.
@@ -23464,10 +23464,10 @@ footnotes:
 **אכן.** כחציר כל העם:
 
 
-כחציר═חציר Like grass. העם All people.¹⁹ כל עם = הָעָם all people; all individuals included in the term עם people.
+כחציר═חציר Like grass. העם All people.¹⁹
 
 footnotes:
-¹⁹ The definite article is sometimes used to indicate the extension of a name to all the individuals of that class; e.g.
+¹⁹ The definite article is sometimes used to indicate the extension of a name to all the individuals of that class; e.g. כל עם = הָעָם all people; all individuals included in the term עם people.
 
 
 
@@ -23650,10 +23650,10 @@ footnotes:
 **בשליש.** כמו משורה, ויתכן להיות מגזרת שלש, לכן לא נדע היום איך יהיו המדות הקדמונים, וכן ותשקמו בדמעות שליש (תהלים פ' ו'):
 
 
-בשליש *In a measure.* שליש is very likely derived from שלש three, but we do not know at present the capacities of ancient measures. Comp. בשליש in great measure (Ps. Ixxx. 6).²⁹ three measures.
+בשליש *In a measure.* שליש is very likely derived from שלש three, but we do not know at present the capacities of ancient measures. Comp. בשליש in great measure (Ps. Ixxx. 6).²⁹
 
 footnotes:
-²⁹ According to Gesenius שליש is the third part of an Epha, which is translated in the LXX. by τρíα μέτρα
+²⁹ According to Gesenius שליש is the third part of an Epha, which is translated in the LXX. by τρíα μέτρα three measures.
 
 
 ###### Ibn Ezra on Isaiah 40:12:6
@@ -23780,10 +23780,10 @@ footnotes:
 **יטול.** ישליך, כמו ויטילו את הכלים [יונה א' ה'] אך הוא משורש אחר, ורבי יונה המדקדק אמר, כי יטול מבנין נפעל, בדרך רחוקה, או פירוש יטול ישא, כמו נוטל:
 
 
-יטול He throweth; comp. ויטילו and cast Him forth (Jon. 1:5), though of a different root. According to R. Jonah ימול is Niphal, but that is very improbable; it can also be explained He taketh up and compared with נוטל carrying (Mishnah Shab. 17:2).³⁸ is carried away; but ימול being taken as the Kal of נטל requires no such supplement.
+יטול He throweth; comp. ויטילו and cast Him forth (Jon. 1:5), though of a different root. According to R. Jonah ימול is Niphal, but that is very improbable; it can also be explained He taketh up and compared with נוטל carrying (Mishnah Shab. 17:2).³⁸
 
 footnotes:
-³⁸ יטּול. can be Niphal of טול as well as Kal of נטל; but the construction of the sentence is not in favour of the former, for we should then have to supply the relative אשר: The isles are like dust that
+³⁸ יטּול. can be Niphal of טול as well as Kal of נטל; but the construction of the sentence is not in favour of the former, for we should then have to supply the relative אשר: The isles are like dust that is carried away; but ימול being taken as the Kal of נטל requires no such supplement.
 
 
 
@@ -24354,10 +24354,10 @@ footnotes:
 **החרישו.** כאילו אמר החרישו ושמעו אלי:
 
 
-החרישו ושמעו אלי ═ החרישו אלי Be silent and listen unto me.¹ here, החרישו ושמעו אלי ═ החרישו אלי and להסיר אותה מעל ראש אפרים ולשום אותה על ר״ מנ״═ אפרים על ראש מנשה להסיר אותה מעל ראש to remove it from Ephraim’s head unto Manasseh’s head. (Gen. 48:17). —A. V., Keep silence before me.
+החרישו ושמעו אלי ═ החרישו אלי Be silent and listen unto me.¹
 
 footnotes:
-¹ To join a preposition to a verb, which does not govern it, while the verb which governs it is omitted, is a construction known as constructio pregnans; as e.g.
+¹ To join a preposition to a verb, which does not govern it, while the verb which governs it is omitted, is a construction known as constructio pregnans; as e.g. here, החרישו ושמעו אלי ═ החרישו אלי and להסיר אותה מעל ראש אפרים ולשום אותה על ר״ מנ״═ אפרים על ראש מנשה להסיר אותה מעל ראש to remove it from Ephraim’s head unto Manasseh’s head. (Gen. 48:17). —A. V., Keep silence before me.
 
 
 ###### Ibn Ezra on Isaiah 41:1:2
@@ -24705,7 +24705,7 @@ footnotes:
 הנחרים *They that were incensed.* It is the Niphal;²⁰ Comp. חרי lit. the burning; נחרו were angry (Song 1:6). The Babylonians are meant; when God punished and destroyed Babylon, He released His people, who returned home to their country with the permission of Cyrus.
 
 footnotes:
-²⁰ Of חרה to burn.21 To God all eternity is one indivisible whole. Time and space and their divisions are not in real existence, but postulates of and for our reason and imagination.
+²⁰ Of חרה to burn. 21 To God all eternity is one indivisible whole. Time and space and their divisions are not in real existence, but postulates of and for our reason and imagination.
 
 
 
@@ -25308,11 +25308,11 @@ footnotes:
 **לא יצעק.** כאשר יעשה השופט בחוץ שיתחברו אל השופט אנשים:
 
 
-*He shall not cry,* as the judge is used to do.¹ *Nor cause his voice to be heard in the street,* in order that people should flock unto him.¹
+*He shall not cry,* as the judge is used to do.¹ *Nor cause his voice to be heard in the street,* in order that people should flock unto him.²
 
 footnotes:
 ¹ Comp. Kimchi ad locum: The judge addresses the accused in a loud and harsh tone, in order the better to impress him with the sense of his authority.
-¹ People will flock unto him spontaneously.
+² People will flock unto him spontaneously.
 
 
 
@@ -25337,11 +25337,11 @@ footnotes:
 **ופשתה.** לא יכבנה, שהוא דבר קל, עד שתהיה כהה, כמו והנה כהה הנגע (ויקרא י"ג ו'), ויש הפרש ביניהם בדקדוק, כי כהה של תורה פועל עבר, וזאת כהה תואר השם, והטעם הוא לא יזיק לגוי בעבור נבואתו, רק יאמר מה שיהיה באמת:
 
 
-ופשתה כהה לא יכבנה *And glimmering*²² *flax shall he not quench.* Flax is easily put out. Glimmering flax is here a prolepsis. כהה thin; comp. כהה hath become smaller (Lev. 13:6). There is, however, some difference between these two words; that in Leviticus is a verb, the word used here is an adjective. The meaning of the whole verse is: The prophet does no harm to any nation by his prophecies; he is but proclaiming what is to come in future.
+ופשתה כהה לא יכבנה *And glimmering*²²A. V., Smoking. Dark.—The literal translation according to I. E. on Lev. 13:6 is decreasing.³ *flax shall he not quench.* Flax is easily put out. Glimmering flax is here a prolepsis. כהה thin; comp. כהה hath become smaller (Lev. 13:6). There is, however, some difference between these two words; that in Leviticus is a verb, the word used here is an adjective. The meaning of the whole verse is: The prophet does no harm to any nation by his prophecies; he is but proclaiming what is to come in future.
 
 footnotes:
 ² A. V., Smoking. Dark.—The literal translation according to I. E. on Lev. 13:6 is decreasing.
-² A. V., Smoking. Dark.—The literal translation according to I. E. on Lev. 13:6 is decreasing.3He will not put out the (burning) flax, which will then be glimmering. The Hebrew text has the words עד שתהיה כהה which are identical in meaning with the preceding נקרא על סופו.
+³ He will not put out the (burning) flax, which will then be glimmering. The Hebrew text has the words עד שתהיה כהה which are identical in meaning with the preceding נקרא על סופו.
 
 
 ###### Ibn Ezra on Isaiah 42:3:3
@@ -25366,10 +25366,10 @@ footnotes:
 **לא יכהה.** הנביא, רמז על דבק ברוח בגוף:
 
 
-*He shall not fail.* The prophet shall not fail, with regard to the spirit, which is joined to his body.⁴ in the preceding verse to the flame of the burning flax, while the verb רצץ to break points in fact more to the body itself.
+*He shall not fail.* The prophet shall not fail, with regard to the spirit, which is joined to his body.⁴
 
 footnotes:
-⁴ The verb כהה lit. to decrease is according to the opinion of I. E. more properly referred to the properties and faculties inherent in the body, as e.g.
+⁴ The verb כהה lit. to decrease is according to the opinion of I. E. more properly referred to the properties and faculties inherent in the body, as e.g. in the preceding verse to the flame of the burning flax, while the verb רצץ to break points in fact more to the body itself.
 
 
 ###### Ibn Ezra on Isaiah 42:4:2
@@ -26064,10 +26064,10 @@ footnotes:
 **וישפך עליו.** כמו בנות צעדה עלי שור (בראשית מ"ט כ"ב), על כל אחד מאבותינו:
 
 
-*Upon him.* Comp. Gen. 49:22.³⁴ עליו upon him, after the plural לא שמעו ,לא אבו they would not, they were not obedient, and צעדה she runs after בנות branches. (Gen. 49:22.) Comp. c. ii. Note 18. Upon every one of our forefathers.
+*Upon him.* Comp. Gen. 49:22.³⁴ Upon every one of our forefathers.
 
 footnotes:
-³⁴ The peculiarity of a noun, pronoun or verb in the singular being referred to a noun in the plural is explained here; as e.g.
+³⁴ The peculiarity of a noun, pronoun or verb in the singular being referred to a noun in the plural is explained here; as e.g. עליו upon him, after the plural לא שמעו ,לא אבו they would not, they were not obedient, and צעדה she runs after בנות branches. (Gen. 49:22.) Comp. c. ii. Note 18.
 
 
 ###### Ibn Ezra on Isaiah 42:25:2
@@ -27029,7 +27029,7 @@ footnotes:
 
 footnotes:
 ³ Comp. Rashi, ad locum; and Targum Jonathan.
-⁴ This remark on בבין חציר is seemingly a continuation of the second explanation of And they shall spring up, but in reality it can also be connected with the first one.5 Comp. Rashi ad locum.
+⁴ This remark on בבין חציר is seemingly a continuation of the second explanation of And they shall spring up, but in reality it can also be connected with the first one. 5 Comp. Rashi ad locum.
 
 
 
@@ -27797,10 +27797,10 @@ footnotes:
 **הטהו.** וזאת המלה לגנאי בכל המקרא, כי הוא נוטה מהדרך הישרה, ומלת להטות (שמות כ"ג ב') פירשתיו:
 
 
-The verb הטה is always used in an unfavorable sense: to turn from the right way. As to the phrase אחרי רבים להטות (Ex. 23:2) I have given my opinion.³⁶ used in a bad sense (לגנאי). These words are only brought in connection with that rule לזכר, as a mnemonicon.
+The verb הטה is always used in an unfavorable sense: to turn from the right way. As to the phrase אחרי רבים להטות (Ex. 23:2) I have given my opinion.³⁶
 
 footnotes:
-³⁶ The remark referred to is the following: The principle of our Sages, to decide every question by majority, is right, but it is not based on the words אחרי רבים להטות (Exod. 23:2), as some believe, since להטות is always
+³⁶ The remark referred to is the following: The principle of our Sages, to decide every question by majority, is right, but it is not based on the words אחרי רבים להטות (Exod. 23:2), as some believe, since להטות is always used in a bad sense (לגנאי). These words are only brought in connection with that rule לזכר, as a mnemonicon.
 
 
 
@@ -27836,10 +27836,10 @@ footnotes:
 וטעם **[עבד לי]** אתה לבדך:
 
 
-אתה *Thou*. Thou alone.³⁷ V., I have formed thee, thou art my servant.
+אתה *Thou*. Thou alone.³⁷
 
 footnotes:
-³⁷ I. E. seems to connect, in accordance with the accents, עבל לי with יצרתיך ; I have formed thee that thou be a servant unto me. The addition of אתה is therefore explained by I. E., as a sign of emphasis.—A.
+³⁷ I. E. seems to connect, in accordance with the accents, עבל לי with יצרתיך ; I have formed thee that thou be a servant unto me. The addition of אתה is therefore explained by I. E., as a sign of emphasis.—A. V., I have formed thee, thou art my servant.
 
 
 ###### Ibn Ezra on Isaiah 44:21:4
@@ -28246,10 +28246,10 @@ footnotes:
 **ובורא רע.** כמוהו, והנה רע מלחמה הפך שלום או חולי בגוף בן אדם שהוא נלחם עם התולדת, והזכיר זה בפרשה הזאת שהוא יחזק כורש הפך מלך בבל:
 
 
-The same is to be said¹ war, illness. But I. E. explains that these evils are but a certain relation of existing beings to each other; and finds the verb to decree or to command to be more applicable to them than the verb to create. concerning ובורא רע *And causeth* *evil.* By evil war is meant as the opposite of peace, or the sickness under which man labours, as being at war with his constitution. These antitheses are used to indicate that in the same way God will strengthen Cyrus and weaken the king of Babylon.
+The same is to be said¹ concerning ובורא רע *And causeth* *evil.* By evil war is meant as the opposite of peace, or the sickness under which man labours, as being at war with his constitution. These antitheses are used to indicate that in the same way God will strengthen Cyrus and weaken the king of Babylon.
 
 footnotes:
-¹ The evil seems sometimes to be something real, to which the verb to create might well be applied, as e.g.
+¹ The evil seems sometimes to be something real, to which the verb to create might well be applied, as e.g. war, illness. But I. E. explains that these evils are but a certain relation of existing beings to each other; and finds the verb to decree or to command to be more applicable to them than the verb to create.
 
 
 
@@ -30219,10 +30219,10 @@ footnotes:
 **מעת היותה וגו'.** אמר הגאון מכאן רמז כי הנשמה קודם הגוף, ולא אמר כלום, כי הנה הכתוב אומר בתחילה, עתה נבראו ולא מאז, והטעם כאשר נגזרה זאת הגזרה שיצאה מפי השם, אל המלאכים הם השרים הממונים על המלכיות, כאשר הוא כתוב בספר דניאל (דניאל י' כ') שם הייתי גם אני:
 
 
-*From the time that it was, there was I*. The Gaon finds here an indication that the soul exists before the body; but he is wrong, because it is said, They are decreed now, and not from the beginning²³ a time anterior to the birth of the prophet, and the pronoun I in the phrase, There am I, to the soul of the prophet. If this were the correct explanation, the prophet implied in these words his adherence to the theory of the pre-existence of the soul. But I. E. properly rejects this explanation, since ver. 7, quoted by him, proves that the words, from the beginning, do not refer to a very remote time, but to a period within the lifetime of the prophet. (ver. 7). The meaning of the sentence is the following: When this decree was made by God unto the angels,²⁴ the representatives of the respective countries (comp. Dan. 10:20), I was also there.
+*From the time that it was, there was I*. The Gaon finds here an indication that the soul exists before the body; but he is wrong, because it is said, They are decreed now, and not from the beginning²³ (ver. 7). The meaning of the sentence is the following: When this decree was made by God unto the angels,²⁴ the representatives of the respective countries (comp. Dan. 10:20), I was also there.
 
 footnotes:
-²³ According to the Gaon, the words From the time that it was, refer to a very remote time, indicated in the phrase from the beginning, which precedes, i.e.,
+²³ According to the Gaon, the words From the time that it was, refer to a very remote time, indicated in the phrase from the beginning, which precedes, i.e., a time anterior to the birth of the prophet, and the pronoun I in the phrase, There am I, to the soul of the prophet. If this were the correct explanation, the prophet implied in these words his adherence to the theory of the pre-existence of the soul. But I. E. properly rejects this explanation, since ver. 7, quoted by him, proves that the words, from the beginning, do not refer to a very remote time, but to a period within the lifetime of the prophet.
 ²⁴ The Hebrew text has the words אלה המלאכים these angels, which cannot be properly connected with the words which precede, nor with those that follow. אלה is probably a corruption of אֶל unto. The angels receive from the Almighty the power to act, with regard to a certain event, and this authorisation is called by I. E. The decree of the Almighty. See his commentary on 9:7, and note 13.
 
 
@@ -31392,11 +31392,11 @@ footnotes:
 **למודים.** מתואר השם, והעד למוד מדבר (ירמיה ב' כ"ד), לשמוע כלמודים. **ולעות** דבוק עם לדעת [ומלת לעות מגזרת עת]. **והטעם יעף.** לב התלמיד כאשר ילמד דברים קשים ויעף וילאה:
 
 
-למודים *Learning*.³³. It is an adjective; comp. למד מדבר used to the wilderness (Jer. 2:24); כלמדים as the pupils (at the end of this verse).
+למודים *Learning*.³³A. V., Learned⁴. It is an adjective; comp. למד מדבר used to the wilderness (Jer. 2:24); כלמדים as the pupils (at the end of this verse).
 
 footnotes:
 ³ A. V., Learned.
-³ A. V., Learned4The noun which is described by this attribute must be supplied; the adjective may therefore be considered as a substantive meaning the pupils. See c. iii. Note 5.
+⁴ The noun which is described by this attribute must be supplied; the adjective may therefore be considered as a substantive meaning the pupils. See c. iii. Note 5.
 
 
 ###### Ibn Ezra on Isaiah 50:4:3
@@ -36986,10 +36986,10 @@ footnotes:
 **קומי אורי.** לשון ציווי כמו בואי (שמואל ב' י"ג י"א), בא בחולם בעבור האל"ף:
 
 
-אורי *Shine.* It is the imperative; comp. בואי come (2 Sam. 13:11); these two have Holem instead of Shurek on account of the א.¹, קוּם, to rise. Generally the vowel is affected by the consonant which follows, but not by the preceding, as is the case in אוֹדִי, according to the opinion of I. E.
+אורי *Shine.* It is the imperative; comp. בואי come (2 Sam. 13:11); these two have Holem instead of Shurek on account of the א.¹
 
 footnotes:
-¹ The infinitive Kal of the verb ע״ו has, according to the rule, the vowel וּ; e.g.
+¹ The infinitive Kal of the verb ע״ו has, according to the rule, the vowel וּ; e.g., קוּם, to rise. Generally the vowel is affected by the consonant which follows, but not by the preceding, as is the case in אוֹדִי, according to the opinion of I. E.
 
 
 ###### Ibn Ezra on Isaiah 60:1:2
@@ -37406,10 +37406,10 @@ footnotes:
 **עיר.** ימשך עצמו ואחר עמו וכן הוא ציון עיר קדוש ישראל. כמו אל באפך תוכיחני (תהלים ו' א'):
 
 
-עיר קדש ישראל═קדש ישראל The city of the holy One of Israel. Comp. Ps. 6:1.¹⁵ here, the word עיר city.
+עיר קדש ישראל═קדש ישראל The city of the holy One of Israel. Comp. Ps. 6:1.¹⁵
 
 footnotes:
-¹⁵ קדוש ישראל is the genitive; but it cannot be governed by ציון, because the latter is a proper noun, and proper nouns do not govern a genitive; wherever, therefore, this seems to be the case, another noun in apposition to it is supplied, as e. g.
+¹⁵ קדוש ישראל is the genitive; but it cannot be governed by ציון, because the latter is a proper noun, and proper nouns do not govern a genitive; wherever, therefore, this seems to be the case, another noun in apposition to it is supplied, as e. g. here, the word עיר city.
 
 
 
@@ -38002,7 +38002,7 @@ footnotes:
 כארץ תוציא *Like the earth which bringeth forth*.¹² *So the Lord will cause righteousness and praise to spring forth*. Righteousness and praise will increase, as though they grew.
 
 footnotes:
-¹² A. V., As the earth bringeth forth, etc.13 I. E. explains the expression צמח, to grow, used here of righteousness, in a figurative sense. Righteousness will, as it were, grow in the estimation of man, so that all will endeavour to become righteous, and to perform righteous deeds.
+¹² A. V., As the earth bringeth forth, etc. 13 I. E. explains the expression צמח, to grow, used here of righteousness, in a figurative sense. Righteousness will, as it were, grow in the estimation of man, so that all will endeavour to become righteous, and to perform righteous deeds.
 
 
 
@@ -38072,10 +38072,10 @@ footnotes:
 **והיית עטרת.** ביד יי, כי יש מקומות שיתקנו העטרות בידים:
 
 
-*In the hand of the Lord.* In some countries people wear crowns on their hands.², here, of the hand. But it is, in fact, not necessary to join ביד with עטרת; we may join it with והיית and explain the phrase thus: Thou shalt be a crown of glory in the hand of the Lord—that is, well protected and guarded by the Lord. Comp. Kimchi ad locum.
+*In the hand of the Lord.* In some countries people wear crowns on their hands.²
 
 footnotes:
-² This is equivalent to saying that the word עטרת, mostly used in the meaning of crown, that is, an ornament of the head, has sometimes the general meaning ornament, referring to ornaments of other parts of the body, as e.g.
+² This is equivalent to saying that the word עטרת, mostly used in the meaning of crown, that is, an ornament of the head, has sometimes the general meaning ornament, referring to ornaments of other parts of the body, as e.g., here, of the hand. But it is, in fact, not necessary to join ביד with עטרת; we may join it with והיית and explain the phrase thus: Thou shalt be a crown of glory in the hand of the Lord—that is, well protected and guarded by the Lord. Comp. Kimchi ad locum.
 
 
 
@@ -38275,12 +38275,12 @@ footnotes:
 **מי וגו'.** יש אומרים כי זה הבא הוא המשיח, ויש אומרים שהוא מיכאל, והנכון שהוא רמז לשם הנכבד והטעם על הגזרה שגזר על אדום, וזאת היא מלכות רומא וקוסטנטינא, ונקראו אדומים בעבור שנכנסו בתורת אדום, וזאת התורה נקראה על שם אדום, שהאדומיים האמינו בתחלה בתורת האיש הידוע:
 
 
-*Who is this that cometh.* Some refer this to Messiah, others to the angel Michael;¹ but more correctly it may be referred to God.² This prophecy contains the decree made against Edom, that is, against the empire of Rome and Constantinople, who are called Edomites, because they adopted the Edomite religion—that is, the Christian religion—which was first established among the Edomites.¹
+*Who is this that cometh.* Some refer this to Messiah, others to the angel Michael;¹ but more correctly it may be referred to God.² This prophecy contains the decree made against Edom, that is, against the empire of Rome and Constantinople, who are called Edomites, because they adopted the Edomite religion—that is, the Christian religion—which was first established among the Edomites.³
 
 footnotes:
 ¹ Comp. And there is none that holdeth with me in these things, but Michael, your prince Dan. 10:21.
 ² The words השםִ הנכבד the honoured name of the Hebrew text are used instead of יי the Lord, by I. E., in order not to connect the description with dyed garments, etc., directly with God. Comp. I. E. on 42:8.
-¹ The words This prophecy, etc., till among the Edomites, are omitted in some editions; they were either struck out by the censors, or left out by the printers from fear of the censorship.
+³ The words This prophecy, etc., till among the Edomites, are omitted in some editions; they were either struck out by the censors, or left out by the printers from fear of the censorship.
 
 
 ###### Ibn Ezra on Isaiah 63:1:2
@@ -38399,12 +38399,13 @@ footnotes:
 **ואדרכם.** אף על פי שיראה שהוא לעתיד הוא סימן הזמן העומד:
 
 
-ואדרכם *And I trod them*.⁹⁹¹⁰sup9 The form of the verb seems to indicate the future, but in fact the imperfect is meant.
+ואדרכם *And I trod them*.⁹⁹¹⁰sup9¹ The form of the verb seems to indicate the future, but in fact the imperfect is meant.
 
 footnotes:
 ⁹ A. V., For I will tread them. And shall be sprinkled. And I will stain.
 ⁹ A. V., For I will tread them. And shall be sprinkled. And I will stain.
 ¹⁰ See I. E. on 1:21, Note 43.
+¹ A. V., For I will tread them. And shall be sprinkled. And I will stain.
 
 
 ###### Ibn Ezra on Isaiah 63:3:4
@@ -38855,13 +38856,13 @@ footnotes:
 **למה וגו'.** בעבור היות השם הסבה העליונה, היא הראשונה, אמר למה תתענו, ויש משיבים כי זה כטעם מה שאמרו קדמונינו ז"ל אין מספיקין בידו לעשות תשובה, ואחרים אמרו כי הכתוב דבר כנגד המחשבות, ויש אומרים בעבור שאנחנו בגלות לא נוכל לעשות כל המצות שהם תלויות בארץ:
 
 
-למה תתענו *Why dost thou make us to err*.²³ Because God is the highest, first cause of everything, therefore He is mentioned as the cause of this erring. Others take it in a sense similar to that of the Rabbinical phrase לעשות תשובה אין מספיקין בידו he is not permitted to repent (Mishnah Aboth, 5:18).¹ Some are of opinion that this is only the imagination of man;²⁴ others, again, say that this refers to those duties only which we cannot perform during our exile.² the commandments introduced by a formula like When ye be come into the land; the commandments concerning the temple and the service therein.
+למה תתענו *Why dost thou make us to err*.²³ Because God is the highest, first cause of everything, therefore He is mentioned as the cause of this erring. Others take it in a sense similar to that of the Rabbinical phrase לעשות תשובה אין מספיקין בידו he is not permitted to repent (Mishnah Aboth, 5:18).¹ Some are of opinion that this is only the imagination of man;²⁴ others, again, say that this refers to those duties only which we cannot perform during our exile.²
 
 footnotes:
 ²³ A. V., Why hast Thou made us to err? It is considered a blasphemy to say of God, that He causes men to sin; the object of the various explanations mentioned by I. E. is, to free the expression from this charge.
 ¹ This is said of him, who misleads others to sin; he is not permitted to repent, he cannot completely remedy the evil which he has produced. It is easy to mislead, but not so easy to make people, when once misled, understand their error, and return to the right way. The question, Why doest Thou make us to err? is to be explained in a similar way, namely, Why do we find it so difficult to repent, to undo our acts of wickedness? Why doest Thou not make the way of our return unto Thee smooth and easy?
 ²⁴ People that feel some strong inclination to sin, are easily misled to imagine that God Himself prevents them from improving, and that it is no more in their power to master themselves. According to this explanation, the question Why dost Thou cause us to err? is to be taken literally, and to be considered as the expression of a false opinion widely spread among the people.
-² As e.g.,
+² As e.g., the commandments introduced by a formula like When ye be come into the land; the commandments concerning the temple and the service therein.
 
 
 ###### Ibn Ezra on Isaiah 63:17:2
@@ -39300,10 +39301,10 @@ footnotes:
 **אשר הללוך אבותינו.** הטעם המשוררים:
 
 
-*Where our fathers praised Thee* through the mouth of the Levites, the singers.¹⁹ by singing, and this was done in the temple by the Levites. In a more general sense it is paraphrased in Targum Jonathan: דפלחו קדמך אבהתנא where our ancestors worshipped Thee.
+*Where our fathers praised Thee* through the mouth of the Levites, the singers.¹⁹
 
 footnotes:
-¹⁹ I. E. takes the verb הללוך literally: to praise, i.e.,
+¹⁹ I. E. takes the verb הללוך literally: to praise, i.e., by singing, and this was done in the temple by the Levites. In a more general sense it is paraphrased in Targum Jonathan: דפלחו קדמך אבהתנא where our ancestors worshipped Thee.
 
 
 
@@ -39650,11 +39651,11 @@ footnotes:
 **למני.** יש אומרים לצורת הגלגל, שכל צורה וצורה יש לה מניין ידוע מכוכבים, ור' משה הכהן אמר שהוא שם כוכב:
 
 
-למני *For Meni*.¹⁴ According to some מני (lit., number) is the name of the Zodiac, because each of its constellations has a certain number of stars. R. Moses Hakkohen says that מני is the name of one star.¹⁵ the moon.
+למני *For Meni*.¹⁴ According to some מני (lit., number) is the name of the Zodiac, because each of its constellations has a certain number of stars. R. Moses Hakkohen says that מני is the name of one star.¹⁵
 
 footnotes:
 ¹⁴ A. V., That number.
-¹⁵ R. Moses Hakkohen mentions no name of that star. Gesenius is of opinion that מני is Venus; others compare it with μήvη
+¹⁵ R. Moses Hakkohen mentions no name of that star. Gesenius is of opinion that מני is Venus; others compare it with μήvη the moon.
 
 
 ###### Ibn Ezra on Isaiah 65:11:4
@@ -40161,10 +40162,10 @@ footnotes:
 וטעם **גם המה**, תחסר מלת אבותיכם וכן הוא, כי אבותיכם גם המה:
 
 
-גם המה *Even they*, namely, your forefathers; the word אבותיכם is to be supplied.⁶ chosen, etc.
+גם המה *Even they*, namely, your forefathers; the word אבותיכם is to be supplied.⁶
 
 footnotes:
-⁶ אבותיהם of the Hebrew text is to be altered into אבותיכם, as may be inferred from the words which follow. It is difficult to find any reason why this word should be supplied, since המה, they refers to the sinners mentioned before in the same verse. Better and more natural is the explanation of Rashi, to connect this part of the verse with the following: ,גם אני וגו׳ ,גם המה וגו׳ Yea they have
+⁶ אבותיהם of the Hebrew text is to be altered into אבותיכם, as may be inferred from the words which follow. It is difficult to find any reason why this word should be supplied, since המה, they refers to the sinners mentioned before in the same verse. Better and more natural is the explanation of Rashi, to connect this part of the verse with the following: ,גם אני וגו׳ ,גם המה וגו׳ Yea they have chosen, etc.
 
 
 
@@ -40233,11 +40234,11 @@ Your brethren is added, because this circumstance, that they are brethren, gives
 **יכבד יי.** אמר רבי משה הכהן כי הוא מלשון כבדות, והטעם כי הוא כבד עליו לזכרו ולשמר חוקיו, וראייתו כי לא ימצא מלשון כבוד כי אם מבנין נפעל, כמו נכבדת (ישעיהו נ"ו ט"ו), והנה שכח יכבדו בניו (איוב י"ד כ "א) והעד יצערו [שם], והנה על פירושו הטעם ידוע, ותחס' מלת זמן, כאילו אמר עוד אביא זמן שנראה בשמחתכם והם יבושו, דברי המנדים, וכן פירוש הפסוק, אמרו אחיכם למען שמי יכבד השם מי יתן ויכבד השם מגזרת כבוד ונראה בשמחתכם ונבוש אנחנו, וזה הוא טעם והם יבושו, והטעם שיאמרו שהשם לא יוכל להראות כבודו, והנה יהיה זה הכתוב דבק עם הבא אחריו, והמפרשים אמרו שאיננו לשון המנדים, ואמרו כי הוא דבר השם, כדרך נעשה אדם (בראשית א' כ"ו) ואחיכם אמרו השם והנביא:
 
 
-יכבד יי R. Moses Hakkohen says, that it means, the Lord is heavy; that is, it is difficult to them to remember Him and to keep His commandments; as a proof of the correctness of this explanation he adds, that only the Niphal of כבד is found in the meaning of to be honoured, as *e.g.* נכבדת Thou art glorified (26:15); but he did not think of יִבְבְּדוּ they are honoured, which is the opposite of יצערו they are little (Job 14:21). According to this explanation the sense of the verse is clear.¹⁰ After יכבד יי the Lord is heavy the word yet must be supplied¹ once, yet, or are the corruption of ותחסר מלת עוד, as adopted for the translation., as if the prophet said, yet a time will come, when we shall see your¹¹ rejoicing, while they, that cast you out, will be confounded. But I think that¹² these are the words of your brethren that cast you out, and that the whole verse must be explained thus: Your brethren say, For my name’s sake let the Lord be honoured [יכבד being derived from כבוד honour (11:10)], we wish it that the Lord be honoured, then we shall see your rejoicing and be ashamed; this is the meaning of the words והם יבשו and they shall be ashamed.¹³ They say it ironically and mean to indicate, that God will not be able to show His glory. In this way there is a connection between this verse and the next. Those that take these words, not as uttered by your brethren etc., but spoken by God, understand the plural in נראה as pluralis majestatis, like the plural in נעשה let us make (Gen. 1:26), or² refer it to both, to God and the prophet together.
+יכבד יי R. Moses Hakkohen says, that it means, the Lord is heavy; that is, it is difficult to them to remember Him and to keep His commandments; as a proof of the correctness of this explanation he adds, that only the Niphal of כבד is found in the meaning of to be honoured, as *e.g.* נכבדת Thou art glorified (26:15); but he did not think of יִבְבְּדוּ they are honoured, which is the opposite of יצערו they are little (Job 14:21). According to this explanation the sense of the verse is clear.¹⁰ After יכבד יי the Lord is heavy the word yet must be supplied¹, as if the prophet said, yet a time will come, when we shall see your¹¹ rejoicing, while they, that cast you out, will be confounded. But I think that¹² these are the words of your brethren that cast you out, and that the whole verse must be explained thus: Your brethren say, For my name’s sake let the Lord be honoured [יכבד being derived from כבוד honour (11:10)], we wish it that the Lord be honoured, then we shall see your rejoicing and be ashamed; this is the meaning of the words והם יבשו and they shall be ashamed.¹³ They say it ironically and mean to indicate, that God will not be able to show His glory. In this way there is a connection between this verse and the next. Those that take these words, not as uttered by your brethren etc., but spoken by God, understand the plural in נראה as pluralis majestatis, like the plural in נעשה let us make (Gen. 1:26), or² refer it to both, to God and the prophet together.
 
 footnotes:
 ¹⁰ Comp. Kimchi ad locum: The wicked say to those that are anxious to fulfil the word of the Lord, ‘Certainly, the Lord is too hard for us with His commandments,’ but, says the prophet to the good, He will appear in the midst of your rejoicings, and they will be ashamed. This is probably also the explanation of R. Moses Hakkohen, partly quoted by I. E.
-¹ The Hebrew text has the words ותחסר מלת זמן, which either mean, and an adverb of time is wanting, as, e. g.,
+¹ The Hebrew text has the words ותחסר מלת זמן, which either mean, and an adverb of time is wanting, as, e. g., once, yet, or are the corruption of ותחסר מלת עוד, as adopted for the translation.
 ¹¹ The good, that tremble at His word, are addressed by the prophet.
 ¹² These words are added in the translation; the corresponding Hebrew phrase, ולפי דעתי is missing. That he approves of the explanation that follows is clear from the words, In this way there is a connection between this verse and the next.
 ¹³ According to this explanation this would be one of the very rare instances of the oratio indirecta in Hebrew; the oratio directa would be ואנחנו נבוש, and we shall be ashamed.
@@ -40848,12 +40849,12 @@ footnotes:
 ו**חדש בחדשו** כמו דבר יום ביומו (שמות ה' י"ג), והטעם, כל יום ויום בעתו, ומזה הכתוב למדו הקדמונים ז"ל שמשפט רשעים בגיהנם י"ב חדש, וטעם מדי שנה (זכריה י"ד ט"ז), [וטעם מדי שבת בשבתו] בפרשת ז' שבתות (ויקרא כ"ג, ט' כ"ב, כ"ה, א' י"ג):
 
 
-חדש בחדשו a new moon on the day appointed for it. Comp. דבר יום ביומו the task of every day on the day appointed for it (Ex. 5:13). From this verse the ancients derived that the wicked had to suffer the future punishment for twelve months;¹ they explain the word מדי to signify one year.⁴³ The meaning of מדי שבת בשבתו I have explained in my commentary on the chapter concerning the seven weeks.² 25:1-13. The words מדי שבת בשבתו are explained in neither of the two passages. I. E. is perhaps of opinion that the expression שבת, used here by the prophet, includes also the festivals, and he refers therefore to his remark on Lev. 23:11, in which he proves that the word שבת in the phrase ממחרת השבת refers to the first day of Passover.
+חדש בחדשו a new moon on the day appointed for it. Comp. דבר יום ביומו the task of every day on the day appointed for it (Ex. 5:13). From this verse the ancients derived that the wicked had to suffer the future punishment for twelve months;¹ they explain the word מדי to signify one year.⁴³ The meaning of מדי שבת בשבתו I have explained in my commentary on the chapter concerning the seven weeks.²
 
 footnotes:
 ¹ See Midrash Yalkut ad locum.
 ⁴³ This seems to be I. E.’s interpretation of the passage quoted from the Midrash; but this explanation of מרי is not found there.
-² Lev. 23:9-22, or ib.
+² Lev. 23:9-22, or ib. 25:1-13. The words מדי שבת בשבתו are explained in neither of the two passages. I. E. is perhaps of opinion that the expression שבת, used here by the prophet, includes also the festivals, and he refers therefore to his remark on Lev. 23:11, in which he proves that the word שבת in the phrase ממחרת השבת refers to the first day of Passover.
 
 
 
@@ -50871,7 +50872,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Sason, Krotoschin, 1840 (Segments: 179, License: Public Domain)
 
-Version (En): YU Torah miTzion Beit Midrash (Segments: 3)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 3)
 
 
 ## Chapter 1
@@ -53804,7 +53805,10 @@ Abraham the author said: behold, I have started to speak! Since the honor of the
 וכלל אומר יש בפיוטי רבי אליעזר הקליר, מנוחתו כבוד, ארבעה דברים קשים. הדבר האחד, כי רובי פיוטיו חידות ומשלים. ואזכיר מפיוטיו אחד, והוא "ליראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך". יש מפרשים כי "ליראי" הוא ביו"ד, וענינו הוא המשיח יקפיל הארץ לפניו וחדשים יכפיל, שיכפול חדשי השנים וימהר ביאתו. ויש אומרים כי הוא בלא יו"ד, וענינו יעביר, כמלת "ראי דרכך בגי" (ירמיהו ב, כג). "וחדשים יכפיל", יסתיר. והם העצבים החדשים מקרוב באו.
 
 
-And a general rule I will state — there are in the poems of Rabbi Eliezer haKalir, may he rest in glory, four difficulties. The first thing is that most of his poems are riddles and allegories. And I will use one of his poemsnote as an example — and it is: לראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך Some interpret that the first word has a yod (ליראי) which would refer to the Messiah — before whom He will fold (יקפיל) the earth. וחדשים יכפיל would mean that He would halve the months of the year and speed his coming. But some say that it is without a yod (לראי), which means it is about taking away — as in "*See*(ראי)*your way in the valley*" (Jeremiah 2:23). וחדשים יכפיל — to remove. These are the new (חדשים) images that recently came.
+And a general rule I will state — there are in the poems of Rabbi Eliezer haKalir, may he rest in glory, four difficulties. The first thing is that most of his poems are riddles and allegories. And I will use one of his poems¹ as an example — and it is: לראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך Some interpret that the first word has a yod (ליראי) which would refer to the Messiah — before whom He will fold (יקפיל) the earth. וחדשים יכפיל would mean that He would halve the months of the year and speed his coming. But some say that it is without a yod (לראי), which means it is about taking away — as in "*See*(ראי)*your way in the valley*" (Jeremiah 2:23). וחדשים יכפיל — to remove. These are the new (חדשים) images that recently came.
+
+footnotes:
+¹ In this case, Ansikha Malki, recited as part of the Malkhuyot service on Rosh haShanah.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:4
@@ -53815,7 +53819,10 @@ And a general rule I will state — there are in the poems of Rabbi Eliezer haKa
 וחכמי הדור יפרשו: "ליראי יקפיל", שיעביר אלה השמים הנמשלים לראי מוצק. "וחדשים יכפיל", הם השמים החדשים. גם זה איננו נכון, כי אין משמע לשונו כי אם – יעביר ראי ויכפיל חדשים; אולי עבותים הם ויכפילם, כדי שתהיה המכה בהם קשה? היתכן שיאמר אדם: "אין בכל החיים חכם כעַיִר", ויאמר כי ענינו אדם, שנאמר: "ועיר פרא אדם יולד" (איוב יא, יב)? או יאמר: "אשרי העם עובדי אש ומשתחוים לשמש", ויאמר כי "אש" הוא השם הנכבד והנורא, שנאמר: "כי ה' אלהיך אש אוכלה הוא אל קנא" (דברים ד, כד); גם הוא "שמש", שנאמר: "כי שמש ומגן ה'"? אף כי אלה בלי כ"ף דמות, כראי חזקים. ולא דמה הכתוב השחקים לראי כי אם בחוזק; היתפלל אדם: "ברוך אתה אריה", בעבור שנמצא על המקום "כאריה ישאג" (הושע יא, י)? הייטיב בעיני ה'? ולמה לא נלמד משלמה, שלא היה חכם אחריו כמוהו; והנה תפילתו שהתפלל – מודעת, וכל יודע לשון הקדש יבין אותה, ואיננה חידות ומשלים. וכן תפילתו של דניאל, שהיה משרא קטרין. והנה אלה לא התפללו כי אם בדברים מבוארים, שהיו חכמים. אף כי המתפלל על אנשים רבים, וכולם אינימו חכמים. וכן כל תפילה לחול ולקודש שתיקנו הראשונים – אין בה חידות ומשלים. ומה ענין יש שיכפיל השמים החדשים? היהיו שנַיִם ויכפילם?
 
 
-And the wise of the generation interpret: לראי יקפיל —that God will remove the heavens, which are compared to a cast mirror (ראי). And וחדשים יכפיל — these are the new heavens. But this is also incorrect, for there is only one possible meaning of it in that case: God will remove the mirror and double the new mirror. Maybe they're really thick — twice as thick — so it's hard to strike them!note Should a person say "no animal is as wise as a wild ass," since a wild ass refers to a man, as is written *and a wild-ass onager is born a man* (Job 11:12)? Or should he say "happy is the people who worships fire and bows to the sun" since fire is the glorious and awesome Name as is written *for the LORD your God is a consuming fire, a zealous God* (Deuteronomy 4:24), as is the sun as is written *for sun and shield is the LORD* (Psalm 84:12)? Certainly, since those are written without a kaph, unlike *strong like a mirror* (Job 37:18). So the verse only compared the heavens to a mirror because mirrors are so strong! Should a person pray "Blessed are You, o Lion" since it is found regarding the Place "like a lion He will roar" (Hosea 11:10)? Will that seem good in the LORD's eyes? And why not learn from Solomon? For none was as wise as him after him; and behold, his prayer that he prayed (I Kings 8:22-53) is known, and all who know the holy tongue understand it, without riddles or allegories. And so too the prayer of Daniel (Daniel 9:4-19) who loosened knotty problems (Daniel 5:12). Behold, they only prayed with understandable matters, and they were wise. All the more so, one who prays for many people, many of whom are not wise! Thus all prayer for weekdays and holidays that the Early Sages ordained are without riddles and allegories. And what is the meaning of saying that God would double the new heavens? Will there be two heavens?
+And the wise of the generation interpret: לראי יקפיל —that God will remove the heavens, which are compared to a cast mirror (ראי). And וחדשים יכפיל — these are the new heavens. But this is also incorrect, for there is only one possible meaning of it in that case: God will remove the mirror and double the new mirror. Maybe they're really thick — twice as thick — so it's hard to strike them!¹ Should a person say "no animal is as wise as a wild ass," since a wild ass refers to a man, as is written *and a wild-ass onager is born a man* (Job 11:12)? Or should he say "happy is the people who worships fire and bows to the sun" since fire is the glorious and awesome Name as is written *for the LORD your God is a consuming fire, a zealous God* (Deuteronomy 4:24), as is the sun as is written *for sun and shield is the LORD* (Psalm 84:12)? Certainly, since those are written without a kaph, unlike *strong like a mirror* (Job 37:18). So the verse only compared the heavens to a mirror because mirrors are so strong! Should a person pray "Blessed are You, o Lion" since it is found regarding the Place "like a lion He will roar" (Hosea 11:10)? Will that seem good in the LORD's eyes? And why not learn from Solomon? For none was as wise as him after him; and behold, his prayer that he prayed (I Kings 8:22-53) is known, and all who know the holy tongue understand it, without riddles or allegories. And so too the prayer of Daniel (Daniel 9:4-19) who loosened knotty problems (Daniel 5:12). Behold, they only prayed with understandable matters, and they were wise. All the more so, one who prays for many people, many of whom are not wise! Thus all prayer for weekdays and holidays that the Early Sages ordained are without riddles and allegories. And what is the meaning of saying that God would double the new heavens? Will there be two heavens?
+
+footnotes:
+¹ The Ra"ava is being sarcastic here. This is followed by several examples of reductio ad absurdium, with the same sarcastic tone.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:5
@@ -53837,7 +53844,10 @@ And to say of the Place ליום זה פור הפיל — "For this day He cast 
 ענה אחד מחכמי הדור ואמר, כי חרוז "יקפיל" הצריכו שיאמר "פור הפיל". השיבותיו, כי לא מצאנו הנביאים בכל תפילתם שיעסקו בחרוז. ועוד, כי היה לו לעשות על חרוז אחר; ולמה רכב על פיל? ואותו לארץ יפיל! ואם ראה בחלום שיעשה חרוז על פיל, והוצרך בהקיץ לפתור חלומו – יהיה אומר: "לוחץ יעפיל, להתנשא יפיל, ורמי לב ישפיל, ומציון ימלוך".
 
 
-One of the sages of the generation answered and said, that to rhyme with יקפיל he needed to say פור הפיל. I responded to him, that we never find the prophets in all of their prayer engaging in rhyme! And what's more, he could have used another rhyme! Why ride on an elephant, and then throw it down to the ground?note And if he saw in a dream that he had to make a rhyme with פיל, and then was complled upon waking to effectuate the dream, he could sayלוחץ יעפיל, להתנשא יפיל, ורמי לב ישפיל, ומציון ימלוך — "The oppressor He will endarken, the haughty He will throw down, the self-righteous He will cast down, and from Zion He will reign."
+One of the sages of the generation answered and said, that to rhyme with יקפיל he needed to say פור הפיל. I responded to him, that we never find the prophets in all of their prayer engaging in rhyme! And what's more, he could have used another rhyme! Why ride on an elephant, and then throw it down to the ground?¹ And if he saw in a dream that he had to make a rhyme with פיל, and then was complled upon waking to effectuate the dream, he could sayלוחץ יעפיל, להתנשא יפיל, ורמי לב ישפיל, ומציון ימלוך — "The oppressor He will endarken, the haughty He will throw down, the self-righteous He will cast down, and from Zion He will reign."
+
+footnotes:
+¹ An impossible to translate pun. The word "elephant" in Hebrew is פיל, the rhyming syllable of the stanza. It is also, of course, a big cumbersome creature. The word "throw" is יפיל, also rhyming.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:7
@@ -53859,7 +53869,10 @@ And the second thing, is that his poems are mixed with Talmudic language. And it
 והדבר השלישי, אפילו המלות שהם בלשון הקדש – יש בהם טעויות גדולות, כמו "אנסיכה מלכי לפניו". והנמצא מזה הענין: "ואני נסכתי מלכי" (תהלים ב, ו), והוא מן הבנין הקל, על משקל "נפלתי" ו"נדרתי", והעתיד "אסוך" או "אנסוך", כמו "אפול" ו"אדור". ומן הבנין הכבד יאמר "הפיל", והעתיד "אפיל"; וכן מן "הסיך" יאמר "אסיך", או "אנסיך" בהראות הנו"ן, כמו "ולנפיל ירך" (במדבר ה, כב). והנה יהיה פירוש "אנסיכה מלכי" – "אעשה ממנו נסוך", כמו: "בל אסיך נסכיהם מדם" (תהלים טז, ד). ויש מפרשים "נסכתי מלכי" כמו "משחתי". ואם היה הפירוש אמת, תהיה טעות. שנית, ולמה לא אמר "ארומם מלכי" או "אשבח ואודה", או "אקדש"? רק בקש מלה להראות חכמתו לשומעים.
 
 
-And the third thing, even the words which are in the holy tongue have great mistakes in them, as inאנסיכה מלכי לפניו. This matter is found herein — ואני נסכתי מלכי *as for me, I established my King*(Psalm 2:6). But that is in the *qal* form, in the structure of נפלתי "I fell" and נדרתי "I vowed," so the future form is אסוך or אנסוך "I will establish", as in אפול "I will fall" or אדור "I will vow." And from the causative form of הפיל "he made to fall," the future is אפיל "I will make to fall," and thus הסיך "he made a libation" becomes אסיך or אנסיך "I will make a libation" when the nun appears, as in ולנפיל ירך *to make the thigh fall* (Numbers 5:22). Thus, the interpretation of אנסיכה מלכי would be "I will make him into a libation" — as in *let me not make a libation of their bloody libations* (Psalm 16:4). And some interpret נסכתי מלכי as "I anointed," but if that interpretation is true, there is a mistake.note Secondly, why not say "I will exalt my King" or "I will praise and thank" or "I will sanctify?" He wanted a word that would show off his wisdom to those listening!
+And the third thing, even the words which are in the holy tongue have great mistakes in them, as inאנסיכה מלכי לפניו. This matter is found herein — ואני נסכתי מלכי *as for me, I established my King*(Psalm 2:6). But that is in the *qal* form, in the structure of נפלתי "I fell" and נדרתי "I vowed," so the future form is אסוך or אנסוך "I will establish", as in אפול "I will fall" or אדור "I will vow." And from the causative form of הפיל "he made to fall," the future is אפיל "I will make to fall," and thus הסיך "he made a libation" becomes אסיך or אנסיך "I will make a libation" when the nun appears, as in ולנפיל ירך *to make the thigh fall* (Numbers 5:22). Thus, the interpretation of אנסיכה מלכי would be "I will make him into a libation" — as in *let me not make a libation of their bloody libations* (Psalm 16:4). And some interpret נסכתי מלכי as "I anointed," but if that interpretation is true, there is a mistake.¹ Secondly, why not say "I will exalt my King" or "I will praise and thank" or "I will sanctify?" He wanted a word that would show off his wisdom to those listening!
+
+footnotes:
+¹ In that it would be mistaken to assume a human could anoint God.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:9
@@ -53892,7 +53905,10 @@ And there are times where he uses צו as a past-tense, though it is an imperati
 ועוד, כי לשון הקודש ביד רבי אליעזר נ"ע עיר פרוצה אין חומה, שיעשה מן הזכרים נקבות והפך הדבר. ואמר: "שושן עמק אויימה". וידוע כי ה"א "שושנה" לשון נקבה, וישוב הה"א תי"ו כשיהיה סמוך: "שושנת העמקים". ובסור הה"א או התי"ו – יהיה לשון זכר, כמו "צדקה" ו"צדק". ואיך יאמר על "שושן" "אויימה"? ולמה ברח מן הפסוק ולא אמר: "שושנת עמק אויימה"? ועוד, מה ענין לשושנה שיתארנה באימה? התפחד השושנה? ואין תואר השושנה כי אם קטופה או רעננה או יבשה.
 
 
-And what's more, the Holy Tongue in the hand of Rabbi Eliezer (may he rest in Eden) is an open city without a wall, for he makes masculine words feminine and vice versa. He saysnote, שושן עמק אויימה "A frightened lily of the valley." And it is known that the the hei in the word שושנה indicates it's feminine, and when in construct form it's written with a tav — "שושנת העמקים" *lily of the valleys* (Song of Songs 2:1). When the hei or tav is dropped it is masculine, as in צדקה versus צדק. So how is the שושן lily (male) — אויימה frightened (female)? And why did he flee from the verse and say שושנת עמק אויימה? And what's more, how is a lily described as frightened? Are lilies known for being fearful? What other adjectives for lilies but "cut," "fresh," or "dry?"
+And what's more, the Holy Tongue in the hand of Rabbi Eliezer (may he rest in Eden) is an open city without a wall, for he makes masculine words feminine and vice versa. He says¹, שושן עמק אויימה "A frightened lily of the valley." And it is known that the the hei in the word שושנה indicates it's feminine, and when in construct form it's written with a tav — "שושנת העמקים" *lily of the valleys* (Song of Songs 2:1). When the hei or tav is dropped it is masculine, as in צדקה versus צדק. So how is the שושן lily (male) — אויימה frightened (female)? And why did he flee from the verse and say שושנת עמק אויימה? And what's more, how is a lily described as frightened? Are lilies known for being fearful? What other adjectives for lilies but "cut," "fresh," or "dry?"
+
+footnotes:
+¹ in his magen poem for Yom Kippur musaf
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:12
@@ -53903,7 +53919,11 @@ And what's more, the Holy Tongue in the hand of Rabbi Eliezer (may he rest in Ed
 אמר אחד מחכמי הדור: הוצרך לומר "אויימה", בעבור שתהיה חרוזתו עשירה. השיבותי: אם זאת חרוזה עשירה, הנה יש בפיוטיו חרוזים עניים ואביונים מחזרים על הפתחים; שחיבר "הר" עם "נבחר". אם בעבור היות שניהם מאותיות הגרון, אם כן יחבר עמה אל"ף ועי"ן. ועם הבי"ת והוי"ו, שהוא גם מחבר "לוי" עם "נביא", יחבר עמם מ"ם ופ"ה, ויהיו כל החרוזים חמשה כמספר מוצאי האותיות. ואם סיבת חיבור ה"א עם חי"ת בעבור היות דמותם קרובות במכתב, אם כן יחבר רי"ש עם דל"ת. ואף כי מצאנו "דעואל" "רעואל", "דודנים" "רודנים". וכן יחבר "משפטים" עם "פתים", כי הם ממוצא אחד, ונמצא הטי"ת תמורת תי"ו במלת "נצטדק", "הצטיידנו", "ויצטירו". וכן חבר "ויום" עם "פדיון" ו"עליון", גם זה איננו נכון, אע"פ שנמצא מ"ם במקום נו"ן, כמו "חיין" ו"חטין", איך יחליף מ"ם "יום" שהוא שורש עם נו"ן "עליון" "פדיון", שהוא מן "עלה" ו"פדה", והוא איננו שורש? ועוד, מה ענין החרוז? רק שיהיה ערב לאוזן, ותרגיש כי סוף זה כסוף זה. ואולי היתה לו הרגשה ששית שירגיש בה כי המ"ם כמו הנו"ן, ואינימו ממוצא אחד. ועוד חיבר "עושר" עם "עשר תעשר"; גם זה איננו נכון, רק אם היה המתפלל אפרתי.
 
 
-One of the sages of the generation said: "he had to say אויימה to make the rhyme richnote. I responded, if this is a rich rhyme, them many of his poems are so poor they're begging door-to-door! He paired the hei הר with the ḥet of נבחר! If that's because both are guttural letters, he should also rhyme aleph and 'ayin with them! And regarding bet and vav — for he rhymes לוי with נביא — he should also rhyme mem and pei with them! There should be five kinds of rhyming for the five phonetic points of articulation! If his reasoning for pairing hei and ḥet is that they look similar when written, he should pair resh and dalet. In fact, we see דעואל (Numbers 1:14) and רעואל (Numbers 2:14), דודנים (Genesis 10:4) and רודנים (I Chronicles 1:7). He ought to pair משפטים with פתים, since they have the same points of articulation — and the ṭet is found in place of tav in words like נצטדק, הצטיידנו, and ויצטירו. And he paired ויום with פדיון and עליון, which is also not correct. Even though we find mem and nun interchanged — as in חיין (Job 24:22) and חטין (Ezekiel 4:9), how can the mem of יום, a root letter, be paired with the nun of פדיון and עליון, which are from עלה and פדה, and thus not a root letter? And what's more, why rhyme? Is it just because it sounds nice when one ending seems like another? Maybe he had a sixth sense that mem sounds like nun even though they don't have the same point of articulation! He also paired עושׁר with עשׂר תעשׂר, which is certainly not correct unless the person praying is an Ephraimite.note
+One of the sages of the generation said: "he had to say אויימה to make the rhyme rich¹. I responded, if this is a rich rhyme, them many of his poems are so poor they're begging door-to-door! He paired the hei הר with the ḥet of נבחר! If that's because both are guttural letters, he should also rhyme aleph and 'ayin with them! And regarding bet and vav — for he rhymes לוי with נביא — he should also rhyme mem and pei with them! There should be five kinds of rhyming for the five phonetic points of articulation! If his reasoning for pairing hei and ḥet is that they look similar when written, he should pair resh and dalet. In fact, we see דעואל (Numbers 1:14) and רעואל (Numbers 2:14), דודנים (Genesis 10:4) and רודנים (I Chronicles 1:7). He ought to pair משפטים with פתים, since they have the same points of articulation — and the ṭet is found in place of tav in words like נצטדק, הצטיידנו, and ויצטירו. And he paired ויום with פדיון and עליון, which is also not correct. Even though we find mem and nun interchanged — as in חיין (Job 24:22) and חטין (Ezekiel 4:9), how can the mem of יום, a root letter, be paired with the nun of פדיון and עליון, which are from עלה and פדה, and thus not a root letter? And what's more, why rhyme? Is it just because it sounds nice when one ending seems like another? Maybe he had a sixth sense that mem sounds like nun even though they don't have the same point of articulation! He also paired עושׁר with עשׂר תעשׂר, which is certainly not correct unless the person praying is an Ephraimite.²
+
+footnotes:
+¹ To this day, in poetic analysis, the term "rime riche" — literally "rich rhyme" — is used for a rhyme scheme where three or more phonemes are repeated
+² According to Judges 12:4-6, the Ephraimites didn't distinguish their sibilants properly.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:13
@@ -53947,7 +53967,10 @@ Behold we have found in Scripture that people said, *What is the*משא*of the L
 והגאון רב סעדיה נשמר מאלה הארבעה דברים בבקשותיו השתים, שלא חיבר מחבר כמו הם, והם על לשון המקרא ודקדוק הלשון באין חידות ומשלים ולא דרש. וחכם היה בצרפת, גם הוא חיבר בקשה תחילתה "אמרי האזינה ה'", ויש בה דברים אינימו נכונים. מהם שאמר: "הרחבת עולמות אין להם גבול", ומה שאין לו גבול איננו נברא. ואמר: "כי שמך בך ובך שמך"; ואילו ידע מה פירוש "שֵם", לא היה זה הדיבור עולה על לבו. ועוד, אחר שאמר "כי שמך בך", הלא הוא בעצמו "בך שמך", כי מה הפרש בין "שלום עליך" או "עליך שלום", "ראובן אתה" או "אתה ראובן", "תפשום חיים" או "חיים תפשום", "יברכך ה' וישמרך" "ה' ישמרך מכל רע"? ואין זה דרך תפילה אלא דרך שחוק. וחכם אחד שחיבר שתי מלות והיו לאחדים בפיו, כמו "אברמל" – פירוש: "אבאר מלה" או "אברר מלה". והנה עשה הפך מה שאמר, כי לא באר המלה ולא דבר ברור, רק בלל בשפתו שפת הקודש.
 
 
-And the sage Rav Saadia watched for these four things in his two petitions. And no author ever authored like him — and he used the language of Scripture and the grammar of the language, without riddles or allegories or midrash. But there was a sage in France, who also wrote a petition that began "My words hear, LORD" — and there are incorrect things in it! Some examples: he said "You spread out worlds without bounds" — something without bounds could not be created! "For Your Name is in You and in You is Your Name" — if he knew the interpretationnote of "name," he wouldn't even consider in his heard to write such a thing. What's more, after he said "For Your Name is in You" doesn't that entail "in You is Your Name?" What's the difference between "peace be upon you" and "upon you be peace," "Reuven are you" and "you are Reuven," "take them alive" and "alive take them," "bless you the LORD" and "the LORD bless you?" This isn't the way to pray, it's the way to mock! Another sage paired two words into one, like אברמל — meaning אבאר מלה "I will explain a word" or אברר מלה "I will clarify a word." But he did the opposite of what he said, because he didn't clarify the word, nor say anything clearly! Rather, he confused the Holy Tongue with his language.
+And the sage Rav Saadia watched for these four things in his two petitions. And no author ever authored like him — and he used the language of Scripture and the grammar of the language, without riddles or allegories or midrash. But there was a sage in France, who also wrote a petition that began "My words hear, LORD" — and there are incorrect things in it! Some examples: he said "You spread out worlds without bounds" — something without bounds could not be created! "For Your Name is in You and in You is Your Name" — if he knew the interpretation¹ of "name," he wouldn't even consider in his heard to write such a thing. What's more, after he said "For Your Name is in You" doesn't that entail "in You is Your Name?" What's the difference between "peace be upon you" and "upon you be peace," "Reuven are you" and "you are Reuven," "take them alive" and "alive take them," "bless you the LORD" and "the LORD bless you?" This isn't the way to pray, it's the way to mock! Another sage paired two words into one, like אברמל — meaning אבאר מלה "I will explain a word" or אברר מלה "I will clarify a word." But he did the opposite of what he said, because he didn't clarify the word, nor say anything clearly! Rather, he confused the Holy Tongue with his language.
+
+footnotes:
+¹ Ibn Ezra on Job 23:7. The Ra'ava claims that the word "name" שֵׁם is related to the word "there" שָׁם — in that names are fundamentally referent rather than direct. Someone's name is in place of them, not them.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:17
@@ -56159,7 +56182,7 @@ The letter "Vav" replaces the letter "Aleph" in the word **"Bekho" (בכו)**, a
 **יהודה** – זכר ונקבה, כישראל ומצרים, "ותחזק מצרים". ויש מפרשים המצרים מדברי מעתיקי הדת ז"ל: "דינא דבר מצרא". והישר בעיני "מן המצר", ואם הוא משונה מעט, והרי"ש ראוי להדגש. נמצא דרך זכר ונקבה כ"בית" ו"מקום":
 
 
-**Yehuda (יהודה)** - is both a masculine and feminine noun, similar to Israel (ישראל) and Egypt (מצרים). In the phrase "Vatechazeik Mitzrayim" (ותחזק מצרים), Mitzrayim is used in the masculine form. There are interpretations from the ancient religious sages (ז"ל) that explain "Dina DeMitzra" (דינא דבר מצרא) - the law of Egypt. However, the straightforward interpretation in my opinion is "Min HaMitzra" (מן המצר), and if it differs slightly, the letter "Hey" should be emphasized. We find a similar pattern of masculine and feminine in "Bayit" (בית) and "Makom" (מקום).
+**Yehuda (יהודה)** - is both a masculine and feminine noun, similar to Israel (ישראל) and Egypt (מצרים). In the phrase "Vatechazeik Mitzrayim" (ותחזק מצרים), Mitzrayim is used in the masculine form.
 
 
 
@@ -58139,6 +58162,1225 @@ RETURN US-To the city of the dwelling place (sanctuary) of your name, and we sha
 
 
 **כי** – השיבנו מהרה, אלא אם מאסתנו בעונינו כבר קצפת עלינו קצף גדול. והישר בעיני להיותו כי אם מאוס מאסתנו בעונינו כבר קצפת עלינו יותר מדאי, והוא ברחמיו ירחם עלינו ועל האומללים, ויעמיד השר מיכאל, להליץ טוב על ישראל, ובא לציון גואל:
+
+
+
+---
+
+# Ibn Ezra on Ruth
+
+אבן עזרא על רות
+
+Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth)
+
+פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
+
+12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
+
+Sections: Chapter-Verse-Comment
+
+Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Writings
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Ibn Ezra on Ruth -- Daat (Segments: 94, License: Public Domain)
+
+Version (En): Sefaria Community Translation (Segments: 94)
+
+
+## Chapter 1
+
+
+### Verse 1
+
+###### Ibn Ezra on Ruth 1:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:1)
+
+
+בשם אל יחזיק ידי וזכרו יעמיד הודי, בפירוש על מגילת רות לאברהם ספרדי. נאום אברהם. בעבור היות דוד שורש מלכות ישראל, נכתב בספרי הקודש יחס דוד.
+
+
+In the name of God, may He strengthen my hand and His memory establish my glory, in the commentary on the Scroll of Ruth by Avraham Sephardi. This is the statement of Avraham. Because David is the root of the kingship of Israel, the lineage of David is recorded in the holy books.
+
+
+###### Ibn Ezra on Ruth 1:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:2)
+
+
+ויהי בימי שפוט השופטים. יש אומר כי השם שפט השופטים, כי על ידם בא רעב בארץ ישראל. ויש מדקדק שאומר שאיננו שם הפועל כי אם שם, כמו 'חרב שפוט'. ויתכן היות כמשמעו, כי כל פועל עבר או עתיד או פועל, לעולם הם נגזרים משם הפועל כי הוא העיקר.
+
+
+"Now it came to pass in the days when the judges ruled." Some say that God judged the judges, because through them, famine came to the land of Israel. And there are those who meticulously interpret that it is not a verb but a noun, like 'a judging sword'. And it is possible that it is to be understood as its plain meaning, for every past, future, or active verb is always derived from the infinitive because it is the main form.
+
+
+###### Ibn Ezra on Ruth 1:1:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:1:3)
+
+
+מ"ם מבית לחם יהודה משמש עצמו ואחר עמו, בעבור כי שם מקום לא יסמך.
+
+
+The letter "מ" (mem) in "מבית לחם יהודה" (from Bethlehem in Judah) serves itself and another with it, because a place name is not connected (i.e., it does not require the construct form).
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Ruth 1:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:2:1)
+
+
+מחלון וכליון. לא ידענו המקרים שהיו על שנקראו כן, כמו יששכר גם משה. ובדרש אומר שהם יואש ושרף, בעבור שלקחו בנות מואב. (דברי הימים א,ד,כב) ושם כתוב 'אשר בעלו למואב'. והמואביות מותרות לישראל, כי הכתוב לא אסר כי אם עמוני ומואבי שלא יבואו בקהל, ושלא יקחו מבנות ישראל. ובספר עזרא אבאר זה בטוב.
+
+
+**Machlon and Kilyon**: We do not know the circumstances under which they were named, just as with Issachar and Moses. In the Midrash, it is said that they are Joash and Saraph, because they married Moabite women (1 Chronicles 4:22), where it is written "who had dominion in Moab." The Moabite women are permitted to Israelites because the scripture only forbids Ammonites and Moabites from entering the assembly, and from marrying Israelite women. In the Book of Ezra, I will explain this well.
+
+
+###### Ibn Ezra on Ruth 1:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:2:2)
+
+
+וטעם מבית לחם פעם אחרת, להודיעם שהם אזרחים. ועוד בעבור שאמר 'אפרתים', וזאת המלה פעם הוא ליחס המקום הנקרא אפרת, ופעם אחת ממשפחת אפרים. ואפרת שם אשת כלב בן חצרון, ונקרא המקום על שמה, כמו מצרים. ולא יתכן שיקחה מחלון וכליון אלו הנשים עד שנתגיירו, והעד 'אל עמה ואל אלהיה'.
+
+
+The reason for saying "from Bethlehem" again is to inform that they were citizens. Additionally, because it says "Ephrathites," this word sometimes refers to the place called Ephrath and sometimes to the tribe of Ephraim. Ephrath was the name of Caleb son of Hezron's wife, and the place was named after her, similar to Egypt. It is not possible that Machlon and Kilyon took these women until they converted, and the proof is "to her people and to her gods."
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Ruth 1:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:3:1)
+
+
+ותשאר האשה. לבדה משני ילדיה ומאישה. והזכירה הכתוב, כי כן משפט כאשר יזכיר שני דברים, יאמר על האחרון. או הזכירם בעבור רוב מכאוביה על בניה שהיו בחורים, כי אישה זקן מת.
+
+
+**"And the woman was left"**: Alone with her two children and without her husband. The scripture mentions it in this way because when mentioning two things, it refers to the latter. Or it mentions them because of the great pain she felt for her sons, who were young men, while her elderly husband had died.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Ruth 1:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:6:1)
+
+
+ותשב משדה מואב. במחשבת. כמו וילחם ישראל עם בלק.
+
+
+**"And she returned from the fields of Moab."** In thought. Just as "And Israel fought with Balak."
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Ruth 1:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:8:1)
+
+
+עם המתים. הם בניה.
+
+
+With the dead. This refers to her sons. [Naomi's sons, Machlon and Kilyon, who died].
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Ruth 1:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:9:1)
+
+
+יתן ה' לכם. בעל.
+
+
+May God give to you. [May God give what to you?] A husband.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Ruth 1:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:11:1)
+
+
+העוד לי בנים. רבים מחברינו חשבו כי זאת התשובה על המכחישים, ולא ידעו כי אבותינו העתיקו כי הייבום לאחים מן האב ולא מן האם. רק אמרה להם, אילו היו לי בנים במעי הייתי נותנת אותם לכם תחת המתים, וזאת דרך חיבוב, ולא על דרך ייבום.
+
+
+**"Are there yet any more sons in my womb?"** Many of our colleagues thought that this response was directed at those who deny (the custom), not realizing that our ancestors transmitted that levirate marriage (yibbum) applies to brothers from the father, not from the mother. She was simply saying to them, if I had sons in my womb, I would give them to you in place of the deceased. This is a manner of affection, not according to the practice of levirate marriage.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Ruth 1:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:1)
+
+
+הלהן תשברנה. הנו"ן תחת המ"ם, והפך 'כי מר לי מאד מכם'. והמה באו בית לחם, מלת תשברנה דבוקה עם אות למ"ד או עם מלת אל כמו 'עיני כל אליך ישברו'.
+
+
+"Would you tarry for them?": The final nun (נ) replaces a mem (מ), and it contrasts with "for it grieves me much for your sakes." The phrase "they came to Bethlehem" shows that "tarry for them" is connected to the letter lamed (ל) or the word "el" (אֶל), similar to "the eyes of all wait upon you" (Psalms 145:15).
+
+
+###### Ibn Ezra on Ruth 1:13:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:2)
+
+
+תעגנה. מבנין נפעל ואין לו חבר.
+
+
+"Refrain": This verb is in the Nifal form and has no parallel.
+
+
+###### Ibn Ezra on Ruth 1:13:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:3)
+
+
+לבלתי היות לאיש. היות כל אחת מהן לאיש כמו ויתלו שניהם על עץ.
+
+
+"From having husbands": Each one of them having a husband, similar to "and they hanged both of them on a tree" (Esther 9:14).
+
+
+###### Ibn Ezra on Ruth 1:13:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:4)
+
+
+אל בנותי. כלומר אל תלכנה עמי.
+
+
+"No, my daughters": Meaning, do not go with me.
+
+
+###### Ibn Ezra on Ruth 1:13:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:5)
+
+
+כי יצאה בי. גזירת השם שיצא מלפניו או שהיתה נמסרת ויצאה בי עד שנראתה.
+
+
+"That the hand of the Lord is gone out against me": A decree from God that has come forth from Him or that was issued and has reached me, making itself seen.
+
+
+###### Ibn Ezra on Ruth 1:13:6
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:6](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:6)
+
+
+יד ה'. מכה כי ביד היא בלשון בני אדם דבר הכתוב.
+
+
+"The hand of the Lord": A metaphor for affliction, using the term "hand" as a way humans speak.
+
+
+###### Ibn Ezra on Ruth 1:13:7
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:7](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:7)
+
+
+שבה יבמתך. מגזרת יבמה כבר פירשנוה בתורה.
+
+
+"The one who went up to your brother-in-law's house": From the root of "yabam" (levirate marriage); it has already been explained in the Torah.
+
+
+###### Ibn Ezra on Ruth 1:13:8
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:8](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:13:8)
+
+
+אל עמה ואל אלהיה. לעד שהתגיירו.
+
+
+"To her people and to her gods": Evidence that they converted.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Ruth 1:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:15:1)
+
+
+אל תפגעי בי. הטעם פיוס, ולעולם הוא דבוק עם אות בי"ת, כמו ופגעו לי בעפרון. ואין מלה זרה, רק לא אפגע אדם ובמקומה אפרשנה.
+
+
+"Do not urge me": The meaning is to pacify, and it is always connected with the letter "bet" (ב), as in "and entreat Ephron for me" (Genesis 23:8). It is not an unusual word, just that "I will not urge a person" and in its place, I will explain it.
+
+
+###### Ibn Ezra on Ruth 1:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:15:2)
+
+
+עמך עמי. לעולם לא אעזוב תורת ישראל וייחוד השם.
+
+
+"Your people shall be my people": I will never abandon the Torah of Israel and the unity of God.
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Ruth 1:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:18:1)
+
+
+מתאמצת. מבנין התפעל.
+
+
+"Steadfastly minded": From the reflexive form (hitpa'el).
+
+
+
+### Verse 19
+
+###### Ibn Ezra on Ruth 1:19:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:19:1)
+
+
+ותהם. מבנין נפעל מפעלי הכפל.
+
+
+"And was astir": From the Nifal form of the verbs with doubled roots.
+
+
+###### Ibn Ezra on Ruth 1:19:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:19:2)
+
+
+הזאת נעמי. כי אלימלך ואשתו היו מגדולי ישראל.
+
+
+"Is this Naomi?": Because Elimelech and his wife were among the notable people of Israel.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Ruth 1:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:20:1)
+
+
+אל תקראנה לי נעמי קראן לי מרא. אע"פ שהוא כתוב באל"ף בא כדרך בעלי הה"א הנעלם בסוף אל"ף. מרא תחת ה"א. וכמוהו כעגלה דשא על דעת ר' יהודה. ולפי דעתי הנועם דבר תענוג, והמר הפך תענוג, והנועם הוא המאכל הוא המתוק.
+
+
+"Call me not Naomi, call me Mara." Even though it is written with an 'aleph', it comes as in the way of the 'heh' that disappears at the end of an 'aleph'. 'Mara' instead of 'ha'. Similar to 'as a young calf' according to Rabbi Judah's opinion. In my view, 'Naomi' means something delightful, and 'Mara' is the opposite of delight, and the delightful thing is the sweet food.
+
+
+
+### Verse 21
+
+###### Ibn Ezra on Ruth 1:21:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:1)
+
+
+מלאה. בנים וממון.
+
+
+**"Full."**: with sons and wealth.
+
+
+###### Ibn Ezra on Ruth 1:21:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:2)
+
+
+וה' ענה בי. יש אומרים מגזרת לענות מפני, ולפי דעתי שהוא מגזרת לא תענה ברעך, כטעם תחדש עדיך נגדי.
+
+
+**"And the Lord has testified against me."**: Some say it comes from the root to answer because of me, but in my opinion, it is from the root of 'you shall not testify against your neighbor,' as in 'bring forth your witnesses against me.'
+
+
+###### Ibn Ezra on Ruth 1:21:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:3)
+
+
+ושדי הרע לי. כמו נגע. וכמוהו 'ובורא רע', או הרע לי על מעלי, או על דרך לשון בני אדם דבר הכתוב והוא הנכון.
+
+
+**"And the Almighty has afflicted me."**: Like a plague. Similar to 'creates evil,' either it afflicted me because of my sins, or the text speaks in the language of humans, and this is correct."
+
+
+###### Ibn Ezra on Ruth 1:21:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:4)
+
+
+ה"א השבה. ה"א הדעת, כמו הנמצא פה.
+
+
+**"The 'heh' of the response."** The 'heh' of knowledge, as is found here."
+
+
+###### Ibn Ezra on Ruth 1:21:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/1:21:5)
+
+
+וטעם ותשב נעמי. פעם אחרת, לדבק הזמן שבאו בתחילת קציר שעורים, בעבור לקוטי רות.
+
+
+**"And the reason Naomi returned."** Another time, to specify the time they came at the beginning of the barley harvest, for the gleaning of Ruth."
+
+
+
+## Chapter 2
+
+
+### Verse 1
+
+###### Ibn Ezra on Ruth 2:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:1)
+
+
+מודע. קרוב ידוע, כמו ומודע לבינה תקרא.
+
+
+A known relative, as in "and understanding you shall call a familiar friend."
+
+
+###### Ibn Ezra on Ruth 2:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:2)
+
+
+לאישה. מאת אישה והנה הלמ"ד כמו אמרי לי אחי הוא.
+
+
+Of her husband. From her husband, and here the "lamed" is like in "say he is my brother."
+
+
+###### Ibn Ezra on Ruth 2:1:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:1:3)
+
+
+בועז. אמרו רבותינו ז"ל שהוא אבצן שהיה שופט את ישראל.
+
+
+Boaz. Our Rabbis of blessed memory said that he is Ivtzan, who was a judge of Israel.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Ruth 2:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:1)
+
+
+אחר אשר אמצא חן בעיניו. יש אומרים כי הוי"ו שב אל בועז הנזכר. והטעם אולי יהיה. ולפי דעתי שהוי"ו שב אל בעל השדה, ואם לא נזכר בעבור ויקר מקרה, וטעמו כן הוקרה.
+
+
+After him in whose sight I shall find favour. Some say that the "vav" refers back to Boaz mentioned earlier, and the meaning is "perhaps it will be." In my opinion, the "vav" refers to the owner of the field, even though he is not mentioned, because of "and her chance happened," and its meaning is "coincidence."
+
+
+###### Ibn Ezra on Ruth 2:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:2)
+
+
+ה' עמכם. לעזור אתכם בעבור שהם עמלים.
+
+
+The Lord be with you. To help you because they are laborers.
+
+
+###### Ibn Ezra on Ruth 2:2:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:2:3)
+
+
+יברכך ה'. שיתן ברכה בקציר.
+
+
+May the Lord bless you. That He will give a blessing in the harvest.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Ruth 2:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:5:1)
+
+
+למי הנערה הזאת. חשב שהיא אשת איש. אולי שאל את הנער כי ראה לבושה כלבוש ארצה, גם הצורות משתנות בעבור האוויר, ודרך הדרש ידוע.
+
+
+Whose maiden is this? He thought she might be a married woman. Perhaps he asked the young man because he saw her dressed in a foreign manner, and also because appearances can change due to the climate. And the homiletical interpretation is well known.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Ruth 2:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:1)
+
+
+ותבא ותעמד. שתתעסק תמיד בצרכה ולא בדבר אחר שלא יחשדנה בעבור יפיה.
+
+
+So she came and has continued. That she always busies herself with her own needs and not with anything else, so she would not be suspected because of her beauty.
+
+
+###### Ibn Ezra on Ruth 2:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:2)
+
+
+זה שבתה הבית מעט. זמן מועט.
+
+
+Scarcely spending any time in the hut. For a short time.
+
+
+###### Ibn Ezra on Ruth 2:7:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:3)
+
+
+שבתה. שישבה.
+
+
+Spending time. That she sat.
+
+
+###### Ibn Ezra on Ruth 2:7:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:7:4)
+
+
+וטעם בית. כמו סוכה.
+
+
+The meaning of 'hut'. Like a booth (sukkah).
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Ruth 2:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:8:1)
+
+
+תעבורי. בשורק תחת חולם, כמו ישפוּטו הם, והיא מלה זרה, בעבור היותה מלרע. אולי היתה כן בעבור שאיננו במקום מוכרת.
+
+
+Go away. With a shuruk (וּ) instead of a cholam (וֹ), like "they will judge" (ישפוּטו). And it is an unusual word because it is accented on the last syllable. Perhaps it is like this because it is not commonly used.
+
+
+###### Ibn Ezra on Ruth 2:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:8:2)
+
+
+ונו"ן תדבקין - נוסף.
+
+
+The nun in תדבקין (keep close) - is extra.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Ruth 2:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:9:1)
+
+
+וצמית. בא בבעלי הה"א בסוף.
+
+
+And when thou art thirsty. It appears among words that have a final "hey" (ה) at the end.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Ruth 2:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:11:1)
+
+
+הגד הגד לי. פועל שלא נקרא שם פועלו.
+
+
+It has been fully related to me. An action where the agent is not specified.
+
+
+###### Ibn Ezra on Ruth 2:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:11:2)
+
+
+אשר לא ידעת. לדור עמהם.
+
+
+Whom thou knewest not. To dwell among them.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Ruth 2:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:12:1)
+
+
+משכרתך. כמו מתכונת הלבנים, והוא שם מן הבניין הכבד הנוסף בעבור המ"ם.
+
+
+Thy reward. Like "the tally of bricks," it is a noun from the intensive binyan (conjugation) with an additional mem (מ).
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Ruth 2:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:13:1)
+
+
+ואנכי לא אהיה. אינני ראויה להיות כאחת שפחותיך.
+
+
+And I should not be. I am not worthy to be like one of your maidservants.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Ruth 2:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:1)
+
+
+בחמץ. בעבור החום.
+
+
+In the vinegar. Because of the heat.
+
+
+###### Ibn Ezra on Ruth 2:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:2)
+
+
+ותותר. בעבור סוף פסוק כמו זכור מלחמה אל תוסף.
+
+
+And left. Because it is the end of the verse, like in "remember war, do not add."
+
+
+###### Ibn Ezra on Ruth 2:14:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:14:3)
+
+
+ויצבט. אין לו חבר ופירושו כמו נתינה.
+
+
+And he reached. It has no parallel, and its meaning is similar to "giving."
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Ruth 2:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:15:1)
+
+
+של תשלו. מגזרת שלל. ויש אומרים כמו שגגה מן על השל.
+
+
+Do not reproach her. Derived from the root שלל (to plunder). Some say it is like an error from [the word] של.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Ruth 2:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:17:1)
+
+
+ויהי כאיפה שעורים. פעם אחת שאלני אדם, מה טעם באיפה שעורים. אמרתי לו, אין טעם לשאלה הזאת, כי הכתוב ספר מה היה. אז נקלותי בעיניו, ויאמר לי כי יש לו טעם, ואני החרשתי ממנו ולא שאלתיו. והנה בא ביום אחד ואמר לי, כי יש לו טעמים הרבה.
+
+
+And it was about an ephah of barley. Once a man asked me, what is the significance of 'an ephah of barley'. I told him there is no point to the question because the text simply reports what happened. I appeared foolish in his eyes, and he told me there was indeed a meaning, but I remained silent and did not ask him. Then, one day he came and told me that there are many reasons.
+
+
+###### Ibn Ezra on Ruth 2:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:17:2)
+
+
+האחד שראתה רות בדרך נבואה כי עתיד היה אחד מבניה להעמיד עמוד על שם בעלה, וטעם 'איפה' - צ"ו רמונים שהיו על העמוד, וזה בגימטריא 'איפה', ופירוש 'שעורים' כמו 'שיעורים' כמו 'שער בנפשו'. וטעם אחר, 'ויהי' - שתי מלות, ארמית ועברית. והיא כאשר ראתה שיתלה אבשלום שהוא מבניה, והנה כ"ף עם אל"ף רמז לשנות אבשלום במותו. ואחר כך 'איפה שערים' - לשון רבים, בעבור היותו כבד עליו. וטעם אחר, כי תחילת אות כאיפה עם תחילת שעורים הוא בגמטריא 'ישי' שהוא צדיק גמור. אז שמח וישב לבו בקרבו.
+
+
+One reason is that Ruth saw prophetically that one of her descendants would establish a pillar in the name of her husband, and the term 'ephah' - alludes to the 166 pomegranates that were on the pillar, which in gematria (numerical value) equals 'ephah', and 'barley' as in 'measures' like 'measure of his life'. Another reason, 'and it was' - these two words, one in Aramaic and one in Hebrew. It signifies when she saw that Absalom, one of her descendants, would be hanged, and the letters 'kaf' and 'aleph' hint at the years of Absalom's life until his death. And then 'an ephah of barley' - in plural form, because it was a heavy burden for him. Another reason is that the initial letters of 'ephah' and 'barley' together make 'Jesse' in gematria, who was a complete righteous man. Then he rejoiced and his heart settled within him.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Ruth 2:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:20:1)
+
+
+ברוך ה' אשר לא עזב חסדו. לאות כי עשה חסד בתחילה עם אלימלך ועם בניו כי שופט היה.
+
+
+Blessed is the Lord who has not left off His steadfast love. This is a sign that He initially showed kindness to Elimelech and his sons, for he was a judge.
+
+
+###### Ibn Ezra on Ruth 2:20:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:20:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:20:2)
+
+
+החיים. נעמי ורות. מגואלנו הוא. אין הגאולה יבום רק הוא דרך אחרת.
+
+
+The living. Naomi and Ruth. He is our redeemer. The redemption here is not levirate marriage; it is another way.
+
+
+
+### Verse 22
+
+###### Ibn Ezra on Ruth 2:22:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:22:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:22:1)
+
+
+כי תצאי ללקוט עם נערותיו. ולא עם הנערים שהוא נצב על הקוצרים והקוצרות.
+
+
+That you go out to glean with his maidens. And not with the young men, as he is in charge of both the male and female reapers.
+
+
+###### Ibn Ezra on Ruth 2:22:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:22:2)
+
+
+ולא יפגעו בך. אנשים וכמוהו רבים.
+
+
+And that they meet thee not. Referring to men and many others like them.
+
+
+
+### Verse 23
+
+###### Ibn Ezra on Ruth 2:23:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/2:23:1)
+
+
+ותשב את חמותה. כמו עם חמותה.
+
+
+And dwelt with her mother in law. Like, with her mother-in-law.
+
+
+
+## Chapter 3
+
+
+### Verse 1
+
+###### Ibn Ezra on Ruth 3:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:1:1)
+
+
+מנוח. כי אין לאשה מנוחה עד שתנשא.
+
+
+"A home (מנוח)": For a woman does not have rest until she is married.
+
+
+###### Ibn Ezra on Ruth 3:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:1:2)
+
+
+ומלת מודעתנו זרה והתי"ו נוסף.
+
+
+"The word מודעתנו (our kinsman) is unusual, and the 'tav' (תי"ו) is extra."
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Ruth 3:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:1)
+
+
+וסכת. שמן שיש לו ריח טוב כי כן מנהג גדולי ישראל אנשים ונשים.
+
+
+וסכת (and anoint thyself): Oil that has a pleasant fragrance, as it is the custom of the prominent people of Israel, both men and women.
+
+
+###### Ibn Ezra on Ruth 3:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:2)
+
+
+ושמת שמלותיך עליך - הטובות שלא היתה קוצרת בהן.
+
+
+ושמת שמלותיך עליך (and put thy raiment upon thee): The good clothes that you did not wear for harvesting.
+
+
+###### Ibn Ezra on Ruth 3:3:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:3:3)
+
+
+מרגלותיו. כמו רגליו וכן בדניאל. על כן טעה המפרש כי הוא כסת יושם תחת הרגלים, כמו טעם מראשותיו שיושם תחת הראש.
+
+
+מרגלותיו (his feet): Means "his feet," as also used in the book of Daniel. Therefore, the interpreter who thought it was a cushion placed under the feet, similar to the meaning of "מראשותיו" (under the head), was mistaken.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Ruth 3:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:6:1)
+
+
+צותה. כמו וכעסתה צרתה.
+
+
+"צותה (bade her):" Like "וכעסתה צרתה" (and her rival provoked her).
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Ruth 3:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:8:1)
+
+
+וילפת. מבנין נפעל, כמו 'ילפתו ארחות דרכם'. והטעם עוות. וכן 'וילפת שמשון'. ואיננו כמו משוש. והענין שנהפך מצד אל צד.
+
+
+"וילפת (and turned over):" From the Nifal (passive) verb form, like in 'ילפתו ארחות דרכם' (their paths are twisted). The meaning is twisted or turned. Similarly, 'וילפת שמשון' (Samson turned). It does not mean joy. The idea is that he turned from one side to the other.
+
+
+###### Ibn Ezra on Ruth 3:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:8:2)
+
+
+והנה אשה. יתכן שאמרה לו 'לא תפחד', וקול אשה לעולם מוכר; או היה אור הלבנה רב וראה אותה שהיתה בלא זקן, גם יוכל להכירה במלבושיה.
+
+
+"והנה אשה (and behold, a woman):" It is possible that she said to him, 'Do not be afraid,' as a woman's voice is always recognizable; or the moonlight was bright, and he saw that she had no beard. He could also recognize her by her clothing.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Ruth 3:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:9:1)
+
+
+ופרשת. רמז לקחת לו לאשה.
+
+
+"ופרשת (and you shall spread):" A hint to take her as a wife.
+
+
+###### Ibn Ezra on Ruth 3:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:9:2)
+
+
+כי גואל אתה. כי כן משפט כל ישראל כי הגידה לה נעמי.
+
+
+"כי גואל אתה (for you are a kinsman-redeemer):" For this is the custom of all Israel, as No῾omi had informed her.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Ruth 3:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:10:1)
+
+
+חסדך האחרון מן הראשון. שהיא עשתה חסד עם בעלה כאשר אמרה נעמי, כי רחוק הוא שוב אל התגיירה.
+
+
+חסדך האחרון מן הראשון (your latter kindness is greater than the first): This phrase highlights that Ruth's recent act of kindness (presumably her loyalty and willingness to stay with No῾omi and follow her instructions) surpasses the kindness she showed to her deceased husband. No῾omi had acknowledged Ruth's kindness, suggesting that it would be unusual for someone to revert to their old ways after converting to a new faith.
+
+
+###### Ibn Ezra on Ruth 3:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:10:2)
+
+
+אם דל ואם עשיר. שהכל אוהבים אותך בעבור יופיך.
+
+
+אם דל ואם עשיר (whether poor or rich): This phrase indicates that Ruth's beauty and character make her loved and admired by everyone, regardless of their social or economic status.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Ruth 3:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:11:1)
+
+
+אשת חיל. אפרשנו במשלי.
+
+
+"אשת חיל (a virtuous woman):" I will explain this in Proverbs.
+
+
+###### Ibn Ezra on Ruth 3:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:11:2)
+
+
+מ"ם ואמנם נוסף כמ"ם חנם.
+
+
+"מ"ם ואמנם נוסף כמ"ם חנם (The letter 'mem' in 'ואמנם' is added, like the 'mem' in 'חנם')."
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Ruth 3:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:13:1)
+
+
+אם יגאלך טוב. יש אומרים כי טוב היה שם הגואל. ואילו היה כן, למה אמר הכתוב במגלה 'סורה שבה פה פלוני אלמוני'? רק טעמו אם יגאלך הגואל, טוב הוא לך שיגאל, כי אדם חשוב הוא.
+
+
+"אם יגאלך טוב (if he will perform to thee the part of a kinsman, well):" Some say that "טוב" (Tov) was the name of the kinsman. However, if this were so, why does the text in the scroll later say, "Turn aside, sit down here, Ploni Almoni" (a certain someone)? Rather, its meaning is, if the kinsman will redeem you, it is good for you that he should redeem, because he is an important person.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Ruth 3:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:15:1)
+
+
+וימד שש שעורים. ספר הכתוב מה שנתן לה. ובדרש: ששה צדיקים יעמדו ממנה.
+
+
+"וימד שש שעורים (and he measured six measures of barley):" The text narrates what he gave her. And in the Midrash, it is interpreted that six righteous men will descend from her.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Ruth 3:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:16:1)
+
+
+מי את בתי. יתכן שלא ראתה אותה עד שפתחה לה הדלת להיכנס כמנהג. וקיצר הכתוב לאמר 'אנכי רות אמתך'. וכמוהו 'קראן לו ויאכל לחם', וכתוב 'ויואל משה'. ויאמר רבי יונה המדקדק, כי 'מי' - 'מה'. והטעם 'מה היה לך'. ואמר לי כי כמוהו 'מי שמך' (שופטים יג,יז), כי אין משפט 'מי' שימצא על הענין, כי עם בן אדם. לפי דעתי כי 'שמך' הוא שם עצם, ועל כן 'מי' על הענין.
+
+
+"Who are you, my daughter?" It is possible that she didn't see her until she opened the door for her to enter, as is customary. The scripture abbreviates it to say 'I am Ruth, your daughter'. Similar to 'they called him and he ate bread', and it's written 'and Moses agreed'. Rabbi Jonah the grammarian says, 'מי' means 'what', and the meaning is 'what happened to you'. He told me that it is similar to 'What is your name?' (Judges 13:17), because the use of 'מי' in such a context is not found with a human. In my opinion, 'שמך' (your name) is a proper noun, and therefore 'מי' relates to the context.
+
+
+###### Ibn Ezra on Ruth 3:16:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:16:2)
+
+
+עשה לה האיש. השבועה.
+
+
+"What the man did to her. The oath."
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Ruth 3:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/3:18:1)
+
+
+איך יפול דבר. בעבור שכל הגזירות באות מן השמים, על כן יפול. ואיננו כן לא נפל דבר אחד מכל דברו.
+
+
+"How the matter will fall. Because all decrees come from heaven, therefore it will fall. And if not, not one thing from his words would fall."
+
+
+
+## Chapter 4
+
+
+### Verse 1
+
+###### Ibn Ezra on Ruth 4:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:1:1)
+
+
+עלה השער. כן היה מנהג והתורה לעדה.
+
+
+"Went up to the gate. Indeed, it was the custom and law for the community."...
+
+
+###### Ibn Ezra on Ruth 4:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:1:2)
+
+
+פלוני אלמוני. יש אומרים שהוא מן 'מופלא', ו'אלמוני' מן 'אלם' שאין לו שם ידוע אצל המדבר.
+
+
+"Such and such a one. Some say that it comes from 'wonderful', and 'almighty' from 'mute', as he has no known name to the speaker."
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Ruth 4:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:3:1)
+
+
+חלקת השדה. יתכן שהיה השדה גדול, וחלק ממנו היה לאלימלך.
+
+
+"The parcel of land." It is possible that the field was large, and a portion of it belonged to Elimelech.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Ruth 4:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:4:1)
+
+
+ואם לא יגאל. אמר רבי יונה, כי היה ראוי להיותו 'ואם לא תגאל'. וכן 'ובאשת נעורי אל יבגוד'. וזה לא יתכן, כי יבגוד שב אל מלת 'ברוחכם'. וכן פירושו. ואם לא יגאל הגואל אותה, ואני אדע, כי אין גואל קרוב ממך.
+
+
+And if he will not redeem. Rabbi Yonah said, it should have been 'and if you will not redeem.' Similarly, 'and let him not deal treacherously with the wife of his youth.' But this is not possible because 'deal treacherously' reverts back to the word 'in your spirit.' That is its interpretation. And if the redeemer does not redeem it, then I will know, for there is no closer redeemer than you.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Ruth 4:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:5:1)
+
+
+אשת המת קנית. הטעם מזאת המלה 'תקנה', ופועל עבר תחת עתיד. כי האשה יש לה כתובה, גם האם יורשת הנשאר. ונכתב 'קניתי', והטעם 'כן אקנה אני'.
+
+
+"You have acquired the wife of the deceased." The reason for this phrase is 'you will acquire,' with a past tense verb used for future action. For the woman has a ketubah (marriage contract), and also, a mother inherits what remains. It is written 'I have acquired,' meaning 'thus I will acquire.'
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Ruth 4:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:6:1)
+
+
+פן אשחית את נחלתי. היתה לו נחלה רבה. ויש אומרים רמז על אשתו.
+
+
+"Lest I ruin my own inheritance." He had a large estate. And some say it hints at his wife.
+
+
+###### Ibn Ezra on Ruth 4:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:6:2)
+
+
+גאל לך. הנה נתתי לך רשות, כי אני לא אוכל.
+
+
+"Redeem it for yourself." Here, I have given you the authority, for I cannot do it.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Ruth 4:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:1)
+
+
+לפנים. בימים קדמונים שעברו, כמו הפנים שהם הראשונים.
+
+
+"In former times, in ancient days that have passed, as 'the faces' are the first.
+
+
+###### Ibn Ezra on Ruth 4:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:2)
+
+
+על הגאלה. אם אדם יגאל או יחליף שדה בשדה.
+
+
+"Concerning redemption." If a person redeems or exchanges one field for another.
+
+
+###### Ibn Ezra on Ruth 4:7:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:7:3)
+
+
+וזאת התעודה. מגזרת עדות על זה היו מעידים, ויש מפרש במלת 'תעודה' - רגילות ומנהג. והראשון הוא הנכון.
+
+
+"And this is the testimony." Derived from 'witnessing', about this they would testify, and some interpret the word 'testimony' as habit and custom. And the first is correct.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Ruth 4:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:8:1)
+
+
+וישלף נעלו. בועז שלף נעלו ונתן אותו לגואל. והנה זה כאשר אמרו חכמינו ז"ל חליפין. והטעם. שקבלת זה הנעל, ונתת תחתיו גאולתך. וטעם נעל, בעבור שהוא נמצא תמיד, ולא יתכן להסיר חלוק או מכנסים, שלא ישאר ערום. ויש אומרים כי הגואל שלף נעלו ונתנו לבועז, והטעם כאשר נתתי לך זה הנעל, כן הגאולה.
+
+
+"And he drew off his shoe." Boaz drew off his own shoe and gave it to the kinsman. This action is what our sages of blessed memory referred to as "chalifin" (exchanging). The reason for this is that by accepting the shoe, you transfer your right of redemption. The significance of the shoe is that it is always worn, and it is not possible to remove a sandal or trousers without leaving oneself naked. Some say that the kinsman drew off his shoe and gave it to Boaz, and the reason is that by giving you this shoe, I am conveying to you the right of redemption.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Ruth 4:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:11:1)
+
+
+כרחל וכלאה. הקדים ברחל, בעבור שהיתה אשת יעקב בתחלת מחשבתו.
+
+
+"Like Raḥel and like Leḥa." They mentioned Rachel first because she was Jacob's wife at the beginning of his intention.
+
+
+###### Ibn Ezra on Ruth 4:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:11:2)
+
+
+ועשה חיל. כמו עשה לי את החיל הזה, כי אתה לא לקחתה בעבור ממון.
+
+
+"And be prosperous in Efrata, and be famous in Bet-leĥem." May she do this kindness to me, for you have not taken her for the sake of wealth.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Ruth 4:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:14:1)
+
+
+אשר לא השבית לך גואל. הטעם בעבור שיוקם שם המת על נחלתו.
+
+
+"That he will not leave to you an empty one as a redeemer." The reason being that the name of the deceased would be established upon his inheritance.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Ruth 4:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:16:1)
+
+
+ולכלכל. מטעם 'ויכלכל יוסף'. ויש אומרים: כמו 'ומי מכלכל את יום בואו'.
+
+
+"And she nourished." It means to care for and sustain, as in the phrase "And Joseph nourished his father." Some also interpret it as "to provide," as in "And who will provide for the day of his coming."
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Ruth 4:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:17:1)
+
+
+ילד בן לנעמי. כמו ויהי לה לבן.
+
+
+"A son has been born to Naomi." Similar to "And she had a son."
+
+
+###### Ibn Ezra on Ruth 4:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Ruth/r/4:17:2)
+
+
+אבי דוד. יתכן שישוב אל ישי גם אל עובד, כמו אלהי אבי אברהם ואלהי אבי יצחק, דרך סברא כי נחשון מת במדבר, כי לא יתכן להיות נער והוא בעל דגל ונוסע בתחילה קודם ישראל. ועוד, שהיה הכתוב מזכירו שנכנס בארץ, ולא יהיה נשיא השבט אחר. והנה אין בין שנכנס לארץ עד שנולד דוד רק שס"ו שנה, כי הכתוב אמר ויהי בשמונים שנה וארבע מאות שנה היא השנה הרביעית למלך שלמה. ודוד חי שבעים שנה. וארבעים שנה הלכו בני ישראל במדבר. ואם אמרנו שהיה שלמון כאשר נכנס לארץ בן שנה, הנה הם ארבעה שלמון ובועז ועובד וישי, הנה כל אחד הוליד והוא בן תשעים ואחת שנה. ואם יקום מערער ויאמר כי נחשון היה כאשר יצא ממצרים פחות מעשרים שנה, הנה נחשב שיהיה בן י"ח שנה, ולא נחסר שנות לכת ישראל במדבר. והנה יהיו חמשה, והנה יוליד כל אחד והוא בן שמנים וארבע, וזה נכון בעיני. כי הנה בועז זקן היה, וזה למדנו בעבור שאמר לרות לבלתי לכת אחרי הבחורים, גם ישי זקן היה כאשר הוליד את דוד, כי הוא שמיני לבניו. ויתכן שנקרא עובד, שהולידו זקן, ולא לקח האשה כי אם בעבור כבוד השם. וגם האם עזבה דתה וארץ מולדתה, וחסתה בצל כנף השם, על כן יהיה הבן עובד השם, כי רובי הבנים דומים לאב ולאם, כי הם השורשים.
+
+
+"Father of David." It's possible that the lineage goes through both Oved and Yishai, akin to "God of my father Abraham and God of my father Isaac," reasoning that Nachshon died in the desert before Israel's entry, for he couldn't have been a youth leading the tribe while Israel journeyed initially. Moreover, the text mentions him entering the land, implying he'd be the tribe's leader. Hence, between his entering the land and David's birth, only six years passed, as it's written, "In the four hundred and eightieth year after the Israelites had come out of Egypt, in the fourth year of Solomon's reign." David lived for seventy years. Forty years the Israelites journeyed in the desert. If we say Salmon entered the land at one year old, then Salmon, Boaz, Oved, and Yishai each fathered a child at ninety-one years old. If we assume Nachshon was less than twenty when leaving Egypt, he'd be eighteen years old, accounting for the years in the desert. So, the sum would be five, and each would father a child at eighty-four. This seems plausible, as Boaz was already elderly, which Ruth knew, as he told her not to go after the young men. Yishai was also old when he fathered David, as he was the eighth son. Perhaps Oved was named because he was fathered by an elderly man, and the woman only accepted him for the sake of God's honor. Additionally, his mother left her religion and homeland, taking refuge under God's wings. Therefore, the child would be named Oved Hashem (a servant of God), as most children resemble their parents, as they are the roots.
 
 
 
@@ -71440,7 +72682,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ibn Ezra on Proverbs -- Daat (Segments: 1349, License: Public Domain)
 
-Version (En): Ibn Ezra on Proverbs -- Daat (Segments: 21)
+Version (En): Sefaria Community Translation; Ibn Ezra on Proverbs -- Daat (Segments: 20)
 
 
 ## Chapter 1
@@ -82541,6 +83783,14 @@ The rich man's wealth is like a fortress that will save him from moments of trou
 מחיר כסף - חלוף כמו כסף מחיר זה ולפי דעתי ממנו מחיר כלב חלוף ותמורה, ונראה מהיום שעבר וכן הפירוש פני צאנך אשר שמו פניהם ללכת שם.
 
 
+###### Ibn Ezra on Proverbs 27:26:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/27:26:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/27:26:2)
+
+
+שית לבך - שלא תשכחם ואל תשת לבך אל מעלה גדולה, כי לא לעולם קיימים האוצר והמלוכה, נראה הדשאים והעשבים יאספו עמך ויהיו מאכל לצאנך והכבשים יהיו בעבור מלבושיך ועתודים חלף שדה והחלב כענין מאכלך, ומאכל בני ביתך וחיים שתחיינה בו נערותיך.
+
+
 
 ## Chapter 28
 
@@ -83522,17 +84772,6 @@ The rich man's wealth is like a fortress that will save him from moments of trou
 **Itiel and Uchal** — were sages, fellows or students of Agur.
 
 
-###### Ibn Ezra on Proverbs 30:1:7
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:1:7](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:1:7)
-
-
-פרוש אחר: בן יקה - בן יקהת עמים, כי בשביל דוד נאמר לבן: שלמה בן יקה וקהלת ואגור - הוא נאם הגבר לאיתיאל בדבר הנשים והסוסים שאמר: ארבה ולא אסור לבבי ואוכל, כי בער, איתיאל מתנחם אח"כ ואמר: עשיתי כמי שלא למד חכמה ולא ידע דעת שחקים ובקש קהלת שידע במשפט להצדיק ולהרשיע בלא עדים ולא אמרה תורה אלא על פי עדים, ועל זה נאמר: בקש קהלת וגו' שיענה מן השמים ולא היה לו כן, או אמר וכתוב: יושר דברי אמת, בשביל התורה כל אמרת אלוה צרופה אל תוסף וגומר, ואני לא שאלתי דבר נכון ששאלתי דבר שלא היה לי לישאל, כיצד היה לו למשה שעלה שמים וירד ואהרן שאסף רוח שנא' ויעמוד בין החיים ובין המתים ואליהו שצרר מים בשמלה ויהושע שהקים כל אפסי ארץ שמש בגבעון דום?!
-
-
-Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqhat 'amim*). For regarding David it was said of his son, Shlomo, son of Yaqeh, and Qohelet, and Agur — that is, **the saying of the man to Itiel** — about the matter of women and horses (Deuteronomy 17:16-17), as he said: "I will increase, but my heart will not stray, and I am capable,"1 which was foolish. Itiel repented after that and said, "I acted as one who had not learned wisdom nor known heavenly knowledge." And Qohelet sought knowledge in judgment to acquit and convict without witnesses, but the Torah says only with witnesses. And about this it is said **Qohelet sought** (Eccl. 12:10) — i.e. that he be answered from heaven, but it was not so. Or the verse says **upright words of truth** (*ibid.*) for the Torah: **every word of God is forged**, **do not add** etc. (Prov. 30:5-6). "But I did not ask the right thing, for I asked what was not mine to ask." What was he compared to Moses who **went up to heaven and went down** (Prov. 30:4), or Aaron who **gathered the winds** (*ibid.*), as it is said, **and he stood between the living and the dead** (Num. 17:13), or Elijah who **bound the water with a cloak**, or Joshua who **established all the earth's ceasings** — **Sun be still in Gibeon** (Joshua 10:12)!?
-
-
 
 ### Verse 4
 
@@ -83585,26 +84824,15 @@ Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqha
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:5)
 
 
-מה שמו - כי בניהם לא הגיעו לשמם ולדעתם, אף אני שאני מהם, ועתה שתים שאלתי מעמך.
-
-
-**What is his name —** for their sons did not reach their name and their knowledge, even I, as I am one of them! and now I ask two things of you.
-
-
-###### Ibn Ezra on Proverbs 30:4:6
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:6](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:6)
-
-
 מה שמו ומה שם בנו - שידעהו בחכמתו.
 
 
 **What is his name and what is his son's name —** that he know it in his wisdom.
 
 
-###### Ibn Ezra on Proverbs 30:4:7
+###### Ibn Ezra on Proverbs 30:4:6
 
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:7](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:7)
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:6](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:4:6)
 
 
 כי תדע - אתה אתיאל אדם או בנו, הגד לי שם אחד מהם שידעהו. והטעם: אינו יכול לדעתו ואין בנבראים שידעו בחכמתו.
@@ -83674,6 +84902,20 @@ Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqha
 
 
 ונכזבת - תהי נכזב בהתעסקך בחכמה אחרת זולת חכמת מצותיו ונכזבת כענין: בנים כחשים ונקראו כן ממרים פי השם.
+
+
+###### Ibn Ezra on Proverbs 30:6:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:6:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:6:4)
+
+
+פרוש אחר: בן יקה - בן יקהת עמים, כי בשביל דוד נאמר לבן: שלמה בן יקה וקהלת ואגור - הוא נאם הגבר לאיתיאל בדבר הנשים והסוסים שאמר: ארבה ולא אסור לבבי ואוכל, כי בער, איתיאל מתנחם אח"כ ואמר: עשיתי כמי שלא למד חכמה ולא ידע דעת שחקים ובקש קהלת שידע במשפט להצדיק ולהרשיע בלא עדים ולא אמרה תורה אלא על פי עדים, ועל זה נאמר: בקש קהלת וגו' שיענה מן השמים ולא היה לו כן, או אמר וכתוב: יושר דברי אמת, בשביל התורה כל אמרת אלוה צרופה אל תוסף וגומר, ואני לא שאלתי דבר נכון ששאלתי דבר שלא היה לי לישאל, כיצד היה לו למשה שעלה שמים וירד ואהרן שאסף רוח שנא' ויעמוד בין החיים ובין המתים ואליהו שצרר מים בשמלה ויהושע שהקים כל אפסי ארץ שמש בגבעון דום?! מה שמו - כי בניהם לא הגיעו לשמם ולדעתם, אף אני שאני מהם, ועתה שתים שאלתי מעמך.
+
+
+Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqhat 'amim*). For regarding David it was said of his son, Shlomo, son of Yaqeh, and Qohelet, and Agur — that is, **the saying of the man to Itiel** — about the matter of women and horses (Deuteronomy 17:16-17), as he said: "I will increase, but my heart will not stray, and I am capable,"¹ which was foolish. Itiel repented after that and said, "I acted as one who had not learned wisdom nor known heavenly knowledge." And Qohelet sought knowledge in judgment to acquit and convict without witnesses, but the Torah says only with witnesses. And about this it is said **Qohelet sought** (Eccl. 12:10) — i.e. that he be answered from heaven, but it was not so. Or the verse says **upright words of truth** (*ibid.*) for the Torah: **every word of God is forged**, **do not add** etc. (Prov. 30:5-6). "But I did not ask the right thing, for I asked what was not mine to ask." What was he compared to Moses who **went up to heaven and went down** (Prov. 30:4), or Aaron who **gathered the winds** (*ibid.*), as it is said, **and he stood between the living and the dead** (Num. 17:13), or Elijah who **bound the water with a cloak**, or Joshua who **established all the earth's ceasings** — **Sun be still in Gibeon** (Joshua 10:12)!? **What is his name —** for their sons did not reach their name and their knowledge, even I, as I am one of them! and now I ask two things of you.
+
+footnotes:
+¹ Punning on the names Itiel = God is with me, and Ukhal = I am capable
 
 
 
@@ -83787,20 +85029,20 @@ Another interpretation: **son of Yaqeh —** a son of peoples' obedience (*yiqha
 חרבות - העשוקים האביונים.
 
 
-###### Ibn Ezra on Proverbs 30:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:14:2)
-
-
-לעלוקה - כענין העקולים והעוותים שעושין הד' דורות, יש בנות ותולדות ד' אשר בם ידינם השם.
-
-
 
 ### Verse 15
 
 ###### Ibn Ezra on Proverbs 30:15:1
 
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:15:1)
+
+
+לעלוקה - כענין העקולים והעוותים שעושין הד' דורות, יש בנות ותולדות ד' אשר בם ידינם השם.
+
+
+###### Ibn Ezra on Proverbs 30:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Proverbs/r/30:15:2)
 
 
 בנות - תולדות, כלומר שהשם הולידם וכן בנותיו והון טעמו ממון. פרוש אחר: כמו רב לך הונך, ליקהת מן יקהת עמים וטעמו לחבור אם ופירוש: יש דור שאביו יקלל וראוי לכבדו.
@@ -84626,9 +85868,9 @@ Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Writings
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Ibn Ezra on Psalms -- Daat (Segments: 4019, License: Public Domain)
+Version (He): Tanakh, Venice, 1617-1619 (Segments: 4019, License: unknown)
 
-Version (En): Wikisource Mikraot Gedolot (Segments: 167)
+Version (En): Sefaria Community Translation; Wikisource Mikraot Gedolot (Segments: 157)
 
 
 ## Introduction
@@ -91973,9 +93215,6 @@ Magnifying: "And to Your name shall I sing," (Psalm 18:50) for it "magnifies" (P
 מזמור, חנוכת הבית - יש אומרים: שצוה דוד שינגנו המשוררים זה המזמור בחנוכת הבית הראשון. ויש אומרים: בחנוכת הבית השני או השלישי, כי דמה ימי הגלות לימי החולי כאשר אפרש. והקרוב אלי: כי זה המזמור חברו בחנוכת ביתו בית ארזים, כי הכתוב לא הזכיר בית השם וכמוהו: עור ופסח לא יבוא אל הבית כאשר פירשתי במקומו, ואותו הזמן חלה דוד ויחי מחליו. ויאמר רבי משה: כי דוד התאבל כאשר אמר לו נתן כי הוא לא יבנה הבית לשם וכאשר אמר לו, כי שלמה בנו יבנה הבית אז התאזר שמחה תחת אבלו כי בנו כמוהו ולא יחרפהו האויב. ואמר: כי יגון הנפש נמשל לחולי הגון ויותר קשה, כדרך: רוח איש יכלכל מחלהו.
 
 
-A psalm; a song of dedication of the House – There are those who say that David commanded that the singers play this song at the dedication of the First Temple, and those who say at the dedication of the Second Temple or the Third, because he compared the time of exile to a time of sickness as I will explain. It seems to me that he composed this song at the dedication of his own house, the House of Cedars, because the psalm does not mention the House of God. This usage is similar to “The blind and the lame shall not come into the house,” (Samuel II 5:8) as I explained there. At that time David fell sick and then recovered from his sickness. R’ Moshe said that David mourned when Natan told him that he would not build the house for the Lord. When he told him that Shlomo his son would build the house he was clothed with joy in place of his mourning because his son was like him, and his enemies could not disparage him. And he said that suffering of the soul is similar to physical suffering, and even worse in the sense that “A man's spirit will sustain his illness…” (Proverbs 18:14)
-
-
 
 ### Verse 2
 
@@ -97903,9 +99142,6 @@ And "thoughts and insights" - that my heart thought.
 
 
 מציון - שהוא באמצע היישוב באורך וברוחב.
-
-
-From Zion – Which is in the middle of the inhabited world by length and breadth
 
 
 ###### Ibn Ezra on Psalms 50:2:2
@@ -105073,9 +106309,6 @@ From Zion – Which is in the middle of the inhabited world by length and breadt
 
 
 ויהי בשלם - היא ירושלם אולי נקראה כן, כי היא שלימה כנגד שער השמים, או שהיא ראויה להיות בשלום, או קראוה כן על דרך תפלה, כדרך: שאלו שלום ירושלם.
-
-
-His tabernacle was in Shalem – This is referring to Jerusalem. Perhaps she is called Shalem because she is perfectly positioned opposite the gate of heaven, or that she is fit to be in peace. Or perhaps they called her thus in a prayerful fashion, like “ask for the peace of Jerusalem…” (Tehillim 122:6)
 
 
 
@@ -120108,9 +121341,6 @@ He who was rescued, he is obligated to thank Him. This is righteousness.
 שיר המעלות, שמחתי באומרים - אמר רבי משה: כי זה השיר אמרו דוד שיאמר עם הזמירות בבית השם בעת שיבנה הבית. ורבי ישועה אמר: כי זה בעבור הבית שהקים לו דוד בציון. ויש אומרים: על הבית השלישי כל אחד מישראל אומרים: שמחתי באומרים - הם עולי רגלים.
 
 
-I rejoiced when they said to me – R’ Moshe said that David composed this song that it be said with the songs in the House of God when it will be built. R’ Yeshua said that this song was for the House which David built in Zion. There are those that say it refers to the Third House when every member of Israel will say ‘I rejoiced when they said to me’ as they go up for the pilgrimage festivals:
-
-
 
 ### Verse 2
 
@@ -120131,9 +121361,6 @@ I rejoiced when they said to me – R’ Moshe said that David composed this son
 
 
 ירושלם - היתה דומה בשלש רגלים למדינה שהתחברו אליה כל בנותיה מסביב בעת הפחד.
-
-
-Jerusalem – On the three festivals it was like a city into which all her children gathered from the surrounding area in a time of fear:
 
 
 
@@ -120421,9 +121648,6 @@ Jerusalem – On the three festivals it was like a city into which all her child
 
 
 ירושלים הרים - שהם עומדים סביבה והשם סביב עמו בתוכה, על כן לא יוכל האויב לבוא לצור על ירושלים.
-
-
-Jerusalem has mountains – because they stand around her, and the Lord surrounds His people within her. Therefore the enemy cannot come lay siege to Jerusalem:
 
 
 
@@ -121192,9 +122416,6 @@ Why does it say "from the depth"? Because of the depth of poverty and low status
 עד אמצא - ידענו כל הארץ לשם היא כולה, רק יש מקומות נכבדים שהם יותר נכבדים, על כן: וזה שער השמים.
 
 
-Until I find – We know that all of the land is the Lord’s, only there are honored places which are more honored. Therefore “…and this is the gate of heaven.” (Genesis 28:17)
-
-
 
 ### Verse 6
 
@@ -121206,18 +122427,12 @@ Until I find – We know that all of the land is the Lord’s, only there are ho
 הנה - אמר רבי משה: שמענוה על ידי דוד שהיה מאפרתה. והנכון בעיני: כי בימים שעברו היו אומרים בני איש ששמענו מפי נביאים, כי המקום הנבחר קרוב הוא אל בית לחם אפרתה, רק המקום לא נודע אם מזרח בית לחם או מערבו או לצפונו או לדרומו, וידוע כי עד היום אין בין ירושלם ובין בית לחם רק כמו שלש פרסאות.
 
 
-Behold – R’ Moshe (ben Jikatelia) said: we heard it at the hands of David who was from Ephratha. The correct understanding in my eyes is that in days gone by people would say that we heard from the mouth of the prophets that the chosen place is close to Bet Lechem Ephratha. Only, it was unknown whether the place was to the east of Bet Lechem, the west, north or south. It is known that until today there is only a distance of three parsangs between Jerusalem and Bet Lechem:
-
-
 ###### Ibn Ezra on Psalms 132:6:2
 
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/132:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/132:6:2)
 
 
 בשדה יער - ששם גורן ארונה היבוסי.
-
-
-in the fields of the forest – where the threshing floor of Aravna the Jebusite is located.
 
 
 
@@ -121311,9 +122526,6 @@ in the fields of the forest – where the threshing floor of Aravna the Jebusite
 
 
 כי - הזכיר ציון בעבור שנקראה עיר דוד, כי שמח בהגלות לו כי הר בית ה' הוא ציון.
-
-
-For – It mentions Zion because it is called the city of David, since he rejoiced when it was revealed to him that the mountain of the House of the Lord is Zion.
 
 
 

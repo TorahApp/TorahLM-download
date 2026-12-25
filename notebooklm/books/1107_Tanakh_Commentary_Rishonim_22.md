@@ -1751,7 +1751,7 @@ Version (He): Chamesh Megillot, Warsaw 1875 (Segments: 332, License: Public Doma
 [https://torahapp.org/share/book/Sforno%20on%20Song%20of%20Songs/r/1:15:1](https://torahapp.org/share/book/Sforno%20on%20Song%20of%20Songs/r/1:15:1)
 
 
-**הנך יפה רעיתי.** משיב האל ית' הנה עתה אינך צריכה לאותו אופן גלוי שכינה באותו' ומופתים כמאז כי כבר עשיתיך יפה בנתינת התירה והמצו' אשר כתבתי להורות במופתים שכליים וזה בהיותך רעיתי כנזכר:
+**הנך יפה רעיתי.** משיב האל ית' הנה עתה אינך צריכה לאותו אופן גלוי שכינה באותו' ומופתים כמאז כי כבר עשיתיך יפה בנתינת התורה והמצו' אשר כתבתי להורות במופתים שכליים וזה בהיותך רעיתי כנזכר:
 
 
 ###### Sforno on Song of Songs 1:15:2
@@ -1829,7 +1829,7 @@ Version (He): Chamesh Megillot, Warsaw 1875 (Segments: 332, License: Public Doma
 [https://torahapp.org/share/book/Sforno%20on%20Song%20of%20Songs/r/1:17:2](https://torahapp.org/share/book/Sforno%20on%20Song%20of%20Songs/r/1:17:2)
 
 
-**חרזים.** גבוהים בחכמה ובתורה ומצות:
+**ארזים.** גבוהים בחכמה ובתורה ומצות:
 
 
 ###### Sforno on Song of Songs 1:17:3
@@ -9632,7 +9632,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 452, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 18)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 12)
 
 
 ## Chapter 1
@@ -10129,18 +10129,12 @@ Amor Lahem = tell them (God commands Moses to tell the Kohanim): Tell = Amor, th
 **יברכך ה' וישמרך** התחלת התיבות עולה כ"ו כנגד השם של ד' אותיות וסוף התיבות כה"ך עולה מ"ה כנגד השם של מ"ה תיבות וזהו ה' ישמר צאתך ובואך. וג' תיבות בפסוק כדי להזכיר זכות ג' אבות ובהם ט"ו אותיות על שם האבות שראו זה את זה שלשתן ביחד ט"ו שנים וזכות השבטים עם האבות הם ט"ו. יברכך בזכות אברהם דכתיב ביה וה' ברך את אברהם בכל וג' תיבות בפ' כנגד ג' ברכות שנאמרו בו ואברכך. והיה ברכה. ואברכה מברכיך:
 
 
-Yebarejejá H veishmereja = Que D’s te bendiga y te cuide: Las iniciales de estas 3 palabras suman 26 (iud=10, iud=10, vav=6), como el Nombre de letras de Dios (iud=10, hei=5, vav=6, hei=5). Y las últimas letras de las tres palabras suman 45 (jaf=20, hei=5, jaf=20), como el Nombre Divino de 45 palabras. Por eso dice “Que Dios ‘cuide’ tu salida y tu venida” (Salmos 121:8). 3 palabras tiene este pasuk, para evocar el mérito de los 3 Patriarcas. 15 letras tiene este pasuk, porque durante 15 años llegaron a vivir los 3 juntos. Y sumando el mérito de las 12 tribus con los 3 patriarcas, da 15. Yebarejejá = que te bendiga: Por mérito de Abraham, como está escrito: “Y Dios bendijo a Abraham en todo” (Bereshit 24:1). El pasuk tiene 3 palabras, como las 3 Berajot que recibió Abraham: “vaabarejá”, “veheié berajá” y “vaabarejá mebarejeja” (12:2-3)
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:24:2
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:24:2](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:24:2)
 
 
 **יברכך ה'** בגי' בנכסים ובגוף:
-
-
-Yebarejejá H’ = Que te bendiga Dios: En Guematria, esto equivale a “banesajim ubaguf”, que significa “(que D’s te bendiga) en lo material y en la salud”
 
 
 
@@ -10154,9 +10148,6 @@ Yebarejejá H’ = Que te bendiga Dios: En Guematria, esto equivale a “banesaj
 **יאר** כנגד יצחק שראה העקידה ומת והאיר הקב"ה את עיניו והחייהו כדאיתא בפרקי דר"א. יאר להפך ראי שהיה עולת ראיה ויש בו ה' תיבות וכ' אותיות כיצחק שהיה אחר כ' דורות ושמר ה' חומשי תורה:
 
 
-Yaer = que te ilumine: Esto refiere a Itzjak, que en la Akedá (atadura/sacrificio) murió. Pero D’s iluminó sus ojos y lo revivió. Así dice el Midrash (Pirkei deRabi Eliezer 31). Yaer (iud-alef-reish) El revés se lee “Reí”, porque fue un “Sacrificio de Reiá”. El Pasuk tiene 5 palabras y 20 letras. Itzjak vivió en la 20va generación de la humanidad, y cuidó-cumplió con los 5 libros de la Torá.
-
-
 
 ### Verse 26
 
@@ -10168,9 +10159,6 @@ Yaer = que te ilumine: Esto refiere a Itzjak, que en la Akedá (atadura/sacrific
 **ישא** כנגד יעקב וישא יעקב רגליו וכתיב ביה ושבתי בשלום ויש בו ז' תיבות כנגד השבטים אשר נולדו רובן בז' שנים וכ"ה אותיות כנגד כה תאמר לבית יעקב:
 
 
-Isá: Como Yaakov, que dice la Torá: “Vaisá=alzó Yaakov sus pies…” (Bereshit 29:1), y también dice: “Y volveré en Paz-Shalom” (28:21). El pasuk tiene 7 palabras, como las Tribus que nacieron en el lapso de 7 años. Y 25 letras, como está escrito “Ko=25=así le dirás a la Casa de Yaakov” (Shemot 19:3).
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:26:2
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:2](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:2)
@@ -10179,18 +10167,12 @@ Isá: Como Yaakov, que dice la Torá: “Vaisá=alzó Yaakov sus pies…” (Ber
 **וישם** יש בו ז' תגין שבז' דרכים ישם לך שלום על שם בז' דרכים ינוסו לפניך:
 
 
-Veiasem: Esta palabra tiene 7 Taguin (coronitas en las letras de la Torá), porque por 7 caminos te dará la paz. “Por 7 caminos escaparán de ti [tus enemigos]” (Devarim 28:7).
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:26:3
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:3](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:3)
 
 
 **שלום** בגימ' עשו לרמז הוי מקדים שלום לכל אדם ואפי' בשלום נכרי:
-
-
-Shalom: Shin=300, Lamed=30, Vav=6, Mem=40. En Guematria es igual a Eisav (Ain=70, Sin=300, Vav=6). Esto nos enseña: Procura desear la paz a todo ser humano, incluso la paz para con el no judío. [Eisav es hermano mellizo de Yaakov, de quien desciende el Imperio Romano y luego el cristianismo. Y a su vez, al emparentarse con Ishmael, engloba también al islam, abarcando lo “no judío”].
 
 
 
@@ -18834,7 +18816,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 621, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 16)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 15)
 
 
 ## Chapter 1
@@ -18877,7 +18859,7 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Deuteronomy/r/1:3:1](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Deuteronomy/r/1:3:1)
 
 
-**בארבעים** ב' במס' ויהי בארבעים שנה. באדבעים אלף בישראל לומר אם יהיה ת"ח אחד בין מ' אלף אין צריכין לא רומח ולא מגן כי ת"ח מגין עליהם מאויביהם דאיירי התם בת"ח שנא' לבי לחוקקי ישראל והכא נמי כתיב בתריה ענין התורה שנאמר הואיל משה באר את התורה:
+**בארבעים** ב' במס' ויהי בארבעים שנה. בארבעים אלף בישראל לומר אם יהיה ת"ח אחד בין מ' אלף אין צריכין לא רומח ולא מגן כי ת"ח מגין עליהם מאויביהם דאיירי התם בת"ח שנא' לבי לחוקקי ישראל והכא נמי כתיב בתריה ענין התורה שנאמר הואיל משה באר את התורה:
 
 
 
@@ -20787,7 +20769,7 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Deuteronomy/r/11:27:1](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Deuteronomy/r/11:27:1)
 
 
-**את הברכה** בברכה אמר את לשון רבוי כי לא נפל דבר אחד מכל דברו הטוב ובקללה לא אמר את אלא והקללה. ד"א את הברכה מאל"ף ועד תי"ו מאם בחקותי עד קוממיות ובקללה מוי"ו ועד ה"א מואם לא תשמעו עד ואין קונה ובקללה אמר אם לא תשמעו ובברכה אמר אשר תשמעון ולא אמד אם בלשון ספק ואמר אשר סלשון אשרי שנאמר אשרי אדם שומע לי:
+**את הברכה** בברכה אמר את לשון רבוי כי לא נפל דבר אחד מכל דברו הטוב ובקללה לא אמר את אלא והקללה. ד"א את הברכה מאל"ף ועד תי"ו מאם בחקותי עד קוממיות ובקללה מוי"ו ועד ה"א מואם לא תשמעו עד ואין קונה ובקללה אמר אם לא תשמעו ובברכה אמר אשר תשמעון ולא אמר אם בלשון ספק ואמר אשר מלשון אשרי שנאמר אשרי אדם שומע לי:
 
 
 ###### Kitzur Ba'al HaTurim on Deuteronomy 11:27:2
@@ -20851,9 +20833,6 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 
 
 **אל המקום** בא"ת ב"ש ת"כ צידפ"י בגי' זהו ירושלים:
-
-
-To the place – When one transforms the letters of this phrase through atbash (a code which substitutes the last letter of the alphabet for the first, the second last for the second, etc…) the resultant word has the numeric value of ‘this is Jerusalem’ (Sifre). The numeric value of place (makom) is the same as to Zion (l’tzion).
 
 
 ###### Kitzur Ba'al HaTurim on Deuteronomy 12:5:2
@@ -25155,9 +25134,9 @@ Location: Tanakh/Rishonim on Tanakh/Kitzur Ba'al HaTurim/Torah
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Kitzur Baal HaTurim (Segments: 626, License: unknown)
+Version (He): On Your Way (Segments: 626, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 Source: (Segments: 181)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 Source: (Segments: 180)
 
 
 ## Chapter 1
@@ -28974,9 +28953,6 @@ The small "kaf" signifies that Abraham cried, but not too much because she was e
 
 
 **ויפגע במקום** ג"פ כתיב מקום בפסוק רמז לג' רגלים שיעלו בניו למקום ההוא:
-
-
-And he arrived at the place – the word place is used three times in this verse, which is a hint to the three pilgrimage holy days on which his children would come up to that place in the future (see Chullin 91b)
 
 
 ###### Kitzur Ba'al HaTurim on Genesis 28:11:2
@@ -41124,7 +41100,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 548)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 506)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 507)
 
 
 ## Chapter 1
@@ -41957,7 +41933,7 @@ EACH ONE TO HIS WORK AND HIS PORTERAGE AND HIS RESPONSIBILITY. He appointed each
 [https://torahapp.org/share/book/Sforno%20on%20Numbers/r/5:15:1](https://torahapp.org/share/book/Sforno%20on%20Numbers/r/5:15:1)
 
 
-**וְהֵבִיא הָאִישׁ אֶת אִשְׁתּוֹ.** וְלֹא נֶאֱמַר מֵאַחַר שֶׁבְּכָל זֶה שֶׁשָּׁטְתָה אִשְׁתּוֹ מִדַּרְכֵי הַצְּנִיעוּת וּמָעֲלָה בוֹ מַעַל יָשַׁב וְדָמַם, אֵין זֶה כִּי אִם רֹעַ לֵב, וְאַף עַל פִּי שֶׁנֶּעְלַם מֵעֵינָיו שֶׁשָּׁכַב אִישׁ אוֹתָהּ, לֹא נָחוּשׁ לְקִנְאָתוֹ. וְכֵן אִם קִנֵּא בְּלִי סִבָּה, לֹא בִּשְׁבִיל זֶה נֶאֱמַר שֶׁתִּהְיֶה קִנְאָתוֹ דָּבָר בָּטֵל. כִּי אָמְנָם אַף עַל פִּי כֵן נִמְחוֹק הַמְּגִלָּה וְנַקְרִיב כַּכָּתוּב בַּפָּרָשָׁה.
+**וְהֵבִיא הָאִישׁ אֶת אִשְׁתּוֹ.** וְלֹא נֹאמַר מֵאַחַר שֶׁבְּכָל זֶה שֶׁשָּׁטְתָה אִשְׁתּוֹ מִדַּרְכֵי הַצְּנִיעוּת וּמָעֲלָה בוֹ מַעַל יָשַׁב וְדָמַם, אֵין זֶה כִּי אִם רֹעַ לֵב, וְאַף עַל פִּי שֶׁנֶּעְלַם מֵעֵינָיו שֶׁשָּׁכַב אִישׁ אוֹתָהּ, לֹא נָחוּשׁ לְקִנְאָתוֹ. וְכֵן אִם קִנֵּא בְּלִי סִבָּה, לֹא בִּשְׁבִיל זֶה נֹאמַר שֶׁתִּהְיֶה קִנְאָתוֹ דָּבָר בָּטֵל. כִּי אָמְנָם אַף עַל פִּי כֵן נִמְחוֹק הַמְּגִלָּה וְנַקְרִיב כַּכָּתוּב בַּפָּרָשָׁה.
 
 
 והביא האיש את אשתו, we do not say that seeing that her husband had sat by silently while his wife had behaved unchastely, accusing her in his heart without saying a word, that this is proof of the husband’s bad attitude and we should therefore ignore his jealousy seeing he had allowed matters to get to the point where she had slept with another man; neither do we ignore his jealousy if she had not given him cause as something not worth paying attention to. We still subject her to the destruction (erasing) of the name of G’d (in the procedure the Torah will presently describe) in order to reveal the truth.
@@ -42608,6 +42584,9 @@ A major function of the combined activity by the “tutored and the ignorant” 
 **תַּחַת פִּטְרַת כָּל רֶחֶם.** שֶׁהָיְתָה הָעֲבוֹדָה מֻטֶּלֶת עֲלֵיהֶם.
 
 
+(3) IN PLACE OF ALL THE FIRST ISSUE OF THE WOMB. On whom the responsibility for the service had been imposed.
+
+
 
 ### Verse 17
 
@@ -42627,7 +42606,7 @@ A major function of the combined activity by the “tutored and the ignorant” 
 [https://torahapp.org/share/book/Sforno%20on%20Numbers/r/8:17:2](https://torahapp.org/share/book/Sforno%20on%20Numbers/r/8:17:2)
 
 
-**בְּיוֹם הַכּוֹתִי כָל בְּכוֹר. הִקְדַּשְׁתִּי.** אֲבָל מַה שֶּׁהִצְרַכְתִּי אוֹתָם לְפִדְיוֹן, הָיָה הַטַּעַם בִּשְׁבִיל שֶׁבְּיוֹם הַכּוֹתִי הִקְדַּשְׁתִּים לִי שֶׁלֹּא יִתְעַסְּקוּ בַּעֲבוֹדַת הֶדְיוֹט כְּלָל, כְּמוֹ שֶׁאָסַרְתִּי גִּזָּה וַעֲבוֹדָה בִּבְכוֹר בְּהֵמָה. וְזֶה עָשִׂיתִי כְּדֵי לְהַצִּילָם בְּתוֹרַת הַקֹּדֶשׁ, שֶׁלֹּא הָיוּ רְאוּיִים לְהִנָּצֵל מִנִּגְעֵי מִשְׁלַחַת מַלְאֲכֵי רָעִים (תהלים עח:מט), בִּהְיוֹת הֵם הַנִּכְבָּדִים בָּעָם וְקוֹלַר כֻּלָּם תָּלוּי בָּהֶם. וְאָמַרְתִּי שֶׁיִּפָּדוּ כְּדֵי שֶׁיֵּצְאוּ לְחֻלִּין, בָּזֶה שֶׁיִּהְיוּ מֻתָּרִים בַּעֲבוֹדַת הֶדְיוֹט.
+**בְּיוֹם הַכּוֹתִי כָל בְּכוֹר. הִקְדַּשְׁתִּי.** אֲבָל מַה שֶּׁהִצְרַכְתִּי אוֹתָם לְפִדְיוֹן, הָיָה הַטַּעַם בִּשְׁבִיל שֶׁבְּיוֹם הַכּוֹתִי הִקְדַּשְׁתִּים לִי שֶׁלֹּא יִתְעַסְּקוּ בַּעֲבוֹדַת הֶדְיוֹט כְּלָל, כְּמוֹ שֶׁאָסַרְתִּי גִּזָּה וַעֲבוֹדָה בִּבְכוֹר בְּהֵמָה. וְזֶה עָשִׂיתִי כְּדֵי לְהַצִּילָם בְּתוֹרַת הֶקְדֵּשׁ, שֶׁלֹּא הָיוּ רְאוּיִים לְהִנָּצֵל מִנִּגְעֵי מִשְׁלַחַת מַלְאֲכֵי רָעִים (תהלים עח:מט), בִּהְיוֹת הֵם הַנִּכְבָּדִים בָּעָם וְקוֹלַר כֻּלָּם תָּלוּי בָּהֶם. וְאָמַרְתִּי שֶׁיִּפָּדוּ כְּדֵי שֶׁיֵּצְאוּ לְחֻלִּין, בָּזֶה שֶׁיִּהְיוּ מֻתָּרִים בַּעֲבוֹדַת הֶדְיוֹט.
 
 
 ביום הכותי כל בכור בארץ מצרים הקדשתי, the reason why I required them now to undergo the procedure of being redeemed from their sanctity and the duties that were part of this that from the day I had sanctified them, was that they were not supposed to engage in mundane activities, such as earning a livelihood, at all.
@@ -53178,7 +53157,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 722)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 694)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 699)
 
 
 ## Chapter 1
@@ -53598,7 +53577,7 @@ He has now decided to deliver us into the hands of the Emorite even though He is
 **וַיַּשְׁמִידוּם.** עֵשָׂו וּמוֹאָב הִשְׁמִידוּ וְהֶחֱרִיבוּ יִשּׁוּב יוֹתֵר מִכְּדֵי צֹרֶךְ יִשּׁוּבָם, כְּדֵי לְהַשְׁמִיד כָּל הַיּוֹשְׁבִים בָּהּ לְפָנִים בַּל יָקוּמוּ וְיִירְשׁוּ אָרֶץ. כִּי גַּם מוֹאָב גַּם עֵשָׂו לֹא מִלְאוּ אֶת כָּל יִשּׁוּב הַחוֹרִי וְיִשּׁוּב הָאֵימִים שֶׁהִשְׁמִידוּ. וּבִהְיוֹת הַר שֵׂעִיר מַגִּיעַ עַד גְּבוּל מוֹאָב, וְשָׁם אֵצֶל גְּבוּל מוֹאָב אֵין שׁוּם יוֹשֵׁב מִבְּנֵי עֵשָׂו, וְכֵן גְּבוּל מוֹאָב מַגִּיעַ עַד הַמִּדְבָּר וְשָׁם אֵצֶל הַמִּדְבָּר אֵין שׁוּם יִשּׁוּב מִבְּנֵי מוֹאָב, לְכָךְ אָמַר שֶׁמִּכָּל מָקוֹם לֹא יַעַבְרוּ דֶּרֶךְ גְּבוּל שׁוּם אֶחָד מֵהֶם.
 
 
-וישמידום. Esau and Moav destroyed more land and people than they needed for themselves. They did so in order to wipe out all the former people residing there so that they could not one day avenge their defeat. This was a totally unjustifiable genocide. Neither Esau nor Moav populated all the land under their control The area known as Har Seir bordered on areas formerly belonging to Moav and was unpopulated by any members of the tribe of Esau. The same was true on the other side of that boundary; it was not populated by any Moabites. This is why Moses is speaking of G’d having told him that although this was in effect “no-man’s land,” the Israelites were not even to traverse this region, as, nominally, it belonged to either the descendants of Lot or those of Esau.
+וישמידום. Esau and Moav destroyed more land and people than they needed for themselves. They did so in order to wipe out all the former people residing there so that they could not one day avenge their defeat. Neither Esau nor Moav populated all the land under their control The area known as Har Seir bordered on areas formerly belonging to Moav and was unpopulated by any members of the tribe of Esau. The same was true on the other side of that boundary; it was not populated by any Moabites. This is why Moses is speaking of G’d having told him that although this was in effect “no-man’s land,” the Israelites were not even to traverse this region, as, nominally, it belonged to either the descendants of Lot or those of Esau.
 
 
 ###### Sforno on Deuteronomy 2:12:2
@@ -53858,7 +53837,7 @@ He has now decided to deliver us into the hands of the Emorite even though He is
 [https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/4:7:1](https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/4:7:1)
 
 
-**כִּי מִי גוֹי גָּדוֹל אֲשֶׁר לוֹ אֱלֹהִים קְרֹבִים אֵלָיו.** וְהַטַּעַם שֶׁרָאוּי לְהַקְפִּיד שֶׁתִּהְיוּ נֶחְשָׁבִים חֲכָמִים וּנְבוֹנִים לְעֵינֵי הָעַמִּים, הוּא שֶׁהָאֵל יִתְבָּרַךְ קָרוֹב אֵלֵינוּ בְּכָל קָרְאֵנוּ אֵלָיו. וְזֶה יוֹרֶה שֶׁבָּחַר בָּנוּ מִכָּל הָעַמִּים. וְאִם יַחְשְׁבוּ אֶתְכֶם הָעַמִּים לְסִכְלִים, יִהְיֶה חִלּוּל ה׳ בֶּאֱמֹר ״לְכָל עַם ה׳ אֵלֶּה״ (יחזקאל לו:כ).
+**כִּי מִי גוֹי גָּדוֹל אֲשֶׁר לוֹ אֱלֹהִים קְרֹבִים אֵלָיו.** וְהַטַּעַם שֶׁרָאוּי לְהַקְפִּיד שֶׁתִּהְיוּ נֶחְשָׁבִים חֲכָמִים וּנְבוֹנִים לְעֵינֵי הָעַמִּים, הוּא שֶׁהָאֵל יִתְבָּרַךְ קָרוֹב אֵלֵינוּ בְּכָל קָרְאֵנוּ אֵלָיו. וְזֶה יוֹרֶה שֶׁבָּחַר בָּנוּ מִכָּל הָעַמִּים. וְאִם יַחְשְׁבוּ אֶתְכֶם הָעַמִּים לִסְכָלִים, יִהְיֶה חִלּוּל ה׳ בֶּאֱמֹר לָכֶם ״עַם ה׳ אֵלֶּה״ (יחזקאל לו:כ).
 
 
 כי מי גוי גדול אשר אלוקים קרובים אליו, for it will pay you to be considered intelligent and wise in the eyes of the gentiles seeing that G’d is close to us בכל קראנו אליו, whenever we call upon Him. This teaches the gentiles that we are the chosen people. If the gentiles would consider you as being fools this would be a desecration of G’d’s name for they would then ask derisively: “is this the nation that claims to be G’d’s special nation?” (compare Ezekiel 36,20)
@@ -56186,6 +56165,9 @@ and as a result of such a development ואבדם מהרה, from hunger, which is
 **וְאָמַרְתָּ אֹכְלָה בָשָׂר.** בִּלְתִּי שֶׁאֶצְטָרֵךְ לִטְרֹחַ לְהַעֲלוֹתוֹ לְבֵית הַבְּחִירָה.
 
 
+(1) AND YOU SAY, "I SHALL EAT SOME MEAT." Without my having the burden of bringing it up to the Temple.
+
+
 ###### Sforno on Deuteronomy 12:20:2
 
 [https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/12:20:2](https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/12:20:2)
@@ -56194,12 +56176,18 @@ and as a result of such a development ואבדם מהרה, from hunger, which is
 **כִּי תְאַוֶּה נַפְשְׁךָ לֶאֱכֹל בָּשָׂר.** גַּם כֵּן כְּשֶׁתְּאַוֶּה לֶאֱכֹל אוֹתוֹ הַחֵלֶק הַנִּתָּן לַכֹּהֲנִים מִן הַזֶּבַח.
 
 
+(2) FOR YOU HAVE THE URGE TO EAT MEAT. Also when you wish to eat that portion that is given to the priests from the sacrifice.
+
+
 ###### Sforno on Deuteronomy 12:20:3
 
 [https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/12:20:3](https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/12:20:3)
 
 
 **בְּכָל אַוַּת נַפְשְׁךָ תֹּאכַל בָּשָׂר.** אֲבָל לֹא חֵלֶב וָדָם, אַף עַל פִּי שֶׁהֵם חוּלִּין.
+
+
+(3) YOU MAY EAT MEAT WHENEVER YOU WISH. But not the prohibited fat or blood even though they are non-sacrificial animals.
 
 
 
@@ -57238,6 +57226,9 @@ and as a result of such a development ואבדם מהרה, from hunger, which is
 **אֲשֶׁר לֹא צִוִּיתִי.** אֲשֶׁר לֹא מִנִּיתִי בְּשׁוּם מִנּוּי בְּחִירִי, שֶׁיּוּכְלוּ לַעֲשׂוֹת כִּרְצוֹנָם, אֲבָל נָתַתִּי לָהֶם חֹק וְלֹא יַעֲבוֹר. עַל הֵיפֶךְ מַחֲשֶׁבֶת עוֹבְדֵי עֲבוֹדַת גִּלּוּלִים, שֶׁחָשְׁבוּ שֶׁלְּכָל עִיר וָעִיר יֵשׁ שַׂר יָכוֹל כִּרְצוֹנוֹ לְהֵיטִיב וּלְהָרַע, וְשֶׁהוּא מֵטִיב כְּשֶׁיַּעַבְדוּהוּ.
 
 
+(3) WHICH I DID NOT DESIGNATE (JPS: SOMETHING I NEVER COMMANDED). To which I did not assign any function of choosing, such that they could act in furtherance of their will. Rather, I gave them strict [physical] laws, which they could not transgress. This is the opposite of what the idolaters think, that each city has its tutelary spirit, which can, as it wishes, provide benefit or harm, and that it provides benefits if one worships it.
+
+
 
 ### Verse 5
 
@@ -58168,10 +58159,10 @@ so that if that becomes necessary you are already guilty of a sin of omission.
 [https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/24:16:1](https://torahapp.org/share/book/Sforno%20on%20Deuteronomy/r/24:16:1)
 
 
-**לֹא יוּמְתוּ אָבוֹת עַל בָּנִים.** אֲפִלּוּ עַל חֵטְא הַמֶּרֶד בְּמַלְכוּת יִשְׂרָאֵל (מציעא), שֶׁמִּנְהַג הַמְּלָכִים הַקַּדְמוֹנִים הָיָה לְהָרֹג גַּם אֶת בְּנֵיהֶם, שֶׁלֹּא יָקוּמוּ לְשׂוֹנְאִים לַמַּלְכוּת. כְּעִנְיַן ״הָכִינוּ לְבָנָיו מַטְבֵּחַ בַּעֲוֹן אֲבוֹתָם, בַּל יָקֻמוּ וְיָרְשׁוּ אָרֶץ וּמָלְאוּ פְנֵי תֵבֵל עָרִים״ (ישעיהו יד:כא). פֵּרוּשׁ ״שׂוֹנְאִים״ כְּמוֹ ״וַיְהִי עָרֶךְ״ (שמואל א כח:יז). מִכָּל מָקוֹם אָסְרָה תוֹרָה לְמַלְכֵי יִשְׂרָאֵל לַהֲרֹג זֶה בִּשְׁבִיל זֶה, בְּחֶמְלַת ה׳ עַל עַמּוֹ. וְזֶה קִיֵּם אֲמַצְיָהוּ מֶלֶךְ יְהוּדָה, כְּאָמְרוֹ ״וַיְהִי כַּאֲשֶׁר חָזְקָה הַמַּמְלָכָה בְּיָדוֹ וַיַּהֲרֹג אֶת עֲבָדָיו הַמַּכִּים אֶת הַמֶּלֶךְ אָבִיו, וְאֶת בְּנֵי הַמַּכִּים לֹא הֵמִית, כַּכָּתוּב בַּתּוֹרָה בְּסֵפֶר מֹשֶׁה אֲשֶׁר צִוָּה ה׳ לֵאמֹר לֹא יוּמְתוּ אָבוֹת עַל בָּנִים וּבָנִים לֹא יוּמְתוּ עַל אָבוֹת״ (דברי הימים ב כה:ג-ד).
+**לֹא יוּמְתוּ אָבוֹת עַל בָּנִים.** אֲפִלּוּ עַל חֵטְא הַמֶּרֶד בְּמַלְכוּת יִשְׂרָאֵל (מציעא), שֶׁמִּנְהַג הַמְּלָכִים הַקַּדְמוֹנִים הָיָה לְהָרֹג גַּם אֶת בְּנֵיהֶם, שֶׁלֹּא יָקוּמוּ לְשׂוֹנְאִים לַמַּלְכוּת. כְּעִנְיַן ״הָכִינוּ לְבָנָיו מַטְבֵּחַ בַּעֲוֹן אֲבוֹתָם, בַּל יָקֻמוּ וְיָרְשׁוּ אָרֶץ וּמָלְאוּ פְנֵי תֵבֵל עָרִים״ (ישעיהו יד:כא). פֵּרוּשׁ ״שׂוֹנְאִים״ כְּמוֹ ״וַיְהִי עָרֶךְ״ (שמואל א כח:טז). מִכָּל מָקוֹם אָסְרָה תוֹרָה לְמַלְכֵי יִשְׂרָאֵל לַהֲרֹג זֶה בִּשְׁבִיל זֶה, בְּחֶמְלַת ה׳ עַל עַמּוֹ. וְזֶה קִיֵּם אֲמַצְיָהוּ מֶלֶךְ יְהוּדָה, כְּאָמְרוֹ ״וַיְהִי כַּאֲשֶׁר חָזְקָה הַמַּמְלָכָה בְּיָדוֹ וַיַּהֲרֹג אֶת עֲבָדָיו הַמַּכִּים אֶת הַמֶּלֶךְ אָבִיו, וְאֶת בְּנֵי הַמַּכִּים לֹא הֵמִית, כַּכָּתוּב בַּתּוֹרָה בְּסֵפֶר מֹשֶׁה אֲשֶׁר צִוָּה ה׳ לֵאמֹר לֹא יוּמְתוּ אָבוֹת עַל בָּנִים וּבָנִים לֹא יוּמְתוּ עַל אָבוֹת״ (דברי הימים ב כה:ג-ד).
 
 
-לא יומתו אבות על בנים, even if the crime involved was insurrection against the established authority, king, etc. It had been a widely accepted rule that kings would also execute the family members of rebels in order to ensure that the surviving relatives of such executed rebels would not form an active opposition to the king as a result of their grievance. Such matters are referred to in Isaiah 14,21 “prepare a slaughtering block for his sons because of the guilt of their father. Let them not arise to possess the earth! Then the world’s face shall be covered with towns.” The meaning of the word שונאים which I used earlier is to be understood as in Samuel I 28,17 ויהי ערך, “he became a foe.” In any event, the Torah prohibits Jewish kings from killing one person as a substitute for another; this is part of G’d’s pity for members of His people. Amatziah, King of Yehudah, abided by this legislation when he executed the servants who had killed his father but did not touch their children (Chronicles II 25, 3-4)
+לא יומתו אבות על בנים, even if the crime involved was insurrection against the established authority, king, etc. It had been a widely accepted rule that kings would also execute the family members of rebels in order to ensure that the surviving relatives of such executed rebels would not form an active opposition to the king as a result of their grievance. Such matters are referred to in Isaiah 14,21 “prepare a slaughtering block for his sons because of the guilt of their father. Let them not arise to possess the earth! Then the world’s face shall be covered with towns.” The meaning of the word שונאים which I used earlier is to be understood as in Samuel I 28,16 ויהי ערך, “he became a foe.” In any event, the Torah prohibits Jewish kings from killing one person as a substitute for another; this is part of G’d’s pity for members of His people. Amatziah, King of Yehudah, abided by this legislation when he executed the servants who had killed his father but did not touch their children (Chronicles II 25, 3-4)
 
 
 
@@ -60335,6 +60326,9 @@ Do not relate to Him differently on account of what you hear in my song about Is
 
 
 **יַעֲקֹב חֶבֶל נַחֲלָתוֹ.** שֶׁהוּא וּבָנָיו עֲבָדִים לָאֵל יִתְעַלֶּה, אֲבָל בְּאֻמּוֹת הָעוֹלָם אִם יִמָּצֵא בֵּינֵיהֶם אֵיזֶה חָסִיד, לֹא יִמָּשֵׁךְ זֶה לְבָנָיו.
+
+
+(2) YA'AKOV, HIS OWN ALLOTMENT. For he and his children were servants to God, may He be exalted, but with the nations of the world, if there be found among them a saint, that would not extend to his children.
 
 
 

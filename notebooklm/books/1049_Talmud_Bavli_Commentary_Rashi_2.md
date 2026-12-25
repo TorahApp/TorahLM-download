@@ -14,9 +14,9 @@ Location: Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 5057, License: Public Domain)
+Version (He): Vilna Edition (Segments: 5058, License: Public Domain)
 
-Version (En): halachaed (Segments: 11)
+Version (En): Sefaria Community Translation; halachaed (Segments: 11)
 
 
 ## Daf 2a
@@ -42311,6 +42311,14 @@ The fatty kosher meat is roasted on an oven with two spits which are distant fro
 [https://torahapp.org/share/book/Rashi%20on%20Pesachim/r/94b:3:1](https://torahapp.org/share/book/Rashi%20on%20Pesachim/r/94b:3:1)
 
 
+גלגל - כמין אופן ברקיע שהמזלות נתונים בו גלגל קבוע ואינו מגלגל אלא כעין אופן עגלה המונח בקרקע אבל המזלות מהלכים סביב הילוך מועט ואין מקיפין את הגלגל אלא כל מזל משמש את החמה נד ממקומו ומוליכו עד חבירו וחוזר למקומו לפיכך אין עגלה נראית בדרום ולא עקרב בצפון שהרי אין מקיפין אלא מהלכין הילוך מועט וחוזרין:
+
+
+###### Rashi on Pesachim 94b:3:2
+
+[https://torahapp.org/share/book/Rashi%20on%20Pesachim/r/94b:3:2](https://torahapp.org/share/book/Rashi%20on%20Pesachim/r/94b:3:2)
+
+
 לא מצינו עגלה בדרום ועקרב בצפון - ואי ס"ד גלגל חוזר ומזלות קבועין נמצא גלגל מוליך ומגלגל המזלות לכל ד' הרוחות כשם שהוא מגלגל והיינו כמין אופן ונתון ברקיע חציו למטה מן הרקיע וחציו למעלה מן הרקיע וכשעולה צדו זה שוקע צדו אחר לפי דברי חכמי אומות העולם שאומרים גלגל חוזר ולפי דברי חכמי ישראל שאומרים גלגל קבוע אין לפרש שוקע ועולה אלא במזלות:
 
 
@@ -60702,7 +60710,7 @@ Version (En): Sefaria Community Translation (Segments: 27)
 [https://torahapp.org/share/book/Rashi%20on%20Yoma/r/33b:4:1](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/33b:4:1)
 
 
-דהכא תלתא והכא תרי - הכא תלתא בהטבת נרות כתיב בבקר בבקר והא דשדינן עליה חד הא תלתא ובתמיד כתיב (שמות כ״ט:ל״ט) את הכבש האחד תעשה בבקר והאי דשדינן עלייה כדאמר חד שדי לדם התמיד:
+דהכא תלתא והכא תרי - הכא תלתא בהטבת נרות כתיב בבקר בבקר והא דשדינן עליה חד הא תלתא ובתמיד כתיב (שמות כ״ט:ל״ט) את הכבש האחד תעשה בבקר והאי דשדינן עליה כדאמר חד שדי לדם התמיד:
 
 
 
@@ -70687,19 +70695,22 @@ Version (En): Sefaria Community Translation (Segments: 27)
 
 
 
-### Line 4
+### Line 3
 
-###### Rashi on Yoma 62b:4:1
+###### Rashi on Yoma 62b:3:1
 
-[https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:1](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:1)
+[https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:3:1](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:3:1)
 
 
 סד"א שני שני שני - תלתא כתיבי ושנה עליהן הכתוב לעכב:
 
 
-###### Rashi on Yoma 62b:4:2
 
-[https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:2](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:2)
+### Line 4
+
+###### Rashi on Yoma 62b:4:1
+
+[https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:1](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/62b:4:1)
 
 
 חד למראה וכו' - ולמצוה ולא לעכב:
@@ -75968,7 +75979,7 @@ On account of the congregation’s honor - For they would have to wait in passiv
 [https://torahapp.org/share/book/Rashi%20on%20Yoma/r/75a:7:2](https://torahapp.org/share/book/Rashi%20on%20Yoma/r/75a:7:2)
 
 
-דאמר מר - במסכת סוטה בפרק קמא (דף א:):
+דאמר מר - במסכת סוטה בפרק קמא (דף יא:):
 
 
 
@@ -137961,7 +137972,7 @@ A man of form — a person of stature, whose words will be heard and accepted, t
 [https://torahapp.org/share/book/Rashi%20on%20Taanit/r/23a:9:6](https://torahapp.org/share/book/Rashi%20on%20Taanit/r/23a:9:6)
 
 
-נמצא שם שמים מתחלל על על ידך – דזה או זה בא לידי שבועת שוא:
+נמצא שם שמים מתחלל על ידך – דזה או זה בא לידי שבועת שוא:
 
 
 **Wouldn’t the name of Heaven have been desecrated:** As one or the other would come to a vain oath.
@@ -142378,7 +142389,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1407, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 286)
+Version (En): Sefaria Community Translation (Segments: 289)
 
 
 ## Daf 2a
@@ -151076,12 +151087,18 @@ Rashi on Tractate Megillah: "Break the Arm of the wicked" Psalm 10 (9):9 This re
 חלוגלוגות - מין ירק הוא ושנוי בכמה מקומות במשנה ובבריית':
 
 
+**Chaloglogot** - A type of vegetable referenced in multiple places in the Mishnah and Baraita
+
+
 ###### Rashi on Megillah 18a:26:2
 
 [https://torahapp.org/share/book/Rashi%20on%20Megillah/r/18a:26:2](https://torahapp.org/share/book/Rashi%20on%20Megillah/r/18a:26:2)
 
 
 פרפחיני - פיקקל"י בלעז:
+
+
+**Parpehinei** - *pikkaleh* [purslane] in the vernacular [old French]
 
 
 
@@ -151093,6 +151110,9 @@ Rashi on Tractate Megillah: "Break the Arm of the wicked" Psalm 10 (9):9 This re
 
 
 מסלסל בשערך - למדנו שהסלסול לשון חיפוש והיפוך:
+
+
+***Mesalsel* your hair** - We have learned that *mesalsel* is an expression of searching and turning over
 
 
 
@@ -157129,7 +157149,7 @@ Location: Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 983, License: Public Domain)
+Version (He): Vilna Edition (Segments: 984, License: Public Domain)
 
 Version (En): Sefaria Community Translation (Segments: 63)
 
@@ -159852,7 +159872,7 @@ And he also - Rav El'azar ben Azaryah.
 [https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/9a:11:1](https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/9a:11:1)
 
 
-בחדש השביעי - כל ימי החג האמור בחדש השביעי: יכול יהא חוגג והולך כל החדש איזה יום שירצה לתשלומי החג אם לא הקריב בחג:
+בחדש השביעי - כל ימי החג האמור בחדש השביעי:
 
 
 ###### Rashi on Chagigah 9a:11:2
@@ -161874,7 +161894,15 @@ The king of the beasts is the lion, etc. — and these four are on the throne, w
 [https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/13b:6:2](https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/13b:6:2)
 
 
-קטיגור שונא סניגור אוהב מליץ יושר:
+קטיגור - שונא:
+
+
+###### Rashi on Chagigah 13b:6:3
+
+[https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/13b:6:3](https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/13b:6:3)
+
+
+סניגור - אוהב מליץ יושר:
 
 
 
@@ -163225,7 +163253,7 @@ The king of the beasts is the lion, etc. — and these four are on the throne, w
 [https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/16b:19:1](https://torahapp.org/share/book/Rashi%20on%20Chagigah/r/16b:19:1)
 
 
-שמע מינה - מדרבי יוחנן דאוקי טעמא משום שבות צדדין אסורין ואע"ג דגבי שבות רכיבה אמרינן. הוא הדין לכל שימוש ואפילו במקום שאינו עשוי להשתמש כגון צידי הבהמה והוא הדין צידי האילן ופליגי אמוראי בהא מילתא במסכת שבת בפרק בתרא (דף קנד:):
+שמע מינה - מדרבי יוחנן דאוקי טעמא משום שבות צדדין אסורין ואע"ג דגבי שבות רכיבה אמרינן הוא הדין לכל שימוש ואפילו במקום שאינו עשוי להשתמש כגון צידי הבהמה והוא הדין צידי האילן ופליגי אמוראי בהא מילתא במסכת שבת בפרק בתרא (דף קנד:):
 
 
 ###### Rashi on Chagigah 16b:19:2

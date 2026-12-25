@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): William Davidson Edition - Vocalized Aramaic (Segments: 4314, License: CC-BY-NC)
 
-Version (En): William Davidson Edition - English (Segments: 4305)
+Version (En): William Davidson Edition - English; Sefaria Community Translation (Segments: 4305)
 
 > **Note**: Partial section of Bava Kamma (chapters 196–236 of 236).
 
@@ -22358,7 +22358,7 @@ The Gemara asks: Are there really **ten** ways in which cases of monetary law ar
 הָא אִיכָּא אַחֲרִיתִי, דְּתַנְיָא: אֵין מוֹשִׁיבִין בְּסַנְהֶדְרִין זָקֵן וְסָרִיס וּמִי שֶׁאֵין לוֹ בָּנִים. רַבִּי יְהוּדָה מוֹסִיף: אַף אַכְזָרִי. וְחִילּוּפֵיהֶן בְּמֵסִית, דְּרַחֲמָנָא אָמַר: ״לֹא תַחְמֹל וְלֹא תְכַסֶּה עָלָיו״.
 
 
-The Gemara answers: **But there is another** difference, **as it is taught** in a *baraita* (*Tosefta* 7:5): The court **does not seat on the Sanhedrin** a very **old person or one who is castrated or one who has no children,** as those who did not recently raise children may lack compassion. **Rabbi Yehuda adds: Even a cruel person** is not eligible. The Gemara comments: **And the opposite of this** is the *halakha* **with regard to one who entices** others to engage in idol worship, **as the Merciful One states** concerning him: **“Neither shall you spare, neither shall you conceal him”** (Deuteronomy 13:9).
+The Gemara answers: **But there is another** difference, **as it is taught** in a *baraita* (*Tosefta* 7:3): The court **does not seat on the Sanhedrin** a very **old person or one who is castrated or one who has no children,** as those who did not recently raise children may lack compassion. **Rabbi Yehuda adds: Even a cruel person** is not eligible. The Gemara comments: **And the opposite of this** is the *halakha* **with regard to one who entices** others to engage in idol worship, **as the Merciful One states** concerning him: **“Neither shall you spare, neither shall you conceal him”** (Deuteronomy 13:9).
 
 
 ###### Sanhedrin 36b:6
@@ -25923,7 +25923,7 @@ The *baraita* teaches that all of the items used in the execution **are buried**
 [https://torahapp.org/share/book/Sanhedrin/r/45b:7](https://torahapp.org/share/book/Sanhedrin/r/45b:7)
 
 
-אָמַר שְׁמוּאֵל: נִקְטְעָה יַד הָעֵדִים – פָּטוּר. מַאי טַעְמָא? דְּבָעֵינָא ״יַד הָעֵדִים תִּהְיֶה בּוֹ בָרִאשׁוֹנָה,״ וְלֵיכָּא.
+אָמַר שְׁמוּאֵל: נִקְטְעָה יַד הָעֵדִים – פָּטוּר. מַאי טַעְמָא? דְּבָעֵינָא ״יַד הָעֵדִים תִּהְיֶה בּוֹ בָרִאשׁוֹנָה״, וְלֵיכָּא.
 
 
 § **Shmuel says:** If **the witnesses’ hands were severed** after the transgressor was sentenced to be stoned, so that they can no longer stone him themselves, the transgressor is **exempt** from punishment and is not executed. **What is the reason** for this? This is **because I need** to fulfill what is stated in the verse: **“The hand of the witnesses shall be first upon him to put him to death”** (Deuteronomy 17:7), **and** here this is **not** possible.
@@ -27781,7 +27781,7 @@ The verse states with regard to Joab: **“And he was buried in his own house, i
 [https://torahapp.org/share/book/Sanhedrin/r/49b:11](https://torahapp.org/share/book/Sanhedrin/r/49b:11)
 
 
-וְנִגְּשָׁה יְבִמְתּוֹ אֵלָיו לְעֵינֵי הַזְּקֵנִים וְחָלְצָה נַעֲלוֹ וְיָרְקָה בְּפָנָיו – רוֹק הַנִּרְאֶה לַדַּיָּינִין. ״וְעָנְתָה וְאָמְרָה כָּכָה יֵעָשֶׂה לְאִישׁ וְגוֹ׳ וְנִקְרָא שְׁמוֹ בְּיִשְׂרָאֵל וְגוֹ׳״.
+״וְנִגְּשָׁה יְבִמְתּוֹ אֵלָיו לְעֵינֵי הַזְּקֵנִים וְחָלְצָה נַעֲלוֹ וְיָרְקָה בְּפָנָיו״ – רוֹק הַנִּרְאֶה לַדַּיָּינִין. ״וְעָנְתָה וְאָמְרָה כָּכָה יֵעָשֶׂה לְאִישׁ וְגוֹ׳ וְנִקְרָא שְׁמוֹ בְּיִשְׂרָאֵל וְגוֹ׳״.
 
 
 The verse states: **“His *yevama* shall approach him, before the elders, and remove his shoe from on his foot and spit before him”** (Deuteronomy 25:9). Accordingly, she removes his shoe and she spits before him a quantity of **spittle that is visible to the judges. “And she shall respond and say: So shall it be done to the man** who does not build his brother’s house. **And his name shall be called in Israel:** The house of he who had his shoe removed” (Deuteronomy 25:9–10).
@@ -29383,7 +29383,7 @@ The Gemara asks: **Which** incident **did he tell** the Sages about **first? If 
 [https://torahapp.org/share/book/Sanhedrin/r/52b:8](https://torahapp.org/share/book/Sanhedrin/r/52b:8)
 
 
-**מַתְנִי׳** מִצְוַת הַנֶּהֱרָגִין הָיוּ מַתִּיזִין אֶת רֹאשׁוֹ בְּסַיִיף, כְּדֶרֶךְ שֶׁהַמַּלְכוּת עוֹשָׂה. רַבִּי יְהוּדָה אוֹמֵר: נִיוּוּל הוּא לוֹ, אֶלָּא מַנִּיחִין אֶת רֹאשׁוֹ עַל הַסַּדָּן וְקוֹצֵץ בְּקוֹפִיץ. אָמְרוּ לוֹ: אֵין מִיתָה מְנוֶּּולֶת מִזּוֹ.
+**מַתְנִי׳** מִצְוַת הַנֶּהֱרָגִין הָיוּ מַתִּיזִין אֶת רֹאשׁוֹ בְּסַיִיף, כְּדֶרֶךְ שֶׁהַמַּלְכוּת עוֹשָׂה. רַבִּי יְהוּדָה אוֹמֵר: נִיוּוּל הוּא לוֹ, אֶלָּא מַנִּיחִין אֶת רֹאשׁוֹ עַל הַסַּדָּן וְקוֹצֵץ בְּקוֹפִיץ. אָמְרוּ לוֹ: אֵין מִיתָה מְנוֶּוּלֶת מִזּוֹ.
 
 
 **MISHNA:** **The mitzva of those who are killed,** i.e., the process of execution by decapitation, is carried out in the following manner: The executioners **cut off his head with a sword, the way that the monarchy does** when a king sentences a person to death. **Rabbi Yehuda says:** This manner of execution is improper, as **it degrades him. Rather, they place the head of** the condemned **on the block, and chop** it off **with a cleaver [*bekofitz*].** The Rabbis **said to him:** If you are concerned about his degradation, **there is no death** penalty more **degrading than that.** It is better for him to be executed in the manner described first.

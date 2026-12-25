@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): William Davidson Edition - Vocalized Aramaic (Segments: 895, License: CC-BY-NC)
 
-Version (En): William Davidson Edition - English (Segments: 892)
+Version (En): William Davidson Edition - English; Sefaria Community Translation (Segments: 892)
 
 
 ## Daf 2a
@@ -6184,7 +6184,7 @@ Rabbi Yoḥanan elaborates: **Ahijah the Shilonite cursed** the Jewish people **
 נִזְדַּמֵּן לוֹ אָדָם אֶחָד שֶׁהָיָה מְכוֹעָר בְּיוֹתֵר. אָמַר לוֹ: שָׁלוֹם עָלֶיךָ רַבִּי! וְלֹא הֶחְזִיר לוֹ. אָמַר לוֹ: רֵיקָה, כַּמָּה מְכוֹעָר אוֹתוֹ הָאִישׁ! שֶׁמָּא כׇּל בְּנֵי עִירֶךָ מְכוֹעָרִין כְּמוֹתְךָ? אָמַר לוֹ: אֵינִי יוֹדֵעַ, אֶלָּא לֵךְ וֶאֱמוֹר לָאוּמָּן שֶׁעֲשָׂאַנִי: ״כַּמָּה מְכוֹעָר כְּלִי זֶה שֶׁעָשִׂיתָ״. כֵּיוָן שֶׁיָּדַע בְּעַצְמוֹ שֶׁחָטָא, יָרַד מִן הַחֲמוֹר וְנִשְׁתַּטַּח לְפָנָיו, וְאָמַר לוֹ: נַעֲנֵיתִי לְךָ, מְחוֹל לִי! אָמַר לוֹ: אֵינִי מוֹחֵל לְךָ עַד שֶׁתֵּלֵךְ לָאוּמָּן שֶׁעֲשָׂאַנִי וֶאֱמוֹר לוֹ: כַּמָּה מְכוֹעָר כְּלִי זֶה שֶׁעָשִׂיתָ.
 
 
-**He happened** upon **an exceedingly ugly person,** who **said to him: Greetings to you, my rabbi, but** Rabbi Elazar **did not return** his greeting. Instead, Rabbi Elazar **said to him: Worthless [*reika*]** person, **how ugly is that man. Are all the people of your city as ugly as you?** The man **said to him: I do not know, but you** should **go and say to the Craftsman Who made me: How ugly is the vessel you made. When** Rabbi Elazar **realized that he** had **sinned** and insulted this man merely on account of his appearance, **he descended from his donkey and prostrated himself before him, and he said to** the man: **I have sinned against you; forgive me.** The man **said to him: I will not forgive you go until you go to the Craftsman Who made me and say: How ugly is the vessel you made.**
+**He happened** upon **an exceedingly ugly person,** who **said to him: Greetings to you, my rabbi, but** Rabbi Elazar **did not return** his greeting. Instead, Rabbi Elazar **said to him: Worthless [*reika*]** person, **how ugly is that man. Are all the people of your city as ugly as you?** The man **said to him: I do not know, but you** should **go and say to the Craftsman Who made me: How ugly is the vessel you made. When** Rabbi Elazar **realized that he** had **sinned** and insulted this man merely on account of his appearance, **he descended from his donkey and prostrated himself before him, and he said to** the man: **I have sinned against you; forgive me.** The man **said to him: I will not forgive you until you go to the Craftsman Who made me and say: How ugly is the vessel you made.**
 
 
 ###### Taanit 20b:2
@@ -10014,7 +10014,7 @@ It is taught that **those** women **of distinguished lineage among them would sa
 [https://torahapp.org/share/book/Taanit/r/31a:9](https://torahapp.org/share/book/Taanit/r/31a:9)
 
 
-אָמַר עוּלָּא בִּירָאָה, אָמַר רַבִּי אֶלְעָזָר: עָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לַעֲשׂוֹת מָחוֹל לְצַדִּיקִים, וְהוּא יוֹשֵׁב בֵּינֵיהֶם בְּגַן עֵדֶן, וְכׇל אֶחָד וְאֶחָד מַרְאֶה בְּאֶצְבָּעוֹ, שֶׁנֶּאֱמַר: ״וָאֹמַר בַּיּוֹם הַהוּא הִנֵּה אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ וְיוֹשִׁיעֵנוּ זֶה ה׳ קִוִּינוּ לוֹ נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתוֹ״.
+אָמַר עוּלָּא בִּירָאָה, אָמַר רַבִּי אֶלְעָזָר: עָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לַעֲשׂוֹת מָחוֹל לְצַדִּיקִים, וְהוּא יוֹשֵׁב בֵּינֵיהֶם בְּגַן עֵדֶן, וְכׇל אֶחָד וְאֶחָד מַרְאֶה בְּאֶצְבָּעוֹ, שֶׁנֶּאֱמַר: ״וְאָמַר בַּיּוֹם הַהוּא הִנֵּה אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ וְיוֹשִׁיעֵנוּ זֶה ה׳ קִוִּינוּ לוֹ נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתוֹ״.
 
 
 The tractate concludes with a statement related to the topic of dancing. **Ulla** of the city of **Bira’a said** that **Rabbi Elazar said:** In the **future,** in the end of days, **the Holy One, Blessed be He, will arrange a dance of the righteous, and He** will **be sitting among them in** the **Garden of Eden, and each and every one** of the righteous will **point** to God **with his finger, as it is stated: “And it shall be said on that day: Behold, this is our God, for whom we waited, that He might save us. This is the Lord; for whom we waited. We will be glad and rejoice in His salvation”** (Isaiah 25:9). God will be revealed, so that every righteous individual will be able to say: This is our God, as though they were pointing at Him with a finger.
@@ -21079,7 +21079,7 @@ For **one who vows** that **produce of the land** is forbidden **to** him, it **
 [https://torahapp.org/share/book/Nedarim/r/55b:5](https://torahapp.org/share/book/Nedarim/r/55b:5)
 
 
-**מַתְנִי׳** הַנּוֹדֵר מִן הַכְּסוּת מוּתָּר בְּשַׂק, וּבִירִיעָה, וּבַחֲמִילָה. אָמַר: ״קֻוֽנָּם צֶמֶר עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת בְּגִיזֵּי צֶמֶר. ״הַפִּשְׁתָּן עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת בַּאֲנִיצֵי פִּשְׁתָּן.
+**מַתְנִי׳** הַנּוֹדֵר מִן הַכְּסוּת מוּתָּר בְּשַׂק, וּבִירִיעָה, וּבַחֲמִילָה. אָמַר: ״קֻנָּם צֶמֶר עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת בְּגִיזֵּי צֶמֶר. ״הַפִּשְׁתָּן עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת בַּאֲנִיצֵי פִּשְׁתָּן.
 
 
 **MISHNA:** For **one who vows** that a **garment** is forbidden **to** him, it **is permitted to** wear **sackcloth, and to** wear **a sheet, and to** wear **a coarse curtain [*ḥamila*],** as these are not in the category of garments. For one who **said: Wool is *konam*** for me and I will therefore not **place it upon myself,** it **is permitted** for him **to cover himself with wool fleece,** which is not considered a garment, and it is prohibited for him to wear only a woolen fabric. For one who said: **Flax is *konam*** for me and I will therefore not **place it upon myself,** it **is permitted** for him **to cover himself with** uncombed **flax in bundles,** and it is prohibited for him to wear only a flaxen fabric.
@@ -21090,7 +21090,7 @@ For **one who vows** that **produce of the land** is forbidden **to** him, it **
 [https://torahapp.org/share/book/Nedarim/r/55b:6](https://torahapp.org/share/book/Nedarim/r/55b:6)
 
 
-רַבִּי יְהוּדָה אוֹמֵר, הַכֹּל לְפִי הַנּוֹדֵר: טָעַן וְהִזִּיעַ וְהָיָה רֵיחוֹ קָשֶׁה, אָמַר: ״קֻוֽנָּם צֶמֶר וּפִשְׁתִּים עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת, וְאָסוּר לְהַפְשִׁיל לַאֲחוֹרָיו.
+רַבִּי יְהוּדָה אוֹמֵר, הַכֹּל לְפִי הַנּוֹדֵר: טָעַן וְהִזִּיעַ וְהָיָה רֵיחוֹ קָשֶׁה, אָמַר: ״קֻנָּם צֶמֶר וּפִשְׁתִּים עוֹלֶה עָלַי״ — מוּתָּר לְהִתְכַּסּוֹת, וְאָסוּר לְהַפְשִׁיל לַאֲחוֹרָיו.
 
 
 **Rabbi Yehuda says: Everything is** determined **according to the one who vows.** If **one was bearing** a burden of wool and linen, **and was sweating, and its smell was unpleasant** for him, and in reaction, **he said: Wool and linen are *konam*** for me and I will therefore not **place them upon myself,** it **is permitted** for him **to cover himself** with wool and linen garments, **but** it **is prohibited** for him **to sling** them over his shoulder **behind him** as a burden. The circumstances of his vow make it clear that he intends to forswear carrying wool and linen as a burden rather than the wearing of them as a garment.
@@ -21123,7 +21123,7 @@ For **one who vows** that **produce of the land** is forbidden **to** him, it **
 [https://torahapp.org/share/book/Nedarim/r/55b:9](https://torahapp.org/share/book/Nedarim/r/55b:9)
 
 
-רַבִּי יְהוּדָה אוֹמֵר הַכֹּל לְפִי הַנּוֹדֵר כּוּ׳. תַּנְיָא: כֵּיצַד אָמַר רַבִּי יְהוּדָה הַכֹּל לְפִי הַנּוֹדֵר? הָיָה לָבוּשׁ צֶמֶר וְהֵצַר, וְאָמַר ״קֻוֽנָּם צֶמֶר עוֹלֶה עָלַי״ — אָסוּר לִלְבּוֹשׁ וּמוּתָּר לִטְעוֹן. הָיָה טָעוּן פִּשְׁתָּן וְהִזִּיעַ, וְאָמַר: ״קֻוֽנָּם פִּשְׁתָּן עוֹלֶה עָלַי״ — מוּתָּר לִלְבּוֹשׁ וְאָסוּר לִטְעוֹן.
+רַבִּי יְהוּדָה אוֹמֵר הַכֹּל לְפִי הַנּוֹדֵר כּוּ׳. תַּנְיָא: כֵּיצַד אָמַר רַבִּי יְהוּדָה הַכֹּל לְפִי הַנּוֹדֵר? הָיָה לָבוּשׁ צֶמֶר וְהֵצַר, וְאָמַר ״קֻנָּם צֶמֶר עוֹלֶה עָלַי״ — אָסוּר לִלְבּוֹשׁ וּמוּתָּר לִטְעוֹן. הָיָה טָעוּן פִּשְׁתָּן וְהִזִּיעַ, וְאָמַר: ״קֻנָּם פִּשְׁתָּן עוֹלֶה עָלַי״ — מוּתָּר לִלְבּוֹשׁ וְאָסוּר לִטְעוֹן.
 
 
 § We learned in the mishna that **Rabbi Yehuda says: Everything is** determined **according to the one who vows. It is taught** in a *baraita*: **How,** i.e., in what circumstances, did **Rabbi Yehuda say: Everything is according to the one who vows?** If **one was wearing** a **woolen** garment **and it caused him discomfort, and** in reaction **he said: Wool is *konam*** for me, and I will therefore not **place it upon myself,** it **is prohibited** for him **to wear** woolen garments, **but** it **is permitted to place** a burden of woolen garments upon him. If **one was burdened with flax and was sweating, and said: Flax is *konam*** for me, and I will therefore not **place it upon myself,** it **is permitted** for him **to wear** flaxen garments **and** it **is prohibited** for him **to place** a burden of flaxen garments upon him.
@@ -45060,7 +45060,7 @@ The mishna taught: **And** the **sweetness of the honeycomb [*nofet tzufim*]** a
 [https://torahapp.org/share/book/Sotah/r/49a:6](https://torahapp.org/share/book/Sotah/r/49a:6)
 
 
-רַבִּי אֲבָהוּ אוֹמֵר: מַשְׁבִּיעִין אוֹתוֹ מִזִּיו שְׁכִינָה, שֶׁנֶּאֱמַר: ״וְהָיוּ עֵינֶיךָ רֹאוֹת אֶת מוֹרֶיךָ״. רַבִּי אַחָא בַּר חֲנִינָא אָמַר: אַף אֵין הַפַּרְגּוֹד נִנְעָל בְּפָנָיו, שֶׁנֶּאֱמַר: ״וְלֹא יִכָּנֵף עוֹד מוֹרֶיךָ״.
+רַבִּי אֲבָהוּ אוֹמֵר: מַשְׂבִּיעִין אוֹתוֹ מִזִּיו שְׁכִינָה, שֶׁנֶּאֱמַר: ״וְהָיוּ עֵינֶיךָ רֹאוֹת אֶת מוֹרֶיךָ״. רַבִּי אַחָא בַּר חֲנִינָא אָמַר: אַף אֵין הַפַּרְגּוֹד נִנְעָל בְּפָנָיו, שֶׁנֶּאֱמַר: ״וְלֹא יִכָּנֵף עוֹד מוֹרֶיךָ״.
 
 
 **Rabbi Abbahu says:** A Torah scholar who engages in Torah study despite economic pressures **is satiated with the glory of the Divine Presence, as it is stated** in the same verse, above: **“And your eyes shall behold your Teacher.” Rabbi Aḥa, son of Ḥanina, said: Even the** concealing **partition** [***pargod***] before the Divine Presence **is not locked before him, as it is stated: “And your Teacher shall not hide Himself anymore”** (Isaiah 30:20).

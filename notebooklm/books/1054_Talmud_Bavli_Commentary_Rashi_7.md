@@ -52605,14 +52605,6 @@ And His consortium - We learn from this that everyone was created together on ea
 באשם תלוי כתיב מצות ובחטאת כתיב מצות:
 
 
-###### Rashi on Keritot 22b:4:2
-
-[https://torahapp.org/share/book/Rashi%20on%20Keritot/r/22b:4:2](https://torahapp.org/share/book/Rashi%20on%20Keritot/r/22b:4:2)
-
-
-חטאת חלב - היינו סתם חטאת ולהכי נקט חלב משום דסמוכה לחלב דכתיב בויקרא כל חלב וכל דם לא תאכלו וסמיך ליה נפש כי תחטא וגו':
-
-
 
 ### Line 6
 
@@ -52622,6 +52614,17 @@ And His consortium - We learn from this that everyone was created together on ea
 
 
 במיתה - בידי שמים:
+
+
+
+### Line 7
+
+###### Rashi on Keritot 22b:7:1
+
+[https://torahapp.org/share/book/Rashi%20on%20Keritot/r/22b:7:1](https://torahapp.org/share/book/Rashi%20on%20Keritot/r/22b:7:1)
+
+
+חטאת חלב - היינו סתם חטאת ולהכי נקט חלב משום דסמוכה לחלב דכתיב בויקרא כל חלב וכל דם לא תאכלו וסמיך ליה נפש כי תחטא וגו':
 
 
 
@@ -85644,14 +85647,6 @@ Likeness of Lilith: A demoness that has the face of a human and wings
 צריכות מחשבה - לאכילה ושוב תטמא טומאת אוכלין שיחשב עליהן לאחר תלישתן לאוכלן ואע"ג דכבר חשב בחבורן שהרי נמלך עליהן לאדם:
 
 
-###### Rashi on Niddah 50b:1:2
-
-[https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:1:2](https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:1:2)
-
-
-צריכות מחשבה - לאכילה ושוב תטמא מאיליה ותחזור ותטמא אוכלין במגע דהא מאיליה קודם מחשבה אין לה טומאה אלא בבית הבליעה:
-
-
 
 ### Line 2
 
@@ -85660,7 +85655,7 @@ Likeness of Lilith: A demoness that has the face of a human and wings
 [https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:1](https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:1)
 
 
-ואינה צריכה הכשר - כדיליף לקמן בשמעתין כל שסופו לטמא טומאה חמורה אין צריך הכשר לא שום הכשר ירידת טומאה לא הכשר מים ולא הכשר שרץ אלא מאיליה בלא שום נגיעה:
+צריכות מחשבה - לאכילה ושוב תטמא מאיליה ותחזור ותטמא אוכלין במגע דהא מאיליה קודם מחשבה אין לה טומאה אלא בבית הבליעה:
 
 
 ###### Rashi on Niddah 50b:2:2
@@ -85668,12 +85663,20 @@ Likeness of Lilith: A demoness that has the face of a human and wings
 [https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:2](https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:2)
 
 
-אלמא מחשבת חיים - דהא מחיים סתמא לאכילה ואפ"ה לא מהניא ההיא מחשבה לטומאה דבעינן מחשבה בשעה שראוי לקבל טומאה ומחיים לאו בר קבולי טומאה הוא:
+ואינה צריכה הכשר - כדיליף לקמן בשמעתין כל שסופו לטמא טומאה חמורה אין צריך הכשר לא שום הכשר ירידת טומאה לא הכשר מים ולא הכשר שרץ אלא מאיליה בלא שום נגיעה:
 
 
 ###### Rashi on Niddah 50b:2:3
 
 [https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:3](https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:3)
+
+
+אלמא מחשבת חיים - דהא מחיים סתמא לאכילה ואפ"ה לא מהניא ההיא מחשבה לטומאה דבעינן מחשבה בשעה שראוי לקבל טומאה ומחיים לאו בר קבולי טומאה הוא:
+
+
+###### Rashi on Niddah 50b:2:4
+
+[https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:4](https://torahapp.org/share/book/Rashi%20on%20Niddah/r/50b:2:4)
 
 
 הכא נמי מחשבת חבור - הואיל ומחובר לאו בר קבולי טומאה לא שמה מחשבה:

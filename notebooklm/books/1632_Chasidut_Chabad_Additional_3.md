@@ -14,7 +14,7 @@ Location: Chasidut/Chabad
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
+Version (He): Kehot Publication Society (Segments: 7639, License: CC-BY-NC)
 
 
 ## Bereshit
@@ -5164,14 +5164,6 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 **והענין כנודע שלהיות התפשטות וירידת המדריגו':** בהבא לקמן ראה בהמשך מצה זו תר"מ ע' קסה בשינויים והופות. וראה תו"ח לך לך פא, ב ואילך. אוה"ת לך לך (כרך ד ע' תרצ, ב ואילך. כרך ו ע' תתרעג, א ואילך). וראה המשך תרס"ו ע' עח ואילך. ד"ה מעין גנים תרצ"א (סה"מ קונטרסים ח"א ע' 404 ואילך) ובכ"מ. לקו"ש ח"א ע' 42 הערה 32.
 
 
-###### Sources and References on Torah Ohr, Lech Lecha 6a:27
-
-[https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:27](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:27)
-
-
-**כאלו אוחז בחכמה העליונה:** בסה"מ תר"מ שם נוסף: ועד"מ אותיות החקוקי' על האבן טוב מחמת רוב בהירות האבן טוב א"א לקרוא אותם כ"א דוקא כשחותמים על השעוה אז יכולים לקראות אותם, ע"כ.
-
-
 ###### Sources and References on Torah Ohr, Lech Lecha 6a:28
 
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:28](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:28)
@@ -5245,7 +5237,7 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:36](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:36)
 
 
-**כאלו אוחז בחכמה העליונה:** בהמשך מצה זו תר"מ ע' קסה נוסף: ועד"מ אותיות החקוקי' על האבן טוב מחמת רוב בהירות האבן טוב א"א לקרוא אותם, כ"א דוקא כשחותמים על השעוה אז יכולים לקרות אותם: והנה המשכת.
+**כאלו אוחז בחכמה העליונה:** בהמשך מצה זו תר"מ ע' קסה נוסף: ועד"מ אותיות החקוקי' על האבן טוב מחמת רוב בהירות האבן טוב א"א לקרוא אותם, כ"א דוקא כשחותמים על השעוה אז יכולים לקרות אותם:
 
 
 ###### Sources and References on Torah Ohr, Lech Lecha 6a:37
@@ -5253,7 +5245,7 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:37](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6a:37)
 
 
-**אורייתא מחכמה נפקת:** זח"ב קכא, א. וראה שם פה, א.
+**והנה המשכת . . אורייתא מחכמה נפקת:** זח"ב קכא, א. וראה שם פה, א.
 
 
 ###### Sources and References on Torah Ohr, Lech Lecha 6a:38
@@ -6137,7 +6129,7 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 [https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6b:83](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Lech%20Lecha/r/6b:83)
 
 
-**בשם א"י:** #ERROR!
+**בשם א"י:** =ספר "אדם ישר". אחד מספרי מהרח"ו בזמן אדה"ז והצ"צ היה בכתב יד. נדפס בשנת תרמ"ה בקראקא.
 
 
 ###### Sources and References on Torah Ohr, Lech Lecha 6b:84
@@ -11112,14 +11104,7 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 
 
 **לשון עתיד שיתגלה בחי' התענוג העליון:** ע' אוה"ת ויחי שצט, ב. וראה באוה"ת פ' כי תשא ע' א'תתפז שצ"ע שהרי גאולה שלישית בזכות יעקב, וכאן כ' שבזכות יצחק ע"ש.
-
-
-###### Sources and References on Torah Ohr, Vayetzei 11a:34
-
-[https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Vayetzei/r/11a:34](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Vayetzei/r/11a:34)
-
-
-**בד"ה כל שמעשיו מרובין תרנ"ג ע' ריז:** ”מבואר בת"א פ' ויצא דהוא בחי' צחוק ותענוג עליון שיתגלו לע"ל, וכמארז"ל במד"ר ר"פ אחרי, שמח אינו אומר אלא ישמח ה' במעשיו עתיד הקב"ה לשמוח במעשיהן של צדיקים. שלע"ל דוקא יהי' גילוי השמחה מבחי' הבירורים דעכשיו בבחי' אתכפיא ואתהפכא". ע"ש.
+בד"ה כל שמעשיו מרובין תרנ"ג ע' ריז: ”מבואר בת"א פ' ויצא דהוא בחי' צחוק ותענוג עליון שיתגלו לע"ל, וכמארז"ל במד"ר ר"פ אחרי, שמח אינו אומר אלא ישמח ה' במעשיו עתיד הקב"ה לשמוח במעשיהן של צדיקים. שלע"ל דוקא יהי' גילוי השמחה מבחי' הבירורים דעכשיו בבחי' אתכפיא ואתהפכא". ע"ש.
 
 
 ###### Sources and References on Torah Ohr, Vayetzei 11a:35
@@ -28383,14 +28368,6 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 
 
 **בפרך . . מלאכת נשים לאנשים . . פה רך:** סוטה יא, ב.
-
-
-###### Sources and References on Torah Ohr, Shemot 26a:44
-
-[https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26a:44](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Shemot/r/26a:44)
-
-
-**ע"פ על כן יאמרו המושלים:** לקו'ת חקת סה, ד ואילך.
 
 
 ###### Sources and References on Torah Ohr, Shemot 26a:45
@@ -52271,14 +52248,7 @@ Version (He): Kehot Publication Society (Segments: 7643, License: CC-BY-NC)
 
 
 **וחד חרוב:** בבוך תניא-ברוק ובבוך 2065 נוסף אח"כ: פי' חד חרוב.
-
-
-###### Sources and References on Torah Ohr, Megilat Esther 48b:6
-
-[https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Megilat%20Esther/r/48b:6](https://torahapp.org/share/book/Sources%20and%20References%20on%20Torah%20Ohr/s/Megilat%20Esther/r/48b:6)
-
-
-**בד"ה אלו דברים תרנ"א ע' קצד הקשה:** ”הלא אלף השביעי הוא יום שכולו שבת ואיך אומרים עליו וחד חרוב, והענין שהכוונה שיהי' חרוב מהלבושים דק"נ". ע"ש.
+בד"ה אלו דברים תרנ"א ע' קצד הקשה: ”הלא אלף השביעי הוא יום שכולו שבת ואיך אומרים עליו וחד חרוב, והענין שהכוונה שיהי' חרוב מהלבושים דק"נ". ע"ש.
 בלקו"ת במדבר ד, ג מציין לכאן.
 
 
@@ -62361,10 +62331,10 @@ From the depths of my heart, Dov Ber, the son of my father, master, teacher and 
 הנה כבר מבואר באריכות בקונטרס מיוחד בפרטי אופני ההתפעלות במוח ולב, ומחשבה שנולד מן ההתבוננות לפי סדר ה' מדריגות נפש רוח נשמה חיה יחידה כו'.
 
 
-We already have explained at length in a special pamphlet,¹, also authored by Rabbi Dov Ber of Lubavitch, translated into English under the title Divine Inspiration. concerning the particular manners in which one may be aroused in his mind and heart, and the thought that is born of contemplation (*hitbonenut*), according to the five levels of the soul, the *Nefesh*, *Ru’ach*, *Neshamah*, *Chayah*, and *Yechidah.*
+We already have explained at length in a special pamphlet,¹ concerning the particular manners in which one may be aroused in his mind and heart, and the thought that is born of contemplation (*hitbonenut*), according to the five levels of the soul, the *Nefesh*, *Ru’ach*, *Neshamah*, *Chayah*, and *Yechidah.*
 
 footnotes:
-¹ Referring to Kuntrus Ha’hitpa’alut
+¹ Referring to Kuntrus Ha’hitpa’alut, also authored by Rabbi Dov Ber of Lubavitch, translated into English under the title Divine Inspiration.
 
 
 ###### The Gate of Unity 1:2
@@ -62524,14 +62494,14 @@ Likewise, the depth of the concept is the aspect of its essential point, as it i
 שכל מה שנתפשט בהסבר ההשגה לכל צד, ברוחב גדול בכמה פרטים, וכן לאורך בעוצם הירידה, וגם בחינת הגובה למעלה, להשכיל ממנו עוד למעלה ממנו הרבה, (עד בחינת עומק רום כמו התגברות המים למעלה מעלה בזמן המבול שכזה יהיה לימות המשיח ברוחניות בשנת ת"ר לחיי נח כמו שכתוב בזוהר דאתפתחו מבועין דחכמתא כו' והיינו מעיינות תהום החכמה שיתגברו למעלה מעלה ויכסו כל ההרים כו' וארובות השמים נפתחו כו' להמשיך מן המים שמעל השמים הנקרא עומק רום שתלוי בעומק תחת כי נעוץ תחילתן בסופן כמו העמק שאלה או הגבה למעלה כו' וכמו שכתוב בכתבים) הכל נמשך מעצם עומק נקודתו כמו שהוא נובע מן החכמה הנקרא אין, וכמו שכתוב ונהר יוצא מעדן כו'
 
 
-Everything that spreads forth in the explanation of this concept, [either] the great width with many angles and details, and also the great descent of the length, and even the height above, to understand higher [concepts] through this [concept], (all the way until the depth of the heights (*Omek Rom*), like the overpowering of the waters in the time of the flood [during the times of Noah]. Likewise, there will be a spiritual flood in the days of Moshiach, in the 600th year of the life of Noah. This is as stated in the Zohar⁴ that “the wellsprings of wisdom will open.” These are the springs of the depths of wisdom, “which will overpower and rise up and will cover all the mountains.” Then, “the reservoirs of the heavens shall open up,” and there shall be drawn down “the waters that are above the heavens.”⁵ This is called the depth of the height (*Omek Rom*), which is dependent upon the depth below (*Omek Tachat*), because,⁶ “The beginning is bound up with the end,” as in the verse,⁷ “Cast your questions to the depths or raise it on high”) are all drawn from the essential depth of the point [of the concept], which is how it spreads forth from the insight of *Chochmah* – Wisdom, which is called “*ein -* nothing.”⁸, *Bereshit* p.2 This is as stated, “A river goes out from *Eden*.”
+Everything that spreads forth in the explanation of this concept, [either] the great width with many angles and details, and also the great descent of the length, and even the height above, to understand higher [concepts] through this [concept], (all the way until the depth of the heights (*Omek Rom*), like the overpowering of the waters in the time of the flood [during the times of Noah]. Likewise, there will be a spiritual flood in the days of Moshiach, in the 600th year of the life of Noah. This is as stated in the Zohar⁴ that “the wellsprings of wisdom will open.” These are the springs of the depths of wisdom, “which will overpower and rise up and will cover all the mountains.” Then, “the reservoirs of the heavens shall open up,” and there shall be drawn down “the waters that are above the heavens.”⁵ This is called the depth of the height (*Omek Rom*), which is dependent upon the depth below (*Omek Tachat*), because,⁶ “The beginning is bound up with the end,” as in the verse,⁷ “Cast your questions to the depths or raise it on high”) are all drawn from the essential depth of the point [of the concept], which is how it spreads forth from the insight of *Chochmah* – Wisdom, which is called “*ein -* nothing.”⁸ This is as stated, “A river goes out from *Eden*.”
 
 footnotes:
 ⁴ Zohar I 117a
 ⁵ Genesis 7
 ⁶ Sefer Yetzirah 1:7
 ⁷ Isaiah 7:11
-⁸ See Tikkunei Zohar, Tikkun 42; Maamarei Admor HaEmtza’ee
+⁸ See Tikkunei Zohar, Tikkun 42; Maamarei Admor HaEmtza’ee, Bereshit p.2
 
 
 ###### The Gate of Unity 1:16
@@ -62628,10 +62598,10 @@ footnotes:
 אבל בחינת העמקה בשרש של המושכל, שרשה מגיע בשרש הממשיך לנביעת מעיין דחכמה כו', ונקרא עמקי החכמה או תעלומות חכמה, כי כמו שיש עומק ואורך ורוחב בבינה שנקרא יש כנזכר לעיל, כך יש עומק ואורך ורוחב במעיין דחכמה שנקרא אין
 
 
-Nonetheless, the aspect of delving in [this] source of the concept, its source reaches into the very source of the flow of the waters of the spring of *Chochmah*, which is called “the depths of *Chochmah*” or “the hidden-ness of *Chochmah.*”¹² or *Ta’alumot Chochmah*. See also Job 11:6 For, just as there are depth, length and width in *Binah*, which is called “*yesh* – something,” there is likewise a depth, length and width in the spring of *Chochmah*, which is called “*ein* – nothing.”
+Nonetheless, the aspect of delving in [this] source of the concept, its source reaches into the very source of the flow of the waters of the spring of *Chochmah*, which is called “the depths of *Chochmah*” or “the hidden-ness of *Chochmah.*”¹² For, just as there are depth, length and width in *Binah*, which is called “*yesh* – something,” there is likewise a depth, length and width in the spring of *Chochmah*, which is called “*ein* – nothing.”
 
 footnotes:
-¹² Omkei Chochmah
+¹² Omkei Chochmah or Ta’alumot Chochmah. See also Job 11:6
 
 
 ###### The Gate of Unity 1:24
@@ -62683,11 +62653,11 @@ footnotes:
 (ולפי זה מה שכתוב הבן בחכמה וחכם בבינה שמבואר בכתבים, דהיינו ע''ב דס''ג חכם בבינה, שהוא רק להבין דבר חידוש אחר מתוך המושג דבינה, שזה אינו אלא על ידי בחינת העיון הנזכר לעיל, שהוא המברר כל חלקיו על בוריו, ונקרא בינה שבבינה
 
 
-(According to what we have explained, we may understand the statement,¹⁷ “Understand with wisdom and be wise in understanding.” In [Chassidic] manuscripts it is explained that “wise in understanding” refers to *A”b* of *Sa”G*¹⁸-יהו״ה correspond to the ten *sefirot*. The thorn of the letter *Yod* (י) corresponds to *Keter*. The body of the letter *Yod* (י) corresponds to *Chochmah*. The first letter *Heh* (ה) corresponds to how the seminal point of the *Yod* of *Chochmah* becomes expanded into the length and width of the *Heh* of *Binah*. The *Vav* (ו) which has a numerical value of six corresponds to the six emotional *sefirot*. The last *Heh* (ה) corresponds to *Malchut*. This will all be explained later in greater detail. What is relevant here is that the four-letter name *HaShem*-יהו״ה can be expanded. In other words, instead of *Y* (י) the letter *Yod* would be spelled out as יוד. The same is done with the other three letters of the name. Now, when it is spelled out with *Yod’s* (i.e. יו"ד ה"י וי"ו ה"י) it has a numerical value of 72 and corresponds to *Chochmah*, which is the name *A”b* – ע"ב (meaning 72). When it is spelled out with *Yod’s* and an *Aleph* (יו"ד ה"י וא"ו ה"י) its numerical value is 63 and corresponds to *Binah*. This is the name *Sa”G* – ס"ג, which equals 63. We may now understand the above statement that, “be wise in understanding” refers to *A”b* of *Sa”G*. In other words, it refers to the *sefirah*; *Chochmah* of *Binah*. Likewise, the aspect of *Sa”G* of *A”b* corresponds to *Binah* of *Chochmah*. The Mittler Rebbe will now explain this further. (The explanation of the expansions of the Name *HaShem*-יהו״ה will be discussed later in the book.) (*Chochmah* of *Binah*). This is [the ability] to understand a new insight within the comprehension of *Binah*. This only comes through the aspect of *Iyun* – the analysis mentioned earlier, which clarifies all the particular parts until they are clear. This *Iyun* (analysis) is what is called *Binah* of *Binah*.
+(According to what we have explained, we may understand the statement,¹⁷ “Understand with wisdom and be wise in understanding.” In [Chassidic] manuscripts it is explained that “wise in understanding” refers to *A”b* of *Sa”G*¹⁸ (*Chochmah* of *Binah*). This is [the ability] to understand a new insight within the comprehension of *Binah*. This only comes through the aspect of *Iyun* – the analysis mentioned earlier, which clarifies all the particular parts until they are clear. This *Iyun* (analysis) is what is called *Binah* of *Binah*.
 
 footnotes:
 ¹⁷ See Sefer Yetzirah 1:4
-¹⁸ The four letters of the Name HaShem
+¹⁸ The four letters of the Name HaShem-יהו״ה correspond to the ten sefirot. The thorn of the letter Yod (י) corresponds to Keter. The body of the letter Yod (י) corresponds to Chochmah. The first letter Heh (ה) corresponds to how the seminal point of the Yod of Chochmah becomes expanded into the length and width of the Heh of Binah. The Vav (ו) which has a numerical value of six corresponds to the six emotional sefirot. The last Heh (ה) corresponds to Malchut. This will all be explained later in greater detail. What is relevant here is that the four-letter name HaShem-יהו״ה can be expanded. In other words, instead of Y (י) the letter Yod would be spelled out as יוד. The same is done with the other three letters of the name. Now, when it is spelled out with Yod’s (i.e. יו"ד ה"י וי"ו ה"י) it has a numerical value of 72 and corresponds to Chochmah, which is the name A”b – ע"ב (meaning 72). When it is spelled out with Yod’s and an Aleph (יו"ד ה"י וא"ו ה"י) its numerical value is 63 and corresponds to Binah. This is the name Sa”G – ס"ג, which equals 63. We may now understand the above statement that, “be wise in understanding” refers to A”b of Sa”G. In other words, it refers to the sefirah; Chochmah of Binah. Likewise, the aspect of Sa”G of A”b corresponds to Binah of Chochmah. The Mittler Rebbe will now explain this further. (The explanation of the expansions of the Name HaShem-יהו״ה will be discussed later in the book.)
 
 
 ###### The Gate of Unity 1:28
@@ -62920,11 +62890,11 @@ This is the very opposite of the spreading forth of the analysis with a great br
 (עד בחינת דעת עליון דמזווג חכמה לבינה כמו שכתוב למעלה בענין עומק המושג דבינה, והיינו דדעת גנוז בפומא דאימא כו'
 
 
-([Through the above he is capable of] reaching the aspect of the upper *Da’at* which unites *Chochmah* and *Binah*, as was explained previously regarding the matter of the depth of the comprehension (*Omek HaMoosag*) of *Binah*. This is the meaning of the statement,²⁴ “*Da’at* is hidden in the mouth of *Imma*.”²⁵ Mother, refers to *Binah,* while *Abba* – Father, refers to *Chochmah*. This will be discussed in much greater detail later in the book.
+([Through the above he is capable of] reaching the aspect of the upper *Da’at* which unites *Chochmah* and *Binah*, as was explained previously regarding the matter of the depth of the comprehension (*Omek HaMoosag*) of *Binah*. This is the meaning of the statement,²⁴ “*Da’at* is hidden in the mouth of *Imma*.”²⁵
 
 footnotes:
 ²⁴ See Zohar (Idra D’Mishkena) Mishpatim 123, 1.
-²⁵ Imma –
+²⁵ Imma – Mother, refers to Binah, while Abba – Father, refers to Chochmah. This will be discussed in much greater detail later in the book.
 
 
 ###### The Gate of Unity 1:48
@@ -63262,10 +63232,10 @@ footnotes:
 כונן שמים בתבונה, שמים הן בחינת המדות, אש מים כידוע
 
 
-[The second part of the verse states], “He established the heavens with *Tvunah*.” As known, the “heavens-*Shamayim-*שמים” refers to the aspect of the emotions, fire-*Eish-*אש and water*-Mayim-*מים.⁷” (שמים) is a conglomeration of two words, *Esh* (אש) and *Mayim* (מים), which mean fire and water. Firstly, these two elements correspond to *Chessed –* kindness, and *Gevurah* – might. Secondly, as will be explained later, the actual makeup of the emotions is from these two elements. Thirdly, it is the emotions which influence the speech and action, and therefore, the emotions (*Zeir Anpin*) are called “heaven” while speech and action (*Malchut*) which receives from the emotions, is called “earth.”
+[The second part of the verse states], “He established the heavens with *Tvunah*.” As known, the “heavens-*Shamayim-*שמים” refers to the aspect of the emotions, fire-*Eish-*אש and water*-Mayim-*מים.⁷
 
 footnotes:
-⁷ See tractate Chagiga 12a. There it states that the Hebrew word for “heaven – Shamayim
+⁷ See tractate Chagiga 12a. There it states that the Hebrew word for “heaven – Shamayim” (שמים) is a conglomeration of two words, Esh (אש) and Mayim (מים), which mean fire and water. Firstly, these two elements correspond to Chessed – kindness, and Gevurah – might. Secondly, as will be explained later, the actual makeup of the emotions is from these two elements. Thirdly, it is the emotions which influence the speech and action, and therefore, the emotions (Zeir Anpin) are called “heaven” while speech and action (Malchut) which receives from the emotions, is called “earth.”
 
 
 ###### The Gate of Unity 2:29
@@ -63301,10 +63271,10 @@ This is similar to the power to bring [a concept] into a separate matter, which 
 וידוע גם כן שיש נו''ן כפופה ונו''ן פשוטה בבינה, להיות נו''ן כפופה הוא הרוחב ונו''ן פשוטה הוא האורך
 
 
-Furthermore, as known, in *Binah* there is a bent *Nun* (נ) and a straight *Nun* (ן).⁹. Also see Pardes Rimonim of the Ramak, *Shaar HaOtiyot* (27:17). That is, the bent *Nun* (נ) is the width, while the straight *Nun* (ן) is the length.
+Furthermore, as known, in *Binah* there is a bent *Nun* (נ) and a straight *Nun* (ן).⁹ That is, the bent *Nun* (נ) is the width, while the straight *Nun* (ן) is the length.
 
 footnotes:
-⁹ See the Magen David of the Radbaz on the letter Nun
+⁹ See the Magen David of the Radbaz on the letter Nun. Also see Pardes Rimonim of the Ramak, Shaar HaOtiyot (27:17).
 
 
 ###### The Gate of Unity 2:32
@@ -63315,10 +63285,10 @@ footnotes:
 ונ' המלוי שלו בנ' פשוטה מה שאין כן בשאר מילוי האותיות
 
 
-Furthermore, when expanded, the *Nun* which fills it is the straight *Nun*,¹⁰ – נ (as opposed to just *N*) it would be spelled out as - נו"ן. It then includes both the bent *Nun-*נ and the straight *Nun-*ן. which is not the case with the expansion of any other letters.
+Furthermore, when expanded, the *Nun* which fills it is the straight *Nun*,¹⁰ which is not the case with the expansion of any other letters.
 
 footnotes:
-¹⁰ When one expands the letter Nun
+¹⁰ When one expands the letter Nun – נ (as opposed to just N) it would be spelled out as - נו"ן. It then includes both the bent Nun-נ and the straight Nun-ן.
 
 
 ###### The Gate of Unity 2:33
@@ -63368,10 +63338,10 @@ From all the above we understand that in the matter of contemplation (*Hitbonenu
 כמו בהשגה פרטיות דממלא כל עלמין שהוא התהוות יש מאין הנקרא כח הפועל האלקי בנפעל כו'
 
 
-An example of this [can be understood] from the comprehension of the details of *Memaleh Kol Almin* (the light of *HaShem*-יהו״ה, blessed is He, that fills all worlds). This is [the matter of] the coming into being of something from nothing, and is called, “the Godly power and effect upon the affected.”¹.”
+An example of this [can be understood] from the comprehension of the details of *Memaleh Kol Almin* (the light of *HaShem*-יהו״ה, blessed is He, that fills all worlds). This is [the matter of] the coming into being of something from nothing, and is called, “the Godly power and effect upon the affected.”¹
 
 footnotes:
-¹ “Koach HaPoel Ha”Eloki B’Haniphal
+¹ “Koach HaPoel Ha”Eloki B’Haniphal.”
 
 
 ###### The Gate of Unity 3:3
@@ -63382,10 +63352,10 @@ footnotes:
 והוא בחינת שם אדנ״י או שם אלהי״ם, לשון כח כידוע. הנה יש בזה כמה חלוקי פרטים באופני חיצוניות הענין עד אשר יושג תוך תוך הענין הזה בפנימית העצמי, איך שהוא בעצם כו' שזהו הנקרא עומק המושג כו'
 
 
-This is the aspect of the name *Adon”ai* (אדנ"י) or the name *Eloh”im* (אלהי״ם), which is a terminology of power,²), and The Gate of the Sanctuary (*Shaar HaHeichal*). as known. In the externality of this matter there are many various particular facets [that one must understand], until he grasps the very inner [aspect of the] matter, [to understand] its inner essence, how it is essentially. This is what was called [above], “the depth of the concept” (*Omek HaMoosag*).
+This is the aspect of the name *Adon”ai* (אדנ"י) or the name *Eloh”im* (אלהי״ם), which is a terminology of power,² as known. In the externality of this matter there are many various particular facets [that one must understand], until he grasps the very inner [aspect of the] matter, [to understand] its inner essence, how it is essentially. This is what was called [above], “the depth of the concept” (*Omek HaMoosag*).
 
 footnotes:
-² See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (Shaar HaKinuy
+² See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (Shaar HaKinuy), and The Gate of the Sanctuary (Shaar HaHeichal).
 
 
 ###### The Gate of Unity 3:4
@@ -63630,10 +63600,10 @@ Without this power of *Tvunah* in this comprehension of *Memaleh Kol Almin*, his
 ומעתה יש לבאר באיכות ענין ההתבוננות, אם דרך כלל או דרך פרט דווקא, כמו על דרך דוגמא בהשגה אלקית דבחינת ממלא כל עלמין, דרך כלל בג' עולמות בי''ע, הכל שרש ענין א' הוא בכל המשלים דזיו והתפשטות או אותיות כו', וכללותו רק ענין הגלוי מן ההעלם
 
 
-We must now explain how one should contemplate (*Hitbonenut*), whether it should specifically be done in a general way, or in a way of particulars. For example, [this may be understood] in [regard to] the Godly comprehension into the aspect of how *HaShem*’s-יהו״ה Godliness fills all worlds (*Memaleh Kol Almin*). In the general comprehension [of how *HaShem*’s-יהו״ה Godliness permeates] the three [created] worlds of *Briyah, Yetzirah,* and *Asiyah*, all the examples of the ray [emanating from the luminary], or of the spreading forth [of Divine influence], or of the letters [of speech] etc., are all rooted in one general matter, that of “the revelation of that which is the hidden.”¹ (revelation of the hidden). This matter and all of its analogies will be explained later in chapter 19.
+We must now explain how one should contemplate (*Hitbonenut*), whether it should specifically be done in a general way, or in a way of particulars. For example, [this may be understood] in [regard to] the Godly comprehension into the aspect of how *HaShem*’s-יהו״ה Godliness fills all worlds (*Memaleh Kol Almin*). In the general comprehension [of how *HaShem*’s-יהו״ה Godliness permeates] the three [created] worlds of *Briyah, Yetzirah,* and *Asiyah*, all the examples of the ray [emanating from the luminary], or of the spreading forth [of Divine influence], or of the letters [of speech] etc., are all rooted in one general matter, that of “the revelation of that which is the hidden.”¹
 
 footnotes:
-¹ Giluy HaHe’elem
+¹ Giluy HaHe’elem (revelation of the hidden). This matter and all of its analogies will be explained later in chapter 19.
 
 
 ###### The Gate of Unity 4:2
@@ -63941,10 +63911,10 @@ This may be understood from the unification (*Yichud*) of “Yours, *HaShem*-י�
 ויש יחוד פרטי בדבר פרטי, כמו לך יהו״ה הגדולה שהוא בחינת חסד שבמלכות דאצילות בבי''ע דרך פרט בכל עולם כו'
 
 
-Now there [also] is a particular unification for each particular thing. For example, in “Yours *HaShem*-יהו״ה is the greatness,” this is the aspect of *Chessed*². of *Malchut* [of the world] of *Atzilut* [as it is invested] in [the worlds of] *Briyah, Yetzirah* and *Asiyah*, in a particular way for each world.
+Now there [also] is a particular unification for each particular thing. For example, in “Yours *HaShem*-יהו״ה is the greatness,” this is the aspect of *Chessed*² of *Malchut* [of the world] of *Atzilut* [as it is invested] in [the worlds of] *Briyah, Yetzirah* and *Asiyah*, in a particular way for each world.
 
 footnotes:
-² Greatness refers to Chessed
+² Greatness refers to Chessed.
 
 
 ###### The Gate of Unity 4:30
@@ -64294,10 +64264,10 @@ However, although it is in an aspect of concealment, it will be as true for him 
 והוא ההפרש בין בחינת ראיה דחכמה כח מ''ה שבנפש, שרואה ולא בראיה חושיית כי אם ראיה שכליית בהברקה למעלה מן השגה הגמורה
 
 
-This is the difference between the aspect of the “sight” of *Chochmah*, [and the aspect of the “hearing” of *Binah*]. The sight of *Chochmah*, the *Koach Ma”h*² (חכמה) can be rearranged to spell *Koach Mah* (כח מה), meaning “the power of ‘what’.” This represents the aspect of the sublimation to *HaShem*-יהו״ה of *Chochmah*, as in the verse (Ex. 16:7-8), “*V’Nachnu Mah* – and what are we.” (the power of “what”), is the sight of the soul that sees, but not with tangible sight. Rather, it is a flash of intellectual sight which is beyond full comprehension.
+This is the difference between the aspect of the “sight” of *Chochmah*, [and the aspect of the “hearing” of *Binah*]. The sight of *Chochmah*, the *Koach Ma”h*² (the power of “what”), is the sight of the soul that sees, but not with tangible sight. Rather, it is a flash of intellectual sight which is beyond full comprehension.
 
 footnotes:
-² The letters of Chochmah
+² The letters of Chochmah (חכמה) can be rearranged to spell Koach Mah (כח מה), meaning “the power of ‘what’.” This represents the aspect of the sublimation to HaShem-יהו״ה of Chochmah, as in the verse (Ex. 16:7-8), “V’Nachnu Mah – and what are we.”
 
 
 ###### The Gate of Unity 5:13
@@ -64697,10 +64667,10 @@ footnotes:
 להיות שצריך להקדים בחינת הכנה בנפש לכללות הידיעה האלהי״ת בהשתלשלות דאור אין סוף באבי''ע עד שתהא הנפש בחינת כלי מוכן לזה
 
 
-[This is to say] that one must prepare his soul for the general Godly knowledge of the chaining down (*Hishtalshelut*) of the Limitless Light of *HaShem*-יהו״ה, blessed is He, in the worlds of *ABY”A*,² and *Asiyah*. until his soul becomes a fitting receptacle for this.
+[This is to say] that one must prepare his soul for the general Godly knowledge of the chaining down (*Hishtalshelut*) of the Limitless Light of *HaShem*-יהו״ה, blessed is He, in the worlds of *ABY”A*,² until his soul becomes a fitting receptacle for this.
 
 footnotes:
-² Atzilut, Briyah, Yetzirah
+² Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 6:3
@@ -64809,10 +64779,10 @@ footnotes:
 וידוע שעיקר השמחה דווקא באלהו״ת הוא, וכמו וישמחו בך דוקא
 
 
-Moreover, as known, the primary source of joy is specifically in *HaShem*’s-יהו״ה Godliness, as stated,⁷ prayer for the holidays. “They will rejoice in You,” specifically.
+Moreover, as known, the primary source of joy is specifically in *HaShem*’s-יהו״ה Godliness, as stated,⁷ “They will rejoice in You,” specifically.
 
 footnotes:
-⁷ See the Amidah
+⁷ See the Amidah prayer for the holidays.
 
 
 ###### The Gate of Unity 6:12
@@ -64856,10 +64826,10 @@ This being the case, it should be the opposite; that joy is not into *HaShem*’
 כי מאחר שמשיג, אין זה אמיתתו ומהותו, רק בחינת צמצומו להוות המתהווה כו'
 
 
-For, as soon as he comprehends it, it can no longer be His true Essence and Being, but rather only an aspect of how He restrains⁸ This will be explained in chapters 12 and 13. Himself in order to bring the created into being.
+For, as soon as he comprehends it, it can no longer be His true Essence and Being, but rather only an aspect of how He restrains⁸ Himself in order to bring the created into being.
 
 footnotes:
-⁸ Tzimtzum.
+⁸ Tzimtzum. This will be explained in chapters 12 and 13.
 
 
 ###### The Gate of Unity 6:16
@@ -65384,11 +65354,11 @@ footnotes:
 ולעתיד לבא יהיה השחוק כמו שכתוב אז ימלא שחוק פינו וכמו שכתוב במקום אחר בענין הקניגיא כו'
 
 
-However, in the coming future there will be laughter, as stated,²¹ “Then shall our mouths be filled with laughter,” and as explained elsewhere regarding the matter of the joust [*kenigya*].²² – the Giant Ox, and the Leviathan, and that this joust will bring the righteous much pleasure. The *Shor Ha’bar* will gore the Leviathon with his horns, while the leviathan will slaughter the *Shor Ha’bar* with its fins. It is explained that this refers to the “battle” which will take place between the animal soul and the Divine soul, i.e. the physical and the spiritual. The two will “slaughter” each other. The Hebrew word for slaughter can also mean to “uplift.” That is, the two will cause each other to be uplifted to a higher level than they are at the moment.
+However, in the coming future there will be laughter, as stated,²¹ “Then shall our mouths be filled with laughter,” and as explained elsewhere regarding the matter of the joust [*kenigya*].²²
 
 footnotes:
 ²¹ Psalms 126:2
-²² See Vayikra Rabba 13, 3. It is stated that in the future there will be a “joust” between the Shor Ha’bar
+²² See Vayikra Rabba 13, 3. It is stated that in the future there will be a “joust” between the Shor Ha’bar – the Giant Ox, and the Leviathan, and that this joust will bring the righteous much pleasure. The Shor Ha’bar will gore the Leviathon with his horns, while the leviathan will slaughter the Shor Ha’bar with its fins. It is explained that this refers to the “battle” which will take place between the animal soul and the Divine soul, i.e. the physical and the spiritual. The two will “slaughter” each other. The Hebrew word for slaughter can also mean to “uplift.” That is, the two will cause each other to be uplifted to a higher level than they are at the moment.
 
 
 ###### The Gate of Unity 6:61
@@ -65399,12 +65369,12 @@ footnotes:
 וזה שכתוב כי אתה אבינו, זה יצחק, שצחוק זה בא לעתיד מן המנגד שלו, אשר בחינת הבכיה היה בגלות כידוע.
 
 
-This is likewise the explanation of the verse,²³ “You are our father,” that²⁴ “this refers to *Yitzchak*,” that this *Tzchok* (laughter) will come about in the future.²⁵ (the name of the second forefather) means, “I will laugh” in the future tense. This refers to the laughter in the time of revelation which follows the tears of the time of concealment during exile. Specifically at that time, we will address *Yitzchak* as “our father.” That is, it will come out from its opposite, which is the weeping that there was during the time of exile, as known.
+This is likewise the explanation of the verse,²³ “You are our father,” that²⁴ “this refers to *Yitzchak*,” that this *Tzchok* (laughter) will come about in the future.²⁵ That is, it will come out from its opposite, which is the weeping that there was during the time of exile, as known.
 
 footnotes:
 ²³ Isaiah 63:16
 ²⁴ See tractate Shabbat 89b
-²⁵ The word Yitzchak
+²⁵ The word Yitzchak (the name of the second forefather) means, “I will laugh” in the future tense. This refers to the laughter in the time of revelation which follows the tears of the time of concealment during exile. Specifically at that time, we will address Yitzchak as “our father.”
 
 
 ###### The Gate of Unity 6:62
@@ -65639,11 +65609,11 @@ He should not delude himself, thus literally freely destroying his soul. This wi
 (ובכל זה יובן גם כן עיקר הטעם לענין הכלל הגדול בשם הרב המגיד זכרונו לברכה במרה שחורה הטבעית, שהוא כלי הכנה לעונג האמיתי במסירת נפש באחד כו' ולקבלת כל רזין כו' כמו שכתוב בקונטרס באריכות ודי למבין):
 
 
-(From all of the above we may also understand the reason for the great principle, [which was said] in the name of the *Maggid* of *Mezritch* of blessed memory. [That to] naturally [have a dominance of the] “black gall”³³ is a preparatory receptacle to the attainment of true pleasure through self-sacrifice in “One-*Echad*-אחד,”³⁴ When one says the words *HaShem* is One-*HaShem Echad-*יהו״ה אחד he gives his entire life over to *HaShem*-יהו״ה, blessed is He, with true and absolute dedication, even to the point of death for the sake of the sanctification of the Name of *HaShem*-יהו״ה. and for the reception of all the secrets [of Torah]. All this is explained in *Kuntras* [*HaHitpa’alut*] at length. This will suffice those of understanding.)
+(From all of the above we may also understand the reason for the great principle, [which was said] in the name of the *Maggid* of *Mezritch* of blessed memory. [That to] naturally [have a dominance of the] “black gall”³³ is a preparatory receptacle to the attainment of true pleasure through self-sacrifice in “One-*Echad*-אחד,”³⁴ and for the reception of all the secrets [of Torah]. All this is explained in *Kuntras* [*HaHitpa’alut*] at length. This will suffice those of understanding.)
 
 footnotes:
 ³³ A serious nature.
-³⁴ This refers to the recitation of the Shema.
+³⁴ This refers to the recitation of the Shema. When one says the words HaShem is One-HaShem Echad-יהו״ה אחד he gives his entire life over to HaShem-יהו״ה, blessed is He, with true and absolute dedication, even to the point of death for the sake of the sanctification of the Name of HaShem-יהו״ה.
 
 
 
@@ -65716,10 +65686,10 @@ footnotes:
 אני ראשון הוא בחינת מלכות דאין סוף אחר הצמצום הראשון הנקרא מקום פנוי כו'
 
 
-“I am first” refers to *Malchut* of *Ein Sof* (The Unlimited One) after the first *Tzimtzum*, which is known as “the empty place.”³) Shaar 1, Anaf 2
+“I am first” refers to *Malchut* of *Ein Sof* (The Unlimited One) after the first *Tzimtzum*, which is known as “the empty place.”³
 
 footnotes:
-³ See Etz Chayim (Drush Igullim V’Yosher
+³ See Etz Chayim (Drush Igullim V’Yosher) Shaar 1, Anaf 2
 
 
 ###### The Gate of Unity 7:7
@@ -65741,10 +65711,10 @@ footnotes:
 ונעוץ תחלתן בסופן וסופן בתחלתן והיו לאחדים ממש כשלשלת שהאחרונה ביותר קשורה בהעליונה ביותר
 
 
-“Their beginning is bound to their end and their end to their beginning.”⁴, Chapter 1, Mishnah 7 They are literally as one, like a chain whose lowest link is bound to its highest link.
+“Their beginning is bound to their end and their end to their beginning.”⁴ They are literally as one, like a chain whose lowest link is bound to its highest link.
 
 footnotes:
-⁴ See Sefer Yetzirah
+⁴ See Sefer Yetzirah, Chapter 1, Mishnah 7
 
 
 ###### The Gate of Unity 7:9
@@ -65874,11 +65844,11 @@ From this impression (*Reshimu*) He drew out the line and thread (*Kav V’Chut*
 ונקרא אור אין סוף שלפני הצמצום בשם טהירו עילאה ובחינת מקיף הכללי דקו זה בראשיתו נקרא טהירו תתאה כידוע
 
 
-The Unlimited Light before the withdrawal (*Tzimtzum*) is called “The upper purity,”⁸ – The Upper Purity whereas the general encompassing light of this line (*Kav*), at its beginning, is called “The lower purity,”⁹ – The Lower Purity as known.
+The Unlimited Light before the withdrawal (*Tzimtzum*) is called “The upper purity,”⁸ whereas the general encompassing light of this line (*Kav*), at its beginning, is called “The lower purity,”⁹ as known.
 
 footnotes:
-⁸ Tihiru Ila’ah
-⁹ Tihiru Tata’a
+⁸ Tihiru Ila’ah – The Upper Purity
+⁹ Tihiru Tata’a – The Lower Purity
 
 
 ###### The Gate of Unity 7:20
@@ -65966,10 +65936,10 @@ This is as stated in the beginning of *Etz Chayim*, in *Shaar HaKlallim*, and is
 כמו שכתוב אתה קדוש ושמך קדוש כו' כידוע)
 
 
-This is as stated,¹⁰ prayer. “You are holy and Your Name is holy,” as known.)
+This is as stated,¹⁰ “You are holy and Your Name is holy,” as known.)
 
 footnotes:
-¹⁰ In the liturgy of the Amidah
+¹⁰ In the liturgy of the Amidah prayer.
 
 
 ###### The Gate of Unity 7:28
@@ -66002,11 +65972,11 @@ Through the thorough contemplation (*Hitbonenut*) of all the particulars of the 
 והיינו כוונה כללית דפסוק ראשון ביחודא עילאה דקריאת שמע
 
 
-This is the general intention of the first verse of the *Shema*¹¹ recital, [which is] the “Upper Unity.”¹² is the “Upper Unity,” while the second statement of the prayer is the “Lower Unity.”
+This is the general intention of the first verse of the *Shema*¹¹ recital, [which is] the “Upper Unity.”¹²
 
 footnotes:
 ¹¹ Deuteronomy 6:4
-¹² See Zohar Bereshit 18b. The first verse of the Shema
+¹² See Zohar Bereshit 18b. The first verse of the Shema is the “Upper Unity,” while the second statement of the prayer is the “Lower Unity.”
 
 
 ###### The Gate of Unity 7:31
@@ -66045,10 +66015,10 @@ footnotes:
 וכוונה כללית דברוך שם כבוד מלכותו לעולם ועד ביחודא תתאה הוא בחינת מלכות דאין סוף אחר הצמצום
 
 
-However, the general intent of “Blessed is the Name of His glorious kingship forever and ever,”¹⁵ prayer, the statement which immediately follows the first verse of “Listen Israel,” is the “*Baruch Shem Kevod Malchuto LeOlam Va’ed.*” which is the “lower unity,”¹⁶ is the aspect of *Malchut* of the Unlimited One after the *Tzimtzum*.
+However, the general intent of “Blessed is the Name of His glorious kingship forever and ever,”¹⁵ which is the “lower unity,”¹⁶ is the aspect of *Malchut* of the Unlimited One after the *Tzimtzum*.
 
 footnotes:
-¹⁵ In the daily Shema
+¹⁵ In the daily Shema prayer, the statement which immediately follows the first verse of “Listen Israel,” is the “Baruch Shem Kevod Malchuto LeOlam Va’ed.”
 ¹⁶ See tractate Psachim 56a, and Zohar Bereshit 18b
 
 
@@ -66060,10 +66030,10 @@ footnotes:
 שעל זה אמר מלכותך מלכות כל עולמים, עד מלכות דעשיה שהוא ענין אני ראשון ואני אחרון הנזכר לעיל
 
 
-About this it states,¹⁷.” The literal translation is “Your kingdom is an everlasting kingdom.” However, it can also be translated as, “Your kingdom is the kingdom of all the worlds.” (*Malchut* is Kingdom). This signifies how *HaShem*-יהו״ה, blessed is He, not only brings all worlds into existence, but that He is the ruler of them all. “Your kingdom is the kingdom of all worlds,” until *Malchut* (Kingdom) of *Asiyah*. This is the aforementioned matter of “I am first and I am last.”
+About this it states,¹⁷ “Your kingdom is the kingdom of all worlds,” until *Malchut* (Kingdom) of *Asiyah*. This is the aforementioned matter of “I am first and I am last.”
 
 footnotes:
-¹⁷ Psalms 145:13, “Malchutcha Malchut Kol Olamim
+¹⁷ Psalms 145:13, “Malchutcha Malchut Kol Olamim.” The literal translation is “Your kingdom is an everlasting kingdom.” However, it can also be translated as, “Your kingdom is the kingdom of all the worlds.” (Malchut is Kingdom). This signifies how HaShem-יהו״ה, blessed is He, not only brings all worlds into existence, but that He is the ruler of them all.
 
 
 ###### The Gate of Unity 7:35
@@ -66118,10 +66088,10 @@ This general principle is the aspect of the general encompassing of the Circle (
 וזהו פירוש יחיד חי העולמים
 
 
-This is the meaning of the words,¹⁸ and *Yishtabach* prayers of the morning prayers, “*Yachid Chay HaOlamim*” “The Singular One, Life of the worlds.”
+This is the meaning of the words,¹⁸ “The Singular One, Life of the worlds.”
 
 footnotes:
-¹⁸ See the Baruch She’amar
+¹⁸ See the Baruch She’amar and Yishtabach prayers of the morning prayers, “Yachid Chay HaOlamim”
 
 
 ###### The Gate of Unity 7:40
@@ -66132,10 +66102,10 @@ footnotes:
 מבחינת יחיד זה נמשך על ידי צמצום הראשון הנזכר לעיל להיות נקרא חי כל העולמים דאבי''ע שבקו בבחינת מקיף ופנימי כו' וכידוע ודי למבין.
 
 
-From this aspect of “*Yachid –* Singular,” [influence] is drawn down by means of the aforementioned first *Tzimtzum,* to become what is called “the life of the worlds” of *ABY”A,*¹⁹ and *Asiyah.* which are within the line-*Kav* in an encompassing and inner manner, as known. This will suffice those of understanding.
+From this aspect of “*Yachid –* Singular,” [influence] is drawn down by means of the aforementioned first *Tzimtzum,* to become what is called “the life of the worlds” of *ABY”A,*¹⁹ which are within the line-*Kav* in an encompassing and inner manner, as known. This will suffice those of understanding.
 
 footnotes:
-¹⁹ Atzilut, Briyah, Yetzirah
+¹⁹ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 7:41
@@ -66309,10 +66279,10 @@ It is all one complete [matter] from beginning to end. [However,] “They have s
 ויובן כל הנזכר לעיל בדרך קצרה מאד בבחינת הכתרים שבכל עולם
 
 
-All the above may be understood, in a very brief way, from the aspect of the *Ketarim*²³ (crown). The *sefirah* of *Keter* corresponds to the faculty of “pleasure” and “desire,” as will be explained at great length later. of each world.
+All the above may be understood, in a very brief way, from the aspect of the *Ketarim*²³ of each world.
 
 footnotes:
-²³ This word is the plural of Keter
+²³ This word is the plural of Keter (crown). The sefirah of Keter corresponds to the faculty of “pleasure” and “desire,” as will be explained at great length later.
 
 
 ###### The Gate of Unity 7:56
@@ -66334,11 +66304,11 @@ In the aspect of the *Ketarim* there is no aspect of “chaining down” from ca
 כמו בחינת הרצון הפשוט שבעצמיות אור אין סוף, כמו שכתוב כשעלה ברצונו הפשוט כו', בחינת מלכות דאין סוף עצמה כשעלה במחשבה הפשוטה אנא אמלוך כו' שהוא למעלה מרצון להאציל או לברוא כו'
 
 
-For example, the aspect of the simple desire in the Essential Self of the Unlimited Light, as stated,²⁴ “When it arose in His simple desire,” that is, the aspect of *Malchut* of the Unlimited One itself is what arose in His simple thought, [as in the statement] “I shall rule,”²⁵.” These words, “I will rule – *Ana Emloch*” is the original simple desire which arose in His simple thought. which is much higher than the desire to Emanate (*Atzilut*) or to Create (*Briyah*) etc.
+For example, the aspect of the simple desire in the Essential Self of the Unlimited Light, as stated,²⁴ “When it arose in His simple desire,” that is, the aspect of *Malchut* of the Unlimited One itself is what arose in His simple thought, [as in the statement] “I shall rule,”²⁵ which is much higher than the desire to Emanate (*Atzilut*) or to Create (*Briyah*) etc.
 
 footnotes:
 ²⁴ See introduction of Etz Chayim, and Shaar 1, Anaf 2
-²⁵ As stated in the Zohar on “VaYimloch
+²⁵ As stated in the Zohar on “VaYimloch.” These words, “I will rule – Ana Emloch” is the original simple desire which arose in His simple thought.
 
 
 ###### The Gate of Unity 7:58
@@ -66926,10 +66896,10 @@ Furthermore, in this way, the aspect of the general unification of the emotions,
 שעל זה אמר המתנשא מימות עולם כידוע
 
 
-About these [emotions] it states,⁸. “[The King who is exalted and alone,] who is exalted above the days of the world.”
+About these [emotions] it states,⁸ “[The King who is exalted and alone,] who is exalted above the days of the world.”
 
 footnotes:
-⁸ See the morning prayers, blessing of Yotzer
+⁸ See the morning prayers, blessing of Yotzer.
 
 
 ###### The Gate of Unity 8:44
@@ -67416,10 +67386,10 @@ According to all the above mentioned, it is likewise understood that the opposit
 וגם הרי בכל יום מחדש מעשה בראשית למטה מטה
 
 
-Furthermore, we recite [daily],³ recital. “He renews every day…the act of creation” here below [in our physical world].
+Furthermore, we recite [daily],³ “He renews every day…the act of creation” here below [in our physical world].
 
 footnotes:
-³ See the blessings before the Shema
+³ See the blessings before the Shema recital.
 
 
 ###### The Gate of Unity 9:9
@@ -67727,10 +67697,10 @@ footnotes:
 והיינו משום דגם בבחינת ממלא בא ירידת האור והשפע על ידי צמצומים דוקא
 
 
-The reason is because even in the aspect of [the inner light of] *Memaleh*, the light and influence descend specifically by means of *Tzimtzumim.*¹².
+The reason is because even in the aspect of [the inner light of] *Memaleh*, the light and influence descend specifically by means of *Tzimtzumim.*¹²
 
 footnotes:
-¹² This is the plural of Tzimtzum
+¹² This is the plural of Tzimtzum.
 
 
 ###### The Gate of Unity 9:35
@@ -67741,11 +67711,11 @@ footnotes:
 וכידוע דגם בבחינת הקו וחוט שנמשך מעצמות אור אין סוף שנקרא ממלא כל עלמין דאבי''ע בכלל, הרי הוא נמשך על ידי צמצום בתחלה בעצמות
 
 
-As known, even the aspect of the line and thread (*Kav V’Chut*) which is drawn from the Essential Self of the Limitless Light of the Unlimited One and is generally called the inner light¹³. of the worlds of *ABY”A*,¹⁴, *Yetzirah* and *Asiyah*. is, likewise, initially drawn by means of *Tzimtzum* in the Essence.
+As known, even the aspect of the line and thread (*Kav V’Chut*) which is drawn from the Essential Self of the Limitless Light of the Unlimited One and is generally called the inner light¹³ of the worlds of *ABY”A*,¹⁴ is, likewise, initially drawn by means of *Tzimtzum* in the Essence.
 
 footnotes:
-¹³ Memale Kol Almin
-¹⁴ Atzilut, Briyah
+¹³ Memale Kol Almin.
+¹⁴ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 9:36
@@ -67756,10 +67726,10 @@ footnotes:
 והוא צמצום הראשון הנקרא מקום פנוי וחלל ריקן כו' כמו שכתוב בעץ חיים
 
 
-This is the first *Tzimtzum*, which is called the “empty place” (*Makom Panuy*) and the “empty void” (*Challal Reikan*), as stated in *Etz Chayim*.¹⁵, Shaar 1, Anaf 2 (*Drush Igullim V’Yosher*)
+This is the first *Tzimtzum*, which is called the “empty place” (*Makom Panuy*) and the “empty void” (*Challal Reikan*), as stated in *Etz Chayim*.¹⁵
 
 footnotes:
-¹⁵ See Etz Chayim
+¹⁵ See Etz Chayim, Shaar 1, Anaf 2 (Drush Igullim V’Yosher)
 
 
 ###### The Gate of Unity 9:37
@@ -67983,10 +67953,10 @@ However, after the *Tzimtzum*, the desire is drawn into the intellect and emotio
 ומעתה הנה יש להבין דרך פרט בכל ד' עולמות דאבי''ע, דהיינו בכל פרטי ענין עשר ספירות דאבי''ע אורות וכלים והתלבשותן זה בזה
 
 
-We must now understand all the particulars of the four worlds of *ABY”A*¹ and *Asiyah*. in a manner of specifics. In other words, we must understand all the specifics in the matter of the ten *sefirot* of *ABY”A*, their lights and vessels, and their vestments, one within the other.
+We must now understand all the particulars of the four worlds of *ABY”A*¹ in a manner of specifics. In other words, we must understand all the specifics in the matter of the ten *sefirot* of *ABY”A*, their lights and vessels, and their vestments, one within the other.
 
 footnotes:
-¹ Atzilut, Briyah, Yetzirah
+¹ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 10:2
@@ -68041,10 +68011,10 @@ Briefly, this general principle is known, that from the aspect of *Malchut* of t
 אך הנה מתחלה יש לכל מתבונן להתבונן במקור הראשון הנקרא מקורא דקולא
 
 
-However, all those who contemplate should first contemplate upon the Primal Source, Who is called,²) “The Source of everything” (*Mekora D’Koola*).
+However, all those who contemplate should first contemplate upon the Primal Source, Who is called,² “The Source of everything” (*Mekora D’Koola*).
 
 footnotes:
-² See Zohar Bereshit 33a. (Mekora D’Koola
+² See Zohar Bereshit 33a. (Mekora D’Koola)
 
 
 ###### The Gate of Unity 10:7
@@ -69028,10 +68998,10 @@ Now, the analogue for all that was mentioned above about the [human] soul, may b
 וכלול גם שם מעשר ספירות, ונקרא עשר ספירות הגנוזות בהעלם העצמות ממש
 
 
-Included [in the level of *Yachid*] there also are ten *sefirot*. These are called “the ten hidden *sefirot*”¹.” that are hidden in the Essential Self, literally.
+Included [in the level of *Yachid*] there also are ten *sefirot*. These are called “the ten hidden *sefirot*”¹ that are hidden in the Essential Self, literally.
 
 footnotes:
-¹ In Hebrew this is “Eser Sefirot Hagnoozot BeHelem Ha’Atzmoot
+¹ In Hebrew this is “Eser Sefirot Hagnoozot BeHelem Ha’Atzmoot.”
 
 
 ###### The Gate of Unity 11:3
@@ -69125,10 +69095,10 @@ Everything [that becomes revealed] comes because of [this *Heyulie*], and becaus
 וכמו שבגלוי רצון שבא מחמת חפץ חסד זה, כלול מי', חב''ד ומדות כו'
 
 
-Furthermore, the revelation of the desire which comes because of this [*Heyulie*] desire for kindness includes ten [*sefirot*]; *ChaBa”D*,⁴, *Chochmah*, *Binah* and *Da’at*. emotions (*Midot*) etc.
+Furthermore, the revelation of the desire which comes because of this [*Heyulie*] desire for kindness includes ten [*sefirot*]; *ChaBa”D*,⁴ emotions (*Midot*) etc.
 
 footnotes:
-⁴ This is an acronym for the three intellectual sefirot
+⁴ This is an acronym for the three intellectual sefirot, Chochmah, Binah and Da’at.
 
 
 ###### The Gate of Unity 11:11
@@ -69326,10 +69296,10 @@ This [level] is what is called “*Achdut HaPshuta* – Simple Oneness [or Unity
 שיתכן שם בחינת התכללות ואחדות בעשר ספירות וגם הם נקרא עשר ספירות בלי מה, כי הוא למעלה גם מבחינת הכנה להשפעה למטה בגלוי עדיין
 
 
-Here it is possible [to speak of the] “inclusion” and “unification” of the ten *sefirot*, [however,] they too are called⁵” “ten *sefirot* without ‘whatness,’” because they nonetheless are still beyond the aspect of preparing to influence below, in [actual] revelation.
+Here it is possible [to speak of the] “inclusion” and “unification” of the ten *sefirot*, [however,] they too are called⁵ “ten *sefirot* without ‘whatness,’” because they nonetheless are still beyond the aspect of preparing to influence below, in [actual] revelation.
 
 footnotes:
-⁵ See Sefer Yetzirah Chapter 1, Mishnah 2 – “Eser Sefirot Blimah
+⁵ See Sefer Yetzirah Chapter 1, Mishnah 2 – “Eser Sefirot Blimah”
 
 
 ###### The Gate of Unity 11:29
@@ -69500,10 +69470,10 @@ This level is called *Kadmon*-Preceding. In other words, this is the desire for 
 וזהו עדיין לפני הצמצום הראשון הנקרא מקום פנוי וחלל כו' כנזכר לעיל ודי למבין.
 
 
-[All] this is still prior to the first *Tzimtzum*, which is called the “Void” or “Empty Place,”⁸ is called the Void-*Challal-*חלל, and Empty Space-*Makom Panooy*-מקום פנוי. as mentioned previously. This will suffice for those of understanding.
+[All] this is still prior to the first *Tzimtzum*, which is called the “Void” or “Empty Place,”⁸ as mentioned previously. This will suffice for those of understanding.
 
 footnotes:
-⁸ The first Tzimtzum
+⁸ The first Tzimtzum is called the Void-Challal-חלל, and Empty Space-Makom Panooy-מקום פנוי.
 
 
 ###### The Gate of Unity 11:44
@@ -69594,10 +69564,10 @@ Likewise, this is the difference between the light which follows *Tzimtzum*, com
 דמשום זה הוצרך להיות ענין הצמצום הזה, רק בשביל שיוכל להיות הארת האור שבקו, שבא בשביל מקור לאבי''ע כידוע
 
 
-Because of this [infinite difference], the matter of *Tzimtzum* was necessary. It was specifically so that there could be a [limited] ray and line of light, the purpose of which is to be the source of the worlds of *ABY”A*,¹⁰ and *Asiyah*. as known.
+Because of this [infinite difference], the matter of *Tzimtzum* was necessary. It was specifically so that there could be a [limited] ray and line of light, the purpose of which is to be the source of the worlds of *ABY”A*,¹⁰ as known.
 
 footnotes:
-¹⁰ Atzilut, Briyah, Yetzirah
+¹⁰ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 11:52
@@ -69663,10 +69633,10 @@ Included in the spiritual [life force] are all the particular specifics of the p
 (וזהו פירוש כללי למה שכתוב ברוך שאמר והיה העולם
 
 
-(This then, is the general explanation for that which is written,¹¹.” “Blessed is He who said and the world came into being.”
+(This then, is the general explanation for that which is written,¹¹ “Blessed is He who said and the world came into being.”
 
 footnotes:
-¹¹ See the beginning of the daily prayers, “Baruch She’amar
+¹¹ See the beginning of the daily prayers, “Baruch She’amar.”
 
 
 ###### The Gate of Unity 11:58
@@ -69909,10 +69879,10 @@ footnotes:
 וזהו המלך המרומם לבדו, בחינת מלכות דאין סוף שלפני הצמצום
 
 
-This is [also] the meaning of,² recital. “The King who is exalted, alone,” [which refers to] the aspect of *Malchut* of the Unlimited One (*Ein Sof*) before the *Tzimtzum*.
+This is [also] the meaning of,² “The King who is exalted, alone,” [which refers to] the aspect of *Malchut* of the Unlimited One (*Ein Sof*) before the *Tzimtzum*.
 
 footnotes:
-² The blessings of the Shema
+² The blessings of the Shema recital.
 
 
 ###### The Gate of Unity 12:8
@@ -70345,10 +70315,10 @@ However, [we must now] understand the aspect of the *Reshimu* – Impression, wh
 הוא מובן יותר מענינים משלים אחרים, כמו הרושם שעושה האומן
 
 
-This is better understood through other analogies and matters. For example, it is like the blueprint⁸” and it is worthy to note that this shares the same root as “Blueprint – *Roshem*.” that the architect drafts.
+This is better understood through other analogies and matters. For example, it is like the blueprint⁸ that the architect drafts.
 
 footnotes:
-⁸ The word for “Impression” is “Reshimu,
+⁸ The word for “Impression” is “Reshimu,” and it is worthy to note that this shares the same root as “Blueprint – Roshem.”
 
 
 ###### The Gate of Unity 12:46
@@ -70585,10 +70555,10 @@ Rather, it is like the aforementioned analogy [that when a teacher] conveys [a t
 אם כן לפי זה גם אחר כל ההשתלשלות דאבי''ע שעומד במקום פנוי זה, הרי בחינת העלם אור העצמות מקיף וסובב לכל השתלשלות דקו
 
 
-If so, according to this, even after the entire chaining down of the worlds of *ABY”A*¹ and *Asiyah*. which occupy this “empty place,” the aspect of the concealed light of His Essential Self encompasses and surrounds the entire chaining down of the *Kav*-line.
+If so, according to this, even after the entire chaining down of the worlds of *ABY”A*¹ which occupy this “empty place,” the aspect of the concealed light of His Essential Self encompasses and surrounds the entire chaining down of the *Kav*-line.
 
 footnotes:
-¹ Atzilut, Briyah, Yetzirah
+¹ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 13:5
@@ -70658,10 +70628,10 @@ This is because [Creation] is only drawn from the aspect of the *Reshimu*-Impres
 וזהו אתה קדוש ושמך, אור העצמי, קדוש ומובדל
 
 
-This then, is the meaning of [the words],⁴ prayer. “You are holy, and Your Name,” that is, the Light of *HaShem*’s-יהו״ה Essential Self, “is Holy” and removed [from Creation].
+This then, is the meaning of [the words],⁴ “You are holy, and Your Name,” that is, the Light of *HaShem*’s-יהו״ה Essential Self, “is Holy” and removed [from Creation].
 
 footnotes:
-⁴ In the Amidah
+⁴ In the Amidah prayer.
 
 
 ###### The Gate of Unity 13:11
@@ -70745,10 +70715,10 @@ Rather, it is the light of the Essential Self of *HaShem*-יהו״ה, which is t
 ולזה אנו אומרים הוא קיים ושמו קיים
 
 
-This is why we say,⁸ blessing following the *Shema* in the morning prayers. “He endures and His Name endures.”
+This is why we say,⁸ “He endures and His Name endures.”
 
 footnotes:
-⁸ See the liturgy of the Emet VeYatziv
+⁸ See the liturgy of the Emet VeYatziv blessing following the Shema in the morning prayers.
 
 
 ###### The Gate of Unity 13:18
@@ -70759,10 +70729,10 @@ footnotes:
 וכן ברוך הוא וברוך שמו וכהאי גוונא, רק מבחינת אותיות דגליף בטהירו עילאה זה, שהוא מה ששיער בעצמו בכח כו'
 
 
-Likewise, [the statement,] “Blessed is He and Blessed is His name,” and the like, only refer to the “letters” that He “engraved” in the “upper purity,” which is what He estimated within Himself in potential.⁹-ברוך” also means “to draw down,” as indicated by the words of Mishnah (Kilayim 7:1), “One who draws down the vine to the ground-*Hamavreech et HaGefen*-המבריך את הגפן.”
+Likewise, [the statement,] “Blessed is He and Blessed is His name,” and the like, only refer to the “letters” that He “engraved” in the “upper purity,” which is what He estimated within Himself in potential.⁹
 
 footnotes:
-⁹ The Hebrew word “Blessed-Baruch
+⁹ The Hebrew word “Blessed-Baruch-ברוך” also means “to draw down,” as indicated by the words of Mishnah (Kilayim 7:1), “One who draws down the vine to the ground-Hamavreech et HaGefen-המבריך את הגפן.”
 
 
 ###### The Gate of Unity 13:19
@@ -71192,10 +71162,10 @@ This is because of [the fact] that this *Reshimu* – Impression includes everyt
 וכמאמר כל היצור לא נכחד ממך
 
 
-This is like the statement,¹⁴ blessing of the *Rosh HaShanah Musaf* prayer. “All of creation is not concealed from You.”
+This is like the statement,¹⁴ “All of creation is not concealed from You.”
 
 footnotes:
-¹⁴ See Zichronot
+¹⁴ See Zichronot blessing of the Rosh HaShanah Musaf prayer.
 
 
 ###### The Gate of Unity 13:57
@@ -71853,10 +71823,10 @@ This is not the case in regard to the *Heyulie* of a point, in which there is no
 (וזהו מה שכתוב בעץ חיים דכל עיקר הארת הקו אינו רק להיות בחינת מעלה ומטה כמו שיתבאר)
 
 
-(This is the [meaning] of the statement in *Etz Chayim,*¹, Drush Igullim V’Yosher, Shaar 1, Anaf 2 that the whole essential [purpose of the] radiance of the line-*Kav* is solely to bring about the aspects of “up” and “down,” as will be explained.)
+(This is the [meaning] of the statement in *Etz Chayim,*¹ that the whole essential [purpose of the] radiance of the line-*Kav* is solely to bring about the aspects of “up” and “down,” as will be explained.)
 
 footnotes:
-¹ Etz Chayim
+¹ Etz Chayim, Drush Igullim V’Yosher, Shaar 1, Anaf 2
 
 
 ###### The Gate of Unity 14:39
@@ -72035,10 +72005,10 @@ Now, the analogue of all of the above may be understood regarding the aspect of 
 (שהוא יו"ד דס"ג שבטהירו עילאה כמו שכתוב בספר עמק המלך)
 
 
-(This is the *Yod-*י of *Sa”G-*ס״ג (יו״ד ה״י וא״ו ה״י) of the Upper Purity, as stated in the book *Emek HaMelech*.)¹ – Shaar “*Yod* of the name of *Sa”G-*ס״ג.”
+(This is the *Yod-*י of *Sa”G-*ס״ג (יו״ד ה״י וא״ו ה״י) of the Upper Purity, as stated in the book *Emek HaMelech*.)¹
 
 footnotes:
-¹ See Emek HaMelech
+¹ See Emek HaMelech – Shaar “Yod of the name of Sa”G-ס״ג.”
 
 
 ###### The Gate of Unity 15:3
@@ -72187,10 +72157,10 @@ For this reason, we may [now] understand the answer to two [seemingly paradoxica
 הא' אשר בכחו דוקא לאכללא שמאלא בימינא כו'
 
 
-The first [aspect of the *Kav-*line] is that it has the power to “include the left in the right etc.”⁴ beginning of Parshat Korach.
+The first [aspect of the *Kav-*line] is that it has the power to “include the left in the right etc.”⁴
 
 footnotes:
-⁴ See Zohar,
+⁴ See Zohar, beginning of Parshat Korach.
 
 
 ###### The Gate of Unity 15:16
@@ -72435,10 +72405,10 @@ At times it will radiate in one way, and at times it will radiate in another way
 ולזה הטעם כל בחינת התחדשות אור באבי''ע, הכל מעצמות אור אין סוף שלפני הצמצום דוקא
 
 
-For this reason, any aspect of **new** light [found] within *ABY”A*⁶ and *Asiyah*. comes specifically from the Essential Self of the limitless light of the Unlimited One, *HaShem*-יהו״ה, blessed is He, which precedes the *Tzimtzum*.
+For this reason, any aspect of **new** light [found] within *ABY”A*⁶ comes specifically from the Essential Self of the limitless light of the Unlimited One, *HaShem*-יהו״ה, blessed is He, which precedes the *Tzimtzum*.
 
 footnotes:
-⁶ Atzilut, Briyah, Yetzirah
+⁶ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 15:38
@@ -72758,10 +72728,10 @@ This being the case, even the aspect of the restraint and expression of [the *Ka
 והנה מעתה יש להבין בפרטי ענין הקו וחוט זה, איך שיש בו בחינת מקיפים ופנימיים
 
 
-We now must understand the specifics of the matter of this Line and Thread (*Kav V’Chut*), [and] how it has [both] the aspects of encompassing [lights] and inner [lights].¹, and inner lights are called *Pnimim*.
+We now must understand the specifics of the matter of this Line and Thread (*Kav V’Chut*), [and] how it has [both] the aspects of encompassing [lights] and inner [lights].¹
 
 footnotes:
-¹ Encompassing lights are called Makifim
+¹ Encompassing lights are called Makifim, and inner lights are called Pnimim.
 
 
 ###### The Gate of Unity 16:2
@@ -72786,11 +72756,11 @@ footnotes:
 ובחינת מקיף ועיגול הראשון הוא הנקרא טהירו תתאה כו', והוא בחינת המקיף הכללי שמקיף לד' עולמות דאבי''ע בשווה כמו שכתוב בעץ חיים
 
 
-[It is] this aspect of the first encompassing circle that is called “the Lower Purity.”³ The Lower Purity This is the aspect of the general encompassing [light], which encompasses the four worlds of *ABY”A*⁴ and *Asiyah*. equally, as stated in [the beginning of] *Etz Chayim*.
+[It is] this aspect of the first encompassing circle that is called “the Lower Purity.”³ This is the aspect of the general encompassing [light], which encompasses the four worlds of *ABY”A*⁴ equally, as stated in [the beginning of] *Etz Chayim*.
 
 footnotes:
-³ Tihiroo Tata’a –
-⁴ Atzilut, Briyah, Yetzirah
+³ Tihiroo Tata’a – The Lower Purity
+⁴ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 16:4
@@ -73212,10 +73182,10 @@ This then, is the aspect of the beginning of the Line (*Kav*). That is, it is th
 שנקרא מקיף כללי לכללות כל הד' עולמות דאבי''ע, שמקיף אותם בשוה
 
 
-[This first “circle”] is called the general encompassing [light] of the four worlds of *ABY”A,*⁷ and *Asiyah*. and encompasses them [all] equally.
+[This first “circle”] is called the general encompassing [light] of the four worlds of *ABY”A,*⁷ and encompasses them [all] equally.
 
 footnotes:
-⁷ Atzilut, Briyah, Yetzirah
+⁷ Atzilut, Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 16:42
@@ -73378,10 +73348,10 @@ This [Primal Thought] is called “The life of all the worlds,” from the “he
 ואדרבה סוף מעשה, כמו בסוף אלף הז', עלה במחשבה קדומה זו תחלה כמו שכתוב במקום אחר באריכות
 
 
-On the contrary, [as it states,³ prayer of Friday night. “The end action arose first in thought”]. [This is to say that] “The end action,” such as the end of the seventh millennium, “arose” within this Primal Thought “first,” as explained elsewhere at length.
+On the contrary, [as it states,³ “The end action arose first in thought”]. [This is to say that] “The end action,” such as the end of the seventh millennium, “arose” within this Primal Thought “first,” as explained elsewhere at length.
 
 footnotes:
-³ See Lecha Dodee
+³ See Lecha Dodee prayer of Friday night.
 
 
 ###### The Gate of Unity 17:12
@@ -73392,12 +73362,12 @@ footnotes:
 (ובלשון הזהר נקרא עתיקא דעתיקין או עתיקא סתימאה והוא בחינת רעוא דכל רעווין עילאין דאתגליין במצחא דעתיקא קדישא כו'
 
 
-(In the terminology of the *Zohar* this [Primal Thought] is called “*Ateeka D’Ateekin*-The Ancient of the Ancients”⁴) 128a-b, and elsewhere. or⁵) 129a, 132a, and elsewhere. “*Ateeka Stima’ah*-The Concealed Ancient One.” This is the aspect of, “The Supernal Desire of all Desires, which is revealed in the forehead of the Holy Ancient One (*Atika Kadisha*).”⁶) 129a, 136b - “*Rayva D’Kol Rayvin Ila’een, D’Itgalyn B’Metzcha D’Atika Kadisha.*”
+(In the terminology of the *Zohar* this [Primal Thought] is called “*Ateeka D’Ateekin*-The Ancient of the Ancients”⁴ or⁵ “*Ateeka Stima’ah*-The Concealed Ancient One.” This is the aspect of, “The Supernal Desire of all Desires, which is revealed in the forehead of the Holy Ancient One (*Atika Kadisha*).”⁶
 
 footnotes:
-⁴ See Zohar II 165b; Zohar III (Idra Rabba
-⁵ See Zohar III (Idra Rabba
-⁶ See Zohar III (Idra Rabba
+⁴ See Zohar II 165b; Zohar III (Idra Rabba) 128a-b, and elsewhere.
+⁵ See Zohar III (Idra Rabba) 129a, 132a, and elsewhere.
+⁶ See Zohar III (Idra Rabba) 129a, 136b - “Rayva D’Kol Rayvin Ila’een, D’Itgalyn B’Metzcha D’Atika Kadisha.”
 
 
 ###### The Gate of Unity 17:13
@@ -73860,10 +73830,10 @@ footnotes:
 רק בבחינת הקו ובחינת אדם קדמון כו' שהוא בחינת מקור הראשון לכל ההשתלשלות, יוכל לבא בהשגה בריבוי ההשתלשלות עד עשר ספירות שבאצילות בבי''ע כו'
 
 
-Rather, we are permitted to speak only in regard to the aspect of the *Kav-*Line and the aspect of *Adam Kadmon* (Primordial Man). [Since] this is the aspect of the first source of the entire chaining down [of the worlds], it may, therefore, be comprehended in [relation to] the many descents [that take place] until [the comprehension of how] the ten *sefirot* of [the world of] *Atzilut* become [invested] within *BY”A.*¹¹ and *Asiyah*.
+Rather, we are permitted to speak only in regard to the aspect of the *Kav-*Line and the aspect of *Adam Kadmon* (Primordial Man). [Since] this is the aspect of the first source of the entire chaining down [of the worlds], it may, therefore, be comprehended in [relation to] the many descents [that take place] until [the comprehension of how] the ten *sefirot* of [the world of] *Atzilut* become [invested] within *BY”A.*¹¹
 
 footnotes:
-¹¹ Briyah, Yetzirah
+¹¹ Briyah, Yetzirah and Asiyah.
 
 
 ###### The Gate of Unity 17:54
@@ -73914,11 +73884,11 @@ This is because the World of the Unlimited One, *HaShem*-יהו״ה, blessed is 
 ובחינת רצון קדום הנזכר לעיל נקרא שמו הגדול, שמו גימטריא רצון, והוא ענין יהא שמיה רבה מברך כו'
 
 
-[In contrast], the aforementioned aspect of the Primal Desire (*Ratzon Kadoom*) is called “His Great Name.” “His Name-*Shmo*-שמו-346” is the same numerical value as “Desire-*Ratzon*-רצון-346.”¹⁵ This is the [explanation] of the matter of [the words of the *Kaddish* prayer,] “May His Great Name be blessed etc.”¹⁶ברוך” also means to “draw down.”)
+[In contrast], the aforementioned aspect of the Primal Desire (*Ratzon Kadoom*) is called “His Great Name.” “His Name-*Shmo*-שמו-346” is the same numerical value as “Desire-*Ratzon*-רצון-346.”¹⁵ This is the [explanation] of the matter of [the words of the *Kaddish* prayer,] “May His Great Name be blessed etc.”¹⁶)
 
 footnotes:
 ¹⁵ See Pri Etz Chayim (Shaar Kriyat Shma), Shaar 8, and end of chapter 28.
-¹⁶ As mentioned previously, the word “Blessed-Baruch-
+¹⁶ As mentioned previously, the word “Blessed-Baruch-ברוך” also means to “draw down.”
 
 
 ###### The Gate of Unity 17:58
@@ -74866,10 +74836,10 @@ This is similar to any aspect of the “revelation of the concealed,” in that 
 והיינו כמו ויאצל מן הרוח, שאין זה רוחו של משה
 
 
-Moreover, this is the meaning [of the word *Atzilut*-Emanation,] as in [the verse],⁴ 11:25. “And He emanated from the spirit,” which was not the [actual] spirit of Moshe [itself].
+Moreover, this is the meaning [of the word *Atzilut*-Emanation,] as in [the verse],⁴ “And He emanated from the spirit,” which was not the [actual] spirit of Moshe [itself].
 
 footnotes:
-⁴ Beha’alotcha
+⁴ Beha’alotcha 11:25.
 
 
 ###### The Gate of Unity 19:38
@@ -75630,10 +75600,10 @@ In other words, [this is] the aspect of the composition of fire and water [toget
 ובזה יובן כללות ענין ההתכללות דג' קוין דנאצלים, חח''ן מימין ובג''ה משמאל ודת''י באמצע כו'
 
 
-With all the above [in mind], the general matter of the inter-inclusions of the three emanated lines may be understood. [The *sefirot* of] *Chochmah, Chessed* and *Netzach* are to the right, *Binah, Gevurah* and *Hod* are to the left, and *Da’at, Tiferet* and *Yesod* are in the middle.¹ and *Netzach* are called *ChaCha”N*. *Binah, Gevurah* and *Hod* are called *BoGa”H*. *Da’at, Tiferet* and *Yesod* are known as *DaTi”Y*. (It is this configuration of the *sefirot* into three lines, right, left and middle, which is usually depicted as “The Tree of Life.” This configuration of the three lines of the *sefirot* as they are inter-included, is generally called the ten *sefirot* of *Yosher*.)
+With all the above [in mind], the general matter of the inter-inclusions of the three emanated lines may be understood. [The *sefirot* of] *Chochmah, Chessed* and *Netzach* are to the right, *Binah, Gevurah* and *Hod* are to the left, and *Da’at, Tiferet* and *Yesod* are in the middle.¹
 
 footnotes:
-¹ These three lines are known in Kabbalah and Chassidut by their abbreviations. Chochmah, Chessed
+¹ These three lines are known in Kabbalah and Chassidut by their abbreviations. Chochmah, Chessed and Netzach are called ChaCha”N. Binah, Gevurah and Hod are called BoGa”H. Da’at, Tiferet and Yesod are known as DaTi”Y. (It is this configuration of the sefirot into three lines, right, left and middle, which is usually depicted as “The Tree of Life.” This configuration of the three lines of the sefirot as they are inter-included, is generally called the ten sefirot of Yosher.)
 
 
 ###### The Gate of Unity 21:2
@@ -75669,10 +75639,10 @@ footnotes:
 והוא מבחינת חכמה שבכתר כו', וכידוע בכונות דהגדול הגבור והנורא כו'.
 
 
-[In other words, it is] from the aspect of *Chochmah* of *Keter* [that a distinction of three lines begins], as known regarding the [Kabbalistic] intentions of [the words] “The Great, The Mighty and The Awesome”³ prayer. As mentioned previously, “The Great – *HaGadol*” represents *Chessed* (Kindness) to the right, “The Mighty – *HaGibor*” represents *Gevurah* (Might/Judgment) to the left, and “The Awesome” represents the median conduct, the middle line which synthesizes the right and the left, which is *Tiferet* (Beauty/Mercy). etc.
+[In other words, it is] from the aspect of *Chochmah* of *Keter* [that a distinction of three lines begins], as known regarding the [Kabbalistic] intentions of [the words] “The Great, The Mighty and The Awesome”³ etc.
 
 footnotes:
-³ See the beginning of Amidah
+³ See the beginning of Amidah prayer. As mentioned previously, “The Great – HaGadol” represents Chessed (Kindness) to the right, “The Mighty – HaGibor” represents Gevurah (Might/Judgment) to the left, and “The Awesome” represents the median conduct, the middle line which synthesizes the right and the left, which is Tiferet (Beauty/Mercy).
 
 
 ###### The Gate of Unity 21:5
@@ -75694,10 +75664,10 @@ The explanation of these matters is that the aspect of the inter-inclusions of t
 והענין הוא דקו הימין חח''ן, הרי החסד ענף החכמה ומובדל הימנה
 
 
-The [explanation of the] matter is that in the right line of *ChaCha”N,*⁴ and *Netzach* *Chessed* – Kindness is an offshoot of *Chochmah* – Insight, but is [nonetheless] separate from it.
+The [explanation of the] matter is that in the right line of *ChaCha”N,*⁴ *Chessed* – Kindness is an offshoot of *Chochmah* – Insight, but is [nonetheless] separate from it.
 
 footnotes:
-⁴ Chochmah, Chessed
+⁴ Chochmah, Chessed and Netzach
 
 
 ###### The Gate of Unity 21:7
@@ -75730,10 +75700,10 @@ Similarly, *Netzach* – Conquest is an offshoot of *Chessed*, but is [nonethele
 וקו השמאל היפוכו, כמו שכל המטה כלפי דין שנסתעף הימנו מידת הדין כו'
 
 
-[On the other hand] the left line [of *BoGa”H*⁵ and *Hod*.] is the opposite [of the above]. For example, the [emotional] quality of judgment, branches out from an intellect that leans towards judgment.
+[On the other hand] the left line [of *BoGa”H*⁵] is the opposite [of the above]. For example, the [emotional] quality of judgment, branches out from an intellect that leans towards judgment.
 
 footnotes:
-⁵ Binah, Gevurah
+⁵ Binah, Gevurah and Hod.
 
 
 ###### The Gate of Unity 21:10
@@ -75783,10 +75753,10 @@ footnotes:
 ובחינת ההתכללות דב' קוין הללו שיבואו להתחבר במקום א', הוא על ידי קו האמצעי דת''י כו'
 
 
-Now, the aspect of the inter-inclusion of these two [opposite] lines, so that they come to be connected [and synthesized] as one, is by means of the middle line of *DaTi”Y*.⁸ and *Yesod*
+Now, the aspect of the inter-inclusion of these two [opposite] lines, so that they come to be connected [and synthesized] as one, is by means of the middle line of *DaTi”Y*.⁸
 
 footnotes:
-⁸ Da’at, Tiferet
+⁸ Da’at, Tiferet and Yesod
 
 
 ###### The Gate of Unity 21:14
@@ -75834,10 +75804,10 @@ We find that [specifically] in *Da’at*, the two conceptual opposites of *Chess
 וכך מדת התפארת מכריע בין חסד וגבורה
 
 
-Similarly, the quality of *Tiferet* mediates between [the heartfelt emotion of] *Chessed* and [the heartfelt emotion of] *Gevurah*.¹¹) Shaar 9; Chapter 3.
+Similarly, the quality of *Tiferet* mediates between [the heartfelt emotion of] *Chessed* and [the heartfelt emotion of] *Gevurah*.¹¹
 
 footnotes:
-¹¹ See Pardes Rimonim of Rabbi Moshe Cordovero, (Shaar HaMachri’in
+¹¹ See Pardes Rimonim of Rabbi Moshe Cordovero, (Shaar HaMachri’in) Shaar 9; Chapter 3.
 
 
 ###### The Gate of Unity 21:18
@@ -76120,10 +76090,10 @@ footnotes:
 והוא בחינת קרומא דאוירא כמו שכתוב במקום אחר באריכות
 
 
-This is the aspect of the *Krooma D’Aveera*¹⁹) 128b. (“Airy Membrane”), as explained elsewhere at length.
+This is the aspect of the *Krooma D’Aveera*¹⁹ (“Airy Membrane”), as explained elsewhere at length.
 
 footnotes:
-¹⁹ Zohar III (Idra Rabba
+¹⁹ Zohar III (Idra Rabba) 128b.
 
 
 ###### The Gate of Unity 21:42
@@ -76587,10 +76557,10 @@ This is similar to the *Tzimtzum-*constriction of any light of influence, so tha
 וכן התחלקות ע''ב גשרים כו', וכן יסורים של אהבה, וכאב את בן ירצה, מייסרו
 
 
-This [principle] also applies to the divisions of the “72 bridges”⁷) calls *HaShem*’s-יהו״ה name of 72 by the term “the 72 Bridges.” This refers to the name that arises from the three verses that begin with the words, “*VaYisa, VaYavo, VaYeit*” (Exodus 14:19-21). Each of these verses possess 72 letters, and they into 72 three letter combinations, made up of the letters of these three verses. This name is a name of Kindness, as indicated by the fact that the numerical value of 72 is Kindness-*Chessed-*חסד. However, it is expressed through the vehicle and vessels of *Gevurah-*Sternness, as indicated by the fact that the numerical value of 3 verses x 72 letters = 216, which is the numerical value of Judgment-Gevurah-גבורה-216. (Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 3, The Gate explaining that the Explicit Name (*Shem HaMeforash*) is ע״ב-72 and יר״ו-216.) and likewise to the “afflictions of love,” [as stated,⁸ “For *HaShem*-יהו״ה admonishes the one He loves,] and like a father, he desires His child.”
+This [principle] also applies to the divisions of the “72 bridges”⁷ and likewise to the “afflictions of love,” [as stated,⁸ “For *HaShem*-יהו״ה admonishes the one He loves,] and like a father, he desires His child.”
 
 footnotes:
-⁷ See Pardes Rimonim, Shaar 21 (Shaar Pratey HaShemot), Chapter 5. Rabbi Nechunia Ben HaKanah (Sefer HaBahir
+⁷ See Pardes Rimonim, Shaar 21 (Shaar Pratey HaShemot), Chapter 5. Rabbi Nechunia Ben HaKanah (Sefer HaBahir) calls HaShem’s-יהו״ה name of 72 by the term “the 72 Bridges.” This refers to the name that arises from the three verses that begin with the words, “VaYisa, VaYavo, VaYeit” (Exodus 14:19-21). Each of these verses possess 72 letters, and they into 72 three letter combinations, made up of the letters of these three verses. This name is a name of Kindness, as indicated by the fact that the numerical value of 72 is Kindness-Chessed-חסד. However, it is expressed through the vehicle and vessels of Gevurah-Sternness, as indicated by the fact that the numerical value of 3 verses x 72 letters = 216, which is the numerical value of Judgment-Gevurah-גבורה-216. (Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 3, The Gate explaining that the Explicit Name (Shem HaMeforash) is ע״ב-72 and יר״ו-216.)
 ⁸ Proverbs 3:12
 
 
@@ -76727,11 +76697,11 @@ Nonetheless, since each one is specifically an actualization for something that 
 וכמו גבריאל שהציל לאברהם, וכן צינן את הגחלים
 
 
-This may be illustrated [by the fact that it was the angel] “Gavriel who [offered to] save Avraham,”¹¹ and similarly, [by the fact that it was Gavriel] who¹² (porch) and the Altar there were about twenty five men. Their backs were towards the temple of HaShem, and they faced east, and they bowed down eastward, to the sun.” The Talmud continues, “From the fact that it states that they faced east don’t we know that their backs were towards the temple of HaShem? Rather, what do we learn from the fact that their backs were turned towards the temple of HaShem? This teaches us that they were revealing themselves, and defecating (towards the *Shechinah*). The Holy One blessed be He said to (the angel) Michael, “Michael, your people have sinned.” Michael answered, “Master of the Universe, isn’t it enough that there are good people amongst them?” The Holy One blessed be He answered him, “I will burn them, including the good ones that are amongst them (because they did not rebuke the sinners).” Then (Ezekiel 10:2) “G-d spoke to the man who was clothed in linen (referring to Gavriel) and said, “Go in between the wheels (referring to the *Ophanim* angels), under the cherub (referring to the *Chayot HaKodesh* angels), and fill your hand with coals of fire from between the cherubim, and throw them upon the city.” And he went in, in my (Ezekiel’s) sight.” It then continues and says (Ezekiel 10:7) “And the cherub stretched forth his hand from between the cherubim to the fire that was between the cherubim, and he took thereof and gave it into the hands of him that was clothed with linen (Gavriel), who took it and went out.” Rav Channa Bar Bizna said in the name of Rabbi Shimon Chasidah, “Had the coals not cooled from the hands of the cherub to the hands of Gavriel, there would not remain even a remnant or a refugee from the enemies of Israel.” (Note: The term “The enemies of Israel” is a euphemism for Israel themselves. The Talmud did not wish to express a curse in regard to the Jewish people so it turned it around against their enemies.) We see from this story that the coals cooled in the hands of Gavriel, the angel of **fire**. Now, seemingly, they should have gotten hotter in his hands. However, because he possesses the quality of *Chessed* as well, he is actually capable of cooling the coals. “cooled the coals.”
+This may be illustrated [by the fact that it was the angel] “Gavriel who [offered to] save Avraham,”¹¹ and similarly, [by the fact that it was Gavriel] who¹² “cooled the coals.”
 
 footnotes:
 ¹¹ Talmud Bavli, Pesachim 118a – When he was thrown into the fiery furnace by Nimrod.
-¹² Talmud Bavli, Yoma 77a – It states (Ezekiel 8:16), “He brought me to the inner court of the house of HaShem, and behold, at the door of the temple of HaShem, between the Ulam
+¹² Talmud Bavli, Yoma 77a – It states (Ezekiel 8:16), “He brought me to the inner court of the house of HaShem, and behold, at the door of the temple of HaShem, between the Ulam (porch) and the Altar there were about twenty five men. Their backs were towards the temple of HaShem, and they faced east, and they bowed down eastward, to the sun.” The Talmud continues, “From the fact that it states that they faced east don’t we know that their backs were towards the temple of HaShem? Rather, what do we learn from the fact that their backs were turned towards the temple of HaShem? This teaches us that they were revealing themselves, and defecating (towards the Shechinah). The Holy One blessed be He said to (the angel) Michael, “Michael, your people have sinned.” Michael answered, “Master of the Universe, isn’t it enough that there are good people amongst them?” The Holy One blessed be He answered him, “I will burn them, including the good ones that are amongst them (because they did not rebuke the sinners).” Then (Ezekiel 10:2) “G-d spoke to the man who was clothed in linen (referring to Gavriel) and said, “Go in between the wheels (referring to the Ophanim angels), under the cherub (referring to the Chayot HaKodesh angels), and fill your hand with coals of fire from between the cherubim, and throw them upon the city.” And he went in, in my (Ezekiel’s) sight.” It then continues and says (Ezekiel 10:7) “And the cherub stretched forth his hand from between the cherubim to the fire that was between the cherubim, and he took thereof and gave it into the hands of him that was clothed with linen (Gavriel), who took it and went out.” Rav Channa Bar Bizna said in the name of Rabbi Shimon Chasidah, “Had the coals not cooled from the hands of the cherub to the hands of Gavriel, there would not remain even a remnant or a refugee from the enemies of Israel.” (Note: The term “The enemies of Israel” is a euphemism for Israel themselves. The Talmud did not wish to express a curse in regard to the Jewish people so it turned it around against their enemies.) We see from this story that the coals cooled in the hands of Gavriel, the angel of fire. Now, seemingly, they should have gotten hotter in his hands. However, because he possesses the quality of Chessed as well, he is actually capable of cooling the coals.
 
 
 ###### The Gate of Unity 22:51
@@ -76836,10 +76806,10 @@ However, this is not at all a contradiction, since this [phenomenon] is the aspe
 וכמו שכתוב במקום אחר בענין התכללות דשם מ''ב ושם ע''ב, שהן ב' פרשיות דקריאת שמע כו'
 
 
-This is in accordance to that which is explained elsewhere regarding the matter of the inter-inclusions of the name of seventy-two and the name of forty-two, which are the [first] two paragraphs of the *Shema* recital.¹⁵ recital has 42 words, beginning with the word “*V’Ahavta* – And you shall love” until the end of the paragraph. This paragraph corresponds to the name of 42 letters. It is explained in the writings of the *Arizal* that the name of 42 letters (of *Ana B’Koach*) is a name of Sternness-*Gevurah*. In contrast, the second paragraph of the *Shema* recital has 72 words, beginning with “*V’Hayah* – And it shall come to pass” until the word “*V’Samtem* – And you shall place them.” The name of 72 is a name of kindness (as is indicated by its numerical value, which is equal to the word *Chessed*, as mentioned previously). Now, the first paragraph speaks of love of *HaShem*-יהו״ה (*Chessed*), while the second paragraph speaks of the retribution which will ensue when one strays from *HaShem*-יהו״ה (*Gevurah*). So although the first paragraph represents *Gevurah*, it is expressed through vessels (i.e. letters) of *Chessed*. In contrast, the second paragraph represents *Chessed*, but is expressed through vessels of *Gevurah*. (Also see the *Kavanot* of the Arizal to the *Shema* recital*.*)
+This is in accordance to that which is explained elsewhere regarding the matter of the inter-inclusions of the name of seventy-two and the name of forty-two, which are the [first] two paragraphs of the *Shema* recital.¹⁵
 
 footnotes:
-¹⁵ The first paragraph of the Shema
+¹⁵ The first paragraph of the Shema recital has 42 words, beginning with the word “V’Ahavta – And you shall love” until the end of the paragraph. This paragraph corresponds to the name of 42 letters. It is explained in the writings of the Arizal that the name of 42 letters (of Ana B’Koach) is a name of Sternness-Gevurah. In contrast, the second paragraph of the Shema recital has 72 words, beginning with “V’Hayah – And it shall come to pass” until the word “V’Samtem – And you shall place them.” The name of 72 is a name of kindness (as is indicated by its numerical value, which is equal to the word Chessed, as mentioned previously). Now, the first paragraph speaks of love of HaShem-יהו״ה (Chessed), while the second paragraph speaks of the retribution which will ensue when one strays from HaShem-יהו״ה (Gevurah). So although the first paragraph represents Gevurah, it is expressed through vessels (i.e. letters) of Chessed. In contrast, the second paragraph represents Chessed, but is expressed through vessels of Gevurah. (Also see the Kavanot of the Arizal to the Shema recital.)
 
 
 ###### The Gate of Unity 22:60
@@ -76861,11 +76831,11 @@ Another example [of this principle] is [the fact that] the binding of Yitzchak w
 וכתנופת הלוים, שנכללו בחסדים דכהנים
 
 
-[This is] likewise the case in regard to the “waving”¹⁶ of the Levites, who became included within the Kindnesses of the *Kohanim*-Priests.¹⁷ while the Priests (*Kohanim*) are rooted on the side of *Chessed*.
+[This is] likewise the case in regard to the “waving”¹⁶ of the Levites, who became included within the Kindnesses of the *Kohanim*-Priests.¹⁷
 
 footnotes:
 ¹⁶ See Numbers 8:5 through 8:21
-¹⁷ The Levites are rooted on the side of Gevurah,
+¹⁷ The Levites are rooted on the side of Gevurah, while the Priests (Kohanim) are rooted on the side of Chessed.
 
 
 ###### The Gate of Unity 22:62
@@ -77057,10 +77027,10 @@ footnotes:
 כמו שכתוב זכרונם לברכה אליו ולא למדותיו, גם לא למדותיו העצמיים כו' וכמו שיתבאר בעזרת השם ודי למבין):
 
 
-This is in accordance to the statement of our Sages,²⁴), Chapter 2, citing Sifrei. “[One must pray] to Him [alone], and not to His qualities,” not even to His essential qualities. All this will be further explained, with the help of *HaShem*-יהו״ה, blessed is He. This will suffice for those of understanding.)
+This is in accordance to the statement of our Sages,²⁴ “[One must pray] to Him [alone], and not to His qualities,” not even to His essential qualities. All this will be further explained, with the help of *HaShem*-יהו״ה, blessed is He. This will suffice for those of understanding.)
 
 footnotes:
-²⁴ Pardes Rimonim, Shaar 32 (Shaar HaKavanah
+²⁴ Pardes Rimonim, Shaar 32 (Shaar HaKavanah), Chapter 2, citing Sifrei.
 
 
 
@@ -77085,10 +77055,10 @@ footnotes:
 ויש בו מבחינת האחרונה שבמאציל, והוא בפנימיות שבו, והוא שרש וראש לנאצלים בחיצוניות שבו, וכמו שכתוב בעץ חיים
 
 
-In its inner aspect it possesses something of the last level of the Emanator, while in its external aspect it is the root and head of the Emanated, as stated in *Etz Chayim.*¹), Chapter 1.
+In its inner aspect it possesses something of the last level of the Emanator, while in its external aspect it is the root and head of the Emanated, as stated in *Etz Chayim.*¹
 
 footnotes:
-¹ See Etz Chayim, Shaar 42 (Shaar Drushei ABY”A
+¹ See Etz Chayim, Shaar 42 (Shaar Drushei ABY”A), Chapter 1.
 
 
 ###### The Gate of Unity 23:3
@@ -77110,10 +77080,10 @@ Moreover, as known, the first three *sefirot* of *Atik Yomin* are separate and e
 וזהו המתנשא מימיות עולם
 
 
-This is [the meaning of the words,]². “[The King who alone is exalted…] who transcends the days of the world.”
+This is [the meaning of the words,]² “[The King who alone is exalted…] who transcends the days of the world.”
 
 footnotes:
-² See the liturgy of the morning blessings of the Shema
+² See the liturgy of the morning blessings of the Shema.
 
 
 ###### The Gate of Unity 23:5
@@ -77138,10 +77108,10 @@ footnotes:
 ויש להבין בזה דרך פרט, בהיות שעתיק יומין ואריך אנפין נחשב לאחד, רק שבכללות נחשב בחינת עתיק יומין מסוף עולם האין סוף, ובחינת אריך אנפין הוא שרש וראש לנאצלים, כמו שכתוב בעץ חיים.
 
 
-Now, we must understand this in a manner of particulars, since *Atik Yomin* and *Arich Anpin* are considered to be one, except that in general, the aspect of *Atik Yomin* is considered to be the end of the World of the Unlimited One, whereas the aspect of *Arich Anpin* is the root and beginning of the Emanated [worlds], as stated in *Etz Chayim*.⁴), Chapter 1.
+Now, we must understand this in a manner of particulars, since *Atik Yomin* and *Arich Anpin* are considered to be one, except that in general, the aspect of *Atik Yomin* is considered to be the end of the World of the Unlimited One, whereas the aspect of *Arich Anpin* is the root and beginning of the Emanated [worlds], as stated in *Etz Chayim*.⁴
 
 footnotes:
-⁴ See Etz Chayim, Shaar 42 (Shaar Drushei ABY”A
+⁴ See Etz Chayim, Shaar 42 (Shaar Drushei ABY”A), Chapter 1.
 
 
 ###### The Gate of Unity 23:7
@@ -77488,10 +77458,10 @@ Their principal existence and source is the pleasure [in them], as is clearly ob
 וכמו שאמר אלמלא חדווה דשמעתא כו'
 
 
-This is in accordance with the statement,⁷ (lust) should be banished from the world, except during the time of marital relations.” [Rabbi Yehuda] answered him, “By your life! The *Yetzer Hara* (lust) is necessary for the world, just as rain [is necessary] for the world. If not for the *Yetzer Hara* (lust), there would be no pleasure in learning [Torah].” “Were it not… for the pleasure in [Torah] study etc.”
+This is in accordance with the statement,⁷ “Were it not… for the pleasure in [Torah] study etc.”
 
 footnotes:
-⁷ See Zohar I 138a - Rabbi Yitzchak the son of Rabbi Yossi was traveling from Kaputkia to Lud. He encountered Rabbi Yehuda. Rabbi Yitzchak said to him, “Say that our associates, the Sages of the Mishnah, should be awakened to this matter; that the Yetzer Hara
+⁷ See Zohar I 138a - Rabbi Yitzchak the son of Rabbi Yossi was traveling from Kaputkia to Lud. He encountered Rabbi Yehuda. Rabbi Yitzchak said to him, “Say that our associates, the Sages of the Mishnah, should be awakened to this matter; that the Yetzer Hara (lust) should be banished from the world, except during the time of marital relations.” [Rabbi Yehuda] answered him, “By your life! The Yetzer Hara (lust) is necessary for the world, just as rain [is necessary] for the world. If not for the Yetzer Hara (lust), there would be no pleasure in learning [Torah].”
 
 
 ###### The Gate of Unity 23:38
@@ -77822,10 +77792,10 @@ This is [understood] by way of the aforementioned analogy of the pleasure that e
 וזה שכתוב בעץ חיים, דעתיק יומין ואריך אנפין, שהוא התענוג והרצון, שמהות אחד הם, (ונקרא ג' רישין דמתגלפין דא לגו מן דא כו' ולפעמים זה פנימי כו' כנזכר לעיל(ואין זה בלא זה
 
 
-This then, is the [meaning] of the statement in *Etz Chayim*, that *Atik Yomin* and *Arich Anpin,* which are the pleasure and the desire, are one entity, (and they are called the “three heads which are engraved, one within the other.³) 288a. Also see Etz Chayim (*Shaar Arich Anpin*) Shaar 13, Chapter 2.] Sometimes one [pleasure] is internal [and sometimes desire is internal] etc., as mentioned previously.) and that the one cannot be without the other.
+This then, is the [meaning] of the statement in *Etz Chayim*, that *Atik Yomin* and *Arich Anpin,* which are the pleasure and the desire, are one entity, (and they are called the “three heads which are engraved, one within the other.³ Sometimes one [pleasure] is internal [and sometimes desire is internal] etc., as mentioned previously.) and that the one cannot be without the other.
 
 footnotes:
-³ See Zohar III (Idra Zuta
+³ See Zohar III (Idra Zuta) 288a. Also see Etz Chayim (Shaar Arich Anpin) Shaar 13, Chapter 2.]
 
 
 ###### The Gate of Unity 24:14
@@ -77847,10 +77817,10 @@ footnotes:
 וגם הוא מקיף את כולם
 
 
-Moreover, it [also] encompasses them all.⁴) 42b, and introduction to Tikkunei Zohar 17a.
+Moreover, it [also] encompasses them all.⁴
 
 footnotes:
-⁴ See Ma’amirei Admor HaZaken, HaKtzarim, page 492. See also, Zohar II (Ra’ayah Mehemnah
+⁴ See Ma’amirei Admor HaZaken, HaKtzarim, page 492. See also, Zohar II (Ra’ayah Mehemnah) 42b, and introduction to Tikkunei Zohar 17a.
 
 
 ###### The Gate of Unity 24:16
@@ -77872,10 +77842,10 @@ footnotes:
 להיות כי בחינת עתיק יומין נחשב מסוף עולם האין סוף עדיין
 
 
-This is because the aspect of *Atik Yomin* is considered to still be a part of the World of The Unlimited One (*Ein Sof*).⁵ (*Shaar Drushei ABY”A*) Shaar 42, Chapter 1. See also Shaarei Teshuvah of the Mittler Rebbe, pg. 104.
+This is because the aspect of *Atik Yomin* is considered to still be a part of the World of The Unlimited One (*Ein Sof*).⁵
 
 footnotes:
-⁵ See Etz Chayim,
+⁵ See Etz Chayim, (Shaar Drushei ABY”A) Shaar 42, Chapter 1. See also Shaarei Teshuvah of the Mittler Rebbe, pg. 104.
 
 
 ###### The Gate of Unity 24:18
@@ -78087,10 +78057,10 @@ On the other hand, the seven lower *sefirot* of [*Atik Yomin*] become invested w
 חסד דעתיק יומין בגלגלתא וגבורה במוחא סתימאה כו'
 
 
-*Chessed* (Kindness) of *Atik Yomin* [vests] within the “*Gulgulta* – Skull” [of *Arich Anpin*], *Gevurah* [of *Atik Yomin* vests] within “*Mocha Stima’ah* – the Hidden Brain” [of *Arich Anpin*] etc.⁷ (*Shaar Arich Anpin*), Shaar 13, Ch. 6-7.
+*Chessed* (Kindness) of *Atik Yomin* [vests] within the “*Gulgulta* – Skull” [of *Arich Anpin*], *Gevurah* [of *Atik Yomin* vests] within “*Mocha Stima’ah* – the Hidden Brain” [of *Arich Anpin*] etc.⁷
 
 footnotes:
-⁷ See Etz Chayim,
+⁷ See Etz Chayim, (Shaar Arich Anpin), Shaar 13, Ch. 6-7.
 
 
 ###### The Gate of Unity 24:37
@@ -78101,10 +78071,10 @@ footnotes:
 וזהו המתנשא מימות עולם כו'
 
 
-This then, is the meaning of [the statement,⁸ blessing of the morning *Shema* recital. “The King who alone is exalted], who transcends the days of the world.”
+This then, is the meaning of [the statement,⁸ “The King who alone is exalted], who transcends the days of the world.”
 
 footnotes:
-⁸ See the liturgy of the Yotzer
+⁸ See the liturgy of the Yotzer blessing of the morning Shema recital.
 
 
 ###### The Gate of Unity 24:38
@@ -78225,10 +78195,10 @@ This is the **precision** of the desire, that it should be a particular way, and
 וכמו שכתוב בספרי הקבלה שהראשונים גזרו אומר על החכמה שהיא בבחינת דין
 
 
-This is in accordance with what is written in books of Kabbalah,⁹ (*Shaar Arich Anpin*) Shaar 13, Chapter 6. that the early [Kabbalists] decreed and stated that *Chochmah* is an aspect of judgment.
+This is in accordance with what is written in books of Kabbalah,⁹ that the early [Kabbalists] decreed and stated that *Chochmah* is an aspect of judgment.
 
 footnotes:
-⁹ See Etz Chayim,
+⁹ See Etz Chayim, (Shaar Arich Anpin) Shaar 13, Chapter 6.
 
 
 ###### The Gate of Unity 24:49
@@ -78250,10 +78220,10 @@ This is because, when desire comes according to the dictates of *Chochmah*, it c
 ועל כן על פי משפט התורה, דאורייתא מחכמה עילאה כו', יש דינים רבים
 
 
-For this reason, there are many judgments in the laws of the Torah, since the Torah comes out of *HaShem*’s-יהו״ה upper wisdom-*Chochmah*.¹⁰) 121a; Zohar III 81a; 182a, 261a.
+For this reason, there are many judgments in the laws of the Torah, since the Torah comes out of *HaShem*’s-יהו״ה upper wisdom-*Chochmah*.¹⁰
 
 footnotes:
-¹⁰ Zohar II 62a; 85a; (Ra’aya Mehemna
+¹⁰ Zohar II 62a; 85a; (Ra’aya Mehemna) 121a; Zohar III 81a; 182a, 261a.
 
 
 ###### The Gate of Unity 24:51
@@ -78344,10 +78314,10 @@ footnotes:
 ונקרא עתיקא דעתיקין בכללות הכל כו'
 
 
-In the general totality [of the chaining down] it this called¹²) 128a “*Atika D’Atikin* – The Ancient of the Ancients.”
+In the general totality [of the chaining down] it this called¹² “*Atika D’Atikin* – The Ancient of the Ancients.”
 
 footnotes:
-¹² Zohar III (Idra Rabba
+¹² Zohar III (Idra Rabba) 128a
 
 
 ###### The Gate of Unity 24:59
@@ -78386,10 +78356,10 @@ footnotes:
 וכמו שכתוב במקום אחר בענין ועד בחלופי אתוון דאחד פשוט עצמו
 
 
-This is in accordance with what is stated elsewhere¹⁵ pg. 226; Also see the Opening Gateway (*Petach HaShaar*) to Imrei Binah of the Mittler Rebbe, translated as The Gateway to Understanding. regarding the matter of the word “*Va’ed* – Forever” (ועד), which through a permutation of letters equals “*Echad* – One” (אחד), referring to the simple [Oneness] Himself.
+This is in accordance with what is stated elsewhere¹⁵ regarding the matter of the word “*Va’ed* – Forever” (ועד), which through a permutation of letters equals “*Echad* – One” (אחד), referring to the simple [Oneness] Himself.
 
 footnotes:
-¹⁵ Zohar II 134a; See also Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 224; Na”Ch,
+¹⁵ Zohar II 134a; See also Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 224; Na”Ch, pg. 226; Also see the Opening Gateway (Petach HaShaar) to Imrei Binah of the Mittler Rebbe, translated as The Gateway to Understanding.
 
 
 ###### The Gate of Unity 24:62
@@ -78425,11 +78395,11 @@ We must now understand the details of the matter of the ten *Sefirot* of [the wo
 דהיינו בירידת האור מחיצוניות נה''י דאריך אנפין באבא ואמא
 
 
-In other words, [we must understand] the descent of the light from the externality of *NeHi”Y*¹ and *Yesod*. of *Arich Anpin* into *Abba*² – The complete Stature of *Chochmah* or *Binah*, they are referred to as *Abba* and *Imma* – Father and Mother. The reason they are called “Father” and “Mother” is because it is *Chochmah*, the “Father,” which provides the seminal flash of insight, which is subsequently developed in *Binah*, the “Mother.” (This unification gives birth to offspring, i.e., the emotions and actions, as will be explained later.) and *Imma*.³
+In other words, [we must understand] the descent of the light from the externality of *NeHi”Y*¹ of *Arich Anpin* into *Abba*² and *Imma*.³
 
 footnotes:
-¹ Netzach, Hod
-² As mentioned previously, when referring to the Partzuf
+¹ Netzach, Hod and Yesod.
+² As mentioned previously, when referring to the Partzuf – The complete Stature of Chochmah or Binah, they are referred to as Abba and Imma – Father and Mother. The reason they are called “Father” and “Mother” is because it is Chochmah, the “Father,” which provides the seminal flash of insight, which is subsequently developed in Binah, the “Mother.” (This unification gives birth to offspring, i.e., the emotions and actions, as will be explained later.)
 ³ Also see Likkutei Biurim (R’ Hillel Paritcher), chapter 25.
 
 
@@ -78441,11 +78411,11 @@ footnotes:
 ולפעמים אומר דאבא ואמא מלבישים לזרועות דאריך אנפין
 
 
-[Now,] sometimes it states⁴ (*Shaar Abba V’Imma*) Shaar 14, Chapter 1. See also Imrei Binah (of Rabbi DovBer of Lubavitch) Shaar HaTefilin pg.116c. that the “Arms”⁵ and *Gevurah* of the *Arich Anpin*. of *Arich Anpin* vest within *Abba* and *Imma*.
+[Now,] sometimes it states⁴ that the “Arms”⁵ of *Arich Anpin* vest within *Abba* and *Imma*.
 
 footnotes:
-⁴ See Etz Chayim,
-⁵ Chessed
+⁴ See Etz Chayim, (Shaar Abba V’Imma) Shaar 14, Chapter 1. See also Imrei Binah (of Rabbi DovBer of Lubavitch) Shaar HaTefilin pg.116c.
+⁵ Chessed and Gevurah of the Arich Anpin.
 
 
 ###### The Gate of Unity 25:4
@@ -78456,10 +78426,10 @@ footnotes:
 (ומה שכתוב רישא דמלכא בחסד וגבורה אתתקן היינו בחינת רישא דאריך אנפין דאתתקן בחסד וגבורה דעתיק יומין חסד דעתיק יומין בגולגלתא כו' כנזכר לעיל)
 
 
-(However, the statement⁶) 249. See also, Zohar II (*Idra D’Mishkena*) 122b. that “The head of the King is fixed within *Chessed* and *Gevurah*” refers to the “head” of *Arich Anpin* [within] which *Chessed* and *Gevurah* of *Atik Yomin* are affixed. [That is to say,] *Chessed* of *Atik Yomin* [is vested] within the “*Gulgulta* – Skull,” [i.e., *Keter* of *Arich Anpin*] etc., as previously explained.)
+(However, the statement⁶ that “The head of the King is fixed within *Chessed* and *Gevurah*” refers to the “head” of *Arich Anpin* [within] which *Chessed* and *Gevurah* of *Atik Yomin* are affixed. [That is to say,] *Chessed* of *Atik Yomin* [is vested] within the “*Gulgulta* – Skull,” [i.e., *Keter* of *Arich Anpin*] etc., as previously explained.)
 
 footnotes:
-⁶ See Zohar I (Idra Rabba
+⁶ See Zohar I (Idra Rabba) 249. See also, Zohar II (Idra D’Mishkena) 122b.
 
 
 ###### The Gate of Unity 25:5
@@ -78470,25 +78440,11 @@ footnotes:
 ולפעמים אומר דאבא יונק ממזל הח' ונוצר, ואימא ממזל הי''ג ונקה כו':
 
 
-[However,] sometimes it states⁷ that *Abba* suckles from the eighth “*Mazal*” [which is] “*Notzer*,” and *Imma* [suckles] from the thirteenth “*Mazal*” [which is] “*VeNakeh*.”⁸-יהו״ה revealed to Moshe. (Exodus 34:6-7) They are:
-1. *E-L* - Benevolent God
-2. *Rachum* - Compassionate
-3. *V'Chanun* - and Gracious
-4. *Erech* - Long (slow)
-5. *Apayim* - Suffering (to anger)
-6. *V'Rav Chesed* - and Abounding in Kindness
-7. *V'Emet* - and Truth
-8. *Notzer Chesed* - He Preserves Kindness
-9. *L'Alaphim* - for two thousand generations
-10. *Noseh Avon* - Pardoning Iniquity
-11. *VaPeshah* - and Transgression
-12. *V'Chata'a* - and Sin
-13. *V'Nakeh* - and He Cleanses.
-These “thirteen qualities of mercy” are often referred to as “the thirteen fixtures of the beard of *Arich Anpin*.” The eighth and thirteenth qualities, “*Notzer*” and “*V’Nakeh*,” are referred to as “*Mazalot*.” The root of the word “*Mazal-*מזל” is “*Nozel-*נוזל” which means “to flow down.” These two are called “the upper *Mazal* and the lower *Mazal*,” because influence flows down from them to the intellectual *sefirot* of *Chochmah* and *Binah*, as will be explained."
+[However,] sometimes it states⁷ that *Abba* suckles from the eighth “*Mazal*” [which is] “*Notzer*,” and *Imma* [suckles] from the thirteenth “*Mazal*” [which is] “*VeNakeh*.”⁸
 
 footnotes:
 ⁷ See Zohar III 289b; See also Etz Chayim, Shaar HaKlallim, Ch. 5.
-⁸ "8 There are thirteen qualities of Mercy which HaShem
+⁸ "8 There are thirteen qualities of Mercy which HaShem-יהו״ה revealed to Moshe. (Exodus 34:6-7) They are: 1. E-L - Benevolent God 2. Rachum - Compassionate 3. V'Chanun - and Gracious 4. Erech - Long (slow) 5. Apayim - Suffering (to anger) 6. V'Rav Chesed - and Abounding in Kindness 7. V'Emet - and Truth 8. Notzer Chesed - He Preserves Kindness 9. L'Alaphim - for two thousand generations 10. Noseh Avon - Pardoning Iniquity 11. VaPeshah - and Transgression 12. V'Chata'a - and Sin 13. V'Nakeh - and He Cleanses. These “thirteen qualities of mercy” are often referred to as “the thirteen fixtures of the beard of Arich Anpin.” The eighth and thirteenth qualities, “Notzer” and “V’Nakeh,” are referred to as “Mazalot.” The root of the word “Mazal-מזל” is “Nozel-נוזל” which means “to flow down.” These two are called “the upper Mazal and the lower Mazal,” because influence flows down from them to the intellectual sefirot of Chochmah and Binah, as will be explained."
 
 
 ###### The Gate of Unity 25:6
@@ -78499,10 +78455,10 @@ footnotes:
 אך הנה ידוע בענין כח מה, דהחכמה מאין תמצא, בבחינת אין
 
 
-Now, as known regarding the matter of the “*Ko’ach Mah* – the Power of What”⁹) 28a, 34a. (כח מה) that *Chochmah* – Insight (חכמה), is¹⁰ “found from nothing,” and is in an aspect of “Nothing – *Ein*.”
+Now, as known regarding the matter of the “*Ko’ach Mah* – the Power of What”⁹ (כח מה) that *Chochmah* – Insight (חכמה), is¹⁰ “found from nothing,” and is in an aspect of “Nothing – *Ein*.”
 
 footnotes:
-⁹ See Zohar III (Ra’aya Mehemnah
+⁹ See Zohar III (Ra’aya Mehemnah) 28a, 34a.
 ¹⁰ Job 28:12
 
 
@@ -78547,11 +78503,11 @@ That is, [there is a transition] from the intangible “nothing” (*Ein*) to th
 ונקרא תרין רעין דלא מתפרשין כו', כחדא שריין כו'
 
 
-Moreover, [*Chochmah* and *Binah* – Insight and Comprehension] are called,¹¹ “The two lovers who never separate” [about which it states,¹²) 290b] “They dwell as one.”
+Moreover, [*Chochmah* and *Binah* – Insight and Comprehension] are called,¹¹ “The two lovers who never separate” [about which it states,¹²] “They dwell as one.”
 
 footnotes:
 ¹¹ See Zohar II 56a; Zohar III 4a
-¹² See Zohar III (Idra Zuta
+¹² See Zohar III (Idra Zuta) 290b
 
 
 ###### The Gate of Unity 25:11
@@ -78639,10 +78595,10 @@ Now, the development (suckling) [of this seminal flash], that is, the growth of 
 וב' מזלות הללו, מזל העליון ומזל התחתון, הן שרשי המוחין דאבא ואמא
 
 
-These two “*Mazalot*,”¹³.” the upper “*Mazal*” and the lower “*Mazal*,” are the roots of the [intellectual] brains of *Abba* and *Imma*.
+These two “*Mazalot*,”¹³ the upper “*Mazal*” and the lower “*Mazal*,” are the roots of the [intellectual] brains of *Abba* and *Imma*.
 
 footnotes:
-¹³ This is the plural of the word “Mazal
+¹³ This is the plural of the word “Mazal.”
 
 
 ###### The Gate of Unity 25:19
@@ -78741,10 +78697,10 @@ For example, when the potential power for intellect greatly overwhelms the [powe
 ולכך אמר דנובלות חכמה של מעלה תורה, לשבח דוקא, כמו שכתוב במקום אחר
 
 
-It is for this reason that it states, “The excess of the Upper *Chochmah* is Torah,” specifically in praise [of the Torah], as explained elsewhere.¹⁴ page 57a and elsewhere.
+It is for this reason that it states, “The excess of the Upper *Chochmah* is Torah,” specifically in praise [of the Torah], as explained elsewhere.¹⁴
 
 footnotes:
-¹⁴ See Imrei Binah (of Rabbi Dov Ber of Lubavitch), Shaar HaKri’at Shma,
+¹⁴ See Imrei Binah (of Rabbi Dov Ber of Lubavitch), Shaar HaKri’at Shma, page 57a and elsewhere.
 
 
 ###### The Gate of Unity 25:28
@@ -78802,10 +78758,10 @@ According to this, when it states that the light of *Abba* suckles from the [eig
 ולזה אמר הכל תלוי במזל, אפילו ספר תורה בהיכל, שהוא בחינת יחוד אבא ואמא למטה
 
 
-It is for this reason that it states,¹⁶) 134a “Everything is dependent upon *Mazal*, even the *Sefer Torah* (Torah Scroll) in the *Heichal-*sanctuary,” which refers to the unification of *Abba* and *Imma* below.
+It is for this reason that it states,¹⁶ “Everything is dependent upon *Mazal*, even the *Sefer Torah* (Torah Scroll) in the *Heichal-*sanctuary,” which refers to the unification of *Abba* and *Imma* below.
 
 footnotes:
-¹⁶ See Zohar III (Idra Rabba
+¹⁶ See Zohar III (Idra Rabba) 134a
 
 
 ###### The Gate of Unity 25:33
@@ -78866,10 +78822,10 @@ Moreover, this is certainly [higher] than the aspect of *NeHi”Y* of *Arich Anp
 להיות ידוע שבחינת ז׳ תחתונים דאריך אנפין היינו רק בחינת המדות חג''ת כו'
 
 
-[This is so] because, as known, the aspect of the seven lower [*sefirot*] of *Arich Anpin,* are only the aspects of the emotional [*Sefirot* of] *ChaGa”T*¹⁹ and *Tiferet*. etc.
+[This is so] because, as known, the aspect of the seven lower [*sefirot*] of *Arich Anpin,* are only the aspects of the emotional [*Sefirot* of] *ChaGa”T*¹⁹ etc.
 
 footnotes:
-¹⁹ Chessed, Gevurah
+¹⁹ Chessed, Gevurah and Tiferet.
 
 
 ###### The Gate of Unity 25:38
@@ -78880,11 +78836,11 @@ footnotes:
 שנקרא יד הגדולה ויד החזקה כו', ונקרא גם כן בזהר בשם טורי חשוכא
 
 
-These are called,²⁰ – The Great Hand” is *Chessed* and “*HaYad HaChazakah* – The Mighty Hand” is *Gevurah*.) “the Great Hand and the Mighty Hand,” and in the Zohar they also are called by the term,²¹ Mountains of Darkness” and “*Toorey D’Nehorah* – Mountains of Light.” “The Mountains of Darkness.”
+These are called,²⁰ “the Great Hand and the Mighty Hand,” and in the Zohar they also are called by the term,²¹ “The Mountains of Darkness.”
 
 footnotes:
-²⁰ Exodus 14:31, 13:9. (“HaYad HaGedolah
-²¹ See Zohar III 249b – “Toorey D’Chashoocha –
+²⁰ Exodus 14:31, 13:9. (“HaYad HaGedolah – The Great Hand” is Chessed and “HaYad HaChazakah – The Mighty Hand” is Gevurah.)
+²¹ See Zohar III 249b – “Toorey D’Chashoocha – Mountains of Darkness” and “Toorey D’Nehorah – Mountains of Light.”
 
 
 ###### The Gate of Unity 25:39
@@ -79055,11 +79011,11 @@ footnotes:
 וכמו שכתוב אני בינה לי גבורה דאריך אנפין כו', כמו שכתוב בעץ חיים ודי למבין
 
 
-This is as stated,²⁴ “I am *Binah*, *Gevurah*” of *Arich Anpin*, “is mine,” as explained in *Etz Chayim*.²⁵) Shaar 14, Ch. 2. This will suffice for those of understanding.
+This is as stated,²⁴ “I am *Binah*, *Gevurah*” of *Arich Anpin*, “is mine,” as explained in *Etz Chayim*.²⁵ This will suffice for those of understanding.
 
 footnotes:
 ²⁴ Proverbs 8:14.
-²⁵ See Etz Chayim, (Shaar Abba V’Imma
+²⁵ See Etz Chayim, (Shaar Abba V’Imma) Shaar 14, Ch. 2.
 
 
 ###### The Gate of Unity 25:54
@@ -79267,11 +79223,11 @@ Moreover, [we must] certainly [understand] as they ascend to receive from the *M
 לבחינת חיצונית נה''י דאבא ואמא שמלובשין במוחין דזעיר אנפין, וכמו שכתוב בעץ חיים.
 
 
-[Finally, we must understand] the external aspect of *NeHi”Y*¹ and *Yesod*. of *Abba* and *Imma* (the gut emotions of Insight and Comprehension) which vest within the “brains” of *Zeir Anpin* (Intellect of the Emotions), as stated in *Etz Chayim*.²) Shaar 8 Ch. 2; Shaar 16 (*Holadat Av”A V’Zu”N*) Ch. 7.
+[Finally, we must understand] the external aspect of *NeHi”Y*¹ of *Abba* and *Imma* (the gut emotions of Insight and Comprehension) which vest within the “brains” of *Zeir Anpin* (Intellect of the Emotions), as stated in *Etz Chayim*.²
 
 footnotes:
-¹ Netzach, Hod
-² See Etz Chayim (Shaar Drushei HaNekudot
+¹ Netzach, Hod and Yesod.
+² See Etz Chayim (Shaar Drushei HaNekudot) Shaar 8 Ch. 2; Shaar 16 (Holadat Av”A V’Zu”N) Ch. 7.
 
 
 ###### The Gate of Unity 26:5
@@ -79293,10 +79249,10 @@ Now, the [explanation of this] matter is known, that the inner aspects of the br
 כי השבת נקרא קודש בעונג, דחכמה מלה בגרמיה
 
 
-This is because *Shabbat,* which is referred to as,³) Shaar 20, Ch. 1. “*Kodesh* – Holy,” is [observed] through the pleasure of “*Chochmah* which is a thing unto itself.”
+This is because *Shabbat,* which is referred to as,³ “*Kodesh* – Holy,” is [observed] through the pleasure of “*Chochmah* which is a thing unto itself.”
 
 footnotes:
-³ See Exodus 31:14, 15. See Zohar III 95a; Also see Pri Etz Chayim (Shaar Mikra Kodesh
+³ See Exodus 31:14, 15. See Zohar III 95a; Also see Pri Etz Chayim (Shaar Mikra Kodesh) Shaar 20, Ch. 1.
 
 
 ###### The Gate of Unity 26:7
@@ -79307,11 +79263,11 @@ footnotes:
 והוא בחינת פנימית אור אבא (שהוא פנימית עתיק יומין, וזה שנאמר וקראת לשבת עונג, וכמו שכתוב במקום אחר בענין ג' סעודות דשבת באריכות)
 
 
-This is the aspect of the inner light of *Abba-*Insight (which is the innerness of *Atik Yomin* (Pleasure). This is the reason for the statement,⁴ “And you shall **call** the *Shabbat* pleasure,” as explained elsewhere⁵ Seder Seudah Shelishit, pg. 204c. at length, regarding the matter of the three meals of *Shabbat*.)
+This is the aspect of the inner light of *Abba-*Insight (which is the innerness of *Atik Yomin* (Pleasure). This is the reason for the statement,⁴ “And you shall **call** the *Shabbat* pleasure,” as explained elsewhere⁵ at length, regarding the matter of the three meals of *Shabbat*.)
 
 footnotes:
 ⁴ Isaiah 58:13
-⁵ See Siddur Im Divrei Elokim Chayim,
+⁵ See Siddur Im Divrei Elokim Chayim, Seder Seudah Shelishit, pg. 204c.
 
 
 ###### The Gate of Unity 26:8
@@ -79395,10 +79351,10 @@ footnotes:
 מה שאין כן בחיצונית השפע דחכמה ובינה בחג''ת נה''י כו', כמו מדות שבחכמה שנקרא בחינת ו׳ קצוות דאבא
 
 
-This is not the case, however, with the external flow of the influence of *Chochmah* and *Binah*, that is, their *ChaGa”T* and *NeHi”Y* etc., such as the emotional [*sefirot*] of *Chochmah*, which are called the aspect of the six directions of *Abba*.⁹) refer to the three emotions, *Chesed, Gevurah* and *Tiferet* and the three gut emotions, *Netzach*, *Hod* and *Yesod*, of Insight*-Chochmah.*
+This is not the case, however, with the external flow of the influence of *Chochmah* and *Binah*, that is, their *ChaGa”T* and *NeHi”Y* etc., such as the emotional [*sefirot*] of *Chochmah*, which are called the aspect of the six directions of *Abba*.⁹
 
 footnotes:
-⁹ The six directions of Abba (Vav Kitzvin D’Abba
+⁹ The six directions of Abba (Vav Kitzvin D’Abba) refer to the three emotions, Chesed, Gevurah and Tiferet and the three gut emotions, Netzach, Hod and Yesod, of Insight-Chochmah.
 
 
 ###### The Gate of Unity 26:15
@@ -79467,12 +79423,12 @@ footnotes:
 (והשתיקה סייג לחכמה, משתוקא בתרין, מפני שעולה ביטול כח מ''ה דחכמה זה למקור המוציא כל השכלות, שנקרא חכמה סתימאה כנזכר לעיל, ומוציא משם השכלה חדשה כו')
 
 
-([However, the statements,¹¹] “Silence is a protective fence for wisdom” or¹² “[If speech is worth one *Selah*¹³ was an ancient monetary currency used during Talmudic times., then] silence is worth two,” refer to the sublimation of the “*Koach Mah* – The Potential Power of What” of *Chochmah*, which ascends to the source from which all wisdom comes, and brings out new insights from there. This [source] is called “*Chochmah Stima’ah* – The Hidden Wisdom,” as previously explained.)
+([However, the statements,¹¹] “Silence is a protective fence for wisdom” or¹² “[If speech is worth one *Selah*¹³, then] silence is worth two,” refer to the sublimation of the “*Koach Mah* – The Potential Power of What” of *Chochmah*, which ascends to the source from which all wisdom comes, and brings out new insights from there. This [source] is called “*Chochmah Stima’ah* – The Hidden Wisdom,” as previously explained.)
 
 footnotes:
 ¹¹ Mishnah Avot 3:13
 ¹² Talmud Bavli, Megillah 18a
-¹³ A Selah
+¹³ A Selah was an ancient monetary currency used during Talmudic times.
 
 
 ###### The Gate of Unity 26:21
@@ -79626,11 +79582,11 @@ An example [of the inner unification] is the matter of the ten martyrs who broug
 ובחינת ישראל סבא הוא ו׳ קצוות דאבא ותבונה ו׳ קצוות דאימא
 
 
-The aspect of *Yisroel Saba* is the six directions of *Abba*,¹⁴) and the three gut emotions (*Netzach, Hod, Yesod*) of the insight-*Chochmah.* and *Tvunah* is the six directions of *Imma*.¹⁵) and the three gut emotions (*Netzach, Hod, Yesod*) of the comprehension-*Binah.*
+The aspect of *Yisroel Saba* is the six directions of *Abba*,¹⁴ and *Tvunah* is the six directions of *Imma*.¹⁵
 
 footnotes:
-¹⁴ This refers to the three emotions (Chessed, Gevurah, Tiferet
-¹⁵ This refers to the three emotions (Chessed, Gevurah, Tiferet
+¹⁴ This refers to the three emotions (Chessed, Gevurah, Tiferet) and the three gut emotions (Netzach, Hod, Yesod) of the insight-Chochmah.
+¹⁵ This refers to the three emotions (Chessed, Gevurah, Tiferet) and the three gut emotions (Netzach, Hod, Yesod) of the comprehension-Binah.
 
 
 ###### The Gate of Unity 26:35
@@ -79663,10 +79619,10 @@ These [two] are called “The lower *Abba* and *Imma*.”
 שהוא ו׳ קצוות דחכמה סתימאה דאריך אנפין ותבונה ו׳ קצוות דבינה דאריך אנפין
 
 
-This is the six directions of the “Hidden *Chochmah*” of *Arich Anpin* and [the higher] *Tvunah* is the six directions of *Binah* of *Arich Anpin*.¹⁶) Shaar 1, Anaf 5.
+This is the six directions of the “Hidden *Chochmah*” of *Arich Anpin* and [the higher] *Tvunah* is the six directions of *Binah* of *Arich Anpin*.¹⁶
 
 footnotes:
-¹⁶ See HaGahot Tzemach to Etz Chayim, (Drush Igullim V’Yosher
+¹⁶ See HaGahot Tzemach to Etz Chayim, (Drush Igullim V’Yosher) Shaar 1, Anaf 5.
 
 
 ###### The Gate of Unity 26:38
@@ -79713,11 +79669,11 @@ footnotes:
 כמו שכתוב במקום אחר שזהו ענין אל עליון, עליית אור פנימית אבא כשמקבל ממזל ונוצר כו'
 
 
-This is as explained elsewhere, that this is the [inner] meaning of [the prayer,¹⁸ prayer. Also see Pri Etz Chayim (*Shaar Ha’Amidah*), Shaar 9, Ch. 3. “The Supernal God, who bestows good kindnesses, the Possessor of all, who remembers the kindnesses of the forefathers and brings a redeemer to their children’s children etc.”] The “Supernal God-*El Elyon*-א״ל עליון” refers to the ascent of the inner light of *Abba* (Insight) as it receives from the *Mazal* of “*Notzer*.”¹⁹’s-יהו״ה title God-*E”l-*א״ל is a title that relates to *Chochmah.* Therefore “The Supernal God-*E”l Elyon-*א״ל עליון” refers to the inner light of *Chochmah*-Insight as it ascends to receive from the *Mazal* of *Notzer* of *Arich*-Desire.
+This is as explained elsewhere, that this is the [inner] meaning of [the prayer,¹⁸ “The Supernal God, who bestows good kindnesses, the Possessor of all, who remembers the kindnesses of the forefathers and brings a redeemer to their children’s children etc.”] The “Supernal God-*El Elyon*-א״ל עליון” refers to the ascent of the inner light of *Abba* (Insight) as it receives from the *Mazal* of “*Notzer*.”¹⁹
 
 footnotes:
-¹⁸ See beginning of Amidah
-¹⁹ HaShem
+¹⁸ See beginning of Amidah prayer. Also see Pri Etz Chayim (Shaar Ha’Amidah), Shaar 9, Ch. 3.
+¹⁹ HaShem’s-יהו״ה title God-E”l-א״ל is a title that relates to Chochmah. Therefore “The Supernal God-E”l Elyon-א״ל עליון” refers to the inner light of Chochmah-Insight as it ascends to receive from the Mazal of Notzer of Arich-Desire.
 
 
 ###### The Gate of Unity 26:42
@@ -79728,10 +79684,10 @@ footnotes:
 אז גומל חסדים טובים, בבחינת יסוד שנקרא קונה הכל, להוליד תולדות בזעיר אנפין ונוקבה
 
 
-Then, [the result of this is that] “He bestows good kindnesses” through the aspect of *Yesod*, which is called “The Possessor of all,”²⁰ is also called “*Kol*-All-כל,” since everything (i.e. all the preceding lights) gather in *Yesod* in order to spread forth as influence to the recipient. to give birth to offspring through [the resulting unification of] *Zeir Anpin* and *Nukvah*.
+Then, [the result of this is that] “He bestows good kindnesses” through the aspect of *Yesod*, which is called “The Possessor of all,”²⁰ to give birth to offspring through [the resulting unification of] *Zeir Anpin* and *Nukvah*.
 
 footnotes:
-²⁰ As will be explained later (in chapter thirty-six), Yesod
+²⁰ As will be explained later (in chapter thirty-six), Yesod is also called “Kol-All-כל,” since everything (i.e. all the preceding lights) gather in Yesod in order to spread forth as influence to the recipient.
 
 
 ###### The Gate of Unity 26:43
@@ -79935,10 +79891,10 @@ This is because they are Torah Scholars who are called “*Kodesh* – Holy” a
 והנה אחר שנתבאר דרך פרט קצת בענין אורות דאבא ואמא ובחינת יחודם בפנימיות וחיצוניות כנזכר לעיל, מעתה יש לבאר פרטי ענין אורות דזעיר אנפין שנקרא ישראל ויעקב
 
 
-Now, after having explained somewhat in a manner of particulars, about the matter of the lights of *Abba* and *Imma* and their internal and external unifications, as previously explained, we must now explain the specifics of the matter of the lights of *Zeir Anpin*, which are called *Yisroel* and *Yaakov*.¹) Shaar 48, Ch. 2 3.
+Now, after having explained somewhat in a manner of particulars, about the matter of the lights of *Abba* and *Imma* and their internal and external unifications, as previously explained, we must now explain the specifics of the matter of the lights of *Zeir Anpin*, which are called *Yisroel* and *Yaakov*.¹
 
 footnotes:
-¹ See Etz Chayim, (Shaar HaKelipot
+¹ See Etz Chayim, (Shaar HaKelipot) Shaar 48, Ch. 2  3.
 
 
 ###### The Gate of Unity 27:2
@@ -79985,10 +79941,10 @@ footnotes:
 ומצד בחינת האורות דעשר ספירות בכלל ובפרט נקרא עשר ספירות בלי מה, בלי מהות
 
 
-Now, both generally and particularly speaking, the aspect of the lights of the ten *sefirot* is called,³” “Ten *sefirot* without what (*Bli Mah*),” that is, without “whatness.”
+Now, both generally and particularly speaking, the aspect of the lights of the ten *sefirot* is called,³ “Ten *sefirot* without what (*Bli Mah*),” that is, without “whatness.”
 
 footnotes:
-³ Sefer Yetzirah 1:2 – “Eser Sefirot Blimah
+³ Sefer Yetzirah 1:2 – “Eser Sefirot Blimah”
 
 
 ###### The Gate of Unity 27:6
@@ -79999,10 +79955,10 @@ footnotes:
 וכמו שכתוב ולאו מכל אינון מדות כלל כו'
 
 
-This is as stated,⁴ 17b. “He is not of any of these qualities at all.”
+This is as stated,⁴ “He is not of any of these qualities at all.”
 
 footnotes:
-⁴ See Introduction to Tikkunei Zohar
+⁴ See Introduction to Tikkunei Zohar 17b.
 
 
 ###### The Gate of Unity 27:7
@@ -80038,10 +79994,10 @@ footnotes:
 וכן מה שכללות עשר ספירות דאצילות נקרא בד' שמות, ע''ב ס''ג מ''ה ב''ן
 
 
-Likewise, the fact that, in general, the ten *sefirot* of *Atzilut* are called by four names,⁶-אל"ף, *Beit*-בי"ת, *Gimmel*-גימ"ל etc. The letters *Hey*-ה and *Vav*-ו each have three possible spellings: ה"י, ה"א, ה"ה, and וי"ו, וא"ו, ו"ו. The Name *HaShem*-יהו״ה may therefore be expanded into several possible spellings depending on the variant spellings of the letters *Hey*-ה and *Vav*-ו. *A”V-*ע״ב-72*, Sa”G*-ס״ג-63*, Ma”H-*מ״ה-45 and *Ba”N*-ב״ן-52, [is only in regard to the aspect of the vessels].
+Likewise, the fact that, in general, the ten *sefirot* of *Atzilut* are called by four names,⁶ *A”V-*ע״ב-72*, Sa”G*-ס״ג-63*, Ma”H-*מ״ה-45 and *Ba”N*-ב״ן-52, [is only in regard to the aspect of the vessels].
 
 footnotes:
-⁶ The Divine names may be expanded by spelling out their individual letters as follows; Alef
+⁶ The Divine names may be expanded by spelling out their individual letters as follows; Alef-אל"ף, Beit-בי"ת, Gimmel-גימ"ל etc. The letters Hey-ה and Vav-ו each have three possible spellings: ה"י, ה"א, ה"ה, and וי"ו, וא"ו, ו"ו. The Name HaShem-יהו״ה may therefore be expanded into several possible spellings depending on the variant spellings of the letters Hey-ה and Vav-ו.
 
 
 ###### The Gate of Unity 27:10
@@ -80052,11 +80008,11 @@ footnotes:
 ע''ב במילוי יודין בחכמה
 
 
-[The name] *A”V-*ע״ב-72⁷ (*Shaar RaPa”Ch Nitzotzin*) *Shaar* 18, Chapter 2. is an expansion [of the Name *HaShem*-יהו״ה] with *Yod’s*, and refers to *Chochmah*.⁸-י. This is the name of 72-A"V-ע"ב which is its numerical value. This name refers to *Chochmah*.
+[The name] *A”V-*ע״ב-72⁷ is an expansion [of the Name *HaShem*-יהו״ה] with *Yod’s*, and refers to *Chochmah*.⁸
 
 footnotes:
-⁷ See Etz Chayim
-⁸ That is, יו"ד ה"י וי"ו ה"י, expanded with Yod’s
+⁷ See Etz Chayim (Shaar RaPa”Ch Nitzotzin) Shaar 18, Chapter 2.
+⁸ That is, יו"ד ה"י וי"ו ה"י, expanded with Yod’s-י. This is the name of 72-A"V-ע"ב which is its numerical value. This name refers to Chochmah.
 
 
 ###### The Gate of Unity 27:11
@@ -80067,11 +80023,11 @@ footnotes:
 וס''ג ביודי''ן וא' בבינה
 
 
-[The name] *Sa”G-*ס״ג-63⁹) 246b; See also Etz Chayim (*Shaar Ozen Chotem Peh*) Shaar 4, Ch. 3; Shaar HaKlallim, Ch. 8. is [an expansion] with *Yod’s* and an *Aleph*, and refers to *Binah*.¹⁰י and an *Aleph-*א in the *Vav*-וא״ו. This is the name of 63-*SA"G*-ס"ג which is its numerical value. This name refers to *Binah*.
+[The name] *Sa”G-*ס״ג-63⁹ is [an expansion] with *Yod’s* and an *Aleph*, and refers to *Binah*.¹⁰
 
 footnotes:
-⁹ See Zohar III (Ra’ayah Mehemnah
-¹⁰ That is, יו"ד ה"י וא"ו ה"י, expanded with Yods-
+⁹ See Zohar III (Ra’ayah Mehemnah) 246b; See also Etz Chayim (Shaar Ozen Chotem Peh) Shaar 4, Ch. 3; Shaar HaKlallim, Ch. 8.
+¹⁰ That is, יו"ד ה"י וא"ו ה"י, expanded with Yods-י and an Aleph-א in the Vav-וא״ו. This is the name of 63-SA"G-ס"ג which is its numerical value. This name refers to Binah.
 
 
 ###### The Gate of Unity 27:12
@@ -80082,13 +80038,13 @@ footnotes:
 ומ''ה במלוי אלפין בזעיר אנפין, וב''ן במילוי ההי''ן במלכות כידוע
 
 
-[The name] *Ma”H-*מ״ה-45¹¹) Shaar 38, Ch. 1 and 2. is [an expansion] with *Aleph’s-*א and refers to *Zeir Anpin*,¹²-א. This is the name of 45-*M"AH*-מ"ה which is its numerical value. This name corresponds to the emotive *sefirot* of *Zeir Anpin*. [and the name] *Ba”N-*ב״ן-52¹³) Shaar 18, Ch. 3. is [an expansion] with *Heh’s-*ה, and refers to *Malchut*, as known.¹⁴ה. This is the name of 52-*B"AN*-ב"ן which is its numerical value. This name corresponds to *Malchut* (i.e., *Nukvah*).
+[The name] *Ma”H-*מ״ה-45¹¹ is [an expansion] with *Aleph’s-*א and refers to *Zeir Anpin*,¹² [and the name] *Ba”N-*ב״ן-52¹³ is [an expansion] with *Heh’s-*ה, and refers to *Malchut*, as known.¹⁴
 
 footnotes:
-¹¹ See Etz Chayim (Shaar Leah V’Rachel
-¹² That is, יו"ד ה"א וא"ו ה"א, expanded with Aleph’s
-¹³ See Etz Chayim (Shaar RaPa”Ch Nitzotzin
-¹⁴ That is, יו"ד ה"ה ו"ו ה"ה, expanded with Heh’s-
+¹¹ See Etz Chayim (Shaar Leah V’Rachel) Shaar 38, Ch. 1 and 2.
+¹² That is, יו"ד ה"א וא"ו ה"א, expanded with Aleph’s-א. This is the name of 45-M"AH-מ"ה which is its numerical value. This name corresponds to the emotive sefirot of Zeir Anpin.
+¹³ See Etz Chayim (Shaar RaPa”Ch Nitzotzin) Shaar 18, Ch. 3.
+¹⁴ That is, יו"ד ה"ה ו"ו ה"ה, expanded with Heh’s-ה. This is the name of 52-B"AN-ב"ן which is its numerical value. This name corresponds to Malchut (i.e., Nukvah).
 
 
 ###### The Gate of Unity 27:13
@@ -80124,10 +80080,10 @@ All this is specifically only in regard to the aspect of the vessels (*Keilim*),
 וביאור הדברים ידוע על מאמר דתלת שליטין לעילא, מוחא ולבא וכבדא כו', שהן בחינת ג' כלים לנר''ן
 
 
-Now, the explanation of the matter is known, that in regard to the statement,¹⁶ 80a. “There are three rulers above, the brain, the heart and the liver,” these are the three vessels for the *Nefesh, Ruach,* and *Neshamah*.
+Now, the explanation of the matter is known, that in regard to the statement,¹⁶ “There are three rulers above, the brain, the heart and the liver,” these are the three vessels for the *Nefesh, Ruach,* and *Neshamah*.
 
 footnotes:
-¹⁶ See Zohar II 153a, and Zohar I 138a; Also see Zohar Chadash, Ruth
+¹⁶ See Zohar II 153a, and Zohar I 138a; Also see Zohar Chadash, Ruth 80a.
 
 
 ###### The Gate of Unity 27:16
@@ -80405,10 +80361,10 @@ This is evidenced by [the fact that] in a sudden panic, a person may lift someth
 וכך הוא כל ענין חומר וצורה
 
 
-Now, this is [the general principle] in every matter of “Substance and Form” (*Chomer* V’*Tzurah*).¹⁸) and Form (*Tzurah*) is another way of saying Vessel (*Keli*) and Light (*Ohr*).
+Now, this is [the general principle] in every matter of “Substance and Form” (*Chomer* V’*Tzurah*).¹⁸
 
 footnotes:
-¹⁸ Substance (Chomer
+¹⁸ Substance (Chomer) and Form (Tzurah) is another way of saying Vessel (Keli) and Light (Ohr).
 
 
 ###### The Gate of Unity 27:41
@@ -80441,10 +80397,10 @@ Nonetheless, the “substance” has a similarity and likeness to the “form,�
 אבל החומר נעשה מהתעבות והגשמה של הצורה הרוחנית, מסוף כל המדריגות שבו
 
 
-However, the “substance” is made from the thickening and condensation¹⁹הגשמה is *Geshem-*גשם which means condensation or materialization. Because of this the Hebrew word for rain is *Geshem-*גשם*.* of the spiritual “form,” from its lowest level.
+However, the “substance” is made from the thickening and condensation¹⁹ of the spiritual “form,” from its lowest level.
 
 footnotes:
-¹⁹ The three-letter root of the word Hagshamah-
+¹⁹ The three-letter root of the word Hagshamah-הגשמה is Geshem-גשם which means condensation or materialization. Because of this the Hebrew word for rain is Geshem-גשם.
 
 
 ###### The Gate of Unity 27:44
@@ -80588,10 +80544,10 @@ footnotes:
 הגם שזהו כמו מראה וגוון בלבד, (כמו שכתוב למעלה בענין קורא הדורות מראש שזהו עשר ספירות דאצילות שיצאו מהעלם דאדם קדמון שהוא גילוי רצון בדבר נבדל כו' בסוף אות הי"ט) עם כל זה נקרא עשר ספירות בלי מ''ה, בלי מהות עדיין
 
 
-Now, although this is merely like an indicator or a color, (as explained before at the end of chapter nineteen regarding the matter of “He calls out the generations from the beginning,” that this refers to the ten *sefirot* of *Atzilut* which came out of the concealment of *Adam Kadmon*, which is the revelation of the [general] desire in a separate thing,) nonetheless, they are called the “Ten *Sefirot* without whatness,”²” because they still are intangible.
+Now, although this is merely like an indicator or a color, (as explained before at the end of chapter nineteen regarding the matter of “He calls out the generations from the beginning,” that this refers to the ten *sefirot* of *Atzilut* which came out of the concealment of *Adam Kadmon*, which is the revelation of the [general] desire in a separate thing,) nonetheless, they are called the “Ten *Sefirot* without whatness,”² because they still are intangible.
 
 footnotes:
-² Sefer Yetzirah 1:2 – “Eser Sefirot Blimah
+² Sefer Yetzirah 1:2 – “Eser Sefirot Blimah”
 
 
 ###### The Gate of Unity 28:6
@@ -80748,10 +80704,10 @@ Therefore, aside from the fact that there is a [profound] change of existence, i
 כך הוא אור החכמה כשמתלבש במוחא, ונקרא חכמה מוחא כו'
 
 
-This is similar to the light of *Chochmah* as it vests within the brain, which is [then] called “*Chochmah Mocha* – Insight is the Brain.”⁴) 235b; Introduction to Tikkunei Zohar 17a
+This is similar to the light of *Chochmah* as it vests within the brain, which is [then] called “*Chochmah Mocha* – Insight is the Brain.”⁴
 
 footnotes:
-⁴ See Zohar III (Ra’ayah Mehemnah
+⁴ See Zohar III (Ra’ayah Mehemnah) 235b; Introduction to Tikkunei Zohar 17a
 
 
 ###### The Gate of Unity 28:20
@@ -80817,10 +80773,10 @@ These [vessels] are the “letters” of the Lights of *Atzilut*, which [refers 
 שנקרא כלים לעשר ספירות דאצילות המגבילים האור ומצמצמו, לפי שמהתעבות האור נעשה הכלי, כמו שכתוב בעץ חיים
 
 
-These [four names] are called the vessels for the [light of the] ten *sefirot* of *Atzilut*, which limit the light and restrain it, because the vessels are made from the “thickening” of the lights, as stated in *Etz Chayim*.⁵ (*Shaar Ha’Akoodim*) Shaar 6, Ch. 3.
+These [four names] are called the vessels for the [light of the] ten *sefirot* of *Atzilut*, which limit the light and restrain it, because the vessels are made from the “thickening” of the lights, as stated in *Etz Chayim*.⁵
 
 footnotes:
-⁵ See Etz Chayim,
+⁵ See Etz Chayim, (Shaar Ha’Akoodim) Shaar 6, Ch. 3.
 
 
 ###### The Gate of Unity 28:26
@@ -80999,10 +80955,10 @@ In other words, it’s [sole purpose is] only “to show” etc.
 אבל מצד עצמות אור המאציל נקרא עשר ספירות בלי מה כנזכר לעיל, וכמו שכתוב במקום אחר באריכות:
 
 
-On the other hand, from the aspect of the Essential Light of the Emanator, [the sefirot] are called “Ten *sefirot* without whatness,”⁷” as explained before and as explained elsewhere at length.
+On the other hand, from the aspect of the Essential Light of the Emanator, [the sefirot] are called “Ten *sefirot* without whatness,”⁷ as explained before and as explained elsewhere at length.
 
 footnotes:
-⁷ Sefer Yetzirah 1:2 – “Eser Sefirot Blimah
+⁷ Sefer Yetzirah 1:2 – “Eser Sefirot Blimah”
 
 
 
@@ -81313,10 +81269,10 @@ This is the power to gather in, which is similar to the power to spread out, sin
 כי כל יכול יש בו כח המגביל גם כן כו' (וכמו שכתוב במקום אחר)
 
 
-This is because [being that *HaShem*-יהו״ה, blessed is He, is] “All Capable” (*Kol Yachol*) [He therefore] also has the power to limit (as explained elsewhere).¹ Section 1, Ch. 8. Also see Derech Emunah (by the same author, Rabbi Meir Ibn Gabai), Ch. 2.
+This is because [being that *HaShem*-יהו״ה, blessed is He, is] “All Capable” (*Kol Yachol*) [He therefore] also has the power to limit (as explained elsewhere).¹
 
 footnotes:
-¹ See Avodat HaKodesh,
+¹ See Avodat HaKodesh, Section 1, Ch. 8. Also see Derech Emunah (by the same author, Rabbi Meir Ibn Gabai), Ch. 2.
 
 
 ###### The Gate of Unity 29:29
@@ -81407,10 +81363,10 @@ According to the above, when a person focuses his intention on the names of *A�
 (והוא שם העצם, שהוא מורה על עצם המקור כנזכר לעיל)
 
 
-(This is the Essential Name of *HaShem*-יהו״ה – *Shem Ha’Etzem*, which indicates the Essential Self of the Source, as previously explained.)³) and on.
+(This is the Essential Name of *HaShem*-יהו״ה – *Shem Ha’Etzem*, which indicates the Essential Self of the Source, as previously explained.)³
 
 footnotes:
-³ See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+³ See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah) and on.
 
 
 ###### The Gate of Unity 29:37
@@ -81716,11 +81672,11 @@ The intermediary aspect of the Vessels is the restriction of the *ChaGa”T* of 
 והיינו אתה סתר למפרע דרת''ס, שעיקר ההגבלה וההסתר בחיצוניות הכלים כו'
 
 
-This is the meaning of [the verse],³ “You conceal – *Atah Seter* (אתה סתר).” [The word *Seter* – Conceal (סתר)] is a backwards spelling of [the acronym] *Rosh –* Beginning (**ר**אש), *Toch* – Middle (**ת**וך), and *Sof –* End (**ס**וף),⁴ Shaar 12*,* Ch. 4. because the main restriction and concealment [of the Light] is in the externality of the vessels.
+This is the meaning of [the verse],³ “You conceal – *Atah Seter* (אתה סתר).” [The word *Seter* – Conceal (סתר)] is a backwards spelling of [the acronym] *Rosh –* Beginning (**ר**אש), *Toch* – Middle (**ת**וך), and *Sof –* End (**ס**וף),⁴ because the main restriction and concealment [of the Light] is in the externality of the vessels.
 
 footnotes:
 ³ Psalms 32:7
-⁴ See Emek HaMelech,
+⁴ See Emek HaMelech, Shaar 12, Ch. 4.
 
 
 ###### The Gate of Unity 30:13
@@ -82072,10 +82028,10 @@ Now, the inner [aspects may become] separated, as explained elsewhere at length.
 וכנסת ישראל, שנמשלים לבחינת עיבור בגלות
 
 
-[This is because] during the exile the Assembly of Israel⁵) refers to the aspect of the General Godly Soul of the Jewish People, where all the Jewish souls converge as one, and is another name for the aspect of the Divine Presence (*Shechinah*). (See Shaarei Orah of Rabbi Yosef Gikatilla, Gate 1 – *Malchut.*) is compared to a fetus.
+[This is because] during the exile the Assembly of Israel⁵ is compared to a fetus.
 
 footnotes:
-⁵ The “Assembly of Israel” (Knesset Yisroel
+⁵ The “Assembly of Israel” (Knesset Yisroel) refers to the aspect of the General Godly Soul of the Jewish People, where all the Jewish souls converge as one, and is another name for the aspect of the Divine Presence (Shechinah). (See Shaarei Orah of Rabbi Yosef Gikatilla, Gate 1 – Malchut.)
 
 
 ###### The Gate of Unity 30:45
@@ -82174,10 +82130,10 @@ The aspect of *NeHi”Y* is the aspect of the power to actualize, [that is] only
 (ובכלל היינו כונה וברכה ומעשה או יחוד ברכה וקדושה, שנקרא יב''ק כו'
 
 
-(Generally, these are called Intent – *Kavanah*, Blessing – *Brachah*, and Action – *Ma’aseh* or Unification – *Yichud*, Blessing – *Brachah*, and Holiness – *Kedushah,* which are called [by the acronym] *YaBo”K-*יב״ק.⁶-יהו״ה אלהי״ם-112. (See at greater length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (*Shaar HaHavayah*).
+(Generally, these are called Intent – *Kavanah*, Blessing – *Brachah*, and Action – *Ma’aseh* or Unification – *Yichud*, Blessing – *Brachah*, and Holiness – *Kedushah,* which are called [by the acronym] *YaBo”K-*יב״ק.⁶
 
 footnotes:
-⁶ Which has a numerical value of HaShem Elohi”m
+⁶ Which has a numerical value of HaShem Elohi”m-יהו״ה אלהי״ם-112. (See at greater length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah).
 
 
 ###### The Gate of Unity 30:54
@@ -82199,10 +82155,10 @@ As is explained elsewhere at length, these are [also represented by] the matter 
 וה' חסדים המגדילים כו' היינו בחינת כללות המשכת גלוי אור אלה״י שעל ידי כל מצוה
 
 
-Now, the Five Kindnesses that bring about growth (*Heh Chassadim HaMagdeelim*) are the aspect of the general drawing down and revelation of the Godly Light through [the fulfillment of] each [particular] commandment.⁷, Ch. 6) it states that the five kindnesses (*Heh Chassadim*) is the aspect of the influence of the last *Heh-*ה of the name *Sa”G-*ס״ג-63 of *Binah,* which is the aspect of *Tvunah*, which was previously explained.
+Now, the Five Kindnesses that bring about growth (*Heh Chassadim HaMagdeelim*) are the aspect of the general drawing down and revelation of the Godly Light through [the fulfillment of] each [particular] commandment.⁷
 
 footnotes:
-⁷ In Etz Chayim (Shaar Pirke HaTzelem
+⁷ In Etz Chayim (Shaar Pirke HaTzelem, Ch. 6) it states that the five kindnesses (Heh Chassadim) is the aspect of the influence of the last Heh-ה of the name Sa”G-ס״ג-63 of Binah, which is the aspect of Tvunah, which was previously explained.
 
 
 ###### The Gate of Unity 30:56
@@ -82293,10 +82249,10 @@ Now, there is a great advantage of the aspect of the Vessels (*Keilim*), over an
 כידוע דעיקר בחינת התיקון הוא בא מריבוי הכלים כו'
 
 
-For, as known, the main aspect of *Tikkun* – Rectification comes about because of the abundance of vessels.¹) Shaar 10, Ch. 5, and Shaar 12, Ch. 4.
+For, as known, the main aspect of *Tikkun* – Rectification comes about because of the abundance of vessels.¹
 
 footnotes:
-¹ See Etz Chayim (Shaar HaTikkun
+¹ See Etz Chayim (Shaar HaTikkun) Shaar 10, Ch. 5, and Shaar 12, Ch. 4.
 
 
 ###### The Gate of Unity 31:3
@@ -82384,10 +82340,10 @@ This is because it is specifically in the vessels that the aspect and matter of 
 כמו שאנו רואים בחוש טבעי אברי האדם, שכל אחד יש בו התכללות מזולתו, עד שיכולים להשלים חסרון א' על ידי רפואת אבר זולתו
 
 
-As we clearly observe with our senses in regard to the nature of man’s organs, that each organ contains an inter-inclusion of its fellow [organs],² pg. 407. to the point that it is possible to rectify a lacking [in one organ] through healing a different organ.
+As we clearly observe with our senses in regard to the nature of man’s organs, that each organ contains an inter-inclusion of its fellow [organs],² to the point that it is possible to rectify a lacking [in one organ] through healing a different organ.
 
 footnotes:
-² See Siddur Im Divrei Elokim Chayim, Shaar Nefilat Apayim 91c; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim,
+² See Siddur Im Divrei Elokim Chayim, Shaar Nefilat Apayim 91c; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 407.
 
 
 ###### The Gate of Unity 31:11
@@ -82919,11 +82875,11 @@ footnotes:
 שהוא בחינת זעיר אנפין דאצילות שמקבל מבחינת נה''י דאבא ואמא כו'
 
 
-This is the aspect of *Zeir Anpin*²) Shaar 18, Ch. 5; Also see Etz Chayim*,* Shaar 42, Ch. 1. of *Atzilut* which receives from the aspect of *NeHi”Y* of *Chochmah* and *Binah*.³) Shaar 8, Ch. 2.
+This is the aspect of *Zeir Anpin*² of *Atzilut* which receives from the aspect of *NeHi”Y* of *Chochmah* and *Binah*.³
 
 footnotes:
-² See Etz Chayim (Shaar RaPa”Ch Nitzotzin
-³ See Etz Chayim (Shaar Drooshey HaNekudot
+² See Etz Chayim (Shaar RaPa”Ch Nitzotzin) Shaar 18, Ch. 5; Also see Etz Chayim, Shaar 42, Ch. 1.
+³ See Etz Chayim (Shaar Drooshey HaNekudot) Shaar 8, Ch. 2.
 
 
 ###### The Gate of Unity 32:3
@@ -83030,10 +82986,10 @@ It is only from *Chochmah* down [that the light] is drawn into a vessel.
 והוא הנשמה שבמוחא, ורוח בלב כו'
 
 
-This is the aspect of the *Neshamah* which is within the brain, the *Ruach* within the heart etc.⁸ in the Liver, as previously explained.
+This is the aspect of the *Neshamah* which is within the brain, the *Ruach* within the heart etc.⁸
 
 footnotes:
-⁸ …and the Nefesh
+⁸ …and the Nefesh in the Liver, as previously explained.
 
 
 ###### The Gate of Unity 32:12
@@ -83088,10 +83044,10 @@ From the comprehension (*Binah*) of the brain, the emotional arousal in the hear
 דהיינו מל''ב חדרים שבמוח שנקרא ל''ב שבילין דבינה דמתפתחין להיות מוחין לזעיר אנפין כו'
 
 
-This is to say that the thirty-two chambers of the brain, which are called the “thirty-two pathways of *Binah*,” open up to become the intellect of *Zeir Anpin*.⁹) 128b, 129a 136a
+This is to say that the thirty-two chambers of the brain, which are called the “thirty-two pathways of *Binah*,” open up to become the intellect of *Zeir Anpin*.⁹
 
 footnotes:
-⁹ See Zohar III (Idra Rabba
+⁹ See Zohar III (Idra Rabba) 128b, 129a  136a
 
 
 ###### The Gate of Unity 32:17
@@ -83207,10 +83163,10 @@ In this fashion, the aforementioned thirty-two pathways come out in a revealed w
 כמו שכתוב בעץ חיים בטעם שנקרא לב, מפני שמתקבצים שם ל''ב אורות דאבא ואמא, שהן ל''ב שבילין
 
 
-This is in accordance with what is stated in *Etz Chayim*,¹²), Ch. 4; Also see Ma’amarei Admor Ha’Emtza’ee, Devarim, Vol. 3, pg. 994. that the reason it is called “*Lev-*לב-32” is because the thirty-two lights of *Abba* and *Imma* gather there. These are the thirty-two pathways.
+This is in accordance with what is stated in *Etz Chayim*,¹² that the reason it is called “*Lev-*לב-32” is because the thirty-two lights of *Abba* and *Imma* gather there. These are the thirty-two pathways.
 
 footnotes:
-¹² See Etz Chayim, Shaar 31 (Shaar Partzufei Zu”N
+¹² See Etz Chayim, Shaar 31 (Shaar Partzufei Zu”N), Ch. 4; Also see Ma’amarei Admor Ha’Emtza’ee, Devarim, Vol. 3, pg. 994.
 
 
 ###### The Gate of Unity 32:27
@@ -83221,10 +83177,10 @@ footnotes:
 (והן ל''ב ויאמר אלהי״ם דבינה שמקבל מאבא) וכמו שכתוב במקום אחר באריכות.
 
 
-(These are the thirty-two [times that it states in the Act of Creation] “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם,” which [refers to] *Binah*, as it receives from *Abba*¹³ Vayikra, Vol.2, pg. 625; Devarim*,* Vol. 2, pg. 651.) as explained elsewhere at length.
+(These are the thirty-two [times that it states in the Act of Creation] “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם,” which [refers to] *Binah*, as it receives from *Abba*¹³) as explained elsewhere at length.
 
 footnotes:
-¹³ See Ma’amarei Admor HaEmtza’ee,
+¹³ See Ma’amarei Admor HaEmtza’ee, Vayikra, Vol.2, pg. 625; Devarim, Vol. 2, pg. 651.
 
 
 ###### The Gate of Unity 32:28
@@ -83351,10 +83307,10 @@ Each of these consists of three vessels; inner, middle, and external, as explain
 אך הנה גם בחינת החיצוניות דכלים דנה''י שבלב - שהוא בחינת התפעלות החסד והאהבה שבלב כשבאה לידי השפעה לחוץ, שנקרא נה''י דחזה במחשבה דיבור ומעשה, היינו על ידי חיצוניות הכלי דלב, שהוא בחינת המוטבע אשר בהבל החזה דזעיר אנפין דאצילות, שעל זה אמר איהו וגרמוהי חד - הכל עדיין בבחינת אין סוף
 
 
-However, even the aspect of the externality of the vessels of *NeHi”Y* of the heart, which is the aspect of the arousal of the kindness and love of the heart, as it comes to be [expressed] as influence to the outside, which is called *NeHi”Y* of the chest [as it is expressed] within the Thought, Speech and Action, which comes [about] through the externality of the vessel of the heart, which is the aspect of the “*Mootba* – The Natural [response of the emotions]” of the breath of the chest of *Zeir Anpin* of [the world of] *Atzilut*, about which it states,¹⁶ 3b. “He and His organs are one,” is [nonetheless] all still in an aspect of the limitless state of the Unlimited One (*Ein Sof*), *HaShem*-יהו״ה, blessed is He.
+However, even the aspect of the externality of the vessels of *NeHi”Y* of the heart, which is the aspect of the arousal of the kindness and love of the heart, as it comes to be [expressed] as influence to the outside, which is called *NeHi”Y* of the chest [as it is expressed] within the Thought, Speech and Action, which comes [about] through the externality of the vessel of the heart, which is the aspect of the “*Mootba* – The Natural [response of the emotions]” of the breath of the chest of *Zeir Anpin* of [the world of] *Atzilut*, about which it states,¹⁶ “He and His organs are one,” is [nonetheless] all still in an aspect of the limitless state of the Unlimited One (*Ein Sof*), *HaShem*-יהו״ה, blessed is He.
 
 footnotes:
-¹⁶ See Introduction to Tikkunei Zohar
+¹⁶ See Introduction to Tikkunei Zohar 3b.
 
 
 ###### The Gate of Unity 32:39
@@ -83567,10 +83523,10 @@ In other words, [it reached] the external emotions (*Midot*) of *Malchut* of the
 אלא הכל בבחינת אין סוף ממש כששיער בעצמו כו'
 
 
-Rather, it all is literally in the aspect of the Unlimited One (*Ein Sof*), as “He estimated it within **Himself**.”² 16a
+Rather, it all is literally in the aspect of the Unlimited One (*Ein Sof*), as “He estimated it within **Himself**.”²
 
 footnotes:
-² See Mikdash Melech to Zohar
+² See Mikdash Melech to Zohar 16a
 
 
 ###### The Gate of Unity 33:7
@@ -83730,10 +83686,10 @@ Their final conclusion is the aspect of the “immature” [or “tiny”] emoti
 ולכך נקרא זעיר אנפין קטנות הפנים, כאנפי זוטרי דתינוק קטן לגבי בחינת אנפי רברבי, זקן שקנה חכמה כו'
 
 
-Because of this, *Zeir Anpin* is called “The Small Face,”⁵” is “The Small Face.” [since] it is similar to the small face of a little child compared to the “Large Face”⁶ of “an elder who has acquired wisdom.”⁷
+Because of this, *Zeir Anpin* is called “The Small Face,”⁵ [since] it is similar to the small face of a little child compared to the “Large Face”⁶ of “an elder who has acquired wisdom.”⁷
 
 footnotes:
-⁵ The literal translation of “Zeir Anpin
+⁵ The literal translation of “Zeir Anpin” is “The Small Face.”
 ⁶ See Talmud Bavli, Chagigah 13b
 ⁷ See Talmud Bavli, Kiddushin 32b
 
@@ -83954,10 +83910,10 @@ footnotes:
 והיינו כללות ההתבוננות בכל אשר חפץ יהו״ה בעצמות אור אין סוף ממש, עשה בשמים שהוא בחינת זעיר אנפין
 
 
-This then, is the general *Hitbonenut*-contemplation [of the verse, “Whatever *HaShem-*יהו״ה desires He has done in the heavens and the earth etc.”] “Whatever *HaShem-*יהו״ה desires” in the Essential Self of the limitless light of the Unlimited One, blessed is He, literally, “He has done in the heavens-*Shamayim-*שמים,” which is the aspect of *Zeir Anpin*.¹²) 288a.
+This then, is the general *Hitbonenut*-contemplation [of the verse, “Whatever *HaShem-*יהו״ה desires He has done in the heavens and the earth etc.”] “Whatever *HaShem-*יהו״ה desires” in the Essential Self of the limitless light of the Unlimited One, blessed is He, literally, “He has done in the heavens-*Shamayim-*שמים,” which is the aspect of *Zeir Anpin*.¹²
 
 footnotes:
-¹² See Zohar II 62b, and Zohar III (Idra Zuta
+¹² See Zohar II 62b, and Zohar III (Idra Zuta) 288a.
 
 
 ###### The Gate of Unity 33:40
@@ -84049,10 +84005,10 @@ footnotes:
 והנה בבחינת זעיר אנפין דאצילות יש ב' מדריגות הנקרא ישראל ויעקב כידוע
 
 
-Now, in the aspect of *Zeir Anpin* of [the world of] *Atzilut* (Emanation) there are two levels, which are called *Yisroel* (Israel) and *Yaakov* (Jacob),¹) Shaar 48, Ch. 2 3. as known.
+Now, in the aspect of *Zeir Anpin* of [the world of] *Atzilut* (Emanation) there are two levels, which are called *Yisroel* (Israel) and *Yaakov* (Jacob),¹ as known.
 
 footnotes:
-¹ See Etz Chayim (Shaar HaKelipot
+¹ See Etz Chayim (Shaar HaKelipot) Shaar 48, Ch. 2  3.
 
 
 ###### The Gate of Unity 34:2
@@ -84074,10 +84030,10 @@ footnotes:
 הנה תחלה יש להבין בטעם קריאת שם ישראל, כי שרית עם אלהי״ם כו'
 
 
-[However,] we must first understand that the reason it is called by the name *Yisroel-*ישראל is “because you have ruled over (שרית) *Elohi”m-*אלהי״ם [and prevailed] etc.”²) Shaar 38, Ch. 2.
+[However,] we must first understand that the reason it is called by the name *Yisroel-*ישראל is “because you have ruled over (שרית) *Elohi”m-*אלהי״ם [and prevailed] etc.”²
 
 footnotes:
-² Genesis 32:29; Also see Etz Chayim (Shaar Leah V’Rachel
+² Genesis 32:29; Also see Etz Chayim (Shaar Leah V’Rachel) Shaar 38, Ch. 2.
 
 
 ###### The Gate of Unity 34:4
@@ -84088,12 +84044,12 @@ footnotes:
 והוא שם מ''ה שמברר ושולט על שם ב''ן כו', כי בחכמה אתברירו וכח הדכר לברר כו' האיש דרכו לכבוש כו'
 
 
-This is the [matter of the] name of *Ma”H*-מ״ה-45 (יו״ד ה״א וא״ו ה״א) which clarifies and rules over the name of *Ba”N*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה),³) Shaar 5, Ch 1. Also see Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 5; Vol. 2, pg. 573; Vol. 4, pg. 1213. for [it states],⁴) 254b; Also see Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 295, and Shemot, Vol. 2, pg. 321. “They are clarified with *Chochmah*,” and,⁵) Shaar 1, Chapter 7; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 543. “It is in the power of the man to clarify,” and,⁶ “It is the nature of man to conquer etc.”
+This is the [matter of the] name of *Ma”H*-מ״ה-45 (יו״ד ה״א וא״ו ה״א) which clarifies and rules over the name of *Ba”N*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה),³ for [it states],⁴ “They are clarified with *Chochmah*,” and,⁵ “It is in the power of the man to clarify,” and,⁶ “It is the nature of man to conquer etc.”
 
 footnotes:
-³ See Etz Chayim (Shaar TaNT”A
-⁴ See Zohar II (Hechalot
-⁵ See Pri Etz Chayim (Shaar Tefilah
+³ See Etz Chayim (Shaar TaNT”A) Shaar 5, Ch 1. Also see Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 5; Vol. 2, pg. 573; Vol. 4, pg. 1213.
+⁴ See Zohar II (Hechalot) 254b; Also see Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 1, pg. 295, and Shemot, Vol. 2, pg. 321.
+⁵ See Pri Etz Chayim (Shaar Tefilah) Shaar 1, Chapter 7; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 543.
 ⁶ See Talmud Bavli, Yevamot 65b
 
 
@@ -84251,11 +84207,11 @@ For, as is clearly observable, the reasoning and the intellect becomes abbreviat
 (והוא ענין וראיתן על האבנים כו', שהירכים מצטננות בשעת לידה
 
 
-(This [explains] the matter of,⁸ “You shall see on the birthing stones,” that is, the thighs become cold at the time of birthing.⁹) Shaar 20, Ch. 3; Also see Biurei Zohar (of the Mittler Rebbe) Balak 105b; Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 2, pg. 378.
+(This [explains] the matter of,⁸ “You shall see on the birthing stones,” that is, the thighs become cold at the time of birthing.⁹
 
 footnotes:
 ⁸ Exodus 1:16
-⁹ See Talmud Bavli, Sotah 11b; Etz Chayim (Shaar HaMochin
+⁹ See Talmud Bavli, Sotah 11b; Etz Chayim (Shaar HaMochin) Shaar 20, Ch. 3; Also see Biurei Zohar (of the Mittler Rebbe) Balak 105b; Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 2, pg. 378.
 
 
 ###### The Gate of Unity 34:19
@@ -84573,10 +84529,10 @@ For example, this is like the changes [he can make] in the combinations of the l
 והיינו בחינת ישראל, לי ראש ומוחין, דהיינו בחינת כחב''ד כו'
 
 
-This then, is the aspect of “*Yisroel* – ישראל,” [the letters of which spell] “*Li Rosh* – לי ראש,”¹⁴) Shaar 29, Ch. 1. Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, pg. 75; Shaarei Teshuvah (of the Mittler Rebbe) 94d. meaning “A head” and intellect “for me,” which are the aspects of *Keter*, *Chochmah, Binah* and *Da’at*.
+This then, is the aspect of “*Yisroel* – ישראל,” [the letters of which spell] “*Li Rosh* – לי ראש,”¹⁴ meaning “A head” and intellect “for me,” which are the aspects of *Keter*, *Chochmah, Binah* and *Da’at*.
 
 footnotes:
-¹⁴ See Pri Etz Chayim (Shaar HaLulav
+¹⁴ See Pri Etz Chayim (Shaar HaLulav) Shaar 29, Ch. 1. Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, pg. 75; Shaarei Teshuvah (of the Mittler Rebbe) 94d.
 
 
 ###### The Gate of Unity 34:47
@@ -84587,10 +84543,10 @@ footnotes:
 שאז הוא בחינת גדלות המוחין ביותר, שיוכל לברר לבחינת ב''ן שהוא בחינת אלהי״ם כידוע, משום דבחכמה, פנימית כח מ''ה דוקא שמבחינת הכתר דחכמה שבמדות כו', אתברירו כו'
 
 
-This is because, then [the intellect] is in an aspect of a much more mature state and is capable of refining the aspect of *Ba”N-*ב״ן-52 [יו״ד ה״ה ו״ו ה״ה], which is the aspect of *Elohi”m-*אלהי״ם, as known, because, “from *Chochmah* (חכמה),” that is, from the inner aspect of the *Koach Ma”H* (כח מ״ה) specifically,¹⁵) 28a; 34a. which is from the aspect of *Keter* of *Chochmah* [as it radiates] within the emotions, “they are clarified.”
+This is because, then [the intellect] is in an aspect of a much more mature state and is capable of refining the aspect of *Ba”N-*ב״ן-52 [יו״ד ה״ה ו״ו ה״ה], which is the aspect of *Elohi”m-*אלהי״ם, as known, because, “from *Chochmah* (חכמה),” that is, from the inner aspect of the *Koach Ma”H* (כח מ״ה) specifically,¹⁵ which is from the aspect of *Keter* of *Chochmah* [as it radiates] within the emotions, “they are clarified.”
 
 footnotes:
-¹⁵ See Zohar III (Raayah Mehemna
+¹⁵ See Zohar III (Raayah Mehemna) 28a; 34a.
 
 
 ###### The Gate of Unity 34:48
@@ -84640,11 +84596,11 @@ This then, is the [explanation of] the matter of “It is the nature of man to c
 וזהו בחינת ישראל, שר אל, דהיינו על ידי הארת הכתר בחכמה שנקרא אל נהירו דחכמתא
 
 
-This then, is the aspect of *Yisroel* (ישראל), that is, “The Ruler of *E-l – Sar E-l* – שר א״ל.¹) Shaar 8, Ch. 9; Also see Ma’amarei Admor HaEmtzaee, Hanachot 5577, pg. 271. In other words, [he is thus called] because of the radiance of *Keter* within *Chochmah*, which is called “*E-l*-א״ל*,* the light of *Chochmah*.”² א״ל עליון.”
+This then, is the aspect of *Yisroel* (ישראל), that is, “The Ruler of *E-l – Sar E-l* – שר א״ל.¹ In other words, [he is thus called] because of the radiance of *Keter* within *Chochmah*, which is called “*E-l*-א״ל*,* the light of *Chochmah*.”²
 
 footnotes:
-¹ See Pri Etz Chayim (Shaar HaKriyat Shma
-² See Zohar I 94a; Zohar III 30b, 31a, 65a; Also see chapter twenty-six above, regarding the words “The Supernal God – E”l Elyon –
+¹ See Pri Etz Chayim (Shaar HaKriyat Shma) Shaar 8, Ch. 9; Also see Ma’amarei Admor HaEmtzaee, Hanachot 5577, pg. 271.
+² See Zohar I 94a; Zohar III 30b, 31a, 65a; Also see chapter twenty-six above, regarding the words “The Supernal God – E”l Elyon – א״ל עליון.”
 
 
 ###### The Gate of Unity 35:2
@@ -84688,10 +84644,10 @@ We must now understand the matter of the unification of *Yisroel* and *Leah*, wh
 דהנה בחינת יעקב הוא בחינת תפארת דזעיר אנפין דאצילות וכו', שהוא מדת הרחמים
 
 
-This is because the aspect of *Yaakov* is the aspect of *Tiferet* of *Zeir Anpin* of *Atzilut*, which is the quality of Mercy.³) Shaar 23, Section on “*Rachamim*” and “*Tiferet*.”
+This is because the aspect of *Yaakov* is the aspect of *Tiferet* of *Zeir Anpin* of *Atzilut*, which is the quality of Mercy.³
 
 footnotes:
-³ See Zohar I 87b, 157b; Zohar III 302a; Also see Pardes Rimonim (Shaar Erchei HaKinuyim
+³ See Zohar I 87b, 157b; Zohar III 302a; Also see Pardes Rimonim (Shaar Erchei HaKinuyim) Shaar 23, Section on “Rachamim” and “Tiferet.”
 
 
 ###### The Gate of Unity 35:6
@@ -84713,11 +84669,11 @@ As known, the forefathers are “the chariot” [of the supernal qualities].
 אברהם בבחינת חסד דזעיר אנפין, יצחק בבחינת גבורה ויעקב בחינת תפארת
 
 
-*Avraham* is in the aspect of *Chessed* – Kindness⁴ of *Zeir Anpin*, *Yitzchak* is in the aspect of *Gevurah* - Judgment,⁵) Shaar 24, Ch. 3 (Section on *Gevurah*). and *Yaakov* is the aspect of *Tiferet* – Mercy.
+*Avraham* is in the aspect of *Chessed* – Kindness⁴ of *Zeir Anpin*, *Yitzchak* is in the aspect of *Gevurah* - Judgment,⁵ and *Yaakov* is the aspect of *Tiferet* – Mercy.
 
 footnotes:
 ⁴ Zohar I 47b; Also see Ma’amarei Admor HaEmtzaee, Kuntreisim, pg. 4.
-⁵ See Pardes Rimonim (Shaar Erchei HaKinuyim
+⁵ See Pardes Rimonim (Shaar Erchei HaKinuyim) Shaar 24, Ch. 3 (Section on Gevurah).
 
 
 ###### The Gate of Unity 35:8
@@ -84742,12 +84698,12 @@ footnotes:
 ואיתא בזהר על פסוק ונתתם לי אות אמת, דא אות וי״ו, בחינת יעקב שהוא קו האמצעי, בריח התיכון כו'
 
 
-[Moreover,] regarding the verse,⁷ “And you shall give me a sign (*Ot-*אות) of truth,” it states in the *Zohar*,⁸ “This is the letter (*Ot-*אות) *Vav*-ו.” This is the aspect of *Yaakov* who is the middle line, “The middle beam… [that passes through from one end to the other”].⁹ was a pure man (*Ish Tam*), dwelling in tents.” It is explained (Zohar I 146a) that the word “tents - *Ohalim*” is plural and teaches us that the aspect of *Yaakov* (*Tiferet*) dwells between the tent of *Avraham* (*Chessed*) and the tent of *Yitzchak* (*Gevurah*).
+[Moreover,] regarding the verse,⁷ “And you shall give me a sign (*Ot-*אות) of truth,” it states in the *Zohar*,⁸ “This is the letter (*Ot-*אות) *Vav*-ו.” This is the aspect of *Yaakov* who is the middle line, “The middle beam… [that passes through from one end to the other”].⁹
 
 footnotes:
 ⁷ Joshua 2:12
 ⁸ Zohar III 2a; Also see Sefer HaMaamarim 5565, Vol. 1, pg. 368.
-⁹ Exodus 26:28; Also see Zohar II 175b. Similarly, it states (Genesis 25:27), “And the boys grew: and Esav was a cunning hunter, a man of the field; while Yaakov
+⁹ Exodus 26:28; Also see Zohar II 175b. Similarly, it states (Genesis 25:27), “And the boys grew: and Esav was a cunning hunter, a man of the field; while Yaakov was a pure man (Ish Tam), dwelling in tents.” It is explained (Zohar I 146a) that the word “tents - Ohalim” is plural and teaches us that the aspect of Yaakov (Tiferet) dwells between the tent of Avraham (Chessed) and the tent of Yitzchak (Gevurah).
 
 
 ###### The Gate of Unity 35:10
@@ -84841,10 +84797,10 @@ This then, is [the meaning of the statement in the *Zohar* that] “the letter o
 ועוד יש מעלה בקו האמצעי דת''י, שאין בו שינוי מראשו לסופו, כי כמו שהוא בראש כך הוא בסוף
 
 
-Now, there is another benefit in the middle line of *DaTi”Y*¹² of the middle line, *Da’at, Tiferet,* and *Yesod*. in that it does not [undergo] change from beginning to end. Just as it is in the beginning, so is it in the end.
+Now, there is another benefit in the middle line of *DaTi”Y*¹² in that it does not [undergo] change from beginning to end. Just as it is in the beginning, so is it in the end.
 
 footnotes:
-¹² This is an acronym for the three sefirot
+¹² This is an acronym for the three sefirot of the middle line, Da’at, Tiferet, and Yesod.
 
 
 ###### The Gate of Unity 35:18
@@ -84899,10 +84855,10 @@ As a result, we do not find that their end is similar to their beginning.
 כמו חח''ן, הרי בנצח יגרע אור השפע, וכן בהוד
 
 
-An example of this is [the right line of] *ChaCha”N*.¹³ of the right line, *Chochmah*, *Chessed*, and *Netzach*. We find that in *Netzach* (Conquest) there is a [qualitative] diminishment of the light of the influence [of *Chessed* – Kindness]. This is likewise the case in [regard to the *sefirah* of] *Hod* (Splendor).
+An example of this is [the right line of] *ChaCha”N*.¹³ We find that in *Netzach* (Conquest) there is a [qualitative] diminishment of the light of the influence [of *Chessed* – Kindness]. This is likewise the case in [regard to the *sefirah* of] *Hod* (Splendor).
 
 footnotes:
-¹³ This is an acronym for the three sefirot
+¹³ This is an acronym for the three sefirot of the right line, Chochmah, Chessed, and Netzach.
 
 
 ###### The Gate of Unity 35:23
@@ -84913,10 +84869,10 @@ footnotes:
 וכידוע בענין נצח והוד שנקרא תרין בדי ערבות שאין בהם טעם וריח
 
 
-As known in [regard to] the [explanation of] the matter of *Netzach* and *Hod.* They are called, “The two branches of the Willow (*Aravot*)*,* which lack flavor and scent.”¹⁴ III 193b; Ma’amarei Admor HaEmtzaee, Bamidbar, Vol. 5, pg. 1,868; See also Shaar HaEmunah 101b.
+As known in [regard to] the [explanation of] the matter of *Netzach* and *Hod.* They are called, “The two branches of the Willow (*Aravot*)*,* which lack flavor and scent.”¹⁴
 
 footnotes:
-¹⁴ Midrash Vayikra Rabba 30; See Zohar I 220b, (and the Mikdash Melech there); Zohar
+¹⁴ Midrash Vayikra Rabba 30; See Zohar I 220b, (and the Mikdash Melech there); Zohar III 193b; Ma’amarei Admor HaEmtzaee, Bamidbar, Vol. 5, pg. 1,868; See also Shaar HaEmunah 101b.
 
 
 ###### The Gate of Unity 35:24
@@ -85002,10 +84958,10 @@ This is similar to the “right thigh,” which is separate from the kindness of
 וכך ביד שמאל וירך שמאל, שהן בבחינת קו השמאל בג''ה, מופסקין זה מזה
 
 
-The same is true of the “left hand” and the “left thigh” which are the aspects of the left line of *BoGa”H*.¹⁸ of the left line, *Binah, Gevurah* and *Hod*. The [*sefirot* of the left line] are separated one from the other.
+The same is true of the “left hand” and the “left thigh” which are the aspects of the left line of *BoGa”H*.¹⁸ The [*sefirot* of the left line] are separated one from the other.
 
 footnotes:
-¹⁸ This is an acronym for the three sefirot
+¹⁸ This is an acronym for the three sefirot of the left line, Binah, Gevurah and Hod.
 
 
 ###### The Gate of Unity 35:31
@@ -85044,10 +85000,10 @@ footnotes:
 כמו שכתוב בזהר בענין ירך סוטה
 
 
-This is in accordance with the statement in *Zohar* regarding the thigh of a *Sota*.²¹ (the side of evil) persevered over the thigh, i.e. *Netzach*, of *Yaakov*, and “won” it from him. The Zohar then continues to explain that the aspect of the “thigh” (i.e., *Netzach*) of the aspect of Yaakov was weakened until the Prophet Shmuel came and rectified it. (It explains there that its weakness was that it did not draw down the light of prophecy. As is explained elsewhere, prophecy is primarily revealed through the aspects of *Netzach* and *Hod*.) From the time of Shmuel onward the *Sitra Achara* does not have dominion over the aspect of the thigh of *Yaakov*. Rather, the forces of evil and concealment now receive their sustenance from another “thigh,” the thigh of the adulteress (*Sota*). As scripture states regarding the adulteress - *Sotah* (Numbers 5:22), “These waters that cause curse shall enter your innards to distend the stomach and cause the thigh to fall.” The reason for this is because the *Sitra Achara* itself is compared to an adulteress, as stated (Proverbs 2:17), “Who forsakes the friend of her youth, and forgets the covenant of her God.” (See Zohar II 111b; Numbers 5:21, 27.)
+This is in accordance with the statement in *Zohar* regarding the thigh of a *Sota*.²¹
 
 footnotes:
-²¹ Regarding the verses, (Genesis 32:26) “And Yaakov was left alone, and there wrestled a man with him etc.” and, “He saw that he did not prevail against him, he touched the hollow of his thigh,” the Zohar (Mishpatim 111b) explains that the Sitra Achara
+²¹ Regarding the verses, (Genesis 32:26) “And Yaakov was left alone, and there wrestled a man with him etc.” and, “He saw that he did not prevail against him, he touched the hollow of his thigh,” the Zohar (Mishpatim 111b) explains that the Sitra Achara (the side of evil) persevered over the thigh, i.e. Netzach, of Yaakov, and “won” it from him. The Zohar then continues to explain that the aspect of the “thigh” (i.e., Netzach) of the aspect of Yaakov was weakened until the Prophet Shmuel came and rectified it. (It explains there that its weakness was that it did not draw down the light of prophecy. As is explained elsewhere, prophecy is primarily revealed through the aspects of Netzach and Hod.) From the time of Shmuel onward the Sitra Achara does not have dominion over the aspect of the thigh of Yaakov. Rather, the forces of evil and concealment now receive their sustenance from another “thigh,” the thigh of the adulteress (Sota). As scripture states regarding the adulteress - Sotah (Numbers 5:22), “These waters that cause curse shall enter your innards to distend the stomach and cause the thigh to fall.” The reason for this is because the Sitra Achara itself is compared to an adulteress, as stated (Proverbs 2:17), “Who forsakes the friend of her youth, and forgets the covenant of her God.” (See Zohar II 111b; Numbers 5:21, 27.)
 
 
 ###### The Gate of Unity 35:34
@@ -85073,10 +85029,10 @@ footnotes:
 אבל יעקב שהוא בחינת קו האמצעי דת''י, הרי יש בקו זה חיבור וקשר מראשו לסופו, עד שימצא בסופו כמו בראשו ממש
 
 
-However, *Yaakov* is the aspect of the middle line of *DaTi”Y,*²⁴ and *Yesod*. In this line there is a connection and bond from its beginning to its end, so much so, that its end is found to be the same as its beginning, literally.
+However, *Yaakov* is the aspect of the middle line of *DaTi”Y,*²⁴ In this line there is a connection and bond from its beginning to its end, so much so, that its end is found to be the same as its beginning, literally.
 
 footnotes:
-²⁴ The middle line, Da’at, Tiferet,
+²⁴ The middle line, Da’at, Tiferet, and Yesod.
 
 
 ###### The Gate of Unity 35:36
@@ -85112,10 +85068,10 @@ This is because *Da’at*, [which] is an inner [light], radiates and is bound up
 וכמו שאמר בזהר, משה מלגאו יעקב מלבר
 
 
-This is similar to the statement in *Zohar*,²⁶ Tikkun 13 (28a); Etz Chayim, Shaar HaKlallim, Ch. 8 “*Moshe* is inside and *Yaakov* is outside.”
+This is similar to the statement in *Zohar*,²⁶ “*Moshe* is inside and *Yaakov* is outside.”
 
 footnotes:
-²⁶ Tikkunei Zohar,
+²⁶ Tikkunei Zohar, Tikkun 13 (28a); Etz Chayim, Shaar HaKlallim, Ch. 8
 
 
 ###### The Gate of Unity 35:39
@@ -85126,10 +85082,10 @@ footnotes:
 והוא בחינת הדעת, שהוא פנימיות המדות של הרחמים
 
 
-This is the aspect of *Da’at,* which is the innerness of the emotions of compassion.²⁷ Ch. 11
+This is the aspect of *Da’at,* which is the innerness of the emotions of compassion.²⁷
 
 footnotes:
-²⁷ Etz Chayim, Shaar HaKlallim,
+²⁷ Etz Chayim, Shaar HaKlallim, Ch. 11
 
 
 ###### The Gate of Unity 35:40
@@ -85358,12 +85314,12 @@ footnotes:
 (כן משאמרו רבותינו זכרונם לברכה יעקב משמש במרום, שהוא בחכמה ובינה, כי גדול דעה כו', והוא למעלה מהחזה כו' כמו שכתוב במקום אחר)
 
 
-(Similarly, the Sages stated,³⁹ “*Yaakov* serves in the heights,” which refers to *Chochmah* and *Binah*, for, “Great is *De’ah* [since it was placed between two Divine Names].”⁴⁰-יהו״ה is a God-*E”l*-א״ל of knowledge*-Ki E-l De’ot HaShem*-כי א״ל דעות יהו״ה,” thus placing the aspect of *Da’at* (*De’ot-*דעות) between the two Holy Names of God-*El*-א״ל and the Name *HaShem*-יהו״ה. The sages thus stated, “Great is *Da’eh* since it was placed between two Divine Names.” The *Maharsha* (to Brachot ibid.) explains this statement of the Talmud to mean that the aspect of *Da’at* exists between the aspects of *Chochmah* and *Binah*. This is higher than the “chest,”⁴¹ of *ChaGa”T*, as previously explained. as explained elsewhere.)
+(Similarly, the Sages stated,³⁹ “*Yaakov* serves in the heights,” which refers to *Chochmah* and *Binah*, for, “Great is *De’ah* [since it was placed between two Divine Names].”⁴⁰ This is higher than the “chest,”⁴¹ as explained elsewhere.)
 
 footnotes:
 ³⁹ Zohar I 133a
-⁴⁰ Talmud Bavli, Brachot 33a – The verse (Samuel I 2:3) states, “For HaShem
-⁴¹ The “Chest” refers to the emotional sefirot
+⁴⁰ Talmud Bavli, Brachot 33a – The verse (Samuel I 2:3) states, “For HaShem-יהו״ה is a God-E”l-א״ל of knowledge-Ki E-l De’ot HaShem-כי א״ל דעות יהו״ה,” thus placing the aspect of Da’at (De’ot-דעות) between the two Holy Names of God-El-א״ל and the Name HaShem-יהו״ה. The sages thus stated, “Great is Da’eh since it was placed between two Divine Names.” The Maharsha (to Brachot ibid.) explains this statement of the Talmud to mean that the aspect of Da’at exists between the aspects of Chochmah and Binah.
+⁴¹ The “Chest” refers to the emotional sefirot of ChaGa”T, as previously explained.
 
 
 ###### The Gate of Unity 35:58
@@ -85413,10 +85369,10 @@ footnotes:
 שהוא בחינת יסוד, בחינת צדיק עליון כו'
 
 
-[*Yosef*] is the aspect of *Yesod*,²) 236a; Zohar at the beginning of Parashat Noach; Pardes Rimonim, Shaar Erchey HaKinuyim (*Shaar* 23) section on *Yosef*. which is the aspect of the “Upper Righteous One” (*Tzadik Elyon*).³
+[*Yosef*] is the aspect of *Yesod*,² which is the aspect of the “Upper Righteous One” (*Tzadik Elyon*).³
 
 footnotes:
-² See Zohar III (Ra’ayah Mehemnah
+² See Zohar III (Ra’ayah Mehemnah) 236a; Zohar at the beginning of Parashat Noach; Pardes Rimonim, Shaar Erchey HaKinuyim (Shaar 23) section on Yosef.
 ³ See Shaarei Orah (of the Mittler Rebbe) 27a; Also see Ma’amarei Admor HaEmtza’ee, Parashat Mekeitz pg. 297-299.
 
 
@@ -85428,10 +85384,10 @@ footnotes:
 והוא הנקרא וי''ו זעירא כו':
 
 
-He is also called “the small *Vav*” (*Vav Ze’ira*) etc.⁴ (*Tiferet*) is called the “Big *Vav*-ו,” as explained at length in the previous chapter. In contrast, *Yosef* (*Yesod*) is called the “Small *Vav*” and is a lesser extension of the “Big *Vav*-ו*.*”
+He is also called “the small *Vav*” (*Vav Ze’ira*) etc.⁴
 
 footnotes:
-⁴ See Zohar III 74b – That is, Yaakov
+⁴ See Zohar III 74b – That is, Yaakov (Tiferet) is called the “Big Vav-ו,” as explained at length in the previous chapter. In contrast, Yosef (Yesod) is called the “Small Vav” and is a lesser extension of the “Big Vav-ו.”
 
 
 ###### The Gate of Unity 36:4
@@ -85442,11 +85398,11 @@ footnotes:
 וביאור הדברים ידוע בענין כי כל בשמים ובארץ
 
 
-Now, the explanation of these things is known regarding the matter of [the verse,⁵ “Yours, *HaShem*-יהו״ה, is the greatness (*Gedulah*) and the might (*Gevurah*) and the glory (*Tiferet*), the victory (*Netzach*), and the majesty (*Hod*):] for all (*Ki Kol-*כי כל)⁶) – *Yesod* is called by the title “All-*Kol-*כל,” because it draws influence from all the upper *Sefirot* which are above it and brings it down to *Malchut.* Since all existence is dependent on this, it is thus called by the title All-*Kol-*כל. Furthermore, the words “כי כל-*Ki Kol-*80” share the same numerical value as the word *Yesod*-יסוד-80*.* that is in the heavens and on earth is yours.”
+Now, the explanation of these things is known regarding the matter of [the verse,⁵ “Yours, *HaShem*-יהו״ה, is the greatness (*Gedulah*) and the might (*Gevurah*) and the glory (*Tiferet*), the victory (*Netzach*), and the majesty (*Hod*):] for all (*Ki Kol-*כי כל)⁶ that is in the heavens and on earth is yours.”
 
 footnotes:
 ⁵ Chronicles I 29:11
-⁶ See Shaarei Orah of Rabbi Yosef Gikatilla, translated as Gates of Light, Shaar 2 (Yesod
+⁶ See Shaarei Orah of Rabbi Yosef Gikatilla, translated as Gates of Light, Shaar 2 (Yesod) – Yesod is called by the title “All-Kol-כל,” because it draws influence from all the upper Sefirot which are above it and brings it down to Malchut. Since all existence is dependent on this, it is thus called by the title All-Kol-כל. Furthermore, the words “כי כל-Ki Kol-80” share the same numerical value as the word Yesod-יסוד-80.
 
 
 ###### The Gate of Unity 36:5
@@ -85457,10 +85413,10 @@ footnotes:
 ותרגומו דאחיד בשמיא כו' שהוא בחינת אור השפע דיסוד צדיק עליון הנקרא חי העולמים כו'
 
 
-The [Aramaic] translation of this [latter part of the verse] is, “He unites the heavens and [the earth].” This is the aspect of the light of the influence of *Yesod*, the Upper Righteous One, who is called “the life of the worlds.”⁷ in the morning prayers; Shaarei Orah of Rabbi Yosef Gikatilla, Shaar 2 (*Yesod*); Also see Siddur Im Divrei Elokim Chayim, pg. 86d; Pirush HaMilot pg. 77c.
+The [Aramaic] translation of this [latter part of the verse] is, “He unites the heavens and [the earth].” This is the aspect of the light of the influence of *Yesod*, the Upper Righteous One, who is called “the life of the worlds.”⁷
 
 footnotes:
-⁷ See Zohar II 193b; See the liturgy of the Baruch She’Amar
+⁷ See Zohar II 193b; See the liturgy of the Baruch She’Amar in the morning prayers; Shaarei Orah of Rabbi Yosef Gikatilla, Shaar 2 (Yesod); Also see Siddur Im Divrei Elokim Chayim, pg. 86d; Pirush HaMilot pg. 77c.
 
 
 ###### The Gate of Unity 36:6
@@ -85515,12 +85471,12 @@ He is called, “He who unites [the heavens and the earth],” drawing forth [in
 וכמו שכתוב אור זרוע לצדיק כו' וכתיב באור כי טוב, שבחינת יסוד נקרא טוב, כמו שמטבע הטוב להטיב לזולתו דוקא
 
 
-This is as stated,⁸ “Light (*Ohr*-אור) is sown for the righteous,” and it states about light,⁹ “[And God saw the light,] that it was good (*Tov*-*טוב*),” just as the aspect of *Yesod* is called “Good-*Tov*-טוב,”¹⁰); Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 224. as in [the statement],¹¹ “It is the nature of the good to bestow goodness” specifically to another.
+This is as stated,⁸ “Light (*Ohr*-אור) is sown for the righteous,” and it states about light,⁹ “[And God saw the light,] that it was good (*Tov*-*טוב*),” just as the aspect of *Yesod* is called “Good-*Tov*-טוב,”¹⁰ as in [the statement],¹¹ “It is the nature of the good to bestow goodness” specifically to another.
 
 footnotes:
 ⁸ Psalms 97:11.
 ⁹ Genesis 1:3
-¹⁰ Zohar I 60a; Shaarei Orah of Rabbi Yosef Gikatilla, Shaar 2 (Yesod
+¹⁰ Zohar I 60a; Shaarei Orah of Rabbi Yosef Gikatilla, Shaar 2 (Yesod); Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 224.
 ¹¹ See Tanya, Shaar HaYichud VeHa’Emunah, Ch. 4; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 5; Also see Torat Chayim, Bereishit, p. 30b and footnote 4 there.
 
 
@@ -85549,12 +85505,12 @@ footnotes:
 (וטוב גימטריא י''ז שהוא א''ה ו''ה, ר''ת דאת השמים ואת הארץ, דהיינו דאחיד בשמיא וארעא כו'
 
 
-(Moreover, the word “*Tov*-Good-טוב” has a numerical value of seventeen,¹⁶ pg. 294 and pg. 328; Shaarei Orah (of the Mittler Rebbe), pg. 170. that is, א"ה ו"ה-17, which are the first letters of the words [of the verse],¹⁷ “**א**ת **ה**שמים **ו**את **ה**ארץ – The Heavens and The Earth,” that is, “He unites the heavens and the earth.”¹⁸ whereas the last two letters of this name (ו''ה) are the last two letters of the Name *HaShem*-יהו״ה, which represent the lower levels of *Zeir Anpin* and *Nukva* (*Malchut*)*.* As the *Zohar* states on the words, **א**ת **ה**שמים **ו**את **ה**ארץ – The heavens and the earth, “These words form the acrostic אהו''ה, for with this name the heaven and the earth were created. The heavens were created with the א''ה and the earth and everything therein were created with the ו''ה.” We thus see that this name אהו״ה represents the union of the higher levels (the heavens) with the lower levels (the earth).
+(Moreover, the word “*Tov*-Good-טוב” has a numerical value of seventeen,¹⁶ that is, א"ה ו"ה-17, which are the first letters of the words [of the verse],¹⁷ “**א**ת **ה**שמים **ו**את **ה**ארץ – The Heavens and The Earth,” that is, “He unites the heavens and the earth.”¹⁸
 
 footnotes:
-¹⁶ See Likkutei Torah (of the Arizal), Vayeshev; Also see Ma’amarei Admor HaEmtza’ee, Bereishit,
+¹⁶ See Likkutei Torah (of the Arizal), Vayeshev; Also see Ma’amarei Admor HaEmtza’ee, Bereishit, pg. 294 and pg. 328; Shaarei Orah (of the Mittler Rebbe), pg. 170.
 ¹⁷ Genesis 1:1; Jeremiah 23:24; See Zohar Hashmatot, 251a; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 225.
-¹⁸ See Zohar Hashmatot, pg. 251a – The first two letters of this name (א''ה) are the first two letters of the name אהי״ה which is Keter,
+¹⁸ See Zohar Hashmatot, pg. 251a – The first two letters of this name (א''ה) are the first two letters of the name אהי״ה which is Keter, whereas the last two letters of this name (ו''ה) are the last two letters of the Name HaShem-יהו״ה, which represent the lower levels of Zeir Anpin and Nukva (Malchut). As the Zohar states on the words, את השמים ואת הארץ – The heavens and the earth, “These words form the acrostic אהו''ה, for with this name the heaven and the earth were created. The heavens were created with the א''ה and the earth and everything therein were created with the ו''ה.” We thus see that this name אהו״ה represents the union of the higher levels (the heavens) with the lower levels (the earth).
 
 
 ###### The Gate of Unity 36:13
@@ -85576,11 +85532,11 @@ This is the aspect of the connection of the influencer to the recipient, as know
 ונקרא גם כן שלום וברית, כמו בפנחס, הנני נותן לו את בריתי שלום
 
 
-[The aspect of *Yesod*] is also called “Peace-*Shalom*-שלום”¹⁹ p. 226.) and “Covenant-*Breet*-ברית,” as [the verse states] regarding Pinchas,²⁰ pg. 293; *Hemshech* 5672, pg. 1. “Behold, I give to him my covenant of peace (*Breetee Shalom*-בריתי שלום).”
+[The aspect of *Yesod*] is also called “Peace-*Shalom*-שלום”¹⁹ and “Covenant-*Breet*-ברית,” as [the verse states] regarding Pinchas,²⁰ “Behold, I give to him my covenant of peace (*Breetee Shalom*-בריתי שלום).”
 
 footnotes:
-¹⁹ That is, it is the aspect of the bond between two things, the upper and lower, the Giver and recipient. (See Ma’amarei Admor HaEmtza’ee, Kuntreisim,
-²⁰ Numbers 25:12; Also see Yalkut Reuveni, Parashat Korach; Ma’amarei Admor HaEmtza’ee, Parashat Mikeitz,
+¹⁹ That is, it is the aspect of the bond between two things, the upper and lower, the Giver and recipient. (See Ma’amarei Admor HaEmtza’ee, Kuntreisim, p. 226.)
+²⁰ Numbers 25:12; Also see Yalkut Reuveni, Parashat Korach; Ma’amarei Admor HaEmtza’ee, Parashat Mikeitz, pg. 293; Hemshech 5672, pg. 1.
 
 
 ###### The Gate of Unity 36:15
@@ -85591,12 +85547,12 @@ footnotes:
 כמו שכתוב במקום אחר בהפרש שבין פנימיות יסוד זעיר אנפין כיוסף, לחיצוניות יסוד שהוא בחינת נח, צדיק תמים, כמו שכתוב בזהר)
 
 
-This is in accordance with what is explained elsewhere regarding the difference between the innerness of *Yesod* of *Zeir Anpin*, which is *Yosef*, and the externality of *Yesod*, which is the aspect of *Noach*²¹ who is [also] called “righteous” and “perfect,”²² as stated in *Zohar*.²³; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 225.)
+This is in accordance with what is explained elsewhere regarding the difference between the innerness of *Yesod* of *Zeir Anpin*, which is *Yosef*, and the externality of *Yesod*, which is the aspect of *Noach*²¹ who is [also] called “righteous” and “perfect,”²² as stated in *Zohar*.²³)
 
 footnotes:
 ²¹ See Ma’amarei Admor HaEmtza’ee, Parashat Mikeitz, pg. 292.
 ²² Genesis 5:9
-²³ See Zohar, beginning of Parshat Noach
+²³ See Zohar, beginning of Parshat Noach; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim p. 225.
 
 
 ###### The Gate of Unity 36:16
@@ -85622,11 +85578,11 @@ footnotes:
 וזהו אלה תולדות יעקב יוסף, בחינת התולדה של המדות על ידי יוסף דוקא, שהוא אור הזרוע לצדיק ח''י עלמין כו'
 
 
-This then, is [the meaning of,] “These are the offspring of *Yaakov*; *Yosef*.” That is, the aspect of the offspring [that is, the influence] of the emotions is specifically through *Yosef*,²⁶ this being the “Light” that is “sown for the Righteous” [who receives from and is thus called] the “Eighteen Worlds” (*Chay Almin*).²⁷ (ו)*.* It is specifically the spine which a) holds up the entire body and is thus the foundation of the body, and b) brings the influence down and thereby connects the *Daat* of the brain, all the way down to the lowest extremity of the body, which is *Yesod*. This being the case, *Yesod*, which is likened to the male reproductive organ, is considered to be the final extension from the spinal cord. This is because the influence of life force begins in conception as it exists in the brain, until it makes its way through the spinal cord and finally comes out of the male organ to impregnate the female. Because of this *Yesod* is likewise called, *Chay Almin-חי עלמין,* which means “The Life of the Worlds” and also means, “The Eighteen Worlds.” Since *Yesod* receives the final life force and influence through the spinal cord, it is also called *Chay Chooliot HaShedra-*The Eighteen Vertebrae of the Spine.
+This then, is [the meaning of,] “These are the offspring of *Yaakov*; *Yosef*.” That is, the aspect of the offspring [that is, the influence] of the emotions is specifically through *Yosef*,²⁶ this being the “Light” that is “sown for the Righteous” [who receives from and is thus called] the “Eighteen Worlds” (*Chay Almin*).²⁷
 
 footnotes:
 ²⁶ i.e. Yesod.
-²⁷ Tikkunei Zohar (Tikkun 18) 31b, 33a; Pardes Rimonim, Shaar 3, Ch. 5, Shaar 15, Ch. 2; See Torat Chayim, Parshat Noach, pg. 53a; Ma’amarei Admor HaEmtza’ee, Shemot Vol. 2, Parshat Zachor, pg. 499a; Siddur HaAri’zal, Kavanat HaLulav – The Eighteen worlds relate to the eighteen vertebrae of the spinal cord which is shaped like a Vav
+²⁷ Tikkunei Zohar (Tikkun 18) 31b, 33a; Pardes Rimonim, Shaar 3, Ch. 5, Shaar 15, Ch. 2; See Torat Chayim, Parshat Noach, pg. 53a; Ma’amarei Admor HaEmtza’ee, Shemot Vol. 2, Parshat Zachor, pg. 499a; Siddur HaAri’zal, Kavanat HaLulav – The Eighteen worlds relate to the eighteen vertebrae of the spinal cord which is shaped like a Vav (ו). It is specifically the spine which a) holds up the entire body and is thus the foundation of the body, and b) brings the influence down and thereby connects the Daat of the brain, all the way down to the lowest extremity of the body, which is Yesod. This being the case, Yesod, which is likened to the male reproductive organ, is considered to be the final extension from the spinal cord. This is because the influence of life force begins in conception as it exists in the brain, until it makes its way through the spinal cord and finally comes out of the male organ to impregnate the female. Because of this Yesod is likewise called, Chay Almin-חי עלמין, which means “The Life of the Worlds” and also means, “The Eighteen Worlds.” Since Yesod receives the final life force and influence through the spinal cord, it is also called Chay Chooliot HaShedra-The Eighteen Vertebrae of the Spine.
 
 
 ###### The Gate of Unity 36:18
@@ -85637,11 +85593,11 @@ footnotes:
 וכתיב צדיק כתמר כו' כארז בלבנון, ששרש יסוד זעיר אנפין הוא ביסוד דאריך אנפין ועתיק יומין שלמעלה מן השכל כו'
 
 
-Furthermore, it is written,²⁸ “The righteous shall flourish like the palm tree and grow great like a cedar in the Lebanon.” For, the source of *Yesod* of *Zeir Anpin* is in *Yesod* of *Arich Anpin* and *Atik Yomin*, which transcend the intellect.²⁹ Ch. 133
+Furthermore, it is written,²⁸ “The righteous shall flourish like the palm tree and grow great like a cedar in the Lebanon.” For, the source of *Yesod* of *Zeir Anpin* is in *Yesod* of *Arich Anpin* and *Atik Yomin*, which transcend the intellect.²⁹
 
 footnotes:
 ²⁸ Psalms 92:13
-²⁹ See Pirush HaMilot of the Mittler Rebbe,
+²⁹ See Pirush HaMilot of the Mittler Rebbe, Ch. 133
 
 
 ###### The Gate of Unity 36:19
@@ -85652,12 +85608,12 @@ footnotes:
 כי נעוץ תחלתן בסופן כי יסוד נקרא סיומא דגופא כו'
 
 
-For, “their beginning is bound with their end”³⁰ Ch. 76. in that *Yesod* is called,³¹ “the extremity of the body.”³² pg. 225-226.
+For, “their beginning is bound with their end”³⁰ in that *Yesod* is called,³¹ “the extremity of the body.”³²
 
 footnotes:
-³⁰ See Pirush HaMilot,
+³⁰ See Pirush HaMilot, Ch. 76.
 ³¹ Introduction to Tikkunei Zohar 17a
-³² See Ma’amarei Admor HaEmtza’ee, Kuntreisim,
+³² See Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 225-226.
 
 
 ###### The Gate of Unity 36:20
@@ -85668,10 +85624,10 @@ footnotes:
 ועל כן עיקר התענוג בכלות השפע דוקא, וכידוע בענין ויכל אלהי״ם כו'
 
 
-It is for this reason that the principal pleasure [is felt] specifically at the end of the influencing, as known regarding the matter of,³³ Tazria 20d. “[And by the seventh day] God had ended [His work which He had done] etc.”³⁴
+It is for this reason that the principal pleasure [is felt] specifically at the end of the influencing, as known regarding the matter of,³³ “[And by the seventh day] God had ended [His work which He had done] etc.”³⁴
 
 footnotes:
-³³ Genesis 2:2; Also see Siddur Im Divrei Elokim Chayim, Shaar HaMilah 139b; Likkutei Torah (of the Alter Rebbe),
+³³ Genesis 2:2; Also see Siddur Im Divrei Elokim Chayim, Shaar HaMilah 139b; Likkutei Torah (of the Alter Rebbe), Tazria 20d.
 ³⁴ See Ma’amarei Admur HaEmtza’ee, Kuntreisim pg. 227-232.
 
 
@@ -85683,13 +85639,13 @@ footnotes:
 (והיינו שהיה יוסף יפה תואר כו' מעין שופריה דיעקב, בחינת תפארת דזעיר אנפין, ושופריה דיעקב מעין שופריה דאדם קדמאה, בחינת אריך אנפין ואדם קדמון כו')
 
 
-(This is also the meaning of the verse,³⁵ “And *Yosef* was well built [and good looking].” That is,³⁶ “His appearance resembled the beauty of *Yaakov*” – which is the aspect of *Tiferet* of *Zeir Anpin* – “And the appearance of *Yaakov* resembled the beauty of *Adam Kadma’a* (The Primal Man),”³⁷ – which is the aspect of *Arich Anpin* and *Adam Kadmon* etc.)³⁸ Ch. 75-76.
+(This is also the meaning of the verse,³⁵ “And *Yosef* was well built [and good looking].” That is,³⁶ “His appearance resembled the beauty of *Yaakov*” – which is the aspect of *Tiferet* of *Zeir Anpin* – “And the appearance of *Yaakov* resembled the beauty of *Adam Kadma’a* (The Primal Man),”³⁷ – which is the aspect of *Arich Anpin* and *Adam Kadmon* etc.)³⁸
 
 footnotes:
 ³⁵ Genesis 39:6
 ³⁶ Midrash Bereshit Rabba 84
 ³⁷ Talmud Bavli, Bava Batra 48a
-³⁸ See Pirush HaMilot,
+³⁸ See Pirush HaMilot, Ch. 75-76.
 
 
 ###### The Gate of Unity 36:22
@@ -85700,11 +85656,11 @@ footnotes:
 ומה שכתוב אלה תולדות, היינו בחינת ו׳ קצוות דזעיר אנפין שכלול כל אחד מו', שעולה גימטריא אלה
 
 
-Now, regarding the words [of the aforementioned verse,] “These are the offspring-*Eileh Toldot*-אלה תולדות;” This refers to the aspect of the “six directions” of *Zeir Anpin*, each of which also includes six,³⁹ are the three heartfelt emotions, *Chessed, Gevurah, Tiferet,* and the three gut emotions, *Netzach, Hod* and *Yesod,* each of which is also made up of six. *Chessed* is made up of *Chessed* of *Chessed, Gevurah* of *Chessed, Tiferet* of *Chessed* etc. *Gevurah* is made up of *Chessed* of *Gevurah, Gevurah* of *Gevurah, Tiferet* of *Gevurah* etc. The same principle applies to all six qualities, totaling a sum of thirty-six qualities. thus totaling 36 which is the numerical value of the word “these are-*Eileh*-אלה.”⁴⁰ Noach 56b, and note 15 there.
+Now, regarding the words [of the aforementioned verse,] “These are the offspring-*Eileh Toldot*-אלה תולדות;” This refers to the aspect of the “six directions” of *Zeir Anpin*, each of which also includes six,³⁹ thus totaling 36 which is the numerical value of the word “these are-*Eileh*-אלה.”⁴⁰
 
 footnotes:
-³⁹ The six “directions” of Zeir Anpin
-⁴⁰ See Likkutei Torah (of the Alter Rebbe), Pikudei 4c; Also see Torat Chayim,
+³⁹ The six “directions” of Zeir Anpin are the three heartfelt emotions, Chessed, Gevurah, Tiferet, and the three gut emotions, Netzach, Hod and Yesod, each of which is also made up of six. Chessed is made up of Chessed of Chessed, Gevurah of Chessed, Tiferet of Chessed etc. Gevurah is made up of Chessed of Gevurah, Gevurah of Gevurah, Tiferet of Gevurah etc. The same principle applies to all six qualities, totaling a sum of thirty-six qualities.
+⁴⁰ See Likkutei Torah (of the Alter Rebbe), Pikudei 4c; Also see Torat Chayim, Noach 56b, and note 15 there.
 
 
 ###### The Gate of Unity 36:23
@@ -85715,10 +85671,10 @@ footnotes:
 אך אין תולדה בלא תוספת מוחין חדשים מאבא ואמא על ידי בחינת הגדלות דכחב''ד שבזעיר אנפין כנזכר לעיל
 
 
-However, there can be no “offspring” without an additional influence of new intellect from *Abba* and *Imma*, which is brought about by means of the maturation of *Keter, Chochmah, Binah* and *Da’at* of *Zeir Anpin*, as previously explained.⁴¹ Sections 4-6.
+However, there can be no “offspring” without an additional influence of new intellect from *Abba* and *Imma*, which is brought about by means of the maturation of *Keter, Chochmah, Binah* and *Da’at* of *Zeir Anpin*, as previously explained.⁴¹
 
 footnotes:
-⁴¹ See Likkutei Torah, Pekudei,
+⁴¹ See Likkutei Torah, Pekudei, Sections 4-6.
 
 
 ###### The Gate of Unity 36:24
@@ -85754,11 +85710,11 @@ footnotes:
 וכמו שכתוב וידבר שלמה מן הארז אשר בלבנון, בעצם התענוג הפשוט שבעצמות אור אין סוף כשעלה ברצונו הפשוט אנא אמלוך כו'
 
 
-This is in accordance with what is written regarding King Solomon,⁴³ “[He spoke of trees, from the cedar tree that is in the Lebanon to the hyssop that is in the wall.]”⁴⁴ is called by the term, The Tree of Life-*Eitz Chayim-*עץ חיים. As explained above in chapter 22, the ten *Sefirot* not only exist as ten general qualities, but rather every single level and aspect is also subdivided into ten and those, in turn, are further subdivided into ten etc. This means that the “Tree of Life” exists on all levels, from the highest to the lowest levels. This is the meaning of, “He spoke of trees (i.e. the ten *Sefirot* as they exist throughout *Seder Hishtalshelut-*The Chaining Down) from the cedar tree that is in the Lebanon (i.e. from the highest level) to the hyssop that is in the wall (i.e. all the way down to the level of the “hyssop in the wall” which is *Yesod* of *Zeir Anpin* as it unifies with and influences *Malchut.*) The words “from the cedar tree that is in the Lebanon” refers to the simple essential pleasure that is in the Essential Self of the light of the Unlimited One, *HaShem*-יהו״ה, blessed is He, when the desire of “I will rule” arose in His simple will.
+This is in accordance with what is written regarding King Solomon,⁴³ “[He spoke of trees, from the cedar tree that is in the Lebanon to the hyssop that is in the wall.]”⁴⁴ The words “from the cedar tree that is in the Lebanon” refers to the simple essential pleasure that is in the Essential Self of the light of the Unlimited One, *HaShem*-יהו״ה, blessed is He, when the desire of “I will rule” arose in His simple will.
 
 footnotes:
 ⁴³ Kings I 5:13
-⁴⁴ The configuration of the ten Sefirot
+⁴⁴ The configuration of the ten Sefirot is called by the term, The Tree of Life-Eitz Chayim-עץ חיים. As explained above in chapter 22, the ten Sefirot not only exist as ten general qualities, but rather every single level and aspect is also subdivided into ten and those, in turn, are further subdivided into ten etc. This means that the “Tree of Life” exists on all levels, from the highest to the lowest levels. This is the meaning of, “He spoke of trees (i.e. the ten Sefirot as they exist throughout Seder Hishtalshelut-The Chaining Down) from the cedar tree that is in the Lebanon (i.e. from the highest level) to the hyssop that is in the wall (i.e. all the way down to the level of the “hyssop in the wall” which is Yesod of Zeir Anpin as it unifies with and influences Malchut.)
 
 
 ###### The Gate of Unity 36:27
@@ -85783,12 +85739,12 @@ footnotes:
 וכמו שכתוב ויתפלל כו' אל הקיר, וכן נעשה נא עליית קיר, שהוא בחינת המלכות כמו שכתוב בזהר
 
 
-This is as stated,⁴⁶ “Then he turned his face to the wall and prayed etc.,” and likewise it states,⁴⁷ “Pray, let us make a loft with a wall etc.,”⁴⁸קיר.” The *Zohar* states that in the Greek language *Keer-*קיר means Lord-*Adon*-אדון and is thus a euphemism for the *Sefirah* of *Malchut-*Kingdom. This is because the Divine name associated with *Malchut* is *HaShem*’s-יהו״ה title my Lord-*Adona”y*-אדנ״י. (See Zohar I 228; Also see Sefer HaMaamarim 5643-5644, pg. 310.) which refers to *Malchut*, as stated in the *Zohar*.
+This is as stated,⁴⁶ “Then he turned his face to the wall and prayed etc.,” and likewise it states,⁴⁷ “Pray, let us make a loft with a wall etc.,”⁴⁸ which refers to *Malchut*, as stated in the *Zohar*.
 
 footnotes:
 ⁴⁶ Kings II 20:2
 ⁴⁷ Kings II 4:10
-⁴⁸ The word used for “wall” here is “Keer-
+⁴⁸ The word used for “wall” here is “Keer-קיר.” The Zohar states that in the Greek language Keer-קיר means Lord-Adon-אדון and is thus a euphemism for the Sefirah of Malchut-Kingdom. This is because the Divine name associated with Malchut is HaShem’s-יהו״ה title my Lord-Adona”y-אדנ״י. (See Zohar I 228; Also see Sefer HaMaamarim 5643-5644, pg. 310.)
 
 
 ###### The Gate of Unity 36:29
@@ -85813,10 +85769,10 @@ footnotes:
 (וגם עוד מבואר במקום אחר שיוסף נקרא יתום מאמו ולא מאביו כו'
 
 
-(It is also explained elsewhere that *Yosef* is called,⁵⁰), Shaar 23, Ch. 3; Also see Biurei Zohar*,* Tisa 54c; Ma’amarei Admor HaEmtza’ee, Bereshit pg. 294, and Na”Ch pg. 118. “an orphan from his mother,” but not from his father.
+(It is also explained elsewhere that *Yosef* is called,⁵⁰ “an orphan from his mother,” but not from his father.
 
 footnotes:
-⁵⁰ See Etz Chayim (Shaar HaTzelem
+⁵⁰ See Etz Chayim (Shaar HaTzelem), Shaar 23, Ch. 3; Also see Biurei Zohar, Tisa 54c; Ma’amarei Admor HaEmtza’ee, Bereshit pg. 294, and Na”Ch pg. 118.
 
 
 ###### The Gate of Unity 36:31
@@ -85855,10 +85811,10 @@ footnotes:
 ולזה אמר דבינה רק עד הוד דזעיר אנפין אתפשטת, ולא עד יסוד זעיר אנפין
 
 
-It is for this reason that it states that *Binah* only spreads forth until *Hod* of *Zeir Anpin*, but not until *Yesod* of *Zeir Anpin*.⁵³) 244b; Also see Ma’amarei Admor HaEmtza’ee, Bereishit pg. 222.
+It is for this reason that it states that *Binah* only spreads forth until *Hod* of *Zeir Anpin*, but not until *Yesod* of *Zeir Anpin*.⁵³
 
 footnotes:
-⁵³ Zohar III (Raaya Mehemna
+⁵³ Zohar III (Raaya Mehemna) 244b; Also see Ma’amarei Admor HaEmtza’ee, Bereishit pg. 222.
 
 
 ###### The Gate of Unity 36:34
@@ -85905,10 +85861,10 @@ footnotes:
 והוא בחינת הביטול שנמשך בהבל חזה הלב, כמו שכתוב ברעייא מהימנא בעין השכל, דבלבא אתחזי כולא כו'
 
 
-It is the aspect of the nullification that is drawn forth in the breath of the chest and heart, and as stated in *Ra’aya Mehemna*,⁵⁵) 116b. “With the eye of the intellect, which is in the heart, one can see everything.”
+It is the aspect of the nullification that is drawn forth in the breath of the chest and heart, and as stated in *Ra’aya Mehemna*,⁵⁵ “With the eye of the intellect, which is in the heart, one can see everything.”
 
 footnotes:
-⁵⁵ See Zohar II (Ra’aya Mehemna
+⁵⁵ See Zohar II (Ra’aya Mehemna) 116b.
 
 
 ###### The Gate of Unity 36:38
@@ -85972,10 +85928,10 @@ We now must understand the matter of the unifications of *Yisroel* and *Yaakov* 
 וביאור ענין לאה ורחל ידוע, שזהו ענין מחשבה ודבור
 
 
-As known, the explanation of the matter of *Leah* and *Rachel* is that they are the matter of thought and speech.¹) Shaar 4, Ch. 1; Siddur Im Divrei Elokim Chayim, Shacharit 60c and 69a; Ma’amarei Admor HaEmtza’ee, Na”Ch, pg. 103; Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, pg. 227; Shaar HaEmunah pg. 95b.
+As known, the explanation of the matter of *Leah* and *Rachel* is that they are the matter of thought and speech.¹
 
 footnotes:
-¹ Etz Chayim (Shaar Ozen Chotem Peh
+¹ Etz Chayim (Shaar Ozen Chotem Peh) Shaar 4, Ch. 1; Siddur Im Divrei Elokim Chayim, Shacharit 60c and 69a; Ma’amarei Admor HaEmtza’ee, Na”Ch, pg. 103; Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, pg. 227; Shaar HaEmunah pg. 95b.
 
 
 ###### The Gate of Unity 37:3
@@ -85986,11 +85942,11 @@ footnotes:
 והיינו ענין ב' ההי''ן דשם יהו״ה כמו שכתוב בזהר, תרין נוקבין פריש שלמה כו' אתי מלבנון כלה כו'
 
 
-This is the matter of the two *Heh*’s (ה) of the Name *HaShem*-י**ה**ו״**ה**.²) 244b; Also see Ma’amarei Admor HaEmtza’ee, Bereishit, pg. 222. This is in accordance with what Zohar states³) 290b; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 428. that [in the Song of Songs], “Solomon explains [regarding] two females,” as in the verse,⁴ “Come with me from Lebanon [my] bride etc.”
+This is the matter of the two *Heh*’s (ה) of the Name *HaShem*-י**ה**ו״**ה**.² This is in accordance with what Zohar states³ that [in the Song of Songs], “Solomon explains [regarding] two females,” as in the verse,⁴ “Come with me from Lebanon [my] bride etc.”
 
 footnotes:
-² Zohar III (Ra’aya Mehemna
-³ Zohar III (Idra Zuta
+² Zohar III (Ra’aya Mehemna) 244b; Also see Ma’amarei Admor HaEmtza’ee, Bereishit, pg. 222.
+³ Zohar III (Idra Zuta) 290b; Also see Ma’amarei Admor HaEmtza’ee, Kuntreisim, pg. 428.
 ⁴ Song of Songs 4:8
 
 
@@ -86002,11 +85958,11 @@ footnotes:
 ה' ראשונה שם הגדולה לאה, וה' אחרונה שם הקטנה רחל כו'
 
 
-In other words, the first *Heh*-ה of the Name *HaShem*-יהו״ה corresponds to,⁵ “The name of the big one was *Leah*,” whereas the second *Heh*-ה [corresponds to,] “the name of the little one was *Rachel*.”⁶ VaYeitze*,* pg. 168c.
+In other words, the first *Heh*-ה of the Name *HaShem*-יהו״ה corresponds to,⁵ “The name of the big one was *Leah*,” whereas the second *Heh*-ה [corresponds to,] “the name of the little one was *Rachel*.”⁶
 
 footnotes:
 ⁵ Genesis 29:16
-⁶ Also see Torat Chayim,
+⁶ Also see Torat Chayim, VaYeitze, pg. 168c.
 
 
 ###### The Gate of Unity 37:5
@@ -86032,10 +85988,10 @@ footnotes:
 להיות ידוע בענין יום ליום יביע אמר, שזהו אש מים רוח חג''ת
 
 
-Since, as known regarding the verse,⁹ Vol. 2, pg. 472. “Day to day speech streams forth – יום ליום יביע אמר”; that the [word for “speech-*Omer*-אמר”] is [an acrostic for] “Fire-*Aish*-**א**ש,” “Water-*Mayim*-**מ**ים,” and “Air-*Ruach*-**ר**וח,” that is, *Chessed, Gevurah* and *Tiferet* (Kindness, Sternness and Compassion).
+Since, as known regarding the verse,⁹ “Day to day speech streams forth – יום ליום יביע אמר”; that the [word for “speech-*Omer*-אמר”] is [an acrostic for] “Fire-*Aish*-**א**ש,” “Water-*Mayim*-**מ**ים,” and “Air-*Ruach*-**ר**וח,” that is, *Chessed, Gevurah* and *Tiferet* (Kindness, Sternness and Compassion).
 
 footnotes:
-⁹ Psalms 19:3; Also see Ma’amarei Admor HaEmtza’ee, Vayikra,
+⁹ Psalms 19:3; Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 2, pg. 472.
 
 
 ###### The Gate of Unity 37:7
@@ -86046,10 +86002,10 @@ footnotes:
 כמו הקול שהוא מורכב מאש מים רוח הגשמיים, כך הבל הלב עצמו כלול מאש מים רוח רוחניים
 
 
-[This is to say,] that just as the [physical] voice is composed of the physical qualities of fire, water, and air, so too, the breath of the heart itself includes the spiritual qualities of fire, water and air.¹⁰) 43b; 184b; Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 2, pg. 651; Also see Torat Chayim, Bereishit 39d, and footnote 26 there.
+[This is to say,] that just as the [physical] voice is composed of the physical qualities of fire, water, and air, so too, the breath of the heart itself includes the spiritual qualities of fire, water and air.¹⁰
 
 footnotes:
-¹⁰ Zohar II (Ra’aya Mehemna
+¹⁰ Zohar II (Ra’aya Mehemna) 43b; 184b; Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 2, pg. 651; Also see Torat Chayim, Bereishit 39d, and footnote 26 there.
 
 
 ###### The Gate of Unity 37:8
@@ -86176,10 +86132,10 @@ The intermediary, which is the vapor (*Ruach*), is an admixture [of the two].
 וכך הוא בקול הממוצע וממוזג מחדוה ומרירות ועוצב, שנקרא קול ערב לנפש, שזה תלוי במזיגה הרוחנית שבהבל הלב דוקא כו'
 
 
-This is likewise true of [the emotions conveyed in] the intermediate voice, which contains an admixture of both joy and bitterness or sadness. It is called, “A delightful voice to the soul”; which specifically depends on the proportions of the spiritual admixture in the breath of the heart.¹³ 39d.
+This is likewise true of [the emotions conveyed in] the intermediate voice, which contains an admixture of both joy and bitterness or sadness. It is called, “A delightful voice to the soul”; which specifically depends on the proportions of the spiritual admixture in the breath of the heart.¹³
 
 footnotes:
-¹³ See Torat Chayim Bereishit,
+¹³ See Torat Chayim Bereishit, 39d.
 
 
 ###### The Gate of Unity 37:19
@@ -86212,10 +86168,10 @@ Similarly, the spirit of life [and vitality] in the right and left ventricles [o
 לפי שהחיות דוקא רצוא ושוב כו' וכמבואר בספרי הרפואה)
 
 
-This is because the vitality is specifically in a manner of “running and returning etc.,”¹⁴ [angels] were running and returning.” Although in this verse the word “*Chayot*-חיות” refers to the Angels who are called “*Chayot HaKodesh*,” nonetheless, the word “*Chayot*-חיות” can also be translated as “life force” or “vitality” (*Chayoot-*חיות). as explained in medical books.)
+This is because the vitality is specifically in a manner of “running and returning etc.,”¹⁴ as explained in medical books.)
 
 footnotes:
-¹⁴ This is also in accordance with the verse (Ezekiel 1:14), “The Chayot
+¹⁴ This is also in accordance with the verse (Ezekiel 1:14), “The Chayot [angels] were running and returning.” Although in this verse the word “Chayot-חיות” refers to the Angels who are called “Chayot HaKodesh,” nonetheless, the word “Chayot-חיות” can also be translated as “life force” or “vitality” (Chayoot-חיות).
 
 
 ###### The Gate of Unity 37:22
@@ -86287,11 +86243,11 @@ footnotes:
 (והיינו מה שכתוב בעץ חיים דכתר דנוקבא דזעיר אנפין דבוק בחזה דזעיר אנפין
 
 
-(This then, is the meaning of the statement in Etz Chayim that *Keter* of *Nukvah* of *Zeir Anpin*¹⁷ of *Malchut* of the world of *Atzilut.* adheres to the chest of *Zeir Anpin*.¹⁸ of *Malchut,* which represents the desire to speak, is rooted in the emotions, in other words “the chest of *Zeir Anpin.”* See Etz Chayim (*Shaar Mochin D’Tzelem*) Shaar 26, Ch. 3.
+(This then, is the meaning of the statement in Etz Chayim that *Keter* of *Nukvah* of *Zeir Anpin*¹⁷ adheres to the chest of *Zeir Anpin*.¹⁸
 
 footnotes:
-¹⁷ In other words, Keter
-¹⁸ Keter
+¹⁷ In other words, Keter of Malchut of the world of Atzilut.
+¹⁸ Keter of Malchut, which represents the desire to speak, is rooted in the emotions, in other words “the chest of Zeir Anpin.” See Etz Chayim (Shaar Mochin D’Tzelem) Shaar 26, Ch. 3.
 
 
 ###### The Gate of Unity 37:28
@@ -86302,11 +86258,11 @@ footnotes:
 וזה שכתוב לעולם יהו״ה דברך נצב בשמים כו'
 
 
-This is also the meaning of the verse,¹⁹ “Forever, *HaShem*-יהו״ה, your word stands in the heavens.”²⁰-דברך” in this verse refers to *Malchut*, which represents the faculty of speech, and the words, “the heavens” refers to *Zeir Anpin,* which represents the emotions of the heart, which is in the chest. As explained before, the word *Shamayim-*שמים (The Heavens) is a composite of two words, fire-*Aish*-אש and water-*Mayim-*מים, which refer to the two primary emotions of *Zeir Anpin,* sternness- *Gevurah* and kindness-*Chesed*, as they are composed in *Tiferet*.
+This is also the meaning of the verse,¹⁹ “Forever, *HaShem*-יהו״ה, your word stands in the heavens.”²⁰
 
 footnotes:
 ¹⁹ Psalms 119:89
-²⁰ The words, “your word-Dvarcha
+²⁰ The words, “your word-Dvarcha-דברך” in this verse refers to Malchut, which represents the faculty of speech, and the words, “the heavens” refers to Zeir Anpin, which represents the emotions of the heart, which is in the chest. As explained before, the word Shamayim-שמים (The Heavens) is a composite of two words, fire-Aish-אש and water-Mayim-מים, which refer to the two primary emotions of Zeir Anpin, sternness- Gevurah and kindness-Chesed, as they are composed in Tiferet.
 
 
 ###### The Gate of Unity 37:29
@@ -86317,11 +86273,11 @@ footnotes:
 וכמו שכתוב במקום אחר בענין ממצוא חפצך ודבר דבר, מקור כח הדבור שנמשך מהבל הלב דזעיר אנפין
 
 
-It is also in accordance with what is explained elsewhere regarding the verse,²¹ “*Mimtzo Chaftzecha V’Daber Davar*,” that the source of the power of speech is drawn from the breath of the heart of *Zeir Anpin*.²² - Honor *Shabbat* by desisting from doing your mundane activities, from seeking your mundane needs and speaking mundane words.” However, the word “*Chaftzecha* – Your mundane needs” shares the same root as the word “*Chafetz*” which means desire. Thus, the second half of the verse, “*Mimtzo Chaftzecha V’Daber Davar*” can be understood to refer to the “desire to speak.” As evidenced from the continuation above (in the chapter), the desire to express oneself in speech is dependent upon the emotions of the heart. When one is depressed, his speech is minimal, and the opposite is true when one is in a state of joy. This, then, is the meaning of the aforementioned statement of *Etz Chayim* that *Keter* (the desire) of *Nukvah* (*Malchut* or speech) adheres to the chest of *Zeir Anpin*.
+It is also in accordance with what is explained elsewhere regarding the verse,²¹ “*Mimtzo Chaftzecha V’Daber Davar*,” that the source of the power of speech is drawn from the breath of the heart of *Zeir Anpin*.²²
 
 footnotes:
 ²¹ Isaiah 58:13
-²² The whole of the verse is, “V’Cheebadto MeAsot drachecha, Mimtzo Chaftzecha V’Daber Davar
+²² The whole of the verse is, “V’Cheebadto MeAsot drachecha, Mimtzo Chaftzecha V’Daber Davar - Honor Shabbat by desisting from doing your mundane activities, from seeking your mundane needs and speaking mundane words.” However, the word “Chaftzecha – Your mundane needs” shares the same root as the word “Chafetz” which means desire. Thus, the second half of the verse, “Mimtzo Chaftzecha V’Daber Davar” can be understood to refer to the “desire to speak.” As evidenced from the continuation above (in the chapter), the desire to express oneself in speech is dependent upon the emotions of the heart. When one is depressed, his speech is minimal, and the opposite is true when one is in a state of joy. This, then, is the meaning of the aforementioned statement of Etz Chayim that Keter (the desire) of Nukvah (Malchut or speech) adheres to the chest of Zeir Anpin.
 
 
 ###### The Gate of Unity 37:30
@@ -86416,10 +86372,10 @@ footnotes:
 וזהו בחינת חג''ת דהבל הלב דזעיר אנפין שבא ומתייחד בדבור, עלמא דאתגליא כו' כידוע ודי למבין.
 
 
-This is the aspect of *ChaGa”T*³¹ and *Tiferet*. of the breath of the heart of *Zeir Anpin* that comes forth and unites with speech, which is called the revealed world, as known. This will suffice those of understanding.
+This is the aspect of *ChaGa”T*³¹ of the breath of the heart of *Zeir Anpin* that comes forth and unites with speech, which is called the revealed world, as known. This will suffice those of understanding.
 
 footnotes:
-³¹ Chessed, Gevurah
+³¹ Chessed, Gevurah and Tiferet.
 
 
 ###### The Gate of Unity 37:37
@@ -86529,11 +86485,11 @@ This is to say that the inner emotions of the heart are immediately thought in h
 ונקרא לאה, כמו נלאה להכיל המדות כו', ושרש לאה למעלה בבינה
 
 
-[These thoughts] are called *Leah* (לאה), as in,³² being weary (*Nil’ah*-נלאה) of containing the emotions.³³ which is a term that denotes weariness, in that thoughts constantly go through a person’s mind without cessation. (See Torat Chayim, Parashat MiKeitz*,* pg. 169a-170a.) The source of *Leah* is above in *Binah*.³⁴
+[These thoughts] are called *Leah* (לאה), as in,³² being weary (*Nil’ah*-נלאה) of containing the emotions.³³ The source of *Leah* is above in *Binah*.³⁴
 
 footnotes:
 ³² See Likkutei Torah of the Arizal, End of Parshat Toldot; Also see Ma’amarei Admor HaEmtza’ee, Na”Ch, pg. 105.
-³³ The reason why the level of “thought” is called Leah,
+³³ The reason why the level of “thought” is called Leah, which is a term that denotes weariness, in that thoughts constantly go through a person’s mind without cessation. (See Torat Chayim, Parashat MiKeitz, pg. 169a-170a.)
 ³⁴ See Torat Chayim, VaYeitze, pg. 170a; Also see Likkutei Torah of the Arizal, Parshat Vayeitze, section entitled “The mystery of Yaakov and his two wives.”
 
 
@@ -86545,10 +86501,10 @@ footnotes:
 היינו לאה ילדה ששה בנים, בחינת ו׳ קצוות דמדות דזעיר אנפין
 
 
-The verse therefore states about *Leah*,³⁵ Na”Ch*,* pg. 188. “I have born him six sons,” referring to the aspect of the six directions of the emotions of *Zeir Anpin*.
+The verse therefore states about *Leah*,³⁵ “I have born him six sons,” referring to the aspect of the six directions of the emotions of *Zeir Anpin*.
 
 footnotes:
-³⁵ Genesis 30:20; Also see Ma’amarei Admor HaEmtza’ee,
+³⁵ Genesis 30:20; Also see Ma’amarei Admor HaEmtza’ee, Na”Ch, pg. 188.
 
 
 ###### The Gate of Unity 37:48
@@ -86559,10 +86515,10 @@ footnotes:
 אך יחוד ישראל ולאה, היינו מוחין דאבא ואמא שבזעיר אנפין, הוא מתייחד בלאה התחתונה, דמחשבה שמקבלת מבחינת מלכות דתבונה, שרש המחשבה כו' ודי למבין.
 
 
-However, the unification of *Yisroel* and *Leah* refers to the intellect of *Abba* and *Imma* as it is within *Zeir Anpin*, which unites with the lower *Leah*, that is, with the [letters of] thought that receives from the aspect of *Malchut* of *Tvunah,* which is the source of thought etc.³⁶ pg. 170a -171a. The aspect of *Malchut* of *Tevunah* will be discussed later. This will suffice for the understanding.
+However, the unification of *Yisroel* and *Leah* refers to the intellect of *Abba* and *Imma* as it is within *Zeir Anpin*, which unites with the lower *Leah*, that is, with the [letters of] thought that receives from the aspect of *Malchut* of *Tvunah,* which is the source of thought etc.³⁶ This will suffice for the understanding.
 
 footnotes:
-³⁶ See Torat Chayim, Parashat YaYeitze,
+³⁶ See Torat Chayim, Parashat YaYeitze, pg. 170a -171a. The aspect of Malchut of Tevunah will be discussed later.
 
 
 ###### The Gate of Unity 37:49
@@ -86628,10 +86584,10 @@ At other times, thought enters speech, like a person who says what he is thinkin
 שעקבי לאה נכנסין תוך ראש רחל כו'
 
 
-This is referred to as,³⁷) Shaar 38, Ch. 3; Also see Ma’amarei Admor HaEmtza’ee, Hanachot 5577, pg. 35. “The heels of *Leah* entering into the head of *Rachel*.”
+This is referred to as,³⁷ “The heels of *Leah* entering into the head of *Rachel*.”
 
 footnotes:
-³⁷ See Etz Chayim (Shaar Leah V’Rachel
+³⁷ See Etz Chayim (Shaar Leah V’Rachel) Shaar 38, Ch. 3; Also see Ma’amarei Admor HaEmtza’ee, Hanachot 5577, pg. 35.
 
 
 ###### The Gate of Unity 37:55
@@ -86678,10 +86634,10 @@ We therefore find that the aspect of *Yaakov* – which is the vapor and breath 
 עלמא דאתכסיא ועלמא דאתגליא, מאמר סתום ומאמר פתוח כידוע ודי למבין
 
 
-As known, [these two aspects are sometimes referred to as],³⁹) 152a; Zohar II 29b; Etz Chayim (*Shaar HaMochin D’Tzelem*) Shaar 23, Ch. 4. “The concealed world – *Alma D’Itkasia,*” and “The revealed world – *Alma D’Itgalia*,”⁴⁰ [and are also referred to as,⁴¹] “The closed utterance – *Maamar Satoom*” and “The open utterance – *Maamar Patuach*.” This will suffice for the understanding.
+As known, [these two aspects are sometimes referred to as],³⁹ “The concealed world – *Alma D’Itkasia,*” and “The revealed world – *Alma D’Itgalia*,”⁴⁰ [and are also referred to as,⁴¹] “The closed utterance – *Maamar Satoom*” and “The open utterance – *Maamar Patuach*.” This will suffice for the understanding.
 
 footnotes:
-³⁹ Zohar I (Sitrei Torah
+³⁹ Zohar I (Sitrei Torah) 152a; Zohar II 29b; Etz Chayim (Shaar HaMochin D’Tzelem) Shaar 23, Ch. 4.
 ⁴⁰ See Torat Chayim, Bereishit, pg. 168b.
 ⁴¹ Talmud Bavli, Shabbat 104a; Also see Ma’amarei Admor HaEmtza’ee, Shemot Vol. 1, pg. 213; Shaarei Teshuvah 91b.
 
@@ -86750,10 +86706,10 @@ footnotes:
 ולזה יש להקדים תחלה שרש ומקור לבחינת האותיות, ומה שלפעמים נקראו בשם כלים ולפעמים בשם לבושין כו'
 
 
-However, in order to understand this, we must preface with the explanations of the source and root of the aspect of the letters, and why at times they are called “Vessels – *Keilim*”²), Ch. 1; Also see Shaar HaYichud VeHaEmunah, end of Ch. 4; Shaarei Teshuvah, Vol. 1, pg. 38b. and at times they are called “Garments – *Levooshin*.”³
+However, in order to understand this, we must preface with the explanations of the source and root of the aspect of the letters, and why at times they are called “Vessels – *Keilim*”² and at times they are called “Garments – *Levooshin*.”³
 
 footnotes:
-² Etz Chayim, Shaar 6 (Shaar HaAkudim
+² Etz Chayim, Shaar 6 (Shaar HaAkudim), Ch. 1; Also see Shaar HaYichud VeHaEmunah, end of Ch. 4; Shaarei Teshuvah, Vol. 1, pg. 38b.
 ³ See Sefer HaMa’amarim 5562, Vol. 2, pg. 391; Sefer HaMa’amarim 5563, Vol. 1, pg. 249, and 261.
 
 
@@ -86776,11 +86732,11 @@ We will afterwards explain, in a manner of particulars, the aspects of *Rachel* 
 דהנה שרש אותיות הוא בעצם הנפש ממש, שהנפש מלאה אותיות כידוע, והיינו מתחלת עצם התהוותה
 
 
-Now, as known, the source of the letters is literally in the essence of the [human] soul,⁴) Shaar 5, Ch. 3; Also see Ma’amarei Admor HaZaken, Parshiyot HaTorah, Vol. 2, pg. 639 and pg. 730; Ma’amarei Admor HaEmtza’ee, Bamidbar, Vol. 1, pg. 309. for “the soul is full of letters,” that is, from the very beginning and essence of its coming into being.⁵ Vol. 2*,* pg. 922-924; Sefer HaMaamarim 5665, pg. 194; Sefer HaMaamarim 5665, Hosafot pg. 309-310.
+Now, as known, the source of the letters is literally in the essence of the [human] soul,⁴ for “the soul is full of letters,” that is, from the very beginning and essence of its coming into being.⁵
 
 footnotes:
-⁴ Etz Chayim (Shaar TaNT”A
-⁵ See Ma’amarei Admor HaEmtza’ee, Vayikra,
+⁴ Etz Chayim (Shaar TaNT”A) Shaar 5, Ch. 3; Also see Ma’amarei Admor HaZaken, Parshiyot HaTorah, Vol. 2, pg. 639 and pg. 730; Ma’amarei Admor HaEmtza’ee, Bamidbar, Vol. 1, pg. 309.
+⁵ See Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 2, pg. 922-924; Sefer HaMaamarim 5665, pg. 194; Sefer HaMaamarim 5665, Hosafot pg. 309-310.
 
 
 ###### The Gate of Unity 38:5
@@ -87096,10 +87052,10 @@ An example of this is [the aspect of] love (*Ahavah*) that is in the desire. It 
 (אהבה לשון אבה, והה''א ה' חסדים המתפשטים מחכמה ובינה כו')
 
 
-(“Love-*Ahavah*-אהבה” is of the root “desire-*Avah*-אבה,”¹³ section on “*Avah*-אבה,” cited in Sefer HaChakirah, 92a; Sefer HaShorashim of the RaDa”K, section on “Avah-אבה”; Also see Ma’amarei Admor HaEmtza’ee, Hanachot 5577, pg. 264. and the *Heh*-ה [which is additional to the root, represents] the “Five Kindnesses-*Heh Chassadim*” that spread forth from *Chochmah* and *Binah* etc.)
+(“Love-*Ahavah*-אהבה” is of the root “desire-*Avah*-אבה,”¹³ and the *Heh*-ה [which is additional to the root, represents] the “Five Kindnesses-*Heh Chassadim*” that spread forth from *Chochmah* and *Binah* etc.)
 
 footnotes:
-¹³ See Shoresh Yesha,
+¹³ See Shoresh Yesha, section on “Avah-אבה,” cited in Sefer HaChakirah, 92a; Sefer HaShorashim of the RaDa”K, section on “Avah-אבה”; Also see Ma’amarei Admor HaEmtza’ee, Hanachot 5577, pg. 264.
 
 
 ###### The Gate of Unity 38:32
@@ -87350,10 +87306,10 @@ footnotes:
 ומעתה יובן דרך כלל במה שהאותיות נקראים כלים וגם נקראים לבושים
 
 
-It now may be understood, in a general way, why the letters are called “Vessels – *Keilim*”¹), Ch. 1; Also see Shaar HaYichud VeHaEmunah, end of Ch. 4; Shaarei Teshuvah, Vol. 1, pg. 38b. and are also called “Garments – *Levushim*.”²
+It now may be understood, in a general way, why the letters are called “Vessels – *Keilim*”¹ and are also called “Garments – *Levushim*.”²
 
 footnotes:
-¹ Etz Chayim, Shaar 6 (Shaar HaAkudim
+¹ Etz Chayim, Shaar 6 (Shaar HaAkudim), Ch. 1; Also see Shaar HaYichud VeHaEmunah, end of Ch. 4; Shaarei Teshuvah, Vol. 1, pg. 38b.
 ² See Sefer HaMa’amarim 5562, Vol. 2, pg. 391 and Sefer HaMa’amarim 5563, Vol. 1, pg. 249 and 261.
 
 
@@ -87431,10 +87387,10 @@ We likewise observe this with the letters of an intellectual concept; that they 
 שמיד שיוציא לאור הסברא מכח המשכיל שלו, יצאו עמה אותיות
 
 
-That is, immediately when [a person] brings [his] reasoning to light from his potential power to conceptualize (*Koach HaMaskeel*), its letters come out together with it.³” 5657 of Rabbi Shalom Dovber of Lubavitch.
+That is, immediately when [a person] brings [his] reasoning to light from his potential power to conceptualize (*Koach HaMaskeel*), its letters come out together with it.³
 
 footnotes:
-³ See Ma’amarei Admor HaEmtza’ee, Vayikra Vol. 2, pg. 924; Also see the discourse entitled “Samach T’Samach
+³ See Ma’amarei Admor HaEmtza’ee, Vayikra Vol. 2, pg. 924; Also see the discourse entitled “Samach T’Samach” 5657 of Rabbi Shalom Dovber of Lubavitch.
 
 
 ###### The Gate of Unity 39:9
@@ -88111,10 +88067,10 @@ That is, it is grasped in his mind even before he thinks of the concept through 
 וזהו בחינת מלכות דתבונה שלמעלה מבחינת אותיות המחשבה שנקרא לאה
 
 
-This then, is the aspect of *Malchut* of *Tevunah.* It is higher than the aspect of the **letters** of thought (*Otiyot HaMachshavah*) that are called *Leah*.⁸ Shacharit 60c, 69a; Also see Ma’amarei Admor HaEmtza’ee, Na”Ch, p. 103; Shaar HaEmunah 90b and 95b, and elsewhere.
+This then, is the aspect of *Malchut* of *Tevunah.* It is higher than the aspect of the **letters** of thought (*Otiyot HaMachshavah*) that are called *Leah*.⁸
 
 footnotes:
-⁸ See Siddur Im Divrei Elokim Chayim,
+⁸ See Siddur Im Divrei Elokim Chayim, Shacharit 60c, 69a; Also see Ma’amarei Admor HaEmtza’ee, Na”Ch, p. 103; Shaar HaEmunah 90b and 95b, and elsewhere.
 
 
 ###### The Gate of Unity 40:25
@@ -88151,10 +88107,10 @@ Now, the aspect of the conceptualization itself – which is grasped within comp
 אך זהו בחינת התפשטות יש דאור החכמה הנקרא חש"ב מ"ה דחכמה
 
 
-However, this is the aspect of the “somethingness” (*Yesh*) of the light of *Chochmah* which is called the *Chashav Ma”h*¹¹-מחשבה” divides into “The thought of *MaH-Chashav MaH*-חשב מ״ה.” See Zohar I 24a; Tikkunei Zohar, Tikkun 69, 112b. (חשב מ”ה) of *Chochmah* (חכ**מה**).
+However, this is the aspect of the “somethingness” (*Yesh*) of the light of *Chochmah* which is called the *Chashav Ma”h*¹¹ (חשב מ”ה) of *Chochmah* (חכ**מה**).
 
 footnotes:
-¹¹ That is, the term “thought-Machshavah
+¹¹ That is, the term “thought-Machshavah-מחשבה” divides into “The thought of MaH-Chashav MaH-חשב מ״ה.” See Zohar I 24a; Tikkunei Zohar, Tikkun 69, 112b.
 
 
 ###### The Gate of Unity 40:28
@@ -88187,10 +88143,10 @@ This is like the aspect of the depth of comprehension (*Omek HaMoosag*) which is
 (ונקרא מ״י דלא קיימא לשאלה כמו שכתוב במקום אחר) ודי למבין.
 
 
-(It is called,¹²-מי” always refers to *Binah*-understanding. This is because the word “*Mi-מי*” has a numerical value of 50, corresponding to the fifty gates of *Binah,* as mentioned in chapter thirty-two. “*Mi D’lo Kayama L’She’ela* – He who is beyond inquiry.”) This will suffice those of understanding.
+(It is called,¹² “*Mi D’lo Kayama L’She’ela* – He who is beyond inquiry.”) This will suffice those of understanding.
 
 footnotes:
-¹² See Introduction to Zohar 1b; Biurei Zohar (of the Mittler Rebbe), Terumah 49c; Imrei Binah, Shaar HaTefillin, 121b and on; Torat Chayim, Noach, 57c. – It is explained that the word “Who-Mi
+¹² See Introduction to Zohar 1b; Biurei Zohar (of the Mittler Rebbe), Terumah 49c; Imrei Binah, Shaar HaTefillin, 121b and on; Torat Chayim, Noach, 57c. – It is explained that the word “Who-Mi-מי” always refers to Binah-understanding. This is because the word “Mi-מי” has a numerical value of 50, corresponding to the fifty gates of Binah, as mentioned in chapter thirty-two.
 
 
 ###### The Gate of Unity 40:31
@@ -88314,11 +88270,11 @@ footnotes:
 (וזהו ענין אהי״ה אשר אהי״ה דהתגלות כתר הכללי דאריך אנפין בכתר הפרטי שהוא בבינה
 
 
-(This is also the matter of the verse,¹⁴ “*Eheyeh Asher Eheyeh*-I shall be as I shall be,” which is the revelation of the general *Keter* of *Arich Anpin* within the particular *Keter,* which is in *Binah*.¹⁵ (which refers to *Keter*), which is concealed (and transcends grasp). This is like a person who says [to another] I am who I am, but [to the other] it is not known who He is. Subsequently [the verse states], “that I will be-*Asher Eheyeh*-*אשר אהיה*” [referring to *Chochmah* which is called “head-*Rosh-*ראש” and shares the same letters as “*Asher-אשר*,” and *Binah* which is likewise called “I will be-*Eheyeh-אהי״ה*.] That is, I am destined to become revealed within these other crowns. For at first, I was concealed [in *Keter*], but will subsequently be revealed, until there is a complete revelation of the Holy Name.”
+(This is also the matter of the verse,¹⁴ “*Eheyeh Asher Eheyeh*-I shall be as I shall be,” which is the revelation of the general *Keter* of *Arich Anpin* within the particular *Keter,* which is in *Binah*.¹⁵
 
 footnotes:
 ¹⁴ Exodus 3:14
-¹⁵ Zohar III 11a, 65b; Shaar HaEmunah 60a. Zohar I 166b; Likkutei Torah Pinchas 80b, Re’eh 31d. – The Zohar explains: “The first name is Eheyeh-אהי״ה
+¹⁵ Zohar III 11a, 65b; Shaar HaEmunah 60a. Zohar I 166b; Likkutei Torah Pinchas 80b, Re’eh 31d. – The Zohar explains: “The first name is Eheyeh-אהי״ה (which refers to Keter), which is concealed (and transcends grasp). This is like a person who says [to another] I am who I am, but [to the other] it is not known who He is. Subsequently [the verse states], “that I will be-Asher Eheyeh-אשר אהיה” [referring to Chochmah which is called “head-Rosh-ראש” and shares the same letters as “Asher-אשר,” and Binah which is likewise called “I will be-Eheyeh-אהי״ה.] That is, I am destined to become revealed within these other crowns. For at first, I was concealed [in Keter], but will subsequently be revealed, until there is a complete revelation of the Holy Name.”
 
 
 ###### The Gate of Unity 40:42
@@ -88329,11 +88285,11 @@ footnotes:
 וכידוע ומבואר במקום אחר בענין ועבד הלוי הוא, דהתגלות עתיק יומין בבינה דוקא
 
 
-This is in accordance with what is known and explained elsewhere regarding the matter of,¹⁶, 11b. Also see *Ma’amarei Admor HaZaken*, *Parshiyot HaTorah,* Vol. 1 pg. 84 and on. Also see *Ma’amarei Admor HaEmtza’ee, Vayikra*, Vol. 1, p. 375. “The Levite, shall serve Him,”¹⁷.” For, the word *Hoo-*Him-הוא, in the third person, refers to the transcendent, concealed and innermost aspect of *Keter,* which is the inner pleasure of *Atik Yomin* that draws forth the Essential Self of *HaShem*-יהו״ה, blessed is He. that the revelation of *Atik Yomin* is specifically in *Binah*.¹⁸
+This is in accordance with what is known and explained elsewhere regarding the matter of,¹⁶ “The Levite, shall serve Him,”¹⁷ that the revelation of *Atik Yomin* is specifically in *Binah*.¹⁸
 
 footnotes:
-¹⁶ See Numbers 18:23. Also see Torah Ohr, Lech Lecha
-¹⁷ Zohar III 178b – Although the simple translation of this verse is, “The Levite, he shall do the service etc.” The Zohar explains that the verse may be understood more deeply to mean, “The Levite shall serve Him-Hoo-הוא
+¹⁶ See Numbers 18:23. Also see Torah Ohr, Lech Lecha, 11b. Also see Ma’amarei Admor HaZaken, Parshiyot HaTorah, Vol. 1 pg. 84 and on. Also see Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, p. 375.
+¹⁷ Zohar III 178b – Although the simple translation of this verse is, “The Levite, he shall do the service etc.” The Zohar explains that the verse may be understood more deeply to mean, “The Levite shall serve Him-Hoo-הוא.” For, the word Hoo-Him-הוא, in the third person, refers to the transcendent, concealed and innermost aspect of Keter, which is the inner pleasure of Atik Yomin that draws forth the Essential Self of HaShem-יהו״ה, blessed is He.
 ¹⁸ See Ma’amarei Admor HaEmtza’ee, Hanachot 5577, p. 4; Torat Chayim, Lech Lecha, 81b, and elsewhere.
 
 
@@ -88362,11 +88318,11 @@ footnotes:
 והנה ידוע בענין המאמר דאימא אוזיפת מאנהא לברתא כו' שהוא בחינת ה׳ גבורות מנצפ"ך דאימא כו' פתוחי חותם
 
 
-Now, as known regarding the matter of,¹ “The mother lends her clothing to the daughter,” this refers to the aspect of the five *Gevurot*-Judgments, *MeNaTzePa”Ch* (מנצפ”ך)² Vol. 1, p. 237; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, The Letters of Creation, Vol. 2 3. of *Imma*,³ that are called,⁴ “The protrusions of the seal.”
+Now, as known regarding the matter of,¹ “The mother lends her clothing to the daughter,” this refers to the aspect of the five *Gevurot*-Judgments, *MeNaTzePa”Ch* (מנצפ”ך)² of *Imma*,³ that are called,⁴ “The protrusions of the seal.”
 
 footnotes:
 ¹ Introduction to Zohar 2b.
-² The five, “final letters,” of מנצפ״ך, or rather, םןץף״ך, are concluding letters that bring about separation and division between the words. See Sefer Yetzirah and citations in Ma’amarei Admor HaEmtza’ee, Vayikra,
+² The five, “final letters,” of מנצפ״ך, or rather, םןץף״ך, are concluding letters that bring about separation and division between the words. See Sefer Yetzirah and citations in Ma’amarei Admor HaEmtza’ee, Vayikra, Vol. 1, p. 237; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, The Letters of Creation, Vol. 2  3.
 ³ See Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 3, p. 1,023 and on; and Na”Ch, p. 17.
 ⁴ Exodus 28:11
 
@@ -88419,11 +88375,11 @@ footnotes:
 ציור בלא אותיות כו', והוא כמו תינוק קטן שאין לו מחשבה בצירופי אותיות עדיין, רק דמיון וציור שבמחשבה שנמשך מכח המדמה בלבד
 
 
-For example, there is imagination without letters. This is like a toddler who does not yet have thought⁸ in a manner of combinations of letters, but rather only the imagery and form of thought. This type of thought is drawn from the power of imagination⁹-The Power of Imagination. alone.
+For example, there is imagination without letters. This is like a toddler who does not yet have thought⁸ in a manner of combinations of letters, but rather only the imagery and form of thought. This type of thought is drawn from the power of imagination⁹ alone.
 
 footnotes:
 ⁸ Talmud Bavli, Chullin 12b
-⁹ Koach HaDimyon
+⁹ Koach HaDimyon-The Power of Imagination.
 
 
 ###### The Gate of Unity 41:6
@@ -88525,11 +88481,11 @@ An infant, however, lacks even this aspect of thought, but only has the power of
 וכמו שכתוב במקום אחר בענין ביד הנביאים אדמה, בכח המדמה שבמחשבה בלבד
 
 
-This is as explained elsewhere regarding the matter of the verse,¹¹ “By means of the prophets I am depicted.”¹² – ביד הנביאים אדמה.” The word “Depicted-*Adameh*-אדמה” shares the same root as “imagination-*Dimyon*-דמיון” indicating that the prophets (other than Moshe) only perceive Godliness through the power of imagination (*Koach HaDimyon*-כח הדמיון). See Imrei Binah, Sha’ar HaKriyat Shma, pg. 71b. That is, the prophets perceive only by means of the power of imagination of the thought (*Koach HaMedameh SheBaMachshava*).
+This is as explained elsewhere regarding the matter of the verse,¹¹ “By means of the prophets I am depicted.”¹² That is, the prophets perceive only by means of the power of imagination of the thought (*Koach HaMedameh SheBaMachshava*).
 
 footnotes:
 ¹¹ Hosea 12:11; Also see Imrei Binah, Shaar HaKriyat Shma, 71b.
-¹² The Hebrew text of this verse (Hosea 12:11) is, “B’Yad HaNevi’im Adameh
+¹² The Hebrew text of this verse (Hosea 12:11) is, “B’Yad HaNevi’im Adameh – ביד הנביאים אדמה.” The word “Depicted-Adameh-אדמה” shares the same root as “imagination-Dimyon-דמיון” indicating that the prophets (other than Moshe) only perceive Godliness through the power of imagination (Koach HaDimyon-כח הדמיון). See Imrei Binah, Sha’ar HaKriyat Shma, pg. 71b.
 
 
 ###### The Gate of Unity 41:15
@@ -88960,10 +88916,10 @@ Nevertheless, when he is able to speak and make requests in speech for a particu
 כי צירופי אותיות מתחלקות במחשבה תחלה טרם בואם לדבור (כמו שיתבאר דעקבי לאה נכנסין תוך ראש רחל, דהיינו דבור שבמחשבה הנזכר לעיל שנעשה מחשבה לדבור כו')
 
 
-For, the letters are divided in thought prior to their expression in speech (as will be explained regarding the statement that,¹) Shaar 38, Ch. 3; Also see Maamarei Admor HaEmtzaee, Hanachot 5577, p. 35. “the heels of *Leah* enter into the head of *Rachel*,” that the aforementioned aspect of “speech of thought” becomes the “thought of speech”).
+For, the letters are divided in thought prior to their expression in speech (as will be explained regarding the statement that,¹ “the heels of *Leah* enter into the head of *Rachel*,” that the aforementioned aspect of “speech of thought” becomes the “thought of speech”).
 
 footnotes:
-¹ Etz Chayim, (Shaar Leah V’Rachel
+¹ Etz Chayim, (Shaar Leah V’Rachel) Shaar 38, Ch. 3; Also see Maamarei Admor HaEmtzaee, Hanachot 5577, p. 35.
 
 
 ###### The Gate of Unity 42:12
@@ -88974,11 +88930,11 @@ footnotes:
 וכמו שכתוב במקום אחר בענין מאמר הזהר על פסוק וקול התור נשמע בארצינו, דוקא בבחינת הדבור אז זמן התחלקות אותיות המחשבה כו'
 
 
-This also accords with what is written elsewhere regarding the teaching of the *Zohar* on the verse,² “The voice of the turtledove is heard in our land (*Artzeinu*-ארצינו).”³-ארצינו” refers to *Malchut*, which is speech. That is, it is specifically when there is the aspect of speech that the time of the division of the letters of thoughts begins.
+This also accords with what is written elsewhere regarding the teaching of the *Zohar* on the verse,² “The voice of the turtledove is heard in our land (*Artzeinu*-ארצינו).”³ That is, it is specifically when there is the aspect of speech that the time of the division of the letters of thoughts begins.
 
 footnotes:
 ² Song of Songs 2:12; Zohar I 97b; Also see Sefer HaMaamarim 5568, p. 488.
-³ The term “Our land-Artzeinu
+³ The term “Our land-Artzeinu-ארצינו” refers to Malchut, which is speech.
 
 
 ###### The Gate of Unity 42:13
@@ -89058,10 +89014,10 @@ footnotes:
 ואף על פי שה׳ גבורות מנצפ"ך שבה' מוצאות הוא המחלק ומסדר הצירופים בדבור כפי אופן התחלקות צירופים שבמחשבה, ממש מה׳ גבורות דאימא הנזכר לעיל מכל מקום אבא יסד
 
 
-Moreover, although it is the five *gevurot* of *MeNaTzPa”Ch* (מנצפ״ך) that are within the five sources of the mouth that divide and arrange the combinations of the letters of speech, nevertheless it is, “the father (*Abba*) who founded the daughter (that is, *Malchut* – speech).”⁵) 256b, 248a, 258a; Iggeret HaKodesh, Epistle 5; Ma’amarei Admor HaEmtza’ee, Devarim*,* Vol. 2, pg. 310; Maamarei Admor HaEmtza’ee, Kuntreisim, p. 547 and on, and elsewhere.
+Moreover, although it is the five *gevurot* of *MeNaTzPa”Ch* (מנצפ״ך) that are within the five sources of the mouth that divide and arrange the combinations of the letters of speech, nevertheless it is, “the father (*Abba*) who founded the daughter (that is, *Malchut* – speech).”⁵
 
 footnotes:
-⁵ See Zohar III (Ra’aya Mehemna
+⁵ See Zohar III (Ra’aya Mehemna) 256b, 248a, 258a; Iggeret HaKodesh, Epistle 5; Ma’amarei Admor HaEmtza’ee, Devarim, Vol. 2, pg. 310; Maamarei Admor HaEmtza’ee, Kuntreisim, p. 547 and on, and elsewhere.
 
 
 ###### The Gate of Unity 42:20
@@ -89141,10 +89097,10 @@ Hence, the statement that “a child does not have thought” refers specificall
 (וכמו שכתוב במקום אחר בענין דבר ואמרת, שהדבור גבוה בשרשו מאמירה דמחשבה כו'
 
 
-(This accords with what is explained elsewhere regarding the difference between “*Daber* – speak” and “*Amarta* – say,”⁷ p. 105. Also see *Ma’amarei Admor HaEmtza’ee, Drushei Chatunah*, Vol. 1, p. 39. that the root of “*Dibur* – actual speech” is higher than “*Amirah* – saying” of thought etc.
+(This accords with what is explained elsewhere regarding the difference between “*Daber* – speak” and “*Amarta* – say,”⁷ that the root of “*Dibur* – actual speech” is higher than “*Amirah* – saying” of thought etc.
 
 footnotes:
-⁷ See Ma’amarei Admor HaZaken, Ethalech Liozhna,
+⁷ See Ma’amarei Admor HaZaken, Ethalech Liozhna, p. 105. Also see Ma’amarei Admor HaEmtza’ee, Drushei Chatunah, Vol. 1, p. 39.
 
 
 ###### The Gate of Unity 42:27
@@ -89593,10 +89549,10 @@ Now, the matter of, “The big *Dalet*-ד of One-*Echad*-אח**ד**” may be un
 שהוא בבחינת מלכות דתבונה שמבחינת אחוריים דאימא כו', והוא ענין קשר של תפילין של ראש כו' כידוע
 
 
-It is the aspect of *Malchut* of *Tevunah* from behind *Imma* etc., which is the matter of the knot of the Tefillin of the head etc., as known.¹⁹) 236b; Pri Etz Chayim, Shaar HaTefillin, Shaar 4, Ch. 5; Likkutei Torah of the Arizal to Exodus 33:23.
+It is the aspect of *Malchut* of *Tevunah* from behind *Imma* etc., which is the matter of the knot of the Tefillin of the head etc., as known.¹⁹
 
 footnotes:
-¹⁹ Zohar III (Ra’aya Mehemna
+¹⁹ Zohar III (Ra’aya Mehemna) 236b; Pri Etz Chayim, Shaar HaTefillin, Shaar 4, Ch. 5; Likkutei Torah of the Arizal to Exodus 33:23.
 
 
 ###### The Gate of Unity 43:30
@@ -89654,10 +89610,10 @@ In truth, however, this too is considered to be, “Speech of thought,” in tha
 והוא דלי"ת רבתי דא"ח ט"ס דזעיר אנפין כו' שכל מדה וספירה באה באותיות וצירופים דמחשבה דלאה כו' מכח ושרש המחשבה בחינת מלכות דתבונה כו'
 
 
-This is the, “Big *Dalet*-ד” of *Alef Chet*-א״ח-9 (The first two letters of One-*Echad*-אחד) which are the nine sefirot²¹-א״ח have a numerical value of nine. of *Zeir Anpin* etc.²² That is, every emotion and *Sefirah* comes in the letters and combinations of the thought of *Leah* etc., from the power and root of thought, which is the aspect of *Malchut* of *Tevunah* etc.
+This is the, “Big *Dalet*-ד” of *Alef Chet*-א״ח-9 (The first two letters of One-*Echad*-אחד) which are the nine sefirot²¹ of *Zeir Anpin* etc.²² That is, every emotion and *Sefirah* comes in the letters and combinations of the thought of *Leah* etc., from the power and root of thought, which is the aspect of *Malchut* of *Tevunah* etc.
 
 footnotes:
-²¹ The letters Alef-Chet
+²¹ The letters Alef-Chet-א״ח have a numerical value of nine.
 ²² Pri Etz Chayim, Shaar HaTefillin, Shaar 8, Ch. 12.
 
 
@@ -89699,10 +89655,10 @@ footnotes:
 (ומה שכתוב בעץ חיים דעקבי לאה נכנסין תוך ראש רחל כו', וכמאר רבותינו זכרונם לברכה מה שעשתה ענוה עקב לסוליתא עשתה יראה עטרה לראשה כו', היינו בחינת דבור שבמחשבה שנעשית מחשבה שבדבור שזהו עקב ענוה
 
 
-(As to what is written in Etz Chayim, that “the heels of *Leah* enter the head of *Rachel* etc.,” and similarly, in regards to what the sages stated,²⁷) Shaar 38, Ch. 3; Maamarei Admor HaEmtza’ee, Vayikra Vol. 1, p. 253; Torat Chayim, Vayeitze 173c, note 20. “That which humility made the heel of her soles, fear of *HaShem-*יהו"ה made the crown of her head etc.,” this refers to the aspect of speech of thought that becomes thought of speech. This is the meaning of the “Heel of humility.”
+(As to what is written in Etz Chayim, that “the heels of *Leah* enter the head of *Rachel* etc.,” and similarly, in regards to what the sages stated,²⁷ “That which humility made the heel of her soles, fear of *HaShem-*יהו"ה made the crown of her head etc.,” this refers to the aspect of speech of thought that becomes thought of speech. This is the meaning of the “Heel of humility.”
 
 footnotes:
-²⁷ Etz Chayim, (Shaar Leah V’Rachel
+²⁷ Etz Chayim, (Shaar Leah V’Rachel) Shaar 38, Ch. 3; Maamarei Admor HaEmtza’ee, Vayikra Vol. 1, p. 253; Torat Chayim, Vayeitze 173c, note 20.
 
 
 ###### The Gate of Unity 43:38
@@ -89777,11 +89733,11 @@ footnotes:
 כמו ויאמר אלהי״ם, אלהי״ם ק"ך צירופים דמחשבה סתימאה שבעצמות ממש, נקרא מאמר סתום בעצמות סתימא דכל סתימין כו' עד רום המעלות, כמו אלהי״ם הבין דרכה כו'
 
 
-An example is the verse,² “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם.” *Elohi”m-*אלהי״ם represents the one hundred and twenty combinations³’s-יהו״ה primary title God-*Elohi”m*-*אלהי״ם.* of the “Hidden Thought” that is literally in the Essential Self. This is called, “The closed saying” that is concealed within the Essential Self of *HaShem-*יהו"ה, He who is called the “Concealed of all concealments etc.,” to the highest heights, as in the verse,⁴ “And *Elohi”m-*אלהי״ם understands the way thereof etc.”
+An example is the verse,² “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם.” *Elohi”m-*אלהי״ם represents the one hundred and twenty combinations³ of the “Hidden Thought” that is literally in the Essential Self. This is called, “The closed saying” that is concealed within the Essential Self of *HaShem-*יהו"ה, He who is called the “Concealed of all concealments etc.,” to the highest heights, as in the verse,⁴ “And *Elohi”m-*אלהי״ם understands the way thereof etc.”
 
 footnotes:
 ² Genesis 1:3
-³ See Etz Chayim, Shaar 15, Ch. 6; Shaar 44, Ch. 5; Maamarei Admor HaEmtza'ee, Shemot Vol. 1, p.137 – There are 120 possible permutations of the five letters of HaShem
+³ See Etz Chayim, Shaar 15, Ch. 6; Shaar 44, Ch. 5; Maamarei Admor HaEmtza'ee, Shemot Vol. 1, p.137 – There are 120 possible permutations of the five letters of HaShem’s-יהו״ה primary title God-Elohi”m-אלהי״ם.
 ⁴ Job 28:23
 
 
@@ -89833,10 +89789,10 @@ footnotes:
 וכידוע דאלהי״ם אותיות מי אלה, שהוא בחינת התחלקות מי ברא אלה כו'
 
 
-As known, *Elohi”m*-אלהים consists of the letters⁸ p. 472 “*Mi Eileh*-מי אלה,” which is the aspect of the division [of letters], as in [the verse,⁹ “lift your gaze heavenwards and see] Who-*Mi-*מי created These-*Eileh*-אלה.”
+As known, *Elohi”m*-אלהים consists of the letters⁸ “*Mi Eileh*-מי אלה,” which is the aspect of the division [of letters], as in [the verse,⁹ “lift your gaze heavenwards and see] Who-*Mi-*מי created These-*Eileh*-אלה.”
 
 footnotes:
-⁸ See Zohar, Introduction 2a; Also see Maamarei Admor HaEmtza'ee, Na”Ch
+⁸ See Zohar, Introduction 2a; Also see Maamarei Admor HaEmtza'ee, Na”Ch p. 472
 ⁹ Isaiah 40:26
 
 
@@ -89859,12 +89815,12 @@ Now, the upper *Elohi”m-*אלהי״ם is the *Binah* and hidden thought of *Ar
 וכמו שכתוב בזוהר דל"ב ויאמר אלהי״ם הן ל"ב שבילין דמתפתחין בבינה
 
 
-This is as stated in the *Zohar*¹⁰ that the thirty-two [times that is says] “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם” [in the account of creation,]¹¹ refer to the thirty-two pathways¹²) 128b; 129a; 136a; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (*Shaar HaKinuy*). that open up in *Binah*.
+This is as stated in the *Zohar*¹⁰ that the thirty-two [times that is says] “And God said-*VaYomer Elohi”m*-ויאמר אלהי״ם” [in the account of creation,]¹¹ refer to the thirty-two pathways¹² that open up in *Binah*.
 
 footnotes:
 ¹⁰ Tikkunei Zohar 112c; Also see Maamarei Admor HaEmtza'ee, Vayikra Vol. 2, p. 625; Devarim Vol. 2, p. 651; Drushei Chatuna Vol. 1, p. 45; Torat Chayim, Noach p. 46c.
 ¹¹ Genesis 1
-¹² See Zohar III (Idra Rabba
+¹² See Zohar III (Idra Rabba) 128b; 129a; 136a; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (Shaar HaKinuy).
 
 
 ###### The Gate of Unity 44:10
@@ -89969,10 +89925,10 @@ For, every *Maamar* (Saying) is within the thought of *Binah* itself.
 והוא ענין ההפרש בין בחינת מקיפים דאימא, שהוא עדיין בבחינת מ"ם סתומה שמקיף מכל צד, והוא בריבוע דוקא, כמו שכתוב בזוהר על מ"ם דלםרבה המשרה כו' ומבואר במקום אחר, ובין בחינת הארת המקיף הזה לעשות התחלקות הצירופים על ידי בחינת ה׳ גבורות מנצפ"ך כו', שהוא ענין מ"ם פתוחה מאמר פתוח
 
 
-This is [the explanation of] the matter of the difference between the encompassing lights of *Imma*, which are still in an aspect of the “Closed *Mem”* (ם) that encompasses from all sides and specifically is square, as stated in the *Zohar*¹⁵ 127a; Also see *Maamarei Admor HaEmtza'ee, Dvarim* Vol.4 p. 1,228; *Torat Chayim, Noach* 57b. regarding the *Mem* (ם) of the verse,¹⁶ “ל**ם**רבה המשרה” – “To increase authority,” as explained elsewhere; compared to the aspect of the illumination of this encompassing light to make the divisions of combinations through the aspect of the five severities *MaNTzePa”Ch* etc.; which is the matter of the “Open *Mem”* (מ), that is, the “Open [revealed] *Maamar”* (Saying).
+This is [the explanation of] the matter of the difference between the encompassing lights of *Imma*, which are still in an aspect of the “Closed *Mem”* (ם) that encompasses from all sides and specifically is square, as stated in the *Zohar*¹⁵ regarding the *Mem* (ם) of the verse,¹⁶ “ל**ם**רבה המשרה” – “To increase authority,” as explained elsewhere; compared to the aspect of the illumination of this encompassing light to make the divisions of combinations through the aspect of the five severities *MaNTzePa”Ch* etc.; which is the matter of the “Open *Mem”* (מ), that is, the “Open [revealed] *Maamar”* (Saying).
 
 footnotes:
-¹⁵ Zohar Terumah
+¹⁵ Zohar Terumah 127a; Also see Maamarei Admor HaEmtza'ee, Dvarim Vol.4 p. 1,228; Torat Chayim, Noach 57b.
 ¹⁶ Isaiah 9:6
 
 
@@ -90137,10 +90093,10 @@ This is because before the concept comes to be fully grasped, it still transcend
 הוא הנקרא מים דניידי, לבא בכמה אופנים שונים כו'
 
 
-This is called “Flowing Waters” (*Mayim D’Naidee*),²⁴ 46a in that it can come in many different manners etc.
+This is called “Flowing Waters” (*Mayim D’Naidee*),²⁴ in that it can come in many different manners etc.
 
 footnotes:
-²⁴ Talmud Bavli, Eruvin
+²⁴ Talmud Bavli, Eruvin 46a
 
 
 ###### The Gate of Unity 44:32
@@ -90165,11 +90121,11 @@ footnotes:
 מלשון השג יד כו', כמו שכתוב במקום אחר שזהו הנקרא רקיע, והוא ענין הקרח שעל גבי המוחין דחיות כו'
 
 
-[The term “grasped-*Hasagah*-השגה”] is of the same terminology as²⁶ “grasped by the hand-*Heseg Yad-*השג יד” [meaning, acquired] etc. As explained elsewhere, this is called “The Firmament” (*Rakiya*), which is the matter of the ice (*Kerach*-קרח) that is upon the intellect of the *Chayot* [angels] etc.²⁷ p. 285
+[The term “grasped-*Hasagah*-השגה”] is of the same terminology as²⁶ “grasped by the hand-*Heseg Yad-*השג יד” [meaning, acquired] etc. As explained elsewhere, this is called “The Firmament” (*Rakiya*), which is the matter of the ice (*Kerach*-קרח) that is upon the intellect of the *Chayot* [angels] etc.²⁷
 
 footnotes:
 ²⁶ Talmud Bavli, Erechin 17a (in the Mishnah)
-²⁷ See Maamarei Admor HaEmtza'ee, Na”Ch
+²⁷ See Maamarei Admor HaEmtza'ee, Na”Ch p. 285
 
 
 ###### The Gate of Unity 44:34
@@ -90359,11 +90315,11 @@ footnotes:
 וכמו שכתוב אתה פוררת בעזך ים
 
 
-This is like the verse,⁷ “You caused the sea (*Yam-*ים) to fracture with Your might.”⁸-ים” refers to *Malchut*, which is the letters, as it states (Ecclesiastes 1:7), “All the streams flow into the sea (*HaYam*-הים). See Shaarei Orah of Rabbi Yosef Gikatilla translated as Gates of Light, Shaar 1 (*Malchut*); Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One.
+This is like the verse,⁷ “You caused the sea (*Yam-*ים) to fracture with Your might.”⁸
 
 footnotes:
 ⁷ Psalms 74:13
-⁸ The term “sea-Yam
+⁸ The term “sea-Yam-ים” refers to Malchut, which is the letters, as it states (Ecclesiastes 1:7), “All the streams flow into the sea (HaYam-הים). See Shaarei Orah of Rabbi Yosef Gikatilla translated as Gates of Light, Shaar 1 (Malchut); Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One.
 
 
 ###### The Gate of Unity 45:9
@@ -90519,11 +90475,11 @@ Moreover, it too undergoes one fragmentation after another, until it becomes com
 (כדוגמת ענין החלומות מהרהורי לבו שביום, רק אף על פי כן לא יחלום פילא בקופא דמחטא, רק מעין הרהורי לבו דוקא, וכמו שכתוב במקום אחר בענין פותר חלומות דיוסף וכמו שיתבאר)
 
 
-(This may be compared to the matter of dreams that come from the thoughts of one’s heart during the day. However, one cannot dream of,¹⁴ 55b; *Torat Chayim, VaYetze* 169d; *Miketz* 216a “An elephant going through the eye of a needle,” but rather only reflections of the thoughts of his heart [during the day], as discussed elsewhere regarding Joseph’s interpretation of dreams,¹⁵ p. 431; *Torat Chayim, VaYechi* p. 245c 248c. and as will be explained later.)
+(This may be compared to the matter of dreams that come from the thoughts of one’s heart during the day. However, one cannot dream of,¹⁴ “An elephant going through the eye of a needle,” but rather only reflections of the thoughts of his heart [during the day], as discussed elsewhere regarding Joseph’s interpretation of dreams,¹⁵ and as will be explained later.)
 
 footnotes:
-¹⁴ Talmud Bavli, Brachot
-¹⁵ See Maamarei Admor HaZaken, Inyanim
+¹⁴ Talmud Bavli, Brachot 55b; Torat Chayim, VaYetze 169d; Miketz 216a
+¹⁵ See Maamarei Admor HaZaken, Inyanim p. 431; Torat Chayim, VaYechi p. 245c  248c.
 
 
 ###### The Gate of Unity 45:22
@@ -90737,10 +90693,10 @@ It is regarding this that it states, “And he made cloaks of skin-*Or*-**ע**ו
 (שמזה נעשה השליא לולד כו')
 
 
-(It is from this that the placenta for the fetus is made etc.²².)
+(It is from this that the placenta for the fetus is made etc.²²)
 
 footnotes:
-²² As will be explained later regarding the development of Klipah
+²² As will be explained later regarding the development of Klipah.
 
 
 ###### The Gate of Unity 45:40
@@ -90751,12 +90707,12 @@ footnotes:
 וכמו שכתוב במקום אחר באריכות בענין אימא פרישת גדפהא כו' ובענין בשלו״ם, אותיות מלבו״ש כו', ובענין סכך דסוכה וכהאי גוונא ודי למבין
 
 
-This is as explained at length elsewhere²³ regarding the matter of,²⁴) 256a; Torat Chayim, Vayetze 170c; Biurei HaZohar, Noach 4c and on. “The mother spreads her wings etc.,” and regarding the matter of “*baShalom*-בשלום-in peace,” which is the same letters as “*Malbush*-מלבוש-garment” etc.,²⁵, end of *Amida*; Also see Emek HaMelech, Shaar 1, Ch. 55 (9c); Torat Chayim, Noach 58a. and regarding the matter of the *Sechach* (covering) of the *Sukkah* and the like.²⁶ This will suffice for the understanding.
+This is as explained at length elsewhere²³ regarding the matter of,²⁴ “The mother spreads her wings etc.,” and regarding the matter of “*baShalom*-בשלום-in peace,” which is the same letters as “*Malbush*-מלבוש-garment” etc.,²⁵ and regarding the matter of the *Sechach* (covering) of the *Sukkah* and the like.²⁶ This will suffice for the understanding.
 
 footnotes:
 ²³ See Maamarei Admor HaEmtza'ee VaYikra Vol. 2, pg. 494.
-²⁴ Zohar III (Ra'aya Mehemna
-²⁵ See Siddur of the Arizal
+²⁴ Zohar III (Ra'aya Mehemna) 256a; Torat Chayim, Vayetze 170c; Biurei HaZohar, Noach 4c and on.
+²⁵ See Siddur of the Arizal, end of Amida; Also see Emek HaMelech, Shaar 1, Ch. 55 (9c); Torat Chayim, Noach 58a.
 ²⁶ See Siddur Im Divrei Elokim Chayim, Shaar HaSukkot p. 257a and on.
 
 
@@ -90782,10 +90738,10 @@ However, as mentioned above, in the Torah of Rabbi Meir it was written, “Cloak
 להיות ידוע בשרש בחינת התיקון מבחינת שם מ"ה החדש דאדם קדמון כו', וכמו שכתוב במקום אחר שזהו בחינת מלך השמיני, שרש התיקון דמ"ה דחכמה כו'
 
 
-For as known, the aspect of *Tikkun*-Rectification is from the aspect of the *Shem Ma”H HaChadash* – the new name of *Ma”H*-מ”ה-45 [יו״ד ה״א וא״ו ה״א] of *Adam Kadmon*, and as discussed elsewhere, this is the aspect of the eighth king, which is the root of the rectification of *Ma”H*-מ”ה of *Chochmah* etc.¹), Shaar 10, Ch. 2 Ch. 3; Also see Torah Or, VaYechi 103b; Maamarei Admor HaEmtza'ee, Devarim Vol. 4, pg. 1,482.
+For as known, the aspect of *Tikkun*-Rectification is from the aspect of the *Shem Ma”H HaChadash* – the new name of *Ma”H*-מ”ה-45 [יו״ד ה״א וא״ו ה״א] of *Adam Kadmon*, and as discussed elsewhere, this is the aspect of the eighth king, which is the root of the rectification of *Ma”H*-מ”ה of *Chochmah* etc.¹
 
 footnotes:
-¹ See Etz Chayim (Shaar HaTikun
+¹ See Etz Chayim (Shaar HaTikun), Shaar 10, Ch. 2  Ch. 3; Also see Torah Or, VaYechi 103b; Maamarei Admor HaEmtza'ee, Devarim Vol. 4, pg. 1,482.
 
 
 ###### The Gate of Unity 46:3
@@ -90910,10 +90866,10 @@ In contrast, the light of a candle in thick darkness is much more glaring. This 
 שאי אפשר לומר באור הנר מצד עצמו שמבהיק אורו בעצם בחושך לילה יותר מביום, רק מצד החושך שהוא היפוכו על כן ניכר בו יותר אור
 
 
-For, it cannot be said that, in and of itself, the light of the candle⁹ 433:6 is essentially more luminescent in the darkness of night than in the day. Rather, it is only because darkness is its opposite that its light becomes more apparent.
+For, it cannot be said that, in and of itself, the light of the candle⁹ is essentially more luminescent in the darkness of night than in the day. Rather, it is only because darkness is its opposite that its light becomes more apparent.
 
 footnotes:
-⁹ Shulchan Aruch Alter Rebbe, Hilchot Pesach
+⁹ Shulchan Aruch Alter Rebbe, Hilchot Pesach 433:6
 
 
 ###### The Gate of Unity 46:13
@@ -91123,11 +91079,11 @@ This then, is the aspect of the *Nogah* of the ten *Sefirot* in general, that is
 (על דרך המבואר במקום אחר בענין ראית איש חכם בעיניו כו', וכן ופלגשו ושמה ראומה, ראו שאני בטל כו', וכהתלהבות אלהי״ת המורגשת כו')
 
 
-(This is as explained elsewhere regarding the verse,²¹ “Have you seen a man, who wise in his own eyes etc.” and like the verse,²² Mevo She'arim, Shaar 6 Ch. 2 Ch. 5. “And his concubine whose name was Reumah-ראומה,” that is, see-*Re'u*-ראו that I am nullified (*Mah-*מה) etc., or like ecstasy into Godliness that comes in a felt way etc.)
+(This is as explained elsewhere regarding the verse,²¹ “Have you seen a man, who wise in his own eyes etc.” and like the verse,²² “And his concubine whose name was Reumah-ראומה,” that is, see-*Re'u*-ראו that I am nullified (*Mah-*מה) etc., or like ecstasy into Godliness that comes in a felt way etc.)
 
 footnotes:
 ²¹ Proverbs 26:12; See Maamarei Admor HaZaken, Maamrei RaZa”L p. 216; 5566 p. 91; Derech Mitzvotecha p. 62; Likutei Torah, Acharei 31d; Chukat 66c; Hemshech 5672 Vol.1 p. 177  p. 292.
-²² Genesis 22:24; See Maamarei Admor HaEmtzaee, Devarim Vol. 4, p. 1,493; Torat Chayim, Noach 51a; Ohr HaTorah, Noach Vol. 3, p. 1202;
+²² Genesis 22:24; See Maamarei Admor HaEmtzaee, Devarim Vol. 4, p. 1,493; Torat Chayim, Noach 51a; Ohr HaTorah, Noach Vol. 3, p. 1202; Mevo She'arim, Shaar 6 Ch. 2  Ch. 5.
 
 
 ###### The Gate of Unity 46:30
@@ -91149,10 +91105,10 @@ All this is the root of the aspect of the *Chashmal,* which is made from the ext
 (שמזה נעשו בחינת הכנפיים, כמו שכתוב על גוזליו ירחף כו', אימא פרישת גדפהא כו', ונקרא כנפי שכינה שמשם שרש נשמות הגרים כו'
 
 
-(From here the aspect of “The Wings” are made,²³) 204b; Biurei HaZohar Balak 109b. as stated regarding the verse “He hovers over his young etc.,” that “the mother (*Imma*) spreads her wings etc.” It is likewise called²⁴ “The *Kanfei HaShechinah*-The **wings** of the Indwelling Presence of *HaShem*-יהו״ה*,”* which is the root of the souls of converts etc.²⁵
+(From here the aspect of “The Wings” are made,²³ as stated regarding the verse “He hovers over his young etc.,” that “the mother (*Imma*) spreads her wings etc.” It is likewise called²⁴ “The *Kanfei HaShechinah*-The **wings** of the Indwelling Presence of *HaShem*-יהו״ה*,”* which is the root of the souls of converts etc.²⁵
 
 footnotes:
-²³ See Zohar III (Balak
+²³ See Zohar III (Balak) 204b; Biurei HaZohar Balak 109b.
 ²⁴ Talmud Bavli, Shabbat 31a
 ²⁵ See Zohar, Introduction 13b; Maamarei Admor HaEmtzaee, Hanachot 5577, p. 10
 
@@ -91321,13 +91277,13 @@ footnotes:
 ומעתה יש להבין בבחינת המלכות דאצילות שנקרא עולם הדבור, בחינת רחל, עלמא דאתגליא, אימא תתאה, והוא ה"א אחרונה דשם יהו״ה
 
 
-We now must understand the aspect of *Malchut* of *Atzilut* which is called *Olam HaDibbur*-The World of Speech,¹ the aspect of *Rachel*,² *Alma D'Itgalia*-the Revealed World, and *Imma Tata'a*-The Lower Mother.³ It is the final *Heh*-ה of the Name *HaShem-*יהו"ה.⁴ 17a; *Torat Chayim, VaYetze* 167c.
+We now must understand the aspect of *Malchut* of *Atzilut* which is called *Olam HaDibbur*-The World of Speech,¹ the aspect of *Rachel*,² *Alma D'Itgalia*-the Revealed World, and *Imma Tata'a*-The Lower Mother.³ It is the final *Heh*-ה of the Name *HaShem-*יהו"ה.⁴
 
 footnotes:
 ¹ See Zohar I 86b; Maamarei Admor HaEmtzaee, Devarim Vol. 2, pg. 382
 ² See Etz Chayim, Shaar 4, Ch. 1; Maamarei Admor HaEmtzaee, Vayikra Vol .1 p. 227.
 ³ Tanya Ch. 52
-⁴ See Zohar Vayikra
+⁴ See Zohar Vayikra 17a; Torat Chayim, VaYetze 167c.
 
 
 ###### The Gate of Unity 47:2
@@ -91458,10 +91414,10 @@ Now, this aspect of essential revelation is called the essential image (*Tzelem*
 והיינו בחינת הכלים דזעיר אנפין, שעל זה אמר איהו וגרמוהי חד, שהוא כענין הגבול בכח וכמו שכתוב למעלה (באות כ"ט)
 
 
-This refers to the aspect of the organs (vessels) of *Zeir Anpin*, regarding which it states,¹⁴ Introduction, 3b. “He and His organs are one,” which is like the matter of the potential power to limit, as explained previously (in chapter twenty-nine).
+This refers to the aspect of the organs (vessels) of *Zeir Anpin*, regarding which it states,¹⁴ “He and His organs are one,” which is like the matter of the potential power to limit, as explained previously (in chapter twenty-nine).
 
 footnotes:
-¹⁴ Tikunei Zohar,
+¹⁴ Tikunei Zohar, Introduction, 3b.
 
 
 ###### The Gate of Unity 47:12
@@ -91664,11 +91620,11 @@ footnotes:
 (כמו שכתוב ויבן יהו״ה אלהי״ם את הצלע, שהוא אבא ואמא דאצילות, דבנו לה כו' ואמרו לה זילי נטירי ביתך, להיות ראש לבי"ע כו')
 
 
-(This is as stated [about the verse,] “And *HaShem Elohim-*יהו"ה אלהי"ם built the side”; that this refers to *Abba* and *Imma* of *Atzilut* that built her etc.,²⁶ 48b - 49a. and told her,²⁷ 187a “Go and guard your house,” to be the head of *Briyah, Yetzirah* and *Asiyah* etc.)
+(This is as stated [about the verse,] “And *HaShem Elohim-*יהו"ה אלהי"ם built the side”; that this refers to *Abba* and *Imma* of *Atzilut* that built her etc.,²⁶ and told her,²⁷ “Go and guard your house,” to be the head of *Briyah, Yetzirah* and *Asiyah* etc.)
 
 footnotes:
-²⁶ Genesis 2:22; Zohar Bereishit
-²⁷ Zohar Balak
+²⁶ Genesis 2:22; Zohar Bereishit 48b - 49a.
+²⁷ Zohar Balak 187a
 
 
 ###### The Gate of Unity 47:28
@@ -91732,10 +91688,10 @@ Now, the aspect of *Keter* of *Malchut* of *Atzilut* is the aspect of the power 
 והיינו ענין לעולם יהו״ה דברך נצב בשמים, בחינת זעיר אנפין, דהיינו בחינת כח הדבור שדבוק בחזה דזעיר אנפין תמיד כו', וכמו שכתוב בעץ חיים ומבואר במקום אחר
 
 
-This is the explanation of the verse,³³ Vol. 2, p. 382 “Forever, *HaShem-*יהו"ה, Your word stands in the heavens,” that is, in the aspect of *Zeir Anpin*. In other words, the aspect of the power of speech is always connected to the chest of *Zeir Anpin* etc., as stated in Etz Chayim and explained elsewhere.
+This is the explanation of the verse,³³ “Forever, *HaShem-*יהו"ה, Your word stands in the heavens,” that is, in the aspect of *Zeir Anpin*. In other words, the aspect of the power of speech is always connected to the chest of *Zeir Anpin* etc., as stated in Etz Chayim and explained elsewhere.
 
 footnotes:
-³³ Psalms 119:89; Maamarei Admor HaEmtzaee, Dvarim
+³³ Psalms 119:89; Maamarei Admor HaEmtzaee, Dvarim Vol. 2, p. 382
 
 
 ###### The Gate of Unity 47:33
@@ -91777,10 +91733,10 @@ footnotes:
 כנזכר לעיל בענין התגלות דהתגלות כו', כמשל הלבנה שמקבת מאור השמש, וכמו שכתוב בזהר דסיהרא לית לה מגרמה כו'
 
 
-This is as previously explained regarding the matter of a revelation of a revelation etc., or like the analogy of the moon that receives from the light of the sun, and as stated in Zohar,³⁹ pg. 24 “The moon has nothing of her own etc.”
+This is as previously explained regarding the matter of a revelation of a revelation etc., or like the analogy of the moon that receives from the light of the sun, and as stated in Zohar,³⁹ “The moon has nothing of her own etc.”
 
 footnotes:
-³⁹ Zohar I 135b; Maamarei Admor HaEmtzaee, Hanachot 5577,
+³⁹ Zohar I 135b; Maamarei Admor HaEmtzaee, Hanachot 5577, pg. 24
 
 
 ###### The Gate of Unity 47:36
@@ -91791,12 +91747,12 @@ footnotes:
 מה שאין כן כשזעיר אנפין ונוקבא היו שוין בקומתן כמו שהיו קודם מיעוט הירח, שנקרא שני מאורות הגדולים, וכן לעתיד לבא דכתיב והיה אור הלבנה כו'
 
 
-This was not the case when *Zeir Anpin* and *Nukvah* were equal in their statures,⁴⁰ p. 80 as they were before the lessening of the moon, when they were called,⁴¹ 5565, Vol. 2, p. 593 “The two great luminaries,” and similarly about the coming future it states,⁴² 5565, Vol. 2, p. 593 “And the light of the moon [shall be as the light of the sun] etc.”
+This was not the case when *Zeir Anpin* and *Nukvah* were equal in their statures,⁴⁰ as they were before the lessening of the moon, when they were called,⁴¹ “The two great luminaries,” and similarly about the coming future it states,⁴² “And the light of the moon [shall be as the light of the sun] etc.”
 
 footnotes:
-⁴⁰ See Or HaTorah, Bereishit
-⁴¹ Genesis 1:16; Sefer HaMaamarim
-⁴² Isaiah 30:26; Sefer HaMaamarim
+⁴⁰ See Or HaTorah, Bereishit p. 80
+⁴¹ Genesis 1:16; Sefer HaMaamarim 5565, Vol. 2, p. 593
+⁴² Isaiah 30:26; Sefer HaMaamarim 5565, Vol. 2, p. 593
 
 
 ###### The Gate of Unity 47:37
@@ -91848,10 +91804,10 @@ For in general the entire aspect of *Atzilut* is called day, whereas the quality
 והנה בחינת פרטות הבנין דמלכות הנקרא כלה שכלולה מהכל כו', היינו מה שבבחינת הדבור מתגלה הכל בבחינת יש ודבר נבדל, כאותיות הדבור שמגלה הכל
 
 
-Now for more detail regarding the aspect of the construction of *Malchut,* which is called “The Bride-*Kalah*-כלה,”¹-כלה.” because it includes “Everything-*HaKol*-הכל” etc.,² this is the fact that everything becomes revealed in the aspect of speech in a tangible and separate way, like the letters of speech that reveal all.
+Now for more detail regarding the aspect of the construction of *Malchut,* which is called “The Bride-*Kalah*-כלה,”¹ because it includes “Everything-*HaKol*-הכל” etc.,² this is the fact that everything becomes revealed in the aspect of speech in a tangible and separate way, like the letters of speech that reveal all.
 
 footnotes:
-¹ Pardes Rimonim, Shaar 23, “Kalah
+¹ Pardes Rimonim, Shaar 23, “Kalah-כלה.”
 ² See Pirush L'Maarechet Elokut, Ch. 4 (70a); Also see Torat Chayim, VaYeitze, 174b; Shaarei Teshuvah 16c.
 
 
@@ -91901,10 +91857,10 @@ Now, we must first understand in a detailed manner the *Partzuf*-stature of *Mal
 דהנה בראש השנה הוא בנין כתר הנוקבא כו', והוא מה שאומרים י' פסוקים מלכיות כו'
 
 
-For, on *Rosh Hashanah* the construction of *Keter* of *Nukvah*-the Female takes place etc., and this is why we say the ten verses of kingship etc.⁶ 32a; *Siddur* of *Alter Rebbe, Rosh HaShanah*, 238b; *Maamarei Admor HaEmtzaee, Dvarim* Vol .4, p. 1,360; *Na”Ch* p. 502.
+For, on *Rosh Hashanah* the construction of *Keter* of *Nukvah*-the Female takes place etc., and this is why we say the ten verses of kingship etc.⁶
 
 footnotes:
-⁶ Talmud Bavli, Rosh HaShanah
+⁶ Talmud Bavli, Rosh HaShanah 32a; Siddur of Alter Rebbe, Rosh HaShanah, 238b; Maamarei Admor HaEmtzaee, Dvarim Vol .4, p. 1,360; Na”Ch p. 502.
 
 
 ###### The Gate of Unity 48:6
@@ -91929,11 +91885,11 @@ footnotes:
 (והיינו ענין גבורי כח עושי דברו כו' הנזכר בזהר, כמו שכתוב במקום אחר בענין ויתנו לך כתר מלוכה כו')
 
 
-(This is the explanation of the verse,⁸ “The mighty in strength that actualize His word etc.,” as mentioned in Zohar and as explained elsewhere regarding the words,⁹) in high holiday liturgy; See Shaarei Teshuvah 106b; Maamarei Admor HaZaken, Parshiot HaTorah, Vol. 2 pg. 808. “And they have given You a crown of Kingship etc.”)
+(This is the explanation of the verse,⁸ “The mighty in strength that actualize His word etc.,” as mentioned in Zohar and as explained elsewhere regarding the words,⁹ “And they have given You a crown of Kingship etc.”)
 
 footnotes:
 ⁸ Psalms 103:20; Zohar III 191a; Maamarei Admor HaEmtzaee, Shemot, Vol. 2, p. 447.
-⁹ A hymn (Piyut
+⁹ A hymn (Piyut) in high holiday liturgy; See Shaarei Teshuvah 106b; Maamarei Admor HaZaken, Parshiot HaTorah, Vol. 2 pg. 808.
 
 
 ###### The Gate of Unity 48:8
@@ -92353,10 +92309,10 @@ At other times, however, it radiates in an aspect of immaturity, so much so, tha
 (כמו שכתוב בזהר על פסוק שחורה אני וכו', דאזעירת גרמה ואתעבידת כנקודה כו', שזהו נקודה תחת יסוד, וכמו שכתוב ותפול לפני רגליו כנזכר לעיל)
 
 
-(This is as stated in Zohar about the verse,⁷ 191a; *Maamarei Admor HaEmtzaee, Shmot* Vol. 2, p. 447. “I am black etc.” that she made herself small and became like a point etc., which refers to the point under *Yesod,* as it states, “And she fell before his feet” as discussed previously.)
+(This is as stated in Zohar about the verse,⁷ “I am black etc.” that she made herself small and became like a point etc., which refers to the point under *Yesod,* as it states, “And she fell before his feet” as discussed previously.)
 
 footnotes:
-⁷ Song of Songs 1:5; Zohar Balak
+⁷ Song of Songs 1:5; Zohar Balak 191a; Maamarei Admor HaEmtzaee, Shmot Vol. 2, p. 447.
 
 
 ###### The Gate of Unity 49:16
@@ -92367,11 +92323,11 @@ footnotes:
 (וכמו ההפרש בין ימות החול לשבת, דבשבת מקבלת מחג"ת דזעיר אנפין, כמו ימינא ושמאלא ובינייהו כלה כו', ולפעמים מקבלת בבחינת פנים בפנים, עד שביום הכפורים עולה המלכות עד בחינת פנימיות עתיק יומין כו')
 
 
-(This is also like the difference between the days of the week and Shabbat, for Shabbat receives from the aspect of *ChaGa”T* of *Zeir Anpin*, as in,⁸, Shabbat evening prayers “The right, the left, and the bride in between them etc.” At times [influence] is received in an aspect of face to face (*Panim B'Panim*), such as on *Yom Kippur,* when *Malchut* ascends to the inner aspect of *Atik Yomin* etc.⁹ Vol. 3, p. 1,105)
+(This is also like the difference between the days of the week and Shabbat, for Shabbat receives from the aspect of *ChaGa”T* of *Zeir Anpin*, as in,⁸ “The right, the left, and the bride in between them etc.” At times [influence] is received in an aspect of face to face (*Panim B'Panim*), such as on *Yom Kippur,* when *Malchut* ascends to the inner aspect of *Atik Yomin* etc.⁹)
 
 footnotes:
-⁸ Piyut Azamer Bishvachin
-⁹ See Maamarei Admor HaEmtzaee, Dvarim
+⁸ Piyut Azamer Bishvachin, Shabbat evening prayers
+⁹ See Maamarei Admor HaEmtzaee, Dvarim Vol. 3, p. 1,105
 
 
 ###### The Gate of Unity 49:17
@@ -92690,10 +92646,10 @@ This comes about by means of the aspect of the five judgments that divide the br
 כי יש בדבור חומר וצורה, הבל קול הדבור, חומר המורכב מאש מים ורוח, והקול מתחלק בצירופים שונים, ואמנם קול אחד הוא המחבר לכללות כל הצירופים יחד
 
 
-For in speech there is substance (*Chomer*) and form (*Tzurah*). The breath of the voice of speech is the substance, which is comprised of fire, water and wind (אמ”ר),⁵ Vayikra Vol. 2, p. 651; Torat Chayim 39d. and the voice is divided into various combinations. Nonetheless, a single voice unites the totality of all the combinations.
+For in speech there is substance (*Chomer*) and form (*Tzurah*). The breath of the voice of speech is the substance, which is comprised of fire, water and wind (אמ”ר),⁵ and the voice is divided into various combinations. Nonetheless, a single voice unites the totality of all the combinations.
 
 footnotes:
-⁵ See Zohar II 184b; Ginat Egoz translated as HaShem Is One ibid.; Maamarei Admor HaEmtzaee,
+⁵ See Zohar II 184b; Ginat Egoz translated as HaShem Is One ibid.; Maamarei Admor HaEmtzaee, Vayikra Vol. 2, p. 651; Torat Chayim 39d.
 
 
 ###### The Gate of Unity 50:7
@@ -92740,11 +92696,11 @@ The same is likewise so in regard to the voice of thought itself and the five ju
 והנה ידוע דאבא יסד ברתא, כמו שכתוב מצרף לחכמה כו'
 
 
-Now, as known⁷ “The father founded the daughter” as stated that the [power of] combination is of *Chochmah* etc.⁸ p. 120; *Kuntreisim* p. 547.
+Now, as known⁷ “The father founded the daughter” as stated that the [power of] combination is of *Chochmah* etc.⁸
 
 footnotes:
 ⁷ Zohar III (Raaya Mehemna) 256b, 248a; 258a; Tanya Igeret HaKodesh 5; Maamarei Admor HaEmtzaee, Devarim Vol. 2, pg. 380, Kuntreisim pg. 547 and on.
-⁸ Maamarei Admor HaEmtzaee, Na”Ch
+⁸ Maamarei Admor HaEmtzaee, Na”Ch p. 120; Kuntreisim p. 547.
 
 
 ###### The Gate of Unity 50:11
@@ -93104,10 +93060,10 @@ footnotes:
 והוא גם כן בחינת הצמצום דשם אלהי״ם, כמו שכתוב שמש ומגן יהו״ה אלהי״ם, כנרתק השמש כו'
 
 
-This is also the matter of the *Tzimtzum*-restraint of *HaShem*’s-*יהו״ה* title God-*Elohi”m-*אלהי״ם, as it states,⁷) and The Gate of His Title (*Shaar HaKinuy*). “For *HaShem Elohi”m-*יהו"ה אלהי"ם is a sun and a shield,” that is, it is like a sheath for the sun etc.
+This is also the matter of the *Tzimtzum*-restraint of *HaShem*’s-*יהו״ה* title God-*Elohi”m-*אלהי״ם, as it states,⁷ “For *HaShem Elohi”m-*יהו"ה אלהי"ם is a sun and a shield,” that is, it is like a sheath for the sun etc.
 
 footnotes:
-⁷ Psalms 84:12; Tanya, Shaar HaYichud V'HaEmunah, translated as The Gate of Unity and Faith, Ch. 4; Maamarei Admor HaEmtzaee, Dvarim Vol. 2, p. 400; Na”Ch p. 395; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+⁷ Psalms 84:12; Tanya, Shaar HaYichud V'HaEmunah, translated as The Gate of Unity and Faith, Ch. 4; Maamarei Admor HaEmtzaee, Dvarim Vol. 2, p. 400; Na”Ch p. 395; Also see Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah) and The Gate of His Title (Shaar HaKinuy).
 
 
 ###### The Gate of Unity 51:8
@@ -93118,12 +93074,12 @@ footnotes:
 (כידוע בענין ומשה נגש אל הערפל אשר שם האלהי״ם כו', וכן מה שכתוב יושב בסתר עליון בצל שדי, שאמר לעולמו די כו')
 
 
-(This is as known regarding the verse,⁸) and The Gate of The Name (*Shaar HaShem*). “And Moshe approached the thick darkness where God-*Elohi”m*-אלהי״ם was etc.” and similarly,⁹ “You who dwells in the Supernal concealment, in the shadow of the Almighty (*Shadai-*שדי) etc.” that is, the One who said to his world “*Dai*-enough.” etc.¹⁰))
+(This is as known regarding the verse,⁸ “And Moshe approached the thick darkness where God-*Elohi”m*-אלהי״ם was etc.” and similarly,⁹ “You who dwells in the Supernal concealment, in the shadow of the Almighty (*Shadai-*שדי) etc.” that is, the One who said to his world “*Dai*-enough.” etc.¹⁰)
 
 footnotes:
-⁸ Exodus 20:18; Maamarei Admor HaZaken, Parshiot HaTorah, Vol. 1, pg. 342; Maamarei Admor HaEmtzaee, Devarim Vol. 4, pg. 1,371; Torat Chayim Bereishit 36c; Also see Ginat Egoz of Rabbi Yosef Gikatilla, Vol. 1, The Gate of His Title (Shaar HaKinuy
+⁸ Exodus 20:18; Maamarei Admor HaZaken, Parshiot HaTorah, Vol. 1, pg. 342; Maamarei Admor HaEmtzaee, Devarim Vol. 4, pg. 1,371; Torat Chayim Bereishit 36c; Also see Ginat Egoz of Rabbi Yosef Gikatilla, Vol. 1, The Gate of His Title (Shaar HaKinuy) and The Gate of The Name (Shaar HaShem).
 ⁹ Palms 91:1
-¹⁰ Talmud Bavli, Chagiga 12a; Likkutei Torah, Shir HaShirim 4d; Also see Ginat Egoz of Rabbi Yosef Gikatilla, Vol. 1, The Gate of The Name (Shaar HaShem
+¹⁰ Talmud Bavli, Chagiga 12a; Likkutei Torah, Shir HaShirim 4d; Also see Ginat Egoz of Rabbi Yosef Gikatilla, Vol. 1, The Gate of The Name (Shaar HaShem)
 
 
 ###### The Gate of Unity 51:9
@@ -93148,10 +93104,10 @@ footnotes:
 וכמו שכתוב במקום אחר בענין עד הגל הזה כו', שזהו כדמיון גל אבנים המפסיק כו'
 
 
-This is in accordance with what is stated elsewhere about the verse,¹² p. 313; 5567 p. 250; *Sefer HaMaamarim* 5650 p. 308; *Maamarei Admor HaEmtzaee, Drushei Chatunah* Vol. 2, p. 505 p. 537; *Torat Chayim, Vayetze,* 178a. “This heap of stones shall be witness etc.,” that it is comparable to a heap of stones that separates etc.
+This is in accordance with what is stated elsewhere about the verse,¹² “This heap of stones shall be witness etc.,” that it is comparable to a heap of stones that separates etc.
 
 footnotes:
-¹² Genesis 31:52; Maamarei Admor HaZaken, Inyanim
+¹² Genesis 31:52; Maamarei Admor HaZaken, Inyanim p. 313; 5567 p. 250; Sefer HaMaamarim 5650 p. 308; Maamarei Admor HaEmtzaee, Drushei Chatunah Vol. 2, p. 505  p. 537; Torat Chayim, Vayetze, 178a.
 
 
 ###### The Gate of Unity 51:11
@@ -93162,10 +93118,10 @@ footnotes:
 להיות שגופו של מסך ופרגוד זה נעשה מצרופי אותיות שנקרא אבנים בספר יצירה, והאותיות שהמה בלתי מסודרים, כמו גל אבנים זה עם זה, הן כמו בחינת מסך הארוג מחוטין המבדיל ומפסיק
 
 
-This is because the essence of the matter of this screen and curtain is that it is made from the combinations of letters that are called “stones” in Sefer Yetzirah,¹³ 4:12; *Torat Chayim, Bereishit* 21d. in which the letters are not properly ordered, are like a heap of stones, one upon the other, and are like the aspect of a screen that is woven of many threads and causes a break and separation.
+This is because the essence of the matter of this screen and curtain is that it is made from the combinations of letters that are called “stones” in Sefer Yetzirah,¹³ in which the letters are not properly ordered, are like a heap of stones, one upon the other, and are like the aspect of a screen that is woven of many threads and causes a break and separation.
 
 footnotes:
-¹³ Sefer Yetzirah
+¹³ Sefer Yetzirah 4:12; Torat Chayim, Bereishit 21d.
 
 
 ###### The Gate of Unity 51:12
@@ -93340,11 +93296,11 @@ That is, it is the radiance of the ten *Sefirot* of *Malchut* of *Atzilut* withi
 וזה שכתוב כי יהו״ה הוא האלהי״ם וכו', וכידוע בענין המאמר דכגוונא דאינון מתייחדין לעילא, שהוא בחינת יחוד דזעיר אנפין ונוקבא בבחינת אצילות, אוף הכי איהי, המלכות, אתייחדת לתתא בכורסייא דבריאה כו'
 
 
-Regarding this it states,¹⁸ “*HaShem-*יהו"ה, He is *Elohi”m-*אלהי"ם etc.,” and as known regarding the statement,¹⁹ 135a “Just as they are unified above” referring to the union of *Zeir Anpin* and *Nukvah* in the aspect of *Atzilut*, “so likewise is she unified below” referring to *Malchut* in “the Throne” (which is called) *Briyah* etc.
+Regarding this it states,¹⁸ “*HaShem-*יהו"ה, He is *Elohi”m-*אלהי"ם etc.,” and as known regarding the statement,¹⁹ “Just as they are unified above” referring to the union of *Zeir Anpin* and *Nukvah* in the aspect of *Atzilut*, “so likewise is she unified below” referring to *Malchut* in “the Throne” (which is called) *Briyah* etc.
 
 footnotes:
 ¹⁸ Deuteronomy 4:35, 4:39
-¹⁹ Zohar Terumah
+¹⁹ Zohar Terumah 135a
 
 
 ###### The Gate of Unity 51:27
@@ -93383,12 +93339,12 @@ footnotes:
 ודרך כלל נקרא יהו״ה ואדנ״י, יהו״ה ואלהי״ם, סובב כל עלמין וממלא כל עלמין
 
 
-In general, this is called²²*HaShem-*יהו"ה and *Adon”ai-*אדנ"י or *HaShem-*יהו"ה and *Elohi”m-*אלהי"ם,²³ referring to [how *HaShem*-יהו"ה] encompasses [and transcends] all worlds (*Sovev Kol Almin*), and how He permeates all worlds (*Memaleh Kol Almin*).²⁴), The Gate of His Title (*Shaar HaKinuy*), and The Gate of His Sanctuary (*Shaar HaHeichal*).
+In general, this is called²²*HaShem-*יהו"ה and *Adon”ai-*אדנ"י or *HaShem-*יהו"ה and *Elohi”m-*אלהי"ם,²³ referring to [how *HaShem*-יהו"ה] encompasses [and transcends] all worlds (*Sovev Kol Almin*), and how He permeates all worlds (*Memaleh Kol Almin*).²⁴
 
 footnotes:
 ²² See Zohar III 129a; Zohar III 11a  11b; Maamarei Admor HaZaken, Parshiot HaTorah Vol. 2, pg. 524; Torat Chayim, Noach 64c.
 ²³ See Zohar III 129a; Zohar I 22a; Zohar III 65a; Maamarei Admor HaEmtzaee Vayikra Vol. 1, pg. 307.
-²⁴ See at great length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+²⁴ See at great length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah), The Gate of His Title (Shaar HaKinuy), and The Gate of His Sanctuary (Shaar HaHeichal).
 
 
 ###### The Gate of Unity 51:30
@@ -93514,11 +93470,11 @@ footnotes:
 (כמו שמבואר במקום אחר בענין ישמעאל בני ברכני, אמר לו יהי רצון מלפניך כו' פירוש רבי ישמעאל כהן גדול היה בהיכל קודש קדשים דבריאה, ששם יורד אור מלכות דמלכות דאצילות להיות כתר לבריאה, על כן אמר לו בני ברכני, ואמר לו יהי רצון מלפניך כו')
 
 
-(This is as explained elsewhere regarding the matter of,² “Yishmael my son, bless Me; and he answered Him, “May it be desirable before You etc.” That is, Rabbi Yishmael, the High Priest, was in the Holy of Holies of *Briyah*-Creation, wherein there descends the light of *Malchut* of *Malchut* of *Atzilut,* to become the Crown (*Keter*) of *Briyah*-Creation. He therefore said to him, “My son, bless Me (*Barcheini*-ברכני)”³-ברכה” also means “to draw down” (see Mishnah Kilayim 7:1). to which he responded, “may it be desirable before You etc.”)
+(This is as explained elsewhere regarding the matter of,² “Yishmael my son, bless Me; and he answered Him, “May it be desirable before You etc.” That is, Rabbi Yishmael, the High Priest, was in the Holy of Holies of *Briyah*-Creation, wherein there descends the light of *Malchut* of *Malchut* of *Atzilut,* to become the Crown (*Keter*) of *Briyah*-Creation. He therefore said to him, “My son, bless Me (*Barcheini*-ברכני)”³ to which he responded, “may it be desirable before You etc.”)
 
 footnotes:
 ² Talmud Bavli, Brachot 7a; Maamarei Admor HaZaken, EtHalech Liozhna pg. 70; Inyanim pg. 382; Maamarei Admor HaEmtzaee, Bereishit pg. 25; Na”Ch p. 599; Drushei Chatunah Vol. 1, pg. 261.
-³ The term “Brachah
+³ The term “Brachah-ברכה” also means “to draw down” (see Mishnah Kilayim 7:1).
 
 
 ###### The Gate of Unity 52:4
@@ -93573,12 +93529,12 @@ Similarly, in the ten *Sefirot* of *Briyah* there also is the aspect of lights (
 וכידוע בענין ז' היכלות דבריאה, ובהיכל קודש קדשים שהוא היכל הז', שם יחוד דזעיר אנפין ונוקבה כו'
 
 
-This is as known regarding the seven chambers⁴ (*Heichalot*) of *Briyah*-Creation;⁵ that the union of *Zeir Anpin* and *Nukvah* occurs in the chamber of the Holy of Holies, which is the seventh chamber⁶) 258b; Etz Chayim, Shaar 46, Ch. 1 5 etc.
+This is as known regarding the seven chambers⁴ (*Heichalot*) of *Briyah*-Creation;⁵ that the union of *Zeir Anpin* and *Nukvah* occurs in the chamber of the Holy of Holies, which is the seventh chamber⁶ etc.
 
 footnotes:
 ⁴ Etz Chayim, Shaar 40, Drush 13
 ⁵ See Sefer HaMaamarim 5565, pg. 805; Maamarei Admor HaEmtzaee, BaMidbar Vol. 3, pg. 995 and on.
-⁶ Zohar II (Heichalot
+⁶ Zohar II (Heichalot) 258b; Etz Chayim, Shaar 46, Ch. 1  5
 
 
 ###### The Gate of Unity 52:9
@@ -93664,11 +93620,11 @@ Likewise, from the aspect of the letters of thought of the Godly emotions of *Br
 כמו נשמת אברהם אוהבי מבחינת פנימיות הכלים דחסד דזעיר אנפין שבמלכות דבריאה, ומיכאל דעולם הבריאה מבחינת חיצוניות הכלים ואותיות דחסד דזעיר אנפין דבריאה כו'
 
 
-For example, the soul of,¹⁰ “Avraham who loves Me,” is from the aspect of the inner vessels of *Chessed* of *Zeir Anpin* of *Malchut* of [the world of] *Briyah*,¹¹ Epistle 15; Sefer HaMaamarim 5565 Vol. 2, pg. 276. and [the angel] *Michael* of the world of *Briyah* is from the aspect of the externality of the vessels and letters of *Chessed* of *Zeir Anpin* of *Briyah* etc.
+For example, the soul of,¹⁰ “Avraham who loves Me,” is from the aspect of the inner vessels of *Chessed* of *Zeir Anpin* of *Malchut* of [the world of] *Briyah*,¹¹ and [the angel] *Michael* of the world of *Briyah* is from the aspect of the externality of the vessels and letters of *Chessed* of *Zeir Anpin* of *Briyah* etc.
 
 footnotes:
 ¹⁰ Isaiah 51:8
-¹¹ Tanya, Igeret HaKodesh,
+¹¹ Tanya, Igeret HaKodesh, Epistle 15; Sefer HaMaamarim 5565 Vol. 2, pg. 276.
 
 
 ###### The Gate of Unity 52:16
@@ -94012,10 +93968,10 @@ footnotes:
 (כידוע דעקב דאדם קדמון שמסתיים בסוף העשיה וראשו במחשבה כללית בתחלת הקו, (וכמו באדם הראשון, שאמרו שקודם החטא היה רגליו בעשיה וראשו בבריאה (נקרא אדם דבריאה יש מאין כו')
 
 
-(This is as known that the heel of *Adam Kadmon* concludes at the end of *Asiyah*³ Epistle 20; Maamarei Admor HaEmtzaee, Vayikra Vol. 1 pg. 15. and his head is in the general thought at the beginning of the *Kav* (As it says about *Adam HaRishon-*The first man, that prior to the sin his feet were in *Asiyah* and his head was in *Briyah*),⁴ but *Adam Kadmon* [is nevertheless] called *Adam* of *Briyah*,⁵ that is, [created] something from nothing etc.)
+(This is as known that the heel of *Adam Kadmon* concludes at the end of *Asiyah*³ and his head is in the general thought at the beginning of the *Kav* (As it says about *Adam HaRishon-*The first man, that prior to the sin his feet were in *Asiyah* and his head was in *Briyah*),⁴ but *Adam Kadmon* [is nevertheless] called *Adam* of *Briyah*,⁵ that is, [created] something from nothing etc.)
 
 footnotes:
-³ See Tanya, Igeret HaKodesh,
+³ See Tanya, Igeret HaKodesh, Epistle 20; Maamarei Admor HaEmtzaee, Vayikra Vol. 1 pg. 15.
 ⁴ Sefer HaGilgulim, Ch. 18; Maamarei Admor HaZaken, Bereishit pg. 72; Vayikra Vol. 1 pg. 15, Bamidbar Vol. 4 pg. 1,456; Torat Chayim Bereishit 30a.
 ⁵ See Maamarei Admor HaZaken, beginning of Inyanim
 
@@ -94078,10 +94034,10 @@ footnotes:
 ופירוש במשמרותיהם, היינו גם בבחינת היכלות דקליפת נוגה דעשיה, שהמזלות הקבועים ברקיע, היינו בבחינת נוגה דעשיה
 
 
-The explanation of, “in their watches,” refers⁸ 20a even to the aspect of the chambers of the husks of *Kelipat Nogah* of *Asiyah*; because the constellations (*Mazalot*) that are fixed in the heavens, are in the aspect of *Nogah* of *Asiyah*.
+The explanation of, “in their watches,” refers⁸ even to the aspect of the chambers of the husks of *Kelipat Nogah* of *Asiyah*; because the constellations (*Mazalot*) that are fixed in the heavens, are in the aspect of *Nogah* of *Asiyah*.
 
 footnotes:
-⁸ See Shaarei Teshuva
+⁸ See Shaarei Teshuva 20a
 
 
 ###### The Gate of Unity 53:16
@@ -94162,12 +94118,12 @@ footnotes:
 והגם שיש בהם חילוקי מדריגות בהשתלשלות רבות עד אותן שמקבלים על ידי ריבוי מסכים מבחינת אחוריים דאחוריים דאלהי״ם, ממ"ח צירופים האחרונים שנקרא אדמת בני חם, בתכלית ההסתר והצמצום בכמה מיני מסכים והבדלות עד שנקרא לבוש שק ועור, כמו אלביש שמים קדרות ושק אשים כסותם כו' כידוע, וכמו שאמר המבדיל כו' מכל מקום נאמר מלך אלהי״ם על גוים כו' מי לא ייראך מלך הגוים כו' שמלכותו בכל משלה
 
 
-Even though there are many different levels in them, with numerous chainings-down, even those who receive through a multitude of screens, in an aspect of the back of the back of *Elohi״m-*אלהי״ם, from the forty-eight (מ”ח) last combinations [of *Elohi”m-*אלהי״ם] which is called,¹⁶”; Pri Etz Chayim, Shaar Chag HaMatzot, Shaar 21, Ch. 5; Maamarei Admor HaEmtzaee, Vayikra Vol. 1, pg. 327; Devarim Vol. 3, pg. 1,061; Shaar HaEmunah 30a 49a. “the land of the children of Cham (ח”ם-48),” in a way of ultimate concealment and *Tzimtzum*-restraint with various different types of screens and separations, so much so, that it is called a garment of sackcloth and skin, as in the verse,¹⁷ Im Divrei Elokim Chayim, Milah 45c; Maamarei Admor HaEmtzaee, Vayikra Vol. 2 pg. 896. “I will enclothe the heavens with darkness and I will put sackcloth as their covering etc.,” as known, and as stated,¹⁸ prayer; Shaarei Teshuva 113c “He who separates etc.” Nonetheless it states,¹⁹ “God reigns over the nations etc.,” and,²⁰ “Who will not fear You, O King of the nations etc.,” for,²¹ “His kingdom rules over all.”
+Even though there are many different levels in them, with numerous chainings-down, even those who receive through a multitude of screens, in an aspect of the back of the back of *Elohi״m-*אלהי״ם, from the forty-eight (מ”ח) last combinations [of *Elohi”m-*אלהי״ם] which is called,¹⁶ “the land of the children of Cham (ח”ם-48),” in a way of ultimate concealment and *Tzimtzum*-restraint with various different types of screens and separations, so much so, that it is called a garment of sackcloth and skin, as in the verse,¹⁷ “I will enclothe the heavens with darkness and I will put sackcloth as their covering etc.,” as known, and as stated,¹⁸ “He who separates etc.” Nonetheless it states,¹⁹ “God reigns over the nations etc.,” and,²⁰ “Who will not fear You, O King of the nations etc.,” for,²¹ “His kingdom rules over all.”
 
 footnotes:
-¹⁶ Blessing of “Emet V'Emunah
-¹⁷ Isaiah 50:3; Also see Siddur
-¹⁸ Havdalah
+¹⁶ Blessing of “Emet V'Emunah”; Pri Etz Chayim, Shaar Chag HaMatzot, Shaar 21, Ch. 5; Maamarei Admor HaEmtzaee, Vayikra Vol. 1, pg. 327; Devarim Vol. 3, pg. 1,061; Shaar HaEmunah 30a  49a.
+¹⁷ Isaiah 50:3; Also see Siddur Im Divrei Elokim Chayim, Milah 45c; Maamarei Admor HaEmtzaee, Vayikra Vol. 2 pg. 896.
+¹⁸ Havdalah prayer; Shaarei Teshuva 113c
 ¹⁹ Psalms 47:9
 ²⁰ Jeremiah 10:7
 ²¹ Psalms 103:19
@@ -94197,10 +94153,10 @@ footnotes:
 (וגם מאתונו בחינת נוקבא דזעיר אנפין דקליפה, שהיא יותר קשה (כמו שיתבאר שבאת זה לעומת זה בחינת הנוקבא יותר קשה מכולם כו') כתיב ותט האתון כו' וגם בלעם אמר אם רע בעיניך אשובה לי כו')
 
 
-(Even his donkey, which was the aspect of *Nukvah* of *Zeir Anpin* of the *Kelipah –* the female of *Zeir Anpin* of the external husks,²⁵ num. 138. which is even more severe (for as will be explained about the opposite of holiness (*Sitra Achera*),²⁶ the aspect of the female-*Nukvah* is the most severe of them all²⁷ etc.), [However even about his donkey] it states,²⁸ “and his donkey turned away [from the angel of *HaShem*-יהו״ה] etc.,” and even Bilaam said,²⁹ “If it displeases You, I shall return etc.”)
+(Even his donkey, which was the aspect of *Nukvah* of *Zeir Anpin* of the *Kelipah –* the female of *Zeir Anpin* of the external husks,²⁵ which is even more severe (for as will be explained about the opposite of holiness (*Sitra Achera*),²⁶ the aspect of the female-*Nukvah* is the most severe of them all²⁷ etc.), [However even about his donkey] it states,²⁸ “and his donkey turned away [from the angel of *HaShem*-יהו״ה] etc.,” and even Bilaam said,²⁹ “If it displeases You, I shall return etc.”)
 
 footnotes:
-²⁵ Zohar III 107a; MeOrei Or, Erech Aton
+²⁵ Zohar III 107a; MeOrei Or, Erech Aton num. 138.
 ²⁶ Ecclesiastes 7:14; Biurei HaZohar, Pekudei 59b; Maamarei Admor HaEmtzaee, Shemot Vol. 2, pg. 495; Shaarei Teshuvah 69a.
 ²⁷ Zohar III 231b; Maamarei Admor HaEmtzaee, Na”Ch pg. 33.
 ²⁸ Numbers 22:23
@@ -94242,11 +94198,11 @@ This is as explained about the various prophecies of the prophets regarding some
 אבל בבחינת נגה, גם בבחינת נגה דעשיה שרובו רע ומיעוטו טוב, המה בבחינת ביטול תמיד, כמו הגלגלים והמזלות שהן ע' שרים דכתיב בהם גם כן וצבא השמים לך משתחוים ואומרים שירה בכל יום כו'
 
 
-However, in the aspect of *Nogah*, even the aspect of *Nogah* of *Asiyah,* which is mostly evil with a minority of good,³³ 43, introduction; *Shaar* 47, Ch. 4; *Shaar* 49, Ch. 6. they are in a state of constant submission, such as the planets and constellations, that are [influenced by] the seventy ministering angels about whom it also states, “The hosts of the heavens bow down to You,” and “They sing His praise every day” etc.³⁴ 1c.
+However, in the aspect of *Nogah*, even the aspect of *Nogah* of *Asiyah,* which is mostly evil with a minority of good,³³ they are in a state of constant submission, such as the planets and constellations, that are [influenced by] the seventy ministering angels about whom it also states, “The hosts of the heavens bow down to You,” and “They sing His praise every day” etc.³⁴
 
 footnotes:
-³³ Etz Chayim, Shaar
-³⁴ See Torat Chayim, Bereishit
+³³ Etz Chayim, Shaar 43, introduction; Shaar 47, Ch. 4; Shaar 49, Ch. 6.
+³⁴ See Torat Chayim, Bereishit 1c.
 
 
 ###### The Gate of Unity 53:27
@@ -94321,10 +94277,10 @@ footnotes:
 )ופשע היפך אותיות שפע כו')
 
 
-(Similarly, *Pesha*-transgression-פשע is the opposite letters of *Shefa*-abundance-שפע.³) 133a; Maamarei Admor HaEmtzaee, Devarim Vol.1, p. 307; Torat Chayim Bereishit 28b.)
+(Similarly, *Pesha*-transgression-פשע is the opposite letters of *Shefa*-abundance-שפע.³)
 
 footnotes:
-³ Zohar III (Idra Rabba
+³ Zohar III (Idra Rabba) 133a; Maamarei Admor HaEmtzaee, Devarim Vol.1, p. 307; Torat Chayim Bereishit 28b.
 
 
 ###### The Gate of Unity 54:6
@@ -94419,10 +94375,10 @@ footnotes:
 (וכמו שכתוב במקום אחר בענין ברישא חשוכא, על כן עזי אומות העולם מסגי ברישא כו')
 
 
-(This is as explained elsewhere about the matter of, “At first there was darkness [and then the light returned],” therefore,⁷ p. 179; *Torat Chayim, Vayishlach* 185a. “The insolent amongst the nations of the world are powerful at first etc.”)
+(This is as explained elsewhere about the matter of, “At first there was darkness [and then the light returned],” therefore,⁷ “The insolent amongst the nations of the world are powerful at first etc.”)
 
 footnotes:
-⁷ See Maamarei Admor HaEmtzaee, Bereshit
+⁷ See Maamarei Admor HaEmtzaee, Bereshit p. 179; Torat Chayim, Vayishlach 185a.
 
 
 ###### The Gate of Unity 54:14

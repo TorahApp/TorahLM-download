@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Likutey Tefilos, Maleh Vigadish, 2021 (Segments: 8482, License: unknown)
 
-Version (En): The Fiftieth Gate. Breslov Research Institute, Jerusalem, c1992-c2016 (Segments: 8474)
+Version (En): The Fiftieth Gate. Breslov Research Institute, Jerusalem, c1992-c2016; Sefaria Community Translation (Segments: 8474)
 
 > **Note**: Partial section of Likutei Tefilot (chapters 3–3 of 3).
 
@@ -2054,10 +2054,10 @@ May I thank You and bless You for all of the kindnesses, favors, miracles and wo
 לֹא יַסְפִּיקוּ כָּל אֵילֵי נְבָיוֹת לְבָאֵר נְקֻדָּה אַחַת כְּטִפָּה מִן הַיָּם, מִכָּל רִבּוּי הַטּוֹבוֹת וְהַנִּסִּים וְהַנִּפְלָאוֹת גְּדוֹלוֹת וְנוֹרָאוֹת שֶׁעָשִׂיתָ עִמָּנוּ, עִם כָּל אֶחָד וְאֶחָד מִיִּשְׂרָאֵל בִּפְרָטִיוּת,
 
 
-All the rams of Nevayot¹⁵ 92b) is based on the verse in Isaiah 60:7. would not suffice to explain a single point, like a drop in the ocean, of the multitude of great and awesome favors, miracles and wonders that You have done for us, for each and every Jew specifically.
+All the rams of Nevayot¹⁵ would not suffice to explain a single point, like a drop in the ocean, of the multitude of great and awesome favors, miracles and wonders that You have done for us, for each and every Jew specifically.
 
 footnotes:
-¹⁵ This Talmudic expression (Bava Kama
+¹⁵ This Talmudic expression (Bava Kama 92b) is based on the verse in Isaiah 60:7.
 
 
 ###### Likutei Tefilot, Volume II 2:7
@@ -5048,7 +5048,7 @@ However, pollution taints converts, and that causes blemishes. The righteous con
 Each Jew must strive to be rescued from the sword of egotism of the false leaders of the generation, who rule over the impoverished nation by usurping rabbinical authority.
 *
 A person must nullify his bad desires — particularly the lust for sexual wrongdoing. He must pray that he will never experience a nocturnal emission. Because such an emission comes as a result of depression and bitterness, he must strive to strengthen himself with joy.
-When judges and rabbis are corrupt and pervert justice, holy types of love fall and inject sexual impropriety into the world. This results in the uncleanness of nocturnal emissions. When a person recites the description of the binding of the Chariot before going to sleep,¹, the Divine Presence of God. It is customary to recite the binding of the Chariot during the Bedtime Shema. he can attain a rectification of judgment.
+When judges and rabbis are corrupt and pervert justice, holy types of love fall and inject sexual impropriety into the world. This results in the uncleanness of nocturnal emissions. When a person recites the description of the binding of the Chariot before going to sleep,¹ he can attain a rectification of judgment.
 One must strive to nullify the lust for sexual impropriety and, more generally, rectify the “seals of purity” in the merit and power of Moses, the Seven Shepherds,² and all true Tzaddikim. That is related to attaining the holiness of tefilin, which constitute the seal of truth.
 As a person waters his heart with holiness, he extinguishes the heat of the heart that burns for evil lusts — particularly the lust for sexual wrongdoing.
 Beyond that, he should not accustom himself to indulge in sexual desire even when it is permitted, and he should sanctify himself when engaging in marital relations. He must guard the moisture and fluids in his body, not expending them through this desire, so that they can rise to strengthen and renew his mind.
@@ -5078,7 +5078,7 @@ A person should draw upon himself the holiness of the lungs from their supernal 
 “From the depths have I called to You, HaShem. HaShem, hear my voice. May Your ears be attentive to my outcry, my entreaty.” Unique and Singular Master of all, You are higher than everything. None is higher than You. “My King and my God, I will pray to You.”
 
 footnotes:
-¹ The binding of the Chariot refers to the “Chariot of God” which is surrounded by four angels — Michael, Gabriel, Uriel and Raphael — and upon which “rests” the Shekhinah
+¹ The binding of the Chariot refers to the “Chariot of God” which is surrounded by four angels — Michael, Gabriel, Uriel and Raphael — and upon which “rests” the Shekhinah, the Divine Presence of God. It is customary to recite the binding of the Chariot during the Bedtime Shema.
 ² The Seven Shepherds are Abraham, Isaac, Jacob, Moses, Aaron, Joseph and David.
 
 
@@ -8877,11 +8877,11 @@ Arouse Your compassion and graciousness for us, Your children. Look at our pover
 רִבּוֹנוֹ שֶׁל עוֹלָם, רֹעֵה יִשְׂרָאֵל הַאֲזִינָה נוֹהֵג כַּצֹּאן יוֹסֵף יוֹשֵׁב הַכְּרוּבִים הוֹפִיעָה.
 
 
-**For the Seventh of Adar, the Hilula**⁴ is the anniversary of the date of death of a great Tzaddik or Chassidic leader. Unlike a *yahrtzeit*, which is marked by a solemn commemoration of the life of the deceased, a *hilula* is marked by joy and feasting, in recognition of the Tzaddik’s ongoing spiritual contribution to the world. **of Moses**
+**For the Seventh of Adar, the Hilula**⁴ **of Moses**
 Master of the world, “Shepherd of Israel, listen! You Who guide Joseph like sheep, You Who dwell between the cherubs, appear!”
 
 footnotes:
-⁴ A hilula
+⁴ A hilula is the anniversary of the date of death of a great Tzaddik or Chassidic leader. Unlike a yahrtzeit, which is marked by a solemn commemoration of the life of the deceased, a hilula is marked by joy and feasting, in recognition of the Tzaddik’s ongoing spiritual contribution to the world.
 
 
 ###### Likutei Tefilot, Volume II 7:7
@@ -14229,10 +14229,10 @@ When a person prays in the field, all of the grasses enter into his prayer and i
 רִבּוֹנוֹ שֶׁל עוֹלָם, זַכֵּנִי לְהַרְבּוֹת בְּהִתְבּוֹדְדוּת תָּמִיד, וְאֶזְכֶּה לִהְיוֹת רָגִיל לָצֵאת בְּכָל יוֹם לַשָּׂדֶה בֵּין אִילָנוֹת וַעֲשָׂבִים וְכֹל שִׂיחַ הַשָּׂדֶה,
 
 
-Master of the world, help me always engage in a great deal of hitbodedut.⁵ (literally, “self-seclusion”) refers to private prayer to God in one’s mother tongue. For a “how-to” guide to *hitbodedut*, see *Where Earth and Heaven Kiss: Rebbe Nachman’s Path of Meditation*, published by the Breslov Research Institute. See also *Outpouring of the Soul*. May I accustom myself to go out every day to the fields, among the trees, grasses and all of the vegetation of the field.
+Master of the world, help me always engage in a great deal of hitbodedut.⁵ May I accustom myself to go out every day to the fields, among the trees, grasses and all of the vegetation of the field.
 
 footnotes:
-⁵ Hitbodedut
+⁵ Hitbodedut (literally, “self-seclusion”) refers to private prayer to God in one’s mother tongue. For a “how-to” guide to hitbodedut, see Where Earth and Heaven Kiss: Rebbe Nachman’s Path of Meditation, published by the Breslov Research Institute. See also Outpouring of the Soul.
 
 
 ###### Likutei Tefilot, Volume II 11:3
@@ -18414,10 +18414,10 @@ Help me follow Your laws and guard Your commandments “in joy and with a goodne
 וְאֶזְכֶּה לִרְאוֹת בְּשִׂמְחַת הַמָּחוֹל שֶׁתַּעֲשֶׂה לַצַּדִּיקִים לֶעָתִיד לָבוֹא, וְכָל אֶחָד יִהְיֶה מַרְאֶה בְּאֶצְבָּעוֹ וְיֹאמַר: זֶה יְהֹוָה,
 
 
-May I eventually see the joy of the circledance that You will make for the righteous at that future time, when everyone will point with his finger and say, “This is our God!”⁶ 31a.
+May I eventually see the joy of the circledance that You will make for the righteous at that future time, when everyone will point with his finger and say, “This is our God!”⁶
 
 footnotes:
-⁶ See Taanit
+⁶ See Taanit 31a.
 
 
 ###### Likutei Tefilot, Volume II 21:49
@@ -19995,10 +19995,10 @@ Many holy books were composed of their Torah insights that they originated as a 
 זְכוֹר וְהַבֵּט וְרַחֵם עַל עַמְּךָ יִשְׂרָאֵל אֲשֶׁר אָהַבְתָּ, שֶׁיַּעַמְדוּ אֵלּוּ הַדְּמָעוֹת הַקְּדוֹשִׁים שֶׁל הַצַּדִּיקִים, כְּנֶגֶד כֹּחַ הַדְּמָעוֹת הָרָעוֹת שֶׁל עֵשָׂו הָרָשָׁע, אֲשֶׁר כְּבָר סָבְלוּ יִשְׂרָאֵל צָרוֹת הַרְבֵּה דַּי וְהוֹתֵר עַל יְדֵי שָׁלֹשׁ דְּמָעוֹת שֶׁלּוֹ.
 
 
-Recall this and gaze upon it, and have compassion on Your nation, the Jewish people, whom You love, so that these holy tears of the Tzaddikim will oppose the power of the evil tears of the wicked Esau, for the Jewish people have already borne much suffering as a result of his three tears.⁷ 80:4).
+Recall this and gaze upon it, and have compassion on Your nation, the Jewish people, whom You love, so that these holy tears of the Tzaddikim will oppose the power of the evil tears of the wicked Esau, for the Jewish people have already borne much suffering as a result of his three tears.⁷
 
 footnotes:
-⁷ According to the Midrash, Esau shed three tears when he begged his father Isaac to bless him as well as Jacob (see Genesis 27:38). Rabbi Abin taught: The Community of Israel says before HaShem, “Because of the three tears that the evil one [Esau] shed, You made him ruler over the whole world and gave him prosperity in this world. How much more, then, will You do for us when You come to see that we are humiliated and that we pour out our very souls in weeping?!” (Midrash Tehillim
+⁷ According to the Midrash, Esau shed three tears when he begged his father Isaac to bless him as well as Jacob (see Genesis 27:38). Rabbi Abin taught: The Community of Israel says before HaShem, “Because of the three tears that the evil one [Esau] shed, You made him ruler over the whole world and gave him prosperity in this world. How much more, then, will You do for us when You come to see that we are humiliated and that we pour out our very souls in weeping?!” (Midrash Tehillim 80:4).
 
 
 ###### Likutei Tefilot, Volume II 25:26
@@ -20146,7 +20146,7 @@ Our Father, our King, nullify all of the harsh and evil decrees against us. Our 
 *The Union of a Holy Couple Brings About a Heavenly Union / Jealousy is a Sign of Love, But in This World It Can be Harmful / God Causes Holy Books to be Destroyed So We May Return to Him*
 When a husband and wife are worthy, their marital union is free of anything unseemly. Their unification in this world is so holy and pure that an upper, Heavenly unification depends on it.
 But even in this relationship, the husband may experience jealousy. That is due to his love for his wife. Theoretically, that is something positive. However, since the union of this couple occurs in this lower world, his jealousy can result in argument and disharmony.
-In the time of the Temple, if a husband discovered his wife secluded with another man and suspected her of infidelity, he could take her to the Temple.⁸, or suspected woman, is detailed in Numbers 5:11-31. There, the Kohen would write verses with God’s Name on a parchment and then immerse the parchment in water, erasing the text. The woman would then drink the water. If she had been unfaithful, she would die. If she had been faithful, the waters would bring her blessings, following which she would be restored to a repaired relationship with her husband.
+In the time of the Temple, if a husband discovered his wife secluded with another man and suspected her of infidelity, he could take her to the Temple.⁸ There, the Kohen would write verses with God’s Name on a parchment and then immerse the parchment in water, erasing the text. The woman would then drink the water. If she had been unfaithful, she would die. If she had been faithful, the waters would bring her blessings, following which she would be restored to a repaired relationship with her husband.
 Similarly, when the Jewish people act in an unseemly manner and God, as it were, suspects us of being unfaithful to Him, He subjects us to the same ceremony of the *sotah*. In this case, the parchment with God’s Name written on it is represented by holy books, and the erasure of God’s Name on the parchment is represented by the loss of those books.
 Sometimes, the loss of such holy books occurs naturally over the course of history. Besides that, there are hidden Tzaddikim who know the inner aspects of the Torah but who do not express their insights at all, or refrain from writing them down, or write them down and then deliberately burn the manuscript.
 When great Tzaddikim hide their teachings by burning and destroying them, that causes the destruction of heretical books — which, had they spread throughout the world, would have prevented people from coming close to God. Although the Tzaddikim’s teachings contain Divine Names, the destruction of these teachings is of great benefit to the world, for it makes it possible for us to come closer to God. It removes God’s spirit of jealousy so that the peace between Him and the Jewish people is restored.
@@ -20154,7 +20154,7 @@ When great Tzaddikim hide their teachings by burning and destroying them, that c
 You chose us from all of the nations. You loved us and desired us. You elevated us above all of the tongues and sanctified us with Your commandments. You brought us close to serve You, our King, and You associated Your great and holy Name with us.
 
 footnotes:
-⁸ The ceremony involving the sotah
+⁸ The ceremony involving the sotah, or suspected woman, is detailed in Numbers 5:11-31.
 
 
 ###### Likutei Tefilot, Volume II 26:2
@@ -23359,8 +23359,8 @@ May this be in accordance with Your will and the will of Your true Tzaddikim who
 
 *The Four Letters of God’s Name Correspond to the Eye / The Power of Sight is a Light That Corresponds to the Shabbat / The Tzaddik Also Corresponds to Sight / When the Tzaddik’s Beauty is Revealed, People’s Eyes are Opened / A Person Who Comes to a Tzaddik Can Analyze His Own Character Traits / The Light of the Shabbat Shines into the Temple / The Bright Lights of Spirituality Overcome the Fiery Lights that Can be Destructive / Weeping Removes the Light of a Person’s Eyes / When an Unworthy Person Gains Fame as a Leader, the Fiery Lights Can Cause Fires / We Must Rise at Midnight to Mourn over the Destruction of the Temple*
 “HaShem is One and His Name is One” (Zekhariah 14:9). God’s Name is a Simple Oneness.
-The four letters of God’s Name¹. may be conceptualized as the sight provided by the eye, which can be seen as having four components: three colors (cornea, rim of the iris, and iris) and the black pupil. Thus, the power of sight is drawn from God’s Name.
-That power of sight is a bright light that corresponds to the Shabbat. The Hebrew word *ShaBbaT* can be remade as the phrase *Shin BaT*. ² (שבת) can be spelled *Shin BaT* (ש-בת). The letter *Shin* has three heads (i.e., legs) corresponding to the (ש) three colors of the eye. The *bat* is short for *bat ayin*, “pupil of the eye” (i.e., the base of the *shin*).
+The four letters of God’s Name¹ may be conceptualized as the sight provided by the eye, which can be seen as having four components: three colors (cornea, rim of the iris, and iris) and the black pupil. Thus, the power of sight is drawn from God’s Name.
+That power of sight is a bright light that corresponds to the Shabbat. The Hebrew word *ShaBbaT* can be remade as the phrase *Shin BaT*. ² The letter *Shin* has three heads (i.e., legs) corresponding to the (ש) three colors of the eye. The *bat* is short for *bat ayin*, “pupil of the eye” (i.e., the base of the *shin*).
 The sight of the eye corresponds to a single primal element from which descend the four principal elements with which this world was created.
 A true Tzaddik corresponds to that primal element. Such a Tzaddik is the beauty of the world. When his beauty is revealed, people’s eyes are opened.
 After that primal element develops into the four basic elements, they go on to develop into a person’s traits. Thus, when a person comes close to such a Tzaddik, he is able to examine his traits because they are drawn from the four elements, which in turn are drawn from the primal element: that Tzaddik.
@@ -23377,15 +23377,15 @@ At that time, “Rachel weeps for her children” (Jeremiah 31:14). “Rachel”
 When there is weeping, there are no bright lights. The beauty of the world is concealed.
 When a person who does not possess the Name of God gains fame, God’s Name is, as it were, diminished. Then unclean names come into the world. The bright lights — the light of the eyes drawn from the Name of God — are distanced and subdued. Then the fiery lights grow stronger, and that causes fires.
 Our Temple was destroyed in fire. Now that God looks forward to returning to us and rebuilding our Temple, we should not delay its building but assist it.
-To that end, a person must rise at midnight and mourn over the destruction of the Temple. Perhaps in a previous incarnation, he caused it to be destroyed. Even if not, he might be delaying its rebuilding now, which is also considered as though he caused its destruction. So a person must be careful to rise at midnight and mourn for the Temple. When he does so, God turns the “ashes” from the fiery lights into “beauty.”³, ashes*)* are rearranged to form the word *Pe’ER (*פאר, beauty*).*
+To that end, a person must rise at midnight and mourn over the destruction of the Temple. Perhaps in a previous incarnation, he caused it to be destroyed. Even if not, he might be delaying its rebuilding now, which is also considered as though he caused its destruction. So a person must be careful to rise at midnight and mourn for the Temple. When he does so, God turns the “ashes” from the fiery lights into “beauty.”³
 **For the Three Weeks**
 **Lamenting the Absence of the Tzaddikim**
 “A voice of lamentation, of bitter weeping, is heard on high. Rachel weeps for her children; she refuses to be consoled for her children, because they are no more.”
 
 footnotes:
-¹ That is, Y-H-V-H
-² That is, ShaBbaT
-³ In Hebrew, the letters of the word AiPheR (אפר
+¹ That is, Y-H-V-H.
+² That is, ShaBbaT (שבת) can be spelled Shin BaT (ש-בת).
+³ In Hebrew, the letters of the word AiPheR (אפר, ashes) are rearranged to form the word Pe’ER (פאר, beauty).
 
 
 ###### Likutei Tefilot, Volume II 33:2
@@ -25244,10 +25244,10 @@ May I engage in all of the actions necessary to make this journey, until I come 
 אֶרֶץ חֶמְדָּה טוֹבָה וּרְחָבָה שֶׁרָצִיתָ וְהִנְחַלְתָּ לַאֲבוֹתֵינוּ, אֶרֶץ אֲשֶׁר אַתָּה דוֹרֵשׁ אוֹתָהּ תָּמִיד, אֶרֶץ אֲשֶׁר מֹשֶׁה רַבֵּנוּ עָלָיו הַשָּׁלוֹם, הִתְפַּלֵּל תקט"ו (חֲמֵשׁ מֵאוֹת וַחֲמֵשׁ עֶשְׂרֵה) תְפִלּוֹת לָבוֹא לְשָׁם.
 
 
-It is the beloved, good and expansive land that You favored and bequeathed to our forefathers, the land that You seek out always, the land that Moses prayed 515 times to reach.⁵ 940.
+It is the beloved, good and expansive land that You favored and bequeathed to our forefathers, the land that You seek out always, the land that Moses prayed 515 times to reach.⁵
 
 footnotes:
-⁵ Yalkut Shimoni, Devarim
+⁵ Yalkut Shimoni, Devarim 940.
 
 
 ###### Likutei Tefilot, Volume II 34:44
@@ -26796,12 +26796,12 @@ One who wishes to repent must accustom himself to recite psalms. There are fifty
 Sometimes a person is not inspired to repent. Even if he is inspired, he may not reach his particular gate of repentance. And even if he does, it might be closed.
 But when a person recites psalms, he is inspired to repent, he reaches his gate and he is able to open it.
 These forty-nine gates of repentance correspond to the forty-nine letters that comprise the names of the twelve tribes. Their principal purification occurred in Egypt. After they were purified, they left and counted forty-nine days — corresponding to the forty-nine gates of repentance — until, on the fiftieth day, God descended to them on Mount Sinai. “I will return to you.” That was the repentance of God Himself, as it were — the fiftieth gate.
-**For the Days of Sefirah**⁶ (counting) refer to the forty-nine-day period of the Counting of the Omer, which extends from the festival of Pesach until the festival of Shavuot. After the Exodus from Egypt on the first day of Pesach, the Jewish people underwent a fortynine- day period of preparation for the giving of the Torah at Mount Sinai, which took place on the fiftieth day. Each year, we, too, count forty-nine days in preparation for our own receiving of the Torah on the fiftieth day, Shavuot.
+**For the Days of Sefirah**⁶
 **When We Recite Psalms, We Attain Repentance**
 “From the outset, You created Your world for the sake of the Jewish people, Your chosen nation.
 
 footnotes:
-⁶ The days of sefirah
+⁶ The days of sefirah (counting) refer to the forty-nine-day period of the Counting of the Omer, which extends from the festival of Pesach until the festival of Shavuot. After the Exodus from Egypt on the first day of Pesach, the Jewish people underwent a fortynine- day period of preparation for the giving of the Torah at Mount Sinai, which took place on the fiftieth day. Each year, we, too, count forty-nine days in preparation for our own receiving of the Torah on the fiftieth day, Shavuot.
 
 
 ###### Likutei Tefilot, Volume II 36:2
@@ -30189,7 +30189,7 @@ Master of the world, compassionately fulfill our requests for the good and help 
 
 *There are Two States of Being: “in Order” and “Not in Order” / When a Person is Egotistical, He Cuts Himself Off from God and His Life is “Not in Order” / When a Person Repents, is Humble and Bonds Himself to God, His Life is “in Order” / The Principal Time for Repentance is in Elul / In Elul, Moses Paved a Road upon which Every Jew Can Walk / A Jew Must Strive Not to be Blinded by God’s Light, but Always Maintain Humility*
 There are two states of being: “in order” and “not in order.”
-“In order” corresponds to Adam, who in turn represents the male manifestation of Divinity, as it were. The word *ADaM* has the numerical value of 45. This corresponds to the Divine Name *YHVH* filled in with the letter *aleph*, so that it has the numerical value of 45 — in Hebrew, *MaH*.⁷ can be “filled in” or “expanded” with the letter *aleph* as follows: יוד הא ואו הא (*YOD HA VAV HA*), which has the numerical value of 45. This is the same numerical value as that of the words אדם (*ADaM*)and מה *(MaH*, what). “In order” is also associated with wisdom and intelligence.
+“In order” corresponds to Adam, who in turn represents the male manifestation of Divinity, as it were. The word *ADaM* has the numerical value of 45. This corresponds to the Divine Name *YHVH* filled in with the letter *aleph*, so that it has the numerical value of 45 — in Hebrew, *MaH*.⁷ “In order” is also associated with wisdom and intelligence.
 “Not in order,” on the other hand, corresponds to Eve, who represents the female manifestation of God — when it is separated from the male manifestation, as it were. That female manifestation is associated with *malkhut* (sovereignty) — in particular, to “the sovereignty of the mouth,” the Oral Torah. Sovereignty is related to speech; since “there is no king without a nation,” the people know the king’s will only when he reveals it in his speech.
 Eve’s life force comes from *mah* — the intellect, wisdom.
 When a person is haughty, he cuts himself off from God. It is as if he is a lifeless limb. Then he experiences opposition to his will, and his life becomes a battle.
@@ -30205,7 +30205,7 @@ The higher Moses went, the more he found God. In the physical realm, a poor pers
 “HaShem is a warrior, HaShem is His Name.” “HaShem is strong and mighty, HaShem is a warrior.” Elevated and holy Master of the world, Master of wars, You bring about mighty matters and perform new deeds.
 
 footnotes:
-⁷ According to the Kabbalah, God’s Holy Name YHVH
+⁷ According to the Kabbalah, God’s Holy Name YHVH can be “filled in” or “expanded” with the letter aleph as follows: יוד הא ואו הא (YOD HA VAV HA), which has the numerical value of 45. This is the same numerical value as that of the words אדם (ADaM)and מה (MaH, what).
 
 
 ###### Likutei Tefilot, Volume II 41:2
@@ -30795,7 +30795,7 @@ Help me truly fulfill Your will, both in what affects me in particular and in wh
 
 
 *When a Jew Rectifies His Covenant, He Perfects His Prayer and Faith / One Who Rectifies His Covenant Attains the Holiness of the Shabbat / The Ultimate Knowledge is that We Know Nothing / On the Shabbat, We Shed Our Plague-Ridden Body and Put on a Holy Body from the Garden of Eden / When One’s Mazal Ascends, He Gains Wealth / Through the “Right Side,” One Can Elevate Those Who Have Fallen into Evil Loves and Fears / Through the “Flames of Love,” a Person’s Heart is Enflamed with Learning Torah / When the Tzaddik Experiences Shame, God Accepts His Mitzvot / Sometimes a Tzaddik Must Experience Bloodshed, Figuratively or Even Literally, to Rectify a Fallen Soul*
-When a person rectifies his covenant, he perfects his prayer and faith. This causes the ray of the Mashiach to shine, since *MaShIaCh* is the speech with which one prays, as in the verse, “He generates speech (*MeiSIaCh*) in the mute” (Shabbat morning liturgy).⁸ (משיח Messiah) and MeiSIaCh (משיח generates speech*)* have the same letters.
+When a person rectifies his covenant, he perfects his prayer and faith. This causes the ray of the Mashiach to shine, since *MaShIaCh* is the speech with which one prays, as in the verse, “He generates speech (*MeiSIaCh*) in the mute” (Shabbat morning liturgy).⁸
 As a result of rectifying his covenant and perfecting his prayer, a person is liberated and attains the holiness of the Shabbat, which encompasses the entire world. The holiness of the Shabbat is the ultimate knowledge: the knowledge that we know nothing.
 On the Shabbat, a person sheds his plague-ridden body, the skin of the Serpent, and puts on Shabbat clothes — a holy body from the Garden of Eden.
 Then his *mazal*, the source of his being, is elevated. He gains wealth and his good inclination is strengthened. Depression and sarcasm, which stem from “black bile,” are eradicated by the *mazal* of wealth and the good inclination, which correspond to the “right side.”
@@ -30810,7 +30810,7 @@ There are many fallen souls that can rise only when a great Jew’s blood is spi
 Master of the world, help me and save me from this moment on. In Your vast compassion and Your great kindness, treat me as You wish with Your hidden wonders and awesome ways. Help me from now on to truly guard the holy covenant.
 
 footnotes:
-⁸ The words MaShIaCh
+⁸ The words MaShIaCh (משיח Messiah) and MeiSIaCh (משיח generates speech) have the same letters.
 
 
 ###### Likutei Tefilot, Volume II 42:2
@@ -32278,10 +32278,10 @@ Have compassion on me for the sake of Your Name. Sanctify me with Your supernal 
 וְאֶזְכֶּה לִהְיוֹת בָּקִי בַּהֲלָכָה, בָּקִי בְּרָצוֹא, בָּקִי בְּשׁוֹב, בָּקִי בְּעַיִל, בָּקִי בְּנָפִיק, וּלְקַיֵּם בֶּאֱמֶת וּבִשְׁלֵמוּת מִקְרָא שֶׁכָּתוּב: אִם אֶסַּק שָׁמַיִם שָׁם אָתָּה וְאַצִּיעָה שְׁאוֹל הִנֶּךָּ,
 
 
-May I be an expert in Jewish law⁹, which literally means “walking.” In *Likutey Moharan* I, 6:4, Rebbe Nachman explains that mastery of Jewish law is essential for one who wishes to return to God, so that whether he is spiritually “rising” or “falling,” nothing will throw him or distance him from his quest. This corresponds to the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are” (Psalms 139:8). — an expert in running [to Heaven] and an expert in returning [to earth]; an expert in entering [Heaven] and an expert in exiting [Heaven]. May I truly and completely fulfill the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are.”
+May I be an expert in Jewish law⁹ — an expert in running [to Heaven] and an expert in returning [to earth]; an expert in entering [Heaven] and an expert in exiting [Heaven]. May I truly and completely fulfill the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are.”
 
 footnotes:
-⁹ In Hebrew, halakhah
+⁹ In Hebrew, halakhah, which literally means “walking.” In Likutey Moharan I, 6:4, Rebbe Nachman explains that mastery of Jewish law is essential for one who wishes to return to God, so that whether he is spiritually “rising” or “falling,” nothing will throw him or distance him from his quest. This corresponds to the verse, “If I go up to Heaven, You are there, and if I lie down in Sheol, there You are” (Psalms 139:8).
 
 
 ###### Likutei Tefilot, Volume II 44:27
@@ -32755,10 +32755,10 @@ But because of our many sins, this holy master of awareness is concealed from us
 עַל־כֵּן עֵינֵינוּ תְלוּיוֹת אֵלֶיךָ לְבַד מָלֵא רַחֲמִים יוֹשֵׁב וּמְזַוֵּג זִוּוּגִים, שֶׁתַּחְמֹל עַל כָּל עַמְּךָ יִשְׂרָאֵל הַצְּרִיכִים לִמְצוֹא זִוּוּגָם (וּבִפְרָט וְכוּ'), וְתִשְׁלַח לְכָל אֶחָד מְהֵרָה זִוּוּגוֹ הֶהָגוּן לוֹ מִן הַשָּׁמַיִם בֶּאֱמֶת,
 
 
-Therefore, our eyes are turned to You alone. You are filled with compassion, and You “sit and arrange matches.”¹⁰ 68:4. Have mercy on all those of Your nation, the Jewish people, who need to find their match (and, in particular, [Hebrew name], the son/daughter of [mother’s Hebrew name]). Quickly send each man his marriage partner who is truly fitting for him from Heaven.
+Therefore, our eyes are turned to You alone. You are filled with compassion, and You “sit and arrange matches.”¹⁰ Have mercy on all those of Your nation, the Jewish people, who need to find their match (and, in particular, [Hebrew name], the son/daughter of [mother’s Hebrew name]). Quickly send each man his marriage partner who is truly fitting for him from Heaven.
 
 footnotes:
-¹⁰ Midrash Rabbah
+¹⁰ Midrash Rabbah 68:4.
 
 
 ###### Likutei Tefilot, Volume II 45:9
@@ -33380,10 +33380,10 @@ And now, days have come from which we derive no pleasure. Our exile has grown lo
 וְהִנֵּה בְּתוֹקֶף סוֹף הַגָּלוּת הַמַּר הַזֶּה, וּכְבָר הִתְחִיל לְהִתְנוֹצֵץ הִתְנוֹצְצוּת מָשִׁיחַ מִימֵי הָאֱלָהִי **הָאֲרִ"י** זֵכֶר צַדִּיק לִבְרָכָה, וְעַמְּךָ בֵּית־יִשְׂרָאֵל מִשְׁתּוֹקְקִים וּמִתְגַּעְגְּעִים מְאֹד לְהַשֵּׁם יִתְבָּרַךְ,
 
 
-In the denouement of this bitter exile, the spark of the Mashiach began to shine in the days of the Godly ARI,¹¹, Rabbi Isaac Luria (1534-1572), founder of the modern study of Kabbalah. may the memory of a Tzaddik be for a blessing, and Your nation, the House of Israel, yearn and languish profoundly for HaShem, may He be blessed.
+In the denouement of this bitter exile, the spark of the Mashiach began to shine in the days of the Godly ARI,¹¹ may the memory of a Tzaddik be for a blessing, and Your nation, the House of Israel, yearn and languish profoundly for HaShem, may He be blessed.
 
 footnotes:
-¹¹ Acronym for Adoneinu Rabbeinu Yitzchak
+¹¹ Acronym for Adoneinu Rabbeinu Yitzchak, Rabbi Isaac Luria (1534-1572), founder of the modern study of Kabbalah.
 
 
 ###### Likutei Tefilot, Volume II 47:8
@@ -33786,12 +33786,12 @@ In the realm of the Side of Evil, Edom is the first of the first sins. All subse
 The Jewish people are so holy that it is not fitting for them to commit any sort of sin. But they sin because of the pressure of the exile imposed upon them by the nations with taxes and levies. Because we are in Edom’s exile, our sins derive from Edom. And so God places the responsibility for these sins upon Edom, who must give them life.
 When a person has compassion, he arouses the thirteen traits of compassion. However, the poor — who are associated with the trait of judgment — lack the trait of compassion. Indeed, as we can see, poor people are cruel. They need to petition God to arouse His compassion and remove the first sin first.
 And we ourselves are like these poor, since we lack merit. Therefore, the verse states, “Do not recall our first sins against us. May Your compassion come to us quickly, for we are very poor” (Psalms 79:8). We spread our hands out to God, begging that He Himself awaken the thirteen traits of compassion.
-**For the Day of the Selichah of the Thirteen Traits of Compassion**¹⁴ recited on the eighth day of the Ten Days of Repentance, which mentions the thirteen traits of compassion.
+**For the Day of the Selichah of the Thirteen Traits of Compassion**¹⁴
 **Drawing God’s Kindness onto Ourselves**
 “Do not recall our first sins against us. May Your compassion come to us quickly, for we are very poor.”
 
 footnotes:
-¹⁴ This refers to the selichah
+¹⁴ This refers to the selichah recited on the eighth day of the Ten Days of Repentance, which mentions the thirteen traits of compassion.
 
 
 ###### Likutei Tefilot, Volume II 48:2
@@ -34724,10 +34724,10 @@ And if, indeed, there is no explanation for this, nevertheless, You can find mer
 
 
 **Among the Tzaddikim**
-May I attain the life of the World to Come and be accepted among all of the true Tzaddikim who inherit 310 worlds, as in the verse, “That I may give those who love Me substance (*yesh*), and I will fill their treasuries.”¹⁵ (יש, substance) has the numerical value of 310. These are the 310 worlds. Thus, “That I may give those who love Me 310.”
+May I attain the life of the World to Come and be accepted among all of the true Tzaddikim who inherit 310 worlds, as in the verse, “That I may give those who love Me substance (*yesh*), and I will fill their treasuries.”¹⁵
 
 footnotes:
-¹⁵ In this verse from Proverbs 8:21, the word YeSh
+¹⁵ In this verse from Proverbs 8:21, the word YeSh (יש, substance) has the numerical value of 310. These are the 310 worlds. Thus, “That I may give those who love Me 310.”
 
 
 ###### Likutei Tefilot, Volume II 49:40
@@ -37244,10 +37244,10 @@ May I do all of this with vast and intense love, fear and joy; with truly heartf
 וְאֶזְכֶּה עַל יְדֵי הַנַּעְנוּעִים לְהַמְשִׁיךְ הֶאָרָה מֵהַמֹּחִין שֶׁבָּרֹאשׁ לְתוֹךְ הַשִּׁשָּׁה קְצָווֹת, וּמִשָּׁם יִהְיוּ נִמְשָׁכִין הַמֹּחִין לִבְחִינַת מַלְכוּת, וְיִתְגַּלֶּה מַלְכוּתְךָ לְעֵין כֹּל,
 
 
-Through the waving of the Four Species, may I draw illumination from the awareness in the head to the six points. From there, may awareness be drawn to the level of Malkhut, and may Your sovereignty be revealed to all.¹⁹ — representing the “head” — to the six lower *sefirot* — representing the “torso,” “hands” and “legs” — down to the *sefirah* of Malkhut, from which it devolves to our world.
+Through the waving of the Four Species, may I draw illumination from the awareness in the head to the six points. From there, may awareness be drawn to the level of Malkhut, and may Your sovereignty be revealed to all.¹⁹
 
 footnotes:
-¹⁹ This description alludes to the schema of the Ten Sefirot as it corresponds to the human body. Divine light devolves from the higher sefirot
+¹⁹ This description alludes to the schema of the Ten Sefirot as it corresponds to the human body. Divine light devolves from the higher sefirot — representing the “head” — to the six lower sefirot — representing the “torso,” “hands” and “legs” — down to the sefirah of Malkhut, from which it devolves to our world.
 
 
 ###### Likutei Tefilot, Volume II 57:25
@@ -37739,12 +37739,12 @@ Then these Tzaddikim shield us and speak well on our behalf before God’s thron
 God then nullifies nature and oversees us with His providence for good and for blessing, for life and for peace. All of the rules of Heaven and earth then change for the good on our behalf.
 **A prayer to be said after reciting *Shemot***
 *
-**HaTzaddikim* (Names of the Tzaddikim)**²⁰ (Names of the Tzaddikim) is a small book of remembrance containing the names of all of the Tzaddikim from Adam until the present day, including all of the Tzaddikim mentioned in the Bible, Mishnah, Gemara, Talmudic commentaries, Midrashim, Zohar, and Tikkuney Zohar. It also contains all of the names of the Savoraim, Geonim, and many of the Tzaddikim who came after them. Compiled by Reb Noson, these names can be recited in whole or in part for any particular need, such as *shiddukhim*, children, etc., or just for the sake of saying them. The full Hebrew text of *Shemot HaTzaddikim* can be found in *Rebbe Nachman’s Tikkun*, published by the Breslov Research Institute.
+**HaTzaddikim* (Names of the Tzaddikim)**²⁰
 **May the Light of the Great Tzaddikim Shine upon Us**
 May it be Your will, HaShem our God and God of our fathers, that in the merit of all of these Tzaddikim whom I have mentioned before You — these pious, mighty masters of Torah, these prophets and pious men — in the merit of their holy names, and in the merit of their Torah and good deeds that they performed before You, that You will have compassion on us in Your vast compassion.
 
 footnotes:
-²⁰ Shemot HaTzaddikim
+²⁰ Shemot HaTzaddikim (Names of the Tzaddikim) is a small book of remembrance containing the names of all of the Tzaddikim from Adam until the present day, including all of the Tzaddikim mentioned in the Bible, Mishnah, Gemara, Talmudic commentaries, Midrashim, Zohar, and Tikkuney Zohar. It also contains all of the names of the Savoraim, Geonim, and many of the Tzaddikim who came after them. Compiled by Reb Noson, these names can be recited in whole or in part for any particular need, such as shiddukhim, children, etc., or just for the sake of saying them. The full Hebrew text of Shemot HaTzaddikim can be found in Rebbe Nachman’s Tikkun, published by the Breslov Research Institute.
 
 
 ###### Likutei Tefilot, Volume II 59:2
@@ -37903,7 +37903,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): OYW (Segments: 510, License: Public Domain)
 
-Version (En): Tales of Rabbi Nachman -- Wikisource (Segments: 499)
+Version (En): Tales of Rabbi Nachman -- Wikisource; Sefaria Community Translation (Segments: 499)
 
 
 ## Chapter 1
@@ -37928,10 +37928,10 @@ Version (En): Tales of Rabbi Nachman -- Wikisource (Segments: 499)
 
 
 **[The Princess Is Lost]**
- Once, there was a king. On the way¹. And when he returned from the trip I was at his [place] and he repeated and told before us that story and he said, "On the way I told a story" etc., and then he said, "Now I'm going to start telling stories" etc. as printed there in *Sipurei Ma`asiyot*." (*Yemey Moharnat* II #11) I told [such] a story that whoever heard it had a thought of teshuvah, return. And this is the story. The king had six sons and one daughter. The daughter was very dear to him, and he would cherish (in other words, love) her exceedingly and play with her very much. One time, while he was together with her on a certain day he became angry with her and the words, "Let the Not-Good take you away!" escaped from his mouth. At night she went to her room; in the morning no one knew where she was. Her father (the king) was very afflicted and went here and there looking for her. The viceroy [lit. second in kingship] arose because he saw the king was very distressed, and asked to be given an attendant, a horse and money for expenses, and he went to search for her. He searched hard for her, for a very long time, until he found her. (Now he tells how he searched for her until he found her.)
+ Once, there was a king. On the way¹ I told [such] a story that whoever heard it had a thought of teshuvah, return. And this is the story. The king had six sons and one daughter. The daughter was very dear to him, and he would cherish (in other words, love) her exceedingly and play with her very much. One time, while he was together with her on a certain day he became angry with her and the words, "Let the Not-Good take you away!" escaped from his mouth. At night she went to her room; in the morning no one knew where she was. Her father (the king) was very afflicted and went here and there looking for her. The viceroy [lit. second in kingship] arose because he saw the king was very distressed, and asked to be given an attendant, a horse and money for expenses, and he went to search for her. He searched hard for her, for a very long time, until he found her. (Now he tells how he searched for her until he found her.)
 
 footnotes:
-¹ "In that year of [5]566 after the child [his son Shlomo Efraim z"l] passed away, he went on the road to Medvedevka and its environs, and there he began to tell the first story in Sipurei Ma`asiyot
+¹ "In that year of [5]566 after the child [his son Shlomo Efraim z"l] passed away, he went on the road to Medvedevka and its environs, and there he began to tell the first story in Sipurei Ma`asiyot. And when he returned from the trip I was at his [place] and he repeated and told before us that story and he said, "On the way I told a story" etc., and then he said, "Now I'm going to start telling stories" etc. as printed there in Sipurei Ma`asiyot." (Yemey Moharnat II #11)
 
 
 ###### Sippurei Maasiyot 1:3
@@ -39179,12 +39179,12 @@ The king's face was revealed, and the wise man saw him, depicted his portrait an
 
 **[Notes Following the Story]**
  *"Darkei Tziyon aveloth*/ The paths of Tziyon are mournful" [Lam. 1:4; since the Temple has been destroyed, one is obligated to remember and mourn it, and unbridled joking and laughter are forbidden; v. S"A O"C 560. Also, there are no festivals or times when God can be "seen:" Ex. 23:15 etc.].
- Tziyon is the aspect of the *tziyunim* [markers; placemarks] of all the countries, for they all gather there, as it is written, "*wera'ah `etzem*¹ was omitted here. *adam uvanah etzlo tziyun*/ and see the bone of¹ was omitted here. man, then shall he set up a sign by it." [Eze. 39:15].
+ Tziyon is the aspect of the *tziyunim* [markers; placemarks] of all the countries, for they all gather there, as it is written, "*wera'ah `etzem*¹ *adam uvanah etzlo tziyun*/ and see the bone of¹ man, then shall he set up a sign by it." [Eze. 39:15].
  This is [the meaning of], "*Chazeih Tziyon Qiryath Mo`adeinu*/ Look upon Tziyon, the city of our assemblies" [Isa. 33:20], the acronym of which is *MeTzaCheiQ* (jesting), for that is where all the *tziyunim* [signs] gathered, and whoever needed to know whether to do something or some business transaction would know it there. May it be His will that it be rebuilt speedily in our days, Amen.
 
 footnotes:
-¹ The word `etzem
-¹ The word `etzem
+¹ The word `etzem was omitted here.
+¹ The word `etzem was omitted here.
 
 
 ###### Sippurei Maasiyot 6:15
@@ -39278,10 +39278,10 @@ Meanwhile, a tall mountain came to him and asked him, "Why are you screaming so?
 וּבְראשׁ הָהָר הָיָה נֶסֶר, [שֶׁקּוֹרִין לוח] וְהָיָה כָּתוּב שָׁם הַנִּמּוּסִים שֶׁל הַדַּף הַמֵּגֵן עָלָיו מֵאֵיזֶה אֻמָּה הוּא רַק מֵחֲמַת שֶׁהָהָר גָּבוֹהַּ אֵין יְכוֹלִים לִקְרוֹת אוֹתוֹ הַכְּתָב רַק לְמַטָּה הָיָה לוח וְהָיָה כָּתוּב שָׁם, שֶׁמִּי שֶׁיֵּשׁ לוֹ כָּל הַשִּׁנַּיִם יָכוֹל לַעֲלוֹת אֶל הָהָר וְנָתַן הַשֵּׁם יִתְבָּרַךְ שֶׁגָּדֵל עֵשֶׂב בַּמָּקוֹם שֶׁצְּרִיכִין לַעֲלוֹת אֶל הָהָר וּמִי שֶׁבָּא לְשָׁם הָיָה נוֹפְלִים לוֹ כָּל הַשִּׁנַּיִם הֵן שֶׁהָיָה הוֹלֵךְ בְּרַגְלָיו, הֵן שֶׁהָיָה רוֹכֵב, הֵן שֶׁהָלַךְ בַּעֲגָלָה עִם בְּהֵמוֹת הָיָה נוֹפְלִים כָּל הַשִּׁנַּיִם וְהָיוּ מֻנָּחִים שָׁם חֳמָרִים חֳמָרִים שֶׁל שִׁנַּיִם כְּמוֹ הָרִים הָרִים.
 
 
-And on the mountain's peak is a tablet, and on it were written the mannerisms of the page that shields him; from which nations it is. But since the mountain is high, one cannot read the writing. However at the bottom was a tablet; there it was written that whoever has all [his] teeth — he can go up on the mountain. Hashem Yithbarakh provided that there grows such a grass there where one needs to go up on the mountain, that whoever comes there, all his teeth fall out; whether he was going by foot, riding, or driving a carriage by animals, always his teeth would fall out. Lying there were piles white with teeth, like mountains.²/You have broken the teeth of the wicked" (Ps. 3:8); Berakhot 54b.
+And on the mountain's peak is a tablet, and on it were written the mannerisms of the page that shields him; from which nations it is. But since the mountain is high, one cannot read the writing. However at the bottom was a tablet; there it was written that whoever has all [his] teeth — he can go up on the mountain. Hashem Yithbarakh provided that there grows such a grass there where one needs to go up on the mountain, that whoever comes there, all his teeth fall out; whether he was going by foot, riding, or driving a carriage by animals, always his teeth would fall out. Lying there were piles white with teeth, like mountains.²
 
 footnotes:
-² "Shinei resha`im shibbarta
+² "Shinei resha`im shibbarta/You have broken the teeth of the wicked" (Ps. 3:8); Berakhot 54b.
 
 
 ###### Sippurei Maasiyot 7:7
@@ -40118,10 +40118,10 @@ One day the burgher passed by the pauper's house and heard the poor man crying s
 וְהָלַךְ וְהִטְמִין עַצְמוֹ בְּתוֹךְ בּוֹר אֶחָד שֶׁהָיָה עִם מֵי גְּשָׁמִים עַד שֶׁיַּעֲבר הָרַעַשׁ וְשָׁהָה שָׁם עִמָּהּ שְׁנֵי יָמִים בְּתוֹךְ הַבּוֹר וְרָאֲתָה הָאִשָּׁה הַנַּ"ל גּדֶל הַמְּסִירַת נֶפֶשׁ שֶׁהָיָה לוֹ בִּשְׁבִילָהּ וְהַצָּרוֹת שֶׁסּוֹבֵל בִּשְׁבִילָהּ וְנִשְׁבְּעָה בַּה', שֶׁכָּל הַמַּזָּל שֶׁיֵּשׁ לָהּ אֶפְשָׁר יֵשׁ לָהּ אֵיזֶה מַזָּל שֶׁיִּהְיֶה לָהּ אֵיזֶה גְּדֻלָּה וְהַצְלָחָה שֶׁיִּהְיֶה כָּל הַצְלָחָה שֶׁלָּהּ לא נִמְנָע מֵאִתּוֹ וְאִם יִרְצֶה לִקַּח לְעַצְמוֹ כָּל הַצְלָחָה וּגְדֻלָּה שֶׁלָּהּ, וְהִיא תִשָּׁאֵר כְּמִקּדֶם לא יֻמְנַע מִמֶּנּוּ כְּלָל וְאֵיךְ מוֹצְאִים שָׁם עֵדוּת ? וְלָקַח אוֹתוֹ הַבּוֹר לְעֵדוּת.
 
 
-The burgher went and hid himself with her in a pit where there was rainwater until the commotion died down, and he tarried there with her for two days. She saw the great self-sacrifice that he has for her sake and the troubles that he suffers for her, and she swore by God that all the *mazal*¹ also denotes "constellation," and its root, *zal,* actually denotes drip or flow; thus *mazal* denotes the flow of providence and supervision from Hashem, down through the constellations and other devices. that she has — possibly she has some kind of mazal, that she will have supreme grandeur and success [*groiss gedulah un hatzlocheh*] — then all her success will not be withheld from him (that is, from the burgher), and that if he should want to take for himself all her success and greatness, so that she should remain just as she was before, it would not be withheld from him whatsoever. However, how does one get witnesses there? She took the pit as a witness.
+The burgher went and hid himself with her in a pit where there was rainwater until the commotion died down, and he tarried there with her for two days. She saw the great self-sacrifice that he has for her sake and the troubles that he suffers for her, and she swore by God that all the *mazal*¹ that she has — possibly she has some kind of mazal, that she will have supreme grandeur and success [*groiss gedulah un hatzlocheh*] — then all her success will not be withheld from him (that is, from the burgher), and that if he should want to take for himself all her success and greatness, so that she should remain just as she was before, it would not be withheld from him whatsoever. However, how does one get witnesses there? She took the pit as a witness.
 
 footnotes:
-¹ Crudely translated as "luck" or "fortune," mazal
+¹ Crudely translated as "luck" or "fortune," mazal also denotes "constellation," and its root, zal, actually denotes drip or flow; thus mazal denotes the flow of providence and supervision from Hashem, down through the constellations and other devices.
 
 
 ###### Sippurei Maasiyot 10:7
@@ -40210,10 +40210,10 @@ And he was first an ensign [Rus. *práporshchik*, the lowest military officer ra
 וְהֶעָנִי הַזֶּה, שֶׁנַּעֲשָׂה קצין גנרל, הָיָה מַצְלִיחַ יוֹתֵר וְיוֹתֵר וְהָיָה שׁוֹלֵחַ אוֹתוֹ הַקֵּיסָר לְהַמִּלְחָמָה, וְהִצְלִיחַ מְאד בְּכָל פַּעַם וְנִשָּׂא אוֹתוֹ עוֹד יוֹתֵר לְמַעְלָה לְמַעְלָה וְהָיָה הוֹלֵךְ וּמַצְלִיחַ מְאד עַד אֲשֶׁר נִסְתַּלֵּק שָׁם הַקֵּיסָר וְנִתְיַעֲצוּ כָּל בְּנֵי הַמְּדִינָה לַעֲשׂוֹת אוֹתוֹ לְקֵיסָר וְנִתְקַבְּצוּ כָּל הַשָּׂרִים וְהִסְכִּימוּ כֻּלָּם, שֶׁהוּא יִהְיֶה קֵיסָר וְנַעֲשָׂה קֵיסָר [הַיְנוּ הֶעָנִי הַנַּ"ל נַעֲשָׂה קֵיסָר] וְהָיָה לוֹחֵם מִלְחָמוֹת, וְהָיָה מַצְלִיחַ מְאד וְכָבַשׁ מְדִינוֹת וְהָיָה לוֹחֵם וּמַצְלִיחַ וְכוֹבֵשׁ וְהוֹלֵךְ עַד שֶׁשְּׁאָר הַמְּדִינוֹת נִתְיַעֲצוּ לִמְסֹר תַּחַת יָדוֹ בְּרָצוֹן טוֹב כִּי רָאוּ הַצְלָחָתוֹ הַגְּדוֹלָה שֶׁכָּל הַיּפִי שֶׁל הָעוֹלָם וְכָל הַמַּזָּל שֶׁל הָעוֹלָם אֶצְלוֹ עַל כֵּן נִתְקַבְּצוּ כָּל הַמְּלָכִים וְהִסְכִּימוּ שֶׁהוּא יִהְיֶה קֵיסָר עַל כָּל הָעוֹלָם וְנָתְנוּ לוֹ כְּתָב בְּאוֹתִיּוֹת שֶׁל זָהָב.
 
 
-And the pauper, who has now become a general — he became more and more successful. And the emperor would send him into battles and he was successful each time, and the emperor promoted him still higher each time and he was continuously very successful, until the emperor died. The entire country came to the decision to make him emperor, and all the nobility assembled together and all agreed that he should be emperor. He became emperor (that is, the aforementioned pauper has now become emperor) and he waged wars and was very successful, conquering countries, and waged more wars and was continuously successful, continually taking over countries until the other lands themselves submitted themselves under him with good will, for they saw his success is extremely great, for all the beauty of the world and all the mazal of the world was with him. So all the kings met together and agreed that he should be emperor over the entire world, and they gave him a document written with golden letters² #60 says that someone mentioned, in Rebbe Nachman's presence, a document written with golden letters, after which he told this story..
+And the pauper, who has now become a general — he became more and more successful. And the emperor would send him into battles and he was successful each time, and the emperor promoted him still higher each time and he was continuously very successful, until the emperor died. The entire country came to the decision to make him emperor, and all the nobility assembled together and all agreed that he should be emperor. He became emperor (that is, the aforementioned pauper has now become emperor) and he waged wars and was very successful, conquering countries, and waged more wars and was continuously successful, continually taking over countries until the other lands themselves submitted themselves under him with good will, for they saw his success is extremely great, for all the beauty of the world and all the mazal of the world was with him. So all the kings met together and agreed that he should be emperor over the entire world, and they gave him a document written with golden letters².
 
 footnotes:
-² Chayei Moharan
+² Chayei Moharan #60 says that someone mentioned, in Rebbe Nachman's presence, a document written with golden letters, after which he told this story.
 
 
 ###### Sippurei Maasiyot 10:15
@@ -40701,11 +40701,11 @@ Regarding that which is explained in the story, that every one comes with his so
 וְאַחַר כָּךְ הִתְחִילוּ אֵלּוּ הַבָּנִים לְהִתְגַּדֵּל וּבֶן הַמֶּלֶךְ [הַיְנוּ זֶה שֶׁנִּתְגַּדֵּל אֵצֶל הַמֶּלֶךְ, כִּי הָיוּ סוֹבְרִים, שֶׁהוּא בֶּן הַמֶּלֶךְ] הָיוּ מְגַדְּלִים אוֹתוֹ מִמַּעֲלָה לְמַעֲלָה, עַד שֶׁהָיָה הוֹלֵךְ וְגָדוֹל וְהָיָה בֶּרְיֶה גְּדוֹלָה וְגַם אוֹתוֹ בֶּן הַשִּׁפְחָה [הַיְנוּ בֶּן הַמֶּלֶךְ בֶּאֱמֶת, אַךְ נִתְגַּדֵּל אֵצֶל הַשִּׁפְחָה כַּנַּ"ל] נִתְגַּדֵּל בְּבֵיתוֹ וּשְׁנֵיהֶם הָיוּ לוֹמְדִים יַחַד בְּחֶדֶר [בכיתה] אֶחָד וְזֶה הַבֶּן מֶלֶךְ הָאֲמִתִּי, שֶׁנִּקְרָא בֶּן הַשִּׁפְחָה הָיָה טִבְעוֹ נִמְשָׁךְ לְנִמּוּס הַמַּלְכוּת אַךְ שֶׁהָיָה נִתְגַּדֵּל בְּבֵית הָעֶבֶד וּלְהֵפֶךְ: בֶּן הַשִּׁפְחָה, שֶׁנִּקְרָא בֶּן הַמֶּלֶךְ הָיָה טִבְעוֹ נִמְשָׁךְ לְנִמּוּס אַחֵר שֶׁלּא כְּנִמּוּס הַמֶּלֶךְ אַךְ שֶׁהָיָה נִתְגַּדֵּל בְּבֵית הַמֶּלֶךְ וְהָיָה מֻכְרָח לְהִתְנַהֵג בְּנִמּוּס הַמַּלְכוּת שֶׁהָיוּ מְגַדְּלִים אוֹתוֹ בְּנִמּוּס זֶה
 
 
-Afterwards the children began to grow up, and the king's son (that is, the child who grew up at the king's whom they thought was the king's son) they promoted (that is, made great) and kept raising higher and higher until he became extremely great and was a very important person.¹ And the bondmaid's son (that is, he who was reared by the bondmaid, who in truth was the king's son) also grew up at the maid's, and both children studied together in one schoolroom. And the king's true son (who shall be called "the bondmaid's son"), his nature was drawn to the manners of royalty, except that he was brought up in the home of the servant.² bondservant; "slave;" the bondmaid's husband Conversely, the bondmaid's son (who shall be called "the king's son"), his nature was drawn to a different deportment not like the bearing of a king is, except that he was brought up in the king's home so he had to act according to the manners of a royal person, because those were the manners they brought him up with.
+Afterwards the children began to grow up, and the king's son (that is, the child who grew up at the king's whom they thought was the king's son) they promoted (that is, made great) and kept raising higher and higher until he became extremely great and was a very important person.¹ And the bondmaid's son (that is, he who was reared by the bondmaid, who in truth was the king's son) also grew up at the maid's, and both children studied together in one schoolroom. And the king's true son (who shall be called "the bondmaid's son"), his nature was drawn to the manners of royalty, except that he was brought up in the home of the servant.² Conversely, the bondmaid's son (who shall be called "the king's son"), his nature was drawn to a different deportment not like the bearing of a king is, except that he was brought up in the king's home so he had to act according to the manners of a royal person, because those were the manners they brought him up with.
 
 footnotes:
 ¹ groisser beryeh
-² `eved,
+² `eved, bondservant; "slave;" the bondmaid's husband
 
 
 ###### Sippurei Maasiyot 11:4
@@ -40738,10 +40738,10 @@ The day arrived when someone came along and told out the secret before the king'
 וְהָלַךְ זֶה הַבֶּן מֶלֶךְ [הַיְנוּ זֶה שֶׁנִּקְרָא בֶּן מֶלֶךְ וְהַכְּלָל בְּכָל מָקוֹם, שֶׁנִּזְכָּר כָּאן בֶּן הַמֶּלֶךְ סְתָם, הַכַּוָּנָה עַל הַנֶּחֱלַף, הַיְנוּ שֶׁהוּא בֶּאֱמֶת בֶּן הַשִּׁפְחָה, רַק שֶׁנִּקְרָא בֶּן הַמֶּלֶךְ, כִּי נִתְגַּדֵּל אֵצֶל הַמֶּלֶךְ כַּנַּ"ל וְכֵן בְּבֶן הַשִּׁפְחָה, בְּמָקוֹם שֶׁנִּזְכָּר בֶּן הַשִּׁפְחָה רַק בְּמָקוֹם שֶׁנִּזְכָּר בֶּן הַמֶּלֶךְ הָאֱמֶת אוֹ בֶּן הַשִּׁפְחָה הָאֱמֶת, אָז הַכַּוָּנָה עַל הָאֱמֶת לַאֲמִתּוֹ] וְהִתְחִיל לִגְרם רָעוֹת לַאֲבִי הַבֵּן הַנַּ"ל [אֲשֶׁר בֶּאֱמֶת הוּא אָבִיו כַּנַּ"ל] וְשָׂם עֵינוֹ לִהְיוֹת רוֹבֶה בּוֹ רָעוֹת תָּמִיד וְהָיָה תָּמִיד גּוֹרֵם לוֹ רָעוֹת רָעָה אַחַר רָעָה כְּדֵי שֶׁיֻּכְרַח לַעֲקר עִם בְּנוֹ וְכָל זְמַן שֶׁהָיָה הַמֶּלֶךְ חַי עֲדַיִן, לֹא הָיָה לוֹ מֶמְשָׁלָה כָּל כָּךְ אַף עַל פִּי כֵן הָיָה גּוֹרֵם לוֹ רָעוֹת
 
 
-The king's son (that is, the one who is called the king's son. And the rule is that wherever simply "the king's son" is mentioned, it refers to the exchanged one. That is, he is actually the bondmaid's son, except that he is called the king's son because he was raised at the king's. And similarly with the "bondmaid's son" where a bondmaid's son is mentioned: only where "the king's true son" or "the bondmaid's true son" is mentioned, then the meaning is the actual truth.) went and began to do mischief to the other one's father (who was really his own father), and arranged everything to constantly do him evil. And he kept dealing him mischiefs one after another in order that he should have to be uprooted.³ along with his son. Now the whole time the king himself still lived, he did not yet have so much authority; nonetheless he kept dealing him woes.
+The king's son (that is, the one who is called the king's son. And the rule is that wherever simply "the king's son" is mentioned, it refers to the exchanged one. That is, he is actually the bondmaid's son, except that he is called the king's son because he was raised at the king's. And similarly with the "bondmaid's son" where a bondmaid's son is mentioned: only where "the king's true son" or "the bondmaid's true son" is mentioned, then the meaning is the actual truth.) went and began to do mischief to the other one's father (who was really his own father), and arranged everything to constantly do him evil. And he kept dealing him mischiefs one after another in order that he should have to be uprooted.³
 
 footnotes:
-³ la`akor
+³ la`akor along with his son. Now the whole time the king himself still lived, he did not yet have so much authority; nonetheless he kept dealing him woes.
 
 
 ###### Sippurei Maasiyot 11:7
@@ -40847,10 +40847,10 @@ One time they said to him in the dream, "If you want to have pity on yourself, d
 וּפָגַע בּוֹ סוֹחֵר אֶחָד וְאָמַר לוֹ: רְצוֹנְךָ לְהִשְׂתַּכֵּר בְּאֵיזֶה עַבְדוּת ? הֵשִׁיב לוֹ: הֵן אָמַר לוֹ: אֲנִי צָרִיךְ לְהוֹלִיךְ בְּהֵמוֹת, תַּשְׂכִּיר עַצְמְךָ אֶצְלִי ? וְהוּא לא הָיָה לוֹ פְּנַאי לְיַשֵּׁב אֶת עַצְמוֹ בָּזֶה, מֵחֲמַת הַחֲלוֹם הַנַּ"ל וְעָנָה וְאָמַר תֵּכֶף, הֵן! וְהַסּוֹחֵר שְׂכָרוֹ תֵּכֶף וְתֵכֶף הִתְחִיל לְשַׁמֵּשׁ עִמּוֹ וּלְצַוּוֹת עָלָיו, כְּדֶרֶךְ הָאָדוֹן עַל מְשָׁרְתָיו וְהוּא הִתְחִיל לְהִסְתַּכֵּל בְּעַצְמוֹ: מֶה עָשָׂה ? ! כִּי בְּוַדַּאי אֵין רָאוּי לוֹ עַבְדוּת כָּזֶה, כִּי הוּא אִישׁ רַךְ וְעַתָּה יִצְטָרֵךְ לְהוֹלִיךְ בְּהֵמוֹת וְיֻכְרַח לֵילֵךְ רַגְלִי אֵצֶל הַבְּהֵמוֹת אַךְ אִי אֶפְשָׁר לְהִתְחָרֵט וְהַסּוֹחֵר מְצַוֶּה עָלָיו כְּדֶרֶךְ הָאָדוֹן וְשָׁאַל אֶת הַסּוֹחֵר: אֵיךְ אֵלֵךְ לְבַדִּי עִם הַבְּהֵמוֹת ? הֵשִׁיב לוֹ: יֵשׁ עוֹד רוֹעִים מוֹלִיכֵי בְּהֵמוֹת שֶׁלִּי, וְתֵלֵךְ עִמָּם וְנָתַן לוֹ לְיָדוֹ אֵיזֶה בְּהֵמוֹת שֶׁיּוֹלִיכֵם וְהוֹלִיכָם חוּץ לָעִיר וְשָׁם נִתְקַבְּצוּ יַחַד שְׁאָר הָרוֹעִים הַמּוֹלִיכִים הַבְּהֵמוֹת
 
 
-A certain merchant encountered him and said to him, "Would you like to earn something?" He answered him, "Yes." He said to him, "I need to drive herds [*behemoth,*dumb beasts]⁵, sing. *behemah*. In essence *behemah* means "dumb beast" but *behemoth* usually denotes "cattle" (large or small, e.g. cows or sheep); in other words, quadruped domestic animals, especially of a horned species. Figuratively, *behemah* denotes a beast as opposed to man. Since it is clear in this story that the *behemoth* here are symbolic of a person's animalistic desires, and no English word can convey all these meanings, we leave it untranslated here. here. Will you hire yourself out to me?" And he didn't have time to settle his mind, due to the dream (for the dream had been that he must take on the first gainful work etc. as mentioned), and he immediately answered, "Yes." And the merchant immediately hired him and immediately began to lord over him like a master over his servants. And he began to look around himself, what he had done, for he certainly doesn't deserve such a servitude, for he is a delicate man and now he'll have to drive herds and go by foot next to the beasts. However, one already can't have any regret, and the merchant is lording over him like a master. He asked the merchant, "How shall I go alone with the herds?" He answered, "I have more herdsmen driving my herds. You'll go together with them," and he gave over to his hands certain herds to drive. He led the herds out of the town, and there, gathered together, were the rest of the herdsmen driving beasts*.*
+A certain merchant encountered him and said to him, "Would you like to earn something?" He answered him, "Yes." He said to him, "I need to drive herds [*behemoth,*dumb beasts]⁵ here. Will you hire yourself out to me?" And he didn't have time to settle his mind, due to the dream (for the dream had been that he must take on the first gainful work etc. as mentioned), and he immediately answered, "Yes." And the merchant immediately hired him and immediately began to lord over him like a master over his servants. And he began to look around himself, what he had done, for he certainly doesn't deserve such a servitude, for he is a delicate man and now he'll have to drive herds and go by foot next to the beasts. However, one already can't have any regret, and the merchant is lording over him like a master. He asked the merchant, "How shall I go alone with the herds?" He answered, "I have more herdsmen driving my herds. You'll go together with them," and he gave over to his hands certain herds to drive. He led the herds out of the town, and there, gathered together, were the rest of the herdsmen driving beasts*.*
 
 footnotes:
-⁵ Pl. Behemoth
+⁵ Pl. Behemoth, sing. behemah. In essence behemah means "dumb beast" but behemoth usually denotes "cattle" (large or small, e.g. cows or sheep); in other words, quadruped domestic animals, especially of a horned species. Figuratively, behemah denotes a beast as opposed to man. Since it is clear in this story that the behemoth here are symbolic of a person's animalistic desires, and no English word can convey all these meanings, we leave it untranslated here.
 
 
 ###### Sippurei Maasiyot 11:16
@@ -40894,10 +40894,10 @@ He made up his mind: "Either way [lit. be what will be], I'm already going to di
 בַּבּקֶר הִסְתַּכֵּל, וְרָאָה וְהִנֵּה הַבְּהֵמוֹת עוֹמְדִים סְמוּכִים אֶצְלוֹ! וְיָרַד מִן הָאִילָן וְהָלַךְ לְתָפְסָם, וּבָרְחוּ לְהַלָּן וְהָלַךְ אַחֲרֵיהֶם יוֹתֵר, וּבָרְחוּ יוֹתֵר וְהָיוּ הַבְּהֵמוֹת מוֹצְאִים שָׁם אֵיזֶה עֲשָׂבִים וְעָמְדוּ לִרְעוֹת וְלֶאֱכל וְהָיָה הוֹלֵךְ לְתָפְסָם, וּבָרְחוּ וְכֵן הָיָה הוֹלֵךְ אַחֲרֵיהֶם וְהֵם בּוֹרְחִים הוֹלֵךְ אַחֲרֵיהֶם וְהֵם בּוֹרְחִים עַד שֶׁבָּא בְּתוֹךְ עֳבִי הַיַּעַר מְאד שֶׁהָיָה שָׁם חַיּוֹת שֶׁאֵינָם מִתְיָרְאִים מֵאָדָם כְּלָל, כִּי הֵם רְחוֹקִים מִן הַיִּשּׁוּב וְשׁוּב נַעֲשָׂה לַיְלָה וְשָׁמַע קוֹל נַהֲמַת הַחַיּוֹת וְנִתְיָרֵא מְאד
 
 
-In the morning he took a look: he saw that the beasts are standing close by him. He got down the tree and went to catch them; they got away further. He went after them more and they got away more. And the beasts found themselves some grasses to eat there and they stopped to graze. He went further to catch them; they got away further. And thus he kept going after them and they run away, he goes after them more and they run away — until he has arrived in very thick forest where there were already animals⁶, sing. *chayah*. This is the most common general term for "animals" so it could be translated as "animals" or "beasts." In Hebrew, however, *chayoth* does not usually denote livestock, birds, fish or insects; indeed, sometimes the author refers to *chayoth* and birds together, as complements, indicating that *chayoth* in such contexts refers to land animals. In this first occurrence the "*chayoth*" seem to be wild beasts of the forest; but generally, domestic animals which are not livestock, such as dogs, cats, gerbils, etc. can also be called *chayoth*. Thus we render it "beasts" or leave it untranslated. that have no fear whatsoever of any people, because they are far from settled places. And again it has become night and he heard the sound of the animals roaring and he was very terrified.
+In the morning he took a look: he saw that the beasts are standing close by him. He got down the tree and went to catch them; they got away further. He went after them more and they got away more. And the beasts found themselves some grasses to eat there and they stopped to graze. He went further to catch them; they got away further. And thus he kept going after them and they run away, he goes after them more and they run away — until he has arrived in very thick forest where there were already animals⁶ that have no fear whatsoever of any people, because they are far from settled places. And again it has become night and he heard the sound of the animals roaring and he was very terrified.
 
 footnotes:
-⁶ Pl. chayoth
+⁶ Pl. chayoth, sing. chayah. This is the most common general term for "animals" so it could be translated as "animals" or "beasts." In Hebrew, however, chayoth does not usually denote livestock, birds, fish or insects; indeed, sometimes the author refers to chayoth and birds together, as complements, indicating that chayoth in such contexts refers to land animals. In this first occurrence the "chayoth" seem to be wild beasts of the forest; but generally, domestic animals which are not livestock, such as dogs, cats, gerbils, etc. can also be called chayoth. Thus we render it "beasts" or leave it untranslated.
 
 
 ###### Sippurei Maasiyot 11:20
@@ -41066,11 +41066,11 @@ He answered him: Inasmuch as the sun has made a garment for the moon, all the an
 וְאָמַר לָהֶם הָאָדָם הַיַּעַר הַנַּ"ל מַה זֶּה חִדּוּשׁ אֶצְלְכֶם הֲלא יֵשׁ אֶצְלִי כְּלִי, שֶׁקִּבַּלְתִּי מֵאֲבוֹתַי, שֶׁהֵם יָרְשׁוּ מֵאֲבוֹת אֲבוֹתֵיהֶם שֶׁהַכְּלִי עֲשׂוּיָה עִם עָלִים וְצִבְעוֹנִים כָּאֵלּוּ שֶׁכְּשֶׁמַּנִּיחִים הַכְּלִי הַזּאת עַל אֵיזֶה בְּהֵמָה אוֹ עוֹף אֲזַי תֵּכֶף מַתְחִיל לְנַגֵּן הַנִּגּוּן הַזֶּה אַחַר כָּךְ חָזַר וְנַעֲשָׂה הַצחוק הַנַּ"ל, וְנַעֲשָׂה יוֹם וְהָלַךְ לוֹ הָאָדָם הַיַּעַר הַנַּ"ל וְהוּא [הַיְנוּ בֶּן הַמֶּלֶךְ הָאֱמֶת] הָלַךְ לְחַפֵּשׂ אַחַר הַכְּלִי הַנַּ"ל וְחִפֵּשׂ בְּכָל אוֹתוֹ הַחֶדֶר וְלא מָצָא וּלְהַלָּן יוֹתֵר הָיָה מִתְיָרֵא לֵילֵךְ וְהֵם, הַיְנוּ הָאָדוֹן [שֶׁהוּא בֶּן הַמֶּלֶךְ הָאֱמֶת] וְהָעֶבֶד [שֶׁהוּא בֶּן הַשִּׁפְחָה בֶּאֱמֶת, שֶׁהָיָה מִתְּחִלָּה מֶלֶךְ כַּנַּ"ל] הָיוּ מִתְיָרְאִים לוֹמַר לְאָדָם הַיַּעַר הַנַּ"ל שֶׁיּוֹלִיכֵם לְיִשּׁוּב
 
 
-He replied to them (that is, the man of the forest) "What — is this such a novelty for you? *Ella ma'i* [But what then?]⁷ — I have an instrument⁸, not necessarily a "musical instrument" per se. *Keli* is synonymous with "tool" or "device" and a musical instrument is a *keli-zemer*. which I've received from my forebears, who inherited it from their forebears' forebears, which this instrument was made with such things, with such leaves and with such colors, that when one takes the instrument and puts it on whatever beast or on whatever bird then it immediately begins to play this melody (that is, the melody that the animals played)." Then the laughter happened again and it became day; the man of the forest again went away and he (that is, the king's true son) went searching for the instrument. And he searched out the entire room and did not find, and he was fearful to go any further. And they (that is, the king's true son with his slave who is the bondmaid's son who before was king) were afraid to say to the man of the forest that he should lead them into settlement.
+He replied to them (that is, the man of the forest) "What — is this such a novelty for you? *Ella ma'i* [But what then?]⁷ — I have an instrument⁸ which I've received from my forebears, who inherited it from their forebears' forebears, which this instrument was made with such things, with such leaves and with such colors, that when one takes the instrument and puts it on whatever beast or on whatever bird then it immediately begins to play this melody (that is, the melody that the animals played)." Then the laughter happened again and it became day; the man of the forest again went away and he (that is, the king's true son) went searching for the instrument. And he searched out the entire room and did not find, and he was fearful to go any further. And they (that is, the king's true son with his slave who is the bondmaid's son who before was king) were afraid to say to the man of the forest that he should lead them into settlement.
 
 footnotes:
 ⁷ an Aramaic/Talmudic expression.
-⁸ keli
+⁸ keli, not necessarily a "musical instrument" per se. Keli is synonymous with "tool" or "device" and a musical instrument is a keli-zemer.
 
 
 ###### Sippurei Maasiyot 11:35
@@ -41081,10 +41081,10 @@ footnotes:
 אַחַר כָּךְ בָּא אָדָם הַיַּעַר הַנַּ"ל וְאָמַר לָהֶם, שֶׁיּוֹלִיכֵם לְיִשּׁוּב וְהוֹלִיךְ אוֹתָם לְיִשּׁוּב וְלָקַח אֶת הַכְּלִי הַנַּ"ל וּנְתָנָהּ לְבֶן הַמֶּלֶךְ הָאֲמִתִּי וְאָמַר לוֹ. הַכְּלִי אֲנִי נוֹתֵן לְךָ וְעִם הָאָדָם הַזֶּה [הַיְנוּ הָעֶבֶד שֶׁלּוֹ, שֶׁהוּא בֶּן הַשִּׁפְחָה בֶּאֱמֶת, שֶׁהָיָה מֶלֶךְ תְּחִלָּה מֵחֲמַת הַחִלּוּף, כַּנַּ"ל] תֵּדַע אֵיךְ לְהִתְנַהֵג עִמּוֹ וְשָׁאֲלוּ אוֹתוֹ: לְהֵיכָן נֵלֵךְ ? אָמַר לָהֶם שֶׁיִּשְׁאֲלוּ וְיִדְרְשׁוּ אַחַר הַמְּדִינָה, שֶׁנִּקְרֵאת בַּשֵּׁם הַזֶּה הַמְּדִינָה טִפְּשִׁית וְהַמֶּלֶךְ חָכָם שָׁאֲלוּ אוֹתוֹ: לְהֵיכָן וּלְאֵיזֶה צַד נַתְחִיל לִשְׁאל אַחַר הַמְּדִינָה הַזּאת ? הֶרְאָה לָהֶם בְּיָדוֹ לְצַד פְּלוֹנִי [כְּמַרְאֶה בְּאֶצְבַּע] וְאָמַר הָאָדָם הַיַּעַר לְהַבֶּן מֶלֶךְ הָאֲמִתִּי לֵךְ לְשָׁם, אֶל הַמְּדִינָה הַנַּ"ל, וְשָׁם תָּבוֹא אֶל הַגְּדֻלָּה שֶׁלְּךָ
 
 
-Later the man of the forest came and said to them that he would lead them into settlement. He led them into settlement, and he took the instrument and gave it to the king's true son and said to him, "The instrument I give to you. And with him (that is, with his slave who before was king etc.) — you will know how to deal with him." They asked him, "Where shall we go?" He said to them that they should inquire after the land that is called by this name: "The Foolish Land with the Wise King (*Das Nayrishe Land un der Kluger Malchus*)." They asked him, "To which side [Yid. *tsayt*⁹ with a *tzaddi* — an unusual spelling for "side" which is usually *zayt* as per Ger. *Seite*. Translator's note: there is a hint here. compare with *zayt* further below; Heb. *tzad*] should we start to ask after this land?" He showed them with his hand: right here (as someone points with a finger). The man of the forest said to the king's true son, "Go there, to the land, and there you will come to your greatness."
+Later the man of the forest came and said to them that he would lead them into settlement. He led them into settlement, and he took the instrument and gave it to the king's true son and said to him, "The instrument I give to you. And with him (that is, with his slave who before was king etc.) — you will know how to deal with him." They asked him, "Where shall we go?" He said to them that they should inquire after the land that is called by this name: "The Foolish Land with the Wise King (*Das Nayrishe Land un der Kluger Malchus*)." They asked him, "To which side [Yid. *tsayt*⁹ compare with *zayt* further below; Heb. *tzad*] should we start to ask after this land?" He showed them with his hand: right here (as someone points with a finger). The man of the forest said to the king's true son, "Go there, to the land, and there you will come to your greatness."
 
 footnotes:
-⁹ Tsayt
+⁹ Tsayt with a tzaddi — an unusual spelling for "side" which is usually zayt as per Ger. Seite. Translator's note: there is a hint here.
 
 
 ###### Sippurei Maasiyot 11:36
@@ -41152,10 +41152,10 @@ He made up his mind he would order himself let in and he would undertake it that
 וְאָמְרוּ לוֹ הַשָּׂרִים. תֵּדַע, שֶׁגַּם אֲנַחְנוּ אֵין אָנוּ טִפְּשִׁים, חַס וְשָׁלוֹם רַק שֶׁהַמֶּלֶךְ שֶׁהָיָה, הָיָה חָכָם גָּדוֹל מֻפְלָג מְאד, אֲשֶׁר כְּנֶגְדּוֹ הָיִינוּ כֻּלָּנוּ נֶחֱשָׁבִים טִפְּשִׁים וְעַל כֵּן הָיְתָה הַמְּדִינָה נִקְרֵאת מְדִינָה טִפְּשִׁית וּמֶלֶךְ חָכָם וְאַחַר כָּךְ נִפְטַר הַמֶּלֶךְ הַנַּ"ל, וְנִשְׁאַר הַבֶּן מֶלֶךְ וְגַם הוּא חָכָם, אֲבָל כְּנֶגְדֵּנוּ אֵינוֹ חָכָם כְּלָל עַל כֵּן נִקְרֵאת הַמְּדִינָה [עַכְשָׁו] לְהֵפֶךְ: מְדִינָה חֲכָמָה וּמֶלֶךְ טִפֵּשׁ
 
 
-The noblemen said to him, "You should know that we too are no fools, God forbid, except the king that had been¹⁰, Heb. *hamelekh shehayah*. — he was a very extraordinarily great sage, such that against him we were all fools. Therefore the land used to be called 'The Foolish Land with the Wise Government (*malkhuth*).' Then the king died; the king's son remained, and the king's son is also a wise man, except against us he is not at all smart. Therefore the land is now called conversely: 'The Smart Land with the Foolish Government.'
+The noblemen said to him, "You should know that we too are no fools, God forbid, except the king that had been¹⁰ — he was a very extraordinarily great sage, such that against him we were all fools. Therefore the land used to be called 'The Foolish Land with the Wise Government (*malkhuth*).' Then the king died; the king's son remained, and the king's son is also a wise man, except against us he is not at all smart. Therefore the land is now called conversely: 'The Smart Land with the Foolish Government.'
 
 footnotes:
-¹⁰ Yid. der melekh vas er iz given
+¹⁰ Yid. der melekh vas er iz given, Heb. hamelekh shehayah.
 
 
 ###### Sippurei Maasiyot 11:42
@@ -41200,10 +41200,10 @@ He asked whether they beat the person who enters. They said to him: the main thi
 וְהָלַךְ אֶל הַגָּן [הַיְנוּ זֶה הַבֶּן מֶלֶךְ הָאֱמֶת] וְרָאָה שֶׁיֵּשׁ לוֹ חוֹמָה סָבִיב, וְהַשַּׁעַר פָּתוּחַ, וְאֵין שָׁם שׁוֹמְרִים כִּי בְּוַדַּאי אֵין צְרִיכִים שׁוֹמְרִים לְזֶה הַגָּן וְהָיָה הוֹלֵךְ אֵצֶל הַגָּן וְהִסְתַּכֵּל וְרָאָה, שֶׁעוֹמֵד שָׁם אֵצֶל הַגָּן אָדָם הַיְנוּ שֶׁהָיָה מְצֻיָּר שָׁם אָדָם וְהִסְתַּכֵּל וְרָאָה שֶׁלְּמַעְלָה, מֵעַל הָאָדָם, יֵשׁ דַּף, [שֶׁקּוֹרִין לוח] וְכָתוּב שָׁם, שֶׁזֶּה הָאָדָם הָיָה מֶלֶךְ לִפְנֵי כַּמָּה מֵאוֹת שָׁנִים וּבִימֵי הַמֶּלֶךְ הַזֶּה הָיָה שָׁלוֹם כִּי עַד אוֹתוֹ הַמֶּלֶךְ הָיָה מִלְחָמוֹת וְכֵן אַחֲרָיו הָיָה מִלְחָמוֹת וּבִימֵי הַמֶּלֶךְ הַזֶּה הָיָה שָׁלוֹם
 
 
-He got up and went to the garden. He saw there is a wall around it, and the gate is open and there aren't any guards there, for one certainly doesn't need any guards for this garden (for no one is able to go in it, as mentioned)! He (that is, the king's true son) was walking by the garden and he took a look: he noticed that standing there by the garden is a man. That is, a man was portrayed there.¹¹ He looked some more and he saw that above the man there is a sign, and there it is written that the man — this was a king several hundred years ago, and in the king's times there was peace, for until this king there were wars and likewise after him there were wars but in the days of this king there was peace.
+He got up and went to the garden. He saw there is a wall around it, and the gate is open and there aren't any guards there, for one certainly doesn't need any guards for this garden (for no one is able to go in it, as mentioned)! He (that is, the king's true son) was walking by the garden and he took a look: he noticed that standing there by the garden is a man. That is, a man was portrayed there.¹¹
 
 footnotes:
-¹¹ Se iz dart given oysgemalt a mensh
+¹¹ Se iz dart given oysgemalt a mensh He looked some more and he saw that above the man there is a sign, and there it is written that the man — this was a king several hundred years ago, and in the king's times there was peace, for until this king there were wars and likewise after him there were wars but in the days of this king there was peace.
 
 
 ###### Sippurei Maasiyot 11:46
@@ -41214,10 +41214,10 @@ footnotes:
 וְהִתְבּוֹנֵן מֵאַחַר שֶׁכְּבָר נַעֲשָׂה מֵבִין דָּבָר מִתּוֹךְ דָּבָר, כַּנַּ"ל שֶׁהַכּל תָּלוּי בְּזֶה הָאָדָם שֶׁכְּשֶׁנִּכְנָסִין לַגָּן וְרוֹדְפִין אוֹתוֹ אֵין צְרִיכִין לִבְרחַ כְּלָל, רַק לַעֲמד עַצְמוֹ אֵצֶל הָאָדָם, וְעַל יְדֵי זֶה יִנָּצֵל וְיוֹתֵר מִזֶּה שֶׁאִם יִקְּחוּ אֶת הָאָדָם הַזֶּה וְיַעֲמִידוּ אוֹתוֹ לִפְנִים בְּתוֹךְ הַגָּן הַזֶּה אֲזַי יוּכַל כָּל אָדָם לִכָּנֵס בְּשָׁלוֹם אֶל הַגָּן הַזֶּה [כָּל זֶה הֵבִין זֶה הַבֶּן מֶלֶךְ הָאֱמֶת עַל יְדֵי שֶׁהָיָה מֵבִין דָּבָר מִתּוֹךְ דָּבָר, כַּנַּ"ל]
 
 
-He understood, because he had already gotten the ability to extrapolate, that it all depends on this man. When one enters the garden and they start to chase him, he needs not run away at all but just put himself next to the man; thereby he will be saved. Moreover even if one takes this man and inserts him inside in the interior¹²: both phrasings have extra expressions for "inside". of the garden then every man will be able to enter in peace into this garden. (All this the king's true son understood because he had become able to infer.)
+He understood, because he had already gotten the ability to extrapolate, that it all depends on this man. When one enters the garden and they start to chase him, he needs not run away at all but just put himself next to the man; thereby he will be saved. Moreover even if one takes this man and inserts him inside in the interior¹² of the garden then every man will be able to enter in peace into this garden. (All this the king's true son understood because he had become able to infer.)
 
 footnotes:
-¹² me zal im arayn shtelin inveynik in der gartin arayn; veya`amidu oto lifnim betokh hagan hazeh
+¹² me zal im arayn shtelin inveynik in der gartin arayn; veya`amidu oto lifnim betokh hagan hazeh: both phrasings have extra expressions for "inside".
 
 
 ###### Sippurei Maasiyot 11:47
@@ -41251,12 +41251,12 @@ And the noblemen saw this and were astonished that he got out safely. Then he or
 
 
 **[Another Test: The Throne and the Things Around It]**
- The noblemen spoke up to him, "Still, even though we have seen from you such a thing, nevertheless for the sake of one thing you do not yet deserve to be given the kingship. We will try you further with one thing. Inasmuch as there is a throne here from the king who was, and the throne is very high and by the throne stand all sorts of animals and birds carved out of wood: And in front of the throne stands a little bed, and by the bed stands a table, and on the table stands a lamp. And from the throne emerge paved roads¹³, lit. "beaten paths" and the roads are walled and the roads go out from the throne to all sides [*zaytin*¹⁴ here is spelled normally, with a *zayin*. Heb. is still *tzad*.]; see above⁹ with a *tzaddi* — an unusual spelling for "side" which is usually *zayt* as per Ger. *Seite*. Translator's note: there is a hint here. where it is spelled with a *tzaddi*], and no man knows whatsoever what it is, the matter of the throne with these roads. And these roads, when they go out and extend for some piece [i.e. distance] — a golden lion is standing there. And if some man should go to it, it will open its mouth and swallow him down. And beyond this lion the road extends even further, and likewise with the rest of the roads that go out from the throne. That is, with another road that goes out from the throne to another side it is also like that: when the road extends away a piece, a different animal is standing there, namely a leopard [Yid. *lempert*, Heb. *lavi'*lion] of ironwork. And there too one cannot go to it (as before, because it will swallow him down). And beyond the leopard the road extends further, and so it is with the rest of the roads. And these selfsame roads extend and go throughout the entire land, and no man whatsoever knows what is the thing of the throne with all these things and the roads. Therefore you shall be tested with this, whether you will be able to know the matter of the throne with all these things."
+ The noblemen spoke up to him, "Still, even though we have seen from you such a thing, nevertheless for the sake of one thing you do not yet deserve to be given the kingship. We will try you further with one thing. Inasmuch as there is a throne here from the king who was, and the throne is very high and by the throne stand all sorts of animals and birds carved out of wood: And in front of the throne stands a little bed, and by the bed stands a table, and on the table stands a lamp. And from the throne emerge paved roads¹³ and the roads are walled and the roads go out from the throne to all sides [*zaytin*¹⁴]; see above⁹ where it is spelled with a *tzaddi*], and no man knows whatsoever what it is, the matter of the throne with these roads. And these roads, when they go out and extend for some piece [i.e. distance] — a golden lion is standing there. And if some man should go to it, it will open its mouth and swallow him down. And beyond this lion the road extends even further, and likewise with the rest of the roads that go out from the throne. That is, with another road that goes out from the throne to another side it is also like that: when the road extends away a piece, a different animal is standing there, namely a leopard [Yid. *lempert*, Heb. *lavi'*lion] of ironwork. And there too one cannot go to it (as before, because it will swallow him down). And beyond the leopard the road extends further, and so it is with the rest of the roads. And these selfsame roads extend and go throughout the entire land, and no man whatsoever knows what is the thing of the throne with all these things and the roads. Therefore you shall be tested with this, whether you will be able to know the matter of the throne with all these things."
 
 footnotes:
-¹³ gishlagineh vegin
-¹⁴ Zaytin
-⁹ Tsayt
+¹³ gishlagineh vegin, lit. "beaten paths"
+¹⁴ Zaytin here is spelled normally, with a zayin. Heb. is still tzad.
+⁹ Tsayt with a tzaddi — an unusual spelling for "side" which is usually zayt as per Ger. Seite. Translator's note: there is a hint here.
 
 
 ###### Sippurei Maasiyot 11:50
@@ -41267,10 +41267,10 @@ footnotes:
 וְהֶרְאוּ לוֹ הַכִּסֵּא וְרָאָה, שֶׁהוּא גָּבוֹהַּ מְאד וְכוּ' וְהָלַךְ אֵצֶל הַכִּסֵּא וְהִסְתַּכֵּל וְהִתְבּוֹנֵן שֶׁזּאת הַכִּסֵּא עֲשׂוּיָה מִן הָעֵץ שֶׁל הַתֵּבָה הַנַּ"ל [הַיְנוּ הַכְּלִי הַנַּ"ל, שֶׁנָּתַן לוֹ אָדָם הַיַּעַר כַּנַּ"ל] וְהִסְתַּכֵּל וְרָאָה שֶׁחָסֵר מִן הַכִּסֵּא לְמַעְלָה אֵיזֶה שׁוֹשַׁנָּה וְאִם הָיָה לְהַכִּסֵּא זאת הַשּׁוֹשַׁנָּה, הָיָה לָהּ הַכּחַ שֶׁיֵּשׁ לְהַתֵּבָה הַנַּ"ל [הַיְנוּ הַכְּלִי הַנַּ"ל, שֶׁהָיָה לָהּ כּחַ לְנַגֵּן כְּשֶׁהָיוּ מַנִּיחִין אוֹתָהּ עַל אֵיזֶה מִין חַיָּה אוֹ בְּהֵמָה אוֹ עוֹף כַּנַּ"ל] וְהִסְתַּכֵּל יוֹתֵר וְרָאָה שֶׁזּאת הַשּׁוֹשַׁנָּה, שֶׁחָסֵר לְמַעְלָה מִן הַכִּסֵּא, הִיא מֻנַּחַת לְמַטָּה בַּכִּסֵּא וּצְרִיכִין לִקַּח אוֹתָהּ מִשָּׁם וּלְהַנִּיחָהּ לְמַעְלָה וַאֲזַי יִהְיֶה לְהַכִּסֵּא הַכּחַ שֶׁל הַתֵּבָה הַנַּ"ל כִּי הַמֶּלֶךְ שֶׁהָיָה, עָשָׂה כָּל דָּבָר בְּחָכְמָה בְּאפֶן שֶׁלּא יָבִין שׁוּם אָדָם אֶת הָעִנְיָן עַד שֶׁיָּבוֹא חָכָם מֻפְלָג, שֶׁיָּבִין אֶת הַדָּבָר וְיוּכַל לְכַוֵּן לְהַחֲלִיף וּלְסַדֵּר כָּל הַדְּבָרִים כָּרָאוּי
 
 
-They showed him the throne and he saw that it was very high, etc. He went to the throne, took a look and understood that the throne was made of the little box's wood (that is, the instrument that the man of the forest had given him). He looked some more and he saw the throne is lacking some little rose at the top [*rayzile*, Heb. *shoshanah*], and if the throne would have this rose the throne would have the power of the little box (that is, the aforementioned instrument which had the power that when one would lay the instrument on some beast or animal it began to play, as mentioned). He looked some more and he saw that this rose which is missing at the top of the throne, this rose is lying at the bottom in the throne. One needs to take the little rose out from below and seat it above and thus the throne will have the power of the little box. For the king who had been¹⁰, Heb. *hamelekh shehayah*. had done everything with wisdom and had disguised everything in order that no one should understand the matter — what it means — until there would come such an extraordinarily great sage who would surmise and would be able to hit upon interchanging everything and arranging all the things as needed.
+They showed him the throne and he saw that it was very high, etc. He went to the throne, took a look and understood that the throne was made of the little box's wood (that is, the instrument that the man of the forest had given him). He looked some more and he saw the throne is lacking some little rose at the top [*rayzile*, Heb. *shoshanah*], and if the throne would have this rose the throne would have the power of the little box (that is, the aforementioned instrument which had the power that when one would lay the instrument on some beast or animal it began to play, as mentioned). He looked some more and he saw that this rose which is missing at the top of the throne, this rose is lying at the bottom in the throne. One needs to take the little rose out from below and seat it above and thus the throne will have the power of the little box. For the king who had been¹⁰ had done everything with wisdom and had disguised everything in order that no one should understand the matter — what it means — until there would come such an extraordinarily great sage who would surmise and would be able to hit upon interchanging everything and arranging all the things as needed.
 
 footnotes:
-¹⁰ Yid. der melekh vas er iz given
+¹⁰ Yid. der melekh vas er iz given, Heb. hamelekh shehayah.
 
 
 ###### Sippurei Maasiyot 11:51
@@ -42988,7 +42988,7 @@ Now, the Heart has two things that make it weak. One, because the sun pursues it
 [https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:38](https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:38)
 
 
-וּכְשֶׁצָּרִיךְ לָנוּחַ קְצָת, שֶׁיִּהְיֶה לוֹ אֲרִיכַת הָרוּחַ קְצָת, [שֶׁקּוֹרִין נשימת רווחה] אֲזַי בָּא צִפּוֹר גָּדוֹל וּפוֹרֵשׂ כְּנָפָיו עָלָיו, וּמֵגֵן עָלָיו מִן הַחַמָּה וְאָז יֵשׁ לוֹ נַיְחָא קְצָת וְגַם אָז, בִּשְׁעַת נַיְחָא, הוּא מִסְתַּכֵּל גַּם כֵּן כְּנֶגֶד הַמַּעְיָן וּמִתְגַּעְגֵּעַ אֵלָיו אַךְ מֵאַחַר שֶׁהוּא מִתְגַּעְגֵּעַ אֵלָיו כָּל כָּךְ, מִפְּנֵי מָה אֵינוֹ הוֹלֵךְ אֶל הַמַּעְיָן ? אַךְ כְּשֶׁרוֹצֶה לֵילֵךְ וּלְהִתְקָרֵב אֶל הָהָר אֲזַי אֵינוֹ רוֹאֶה הַשִּׁפּוּעַ, וְאֵינוֹ יָכוֹל לְהִסְתַּכֵּל עַל הַמַּעְיָן וְאִם לא יִסְתַּכֵּל עַל הַמַּעְיָן אֲזַי תֵּצֵא נַפְשׁוֹ כִּי עִקַּר חִיּוּתוֹ הוּא מִן הַמַּעְיָן וּכְשֶׁעוֹמֵד כְּנֶגֶד הָהָר אֲזַי הוּא רוֹאֶה ראשׁ הַשִּׁפּוּעַ שֶׁל הָהָר, שֶׁשָּׁם עוֹמֵד הַמַּעְיָן אֲבָל תֵּכֶף כְּשֶׁיֵּלֵךְ וְיִתְקָרֵב אֶל הָהָר אֲזַי נֶעְלַם מֵעֵינָיו ראשׁ הַשִּׁפּוּעַ, [וְזֶה מוּבָן בְּחוּשׁ] וַאֲזַי אֵינוֹ יָכוֹל לִרְאוֹת אֶת הַמַּעְיָן וַאֲזַי תֵּצֵא נַפְשׁוֹ, חַס וְשָׁלוֹם וּכְשֶׁזֶּה הַלֵּב הָיָה מִסְתַּלֵּק, חַס וְשָׁלוֹם אֲזַי יִתְבַּטֵּל כָּל הָעוֹלָם כֻּלּוֹ כִּי הַלֵּב הוּא הַחִיּוּת שֶׁל כָּל דָּבָר וּבְוַדַּאי אֵין קִיּוּם בְּלא לֵב וְעַל כֵּן אֵינוֹ יָכוֹל לֵילֵךְ אֶל הַמַּעְיָן רַק עוֹמֵד כְּנֶגְדּוֹ, וּמִתְגַּעְגֵּעַ וְצוֹעֵק כַּנַּ"ל.
+וּכְשֶׁצָּרִיךְ לָנוּחַ קְצָת, שֶׁיִּהְיֶה לוֹ אֲרִיכַת הָרוּחַ קְצָת, [שֶׁקּוֹרִין נשימת רווחה] אֲזַי בָּא צִפּוֹר גָּדוֹל וּפוֹרֵשׂ כְּנָפָיו עָלָיו, וּמֵגֵן עָלָיו מִן הַחַמָּה וְאָז יֵשׁ לוֹ נַיְחָא קְצָת וְגַם אָז, בִּשְׁעַת נַיְחָא, הוּא מִסְתַּכֵּל גַּם כֵּן כְּנֶגֶד הַמַּעְיָן וּמִתְגַּעְגֵּעַ אֵלָיו אַךְ מֵאַחַר שֶׁהוּא מִתְגַּעְגֵּעַ אֵלָיו כָּל כָּךְ, מִפְּנֵי מָה אֵינוֹ הוֹלֵךְ אֶל הַמַּעְיָן? אַךְ כְּשֶׁרוֹצֶה לֵילֵךְ וּלְהִתְקָרֵב אֶל הָהָר אֲזַי אֵינוֹ רוֹאֶה הַשִּׁפּוּעַ, וְאֵינוֹ יָכוֹל לְהִסְתַּכֵּל עַל הַמַּעְיָן וְאִם לא יִסְתַּכֵּל עַל הַמַּעְיָן אֲזַי תֵּצֵא נַפְשׁוֹ כִּי עִקַּר חִיּוּתוֹ הוּא מִן הַמַּעְיָן וּכְשֶׁעוֹמֵד כְּנֶגֶד הָהָר אֲזַי הוּא רוֹאֶה ראשׁ הַשִּׁפּוּעַ שֶׁל הָהָר, שֶׁשָּׁם עוֹמֵד הַמַּעְיָן אֲבָל תֵּכֶף כְּשֶׁיֵּלֵךְ וְיִתְקָרֵב אֶל הָהָר אֲזַי נֶעְלַם מֵעֵינָיו ראשׁ הַשִּׁפּוּעַ, [וְזֶה מוּבָן בְּחוּשׁ] וַאֲזַי אֵינוֹ יָכוֹל לִרְאוֹת אֶת הַמַּעְיָן וַאֲזַי תֵּצֵא נַפְשׁוֹ, חַס וְשָׁלוֹם וּכְשֶׁזֶּה הַלֵּב הָיָה מִסְתַּלֵּק, חַס וְשָׁלוֹם אֲזַי יִתְבַּטֵּל כָּל הָעוֹלָם כֻּלּוֹ כִּי הַלֵּב הוּא הַחִיּוּת שֶׁל כָּל דָּבָר וּבְוַדַּאי אֵין קִיּוּם בְּלא לֵב וְעַל כֵּן אֵינוֹ יָכוֹל לֵילֵךְ אֶל הַמַּעְיָן רַק עוֹמֵד כְּנֶגְדּוֹ, וּמִתְגַּעְגֵּעַ וְצוֹעֵק כַּנַּ"ל.
 
 
 However, when the Heart needs to rest a bit, so as to draw a little breath [Yid. *oyf zoyfn*] then comes a Big Bird and spreads its wings above it, shielding it from the sun; then the Heart gets a little rest. But even then while resting it also looks facing the Spring and still longs for it. But since it longs so much for the Source, why does it not go to the Source? Only, as soon as the Heart wants to go close to the Mountain upon which is the Source then it no longer sees the peak; it cannot look at the Spring — and as soon as it would not look at the Spring it would expire, for the Heart's entire vitality is only from the Source, so when it stands facing the Mountain then it sees the Mountain peak where the Spring is, but immediately as soon as it wants to go to the Mountain, the peak no longer appears (for such indeed is the way with a tall mountain; standing from afar the peak is visible, but upon going nearer the peak is no longer visible). Then it can no longer look at the Source and could — Mercy save us! — expire, and if this Heart — Mercy save us! — would expire the whole world would be destroyed, for the Heart is the very vitality of everything, and how can the world endure without the Heart? Therefore the Heart cannot go to the Spring; it only stands facing the Spring, longing and screaming without cease to be able to come to it, as mentioned.
@@ -43067,7 +43067,7 @@ One time the country's sages were sitting together and each one boasted of his m
 [https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:45](https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:45)
 
 
-וְאֵלּוּ הַשְּׁתֵּי מְדִינוֹת הֵם רְחוֹקִים זֶה מִזֶּה אֶלֶף פַּרְסָאוֹת וּבְאֵלּוּ שְׁתֵּי הַמְּדִינוֹת, כְּשֶׁמַּגִּיעַ הַלַּיְלָה אֵין יְכוֹלִין לִישׁן כִּי כְּשֶׁנַּעֲשֶׂה לַיְלָה אֲזַי מַתְחִילִים הַכּל לִהְיוֹת מְיַלְּלִים בְּקוֹל יְלָלָה, אֲנָשִׁים וְנָשִׁים וָטַף אִם הָיָה מֻנָּח שָׁם אֶבֶן הָיָה נִמּוֹחַ כִּי בַּלַּיְלָה הֵם שׁוֹמְעִים קוֹל יְלָלָה מְאד וּמֵחֲמַת זֶה כֻּלָּם מְיַלְּלִים אֲנָשִׁים וְנָשִׁים וְכוּ' [וְכֵן מִתְנַהֵג בִּשְׁתֵּי הַמְּדִינוֹת] כִּי בִּמְדִינָה זוֹ שׁוֹמְעִים הַקּוֹל יְלָלָה, וּמְיַלְּלִים הַכּל כַּנַּ"ל וְכֵן בִּמְדִינָה אַחֶרֶת גַּם כֵּן, קורה כך וּשְׁתֵּי הַמְּדִינוֹת הֵם רְחוֹקִים זֶה מִזֶּה אֶלֶף פַּרְסָאוֹת וְעַל כֵּן אִם אַתֶּם חֲכָמִים כָּל כָּךְ בִּנְגִינָה אֶרְאֶה אִם תּוּכְלוּ לְהוֹשִׁיעַ אֶת אוֹתָן שְׁתֵּי הַמְּדִינוֹת אוֹ שֶׁתּוּכְלוּ לְכַוֵּן לַעֲשׂוֹת אֶת קוֹלָם [הַיְנוּ שֶׁהֵם יְכַוְּנוּ לְהוֹצִיא קוֹל מְכֻוָּן כְּמוֹ קוֹל הַיְלָלָה הַנִּשְׁמָע שָׁם] וְאָמְרוּ לוֹ: [הַיְנוּ הַחֲכָמִים הַנַּ"ל אָמְרוּ לָזֶה שֶׁצַּוָּארוֹ עָקם] הֲתוֹלִיךְ אוֹתָנוּ לְשָׁם ? וְאָמַר: הֵן אֲנִי מוֹלִיךְ אֶתְכֶם לְשָׁם וְנִתְעוֹרְרוּ כֻּלָּם לֵילֵךְ לְשָׁם.
+וְאֵלּוּ הַשְּׁתֵּי מְדִינוֹת הֵם רְחוֹקִים זֶה מִזֶּה אֶלֶף פַּרְסָאוֹת וּבְאֵלּוּ שְׁתֵּי הַמְּדִינוֹת, כְּשֶׁמַּגִּיעַ הַלַּיְלָה אֵין יְכוֹלִין לִישׁן כִּי כְּשֶׁנַּעֲשֶׂה לַיְלָה אֲזַי מַתְחִילִים הַכּל לִהְיוֹת מְיַלְּלִים בְּקוֹל יְלָלָה, אֲנָשִׁים וְנָשִׁים וָטַף אִם הָיָה מֻנָּח שָׁם אֶבֶן הָיָה נִמּוֹחַ כִּי בַּלַּיְלָה הֵם שׁוֹמְעִים קוֹל יְלָלָה מְאד וּמֵחֲמַת זֶה כֻּלָּם מְיַלְּלִים אֲנָשִׁים וְנָשִׁים וְכוּ' [וְכֵן מִתְנַהֵג בִּשְׁתֵּי הַמְּדִינוֹת] כִּי בִּמְדִינָה זוֹ שׁוֹמְעִים הַקּוֹל יְלָלָה, וּמְיַלְּלִים הַכּל כַּנַּ"ל וְכֵן בִּמְדִינָה אַחֶרֶת גַּם כֵּן, קורה כך וּשְׁתֵּי הַמְּדִינוֹת הֵם רְחוֹקִים זֶה מִזֶּה אֶלֶף פַּרְסָאוֹת וְעַל כֵּן אִם אַתֶּם חֲכָמִים כָּל כָּךְ בִּנְגִינָה אֶרְאֶה אִם תּוּכְלוּ לְהוֹשִׁיעַ אֶת אוֹתָן שְׁתֵּי הַמְּדִינוֹת אוֹ שֶׁתּוּכְלוּ לְכַוֵּן לַעֲשׂוֹת אֶת קוֹלָם [הַיְנוּ שֶׁהֵם יְכַוְּנוּ לְהוֹצִיא קוֹל מְכֻוָּן כְּמוֹ קוֹל הַיְלָלָה הַנִּשְׁמָע שָׁם] וְאָמְרוּ לוֹ: [הַיְנוּ הַחֲכָמִים הַנַּ"ל אָמְרוּ לָזֶה שֶׁצַּוָּארוֹ עָקם] הֲתוֹלִיךְ אוֹתָנוּ לְשָׁם? וְאָמַר: הֵן אֲנִי מוֹלִיךְ אֶתְכֶם לְשָׁם וְנִתְעוֹרְרוּ כֻּלָּם לֵילֵךְ לְשָׁם.
 
 
 ***[The Two Lands, One Thousand Miles Apart]***
@@ -43090,7 +43090,7 @@ They went and arrived there (that is, at one of the two aforementioned countries
 [https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:47](https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:47)
 
 
-כִּי יֵשׁ שְׁנֵי צִפֳּרִים אֶחָד זָכָר וְאַחַת נְקֵבָה וְהֵם רַק זוּג אֶחָד בָּעוֹלָם וְנֶאֶבְדָה הַנְּקֵבָה וְהוּא הוֹלֵךְ וּמְחַפֵּשׂ אוֹתָהּ, וְהִיא מְחַפֶּשֶׂת אוֹתוֹ וְהָיוּ מְחַפְּשִׂים הַרְבֵּה זֶה אֶת זֶה עַד שֶׁנִּתְעוּ וְרָאוּ שֶׁאֵינָם יְכוֹלִים לִמְצא אֶחָד אֶת חֲבֵרוֹ וְנִשְׁאֲרוּ עוֹמְדִים וְעָשׂוּ לָהֶם קִנִּים זֶה הַצִּפּוֹר עָשָׂה לוֹ קֵן סָמוּךְ לִמְדִינָה אַחַת מִשְּׁתֵּי הַמְּדִינוֹת הַנַּ"ל וְלא סָמוּךְ מַמָּשׁ רַק שֶׁבְּעֵרֶךְ קוֹל הַצִּפּוֹר הוּא סָמוּךְ כִּי יְכוֹלִים לִשְׁמעַ הַקּוֹל שֶׁל הַצִּפּוֹר בְּאוֹתוֹ הַמְּדִינָה מִמָּקוֹם שֶׁעָמַד שָׁם וְעָשָׂה לוֹ קֵן וְכֵן הִיא עָשְׂתָה לָהּ גַּם כֵּן קֵן סָמוּךְ לַמְּדִינָה הַשְּׁנִיָּה [הַיְנוּ גַּם כֵּן כַּנַּ"ל שֶׁהוּא סָמוּךְ מֵחֲמַת שֶׁיְּכוֹלִים לִשְׁמעַ שָׁם הַקּוֹל כַּנַּ"ל] וּכְשֶׁמַּגִיעַ הַלַּיְלָה אֲזַי אֵלּוּ הַזּוּג צִפֳּרִים מַתְחִילִים כָּל אֶחָד וְאֶחָד לְיַלֵּל בְּקוֹל יְלָלָה גְּדוֹלָה מְאד כִּי כָּל אֶחָד מְיַלֵּל עַל זוּגוֹ כַּנַּ"ל וְזֶהוּ הַקּוֹל יְלָלָה שֶׁנִּשְׁמַע בְּאֵלּוּ שְׁתֵּי הַמְּדִינוֹת [אֲשֶׁר מֵחֲמַת אוֹתוֹ הַקּוֹל יְלָלָה כֻּלָּם מְיַלְּלִים מְאד וְאֵינָם יְכוֹלִים לִישׁן] אַךְ לא רָצוּ לְהַאֲמִין זאת וְאָמְרוּ לוֹ: הֲתוֹלִיךְ אוֹתָנוּ לְשָׁם ?
+כִּי יֵשׁ שְׁנֵי צִפֳּרִים אֶחָד זָכָר וְאַחַת נְקֵבָה וְהֵם רַק זוּג אֶחָד בָּעוֹלָם וְנֶאֶבְדָה הַנְּקֵבָה וְהוּא הוֹלֵךְ וּמְחַפֵּשׂ אוֹתָהּ, וְהִיא מְחַפֶּשֶׂת אוֹתוֹ וְהָיוּ מְחַפְּשִׂים הַרְבֵּה זֶה אֶת זֶה עַד שֶׁנִּתְעוּ וְרָאוּ שֶׁאֵינָם יְכוֹלִים לִמְצא אֶחָד אֶת חֲבֵרוֹ וְנִשְׁאֲרוּ עוֹמְדִים וְעָשׂוּ לָהֶם קִנִּים זֶה הַצִּפּוֹר עָשָׂה לוֹ קֵן סָמוּךְ לִמְדִינָה אַחַת מִשְּׁתֵּי הַמְּדִינוֹת הַנַּ"ל וְלא סָמוּךְ מַמָּשׁ רַק שֶׁבְּעֵרֶךְ קוֹל הַצִּפּוֹר הוּא סָמוּךְ כִּי יְכוֹלִים לִשְׁמעַ הַקּוֹל שֶׁל הַצִּפּוֹר בְּאוֹתוֹ הַמְּדִינָה מִמָּקוֹם שֶׁעָמַד שָׁם וְעָשָׂה לוֹ קֵן וְכֵן הִיא עָשְׂתָה לָהּ גַּם כֵּן קֵן סָמוּךְ לַמְּדִינָה הַשְּׁנִיָּה [הַיְנוּ גַּם כֵּן כַּנַּ"ל שֶׁהוּא סָמוּךְ מֵחֲמַת שֶׁיְּכוֹלִים לִשְׁמעַ שָׁם הַקּוֹל כַּנַּ"ל] וּכְשֶׁמַּגִיעַ הַלַּיְלָה אֲזַי אֵלּוּ הַזּוּג צִפֳּרִים מַתְחִילִים כָּל אֶחָד וְאֶחָד לְיַלֵּל בְּקוֹל יְלָלָה גְּדוֹלָה מְאד כִּי כָּל אֶחָד מְיַלֵּל עַל זוּגוֹ כַּנַּ"ל וְזֶהוּ הַקּוֹל יְלָלָה שֶׁנִּשְׁמַע בְּאֵלּוּ שְׁתֵּי הַמְּדִינוֹת [אֲשֶׁר מֵחֲמַת אוֹתוֹ הַקּוֹל יְלָלָה כֻּלָּם מְיַלְּלִים מְאד וְאֵינָם יְכוֹלִים לִישׁן] אַךְ לא רָצוּ לְהַאֲמִין זאת וְאָמְרוּ לוֹ: הֲתוֹלִיךְ אוֹתָנוּ לְשָׁם?
 
 
 ***[The Two Birds]***
@@ -43102,7 +43102,7 @@ They went and arrived there (that is, at one of the two aforementioned countries
 [https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:48](https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:48)
 
 
-וְאָמַר הֵן [אֲנִי יָכוֹל לְהוֹלִיךְ אֶתְכֶם לְשָׁם] אַךְ אֵין אַתֶּם יְכוֹלִים לָבוֹא לְשָׁם כִּי כְּשֶׁתִּתְקָרְבוּ לְשָׁם לא תּוּכְלוּ לִסְבּל אֶת קוֹל הַיְלָלָה מֵאַחַר שֶׁגַּם כָּאן אֵין אַתֶּם יְכוֹלִים לִסְבּל, וְאַתֶּם מֻכְרָחִים גַּם כֵּן לְיַלֵּל כַּנַּ"ל כְּשֶׁתַּגִּיעוּ לְשָׁם לא תּוּכְלוּ לִסְבּל כְּלָל וּבַיּוֹם [אִי אֶפְשָׁר לָבוֹא לְשָׁם כִּי בַּיּוֹם] אִי אֶפְשָׁר לִסְבּל הַשִּׂמְחָה שֶׁיֵּשׁ שָׁם כִּי בַּיּוֹם מִתְקַבְּצִים שָׁם צִפֳּרִים אֵצֶל כָּל אֶחָד וְאֶחָד מֵהַזּוּג הַנַּ"ל וְהֵם מְנַחֲמִים וּמְשַׂמְּחִים אֶת כָּל אֶחָד וְאֶחָד מֵהַזּוּג הַנַּ"ל בִּשְׂמָחוֹת גְּדוֹלוֹת מְאד מְאד וְאוֹמְרִים לָהֶם דִּבְרֵי תַּנְחוּמִין שֶׁעֲדַיִן אֶפְשָׁר שֶׁתִּמְצְאוּ זֶה אֶת זֶה עַד שֶׁבַּיּוֹם אִי אֶפְשָׁר לִסְבּל אֶת גּדֶל הַשִּׂמְחָה שֶׁיֵּשׁ שָׁם וְקוֹל הַצִּפֳּרִים שֶׁמְּשַׂמְּחִים אוֹתָם אֵינוֹ נִשְׁמָע לְמֵרָחוֹק, רַק כְּשֶׁמַּגִּיעִים לְשָׁם אֲבָל קוֹל הַזּוּג הַנַּ"ל שֶׁמְּיַלְּלִים בַּלַּיְלָה, הוּא נִשְׁמָע לְמֵרָחוֹק וְאִי אֶפְשָׁר לָבוֹא לְשָׁם מֵחֲמַת זֶה כַּנַּ"ל אָמְרוּ לוֹ: [הַיְנוּ הַחֲכָמִים הַנַּ"ל אָמְרוּ לָזֶה שֶׁצַּוָּארוֹ עָקוֹם] וְאַתָּה יָכוֹל לְתַקֵּן זאת ?
+וְאָמַר הֵן [אֲנִי יָכוֹל לְהוֹלִיךְ אֶתְכֶם לְשָׁם] אַךְ אֵין אַתֶּם יְכוֹלִים לָבוֹא לְשָׁם כִּי כְּשֶׁתִּתְקָרְבוּ לְשָׁם לא תּוּכְלוּ לִסְבּל אֶת קוֹל הַיְלָלָה מֵאַחַר שֶׁגַּם כָּאן אֵין אַתֶּם יְכוֹלִים לִסְבּל, וְאַתֶּם מֻכְרָחִים גַּם כֵּן לְיַלֵּל כַּנַּ"ל כְּשֶׁתַּגִּיעוּ לְשָׁם לא תּוּכְלוּ לִסְבּל כְּלָל וּבַיּוֹם [אִי אֶפְשָׁר לָבוֹא לְשָׁם כִּי בַּיּוֹם] אִי אֶפְשָׁר לִסְבּל הַשִּׂמְחָה שֶׁיֵּשׁ שָׁם כִּי בַּיּוֹם מִתְקַבְּצִים שָׁם צִפֳּרִים אֵצֶל כָּל אֶחָד וְאֶחָד מֵהַזּוּג הַנַּ"ל וְהֵם מְנַחֲמִים וּמְשַׂמְּחִים אֶת כָּל אֶחָד וְאֶחָד מֵהַזּוּג הַנַּ"ל בִּשְׂמָחוֹת גְּדוֹלוֹת מְאד מְאד וְאוֹמְרִים לָהֶם דִּבְרֵי תַּנְחוּמִין שֶׁעֲדַיִן אֶפְשָׁר שֶׁתִּמְצְאוּ זֶה אֶת זֶה עַד שֶׁבַּיּוֹם אִי אֶפְשָׁר לִסְבּל אֶת גּדֶל הַשִּׂמְחָה שֶׁיֵּשׁ שָׁם וְקוֹל הַצִּפֳּרִים שֶׁמְּשַׂמְּחִים אוֹתָם אֵינוֹ נִשְׁמָע לְמֵרָחוֹק, רַק כְּשֶׁמַּגִּיעִים לְשָׁם אֲבָל קוֹל הַזּוּג הַנַּ"ל שֶׁמְּיַלְּלִים בַּלַּיְלָה, הוּא נִשְׁמָע לְמֵרָחוֹק וְאִי אֶפְשָׁר לָבוֹא לְשָׁם מֵחֲמַת זֶה כַּנַּ"ל אָמְרוּ לוֹ: [הַיְנוּ הַחֲכָמִים הַנַּ"ל אָמְרוּ לָזֶה שֶׁצַּוָּארוֹ עָקוֹם] וְאַתָּה יָכוֹל לְתַקֵּן זאת?
 
 
 He said, "Yes, I can lead you there. Except how can you come there? For if even here you cannot bear the sound and must all wail — when you will come there you will surely be unable to stand it at all! And by day one cannot stand the joy there, for by day the birds gather together by each of them separately, that is, to him and to her, and console them and make them happy with extremely great joys, and they tell them words of consolation: "You will still find each other," making them very happy, so much so that by day it is impossible to bear the joy there. And the sound of the birds making them happy is not heard from afar, but only when one arrives there. But the sound of the pair wailing at night — it is heard far away; you cannot, therefore, come there." They said to him, "Can you correct this?"
@@ -43113,7 +43113,7 @@ He said, "Yes, I can lead you there. Except how can you come there? For if even 
 [https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:49](https://torahapp.org/share/book/Sippurei%20Maasiyot/r/13:49)
 
 
-הֵשִׁיב: אֲנִי יָכוֹל לְתַקֵּן כִּי אֲנִי יָכוֹל לַעֲשׂוֹת וּלְכַוֵּן כָּל הַקּוֹלוֹת שֶׁבָּעוֹלָם [הַיְנוּ שֶׁכָּל מִינֵי קוֹלוֹת שֶׁבָּעוֹלָם הוּא יָכוֹל לְהוֹצִיאָם בְּקוֹלוֹ וּלְכַוֵּן מַמָּשׁ כְּמוֹ אֵיזֶה קוֹל שֶׁיִּהְיֶה] גַּם אֲנִי יָכוֹל לְהַשְׁלִיךְ קוֹלוֹת הַיְנוּ, כִּי אֲנִי יָכוֹל לְהַשְׁלִיךְ קוֹל שֶׁבְּכָאן, בַּמָּקוֹם שֶׁאֲנִי מוֹצִיא הַקּוֹל, לא יִהְיֶה נִשְׁמָע הַקּוֹל כְּלָל רַק בְּרָחוֹק יִהְיֶה נִשְׁמָע שָׁם הַקּוֹל וְעַל כֵּן אֲנִי יָכוֹל לְהַשְׁלִיךְ אֶת הַקּוֹל שֶׁל הַצִּפּוֹרָה שֶׁיַּגִּיעַ סָמוּךְ לִמְקוֹם הַצִּפּוֹר וְכֵן לְהַשְׁלִיךְ קוֹל הַצִּפּוֹר, שֶׁיַּגִּיעַ סָמוּךְ לִמְקוֹם הַצִּפּוֹרָה וּלְהַמְשִׁיכָם יַחַד עַל יְדֵי זֶה [וְעַל יְדֵי זֶה יִתְתַּקֵּן כָּל הַנַּ"ל] אַךְ מִי יַאֲמִין זאת ?
+הֵשִׁיב: אֲנִי יָכוֹל לְתַקֵּן כִּי אֲנִי יָכוֹל לַעֲשׂוֹת וּלְכַוֵּן כָּל הַקּוֹלוֹת שֶׁבָּעוֹלָם [הַיְנוּ שֶׁכָּל מִינֵי קוֹלוֹת שֶׁבָּעוֹלָם הוּא יָכוֹל לְהוֹצִיאָם בְּקוֹלוֹ וּלְכַוֵּן מַמָּשׁ כְּמוֹ אֵיזֶה קוֹל שֶׁיִּהְיֶה] גַּם אֲנִי יָכוֹל לְהַשְׁלִיךְ קוֹלוֹת הַיְנוּ, כִּי אֲנִי יָכוֹל לְהַשְׁלִיךְ קוֹל שֶׁבְּכָאן, בַּמָּקוֹם שֶׁאֲנִי מוֹצִיא הַקּוֹל, לא יִהְיֶה נִשְׁמָע הַקּוֹל כְּלָל רַק בְּרָחוֹק יִהְיֶה נִשְׁמָע שָׁם הַקּוֹל וְעַל כֵּן אֲנִי יָכוֹל לְהַשְׁלִיךְ אֶת הַקּוֹל שֶׁל הַצִּפּוֹרָה שֶׁיַּגִּיעַ סָמוּךְ לִמְקוֹם הַצִּפּוֹר וְכֵן לְהַשְׁלִיךְ קוֹל הַצִּפּוֹר, שֶׁיַּגִּיעַ סָמוּךְ לִמְקוֹם הַצִּפּוֹרָה וּלְהַמְשִׁיכָם יַחַד עַל יְדֵי זֶה [וְעַל יְדֵי זֶה יִתְתַּקֵּן כָּל הַנַּ"ל] אַךְ מִי יַאֲמִין זאת?
 
 
 He replied, "Yes, I can correct it. For I can mimic all the world's sounds (that is, all kinds of sounds in the world, he can emit them with his voice, making it exactly like any sound at all); furthermore I can throw voices, that is, I can throw a sound which here, in the place where I let it out, will not be heard at all — only somewhere far away will it be heard — and therefore I can throw her voice to him, that is, the sound which I will let out will arrive close to the place where he is, and likewise I can throw his voice so that it arrives close to her; thereby will I draw them together" (until he brings them together). But who would believe this?

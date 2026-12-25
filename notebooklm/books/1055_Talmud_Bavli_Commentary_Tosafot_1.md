@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 501, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 189)
+Version (En): Tosafot, Translated by Jan Buckler.; Sefaria Community Translation (Segments: 181)
 
 
 ## Daf 2a
@@ -450,9 +450,6 @@ And Rav Alfasi decided in the name of Rav Hai, this only applies with words of T
 
 
 דאמר רבי יוחנן איזהו בן העוה"ב וכו' - ואנו שאומרים יראו עינינו ופסוקים אחרים אחר השכיבנו. נראה הואיל ותקינו להו רבנן ה"ל כגאולה אריכתא דתקינו לומר זה שבתוך כך יתפלל חבירו גם הוא ולא ילך מבהכ"נ עד שיגמור כל אחד תפלתו. וגם יש באותם פסוקים י"ח אזכרות כנגד י"ח ברכות דשמנה עשרה ואגב שתקנו לומר אותם פסוקים תקנו לומר חתימה של יראו עינינו. והלכה כר' יוחנן דברייתא מסייע ליה וכן פסק ה"ג. ואם כן יש ליזהר שלא לספר בין גאולה דערבית לשמנה עשרה. ומיהו בסדר רב עמרם פי' מה שאנו אומרים קדיש בין גאולה לתפלת ערבית לאשמעינן דלא בעינן מסמך גאולה דערבית לתפלה משום דתפלת ערבית רשות. ולא נהירא [דאם כן] ר' יוחנן סבירא ליה תפלת ערבית חובה דפלוגתא היא דרב ור' יוחנן והלכה כר' יוחנן. ונכון להחמיר ולהזהר מלספר בינתים ואי תימא קשיא הלכתא אהלכתא דקיימא לן תפלת ערבית רשות והכא פסקינן כרבי יוחנן צריך לומר דאפילו אי סובר רבי יוחנן כרב דאמר רשות היא מכל מקום מחייב לסמוך. אם כן גם לנו יש לסמוך:
-
-
-« Rabbi Yoḥanan a dit : Qui est [digne] du monde futur, etc. » – Et nous, qui disons « Que nos yeux voient » (Yir’ou ‘Einénou) et d'autres versets après Hashkivénou (la deuxième bénédiction après le Shema‘ du soir), il semble que puisque les Sages ont institué ces versets, cela est considéré comme une forme allongée de la Gueoula (la bénédiction de la délivrance), qu’ils ont instituée pour que son camarade ait aussi le temps de prier et qu’il ne quitte pas la synagogue avant que chacun ait terminé sa prière. De plus, dans ces versets se trouvent dix-huit mentions du Nom divin, en correspondance avec les dix-huit bénédictions de la ‘Amida (la prière silencieuse), et c’est en raison de cette institution de dire ces versets qu’ils ont aussi institué de conclure avec la bénédiction de Yir’ou ‘Einénou. Et la loi suit Rabbi Yoḥanan, car une baraïta le soutient, et ainsi a tranché le Hilkhot Guedolot (Hagaonim). Si c’est ainsi, il faut faire attention à ne pas parler entre la Gueoula du soir et la ‘Amida. Cependant, dans l’ouvrage de Rav Amram (Siddour Rav ‘Amram Gaon), il est expliqué que si l’on dit le Kaddish entre la Gueoula et la prière du soir (‘Arvit), c’est pour nous enseigner qu’il n’est pas nécessaire de juxtaposer (semikha) la Gueoula du soir à la prière, car la prière du soir est facultative (reshout). Mais cela ne paraît pas correct : car si c’était le cas, Rabbi Yoḥanan devrait penser que la prière du soir est facultative, or c’est une controverse entre Rav et Rabbi Yoḥanan, et la loi est tranchée comme Rabbi Yoḥanan. Il est donc juste d’être rigoureux et de veiller à ne pas parler entre les deux. Et si tu veux dire que c’est difficile d’un point de vue juridique (hilkhata a-hilkhata) : d’un côté, la halakha est que la prière du soir est facultative, et ici on tranche comme Rabbi Yoḥanan (qui dit qu’il faut juxtaposer), il faut dire que même si Rabbi Yoḥanan pense comme Rav que c’est une prière facultative, malgré tout il oblige à juxtaposer la Gueoula à la prière. Si c’est ainsi, nous aussi devons faire la juxtaposition.
 
 
 
@@ -1247,18 +1244,12 @@ And even regarding "Ataros v'Divon" etc. - Rashi explains that even regarding "A
 ומנח תפילין ומצלי - ומהתם משמע שמותר להניח תפילין בין גאולה לתפלה וכן בטלית מניח אדם טליתו בין גאולה לתפלה. וכן מצינו שרבי יצחק ברבי יהודה שלח אחר טליתו ושהה השליח וכבר קרא ק"ש בברכותיה ונתעטף בטליתו וגמר שמונה עשרה והביא ראיה מהכא מההיא דרב. מ"מ יש לחלק בין תפילין לטלית דעיקר ק"ש ותפלה שייכי בתפילין כדאמר בסמוך כאילו מעיד עדות שקר בעצמו פירוש באדון שצוה שהוא קורא והיו לטוטפת ולאות על ידך ואין. ותפלה נמי כדאמרן קרי ק"ש ומתפלל זו היא מלכות שמים אבל ציצית שאינו אלא חובת טלית שאם יש לו טלית חייב ואם אין לו פטור מציצית ויכול לקרוא ק"ש בלא ציצית ודאי דהוי הפסקה. והרב רבי משה מקוצי היה אומר דאפי' מכאן אין ראיה דמצי למימר הניח תפילין בלא ברכה ולאחר י"ח ממשמש בהם ומברך עליהם ובהכי סגי שגם מותר להתעטף בטלית בעת שידיו מטונפות ואחר שיטול ידיו ימשמש בטליתו ומברך:
 
 
-Et concernant le fait de mettre les tefilines et la prière — on comprend de là qu’il est permis de mettre les tefilines entre la bénédiction de Ga’al Yisrael (la rédemption) et la prière, de même qu’on pose le tallit entre Ga’al Yisrael et la prière. Et ainsi, nous trouvons que Rabbi Yitzhak bar Rabbi Yehuda a envoyé quelqu’un chercher son tallit, et l’émissaire a tardé, alors qu’il avait déjà récité le Chema avec ses bénédictions, s’est enveloppé dans son tallit, a achevé la Amida et a apporté une preuve de là, à partir de ce passage dans l’enseignement de Rabbi. Pourtant, il faut faire une distinction entre les tefilines et le tallit, car le Chema et la prière sont essentiellement liés aux tefilines, comme il est dit juste après que c’est comme s’il attestait un faux témoignage lui-même — cela signifie que le maître qui ordonne (dans la Torah) qu’on lise (le Chema) et que cela serve de signe et de frontispice sur ta main, et non pour le tallit. Et la prière aussi, comme on dit, c’est lire le Chema et prier, cela représente la royauté céleste, mais les tsitsit sont seulement l’obligation du tallit : s’il a un tallit il est obligé, sinon il est exempt des tsitsit, et il peut certainement lire le Chema sans tallit, car ce serait une interruption. Et le rabbi Moshe miKutsi disait que même de là, il n’y a pas de preuve pour dire qu’on peut mettre les tefilines sans bénédiction et qu’après dix-huit minutes on les manipule et on les bénit dessus. Par conséquent, cela suffit aussi pour permettre de s’envelopper dans le tallit quand les mains sont sales, et après avoir lavé les mains, de manipuler son tallit et de bénir dessus.
-
-
 ###### Tosafot on Berakhot 14b:16:2
 
 [https://torahapp.org/share/book/Tosafot%20on%20Berakhot/r/14b:16:2](https://torahapp.org/share/book/Tosafot%20on%20Berakhot/r/14b:16:2)
 
 
 ומכל מצות האמורות בתורה - וא"ת וכי ק"ש לא הוה בכלל מצות האמורות בתורה. וי"ל דאי לא תני בהדיא ק"ש הוה אמינא דדוקא הני דלית להו קביעות זמן אבל ק"ש דקביע להו זמן לא הואיל וזמן עובר קמ"ל:
-
-
-Et parmi toutes les mitsvot mentionnées dans la Torah — et si tu dis « Et la prière du Chema ne ferait-elle pas partie des mitsvot mentionnées dans la Torah ? » — on peut répondre que si la prière du Chema n’avait pas été explicitement enseignée, on pourrait penser qu’elle concerne seulement celles qui n’ont pas de temps fixé, mais comme le Chema a un temps fixé, et que le temps passe, cela ne serait pas valable. Cela est clair.
 
 
 
@@ -1916,7 +1907,7 @@ As we have seen throughout this Tosfos, he has been discussing Rashi’s definit
 Tosfos cannot find a logical explanation for this question and offers another definition for golail. **Therefore, Rabainu Tam explained that golail is a monument**that is used as a grave marker. In response to the question he asked on Rashi’s explanation, does anybody use an animal as a coffin cover? Rabainu Tam says that according to his definition this is not a problem **because it is usual for people to place an animal on the grave**as a grave marker **until they put a monument**on the grave.
 
 footnotes:
-¹ There are two forms of tumoh that are called אהל a tent:a) When a person is in the same tent as a corpse, even though he has no physical contact with the corpse he is tomay.b) When a person leans over a corpse he is called מאהיל being an ohel above the corpse, even though he is not under one roof with the corpse, his body is acting as a roof above the corpse and he becomes tomay. Throughout this Tosfos when he mentions ohel we are referring to this second type of ohel.
+¹ There are two forms of tumoh that are called אהל a tent: a) When a person is in the same tent as a corpse, even though he has no physical contact with the corpse he is tomay. b) When a person leans over a corpse he is called מאהיל being an ohel above the corpse, even though he is not under one roof with the corpse, his body is acting as a roof above the corpse and he becomes tomay. Throughout this Tosfos when he mentions ohel we are referring to this second type of ohel.
 ² Explanation follows the emendation of כהן מראה. The difficulty with Rashi is not what he explained in the Gemara there. The Gemara itself that says an animal is sometimes used as a golail is proof that a golail is not a coffin cover.
 
 
@@ -3728,8 +3719,8 @@ Tosfos makes us aware that this conclusion based on the verses is problematic.**
 **We can answer: That it was known to the Tano from tradition that קידה means**to bow to the extent **that one’s face**touches the ground. The verse is not the source of this information. It is the tradition that the Tano received from his teachers that the meaning of the word **קידה**is that the face touches the ground. **And he cites the verse that proves his point.**This verse does in fact speak of **קידה**as bowing with the face touching the ground. Even though it is not the source of the information it can certainly be used to show that the word does in fact mean that.
 
 footnotes:
-¹ Tosfos in Shovuos 16b, quotes three verses that indicate that the meaning of השתחואה is that the face is touching the floor, which seems to contradict what the Braiso is teaching us that קידה means face to the floor. Those verses are:ויוצא יוסף אתם מעם ברכיו וישתחו לאפיו ארצהויקד וישתחו לאפיואפים ארץ ישתחוו לךIn each of these three verses we see the word אפים and לאפיו used together with השתחואה. Tosfos sees that as a contradiction to our Braiso. See Tosfos HoRosh who offers a solution to Tosfos’ problem. See also Maharsho who quotes a verse in Sh’mos 34, 8, ויקד ארצה וישתחו In this verse we find קידה together with ארצה..
-¹ Tosfos in Shovuos 16b, quotes three verses that indicate that the meaning of השתחואה is that the face is touching the floor, which seems to contradict what the Braiso is teaching us that קידה means face to the floor. Those verses are:ויוצא יוסף אתם מעם ברכיו וישתחו לאפיו ארצהויקד וישתחו לאפיואפים ארץ ישתחוו לךIn each of these three verses we see the word אפים and לאפיו used together with השתחואה. Tosfos sees that as a contradiction to our Braiso. See Tosfos HoRosh who offers a solution to Tosfos’ problem. See also Maharsho who quotes a verse in Sh’mos 34, 8, ויקד ארצה וישתחו In this verse we find קידה together with ארצה..
+¹ Tosfos in Shovuos 16b, quotes three verses that indicate that the meaning of השתחואה is that the face is touching the floor, which seems to contradict what the Braiso is teaching us that קידה means face to the floor. Those verses are: ויוצא יוסף אתם מעם ברכיו וישתחו לאפיו ארצה ויקד וישתחו לאפיו אפים ארץ ישתחוו לך In each of these three verses we see the word אפים and לאפיו used together with השתחואה. Tosfos sees that as a contradiction to our Braiso. See Tosfos HoRosh who offers a solution to Tosfos’ problem. See also Maharsho who quotes a verse in Sh’mos 34, 8, ויקד ארצה וישתחו In this verse we find קידה together with ארצה..
+¹ Tosfos in Shovuos 16b, quotes three verses that indicate that the meaning of השתחואה is that the face is touching the floor, which seems to contradict what the Braiso is teaching us that קידה means face to the floor. Those verses are: ויוצא יוסף אתם מעם ברכיו וישתחו לאפיו ארצה ויקד וישתחו לאפיו אפים ארץ ישתחוו לך In each of these three verses we see the word אפים and לאפיו used together with השתחואה. Tosfos sees that as a contradiction to our Braiso. See Tosfos HoRosh who offers a solution to Tosfos’ problem. See also Maharsho who quotes a verse in Sh’mos 34, 8, ויקד ארצה וישתחו In this verse we find קידה together with ארצה..
 
 
 
@@ -4381,9 +4372,6 @@ footnotes:
 
 
 משכחת לה בתומי וכרתי - וא"ת והרי נראה לעינים דהבשול משביחן וי"ל דהיינו בשביל הבשר והמלח שבתוכן ונראין הדברים שכל דבר שהוא כל כך טוב מבושל כמו חי וחי כמו מבושל כמו מיני קטניות וכן תפוחים יש להן ברכה הראשונה שכל כך שוין מבושלין כמו חיין ומטעם זה מברכינן נמי על היין מבושל בורא פרי הגפן שכל כך הוא טוב אחר הבשול כמו קודם לכן וקרא וסלקא וכרוב וכיוצא בהן שטובין יותר מבושלין מחיין כשהן חיין מברכין עליהם שהכל ומבושלין ב"פ האדמה וכן אותן ערמוניות וחבושים שאינן ראוין לאכלן חיין כמו מבושלין בתחלה מברכין עליהן שהכל ומבושלין בורא פרי העץ אך אותן ערמוניות שקורין לומיברד"ש מברך עליהן בורא פרי העץ אפילו בתחלה וכל דבר המתקלקל בבשולו כגון תומי וכרתי וכיוצא בהן כשהן חיין מברך עליהן בורא פרי האדמה ומבושלים שהכל כך נראה לרבינו יהודה ומיהו הרב אלפס פסק בשלקות דאשתני לגריעותא ע"י בשולן אומר בורא פרי האדמה כרב נחמן דאמר שלקות מברכין עליהן בורא פרי האדמה דר' חייא בר אבא קאי נמי כוותיה ובכל שלקות מיירי ר' חייא בר אבא אף באותן דמשתנים לגריעותא מדפליג להו גמרא אהדדי ר' חייא בר אבא ור' בנימין בר יפת ואגוז מטוגן בדבש מברך עליו בורא פרי העץ דאגוז עיקר:
-
-
-On le trouve dans toumî et karti (ail et poireaux). Et si tu demandes : « Mais cela est visible à l'œil que la cuisson les améliore ! » On pourrait répondre que c'est à cause de la viande et du sel qu'ils contiennent. Et il semble que toute chose qui est aussi bonne cuite que crue – et crue que cuite – comme certaines légumineuses ou les pommes, a une bénédiction initiale qui reste la même, car il n'y a pas de différence significative entre l'état cuit et cru. Pour cette raison, on récite aussi Boré Péri HaGafen sur du vin cuit, car il est aussi bon après cuisson qu’avant. Cependant, pour des légumes comme la courge, la betterave et le chou, qui sont meilleurs cuits que crus, on récite Shehakol lorsqu’ils sont crus et Boré Péri HaAdama lorsqu’ils sont cuits. De même, les châtaignes et les coings, qui ne sont pas consommables crus comme ils le sont cuits, ont une bénédiction initiale de Shehakol à l’état cru et Boré Péri HaEtz à l’état cuit. Toutefois, les châtaignes appelées Lombardes ont toujours la bénédiction de Boré Péri HaEtz, même crues. Mais tout aliment qui se détériore par la cuisson – comme toumi (ail) et karti (poireaux) et autres – lorsqu’il est cru, on récite Boré Péri HaAdama, et lorsqu’il est cuit, on récite Shehakol. C’est ainsi que le voyait Rabbénou Yehouda. Cependant, le Rif a tranché que pour les aliments cuits (chalakot) qui s’altèrent négativement par la cuisson, on récite Boré Péri HaAdama, suivant l’avis de Rav Na’hman qui dit qu’on récite cette bénédiction sur des légumes cuits. De plus, Rabbi ‘Hiya bar Abba est aussi en accord avec lui sur tous les légumes cuits, y compris ceux qui se détériorent par la cuisson, car la Guemara oppose son avis à celui de Rabbi Binyamin bar Yéfet. Enfin, une noix frite dans du miel garde la bénédiction de Boré Péri HaEtz, car la noix reste l'élément principal.
 
 
 
@@ -5197,9 +5185,6 @@ footnotes:
 הכי אמר רבא הלכתא כבית הלל ולא היא לאשתמוטי נפשיה הוא דקא עביד - כך כתוב בספרים שלנו ובפירוש רש"י אבל רב אלפס פסק כרבא משמע שלא היה גורס בספרו ולא היא וכו':
 
 
-« Ainsi a dit Rava : la halakha est comme Beit Hillel — mais ce n’est pas vrai ("et ce n’est pas le cas"), il disait cela seulement pour se dégager (se dérober). » — C’est ainsi que cela est écrit dans nos livres et dans le commentaire de Rachi. Mais le Rif a tranché selon Rava, ce qui montre qu’il n’avait pas cette version dans son livre ("et ce n’est pas le cas", etc.).
-
-
 
 ## Daf 44a
 
@@ -5560,9 +5545,6 @@ Tosfos is rejecting option a). **But they cannot divide a b’rochoh in half, if
 כל הברכות כולן פותחות בברוך וחותמות בברוך חוץ מברכת הפירות וברכת המצות וברכה הסמוכה לחברתה וברכה אחרונה שבקרית שמע - והא לך הסדר ברכת אשר יצר אינה סמוכה לנטילת ידים דנטילה שייכא בלא אשר יצר והרבה פעמים אומרה לבדה אלהי נשמה אמאי אינה פותחת בברוך דאינה סמוכה לאשר יצר וכו' כגון אם לא בא מן הנקבים דידיו טהורות אין צריך לברכת אשר יצר וצריך לומר הואיל ואין בה אלא הודאה בעלמא אינה פותחת בברוך ומכל מקום חותמת בברוך הואיל וארוכה קצת וכן נמי צריך לומר גבי אתה הוא עד שלא נברא העולם וכו' וכל הני ברכות קטנות כל אחת ברכה לעצמה כדאמרן בעלמא כד הוה מהלך הוה מברך מצעדי גבר וכן כולן ועוד דהוו קצרות והויין כברכת הפירות יהי רצון למי היא סמוכה ואומר רבינו תם שהיא מן הברכה ברוך אתה ה' המעביר שינה מעיני וכו' וצריך לומר ויהי רצון ואם תאמר והלא כל הברכות כולן צריך לומר בחתימתן מעין פתיחתן והא ליכא וי"ל דשפיר הוי מעין פתיחה סמוך לחתימה מהמעביר דסמוך לחתימה איכא ותגמלני חסדים טובים והיינו גמילות חסדים שהקב"ה מעביר שינה מן האדם ומחדש כחו כדאמרינן במדרש חדשים לבקרים וגו' שהוא מחזיר הנשמה שלמה ושקטה בגוף כאשר היתה בתחלה אע"פ שהיתה עייפה והיינו כעין פתיחתה ולעסוק בדברי תורה והערב נא הכל ברכה אחת היא וצריך לומר והערב נא וישתבח סמוכה לברוך שאמר ולכך יש ליזהר שלא לספר ביניהם אע"פ שיש הפסק טובא פסוקי דזמרה מכל מקום לא מפסקי ובזה ניחא ברכה אחרונה שבק"ש אמת כו' אמת היא סמוכה אל אהבה וכו' ופסוקי ק"ש לא מפסקי ואם תאמר ברכה אחרונה למי שהוא קורא בתורה אמאי צריכה לפתוח בברוך הא סמוכה לחברתה לברכה ראשונה ויש לומר לפי שהיו רגילים שלא היו מברכים רק הראשון ברכה ראשונה והאחרון ברכה אחרונה ואיכא הפסק גדול בין ראשון לאחרון שוב שתקנו שתיהן לכל א' וא' משום הנכנסין ומשום היוצאים לא זזה ממקומה:
 
 
-Toutes les bénédictions commencent par "Baroukh" (béni sois-Tu) et se terminent par "Baroukh", à l’exception des bénédictions sur les fruits, des bénédictions des mitsvot, des bénédictions qui suivent immédiatement une autre (et qui en sont donc dépendantes), et de la bénédiction finale du Kriyat Shema. Voici l’ordre : la bénédiction d’"Achèr Yatsar" n’est pas considérée comme adjacente à celle de la Netilat Yadayim, car la Netila est pertinente même sans "Achèr Yatsar", et il arrive souvent qu’on la dise seule. Quant à "Elohai Neshama", pourquoi ne commence-t-elle pas par "Baroukh", puisqu’elle ne dépend pas de "Achèr Yatsar", par exemple lorsque l’homme ne revient pas des besoins naturels et que ses mains sont pures, il n’a pas à réciter "Achèr Yatsar" ? Il faut dire que, puisqu’elle ne contient qu’un remerciement pur, elle ne commence pas par "Baroukh". Malgré tout, elle se termine par "Baroukh", parce qu’elle est un peu longue. Il faut dire de même à propos de "Atta Hou ad chelo nivra haolam", etc., que toutes ces petites bénédictions sont chacune une bénédiction indépendante, comme on le disait autrefois : lorsqu’on marchait, on récitait "matza’dei gaver", et ainsi de suite pour toutes. De plus, elles sont courtes et ressemblent aux bénédictions des fruits. "Yehi ratson", à quoi est-elle liée ? Rabbénou Tam dit qu’elle fait partie de la bénédiction "Baroukh atta Hachem hamavir cheina me’einay". Il faut donc dire "Yehi ratson". Et si tu demandes : toutes les bénédictions doivent avoir, dans leur conclusion, un contenu semblable à leur ouverture — or ici ce n’est pas le cas ? Il faut répondre que c’est effectivement similaire à l’ouverture, car proche de la conclusion on trouve : "vétigmeléni ‘hassadim tovim" — ce qui signifie les bontés que Dieu fait en retirant le sommeil à l’homme et en renouvelant sa force, comme dit le Midrash : "‘Hadashim labkarim", etc., indiquant que Dieu restitue l’âme intacte et paisible dans le corps, comme elle l’était au départ même si elle était épuisée — c’est donc semblable à l’ouverture. Et "la’asok b’diverei Torah" et "vehaarev na" ne forment qu’une seule bénédiction, et il faut donc dire "vehaarev na". "Yishtaba’h" est juxtaposée à "Baroukh chéamar", et c’est pourquoi il faut veiller à ne pas parler entre les deux, même s’il y a une grande interruption due aux versets de louange (psoukei dezimra), car malgré tout cela ne constitue pas une séparation. Cela explique aussi la bénédiction finale du Kriyat Shema — Emèt, etc. "Emèt" est juxtaposée à Ahava, etc., et les versets du Kriyat Shema ne constituent pas une interruption. Et si tu demandes : la bénédiction finale lors de la lecture de la Torah, pourquoi doit-elle commencer par "Baroukh", puisqu’elle est adjacente à la première ? Il faut dire que, puisqu’il était d’usage que seul le premier dise la bénédiction d’ouverture et le dernier celle de clôture, il y avait une grande interruption entre le premier et le dernier. Ensuite, on a institué que chacun dise les deux bénédictions (d’ouverture et de clôture), à cause de ceux qui entrent ou sortent (pendant la lecture), et la règle n’a pas changé depuis.
-
-
 
 ## Daf 46b
 
@@ -5896,9 +5878,12 @@ footnotes:
 
 **BLESSED…WHO GAVE SHABBATOT FOR REST ETC.** When one forgets to say **רצה**on Shabos and reminds himself before he starts the next b’rochoh **הטוב והמטיב,**he inserts this b’rochoh between the two b’rochos. **And if you ask:**why does it begin with **ברוך; it is adjacent to the previous b’rochoh?
 And we can answer: since it was not**initially **instituted to be said there**, **only occasionally, when one forgot to say רצה והחליצנו, it is not considered adjacent**to a previous b’rochoh and requires an opening with **ברוך.**
-Once Tosfos is on the topic of examining which b’rochos do not require Kingship because they are adjacent to a previous b’rochoh, Tosfos takes a look at the b’rochos of sh’moneh esray. **And in the b’rochos of the eighteen b’rochos**of prayer, we do not mention Kingship in any of the b’rochos because **they are all adjacent to the b’rochos**that have the text **קל חי וקים**1. All the b’rochos following that b’rochoh need not mention Kingship.
+Once Tosfos is on the topic of examining which b’rochos do not require Kingship because they are adjacent to a previous b’rochoh, Tosfos takes a look at the b’rochos of sh’moneh esray. **And in the b’rochos of the eighteen b’rochos**of prayer, we do not mention Kingship in any of the b’rochos because **they are all adjacent to the b’rochos**that have the text **קל חי וקים**1.¹ All the b’rochos following that b’rochoh need not mention Kingship.
 **Alternatively,**the words **אלקי אברהם are**the equivalent of **Kingship, as we say earlier (7b), from the time of creation, there was no person who called the Holy One blessed is He, Master, till Avrohom our father came and called Him, Master, as is written: My Master, Hashem what are you giving me? (B’raishis 15).**Since Avrohom our father was the first to proclaim Hashem’s Kingship on the world, the reference of the G-d of Abraham is the equivalent of mentioning Kingship, because that was Avrohom’s function in the world, to recognize and proclaim His Kingship.
 Tosfos returns to the original topic, the b’rochoh inserted when one forgets to say **רצה והחליצנו. And if it is a holiday**as well as Shabos, **he incorporates**the holiday with Shabos **and says: blessed is he who gave Shabos for tranquility and holidays for Yisroel to rejoice. And the same is for when Shabos and Rosh Chodesh occur together.**
+
+footnotes:
+¹ The commentators are very puzzled about this quotation. They are not sure which phrase Tosfos is referring to. In the last b’rochoh prior to sh’moneh esray we find the words ברכות והודאות למלך קן חי וקים. If Tosfos is referring to this phrase it  presents an obvious problem; this is only said during the Morning Prayer. שפתי חכמים suggests that the proper text may be קל עליון that appears in the first b’rochoh of sh’moneh esray. The declaration that Hashem is קל עליון, the G-d of the Uppermost is the equivalent of Kingship.
 
 
 
@@ -5979,9 +5964,6 @@ Tosfos returns to the original topic, the b’rochoh inserted when one forgets t
 
 
 אמר ר"ע מה מצינו בבית הכנסת אחד עשרה וכו' - משמע דרבי יוסי הגלילי מודה בבית הכנסת מדקאמר מה מצינו וכו' כלומר שאתה מודה לי ומאי שנא דפליגי בברכת המזון ומודו בבית הכנסת ויש לומר דודאי לא חלקו בין עשרה למאה בתפלה דאלו נכנסים ואלו יוצאים ולאו אדעתיה דש"צ אבל בברכת המזון שהן קבועין ומעורבין שם יחד אין לטעות בזה שאין יוצאין עד לאחר ברכת המזון:
-
-
-Rabbi Akiva a dit : “Que trouvons-nous au sujet de la synagogue ? Dix (personnes)... etc.” — Il ressort de là que Rabbi Yossi HaGalili est d’accord (avec Rabbi Akiva) au sujet de la synagogue, du fait qu’il dit : “Que trouvons-nous...” Cela signifie : tu es d’accord avec moi. Et quelle est la différence pour qu’ils soient en désaccord au sujet du Birkat Hamazon (bénédiction après le repas), mais d’accord au sujet de la synagogue ? Il faut dire qu’ils ne divergent certainement pas au sujet de dix ou cent personnes dans la prière, car dans une synagogue certains entrent, d’autres sortent, et le cantor (chaliaḥ tsibour) ne fait pas attention à cela ; mais concernant le Birkat Hamazon, où ils sont fixés et mélangés ensemble à cet endroit, il n’y a pas de confusion à ce sujet, car personne ne sort avant la fin du Birkat Hamazon.
 
 
 
@@ -6148,9 +6130,6 @@ footnotes:
 
 
 כמאן אזלא הא דאמר שמואל וכו' כר' אליעזר - לכאורה משמע ממאי דאמר ר"א נוטלין וכו'. ותימה דאמרינן בפרק במה טומנין (שבת ד' נ:) אימר דאמר שמואל במידי דלא ממאיס במידי דממאיס מי אמר וא"כ היכי מוקים לה הא דשמואל כר"א דהא יין מידי דממאיס בנטילת ידים ובמידי דממאיס מודה שמואל ועוד קשה דהכא משמע דאין הלכה כשמואל מדמוקי לה כר"א ובפרק שני דביצה (ד' כא:) קאמר סתמא דגמ' דסופלי לחיותא בי"ט דמטלטלינן להו אגב רפתא כשמואל משמע דקי"ל כוותיה וי"ל דהכא לא קאמר אלא לדברי ר"א דסבר לה כשמואל ועדיפא מיניה קאמר שמתיר אפילו היכא דממאיס ולא נחת כאן אלא לפרש טעמא דר"א כדפירשנו ובה"ג אמר דהלכה כרבנן דהכא והלכה נמי כשמואל דכי קאמר שמואל הני מילי מידי דלא ממאיס אבל מידי דממאיס לא ודלא כפי' ר"ת שפסק דלא כשמואל מדמוקי ליה כר"א אלא ודאי קיימא לן כשמואל כדפירשנו וא"כ מותר לסמוך הקערה בפת היכא דלא ממאיס וי"א דצריך לאכלו אח"כ ויש נוהגים לאכול דייסא בפת הואיל ואוכלין הפת אח"כ אבל במס' סופרים אוסרו דאמרינן במס' סופרים (פ"ג) אין אוכלין אוכלין באוכלין אא"כ היה אוכלן בבת אחת ושמא ההיא דלא כשמואל:
-
-
-Selon qui va cet enseignement de Chmouel, etc. ? Selon Rabbi Eliezer — il semble à première vue que cela découle de ce que dit Rabbi Eliezer : qu’on peut prendre [le pain pour soutenir le plat, même s’il est utilisé comme support]. Et cela est étonnant, car nous disons dans le chapitre Bameh Tomnin (Chabbat 51b) : “Admettons que Chmouel ait parlé d’une chose qui ne se salit pas, mais d’une chose qui se salit, a-t-il dit cela ?” Si c’est ainsi, comment peut-on établir l’opinion de Chmouel selon Rabbi Eliezer, alors que le vin est quelque chose qui devient répugnant lorsqu’il entre en contact avec les mains, et sur ce qui se salit, Chmouel admet que c’est interdit ? De plus, c’est problématique, car ici il semble que la halakha ne suit pas l’opinion de Chmouel, puisqu’on l’associe à celle de Rabbi Eliezer, alors que dans le deuxième chapitre de Beitsa (21a), il est dit de façon anonyme dans la Guemara qu’on peut porter de la viande crue à l’aide d’un plateau pendant Yom Tov, comme l’a dit Chmouel — ce qui indique que la halakha suit son opinion. Et on peut répondre qu’ici, on ne vient que pour expliquer les paroles de Rabbi Eliezer, qui pense comme Chmouel, et va même plus loin que lui, en permettant même dans un cas où l’aliment devient répugnant. Et donc ce passage ne vise qu’à expliquer la position de Rabbi Eliezer, comme nous l’avons expliqué. Et dans les Halakhot Guedolot, il est écrit que la halakha est comme les Sages dans ce passage, et également comme Chmouel : car quand Chmouel parle, c’est uniquement pour une chose qui ne se salit pas, mais pour ce qui se salit, il n’autorise pas — et donc, pas comme l’a expliqué Rabbénou Tam, qui a tranché que la halakha ne suit pas Chmouel parce qu’il est associé à Rabbi Eliezer ; en vérité, la halakha suit Chmouel, comme nous l’avons expliqué. Ainsi, il est permis de soutenir un plat avec du pain dans un cas où celui-ci ne sera pas sali. Certains disent qu’il faut le manger ensuite, et certains ont l’usage de manger du porridge avec du pain, afin de consommer ensuite ce pain. Mais dans le traité Sofrim, cela est interdit, car il y est dit (chapitre 3) : “On ne mange pas un aliment avec un autre sauf s’ils sont consommés ensemble en une seule fois” — et peut-être que ce passage ne suit pas l’opinion de Chmouel.
 
 
 
@@ -7027,7 +7006,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Hebrew books (Segments: 1551, License: unknown)
 
-Version (En): automated translation (Segments: 48)
+Version (En): Sefaria Community Translation; automated translation (Segments: 48)
 
 
 ## Daf 2a
@@ -7067,7 +7046,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2a:4:1)
 
 
-פשט בעה"ב את ידו כו' - תימה לר"י אמאי צריך למתני תרתי דעני ודבעה"ב וכן בריש שבועות דמפרש בגמרא (דף ג. ושה) שתים דעני ודבעל הבית מה שייך לקרותו שתים מה לי עני מה לי עשיר ונראה לר"י דאיצטריך לאשמעי' משום דהוצאה מלאכה גרועה היא דמה לי מוציא מרה"י לרה"ר מה לי מוציא מרה"י לרה"י ולא הוה גמרינן הוצאה דעני מבעה"ב ולא בעה"ב מעני ותדע מדאיצטריך תרי קראי בהוצאה כדנפקא לן בריש הזורק (לקמן שבת דף צו: ושה) מויכלא העם מהביא ובספ"ק דעירובין (דף יז:) נפקא לן מקרא אחרינא דדרשינן אל יצא איש ממקומו אל יוציא והתם פירשתי והיינו משום דמלאכה גרועה היא איצטריך תרווייהו חד לעני וחד לעשיר וכן בכל תולדות דאבות מלאכות לא חיישינן שיהא במשכן אלא אבות בלבד ובתולדות דהוצאה בעי' שיהא במשכן דתנן בהזורק (דף צו.) שתי גזוזטראות זו כנגד זו המושיט והזורק מזו לזו פטור היו שתיהן בדיוטא אחת הזורק פטור והמושיט חייב שכך היתה עבודת לוים ובריש הזורק (ג"ז שם:) נמי בעי הזורק ד' אמות ברה"ר מנלן ודחיק לאשכחינהו במשכן עד דמסיק כל ד"א ברה"ר הלכתא גמירי לה וכל אלו תולדה דהוצאה נינהו ולא אבות שאין אבות אלא מ' חסר אחת וגבי הכנסה נמי אמרינן בפ' במה טומנין (לקמן שבת מט:) הם העלו קרשים מקרקע לעגלה אף אתם אל תכניסו מרה"ר לרה"י וא"ת כיון דהכנסה היתה במשכן מה צריך תו לקמן בהזורק (שבת דף צו:) לפרושי דסברא הוא מה לי אפוקי מה לי עיולי דהזורק ד' אמות ברה"ר משמע דאי הוה משכחת לה במשכן הוה ניחא ליה אע"ג דהתם ליכא סברא וי"ל דאיצטריך סברא להכנסה דבעה"ב דלא הוה במשכן דהם העלו קרשים כו' היינו הכנסה דעני דמסתמא בקרקע היו עומדים שהוא רה"ר ואם תאמר כיון דאיכא סברא אמאי איצטריך בבמה טומנין למימר דהכנסה היתה במשכן וי"ל דתנא ליה איידי דבעי למיתני הם הורידו קרשים מעגלה ואתם אל תוציאו כו' אע"ג דהוצאה נפקא לן מקרא בהדיא איצטריך למיתני שהיתה במשכן משום. דקתני ברישא בברייתא אין חייבין אלא על מלאכה שכיוצא בה היתה במשכן ואם לא היה מוצא הוצאה במשכן הייתי מחייב בכל מלאכות הדומות למלאכה גמורה אע"פ שלא היה במשכן כמו בהוצאה והא דאסמוך קרא דשבת למלאכת המשכן הוה דרשינן למילתא אחריתי:
+פשט בעה"ב את ידו כו' - תימה לר"י אמאי צריך למתני תרתי דעני ודבעה"ב וכן בריש שבועות דמפרש בגמרא (דף ג. ושם) שתים דעני ודבעל הבית מה שייך לקרותו שתים מה לי עני מה לי עשיר ונראה לר"י דאיצטריך לאשמעי' משום דהוצאה מלאכה גרועה היא דמה לי מוציא מרה"י לרה"ר מה לי מוציא מרה"י לרה"י ולא הוה גמרינן הוצאה דעני מבעה"ב ולא בעה"ב מעני ותדע מדאיצטריך תרי קראי בהוצאה כדנפקא לן בריש הזורק (לקמן שבת דף צו: ושם) מויכלא העם מהביא ובספ"ק דעירובין (דף יז:) נפקא לן מקרא אחרינא דדרשינן אל יצא איש ממקומו אל יוציא והתם פירשתי והיינו משום דמלאכה גרועה היא איצטריך תרווייהו חד לעני וחד לעשיר וכן בכל תולדות דאבות מלאכות לא חיישינן שיהא במשכן אלא אבות בלבד ובתולדות דהוצאה בעי' שיהא במשכן דתנן בהזורק (דף צו.) שתי גזוזטראות זו כנגד זו המושיט והזורק מזו לזו פטור היו שתיהן בדיוטא אחת הזורק פטור והמושיט חייב שכך היתה עבודת לוים ובריש הזורק (ג"ז שם:) נמי בעי הזורק ד' אמות ברה"ר מנלן ודחיק לאשכחינהו במשכן עד דמסיק כל ד"א ברה"ר הלכתא גמירי לה וכל אלו תולדה דהוצאה נינהו ולא אבות שאין אבות אלא מ' חסר אחת וגבי הכנסה נמי אמרינן בפ' במה טומנין (לקמן שבת מט:) הם העלו קרשים מקרקע לעגלה אף אתם אל תכניסו מרה"ר לרה"י וא"ת כיון דהכנסה היתה במשכן מה צריך תו לקמן בהזורק (שבת דף צו:) לפרושי דסברא הוא מה לי אפוקי מה לי עיולי דהזורק ד' אמות ברה"ר משמע דאי הוה משכחת לה במשכן הוה ניחא ליה אע"ג דהתם ליכא סברא וי"ל דאיצטריך סברא להכנסה דבעה"ב דלא הוה במשכן דהם העלו קרשים כו' היינו הכנסה דעני דמסתמא בקרקע היו עומדים שהוא רה"ר ואם תאמר כיון דאיכא סברא אמאי איצטריך בבמה טומנין למימר דהכנסה היתה במשכן וי"ל דתנא ליה איידי דבעי למיתני הם הורידו קרשים מעגלה ואתם אל תוציאו כו' אע"ג דהוצאה נפקא לן מקרא בהדיא איצטריך למיתני שהיתה במשכן משום דקתני ברישא בברייתא אין חייבין אלא על מלאכה שכיוצא בה היתה במשכן ואם לא היה מוצא הוצאה במשכן הייתי מחייב בכל מלאכות הדומות למלאכה גמורה אע"פ שלא היה במשכן כמו בהוצאה והא דאסמוך קרא דשבת למלאכת המשכן הוה דרשינן למילתא אחריתי:
 
 
 
@@ -7092,7 +7071,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2b:1:1)
 
 
-ידיעות הטומאה כו' - וא"ת ואמאי לא קתני העלמות שתים שהן ד' העלם טומאה ואכל קדש או נכנס למקדש שהן ד' העלם קדש והעלם מקדש והוה אתי שפיר דלא מצי למיפרך הני תמני הויין כדפריך אידיעות וי"ל דנקט ידיעות כדמפרש התם (פ"ב ד' יד:) ידיעות קמייתא דליתנהו בכל התורה כולה קחשיב בתרייתא דאיתנהו בכל התורה לא קחשיב א"נ ידיעות בתרייתא דמייתי לידי קרבן קחשיב ולההיא לישנא דידיעות קמייתא קחשיב לא שייך למיתני גבי שבועות ושבת ידיעות שבועות וידיעות שבת ולאידך לישנא נמי דקאמר ידיעות בתרייתא דמייתי לידי קרבן קחשיב לא תנא בהו ידיעות כיון דחילוק שתים שהן ארבע משכחת באיסורא גופיה אבל גבי. טומאה החילוק דשתים שהן ארבע אינו בא אלא מחמת הידיעה:
+ידיעות הטומאה כו' - וא"ת ואמאי לא קתני העלמות שתים שהן ד' העלם טומאה ואכל קדש או נכנס למקדש שהן ד' העלם קדש והעלם מקדש והוה אתי שפיר דלא מצי למיפרך הני תמני הויין כדפריך אידיעות וי"ל דנקט ידיעות כדמפרש התם (פ"ב ד' יד:) ידיעות קמייתא דליתנהו בכל התורה כולה קחשיב בתרייתא דאיתנהו בכל התורה לא קחשיב א"נ ידיעות בתרייתא דמייתי לידי קרבן קחשיב ולההיא לישנא דידיעות קמייתא קחשיב לא שייך למיתני גבי שבועות ושבת ידיעות שבועות וידיעות שבת ולאידך לישנא נמי דקאמר ידיעות בתרייתא דמייתי לידי קרבן קחשיב לא תנא בהו ידיעות כיון דחילוק שתים שהן ארבע משכחת באיסורא גופיה אבל גבי טומאה החילוק דשתים שהן ארבע אינו בא אלא מחמת הידיעה:
 
 
 
@@ -7103,7 +7082,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2b:2:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/2b:2:1)
 
 
-מראות נגעים וכו' - ברוב ספרים גרס שנים שהן ד' וכן בשילהי המזבח מקדש (זבח. ם פח:) ברוב ספרים גרס מראות נגעים ר' דוסא אומר שלשים וששה עקביא בן מהללאל אומר שבעים ושנים דממראה יאמר מראות כמו ממחנה מחנות וכי היכי דכתיב ועתה הייתי לשני מחנות (בראשית לב יא) ה"נ קתני שפיר מראות שנים ואע"ג דהתם חשיב כולי האי והכא לא חשיב אלא ב' שהן ד' התם חשיב פתיכין ונגעי אדם וראש וזקן ונגעי בתים והכא לא חשיב אלא לבנות כדתנן במס' נגעים (פ"א מ"א) ומייתי לה בפ"ק דשבועות (דף ה.) בהרת עזה כשלג שניה לה כסיד ההיכל כו':
+מראות נגעים וכו' - ברוב ספרים גרס שנים שהן ד' וכן בשילהי המזבח מקדש (זבחים פח:) ברוב ספרים גרס מראות נגעים ר' דוסא אומר שלשים וששה עקביא בן מהללאל אומר שבעים ושנים דממראה יאמר מראות כמו ממחנה מחנות וכי היכי דכתיב ועתה הייתי לשני מחנות (בראשית לב יא) ה"נ קתני שפיר מראות שנים ואע"ג דהתם חשיב כולי האי והכא לא חשיב אלא ב' שהן ד' התם חשיב פתיכין ונגעי אדם וראש וזקן ונגעי בתים והכא לא חשיב אלא לבנות כדתנן במס' נגעים (פ"א מ"א) ומייתי לה בפ"ק דשבועות (דף ה.) בהרת עזה כשלג שניה לה כסיד ההיכל כו':
 
 
 
@@ -7213,7 +7192,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/3a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/3a:2:1)
 
 
-בר מהני תלת - הקשה ר"ת הא איכא הא דתנן בפרק במה מדליקין (לקמן שבת כט:) המכבה את הנר מפני שהוא מתירא כו' ואם בשביל החולה שיישן פטור ומוקי לה בחולה שיש בו סכנה וא"כ הוא פטור ומותר דאין לך דבר שעומד בפני פקוח נפש ותירץ דהא מלתא דפשיטא היא ולא איצטריך ליה לשמואל לאשמעי' כדמשני בסמוך דלא איצטריך ליה לאשמעי' פטורי דלא קעביד מעשה וצד נחש מיירי בדליכא סכנה שיוכל להנצל בענין אחר אלא משום צערא שרו ליה רבנן כמו במפיס מורסא וכן מוכח בריש פרק שמונה שרצים (שם קז:) דצד נחש לאו משום סכנה פטור דהא מוקי לה כר"ש דאמר מלאכה שאצ"ל פטור עליה וע"ק לר"י והא איכא הא דתני' בפ' במה אשה (שבת סב.) ר"א פוטר בכובלת ובצלוחית של פלייטון והוא פטור ומותר דהא בבריי' אחרת קתני התם רא"א יוצאה אשה בכובלת לכתחלה ותירץ ר"י בשם ר' אברהם דלא חשיב שמואל. אלא פטורים השנויין במשנה דצד צבי משנה היא בהאורג (שם ד' קו:) הצד נחש ומפיס מורסא משנה היא בעדיות (פ"ב מ"ה) ולספרים דגרסי בפ' במה אשה (שבת ד' סב.) איידי דאמר ר"מ חייב חטאת א"ל איהו פטור אבל אסור פי' דר"א קאמר לר"מ לדבריך נמי לכל היותר לא יהא אלא פטור אבל אסור לפי גרסא זו אתי שפיר:
+בר מהני תלת - הקשה ר"ת הא איכא הא דתנן בפרק במה מדליקין (לקמן שבת כט:) המכבה את הנר מפני שהוא מתירא כו' ואם בשביל החולה שיישן פטור ומוקי לה בחולה שיש בו סכנה וא"כ הוא פטור ומותר דאין לך דבר שעומד בפני פקוח נפש ותירץ דהא מלתא דפשיטא היא ולא איצטריך ליה לשמואל לאשמעי' כדמשני בסמוך דלא איצטריך ליה לאשמעי' פטורי דלא קעביד מעשה וצד נחש מיירי בדליכא סכנה שיוכל להנצל בענין אחר אלא משום צערא שרו ליה רבנן כמו במפיס מורסא וכן מוכח בריש פרק שמונה שרצים (שם קז:) דצד נחש לאו משום סכנה פטור דהא מוקי לה כר"ש דאמר מלאכה שאצ"ל פטור עליה וע"ק לר"י והא איכא הא דתני' בפ' במה אשה (שבת סב.) ר"א פוטר בכובלת ובצלוחית של פלייטון והוא פטור ומותר דהא בבריי' אחרת קתני התם רא"א יוצאה אשה בכובלת לכתחלה ותירץ ר"י בשם ר' אברהם דלא חשיב שמואל אלא פטורים השנויין במשנה דצד צבי משנה היא בהאורג (שם ד' קו:) הצד נחש ומפיס מורסא משנה היא בעדיות (פ"ב מ"ה) ולספרים דגרסי בפ' במה אשה (שבת ד' סב.) איידי דאמר ר"מ חייב חטאת א"ל איהו פטור אבל אסור פי' דר"א קאמר לר"מ לדבריך נמי לכל היותר לא יהא אלא פטור אבל אסור לפי גרסא זו אתי שפיר:
 
 
 ###### Tosafot on Shabbat 3a:2:2
@@ -7240,7 +7219,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/3a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/3a:4:1)
 
 
-פטורי דאתי לידי חיוב חטאת - מה שפירש"י דעקירות קחשיב אינו נראה לר"י חדא דעקירה בלא הוצאה אינה אלא טלטול בעלמא . ואין בה דררא דחיוב חטאת כלל ועוד דלפי' הקונט' קחשיב לבע"ה ג' יציאות והכנסה אחת ולעני ג' הכנסות והוצאה אחת ועוד דלא חשיב תרתי לפטור דעני באחת ודעשיר באחת כדחשיב חיובא ברישא ומפרש ריב"א דאתי לידי חיוב חטאת היינו אותו שפושט את ידו ומכניסה או מוציאה דכוותה בבא דרישא חייב חטאת והכא פטור לפי שלא עשה כל המלאכה שחיסר ממנה מעט או עקירה או הנחה והביא ראייה מירושלמי דקאמר לא אתיא מתני' אלא פטור שנגד החיוב ומשום הכי לא חשיב אלא פטור של אותו שכנגדו חייב למעלה בבבא דרישא כגון פשט העני את ידו לפנים כו' וקתני העני חייב פטורה דידיה חשיב בבבא דסיפא בפשט העני את ידו לפנים וכו' וכן לבע"ה:
+פטורי דאתי לידי חיוב חטאת - מה שפירש"י דעקירות קחשיב אינו נראה לר"י חדא דעקירה בלא הוצאה אינה אלא טלטול בעלמא ואין בה דררא דחיוב חטאת כלל ועוד דלפי' הקונט' קחשיב לבע"ה ג' יציאות והכנסה אחת ולעני ג' הכנסות והוצאה אחת ועוד דלא חשיב תרתי לפטור דעני באחת ודעשיר באחת כדחשיב חיובא ברישא ומפרש ריב"א דאתי לידי חיוב חטאת היינו אותו שפושט את ידו ומכניסה או מוציאה דכוותה בבא דרישא חייב חטאת והכא פטור לפי שלא עשה כל המלאכה שחיסר ממנה מעט או עקירה או הנחה והביא ראייה מירושלמי דקאמר לא אתיא מתני' אלא פטור שנגד החיוב ומשום הכי לא חשיב אלא פטור של אותו שכנגדו חייב למעלה בבבא דרישא כגון פשט העני את ידו לפנים כו' וקתני העני חייב פטורה דידיה חשיב בבבא דסיפא בפשט העני את ידו לפנים וכו' וכן לבע"ה:
 
 
 
@@ -7470,7 +7449,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/4b:2:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/4b:2:2)
 
 
-אבל למטה מי' ד"ה חייב דאמר קלוטה כמי שהונחה - כשהחפץ בידו של עני או של בע"ה לא שייך קלוטה דהא כשנותן בע"ה לתוך ידו והוציא לא מחייב תימה לר"י אם ברייתא היא בשום מקום דבעינן הנחה על גבי מקום ד' וכדמשמע קצת בסמוך דא"ר זירא הא מני אחרים היא משמע דפליגי רבנן עליה אם כן היכי קאמר הכא ד"ה חייב אם כן ההיא ברייתא מני ונראה דלא קשה מידי שיעמיד ר"ע ורבנן כמתניתין ולא כההיא ברייתא דניחא ליה להעמיד מתני' ככ"ע: דאמרינן קלוטה כמי שהונחה דמיא. וקשה לר"י דמאי פריך למימרא דפשיטא ליה לרבה מנא ליה דפשיטא ליה לרבה אי משום דקאמר הא מני ר"ע היא היינו משום דלר"ע אית ליה ממה נפשך קלוטה כמי שהונחה דמיא אבל אליבא דרבנן מספקא ליה ולהכי לא הוה מצי למימר הא מני רבנן היא ואם היינו אומרים הא דקאמר לעיל רבי עקיבא סבר קלוטה כמי שהונחה דמיא ורבנן כו' הכל מדברי רבה היא הוה אתי שפיר אך אין נראה שיהא מדברי רבה ואומר ר"י דהכי פירושו והא מיבעיא בעי לרבה וכיון דאיכא לספוקי בפלוגתייהו איכא נמי לספוקי דילמא לכולי עלמא לא אמרינן קלוטה כמי שהונחה ובזו כנגד זו לכ"ע פטור כי פליגי בדיוטא אחת דר"ע סבר ילפי' זורק ממושיט ורבנן סברי לא ילפינן אלא דרבה לא חש לפרש כל הבעיות ועוד אומר ר"י דהא דקאמר הש"ס אבל למטה מעשרה ד"ה חייב דאמרינן קלוטה כמי שהונחה היינו לרבנן אבל לר"ע קלוטה לאו כמי שהונחה דמיא ומחייב משום דילפינן זורק ממושיט דאי סבר כמי שהונחה דמיא לא הוה מצי למילף זורק ממושיט דהא לא דמיא כלל דכיון דכמי שהונחה דמיא הוי [זורק למעלה מעשר'] כזורק מרה"י למקום פטור וממקום פטור לרה"י ולא דמי כלל למושיט שהוא מרה"י לרה"י ורה"ר באמצע אלמא ע"כ כיון דסבר ילפינן זורק ממושיט סבר קלוטה לאו כמי שהונחה דמיא והשתא אתי. שפיר דפריך למימרא דפשיטא ליה כו' ואתי נמי שפיר דלא מצי למימר לעיל אבל למעלה מי' ד"ה חייב דילפינן זורק ממושיט דלר"ע לא מצי למילף כיון דסבר כמי שהונחה דמיא וכן משמע קצת דהא רב חסדא בעי נמי בהזורק (לקמן שבת דף צז.) כמו רבה דהכא ואי הא דקא מסיים קלוטה כמי שהונחה דמיא קאי נמי אדר"ע היכי מצי למימר לרב חסדא דלכ"ע כמי שהונחה דמיא ולקמן בפירקין (שבת דף ח.) משמע דדוקא ברה"י לא בעי רב חסדא הנחה ע"ג מקום ארבעה ומיהו רשב"א פירש בסמוך אף ברה"ר לא בעי רב חסדא מקום ד':
+אבל למטה מי' ד"ה חייב דאמר קלוטה כמי שהונחה - כשהחפץ בידו של עני או של בע"ה לא שייך קלוטה דהא כשנותן בע"ה לתוך ידו והוציא לא מחייב תימה לר"י אם ברייתא היא בשום מקום דבעינן הנחה על גבי מקום ד' וכדמשמע קצת בסמוך דא"ר זירא הא מני אחרים היא משמע דפליגי רבנן עליה אם כן היכי קאמר הכא ד"ה חייב אם כן ההיא ברייתא מני ונראה דלא קשה מידי שיעמיד ר"ע ורבנן כמתניתין ולא כההיא ברייתא דניחא ליה להעמיד מתני' ככ"ע דאמרינן קלוטה כמי שהונחה דמיא. וקשה לר"י דמאי פריך למימרא דפשיטא ליה לרבה מנא ליה דפשיטא ליה לרבה אי משום דקאמר הא מני ר"ע היא היינו משום דלר"ע אית ליה ממה נפשך קלוטה כמי שהונחה דמיא אבל אליבא דרבנן מספקא ליה ולהכי לא הוה מצי למימר הא מני רבנן היא ואם היינו אומרים הא דקאמר לעיל רבי עקיבא סבר קלוטה כמי שהונחה דמיא ורבנן כו' הכל מדברי רבה היא הוה אתי שפיר אך אין נראה שיהא מדברי רבה ואומר ר"י דהכי פירושו והא מיבעיא בעי לרבה וכיון דאיכא לספוקי בפלוגתייהו איכא נמי לספוקי דילמא לכולי עלמא לא אמרינן קלוטה כמי שהונחה ובזו כנגד זו לכ"ע פטור כי פליגי בדיוטא אחת דר"ע סבר ילפי' זורק ממושיט ורבנן סברי לא ילפינן אלא דרבה לא חש לפרש כל הבעיות ועוד אומר ר"י דהא דקאמר הש"ס אבל למטה מעשרה ד"ה חייב דאמרינן קלוטה כמי שהונחה היינו לרבנן אבל לר"ע קלוטה לאו כמי שהונחה דמיא ומחייב משום דילפינן זורק ממושיט דאי סבר כמי שהונחה דמיא לא הוה מצי למילף זורק ממושיט דהא לא דמיא כלל דכיון דכמי שהונחה דמיא הוי [זורק למעלה מעשר'] כזורק מרה"י למקום פטור וממקום פטור לרה"י ולא דמי כלל למושיט שהוא מרה"י לרה"י ורה"ר באמצע אלמא ע"כ כיון דסבר ילפינן זורק ממושיט סבר קלוטה לאו כמי שהונחה דמיא והשתא אתי שפיר דפריך למימרא דפשיטא ליה כו' ואתי נמי שפיר דלא מצי למימר לעיל אבל למעלה מי' ד"ה חייב דילפינן זורק ממושיט דלר"ע לא מצי למילף כיון דסבר כמי שהונחה דמיא וכן משמע קצת דהא רב חסדא בעי נמי בהזורק (לקמן שבת דף צז.) כמו רבה דהכא ואי הא דקא מסיים קלוטה כמי שהונחה דמיא קאי נמי אדר"ע היכי מצי למימר לרב חסדא דלכ"ע כמי שהונחה דמיא ולקמן בפירקין (שבת דף ח.) משמע דדוקא ברה"י לא בעי רב חסדא הנחה ע"ג מקום ארבעה ומיהו רשב"א פירש בסמוך אף ברה"ר לא בעי רב חסדא מקום ד':
 
 
 
@@ -7514,7 +7493,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/4b:7:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/4b:7:1)
 
 
-באילן העומד ברה"י ונופו נוטה לרשות הרבים - הכא בשמעתין הוה מצי לאוקמי באילן שעיקרו ונופו כולו קאי ברה"י ויש בעיקרו ד' דרבי סבר שדי נופו בתר עיקרו וחשיבא מקום ד' ורבנן סברי לא אמרינן שדי נופו בתר עיקרו ולא הוי מקום ד' דברה"י נמי סברא שמעתין דבעינן מקום ד' על ד' מדאמר בסמוך תני טרסקל שבידו הא תינח ברה"י משמע דברה"י נמי מהדרינן לאשכוחי מקום ארבע אלא נקט בכה"ג משום דמילתא דאביי איתמר בפרקין אמילתא דרב חסדא דאמר נעץ קנה ברה"י וזרק ונח על גביו אפילו גבוה מאה אמה חייב ופריך לימא דרב חסדא דאמר כרבי ומשני דברה"י כ"ע לא פליגי כדרב חסדא והכא באילן העומד ברה"י ונופו נוטה לרה"ר ומיירי אפילו אין בעיקרו ד' דרבי סבר שדי נופו בתר עיקרו דהויא כרה"י וחייב אע"ג דלא הוי מקום ד' כדרב חסדא ורבנן סברי לא אמרינן שדי נופו בתר עיקרו אבל קשה אמאי לא משני אביי לקמן באילן העומד כולו ברה"ר ויש בעיקרו ד' דרבי סבר שדי נופו כו' וחשיב מקום ד' ולרבנן לא הוי מקום ד' דברה"ר מודה רב חסדא דבעינן מקום ד' דברה"י דווקא קאמר רב חסדא כדמשמע לקמן דקאמר ברשות היחיד כולי עלמא לא פליגי כדרב חסדא ויש לומר דברה"ר לא מצי לאוקמי דאי הנוף למטה מג' לא הוו פטרי רבנן אע"ג דליכא ד' דכארעא סמיכתא היא ואי למעלה מג' לא הוה מחייב ר' דכרמלית היא אם רחב ארבע או מקום פטור אם אינו רחב ד' ולרשב"א נראה דברשות הרבים נמי משכחת לה למימר שדי נופו בתר עיקרו כגון שעיקרו פחות משלשה או גבוה ט' ורבים מכתפים עליו דהוו רה"ר ונופו עולה למעלה מג' דלרבי הוי נוף רשות הרבים דשדינן ליה בתר עיקרו כי היכי דשדינן ליה בתר עיקרו לשויא רה"י ולרבנן לא הוי כרה"ר והא דלא מוקי ליה אביי הכי משום דרב חסדא לא בעי מקום ד' גם ברשות הרבים דמ"ש ורב חסדא נקט רשות היחיד משום דבעי לאשמעינן אפילו גבוה מאה אמות משום דרה"י עולה עד לרקיע ואיידי דנקט איהו רשות היחיד נקט נמי בתר הכי ברה"י כ"ע לא פליגי כו' ולמאי דמוקי לה אביי לקמן אליבא דרב חסדא הא דנקט זיז כל שהוא דהא אפי' ברוחב ד' נמי פליגי אומר רשב"א דנקט כל שהוא משום למעלה מי' דאי הוי רחב ד' הוי רה"י ולא הוו פטרי רבנן) (אי אין) גדיים בוקעין תחתיו אי סברי כר' יוסי בר' יהודה בהזורק (לקמן שבת ד' קא.) ואין נראה לר"י דמשמע דמשום רבותא דר' נקט לה ואומר ר"י דאי הוה נקיט זיז סתמא הוה סלקא דעתך דמיירי ברחב ארבע וטעמא דר' לאו משום שדי נופו בתר עיקרו אלא ה"א דסבר כרבי יוסי בר"י דנעץ קנה ברה"ר ובראשו טרסקל להכי נקט כל שהוא לאשמעינן דטעמא דרבי משום שדי נופו כו' ורש"י שפירש כאן משום שדי נופו בתר עיקרו והוי כמונח ברשות הרבים ע"ג מקום ד' אי אפשר להעמידה דאי למטה מג' לא בעי רחב ד' לכ"ע ולמעלה מג' לא הוי רה"ר אם לא נעמיד בדבילה שמנה וטח בצד הנוף:
+באילן העומד ברה"י ונופו נוטה לרשות הרבים - הכא בשמעתין הוה מצי לאוקמי באילן שעיקרו ונופו כולו קאי ברה"י ויש בעיקרו ד' דרבי סבר שדי נופו בתר עיקרו וחשיבא מקום ד' ורבנן סברי לא אמרינן שדי נופו בתר עיקרו ולא הוי מקום ד' דברה"י נמי סברא שמעתין דבעינן מקום ד' על ד' מדאמר בסמוך תני טרסקל שבידו הא תינח ברה"י משמע דברה"י נמי מהדרינן לאשכוחי מקום ארבע אלא נקט בכה"ג משום דמילתא דאביי איתמר בפרקין אמילתא דרב חסדא דאמר נעץ קנה ברה"י וזרק ונח על גביו אפילו גבוה מאה אמה חייב ופריך לימא דרב חסדא דאמר כרבי ומשני דברה"י כ"ע לא פליגי כדרב חסדא והכא באילן העומד ברה"י ונופו נוטה לרה"ר ומיירי אפילו אין בעיקרו ד' דרבי סבר שדי נופו בתר עיקרו דהויא כרה"י וחייב אע"ג דלא הוי מקום ד' כדרב חסדא ורבנן סברי לא אמרינן שדי נופו בתר עיקרו אבל קשה אמאי לא משני אביי לקמן באילן העומד כולו ברה"ר ויש בעיקרו ד' דרבי סבר שדי נופו כו' וחשיב מקום ד' ולרבנן לא הוי מקום ד' דברה"ר מודה רב חסדא דבעינן מקום ד' דברה"י דווקא קאמר רב חסדא כדמשמע לקמן דקאמר ברשות היחיד כולי עלמא לא פליגי כדרב חסדא ויש לומר דברה"ר לא מצי לאוקמי דאי הנוף למטה מג' לא הוו פטרי רבנן אע"ג דליכא ד' דכארעא סמיכתא היא ואי למעלה מג' לא הוה מחייב ר' דכרמלית היא אם רחב ארבע או מקום פטור אם אינו רחב ד' ולרשב"א נראה דברשות הרבים נמי משכחת לה למימר שדי נופו בתר עיקרו כגון שעיקרו פחות משלשה או גבוה ט' ורבים מכתפים עליו דהוו רה"ר ונופו עולה למעלה מג' דלרבי הוי נוף רשות הרבים דשדינן ליה בתר עיקרו כי היכי דשדינן ליה בתר עיקרו לשויא רה"י ולרבנן לא הוי כרה"ר והא דלא מוקי ליה אביי הכי משום דרב חסדא לא בעי מקום ד' גם ברשות הרבים דמ"ש ורב חסדא נקט רשות היחיד משום דבעי לאשמעינן אפילו גבוה מאה אמות משום דרה"י עולה עד לרקיע ואיידי דנקט איהו רשות היחיד נקט נמי בתר הכי ברה"י כ"ע לא פליגי כו' ולמאי דמוקי לה אביי לקמן אליבא דרב חסדא הא דנקט זיז כל שהוא דהא אפי' ברוחב ד' נמי פליגי אומר רשב"א דנקט כל שהוא משום למעלה מי' דאי הוי רחב ד' הוי רה"י ולא הוו פטרי רבנן (אי אין) גדיים בוקעין תחתיו אי סברי כר' יוסי בר' יהודה בהזורק (לקמן שבת ד' קא.) ואין נראה לר"י דמשמע דמשום רבותא דר' נקט לה ואומר ר"י דאי הוה נקיט זיז סתמא הוה סלקא דעתך דמיירי ברחב ארבע וטעמא דר' לאו משום שדי נופו בתר עיקרו אלא ה"א דסבר כרבי יוסי בר"י דנעץ קנה ברה"ר ובראשו טרסקל להכי נקט כל שהוא לאשמעינן דטעמא דרבי משום שדי נופו כו' ורש"י שפירש כאן משום שדי נופו בתר עיקרו והוי כמונח ברשות הרבים ע"ג מקום ד' אי אפשר להעמידה דאי למטה מג' לא בעי רחב ד' לכ"ע ולמעלה מג' לא הוי רה"ר אם לא נעמיד בדבילה שמנה וטח בצד הנוף:
 
 
 
@@ -7608,7 +7587,7 @@ Version (En): automated translation (Segments: 48)
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/5b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/5b:1:1)
 
 
-היה קורא בספר על האסקופה - ואם תאמר ולרבא בפרקין דלא גזר בכרמלית גזירה לגזירה גבי לא יצא החייט במחטו (לקמן ' ' יא:) מאי איריא ספר אפילו כל מילי נמי שרי באגדו בידו כיון דאפילו באין אגדו בידו לא אסור אלא מדרבנן ואי אפשר לאוקמה אלא באסקופת כרמלית כדמסיק אביי בפרק בתרא דעירובין (ד צח. ושש) וי"ל דנקט ספר לאשמעינן אפילו ספר אם אין אגודו בידו אסור לאפוקי רבי שמעון דאמר התם כל דבר שהוא משום שבות אינו עומד בפני כתבי הקודש:
+היה קורא בספר על האסקופה - ואם תאמר ולרבא בפרקין דלא גזר בכרמלית גזירה לגזירה גבי לא יצא החייט במחטו (לקמן יא:) מאי איריא ספר אפילו כל מילי נמי שרי באגדו בידו כיון דאפילו באין אגדו בידו לא אסור אלא מדרבנן ואי אפשר לאוקמה אלא באסקופת כרמלית כדמסיק אביי בפרק בתרא דעירובין (ד צח. ושש) וי"ל דנקט ספר לאשמעינן אפילו ספר אם אין אגודו בידו אסור לאפוקי רבי שמעון דאמר התם כל דבר שהוא משום שבות אינו עומד בפני כתבי הקודש:
 
 
 
@@ -9384,7 +9363,7 @@ Even though at any rate it was decreed (that the children of Israel would go dow
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/19a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/19a:3:1)
 
 
-נותנין מזונות לנכרי בחצר - בשבת אפילו לב"ש דרגיל לאוכלו מיד ודוקא מזונות אבל שאר חפצים אסורים אפילו לב"ה דלא שרי ב"ה אלא בע"ש אבל בשבת לא וא"ת ואמאי נותנין מזונות לנכרי בשבת הא כיון דאין מזונותיהן עליך כדאמרינן הכא ובפ"ב דביצה (דף כא:) דמוציא אני את הנכרי שאין מזונותיהן עליך ליתסר כדאמרינן בפרק בתרא (דף קנה:) . דאסור לטרוח בשבת לתת מזונות לפני חיה משום דאין מזונותי' עליך ה"נ ה"ל למיסר בנכרי ויש לומר כיון דמפרנסים עניי נכרים עם עניי ישראל משום דרכי שלום חשיב קצת מזונותיו עליך לענין איסור טורח שבות דרבנן אבל לענין עשיית מלאכה בי"ט דהוי איסור דאורייתא לא חשיב מזונותיו עליך: כתוב בא"ז שפ"א חלה נכרי ושלח ליהודי א' בי"ט שישלח לו מיינו ואם לא ישלח לו ימות והנכרי היה מוחזק בעיר והתיר לשלוח לו ע"י נכרי משום דרכי שלום ושלח אל רבינו שמחה והתיר לו אבל לא ע"י ישראל ולה"ר יצחק נראה דהוא הדין בשבת אם היה הענין כך שהיה דבר ששייך דרכי שלום כגון שהיה הנכרי אלם נראה שמותר לשלוח לו על ידי נכרי לדידן דלית לן השתא רשות הרבים דאורייתא [תוס' ישנים]:
+נותנין מזונות לנכרי בחצר - בשבת אפילו לב"ש דרגיל לאוכלו מיד ודוקא מזונות אבל שאר חפצים אסורים אפילו לב"ה דלא שרי ב"ה אלא בע"ש אבל בשבת לא וא"ת ואמאי נותנין מזונות לנכרי בשבת הא כיון דאין מזונותיהן עליך כדאמרינן הכא ובפ"ב דביצה (דף כא:) דמוציא אני את הנכרי שאין מזונותיהן עליך ליתסר כדאמרינן בפרק בתרא (דף קנה:) דאסור לטרוח בשבת לתת מזונות לפני חיה משום דאין מזונותי' עליך ה"נ ה"ל למיסר בנכרי ויש לומר כיון דמפרנסים עניי נכרים עם עניי ישראל משום דרכי שלום חשיב קצת מזונותיו עליך לענין איסור טורח שבות דרבנן אבל לענין עשיית מלאכה בי"ט דהוי איסור דאורייתא לא חשיב מזונותיו עליך: כתוב בא"ז שפ"א חלה נכרי ושלח ליהודי א' בי"ט שישלח לו מיינו ואם לא ישלח לו ימות והנכרי היה מוחזק בעיר והתיר לשלוח לו ע"י נכרי משום דרכי שלום ושלח אל רבינו שמחה והתיר לו אבל לא ע"י ישראל ולה"ר יצחק נראה דהוא הדין בשבת אם היה הענין כך שהיה דבר ששייך דרכי שלום כגון שהיה הנכרי אלם נראה שמותר לשלוח לו על ידי נכרי לדידן דלית לן השתא רשות הרבים דאורייתא [תוס' ישנים]:
 
 
 
@@ -9961,7 +9940,7 @@ Even though at any rate it was decreed (that the children of Israel would go dow
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/23b:4:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/23b:4:2)
 
 
-דבי נשא דרב שיזבי - אומר ר"ת דכבר נפטר אביו לכך קאמר בהאי לישנא דאי מחיים הוה ליה למימר דבי אבוה ואומר ר"ת בשם רבינו שמואל שכשכותבין כתובה אם אבי הכלה מחיים כותבין דהנעלת ליה מבי אבוה ואם כבר מת כותבין דהנעלת ליה מבי נשא ולרשב"א נרא' דאפי' מחיים אשכחן דקאמר בי נשא בפרק מי שהחשיך (לקמן שבת דף קכו.) לוי בריה דרב הונא בר חייא אשכחיה לגבלא דבי נשא דקגביל וספי לתוריה בטש ביה אתא אבוה אשכחיה כו' . ויכול לכתוב בכתובה כאשר ירצה:
+דבי נשא דרב שיזבי - אומר ר"ת דכבר נפטר אביו לכך קאמר בהאי לישנא דאי מחיים הוה ליה למימר דבי אבוה ואומר ר"ת בשם רבינו שמואל שכשכותבין כתובה אם אבי הכלה מחיים כותבין דהנעלת ליה מבי אבוה ואם כבר מת כותבין דהנעלת ליה מבי נשא ולרשב"א נרא' דאפי' מחיים אשכחן דקאמר בי נשא בפרק מי שהחשיך (לקמן שבת דף קכו.) לוי בריה דרב הונא בר חייא אשכחיה לגבלא דבי נשא דקגביל וספי לתוריה בטש ביה אתא אבוה אשכחיה כו' ויכול לכתוב בכתובה כאשר ירצה:
 
 
 **In Rabbi Sheivzi's family's house (*bei nasha*):** Rabbenu Tam said that [R. Sheizvi]'s father had already died. Hence it said it with this expression. As if he was alive, it should have said, "in his father's house." And Rabbenu Tam said in the name of Rabbi Shmuel that when we write a marriage contract (*ketuvah*) - if the father of the bride is alive, we write, "that she brings to him from her father's house." But if he is already dead, we write, "that she brings to him from her family's house." However, it appears to Rashba that we find that even when he is alive, it says, "the family's house": In the chapter [entitled] Mi SheHechshikh (Shabbat 156a) - "Levi, son of Rav Huna bar Chiyah, found the one who kneads in his family's home kneading bran and feeding it to his ox. He kicked him. His father came and found him." So he can write what he wants on the marriage contract.
@@ -10420,7 +10399,7 @@ The obligation to light a candle on Shabbat means that it is mandatory to have a
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/26b:5:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/26b:5:2)
 
 
-תרי מיעוטי כתיבי - ואם תאמר לשתוק מריבויא דוהבגד וע"כ שלש על שלש טמא בצמר ופשתים דאי לאו הכי תרי מיעוטי למה לי וי"ל . דאי לאו ריבויא דוהבגד הוה מוקמינן תרי מיעוטי לרבות שלשה על שלשה בשאר בגדים דאין מיעוט אחר מיעוט אלא לרבות (ולבי מהסס דהיאך נאמר דאין מיעוט אחר מיעוט אלא לרבות שלשה על שלשה בשאר בגדים ויותר נראה לומר כיון דאיכא לאוקמי שפיר תרי מיעוטי ליכא למימר דאתי לרבות) [ת"י] ושלש על שלש בצמר ופשתים ה"א דטהור אבל השתא דכתיב ריבוי דוהבגד ע"כ הנך תרי. מיעוטי אתי למעוטי ולאו לרבות דאי לרבות מוהבגד וחד מיעוט הוה ידעינן שלשה על שלשה בשאר בגדים כדפרישית לעיל וא"ת אכתי לשתוק מריבויא דוהבגד וחד מיעוטא ולא ניכתב אלא חד צמר ופשתים ואנא ידענא דשאר בגדים דלא יטמאו בנגעים דמהיכא תיתי וידעינן נמי דצמר ופשתים מיטמו בשלש על שלש דאי לאו הכי אמאי כתב רחמנא טומאה כלל בבגד צמר ופשתים דשלשה על שלשה שמעינן מק"ו דשתי וערב אלא ודאי לשלש על שלש אתיא וי"ל דהשתא דגלי לן קרא דשייכי טומאה דנגעים בבגדים ילפינן השיעור שפיר בק"ו דשתי וערב אבל אי לאו איכתיב טומאת בגדים לא הוה ילפינן מק"ו דשייך טומאה בבגד וה"א דאין שייך נגע אלא בשתי וערב אבל בבגד לא שייך נגע דשמא לא יבא בו נגע כלל:
+תרי מיעוטי כתיבי - ואם תאמר לשתוק מריבויא דוהבגד וע"כ שלש על שלש טמא בצמר ופשתים דאי לאו הכי תרי מיעוטי למה לי וי"ל דאי לאו ריבויא דוהבגד הוה מוקמינן תרי מיעוטי לרבות שלשה על שלשה בשאר בגדים דאין מיעוט אחר מיעוט אלא לרבות (ולבי מהסס דהיאך נאמר דאין מיעוט אחר מיעוט אלא לרבות שלשה על שלשה בשאר בגדים ויותר נראה לומר כיון דאיכא לאוקמי שפיר תרי מיעוטי ליכא למימר דאתי לרבות) [ת"י] ושלש על שלש בצמר ופשתים ה"א דטהור אבל השתא דכתיב ריבוי דוהבגד ע"כ הנך תרי. מיעוטי אתי למעוטי ולאו לרבות דאי לרבות מוהבגד וחד מיעוט הוה ידעינן שלשה על שלשה בשאר בגדים כדפרישית לעיל וא"ת אכתי לשתוק מריבויא דוהבגד וחד מיעוטא ולא ניכתב אלא חד צמר ופשתים ואנא ידענא דשאר בגדים דלא יטמאו בנגעים דמהיכא תיתי וידעינן נמי דצמר ופשתים מיטמו בשלש על שלש דאי לאו הכי אמאי כתב רחמנא טומאה כלל בבגד צמר ופשתים דשלשה על שלשה שמעינן מק"ו דשתי וערב אלא ודאי לשלש על שלש אתיא וי"ל דהשתא דגלי לן קרא דשייכי טומאה דנגעים בבגדים ילפינן השיעור שפיר בק"ו דשתי וערב אבל אי לאו איכתיב טומאת בגדים לא הוה ילפינן מק"ו דשייך טומאה בבגד וה"א דאין שייך נגע אלא בשתי וערב אבל בבגד לא שייך נגע דשמא לא יבא בו נגע כלל:
 
 
 
@@ -11580,7 +11559,7 @@ The obligation to light a candle on Shabbat means that it is mandatory to have a
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/39b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/39b:4:1)
 
 
-בין בחמין בין בצונן - נראה לר"י דהיינו אפי' חמין שהוחמו מע"ש דהא אוסר אפי' צונן ומסתמא בהנך חמין אסיר ר' יהודה ועוד דמסתמא לא מיירי בדעבדי איסורא והאי תנא הוא דקאמר היינו ר"ש ועוד אומר ר"י דיש להוכיח דבחמין שהוחמו מע"ש פליגי דאמר בפרק חבית (לקמן שבת ד' קמז. ושם) מה חמי טבריא חמין אף מי מערה חמין הרוחץ דיעבד אין לכתחילה לא מכלל דלהשתטף אפי' לכתחילה מני ר"ש היא . דתניא לא ישתטף כו' ואי בשהוחמו בשבת פליגי אבל מערב שבת שרי ר' יהודה אמאי צריך לאוקמה כר"ש לוקמה כר' יהודה ובהוחמו מע"ש דהא דומיא דחמי טבריא קתני:
+בין בחמין בין בצונן - נראה לר"י דהיינו אפי' חמין שהוחמו מע"ש דהא אוסר אפי' צונן ומסתמא בהנך חמין אסיר ר' יהודה ועוד דמסתמא לא מיירי בדעבדי איסורא והאי תנא הוא דקאמר היינו ר"ש ועוד אומר ר"י דיש להוכיח דבחמין שהוחמו מע"ש פליגי דאמר בפרק חבית (לקמן שבת ד' קמז. ושם) מה חמי טבריא חמין אף מי מערה חמין הרוחץ דיעבד אין לכתחילה לא מכלל דלהשתטף אפי' לכתחילה מני ר"ש היא דתניא לא ישתטף כו' ואי בשהוחמו בשבת פליגי אבל מערב שבת שרי ר' יהודה אמאי צריך לאוקמה כר"ש לוקמה כר' יהודה ובהוחמו מע"ש דהא דומיא דחמי טבריא קתני:
 
 
 
@@ -11765,7 +11744,7 @@ We see from here that a Kli Sheini does not cook
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/41b:2:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/41b:2:1)
 
 
-מיחם שפינה ממנו מים לא יתן לתוכו מים כל עיקר מפני שמצרף ורבי יהודה היא - אבל לר"ש שרי אע"פ שמצרף כיון דאינו מבשל כגון שיש בו מים הרבה שאין המיחם מספיק לבשל רוב המים שבתוכו כדאשכחן בפרק אמר להם הממונה (יומא דף לד: וסם) שאין מבשל ומצרף דקאמר רבי יהודה מביאין עששיות של ברזל ומטילין לתוך המים שתפיג צינתן ואם היה מבשל היה אסור ואפ"ה פריך והלא מצרף ואע"ג דאביי סבר כר"ש דהא אמר לעיל כל מילי דמר עביד כרב לבר מהני תלת דעביד כשמואל וחד מינייהו הלכה כר"ש בגרירה ומסתמא אביי כרבה רביה סבירא ליה מ"מ מוקי מתניתין כרבי יהודה משום דקשיא ליה מידי מיחם שפינה ממנו מים קתני ורב אדא לא חייש לקושיית אביי ומוקי לה כהלכתא כר"ש ול"ג לעיל אמר רב אדא בר מתנא אמר רב דרב סבר כר' יהודה בגרירה ועוד דבהדיא מוקי בסמוך מתני' כר' יהודה וצ"ל דלא הוי פסיק רישיה שיכול להיות שלא יצרף דבפסיק רישיה מודה ר"ש והא דפריך והלא מצרף ה"ק והלא שמא מצרף קשה דהכא משמע דבצירוף אסר ר' יהודה נמי דבר שאין מתכוין ובפרק אמר להם הממונה גריס רש"י ה"מ דאורייתא אבל הכא צירוף דרבנן ול"ג אין שבות במקדש ומפרש דדוקא בדבר שהוא מן התורה אית ליה לר' יהודה דבר שאין מתכוין אסור אבל בצירוף שהוא דרבנן לא ומיהו בלאו הכי קשה לפי' דהא ר' יהודה אסר בגרירה במתניתין דביצה דפרק י"ט (דף כג:) דתנן ואינה נגררת אלא ע"ג כלים דמשמע אבל ע"ג קרקע לא ומוקמינא כר' יהודה דאסר באין מתכוין אע"ג דבגרירה ליכא איסורא דאורייתא אפי' במתכוין כדמשמע בסוף פירקין דהוי חורש כלאחר יד ועוד דשמעתא דהתם קשה דמשני אביי אפי' תימא כשהגיע לצירוף דבר שאינו מתכוין מותר ופריך ומי אמר אביי הכי והתניא ימול בשר ערלתו אפי' במקום בהרת יקוץ דברי רבי אושעיא והוינן בה קרא ל"ל ואמר אביי לא נצרכה אלא לר' יהודה דאמר דבר שאין מתכוין אסור והשתא אמאי לא מייתי ההיא דביצה דהיא משנה שלמה דאסר ר' יהודה דבר שאין מתכוין ומייתי מילתיה דאביי ועוד מוחק הספר דגרס ואין שבות במקדש לכך נראה לפרש התם אביי אמר אפילו כו' דבר שאין מתכוין מותר פי' מותר לר' יהודה ולא אסר ליה ר' יהודה דבר שאין מתכוין אלא מדרבנן ופריך מימול בשר ערלתו דמוקי אביי דאיצטריך לר' יהודה קרא א"כ ש"מ דאסר ר' יהודה אין מתכוין מן התורה ומשני וה"ג ה"מ בכל התורה כולה פי' בכל התורה כולה חוץ משבת אסור מן התורה אבל צירוף דגבי שבת לא אסור אין מתכוין אלא מדרבנן . דכיון דאין מתכוין לא הויא מלאכת מחשבת ושרי דאין שבות במקדש והשתא א"ש הכא וסוגיא דהתם וקשה דבפרק ספק אכל (כריתות דף כ: ושם) א"ר אשי כגון שנתכוין לכבות העליונות והובערו התחתונות מאליהן ת"ק סבר לה כר"י דאמר דבר שאין מתכוין אסור ולכך קאמר דחייב חטאת ומאן דפטר כר"ש דאמר דבר שאין מתכוין מותר אלמא משמע דדבר שאין מתכוין אסור לר"י אפי' בשבת מן התורה וי"ל דהתם הוי פסיק רישיה שאי אפשר כלל לכבות העליונות אם לא יובערו התחתונות וחשיב מלאכת מחשבת ואע"ג דהוי פסיק רישיה פטר ר"ש משום דהויא מלאכה שאינה צריכה לגופה דאינו צריך להבערת התחתונות והא דנקט לישנא מתכוין ושאין מתכוין ולא נקט ת"ק כר"י דאמר מלאכה שאינה צריכה כו' משום רבותא דר"י נקט דלא תימא דלא מחייב ר"י מלאכה שאינה צריכה לגופה אלא במקום שמתכוין לעשות המלאכה כגון מכבה גחלת של עץ שלא יזוקו רבים שמתכוין לכיבוי אבל התם שאינו מתכוין להבעיר התחתונות לא קמ"ל כיון דהוי פסיק רישיה חייב ובההיא דהחותה גחלים להתחמם והובערו מאליהן נקט הא ר"י דאמר מלאכה שאינה צריכה לגופה חייב הא ר"ש כו' אע"ג דאין כוונתו להבעיר מדפטר ר"ש דאי כוונתו להבעיר הויא צריכה לגופה מ"מ כיון דניחא ליה בהך הבערה לא קרינן ביה שאינו מתכוין ולהכי לא נקט לישנא דאין מתכוין אבל בנתכוין לכבות העליונות לא ניחא ליה בהבערת התחתונות כלל שהרי בא לכבות שייך לישנא דאין מתכוין אע"ג דהוי פסיק רישיה ור"ש שרי בחותה גחלים להתחמם אע"ג דבפרק הבונה (לקמן שבת קנ. ושם) משמע דהתולש לאכילה או לבהמה בארעא דידיה חייב חטאת בכל שהוא אע"ג דאין מתכוין ליפות הקרקע לא דמי לכל מלאכה שאינה צריכה לגופה כגון חותה להתחמם דהתם אע"פ שאין מתכוין ליפות אנן סהדי דניחא ליה אבל בחותה אינו נהנה בהבערה זו דבלא הבערה זו יתחמם וכיון שאינו נהנה בברור לא נתכוון להבעיר והויא מלאכה שאינה צריכה לו:
+מיחם שפינה ממנו מים לא יתן לתוכו מים כל עיקר מפני שמצרף ורבי יהודה היא - אבל לר"ש שרי אע"פ שמצרף כיון דאינו מבשל כגון שיש בו מים הרבה שאין המיחם מספיק לבשל רוב המים שבתוכו כדאשכחן בפרק אמר להם הממונה (יומא דף לד: וסם) שאין מבשל ומצרף דקאמר רבי יהודה מביאין עששיות של ברזל ומטילין לתוך המים שתפיג צינתן ואם היה מבשל היה אסור ואפ"ה פריך והלא מצרף ואע"ג דאביי סבר כר"ש דהא אמר לעיל כל מילי דמר עביד כרב לבר מהני תלת דעביד כשמואל וחד מינייהו הלכה כר"ש בגרירה ומסתמא אביי כרבה רביה סבירא ליה מ"מ מוקי מתניתין כרבי יהודה משום דקשיא ליה מידי מיחם שפינה ממנו מים קתני ורב אדא לא חייש לקושיית אביי ומוקי לה כהלכתא כר"ש ול"ג לעיל אמר רב אדא בר מתנא אמר רב דרב סבר כר' יהודה בגרירה ועוד דבהדיא מוקי בסמוך מתני' כר' יהודה וצ"ל דלא הוי פסיק רישיה שיכול להיות שלא יצרף דבפסיק רישיה מודה ר"ש והא דפריך והלא מצרף ה"ק והלא שמא מצרף קשה דהכא משמע דבצירוף אסר ר' יהודה נמי דבר שאין מתכוין ובפרק אמר להם הממונה גריס רש"י ה"מ דאורייתא אבל הכא צירוף דרבנן ול"ג אין שבות במקדש ומפרש דדוקא בדבר שהוא מן התורה אית ליה לר' יהודה דבר שאין מתכוין אסור אבל בצירוף שהוא דרבנן לא ומיהו בלאו הכי קשה לפי' דהא ר' יהודה אסר בגרירה במתניתין דביצה דפרק י"ט (דף כג:) דתנן ואינה נגררת אלא ע"ג כלים דמשמע אבל ע"ג קרקע לא ומוקמינא כר' יהודה דאסר באין מתכוין אע"ג דבגרירה ליכא איסורא דאורייתא אפי' במתכוין כדמשמע בסוף פירקין דהוי חורש כלאחר יד ועוד דשמעתא דהתם קשה דמשני אביי אפי' תימא כשהגיע לצירוף דבר שאינו מתכוין מותר ופריך ומי אמר אביי הכי והתניא ימול בשר ערלתו אפי' במקום בהרת יקוץ דברי רבי אושעיא והוינן בה קרא ל"ל ואמר אביי לא נצרכה אלא לר' יהודה דאמר דבר שאין מתכוין אסור והשתא אמאי לא מייתי ההיא דביצה דהיא משנה שלמה דאסר ר' יהודה דבר שאין מתכוין ומייתי מילתיה דאביי ועוד מוחק הספר דגרס ואין שבות במקדש לכך נראה לפרש התם אביי אמר אפילו כו' דבר שאין מתכוין מותר פי' מותר לר' יהודה ולא אסר ליה ר' יהודה דבר שאין מתכוין אלא מדרבנן ופריך מימול בשר ערלתו דמוקי אביי דאיצטריך לר' יהודה קרא א"כ ש"מ דאסר ר' יהודה אין מתכוין מן התורה ומשני וה"ג ה"מ בכל התורה כולה פי' בכל התורה כולה חוץ משבת אסור מן התורה אבל צירוף דגבי שבת לא אסור אין מתכוין אלא מדרבנן דכיון דאין מתכוין לא הויא מלאכת מחשבת ושרי דאין שבות במקדש והשתא א"ש הכא וסוגיא דהתם וקשה דבפרק ספק אכל (כריתות דף כ: ושם) א"ר אשי כגון שנתכוין לכבות העליונות והובערו התחתונות מאליהן ת"ק סבר לה כר"י דאמר דבר שאין מתכוין אסור ולכך קאמר דחייב חטאת ומאן דפטר כר"ש דאמר דבר שאין מתכוין מותר אלמא משמע דדבר שאין מתכוין אסור לר"י אפי' בשבת מן התורה וי"ל דהתם הוי פסיק רישיה שאי אפשר כלל לכבות העליונות אם לא יובערו התחתונות וחשיב מלאכת מחשבת ואע"ג דהוי פסיק רישיה פטר ר"ש משום דהויא מלאכה שאינה צריכה לגופה דאינו צריך להבערת התחתונות והא דנקט לישנא מתכוין ושאין מתכוין ולא נקט ת"ק כר"י דאמר מלאכה שאינה צריכה כו' משום רבותא דר"י נקט דלא תימא דלא מחייב ר"י מלאכה שאינה צריכה לגופה אלא במקום שמתכוין לעשות המלאכה כגון מכבה גחלת של עץ שלא יזוקו רבים שמתכוין לכיבוי אבל התם שאינו מתכוין להבעיר התחתונות לא קמ"ל כיון דהוי פסיק רישיה חייב ובההיא דהחותה גחלים להתחמם והובערו מאליהן נקט הא ר"י דאמר מלאכה שאינה צריכה לגופה חייב הא ר"ש כו' אע"ג דאין כוונתו להבעיר מדפטר ר"ש דאי כוונתו להבעיר הויא צריכה לגופה מ"מ כיון דניחא ליה בהך הבערה לא קרינן ביה שאינו מתכוין ולהכי לא נקט לישנא דאין מתכוין אבל בנתכוין לכבות העליונות לא ניחא ליה בהבערת התחתונות כלל שהרי בא לכבות שייך לישנא דאין מתכוין אע"ג דהוי פסיק רישיה ור"ש שרי בחותה גחלים להתחמם אע"ג דבפרק הבונה (לקמן שבת קנ. ושם) משמע דהתולש לאכילה או לבהמה בארעא דידיה חייב חטאת בכל שהוא אע"ג דאין מתכוין ליפות הקרקע לא דמי לכל מלאכה שאינה צריכה לגופה כגון חותה להתחמם דהתם אע"פ שאין מתכוין ליפות אנן סהדי דניחא ליה אבל בחותה אינו נהנה בהבערה זו דבלא הבערה זו יתחמם וכיון שאינו נהנה בברור לא נתכוון להבעיר והויא מלאכה שאינה צריכה לו:
 
 
 
@@ -12061,7 +12040,7 @@ We see from here that a Kli Sheini does not cook
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/43b:5:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/43b:5:1)
 
 
-כבר תירגמ' רב הונא לשמעתיך - בפרק בתרא (דף קנד:) משמע דאית ליה נמי לרב הונא דאסור לבטל כלי מהיכנו דפריך אמילתיה דקאמר התם רב הונא היתה בהמתו טעונה כלי זכוכית מביא כרים וכסתות ומניח תחתיהן והא קמבטל כלי מהיכנו ומשני בשליפי זוטרי וא"ת אכתי תקשה ליה התם דהא רב הונא סבר הכא דאין כלי ניטל אלא לדבר הניטל וי"ל דמיירי בצריך למקומו וא"ת וכי פריך ליה התם מההיא דהיתה בהמתו טעונה טבל ועששית לימא דמיירי באין צריך למקומו וי"ל דהוה מצי לשנויי הכי דה"נ הוה מצי לשנויי בשליפי רברבי ור"י מתרץ דאיסור דאין כלי ניטל אלא לדבר הניטל שרי . היכא דאיכא הפסד מרובה וכן משמע דקאמר התם מהו דתימא כי היכי דלהפסד מרובה חששו כו' משמע חששו והתירו לטלטל אף לדבר שאינו ניטל דמה חששו להתיר אם לא זה האיסור:
+כבר תירגמ' רב הונא לשמעתיך - בפרק בתרא (דף קנד:) משמע דאית ליה נמי לרב הונא דאסור לבטל כלי מהיכנו דפריך אמילתיה דקאמר התם רב הונא היתה בהמתו טעונה כלי זכוכית מביא כרים וכסתות ומניח תחתיהן והא קמבטל כלי מהיכנו ומשני בשליפי זוטרי וא"ת אכתי תקשה ליה התם דהא רב הונא סבר הכא דאין כלי ניטל אלא לדבר הניטל וי"ל דמיירי בצריך למקומו וא"ת וכי פריך ליה התם מההיא דהיתה בהמתו טעונה טבל ועששית לימא דמיירי באין צריך למקומו וי"ל דהוה מצי לשנויי הכי דה"נ הוה מצי לשנויי בשליפי רברבי ור"י מתרץ דאיסור דאין כלי ניטל אלא לדבר הניטל שרי היכא דאיכא הפסד מרובה וכן משמע דקאמר התם מהו דתימא כי היכי דלהפסד מרובה חששו כו' משמע חששו והתירו לטלטל אף לדבר שאינו ניטל דמה חששו להתיר אם לא זה האיסור:
 
 
 
@@ -12763,7 +12742,7 @@ We see from here that a Kli Sheini does not cook
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/48b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/48b:1:1)
 
 
-וכי מה בין זה למגופת חבית - פי' בקונטרס דתניא לקמן בפרק חבית (שבת דף קמו. ושם) רשב"ג אומר מתיזה בסייף ומניחה לפני האורחין ואין נראה לר"י דא"כ מאי משני זה חיבור וזה אינו חיבור התם נמי חיבור הוא דרשב"ג שרי להתיז אפילו גוף החבית עם המגופה כדמוכח התם דבעו מיניה מרב ששת מהו למיברז חביתא בבורטיא כו' אמר להו לפתחא קא מכוין ואסור ופריך מהא דשרי רשב"ג להתיז ראשה בסייף ומשני התם ודאי לעין יפה קא מכוין אבל הכא אי לעין יפה קא מכוין ליפתחיה מיפתח והא דאסר למיברז חביתא היינו בגוף החבית דחביתא חבית גופא משמע ועוד דמגופה שרי דתנן במתני' אין נוקבין מגופה של חבית דברי רבי יהודה וחכמים מתירין משמע דשרי רשב"ג אפי' בגוף החבית דלעין יפה קא מיכוין והכי הוה ליה לשנויי בשמעתין הכא לפתחא מכוין התם לעין יפה מכוין ופיר"ת וכי מה בין זה. לנקיבת מגופת חבית דתנן בפ' חבית (גם זהשם) אין נוקבין מגופת חבית דברי ר' יהודה וחכמים מתירין וא"ת [התם] לכ"ע לא מיחייב חטאת כדאמר התם בגמ' דבר תורה כל פתח שאינו עשוי להכניס ולהוציא אינו פתח אבל הכא פתח בית הצואר עשוי הוא להכניס ולהוציא ואם כן מאי קשיא ליה ויש לומר דהכי פריך כיון דמחייבת חטאת בפותח בית הצואר משום דעשוי להכניס ולהוציא א"כ נמי גבי מגופה אם עשוי להכניס . ולהוציא היה חייב חטאת הלכך השתא נמי שאינו עשוי אלא להוציא היה לאסור מדרבנן ומשני זה חיבור וזה אינו חיבור שהמגופה אינה מן החבית ואפילו אם היה עשוי נקב שבמגופה להכניס ולהוציא לא היה חייב חטאת לכך שרו רבנן:
+וכי מה בין זה למגופת חבית - פי' בקונטרס דתניא לקמן בפרק חבית (שבת דף קמו. ושם) רשב"ג אומר מתיזה בסייף ומניחה לפני האורחין ואין נראה לר"י דא"כ מאי משני זה חיבור וזה אינו חיבור התם נמי חיבור הוא דרשב"ג שרי להתיז אפילו גוף החבית עם המגופה כדמוכח התם דבעו מיניה מרב ששת מהו למיברז חביתא בבורטיא כו' אמר להו לפתחא קא מכוין ואסור ופריך מהא דשרי רשב"ג להתיז ראשה בסייף ומשני התם ודאי לעין יפה קא מכוין אבל הכא אי לעין יפה קא מכוין ליפתחיה מיפתח והא דאסר למיברז חביתא היינו בגוף החבית דחביתא חבית גופא משמע ועוד דמגופה שרי דתנן במתני' אין נוקבין מגופה של חבית דברי רבי יהודה וחכמים מתירין משמע דשרי רשב"ג אפי' בגוף החבית דלעין יפה קא מיכוין והכי הוה ליה לשנויי בשמעתין הכא לפתחא מכוין התם לעין יפה מכוין ופיר"ת וכי מה בין זה. לנקיבת מגופת חבית דתנן בפ' חבית (גם זהשם) אין נוקבין מגופת חבית דברי ר' יהודה וחכמים מתירין וא"ת [התם] לכ"ע לא מיחייב חטאת כדאמר התם בגמ' דבר תורה כל פתח שאינו עשוי להכניס ולהוציא אינו פתח אבל הכא פתח בית הצואר עשוי הוא להכניס ולהוציא ואם כן מאי קשיא ליה ויש לומר דהכי פריך כיון דמחייבת חטאת בפותח בית הצואר משום דעשוי להכניס ולהוציא א"כ נמי גבי מגופה אם עשוי להכניס ולהוציא היה חייב חטאת הלכך השתא נמי שאינו עשוי אלא להוציא היה לאסור מדרבנן ומשני זה חיבור וזה אינו חיבור שהמגופה אינה מן החבית ואפילו אם היה עשוי נקב שבמגופה להכניס ולהוציא לא היה חייב חטאת לכך שרו רבנן:
 
 
 
@@ -13994,7 +13973,7 @@ Even though they would not accept [the criticism], let the Master admonish them 
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/57b:14:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/57b:14:1)
 
 
-אי כבלא דעבדא תנן - תימה אי כבלא דעבדא תנן אמאי קתני טפי גבי אשה וי"ל דבעי למיתני בסיפא דמתני' יוצאה בכבול ובפאה נכרית לחצר ופאה נכרית לא שייכא אלא באשה וא"ת אמאי לא תני נמי ברישא פאה נכרית בהדי כבול דאין יוצאין בה לרה"ר ויש לומר דמילתא דפשיטא היא דאסור לצאת בה . לרה"ר דודאי משלפה משום דמחכו עלה וא"ת אי כבלא דעבדא תנן אמאי שרי בחצר טפי משאר דברים אבל אי כיפה של צמר תנן ניחא דשרי בחצר שלא תתגנה על בעלה כדמפרש עולא לקמן (שבת דף ס':) וי"ל דכבלא דעבדא שרי כדי לעשות בו קורת רוח לרבו שאם היה כל היום בלא כבול אפילו בחצר בדבר מועט שיעשה העבד כנגד רבו סבור רבו שדעתו למרוד בו ואתי לידי קטטה ולקמן דפירש"י דבסיפא מודו כ"ע דכבול כיפה של צמר היא קשה לר"י דהא משמע הכא למ"ד כבלא דעבדא תנן שרי כיפה של צמר אף לרה"ר:
+אי כבלא דעבדא תנן - תימה אי כבלא דעבדא תנן אמאי קתני טפי גבי אשה וי"ל דבעי למיתני בסיפא דמתני' יוצאה בכבול ובפאה נכרית לחצר ופאה נכרית לא שייכא אלא באשה וא"ת אמאי לא תני נמי ברישא פאה נכרית בהדי כבול דאין יוצאין בה לרה"ר ויש לומר דמילתא דפשיטא היא דאסור לצאת בה לרה"ר דודאי משלפה משום דמחכו עלה וא"ת אי כבלא דעבדא תנן אמאי שרי בחצר טפי משאר דברים אבל אי כיפה של צמר תנן ניחא דשרי בחצר שלא תתגנה על בעלה כדמפרש עולא לקמן (שבת דף ס':) וי"ל דכבלא דעבדא שרי כדי לעשות בו קורת רוח לרבו שאם היה כל היום בלא כבול אפילו בחצר בדבר מועט שיעשה העבד כנגד רבו סבור רבו שדעתו למרוד בו ואתי לידי קטטה ולקמן דפירש"י דבסיפא מודו כ"ע דכבול כיפה של צמר היא קשה לר"י דהא משמע הכא למ"ד כבלא דעבדא תנן שרי כיפה של צמר אף לרה"ר:
 
 
 
@@ -14417,7 +14396,7 @@ Even though they would not accept [the criticism], let the Master admonish them 
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/60b:17:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/60b:17:1)
 
 
-השתא חמש שרינן כו' - בפרק קמא דסוכה (ד' ב: ושם) גבי רבי יהודה מכשיר עד ארבעים וחמשים אמה לא פריך השתא חמשים כו' וכן בריש אע"פ (כתובות דף נז. ושם) גבי אבל חכמים אומרים משהה אדם עם אשתו אפילו שתים ושלש שנים בלא כתובה ונראה לר"י דכל היכא דפשיטא ליה דבעי למימר אפי' טובא לא פריך אבל הכא ליכא לפרושי ד' וה' אפילו טובא דא"כ התרתה סנדל המסומר וכן בפרק בנות כותים (נדה דף לז: ושם) פריך [גבי] וכמה היא קישוייה ר' מאיר אומר אפילו מ' ונ' יום דליכא למימר אפילו טובא דאין סברא שיחשב דם קישוי מיום תחילת עיבורה ומשמע ליה בכל הני דשיעורא בתרא דוקא ולהכי פריך דלימא שיעורא בתרא ולא לימא שיעורא קמא ולקמן בפרק מפנין ד' וה' קופות (שבת דף קכו:) פריך נמי השתא חמש שרי ד' כו' משמע ליה דטפי לא שרינן משום טורח שבת ומשני רב חסדא ד' מאוצר קטן חמש מאוצר גדול ושמואל משני ד' וה' אפילו טובא כדאמרי אינשי דסבר אפילו טובא מצי לפנות ובלבד שלא יגמור את האוצר פי' קרקעית האוצר משום אשוויי גומות וכדאמרן התם וא"ת דבפרק אע"פ (כתובות דף ס. ושם) אמרינן תינוק יונק והולך אפילו ד' וה' שנים ולא פריך אף על גב דהוי דוקא . מדפריך התם מחבילתו על כתפו ומשני אידי ואידי חד שיעורא וי"ל הא בכחוש הא בבריא והא דאמרינן בפרק הזרוע (חולין דף קלב:) כהן טבח שתים וג' שבתות פטור מן המתנות מכאן ואילך חייב במתנות אומר ר"י דנקט שתים לרבי דאית ליה בהבא על יבמתו (יבמות דף סד:) דבתרי זימני הויא חזקה וג' לרשב"ג:
+השתא חמש שרינן כו' - בפרק קמא דסוכה (ד' ב: ושם) גבי רבי יהודה מכשיר עד ארבעים וחמשים אמה לא פריך השתא חמשים כו' וכן בריש אע"פ (כתובות דף נז. ושם) גבי אבל חכמים אומרים משהה אדם עם אשתו אפילו שתים ושלש שנים בלא כתובה ונראה לר"י דכל היכא דפשיטא ליה דבעי למימר אפי' טובא לא פריך אבל הכא ליכא לפרושי ד' וה' אפילו טובא דא"כ התרתה סנדל המסומר וכן בפרק בנות כותים (נדה דף לז: ושם) פריך [גבי] וכמה היא קישוייה ר' מאיר אומר אפילו מ' ונ' יום דליכא למימר אפילו טובא דאין סברא שיחשב דם קישוי מיום תחילת עיבורה ומשמע ליה בכל הני דשיעורא בתרא דוקא ולהכי פריך דלימא שיעורא בתרא ולא לימא שיעורא קמא ולקמן בפרק מפנין ד' וה' קופות (שבת דף קכו:) פריך נמי השתא חמש שרי ד' כו' משמע ליה דטפי לא שרינן משום טורח שבת ומשני רב חסדא ד' מאוצר קטן חמש מאוצר גדול ושמואל משני ד' וה' אפילו טובא כדאמרי אינשי דסבר אפילו טובא מצי לפנות ובלבד שלא יגמור את האוצר פי' קרקעית האוצר משום אשוויי גומות וכדאמרן התם וא"ת דבפרק אע"פ (כתובות דף ס. ושם) אמרינן תינוק יונק והולך אפילו ד' וה' שנים ולא פריך אף על גב דהוי דוקא מדפריך התם מחבילתו על כתפו ומשני אידי ואידי חד שיעורא וי"ל הא בכחוש הא בבריא והא דאמרינן בפרק הזרוע (חולין דף קלב:) כהן טבח שתים וג' שבתות פטור מן המתנות מכאן ואילך חייב במתנות אומר ר"י דנקט שתים לרבי דאית ליה בהבא על יבמתו (יבמות דף סד:) דבתרי זימני הויא חזקה וג' לרשב"ג:
 
 
 "In the first chapter of Sukkah (page 4b and there), regarding Rabbi Yehuda, who permits [a sukkah height] up to forty or fifty cubits, it does not ask 'now fifty, etc.' Similarly, in the beginning of 'Although' (Ketubot page 57a and there), regarding 'But the sages say, a person can stay with his wife even two or three years without a marriage contract,' it appears to Rabbi Yitzchak that whenever it is clear that they mean 'even much more,' they do not question it. But here, there is no reason to interpret 'four or five' as 'even much more,' because if so, [it would imply leniency regarding] a sandal with nails. And similarly, in the chapter of the 'Daughters of Cutheans' (Niddah page 37b and there), it asks regarding 'and how long is her labor?' Rabbi Meir says 'even forty or fifty days,' because there is no reason to say 'even much more,' as it is unreasonable to consider labor blood from the beginning of pregnancy. And it appears in all these cases that the latter measure is exact, which is why they question, 'let it say the latter measure' rather than the first. And later, in 'Removing Four or Five Baskets' (Shabbat 126b), it also questions, 'now five are allowed, so four...' showing that no more is permitted due to the burden of Shabbat. Rav Chisda explains, 'four from a small storage room, five from a large one,' and Shmuel explains, 'four or five, even many,' as people say that many may be removed as long as the storage floor is not completely cleared to avoid leveling pits, as explained there. And if you ask: in the chapter 'Although' (Ketubot 60a and there), we say, 'a child may nurse even four or five years,' and it does not question this, even though it seems exact. Since there, it questions 'with his bundle on his shoulder' and answers that both are one measure, one can say this is for a lean child and this for a strong child. And as we say in the chapter 'The Forearm' (Chullin 132b), a Kohen butcher is exempt from gifts for two or three weeks, but after that, he is obligated. Rabbi Yitzchak explains that it mentions two for Rabbi, who holds in 'The One Who Has Relations with His Brother’s Wife' (Yevamot 64a) that a presumption is established after two occurrences, and three for Rabbi Shimon ben Gamliel."
@@ -15488,14 +15467,6 @@ A convert who converted among the Gentiles: before three [a beit din] and they d
 נתכוין להגביה את התלוש - פירש בקונטרס כגון סכין מוטל בערוגת ירק ונתכוין להגביה וחתך את המחובר א"כ הא דפליגי בנתכוין לחתוך את התלוש וחתך את המחובר היינו לחתוך תלוש וחתך מחובר אחר אבל לחתוך מחובר זה וחתך מחובר אחר משמע דחייב לכ"ע וקשה לר"ת דבסוף פ' ספק אכל (כריתות יט:) אמר שמואל המתעסק בחלבים ועריות חייב שכן נהנה בשבת פטור דמלאכת מחשבת אסרה תורה ומוכח התם דאפילו בנתכוין ללקוט תאנה זו וליקט תאנה אחרת פטר שמואל ולקמן בפרק הזורק (שבת דף צז:) פטר רבא נתכוין לזרוק ארבע וזרק שמנה כי לא אמר כל מקום שתרצה תנוח וכל שכן בנתכוין לזרוק בצד זה וזרק בצד אחר דלא נעשה כלל רצונו או נתכוין לחתוך מחובר זה וחתך מחובר אחר דפטור ונראה לר"ת דהכא מיירי בנתכוין לחתוך תלוש ונמצא שהוא מחובר וחותך מה שהיה מתכוין אלא שלא היה יודע שהיה מחובר ופליגי אביי ורבא בקרא דאשר חטא בה דמוקי ליה רבי אליעזר בפרק ספק אכל (שם יט:) פרט למתעסק והכי איתא התם בהדיא דקאמר עלה לרבא משכחת לה שנתכוין לחתוך את התלוש וחתך את המחובר לאביי שנתכוין להגביה את התלוש כו' ושמואל דפטר מטעם מלאכת מחשבת היינו בנתכוין לחתוך מחובר זה וחתך מחובר אחר דלא נעשה מחשבתו והשתא אתי שפיר דקאמר לקמן דמפרש שגג בלא מתכוין דשאר מצות היכי דמי כגון דסבור שומן הוא ואכלו דהיינו ממש דומיא דשבת לפר"ת:
 
 
-###### Tosafot on Shabbat 72b:1:2
-
-[https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:1:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:1:2)
-
-
-רבא אמר פטור - ואם תאמר והא אמר בפרק בן סורר ומורה (סנהדרין דף עד.) דע"ז וגילוי עריות ושפיכות דמים יהרג ואל יעבור אם כן אפילו לא מקבל ליה חייב ואין לומר דרבא לטעמיה דאמר במס' ע"ז בפרק ר' ישמעאל (עבודה זרה דף נד.) דאפילו בע"ז בצינעא וחי בהם ולא שימות בהם והא דקאמר רבא בפ"ב דכתובות (דף יט.) גבי עדים שאמרו להם חתמו שקר כו' שאין לך דבר שעומד בפני פיקוח נפש אלא ע"ז וגילוי עריות ושפיכות דמים ה"פ אפילו מאן דמחמיר לא מחמיר אלא בע"ז ג"ע ושפיכות דמים דאם כן דטעמא דרבא דפטר הוי משום הכי מאי מייתי אביי בפ' ד' מיתות (סנהדרין סא:) מכמה ברייתות לימא דאתיא כמ"ד בפרק בן סורר (כם עד.) יהרג ואל יעבור דפלוגתא דתנאי היא וי"ל דסבר רבא דאפי' למ"ד דחייב למסור את עצמו אם לא מסר עצמו לא מיחייב מיתה בבית דין וקשה לרשב"א דאמר רבא במסכת ע"ז הכל היו בכלל לא תעבדם כשפרט לך הכתוב וחי בהם יצא אונס משמע דלא מפיק אלא אונס מיתה אבל שאר אונסין הוו בכלל לא תעבדם וחייב) והכא פטור אפי' מאהבה דליכא אונס מיתה וי"מ דההיא דאמר יהרג ואל יעבור היינו בסתם אע"ג דלא מקבל עליה לאלוה אבל הכא במפרש דקעביד מאהבה ומיראה אי נמי אפילו בסתם ובע"ז שהכל אין עובדין אותה אלא מאהבה ומיראה דומיא דהמן דמייתי עלה התם להם אי אתה משתחוה אבל אתה משתחוה לאדם כמותך יכול אפי' נעבד כהמן ת"ל לא תעבדם [וקאמר רבא כהמן ולא כהמן דאילו התם מיראה והכא לאו מיראה] ומההיא גופא נמי יש לדקדק דחייב אע"ג דלא קבל עליה באלוה דמשמע דאסר נעבד כהמן דומיא דאדם שכמותך דשרי והיינו בלא קיבלו עליו באלוה ועוד דאמר בפרק ד' מיתות (סנהדרין דף ס:) הפוער עצמו לפעור זו היא עבודתו אע"ג דקא מכוין לבזוייא הזורק אבן למרקוליס זו היא עבודתו אע"ג דקא מכוין למירגמיה אלמא דחייב אע"פ שאין מקבל עליו באלוה ומיהו יש לפרש אע"ג דקא מכוין לבזוייא מכוין לעובדה דרך בזיון וברגימה זו והא דלא דחי ראיות דאביי בעובד מאהבה ומיראה סתם משום דסתם עובד כמדעתו דמי וא"ת ולמאי דפטר רבא אמאי לא השתחוה מרדכי להמן וי"ל כדאמרינן במדרש ששתי צורות היו על לבו ועוד משום קידוש השם כדאשכחן בירושלמי במסכת שביעית בפ"ד כגון פפוס ולולינוס אחיו שנתנו להם מים בזכוכית צבועה ולא קבלו מהם:
-
-
 
 ### Line 6
 
@@ -15510,6 +15481,14 @@ A convert who converted among the Gentiles: before three [a beit din] and they d
 ###### Tosafot on Shabbat 72b:6:2
 
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:6:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:6:2)
+
+
+רבא אמר פטור - ואם תאמר והא אמר בפרק בן סורר ומורה (סנהדרין דף עד.) דע"ז וגילוי עריות ושפיכות דמים יהרג ואל יעבור אם כן אפילו לא מקבל ליה חייב ואין לומר דרבא לטעמיה דאמר במס' ע"ז בפרק ר' ישמעאל (עבודה זרה דף נד.) דאפילו בע"ז בצינעא וחי בהם ולא שימות בהם והא דקאמר רבא בפ"ב דכתובות (דף יט.) גבי עדים שאמרו להם חתמו שקר כו' שאין לך דבר שעומד בפני פיקוח נפש אלא ע"ז וגילוי עריות ושפיכות דמים ה"פ אפילו מאן דמחמיר לא מחמיר אלא בע"ז ג"ע ושפיכות דמים דאם כן דטעמא דרבא דפטר הוי משום הכי מאי מייתי אביי בפ' ד' מיתות (סנהדרין סא:) מכמה ברייתות לימא דאתיא כמ"ד בפרק בן סורר (שם עד.) יהרג ואל יעבור דפלוגתא דתנאי היא וי"ל דסבר רבא דאפי' למ"ד דחייב למסור את עצמו אם לא מסר עצמו לא מיחייב מיתה בבית דין וקשה לרשב"א דאמר רבא במסכת ע"ז הכל היו בכלל לא תעבדם כשפרט לך הכתוב וחי בהם יצא אונס משמע דלא מפיק אלא אונס מיתה אבל שאר אונסין הוו בכלל לא תעבדם וחייב והכא פטור אפי' מאהבה דליכא אונס מיתה וי"מ דההיא דאמר יהרג ואל יעבור היינו בסתם אע"ג דלא מקבל עליה לאלוה אבל הכא במפרש דקעביד מאהבה ומיראה אי נמי אפילו בסתם ובע"ז שהכל אין עובדין אותה אלא מאהבה ומיראה דומיא דהמן דמייתי עלה התם להם אי אתה משתחוה אבל אתה משתחוה לאדם כמותך יכול אפי' נעבד כהמן ת"ל לא תעבדם [וקאמר רבא כהמן ולא כהמן דאילו התם מיראה והכא לאו מיראה] ומההיא גופא נמי יש לדקדק דחייב אע"ג דלא קבל עליה באלוה דמשמע דאסר נעבד כהמן דומיא דאדם שכמותך דשרי והיינו בלא קיבלו עליו באלוה ועוד דאמר בפרק ד' מיתות (סנהדרין דף ס:) הפוער עצמו לפעור זו היא עבודתו אע"ג דקא מכוין לבזוייא הזורק אבן למרקוליס זו היא עבודתו אע"ג דקא מכוין למירגמיה אלמא דחייב אע"פ שאין מקבל עליו באלוה ומיהו יש לפרש אע"ג דקא מכוין לבזוייא מכוין לעובדה דרך בזיון וברגימה זו והא דלא דחי ראיות דאביי בעובד מאהבה ומיראה סתם משום דסתם עובד כמדעתו דמי וא"ת ולמאי דפטר רבא אמאי לא השתחוה מרדכי להמן וי"ל כדאמרינן במדרש ששתי צורות היו על לבו ועוד משום קידוש השם כדאשכחן בירושלמי במסכת שביעית בפ"ד כגון פפוס ולולינוס אחיו שנתנו להם מים בזכוכית צבועה ולא קבלו מהם:
+
+
+###### Tosafot on Shabbat 72b:6:3
+
+[https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:6:3](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/72b:6:3)
 
 
 באומר מותר - והא דמעטינן בפ"ב דמכות (דף ז: ושם) בשגגה פרט לאומר מותר שאני גבי גלות דטובא בשגגה כתיבי התם ולהכי נמי אמר בסוף פ"ב דב"ק (דף כו: ושם) היתה אבן מונחת לו בחיקו ולא הכיר בה מעולם לענין גלות פטור מבשגגה לענין שבת פטור משום דבעינן מלאכת מחשבת והשתא תיפוק ליה דגבי שבת נמי כתיב בשגגה אלא ודאי דוקא גבי גלות ממעטינן משום דכתיבי בשגגה טובא:
@@ -16302,7 +16281,7 @@ One who minces beets: Grinding applies specifically with beets, but other foods
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/79b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/79b:1:1)
 
 
-קלף ודוכסוסטוס כו' - גויל הוא עור שלם אלא שהשירו השיער והיינו דאמר בריש בבא בתרא (דף ג.) גויל אבני דלא משפיין אלמא שאינו מתוקן קרי גויל וכשחולקין אותו לשנים אותו שכלפי שיער קרוי קלף וכלפי בשר הוא דוכסוסטוס ואומר ר"ת דבלשון יון קורין לבשר סוסטוס ודוך פי' מקום כמו דוך פלן לכך קרי ליה דוכסוסטוס כלומר מקום בשר וקלפים שלנו יש להן דין קלף וכותבין עליהן ס"ת תפילין ומזוזות לצד בשר ודלא כאומר שקלפים שלנו הם דוכסוסטוס לפי שמגררין האומנין המתקנים אותן קליפתן העליונה ונשאר הדוכסוסטוס דא"כ היאך כותבין עליהם תפילין דמסקינן הכא דתפילין דוקא על הקלף וי"מ דקלף ודוכסוסטוס אינם מעופצים וקשה דא"כ פסול לכתוב עליהן ס"ת ותפילין ומזוזות דבעינן ספר ולהכי פסיל במסכת מגילה (דף יט: ושם) לכתוב מגילה על הדפתרא משום דנקראת ספר ולקמן משמע דכשרין וא"ת קלפים שלנו דלא עפיצן היכי מיתכשרי ואומר ר"ת דתיקון שלנו חשיב כעיפוץ וכן משמע בהקומץ רבה (מנחות לח:) דקאמר קרע הבא בב' יתפור בג' אל יתפור ותניא אידך בשלש יתפור בד' אל יתפור ולא פליגי הא דעפיצן הא דלא עפיצן אלמא ס"ת כשר בלא עפיץ והיינו בתיקון טוב כשלנו ובפ"ק דגיטין (דף יא.) גבי שטר והא בעינן דבר שאינו יכול . להזדייף ומשני דעפיצן משמע דאי לא עפיצן יכול להזדייף ופסול ואנן סהדי דשלנו אינו יכול להזדייף אלמא חשוב כעפיץ:
+קלף ודוכסוסטוס כו' - גויל הוא עור שלם אלא שהשירו השיער והיינו דאמר בריש בבא בתרא (דף ג.) גויל אבני דלא משפיין אלמא שאינו מתוקן קרי גויל וכשחולקין אותו לשנים אותו שכלפי שיער קרוי קלף וכלפי בשר הוא דוכסוסטוס ואומר ר"ת דבלשון יון קורין לבשר סוסטוס ודוך פי' מקום כמו דוך פלן לכך קרי ליה דוכסוסטוס כלומר מקום בשר וקלפים שלנו יש להן דין קלף וכותבין עליהן ס"ת תפילין ומזוזות לצד בשר ודלא כאומר שקלפים שלנו הם דוכסוסטוס לפי שמגררין האומנין המתקנים אותן קליפתן העליונה ונשאר הדוכסוסטוס דא"כ היאך כותבין עליהם תפילין דמסקינן הכא דתפילין דוקא על הקלף וי"מ דקלף ודוכסוסטוס אינם מעופצים וקשה דא"כ פסול לכתוב עליהן ס"ת ותפילין ומזוזות דבעינן ספר ולהכי פסיל במסכת מגילה (דף יט: ושם) לכתוב מגילה על הדפתרא משום דנקראת ספר ולקמן משמע דכשרין וא"ת קלפים שלנו דלא עפיצן היכי מיתכשרי ואומר ר"ת דתיקון שלנו חשיב כעיפוץ וכן משמע בהקומץ רבה (מנחות לח:) דקאמר קרע הבא בב' יתפור בג' אל יתפור ותניא אידך בשלש יתפור בד' אל יתפור ולא פליגי הא דעפיצן הא דלא עפיצן אלמא ס"ת כשר בלא עפיץ והיינו בתיקון טוב כשלנו ובפ"ק דגיטין (דף יא.) גבי שטר והא בעינן דבר שאינו יכול להזדייף ומשני דעפיצן משמע דאי לא עפיצן יכול להזדייף ופסול ואנן סהדי דשלנו אינו יכול להזדייף אלמא חשוב כעפיץ:
 
 
 
@@ -16417,7 +16396,7 @@ One who minces beets: Grinding applies specifically with beets, but other foods
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/80a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/80a:4:1)
 
 
-והא אמר רבא תוך שלשה לרבנן צריך הנחה ע"ג משהו - תימה לר"י דתנן לקמן בריש הזורק (שבת דף צו.) הזורק מרה"י לרה"י ורה"ר באמצע ר' עקיבא מחייב וחכמים פוטרין ותני עלה בגמרא [צז.] תוך ג' לד"ה חייב אלמא לכ"ע לא בעינן הנחה ע"ג משהו תוך ג' ותירץ דרבא סבר כרבי יהודה דהמוצא תפילין (עירובין צז:) גבי היה קורא על ראש הגג כו' רבי יהודה אומר אפילו אינו מסולק מן הארץ . אלא מלא החוט גוללו אצלו וטעמא דאפילו אין איגודו בידו ליכא איסור אם מביאו אצלו דבעי הנחה ע"ג משהו כדאמר התם בגמרא וא"ת ומאי פריך התם לימא רבא כתנאי אמרה לשמעתיה דע"כ כתנאי אמרה דתנא דברייתא דהזורק לא סבר כוותיה וי"ל דהכי פריך לימא כתנאי דמתניתין דהתם אמרה לשמעתיה דבהא לא קפיד אם תנא דברייתא פליג עליה אלא דלא ליפלגו עליה רבנן דמתניתין דהתם מיהו תימה לר"י דלקמן בהזורק (שבת דף צז:) תנא מרה"י לרשות הרבים ועבר ד' אמות ברה"ר ר' יהודה מחייב וחכמים פוטרין ומסיק לעולם רבי יהודה חדא הוא דמחייב וחכמים פוטרין לגמרי ומשכחת לה דאמר עד דנפקא לרה"ר תנוח דרבי יהודה סבר אמרי' קלוטה כמי שהונחה דמיא אלמא לא בעינן לרבי יהודה הנחה ע"ג משהו ונראה לר"י דהתם מיירי במתגלגל ברה"ר ועדיף משאר קלוטה באויר והוי כמונח לרבי יהודה והא דקשה ממתני' דהתם דקתני זרק לתוך ארבע אמות ונתגלגל חוץ לארבע כו' שם [בד"ה אחזתז] נפרש בעז"ה:
+והא אמר רבא תוך שלשה לרבנן צריך הנחה ע"ג משהו - תימה לר"י דתנן לקמן בריש הזורק (שבת דף צו.) הזורק מרה"י לרה"י ורה"ר באמצע ר' עקיבא מחייב וחכמים פוטרין ותני עלה בגמרא [צז.] תוך ג' לד"ה חייב אלמא לכ"ע לא בעינן הנחה ע"ג משהו תוך ג' ותירץ דרבא סבר כרבי יהודה דהמוצא תפילין (עירובין צז:) גבי היה קורא על ראש הגג כו' רבי יהודה אומר אפילו אינו מסולק מן הארץ אלא מלא החוט גוללו אצלו וטעמא דאפילו אין איגודו בידו ליכא איסור אם מביאו אצלו דבעי הנחה ע"ג משהו כדאמר התם בגמרא וא"ת ומאי פריך התם לימא רבא כתנאי אמרה לשמעתיה דע"כ כתנאי אמרה דתנא דברייתא דהזורק לא סבר כוותיה וי"ל דהכי פריך לימא כתנאי דמתניתין דהתם אמרה לשמעתיה דבהא לא קפיד אם תנא דברייתא פליג עליה אלא דלא ליפלגו עליה רבנן דמתניתין דהתם מיהו תימה לר"י דלקמן בהזורק (שבת דף צז:) תנא מרה"י לרשות הרבים ועבר ד' אמות ברה"ר ר' יהודה מחייב וחכמים פוטרין ומסיק לעולם רבי יהודה חדא הוא דמחייב וחכמים פוטרין לגמרי ומשכחת לה דאמר עד דנפקא לרה"ר תנוח דרבי יהודה סבר אמרי' קלוטה כמי שהונחה דמיא אלמא לא בעינן לרבי יהודה הנחה ע"ג משהו ונראה לר"י דהתם מיירי במתגלגל ברה"ר ועדיף משאר קלוטה באויר והוי כמונח לרבי יהודה והא דקשה ממתני' דהתם דקתני זרק לתוך ארבע אמות ונתגלגל חוץ לארבע כו' שם [בד"ה אחזתז] נפרש בעז"ה:
 
 
 
@@ -20039,6 +20018,17 @@ One who minces beets: Grinding applies specifically with beets, but other foods
 
 
 
+### Line 11
+
+###### Tosafot on Shabbat 113a:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/113a:11:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/113a:11:1)
+
+
+מקפלים כלים כו' - מכאן למדנו דאסור לקפל טליתות של ב"ה לפי שהם צורך מחר:
+
+
+
 ### Line 12
 
 ###### Tosafot on Shabbat 113a:12:1
@@ -20047,17 +20037,6 @@ One who minces beets: Grinding applies specifically with beets, but other foods
 
 
 אבל יש לו להחליף לא - ולנו שיש לנו להחליף אסור ומסתפק ר"י אי קרי יש לו להחליף כשאין לו יפה כזה:
-
-
-
-### Line 13
-
-###### Tosafot on Shabbat 113a:13:1
-
-[https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/113a:13:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/113a:13:1)
-
-
-מקפלים כלים כו' - מכאן למדנו דאסור לקפל טליתות של ב"ה לפי שהם צורך מחר:
 
 
 
@@ -20250,7 +20229,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/115b:3:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/115b:3:2)
 
 
-אבל הכא כיון דלא מקיים לא - אע"ג דבפ"ב דגיטין (דף יט.) קרי להו דבר שמתקיים דתנן בכל כותבין בסם ובדיו ובסקרא ובקומוס ובקנקנתום ובכל דבר שמתקיים אומר ר"י דהתם קרי ליה מתקיים טפי ממשקין ומי פירות דקתני התם בסיפא דאין כותבין בהן אבל אין מתקיימין כמו דיו אבל קשה לר"י דתנן בפ"ב דסוטה (דף יז:) גבי מגילת סוטה אין כותבין לא בקומוס . ולא בקנקנתום שנאמר ומחה כתב שיכול למחוק אלמא קומוס וקנקנתום מתקיימין יותר מדיו ואומר ר"י דלעולם אין מתקיימין כמו דיו ואין יכול למחות כמו דיו לפי שנבלעין בקלף:
+אבל הכא כיון דלא מקיים לא - אע"ג דבפ"ב דגיטין (דף יט.) קרי להו דבר שמתקיים דתנן בכל כותבין בסם ובדיו ובסקרא ובקומוס ובקנקנתום ובכל דבר שמתקיים אומר ר"י דהתם קרי ליה מתקיים טפי ממשקין ומי פירות דקתני התם בסיפא דאין כותבין בהן אבל אין מתקיימין כמו דיו אבל קשה לר"י דתנן בפ"ב דסוטה (דף יז:) גבי מגילת סוטה אין כותבין לא בקומוס ולא בקנקנתום שנאמר ומחה כתב שיכול למחוק אלמא קומוס וקנקנתום מתקיימין יותר מדיו ואומר ר"י דלעולם אין מתקיימין כמו דיו ואין יכול למחות כמו דיו לפי שנבלעין בקלף:
 
 
 ###### Tosafot on Shabbat 115b:3:3
@@ -20885,7 +20864,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/122a:4:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/122a:4:2)
 
 
-ואם בשביל ישראל אסור - נראה דאסור לכל ישראל דדוקא בחוץ לתחום דרבנן אמר בפרק בכל מערבין (עירובין דף מ.) ובאין צדין (ביצה דף כה.) הבא בשביל ישראל זה מותר לישראל אחר אבל באיסורא דאורייתא כי הכא לא ואע"ג דישראל המבשל בשבת בשוגג יאכל התם לא חיישינן אי שרית ליה לאכול דילמא אתי לבשולי במזיד דהא איכא איסור סקילה וחמיר עליה אבל בנכרי העושה לצורך ישראל אי שרית ליה אתי למימר לנכרי לעשות בשבילו ולא דמי להא דאמר לעיל נכרי שבא לכבות אין אומרים לו כבה ואל תכבה והכא אסור כשעושה בשביל ישראל דכי אמרינן דנכרי אדעתא דנפשיה קא עביד הנ"מ בכיבוי וכיוצא בו שאין ישראל נהנה במעשה הנכרי אבל הכא שגוף ישראל נהנה במעשה של נכרי לא אמרינן אדעתא דנפשיה קעביד . הואיל והנכרי מתכוין להנאתו כך פירש רבינו שמשון הזקן:
+ואם בשביל ישראל אסור - נראה דאסור לכל ישראל דדוקא בחוץ לתחום דרבנן אמר בפרק בכל מערבין (עירובין דף מ.) ובאין צדין (ביצה דף כה.) הבא בשביל ישראל זה מותר לישראל אחר אבל באיסורא דאורייתא כי הכא לא ואע"ג דישראל המבשל בשבת בשוגג יאכל התם לא חיישינן אי שרית ליה לאכול דילמא אתי לבשולי במזיד דהא איכא איסור סקילה וחמיר עליה אבל בנכרי העושה לצורך ישראל אי שרית ליה אתי למימר לנכרי לעשות בשבילו ולא דמי להא דאמר לעיל נכרי שבא לכבות אין אומרים לו כבה ואל תכבה והכא אסור כשעושה בשביל ישראל דכי אמרינן דנכרי אדעתא דנפשיה קא עביד הנ"מ בכיבוי וכיוצא בו שאין ישראל נהנה במעשה הנכרי אבל הכא שגוף ישראל נהנה במעשה של נכרי לא אמרינן אדעתא דנפשיה קעביד הואיל והנכרי מתכוין להנאתו כך פירש רבינו שמשון הזקן:
 
 
 
@@ -22239,7 +22218,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/136a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/136a:1:1)
 
 
-מימהל היכי מהלינן ליה - מכאן משמע דלא איירי רשב"ג בבן שמנה דוקא אלא בסתם ולדות וכן משמע לקמן דאמר ת"ש עגל שנולד בי"ט שוחטין אותו בי"ט ודחי דכלו לו חדשיו ואת"ל דלא איירי רשב"ג אלא בודאי בן שמנה הוה ליה לדחויי הב"ע בסתם ולדות ועוד אמר לקמן נפל מן הגג ואכלו ארי דברי הכל חי הוא ואי בודאי בן ח' איירי היכי תיסק אדעתיה לומר ד"ה חי הוא ובכולהו דלקמן נמי דמוקמינן בדקים ליה בגוויה שכלו לו חדשיו וקשה לר"י מהא דאמרינן בפ' הערל (יבמות דף פ:) איזהו בן ח' כל שלא כלו לו חדשיו רבי אומר שערו וצפרניו מוכיחין עליו כו' דאמר האי בר שבעה הוא ואישתהויי אישתהי ופריך הא דעבד רבה תוספאה עובדא באשה שהלך בעלה למדינת הים ואישתהי עד תריסר ירחי שתא כמאן כרבי כיון דאיכא רשב"ג דאמר אישתהי דתני כל ששהה כו' כרבי עבד אלמא משמע בהדיא דבודאי בן ח' איירי מדמוכח מיניה דמשתהי כרבי ומנא ליה דילמא לעולם ס"ל דלא . משתהי ובסתם ולדות איירי רשב"ג כדפרישית ואור"י דע"כ בודאי בן ח' נמי איירי דהא בתוספתא דמכילתין מיתני מילתיה דרשב"ג בתר מילתיה דרבנן ורבי דיבמות ואפלוגתייהו קאי דאיירי בבן ח' וא"ת ובשמעתין מנלן דבסתם ולדות ס"ל לרשב"ג הא לא שהה ספיקא הוי דילמא קסבר ולד מעליא הוי ולא איירי כלל בסתם ולדות אלא בודאי בן ח'י ויש לומר דדייקינן מדקתני כל ששהה דכל משמע לרבות סתם דווקא שהה הא לא שהה' ספיקא הווי והא דמבעיא לן לקמן אי פליגי רבנן עליה דרשב"ג היינו בסתם ולדות דבן ח' ודאי בהדיא קתני לה בתוספתא וא"ת והיכי פשיט לקמן מדאמר רב יהודה אמר שמואל הלכה כרשב"ג מכלל דפליגי בסתם ולדות תאמר דלעולם לא פליגי בסתם ולדות וכי פסיק רב יהודה כוותיה הנ"מ בודאי בן ח' וי"ל דא"כ ה"ל למיתני הלכה כר' דליכא למימר דלא קאמר הלכה כרבי משום דבעי הוכחת סימנין שערו וצפרניו אבל רשב"ג לא בעי דהא פשיטא דבן ח' שלא גמרו שערו וצפרניו לכ"ע לא חי ומדנקט רשב"ג ש"מ דבסתם ולדות איירי ופסק בכולא מילתא כוותיה והשתא נמי אין צריך לדקדק מכל דבלאו הכי יש להוכיח דבסתם ולדות איירי כמו שהוכחתי ר"י:
+מימהל היכי מהלינן ליה - מכאן משמע דלא איירי רשב"ג בבן שמנה דוקא אלא בסתם ולדות וכן משמע לקמן דאמר ת"ש עגל שנולד בי"ט שוחטין אותו בי"ט ודחי דכלו לו חדשיו ואת"ל דלא איירי רשב"ג אלא בודאי בן שמנה הוה ליה לדחויי הב"ע בסתם ולדות ועוד אמר לקמן נפל מן הגג ואכלו ארי דברי הכל חי הוא ואי בודאי בן ח' איירי היכי תיסק אדעתיה לומר ד"ה חי הוא ובכולהו דלקמן נמי דמוקמינן בדקים ליה בגוויה שכלו לו חדשיו וקשה לר"י מהא דאמרינן בפ' הערל (יבמות דף פ:) איזהו בן ח' כל שלא כלו לו חדשיו רבי אומר שערו וצפרניו מוכיחין עליו כו' דאמר האי בר שבעה הוא ואישתהויי אישתהי ופריך הא דעבד רבה תוספאה עובדא באשה שהלך בעלה למדינת הים ואישתהי עד תריסר ירחי שתא כמאן כרבי כיון דאיכא רשב"ג דאמר אישתהי דתני כל ששהה כו' כרבי עבד אלמא משמע בהדיא דבודאי בן ח' איירי מדמוכח מיניה דמשתהי כרבי ומנא ליה דילמא לעולם ס"ל דלא משתהי ובסתם ולדות איירי רשב"ג כדפרישית ואור"י דע"כ בודאי בן ח' נמי איירי דהא בתוספתא דמכילתין מיתני מילתיה דרשב"ג בתר מילתיה דרבנן ורבי דיבמות ואפלוגתייהו קאי דאיירי בבן ח' וא"ת ובשמעתין מנלן דבסתם ולדות ס"ל לרשב"ג הא לא שהה ספיקא הוי דילמא קסבר ולד מעליא הוי ולא איירי כלל בסתם ולדות אלא בודאי בן ח'י ויש לומר דדייקינן מדקתני כל ששהה דכל משמע לרבות סתם דווקא שהה הא לא שהה' ספיקא הווי והא דמבעיא לן לקמן אי פליגי רבנן עליה דרשב"ג היינו בסתם ולדות דבן ח' ודאי בהדיא קתני לה בתוספתא וא"ת והיכי פשיט לקמן מדאמר רב יהודה אמר שמואל הלכה כרשב"ג מכלל דפליגי בסתם ולדות תאמר דלעולם לא פליגי בסתם ולדות וכי פסיק רב יהודה כוותיה הנ"מ בודאי בן ח' וי"ל דא"כ ה"ל למיתני הלכה כר' דליכא למימר דלא קאמר הלכה כרבי משום דבעי הוכחת סימנין שערו וצפרניו אבל רשב"ג לא בעי דהא פשיטא דבן ח' שלא גמרו שערו וצפרניו לכ"ע לא חי ומדנקט רשב"ג ש"מ דבסתם ולדות איירי ופסק בכולא מילתא כוותיה והשתא נמי אין צריך לדקדק מכל דבלאו הכי יש להוכיח דבסתם ולדות איירי כמו שהוכחתי ר"י:
 
 
 
@@ -22291,7 +22270,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/136b:5:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/136b:5:2)
 
 
-הזכר ולא טומטום ואנדרוגינוס - בבכורות בפרק אלו מומין (מב. ושם) אמר סמי מכאן טומטום דתנן התם טומטום ואנדרוגינוס אין שוחטין עליו לא במקדש ולא במדינה רבי ישמעאל אומר אין מום גדול מזה וחכ"א אינו בכור אלא נגזז ונעבד ואמר בגמ' אר"ח מחלוקת באנדרוגינוס אבל טומטום דברי הכל ספיקא הוא וקדוש מספיקא אמר ליה אלא מעתה בערכין יערך אלמה תניא הזכר ולא טומטום ואנדרוגינוס ומשני סמי מכאן טומטום ומשמע דהכי פריך. אלמה תניא הזכר ולא טומטום וכיון דאמרת דספיקא היא אצטריך קרא למעוטי ספיקא ומאי קשיא דבשלמא בההיא סוגיא דלעיל דהתם פריך גבי אנדרוגינוס איצטריך קרא למעוטי ספיקא שפיר פריך שהרי אין סברא לומר שיהא ספק לפסוק דודאי ברור למקרא אם הוא זכר או נקבה ואם הוא אמת שהפסוק חושבו זכר למה ימעטנו שלא יהא קדוש לעולה ואם קרא חשיב ליה נקבה א"צ לכתוב למעטו אלא טומטום ודאי צריך קרא שיש מהן זכרים ויש מהן נקבות וכי האי גוונא שייך שפיר למקרא למעטו כיון שהוא ספק לנו אם הוא זכר או נקבה כעין שמצינו גבי מעשר בהמה דתנן בפ' בתרא דבכורות (דף נח:) ומייתי לה בפ"ק דב"מ (דף ו:) קפץ אחד מן המנויין לתוכן כולן פטורין ומפרש התם . טעמא דעשירי וודאי אמר רחמנא ולא עשירי ספק וכן בנגעים ספק בהרת קדמה לשער לבן או שער לבן קדם לבהרת ונפקא לן בשלהי מסכת נזיר (דף סה.) דטהור מדכתיב לטהרו או לטמאו שפתח הכתוב תחילה בטהרה ונראה לר' דה"פ מילתא דרב חסדא אבל טומטום קדוש מספיקא משום דכל כמה דמצינן לאוקמי קרא למעט אנדרוגינוס דממעטי להו רבנן מדכתיב הזכר כדדריש התם לעיל לית לן לאוקמי לקרא למעוטי טומטום משום דאם הוא זכר ודאי אין סברא למעוטי ואם הוא נקבה אין צריך קרא דהשתא פריך שפיר מערכין דלא הוה לן למעוטי טומטום כיון דאיכא לאוקמי קרא לאנדרוגינוס לית לן למעוטי טומטום מיניה דליכא למימר ואם נקבה לאנדרוגינוס לא איצטריך דכבר מיעטנוה מהזכר מ"מ הוה אמינא נהי דמעטיה קרא מערך איש מיהו לא גרע מאשה ויהא לו לכל הפחות ערך אשה הלכך לאנדרוגינוס נמי אצטריך ואם נקבה לפיכך הוצרכו לתרץ סמי מכאן טומטום והא דתני בפ"ק דחגיגה (דף ד. ושם) זכורך להוציא טומטום ואנדרוגינוס ולא פריך מינה בבכורות לרב חסדא ולישני סמי מכאן טומטום ונראה לר' משום דקרא יתירא למעט טומטום דתרי זכורך כתיבי והא דפריך. בפ"ק דחגיגה בשלמא אנדרוגינוס איצטריך סד"א הואיל ואית ליה זכרות ליחייב קמ"ל דבריה הוא בפני עצמו אלא טומטום ספיקא הוא איצטריך קרא למעוטי ספיקא ומשני כשביציו מבחוץ ונראה לרבי דשפיר פריך דהתם ודאי לא הוה צריך קרא למעוטי טומטום דפשיטא בלא קרא דלא מייתי עולת ראייה דהיכי נעביד מספיקא לא מייתי על תנאי דאם נקבה הוא תהא עולת נדבה דהא עולת ראייה לא בעי סמיכה ואסור לסמוך משום עבודה בקדשים [ועולת נדבה בעי סמיכה] ואם לא יסמוך טוב שלא יביא כמו שמצינו גבי פסח בפסחים פרק האשה (דף פח:) דתניא חבורה שנתערבו עורות פסחיהן ונמצאה יבלת באחת מהן כולן יצאו לבית השריפה ופטורין מלעשות פסח שני כו' עד דפריך ונייתי מותר הפסח ומשני משום סמיכה דאילו מותר הפסח בעי סמיכה ואילו פסח לא בעי סמיכה אלמא משום סמיכה נמנעים מלעשות פסח כ"ש מלהביא עולת ראייה ובבכורות על מילתא דרב חסדא לא הוה מצי לשנויי כשביציו מבחוץ דכ"ש דלא הוה ליה לקרא למעוטיה. מ"ר. וקשה לי לרב חסדא אמאי ממעט רב בנדה טומטום שראה לובן ואודם מביאת מקדש וכ"ת משום דאיכא קרא יתירא דדריש לה לטומטום דכתיב מזכר ועד נקבה תשלחו ואי למעוטי אנדרוגינוס גרידא לא ה"ל למיכתב אלא זכר לא היא דאי לא כתב אלא זכר א"כ ה"א אשה לא מחייב' בביאת מקדש מדכתיב זכר ולא כתיב אדם ושמא י"ל דלית ליה לרב דר"ח דאיכא אמורא נמי דפליג עליה בבכורות וא"ת ומאי איצטריך רב למעוטי אנדרוגינוס והא איהו ס"ל בפרק הערל ביבמות (דף פג.) דאנדרוגינוס ספיקא הוא ואיצטריך קרא למעוטי ספק מיהו הא לא קשיא דה"א כשראה לובן ואודם כאחת יתחייב ממ"נ אבל הא תימה כיון דסבר רב אנדרוגינוס ספיקא הוא אמאי קאמר רב מזכר ועד נקבה זכר ודאי נקבה ודאית ואם הוא זכר ימעט אותו מזכר ואם הוא נקבה ימעט אותו מנקבה ומיהו י"ל דמשום טומטום נקטיה דפעמים הוי זכר ופעמים הוי נקבה:
+הזכר ולא טומטום ואנדרוגינוס - בבכורות בפרק אלו מומין (מב. ושם) אמר סמי מכאן טומטום דתנן התם טומטום ואנדרוגינוס אין שוחטין עליו לא במקדש ולא במדינה רבי ישמעאל אומר אין מום גדול מזה וחכ"א אינו בכור אלא נגזז ונעבד ואמר בגמ' אר"ח מחלוקת באנדרוגינוס אבל טומטום דברי הכל ספיקא הוא וקדוש מספיקא אמר ליה אלא מעתה בערכין יערך אלמה תניא הזכר ולא טומטום ואנדרוגינוס ומשני סמי מכאן טומטום ומשמע דהכי פריך. אלמה תניא הזכר ולא טומטום וכיון דאמרת דספיקא היא אצטריך קרא למעוטי ספיקא ומאי קשיא דבשלמא בההיא סוגיא דלעיל דהתם פריך גבי אנדרוגינוס איצטריך קרא למעוטי ספיקא שפיר פריך שהרי אין סברא לומר שיהא ספק לפסוק דודאי ברור למקרא אם הוא זכר או נקבה ואם הוא אמת שהפסוק חושבו זכר למה ימעטנו שלא יהא קדוש לעולה ואם קרא חשיב ליה נקבה א"צ לכתוב למעטו אלא טומטום ודאי צריך קרא שיש מהן זכרים ויש מהן נקבות וכי האי גוונא שייך שפיר למקרא למעטו כיון שהוא ספק לנו אם הוא זכר או נקבה כעין שמצינו גבי מעשר בהמה דתנן בפ' בתרא דבכורות (דף נח:) ומייתי לה בפ"ק דב"מ (דף ו:) קפץ אחד מן המנויין לתוכן כולן פטורין ומפרש התם טעמא דעשירי וודאי אמר רחמנא ולא עשירי ספק וכן בנגעים ספק בהרת קדמה לשער לבן או שער לבן קדם לבהרת ונפקא לן בשלהי מסכת נזיר (דף סה.) דטהור מדכתיב לטהרו או לטמאו שפתח הכתוב תחילה בטהרה ונראה לר' דה"פ מילתא דרב חסדא אבל טומטום קדוש מספיקא משום דכל כמה דמצינן לאוקמי קרא למעט אנדרוגינוס דממעטי להו רבנן מדכתיב הזכר כדדריש התם לעיל לית לן לאוקמי לקרא למעוטי טומטום משום דאם הוא זכר ודאי אין סברא למעוטי ואם הוא נקבה אין צריך קרא דהשתא פריך שפיר מערכין דלא הוה לן למעוטי טומטום כיון דאיכא לאוקמי קרא לאנדרוגינוס לית לן למעוטי טומטום מיניה דליכא למימר ואם נקבה לאנדרוגינוס לא איצטריך דכבר מיעטנוה מהזכר מ"מ הוה אמינא נהי דמעטיה קרא מערך איש מיהו לא גרע מאשה ויהא לו לכל הפחות ערך אשה הלכך לאנדרוגינוס נמי אצטריך ואם נקבה לפיכך הוצרכו לתרץ סמי מכאן טומטום והא דתני בפ"ק דחגיגה (דף ד. ושם) זכורך להוציא טומטום ואנדרוגינוס ולא פריך מינה בבכורות לרב חסדא ולישני סמי מכאן טומטום ונראה לר' משום דקרא יתירא למעט טומטום דתרי זכורך כתיבי והא דפריך. בפ"ק דחגיגה בשלמא אנדרוגינוס איצטריך סד"א הואיל ואית ליה זכרות ליחייב קמ"ל דבריה הוא בפני עצמו אלא טומטום ספיקא הוא איצטריך קרא למעוטי ספיקא ומשני כשביציו מבחוץ ונראה לרבי דשפיר פריך דהתם ודאי לא הוה צריך קרא למעוטי טומטום דפשיטא בלא קרא דלא מייתי עולת ראייה דהיכי נעביד מספיקא לא מייתי על תנאי דאם נקבה הוא תהא עולת נדבה דהא עולת ראייה לא בעי סמיכה ואסור לסמוך משום עבודה בקדשים [ועולת נדבה בעי סמיכה] ואם לא יסמוך טוב שלא יביא כמו שמצינו גבי פסח בפסחים פרק האשה (דף פח:) דתניא חבורה שנתערבו עורות פסחיהן ונמצאה יבלת באחת מהן כולן יצאו לבית השריפה ופטורין מלעשות פסח שני כו' עד דפריך ונייתי מותר הפסח ומשני משום סמיכה דאילו מותר הפסח בעי סמיכה ואילו פסח לא בעי סמיכה אלמא משום סמיכה נמנעים מלעשות פסח כ"ש מלהביא עולת ראייה ובבכורות על מילתא דרב חסדא לא הוה מצי לשנויי כשביציו מבחוץ דכ"ש דלא הוה ליה לקרא למעוטיה. מ"ר. וקשה לי לרב חסדא אמאי ממעט רב בנדה טומטום שראה לובן ואודם מביאת מקדש וכ"ת משום דאיכא קרא יתירא דדריש לה לטומטום דכתיב מזכר ועד נקבה תשלחו ואי למעוטי אנדרוגינוס גרידא לא ה"ל למיכתב אלא זכר לא היא דאי לא כתב אלא זכר א"כ ה"א אשה לא מחייב' בביאת מקדש מדכתיב זכר ולא כתיב אדם ושמא י"ל דלית ליה לרב דר"ח דאיכא אמורא נמי דפליג עליה בבכורות וא"ת ומאי איצטריך רב למעוטי אנדרוגינוס והא איהו ס"ל בפרק הערל ביבמות (דף פג.) דאנדרוגינוס ספיקא הוא ואיצטריך קרא למעוטי ספק מיהו הא לא קשיא דה"א כשראה לובן ואודם כאחת יתחייב ממ"נ אבל הא תימה כיון דסבר רב אנדרוגינוס ספיקא הוא אמאי קאמר רב מזכר ועד נקבה זכר ודאי נקבה ודאית ואם הוא זכר ימעט אותו מזכר ואם הוא נקבה ימעט אותו מנקבה ומיהו י"ל דמשום טומטום נקטיה דפעמים הוי זכר ופעמים הוי נקבה:
 
 
 
@@ -23000,7 +22979,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/144b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/144b:6:1)
 
 
-מי דמי ערביא אתרא הוא - הו"מ למיפרך הניחא לרבי אליעזר לרבנן מאי איכא למימר אלא פריך דאפילו לרבי אליעזר לא ניחא . ומה שקשה מאנשי הוצל דפרק המצניע (לעיל שבת דף צב:) פירשתי שם (ד"ה ואת"ל):
+מי דמי ערביא אתרא הוא - הו"מ למיפרך הניחא לרבי אליעזר לרבנן מאי איכא למימר אלא פריך דאפילו לרבי אליעזר לא ניחא ומה שקשה מאנשי הוצל דפרק המצניע (לעיל שבת דף צב:) פירשתי שם (ד"ה ואת"ל):
 
 
 
@@ -23088,7 +23067,7 @@ Rather for trimming vegetables: It seems to R[abbenu] Y[itzchok] that [this ver
 [https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/145a:10:2](https://torahapp.org/share/book/Tosafot%20on%20Shabbat/r/145a:10:2)
 
 
-ורבי יוחנן אמר אחד כבשין ואחד שלקות לגופן מותר למימיהן חייב חטאת - ובדג לצירו נמי הוה מחייב ר' יוחנן חטאת לתוך הקערה דדג לצירו מדמינן לשלקות בכולה שמעתיה דפריך מדשמואל דשלקות אההיא דדג לצירו ופי' ר' דהלכה כר' יוחנן דקיי"ל כוותיה לגבי רב ושמואל ושמעינן ממילתא דר"י שאסור לסחוט כבשים ושלקות למימיהן ואם סחט חייב חטאת ולא הפריש בסחיטה בין קדירה לקער' אלא הכל אסור מתוך אלו דברים מתברר שאין הלכה לא כשמואל ולא כרב שאמרו סוחט אדם אשכול של . ענבים לתוך הקדירה ויש שמעמידין דברי רב ושמואל ביו"ט מדדייק רב חסדא מדברי שמואל כן ואין לנו להדורי אפריכי ולאפוקי שמעתא מדוכתיה אלא ודאי בשבת קאמרי רב ושמואל ואין הלכה כמותן לא בשבת ולא ביו"ט ע"כ פי' ר"ח ומה שדקדק מדלא מפליג ר' יוחנן משמע דמיירי אפילו לתוך הקדירה אין זה דיוק דהא רב ושמואל נמי אסרי סתמא בכבשים למימיהן ואע"ג דשרו לסחוט בהדיא אשכול של ענבים לתוך הקדירה ומה שדחה דברי המעמידין דברי רב ושמואל ביו"ט אומר ר"ת שהדין עמו אבל דברי רב חסדא ביום טוב כדפירשתי לעיל:
+ורבי יוחנן אמר אחד כבשין ואחד שלקות לגופן מותר למימיהן חייב חטאת - ובדג לצירו נמי הוה מחייב ר' יוחנן חטאת לתוך הקערה דדג לצירו מדמינן לשלקות בכולה שמעתיה דפריך מדשמואל דשלקות אההיא דדג לצירו ופי' ר' דהלכה כר' יוחנן דקיי"ל כוותיה לגבי רב ושמואל ושמעינן ממילתא דר"י שאסור לסחוט כבשים ושלקות למימיהן ואם סחט חייב חטאת ולא הפריש בסחיטה בין קדירה לקער' אלא הכל אסור מתוך אלו דברים מתברר שאין הלכה לא כשמואל ולא כרב שאמרו סוחט אדם אשכול של ענבים לתוך הקדירה ויש שמעמידין דברי רב ושמואל ביו"ט מדדייק רב חסדא מדברי שמואל כן ואין לנו להדורי אפריכי ולאפוקי שמעתא מדוכתיה אלא ודאי בשבת קאמרי רב ושמואל ואין הלכה כמותן לא בשבת ולא ביו"ט ע"כ פי' ר"ח ומה שדקדק מדלא מפליג ר' יוחנן משמע דמיירי אפילו לתוך הקדירה אין זה דיוק דהא רב ושמואל נמי אסרי סתמא בכבשים למימיהן ואע"ג דשרו לסחוט בהדיא אשכול של ענבים לתוך הקדירה ומה שדחה דברי המעמידין דברי רב ושמואל ביו"ט אומר ר"ת שהדין עמו אבל דברי רב חסדא ביום טוב כדפירשתי לעיל:
 
 
 
@@ -34383,7 +34362,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1060, License: Public Domain)
 
-Version (En): [fr] (Segments: 11)
+Version (En): Sefaria Community Translation (Segments: 10)
 
 
 ## Daf 2a
@@ -36589,7 +36568,7 @@ If From When the Key is Given Over - The explanation of Rashi is that transfer o
 [https://torahapp.org/share/book/Tosafot%20on%20Pesachim/r/22a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Pesachim/r/22a:6:1)
 
 
-ורבי שמעון נמי מיסר אסר בהנאה - משמע דההיא דהשולח ירך לנכרי אתיא כר' יהודה. הק' ריב"א דהא רבי יהודה אית ליה בפ"ק דמס' ע"ז (דף כ. ושם) דאסור ליתן להם מתנת חנם וי"ל דהא אמר התם אם היה שכינו מותר מפני שהוא כמוכרו לו הקשה הר"י דאורלינ"ש היכי מצי אתי כר' יהודה ורבי יהודה אית ליה בפ' גיד הנשה (חולין ק:) דגיד הנשה אסור לבני נח וקעבר משום לפני עור לא תתן וגו' ואומר ר"י דלא קשה מידי דלא קאסר אלא לבני יעקב דוקא דקודם מתן תורה איקרו בני נח דהא לא נישנית בסיני וא"ת תיקשי לחזקיה מרבי שמעון דסבירא ליה דלא תאכלו איסור הנאה משמע מדאסר גיד הנשה וי"ל כיון דסבר אין בגידין בנ"ט סברא הוא דכי אסור בהנאה נמי אסור דלא שייכא ביה אכילה א"נ חזקיה לא סבר כרבי שמעון אלא כרבי יהודה דלכאורה נמי לא אתיא חזקיה כרבי מאיר דלרבי מאיר פשיטא לן לעיל מדאיצטריך למישרי נבילה דכל איסורים אסורים בהנאה וכן לקמן (פסחים דף כג:) גבי יתיב ההוא מרבנן פשיטא ליה לגמרא דלרבי מאיר גמר מנבילה והא דקאמר לקמן לימא כתנאי היינו לרבי אבהו דחזקיה לא מצי אתי כככ"ע:
+ורבי שמעון נמי מיסר אסר בהנאה - משמע דההיא דהשולח ירך לנכרי אתיא כר' יהודה. הק' ריב"א דהא רבי יהודה אית ליה בפ"ק דמס' ע"ז (דף כ. ושם) דאסור ליתן להם מתנת חנם וי"ל דהא אמר התם אם היה שכינו מותר מפני שהוא כמוכרו לו הקשה הר"י דאורלינ"ש היכי מצי אתי כר' יהודה ורבי יהודה אית ליה בפ' גיד הנשה (חולין ק:) דגיד הנשה אסור לבני נח וקעבר משום לפני עור לא תתן וגו' ואומר ר"י דלא קשה מידי דלא קאסר אלא לבני יעקב דוקא דקודם מתן תורה איקרו בני נח דהא לא נישנית בסיני וא"ת תיקשי לחזקיה מרבי שמעון דסבירא ליה דלא תאכלו איסור הנאה משמע מדאסר גיד הנשה וי"ל כיון דסבר אין בגידין בנ"ט סברא הוא דכי אסור בהנאה נמי אסור דלא שייכא ביה אכילה א"נ חזקיה לא סבר כרבי שמעון אלא כרבי יהודה דלכאורה נמי לא אתיא חזקיה כרבי מאיר דלרבי מאיר פשיטא לן לעיל מדאיצטריך למישרי נבילה דכל איסורים אסורים בהנאה וכן לקמן (פסחים דף כג:) גבי יתיב ההוא מרבנן פשיטא ליה לגמרא דלרבי מאיר גמר מנבילה והא דקאמר לקמן לימא כתנאי היינו לרבי אבהו דחזקיה לא מצי אתי ככ"ע:
 
 
 
@@ -45649,9 +45628,6 @@ Rabbi Yehuda says: From sunset to dusk one can walk four mil - Rabbeinu Tam find
 שראה בו דבר ערוה - ואם תאמר דבאלו מציאות (ב"מ דף לב: ושם) אמרינן אוהב לפרוק ושונא לטעון מצוה בשונא כדי לכוף את יצרו והשתא מה כפיית יצר שייך כיון דמצוה לשנאתו וי"ל כיון שהוא שונאו גם חבירו שונא אותו דכתיב (משלי כ״ז:י״ט) כמים הפנים לפנים כן לב האדם לאדם ובאין מתוך כך לידי שנאה גמורה ושייך כפיית יצר:
 
 
-Il a vu en lui une chose indécente — Et si tu dis que dans le passage "Élou Métsiot" (Baba Metsia 32b), il est dit : "celui qui aime (l'autre) doit (l’aider à) décharger, et celui qui hait doit (l’aider à) charger, [et la mitsva est de] s’occuper de celui qu’il hait, afin de soumettre son mauvais penchant", et ici, quelle soumission du penchant peut-il y avoir, puisqu’il est une mitsva de le haïr ? Il faut répondre que puisque lui le hait, son camarade aussi le hait, comme il est écrit : "Comme l’eau reflète le visage, ainsi le cœur de l’homme reflète celui de l’autre" (Proverbes 27,19), et de là ils en viennent à une haine totale, et c’est là qu’intervient la soumission du penchant.
-
-
 
 ### Line 7
 
@@ -50014,4 +49990,1941 @@ The Torah only prohibited the likenesses of the attendants of the upper realm. T
 
 
 אילימא משום דנפישי. פירש בקונטרס דאיכא דמוספי ר"ח וראש השנה ומלכיות וזכרונות ושופרות כיון שאמר. ובתורתך כתוב לאמר כיון שאמר נעשה ונקריב לפניך כמצות רצונך כמו שכתבת עלינו בתורתך אין צריך לומר מקראות המוספין ובשם רבותיו פירש להא דרב חננאל במלכיות זכרונות ושופרות וקשה הא דלא כרבנן ודלא כר' יוחנן בן נורי דתנן (לעיל ראש השנה לב.) אין פוחתין מעשרה מלכיות כו' ור"ת פירש דאפסוקי דמלכיות זכרונות ושופרות קאי והיכא דהתחיל פליגי דלא יפחות למר כדאית ליה ולמר כדאית ליה אבל יכול לפטור עצמו לגמרי ע"י בתורתך כתוב לאמר אבל מקראות של מוסף צריך להזכיר לעולם שהם במקום הקרבנות אבל מוסף דר"ח אין צריך להזכיר בר"ה אלא שדי לו במה שאמר מלבד עולת החדש ומנחתה שבזה נכלל כל מוספי ר"ח העולות וכדי להזכיר גם השעיר שהוא חטאת יאמר ושני שעירים לכפר ושני תמידים כהלכתן:
+
+
+
+---
+
+# Tosafot on Makkot
+
+תוספות על מכות
+
+Link: [https://torahapp.org/share/book/Tosafot%20on%20Makkot](https://torahapp.org/share/book/Tosafot%20on%20Makkot)
+
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
+
+Analytic commentary addressing textual difficulties and harmonizing conflicting passages, composed throughout the 12th and 13th centuries.
+
+Sections: Daf-Line-Comment
+
+Location: Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nezikin
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 168, License: Public Domain)
+
+Version (En): Sefaria Community Translation; R MORDECHAO KORNFELD (Segments: 2)
+
+
+## Daf 2a
+
+
+### Line 1
+
+###### Tosafot on Makkot 2a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:1:1)
+
+
+מתני' מעידין אנו באיש פלוני שהוא בן גרושה או בן חלוצה אין אומרים כו'. תימה כיון דאם הוזמו אינן נעשין בן גרושה וחלוצה א"כ גם בשלא יוזמו איך יעשה על פיהם בן גרושה דהכי הוא האמת ואמאי הא הויא לה עדות שאי אתה יכול להזימה ואין זה עדות וי"ל כיון דלוקין הוי כאשר זמם והוי שפיר אתה יכול להזימה וקשה דא"כ מאי קאמר פרק היו בודקין (סנהדרין דף מא.) גבי עדי נערה המאורסה דאיהי לא מיקטלא דכיון דאינהו לא מיקטלי משום שיכולין לומר לאסרה על בעלה באנו והויא לה עדות שאי אתה יכול להזימה ומאי קאמר והא מ"מ לוקין וי"ל דהתם כיון שבאין לחייבה מיתה וזממו להרוג את הנפש לא מיקיים כאשר זמם במלקות דהא בהדיא כתיב נפש בנפש גבי הזמה דעדות נפשות ולא חשיב יכול להזימה במלקות אבל הכא שלא כוון אלא לשווייה בן גרושה ובן חלוצה דליכא כי אם לאו בעלמא כיון שלקו חשיב שפיר עדות שאתה יכול להזימה ועי"ל דגבי עדות דבן גרושה וחלוצה לא חיישינן כלל באתה יכול להזימה דמהיכא נפקא לן דבעינן עדות שאתה יכול להזימה מכאשר זמם והא מוכח בגמרא דכאשר זמם לא נכתב לגבי עדות דבן גרושה ולא קאי כלל עליה בשום צד שבעולם אבל התם גבי נערה המאורסה ודאי כאשר זמם קאי נמי עליהן דאם התרו בה מיקטלי אינהו בשהוזמו ואילו איהי בלא הוזמו והתם מיירי בלא התרו וכיון דכאשר זמם קאי עלייהו לכך בעינן אתה יכול להזימה ויש לדקדק אמאי לא נקט מעידין אנו באיש פלוני שהוא ממזר כו' דזה הוה שייך בין בישראל בין בכהנים ובן גרושה לא פסיל אלא בכהנים ויש ליישב דנקטיה משום דקאי אזוממי בת כהן כדאיתא בגמרא ולכך נקט מידי דשייך בכהונה:
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 2a:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:2:1)
+
+
+מעידין אנו באיש פלוני שחייב גלות. וא"ת היאך הם יכולים לחייבו גלות בעדותן והא יכול לומר מזיד הייתי כדאמר גבי אכלת חלב בפ"ק דבבא מציעא (דף ג:) וי"ל דמיירי כשראו בו רגלים לדבר שנשמט הברזל מקתו ואיכא למימר דלא נתכוין אבל קשה מהא דתנן פרק אלו הן הגולין (לקמן מכות דף ט.) דשונא אינו גולה לאו כי האי גוונא דומיא דאוהב גולה ואמאי אינו גולה כיון דראו דהוי רגלים לדבר וי"ל דשאני שונא דיש לנו לומר טפי דבשנאה הכהו ועוד י"ל דמיירי שפיר דליכא רגלים לדבר והשתא ניחא משונא ומ"מ אוהב גולה כגון דשתיק כשאמרו לו העדים בודאי אי הוה אמר לא הרגתיו יכול לתרץ ולומר לא הרגתיו שוגג אלא מזיד כמו בלא אכלתי חלב אבל כיון דשתק כהודאה דמיא:
+
+
+
+### Line 3
+
+###### Tosafot on Makkot 2a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:3:1)
+
+
+ועוד מדקתני לקמן: פיר' הקונטרס דמאי בעי כיצד וכו' הא קתני לקמן וכו' ועוד יש לפרש ועוד כלומר ואם תמצא לומר דלשון הזמה הוא זה אינו דעל כרחך דין הזמה קאמר כדקתני ולאלומי קושייתא קמייתא:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 2a:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:4:1)
+
+
+כל הזוממין מקדימין לאותה מיתה. פי' הקונטרס שאין להם נס והמלטה וקשה דמאי קמ"ל פשיטא ובכתובות פירש שרוצה לומר מקדימין שלא יענו הדין וגם זה קשה דמאי קמ"ל פשיטא לכך פירש ר"י מקדימין הכי פירושו ודאי אתה צריך להמיתן במיתה שהמיתו אבל ודאי אם אינו יכול אפ"ה נמיתם בכל מיתה שנוכל כדתניא הכה תכה (ב"מ דף לא:) וקשה דאמרינן פרק נגמר הדין (סנהדרין דף מה:) דרוצח וגואל הדם הוו ב' כתובין הבאין כאחד וכן קשה דבתוספתא (פי"ב דסנהדרין) תניא אבל הזוממין שאין אתה יכול להמיתן במיתה הכתובה בהן אתה ממיתם בכל מיתה ודריש ליה מן קרא דובערת הרע מקרבך ואמאי הוי רוצח וגואל הדם ב' כתובין הבאים כאחד ותירץ ה"ר יוסף דרוצח וגואל הדם הוו ב' כתובים הבאין כאחד לענין שלא נלמוד שאר מומתין מהם להמיתם אף במיתה שאינה מד' מיתות ב"ד אבל מד' מיתות ב"ד פשיטא נמיתם ככל חייבי מיתות:
+
+
+###### Tosafot on Makkot 2a:4:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:4:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:4:2)
+
+
+זוממי בת כהן ובועלה שאין מקדימין לאותה מיתה אלא למיתה אחרת. בועלה דדרשינן היא ולא בועלה וזוממי בת כהן דכתיב לאחיו דדרשינן לאחיו ולא לאחותו וא"ת למה לי דרשא דלאחיו ולא לאחותו תיפוק ליה מהיא דנפקא לן דדרשינן (סנהדרין נא.) את אביה היא מחללת היא ולא בועלה היא ולא זוממיה וי"ל הואיל וזוממיה באו לחייבה שריפה לא יבא לאוקומי מיעוטא דהיא אלא בבועלה ולא ממעטינן זוממין (אלא מן אחיו) אבל כיון דכתיב אחיו דרשינן נמי מהיא למעוטי זוממיה אבל קשה כיון דכתיב אחיו אמאי איצטריך למעוטי זוממין מהיא וי"ל דאי מאחיו הוה אמינא דה"מ כשהבועל היה נדון קרינן ביה לאחיו אבל אם לא היה נדון על פי עדותן כגון שהיה קטן בן ט' שנים ויום אחד או שלא הכירו הבועל לא קרינן ביה לאחיו קמ"ל היא. ולא זוממין למעוטי זוממין בכל ענין ומתחלה היה ר"י מסופק בהאי מילתא ושוב פשטה מפרק נגמר הדין (סנהדרין דף מו.) דקאמר מיתה אחת מעין שתי מיתות כגון בת כהן ובועלה או בת כהן וזוממי זוממין והשתא למה ליה זוממי זוממין תיפוק ליה דאיכא שתי מיתות בלא זוממי זוממין משום הבועל שהוא בחנק אלא שמע מינה דאיירי כגון דליכא דין מיתה בבועלה כגון שהוא קטן כדפירשתי ואפ"ה קאמרי זוממי זוממין בחנק אלמא דהוה זוממין בחנק אע"פ דליכא דין מיתה בבועל: ועוד מדקתני לקמן: פיר' הקונטרס דמאי בעי כיצד וכו' הא קתני לקמן וכו' ועוד יש לפרש ועוד כלומר ואם תמצא לומר דלשון הזמה הוא זה אינו דעל כרחך דין הזמה קאמר כדקתני ולאלומי קושייתא קמייתא:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 2a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2a:6:1)
+
+
+בעינן כאשר זמם וליכא. קשיא היכא שמעידין שהוא מצרי שני דאינן באין לפסול זרעו כי אם לפסלו א"כ נפסול וי"ל דמ"מ אשתו נפסלת דפסלה בביאתו וכתיב ועשיתם לו כאשר זמם לו ולא לאשתו:
+
+
+
+## Daf 2b
+
+
+### Line 1
+
+###### Tosafot on Makkot 2b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/2b:1:1)
+
+
+ומה הסוקל אינו נסקל. פי' הקונטרס כשהרגו אין נהרגין דין הוא דבאו להרוג ולא הרגו דאין נהרגין וקשה טובא חדא דה"ל למימר כדאמרינן לקמן (מכות דף ה:) הרגו אין נהרגין ועוד מאי פריך שאני הכא דגלי קרא בהדיא דהבא לסקול ולא סקל דנסקל בההוא קרא גופיה דחזינן דהסוקל אינו נסקל כדכתיב כאשר זמם ולא כאשר עשה אבל לעולם אימא לך דאית לך שפיר ק"ו דלעיל דלענין חילול דהא לא גלי קרא בשום מקום דשייך בדבר הזה שיתחלל הזמה ועוד קשה דהוה ליה לתרץ דהתם ודאי לא עבדינן ק"ו משום דא"כ בטלת תורת עדים זוממין לגמרי ולא משכחת לה כאשר זמם אבל לעיל דלא בטלת תורת עדים זוממין שייך שפיר למיעבד ק"ו לכך פירש ר"ת דה"ק ומה הסוקל אינו נסקל פירוש אדם שסוקל חבירו באבנים ומת דנדון בסייף ולא בסקילה הבא ליסקל ולא נסקל עדים שמעידין איש פלוני שמחויב סקילה ולא נסקל על ידם אינו דין שלא יסקלנו והשתא לא בטלת לגמרי דאיכא לאוקומי קרא דועשיתם כאשר זמם כשהן מעידין שמחויב שאר מיתות ב"ד שאינו בסקילה ואפ"ה לא עבדינן האי ק"ו דהכי קאמר לו לעיל דלא עבדינן ק"ו בכהאי גוונא:
+
+
+
+## Daf 3a
+
+
+### Line 4
+
+###### Tosafot on Makkot 3a:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:4:1)
+
+
+באומר עדות שקר העדתי - ושוב הוזם לכאורה משמע דכי אמר הכי משלם חלקו דא"כ בקש להפסיד ממון חבירו בעדותו ולא נראה דהא ליתא מאן דמשלם ממון אלא א"כ הוזם במקום פלוני עמנו הייתם לכך יש לפרש עדות שקר העדתי ושוב הוזמו שניהן דהשתא יש לפרש כדאמר עדות שקר העדתי סותר עדותו ולא שייכא ביה תורת הזמה כי אם בחבירו ופריך הא כל כמיניה אפי' הוא בעצמו אתי לידי הזמה דכיון שהגיד שוב אינו חוזר ומגיד והוי כלא סתר את דבריו וא"כ הוו שניהם זוממין ומשלמין ממון:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 3a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:8:1)
+
+
+מעידין אנו באיש פלוני שגירש אשתו וכו'. וא"ת וליחייבו שאר כסות (ועונה) דהא מפסידין לאשה וי"ל דמיירי שמעשה ידיה שהן בידו שוין כשאר כסות (ועונה) ועוד י"ל שאומרת גירשתני וא"כ מחלה לבעלה אותן (ג') דברים ואע"ג דאמרינן האשה שאמרה לבעלה גירשתני נאמנת ה"מ היכא דליכא עדים אבל היכא דאיכא עדים לא כדאמרינן בכתובות פרק האשה שנתארמלה (כתובות דף כב:):
+
+
+
+### Line 10
+
+###### Tosafot on Makkot 3a:10:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:10:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3a:10:1)
+
+
+כיצד שמין. אותו זכות שיש לו לבעל בכתובתה דמה שהיא תחתיו יותר מאם גרשה לפי שאתה מוצא אותו יפוי כח שיש לו לבעל במה שהיא תחתיו בב' דרכים האחד אם ימכור לאחר זכות ספיקו שאם מתה יירשנה והשני הוא יקנה מאשתו זכות ספיקה שאם תתאלמן או תתגרש שהיא תמכור לו בדמים מועטים ובענין זה יפה כח זכותו יותר מאם למכור הוא זכות ספיקו כיצד הרי שהיתה כתובתה ק' מנה אם בא למכור זכות ספיקו יתן לו הלוקח נ' מנה נמצא שזכות הבעל כמה הוא במה שהיא תחתיו עולה לנ' מנה בדרך זה וכשהיא מוכרת כתובתה עולה זכותו ס' מנה לפי שאין זכות ספיקה שוה כמו זכות ספיקו חדא שהוא מוחזק ועומד והיא מחסרא גוביינא ועוד שהוא אוכל תמיד פירות הקרקע המיוחד לכתובתה ולא היא ולכך. כשהוא מוכר זכות ספיקו בנ' מנה האשה מוכרת זכות ספיקה הן לבעל הן לאחר במ' מנה הרי לך שיקנה מאשתו זכות ספיקה שתהא לו כל הכתובה של ק' מנה במ' מנה והשתא בדרך זה עולה יפוי כח וזכות הבעל במה שהיא תחתיו לס' מנה כדפירשתי ולכך מבעי ליה כיצד שמין מי אמרינן דשמין לאשה כמה אדם רוצה ליתן בזכות ספיקה דהיינו ארבעים וכל השאר דהיינו ס' מנה ישלמו שכל השאר מפסידין אותו בעדותן שמעידין שגירשה שהרי היו מחייבין אותו כל הכתובה ולישנא דמתני' משמע הכי דקתני אומדין כמה אדם רוצה ליתן שאם נתארמלה או נתגרשה משמע דשמין באשה או דלמא הא לא אמרינן לשום באשה לחייב העדים לשלם כל הכתובה חוץ מזכות ספיקה כדפי' שמא לא היה נפסד בעדותם כולי האי דשמא לא תמכור לו האשה זכות ספיקה ולכך אין לנו לשום באשה כדפירשתי אלא שמין בבעל כמה יתנו לו בזכות ספיקו אם ימכור בה דהיינו נ' מנה וכך ישלמו לו העדים שכך מפסידין אותו ושאם נתארמלה או נתגרשה דמתני' לאו למימר דשמין באשה אלא ה"ק אומדין כמה אדם רוצה ליתן בכתובה זו שהיא תלויה בספק שאם תתאלמן או תתגרש תגבנה היא ואם מתה יירשנה בעלה ושמין בית דין זכות ספיקו ויתנו לו:
+
+
+The gemara asks; How do we assess the amount the false witnesses have to pay based on how much they tried to make the husband lose? Which means, how do we assess the avantage the husband has in regards to the kesubah based on the fact he is currently married to the women, compared to the amount he would have to pay if he were to divorce her? There are two ways a husband can gain monetarily because his wife is currently married to him which will therefore minimize his loss. The first way is he can sell the land designated to the women in the kesubah, that he would eventually give her, to someone who will profit in a case where the woman dies first (In this case the husband will at least gain some monetary value from the property that will eventually go the women or the man who bought it, instead of him having to give it to all to her without first benefiting from it). The second way is he can buy the wife’s potential benefit she will get if she is widowed or divorced, which was written in the kesubah. In this case the woman will sell it for less than what is actually written in the kesubah, to the husband, and he will not have to pay her the money in a case where she is widowed or divorced (he will buy it for less now to not have to pay more later and is therefore minimizing his losses now, and that it what the false witnesses are trying to take away from him). In the second case, where he buys his wife's rights to the kesubah he would gain more than if he wanted to sell his land in order to minimize his losses. How so? If the kesubah was 100 maneh and the husband wanted to sell his potential benefit of selling the land, the buyer would give him 50 maneh. In this case the husband would	benefit 50 maneh from the fact the woman is still married to him. In the first case the wife would sell her rights to the kesubah for 40 maneh and the husband’s benefit would be 60 maneh (the husband is paying X amount now to not have to pay 100 maneh later and his gain is the 100 he won’t have to pay latter minus the X amount he has to pay now). The reason he two potential values are different is because the wifes potential value is not worth as much to the buyer as the husbands potential value for two reasons, one in the case of the husband selling his land the buyer will automatically acquire the land in the event the women dies, while in the case he is buying the kesubah from the women he will need to go to court and collect the amount owed to her in the kesubah which is annoying, and this would cause the buyer to pay less; the other reason is in the case of selling the land the buyer will be able to benefit from the land by continually eating the produce of the land (until the wife is widowed or divorced, which would cause him to have to give it back), while there is no benit to having the wife’s kesubah in the meantime. This would cause the husband to be able to sell his potential benefit for 50 maneh, while the woman would only be able to sell it for 40 maneh. This would make it clear that the husband can buy the wife’s entire kesubah of 100 maneh for only 40 maneh, and the benefit of his wife being married to him is 60 maneh as explained before. The gemara asks how we assess this case. One way is looking at it based on someone buying the the wife’s potential benefit (if she would be divorced or widowed and got the money designated to her in the kesubah), which is 40 maneh causing the false witnesses to have to pay the rest, which is 60 maneh. They have to pay this because they made him lose the remaining 60 maneh by the false testimony that he divorced her because they were trying to make him pay the entire amount of the kesubah at 100 maneh. The language of the mishnah implies this because it says “we calculate how much a person would pay for the woman’s kesubah based on the chances she gets widowed or divorced.” Based on this it seems we base the amount on the wife's side. On the other hand it would not be correct to calculate it based on the women’s right to the kesubah and take the entire amount minus the potential value of selling it as explained before. This is because the husband might not have lost that amount of money through the false testimony because she might not have agreed to sell her right to the kesubah in the first place. This means we should not assess it in this way, and instead assess the amount based on how much a buyer would be willing to give the husband for the potential benefit of the kesubah land if the husband would want to sell it. This is 50 maneh in the example above which is the same amount the false witnesses would have to pay because that is what they tried to make him lose. When the mishna states “we assess how much a third party would be willing to pay for a women’s kesubah based on the chances if she is widowed or divorced,” it does not mean the wife's rights to the kesubah, but rather how much a person would pay the husband for the land designated in this kesubah whose status is in limbo because if the woman is widowed or divorced she will collect the land, but if she dies the husband will get the land permanently, thus the mishna means the court assess the amount based on the husbands potential benefit (50 maneh) and that is what the false witnesses have to pay (it is what they tried to make the husband lose).
+
+
+
+## Daf 3b
+
+
+### Line 4
+
+###### Tosafot on Makkot 3b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:4:1)
+
+
+איכא דאמרי המלוה חבירו (בשטר) לעשר שנים אין שביעית משמטתו. אומר ר"ת דהלכה כלישנא בתרא דה"נ מתני' מסייע ליה וקשיא ללישנא קמא ובאזהרות הגיה ר"ת. זמן עשר (כסף) כי ילונו ולא במשפט בחצי ימיו יעזבנו:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 3b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:6:1)
+
+
+המוסר שטרותיו לב"ד. פירש הקונט' דהיינו פרוזבול ולא נראה דהא במסכת שביעית (פ"י מ"ב) תני המוסר שטרותיו לב"ד והדר קתני פרוזבול אינו משמט אלמא תרי מילי נינהו לכך נראה דתרי מילי נינהו ומוסר שטרותיו לב"ד מדאורייתא אינו משמט:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 3b:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:8:1)
+
+
+ושמואל אומר אין לו עליו אונאה. וא"ת מי דמי הכא השביעית ודאי עקר אבל התם מי יימר דעקר כדאמרי' בהזהב (ב"מ דף נא:) [שמא לא יהא בו אונאה] וי"ל דה"נ מי יימר דעקר שמא יפרע לו קודם:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 3b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/3b:9:1)
+
+
+על מנת שאין בו אונאה הרי יש בו אונאה. פי' הקונטרס על מנת כו' כלומר אני מבטיחך מאונאה שאין בו והרי יש בו אונאה דהויא מקח טעות שכחש ולא נראה דהיכי מדמה ה"נ על מנת שלא תשמטני שביעית שביעית משמטת והתם לא שייך טעמא דמקח טעות ולכך פי' רשב"ם ע"מ שאין בו אונאה משמע שלא יחול איסור לאו דלא תונו על המקח וע"כ הוא חל שאין יכול לבטל מאותה אונאה ע"מ שאין לך עלי אונאה כלומר שלא תתבע לי האונאה אלא תמחול לי תנאו קיים וה"נ על מנת שלא תשמט שביעית כלומר שלא יחול איסור שביעית אם אקח ממך אחר השמטה שביעית משמטתו והשתא ניחא שהן שוין:
+
+
+
+## Daf 4a
+
+
+### Line 8
+
+###### Tosafot on Makkot 4a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:8:1)
+
+
+אמר רב יהודה אמר רב חבית מלאה מים. כך גיר' הקונטרס וקאמר לא עלתה לו טבילה משום מים שאובין ולא נראה דהא מדשוי להו השקה כמחוברים לטהרם מטומאה הוא הדין לענין טבילה נמי ועוד דאמרינן בביצה (דף יח: ושם) מטבילין כלי על גבי מימיו לטהרו והיכי סלקא ליה טבילה לגו מנא הא המים שבתוכו שאובין ולא מיערבי ובהשקה בעלמא. עדיף להו אלא ודאי נעשין מחוברין גם לענין טבילה לכך נראה דגרסינן במילתיה דרב יהודה חבית מלאה יין ולכך לא עלתה לו טבילה דמי הים קוו וקיימי ושמא עדיין הוא צבור ועומד במקומו ואיסור ניכר וטובל ביין אבל נהרא בעלמא לא דודאי מתערב במים ואז לא היה בעין ועלתה לו טבילה ומיירי ביין לבן שאינו משנה מראית המים דאי ביין אדום ניחזי אם שינה מראית המים אם לא:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 4a:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:9:1)
+
+
+תניא נמי הכי חבית מלאה יין. וגם רש"י לא גריס הכא מים כי אם יין דאם לא כן מאי קאמר וכן ככר של תרומה שנפל לשם טמא והא [אפי'] בעינייהו ולא נתערבו מ"מ אינה מקבלת טומאה (וטהרה) [דטהרו] בהשקה דהרי הם מחוברין למקוה והכי תנן בביצה (דף יח:) מטבילין כלי ע"ג מימיו לטהרו:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 4a:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4a:11:1)
+
+
+לוקין ומשלמין שלא השם המביאן לידי מכות מביאן לידי תשלומין. פי' מקרא דמביאן לידי מכות דהיינו מלא תענה אינו מביאן לידי תשלומין אלא מקרא ועשיתם לו כאשר זמם ומש"ה לוקה ומשלם משמע דאי ליכא אלא חד קרא אינו לוקה ומשלם וקשה הא אמרי' בהשוכר את הפועלים (ב"מ דף צא. ושם) החוסם פי פרה לדוש בה לוקה ומשלם אע"ג דליכא אלא חד לאו דלא תחסום לכך פירש ה"ר מאיר מבורגוני דה"ק שלא השם המביאן לידי מכות אינו צריך להביאן לידי תשלומין דתשלומין לא בעו אזהרה דאי בעו אזהרה ודאי לא לקי דלא למלקות אתא כי אם לתשלומין כדאמרינן (לקמן מכות דף יג:) לאו שניתן לאזהרת מיתת ב"ד אין לוקין עליו אלא לא בעו אזהרה דליכא אזהרה בשן ועין וכתיב שלם ישלם בלא אזהרה הלכך לא תענה למלקות אתא וכן בהך דלא תחסום ע"כ דאזהרה דלא תחסום לא אתיא אלא למלקות דתשלומין ממילא נפקא דכיון דאינו רשאי לחסום דין הוא שישלם מה שראויה לאכול באותה שעה דליכא למימר דאזהרה אתא לממון ולא למלקות דאם כן לכתוב קרא בלשון עשה האכל שור בדישו ושמענא שפיר דאם לא האכיל חייב אלא ע"כ אזהרה כי אתא למלקות אתא:
+
+
+
+## Daf 4b
+
+
+### Line 1
+
+###### Tosafot on Makkot 4b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:1:1)
+
+
+בשלמא לרבנן כתיב כדי רשעתו כו'. והאי רשע רוצה לומר ממון כדמוכח בכתובות (דף לב: ושם) אלא ר' מאיר מאי טעמא פירוש הא כתיב כדי רשעתו דמשמע משום רשעה אחת אתה מחייבו וכו' וא"ת ומאי פריך והא בכתובות מוקי האי קרא ללוקין ולמיתה וי"ל דכל זה מן הפירכא אלא לר' מאיר הוה ליה למדרש ולומר רשעתו שאין אתה מחייבו משום שתי רשעיות ולא ללוקין ולמיתה:
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 4b:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:2:1)
+
+
+גמר ממוציא שם רע. וא"ת לילפו נמי עדים זוממין ממוציא שם רע דאע"פ דהאי לאו שאין בו מעשה ולמה לי והיה אם בן הכות הרשע ויש לומר דמוציא שם רע גופיה לא ידענא דלקי אלא מוהיה אם בן הכות הרשע כדקאמר בפ' נערה שנתפתתה (כתובות דף מו.) למדנו יסרו מויסרו ויסרו מבן [ובן מבן והיה] אם בן הכות הרשע:
+
+
+###### Tosafot on Makkot 4b:2:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:2:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:2:2)
+
+
+סבר לה כר"ע דאמר עדים זוממין קנסא הוא. פי' ולהכי יליף ליה ממוציא שם רע ורבנן סברי ממונא הוא ולהכי לא ילפינן ליה ממוציא שם רע משמע דלר"מ אינו לוקה ומשלם אלא גבי קנס אבל גבי ממון לא וקשה דבפ' השוכר את הפועלים (ב"מ דף צא. ושם) תניא החוסם פי פרה ודש בה לוקה ומשלם ד' קבין לפרה וג' קבין לחמור ומוקי לה כר' מאיר דאית ליה לוקה ומשלם והתם ממון הוא ועוד דאמרינן בפ' אלו נערות (כתובות דף לד: ושם) ר"מ לוקה ומשלם אית ליה מת ומשלם לית ליה משמע בכל ענין וכן קשה מדרבנן דע"כ לא פליגי רבנן עליה דרבי מאיר אלא משום דסבירא להו דעדים זוממין ממונא הוא ולכך לא מצי יליף ממוציא שם רע אבל בקנס מודו דילפינן לוקה ומשלם ממוציא שם רע ובפרק אלו נערות (כתובות דף לב.) גבי קנס פריך הא קי"ל דאינו לוקה ומשלם פירוש כרבנן דר"מ אלמא פליגי רבנן אפי' גבי קנס וי"ל דודאי בין לר"מ בין לרבנן ליכא חילוק בין ממון לקנס לענין דין דלוקה ומשלם דהא מכדי רשעתו ילפינן ליה וכדי רשעתו כתיב גבי עדים זוממין הלכך לר' מאיר דסבר עדים זוממין קנסא הוא ושפיר ילפינן להו ממוציא שם רע למימרא דלוקין ומשלמין א"כ כדי רשעתו דנכתב גבי דידהו דממעט שתי רשעיות ליכא לאוקומה במלקות וממון וצריכי לאוקומי במיתה ומלקות כדאיתא בפ' אלו נערות א"כ ודאי אמר ר"מ בכל דוכתי דלוקה ומשלם אף לגבי ממון דמהיכא תיתי למעוטי אבל רבנן דסבירא להו דעדים זוממין ממונא הוא לכך לא ילפינן ממוציא שם רע דלוקה ומשלם והלכך דרשינן מקרא מכדי רשעתו במספר למעוטי שתי רשעיות במלקות וממון דאינו לוקה ומשלם מעתה יאמרו רבנן בכל מקום אף גבי קנס דאינו לוקה ומשלם מכדי רשעתו דהא משמע שפיר דאתי למעוטי כל ב' רשעיות בין ממון בין קנס:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 4b:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:8:1)
+
+
+הא לא קשיא ר' יהודה לא סבר לה כר"ע. דאמר עדים זוממין קנסא הוא משמע הכא דלר"ע דאית ליה דעדים זוממין קנסא לית ליה לאו שאין בו מעשה לוקין עליו דלא מצי יליף מהאי דינא וקשה דהא ר"ע אמר (לקמן מכות דף כא:) המקיים כלאים בכרם לוקה ופירש בערוך דהיינו שמניח אותו בסוף שדהו כשמצאה זרועה דהוי לאו שאין בו מעשה לכך נראה דהמקיים כלאים בכרם היינו שעשה גדר סביב הכלאים:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 4b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:9:1)
+
+
+אלא מה להצד השוה שבהן שיש בהן צד חמור. זה אין צריך התראה. וזה לוקה ומשלם ותימה דהא אין זה פירכא שוה ופירש ר"י דפריך שכן הם משונים ביותר משאר מלקיות שאין צריך התראה. מה שאין כן בשאר מלקיות ועוד יש לומר שכן יש בהם צד חמור שהן לוקין על דיבורם שלא עוו אלא במוצא פיהם דהכי נמי פריך בירושלמי לעיל גבי ההיא דגמרינן ממוציא שם רע ופריך מה למוציא שם רע שכן דיבור הוא ור' יהודה סבר צד חמור לא פריך לפי'. דירושלמי דעדים זוממין בדיבורן איתעביד מעשה:
+
+
+
+### Line 10
+
+###### Tosafot on Makkot 4b:10:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:10:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:10:1)
+
+
+ורבנן האי לא תענה מאי עבדי ליה. דהא דקאמר לעיל גבי לא תענה משום דהוי לאו שאין בו מעשה היינו אי לאו קרא דוהצדיקו אבל בתר דגלי לן קרא דוהצדיקו דשייך ביה מלקות יש לנו לומר דלקי מלא תענה ואם תאמר דלא לילקי משום דהוי לאו שניתן לאזהרת מיתת ב"ד ואין לוקין עליו והכא האי לאו שניתן לאזהרת מיתת ב"ד עדות נפשות מיהו יש לומר דעדיפא משני דלגבי מלקות גופיה איצטריך לאזהרה כדפרי' אבל לעיל גבי מאתים זוז קשה למה לי כדי רשעתו לומר דלא לקי תיפוק ליה דלא תענה הוי לאו שניתן לאזהרת מיתת ב"ד ואין לוקין עליו וכי תימא לגבי אזהרת ממון דנפקא מינה לא חשיב לאו שניתן לאזהרת מיתת ב"ד זה אינו דהא אמרינן בפרק מי שהחשיך (שבת דף קנד. ושם) דמחמר בשבת דלא לקי משום דנפיק מלא תעשה מלאכה אתה ובהמתך וההוא הוי לאו שניתן לאזהרת מיתת ב"ד במלאכת גופו אע"ג דבמחמר גופיה ליכא שום צד דמיתת ב"ד מכל מקום חשיב ליה לאו שניתן לאזהרת מיתת בית דין כיון דלאו דידיה אתיא נמי למיתת ב"ד הכא נמי לא שנא וי"ל דשאני הכא דגלי קרא כדאמר רחמנא והיה אם בן הכות הרשע מכלל דלקי משום לא תענה דלא ענש אלא א"כ הזהיר אבל מ"מ קשה לעיל (מכות ד' ב:) דפריך ותיפוק ליה מלא תענה ולמה לי והיה אם בן הכות הרשע לישני אי לאו דגלי קרא הוה אמינא דלא לקי משום דלא תענה לאו שניתן לאזהרת מיתת ב"ד כדפרישית וי"ל דעדיפא מיניה משני ועוד יש לומר דפריך לר"מ דנפקא ליה אזהרה לעדים זוממין מולא יוסיפו לעשות:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 4b:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/4b:11:1)
+
+
+לאזהרה לעדים זוממים. ואם תאמר לעיל גבי מעידים שחייב מאתים זוז לימא האי טעמא לרבנן למה ליה למימר מכדי רשעתו נפקא ויש לומר דהכי קאמר לאזהרת עדים זוממין שמעידין באיש פלוני שחייב מלקות דלא הוי לקי מכאשר זמם אי לאו הזהיר דלא ענש עונש הגוף אלא אם כן הזהיר אבל לעיל דמיירי מכאשר זמם דממון ודאי לא בעי אזהרה:
+
+
+
+## Daf 5a
+
+
+### Line 5
+
+###### Tosafot on Makkot 5a:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:5:1)
+
+
+אין העדים נעשים זוממין עד שיזימו עצמן. פי' עצמן של עדים שיאמרו להם אתם במקום פלוני עמנו הייתם ולא שיזומו שיאמרו ההורג או הנהרג היה עמנו:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 5a:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:16:1)
+
+
+דבעידנא דאסהידו עדים לאו בר קטלא הוא. פ"ה משום דאי הוה מודה מיפטר ולא נראה דזה לא מצינו דאם כן כל חייבי מיתות בית דין יכול להודות ולפטור עצמו ונראה לפרש לאו בר קטלא הוא פירוש קודם שנגמר דינו הוא דשמא לא יבואו עדים ואם יבואו עדים לא יהא עדותן קיים ועוד שאסור להורגו עד שיגמר דינו וכשנגמר דינו כבר ודאי בר חיובא הוא הואיל וכבר באו עדים ונתקבל עדותן וההורגו פטור:
+
+
+
+### Line 17
+
+###### Tosafot on Makkot 5a:17:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:17:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5a:17:1)
+
+
+וכן לענין קנס. אבל ודאי לענין ממון לא דכשמעידין דבחד בשבת גנב ובאו שנים ואמרו דבערב שבת גנב ובחד בשבת עמנו הייתם ודאי אין משלמין ממון דבההיא שעתא דמסהדי גנבא בר חיובא אע"ג דלגבי נפשות לא תדמנו לבר חיובא. דכל כמה דלא נגמר דינו (נמי הוי בר חיובא משום שאינו ספק כל כך עדות) בממון [הוי] קרוב לודאי שיבואו עדים ויעידו אבל בעדות נפשות דבעינן דרישה וחקירה אז ודאי אמרינן דקודם שנגמר דינו לאו הוי בר חיובא:
+
+
+
+## Daf 5b
+
+
+### Line 1
+
+###### Tosafot on Makkot 5b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:1:1)
+
+
+איסטטית היא. ברב אלפס פי' לשון סטים (שבת דף פט:):
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 5b:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:15:1)
+
+
+חייבי מלקיות מנין. פי' מנין דאין לוקין עד שיגמר הדין על . פיהם וא"ת ואמאי לא בעי נמי כן חייבי ממון מנין דאין משלמין ממון עד שיגמר דינו על פיהם וי"ל דכמו דבדיני נפשות דרשינן עד שיגמר דינו מקרא דנפש בנפש דכתיב בעדים זוממין כמו כן כתיב ממון בעדים זוממין דכתיב . יד ליד לא ינקה דמפקי מיניה (כתובות דף לב:) דממונא משלמין ודרשינן מיניה עד שיגמר הדין:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 5b:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:16:1)
+
+
+חייבי גליות מנין. פירוש מנין דאין לוקין עד שיגמר דינו וקשיא דהא כשהעידו אחייבי גליות הרי הן חייבי מלקות וחייבי מלקות כבר גמרנו מרשע רשע ופ"ה דמההיא לא ילפינן אלא עדים הזוממין שהרשיעו הנדון ללקות או למיתה דהאי קרא דרשע רשע בנידונין כתיב אבל כשהרשיעו הנדון לגלות לא גמרינן:
+
+
+
+### Line 21
+
+###### Tosafot on Makkot 5b:21:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:21:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/5b:21:1)
+
+
+אף השנים מזימין הג' ומנין אפי' הן מאה ת"ל עדים. תימה אימא דעדים אתא אפי' לארבעה ונמצא אחד קרוב או פסול יותר מן הג' דכתיבי בקרא אבל טפי מארבעה לא וי"ל כיון שכת אחת מזמת שתי כתות הוא הדין מאה:
+
+
+
+## Daf 6a
+
+
+### Line 1
+
+###### Tosafot on Makkot 6a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:1:1)
+
+
+אמר רבי יוסי במה דברים אמורים בדיני נפשות. פי' הקונטרס משום דכתיב והצילו העדה דמצוה לבטל העדות בקל כדי להציל הנפש וקשה לפירושו דא"כ דיני ממונות נילף מינייהו דהא כתיב משפט אחד יהיה לכם ועוד דבדיני ממונות נמי כתיב ע"פ שנים או ע"פ שלשה ונקיש ג' לב' לכך פירש ר"י דבדיני נפשות שייך שפיר למילף משנים דעדותן בטלה משום דמה שנים כי נמצא אחד מהן קרוב או פסול עדותן בטלה לגמרי ומעתה אינה מועלת לכלום הלכך בשלשה נמי כולם בטלים לגמרי אבל בדיני ממונות דבשנים נמי כי נמצא אחד מהן קרוב או פסול השני אינו בטל לגמרי דחייב לו שבועה לכך . [שלשה] נמי נמצא אחד מהן קרוב או פסול תתקיים העדות בשאר עדים:
+
+
+
+### Line 3
+
+###### Tosafot on Makkot 6a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:3:1)
+
+
+אמר רבא והוא שהעידו כולם בתוך כדי דיבור. [פ"ה] ובהא קאמרה מתניתין דמאה כשנים אבל אם העידו השנים ולאחר זמן העידו האחרים הרי הן שתי כתי עדים לכל דבר משמע דקאי אף לענין קרוב או פסול וקשה דהא משמע בסמוך דלענין דין דקרוב או פסול אינו תלוי בהעדאה בתוך כדי דיבור אלא בראיית מעשה גמרה עדותן אף כי העידו אחר תוך כדי דיבור דקאמר הרוג יציל לכך נראה דלא קאי רק אדין דעדים זוממין דקאמר עד שיזומו כולם ובהא קאמר דוקא כי העידו כולם בתוך כדי דיבור דזה הוי עדות אחד ובעינן עד שיזומו כולם אבל העידו מקצתן בתוך כדי דיבור ומקצתן אחר כדי דיבור א"כ הוי שתי כתות ולא בעינן עד שיזומו כולם אבל לענין נמצא אחד קרוב או פסול אף אם נמצא מהני שהעידו לאחר כדי דיבור עדותן בטלה וא"ת מ"ש ויש לומר שנא ושנא דדוקא גבי נמצא אחד מהן קרוב או פסול חשיב כחד עדות כשהעידו לאחר כדי דיבור משום שהם אומרים אמת וא"כ עדותן התחיל מראייה שלהם וראייה שלהם היתה בבת אחת עם העדים אבל בעדים זוממין שאינן אומרים אמת אם כן לא בא עדותן אלא כשיעידו בבית דין וכיון דלא העידו בבת אחת רק לאחר כדי דיבור לא חשבינן כחד עדות כן נראה למשי"ח:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 6a:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:5:1)
+
+
+אלא מעתה הרוג יציל. פירוש שהוא בעל דין אי נמי מפני שהוא שונא ושונא פסול לעדות [ועיין תוס' יבמות כה. ד"ה הוא וכו' באריכות]:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 6a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:6:1)
+
+
+נרבע יציל. מפני שהוא שונא של רובעו בעל אונסו ולא נראה דהא מוכח פ"ק דסנהדרין (דף ט: ושם) דנרבע לאנסו כשר לעדות ויש ליישב דמנרבע לרצונו פריך דבהכי איירי קרא דכתיב ומתו גם שניהם דהיינו ברצון ולהכי פריך יציל הנרבע אפילו יש עדים הרבה בדבר ולא מפני ששונאו כיון שהוא לרצונו אלא מפני שהוא קרוב לעצמו וקשה דבמסכת סנהדרין (שם) אמרינן פלוני רבעני לרצוני הוא ואחר מצטרפין להרגו וי"ל דהני מילי כי ליכא סהדותא מעלמא דרבעו לרצונו וליכא סהדותא אלא מהוא עצמו ואחר ולכך פלגינן לדיבוריה דלגבי דידיה לא מהימנין ליה דקרוב הוא אצל עצמו אבל הכא דאיכא עדים שנרבע לרצונו ומעדותן נקרא רשע ופסול לעדות ואין אנו צריכין לעדותו כלל ועוד אמר הר' יוסף בכור שור דפריך הכי נרבע שהוא קרוב לרובע יציל וכן הרוג שהוא קרוב להורג יציל:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 6a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:8:1)
+
+
+היכי אמרינן להו. קאי אדיני ממונות בשלמא אדיני נפשות לא קשה היכי אמרינן כו' דניחזי אנן אם התרו בו הקרוב ופסול אם לאו אלא פריך בדיני ממונות דליכא התראה:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 6a:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:9:1)
+
+
+לאסהודי אתיתו. קשה דאם כן לא יהרג אדם לעולם דהקרובים יבואו ויאמרו לאסהודי אתינן ופירש רבינו חיים כהן דאמרינן לעדים כשרים לאסהודי עם הפסולין אתיתו או למיחזי אתיתו בלא הפסולין ואי אמרי הכשרים למיחזי אתינו בלא הפסולים אז לא הוי עדותן בטלה אפילו אם נמצא אחד מהן קרוב או פסול אבל אי אמרי לאסהודי אתינו עם הפסולין הוי עדותן בטילה ומכל מקום תימה קצת היאך יהיו גם העדים כשרים נאמנים לומר לאסהודי אתינן כדי לבטל העדות הוו ליה כחוזר ומגיד כיון שכבר העידו וי"ל דסברא דכיון דבאין לבית דין עם הכשרים עכשיו נראין הדברים שמתחלה כולהו לאסהודי קא אתו דהוכיח סופן על תחלתן:
+
+
+
+### Line 10
+
+###### Tosafot on Makkot 6a:10:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:10:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6a:10:1)
+
+
+**שמואל אומר הלכה כרבי יוסי.**קשה היאך מצינו ידינו ורגלינו כשנותנין גט שיש במעמד קרובים והיה לנו לומר דעדות הכשרים בטל והאי דומיא דדיני נפשות דשרינן אשת איש שיש בה מיתת בית דין וטעם דפרישית לעיל גבי עדות נפשות שייך נמי בגט וגם לרבי נמי קשה שפעמים יתכוין אחד מן הקרובים להעיד לכן נראה לר"י דגם לר' יוסי לא אמרו דעדותן בטלה אלא דוקא באותן שמעידים בפני ב"ד אבל בשביל ראייה לחודה לא וא"ת א"כ מאי פריך הרוג יציל והא אינו הולך להעיד בבית דין ואומר הר"י דודאי מתחלה היה סבור הש"ס לרבי יוסי כי נמי אינן באין להעיד בב"ד עדותן בטלה ומשני במקיימי דבר הכתוב מדבר כלומר כשבאין לקיים הדבר בבית דין אמר רבי יוסי נמצא אחד מהן קרוב או פסול דעדותן בטלה ואם תאמר א"כ מאי פריך לעיל מה יעשו שני אחין וכו' והלא אין שום חששא אם לא יבאו להעיד בבית דין כדפירשתי ויש לומר משום דפעמים שלא ידע זה בזה ויעיד האחד אע"פ שכבר העיד אחיו בב"ד ואפילו אירע לאחר כדי דיבור מכל מקום עדותן בטלה משום דמקשינן שלשה לשנים נמצא קרוב או פסול בזה אחר זה אע"פ דלענין הזמה בעינן תוך כדי דיבור:
+
+
+
+## Daf 6b
+
+
+### Line 1
+
+###### Tosafot on Makkot 6b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:1)
+
+
+היו שנים רואים אותו מחלון זה ושנים מחלון זה וכו'. ולא גרסי' במתני' אחד בחלון זה וכו':
+
+
+###### Tosafot on Makkot 6b:1:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:2)
+
+
+ואחד מתרה באמצע. תימה ואמאי הוצרך לומר ואחד מתרה שאין מן העדים ויש מפרשים דנקטיה משום רישא דקתני רואין אלו את אלו ומסתמא היינו ע"י המתרה שאומר לעדים לאלו ואלו ראו את המעשה הרע שזה עשה ונראה למשי"ח דנקטיה לאפוקי מדרבי יוסי דאמר בסיפא אינו חייב עד שיהו פי שנים עדים מתרין בו:
+
+
+###### Tosafot on Makkot 6b:1:3
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:3](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:3)
+
+
+שמקצתן רואין אלו את אלו. מצטרפין יחד אף אותם שאין רואים:
+
+
+###### Tosafot on Makkot 6b:1:4
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:4](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:4)
+
+
+הרי אלו עדות אחת. שאם נמצא אחד מהן קרוב או פסול עדות כולם בטלה וכן שאם נמצא אחת מהן זוממת אין נהרגין עד שיזומו כולם ובטלין נמי עדות כולם בהזמה אחת מהן דהזמה הוי כנמצא אחד מהן קרוב או פסול:
+
+
+###### Tosafot on Makkot 6b:1:5
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:5](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:1:5)
+
+
+הוא והן נהרגים. הן נהרגים אע"פ שלא הוזמו כת שניה כיון שהוזמו הן הוא נהרג משום כת שניה דלא בטלה עדות כת שניה בהזמת הראשונה כיון דהוי שתי עדיות יש מפרשים שצריך שתהא כל כת וכת רואה המתרה או המתרה רואה אותן אז מצטרף המתרה לזו ולזו דאם לא כן אין המתרה מצטרף עמהן ולא יהרג על פיהם דלעולם אינו נהרג אא"כ המתרה מעדות שבאין לחייבו והא דקתני נמי נמצא אחת מהן זוממת שהוזם גם המתרה עמהם דהא מעדותן הוא כדפרישית ומ"מ הוו השתי כתות שתי עדיות כיון שאין כת זו רואה את זו וקשה למשי"ח מאי קאמר דאדרבה לא מיתוקמא מתני' אלא כשאין רואין המתרה וכן אין המתרה רואה אותן דאי רואין המתרה או המתרה רואה אותם הוו השתי כתות עדות אחת אע"פ שאין רואין זה את זה דהמתרה מצרפן כדקתני רישא בזמן שמקצתן רואין אלו את אלו אלמא לא בעינן שיהא כל השנים שמכאן רואין את אלו מכאן אלא בחד סגי ועוד קשה לפי' דצריך שיהא המתרה מעדותן הא אמרינן בגמ' מתרה שאמרו אפי' מפי עצמו אפי' מפי שד ואז ודאי לא הוי המתרה מעדותן כלל לכן נראה דודאי מיירי כשאין רואין המתרה ולא המתרה רואה אותם אלא שמעו המתרה שמתרה כן ובכן סגי דהא קיימינן לרבנן דפליגי ארבי יוסי דבסמוך ולא בעו פי שנים עדים מתרין בו כמו רבי יוסי:
+
+
+
+### Line 3
+
+###### Tosafot on Makkot 6b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:3:1)
+
+
+לעדות מיוחדת שהוא פסול. פי' אחד מחלון זה ואחד מחלון זה ומילתא באפי נפשה היא ולא קאי אמתני' ולא מיירי בהכי:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 6b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:4:1)
+
+
+תניא נמי הכי וכו'. מייתי תניא נמי הכי דמלא יומת על פי עד אחד נפקא דאילו עיקרא דמילתא שמענו ממתניתין דנהי דמתניתין לא איירי באחד מחלון זה מ"מ מדאשמעינן בשתי כתות דחשבינן שתי עדיות כשאין רואין אלו את אלו מינה שמעינן דה"ה בכת אחת מכל מקום נראה יותר לפרש דעיקר מילתא מייתי דאי ממתניתין הוה אמינא דוקא בשתי כתות דכל חדא חשיב עדות באפי נפשה אבל בכת אחת מצטרפי שפיר וכן נראה דיותר דוחק לומר דלא מייתי תניא נמי הכי רק הפסוק כיון דליכא מאן דפליג עליה. כן נראה למשי"ח:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 6b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:6:1)
+
+
+אמר רבא אם הן רואין את המתרה או המתרה וכו'. מכאן מייתי המפרש ראיה במתניתין גבי סיפא דקתני הרי אלו שתי עדיות דמכל מקום מיירי שהן רואין המתרה כדפרישי' ולאו מילתא היא דהכא אעדות מיוחדת דברייתא קאי דקתני אחד מחלון זה וכו' שאין מצטרפין ועלה קאמר דאם העד מכאן [והעד מכאן] רואין המתרה או המתרה רואה אותן מצטרפין להיות עדות אחת גבי העד שמכאן והעד שמכאן אע"פ שאין רואין אלו את אלו דהמתרה מצרפן כמו מקצתן רואין אלו את אלו דמתניתין ותדע דאעדות מיוחדת דברייתא קאי דאי אמתניתין קאי דקתני הרי אלו שתי עדיות כדפירשתי אם כן הוה ליה למימר ואם לאו אין מצטרפין שזהו עיקר החידוש:
+
+
+###### Tosafot on Makkot 6b:6:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:6:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:6:2)
+
+
+או מתרה רואה אותן מצטרפין. פירוש על פיהם נהרג דלא חשיבא עדות מיוחדת ואם תאמר והיכי מהימני ליה למתרה לומר שראה אותן להרוג את זה דבשלמא כשרואין המתרה הרי הן שנים אבל מתרה רואה אותן קשיא ויש לומר דמיירי שיש עדים שמעידין שהמתרה רואה אותן אך לא ראו המעשה אותן העדים:
+
+
+
+### Line 7
+
+###### Tosafot on Makkot 6b:7:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:7:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/6b:7:1)
+
+
+בדיני נפשות הוא דלא כשירה הא בדיני ממונות כשירה. הקשה רבינו אברהם מאורליינ"ש דהא קרובים נפקא לן (סנהדרין כז:) דפסולין מלא יומתו אבות על בנים ודיני ממונות גמרינן מיניה (שם כח.) דכתיב משפט אחד יהיה לכם א"כ ה"נ נילף ממונות מנפשות להך מילתא דעדות מיוחדת ונראה דעל כרחך האי קרא לאו בדיני ממונות קאי דעד אחד מועיל לממון דלשבועה מיהא איתיה:
+
+
+
+## Daf 7a
+
+
+### Line 1
+
+###### Tosafot on Makkot 7a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:1:1)
+
+
+אי ליתיה ללוה לאו בתר ערבא אזיל. מכאן דיש ליזהר בעדי ממון שלא יהו קרובים לא ללוה. ולא לערב:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 7a:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:11:1)
+
+
+דלמא במקום סייף נקב הוה. קשה לר"ת דאמרינן פ"ק דחולין (דף יא: ושם) ומפיק ליה מקרא דלא חיישינן להא דאזלינן בתר רובא ואומר ר"ת דודאי לא חיישינן אלא היה שואל להם (כדי) שאם (יכחישו זה את זה או) אמרו דלא ידעינן יבטל העדות מידי דהוה אסייף וארירן דאי. דלא שיילינן חייב. וזה אומר בסייף וזה אומר בארירן. אין זה נכון אע"ג דבסייף וארירן כו' אמרו אין אנו יודעין הרי זה נכון זה גרוע הואיל ובהרוג גופיה אין יודעים ומיהו טעם זה אינו מיושב ומאיזה טעם הוא זה דאם לא נשאל להם יהא חייב ואם נשאל ואמרו אין אנו יודעין יהיה פטור וראיה שהביא מסייף וארירן אין הנדון דומה לראיה דהתם כל כמה דלא שיילינן להו אין לבדות מהלב שיכחישו זה את זה אבל כשמכחישין בהדיא דומה שקר שדבר זה אדם רגיל לעלות בדעתו במה הרגו טפי מכליו שחורים או מכליו לבנים אבל דבר שפירש ר"ת בלא טעם הוא שכשאין שואלים להם ואין אנו יודעים אם טריפה הוא או שלם נהרג חייב ובשביל שנשאל להם ואמרו אין אנו יודעים יהיה פטור לכן נראה דהא דקאמר לא נהרג אדם מעולם לאו דוקא אלא רוב פעמים לא היה נהרג שעל ידי שהוא מרבה בבדיקות אי אפשר שלא יכחיש אחד מהם חבירו אבל אין לומר דר' עקיבא לטעמיה דחייש למיעוטא גבי חלב פוטר (בכורות כ:) דהא לא מצינו שום תנא דחייש למיעוטא טפי מרבי מאיר ואפ"ה מודה היכא דלא אפשר דלא חיישינן למיעוטא בפ"ק דחולין (דף יא:) והכא היינו דלא אפשר מיהו י"ל דאיכא למיקם עלה דמילתא כגון שהיה קרום של מוח מגולה וראו שהיה שלם ובא זה ונקבו והרגו: כמכחול בשפופרת תימה עובד ע"ז ומחלל שבת מאי איכא למימר דהתם לא מצינו למיפטריה והא היכי קאמר לא היה אדם נהרג וי"ל דמ"מ קאמר שפיר לא היה אדם נהרג משום דלא שכיחי כולי האי כי אם ברוצח ועריות ועוד י"ל דאיכא למימר ראיתם שמחלל אינו טריפה דאם הוא טריפה א"כ אם תזימן לא יהיו חייבין מיתה משום דמצו למימר גברא קטילא בעינן למיקטל והויא ליה עדות שאי אתה יכול להזימה:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 7a:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:12:1)
+
+
+כמכחול בשפופרת תימה עובד ע"ז ומחלל שבת מאי איכא למימר דהתם לא מצינו למיפטריה והא היכי קאמר לא היה אדם נהרג וי"ל דמ"מ קאמר שפיר לא היה אדם נהרג משום דלא שכיחי כולי האי כי אם ברוצח ועריות ועוד י"ל דאיכא למימר ראיתם שמחלל אינו טריפה דאם הוא טריפה א"כ אם תזימן לא יהיו חייבין מיתה משום דמצו למימר גברא קטילא בעינן למיקטל והויא ליה עדות שאי אתה יכול להזימה:
+
+
+
+### Line 14
+
+###### Tosafot on Makkot 7a:14:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:1)
+
+
+מתני' אלו הן הגולין וכו' היה מעגל במעגילה. בימיהן שהיו הגגים שוין ולא היו משופעים כמו שלנו וכשעושים הגג טוחין אותו בטיט ורוצים להשוות טיח הגג ולוקחין אבן עגולה ארוכה קצת ויש לו ב' שינים ארוכים ומעגלים אותה על פני כל הגג להשוות' (נמי) והיינו (נמי) מעגילה:
+
+
+###### Tosafot on Makkot 7a:14:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:2)
+
+
+משלשל בחבית כו'. קצת קשה אמאי לא קאמר ונפסק החבל ונפל עליו כדקתני בסיפא ונראה לומר דנפלה שנשמט מידו ולכך לא רצה לומר נפסק דאם כן לא אתיין כרבי דאמר לקמן (מכות דף ט:) נפסק אינו גולה:
+
+
+###### Tosafot on Makkot 7a:14:3
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:3](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7a:14:3)
+
+
+היה יורד בסולם. יש אומרים דתנא לא זו אף זו קתני לא זו מעגל דודאי יש לחייבו גלות דלמה לא נזהר אלא אף משלשל חבית דשפיר מיזהר שלא ישבר חביתו אם נפל והרג חייב ועוד דלא זו אלא אף זו יורד בסולם דטפי מיזהר כדי שלא יפול אם הרג חייב:
+
+
+
+## Daf 7b
+
+
+### Line 4
+
+###### Tosafot on Makkot 7b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:4:1)
+
+
+פשיטא בר קטלא הוא. תימה אימא במזיד ולא התרו בו וי"ל דהא נמי נפקא לן מבלי דעת דאיכא מבלי דעת יתירא עוד י"ל דהא נמי פשיטא דלא יגלה דעל כרחך קרא בלא מתכוין איירי מדכתיב והוא לא שונא:
+
+
+###### Tosafot on Makkot 7b:4:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:4:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:4:2)
+
+
+אלא פרט לאומר מותר. וקשה דגבי חלב וגבי שבת דכתיב בשניהם שגגה וחייבין פרק כלל גדול (שבת דף סח: ושם) בתינוק שנשבה לבין הנכרים וי"ל דשאני הכא דכתיב שגגה יתירא למעוטי אומר מותר.:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 7b:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:5:1)
+
+
+ואשר לא צדה פרט למתכוין לזרוק בכיצד הרגל (ב"ק דף . כו: ושם) פירש רש"י ממעט ליה ממיתה אבל גלות אית ביה ולא נראה דא"כ לא הוי כמו אידך לכן נראה לפרש דפטור (ממיתה) מגלות . כדאמרינן פרק כיצד הרגל (שם ד"ה פרט):
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 7b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:6:1)
+
+
+בלא איבה פרט לשונא. תימה אמאי איצטריך האי קרא תיפוק ליה דכתיב במשנה תורה והוא לא שונא וצ"ע ושמא י"ל דבמשנה תורה נחזרת ונשנית בשביל דבר שנתחדש מיער והרבה פרשיות יש בענין זה במשנה תורה אבל לא קשה מולא אויב לו דבאלה מסעי דההוא איצטריך למימר אפילו לא אויב לו [לעדים ולדיינים] כדאמרי' בסנהדרין (דף כט.). (במשנה תורה כתיב נמי כי לא שונא הוא לו משום פרשה שנשנית) כך נראה למשי"ח:
+
+
+
+### Line 7
+
+###### Tosafot on Makkot 7b:7:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:7:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:7:1)
+
+
+מה יער שיש לו רשות לניזק ולמזיק ליכנס לשם וכו'. וקשה דמסתמא כמו כן נימא מה יער מקום שעומד שם המזיק ויש רשות לניזק להיות לשם וא"כ קשה דתנן הזורק אבן לרשות הרבים הרי הוא גולה ומוקי לה בסותר כתלו שהוא ברשותו והרג הניזק שהוא ברשות הרבים ואמאי גולה והא בעינן מקום שיהא רשות לניזק ולמזיק ושיהא הניזק במקום שהמזיק עומד בו וי"ל דלא יליף מיניה מקום ההכאה אלא שיש רשות לשניהם לעכב במקום ההכאה:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 7b:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:8:1)
+
+
+נשמטה השליבה. והרגתו השליבה אבל אם הרגו אדם פטור דבעינן דרך ירידה:
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 7b:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/7b:15:1)
+
+
+ואי בעית אימא הא דאיתלע והא דלא איתלע. ולפי האי איבעית אימא כולי עלמא סברי ירידה היא וקשה א"כ אמאי לא קאמר דכולי עלמא ירידה היא הא דאתלע והא דלא אתלע ועוד קשה כי קאמר מעיקרא דכ"ע עליה היא א"כ קשה ברייתא זו לברייתא דלעיל או השליך עליו להביא ירידה שהיא צורך עליה ונראה לפרש דה"ק דכ"ע דעליה הוי ומיירי במוהדק ובדלא אתלע ולא מיירי בירידה שהיא צורך לעליה דבהא לא פליגי ברייתות והכא הכי קאמר איבעית אימא הא והא לגלות ומיירי הברייתא שמחייבה בירידה שהיא צורך לעליה:
+
+
+
+## Daf 8a
+
+
+### Line 1
+
+###### Tosafot on Makkot 8a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:1:1)
+
+
+היינו דקאמר להו ועוד. פירוש משמע דמעיקרא ה"א טעמא משום אם למסורת ובתר הכי קאמר ועוד כלומר אע"ג דס"ל שאם למקרא מ"מ הכא איכא למשמע מגזירה שוה ותימה דמעיקרא נמי לא תלי טעמא במסורת אלא משום דלא כתיב מעצו ואמר ה"ר יוסף בכור שור דהיא היא וה"ק וכי נאמר ונשל הברזל מעצו דאי כתיב כן אז הוי מיושב לומר יש אם למקרא לקרות ונשל כדקרי וכדאמרי רבנן והלא לא נאמר אלא מן העץ וא"כ אין לשון המקרא דקרינן ונשל מיושב על זה אלא ודאי מן העץ מוכיח דיש אם למסורת שהוא ונישל כמו והשיל וזה הלשון מיושב על מן העץ דמן העץ המתבקע והשתא ניחא הא דקאמר ועוד וכן. פירש בסנהדרין גבי יראה יראה דמשמע שפיר. מן המסורת דהיינו יראה משום דפשטיה דקרא משמע דכתיב בתריה את פני האדון וגו' א"כ משמע יראה זכורך פני האדון והיינו לפי המסורת אבל לפי המקרא דקרינן יראה הל"ל לפני האדון:
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 8a:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:2:1)
+
+
+מהו דתימא ככח כחו דמי. ולא דמי לעץ המתבקע דהתם נגע במה שבידו בשעת התזת העץ אבל הכא שכבר יצא מידו בשעת התזת תמרים דמי שפיר לכח כחו אימא לא ליחייב קמ"ל:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 8a:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:9:1)
+
+
+לא צריכא אלא כו'. פירוש דמהשתא לא צריך לאוקומא בסותר דהוא הדין בזורק ממש:
+
+
+###### Tosafot on Makkot 8a:9:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:9:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:9:2)
+
+
+באשפה העשויה וכו'. והשתא מיירי ביום ובזורק לאשפה ולא בסותר כותלו וא"ת ולינקוט באינה עשויה ליפנות כלל וגם בלילה איכא דמקרי ויתיב וכדקאמר השתא וי"ל דא"כ אנוס הוא דלית ליה לאסוקי אדעתיה הוא דמקרי ויתיב כיון שאינה עשויה ליפנות כלל אבל השתא בעשויה ליפנות בלילה אית ליה לאסוקי גם ביום הוא דמקרי ויתיב:
+
+
+
+### Line 14
+
+###### Tosafot on Makkot 8a:14:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:14:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8a:14:1)
+
+
+אף ע"ג דגמיר מצוה קא עביד כו'. וא"ת מ"מ קשה משליח ב"ד דכיון דאילו לקה כבר לאו מצוה קא עביד וכו' וי"ל דמ"מ איכא מצוה מתחילה מה שאין כן בחטיבת עצים דסוכה ואם מצאן חטובות לא היה שם חטיבת מצוה מעולם שהרי לא נחטבו לכך וליכא למימר נמי כיון דאילו לא חטא לאו מצוה היא וכו' דההיא לאו שליח ב"ד מיקרי ולא דמי לרבו ואביו דלעולם שמו זה על בנו וזה על תלמידו:
+
+
+
+## Daf 8b
+
+
+### Line 1
+
+###### Tosafot on Makkot 8b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:1:1)
+
+
+טמא יהיה מכל מקום. קשה לישתוק מאשר ומיהיה ויש לומר דאשר אורחיה דקרא הוא:
+
+
+
+### Line 3
+
+###### Tosafot on Makkot 8b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:3:1)
+
+
+אינו צ"ל חריש וקציר של שביעית כו'. תימה דבשלמא קציר כתיב בהאי ענינא את ספיח קצירך לא תקצור אבל חרישה לא כתיב כלל התם וכ"ת דילפינן מקראי דכתיבי כל שאר עבודות קרקע הא איכא מ"ד פ"ק דמו"ק (דף ג:) דדוקא אהנך דכתיבי בהדיא מיחייב אבל אינך לא וחרישה גופה ממעט התם מדקאמר החורש בשביעית אינו לוקה וי"ל דכיון דקסבר דקציר אתי לתוספת חריש נמי אתא לתוספת:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 8b:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:5:1)
+
+
+דלמא חרישת העומר דמצוה ואמר רחמנא תשבות. קצת קשה לישתוק מיניה דתשבות ומהיכי תיתי לן דהא למישרי מצרכינן קרא וי"ל דהא לא חייש רק לסתור דרשא דאשמעינן מה חריש רשות ומעתה נאמר דאתא לדרשא אחרינא:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 8b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/8b:9:1)
+
+
+והא אמרת יצא האב המכה בנו. קשה [לר"י] דהיינו דוקא כשמייסרו ומכהו בתוכחתו אבל אם הלך ביער והורגו בשוגג למה לא יגלה וי"ל דמשמע ליה דמיירי בכל ענין אף אם מכהו לייסרו דאם לא כן אמאי נקט טפי בן מאדם אחר:
+
+
+
+## Daf 9a
+
+
+### Line 2
+
+###### Tosafot on Makkot 9a:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:2:1)
+
+
+אלמא גר תושב עובד כוכבים הוא. (אינו) מדקדק מדאתי למעוטי גר תושב לפי שאינו ממעט אלא גר תושב שהרג ישראל שאינו גולה אלא נהרג וכן ישראל שהרג גר תושב דפטור דכן מוכיח לשון מתני' דקתני הכל גולין ע"י ישראל וישראל ע"י כולן חוץ מגר תושב דלא הוי בכלל דהאי הכל דאין גולין ע"י ישראל וכן ישראל אינו גולה על ידו (אלא) קא סלקא דעתיה דכיון דישראל אינו גולה ע"י גר תושב ולא גר תושב ע"י ישראל אלמא גר תושב דינו כעובד כוכבים א"כ הוא הדין גר תושב לגר תושב מידי דהוה אעובד כוכבים לעובד כוכבים ולכך קאמר אימא סיפא וכו' ומשני רישא דוקא קאמר גר תושב לישראל אבל גר תושב לגר תושב לא וכדמייתי בתר הכי מקראי ובתוספ' ראיתי שדחק לפרש דמעיקרא סלקא דעתיה דגר תושב וישראל גולין זה ע"י זה וחוץ דגר תושב דקתני במתני' אתא למעוטי שאין גר תושב גולה ע"י הכל ולא הכל על ידו ולא ידענא מאי קאמר חדא דכל היכא דקתני חוץ וכו' קאי אכל מה דלעיל מיניה ואף את"ל דהאי חוץ אתי למעוטי דלא הוי בכלל ישראל לגלות ע"י הכל והכל על ידו (מ"מ קשה דהא לא קתני כללא גבי ישראל וחוץ משמע דאתי לאפוקי מכללא ועוד דגר תושב לאו בכלל ישראל הוא ואמאי איצטריך לאפוקי וע"ק דא"כ דס"ד מעיקרא דישראל וגר תושב גולין זה ע"י זה מאי קאמר אלמא עובד כוכבים הוא אי עובד כוכבים לא יגלה ישראל על ידו ולא הוא ע"י ישראל:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 9a:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:5:1)
+
+
+דרך עלייה דישראל פטור הוא נהרג. וא"ת אכתי לא הויא דומיא דעובד כוכבים דאפי' דרך ירידה נהרג וי"ל דמ"מ הוא דומיא דעובד כוכבים מה עובד כוכבים לא שנא בר מיניה ל"ש לאו בר מיניה כו' ובכך הוי סגי דומיא דעובד כוכבים בחדא מילתא:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 9a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:6:1)
+
+
+אמר ליה רבא לא כ"ש הוא ומה דרך ירידה וכו'. וא"ת אדרבה היא הנותנת דרך ירידה ניתן לישראל לכפרה דסגי ליה בגלות אבל דרך עלייה לא ניתן לישראל לכפרה חמור הוא ואינו גולה דלא סגי בגלות דה"נ אמרינן ברפ"ק (לעיל מכות דף ב:) וי"ל דלית ליה האי טעמא דדרך עלייה לאו משום דלא סגי ליה בגלות אלא משום דקיל הוא ביותר מירידה דהוי אנוס ביותר והלכך לא מצי אמרת דחמור ביותר מירידה:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 9a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:1)
+
+
+ואזדו לטעמייהו. רב חסדא דמוקי לה דרך עלייה ואז נהרג ולא מוקי לה באומר מותר משום דס"ל דאומר מותר אנוס הוא ולא מיקטל ורבא אית ליה איפכא דדרך עלייה לא מיקטל. אבל אומר מותר מיקטל דהיה לו ללמוד ולא למד:
+
+
+###### Tosafot on Makkot 9a:8:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:2)
+
+
+כסבור בהמה ונמצא אדם. רבא אמר חייב דהיה לו לעיין אם אדם אם בהמה. וא"נ אומר מותר היה לו ללמוד וצ"ל שנמצא אדם גר תושב מדקאמר ונמצא גר תושב וכן הא דקאמר חייב איירי בגר תושב דאי בישראל לא מיחייב אגר תושב ועוד דאי בישראל א"כ חייב דקאמר רבא חייב גלות קאמר וזה אינו דהא לעיל ממעטינן אומר מותר מגלות אלא על כרחך מיירי שההורג נמי גר תושב ורבא דאמר חייב חייב מיתה קאמר:
+
+
+###### Tosafot on Makkot 9a:8:3
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:3](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:3)
+
+
+דאומר מותר קרוב למזיד הוא. פי' משום דהיה לו ללמוד והכא נמי היה לו לעיין:
+
+
+###### Tosafot on Makkot 9a:8:4
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:4](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:8:4)
+
+
+ורב חסדא אומר פטור דאומר מותר אנוס הוא. וא״ת רב חסדא היכי מתרץ ברייתא דלעיל (מכות דף ז:) דקתני פרט למזיד ואוקימנא דר״ל לאומר מותר ולדידיה הא אומר מותר לא הוי מזיד וי״ל דרב חסדא סבר דמ״מ קרי ליה מזיד משום דבמזיד נהרג שיודע בטוב שהוא הורגו וא״ת דבריש פירקין (מכות דף ז:) אמרינן בבלי דעת פרט למתכוין לבהמה והרג לאדם ולמה לי קרא תיפוק ליה משום דחשיב אומר מותר כדמשמע הכא ואומר מותר הוינא ממעט מבשגגה וי״ל דלעיל מיירי כגון דאיכא בהמה ואדם לפניו ונתכוין לבהמה והרג אדם אבל הכא שלאותו דבר שנתכוין נמצא שהוא אדם ומשום הכי קאמר רבא שהוא קרוב למזיד:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 9a:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:11:1)
+
+
+אלא דינו מסור לאדם וכו'. לפי הגי' ה"פ אלא אע"ג דכתיב וחטאתי לאלהים מ"מ הוי דינו מסור לאדם פי' חייב בדיני אדם וקשה דלישנא לא משמע הכי לכן נראה כאידך גירסא אלא דינו מסור לשמים וכו' פי' אלא לכך נקט וחטאתי לאלהים דאע"ג דחייב אף בדיני אדם משום דדינו היה מסור לשמים לפי שלא היו שם עדים הלכך אין דינו מסור אלא לשמים ה"נ דכתיב מחטוא לי היינו דדינו מסור לשמים ולא לאדם לפי שלא. ידע מעולם שהיא אשת איש ולעולם חייב בדיני אדם. כך נראה למשי"ח:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 9a:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9a:12:1)
+
+
+התם כדאהדרו ליה. שלא היה צדיק כדמסיק ואזיל השב אשת האיש כי נביא הוא דה"ל ללמוד ורב חסדא לית ליה האי דרשא דכי נביא הוא אבל ליכא לפרושי דאהדרו ליה דכתיב ואם אינך משיב דע כי מות תמות שאחרי שהודיעו שהיא אשת איש א"ל הכי ומ"מ י"ל מדאיצטריך לומר לו כן ש"מ שהיה אומר לו שכך דינו גם למי שטעה לפי שהיה לו ללמוד ולא למד והא דקאמר אשת נביא הוא וכו' מילתא באפי נפשיה היא ולא משנויא הוא כמו לפירוש הקונט' והא דמסיק דהיה לו ללמוד כו' מיתוקמא שפיר גם כרב חסדא דמדרך ארץ יש לו ללמוד ומיהו נמי ניחא לשיטת קונטרס:
+
+
+
+## Daf 9b
+
+
+### Line 8
+
+###### Tosafot on Makkot 9b:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:8:1)
+
+
+ורבי יהודה ההוא מבעי ליה פרט למתכוין וכו'. דר' מאיר סבר פרט למתכוין וכו' שמעינן משגגה ותרתי שמע מינה וההיא דברייתא דלעיל אתיא כר' יהודה:
+
+
+
+### Line 18
+
+###### Tosafot on Makkot 9b:18:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:18:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:18:1)
+
+
+משולשות. שיהא מתחלת ארץ ישראל עד ראשונה כמו מראשונה לשניה שלחלוקה שוה היה א"י ובאמצע היו ערי מקלט וכן יש לפרש ההיא דמגילה (דף יט. ושם) דקאמר נקראת אגרת שאם תפרה הכל שלשה חוטין גידין כשרה ובלבד שיהא משולשין ופירושו הוי כי הכא שצריך שמתחלת התפירה עד חוט של גידין כמו עד שניה של גידין ומשניה עד שלישית כמו משלישית עד סוף התפירה ולא כדברי המפרשים משולשות אחד בתחלה ואחד באמצע ואחד בסוף:
+
+
+
+### Line 19
+
+###### Tosafot on Makkot 9b:19:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:19:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/9b:19:1)
+
+
+בגלעד שכיחי רוצחים. פי' ולהכי הוצרכנו לערי מקלט לפי כשהורגים מזיד בלא עדים הקב"ה מזמנן לפונדק אחד כדאמרי' לקמן (מכות דף י:):
+
+
+
+## Daf 10b
+
+
+### Line 13
+
+###### Tosafot on Makkot 10b:13:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/10b:13:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/10b:13:1)
+
+
+והא תניא רבי יוסי בר יהודה אומר וכו'. וא"ת ואמאי לא מייתי ממלתיה דר' יוסי בר יהודה דמתני' וי"ל דמתני' איכא למימר דלא חייבים קאמר אלא מאיליהם היו גולין בשביל שהיו טועים כדקאמר רבי הכא בברייתא אבל בברייתא מוכח שפיר דחייבין קאמר מדמייתי פסוק גבי מזיד אבל דמתני' לא מייתי קרא גבי מזיד כן נראה למשי"ח ועוד נראה דע"כ בברייתא ליכא למימר דמאיליהן קאמר. דע"כ היינו רבי:
+
+
+
+### Line 19
+
+###### Tosafot on Makkot 10b:19:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/10b:19:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/10b:19:1)
+
+
+חד אמר מביאין עגלה ערופה. תימה דהא תנן (סוטה דף מד:) עגלה ערופה אין מודדין אלא מעיר שיש בה ב"ד וי"ל דהתם מיירי כגון דאיכא עיירות טובא ובחדא מינייהו יש ב"ד כיון דמצי לאוקומי קרא דמקיימי ליה אבל הכא מיירי כגון שאין שם ב"ד בכל העיירות הסמוכות הלכך אמרינן דמ"מ מודדין מינייהו:
+
+
+
+## Daf 11b
+
+
+### Line 1
+
+###### Tosafot on Makkot 11b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:1:1)
+
+
+אפילו על תנאי צריך הפרה מנלן מיהודה. יש מדקדקין מכאן דנידויים שלנו אפי' אותם שיש להם זמן אין לנדות עצמן מספק שהרי הכא התנה בדבר שלא היה בידו לקיים דשמא היה מעכבו יוסף או יקראנו אסון בדרך ולכך חל מעיקרו גם הנידוי על התנאי אבל שאר תנאים דבידו לקיים כגון שמנדין את האדם שלא יעשה הדבר ודאי לא חל הנידוי כלל מעיקרו דכיון דבידו הוא משעת הנידוי אנו יודעים בודאי שלא בדעתו לעשות הדבר ודאי לא חל הנידוי כלל מעיקרו:
+
+
+Some commentaries extrapolate from here a prohibition on the self-imposed Niduyim that people tend to take upon themselves nowadays, even if they are time-bound. Refutation: This is not correct however. The condition that Yehudah made was not in his power to fulfill (seeing as there was nothing he could have done had Yosef held him back or had some other accident occurred on the journey). But Niduyim which people place on a person not to do this or that, which basically lie in his power to fulfil, the Niduy is ineffective to begin with (seeing as we know in advance that he has no intention of breaking the condition).
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 11b:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:2:1)
+
+
+מי גרם לראובן שהודה יהודה. תימה דהא אמרינן במדרש וישב ראובן אל הבור מהיכן שב מבית אביו שישב בתענית על מעשה בלהה וזה היה קודם מעשה דיהודה וי"ל דמ"מ לא הודה ברבים עד מעשה דיהודה:
+
+
+###### Tosafot on Makkot 11b:2:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:2:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:2:2)
+
+
+מי גרם לראובן שהודה. ולכל יש לנו סמך מן המקרא יהודה אתה יודוך אחיך ומתרגמינן את הודית כך יודוך אחיך פירוש הודית ולא בוש כך יודוך אחיך שבשביל שהתחלת להודות בא ראובן והודה:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 11b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:9:1)
+
+
+אמר אביי ק"ו ומה מי שגלה כו'. תימה מהאי דינא נילף נמי לנגמר דינו בלא כ"ג שלא יגלה כלל ומה מי שגלה כבר לפני מיתת כ"ג יוצא במיתתו של כ"ג מי שלא גלה לפני מותו אינו דין שלא יגלה אחר מותו דהכי אמרינן בערכין (דף כט: ושם) מכורה כבר יוצאה שאינה מכורה אינו דין שלא תמכר ונפקא לן מהאי דינא דאינה נמכרת כלל אחר הבאת סימנין עד עולם ונראה דלא קשיא מידי דהא מיתת הכהן כפרה הוא כדאמר בסמוך וכפרה לא שייכא אלא למי שמחויב בבריא והלכך דוקא לפי שנגמר ונתחייב גלות ואח"כ מת כ"ג מכפרת מיתת כ"ג שלא יגלה כלל מק"ו כדקאמר הש"ס אבל נגמר דינו בלא כ"ג שכבר מת כ"ג קודם גמר דין של זה ודאי ליכא למילף מק"ו דהיאך תכפר מיתת כ"ג וליכא למימר דתתכפר לו מיתת כ"ג השתא כשנגמר דינו דהא לא מיכפרא אלא בשעת מיתה ולאחר כך ובשעת מיתה לא היה זה חייב ולא דמי לההיא דערכין דמכורה כבר יוצאה וכו' דהתם משעת הבאת סימנין מתחלת גדלותה ושוב לא יפסיק ממנה הגדלות לעולם ולכך שייך למילף שפיר דלא תמכר כלל אחר התחלת סימנין עד עולם כן נראה למשי"ח:
+
+
+###### Tosafot on Makkot 11b:9:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:9:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/11b:9:2)
+
+
+מידי גלות קא מכפרא. תימה אין ה"נ מדאמר בריש מכילתין (דף ב:) הם שלא עשו מעשה לגלו כי היכי דתהוי להו כפרה אלמא גלות מכפרת וי"ל דהכא כפרה לפטרו מגלות קאמר דהא בעי למילף דמי שלא גלה עדיין דמיתת כ"ג תועיל לפטרו מגלות מק"ו הלכך שפיר משני מידי גלות מכפרת מיתת כ"ג מכפרת פירוש מיפטרא מגלות שהרי אפילו לא גלה אלא יום אחד ומת הכ"ג הוא חוזר ואילו לא מת הכהן אפילו שהה שם זמן מרובה אינו יוצא על כרחך כפרה זו במיתת כהן תלויה כדפירשתי כן נראה למשי"ח:
+
+
+
+## Daf 12a
+
+
+### Line 20
+
+###### Tosafot on Makkot 12a:20:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12a:20:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12a:20:1)
+
+
+אילן שהוא לפנים מכנגד החומה ולפנים כלפנים. תימה דבשילהי כיצד צולין (פסחים דף פה: ושם) אמרי' דגגות לא נתקדשו ואם כן . (הוו) מעשר שני אין אוכלין על האילן וי"ל דמיירי שענפיו מועטין שאין בהן ארבע' דלא חשיבי והוי כאילו עומדת באויר כנגד הקרקע עוד יש לומר דמיירי [אפי'] באילן שענפיו מרובין ואויר ירושלים כירושלים:
+
+
+
+## Daf 12b
+
+
+### Line 2
+
+###### Tosafot on Makkot 12b:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:2:1)
+
+
+אימור דשמעת ליה לרבי יהודה לחומרא. וצריך עיון מנא ליה דלא אמרינן גם להקל וי"ל דמסברא אית ליה דלא פליגי רבי יהודה ורבנן כולי האי כי אם בחומרא בעלמא:
+
+
+###### Tosafot on Makkot 12b:2:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:2:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:2:2)
+
+
+גבי מעשר לחומרא עיקרו בחוץ ונופו בפנים כי היכי דבנופו לא מצי פריק כו'. פי' לא אזלינן בתר נוף לקולא לומר דכי היכי דבנופו דבפנים מצי אכיל בלא פדייה הכי נמי בעיקרו מבחוץ מצי אכיל ליה בלא פדייה אלא לחומרא דוקא לומר דלא מצי פריק ליה בעיקרו ומשמע דפשיטא ליה דבנוף גופיה מצי אכיל דנהי דשדינן עיקר בתר נוף לחומרא מ"מ נוף לא שדינן בתר עיקרו גם לחומרא:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 12b:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:5:1)
+
+
+מר סבר עיקרו הוי דרגא כו'. קצת קשה מנא ליה לאפלוגי רבנן ארבי יהודה בהא ויש לומר דמשמע מתוך הברייתא דפליגי לרבי יהודה בתרתי בין במעשר בין בערי מקלט מדנקט ערי מקלט גבי ירושלים:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 12b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:6:1)
+
+
+רב אשי אמר מאי אחר הנוף. פי' רב אשי בא למידק הא דפרכינן אלא עיקרו בפנים ונופו לחוץ הכא נמי דבעיקרו מצי קטיל וקאמר דאף אחר הנוף קתני מתני' דגם אחר הנוף אזלינן היכי דהוי חומרא כמו דעיקרו בחוץ ונופו בפנים דשדינן עיקרו בתר נופו ואף בעיקר לא מצי קטיל וה"ה דאזלינן בתר עיקר למישדייה נופו בתר עיקרו לחומרא כגון בעיקרו בפנים ונופו לחוץ דאף בנופו לא קטלינן דאזלינן בתר עיקרו וקשה דא"כ כי היכי דקתני הולך אחר הנוף דהיינו אף אחר הנוף ה"ה דהוה מצי למתני הכל הולך אחר העיקר ועוד קשה דהא לעיל גבי מעשר כי קאמר דאזלינן בתר הנוף לחומרא משמע דמכל מקום פשיטא ליה דדין נוף עצמו לא היה בטל כלל דלא שדינן ליה בתר עיקרו כדפרישית לעיל ולכך ניחא פירוש הר"ם דודאי דין נוף עצמו לא היה בטל לעולם גם לחומרא כדפירשתי והכי קאמר אף לאחר הנוף שדינן ליה עיקר לחומרא כמו עיקרו בחוץ ונופו בפנים כי היכי דנופו לא מצי קטיל בעיקר נמי לא מצי קטיל והוא הדין דעיקר אזיל בתר נפשיה שיש לעיקר דין עצמו כגון דעיקרו בפנים ונופו בחוץ אע"ג דבנופו מצי קטיל כדפירש דלעולם יש לו לנוף דין עצמו גם להקל מכל מקום דעיקר מבפנים לא מצי קטיל דלא שדינן העיקר בתר הנוף לקולא רק לחומרא אבל הקונטרס פירש אף אחר הנוף משום דבכולי הש"ס שדינן לנוף בתר העיקר אצטריך למימר הכא גבי מקלט דזימנין דשדינן עיקר בתר הנוף לחומרא לפי זה ניחא קצת הא דנקט אחר הנוף טפי מאחר העיקר מיהו גם זה קשיא דהא לענין מעשר לא שדינן לעולם בתר עיקרו כדפ"ל לכך ניחא לפי' הר"ם:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 12b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/12b:9:1)
+
+
+פלכו קולטו. קשה דהא אמרינן כבר גולה מפלך [לפלך] ועוד הא קאמר בן לו' גולה מעיר לעיר ויש לומר דאם גולה מעיר לעיר יהיה רשאי לילך בכל העיר ובתחומיה ואם יגלה לפלכו פלכו קולטו בו שלא יצא משכונה לשכונה:
+
+
+
+## Daf 13a
+
+
+### Line 1
+
+###### Tosafot on Makkot 13a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:1:1)
+
+
+מעלים היו שכר ללוים. פי' רוצחים הבאים ודרים שם צריכין להעלות מס וארנונא ללוים דלא תימא גזירת המלך על הלוים לעכב אותם בעירן:
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 13a:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:2:1)
+
+
+לכם לכל צרכיכם. דאין צריכים להעלות שום דבר ללוים:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 13a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:6:1)
+
+
+גמר שיבה שיבה. נראה דהיינו דוקא לרבי מאיר דאצטריך לג"ש אבל לרבי יהודה הא איכא קרא בהדיא גבי רוצח וא"כ הא דקתני לעיל וכן בגולה כו' ממילתא דר' מאיר הוא:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 13a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:8:1)
+
+
+מתני' ואלו הן הלוקין הבא על אחותו כו'. תנא ושייר טמא ששימש זר שאכל תרומה ובעל מום ששימש אונן מקריב מזיח חושן מכבה גחלת על גבי מערכה אלא לא חשיב לאוי גרידי אלא באותן שיש בהן חידוש והא דקא חשיב כריתות דאין בהן מיתת ב"ד לאשמועינן דאע"ג דאיכא כרת לוקין ואין צריך למצוא בהם חידוש בהנך כריתות דקתני ובקונטרס דחק למצוא בהם חידוש אלמנה לכהן גדול נקט משום דבעי למיתני אלמנה וגרושה חייב משום שתי שמות:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 13a:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13a:9:1)
+
+
+גרושה וחלוצה אינו חייב אלא אחת. פי' הקונט' משום גרושה דחלוצה מייתי לה ואשה גרושה משמע לפירושו דבחלוצה לחודא איכא מלקות דאורייתא וזה אינו דהא אמרינן בפ' עשרה יוחסין (קדושין דף עח.) (אחות) חלוצה דרבנן והא דלעיל תנא וחלוצה אגב גרושה תניא אי נמי מכת מרדות דרבנן ובהא כיון דהיא גם גרושה לוקה בה מלקות דגרושה שהיא דאורייתא ולא לקי מכת מרדות דרבנן:
+
+
+
+## Daf 13b
+
+
+### Line 3
+
+###### Tosafot on Makkot 13b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:3:1)
+
+
+רבי יצחק אומר חייבי כריתות בכלל היו פי' בקונטרס בכלל כל העריות דכתיב ונכרתו (כל) הנפשות ולמה יצא כרת באחותו דכתיב ואיש אשר יקח את אחותו וקשה דהיה לו לומר דאחותו בכלל כל העריות היתה לכן נראה לפרש דחייבי כריתות בכלל מלקות הן דהא גמרינן דבכל לאו איכא מלקות מן והיה אם בן הכות הרשע ולמה יצאת כרת באחותו שהרי אחותו כתובה היתה עם העריות באחרי מות ונכרתו הנפשות אלא לכך יצאת בקדושים לדונו בכרת ולא במלקות כלומר אין חייבי כריתות לוקין:
+
+
+###### Tosafot on Makkot 13b:3:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:3:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:3:2)
+
+
+רבי יצחק אומר חייבי כריתות כו'. וקשה לרבי יצחק לאו דכל כריתות למה לי דהא אסיקנן דקרבן לא בעי אזהרה ושמא יש לומר דנכתבו לעונש יתירא מידי דהוה אלאו שבכללות ולאו הניתק לעשה:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 13b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:9:1)
+
+
+ורבי עקיבא מאי טעמא. נהי דאם חייבי מיתות אם עשו תשובה אין ב"ד של מטה מוחלין לו ומה בכך וליעבד ליה תרתי:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 13b:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:16:1)
+
+
+ברשעה המסורה לב"ד הכתוב מדבר. וטעמא דרבי עקיבא משום כדי רשעתו ולפי זה בחייבי מיתות דלא התרו בו למיתה דליכא מיתה והתרו בו למלקות דהשתא ליכא אלא רשעה דמלקות לקי וקשה דבעלמא (שבת קנד.). פריך גבי לאו דמחמר לאו שניתן לאזהרת מיתת ב"ד הוא ואין לוקין עליו ואף כי ליכא התם רשעה דמיתה וי"ל דהתם היינו כרבא דמוקי למילתיה דרבי עקיבא בהתרו בו למלקות ואפילו הכי לא לקי דהוי לאו שניתן לאזהרת מיתת בית דין ואין לוקין עליו:
+
+
+
+### Line 20
+
+###### Tosafot on Makkot 13b:20:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:20:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/13b:20:1)
+
+
+מה עבודת כוכבים שב ואל תעשה אף כו'. לאפוקי הני דהוי קום ועשה וקשה דא"כ מה אמר פרק בתרא דעירובין (דף צו.) לר"ע דאמר כי כתיב ושמרת את החוקה לפסח ואי איתא לר' אבין דאמר השמר לא תעשה הוא הא דתנן (כריתות דף ב.) פסח אין לו קרבן מפני שהוא קום ועשה ואם איתא קום ולא תעשה הוא ומאי פריך הא מ"מ אינה דומיא דעבודת כוכבים דהוי שב ואל תעשה וזה מה שתעשה וי"ל דמכל מקום קשה לישנא דקום עשה דמשמע דליכא בהן שום לאו הקשה הר"ר שלמה מדרויי"ש (דמ"מ קשה) נהי דקרבן לא בעי אזהרה מ"מ הנך דליכא אלא חד כרת כמו מפטם וסך דלא ידעינן דחלוקין לחטאות אלא משום שהם לאוין מוחלקין לרבי אלעזר דאמר רבי אושעיא ואצטריכו לחלק א"כ לא לילקי עלייהו כי היכי דבעינן למימר אי קרבן בעי אזהרה דלא לקי אלאו דכריתות וי"ל דמ"מ נהי דאצטריכו לחלק בשביל זה לא נמנע מללמוד ממנו מלקות כיון דידעינן בהו חיוב קרבן בלא לאו נהי דחילוק לא ידענא אלא מלאוין מ"מ ילקו:
+
+
+
+## Daf 14a
+
+
+### Line 5
+
+###### Tosafot on Makkot 14a:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:5:1)
+
+
+לאפוקי הני. פסח ומילה דבקום עשה נינהו קשה ל"ל היקשא לאפוקי פסח ומילה תיפוק ליה מדאמרינן בת"כ ועשה אחת יצא מסית ומדיח ומקלל אביו ואמו ועדים זוממין שאין בהן מעשה דאין בהן קרבן וה"ה פסח ומילה דאי מימנע ולא עביד ליכא מעשה ושמא י"ל דאצטריך דרשא דהכא משום דבת"כ איכא דרשא אחריתי דמפרש מסית ומדיח דלאו בני קרבן נינהו משום דבעינן דומיא דעבודת כוכבים דיש בו כרת ופסח ומילה הוו בכרת והוה אמילא דהויין בקרבן מיהו ממילה קשה למה לי קרא דהא לא הויא בכרת דומיא דעבודת כוכבים דהא לעולם לא יתברר שיהא בכרת עד שימות דלעולם יכול למול עצמו וליפטר מכרת וי"ל דלעולם כל זמן שלא מל עונש כרת עליו:
+
+
+###### Tosafot on Makkot 14a:5:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:5:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:5:2)
+
+
+ההוא מיבעי ליה לחייבו על אחותו שהיא בת אביו ובת אמו. וא"ת ל"ל בקדושים תיפוק ליה גבי אזהרה כתיב אחותך היא יתירא לאחותו בת אביו ובת אמו וכתיב (ויקרא י״ח:כ״ט) ונכרתו הנפשות העושות וי"ל דונכרתו לא קאי אלא אעריות המפורשות בהדיא ונהי דבקרא כתיב ערות בת אשת אביך מולדת אביך אחותך היא מ"מ מיירי טפי מאחותו שהיא מאשת אביו ובת אביו אבל בת אביו ובת אמו (ומאונסים) לא ידעינן אלא מיתורא דקרא אחותך היא:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 14a:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14a:9:1)
+
+
+ואידך. רבי יצחק גמר עונש מאזהרה. תימה דבכריתות פ"ק (דף נ.) א"ר יצחק עונשין מן הדין דקאמר לר' יצחק כדאית ליה ולרבנן כדאית להו לומר דאין עונשין מן הדין וכן לקמן בפרקין (מכות דף יז:) דקאמר אפי' למאן דאמר עונשין מן הדין כו' ופי' דהיינו ר' יצחק ותימה דבכל שינויי דהכא משמע דשפיר אית ליה לר' יצחק דאין עונשין מן הדין ונראה דלהאי שינויא דקאמר גמר עונש מאזהרה סבר ר' יצחק עונשין מן הדין דהכי פירושא גמר עונש מאזהרה משום דאיכא קל וחומר להענישן וכיון דהשוום באזהרה הוא הדין נמי בעונש כיון דאיכא קל וחומר להענישן ומעתה אמר רבי יצחק בכל דוכתי נמי עונשין מן הדין דהיינו היכא שאין צריך לענין אזהרה ומהאי טעמא היכא דגמיר עונש מאזהרה היינו דוקא דאיכא להענישו מן הדין דאם לא כן בחייבי לאוין נמי כגון גבי ממזר עמוני נילף בהם עונש כרת מהאי טעמא דגמר עונש מאזהרה דכי היכי דהשוום לענין אזהרה הוא הדין לענין עונש אלא כדפי' דדוקא משום דאיכא להענישו מן הדין קאמר גמר (גמר) עונש מאזהרה כך נראה למשי"ח וצריך עיון:
+
+
+
+## Daf 14b
+
+
+### Line 3
+
+###### Tosafot on Makkot 14b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:3:1)
+
+
+. הכי גריס רש"י ואידך סבר לה כר"א דאמר שני לאוין וכרת אחד חלוקים לקרבן והלכך במפטם וסך דחלוקין בלאוין ידעינן שחלוקין לחטאות וא"ת כיון דלאוין מוחלקין א"כ ל"ל אחותו דסיפא דדריש לחלק תיפוק ליה דלאוין מוחלקין ופי' בקונטרס דכיון דאתא להכי בעריות נמי לא בעי חילוק ולא אצטריך ליה למדרש אל אשה דלעיל ולא דריש אחותו לחלק ואייתר ליה עיקר [קרא דכרת] באחותו לדונו בכרת ולא במלקות ואחותו. דסיפא לאחותו שהיא בת אביו ובת אמו לומר שאין עונשין ואחותו דרישא לא אצטריך ליה ולדרשא אחריתא אתיא אי נמי אורחיה דקרא הוא עוד יש מפרשים דשפיר אצטריך דרשא לאחותו שהיא אחות אביו ואחות אמו דנהי דאיכא לאוין מוחלקין מ"מ הואיל והם גוף אחד אימא לא ליחייב אלא אחת דלא דמי למפטם וסך שהם עבודות מוחלקות ושפיר אתי מרבי אלעזר אבל בפרק קמא דכריתות (דף ג.) משמע כפירוש הקונטרס דפריך אהא מילתא וכי מאחר דלאוין מוחלקין בו כרת באחותו למה לי פי' דדרשינן מינה חילוק בעריות ואליבא דר"א תיפוק ליה חילוק משום דלאוין מוחלקין כמו מפטם וסך ומאי פריך והא לא דמי כדפירשתי לכן נראה כפירוש הקונטרס:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 14b:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:11:1)
+
+
+ההוא לתרומה הוא דאתא. ותימה דהיכן מצינו חומר בתרומה מבקדשים דבכל קדש לא תגע מוקי לה רבי יוחנן לנגיעת תרומה אלמא לקי ובנגיעה דקדש לא לקי ותירץ הר"ר שלמה מדרויי"ש נ"ע דהכי קאמר ההוא לנגיעת תרומה הוא דאתאי לאשמועינן דפוסל תרומה עד מלאת ימי טהרה שהיא כטבול יום ולא קאמר דאיכא מלקות בנגיעת תרומה אבל מכל מקום קשה דאיך קאמר רבי יוחנן דקרא דכתיב ביה קדש דמיירי לתרומה וי"ל משום דגבי האי קרא כתיב עד מלאת ימי טהרה ובקדשים עד לאחר כפרה אי נמי על כרחך צריך לאוקמה בתרומה דלקדשים נפקא לן מגזירה שוה דטומאתו טומאתו גמיר ליה:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 14b:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/14b:16:1)
+
+
+כל לא תעשה שקדמו . עשה לוקין עליו. תימה דהא לאו דגזילה שקדמו עשה דוהשיב הגזלה אשר גזל ואפ"ה אין לוקין עליו וי"ל דשאני גבי לאו דגזילה שאין לקיים העשה אלא לאחר שגזלה והלכך לאו שניתק מעליו הוא אבל קדמו דקאמר הכא לאו דוקא קדמו אלא היינו דשייך העשה קודם שעבר הלאו:
+
+
+
+## Daf 15a
+
+
+### Line 1
+
+###### Tosafot on Makkot 15a:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:1:1)
+
+
+תנינא הבא למקדש טמא. לוקה משום דלא הוי לאו הניתק לעשה לפי שקדמו עשה ללאו וא"ת דלמא שאני התם דאיכא תרי לאוי ולא יטמאו מחניהם. ולא יטמאו מקדשי ולא אתי חד עשה ועקר תרי לאוין דהכי משנינן בתמורה (דף ד: ושם) גבי המר ימיר דמשום הכי לא הוי לאו הניתק לעשה משום דאיכא תרי לאוין ולא עקר חד עשה תרי לאוין וי"ל דלא דמי דשאני התם דתרי לאוין סמוכין להדדי לא יחליפנו ולא ימיר אותו אבל הכא דאינן סמוכים אי איתא דלא קדמו עשה הוה ניתק.:
+
+
+
+### Line 2
+
+###### Tosafot on Makkot 15a:2:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:2:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:2:1)
+
+
+אם כהן הוא לוקה ואינו מחזיר. וליכא למימר דאתי עשה ודחי לא תעשה ועשה שאינו שוה בכל דהא אי אמרה לא בעינא ליה ליכא עשה כלל:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 15a:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:12:1)
+
+
+כל ימיו בעמוד . והחזר קאי. פירש בקונטרס דקאי אלא יוכל לשלחה כל ימיו שילוח שלא יהא כל ימיו ובפ' עשרה יוחסין (קדושין דף עח.) פירש דקאי אלו תהיה לאשה דלעיל דהכי קאמר תהיה לאשה כל ימיו כלומר שכל ימיו הוא בלו תהיה לאשה בעמוד והחזר:
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 15a:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15a:15:1)
+
+
+הניחא למאן דתני בטלו ולא בטלו. פירש בקונטרס דקאי לשינויא דרבא דכל ימיו בעמוד והחזר ויש לו תקנה בהחזרה שאין מבטל העשה אלא אם כן הדירה דאז אינו יכול לומר עדיין אשאנה אלא למאן דתני קיימו מאי איכא למימר בכולי שמעתתא פירש הקונט' דקיימו היינו כשמזהירין אותו ב"ד לקיים העשה הוא מקיימו וקשה דאם כן מאי פריך דלמאן דאמר קיימו ולא קיימו אינו כל ימיו בעמוד והחזר הא שפיר משכחת לה דהוי בעמוד והחזר כל כמה דלא בא לב"ד לכך נראה דלא מיקרי קיימו אלא דוקא כשמקיים העשה אחר שעבר הלאו בתוך כדי דיבור וכן פי' הקונטרס בפרק שילוח הקן (חולין דף קמא.) ומיהו קצת קשה דא"כ צריך לפרש הא דקתני מחזיר ואינו לוקה שמחזיר מיד בתוך כדי דיבור אחר הגירושין וכן המשלח ואינו לוקה ולא משתמע הכי כלל דהא משמע דמהדר אתקנתא היאך יפטר ממלקות שיחזיר או ישלח ואפי' אחר כדי דיבור נמי משמע שבא לשאול עליו לבית דין אם יש לו תקנה דאי דוקא בתוך כדי דיבור הכי הוה ליה למימר אם החזיר אינו לוקה ושמא יש לישב פירוש הקונטרס דשמעתין דהכא ליכא למימר דשפיר הוי כל ימיו בעמוד והחזר דמשמע לעולם אף כשבא לב"ד כל זמן שבידו להחזיר אפילו מיאן להחזיר כשבא לב"ד דהא דרשינן ליה מיתורא דכל ימיו דהכי קאמר לא יוכל לשלחה שילוחין שיהו שילוחיה כל ימיו דהיינו באינו מחזיר כלל:
+
+
+
+## Daf 15b
+
+
+### Line 1
+
+###### Tosafot on Makkot 15b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:1:1)
+
+
+מידי הוא טעמא אלא לר' יוחנן הא אמר ליה רבי יוחנן לתנא תני ביטלו חייב לא ביטלו פטור. משמע אבל רבי שמעון בן לקיש דאית ליה קיימו ולא קיימו לית ליה תירוצא דבעמוד והחזר קאי דדריש כל ימיו תהיה לו לאשה ולא ישלחנה וא"ת לילקי גם כי החזירה דהאי אינו לאו הניתק לעשה הוא שקדמו עשה ללאו לריש לקיש דלית ליה דרשה דעמוד והחזר קאי ופי' בקונטרס דלריש לקיש לאו שקדמו לעשה ולאו שניתק לעשה שוין ואין לוקין עליו אלא יקיים העשה מיד כשיזהירו לו בית דין להחזירה וקשה לריש לקיש דסבירא ליה לאו שניתק לעשה ולאו שקדמו עשה שוין טמא שבא אל המקדש דמתני' אמאי לקי הרי הוא ניתק לעשה ויקיים העשה כשיזהירו לו ב"ד לצאת מן המקדש כיון דאית ליה לאו שקדמו עשה אין לוקין עליו וי"ל דמיירי שמזהירין אותו לצאת ואומר שלא יצא ומיד לקי לריש לקיש דסבר קיימו ולא קיימו וא"ת א"כ מאי פריך לעיל כתיבא ותנינא תנינא טמא שבא אל המקדש דלקי ואמאי לא דחי אותה דכי נמי לאו שקדמו לעשה אין לוקין הכא לקי כשמזהירין לו ב"ד לצאת והוא אומר שלא יצא ויש לומר דהאי טעמא דפרישנא לא שייך אלא לריש לקיש דאמר קיימו ולא קיימו אבל הכא דמייתי תנינא היינו אליבא דר' יוחנן דאית ליה ביטלו ולא ביטלו וא"כ כי נמי מזהירין לא יצא ולא מיחייב כיון דעדיין לא ביטל ודוחק הוא האי תירוצא ולכך פי' הר"ר שלמה מדרוי"ש הניחא למ"ד ביטלו קאי אאתקפתא דלעיל דדייק ממתני' דהטמא הבא אל מקדש דלאו שהקדימו לעשה לוקין דאי אין לוקין דמשום שניתק לעשה וכל כמה שלא בטלו חשיב ניתק כל כמה שבידו וא"כ כיון שאם ירצה לצאת היאך לקי הא לא משכחת ביטלו אלא למ"ד תני קיימו ולא קיימו א"כ היכי דייק לאו שקדמו לעשה לוקין עליו כי נמי אין לוקין משום דחשיב ניתק לעשה הכא לוקין דמשכחת ליה לא קיימו משנכנס למקדש טמא והזהירו לו שיצא ואינו יוצא ועוד ראיה להאי פירושא דקאי לעיל כדפי' דאי כפ"ה דפי' דקאי אעמוד והחזר קשה דכיון דכל ימיו דרשינן כל ימיו בעמוד והחזר קאי א"כ מאי פריך למ"ד קיימו נהי דבשאר לאו הניתק לעשה לקי בשלא קיימו כשיזהירו ב"ד מ"מ הכא גלי קרא דלא לקי כשלא קיימו כיון דהוה בעמוד והחזר כל ימיו ומיהו י"ל דלא מיסתברא ליה להעדיפו משאר לאו הניתק לעשה שבש"ס משום דדרשינן ביה כל ימיו. כך הקשה משי"ח ותירץ וצ"ע:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 15b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:4:1)
+
+
+במאי קא מיפלגי בהתראת ספק דרבי יוחנן אית ליה שמה התראה וריש לקיש אית ליה לאו שמה התראה. ופי' לכך לא תני ריש לקיש בטלו חייב כגון שלקח האם מעל הבנים ושחטה דלא לקי משום דהוי התראת ספק ושמא לא יבטל העשה וכל אימת דלא ביטל עשה פטור ולא לקי. והוי משכחת ליה התראת ודאי כגון שהתרו בו בשעה שמבטל ותי' רש"י דלעולם בעינן התראה בשעה שעובר על אזהרתו ואפילו היא תלויה בדבר כדאמרינן בשבועות (דף כח:) גבי שמעתא דככרות ולכך לא מצי אמר רשב"ל בטלו ולא בטלו ולכך אמר קיימו פטור לא קיימו חייב וא"ת לא קיים שילוח האם כשבית דין הזהירו לו לא לילקי דבשעה שעבר התראת ספק היא דשמא יקיים העשה וישלחנה תכף לאחר שנטלה וי"ל דהשתא מיהא עובר בלא תקח האם דהא לא קרי מחוסר מעשה וא"כ יש לנו לומר שלא יקיימנה אם הוא עושה לעולם מה שהוא עושה עתה שלא משלחה שעובר בלאו ואינו מקיים העשה דהכי נמי אמרינן בנזיר שהיה שותה דלוקה על כל אחת (לקמן מכות דף כא.) דלא הוי התראת ספק משום דשמא ישאל על נזירותו משום דכיון שהוא עומד הוא עובר ויש לנו לומר שמעולם יעמוד כמו שהוא עכשיו ולא ישאל לחכם לעולם והלכך לקי כל כמה דלא שאל ושפיר הוי התראת ודאי הכא נמי יש לנו לומר דלעולם לא יקיים העשה והוי התראת ודאי אבל לרבי יוחנן דתלי מלקות בביטול העשה הוי ליה מחוסר מעשה דכל אימת דלא עשה שום דבר ולא ביטל שום דבר לא ילקה ופ"ה קשה להבין והשתא לא מפרש הש"ס טעמא אמאי לא אמר ר' יוחנן קיימו ולא קיימו כריש לקיש דודאי בטלו ולא בטלו מסתברא טפי ולא הוצרך לומר טעמא אלא רשב"ל אמאי לא אמר כר' יוחנן:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 15b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/15b:6:1)
+
+
+ועבר היום ולא אכלה רשב"ל אומר פטור דהוי התראת ספק. ואם תאמר למאי דפרישית דאי עומד לעולם כאשר הוא עושה עכשיו עובר ולא הוי התראת ספק א"כ הכא נמי לא הוי התראת ספק ויש לומר מ"מ אינו מתחייב עדיין סמוך להתראה לעבור דדוקא גבי נזיר ששתה יין מיד ועובר אמרינן דיש לנו לומר שלא נשאל כאשר אינו נשאל עכשיו:
+
+
+
+## Daf 16a
+
+
+### Line 14
+
+###### Tosafot on Makkot 16a:14:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:14:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:14:1)
+
+
+אי דקטלה קם ליה בדרבה מיניה. ואם מתה א"כ לא בטלה איהו ואם תאמר דלמא מיירי דקטלה ומ"מ לא הוי קם ליה בדרבה מיניה דמיירי שהרגה בשוגג וי"ל דא"כ היינו כמו מתה מאליה כיון דהרגה שלא במתכוין כך הקשה משי"ח ותירץ:
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 16a:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:15:1)
+
+
+כגון שהדירה ברבים. פי' הקונט' שמצא לה עון שאסורה לו והדירה ולא נראה דא"כ אינו מצוה לקיימה אלא נראה שהדירה בלא שום עון ושפיר חל עליה כגון דאמר קונם תשמישך עלי כדאיתא בנדרים (דף. פא:):
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 16a:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:16:1)
+
+
+והא איכא העבט תעביטנו לא תבוא אל ביתו השב תשיב לו ומשכחת לה כו'. וא"ת והא הוי עשה שקדמו לאו דהשבת העבוט שייך קודם שיעבור לילך אל ביתו לעבוט עבוטו דבמשכנו ברשות שייך השבת העבוט. וי"ל דדרשינן בפרק אלו מציאות (ב"מ לא:) מיתורא דהשב תשיב דקאי למשכנו שלא ברשות א"כ על כרחך שייך עשה דהשב תשיב לו לאחר שעבר כדאמרינן לעיל אם אינו ענין לפניו תנהו ענין לאחריו:
+
+
+
+### Line 17
+
+###### Tosafot on Makkot 16a:17:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:17:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16a:17:1)
+
+
+התם איתא בתשלומין. כששרפו וחייב ממון הלכך לא משכחת ביה בטלו דכל אימת דיש לו ממון לא ילקה ויש ספרים דגרסי ואינו לוקה ומשלם כלומר הכא על כרחך אינו לוקה הואיל ומיפטר בתשלומין אבל ליכא לפרושי דתרתי לא עבדינן ליה מלקות וממון משום כדי רשעתו והלכך משלם ואינו לוקה דזה אינו חדא דא"כ אדרבה יש לנו לומר ילקה ולא ישלם דבפ' אלו נערות (כתובות דף לב:) אמר ר' יוחנן דהיכא שמצינו ממון ומלקות מילקא לקי ממונא לא משלם ועוד דא"כ מאי פריך והרי משכונו של גר ומת הגר ומשני התם גברא בר תשלומין ושיעבודא דגר פקע ומאי שנא הא כיון דלא משלם א"כ ביטלו ולילקי וליכא נמי שתי רשעיות לכן צ"ל כדפירשתי כיון דגברא בר תשלומין וכל אימת דמשלם לא לקי הלכך לא משכחת ליה ביטלו אבל קשה לר"ל מיהא משכחת שפיר קיימו ולא קיימו כשב"ד הזהירו להחזיר ואומר שלא יחזיר ונראה למורי דודאי הכי נמי דמשכחת לה לר"ל אבל לרבי יוחנן דאמר זאת ועוד אחרת ותו לא הוא דאמר לטעמיה ביטלו ולא ביטלו אבל לר"ל משכחת לה שפיר בהדירה והשבת העבוט אבל קשה דמשמע דמקשה פריך שפיר. וקיימו נקט אגב גררא:
+
+
+
+## Daf 16b
+
+
+### Line 7
+
+###### Tosafot on Makkot 16b:7:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:7:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:7:1)
+
+
+ביניתא דבי כרבא. פי' הקונט' תולעת הנמצאת בכרוב ונקר' צייל"א וקשה דמאי קמ"ל פשיטא דשרץ גמור הוא ופר"ת ביניתא כמו דג קטן הנמצא במחרישה וקמ"ל דאע"ג דנמצא במים היה מותר לפי שיש לו קשקשים אפ"ה לוקה אע"ג דאי הוי במים טהור:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 16b:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:1)
+
+
+ריסק ט' נמלים ואחד חי. פי' שלם אבל ודאי הוה מת דאי ר"ל חי ממש א"כ היאך משלים לכזית נבילות וא"ת ול"ל שיהא שלם בכזית ממנו לילקי משום לאו דשרצים דלכך אתא אכילה דשרצים לומר דאי איכא כזית הרבה ואכל חד זית חייב דליכא למימר דאתא לומר דבעינן דאית ביה כזית ולעולם בעינן שיהא שלם דהא ליתא דנמלה כל שהוא חייב א"כ על כרחך אכילה אתא למידרש היכא דאיכא ה' זיתים או ד' ואכל חד מינייהו דחייב וי"ל לכך נקט אחד שלם דאיכא לאוי דשרצים דלא נכתבו בלשון אכילה ומאותם לא ילקה עד שיאכל הבריה שלימה אבל ודאי היכא דכתיב ביה לאו בלשון אכילה לקי אף כשהבריה אינה שלימה אבל קשה היכא יצטרף אותו שלם לכזית נבילות והלא אין איסור נבלה חל עליו דה"נ אמר במס' מעילה פרק קדשי מזבח (מעילה דף טז. ושם) דאין איסור נבילה חל על איסור (נבלת) בהמה טמאה וי"ל דהכא אתיא כמאן דאית ליה איסור חל על איסור דאיכא מאן דאמר התם דלאכילה נמי מצטרפין ללקות משום נבלה טמאה וטהורה ואע"ג שאין איסור כולל ולא איסור מוסיף והטעם משום דמצינו דאיסור נבלה חל על איסור דחלב ואפילו למאן דלית ליה איסור חל על איסור כלל אמרינן נמי דטמאים מצטרפין מהאי טעמא [וע"ע תוס' חולין צו: ד"ה ור' יהודה]:
+
+
+###### Tosafot on Makkot 16b:12:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:2)
+
+
+ואפילו שנים והוא וא"ת ומאי חידוש הוא בשנים יותר מבעשר כיון דבשנים [והוא] איכא כזית וי"ל דקמ"ל רבותא טפי דכיון דעתה כשהוא חי שלם משלימו לכזית אע"פ שאם היה מרוסק כמו האחר לא היה משלימו לכזית אבל בט' נמלים דאיכא סגי אפילו נתרסקו כולם היה משלים שיש מהם הרבה:
+
+
+###### Tosafot on Makkot 16b:12:3
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:3](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/16b:12:3)
+
+
+ולא פליגי הא ברברבי הא בזוטרי. פי' ברברבי אחד והוא ולא ידענא כיון דנחית להכי לימא בחד לבד לוקה שש משום בריה ומשום כזית נבלה ושמא לא שכיח דבחד איכא כזית:
+
+
+
+## Daf 17a
+
+
+### Line 6
+
+###### Tosafot on Makkot 17a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17a:6:1)
+
+
+ורבנן בריית נשמה חשובה חטה לא חשובה. תימה דבפרק גיד הנשה (חולין דף צו. וצט: ושם) אמרינן שאני גיד דבריה הוא ולא בטיל ואע"ג דלית ביה נשמה וי"ל דהכי קאמר שאני גיד דבריה הוא וכיון דאתיא מבריית נשמה שפיר הויא בריה ולא נראה דהא נבלה דקא אתי מבריית נשמה ואעפ"כ לא הויא בריה אלא על כרחך הטעם תלוי דכל שאובד שמו כשנחתך הוי בריה וניחא מנבילה שאינו אובדת שמה שלפעמים אף כשנחתכה קורין אותה נבילה ולכך לא הוי בריה אבל גיד אובד שמו על ידי שנחתך אבל ק"ק לי מאי קאמר הכא בריית נשמה חשיבא ליה לימא דלדבריו דר"ש אמרי לדידן אפילו נמי אית ביה נשמה לא הוי בריה אלא לדידך דבריה הוא אודי לי מיהא דכיון דליכא נשמה דבטלה:
+
+
+
+## Daf 17b
+
+
+### Line 9
+
+###### Tosafot on Makkot 17b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17b:9:1)
+
+
+דלמאי דסבירא ליה לדידיה מסרס ליה לקרא ודריש ליה. דאילו היה דורש המקרא כסדרו לא היה נפקא ליה מקרא כדדריש השתא כדפ"ה ואם תאמר אכתי אמאי משבח לר' שמעון בכך אדרבה קשה מנלן למדרש הכי ולסרוסי לקרא ויש לומר דשפיר קדריש דעל כרחך בכור לא אתא לקודם זריקה אע"פ שנכתב קודם לתודה דמכל מקום אי להכי אתא לישתיק מיניה וילפינן ליה שפיר מתודה שנכתב בסוף כך נראה למשי"ח וכדפירש בתוספות דעל כרחך תודה אתיא לקודם זריקה דאיסורא אחרינא ליכא לאוקמא בה דליכא לאוקמי (בה) אחר זריקה דשרי לזרים והלכך ליכא למימר דמוקמינן בכור שנכתב קודם לפני זריקה דאתי בקל וחומר מתודה וכולהו דמסתבר דהא מכל מקום על כרחך צריך לאוקמי תודה לפני זריקה אע"ג דחד צד חמור הוא אצל עולה מכל מקום לא אתא אלא להכי כדפירש ואם כן סוף סוף משמע בבכור:
+
+
+
+### Line 10
+
+###### Tosafot on Makkot 17b:10:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17b:10:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/17b:10:1)
+
+
+איסורא בעלמא. איתא בכולהו הא דמרבה אזהרה לכל חד וחד והוי בדבר חדש היינו איסורא בעלמא אבל עיקרא דמלקות דכל חד וחד אתא חוץ לחומה ואתי ק"ו דר' שמעון ומגלה בכולהו איסור בכל חד וחד בחדש בבכורים עד שלא קורין ובתודה עד שלא זרק ואם תאמר ומנלן לר' שמעון לפרושי איסור חדש בהו הא צריכא למלקות חוץ לחומה ומאי קאמר בבכורים חוץ לחומה קל וחומר ממעשר אלא לא בא הכתוב אלא לאוכל עד שלא קרא עליהן הא שפיר איצטריך למלקות דחוץ לחומה וכן לכולהו ויש לומר דמסתברא ליה לר' שמעון דכל קרא אתא לשני דברים לאיתויי איסור חדש וגם לאיתויי נמי למלקות חוץ לחומה והכי קאמר אם ללמדנו בבכורים איסור לחוץ לחומה הרי קל וחומר ממעשר אלא לאורויי איסור דעד שלא קרו וגם נמי אתו למלקות לחוץ לחומה והא דקתני בתודה ושלמים אלא לאוכל לפני זריקה לוקה לאו דוקא לוקה אלא איסור בעלמא ובכולהו לוקה לאו דוקא ופריך והא אמר רבא זר שאכל מן העולה לפני זריקה כו' לר' שמעון לוקה חמש חד משום חוץ לחומה דאתי בקל וחומר ממעשר וחד משום לאו דלפני זריקה כו' אלמא דר' שמעון מלקות קאמר ולא איסורא ומשני מאי חמש חמש איסורי וליכא מלקות אלא באוכל חוץ לחומה גרידא והא אנן תנן אלו הן הלוקין פירש הקונטרס וקתני בכורים עד שלא קרא עליהן וקדשי קדשים חוץ לקלעים מה שהזכיר בקונטרס קדשי קדשים קשה דמזה לא משני מידי כדפירש הקונטרס גופיה במסקנא לכ"נ לפרש דהש"ס לא פריך אלא מבכורים דמקדשי קדשים לא פריך הש"ס דהתם איכא אזהרה כמו שאפרש מבשר בשדה טרפה כדפי' הקונטרס בסמוך אבל מקדשים קלים לא פריך הש"ס דהתם עיקר מלקות איכא מפשטיה דקרא בלא שום ייתור מכדי כתיב והבאתם שמה לכתוב לא תוכל לאוכלם וקאי אקרא דלעיל שהם מפורשים בו הלכך לאוכל חוץ לחומה לקי לא בעי קרא שהרי כולן מפורשים בו ולכך לא הוי לאו שבכללות מהדר פרושי בכל חד למה לי שמע מינה ליחודי לאו לכל חד וחד כאילו כתוב בכל אחד פעם שניה לאו דחוץ לחומה וכיון דאינו ענין לו תנהו ענין לדבר אחר הלכך בכורים לאוכל עד שלא קרא עליהן אתא וכן לכל חד וחד למילתיה לדבר חדש ואם תאמר בכל הקדשים הכתובים בכאן דייך אם תתן הלאו ענין למלקות לפני זריקה בכולן חוץ מבכורים אע"ג דילפינן מקל וחומר אין מזהירין מן הדין דבשלמים ותודה ע"כ צריך לאוקומי קודם זריקה דלא שייך בהו איסור דבכורים ופרש"י אין הכי נמי דהא דפטרינן לכולהו איצטריך באוכל לפני זריקה והא דר' שמעון מפרש לבכור לאזהרה לאוכל אחר זריקה איסורא קאמר מחטאת ואשם דתני חוץ לקלעים לוקה היינו משום בשר בשדה טרפה לא תאכלו הוא דנפקא כדלקמן ולוקה חמשה דאמר רבא חמש איסורי קאמר וצריך לומר הכא כדפרישית לעיל דרמינן ליה לר"ש דבכור אתי לאזהרה דאיסורא לאחר זריקה והא איצטריך ללקות לאוכל [חוץ לחומה לפי] שאין עונשין מן הדין אלא משמע ליה דלאו דבכור ודכולהו אתו לשני דברים חדא לאיסור וחדא למלקות לפני זריקה ולכך אמר ר"ש דלאו דבכור לא הוצרך לאיסור לפני זריקה דמקל וחומר דתודה למדנו אלא איסור דלאחר זריקה וכן בחטאת ועולה ע"כ וטובא קשה דמנא ליה הא לר"ש דאזהרה דכל חדא אתו משום איסור ומלקות דהא אזהרה דבכורים לא אתי אלא למלקות בבכורים דעד שלא קרא ולשום איסור חדש לא אתי ותודה נמי לא אתי אלא למלקות דלפני זריקה ומנליה דאינך אתו בשביל איסור חדש דבכל חד אימא דלא אתי אלא משום מלקות דלפני זריקה גרידא ותו מאי קאמר בתודה ובכולהו אי לחוץ לחומה קל וחומר ממעשר היה לו לומר דמגופיה אתא דמצי למכתב לא תוכל לאוכלם דבשביל זה לא היה לו למהדר ולפרש ועוד קשה ללישנא דר"ש דאמר אלא לאוכל מבכור אחר זריקה שלוקה ואינו אלא איסור בעלמא ועוד קשה דכיון דהא דמרבינן איסורין בעלמא הוא כדפירש הקונטרס למה לי תיפוק ליה דכל חד וחד נדמו לאיסור כדפריש (הקונט') לעיל במילתיה דר' שמעון מיהו יש לומר דאיסורא לאו לא אשמועינן אלא מהכא כך נראה למשי"ח אבל מכל מקום קושיות אחרות קשו שפיר לכן נראה לפרש איסור בעלמא פירוש איסור דחוץ לחומה ילפינן מקל וחומר דמעשר אע"ג דמלקות לא אשמועינן מקל וחומר דאין מזהירין מן הדין מכל מקום כיון דאיסורא שמעינן כבר באוכל חוץ לחומה טוב לי להעמיד לאו בדבר אחר שיהיה בו חידוש יותר שלא מצינו עדיין איסור לאו כגון בכורים עד שלא קראו עליהם ובכל חד וחד למילתיה כדאמרי' בעלמא כל היכא דאיכא למידרש דרשינן ולא מוקמינן בלאוי יתירי דלא דמי להא דפריך פרק כל שעה (פסחים דף כד. ושם) ודלמא לייחודי לאו באפי נפשי' הוא דודאי טפי אית לן לאוקומיה אנפשיה מלומר תנהו לענין שאר איסורין שבתורה אבל כל חד בנפשיה מוקמינן ליה והשתא ניחא דקתני בברייתא תנהו ענין לאוכל בכורים עד שלא קרא עליהן דלוקה וכן כולם והאמר רבא זר שאכל העולה לפני זריקה לוקה חמש והלא אין מלקות אלא ללאו חדש ומה שבא לחדש בעולה היינו כהן האוכל ממנו לאחר זריקה ומסיק לה חמשה איסורי והא אנן תנן אלו הן הלוקין וקתני קדשים קלים ומעשר שני חוץ לחומה אלמא בתודה ושלמים דחוץ לחומה לקי ולדידך הא אוקימנא הלאו לפני זריקה אלא קרא יתירא הוא מכדי כתיב והבאתם שמה דאהדר ומפרש בכל חד למה לי שמע מינה לייחודי לאו בכל חד וחד כלומר לכתוב לא תוכל לאוכלם ואזהרה מצינו כדסלקא דעתיה עד השתא דמוקמי איסור חוץ לחומה בכל חד מקל וחומר דמעשר ועיקר הלאו דבכל חד וחד למלקות בדבר חדש הוא דקאתי בכל חד והשתא דחזר ומפרש בכולהו לייחודי לאו בכל חד וחד כלומר לגלויי לו למלקות באיסור דחוץ לחומה בכל חד וחד והשתא איכא שני מלקיות בכל חד וחד מחוץ לחומה מקרא אתיא ומלקות בדבר חדש כמו שאנו מעמידין בו עיקר הלאו בקרא קמא אבל מה שבכור למד מתודה וחטאת משתיהן ועולה משלשתן הנהו לאיסור ולא למלקות דלא מהני הייתור אלא לגלויי לאיסור לחוץ לחומה דילפינן כולהו מקל וחומר למעשר לומר דמלקות נמי איכא ולוקה חמש דקאמר רבא לאו חמש מלקות והכי קאמר בסוגיא [כדפרש"י] ואם תאמר ומעשר גופיה אמאי הדר ופרט ביה ויש לומר דמעשר צריך על כרחך לכתוב בהדיא והא דקאמר לא תוכל לאוכלם אשארא דהא ודאי אי לא כתיב מעשר בהדיא ולא כתיב אלא לא תוכל לאוכלם לא הייתי דורש דבר חדש דודאי אין בהן ייתור לומר מה בא זה ללמדנו מקל וחומר דמעשר שהרי אין אריכות דקרא יותר משאם היה מפרש מעשר לבדו ומיהו קשה למשי"ח דא"כ היכי ילפינן כולהו אינך מתודה לענין לפני זריקה וכן בבכור הא ליכא שום ייתור אריכות לשון דהא כולהו נפקי בחדא מלא תוכל לאוכלם אלא ודאי צריך לומר דכיון דכולן מפורשים בקרא דלעיל והבאתם שמה וגו' כי הדר כתיב לא תוכל לאוכלם הרי כאילו נפרשו כולם בההוא לאו ושפיר גמיר חד מחבריה בקל וחומר כאילו נכתב בהדיא ומכל מקום לא קשה קושיא שפריך מעשר גופיה אמאי הדר לפרוט ביה דאיכא למימר דאגב אינך כתביה כדאמרינן (ב"ק דף סד:) פרשה שנאמרה ונשנית בשביל דבר חדש שנתחדש ועוד דע"כ ה"א ליכא במעשר לאו בחוץ לחומה מדפריש באינך ושייר במעשר דהא השתא לא תוכל לאוכלם לא קאי אעיקרא ור"י מפרש לייחודי לאו לכל חד וחד דאהני הייתור לגלויי לן דעל כל איסורין שאנו שומעים בכולן מקלים וחמורים הללו שבכולן יש חיוב מלקות ולפי זה לוקה ה' דקאמר רבא לוקה ה' ממש וקשה דא"כ מאי פריך בסמוך ולילקי משום דר"א וכו' לישני דהא ר"א לאו שבכללות הוא ואין לוקין עליו דהכי אמרינן פרק כל שעה (פסחים דף מא:) ורבא קא חשיב מלקות ויש לומר דאה"נ דמצי לשנויי הכי אלא עדיפא מיניה משני דלא שייר הכא כלל אותו לאו וא"ת לפי' שפירש והא תנן אלו הן הלוקין דפריך מהא דתנן קדשים קלים חוץ לחומה לילקי לישני דמלקות חוץ לחומה מטעם ובשר בשדה טרפה כיון שיצא חוץ למחיצתו נאסר ואומר הר"י דקים ליה להש"ס דטעמא דמתניתין דמחייב חוץ לחומה לאו מהאי קרא דאם כן ליתני קדשי קדשים שיצאו חוץ מן הקלעים וקדשים קלים והוי משתמע דמכיון שיצאו חוץ לחומה נאסרו אפילו חזר ואכלם בפנים לוקה עליהן כדאיתא בפרק בהמה המקשה (חולין דף סח: ושם) והשתא דקתני חוץ לחומה משמע שיש מלקות מטעם שאדם האוכלו עומד חוץ לחומה והיינו מקרא דלא תוכל לאכול בשעריך וק"ק בברייתא דמוקי רבי שמעון בקרך וצאנך חוץ לקלעים תיפוק לי מקרא דובשר בשדה טרפה וגו' וכן בריש בהמה המקשה (שם) דקאמר לפי שמצינו במעשר שאם יצא חוץ למחיצה וחזר דמותר מדכתיב לא תוכל לאכול בשעריך בשעריך הוא דלא תיכול הא יצאו חוץ לקלעים מותרין וקשה דהא חטאת ואשם נמי כתיבי בהאי קרא ואפילו הכי יצאו וחזרו אסורין ופירש ריב"א דודאי גבי חטאת ואשם הכי אמר קרא לא תוכל לאכול בשעריך (אלא) כ"א תוך הקלעים אבל מעשר ובכורים אמרינן בהאי פירקא דלית ביה לאו עד שיראו פני הבית וקאמר לא תוכל [לאכול] בשעריך משמע בשעריך ודאי לא תיכול אבל אם חזרו ודאי מותרין.
+
+
+
+## Daf 18a
+
+
+### Line 3
+
+###### Tosafot on Makkot 18a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18a:3:1)
+
+
+ולילקי משום זר לא יאכל קדש. רש"י פירש דלא גרסינן ליה משום דההוא בתרומה כתיב ואף כי גמרי חטא חטא מתרומה אפ"ה לא ניחא דסוף סוף ליתיה אלא בשוה פרוטה וישנו (כמו) אכילה ורבא לא מני אלא אכילת כזית אלא גרס וזר לא יאכל כי קדש הם:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 18a:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18a:4:1)
+
+
+ולילקי משום ובשר בשדה טרפה לא תאכלו. וקשה אמאי לא אמרי' בשר בשדה לאו שבכללות דאמרי' בסוף פרק גיד הנשה (חולין דף קב: ושם) דאוכל בשר מן החי לוקה משום בשר בשדה שהרי כולל הוא כל חסרון מחיצה בין הוציא עובר ידו חוץ לאמו בין הוציא חוץ לחומה דמאי שנא מואם צלי אש דתחשוב לאו שבכללות וי"ל דלא חשבינן לאו שבכללות אלא כגון אם צלי אש שכולל נא ומבושל וכן כל שבקודש פסול דיוצא וטמא ופסולין אחרים שהן שני שמות אבל הכא שכולל כל יוצא לבד ושם יוצא חדא היא רק דהוי בכמה דרכים לא חשיב ליה לאו שבכללות תדע דהא לאו דנותר נפיק מושרפת הנותר באש לא יאכל והתם מיניה חזינן נותר דתודה ונותר דקדשים קלים ונותר דקדשי קדשים ולא חשיב לאו שבכללות כך נראה למשי"ח. [וע' היטב תוס' יומא לו: ד"ה לאו דנבילה וכו']:
+
+
+
+## Daf 18b
+
+
+### Line 1
+
+###### Tosafot on Makkot 18b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:1:1)
+
+
+כל שבקדש פסול בא הכתוב ליתן כו'. ואם תאמר אמאי לא משני מש"ה לא לקי דהוי לאו שבכללות דכולל פסול דיוצא וטמא ופסולין אחרים וי"ל דלפירוש הקונטרס דלעיל ניחא דפירש דלוקה דקאמר אינו רוצה לומר כ"א איסור בעלמא ומש"ה פריך נהי דמלקות לא הוי משום לאו שבכללות מ"מ איסורא מיהא איכא ולילקי דקאמר לאו דוקא אבל לפירוש ר"י דלעיל קשה דפירש דלוקה דוקא קאמר כדפי' א"כ ולילקי דקאמר הכא דוקא קאמר ואמאי הלא הוי לאו שבכללות כדפי' ויש לומר דאין הכי נמי היה יכול לשנויי אבל עדיפא מיניה משני דלא מיירי כלל מזר שאכל חטאת לפני זריקה דפטור והא דאמר לעיל ר"ש (דף יז.) אם לאוכל חטאת לפני זריקה קל וחומר מתודה איסור בעלמא ולא מלקות:
+
+
+
+### Line 9
+
+###### Tosafot on Makkot 18b:9:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:9:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:9:1)
+
+
+ואמר ליה ראוין לקריאה משקרא עליהן. ואז דוקא מותר ואי לא אסורים אלמא קריאה מעכבת:
+
+
+
+### Line 10
+
+###### Tosafot on Makkot 18b:10:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:10:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:10:1)
+
+
+הנחה אהנחה לא קשיא הא רבי יהודה הא רבנן דתניא רבי יהודה אומר כו'. ומדאוקי רבי יהודה והנחתו לתנופה ואם כן אין כאן שנוי כתוב לעכב בהנחה ומסתברא דלא מעכב וקשה הרי קריאה דלא שנה הכתוב לעכב ומעכב לרבי שמעון ומנא ליה לרבי יהודה דהנחה דלא שנה הכתוב לעכב דלא מעכב ומשי"ח תירץ דלא קשה דהא גם לר"ש לא היתה קריאה מעכבת אי לא משום דגלי קרא מלא תוכל לאכול בשעריך כדלעיל כך נראה למשי"ח:
+
+
+
+### Line 13
+
+###### Tosafot on Makkot 18b:13:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:13:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:13:1)
+
+
+ומאן תנא דפליג ארבי יהודה רבי אליעזר ברבי יעקב הוא דתניא וכו'. פירוש דאפיק תנופה מג"ש וא"כ והניחו והנחתו תרוייהו להנחה מעכבת וקשה דבפרק חרש פרש"י בין והניחו בין והנחתו מיירי בתנופה וראייה דהתם מוכח דבעי ב' תנופות ומוכח מן והניחו והנחתו לכך פי' הר"ר אברהם בר יצחק דר"א בן יעקב ס"ל הכי דתרי קראי מיירי בתנופה ושתי תנופות היו ולא מיירי כלל בהנחה דהנחה לא מעכבת והא [דקאמר] מאן דפליג עליה דר' יהודה הכי קאמר דמפיק ליה לתנופה מקרא אחרינא ורבנן דאית להו הנחה מעכבת היינו תנא קמא בר פלוגתיה דר' יהודה דמסכת בכורים פ"ג (משנה ו) דתניא עודהו בסל קורא והגדת היום עד שהוא גומר כל הפרשה כולה ואית ליה דליכא תנופה כלל ותרי קראי בהנחה מעכבת וקאמר ר' יהודה התם קורא עד ארמי אובד אבי וגו' הגיע לארמי מוריד הסל מעל כתפו ואוחזו בשפתותיו וכהן מניח ידיו תחתיו ומניפו וקורא כל הפרשה כולה וגומרה ובמילתיה דר' יהודה יש לתמוה דבשמעתין מפיק תנופה מוהנחתו שכתוב אחר כל הקריאה ואם כן מנליה דמתחלת הקריאה הוא מניף ותו מנליה לרבי יהודה דכהן היה מניף דבקרא והנחתו לא כתיב ביה כהן ובקרא קמא דכתיב ולקח הכהן הטנא לא כתיב בהן תנופה:
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 18b:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/18b:15:1)
+
+
+בכורים מאימתי חייבים עליהם. זר מיתה וכהן מלקות חוץ לחומה שמצותו בפנים בעזרה:
+
+
+
+## Daf 19a
+
+
+### Line 3
+
+###### Tosafot on Makkot 19a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:3:1)
+
+
+יכול יעלה אדם מעשר בידו בזמן הזה. ויאכלנו בלא פדיון דקדושה (. ירושלים) לא בטלה לענין מעשרות:
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 19a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:6:1)
+
+
+ולימא מצוה כו'. פירוש שכן טעונין קריאה למצוה קודם שיאכל בכורים ומעשר שני אוכלין אותו בלא שום. קריאה ומה שקורין למעשר בשנה שלישית היה ואז לא היה נוהג כלל מעשר שני:
+
+
+
+### Line 7
+
+###### Tosafot on Makkot 19a:7:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:7:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:7:1)
+
+
+מה להצד השוה שבהן שכן יש בהן צד מזבח. ויש למפרך שכן אסורים לזרים כדפריך רבה לעיל. והא דאמר בברייתא בכורים יוכיחו צ"ל דמיירי בבכורים שהופרשו בפני חורבן הבית דאם הופרשו אחר הבית אינן קדושין כלל וחולין הן דתנן פרק שני. דבכורים יש בתרומה ומעשר מה שאין כן בבכורים שהתרומה והמעשר אוסרין ויש להם שיעור ונוהגין בכל הפירות בפני הבית ושלא בפני הבית ובכורים אינן אלא בשבעה מינין ובפני הבית:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 19a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:8:1)
+
+
+אפילו בכור נמי. צ"ל דמיירי אם עשה מזבח וזרק דמו אליבא דקדושת בית לא בטלה דמקריבין אע"פ שאין בית דבלא מזבח פשיטא דבכור לא דהא בעי מתן דם ואימורים ואם תאמר לימא דבכור דברייתא דקאמר מה בכור וכו' מיירי היכא דלא עשה מזבח וי"ל דלההוא ודאי לא הוה מדמי בכור למעשר ולא דמי ליה מעשר:
+
+
+###### Tosafot on Makkot 19a:8:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:8:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19a:8:2)
+
+
+ואי סבר לא קדשה אפילו בכור נמי תיבעי. כך גרסת רש"י דמוקי ליה בבכור שנשחט ונזרק דמו קודם חורבן דההוא הוי דומיא דמעשר כדפ"ה וא"ת אי לא קדשה אם כן לא משכחת לה מעשר דקדושת הארץ בטלה וי"ל דודאי קדושת בית לא קדשה אבל קדושת הארץ קדשה לעתיד לבא לענין מעשרות אבל קשה דאי לא קדשה קדושת הבית לעולם א"כ במות מותרות דהא בהא תליא כדמוכח במגילה (דף י.) ואם כן יביא מעשר שני ויהא נאכל בכל ערי ישראל כדאמרינן בזבחים (דף קיב:) באו לנוב ולגבעון הותרו הבמות וקדשים קלים ומעשר שני נאכלין בכל העיר וי"ל דמיירי שגדל לפני הבית שהוזקק להביאו למקום ובהכי ניחא נמי קושיא קמייתא ומסיק דלעולם לא קדשה כהאי גוונא אבל קשה לגירסא זו דאמרינן למסקנא דלא קדשה אם כן מאי מיבעי לעיל יכול יעלה פשיטא דלא יעלה בירושלים יותר משאר עיירות כיון דלא קדשה ותו גבי בכור נמי למה לי היקשא דבשרו לדמו תיפוק ליה דבלאו ההיקשא דהיכא דאכיל הוי להו כחוץ לחומה כיון דלא קדשה והוי ליה כאוכל קדשים בחוץ ועוד קשה דקאמר ולעולם דלא קדשה כו' ומקשינן בשרו לדמו משמע דאי אמר קדשה מתאכיל בכור בלא בית ולא הוי ממעטינן מהך היקישא וקשה דהא מוכח פרק קדשי קדשים (זבחים ס.) דמזבח שנפגם אין אוכלין קדשים קלים ואמאי הא מוכח הכא היכי דקדשה דנאכל אפילו ליכא מזבח ושאני הכא דלא קדשה לכן צריך לומר דגריס לעיל ואי סבר לא קדשה מעשר נמי והכי פירושא אפילו מעשר נמי לא יהא מתאכיל בירושלים כלל בלא פדיון דלא הוי כלל לפני ה' אלהיך ואין לתמוה אי לא קדשה אם כן לא משכחת מעשר דקדושת הארץ בטלה דודאי קדושת בית לא קידשה אבל קדושת הארץ קדשה לעתיד לבא לענין מעשרות ולא תליא הא בהא אבל הכא מיירי שאין המזבח כלל בנוי וגריס לעולם קדושה ראשונה קדשה לעתיד לבא וטעמא דבכור לאו משום קדושת הארץ אלא משום דאתקש בשרו לדמו דבעינן שיהא המזבח קיים בשעת אכילת בשרו הלכך כל כמה דילפינן דבכור לא מתאכיל מעשר נמי לא מתאכיל בלא פדיון ואם תאמר ברייתא דאמרה בכורים יוכיחו מנלן דבכורים לא מתאכלי כשאין מזבח אם הונחו אצל מזבח וחרב דבעי למילף מעשר מינייהו ויש לומר דודאי הא דאמרינן בברייתא בכורים יוכיחו מיירי בבכורים שלא הובאו כלל בפני הבית עד לאחר חורבן ובודאי היה להש"ס להשיב דאם כן לא שייך כלל לדמות מעשר לבכורים אלו שהרי צריכים הנחה וצריכים לבית גם בשביל הנחה ולא בשביל אכילה לחוד ומעשר לא צריך לבית אלא בשביל אכילה לבד אלא דלא חייש ליה לפי שאינו נשאר במסקנא ומה שזקוק הש"ס להעמיד בבכור שנזרק דמו לפני הבית ואינו מעמידו כשהובא אחר הבית כמו בכורים משום דתנא מסיים קרא דהקיש הכתוב ואין נכון להעמיד בבכור שהוא אחרי הבית שלא דמי כלל למעשר דהא מחוסר מתן דם ואימורין כדפ"ל ולא שייך להקיש מעשר לבכור אלא דוקא כשאין הבכור צריך לבית אלא דוקא בשביל האכילה דלפני ה' והשתא הויא דומיא דמעשר דודאי במשא ומתן יכול להיות דומה מעשר לבכורים שהובאו אחר הבית אף על גב דלא נשאר במסקנא ובכור נמי שבתחלת הברייתא יכול היה להיות בבכור שאחר הבית אלא שאז לא היה טועה דהא לא שייך כלל לדמות לו מעשר והיינו דמותיב שכן אין טעון מתן דמים:
+
+
+
+## Daf 19b
+
+
+### Line 3
+
+###### Tosafot on Makkot 19b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:3:1)
+
+
+רישא במעשר שני טמא וגברא טמא. או או קאמר דבחדא מינייהו לקי: הוא בפנים ומשאו מבחוץ מהו אמר ליה כי ירחק ממך המקום ממך ממלואך. כך גירסת הקונטרס וי"ג ממך לחודיה כלומר ממך גופך והרי גופו בפנים וקשה על זה דאם כן אדם שגופו בירושלים ופירות מעשר שני שלו בעירו א"כ לא יוכל לחללם כיון שגופו בירושלים וזה אינו דעד כאן לא מיבעיא ליה לרב פפא אלא בדנקיט קניא ואי לא קניא מודה דיכול לפדותם אע"ג דגופו בפנים כיון שהפירות חוץ לירושלים והוא נותן טעם דהא קרינן בו לא תוכל שאתו אף בגופו בפנים ושמא איכא למימר דשבקיה לקרא דממך דמשמע מגופך דאיהו קא דחיק ומוקמי אנפשיה היכא דלא שייך שם לא תוכל שאתו שאינו מחוסר טעינה כזה שהוא על כתפיו ורב פפא מיבעיא ליה בקניא כך נראה למשי"ח אבל על גירס' דממילואך קשה דממילואך היינו המשוי כדפירש הקונטרס גבי משאו מבפנים וגופו מבחוץ וכיון שמשאו מבחוץ קרינן כי ירחק ממלואך וצ"ל דממלואך מגלה לנו דהגוף והמשוי בחד והוה ליה במקצת המשוי בפנים:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 19b:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:12:1)
+
+
+הוא בפנים ומשאו מבחוץ מהו אמר ליה כי ירחק ממך המקום ממך ממלואך. כך גירסת הקונטרס וי"ג ממך לחודיה כלומר ממך גופך והרי גופו בפנים וקשה על זה דאם כן אדם שגופו בירושלים ופירות מעשר שני שלו בעירו א"כ לא יוכל לחללם כיון שגופו בירושלים וזה אינו דעד כאן לא מיבעיא ליה לרב פפא אלא בדנקיט קניא ואי לא קניא מודה דיכול לפדותם אע"ג דגופו בפנים כיון שהפירות חוץ לירושלים והוא נותן טעם דהא קרינן בו לא תוכל שאתו אף בגופו בפנים ושמא איכא למימר דשבקיה לקרא דממך דמשמע מגופך דאיהו קא דחיק ומוקמי אנפשיה היכא דלא שייך שם לא תוכל שאתו שאינו מחוסר טעינה כזה שהוא על כתפיו ורב פפא מיבעיא ליה בקניא כך נראה למשי"ח אבל על גירס' דממילואך קשה דממילואך היינו המשוי כדפירש הקונטרס גבי משאו מבפנים וגופו מבחוץ וכיון שמשאו מבחוץ קרינן כי ירחק ממלואך וצ"ל דממלואך מגלה לנו דהגוף והמשוי בחד והוה ליה במקצת המשוי בפנים:
+
+
+
+### Line 15
+
+###### Tosafot on Makkot 19b:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:15:1)
+
+
+אמר רבי יוחנן מאימתי מעשר שני חייבים עליו משיראה פני הבית. וקשה דכיון דקודם שיראה פני הבית הכי נמי דמותר לאכלו חוץ א"כ למה הוזקק לעולם לפדות מעשר שני וי"ל דודאי ליכא לאו אבל עשה איכא דכתיב וצרת הכסף בידך אבל בלא פדייה לא:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 19b:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/19b:16:1)
+
+
+מיתיבי רבי יוסי אומר כו'. ה"ה דמצי לאותובי מתניתין דאוקי לעיל סיפא במעשר שני טהור דאכיל חוץ לחומה אלא ודאי משני דעייליה ואפקיה אבל הכא קשיא מאי למימרא ובמתני' ליכא למפרך דהא קא. מהני ליה למלקיות דלא השמיענו שום חידוש בהם:
+
+
+
+## Daf 20a
+
+
+### Line 3
+
+###### Tosafot on Makkot 20a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:3:1)
+
+
+הא בגבולין לוקה. מדנקט והיא שנת מעשר שני והוא בירושלים שמע מינה דאילו היה בגבולין לוקה שלש:
+
+
+
+### Line 7
+
+###### Tosafot on Makkot 20a:7:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:7:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:7:1)
+
+
+אמר רבא מחיצה לאכול מדאורייתא מחיצה לקלוט מדרבנן. הלכך לגבי דין פדייה לא אמרינן מתנה שלא הורמו כמי שהורמו דמיין לענין שקלטוהו ואסור לפדותו אבל לענין שלוקין בגבולין אמרינן כמי שהורמו דמיין והוי ראו פני הבית:
+
+
+
+### Line 8
+
+###### Tosafot on Makkot 20a:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:8:1)
+
+
+רבינא אמר כגון דנקיט ליה בקניא. הא דאמר בגבולין לוקה שלש מיירי כשהאיש עומד. בין הקנים ונקיט ליה לקנה מבחוץ ואשמעינן דלוקה דבכך קרית ביה ראיית פני הבית ולוקה כשאוכלו במקומו דעדיין אינו בפנים לגמרי ולפשוט בעיא דרב פפא:
+
+
+
+### Line 12
+
+###### Tosafot on Makkot 20a:12:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:12:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20a:12:1)
+
+
+לחייב על כל קרחה וקרחה היכי דמי אילימא בזה אחר זה ובחמש התראות פשיטא אלא בבת אחת ובחדא התראה. זו גירסת הספרים והקונטרס לא גריס בבת אחת אלא בחדא התראה וכן פי' לעולם בזה אחר זה ושמא היינו טעמא משום דאי בבת אחת הכל קרחה חדא היא ויש ליישב בבת אחת ומיירי שעשה שיעור ה' קרחות והוא הדין דבזה אחר זה נמי היה יכול להקשות אלא הכי קאמר אילימא גם בבת אחת ובחדא התראה
+
+
+
+## Daf 20b
+
+
+### Line 1
+
+###### Tosafot on Makkot 20b:1:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20b:1:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20b:1:1)
+
+
+לא צריכא שסך ה' אצבעותיו נשא. ותימה אכתי מאי תירץ כיון דליכא אלא חדא התראה אמאי מחייב ה' ואי משום דעשה בבת אחת מה בכך כיון דחד לאו איכא וכי אדם אוכל ב' זיתי חלב בבת אחת ובחדא התראה מי מחייב שתי מלקיות משום דהויא ליה התראה אכל חדא וחדא ויש לומר דשאני הכא דגלי קרא אכל קרחה וקרחה דקרחות מחלקות כגון גופים מוחלקין מיהו קשה למה הוצרך לפרש בקרחה דעל ידי נשא לוקמי בקרחה בידו שיעור ה' קרחות בבת אחת ומ"מ לא קשה מהא דנזיר שותה כו' דשאני הכא דגלי קרא דקרחות מחלקות כמו גופים מוחלקין ויש לומר דלא מתוקמא ליה בקרחה וקרח בידו בבת אחת משום דקרח בידו קרחה במקום אחד והכל אחד בלי הפסק שיעור בינתים וכה"ג חשיב הכל קרחה אחת ואין כאן על כל קרחה וקרחה להכי מוקי לה בה' אצבעותיו בנשא ואותבינהו בבת אחת ופי' בה' מקומות רחוקים קצת זה מזה שיש הפסק שיעור בין קרחה לקרחה וקרינן ביה על כל קרחה וקרחה ואם תאמר סוף סוף לוקמה אפילו בזה אחר זה ובחמשה מקומות רחוקים קצת כדפי' ומיתוקם שפיר גם בקורח ותולש בידו בלא נשא ובחדא התראה משום דגלי קרא דקרחות מחלקות ומתוך פי' הקונט' משמע דא"כ לא היה מחייב כי אם אקרחה קמייתא שהיתה בידו בתוך כדי דיבור להתראה דאאינך קרחות לא מיחייב משום דאינם בתוך כדי דיבור להתראה ומצי למימר אישתלאי וקשה כיון דהתחיל לעבור תוך כדי דיבור להתראה לא מצי למימר אישתלאי כדמוכח פרק י' יוחסין (קדושין דף עז: ושם) גבי. ה' אלמנות בזה אחר זה דמחייב אכל חדא וחדא ואפי' בחד התראה משום דגופים מוחלקים אע"ג דליכא בתוך כדי דבור כ"א באלמנה קמייתא לכך נראה דאין הכי נמי הוה מצי לאוקומי בזה אחר זה כדפי' אלא נקט בבת אחת לרבותא דאפילו באות' דהוה קשה ליה מיחייב ומתוקמא שפיר כך פירוש בשיטה ומיהו ניחא לפירוש דגרסינן בבת אחת וכו' אבל לגירסא ראשונה דגרס אלא בחדא התראה פירוש ומשום קרחה זה אחר זה מאי איכא למימר וי"ל דמ"מ קאמר בבת אחת לרבותא טפי דאפי' בבת אחת משכחת לה בחמשה מקומות מוחלקין בהפסק שיעור כגון דסך אצבעותיו בנשא וכל שכן בזה אחר זה דמיתוקמא בה' מקומות אפי' בקורח בידו:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 20b:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20b:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/20b:5:1)
+
+
+במלקט (שחורות מתוך לבנות) שהוא חייב. פרשב"ם דאתא דוקא כר' יהודה דאמר מלאכה שאינה צריכה לגופה חייב עליה:
+
+
+
+## Daf 21a
+
+
+### Line 3
+
+###### Tosafot on Makkot 21a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:3:1)
+
+
+על עבודת כוכבים ביד חייב. פי' הקונטרס חייב מיתה בכדרכה ולקי שלא כדרכה מלא תעבדם יתירא בכלי פטור דאינו בכלל עבודה דאינו (חייב) אלא ביד:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 21a:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:4:1)
+
+
+מחוי ליה רב ששת בין פירקי. לפ"ה כדאיתא שתים מכאן ושתים מכאן ולפר"ת כמו שפירש בשבועות (דף ג.):
+
+
+
+### Line 6
+
+###### Tosafot on Makkot 21a:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:6:1)
+
+
+לא יגלחו. וא"ת מאי מייתי מלא יגלחו הא גבי כהנים כתיבא וי"ל דגמרינן מיניה:
+
+
+
+### Line 14
+
+###### Tosafot on Makkot 21a:14:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:14:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21a:14:1)
+
+
+רב אשי אומר מכתו מוכחת עליו. וכן הלכה:
+
+
+
+## Daf 21b
+
+
+### Line 3
+
+###### Tosafot on Makkot 21b:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21b:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21b:3:1)
+
+
+ואפילו לא שהה אלא להפשיט מלבוש חייב. ובלא שהה לא מיחייב ולא דמי דין זה להך דפ"ב דשבועות (דף טז: ושם) דאיבעיא להו מי צריך שהייה למלקות גבי טומאת מקדש ונזיר בקבר דשמא מחייב בלא שהה והכא אמרי' דלא מיחייב בלא שהייה דלא דמי לשהייה דהתם דכיון דבידו לפרוש מן הטומאה כי נמי לא שהה כדי השתחוואות דין הוא דמחייב אבל הכא דאין לו שהות לפשוט וללבוש אין כאן עבירה אחרת דעדיין הלבישה הראשונה קיימת דהתם נמי אינו חייב עד שיוכל לפרוש מן הטומאה:
+
+
+
+### Line 4
+
+###### Tosafot on Makkot 21b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/21b:4:1)
+
+
+החורש בשור וחמור והן מוקדשין. ופ"ה בכור שור עובר משום לא תעבוד בבכור שורך וחמור קדשי בדק הבית ולקי משום דהזיד במעילה באזהרה וי"א פטר חמור וכמ"ד אסור בהנאה ולא נהירא דאינו כן דליכא למ"ד דלקי הנהנה ממנו ולא נראה לר"י פירוש הקונטרס דפירש דחמור לקי מלאו דהזיד במעילה דבגמ' קאמר מידי דאיתיה בשאלה לא קתני והקדש דמתני' מיירי בבכור דליתיה בשאלה לכך מפרש ר"י דעל החמור אינו לוקה ויכול להיות שהוא חולין והן. מוקדשין בשור וחמור לאו דוקא דליכא מוקדשין אלא בשור וליכא אלא ב' לאוין בשור וחמור אבל בכלאי הכרם איכא ב' מלקות דמיירי שהיה זורע בכרם חטה ושעורה וחרצן וחפה אותם בחרישה דקא עבד תרתי חדא דזרע כלאי זרעים ועוד דזרע כלאי הכרם.:
+
+
+
+## Daf 22a
+
+
+### Line 3
+
+###### Tosafot on Makkot 22a:3:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:3:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:3:1)
+
+
+אלא הכא במאי עסקינן שבישלו בעצי הקדש. ואם תאמר לילקי משום הזיד במעילה באזהרה וי"ל דלא חשיב אלא לאו דאיתנהו בפחות משוה פרוטה:
+
+
+
+### Line 5
+
+###### Tosafot on Makkot 22a:5:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:5:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:5:1)
+
+
+מתקיף לה רב אושעיא וליחשוב נמי משום זורע בנחל איתן. קשה דהשתא פריך טובא (ונפרוך דלא) משני מידי וצריך לומר דע"כ דתנא תנא ושייר ולעיל קאמר אלא תני תנא שמונה ואת אמרת תנא ושייר ואומר הר"ם דלא דמי לעיל דקתני שמונה ומני י"ט בחד ואם איתא דאיכא תו מלקות משום י"ט היה לו למנותן בשתים אבל הכא יכול להיות דלא איירי תנא למיחשב כל הני גווני דזורע בנחל איתן ומוחק את השם:
+
+
+
+### Line 11
+
+###### Tosafot on Makkot 22a:11:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:11:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:11:1)
+
+
+אמר ליה כגון דאמר שלא אחרוש בין בחול בין ביו"ט. וקשה דאכתי ליתא בלאו והן כדפריך פ"ג דשבועות (דף כד. ושם) גבי שלא אוכל נבילה ושחוטה: דפריך מי איתא בלאו והן ואולי י"ל דמשכחת לה בהן כגון עפר תיחוח דלית בה חיובא מן התורה באותה חרישה:
+
+
+
+### Line 14
+
+###### Tosafot on Makkot 22a:14:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:14:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:14:1)
+
+
+שהרי גוף אחד ועשאו הכתוב ב' גופים. הקונטרס פירש כגרסתו ור"ת פירש בענין אחר כמין חומר דכתיב ביה כצבי וכאיל שהם ב' מינין ובזה הפירוש מיושב הא דאמרי' בבכורות (דף לג.) תלתא צבי ואיל כתיבי בו חד לכדרב יצחק וחד לכדר' (יהושע) ופירוש הקונטרס לא אתפרש למילתייהו והשתא ניחא הא דרבי יצחק ורבי יהושע דהכא:
+
+
+###### Tosafot on Makkot 22a:14:2
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:14:2](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22a:14:2)
+
+
+המנהיג בשור פסולי המוקדשים לוקה. ודוקא אי מושך השור משוי בגופו אבל בלא המשכה אין לוקה בהנהגה דאם לא כן לעולם לא יוכלו להנהיג שור פסולי המוקדשים ממקום אחר:
+
+
+
+## Daf 22b
+
+
+### Line 6
+
+###### Tosafot on Makkot 22b:6:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22b:6:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/22b:6:1)
+
+
+הא דאמדוהו ליומי. בו ביום שאמדוהו לקבל חזרו ואמדוהו שלא יוכל אז אמרה מתני' דלוקה דאי לא לקי אזלינן בתר אומד הראשון ונמתין לו עד שיבריא וילקה כמו שאמדוהו אבל אם אמדוהו אומד שני למחר שמא הכחיש אחר הראשון ואזלינן בתר האחרון ופטור שהרי אמדוהו שאין יכול ללקות כלל וכן מדינא סיפא אמדוהו מתחלה לקבל י"ח ובו ביום אמדוהו לקבל כולם אזלינן בתר השני ולוקה אם לא לקה כבר כל הי"ח וברייתא באמדוהו ביום אחרון אבל אומד ראשון היה טעות ואזלינן בתר בתרא:
+
+
+
+## Daf 23a
+
+
+### Line 15
+
+###### Tosafot on Makkot 23a:15:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:15:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:15:1)
+
+
+רבי יהודה אומר (בעינן יתירי כח ו) חסירי מדע. נ"ל דפליג אתנא קמא דאמר אין מעמידין כלל חסירי מדע דאין מדקדקין בדבר דבהא טעמא דגמרא אין נכון לכאורה לומר דלרבי יהודה מעמידין דוקא חסירי מדע:
+
+
+
+### Line 16
+
+###### Tosafot on Makkot 23a:16:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:16:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:16:1)
+
+
+שניהם שוין. ומיהו אשה אף במים:
+
+
+
+### Line 17
+
+###### Tosafot on Makkot 23a:17:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:17:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23a:17:1)
+
+
+קלה. כל הנתקלקל בריעי איש ואשה משהגביה הרצועה להלקותו בראשונה או בשניה פוטרין אותו ואין מכין אותו כלל אבל נפסקה דוקא כי נפסקה בשניה שלקה אחת ולא שנפסקה בראשון קודם שלקה כלל:
+
+
+
+## Daf 23b
+
+
+### Line 8
+
+###### Tosafot on Makkot 23b:8:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23b:8:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/23b:8:1)
+
+
+והבאת מעשר. פירש הקונט' שקנס עזרא ללוים ותיקן שיביאוהו לכהנים כמו התרומה וכמדומה מלשונו שעוד פירש פירוש אחר שיפרשו מכל פירות אילן כמו שתיקן חזקיהו וכדכתיב וכפרוץ הדבר:
+
+
+
+## Daf 24b
+
+
+### Line 4
+
+###### Tosafot on Makkot 24b:4:1
+
+[https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/24b:4:1](https://torahapp.org/share/book/Tosafot%20on%20Makkot/r/24b:4:1)
+
+
+באוריה כתיב לכן בגללכם ציון שדה תחרש. וקשה דהא בכל המקרא לא מצינו פסוק זה מנבואתו של אוריה כי אם בנבואתו של מיכה המורשתי ויש לומר דסמיך אהא דאיתא בספר ירמיה (לח) שנתנבא ירמיה על פורענות ונתקבצו הכהנים והנביאים להרגו מפני שהיה מדבר פורענות ואמרו להם השרים אין אנו מסכימין שהרי מיכה דיבר מפורענות ולא נהרג וגם אוריה וגו' משמע שדבר אוריה כמו מיכה ומה פורענות דבר מיכה הוא קרא זה והוי כמו שדבר אוריה אבל קשה מנלן דאותה נבואה דכתיב עוד ישבו זקנים וזקנות ברחובות היא לעולם הבא דלמא היא בעולם קודם גאולה וי"ל דממה שהוא אמר בפסח שני (פסחים דף סח.) ניחא דקאמר עתידים (מתים שיחיו) דכתיב עוד ישבו זקנים וזקנות ברחובות וילכו על משענותם ועל אלישע שהחיה המת כתיב משענתו וגמרינן משענת דהאי קרא ממשענת דאלישע מה להלן החיה המת אף כאן תחיית המתים וא"כ ע"כ האי נבואה לעתיד לבא שהרי עבר בית ראשון ובית שני שלא היתה תחיית המתים וניחא הכל והשם יזכנו לראות משיח אמן:
 

@@ -1,8 +1,8 @@
-# Malbim on Haggai
+# Malbim on Zephaniah
 
-מלבי"ם על חגי
+מלבי"ם על צפניה
 
-Link: [https://torahapp.org/share/book/Malbim%20on%20Haggai](https://torahapp.org/share/book/Malbim%20on%20Haggai)
+Link: [https://torahapp.org/share/book/Malbim%20on%20Zephaniah](https://torahapp.org/share/book/Malbim%20on%20Zephaniah)
 
 פירוש מן המאה ה-19 המבוסס על ההשערה שלכל מילה מקראית משמעות ייחודית, ואין חזרות או כפילויות מיותרות.
 
@@ -14,7 +14,9 @@ Location: Tanakh/Acharonim on Tanakh/Malbim/Prophets
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Malbim on Haggai--Wikisource (Segments: 34, License: Public Domain)
+Version (He): Malbim on Zephaniah--Wikisource (Segments: 57, License: Public Domain)
+
+Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 57)
 
 
 ## Chapter 1
@@ -22,653 +24,264 @@ Version (He): Malbim on Haggai--Wikisource (Segments: 34, License: Public Domain
 
 ### Verse 1
 
-###### Malbim on Haggai 1:1:1
+###### Malbim on Zephaniah 1:1:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:1:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:1:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:1:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:1:1)
 
 
-**בשנת שתים לדריוש**, כבר באר הרי"א, ואנכי חזון הרביתי בזה בכמה מקומות, כי מעת הגלות הראשון לסנחריב התחיל זמן הגאולה העתידה, שמעת ההיא נבאו הנביאים על הגאולה, והיה הדבר תלוי אם יזכו שאז היו נגאלים תיכף בימי חזקיה או בימי יאשיה (כמ"ש בצפניה ג'), ואחר שלא זכו הגלו לבבל במעלם לכלא פשע ולהתם חטאת, וכאשר ראה ה' שאם היו נשארים בגלות בבל היו נטמעים בין העכו"ם והיו יוצאים מכלל הדת, שכבר התערבו זרע קדש בעמי הארצות ושכחו לשונם ותורתם, לכן פקדם פקידה מעט ע"י כורש ועלו עמהם אנשי כנה"ג ושבו את התורה ואת העטרה ליושנה, והגם שבעת ההיא לא היה עדיין זמן הגאולה העתידה, ודניאל ראה ארבע מלכיות שימשלו בישראל, וכן ראו כמה נביאים והודיעו לו בחזון כי זמן קץ הפלאות רחוק מאד, בכ"ז היה אפשריות שיהיה אז עת הגאולה אם היו שבים בתשובה שלימה לה' והיו עולים כולם כחומה, כמ"ש חז"ל ראוים היו ישראל ליעשות להם נס בימי עזרא וכו' אלא שגרם החטא, וכן כמה מדרשות חז"ל המורים ע"ז, ובעת נבנה הבית היה עדיין האפשריות תלוי ועומד, אם היו שבים בתשובה היה זרובבל המלך המשיח והמקדש היה מכון לשבתו עולמים, וע"כ זרח להם עוד הפעם אור הנבואה ע"י נביאים האחרונים חגי זכריה ומלאכי, שעמדו בעת ההיא והיו מעוררים אותם על הבנין ועל התשובה וגלו להם סוד זה שהדבר תלוי בידם, ואחר שלא זכו, היה המקדש השני רק מקדש עראי לפי שעה ועתיד ליחרב ע"י הרומיים, וחסרו בו ה' דברים כמ"ש חז"ל על מלת ואכבדה, והנה בימי כורש הראשון ניתן פקידה שיעלו לא"י והתחילו אז בבנין הבית ונשבת ע"י צרי יהודה ובנימן עד זמן דריוש, כי לא היה עדיין זמן הבנין, וע"כ התיאשו מן הבנין כי לא הגיע להם רשיון אחר לבנות, ונבא חגי בשם ה' שיתחילו בבנין ולא ימתינו על רשיון כי הגיע הזמן, והיה הדבור אל זרובבל, כי אם היו זוכים והיה אז הגאולה האמתית היה מצמיח קרן לבית דוד וזרובבל היה המשיח, רק אחר שלא זכו שב זרובבל לבבל ומת שם, ועתיד לצמוח צמח מבניו באחרית הימים, וכבר כתבו המפ' שלא היה בן שאלתיאל רק בן פדיה ופדיה היה בן שאלתיאל ונקרא ע"ש זקנו:
+**דבר ה'** וכו' **בן חזקיה**, יחס אותו עד ארבעה דורות שהיו אבותיו גדולים וי"א שהיה מזרע חזקיה המלך.
+
+
+**“The word of Hashem”**—etc. **“the son of Hezekiah”**: Scripture traces Zephaniah’s lineage back four generations because his ancestors were distinguished men. Some say that he was descended from King Hezekiah.
+
+
+###### Malbim on Zephaniah 1:1:2
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:1:2](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:1:2)
+
+
+**בימי יאשיה** קודם שעשה תשובה:
+
+
+**“In the days of Josiah”**—that is, before he repented and instituted religious reform.
 
 
 
 ### Verse 2
 
-###### Malbim on Haggai 1:2:1
+###### Malbim on Zephaniah 1:2:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:2:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:2:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:2:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:2:1)
 
 
-**העם הזה אמרו לא עת** שהיה מקובל ביד האומה מפי הנביאים שלפני הגאולה האמתית צריך שיהיו מופתים בשמים ובארץ ושיהיה מלחמת גוג ומגוג, כמו שנבאו כל הנביאים שנבאו על אחרית הימים, והם ראו שבעת ההיא לא היה שום דבר מן ההכנות שצריכים להיות קודם הגאולה, אמרו **לא עת בא עת** ר"ל שעדיין לא יש העת שהיא הכנה על ביאת העת שיבנה בית ה', ואיך נאמר שבא עת הבנין אם עדיין לא יש העת שצריכה להיות קודם הבנין, עת האותות והמופתים, וגם שתנאי הבנין שיהיה להם מנוחה מן האויבים תחלה כמו שהיה בעת בנין בית שלמה, וגם עת המנוחה לא הגיע שהם משועבדים למלכי מדי ופרס, ועת הגאולה צריך להיות קודם עת הבנין:
+**אסף אסף כל**, תחלה אמר דרך כלל שיאסף את כל הנמצא, ומפרש:
+
+
+**“I will utterly sweep away everything”**—First, he states in a general way that God will gather up and remove everything that exists; afterward, he explains the details.
 
 
 
 ### Verse 3
 
-###### Malbim on Haggai 1:3:1
+###### Malbim on Zephaniah 1:3:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:3:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:3:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:3:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:3:1)
 
 
-**ויהי דבר ה'**, גם זה מדברי ה' שאמר לו שיאמר אל העם שלכן היה דבר ה' ביד חגי, ר"ל שלכן התעורר אור הנבואה לזרוח, שזה סימן שאם שובו בתשובה תשוב אליהם הנבואה כמקדם ויגיע עת התיקון:
+**אסף אדם ובהמה גם עוף ודגים** וכמ"ש (הושע ד') בחית הארץ ובעוף השמים וגם דגי הים יאספו, והוא בדרך מליצה. או כפשוטו שהעופות הביתות מתרחקים ממקום שמם, וגם הדגים יתרחקו מן החוף השמם שאין שם מאכל על ידי ב"א שמשליכים לים כמ"ש הרד"ק, **והמכשלות**, יאסף את המכשלות עם הרשעים, וי"מ שיאסף דברים המכשילים את הרשעים, ומפרש שעקר מגמתו הוא **והכרתי את האדם**, ר"ל כל העמים אשר **על פני האדמה** כי נ"נ החריב רוב האומות:
+
+
+**“I will sweep away man and beast, also the birds and the fish”**—as it says in (Hosea 4): **“the beasts of the field, the birds of the heavens, and even the fish of the sea shall be taken away.”** This may be understood metaphorically. Or it may be taken literally: domesticated birds flee from desolate places, and fish also move away from abandoned shores where there is no food provided by human beings who cast things into the sea, as explained by Radak. **“And the stumbling blocks”**—He will remove the stumbling blocks together with the wicked. Some explain that He will remove the things that cause the wicked to stumble. He then clarifies that His primary intent is: **“And I will cut off man”**—meaning all the nations **“from the face of the earth,”** for Nebuchadnezzar destroyed most of the nations.
 
 
 
 ### Verse 4
 
-###### Malbim on Haggai 1:4:1
+###### Malbim on Zephaniah 1:4:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:4:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:4:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:4:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:4:1)
 
 
-**העת לכם**, ר"ל וכי על **זה שתשבו בבתיכם ספונים יש עת**, הלא גם לזה צריך שיבא העת שיעדו הנביאים שתשבו בשלוה ואין אתם שואלים בזה על עת מיועד, **והבית הזה יהיה חרב?** ע"ז תשאלו אם הגיע העת?:
+**ונטיתי** אחר שספר האוסף הכללי באר **שיטה ידו על יהודה, והכרתי את שאר הבעל**, כי כבר הכרית יאשיה את הבעל, רק שעוד נשאר ממנו שארית, **והכרתי את הכמרים** הם הכהנים עובדי השמש **עם הכהנים** כהני ה'. כי יכרית צדיק עם רשע:
+
+
+**“And I will stretch out”**—After describing the general sweeping destruction, he now explains in detail that God **“will stretch out His hand against Judah.”** **“And I will cut off the remnant of Baal”**—for Josiah had already eradicated the worship of Baal, but some remnant still remained. **“And I will cut off the idolatrous priests”**—these are the priests who worshiped the sun, **“together with the priests”**—that is, even the priests of Hashem, for God may destroy the righteous together with the wicked.
 
 
 
 ### Verse 5
 
-###### Malbim on Haggai 1:5:1
+###### Malbim on Zephaniah 1:5:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:5:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:5:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:5:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:5:1)
 
 
-**ועתה כה אמר ה'**, הלא תראו ותבחנו שצריכים אתם לבנות המקדש אם **תשימו לבבכם על דרכיכם**, ותראו עפ"י הנסיון שאין מעשיכם נרצים כי.
+**ואת המשתחוים על הגגות לצבא השמים** שהם הרשעים, **ואת המשתחוים הנשבעים לה'** שהתקשרו בשבועה להשתחוות רק לה' שהם הצדיקים, **ואת הנשבעים במלכם** הם הבינונים שאינם עובדים לא ה' ולא את הבעל רק כפי שיפקוד המלך יעשו, שאם המלך עובד ה' יעשו כמעשיו ואם עובד הבעל יטו אחריו:
+
+
+**“And those who bow upon the rooftops to the host of heaven”**—these are the wicked, who worship the heavenly bodies. **“And those who bow and swear to Hashem”**—these are the righteous, who bound themselves by oath to worship only Hashem. **“And those who swear by their king”**—these are the intermediate people, who serve neither Hashem nor Baal consistently, but instead follow whatever the king commands. If the king worships Hashem, they imitate his ways; if he worships Baal, they turn after him.
 
 
 
 ### Verse 6
 
-###### Malbim on Haggai 1:6:1
+###### Malbim on Zephaniah 1:6:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:6:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:6:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:6:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:6:1)
 
 
-**זרעתם הרבה והבא מעט**, הפך מדרך הטבע שקוצרים יותר ממה שזורעים, וגם במעט שתביאו יש בו מארה כי **אכל ואין** האכילה **לשבעה**, וגם הלבושים אין מחממים, וגם שכר הכסף יש בו קללה כאילו צרור הכסף נקוב שהכל נאבד:
+**ואת הנסוגים מאחרי ה'** שעבדוהו תחלה ואח"כ נסוגו ממנו, ואת אלה **אשר לא בקשו את ה'** ואף לא דרשוהו כלל:
+
+
+**“And those who turn back from following Hashem”**—these are people who initially served God but afterward turned away from Him. **“And those who did not seek Hashem”**—these are those who never sought Him at all, **“nor inquired of Him”**—meaning they never even turned to Him or sought His guidance in any matter.
 
 
 
 ### Verse 7
 
-###### Malbim on Haggai 1:7:1
+###### Malbim on Zephaniah 1:7:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:7:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:7:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:7:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:7:1)
 
 
-**כה אמר ה'**, ולכן אמר ה' אחר שמן הבחינה הזאת תראו שה' רוצה בהבית תבינו שמה שלא הגיע העת של העת, ר"ל ההכנות הקודמות אל בנין הבית מההשגחה והנבואה והמופתים והגאולה, כי ע"ז יש תנאי **שתשימו לבבכם על דרכיכם**, היינו על דרכי הנפש שתשתדלו לשוב בתשובה ולתקן דרכיכם, ואז.
+**הס**, אלה דברי הנביא אחר שהזכיר דבר ה' אומר א"כ **הס**, ושתוק **כל בשר מפני ה' כי קרוב יום ה'** שהזמן קרוב, וגם כבר **הכין הזבח** (ר"ל שנגזרה הגזרה), **והקדיש קרואיו** שהוא נ"נ וחיילותיו:
+
+
+**“Be silent”**—These are the words of the prophet. After conveying the word of Hashem, he says: therefore, **“Be silent”** and let **all flesh** be still before Hashem, **“for the day of Hashem is near”**—the time is close. Moreover, He has already **“prepared the sacrifice”**—meaning, the decree has already been determined. **“He has consecrated His guests”**—namely, Nebuchadnezzar and his armies, who are appointed to carry out the judgment.
 
 
 
 ### Verse 8
 
-###### Malbim on Haggai 1:8:1
+###### Malbim on Zephaniah 1:8:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:8:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:8:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:8:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:8:1)
 
 
-**עלו ההר והבאתם עץ ובנו הבית**, שאחר שתקדימו לתקן דרכיכם **ארצה בו** בהבית, ואז **ואכבדה** ויראו הניסים והשכינה וכבוד ה' נראה אל הבית ויהיה הבית הנרצה אצל ה':
+**והיה ביום זבח ה'**, חושב מי שיהרג בגזרה זו, **ופקדתי על השרים ועל בני המלך** שאותם יהרג תחלה בגלות יכניה ואח"כ בגלות צדקיהו **ועל כל הלובשים מלבוש נכרי**, הממונים מאת המלך היה להם מלבושים מצויינים כמנהג השרים של העמים הסמוכים להם:
+
+
+**“And it shall come to pass on the day of Hashem’s sacrifice”**—He now lists those who will be slain in this decree. **“And I will punish the officials and the king’s sons”**—these are those who would first be killed during the exile of Jehoiachin, and afterward during the exile of Zedekiah. **“And all those clothed in foreign apparel”**—those appointed by the king wore distinctive garments, following the custom of the officials of the surrounding nations.
 
 
 
 ### Verse 9
 
-###### Malbim on Haggai 1:9:1
+###### Malbim on Zephaniah 1:9:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:9:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:9:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:9:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:9:1)
 
 
-**פנה**, אחר שהודיע להם שמה שחל עליהם קללה עד עתה היה מפני שחסר להם בית ה', הודיעם שמעתה אחר שכבר שמעו מהנביא שה' מצוה אותם לבנות הבית אם יתרשלו עתה בבנין הבית אז תהיה מארה השגחיית, שתחלה היתה המארה רק על ידי הסתרת פנים, ועי"כ פנו אל מעט היינו שגדל מעט תבואה מן הזרע שזרעו, ועתה יהיה מארה השגחיית שהגם **שיפנו אל הרבה** שיקצור הרבה, בכ"ז **והנה למעט**, יתקלל ויתהוה ממנו מעט, וגם אחר **שתביאו התבואה אל הבית ונפחתי בו**, ר"ל אשרפנו ברוח פי, **יען מה נאם ה' יען ביתי אשר הוא חרב**, ר"ל כי עד עתה שלא עורר אותם אל הבנין ולא היתה הקללה לעונש בעבור שאינם בונים, רק היה ממילא על ידי העדר הברכה שהבית המקדש הוא תנאי אל הברכה, אם היו מביאים הרבה אל הבית היה להם הרבה כפי הטבע, אבל עתה יהיה דרך העונש **על שהבית חרב ואתם רצים איש לביתו**, ר"ל שאין אתם משתדלים בבנין הבית רק בצרכי ביתכם, לכן אשלח מארה בהתבואה שיהיה בבתיכם:
+**ופקדתי על כל הדולג על המפתן**, הם משרתי השרים, ואמר בהלצה כמו שכהני פלשתים דלגו על המפתן עת הלכו למקום נורא להם, כן דלגו בבואם לבית אדוניהם, והם **ממלאים בית אדניהם חמס ומרמה** כי הם השוטרים לעשוק ולחמוס:
+
+
+**“And I will punish all who leap over the threshold”**—these are the attendants and servants of the officials. Malbim says this expression is used somewhat humorously: just as the priests of the Philistines would leap over the threshold when entering a place they regarded with fear, so too these servants would leap about when entering the houses of their masters. They are the ones **“who fill their masters’ houses with violence and deceit”**—for they are the officers and enforcers who carry out oppression and robbery.
 
 
 
 ### Verse 10
 
-###### Malbim on Haggai 1:10:1
+###### Malbim on Zephaniah 1:10:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:10:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:10:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:10:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:10:1)
 
 
-**על כן עליכם**, ר"ל עד עתה לא היתה הקללה בהשגחה מיוחדת מאת ה' רק **עליכם כלאו שמים מטל** שהיה ע"י השמים והמערכת שלא נתנו טלם, וע"י טבע **הארץ שכלאה את יבולה**, אבל מעתה שיהיה עונש השגחיי.
+**והיה**, בהגבעות שהוא במרום הר ציון שם ישבו המלך ויועציו, **ובמשנה**, שהוא תחתיו במדרגה ישבו השרים, ובשער הדגים ישבו ההמון ומצייר שיהיה קול צעקה משער הדגים. ומן המשנה יהיה יללה שהוא גדול מצעקה, ומהגבעות יהיה שבר גדול, ששם יהיה עקר השבר:
+
+
+**“And it shall come to pass”**—On the heights (**“the hills”**), that is, in the elevated places of Mount Zion, the king and his counselors dwelt. **“And in the Second Quarter”** (*ha-mishneh*)—which was lower in rank and location—dwelt the officials. At the **“Fish Gate”** the common people resided. The prophet depicts a scene in which there will be a **“cry”** from the Fish Gate; from the Second Quarter there will be **“wailing”**, which is more intense than a cry; and from the hills there will be **“great destruction”**, for there the principal devastation will take place.
 
 
 
 ### Verse 11
 
-###### Malbim on Haggai 1:11:1
+###### Malbim on Zephaniah 1:11:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:11:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:11:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:11:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:11:1)
 
 
-**ואקרא חורב על הארץ**, יהיה החורב ע"י קריאתי ופקודתי, לא ע"י השמים, והחורב יהיה **על הדגן ועל התירוש**, הגם שיהיה דגן ותירוש, **ועל כל אשר תוציא האדמה**, הגם שהאדמה תוציא ולא תכלא יבולה, וגם יכלול **כל יגיע כפים** שע"ז לא יכלו השמים לתת בו מארה:
+**הילילו**, והיו עוד העשירים והסוחרים שהם לא שמו על לבם את שבר השרים כי רובם היו הולכים למרחוק במסחרם, כמנהג עם כנען שהם הצוריים שהיו כולם סוחרים והם ישבו בחלק העיר שנקרא מכתש, אמר **שיילילו גם יושבי המכתש כי נדמה כל עם כנען** שהם הסוחרים, ע"י **שנכרתו נטילי כסף** וחדל גם המסחר:
+
+
+**“Wail”**—There were also the wealthy merchants and traders, who did not take to heart the downfall of the officials, since many of them traveled far away for commerce, following the custom of the people of Canaan—that is, the Tyrians, who were all merchants. They lived in the section of the city called **“Maktesh”** (“the Hollow” or market district). Therefore, the prophet says that **“the inhabitants of Maktesh shall also wail”**, **“for all the people of Canaan are destroyed”**—meaning the merchants, since “Canaan” here refers to traders. This occurred because **“those who weighed out silver have been cut off”**—that is, the moneyed class and commercial activity ceased altogether.
 
 
 
 ### Verse 12
 
-###### Malbim on Haggai 1:12:1
+###### Malbim on Zephaniah 1:12:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:12:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:12:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:12:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:12:1)
 
 
-**וישמע זרובבל**, ר"ל זרובבל ויהושע וכל שארית העם היינו הגדולים שבהם שמעו בקול ה' אלהיהם, שאמר שישימו לבבם על דרכיהם, וגם שמעו על דברי חגי הנביא כאשר שלחו ה' שיבנו הבית כפי פקודת ה' ע"י נביא, **וייראו העם**, אמנם העם ההמוני יראו מפני ה' מפחד העונש, ובכ"ז לא שמעו להתחיל בבנין כי לא היה להם רשות מן המלך:
+**והיה בעת ההיא**, מפני שהיו עוד אנשים שלא היו לא שרים ולא סוחרים רק היה להם בתים ושדות וכרמים שזה היה פרנסתם, והם ישבו במקצועות העיר נפרד מן אנשי העיר, אומר **שיחפש את ירושלים בנרות, ויפקד גם על האנשים** האלה **הקופאים על שמריהם**. כיין הסגור בכלי ושוקט על שמריו, והם **אומרים בלבבם לא ייטיב ה' ולא ירע** כי השרים והסוחרים נתונים לתמורות הזמן ויפחדו מגמול ועונש, לא כן אלה שחושבים שאין הצלחתם מה' כי פרנסתם מזומנת וכופרים בהשגחה:
+
+
+**“And it shall come to pass at that time”**—There were still people who were neither officials nor merchants, but who possessed houses, fields, and vineyards from which they earned their livelihood. These lived in the outskirts of the city, separated from the urban population. Concerning them, the prophet says that God **“will search Jerusalem with lamps”**—meaning He will carefully investigate and examine even these people. **“And I will punish those men”**—namely, **“those settled on their lees”**, like wine left undisturbed in its vessel, resting quietly upon its sediment. These are people **“who say in their hearts: Hashem will neither do good nor evil”**—for the officials and merchants are subject to changing fortunes and therefore fear reward and punishment, but not these people. They imagine that their prosperity does not come from God, since their livelihood seems secure and readily available, and thus they deny Divine Providence.
 
 
 
 ### Verse 13
 
-###### Malbim on Haggai 1:13:1
+###### Malbim on Zephaniah 1:13:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:13:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:13:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:13:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:13:1)
 
 
-**ויאמר חגי מלאך ה'**, אז אמר להם מצד מלאכות ה' ושליחותו, **אני אתכם**, ר"ל בל ייראו ובל ימתינו על רשיון, כי ה' אתם להושיעם בזה ולא יגיע להם רע מן המלך:
+**והיה חילם למשסה**, וישיגו עונשי ה' גם אותם בין בחילם בין בבתיהם וכרמיהם:
+
+
+**“And their wealth shall become plunder”**—The punishments of Hashem will overtake even these people as well, affecting both their wealth and their homes and vineyards.
 
 
 
 ### Verse 14
 
-###### Malbim on Haggai 1:14:1
+###### Malbim on Zephaniah 1:14:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:14:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/1:14:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:14:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:14:1)
 
 
-(יד-טו) **ויער ה'** וגם ה' עורר בם רוח גבורה ויראת ה', **ויבואו ויעשו מלאכה**, התחילו להזמין מלאכת הבנין וזה היה ביום כ"ד לחדש:
+**קרוב** אחר שהגיד דבר ה' יאמר הנביא דעו כי יום הגדול קרוב בזמן, וממהר א"ע לבא בסבותיו **קול יום ה'**, מצייר כי **שם עומד גבור וצורה בקול מר** וצועק אלה המלות **"יום** ה'"! ר"ל יום ה' בא:
 
 
-
-## Chapter 2
-
-
-### Verse 3
-
-###### Malbim on Haggai 2:3:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:3:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:3:1)
-
-
-**מי בכם הנשאר** מן זמן הגלות והחורבן, שהוא ראה את הבית הראשון ויראה שכבוד הבית הזה כאין נגד הראשון:
-
-
-
-### Verse 4
-
-###### Malbim on Haggai 2:4:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:4:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:4:1)
-
-
-(ד-ה) **ועתה חזק זרובבל**, מזה תראו כי אתם צריכים חיזוק להתחזק בעבודת ה', ושעור הכתוב **ועשו את הדבר אשר כרתי אתכם בצאתכם ממצרים**, (ומ"ש כי אני אתכם הוא מאמר מוסגר), ר"ל חזק ועשו דבר התורה והמצוה שע"ז כרת עמהם ברית בצאתם ממצרים, כמ"ש ויקח את ספר הברית ויקרא באזני העם, ואז יגדל כבוד הבית הזה על הראשון, ובאר זה במ"ש **כי אני אתכם ורוחי עומדת בתוככם** כי גם עתה אני אתכם כמו שהייתי אתכם בעת יצ"מ, (בתנאי שתשמרו דברי התורה כמו ששמרתם אז) ורוחי עומדת בתוככם גם עתה, שהגם שאין הרוח מתעורר לעשות נסים ונפלאות בגלוי ואין הרוח מתהלך בתוככם, בכל זאת היא עומדת ונמצאת בכח מוכנת לפעול:
-
-
-
-### Verse 6
-
-###### Malbim on Haggai 2:6:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:6:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:6:1)
-
-
-**כי כה אמר ה' צבאות עוד אחת מעט היא**. שיעור הכתוב **מעט היא עוד אחת**. רוחי העומדת בתוככם היא מעט עתה ואין בכחה לפעול גדולות ולהרעיש ברעש גדול, ולכן צריך **עוד אחת**, ר"ל עוד רוח אחת, היינו תוספת הרוח, ע"י שהעם יתלבשו רוח חכמה ובינה רוח דעת ויראת ה', שעי"ז יתוסף הרוח ויהיה לרוח ורעש גדול, **אשר ירעיש בו את השמים ואת הארץ**, והמליצה בזה, שרוחו עומדת היא רוח הנבואה ששב עתה אל האומה ועמדו מבניהם נביאים האחרונים שנבאו ברוח ה', רק היא מעט, כי הדור אינו זכאי שתתמיד הנבואה ורוה"ק, וצריך עוד רוח אחת שילוה אליה מטוב המעשים, ואז ירעיש את השמים היינו כל סדרי הטבע כי יתן אותות ומופתים בשמים ובארץ בים וביבשה:
-
-
-
-### Verse 7
-
-###### Malbim on Haggai 2:7:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:7:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:7:1)
-
-
-**והרעשתי את כל הגוים**, ואז יבואו האותות שצריכים לבא קודם הגאולה האמתית שירעשו כל הגוים ויתקבצו למלחמת גוג ומגוג, עד שאח"כ **יבאו חמדת כל הגוים** מנחה לה', **ומלאתי את הבית הזה כבוד**, כי אז יהיה הוא הבנין האחרון המקוה שיהיה בנוי בראש ההרים ינהרו אליו כל הגוים:
-
-
-
-### Verse 8
-
-###### Malbim on Haggai 2:8:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:8:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:8:1)
-
-
-**לי הכסף**, שאז יכירו כולם כי לי הכסף ושהכל שלי, ויביאהו לירושלים אל בעליו אדון כל, ואז.
-
-
-
-### Verse 9
-
-###### Malbim on Haggai 2:9:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:9:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:9:1)
-
-
-**גדול יהיה כבוד הבית האחרון מן הראשון** כי יהיה הוא הבית האחרון שלא יחרב עוד **ובמקום הזה אתן שלום**, ולא יהיה ביניכם שנאת חנם שהוא היה באמת הגורם לחורבן בית שני, לפ"ז כל מאמר זה הוא תנאי, אם יבא עוד רוח אחת, והוא אם יעשו את הדבר אשר כרת עמם בצאתם ממצרים, אז יהיה הוא הבית האחרון שאין אחריו בית, ויהיה גדול מן הראשון, וכשלא נתקיים התנאי כי לא שמרו ברית ולא היה שלום במקום, כי נתרבו הפריצים והכתות ושנאת חנם, לא נתקיים היעוד אז, עד שיבנה הבית האחרון בקץ האחרון שאז יתקיימו היעודים האלה, ועי' בבאור המלות:
-
-
-
-### Verse 11
-
-###### Malbim on Haggai 2:11:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:11:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:11:1)
-
-
-**שאל נא את הכהנים תורה**, צוה לשאול להם שאלה תוריית שעפ"ז יברר להם שעוד לא הטהרו והתקדשו למדי עד שיחול עליהם הענין האלהי הגדול המקוה שיחול בבית ובאומה באחרית הימים:
-
-
-
-### Verse 12
-
-###### Malbim on Haggai 2:12:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:12:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:12:1)
-
-
-**הן ישא איש בשר קדש בכנף בגדו**, היינו בשר קדש ממש שנתקדש לגבוה, בשר הקרבנות **ונגע** בבשר הנמצא **בכנפו אל הלחם או אל הנזיד** וכו' **היקדש**, האם הדבר שנגע בבשר קדש מקבל את הקדושה להיות קדוש כמוהו, **ויענו הכהנים ויאמרו לא**, כי מ"ש כל אשר יגע בבשרה יקדש, פי' מה שנבלע בבשרה מבשר החטאת יקדש מפני שנתן בו טעם וטעם הוא כעקר כמש"פ חז"ל, לא אם נגע מבחוץ:
-
-
-
-### Verse 13
-
-###### Malbim on Haggai 2:13:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:13:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:13:1)
-
-
-**ויאמר חגי אם יגע טמא נפש** שהוא טמא מת.
-
-
-###### Malbim on Haggai 2:13:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:13:2](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:13:2)
-
-
-**בכל אלה** אם מקבל טומאה. וע"ז ענו כדין שמקבל טומאה:
-
-
-
-### Verse 14
-
-###### Malbim on Haggai 2:14:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:14:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:14:1)
-
-
-**ויען חגי ויאמר** ע"פ השאלה והתשובה הזאת א"ל תוכחת מוסר בשלשה פנים, א] **כן העם הזה** שהם הכהנים **וכן הגוי הזה** שהוא כלל האומה, הם דומים כפתרון השאלה הזאת שאם יתקרבו ויגעו בקדושה לא תתדבק הקדושה בם, ובעת שיתקרבו אל הטומאה תיכף תתדבק בם ויהיו טמאים כמו הטומאה שהתקרבו אליו ובאו בחברתו, ב] **וכן כל מעשה ידיהם**, כמו שבמשל הזה אם יגע חול בקדש לא יקדש כמוהו רק אם יבלע בבשרו ויכנס בו הקדש אל תוכו לא אם נגע מבחוץ, כן הקדושה לא תתדבק אל האדם רק אם תבלע בו ותכנס אל תוכו, ר"ל אם יתפסנה בלבו ובנפשו הפנימית לא אם תגע בו מבחוץ, שהגוף החיצוני אין לו קורבה עם הקדושה שהוא ענין נפשי, אבל הטומאה תדבק גם אם תגע מבחוץ על הגוף כי היא יש לה שייכות עם הגויה, **וכן כל מעשה ידיהם** באשר אינם עושים רק בידים החיצונים ואינו מעשה לבבם ונפשם, ולכן טמא הוא, יתדבקו בטומאה לא בקדושה, ג] **ואשר יקריבו שם טמא הוא**, אחר שאין מקריבים לפני ה' בקדושה שיהיה קרבן נפשי בכונה הראויה, רק **יקריבו שם**, שמלת שם מציין המקום הרחוק הגשמיי שיקריבו על האבנים קרבן גשמי בהמיי, ממילא טמא הוא, כי הטומאה של גוייתם ואדמתם תדבק בקרבנם, ובזה הראה להם כי עדן לא התקדשו להדבק אל הקדושה ולבנות מקדש ומזבח רוחני בלב ונפש אשר עליו יעלו את נפשם עולה לה':
+**“Near”**—After conveying the word of Hashem, the prophet says: Know that the great day is near in time, and it hastens to come through its causes. **“The sound of the day of Hashem”**—he depicts it as though there stands there a mighty warrior, forming with a bitter voice and crying out these words: **“The day of Hashem!”**—that is, the day of Hashem is coming.
 
 
 
 ### Verse 15
 
-###### Malbim on Haggai 2:15:1
+###### Malbim on Zephaniah 1:15:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:15:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:15:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:15:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:15:1)
 
 
-**ועתה שימו נא לבבכם**, מלבד מה שירצה שישימו לבבם להתבונן על הנהגת ה' שיתנהג עמהם מהיום הזה והלאה שהתחילו לבנות המקדש שתשתנה הנהגתו לברכה ולטוב, רמז ג"כ **שישימו לבבם בהיכל ה'**, שישתדלו שהלב ימצא בהיכל ה', ר"ל שלא יהיה הבנין ועבודת המקדש אך פעולת הגוף רק שיהיה מעשה הלב והנפש, **ובטרם תשימו אבן אל אבן** לכונן הבנין **תשימו לבבכם בהיכל ה'**, כי בנין האבנים בלא הלב לא יהיה בו קדושה, שהקדושה לא תדבק בפעולות חיצונות שהם כנוגע אל הדבר בחוץ, כנ"ל:
+**יום, היום ההוא** הוא **יום עברה** שהוא הקצף הכללי, והוא ג"כ **יום צרה ומצוקה** והוא **יום שואה ומשואה**, שהצרה תבא פתאומית:
+
+
+**“A day” — “That day”**—That day is a **“day of wrath”**, meaning the general outpouring of Divine anger. It is also a **“day of trouble and distress”**, and a **“day of devastation and desolation”**, meaning that the suffering will come suddenly and catastrophically.
 
 
 
 ### Verse 16
 
-###### Malbim on Haggai 2:16:1
+###### Malbim on Zephaniah 1:16:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:16:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:16:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:16:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:16:1)
 
 
-**מהיותם**, מביא ראיה ממה שראו עד הנה שמי שבא אל ערמת עשרים לא מצא רק עשרה כי היה בו קללה, וכן:
+**יום שופר ותרועה**, שיריעו לקראת המלחמה בכל הערים הבצורות שיכינו עצמם לקראת האויב, כ"ז קול הגבור הצורח בקול מר:
+
+
+**“A day of shofar and alarm”**—They will sound blasts in preparation for war throughout all the fortified cities, so that they may prepare themselves against the enemy. All of this is the voice of the mighty warrior crying out in bitter tones.
 
 
 
 ### Verse 17
 
-###### Malbim on Haggai 2:17:1
+###### Malbim on Zephaniah 1:17:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:17:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:17:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:17:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:17:1)
 
 
-**הכיתי אתכם בשדפון ובירקון ובברד**. ומדוע היה זה? מפרש **(הכיתי) את כל מעשה ידיכם ואין אתכם אלי**, מה שהיה רק מעשה ידיכם אלי ואין אתכם בהמעשה. ר"ל שהיו רק פעולות חיצוניות רק מעשה ידים ואתם בעצמכם לא הייתם אלי, ר"ל שעשיתם מעשה בלא כוונה, גוף בלא נשמה, מקדש אבנים בלא לבבות, לכן הכיתי ושלחתי מארה במעשה ידיכם:
+**והצרותי**, דברי ה' אחרי **שאני אציר לבני אדם** והם לא יתנו לב לפקוח עיניהם ולשוב אלי, רק **והלכו כעורים כולם**, ולא יראו שסבת הצרה הוא מפני **שלה' חטאו**, עי"כ יבא האויב עליהם שנית בעת החורבן **ושפך דמם כעפר**:
+
+
+**“And I will bring distress”**—These are the words of Hashem: after **“I bring distress upon mankind”**, they still will not take it to heart to open their eyes and return to Me. Rather, **“they will walk like the blind”**—all of them, failing to perceive that the cause of their suffering is **“because they have sinned against Hashem.”** Therefore, the enemy will come upon them again at the time of destruction, **“and their blood shall be poured out like dust”**.
 
 
 
 ### Verse 18
 
-###### Malbim on Haggai 2:18:1
+###### Malbim on Zephaniah 1:18:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:18:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:18:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:18:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/1:18:1)
 
 
-**שימו נא לבבכם מן היום הזה ומעלה שימו לבבכם**, ר"ל השגיחו ועיינו בדבר אשר למן היום הזה ומעלה, אשר למן היום שיסד ההיכל לא יהיו עוד מעשים חיצונים בפועל לבד רק **שימו לבבכם** שיהיה הבנין בכונת הלב, ואז תראו.
+**גם**, ואז **גם כספם לא יצילם** כי בפעם הראשון הסתפק בשלל הכסף **ובאש קנאתו** שאז תבער קנאת ה' על דבר כבוד שמו ובאש הזה **תאכל כל הארץ** כי שרף את בית ה' ואת בית המלך, **כי כלה** כי ה' **יעשה כלה את כל יושבי הארץ**, אבל הנביא חוזר מדבריו ואומר **אך נבהלה יעשה את כל יושבי הארץ**, אין דעתו לכלות רק להבהיל אותם כדי שיעשו תשובה, כמ"ש והיה גם בימים האלה לא יעשה אתכם כלה (ירמיה ה' י"ח):
 
 
-
-### Verse 19
-
-###### Malbim on Haggai 2:19:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:19:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:19:1)
-
-
-**העוד**, ר"ל האם יהיה עוד כדבר הזה שהיה עד הנה אשר **הזרע** (אשר הוא עתה במגורה ומוכן לזריעה) **לא נשא פריו**, כמו שהיה עד הנה שלא נשא פריו, לא לבד זרע הארץ, כי זה היה כולל מן זרע הארץ עד הגפן והתאנה והרמון ועץ הזית שגם העץ לא נשא פריו, ותראו העוד יהיה הדבר הזה, לא יהיה כן מעתה, כי **מן היום הזה אברך** וכולם ישאו פרים:
-
-
-
-### Verse 20
-
-###### Malbim on Haggai 2:20:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:20:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:20:1)
-
-
-**ויהי דבר ה' שנית**, שביום כ"ד לחדש הגיעהו הנבואה שני פעמים ביום אחד:
-
-
-
-### Verse 21
-
-###### Malbim on Haggai 2:21:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:21:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:21:1)
-
-
-**אמר אל זרובבל**, כי באשר שיצמח צמח לבית דוד תלוי בזמן שתגיע הגאולה האמתית, וצריך שיקדם לה מלחמת גוג ומגוג, ובזמן בית שני לא מלך מלך מבית יהודה וזרובבל נקרא פחת יהודה לא מלך וראה הנביא שאז לא הגיע זמן התיקון כי לא זכו הדור ההוא לזה ע"פ מעשיהם, הודיע אל זרובבל שבכ"ז דבר ה' לא ישוב ריקם ובא יבא בעת מן העתים, זכו אחישנה לא זכו בעתה, ואז **אני מרעיש את השמים** ואת הארץ, כמ"ש למעלה (פסוק ו') עוד אחת מעט היא ואני מרעיש, ובאר לו מה יהיה הרעש הזה, שהוא.
-
-
-
-### Verse 22
-
-###### Malbim on Haggai 2:22:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:22:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:22:1)
-
-
-**והפכתי כסא ממלכות**,ועי"כ **והשמדתי חזק ממלכות הגוים** היינו ערי מבצר שלהם וחיילותיהם, ומפרש שזה יהיה ע"י **חרב איש באחיו** שיהיה במלחמת גוג ומגוג, כמ"ש (יחזקאל ל"ח כ"א) חרב איש באחיו תהיה:
-
-
-
-### Verse 23
-
-###### Malbim on Haggai 2:23:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:23:1](https://torahapp.org/share/book/Malbim%20on%20Haggai/r/2:23:1)
-
-
-**ביום ההוא**, אז יצמח צמח לבית דוד, ואז **אקחך** (ר"ל הזרע שיקים ממנו או שהוא עצמו יקום בתחיה) ושמתיך כחותם, שהוא יהיה תכלית הבריאה וחותמת, וכחותמו של הקב"ה שהוא אמת וקיים לעד, **כי בך בחרתי** מצד הבחירה שבחר בדוד עבדו ובזרעו:
-
-
-
----
-
-# Malbim on Jonah
-
-מלבי"ם על יונה
-
-Link: [https://torahapp.org/share/book/Malbim%20on%20Jonah](https://torahapp.org/share/book/Malbim%20on%20Jonah)
-
-פירוש מן המאה ה-19 המבוסס על ההשערה שלכל מילה מקראית משמעות ייחודית, ואין חזרות או כפילויות מיותרות.
-
-19th-century commentary known for its assumption that every word in Tanakh carries unique meaning, with no synonyms or repetitions.
-
-Sections: Chapter-Verse-Comment
-
-Location: Tanakh/Acharonim on Tanakh/Malbim/Prophets
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Malbim on Jonah--Wikisource (Segments: 63, License: Public Domain)
-
-Version (En): Sefaria Community Translation (Segments: 23)
-
-
-## Chapter 1
-
-
-### Verse 1
-
-###### Malbim on Jonah 1:1:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:1:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:1:1)
-
-
-**ויהי דבר ה' אל יונה** אמרו חז"ל (בפ' החליל) שיונה בן אמתי היה מצד אמו משבט אשר והוא היה בן האשה האלמנה שכלכלה את אליהו, ושאליהו החייהו, ומצד אביו היה משבט זבולון כמ"ש בספר מלכים יונה בן אמתי אשר מגת החפר, וגתה חפר היה בגבול זבולון (יהושע י״ט:י״ג), ומבואר במלכים שם שהוא היה אשר משח את יהוא (כמ"ש חז"ל) והוא נבא לירבעם בן יואש שישיב את גבול ישראל מלבוא חמת עד נחל הערבה, וכ"ז לא הועיל כי ישראל לא שבו בתשובה עד שהיו מוכנים לילך בגלות על ידי מלך אשור, וכבר היה אשור מושל עליהם, לכן אמר לו ה'.
-
-
-(1) NOW THE WORD OF THE LORD CAME UNTO JONAH - Our sages, of blessed memory, said (Jerusalem Talmud 5:1) that Jonah ben Amitai was, on his mother’s side, from the tribe of Asher, and that he was the son of the widow [of Zarephath] who sustained Elijah, and whom Elijah revived; and [our sages said further] that, on his father’s side, Jonah was from the tribe of Zebulun, as it is written in the book of Kings, “Jonah ben Amitai who was from Gath-Hepher” (2 Kings 14:25), and Gath-Hepher was in the territory of Zebulun (Joshua 19:13). And it is explained in the book of Kings (9:1-13) that Jonah was the one who anointed Jehu (Seder Olam Rabbah 18). And he prophesied to Jeroboam ben Joash (2 Kings 14:25) that he [Jeroboam] would restore the boundary of Israel from Lebo Hamath to the Sea of the Arabah. And all of this was to no avail, for Israel did not repent until they were about to go into exile at the hand of the king of Assyria; and [at this time] Assyria was already ruling over them, therefore Hashem said to him [Jonah]:
-
-
-
-### Verse 2
-
-###### Malbim on Jonah 1:2:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:2:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:2:1)
-
-
-**השאלות:** לא מצאנו בשום מקום שישלח ה' נביא מבני ישראל בפרטות שילך אל מדינה מן האומות להחזיר אותם בתשובה, כי זה רק מיוחד לישראל שחלה בם השגחה האלהית כמ"ש חז"ל. ומקרא מפורש כי העמים אשר אתה יורש אותם אל מעוננים וכו' ישמעו, ואתה לא כן וכו' נביא וכו' ומה נשתנה ענין נינוה ששלח אליהם את יונה?, ומדוע לא שמע יונה בקול ה' והיה לו לרוץ בשמחה להשיב בני אדם מדרכם הרעה, ומה בכך שאינם מבני ישראל?, ואיך עבר יונה על דברי ה' לכבוש נבואתו ונביא הכובש נבואתו חייב מיתה?. מדוע אמר וקרא עליה ולא פירש לו מה יקרא, ובפעם השני אמר וקרא עליה את הקריאה אשר אנכי דבר אליך?:
-
-
-The questions: we do not find in any text that God would send a prophet of Israel to go to another country to get them to repent. This is specific to Israel, to whom divine providence applies, as our sages said...How was Nineveh different, that God sent Jonah? And why did Jonah not heed God's voice? He should have sprinted joyfully to get human beings to repent from their evil way, and what matter is it that they were not of Israel? And how could Jonah transgress God's command by suppressing his prophecy? A prophet who does this is liable to the death penalty! And why did God say, "Proclaim" without saying what to proclaim, and only specifying the second time "Proclaim that which I shall tell you"?
-
-
-###### Malbim on Jonah 1:2:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:2:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:2:2)
-
-
-**קום לך אל נינוה וקרא עליה** שישובו בתשובה ולא היה השליחות בשביל נינוה כי לא מצאנו שישלח ה' נביא מישראל להשיב את העכו"ם בתשובה, כי לא דבקה השגחת ה' לשלוח נביא רק בישראל, רק כי היתה ההשגחה על נינוה בשביל ישראל אחר שאשור הוכן להיות שבט אפו של ה' לרדות בו את ישראל שנתחייבו למקום, רצה ה' להשיבם בתשובה כדי שיהיו מוכנים למלאת גזרתו על ישראל, וגם כדי שלא יאמר המתלונן למה התביט בוגדים תחריש כבלע רשע צדיק ממנו, רצה ה' להראות שאשור יש לו זכות יותר מישראל שהם שמעו לדברי הנביא ועשו תשובה וישראל הקשו ערפם משמוע, וכאשר ידע יונה כי משליחות זה תצמח רעה לישראל, לכן חשב מחשבות בל ילך בשליחות זה, ובחר יותר לאבד את עצמו בים משיהיה הוא המסבב רעה לישראל. וכבר כתב הרי"א שמטעם זה אמרו חז"ל שיונה תבע כבוד הבן ולא תבע כבוד האב ושנתן נפשו עבור ישראל, (כמ"ש במכילתא פ' בא), כי בזה היה תלוי הצלת ישראל וכבודם בשני הטעמים הנזכרים. והנה בפעם הראשון לא שלח על ידו נבואה מיוחדת כמו בפעם השני שא"ל קרא עליה את הקריאה אשר אנכי דובר אליך שהוא מה שקרא עוד ארבעים יום ונינוה נהפכת, שאז לא נחתם עדיין גז"ד זה, ולא שלחו בתורת נביא מודיע גזרת עליון, שאם היה שולחו בענין כזה לא היה עובר על דברי ה', שנביא הכובש נבואתו חייב מיתה. רק א"ל קרא עליה סתם, היינו שיקרא באזניהם דברי מוסר ותוכחה להשיבם מעונותיהם, ובאר לו **כי עלתה רעתם לפני,** שעת תרבה הרעה במדה גדושה תעלה הרעה לפני ה' לקטרג, ואז בא רעתם וקטגה עליהם, ובעת יחתם גז"ד אז תרד הרעה שהיא הגזרה הנחרצה מלמעלה למטה. ואז עדיין לא נחרץ גז"ד, רק הרעה קטרגה עליהם, ושלחו להוכיחם, לא להודיעם גזר דינם, ולכן חשב יונה שבזה אינו בכלל נביא הכובש נבואתו כי לא נשלח לנבאות רק להוכיח ועובר רק על מצות עשה שצוהו ה' להוכיח, ולכן.
-
-
-"Arise, go to Nineveh and proclaim upon it": so that they repent. Jonah's mission was not for the sake of Nineveh, ...but for Israel's sake. After Assyria was assigned to be the rod of God's wrath with Israel for their sins, God wanted to bring them [Assyria] to repentance so that they would be ready to fulfill God's decree...Also, God wanted to show that Assyria had more merit than Israel, because they listened to the words of the prophet and repented, while Israel stiffened their necks. And when Jonah realized that, from this mission, harm would come upon Israel, this is when he began to think about not going. He chose to drown himself in the sea instead of bringing about harm to Israel.
-
-
-
-### Verse 3
-
-###### Malbim on Jonah 1:3:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:3:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:3:1)
-
-
-**השאלות:** למה ברח תרשישה, ואם כדי שלא יגיענו דבר ה' הלא כבר צוהו ה' וסרב מלכת בשליחות ומה לי אם סרב פעם אחת או אם יסרב שני פעמים?, ולמה ברח אל הים ולא אל המדבר ומשם לחו"ל, והלא הים מוכן לנבואה כמ"ש שנגלה אל יחזקאל בחו"ל מפני שהיה במקום מים, ולשון באה תרשיש בלתי מתוקן, שהיה לו לומר הולכת תרשית?:
-
-
-The Questions — Why did Jonah flee to Tarshish? If [he fled] so that the word of Hashem would not reach him, then, behold, Hashem had already commanded him [to go to Nineveh] and he refused to go on the mission. What difference does it make if he refuses once or if he refuses twice? And why did he flee to the sea and not to the desert and from there to chutz la’aretz [‘outside the Holy Land’]? For, behold, the sea is suitable for prophecy, as it is written that God appeared to Ezekiel in chutz la’aretz because he was in a place of water (Ezekiel 1:3). And the phrase ‘ba’ah Tarshish,’ ‘arriving Tarshish,’ [appears] incorrect, for it should have said, 'holechet Tarshish,' ‘going [to] Tarshish.’
-
-
-###### Malbim on Jonah 1:3:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:3:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:3:2)
-
-
-**ויקם יונה לברוח תרשישה,** באשר התירא פן ישלחהו שנית וישם דבר נבואה בפיו שילך בתורת נביא, שאז יהיה מוכרח ללכת, לכן הקדים לברוח מלפני ה', וכבר השקיף הרי"א שיש הבדל בין מפני ה' ובין מלפני ה', שמפני ה' יאמר על ידיעתו והשגחתו ואיך יוכל לברוח מהשגחת ה' ואנה מפניו יברח, אבל לפני ה' בא על הדבקות והשראת השכינה בהיותו עומד ומתהלך לפני ה' ודבק בו, ורצה לברוח לחו"ל ששם אין השכינה שורה, ומשם לא ישלחהו לנבאות, והנה בחר לרדת דרך ים ולא לברוח לחו"ל דרך המדבר, מפני שהנבואה תחול לפעמים גם בחו"ל כשחל עליו הרוח פעם א' בא"י כמ"ש על מ"ש ביחזקאל היה היה דבר ה' שנבא בח"ל מפני שנבא כבר בא"י, ואליהו בברחו המדברה מפני איזבל ראה מראות אלהים בהר חורב, לכן עלה אל האניה, שחשב שבעת יהיה באניה לא תחול עליו רוח ה', אם מפני שיורדי הים דעתם בלתי מתישבת מצער הים עד בואם ליבשה כמ"ש חז"ל, אם מפני שאז לא יתבודד באשר היו על האניה עובדי אלילים שכ"ז תעכב בל תשרה השכינה עליו וז"ש **וירד בה לבא עמהם תרשישה** שרצה לבא עמהם בחברתם וכבר פי' חז"ל שנתן שכר כל האניה כמ"ש **ויתן שכרה,** וזה מבואר במ"ש **וימצא אניה באה תרשיש** שהיה ראוי לאמר אניה הולכת לתרשיש, רק שהאניה באה עתה מתרשיש, ודרך בעלי האניות שלא לשוב תיכף ביום בואם רק יעמדו כמה ימים עד ימצאו מכסת האנשים עוברי ים בדרך הזה שימלאו משכורת האניה, ומהר יונה לשלם שכר כל האניה, והיה לו בזה שתי כוונות, אם שתלך תיכף, ואם שלא ימצאו על האניה נפשות רבות, אחר שידע שהעוברים באניה יהיו בסכנה לא רצה שיאבדו נפשות רבות:
-
-
-"And Jonah arose to flee to Tarshish" — because he was afraid lest He send him again and place a word of prophecy in his mouth that he go as a prophet, and then he would be compelled to go. Therefore he hurried to flee from before the LORD. And already R.I”A. observed that there is a difference between ‘from the LORD’ and ‘from before the LORD’: ‘from the LORD’ is said about His knowledge and providence — and how could one flee from the providence of the LORD and where from His presence could he flee? — but ‘before the LORD’ comes about closeness and the resting of the Shechinah, when he is standing and walking before the LORD and cleaving to Him. And he wanted to flee to outside the Land, where the Shechinah does not dwell, and from there He would not send him to prophesy. And behold, he chose to go down by sea and not to flee to outside the Land by way of the wilderness, because prophecy sometimes rests also in outside the Land when the spirit had already once rested on him in the Land of Israel, as it is said about what is said in Ezekiel ‘the word of the LORD was indeed’ — that he prophesied in outside the Land because he had already prophesied in the Land; and Elijah, when fleeing the wilderness from Jezebel, saw visions of God at Mount Horeb. Therefore he went up to the ship, thinking that while he would be on the ship the spirit of the LORD would not rest on him, whether because seafarers’ minds are unsettled from the suffering of the sea until their coming to dry land, as our Sages said, or because then he would not be in seclusion, since there were on the ship idol-worshippers — all this would prevent the Shechinah from resting upon him — and thus it says:
-
-
-
-### Verse 4
-
-###### Malbim on Jonah 1:4:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:4:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:4:1)
-
-
-**וה' הטיל רוח גדולה אל הים,** באר שהרוח הזה לא היה בטבע הים אז, כי לא היה אז העת לסער, רק ה' הטילו בהשגחה, ולפעמים תבא הסערה מן היבשה ואז ינשוב הרוח בצד אחד ויגרש הספינה לצד שכנגדו, ואז ימצא הרוח בכל שטח הים, אבל רוח זה עמד בעומק הים מן המים עצמם, שלפעמים תבא הרוח מתהום המים. והיה סביב הספינה הזאת, וכבר אמרו חז"ל שהאניות האחרות עברו בשלום כי לא היה רוח כלל, ומתוך כך הרגישו המלחים שהוא עונש השגחיי, ובמ"ש **והאניה חשבה להשבר** כתב הרי"א שהאניה לא תשבר בלב ימים רק תטבע, ולא תשבר רק אם ישליכנה הרוח אל הסלעים אשר בחוף, וע"כ פי' שאנשי האניה מפחדם פן תטבע האניה בגלי הים ומשבריו חשבו מחשבות להטות האניה אל הארץ שתשבר שם, באופן שקצת ינצלו בהיותם קרובים אל היבשה, וזה דוחק גדול שהלא אח"ז אומר ויחתרו האנשים להשיב אל היבשה, ומקרא מלא (יחזקאל כ״ז:כ״ו) רוח הקדים שברך בלב ימים, כי הרוח ישבר את התורן ומפרשי הספינה שהם עקר האניה כמ"ש בגיטין דף כ"ח:
-
-
-
-### Verse 5
-
-###### Malbim on Jonah 1:5:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:5:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:5:1)
-
-
-**השאלות:** הלא אחרי שראה הסכנה היה לו לשוב מחטאו לאמר חטאתי ושיאמר לבעלי האניה שיוליכוהו לדרך אשורה וימלא דבר ה', לא לאבד את עצמו בים על לא דבר?, ולמה ירד אל ירכתי הספינה והלא ידוע שבעת תטבע הספינה אז האנשים השוכבים בירכתי הספינה קודמים למות, משא"כ אלה שהם על הספינה למעלה יוכלו להנצל ע"י דף וכדומה, ולמה בקש את המות?:
-
-
-###### Malbim on Jonah 1:5:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:5:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:5:2)
-
-
-**וייראו המלחים,** וע"י יראתם זעקו איש אל אלהיו בשהאמינו שהזעף הזה בא ע"י קצף אלהיהם, וגם עשו תחבולות אנושיות **שהטילו את הכלים אשר באניה אל הים** כדי שתקל האניה ותעלה על מי הים ולא תטבע, אמנם **יונה ירד אל ירכתי הספינה וירדם,** והיה כונתו באשר ירא שבעת תטבע הספינה ויפול לתוך הים יש אפשרות שיצוה ה' לגלי הים שיטרדוהו מגל אל גל עד יושלך אל היבשה כמעשה דר"ע ביבמות, לכן ירד אל ירכתי הספינה. שיש הבדל בין ספינה ובין אניה שספינה נקרא החלק מן האניה שהוא ספון ומכוסה למעלה והוא החדר התחתון שבאניה שמשם לא יפול אל הים רק יבואו מי הים עליו ויטבע שם, (וכמו שהתיר בשו"ת המבי"ט את הנשים שנטבעו בעליהם בחדר הספינה שאין לו דין מים שאין להם סוף לדעתו, באשר מי הים באים אל החדר), וגם היה לו עוד טעם בזה, שבאשר ידע שהסער הזה הוא בשבילו ושאם ימות הוא תחלה יפסק הסער וינצלו אנשי האניה, ירד אל ירכתי הספינה ששם יכנסו המים תחלה ויחנקוהו, ואז ינצלו אנשי הספינה שהם עומדים למעלה:
-
-
-
-### Verse 6
-
-###### Malbim on Jonah 1:6:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:6:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:6:1)
-
-
-**ויקרב אליו רב החובל** הוא המנהיג את הספינה באשר אבדה כל תקוה מאתו להנצל בדרך הטבע, וחשב כי הסער הזה המשונה שבא רק על האניה הזאת הוא מפני הגזרה שנחרצה על אנשי האניה, וכשיקראו כולם אל אלהיהם יצוייר שיתנחם ויבטל הגזרה, אבל כשאחד מהם נרדם בלתי קורא לאלהים עדן תשאר הגזרה עליו, ותטבע האניה בשבילו, ועל זה אמר **קום קרא אל אלהיך אולי יתעשת** פי' שישתנו מחשבותיו אל מחשבה אחרת ויבטל הגזרה, שלא נאבד:
-
-
-
-### Verse 7
-
-###### Malbim on Jonah 1:7:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:7:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:7:1)
-
-
-**השאלות:** מה היה העצה בהטלת הגורלות, הלא הגורל בהכרח יפול עד אחד מהם, ואיך יבורר בזה שהוא החוטא, והלא יוכל להיות שהסער בא בשביל כולם ובכל זאת הגורל לא יפול רק על האחד לבד, ולמה אמר ונפילה גורלות בלשון רבים, ובכל מקום יאמר הפיל גורל בלשון יחיד, כי הגורל יחיד הוא במשפטו?:
-
-
-###### Malbim on Jonah 1:7:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:7:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:7:2)
-
-
-**ויאמרו איש אל רעהו,** אח"כ הסכימו להפיל גורלות שעי"ז ידעו **בשלמי הרעה הזאת,** ופי' שיפילו גורלות רבות זה אח"ז שאם החטא תלוי בכולם יפול הגורל בכל פעם על איש אחר ואז ידעו כי כולם חייבים, ואם יפול בכל פעם על איש אחד אז ידעו כי הוא החייב, והנה יצוייר שהגם שיפול הגורל על איש אחד אינו החייב שעל ידו בא הסער, רק שהוא האיש היודע מי החייב ומה הוא הסבה להרעה, וגם זה נכלל במ"ש ונדעה בשלמי הרעה הזאת, כי האיש ההוא שעליו נפל הגורל או שהרעה בשבילו או שהוא יודע ויודיע בשלמי הרעה, וספר כי **הפילו גורלות** רבות ובכל פעם **נפל הגורל על יונה** לא על זולתו:
-
-
-
-### Verse 8
-
-###### Malbim on Jonah 1:8:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:8:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:8:1)
-
-
-**השאלות:** (ח-ט) למה שאלו לו השאלות הרבות האלה,והוא לא השיב לכולם, ומה שאמר את ה' אני ירא אינה תשובה על שאלותיהם, ומלות באשר למי לא נודע פירושם?:
-
-
-###### Malbim on Jonah 1:8:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:8:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:8:2)
-
-
-**ויאמרו אליו הגידה נא לנו באשר למי הרעה הזאת לנו,** שאלו שתי שאלות, א] על הצד שהוא עצמו החוטא אמרו **הגידה לנו באשר הרעה הזאת לנו,** היינו מה החטא שחטאת אשר עבורו באה הרעה, ב] ועל הצד שהוא אינו החוטא רק שהוא יודע מי החוטא אמרו **הגידה למי הרעה הזאת לנו,** ר"ל מי מאתנו הגורם זאת, והוסיפו לשאול **מה מלאכתך** וכו', באשר הקדמונים היו מאמינים כי יש על הים שר מיוחד שהוא אלהי הים. וההבילו עליו שיש לו שנאה על איזה בעלי אומניות מיוחדות שאינו מניחם לעבור בים, וע"ז שאלו **מה מלאכתך,** וכן אמרו שיש לו שנאה על מקומות פרטים ואינו מקבל אנשים שנכנסו אל הים באותן המקומות וע"כ אמרו **מאין תבא,** וכן שיש לו שנאה על ארצות מיוחדות ששונא יושביהם ועל עמים מיוחדים כנודע בהבלי הגוים הקדמונים ועל זה שאלו **מה ארצך ואי מזה עם אתה**:
-
-
-
-### Verse 9
-
-###### Malbim on Jonah 1:9:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:9:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:9:1)
-
-
-**ויאמר אליהם עברי אנכי,** היא תשובה כללית לכל השאלות שהוא עברי שהם הולכי הים באניות ואין הים מתנגד לא להם ולא לארצם ולא למקומות שבארצם, כי הם לחוף ימים ישכנו, ועל מה מלאכתך אמר **את ה' אלהי השמים אני ירא** שהוא נביא דבק באל עליון ואין הים מתנגד אל מלאכתו ויראת אלהיו.
-
-
-###### Malbim on Jonah 1:9:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:9:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:9:2)
-
-
-**באשר ה' עשה את הים ואת היבשה** והוא מושל בגאות הים, וזה היתה התשובה על הארבע שאלות האחרונות, ובודאי השיב גם על עקר השאלה ששאלו על מה הרעה הזאת והודיעם כי מלפני ה' הוא בורח, וכמ"ש בפסוק שאח"ז, והרי"א פי' שמ"ש את ה' אני ירא היינו שאני ירא מענשו על שברחתי מלפניו:
-
-
-
-### Verse 10
-
-###### Malbim on Jonah 1:10:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:10:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:10:1)
-
-
-**וייראו האנשים יראה גדולה,** כי מ"ש תחלה וייראו המלחים היתה יראת הסכנה. אבל יראה זו היתה יראת ה' שהיא גדולה למעלתה לפי גדולת העצם שהתיראו ממנו, **ויאמרו אליו מה זאת עשית,** עי' המפרשים שהוכיחו אותו על רוע מעשהו, ר"ל איך עשית כדבר הרע הזה לברוח מלפני ה', ומפרש **כי ידעו זאת מפני שהגיד להם** כנ"ל בפסוק הקודם:
-
-
-
-### Verse 11
-
-###### Malbim on Jonah 1:11:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:11:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:11:1)
-
-
-**השאלות:** ומהו השאלה מה נעשה לך הלא כבר הפילו גורלות לדעת את מי ישליכו אל הים כמנהגם, ואם היה משיב שהוא לא חטא מאומה ג"כ היו משליכים אותו:
-
-
-###### Malbim on Jonah 1:11:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:11:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:11:2)
-
-
-**ויאמרו אליו מה נעשה לך,** שאלוהו אם רוצה לשוב בתשובה ולקבל עליו ללכת לנינוה, ואולי יהיה להם תקנה ע"י שישובו עמו ללכת אל חוף המוליך לנינוה, או שישיבוהו לא"י בחזרה ובזה **ישתוק הים מעלינו**:
-
-
-
-### Verse 12
-
-###### Malbim on Jonah 1:12:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:12:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:12:1)
-
-
-**ויאמר אליהם שאוני והטילוני אל הים,** ר"ל אין אני רוצה לשוב ולא ללכת לנינוה, וא"כ אין הסער כדי להשיבני לארצי או לנינוה, כי הסער בא לענוש אותי על העבר על שמריתי את פי ה', וזה **יודע אני** בבירור שאין הסער בשבילכם לענוש אתכם על מה שאתם מוליכים אותי לתרשיש כי אין זה מכונת ה', רק **בשלי הסער מגדול הזה עליכם** לענוש אותי לבד לא בשבילכם, וכשאטבע בים ישתוק הים מעליכם:
-
-
-
-### Verse 13
-
-###### Malbim on Jonah 1:13:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:13:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:13:1)
-
-
-**השאלות:** ולמה חתרו עתה להשיב אל היבשה ולא עשו זה תיכף?:
-
-
-###### Malbim on Jonah 1:13:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:13:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:13:2)
-
-
-**ויחתרו האנשים,** והם רצו לנסות זה במה שחתרו **להשיב אל היבשה** וללכת בחזרה ליפו, ואם עקר כונת ה' להשיבו אל ארצו שברח משם הלא ראוי שיוכלו לשוב אל היבשה ולהשיב הבורח אל אדוניו, **ולא יכלו כי הים הולך וסער** אחר שיונה לא שב בתשובה, לא הקים סערה לדממה:
-
-
-
-### Verse 14
-
-###### Malbim on Jonah 1:14:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:14:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:14:1)
-
-
-**ויקראו וכו' אל נא נאבדה בנפש האיש הזה",** ר"ל אם לא נשליכהו אל הים הלא נאבד אנחנו ע"י נפש האיש הזה, שע"י נפשו החטאת נאבד כולנו וזה אין מן הראוי, ואם נשליכהו אל הים על צד זה נבקש **אל תתן עלינו דם נקי** להעניש אותנו על הטבעתו, (כי גם המחוייב עונש בידי שמים ויקבל ענשו ע"י בני אדם יענש הרצח אותו כמ"ש וגם את הגוי אשר יעבודו דן אנכי, וכמו שאמרו על והאלהים אנה לידו).
-
-
-###### Malbim on Jonah 1:14:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:14:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:14:2)
-
-
-**כי אתה ה' כאשר חפצת עשית** ר"ל כי המעשה הזה לא תתיחס אלינו רק אליך שהקימות את הסער וחפצת להטביעו בים ואתה עשית, כי אנו מוכרחים לעשות זאת אחר שאם לא נשליכהו אל הים נטבע כולנו, א"כ המעשה מיוחס לך לא לנו:
-
-
-
-### Verse 15
-
-###### Malbim on Jonah 1:15:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:15:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/1:15:1)
-
-
-**וישאו את יונה ויטילהו אל הים,** פי' חז"ל שהטילו תחלה קצת גופו ושתק הים וכשהעלוהו חזר הסער, וזה רמז במ"ש **וישאו ויטלוהו,** שלא הטילוהו תיכף רק נשאו אותו תחלה בידם ועשו בו נסיונות רבות וראו שע"י הטלתו עמד הים מזעפו, בענין שלא הטילוהו לים בלא הבחנה, שהיה להם הבחנות רבות, אם מאיכות הסער שהיה רק על האניה זאת, ואם מריבוי הגורלות שכולם נפלו על יונה, ואם מהודאת עצמו, ואם מן הנסיון האחרון שכל עת שטבלו אותו בים עמד מזעפו:
+**“Also”**—Then, **“even their silver will not save them”**, for during the first invasion the enemy had been satisfied with plundering silver. But now, **“in the fire of His jealousy”**—that is, the jealousy of Hashem for the honor of His name will burn, and through this fire **“the whole land shall be consumed”**, for the House of Hashem and the king’s palace were burned. **“For He will make a complete end”**—that is, Hashem **“will make a complete destruction of all the inhabitants of the land.”** Yet the prophet immediately qualifies his words and says: **“But a sudden terror He will bring upon all the inhabitants of the land”**—His intent is not total annihilation, but rather to terrify them so that they will repent, as it says: **“Yet even in those days, I will not make a complete end of you”** (Jeremiah 5:18).
 
 
 
@@ -677,139 +290,233 @@ The Questions — Why did Jonah flee to Tarshish? If [he fled] so that the word 
 
 ### Verse 1
 
-###### Malbim on Jonah 2:1:1
+###### Malbim on Zephaniah 2:1:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:1:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:1:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:1:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:1:1)
 
 
-**וימן ה' דג גדול,** ה' הזמין במקום הזה דג גדול שבלעו כולו שלם ולא שבר עצמותיו, וזה ידוע שמן הנמנע שיחיה אדם במעי הדג אפי' שעה אחת, שהאדם צריך שאיפת רוח קר מבחוץ, אולם באשר כבר נגזר עליו מיתה ונחשב כאילו נולד שנית שם לו ה' טבע העובר, הנוצר ומתקיים ט' חדשים במעי אמו מבלי שאיפת רוח כמ"ש הרי"א והיה זה א' מפלאי הבורא כנס של חנניה מישאל ועזריה בכבשן האש וכדומה:
+**התקוששו**, לכן התקוששו, לפי שדמה אותם כמוץ וכקש המפוזר אשר ישאהו רוח, יעץ אותם שיתקוששו. ר"ל שהקש המפוזר יתלקטו כאחד היינו שיתחברו לעשות תשובה, אתם **הגוי לא נכסף** הבלתי מרוצים לה' (זה מגביל נגד מ"ש אח"כ בקשו את ה' כל ענוי הארץ, ופה מדבר מן הבלתי נכספים מה'):
+
+
+**“Gather yourselves together”**—Therefore, **“gather yourselves together”**. Since he compared them to scattered straw and chaff carried away by the wind, he advises them to gather themselves together. That is, just as scattered straw is collected into one place, so too they should unite in repentance. **“O nation not desired”**—that is, a people not pleasing to Hashem. (This corresponds to what is later said: **“Seek Hashem, all you humble of the land”**; whereas here he speaks of those who are not desired by Hashem.)
 
 
 
 ### Verse 2
 
-###### Malbim on Jonah 2:2:1
+###### Malbim on Zephaniah 2:2:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:2:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:2:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:2:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:2:1)
 
 
-**ויתפלל ממעי הדגה,** חז"ל אמרו שהיה תחלה במעי דג זכר ואח"כ פלטו ובלעתו דגה נקבה והיה צר לו שם מן הביצים אשר במעיה, ובאמת שם דג כולל זכר ונקבה, ושם דגה הוא שם הקיבוץ, כמו והדגה אשר ביאור מתה, וממה שכתב ממעי הדגה מורה שהיה במעיה קיבוץ דגים רבים, ומזה מבואר שהיה דג נקבה בעת ההשרצה שכבר ימצא בדג א' כמה רבבות ביצים שהם דגים רבים, ודבריהם אמת:
+**בטרם**, התקוששו **בטרם לדת חק כמוץ** בטרם שיולד חק וגזרה שתהיו כמוץ שהוא עוד גרוע מקש המפוזר, הקדימו עצמכם להתחבר ולהתלקט, ואז **עבר יום** הפורעניות ולא יבא עליכם, **בטרם**, התקוששו בטרם יבא הפורעניות כדי **שלא יבוא עליכם חרון אף ה'**, שאף שיבא היום לא יבא החרון, ומוסיף גם ע"י שתשובו בתשובה **לא יבא עליכם** אף **יום אף ה'**:
+
+
+**“Before”**—**“Gather yourselves together before the decree gives birth”**; that is, gather yourselves together **before a decree is born** that you become like chaff—something even worse than scattered straw. Take the initiative to unite and gather yourselves together in repentance. Then **“the day”** of punishment may pass and not come upon you. **“Before”**—gather yourselves together before the calamity arrives, so that **“the burning anger of Hashem may not come upon you.”** Even if the day itself comes, the wrath need not come upon you. He adds further: through repentance, **“the day of Hashem’s anger”** itself may not come upon you at all.
 
 
 
 ### Verse 3
 
-###### Malbim on Jonah 2:3:1
+###### Malbim on Zephaniah 2:3:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:3:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:3:1)
-
-
-**השאלות:** (ג-יא) בתפלה הזאת באו דברים כפולים ומכופלים. שמה שכתוב בפסוק ד' ה' נשנה בפסוק ו' ז' והושלש בפסוק ח', ולמה בא כל התפלה בלשון עבר שכבר התקשה בו הראב"ע?:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:3:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:3:1)
 
 
-###### Malbim on Jonah 2:3:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:3:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:3:2)
+**בקשו**, אחר שדבר עם הגוי לא נכסף ועם התבן והקש שהם ההמון אומר, עכ"פ הגם שההמון אינם רוצים להתקושש ולשוב בתשובה.
 
 
-**ויאמר קראתי,** תפלה זו נחלקת לג' חלקים, (חלק א') יספר עת השליכוהו לים שאז התיאש מן החיים, אבל כשבלעו הדג חי במעיו ראה כי יתנוסס עמו נס ופלא ושחיה יחיה, (חלק ב') אחר שפלטו הדג שנשלך שנית בעמקי תהום רבה התיאש שנית, וכשבלעתו הדגה ראה שנית כי חיה יחיה, (חלק ג') עת הצר לו במעי הדגה שאז קבל ע"ע לשמוע בקול ה' וללכת לנינוה כדבר ה', ואמר תחלה דרך כלל **קראתי מצרה אל ה' ויענני** על שני הפעמים שהושלך לים וקרא אל ה' ויענהו ע"י שבלעו הדג והדגה, ועתה **מבטן שאול שועתי,** היינו בטן הדגה הנמשל כשאול המוכן להשחיתו ואבטח כי **שמעת קולי,** ותוציאני לרויה:
+**“Seek”**—After speaking to the **“nation not desired”** and to the straw and chaff—that is, the masses—he now says: nevertheless, even if the multitude is unwilling to gather together and repent, **“seek [Hashem]”**—meaning, at least you, the righteous and humble, should seek Hashem.
+
+
+###### Malbim on Zephaniah 2:3:2
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:3:2](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:3:2)
+
+
+**בקשו את ה'** אתם **כל ענוי הארץ** שהם הצדיקים, **אשר משפטו פעלו** שהלכו בחקי ה' ומשפטיו השתדלו אתם לבקש את ה', ע"י **שתבקשו צדק וענוה**, להכנע לפני ה' בצום ותפלה שהגם שיבא חרון אף ה' על הגוי לא נכסף, **אולי תסתרו** אתם **ביום אף ה'** וינצלו הצדיקים:
+
+
+**“Seek Hashem”**—You, **“all the humble of the land”**—that is, the righteous—**“who have carried out His justice”**, who have walked in the statutes of Hashem and practiced His ordinances, you should strive to seek Hashem. This is done by **“seeking righteousness and humility”**—submitting yourselves before God through fasting and prayer, so that even if the burning wrath of Hashem comes upon the **“nation not desired,”** **“perhaps you will be hidden”**—you, the righteous—**“on the day of Hashem’s anger”**, and thus be spared.
 
 
 
 ### Verse 4
 
-###### Malbim on Jonah 2:4:1
+###### Malbim on Zephaniah 2:4:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:4:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:4:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:4:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:4:1)
 
 
-**ותשליכני** (חלק א') מתחיל לפרש מ"ש קראתי מצרה אל ה', שתחלה **השלכת אותי מצולה בלבב ימים** שהוא מה שהשליכו אותו מן האניה אל הים, **ונהר יסובבני,** שם נהר בא אל המים המושכים, ומובדל מן הים שהמים שבו עומדים ונקוים, אבל אז שהסערה שהתחוללה בים היה מן התהום שמי הים עצמו התרגשו ונשאו דכים למטה, נקרא נהר, כי אז לא עמדו המים רק נמשכו בעיגול סביב עצמם, וסבבוהו סביב סביב, ואז, **כל משבריך וגליך עלי עברי,** שלא צף על הגלים כמעשה דר"ע רק נפל בעומק הים מקום שהמים שוטפים למטה והגלים עברו עליו מלמעלה:
+**כי עזה**, באר שיום ה' יהיה יום כולל את כל האומות (כמ"ש הכרתי גוים נשמו פנותם אמרתי אך תיראי אותי תקחי מוסר), כי עזה שהיא מפלשתים עזובה תהיה וכו':
+
+
+**“For Gaza”**—He explains that the **“day of Hashem”** will be a comprehensive day of judgment upon all the nations, as it says: **“I have cut off nations; their corners are desolate. I said: Surely you will fear Me and accept correction”** (below 3:6–7). Therefore, **“Gaza”**—one of the Philistine cities—**“shall be abandoned”**, and so too the other nations will be struck.
 
 
 
 ### Verse 5
 
-###### Malbim on Jonah 2:5:1
+###### Malbim on Zephaniah 2:5:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:5:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:5:1)
-
-
-**ואני אמרתי,** ר"ל אז חשבתי כי **נגרשתי מנגד עיניך,** אך במה שראיתי את הנס שבלע אותי הדג ונשארתי בחיים ראיתי כי עוד עיניך והשגחתך עלי, ובזה ידעתי כי **אוסיף להביט אל היכל קדשך**:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:5:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:5:1)
 
 
-I thought: That is, I thought then that I was driven away out of your sight, but from what I have seen - the miracle that the fish swallowed me and I'm still alive - I saw that Your sight and Your providence are still upon me, and so I knew that I would continue to gaze upon Your holy Temple.
+**הוי ישבי חבל הים**, הם הפלשתים שנקראו **גוי כרתים** (והלשון נופל על שיכרתו), **דבר ה' עליכם**, ר"ל כבר דבר ה' ע"י יואל ועמוס וישעיה שהיו קודם לצפניה ועתה מוסיף כי והאבדתיך מן הישוב:
+
+
+**“Woe to the inhabitants of the seacoast”**—these are the Philistines, who are called **“the nation of the Cherethites”** (*goy keretim*), a term that also alludes linguistically to **being cut off** (*yikaretu*). **“The word of Hashem is against you”**—meaning, Hashem had already spoken against them through Joel, Amos, and Isaiah, who preceded Zephaniah. Now Zephaniah adds: **“and I will destroy you from being inhabited”**—that is, you will be eradicated from settled habitation.
 
 
 
 ### Verse 6
 
-###### Malbim on Jonah 2:6:1
+###### Malbim on Zephaniah 2:6:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:6:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:6:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:6:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:6:1)
 
 
-**אפפוני,** (חלק ב') אח"כ כשפלט הדג אותו שנית אל הים, אז **אפפוני מים עד נפש,** ולא המים שבשטח הים כבתחילה, רק **תהום יסובבני** כי הדג היה עמו בעומק תהום ולשם הקאו, וים **סוף** שהוא המים שלמעלה מן התהום שנקרא בשם סוף (כי הדג הוליכו דרך ים סוף שמשם הוליכו לנינוה) היה **חבוש לראשי,** כי היה הים למעלה מראשו אחר שהוא היה בתהום רבה:
+**והיתה**, עד שתהיה נות כרות רועים ששם יאכלו סעודתם:
+
+
+**“And it shall become”**—until it becomes **“pastures for shepherds”**, a place where shepherds will eat their meals.
 
 
 
 ### Verse 7
 
-###### Malbim on Jonah 2:7:1
+###### Malbim on Zephaniah 2:7:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:7:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:7:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:7:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:7:1)
 
 
-**לקצבי הרים ירדתי,** שהיה בעומק התהום שתחת ההרים, כי ההרים מכסים על התהום מלמעלה עד **שהארץ** המכסה את התהום שתחת הארץ **שמה בריחיה בעדי לעולם,** שלא היה אפשר שיצוף על פני המים אחר שעליו היתה הארץ שעל התהום סוגר כבריח ודלתים, ובכ"ז **ותעל משחת חיי,** שהוא ע"י שבלעתו הדגה שנית ונשאר שנית בחיים, וכ"ז מפרש מ"ש קראתי מצרה לי אל ה' ויענני:
+**והיתה חבל**, כי ארץ פלשתים הוא מן הארץ שנפל בגורל לבני ישראל בכבוש יהושע בן נון, ועתה יהיה חבל לישראל שנית ששם ירעו צאנם ובערב ירבצו לנוח בבתי אשקלון כי יפקדם ה' וישובו בבית שני, ואז תהיה הארץ להם לחבל:
+
+
+**“And the seacoast shall become”**—For the land of the Philistines was part of the territory that fell by lot to the children of Israel in the conquest of Joshua son of Nun. Therefore, it will once again become a territory belonging to Israel, where they will pasture their flocks, and in the evening they will lie down to rest in the houses of Ashkelon. **“For Hashem their God will remember them”**—that is, He will visit them with favor and they will return in the days of the Second Temple. At that time, the land will once again belong to them as an inheritance.
 
 
 
 ### Verse 8
 
-###### Malbim on Jonah 2:8:1
+###### Malbim on Zephaniah 2:8:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:8:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:8:1)
-
-
-**בהתעטף** (חלק ג') יפרש מ"ש מבטן שאול שועתי, כי עתה **בהתעטף עלי נפשי** שהיה קרוב למות במעי הדגה ע"י דוחק הולדות שבמעיה, **את ה' זכרתי** עתה זכרתי להתפלל ולשוב בתשובה ולהבטיח כי אמלא דבר ה' **ותבוא אליך תפלתי אל היכל קדשך** וחז"ל אמרו שהיה בתהום שתחת הר ציון שעליו עומד הבהמ"ק, שעל זה אמר לקצבי הרים ירדתי, ושמעת תפלתי מהיכל הקדש:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:8:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:8:1)
 
 
-my life was ebbing away: Jonah was close to dying in the belly of the fish from being crowded by all the embryos.
+**שמעתי**, וגם עמון ומואב יענשו בעבור ישראל, מואב חרפו את ישראל, ובני עמון גדפו תורתם וקדושתם, ומפרש מואב **חרפו את עמי**, ובני עמון **גדפו ויגדילו על גבולם**, כי לקחו לעצמם מגבול ישראל כמ"ש עמוס א' י"ג ירמיה מ"ט, ובזה גדפו גם קדושת הארץ וקדושת דתם כמ"ש ביחזקאל סי' כ"ה:
+
+
+**“I have heard”**—Ammon and Moab as well will be punished on account of Israel. Moab reproached Israel, while the children of Ammon reviled their Torah and holiness. He explains: Moab **“reproached My people”**, whereas the children of Ammon **“reviled and magnified themselves against their border”**—for they seized portions of Israel’s territory for themselves, as stated in Amos 1:13 and Jeremiah 49. In doing so, they also profaned the sanctity of the land and the holiness of Israel’s religion, as explained in Ezekiel chapter 25.
 
 
 
 ### Verse 9
 
-###### Malbim on Jonah 2:9:1
+###### Malbim on Zephaniah 2:9:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:9:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:9:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:9:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:9:1)
 
 
-**משמרים,** עתה שקבל ע"ע ללכת לנינוה ולהוכיחם כדבר ה', אמר אל עצמו דברי תנחומים, הלא אלה אנשי נינוה שהם **משמרים הבלי שוא** ומאמינים בע"ז, הכי אפשר **שחסדם יעזבו** שיעזבו את הע"ז שלהם (מלשון חסד וחרפה) הלא בודאי לא ישובו מחטא ע"ז שבידם, או ר"ל הגם שישובו לפי שעה הלא אח"כ יעזבו חסדם ויתחייבו כליה שנית:
+**לכן חי אני כי מואב כסדום תהיה** (כי מקורם מלוט שישב בשער סדום), **ובני עמון כעמורה** שהיה חורבנה יותר מסדום, כי בסדום ניצול לוט ושתי בנותיו.
+
+
+**“Therefore, as I live, Moab shall become like Sodom”**—for Moab descended from Lot, who had dwelt in the gate of Sodom. **“And the children of Ammon like Gomorrah”**—whose destruction was even more severe than that of Sodom, since from Sodom Lot and his two daughters were saved.
+
+
+###### Malbim on Zephaniah 2:9:2
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:9:2](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:9:2)
+
+
+**ממשק חרול** שהחרולים גדלים במקום שמם, ושם יכרו מלח כמו בערי הככר יש גפרית ומלח שרפה כל ארצה, **שארית עמי יבזום** שיהיו ג"כ לישראל:
+
+
+**“A possession of nettles”**—for nettles grow in places of desolation. There they will also dig for salt, just as in the cities of the plain there are sulfur and salt, as it says: **“its whole land is brimstone and salt, a burning waste.”** **“The remnant of My people shall plunder them”**—meaning that these lands too will eventually belong to Israel.
 
 
 
 ### Verse 10
 
-###### Malbim on Jonah 2:10:1
+###### Malbim on Zephaniah 2:10:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:10:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:10:1)
-
-
-**ואני,** ולכן **אזבח לך בקול תודה,** כי ארבעה צריכים להודות יורדי הים וכו' ר"ל אביא זבח תודה ואודה לך חסדך, וגם **אשר נדרתי אשלמה** ללכת אל נינוה, ומה שיראתי שע"י מלך אשור יגיעו רעות לישראל שלכן מנע א"ע מלכת כנ"ל, **ישועתה לה'** אקוה שה' יושיע את ישראל מכל צרותם:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:10:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:10:1)
 
 
-But I: I will sacrifice to you with loud thanksgiving, because there are four categories of people who must give thanks: seafarers, etc. That is, I will bring a sacrifice of thanksgiving and thank You for Your kindness. That which I have vowed I will fulfill - to go to Nineveh. And that which I feared - that through the king of Assyria harm will come to Israel - and that kept me from going, I will hope for the Lord's deliverance, for the Lord saves Israel from all troubles.
+**זאת להם**, ר"ל הגם שיש ביניהם ג' פשעים החמורים שהם ע"ז וג"ע וש"ד, העונש הזה יגיע להם על שחרפו את ישראל, כמ"ש עמוס על שלשה פשעי מואב ובני עמון ועל ארבעה לא אשיבנו:
+
+
+**“This shall be their lot”**—That is, although they were guilty of the three grave sins—idolatry, sexual immorality, and bloodshed—this particular punishment came upon them specifically because **“they reproached and magnified themselves against”** Israel, as Amos says: **“For three transgressions of Moab and for four, I will not revoke it”**, and likewise concerning the children of Ammon.
 
 
 
 ### Verse 11
 
-###### Malbim on Jonah 2:11:1
+###### Malbim on Zephaniah 2:11:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:11:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/2:11:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:11:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:11:1)
 
 
-**ויאמר ה' לדג,** העיר את רוח הדג שילך עמו אל שפת הים ויקיאנו אל היבשה. וחז"ל אמרו בפרקי דרבי אליעזר שהדג הלך עמו תשע מאות וששים וחמשה פרסאות. וזכר לדבריהם **לה' ויאמר ה' לדג ויקא את יונה** בגי' הכי הוה:
+**נורא**, ואז ייראו את ה', ע"י **כי רזה את כל אלהי הארץ** שיראו שאין ממש באליליהם, ועי"כ ייראו מה' וישתחוו לו איש ממקומו:
+
+
+**“Awesome”**—Then people will fear Hashem, because **“He has made lean all the gods of the earth”**—that is, they will see that their idols possess no real power or substance. Through this they will come to fear Hashem and **“bow down to Him, each from his own place”**.
+
+
+
+### Verse 12
+
+###### Malbim on Zephaniah 2:12:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:12:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:12:1)
+
+
+**גם אתם כושים**, שגם אתם חרפתם וגדפתם את ישראל, וע"כ **חללי חרבי המה**:
+
+
+**“You Cushites also”**—meaning, you as well reproached and reviled Israel. Therefore, **“they shall be slain by My sword”**—that is, they too will be destroyed by the judgment of Hashem.
+
+
+
+### Verse 13
+
+###### Malbim on Zephaniah 2:13:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:13:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:13:1)
+
+
+**ויט ידו על צפון** לאבד את אשור שהרעו לישראל, **וישם את נינוה לשממה** וזה היה בשנה הראשונה לנ"נ שהחריב את נינוה:
+
+
+**“And He will stretch out His hand against the north”**—to destroy Assyria, because they had done evil to Israel. **“And He will make Nineveh a desolation”**—this occurred in the first year of Nebuchadnezzar, when Nineveh was destroyed.
+
+
+
+### Verse 14
+
+###### Malbim on Zephaniah 2:14:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:14:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:14:1)
+
+
+**ורבצו**, בתוכה ירבצו עדרים, ובכפתורי הבתים ילינו קאת וקפוד, ועופות המשוררים ישוררו בחלונות, והחורב ישכון בסף הבתים כי הארזים של הקורות יהיו מגולים מרוב השממון:
+
+
+**“And herds shall lie down”**—Within it, flocks will lie down. Upon the capitals of the houses (**“the knobs”** or upper structures), pelicans and hedgehogs will lodge. Singing birds will make their songs in the windows, and desolation will dwell upon the thresholds of the houses, for the cedar beams will be exposed because of the great ruin and abandonment.
+
+
+
+### Verse 15
+
+###### Malbim on Zephaniah 2:15:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:15:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/2:15:1)
+
+
+**זאת**, שיעור הכתוב **כל עובר עליה ישרק יניע ידו**, ויאמר **זאת העיר העליזה** וכו' איך היתה לשממה:
+
+
+**“This”**—The sense of the verse is: **“Everyone who passes by her shall hiss and wave his hand”**, and say: **“Is this the joyous city”**—etc.? How has she become a desolation!
 
 
 
@@ -818,330 +525,289 @@ But I: I will sacrifice to you with loud thanksgiving, because there are four c
 
 ### Verse 1
 
-###### Malbim on Jonah 3:1:1
+###### Malbim on Zephaniah 3:1:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:1:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:1:1)
-
-
-**ויהי דבר ה' אל יונה שנית,** הרי"א כתב עמ"ש חז"ל ששנית דבר עמו לא שלישית, שזה מוכרח ממ"ש בסדר עולם שיונה משח את יהוא בשנת ג"א ס"ב לבריאת עולם וחיה עד זכריה שמלך ג"א קקס"ד, הרי חיה מיום שהתחיל להתנבאות מאה ושתים שנה ולא מצאנו לו נבואה אחרת במשך הזמן הזה כי אם שתי הנבואות שנבא על נינוה מזה ידענו שנחדלה ממנו הנבואה מני אז, וראוי היה להעשות כן אחר שהוא נאץ את הנבואה ולא רצה למלאות דבר ה', ויפלא שהוא סותר א"ע מ"ש אח"ז בסמוך שנבואת יונה על נינוה היתה שש שנים לפני חורבן שומרון שזה היה בימי הושע בן אלה וא"כ נבא עוד י' שנים בימי מנחם בן גדי, ב' שנים בימי פקחיה בנו, כ' שנים בימי פקח, ושלש של הושע, הרי נמשך זמן נבואתו קל"ז שנה, וגם הלא נבואת נינוה היתה בסוף ימיו ואיך נביא ראיה ממה שלא דבר עמו ה' קודם למעשה זו לאמר שהיה עתיד ליקח הנבואה ממנו, ואז לא סרב עדיין בשליחות, עוד יתפלא שבס' נחום כתב שארבעים שנה מאותו זמן שנבא יונה היה חורבן שומרון ועוד יתחברו אל זה שמונים שנה והיה חורבן נינוה, והלא מן חורבן שומרון עד חורבן נינוה שהיה בשנת ד' ליהויקים היה קי"ד שנה, וגם סותר למ"ש שנבואת יונה היתה שש שנים לפני חרבן שומרון:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:1:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:1:1)
 
 
-Rabbi Yitzchak Abarbanel wrote on that which our sages of blessed memory said(which is that God spoke to Yonah for a second time but not a third time) that it is proven from that which is written in the Seder Olam, [which says] that Yonah anointed Yeihu in the year 3062 from the creation of the world, and he lived until Zechariah, who ruled as king in 3164, and thus from the day he began to prophesy he lived 102 years, and we don't find any other prophesy for him during this time except for these two prophesies that he prophesied about Ninvei. Based on this we know that that prophecy ceased to come from him from then [onwards], and this was fitting to be done, after he had flounted the prophecy and did not wish to fulfill the word of God. This [comment by the Abarbanel] is astounding, because he is contradicting himself, that which he said after this close by, [which is] that the prophecy of Yonah about Ninvei was six years before the destruction of Samaria, which was in the days of Hoshua ben Aylah, and afterwards he he prophesied for ten more years in the days of Menachem ben Gadi, two [more] years in the days of Pekachyah his son, twenty [more] years in the days of Pekach, and the three years of [his prophecy in the days of] Hoshua [ben Aylah], thus his prophecy lasted for 137 years?! Furthermore, wasn't the prophecy on Ninvei [received] at the end of his life, and how can we bring a proof from the fact that God did not speak to him before this event to say that he was going to take his prophethood from him? At that point[before God gave him the prophecy of Ninvei) he had not yet refused to do his duty [as a prophet, thus it would be unjust for God to take it away with no warning]!? Another astounding thing is that in the book of Nachum it is written that the destruction of Shomrom was forty years from the time that Yonah prophesied and another eighty years can be added to this until the destruction of Ninvei, but weren't there 114 years between the destruction of Shomron and the destruction of Ninvei, which was in the fourth year of [the reign] of king Yehoyakim? This also contradicts that which he[the Abarbanel] wrote- that Yonah's prophecy was six years before the Destruction of Shomron.
+**הוי מוראה**, טרם נבוא לבאר נבואה זאת נציע הוצעה אחת, והוא, כי כבר התבאר אצלנו שמעת התחיל הגלות הראשון שהיה ע"י סנחרב, מעת ההיא התחילו הנביאים לנבאות על הגאולה, ומעת ההיא היתה הגאולה אפשרית אם היו זוכים כמ"ש בפי' ישעיה סי' י"א וסי' מ"ח ובכ"מ, והזמן הראשון לזה היה בימי חזקיה שאם היו זוכים היה אז הקיבוץ הכללי, כמ"ש חז"ל שבקש הקב"ה לעשות את חזקיה משיח וסנחריב גוג ומגוג רק שאיזה חטא גרם, ובימי מנשה באו עליהם שרי מלך אשור מבבל ויאסרו את מנשה, והתחיל מלך אשור שנית לבא על ישראל כמש"פ בנבואת נחום, ובימי יאשיה חשב ירמיה שהגיע עת הגאולה והלך להחזיר את עשרת השבטים כמ"ש חז"ל, וכן בעת שנחרבה נינוה בתחלת מלכות יהויקים לא היו יראים עוד ממלכות אשור וכל הזמן הזה היה עת מוכשר לגאולה אם היו זוכים, אבל בשביל שהתמידו לחטוא ושבו על עונות אבותם, נדחה הזמן וגבר עליהם מלך בבל והגלם בגולה, ואז היה זמן המוכשר לזה אם היו שבים בתשובה בימי בית שני, כמ"ש חז"ל שאם היו עולים כולם כחומה היו נגאלים גאולה עולמית, וגם זה לא היה כי אז התחילו הכתות ביניהם וגברה זרוע רשע, ונחרב הבית שנית, ומאז הדבר תלוי ועומד עד שיבא העת המיועד באחרית הימים, אולם יש הבדל בזה שאם היתה הגאולה בימי חזקיה או בימי יאשיהו או בית שני, לא היתה גאולה כללית, ר"ל שלא היתה אז רק לישראל לבד, אבל הגאולה המקוה באחרית הימים תהיה כללית לכל העולם, כי אז יכירו כל העמים מלכות ה' ואחדותו וישובו כולם לקרא בשם ה' אל אחד (וכמ"ש זה באורך בישעיה סי' מ"ח, ויתבאר עוד בנבואת חגי וזכריה), על הפנה הזאת יסד נביאנו את דבריו בסי' זה, שאחר שהודיע חורבן נינוה, ומפלת האומות שהרעו לישראל, וניבא ששארית ישראל ינחלו את פלשתים ואת עמון ומואב, בא לבאר שהיה אז הזמן לזה ואם היו זוכים היו נגאלים, ועז"א **הוי מוראה ונגאלה**, שעיר ירושלים היא **נוראה** שבימי חזקיה ובימי יאשיה התיראו העמים מפניה כי היה ה' אתה, וגם היא **נגאלה** כי נגאלה מכף מלך אשור, וגם היו ראוים להגאל גאולה שלמה, **העיר היונה** היא ירושלים שהיתה תחת יד אשור ובבל שהיה דגלו צורת יונה ונקראת ע"ש ממלכתו, והגיע זמן שתגאל, רק שהעון גורם:
+
+
+**“Woe to the rebellious and defiled one”**—Before explaining this prophecy, we must first introduce a foundational idea. As has already been explained, from the time the first exile began through Sennacherib, from that point onward the prophets began to prophesy about redemption. From then on, redemption was possible if Israel proved worthy, as explained in Isaiah chapter 11, chapter 48, and elsewhere. The first opportunity for this came in the days of Hezekiah: had they merited it, the universal ingathering would have taken place then. As our Sages said, the Holy One sought to make Hezekiah the Messiah and Sennacherib Gog and Magog, but some sin prevented it. In the days of Manasseh, the officers of the king of Assyria came from Babylon and bound Manasseh, and the king of Assyria again began to oppress Israel, as explained in the prophecy of Nahum. In the days of Josiah, Jeremiah believed that the time of redemption had arrived and went to restore the Ten Tribes, as our Sages taught. Likewise, when Nineveh was destroyed at the beginning of Jehoiakim’s reign, they no longer feared the Assyrian kingdom. Throughout this entire period, the time was ripe for redemption—if they had been worthy. But because they persisted in sin and returned to the iniquities of their ancestors, the appointed time was postponed, the king of Babylon prevailed over them, and they were exiled. Then too, during the days of the Second Temple, there was another fitting time for redemption, had they repented, as the Sages said: if they had all ascended like a wall, they would have been redeemed with an everlasting redemption. But this also did not occur, for factions arose among them and wickedness gained strength, and the Temple was destroyed a second time. Since then, the matter has remained pending until the destined time at the end of days. There is, however, an important distinction: had redemption occurred in the days of Hezekiah, Josiah, or the Second Temple, it would not have been universal—that is, it would have been for Israel alone. But the redemption hoped for at the end of days will be universal for the whole world, for then all nations will recognize the kingship and unity of God and will all return to call upon the name of Hashem together, as explained at length in Isaiah chapter 48 and as will be further clarified in the prophecies of Haggai and Zechariah. Upon this foundation, our prophet bases his words in this chapter. After announcing the destruction of Nineveh and the downfall of the nations that harmed Israel, and prophesying that the remnant of Israel would inherit the lands of the Philistines, Ammon, and Moab, he now explains that at that time the opportunity for redemption had existed, and had they merited it, they would have been redeemed. Therefore he says: **“Woe to the rebellious and redeemed city”**—Jerusalem was once **awesome**, for in the days of Hezekiah and Josiah the nations feared her because Hashem was with her. She had also been **redeemed**, having been delivered from the hand of the king of Assyria, and they had been worthy of a complete redemption. **“The oppressing city”**—this refers to Jerusalem, which had been under the dominion of Assyria and Babylon, whose banner bore the image of a dove (*yonah*), and thus the city is described in relation to that kingdom. The time had come for her redemption—but sin prevented it.
 
 
 
 ### Verse 2
 
-###### Malbim on Jonah 3:2:1
+###### Malbim on Zephaniah 3:2:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:2:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:2:1)
-
-
-**השאלות:** למה שינה בפעם הזאת ואמר וקרא את הקריאה אשר אנכי דובר אליך ולא אמר כלשון שאמר לו בפעם הראשון?:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:2:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:2:1)
 
 
-Why did God change this time to say, "and proclaim to it what I tell you", unlike what God said the first time?
+**לא שמעה בקול**, שלא שמעה לקול המורים והנביאים לשוב אל התורה מצד הערת השכל, **וגם לא לקחה מוסר** לשוב אל ה' מצד יראת העונש והיסורין, **בה' לא בטחה** שתשוב אליו מצד שהוא ה' בורא העולם, שע"ז מורה שם הויה שזה מצד הערת השכל, ונגד לא לקחה מוסר אומר **אל אלהיה לא קרבה**, שתקרב אליו מצד שהוא אלהיה המשגיח עליה בהשגחה פרטית, שמצד זה יש לה לירא יראת העונש ולקוות תקות גמול. ע"י הקורבה שיש לה עמו, כי גם לא התיסרה מיראת הגמול והעונש:
 
 
-###### Malbim on Jonah 3:2:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:2:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:2:2)
-
-
-**קום לך,** בפעם הזאת כבר נחתם גזר דינם לכן לא אמר כי עלתה רעתם לפני, רק שלחהו בדרך נבואה שיודיע להם את אשר נגזר עליהם שנינוה תהפך בעוד ארבעים יום:
-
-
-Go at once: this time, the Ninevites' decree had already been sealed. As a result, God no longer said merely that "their evil has come before Me". God sent him on the path of prophecy to tell the Ninevites what had been decreed for them, that Nineveh would be overturned in forty days.
+**“She did not listen to the voice”**—She did not listen to the voice of the teachers and prophets calling her to return to the Torah through the prompting of reason. **“Nor did she accept correction”**—she also did not return to Hashem through fear of punishment and suffering. **“She did not trust in Hashem”**—she did not turn back to Him on account of His being Hashem, the Creator of the world, for this is what the Divine Name signifies, and this appeals to rational reflection. Corresponding to **“nor did she accept correction,”** he says: **“She did not draw near to her God”**—that she should have drawn near to Him as **her God**, who watches over her with individual Providence. From this perspective, she ought to have feared punishment and hoped for reward by virtue of the closeness of her relationship with Him. Yet even through fear of reward and punishment she did not allow herself to be corrected.
 
 
 
 ### Verse 3
 
-###### Malbim on Jonah 3:3:1
+###### Malbim on Zephaniah 3:3:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:3:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:3:1)
-
-
-**ויקם וילך אל נינוה כדבר ה'.** מפני שבפעם ראשון צוה שיקרא להם דברי תוכחה שישובו מעונותיהם, ובפעם הזה צוה שינבא להם את גז"ד שנגזר עליהם, היה ספק אצלו אם יקיים גם הדבור הראשון ויודיע להם היעוד של ההפיכה וגם יוכיחם על עונותיהם, באר שעתה לא קרא רק כדבר ה' שדבר לו עתה, שאחר שהודיע לו הגז"ד חשב שלא תועיל להם עוד תשובה ושנבטל הדבור הראשון, **ונינוה היתה עיר גדולה לאלהים** יחסה אל האלהים מפני גדלה כמו הררי אל שלהבת יה, או ר"ל שהיתה חשובה בעיני אלהים לעיר גדולה עד שלכן חס עליה מהשחיתה:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:3:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:3:1)
 
 
-Jonah went at once to Nineveh in accordance with the LORD's command: the first time, God commanded him to proclaim words of rebuke so that they would repent from their sins. This time, God commanded that he prophesy to them the decree decreed for them. He [Jonah] was unsure whether he should also fulfill the first command and add the rebuke to their fate of being overturned. He figured that he should only tell them of the decree, because he thought it would do them no good to repent anymore, and that the first command was no longer in effect. The verse says: "And Nineveh was an immensely great city to [like unto] God"- it relates the city to God because of its size, like it says in other verses "The mountains of God," "a flame of God." Or it is saying that it was important in the eyes of God being that it was a large city, to the point that God therefore had pity on it from destroying it.
+**שריה**, מבאר ארבעה מיני מנהיגים שהיה לה, **השרים** אשר **בקרבה** הם **כאריות השואגים** לטרף בפרהסיא, **והשופטים** שהם לוקחים שחד בצנעה דומים כזאבים הטורפים בערב בסתר בחשך אין רואה ואין משאירים העצמות לבקר, עד שבאור הבקר לא נודע כלל אם טרפו איזה דבר, כי גם העצמות נאכלו:
+
+
+**“Her officials”**—He explains the four kinds of leaders she had. **“Her princes within her”** are **“like roaring lions”**, openly seizing prey in public. **“Her judges”**, however, who accepted bribes secretly, are compared to **“wolves of the evening”**, which prey stealthily in the darkness, where no one sees. **“They leave nothing for the morning”**—meaning, by morning no trace remains that they had devoured anything, for even the bones have been consumed.
 
 
 
 ### Verse 4
 
-###### Malbim on Jonah 3:4:1
+###### Malbim on Zephaniah 3:4:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:4:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:4:1)
-
-
-**השאלות:** למה המתין יונה מלקרות עד שהלך בעיר מהלך יום אחד?:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:4:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:4:1)
 
 
-Question: Why did Yonah delay in calling out the prophecy until he had gone a day's journey into the city?
+**נביאיה**, הם **פוחזים** וריקים, והם **אנשי בוגדות** הם אנשים לנשים הבוגדות בבעליהן ומזנות עמהם, **וכהניה**, שעליהם מוטל לשמור את המקדש וקדשיו.
 
 
-###### Malbim on Jonah 3:4:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:4:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:4:2)
+**“Her prophets”**—they are **reckless** and empty people, **“treacherous men”**—that is, men associated with women who betray their husbands and commit adultery with them. **“And her priests”**—upon whom rests the responsibility to guard the Temple and its holy things.
 
 
-**ויחל יונה לבא בעיר מהלך יום אחד ויקרא,** מפני שהיה מסתפק מתי יתחילו זמן הארבעים יום אחר שהיתה מהלך ג' ימים ואם היה קורא תיכף, ביום הראשון יתחילו היושבים בקצה העיר לחשב הארבעים יום מאותו יום והיושבים בקצה השני יתחילו לחשב מיום השלישי, לכן המתין עד שהלך מהלך יום אחד וקרא ביום השני וחשב שמאותו יום יתחיל החשבון שהוא יום הממוצע, **ויקרא עוד ארבעים** חוץ מיום זה, שהוא ארבעים עם יום האחרון, ובזה תתקיים נבואתו בכל אופן, והרי"א חשב בכאן חשבונות רבים איך לא נתקיימה נבואת יונה, ופי' שמ"ש ונינוה נהפכת נתקיים בכל אופן שהיה הכוונה או שתתהפך במעשיה ותכונתה מרעה לטובה או שתתהפך ממש, עוד כתב שנתקיים הדבר שפי' ארבעים יום היינו ארבעים שנה וחשבון **עוד** שמספרו שמונים. ור"ל עוד וארבעים היינו ק"ך שנה שק"ך שנה אח"ז נחרבה ע"י נבוכדנצר, וכבר כתבתי שיש סתירה בחשבונותיו אלה, ובאמת א"צ לכל זה, כי היעודים האלהיים הם תנאים, אם לא ישובו מדרכם הרע נינוה נהפכת, כמ"ש רגע אדבר על גוי וכו' לנתוש ולנתוץ וכו' ושב הגוי ההוא וכו', ומה ששאל שהיה לו ליונה לפרש שתהיה נהפכת אם לא ישובו בתשובה, אינה קושיא כי כבר ידעו זאת ממה ששלח להם נביא להתרות בם, שאם היתה הגזרה חרוצה בלי השנות לא היה צריך להודיע זה ע"י נביא שהנביא לא ישולח רק להשיב את העם בתשובה ולבטל הגזרה, ובאמת היה ראוי ליונה עצמו לעשות כן שכן נצטוה בפעם הראשון, רק הוא לא מלא כל הדברים ולא הכריז רק הגזרה שבאה אליו בדבור השני מפני שהיה רצונו שיטעו ולא יעשו תשובה, ואם נרצה לומר כדברי הרי"א שנתקיים הגזרה אחר שנים, י"ל שהיה שליחות יונה בימי מנחם בן גדי ונתקיים הגזרה קצת על מלכות אשור בשנת ט"ו לחזקיה שהיה ארבעים שנה אחר שליחות יונה שיצא מלאך ה' והפך את מחנה אשור שנינוה היתה ראש מלכותו, ובני המלך הכוהו בחרב, ונתקיים היעוד קצת:
+###### Malbim on Zephaniah 3:4:2
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:4:2](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:4:2)
 
 
-"Jonah started out and made his way into the city the distance of one day’s walk, and proclaimed..." He did this because he was unsure of when the forty days count should start, since it was in was a three day journey [across the whole city], and if he were to call out immediately [upon entering the city], the residents in that end of the city would start counting the forty days starting on the first day [of the three day journey], whereas the residents of the other end of the city would start counting on the third day [of the journey]; therefore, he delayed until he had gone a full day's journey [into the city] and called out on the second day, thinking [to himself] that that day should start the count being that it is was the median day [of the three day journey], "and [then he] proclaimed: 'Forty days more...'" [adding on] 'aside from this day,' which would total forty days plus the final day. In this way, his prophecy [with regard to the forty days] would be fulfilled according to any method [of calculation].
+**הם חללו קדש**, וגם תחת שעליהם מוטל ההוראה, הם **חמסו תורה**:
+
+
+**“They have profaned what is holy”**—Although it was their duty to safeguard the sanctity of the Temple and its holy things, **they profaned the sacred.** Furthermore, despite the fact that instruction in Torah rested upon them, **“they have done violence to the Torah”**—distorting and corrupting it.
 
 
 
 ### Verse 5
 
-###### Malbim on Jonah 3:5:1
+###### Malbim on Zephaniah 3:5:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:5:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:5:1)
-
-
-**ויאמינו אנשי נינוה באלהים,** והיה החדוש שהאמינו תיכף ולא בקשו אות או מופת ותיכף התחילו בתפלה ע"י שלבשו שקים לתענית והכנעה, והעם לא התעוררו לתשובה כי לא עלה על דעתם שהם חוטאים כי יונה לא הודיעם זאת כנ"ל:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:5:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:5:1)
 
 
-The people of Nineveh believed God: the novelty was that they believed right away and didn't ask for signs or wonders. They immediately began to pray, wearing sackcloth for fasting and submission. The people were not stirred to repentance, because it did not occur to them that they were sinning, because Jonah didn't say so.
+**ה' צדיק בקרבה**, כולם רעים וחטאים ועושי עולה, רק צדיק אחד נמצא בעיר והוא ה' הנמצא בקרבה, הוא **לא יעשה עולה**, והגם שהם מעותים את המשפט הוא **יתן משפטו בכל בקר לאור** אשר **לא נעדר** ואינו נפסק לעולם, כי מאיר תמיד ומוציא המשפט לאור תמיד, והיה ראוי שישובו בושת מפני ה' הצדיק הנמצא בקרבה השונא עולה והרואה מעשיהם, ובכ"ז **ולא יודע עול בושת**, כי אינו יודע את ה' ולכן לא יבוש מפניו להיות יראתו על פניו זו הבושה מכבודו המלא עולם:
+
+
+**“Hashem is righteous in her midst”**—All of them are evil, sinful, and workers of iniquity; only one righteous Being is found in the city—namely, Hashem, Who dwells in her midst. **“He does no wrong”**—and although they pervert justice, **“He brings His justice to light every morning”**, which **“never fails”** and never ceases, for He continually shines forth and always brings justice to light. Therefore, they ought to have been ashamed before the righteous Hashem dwelling among them, who hates injustice and sees their deeds. Yet nevertheless, **“the unjust knows no shame”**—for he does not know Hashem, and therefore feels no shame before Him; for reverence before Him is expressed through shame and awe before His glory, which fills the world.
 
 
 
 ### Verse 6
 
-###### Malbim on Jonah 3:6:1
+###### Malbim on Zephaniah 3:6:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:6:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:6:1)
-
-
-**ויגע,** אבל בעת שהגיע הדבר אל המלך אז התעורר גם הוא, אם להכנע בעצמו במה **שקם מכסאו ויעבר אדרת מלכות מעליו** ותחת אדרת **ויכס שק,** ותחת הכסא **וישב על האפר**:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:6:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:6:1)
 
 
-"And it [the news of Yonah's prophecy] reached [the king]," but at the time the news reached the king, then he also stirred himself - if he were to submit himself [to God in repentance], with what [would he do so]? [With] that which "he rose from his throne, took off his robe," and in place of the robe "he put on sackcloth," and in place of his throne "he sat in ashes."
+**הכרתי גוים**, אחר שראה שלא התביישו מגדולת ה' השוכן בקרבם, עשה תחבולה אחרת שהכרית גוים וגם עשה חורבן בעריהם, וזה היה בג' מדרגות, תחלה **נשמו פנותם**, הפנות והקרן זויות שמן הצד, ר"ל צדדי המדינה וגבולותיה, ואח"כ **החרבתי חוצותם**, החוץ הוא אחורי הבתים שהוא יותר מן הפנות אשר בקצה המדינה, כי החריב את הדרכים בתוך המדינה והכפרים עד **שאין עובר**, כי נתפשט האויב במדינה, ואח"כ **נצדו עריהם**, נחרבו הערים בעצמם עד שנעשו **מבלי איש מאין יושב**:
+
+
+**“I have cut off nations”**—After He saw that they were not ashamed before the greatness of Hashem dwelling in their midst, He employed another means: He destroyed nations and brought devastation upon their cities. This occurred in three stages. First, **“their corners were made desolate”**—the **corners** and edges refer to the outer regions and borders of a land, meaning the outskirts and boundary areas of the country. Then, **“I laid waste their streets”**—the **streets** refer to areas farther inward than the borders, including the roads and villages within the land, until **“none passed through”**, because the enemy had spread throughout the country. Finally, **“their cities were destroyed”**—the cities themselves were ruined, until they became **“without a man, without an inhabitant.”**
 
 
 
 ### Verse 7
 
-###### Malbim on Jonah 3:7:1
+###### Malbim on Zephaniah 3:7:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:7:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:7:1)
-
-
-**ויזעק,** וחוץ מזה צוה להכריז, **מטעם המלך וגדוליו** ועצתיו יצא הכרוז לאמר, א] **האדם והבהמה** (היינו הבהמה הנמצאת בבית האדם) **אל יטעמו מאומה, ב] והבקר והצאן** הרועים בשדה **אל ירעו,** וכולם **מים אל ישתו**:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:7:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:7:1)
 
 
-"And he cried," and aside from this he commanded to announce- "by decree of the king and his nobles" and advisers the announcement went out saying: 1) "human or animal"(that is, the animals found in the houses of the humans [i.e. domesticated animals]) "shall not taste anything," [and] 2) "And cattle and sheep" grazing in the fields "shall not graze," and [regarding] all of them "they shall not drink water!"
+**אמרתי**, ובזה חשבתי שעי"כ תיראו אותי יראת הרוממות שתראו גבורתי, או עכ"פ **תקחו מוסר** לירא יראת העונש בל אחריב ארצכם ג"כ, והמאמרים מקבילים, **אמרתי אך תיראי אותי ולא יכרת מעונה**, שע"י יראת הרוממות לא יחרב המעון והמקדש ששם שכינתי בתוככם, **תקחו מוסר כל אשר פקדתי עליה**, שתתיראו מן העונשים והיעודים הרעים אשר פקדתי עליה על עיר ירושלים, **אכן** כ"ז לא הועיל, כי כבר **השכימו השחיתו כל עלילותם**, שכבר השחיתו עלילותיהם טרם שעשיתי כל זאת, וא"א עוד שיטיבו מעשיהם אחר שהם נשחתים מכבר עד שא"א עוד לתקנם:
+
+
+**“I said”**—By this, I thought that as a result **“you would fear Me”** with awe and reverence, seeing My power; or at least **“you would accept correction”**, fearing punishment lest I destroy your land as well. The clauses correspond to one another: **“I said: Surely you will fear Me, and her habitation will not be cut off”**—that through reverential fear, the dwelling place and the Temple, where My Presence rests among you, would not be destroyed. **“You would accept correction according to all that I appointed against her”**—that you would fear the punishments and warnings that I had decreed against Jerusalem. **“But”**—none of this helped, for they had already **“risen early and corrupted all their deeds”**; their actions had long been corrupted even before I did all this, and it was no longer possible for them to improve their conduct, since they had already become so corrupted that they could no longer be repaired.
 
 
 
 ### Verse 8
 
-###### Malbim on Jonah 3:8:1
+###### Malbim on Zephaniah 3:8:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:8:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:8:1)
-
-
-**ויתכסו,** גם בכסוי השק יכללו גם הבהמה והוסיף א] תפלה, **שיקראו אל אלהים בחזקה,** ב] תשובה **שישובו כל איש מדרכו הרעה ומן החמס,** כי על החמס אין מועיל הוידוי והחרטה עד שישיב את החמס הנמצא בכפיו, אל בעליו:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:8:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:8:1)
 
 
-"They shall be covered"- Additionally, the animals were also included in the [decree of] covering with sackcloth [since they had not been until now]. And he added on [to the decree] 1) prayer, that "they shall cry mightily to God" [and] 2) repentance, that "everyone should turn back from their own evil ways and from the thievery" because [in repentance] for thievery confession and regret do not benefit [the sinner in repenting] until he returns the [object of] thievery found in his hands to its owner.
+**לכן**, אחר שסופר רעת העם ושכל מה שהשתדל כדי שישובו בתשובה ושיהיה אז עת הגאולה לא הועיל, לכן א"א שיהיה אז זמן הגאולה, כי א"א שאני אחכה לכם ר"ל שאקוה ואמתין שאתם תיטיבו מעשיכם ועי"ז תושעו, רק אתם צריכים **לחכות לי**, ר"ל להמתין עד שיבא העת המיועד באחרית הימים, שאז אתעורר אני אל הגאולה העתידה כשיגיע הקץ האחרון המוגבל הבלתי תלוי במעשיכם כלל, ועז"א **ליום קומי**, שאז אקום אני מעצמי לגאלכם, וזה יהיה **לעד**, ר"ל שאז תהיה גאולה נצחית לעד שלא יהיה אחריו גלות עוד, משא"כ הגאולה שע"פ המעשים לא תהיה לעד, כי כשישובו וירעו מעשיהם תבטל הגאולה, אבל ע"ז צריכים אתם לחכות, ר"ל להמתין זמן רב, כי הקץ המוגבל רחוק מאד, ועתה מפרש איך יהיה הגאולה הזאת שיהיה לעד, **כי משפטי**, ר"ל שאז לא תהיה הגאולה פרטית לישראל לבד, רק משפטי והנהגתי בגאולה זאת יהיה **לאסף גוים**, שיתאספו כל העמים למלחמת גוג ומגוג, וע"י אסיפתם אשפך עליהם זעמי וכל חרון אפי שיש לי עליהם על שהרעו לישראל, וחוץ מן מה שאעניש אותם דרך נקמה אקנא ג"כ על כבוד שמי, **ובאש קנאתי זאת תאכל כל הארץ**, כמ"ש וילבש בגדי נקם תלבושת ויעט כמעיל קנאה:
+
+
+**“Therefore”**—After describing the wickedness of the people and explaining that all efforts to bring them to repentance, so that this might become the time of redemption, had failed, therefore it was impossible for that period to become the time of redemption. For I can no longer **wait for you**—that is, hope and delay in expectation that you will improve your deeds and thereby be saved. Rather, **you must wait for Me**—meaning, you must await the time appointed at the end of days, when I Myself will awaken to bring the future redemption, once the final predetermined end arrives, entirely independent of your deeds. Thus He says: **“For the day that I rise up”**—for then I will arise on My own initiative to redeem you. And this redemption will be **“forever”**—that is, an everlasting redemption after which there will be no further exile. By contrast, redemption dependent upon merit and deeds would not last forever, for if they were to return to evil ways, the redemption could again be annulled. But for this redemption, **you must wait**—that is, endure a long delay, because the fixed end is very distant. He now explains how this redemption will be everlasting: **“For My decision”**—meaning, this redemption will not be particular to Israel alone, but rather My judgment and governance in this redemption will be **“to gather nations”**, so that all peoples assemble for the war of Gog and Magog. Through their gathering, I will pour out upon them My indignation and all My burning anger for what they did to Israel. Beyond punishing them in vengeance, I will also be zealous for the honor of My Name, and **“in the fire of My jealousy the whole earth shall be consumed”**, as it says: **“He put on garments of vengeance for clothing and wrapped Himself in zeal as a cloak”**.
 
 
 
 ### Verse 9
 
-###### Malbim on Jonah 3:9:1
+###### Malbim on Zephaniah 3:9:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:9:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:9:1)
-
-
-**מי יודע ישוב,** שכל אחד ישוב מן העון שיודע, בענין שחייבם לעשות תשובה על הנסתרות ג"כ, וכמו שיתחרטו המה, כן **ונחם האלהים** מן הגזרה, ובזה הבטיחם **שישוב האלהים מחרון אפו,** כי ממה ששלח אליהם נביא הבין שיש להם תקנה בתשובה:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:9:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:9:1)
 
 
-[He] who knows should return: [This phrase means] that everyone should repent from the iniquity he knows [of], within the matter [of the command] that he [the king] obligated them to repent for the hidden things [they had done] as well, and just as they were causing themselves to be regretful [for what they had done], so too "God may relent" from [exacting] the decree, and in [saying] this he promised them that God would turn back from his burning anger, because from the fact that God sent a prophet, the king understood that they had a remedy [for their problem] in their repentance.
+**כי אז**, וע"י מלחמת גוג ומגוג יכירו כולם כח ה' ונפלאותיו, ויעזבו את עצביהם ויקבלו עליהם עול מלכות שמים (כמ"ש ישעיה ס"ו פסוק י"ח י"ט כ', יחזקאל ל"ט כ"א, זכריה י"ד), **ואז אהפך אל עמים שפה ברורה**, שעד עתה קראו שם ה' בשפה, אבל לא בשפה ברורה, כי היו מערבים אמונות שוא והבלי נכר בעניני האלהות, ואז יקראו בשפה ברורה באחדות הבורא, **לקרא כולם בשם ה'**, ותחת שעד עתה לא עבדוהו שכם אחד, כי נחלקו לכתות שונות ועבדוהו עבודות מתחלפות, ואז **יעבדוהו שכם אחד** כפי העבודה שצוה בתורתו:
+
+
+**“For then”**—Through the war of Gog and Magog, all will come to recognize the power of Hashem and His wonders, and they will abandon their idols and accept upon themselves the yoke of the kingdom of Heaven, as explained in Isaiah 66:18–20, Ezekiel 39:21, and Zechariah 14. **“Then I will transform the peoples to a pure language”**—until now they called upon the name of Hashem with language, but not with a **pure language**, for they mixed false beliefs and foreign vanities into matters of divinity. Then they will call upon Him with a pure language, affirming the unity of the Creator. **“That all of them may call upon the name of Hashem”**—and whereas until now they did not serve Him **“with one shoulder”**, because they were divided into different sects and worshiped in differing ways, then **“they shall serve Him with one accord”** according to the form of worship commanded in His Torah.
 
 
 
 ### Verse 10
 
-###### Malbim on Jonah 3:10:1
+###### Malbim on Zephaniah 3:10:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:10:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/3:10:1)
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:10:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:10:1)
 
 
-**וירא האלהים את מעשיהם,** ר"ל שתחלה ששבו אנשי נינוה היה רק חרטה אבל לא שבו במעשה שיתקנו החטא העבר ע"י מעשה, אבל אחר פקודת המלך ראה אלהים את כל מעשיהם כי שבו, ששבו במעשה שהשיבו את הגזל ואת העשק בפועל, לכן **וינחם האלהים על הרעה,** והגם שלא שבו רק על חטא הגזל לא על ע"ז, בכ"ז אחר שגז"ד נחתם על הגזל וזה תקנו, **לא עשה את הרעה,** ר"ל שאם היתה הרעה מוכנת לבא עליהם בטבע עפ"י המערכה היתה באה עליהם גם אז, אחר שעדן עבדו ע"ז והיו תחת המערכה לא ישדד ה' הטבע לעובדי ע"ז, אבל אחר שמצד הטבע לא היתה הרעה עתידה לבא עליהם רק ה' יעד לעשות הרע ע"י עונש השגחיי, וכששבו על חטא גזל לא עשה, והניחם להתנהג על פי הטבע והמערכה:
+**מעבר**, ולא לבד האומות אשר באמצע הישוב כי גם העמים היושבים **מעבר לנהרי כוש**, גם האומות הנקראות **עתרי ובת פוצי** שהם עובדי אלילים ועושים כל התועבות, גם הם **יובילון מנחתי**, וכבר פירש ישעיה מה תהיה המנחה הביאו את כל אחיכם מנחה לה' וכו', והאומות האלה יובילון את הנדחים שם מגלות סנחריב מנחה לה':
 
 
-God saw what they did: that is, at first when the people of Nineveh repented, they only regretted what they had done, but did not repent with acts that would rectify their past sins through [positive] action. But after the king's order, God saw through all of their acts that they had repented. They repented through [positive] actions by actually returning stolen items and those obtained unfairly, therefore [the verse says] "And God renounced the punishment," and [this is] despite [the fact] that they only repented for the sin of theft, [and] not for idol worship, [even] with [taking] all this [into account], since their decreed punishment had been sealed because of theft and they rectified this,"he did not carry out the evil"- that is, if the evil was prepared to come upon them in [the course of] nature, according to the system [of the universe], then it would come to them then as well, after that [which] they worshiped idols in Eden and were under [the control of the natural] system- God would not strip the nature [of the world with regards to reward and punishment] for idol worshipers! But since the evil was not destined to come them from the side of the nature [of the world], only God set in place for the future to do the evil through the punishment (?), and when they repented for the sin of theft he did not carry out [the evil], and left them to behave according to the nature the system.
-
-
-
-## Chapter 4
-
-
-### Verse 1
-
-###### Malbim on Jonah 4:1:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:1:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:1:1)
-
-
-**השאלות:** (א-ג) מה זה חרה ליונה ולא ידע זאת, שבעבור זה שלחו ה' כדי להשיבם בתשובה ושעי"כ תבוטל הגזרה? ומה זה שאמר הלא זה דברי עד היותי על אדמתי, מה בכך הלא בזה מלא שליחותו בצד היותר טוב, שבהפך עת ילך הנביא בשליחותו והעם לא ישובו אז אמר בכיוצא בו ואני אמרתי לריק יגעתי וכו', והיה לו לשמוח כי רבים השיב מעון?:
-
-
-###### Malbim on Jonah 4:1:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:1:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:1:2)
-
-
-**וירע אל יונה,** פי' הרי"א הרעה הנז' פה הוא חולי שבעצבון לבו נפל וחלה חולי ויבקש מותו, וזה לפי שיונה חשב שלא תשוב הגזרה מעליהם עד שישובו בין באמונות ודעות בין במעשים והם לא שבו רק מהמעשים כמ"ש וירא אלקים את כל מעשיהם כי שבו ועדן החזיקו בעבודות זרות, ובכ"ז נחם ה' על הרעה, מזה הבין שה' השאירם מפני שהם מוכנים להיות שבט אפו על ישראל וזה הרע לו, ופי' שהרע לו על שהוא היה הסבה להשאיר מטה חובלים על ישראל שנתן נפשו עליהם, וגם חרה לו על הדבר מדוע יגברו המה על ישראל אחר שהם עדן עובדי ע"ז:
-
-
-
-### Verse 2
-
-###### Malbim on Jonah 4:2:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:2:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:2:1)
-
-
-**הלא זה דברי,** ר"ל עוד בהיותי על אדמתי בא"י טרם שהלכתי אל נינוה היה זה דברי כי אתה נחם על הרעה. ר"ל שידעתי אז שאין בדעתך להביא עליהם את הרעה ונחמת עליה תיכף בעת הגזרה מצד החנינה והארכת אפים אף שלא יעשו תשובה כראוי, שהרי הם לא עשו תשובה על חטא ע"ז ובכ"ז לא הבאת עליהם את הרעה מפני שנחמת על הרעה מאז ולכן בעלילה קלה בטלת את הגזרה, **ועל כן קדמתי לברוח תרשישה** ר"ל שלא ברחתי מפני שחשבתי שיעשו תשובה כראוי שאז לא הייתי מסרב ללכת בשליחות להשיב תועים מני דרך רק מפני שידעתי שאף שישארו עובדי עצבים לא תשחיתם ע"כ לא רציתי ללכת בשליחות:
-
-
-...I knew that even if they continued to worship idols that You would not destroy them, and that is why I did not want to go on this mission.
-
-
-
-### Verse 3
-
-###### Malbim on Jonah 4:3:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:3:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:3:1)
-
-
-**ועתה ה',** אחר שהם לא עשו תשובה, ובכ"ז נשארו ויהיו שבט מרדות לישראל קח נא את נפשי, בשאני גרמתי זאת:
-
-
-
-### Verse 4
-
-###### Malbim on Jonah 4:4:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:4:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:4:1)
-
-
-**השאלות:** מז"ש ההיטב חרה לך שהיא שאלה שאין לה הבנה כלל, ויונה לא השיב על זה דבר, כמו אחרי זה שאמר היטב חרה לי עד מות!?:
-
-
-###### Malbim on Jonah 4:4:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:4:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:4:2)
-
-
-**ויאמר ה' ההיטב חרה לך,** א"ל למה חרה לך מפני שיחשבו אותך כנביא שקר על שלא נתקיימה נבואתך, וכי הייתי מתנבא על דבר טוב שיחרה לך שלא נתקיים הנבואה, שאם היה הנבואה על היטב ולא נתקיימה אז יוחזק הנביא לנביא שקר כי היעוד הטוב הבא ע"י נביא מוכרח שיתקיים בכל אופן אף שהעם ירעו מעשיהם, משא"כ ביעידת הרע שאם ישובו בתשובה תבטל הגזרה ולא יכזב הנביא בזה, וכמו שהתבאר בדברי ירמיה לחנניה בן עזור (ירמיה כ"ח):
-
-
-
-### Verse 5
-
-###### Malbim on Jonah 4:5:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:5:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:5:1)
-
-
-**השאלות:** למה ישב מקדם לעיר לראות מה יהיה בעיר, הלא כבר ידע כי נחם ה' על הרעה?:
-
-
-###### Malbim on Jonah 4:5:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:5:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:5:2)
-
-
-**וישב** וכו' **עד אשר יראה מה יהיה בעיר,** שחשב שאעפ"י שבטלה הגזרה ולא תהיה מהפכה הכוללת בכ"ז א"א שלא יהיה איזה רושם ויהיה איזה רע בעיר וכמו מעשה העגל שכתב וינחם ה' על הרעה ובכ"ז ויגוף את העם אשר עשו את העגל, וכן פי' הרי"א:
-
-
-until he should see what happened to the city: he thought, even though the decree was cancelled and there would be no general overturning, even so, it was inconceivable that there wouldn't be some consequence, some punishment to the city...
-
-
-
-### Verse 6
-
-###### Malbim on Jonah 4:6:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:6:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:6:1)
-
-
-**השאלות:** (ו-יא) מה היה ענין הקיקיון, וההוכחה שהוכיח לו ה' ממנו:
-
-
-###### Malbim on Jonah 4:6:2
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:6:2](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:6:2)
-
-
-**וימן אלהים קיקיון** כי צל הסוכה לא היה מגין הרבה כמ"ש וישב תחתיה בצל, מבואר שלא היה הצל בכל הסוכה כי דפנות הסוכה לא סככו רק נגד הצד שעמדה שם השמש, והוצרך לישב בבקר תחת קיר מזרחי ובצהרים לא היה צל כלל והקיקיון עשה צל למעלה על ראשו להציל לו היינו לראשו שהיה מוכן לפגע מחום השמש, **וישמח יונה על הקיקיון** כי יונה דן מזה שרצון ה' שישב מקדם לעיר כי יתילד שם איזה דבר בעיר ומעכב אותו אשר שלומת רשעים יראה:
-
-
-
-### Verse 7
-
-###### Malbim on Jonah 4:7:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:7:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:7:1)
-
-
-**ותך את הקיקיון** שחתכתו למטה בשרשו ועי"כ נתיבש:
-
-
-
-### Verse 8
-
-###### Malbim on Jonah 4:8:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:8:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:8:1)
-
-
-**רוח קדים חרישית** שמחרשת האזנים מרוב המייתה והוא רוח חם מאד:
-
-
-
-### Verse 9
-
-###### Malbim on Jonah 4:9:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:9:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:9:1)
-
-
-**ההיטב חרה לך על הקיקיון,** שאל אותו וכי זה דבר טוב, בעבור קיקיון שהוא דבר קל מאד חרה לך, **ויאמר היטב חרה לי** ר"ל ראוי שיחרה לי מפני שהוא **עד מות** שע"י חסרון הקיקיון הנני הולך למות כי נולד לו קדחת מרוב תבערת החום עד שהתעלף והגיע עד שערי מות:
-
-
-
-### Verse 10
-
-###### Malbim on Jonah 4:10:1
-
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:10:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:10:1)
-
-
-**ויאמר ה' אתה חסת על הקיקיון,** מבואר אצלי שיש הבדל בין **חוסה** ובין יתר לשונות כמו חמל רחם, שהחוסה הוא מצד צרכו אל הדבר כמו ועינכם אל תחוס על כליכם, א"ל אתה חסת על הקיקיון מפני שיש לך בו צורך להיות לך לצל, הגם שזולת זה אין דבר מה שיעורר אותך שתתעצב עליו לא מצד שעמלת בו בנטיעתו או בגדולו, שעל זה אמר אשר לא עמלת בו, שדרך הפועל לחוס על מעשה ידיו ולא מצד הדבר עצמו שהוא דבר יקר וקיים, כי בן לילה היה ובין לילה אבד שהוא ציץ נובל שאין בו ממש:
+**“From beyond”**—And not only the nations dwelling in the central inhabited world, but even the peoples living **“beyond the rivers of Cush”**; even the nations called **“My supplicants, the daughter of My dispersed ones”**—that is, peoples steeped in idolatry and all manner of abominations—even they **“shall bring My offering.”** Isaiah already explained what this offering will be: **“And they shall bring all your brethren as an offering to Hashem”** (Isaiah 66:20). These nations will bring those exiled there from the dispersion of Sennacherib as an offering to Hashem.
 
 
 
 ### Verse 11
 
-###### Malbim on Jonah 4:11:1
+###### Malbim on Zephaniah 3:11:1
 
-[https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:11:1](https://torahapp.org/share/book/Malbim%20on%20Jonah/r/4:11:1)
-
-
-**ואני לא אחוס על נינוה** שהם מעשה ידי, והוא דבר יקר שהיא **העיר הגדולה** והגם שרבים עובדים ע"ז שם, הלא יש בה הרבה משתים עשרה רבוא אדם אשר לא ידע בין ימינו לשמאלו שאין להם דעת להבחין בין עבודת האל המיוחד שימלץ בצד ימין, כמ"ש כי מימיני בל אמוט, ואני תמיד עמך אחזת ביד ימיני. ובין עבודת השמאל שעובד להטבע והמערכה, המיוחס לצד שמאל, ואין להעניש אותם על חסרון דעתם, וגם יש בה בהמה רבה ואם אדם חטא בהמה מה חטאה, ובזה קבל מענה ג"כ על עונש ישראל שהם כבר למדו להבדיל בין הימין והשמאל כי קבלו דת אלהי ואמונה אמתית והם ראוים לעונש על ע"ז שעבדו, הגם שאנשי נינוה לא יענשו על זה:
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:11:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:11:1)
 
 
-And should I not care about Nineveh: who are the work of My hands, which is precious, because it is the great city even though many practice idolatry there. Does it not have more than 120,000 people who do not know their right from their left, who do not know how to distinguish between worshiping the God Who supports them from the right...and worshiping the [false gods represented by the] left...? 
-No, they should not be punished for their lack of understanding, and neither should the beasts, because even if the people sinned, what sin did the beasts do? 
-And thus Jonah received an answer on the punishment in store for Israel, because they had already been taught the difference between the right and the left [i.e. monotheism vs. idolatry]. They had already received the true Divine religion, and they deserved punishment for their idolatry, even as the people of Nineveh would [punish or be punished] for this.
+**ביום ההוא לא תבושי מכל עלילותיך**, ר"ל שלא ישובו עוד לחטא כמקדם עד שיבושו שנית ממעשיהם הרעים, כי בזמנים הקודמים היה סבת חטאותיהם שלמדו מן העמים שכניהם מסביב אבל אז שכל העמים יקראו בשם ה' ויעבדוהו א"א שיחטאו ישראל כמ"ש (ישעיהו נ״ד:ה׳-ו׳) כי בושת עלומיך תשכחי כי גואלך קדוש ישראל אלהי כל הארץ יקרא כמ"ש בפי' שם), וכן בזמנים הקודמים הוצרכו לכרות ברית עם העמים לבקש מהם עזר ורכב וסוס וחיל ועל ידי כן למדו ממעשיהם, אבל **אז אסיר מקרבך עליזי גאותך, ולא תוסיפי לגבהה עוד** בגבורה וכח וסוס ורכב וכסף וזהב, רק,
+
+
+**“On that day you shall not be ashamed of all your deeds”**—meaning, they will no longer return to sin as before, such that they would again be ashamed of their evil actions. For in earlier times, the cause of their sins was that they learned from the surrounding nations among whom they lived. But then, when all nations will call upon the name of Hashem and serve Him, it will no longer be possible for Israel to sin in that way, as it says: **“The shame of your youth you shall forget… for your Redeemer is the Holy One of Israel; the God of the whole earth shall He be called”** (Isaiah 54:5–6), as explained there. Likewise, in former times they needed to make alliances with the nations in order to seek military aid—horses, chariots, and armies—and through this they learned from their practices. But **“then I will remove from your midst those who rejoice in your pride”**—that is, **“you shall no longer be haughty”** through military strength, horses and chariots, silver and gold. Rather—
+
+
+
+### Verse 12
+
+###### Malbim on Zephaniah 3:12:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:12:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:12:1)
+
+
+**והשארתי בקרבך עם עני ודל**, שיהיו נכנעים בנפשם ובמדותיהם, ודלים שלא יהיה להם עושר רב ובני חיל, רק **יחסו בשם ה'** שהוא יגן עליהם מכל פגע, ועי"כ.
+
+
+**“And I will leave in your midst a poor and humble people”**—they will be humble in spirit and character, and poor in the sense that they will not possess great wealth or military power. Rather, **“they shall take refuge in the name of Hashem”**—for He Himself will protect them from every harm. And through this—
+
+
+
+### Verse 13
+
+###### Malbim on Zephaniah 3:13:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:13:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:13:1)
+
+
+**שארית ישראל לא יעשו עולה** במעשה, וגם **לא ידברו כזב** אף בדיבור, **וגם לא ימצא בפיהם לשון תרמית** שהלשון מציין הדבור התבוניי ההגיוני, שבו ידברו היקשים מתעים ודברי מרמה בחקירות ובעניני האמונה, כי יהיו שלמים במעשה ובדבור ובמחשבת העיון.
+
+
+**“The remnant of Israel shall not do wrong”**—not in deed; **“nor speak falsehood”**—not even in speech; **“nor shall a deceitful tongue be found in their mouths”**—for **“tongue”** here denotes reflective, reasoned speech, through which people formulate misleading arguments and deceptive ideas in matters of inquiry and faith. Rather, they will be complete in action, in speech, and in the thoughts of understanding.
+
+
+###### Malbim on Zephaniah 3:13:2
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:13:2](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:13:2)
+
+
+**כי המה ירעו** כצאן הרועות ע"י הרועה על מי מנוחות, וגם **ורבצו** בלילה **ואין מחריד** ולא יצטרכו לברית העמים וללמוד מדעותיהם וממעשיהם:
+
+
+**“For they shall graze”**—like sheep led by a shepherd beside restful waters; **“and they shall lie down”** at night, **“with none to make them afraid.”** Therefore, they will no longer need alliances with the nations, nor will they learn from their beliefs and practices.
+
+
+
+### Verse 14
+
+###### Malbim on Zephaniah 3:14:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:14:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:14:1)
+
+
+(יד-טו) **רני**, בת ציון מציין מקום מושב הסנהדרין והשופטים והשרים, וירושלים תציין עיר המלוכה כי משם יצאה ההנהגה, וישראל מציין כלל האומה, ועד עתה בציון היו השופטים הרעים שהם עזרו להחריב את העיר ע"י הטיית המשפט ועשק וחמס, ובירושלים יצא רע מאת המלכים הרעים, והעם בכלל היו נאנחים ונאנקים מפני האומות אויביהם שהיו לוחצים אותם, ושני הפסוקים מקבילים, **רני בת ציון כי הסיר ה' משפטיך**, שסרו השופטים ומשפטיהם המעוותים, כמ"ש ואשיבה שופטיך כבראשונה וכו', ציון במשפט תפדה, שבזה תתוקן ציון, **הריעו ישראל כי פנה אויבך**, ולא ימצא מיצר ומעיק לישראל, **שמחי ועלזי בת ירושלם כי מלך ישראל ה' בקרבך**, שלא יגיע לך רע מצד המלוכה וההנהגה, כי ה' יהיה מלך ישראל וישב בקרבה להנהיג האומה בהשגחתו הנסיית, וממילא **לא תראי רע עוד**:
+
+
+**(Verses 14–15) “Sing”**—**“Daughter of Zion”** refers to the seat of the Sanhedrin, the judges, and the officials, while **“Jerusalem”** refers to the royal city, from which governance proceeded, and **“Israel”** refers to the nation as a whole. Until now, Zion had contained corrupt judges, who contributed to the destruction of the city through the perversion of justice, oppression, and violence. In Jerusalem, evil proceeded from wicked kings, while the people generally groaned and suffered under the oppression of hostile nations. The two verses correspond to one another: **“Sing, O daughter of Zion, for Hashem has removed your judgments”**—meaning, the corrupt judges and their distorted rulings have been removed, as it says: **“And I will restore your judges as at first”**… and **“Zion shall be redeemed through justice.”** Thus Zion will be repaired. **“Shout, O Israel, for He has turned away your enemy”**—there will no longer be an oppressor or tormentor of Israel. **“Rejoice and exult, O daughter of Jerusalem, for Hashem, the King of Israel, is in your midst”**—no harm will come to you through kingship or governance, because Hashem Himself will be King of Israel and will dwell in her midst, governing the nation through miraculous Providence. Consequently, **“you shall fear evil no more.”**
+
+
+
+### Verse 16
+
+###### Malbim on Zephaniah 3:16:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:16:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:16:1)
+
+
+**ביום ההוא יאמר לירושלם אל תיראי** ובירושלים היה מושב העם וקבוצם המדיני, ובציון היה מושב הסנהדרין והמקדש ועננים הרוחני הנפשי, ובירושלים היו מתיראים מן האויבים אז יאמר להם אל תיראי, **וציון רפו ידיה** מעסוק בשלמות הנפשי כי חשבה שה' עוזב אותה ע"י חטאתיה, ואז יאמר לציון אל ירפו ידיך, ומפרש.
+
+
+**“On that day it shall be said to Jerusalem: Fear not”**—In Jerusalem was the dwelling place of the people and their civic community, while in Zion was the seat of the Sanhedrin, the Temple, and matters of spiritual and inner life. The people of Jerusalem had feared their enemies, but then it will be said to them: **“Do not fear.”** As for Zion, **“let not your hands grow weak”**—for Zion had become discouraged in pursuing spiritual perfection, thinking that Hashem had abandoned her because of her sins. Therefore, it will then be said to Zion: **“Let not your hands grow weak.”** He now explains:
+
+
+
+### Verse 17
+
+###### Malbim on Zephaniah 3:17:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:17:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:17:1)
+
+
+**ה'**, והמאמרים מקבילים **אז יאמר לירושלים אל תיראי כי ה' אלהיך בקרבך גבור יושיע** ר"ל אל תיראי שאין ה' המושיע בקרבך, כי הוא **בקרבך**, ואל תיראי מחסרון היכולת להושיע, כי הוא **גבור**, ואל תיראי מחסרון הרצון שלא ירצה להושיע, כי **יושיע** בודאי, **ציון אל ירפו ידיך כי ישיש עליך בשמחה**, אל תחשוב שה' יעזבך, כי בהפך ישיש עליך, שגדר המשוש הוא הסימנים החיצונים שיעשו להוראת השמחה, וגדר השמחה היא שמחת הלב, מה שיראה אותות המשוש במה שישיש עליך כמשוש חתן על כלה יהיה בשמחת הלב, שלא יהיה כמחזיר גרושתו ועושה משוש ולבו אינו שמח, רק ישמח בך, ומוסיף שאח"כ יחדש עליך אהבתו תמיד עד **שיחריש באהבתו** יחשוב מחשבות עמוקות איך להוסיף לך טובות נפשיות בכל עת, **עד שיגיל עליך ברנה** כי גדר הגיל הוא השמח בלבו על דבר מתחדש כמו מציאה ובשורה טובה, שחוץ מן השמחה התמידית שישמח עליך יחדש לך תמיד אותות ומופתים ואתה תעלה תמיד במעלת השלמות, עד שיגיל בכל עת מחדש על הנסים ושלמיות המחודשים:
+
+
+**“Hashem”**—The clauses correspond to one another. **“Then it shall be said to Jerusalem: Fear not, for Hashem your God is in your midst, a mighty one who will save”**—meaning: do not fear that Hashem, your Savior, is absent from your midst, for He is **“in your midst.”** Do not fear any lack of power to save, for He is **“mighty.”** And do not fear any lack of willingness to save, for He **“will surely save.”** **“Zion, let not your hands grow weak, for He will rejoice over you with gladness”**—do not think that Hashem will abandon you; on the contrary, **“He will rejoice over you.”** The term **“rejoicing”** (*mesos*) refers to outward signs expressing joy, whereas **“gladness”** (*simḥah*) refers to inner joy of the heart. Thus, the visible expressions of joy shown toward you—like the joy of a bridegroom over a bride—will arise from genuine inward happiness, not like one who outwardly celebrates the return of a divorced wife while inwardly lacking joy. Rather, He will truly rejoice in you. He adds further: afterward, He will continually renew His love for you, to the point that **“He will be silent in His love”**—meaning, He will contemplate deep thoughts of how to bestow ever greater spiritual good upon you at all times. **“He will exult over you with song”**—for the term **“exult”** (*gil*) denotes inward joy over something newly discovered, like finding a treasure or receiving good news. Thus, beyond the constant joy He will have in you, He will continually renew signs and wonders for you, and you will continuously ascend in spiritual perfection, until He will constantly rejoice anew over the fresh miracles and new attainments of perfection.
+
+
+
+### Verse 18
+
+###### Malbim on Zephaniah 3:18:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:18:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:18:1)
+
+
+**נוגי ממועד**, גם אלה שמלאים יגון על שמעדה רגלם מן האמונה, והם אלה שלא עמדו בנסיון בדורות השמד ויצאו מדת ישראל ולבבם מלא תוגה ע"ז, **אאסף אותם** אל העם (כמ"ש וגם מהם אקח לכהנים ללוים (ישעיהו ס״ו:כ״א) כמש"פ שם), כי הלא **ממך היו**, הלא היו מבני ישראל, ואנסו אותם על אמונתם, **משאת**, שעורו **אספתי משאת עליה חרפה**, שעד עתה נשאו חרפה על שהם מבני ישראל שגם אחר כשטמעו בין העכו"ם חרפו אותם על צור מחצבתם, עתה אספתי חרפתם אשר נשאו:
+
+
+**“Those grieved from the appointed festival”**—also those who are filled with sorrow because their feet slipped away from the faith. These are those who did not withstand the trials during times of religious persecution and departed from the religion of Israel, though their hearts remained full of grief over it. **“I will gather them”** back to the people, as it says: **“And from them also will I take for priests and for Levites”** (Isaiah 66:21), as explained there. For **“they were from you”**—they were originally among the children of Israel, but had been coerced regarding their faith. **“Burden”**—the sense is: **“I have gathered the burden of reproach upon her”**; until now they bore disgrace because they were from Israel, for even after becoming assimilated among the nations, they were still reproached for their origins. Now, I have removed the shame they had borne.
+
+
+
+### Verse 19
+
+###### Malbim on Zephaniah 3:19:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:19:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:19:1)
+
+
+**הנני עושה (לחרפה) את כל מעניך**, אלה שענו אותך ביסורים להעבירך מן הדת, אני עושה בם נקמות **והושעתי את הצולעה** הם שמעדה רגלם באמונה והיא צולעת על ירכה, **והנדחה**, ישראל שעמדו באמונתם וגרשו אותם מן הארץ ונפזרו לארבע רוחות **אקבץ** אותם, **ושמתים לתהלה בשתם** אמונתם שהיתה תחלה להם לבושת ונשאו עליה חרפה תהיה לתהלה ולשם:
+
+
+**“Behold, I will deal with all who afflicted you”**—those who tormented you with suffering in order to force you away from the faith, **I will act against them** in vengeance. **“And I will save the lame”**—these are those whose feet faltered in faith, who became spiritually lame. **“And the outcast”**—those of Israel who remained steadfast in their faith, but were expelled from the land and scattered to the four corners of the earth—**“I will gather.”** **“And I will make them for praise and for renown in every land of their shame”**—their faith, which had once been a source of shame and reproach for them, will become a source of praise and a good name.
+
+
+
+### Verse 20
+
+###### Malbim on Zephaniah 3:20:1
+
+[https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:20:1](https://torahapp.org/share/book/Malbim%20on%20Zephaniah/r/3:20:1)
+
+
+**בעת**, נגד הצולעה שהם האנוסים שנשארו במקומם ויצאו מן הדת **אביא אותם** אל דתם ואחוזתם, ונגד הנדחה שגרשו מן הארץ, אמר **בעת קבצי אתכם**, ונגד מ"ש ושמתים לתהלה בשתם, שאמונתם תהיה לתהלה מפרש **כי אתן אתכם לשם** שאז גם אתם תהיו **לשם ולתהלה** שיהיה לשם ע"י גבורתם במלחמת גוג ומגוג, וע"י השם יהיו לתהלה, וזה יהיה אח"כ **בשובי את שבותיכם** וכימי צאתך מארץ מצרים אראנו נפלאות:
+
+
+**“At that time”**—Regarding the **“lame”**, meaning those who had been coerced and remained in their places while departing from the faith, **“I will bring them”** back to their religion and inheritance. Concerning the **“outcast”**, those expelled from the land, he says: **“at the time when I gather you.”** And regarding what was said: **“I will make them for praise in the land of their shame”**—that their faith will become praiseworthy—he explains: **“for I will make you a name”**; then you yourselves will become **“a name and a praise”**, gaining renown through your valor in the war of Gog and Magog, and through that renown becoming an object of praise. And this will occur afterward, **“when I restore your captivity”**—as it says: **“As in the days of your coming out from the land of Egypt, I will show him wonders.”**
 
 
 
@@ -1298,7 +964,7 @@ footnotes:
 אדם כי יקריב מכם: שיעור הכתוב – אדם מכם כי יקריב.., ושם "אדם" ישמש פה כשם "איש" שבא לפעמים להוראת הכללות כמו "איש איש מבית ישראל אשר יאכל כל דם" (לקמן יז י), "איש מזרעך.." (לקמן כא יז), שפירושם כל איש ואיש או כל אחד מזרעך. ובא לפעמים בלא מלת "מכם" או מ"ם שממנו ויובן בכח המאמר, כמו "איש אמו ואביו תיראו", "לקטו ממנו איש לפי אכלו", "איש לאשר באהלו תקחו" – שפירושם כל איש ואיש. וכן תשמש מלת "נפש" על כוונה זאת – כל נפש מכם לא תאכל דם (לקמן יז ב). אולם אחרי חקרנו ודרשנו על גדר שם **אדם** והבדלו מן **איש**; הנה גדרו האמתי שבא תמיד לציין את מין האדם בפרטות וכל מקום שיאמר "אדם" יכוין להודיע כי מן בן אדם מדבר, לא מן בעל חי או נמצא זולתו. ובכל מקום שאין זה כוונת האומר ואינו מקפיד להודיע זאת, יתפוס שם "איש" שהוא כולל כל יש ונמצא. ועל פי זה לא ימצא בשום מקום בתנ"ך שם "אדם" להוראת הכללות. ¹ למשל, "איש ממנו את קברו לא יכלה", "איש איש ממלאכתו" שפירושם כל אחד ממלאכתו – לא יצדק בו שם "אדם" שאינו מציין הכללות רק מציין בן אדם, לא מה שאינו אדם, כמו "אדם כי יהיה בעור בשרו שאת" בא על צד ההודעה שמן האדם מדבר – רק האדם מטמא בצרעת, לא מה שאינו אדם. וכן "אדם כי ימות באהל" ולרבותינו ממעט עובד מזלות שהוא בגדר "איש", לא בגדר "אדם" וכמ"ש ביבמות (דף סא) ובתוי"ט (ריש פי"ב דנגעים). לא כן כשאומר "אדם מכם" שבמלת "מכם" כבר הודיע שמדבר מן מין האדם ואי אפשר להעתיק (איין מענש פאן אייך) רק "מי מכם" או "כל אחד מכם" (איינער פאן אייך). ובזה לא יצדק שם "אדם" ולא נמצא דוגמא לזה בכל התנ"ך. ולישב הזרות הזה דרשו חז"ל בספרא "אדם" – לרבות הגרים, כי הגר מצד שנכנס בדתם הוא איש מן הקיבוץ שלהם ואחד מהם, אבל מצד שרשו אינו כאחד מהם ולא יצדק עליו "איש מכם" כי אינו לגמרי מהם. ועל זה רמז בתיבת "אדם" שהוא (כפי חוקי הלשון) נפרד ממלת "מכם" וכאילו אמר אדם, שהוא עתה איש מכם, כי תחלתו היה אדם בפני עצמו ועתה אחר גירותו הוא "מכם". ובמדרש רבה, הביאו רש"י ז"ל, דרש מה אדם לא הקריב מן הגזל שהכל שלו, אף אתם לא תקריבו מן הגזל. כוונו גם כן ליישב הזרות הזה ורצונם לומר כי האדם מצד היותו "איש מכם" וחלק מן הקיבוץ, ר"ל מצד היותו מדיני, עוסק במקנה וקנין, יצויר בו גזל ועושק; אבל מצד היותו אדם מתבודד, לא מכם מן הקיבוץ כמו הראשון אדם, לא יצויר בו גזל ועשק. ולכן אמר "אדם מכם" שמורה הגם שהוא "מכם" – מן הקיבוץ – יהיה אדם מתבודד, לא עושק מזולתו, שעל זה מורה שם "אדם" הבלתי מתחבר בלשון עם מלת "מכם". ונראה שגם חכמי התלמוד סמכו על דרוש זה כמ"ש בסוכה (דף ל) בשלמא לפני ייאוש – "אדם כי יקריב מכם" אמר רחמנא והאי לאו דידיה. וזה רחוק שידרשו מלת "מכם" מממונכם, שזה נגד מליצת הלשון. אך למדוהו מזרות הלשון שנסמך מלת "מכם" אל שם "אדם" והוא לא יתחבר רק אל שם "איש". [ובזה מיושבים כל קושיות התוס' (דם ד"ה כי) ובחולין (דף ה ד"ה מכם)] ומ"ש לרבות הגרים פירושו: שקרבנם טעון סמיכה ושדינם כדין ישראל לענין שהמומר אין מקבלים ממנו קרבן כי ממומר עכו"ם מקבלים כמ"ש בחולין (דף ה) בכם חלקתי ולא בעובד כוכבים. וכן הוא בירושלמי דשקלים (פרק א הלכה ח) אמר ר"א מתניתין בנכרים אבל בכותים לא. ותני כן "אדם" – לרבות את הגרים. "מכם" – להוציא את המומרים, עד כאן. וכוונתו שאם כן ממה נפשך – אין דין כותי כנכרי, דאם כשרים הם – הגר מקבלים ממנו הכל;ואם מומרים הם – מומר ישראל אין מקבלים הימנו גם נדרים ונדבות.
 
 footnotes:
-¹ כבר עמלו חכמי הלשון לתת גדרים והבדלים בין שם אדם ובין שם איש, אבל לא העמיקו בענין זה עד תכונתו. ואודיעך פה ראשי הדברים מאשר חזיתי בזה, ופרטי הענינים תמצא נפוץ על פני הספר במקדמות שונים, כבר כללו המדקדקים, כי בשם עצם (דהיינו השם שנקרא בו תיכף בעת הוייתו בין עצם כללי בין פרטי) לא נגזר בו לשון נקבה מלשון זכר וכן להפך, כמו בית שדה גפן תאנה וכדומה, אבל בשם התואר נאמר חכם חכמה כסיל כסילה ודומיהם, ובזה נכיר בשמות בעלי חיים איזהו שם העצם ואיזהו שם התואר, למשל גמל שפן חזיר יאמר לנקבה כמו לזכר, ארנבת יונה חסידה לזכר כמו לנקבה, כמו שכ' ר' יונה המדקדק הביאו הרד"ק, מפני שהם שמות עצמיים, אבל פר, כבש, לביא, הם שמות תארים. כי נמצא פרה כשבה לביאה, וכמ"ש חז"ל פר בן ג' שנים, ושמו העצמי שור כמ"ש שור בן יומו קרוי שור, ואל נמצא ממנו שם הנקבה שורה כי הוא שם עצם, והתבאר באילת השחר פרק ל"ג. עפ"ז נכיר בקל בין שני השמות האלה אדם איש, איזהו שם העצם ואיזה הוא שם התואר, שאחר ששם אדם לא נגזר ממנו שם אדמה, ידעינן שהוא שם העצם, ושם איש שנגזר ממנו שם אשה מובן שהוא שם התואר, מורה על שניו שלא נקרא איש עד בואו בשנים ידועים להיות איש באנשים, וע"כ נגזר ממנו שם אשה כמו מן פר פרה, ועפ"י הנחה זאת יעמדו כמה גדרים והבדלים בין שם אדם ושם איש, אשר בנו חכמי האמת עליהם מגדלים גבוהים, (הבלתי פורחים באויר כאשר חשבו נמהרי לב) רק מיוסדים על סגולת הלשון ומכונתיו:(א) שם אדם אינו מציין המין וכולל זכר ונקבה, כמ"ש זכר ונקבה בראם ויקרא את שמם אדם (בראשית ה׳:ב׳). ונפש אדם מן הנשים (במדבר ל״א:ל״ה), וזמ"ש במד' רבה (בראשית פרק כ"א) על שדה איש עצל עברתי זה אה"ר ועל כרם אדם זו חוה כשנאמר כתפארת אדם, וכת"י שם כתושבחת' אתתא. אבל שם איש אינו מציין רק הזכר, וכ"מ שבא שם איש מעטו את האשה אם לא שבא ריבוי להרבות גם אשה, כמו שדברנו ע"ז בפרטות בכ"מ:(ב) שם אדם אינו מציין הגדלות, כמ"ש ויקרא שמם אדם ביום הבראם, כי הוא שם העצם. וכמ"ש (נדה דף מ"ד) אדם בן יומו מטמא בנגעים דכתיב אדם כי יהיה בעור בשרו אדם כ"ש, ואמרו בסנהדרין (דף נז) ב"נ חייב על העוברים שנאמר שופך דם האדם באדם. לא כן שם איש מציין הגדלות וממעט קטן אם לא שבא ריבוי לרבותו, כמו שבארנו בכל הספר:(ג) שם איש שרשו יש, מורה שהוא יש ונמצא, וכולל במובנו הרחב כל יש ונמצא ולכן בא בהשאלה, על המלאכים, והאיש גבריאל (דניאל ט׳:כ״א), על הכרובים ופניהם איש אל אחיו, על בעלי חיים, שבעה שבעה איש ואשתו (בראשית ז׳:ב׳), ויאבק איש עמו מלאך היה (חולין דף צ' ע"ב, ב"ר פ' ע"ו זהר בא דף מ' ע"ב) וימצאהו איש זה גבריאל (ב"ר פפ"ד ובפר"א ובזהר וישב ובזהר שמות דף י"א ודף י"ט עי"ש), ובפ' משפטים (דף צ"ד). אית איש דאיתמר בי' ה' איש מלחמה ואית איש והאיש לבוש הבדים. אבל שם אדם מיוחד אל האדם לבדו, ובא מגביל נגד שם בהמה, מאדם עד בהמה (בראשית ו' ז' כ"ג, במד' ג' י"ג ובכ"מ), הסך משמן המשחה ע"ג בהמה פטור שנאמר על בשר אדם לא ייסך (כריתות ואו:), וכן בא מגביל נגד מלאכי השרת, והאיש משה ענו מאד מכל האדם ולא ממה"ש (אבות דר"נ פ"ט), ובירושלמי דיומא (פ"א) במעשה דשמעון הצדיק שהיה א' נכנס ויוצא עמו. מק' והא כתיב וכל אדם לא יהיה באהל מועד אפי' מה"ש שם מרבה ממלת כל מה"ש, [אבל שם אדם הוא שם העצם אל האדם לבדו, וכמ"ש לקמן סי' כ"ב, שהגם ששם זכר אינו כולל אנדרוגינוס מרבה אותו ממלת כל זכר, וכן מרבה שליל מן כל בהמה, שמלת כל מרבה אף מקצת אדם שהם מה"ש שכתיב בהן דמות פניהם פני אדם], ובב"ר (פ' כ"ז) כי יש אדם שעמלו בחכמה וכו' אר"י גדול כחן של נביאים שמדמין צורה ליוצרה וכ' ואשמע קול אדם. דמות כמראה אדם, ויש בזה כונה נכבדת אין פה מקומו:(ד) שם איש בא לחבר התואר אל המתואר, איש צדיק, איש תם, איש יודע ציד, איש מצרי, איש עברי, איש שעיר, איש חלק וכדומה. וכן בא לחבר הקנין אל הקונה. עבד איש, עולת איש, אשת איש, לא כן שם אדם לא נמצא רק אדם רשע (משלי יא ז, איוב כ' כט כז יג), אדם חנף (שם ל"ד), אדם בליעל (משלי ו' י"ב), אדם ערום (שם י"ב כ"ג), מאדם רע (תהלות ק"מ ב'), ובא על הכוונה, שהתעצם בו התואר בחלק האנושי שבו. כי יש רשע בצד חלק הבהמי שבו, בתאוה וכעס וכדומה, ויש רשע בחלק האנושי, בדבור ובמחשבת מינות ורשעה. ובמד' משלי, אדם בליעל זה המדבר לשון הרע, וכן לא בא על סמיכות הקנין רק על תכונות ומדות האדם, גאות אדם (משלי כ"ט כ"ג). בינת אדם (שם ל' ב'). וכדומה:(ה) שם איש בא לציין נושא סתמי. וישאלו איש לרעהו, ויאמרו איש אל אחיו, ולא יצדק אדם לרעהו. אבל שם אדם אינו מציין נושא סתמי, רק שם העצם. אם לא כשבא מגביל נגד מה שאינו אדם. כמו ויוכח לגבר עם אלוה ובן אדם לרעהו (איוב י"ז):(ו) ששם איש בא על הכללות: איש מכם, איש מזרעך, או בא בכפל איש איש מבני ישראל, איש איש מזרע אהרן, לא כן שם אדם לא נמצא על הכללות, רק פה שבא לדרוש כמ"ש בפנים. ומן הכללים האלה יפוזו נחלים רבים, כמו שכתבתי (מצורע ס' מ"ג) שבמקום שבא לחבר התואר אל המתואר אינו ממעט אשה. וכן בארתי בפ' צו (ס' פ"ז) שבמקום שבא ליחס הקנין אל הקונה אינו ממעט אשה. וכן בארתי (צו ס' צ"ג קדושים ס' כה נא בהר ס' ל"ב צ"ח) שבמקום שבא לציין נושא סתמי אינו ממעט אשה. וכן בארתי (קדושים ס' ג') ובכ"מ שבמקום שבא שם איש על הכללות אינו ממעט אשה, ויש בכל אחד גבולים ידועים יתבאר כ"א במקומו, הארתי חשכו וגליתי טעמו, לכו לחמו בלחמו ושתו יינו ומימו:(ז) מן הגדר הזה הוציאו חז"ל לפעמים לדרוש שם אדם על אדם הראשון: כמ"ש במד' הביאותיו בפנים אדם כי יקריב מה אה"ר וכו'. וחרשי' המה מאדם מאדם הראשון (ב"ר פכ"ד): בנגעי בני אדם בנוי דאדם קדמאה (שם), אשר בנו בני אדם, בנוי דאדם קדמאה (ב"ר פל"ח ובזהר נח דף ס': ודף ע"ה). ולא ישב אדם שם זה אה"ר (ברכות לא). ולא בינת אדם לי זה אה"ר (סנהדרין ע' רבה במדבר פ"י): והמה כאדם עברו ברית כאה"ר (סנהדרין ל"ח ב' ב"ר פי"ט מד' איכה א'). אכן כאדם תמותון כאה"ר (שמות רבה פל"ב במדבר רבה פ"ו): גאות אדם תשפילנו זה אה"ר (פסקתא פ' זיין במד' רבה פי"ג): ויחכם מכל האדם זה אה"ר (במד' רבה פי"ט פסקתא פי"ד ומד' קהלת): לא אביט אדם עוד זה אה"ר (במד' רבה פ' ו זהר נח דף ס"ו). וכשתעיין תראה כי רוב אלה הדרשות ציינו שם אדם שהוא שם המין כולו ר"ל מין האדם. ויחסוהו אל צור מחצבתם שהוא אה"ר שכלל בעצמו המין כולו, כמו שהמליצו זאת במאמרם אה"ר מסוף העולם עד סופו היה, ר"ל שהיה כולל שלמיות ותכונות המין כולו, וע"ז פי' בנגעי בני אדם ר"ל נגעים הדבוקים במין האדם, וחרשים המה מאדם שהאומניות שתול בטבע השכל המעשי, אכן כאדם תמותון שהמיתה כרוכה בטבע האדם, ולא ישב אדם שם שאין המקום ראוי לישוב מצד טבע האדם הכולל כמו ארץ ציה וצלמות אויר ארסי ומעופש, ומזה תדמה על השאר. או שפי' לפעמים דרך דרוש שהוא שם העצם, כמו גאות אדם שהיל"ל גאות איש, כי סמיכת הקנין יחובר תמיד בשם איש (כנ"ל ד') ודרשוהו על אדם הראשון שנשפל ע"י גאותו, ומזה תקיש על השאר:(ח) עוד כללו רבותינו דקברי עובדי מזלות וככבים אין מטמאין באהל (לדעת ר"ש) דכתיב אדם אתם אתם קרואים אדם וכו', (יבמות ס"א ב"מ קיד ב' כריתות דף ואו:), ושם דהסך משמן המשחה ע"ג כותי עובד מזלות פטור מה"ט, דכתיב על בשר אדם לא יסך וכ"ה רבה במדבר (פ' יוד) ודברים רבה (פ"א) ב"ר (פ' ל"ד) זהר בראשית (דף כ), ובהקדמת הזהר (דף ז) נגד בני אדם צדיקיא, ובפסיקתא הובא בילקוט תשא וישח אדם אלו ישראל: וכלל הזה הי' אבן מעמסה אל הנושאים אותו. שהלא אומר אמחה את האדם (וכו') מאדם עד בהמה (בראשית ו) ותהי הכינם באדם ובהמה (שמות ח׳:י״ג) שחין וכ' באדם ובבהמה (שם ט), בהפרידו בני אדם (דברים ל״ב:ח׳), יצא אדם לפעלו (תהלות קד), בקום עלינו אדם (שם קכד), ומצרים אדם ולא אל (ישעיהו ל״א:ג׳), ואתן אדם תחתיך (שם מג), ודומיהם רבים. וכבר התפלאו בזה בתוס' (יבמות סא עכו"ם ג' ב"ק ל"ח. ב"ב נ"ח. סנהדרין נ"ט). עיין שם:ועתה אחוך שמע לי, כבר אמרנו כי שם אדם נבדל מן שם איש, במה שמורה על גדרו המיוחד מצד שהוא אדם לא מצד שהוא יש ונמצא כיתר בע"ח שע"ז מורה שם איש, והנה המציאות הזה שבעבורו יקרא בשם אדם יהיה לפעמים מצד גופו, כמו שיבדלו המינים שור או כשב או עז איל וצבי ויחמור מצד בנין גופם שלפיהו כ"א בשם מיוחד יקרא, כן יקרא אדם מצד גופו שהוא בעל שתי ידים ניצב הקומה וכדומה שכבר יבדל בזה מיתר הבע"ח: ולפעמים יקבוהו בשם אדם מצד עצמות צורתו ונפשו האלהי' שבו ישכיל ויבחר לעשות טוב וצדק שמצד זה יקרא אדם באמת, כי מצד גופו הוא בהמה בתואר האדם, כמ"ש המורה כי חומר האדם הקרוב הוא חומר בע"ח הקרוב. ועתה בכל הציויים שבתורה שפרטה שם אדם כמו גבי צרעת וטומאת מת וסיכת שמן המשחה וכדומה, יפול ספק אם בא שם אדם בהבנתו המדויקת וכיון רק על מי שהוא אדם באמת כפי תנאי האדם שומר תורה ומצות ה', או בא בהבנה מורחבת כל שאינו בהמה שיקרא ג"כ בשם אדם בשלוח, אולם בזה כבר שמנו חק ולא יעבור כי התורה לא חתמה דבריה ומסתם נאמר שדברה בדיוק (כמ"ש באילת השחר כלל פ"ט עיי"ש), ור"ל אדם באמת, ולכן גדרו אתם קרואים אדם ואין וכו', שמי שאין לו דת אלקי ויתעב לעבוד גלולים וחמנים אינו רק בהמה בצורת אדם. אולם כל זה במקום שנוכל להסתפק שבא שם אדם בדוקא, אבל במקום שאנו רואים שדבר בדרך שלוח ושלא בדוקא כמו במקום שבא שם אדם מגביל נגד שם בהמה, מבואר שאינו מדבר רק הגבלת המין, ומכוין בשם אדם הפך הבהמה, וכל מי שאינו הולך על ארבע יכלול בשם אדם. כי הלא תראה שבכל אלה המקומות אומר תמיד אדם ובהמה ולא יאמר איש ובהמה, כי שם איש אינו מגביל נגד שם בהמה רק שם אדם (כנ"ל ג'), רק שני מקומות יצאו מן הכלל, לא יחרץ כלב לשונו למאיש ועד בהמה (שמות י"א ז'), אם בהמה אם איש לא יחי' (שם י"ט ג'), ושם אמרו חז"ל שמלאכי השרת נמצאו עמהם ביציאתם ממצרים, ועם ה' במתן תורה, ושם איש כולל גם המלאכים כנ"ל, ולכן בכ"מ שאומר אדם מגביל נגד בהמה, יכלול כל מי שאינו בהמה ולא ידבר מצד עצמות האדם רק בבחינת גופו, וכלל זה בארוהו רבותינו עצמם, שביבמות (שם) ובכריתות (שם) מקשה על הכלל דאין כתיים עובדי ככבים בכלל שם אדם. והכתיב ונפש אדם ששה עשר אלף. משום בהמה. והכתיב אשר יש בה הרבה משתים עשרה רבוא אדם, משום בהמה. ר"ל דכיון דכתיב אדם ובהמה רבה. בא אדם רק מגביל נגד בהמה, ובזה תבין מ"ש בספרא (פ' ערכין הובא בגיטין ל"ח ב') כל חרם אשר יחרם מאדם ובהמה. מאדם אלו עבדו ושפחתו הכנענים. שכיון דכתיב אדם ובהמה, בא אדם על כל מי שאינו בהמה וגם העבד הכנעני בכלל, ועי' בתוס' (נדה דף נז סד"ה ובנה), וכן בכ"מ שבא שם אדם בהגבלה. כמו ואתה אדם ולא אל. ומצרים אדם ולא אל. לולא ה' שהיה לנו בקום עלינו אדם, הוא רק מגביל אדם שאינו אל רק יצור אדמה. ובמד' (ב"ר פל"ג) פי' עיר קטנה וכ' ומצא בה איש מסכן וחכם וכ' על דור המבול ונח. ואדם לא זכר את המסכן. אמר הקב"ה לית אתון מנהרין לי' אנא מנהר לי'. שנא' ויזכר אלקים את נח, מישב שקרא בני דור ההוא בשם אדם בהגבלה נגד אלקי' שהוא זכרו. וכן במקום שבא על שם המין כולו כמו אשר יעשה אותם האדם וחי בהם. דרש בספרא (אחרי פרק י"ג משנה ב') ובסנהדרין (דף נ"ט) אפי' כותי ועוסק בתורה הרי הוא ככ"ג. כי הענין מוכח שבא על המין כולו, וכן ואתן אדם תחתך מבואר מן הענין שבא בהרחבה, אבל בכ"מ שאין הוכחה שבא בדרך השלוח אמרינן שבא בדוקא. ולכן אמר בזהר נשא דדחיל חטאין נקרא אדם, ובפ' יתרו מי שהוא בעל מצות נקרא אדם, ושם (דף קנג) ובמדבר (דף ר"מ) ודברים (עמוד רל"ז) ת"ח נקראו אדם, וכ"ז כשבא סתם אמרינן שבא בגדרו האמיתי אם הוא אדם כפי עצמותו האמיתי. ודברי חכמים כדרבונות, כל יקר בם צפונות. אמרו בחולין (דף ה') מן הבהמה להביא בני אדם שדומים לבהמה מכאן אמרו מקבלים קרבנות מפושעי ישראל וכו', ושם (ע"ב) וכל היכא דכתיב בהמה גריעותא הוא והכתיב אדם ובהמה תושיע ה' ואמר ר"י אמר רב אלו ב"א שהם ערומים בדעת כאדם ומשימים עצמם כבהמה, התם כתיב אדם ובהמה הכא בהמה לחודא כתיב. וכל היכא דכתיב אדם ובהמה מעליותא היא והא כתיב וזרעתי את בית ישראל זרע אדם וזרע בהמה (ופרש"י ואמר עליו בסוטה (דף כ"ב) אפילו לא קרא ולא שנה עליו הכתוב אומר וזרעתי זרע אדם וזרע בהמה), התם חלקי' קרא זרע אדם לחוד וזרע בהמה לחוד, ומי לא יתפלא על מאמר הזה שדומה כי פי' מ"ש מן הבהמה תקריבו הוא שהבהמה מביאה הקרבן והוא פושעי ישראל. וזה מביא לידי לעג. שהכתוב אומר מן הבהמה מן הבקר תקריבו שהיא תוקרב ותובא. ואיך יאמרו כדבר הזה אשר אין לו שחר. וביותר נפלא הפלפול ע"ז וכל היכא דכתיב בהמה גריעותא היא. והלא ק' פעמים ימצאו בהמה בכתוב שהוא גריעותא על בהמות שדה וחיתו יער. והקושיה השניה וכל היכא וכ' מעליותא היא והכתיב וכ' וכי לא מצאו כתובים הרבה שכתוב אדם ובהמה ביחד והוא גריעותא רק זה לבדו. אולם כל דבריהם כגחלי אש. שאחר שכתוב פה אדם כי יקריב יש לנו לאמר שכיון על שם אדם בהבנתו המדויקת רק אדם משכיל ושומר מצוה לא פושעי ישראל. וכמו שממעט מומר הי"ל למעט פושעי ישראל מן שם אדם, אך אחר ששם אדם בא פה מגביל אל שם בהמה, אדם כי יקריב מן הבהמה. שהאדם יתכפר ע"י קרבן בהמה, ממילא י"ל שגם הפושעי ישראל נכלל בשם אדם, כי נקרא אדם כל שאינו בהמה כנ"ל, וז"ש מן הבהמה מכאן שמקבלים קרבנות מפושעי ישראל. ר"ל ע"י שכתוב מן הבהמה שם אדם מוגבל נגד שם בהמה ואין ראי' למעט מן שם אדם פושעי ישראל. וכן מ"ש וזרעתי את בית ישראל זרע אדם וזרע בהמה מ"ש זרע אדם כולל כל שהוא אדם אף בלתי משכיל כל שאינו בהמה אחר שבא מגביל נגד שם בהמה. וע"ז הקשה וכל היכא דכתיב בהמה גריעותא ר"ל שע"י דכתיב בהמה בא שם אדם לגריעותא שדי כל שאינו בהמה. והכתיב אדם ובהמה תושיע ה' שג"כ שם אדם מגביל נגד שם בהמה ובכ"ז פי' רב יהודה א"ר ששם אדם זה בא למעלה שהם ערומים בדעת כאדם. ר"ל שהוא אדם באמת כפי צורתו. והשיב שרב יהודה לא מן שם אדם דריש זאת רק שהוא פי' מ"ש אדם ובהמה הוא שם מורכב. ר"ל אדם שהוא אדם ובהמה, פי' שהוא אדם אמתי מצד צורתו ומשים עצמו לענין צרכיו החומריים כבהמה שאינה מבקשת מותרות וצרכים הרבה. אדם כזה תושיע ה'. ולפ"ז מ"ש אדם ובהמה פי' אדם שהוא בהמה. והוי"ו הוא וי"ו הבאור. (כמו יין ושכר שפי' חז"ל יין בדרך שכרותו יין והוא שכר. נבלה וטרפה נבלה שיש במינה טרפה. ובב"ק (ד':) וכי תימא פרושי קמפרש מאי מבעה הבער). ומקשה שא"כ גם במ"ש וזרעתי את ב"י זרע אדם וזרע בהמה. הי"ל לפרש כן. שהוא שם מורכב זרע אדם שהוא בהמה. ומשיב שא"כ לא היה לו לכפול מלת זרע רק לכתוב זרע אדם ובהמה. וז"ש זרע חלקי' קרא: הנה הקימותי לך שמנה נסיכי בני אדם. וזאת תורת האדם. מלבד מה שבארתי עפי"ז בדרך הפשט בפי' ישעי' (ב ט יא. לא ח. מד יג) ובפי' נביאים וכתובים אשר לא ייצאו האהלה והמה בכתובים, ואם נתן לך ה' לב לדעת ועינים לראות, תראה כי דברי חז"ל שקולים בפלס ומאזנים. ואל תחצוב בורו' נשברים לשתות מי המרים אשר לא יכילו המים. כי בם תמצא מקור מים חיים:
+¹ כבר עמלו חכמי הלשון לתת גדרים והבדלים בין שם אדם ובין שם איש, אבל לא העמיקו בענין זה עד תכונתו. ואודיעך פה ראשי הדברים מאשר חזיתי בזה, ופרטי הענינים תמצא נפוץ על פני הספר במקדמות שונים, כבר כללו המדקדקים, כי בשם עצם (דהיינו השם שנקרא בו תיכף בעת הוייתו בין עצם כללי בין פרטי) לא נגזר בו לשון נקבה מלשון זכר וכן להפך, כמו בית שדה גפן תאנה וכדומה, אבל בשם התואר נאמר חכם חכמה כסיל כסילה ודומיהם, ובזה נכיר בשמות בעלי חיים איזהו שם העצם ואיזהו שם התואר, למשל גמל שפן חזיר יאמר לנקבה כמו לזכר, ארנבת יונה חסידה לזכר כמו לנקבה, כמו שכ' ר' יונה המדקדק הביאו הרד"ק, מפני שהם שמות עצמיים, אבל פר, כבש, לביא, הם שמות תארים. כי נמצא פרה כשבה לביאה, וכמ"ש חז"ל פר בן ג' שנים, ושמו העצמי שור כמ"ש שור בן יומו קרוי שור, ואל נמצא ממנו שם הנקבה שורה כי הוא שם עצם, והתבאר באילת השחר פרק ל"ג. עפ"ז נכיר בקל בין שני השמות האלה אדם איש, איזהו שם העצם ואיזה הוא שם התואר, שאחר ששם אדם לא נגזר ממנו שם אדמה, ידעינן שהוא שם העצם, ושם איש שנגזר ממנו שם אשה מובן שהוא שם התואר, מורה על שניו שלא נקרא איש עד בואו בשנים ידועים להיות איש באנשים, וע"כ נגזר ממנו שם אשה כמו מן פר פרה, ועפ"י הנחה זאת יעמדו כמה גדרים והבדלים בין שם אדם ושם איש, אשר בנו חכמי האמת עליהם מגדלים גבוהים, (הבלתי פורחים באויר כאשר חשבו נמהרי לב) רק מיוסדים על סגולת הלשון ומכונתיו: (א) שם אדם אינו מציין המין וכולל זכר ונקבה, כמ"ש זכר ונקבה בראם ויקרא את שמם אדם (בראשית ה׳:ב׳). ונפש אדם מן הנשים (במדבר ל״א:ל״ה), וזמ"ש במד' רבה (בראשית פרק כ"א) על שדה איש עצל עברתי זה אה"ר ועל כרם אדם זו חוה כשנאמר כתפארת אדם, וכת"י שם כתושבחת' אתתא. אבל שם איש אינו מציין רק הזכר, וכ"מ שבא שם איש מעטו את האשה אם לא שבא ריבוי להרבות גם אשה, כמו שדברנו ע"ז בפרטות בכ"מ: (ב) שם אדם אינו מציין הגדלות, כמ"ש ויקרא שמם אדם ביום הבראם, כי הוא שם העצם. וכמ"ש (נדה דף מ"ד) אדם בן יומו מטמא בנגעים דכתיב אדם כי יהיה בעור בשרו אדם כ"ש, ואמרו בסנהדרין (דף נז) ב"נ חייב על העוברים שנאמר שופך דם האדם באדם. לא כן שם איש מציין הגדלות וממעט קטן אם לא שבא ריבוי לרבותו, כמו שבארנו בכל הספר: (ג) שם איש שרשו יש, מורה שהוא יש ונמצא, וכולל במובנו הרחב כל יש ונמצא ולכן בא בהשאלה, על המלאכים, והאיש גבריאל (דניאל ט׳:כ״א), על הכרובים ופניהם איש אל אחיו, על בעלי חיים, שבעה שבעה איש ואשתו (בראשית ז׳:ב׳), ויאבק איש עמו מלאך היה (חולין דף צ' ע"ב, ב"ר פ' ע"ו זהר בא דף מ' ע"ב) וימצאהו איש זה גבריאל (ב"ר פפ"ד ובפר"א ובזהר וישב ובזהר שמות דף י"א ודף י"ט עי"ש), ובפ' משפטים (דף צ"ד). אית איש דאיתמר בי' ה' איש מלחמה ואית איש והאיש לבוש הבדים. אבל שם אדם מיוחד אל האדם לבדו, ובא מגביל נגד שם בהמה, מאדם עד בהמה (בראשית ו' ז' כ"ג, במד' ג' י"ג ובכ"מ), הסך משמן המשחה ע"ג בהמה פטור שנאמר על בשר אדם לא ייסך (כריתות ואו:), וכן בא מגביל נגד מלאכי השרת, והאיש משה ענו מאד מכל האדם ולא ממה"ש (אבות דר"נ פ"ט), ובירושלמי דיומא (פ"א) במעשה דשמעון הצדיק שהיה א' נכנס ויוצא עמו. מק' והא כתיב וכל אדם לא יהיה באהל מועד אפי' מה"ש שם מרבה ממלת כל מה"ש, [אבל שם אדם הוא שם העצם אל האדם לבדו, וכמ"ש לקמן סי' כ"ב, שהגם ששם זכר אינו כולל אנדרוגינוס מרבה אותו ממלת כל זכר, וכן מרבה שליל מן כל בהמה, שמלת כל מרבה אף מקצת אדם שהם מה"ש שכתיב בהן דמות פניהם פני אדם], ובב"ר (פ' כ"ז) כי יש אדם שעמלו בחכמה וכו' אר"י גדול כחן של נביאים שמדמין צורה ליוצרה וכ' ואשמע קול אדם. דמות כמראה אדם, ויש בזה כונה נכבדת אין פה מקומו: (ד) שם איש בא לחבר התואר אל המתואר, איש צדיק, איש תם, איש יודע ציד, איש מצרי, איש עברי, איש שעיר, איש חלק וכדומה. וכן בא לחבר הקנין אל הקונה. עבד איש, עולת איש, אשת איש, לא כן שם אדם לא נמצא רק אדם רשע (משלי יא ז, איוב כ' כט כז יג), אדם חנף (שם ל"ד), אדם בליעל (משלי ו' י"ב), אדם ערום (שם י"ב כ"ג), מאדם רע (תהלות ק"מ ב'), ובא על הכוונה, שהתעצם בו התואר בחלק האנושי שבו. כי יש רשע בצד חלק הבהמי שבו, בתאוה וכעס וכדומה, ויש רשע בחלק האנושי, בדבור ובמחשבת מינות ורשעה. ובמד' משלי, אדם בליעל זה המדבר לשון הרע, וכן לא בא על סמיכות הקנין רק על תכונות ומדות האדם, גאות אדם (משלי כ"ט כ"ג). בינת אדם (שם ל' ב'). וכדומה: (ה) שם איש בא לציין נושא סתמי. וישאלו איש לרעהו, ויאמרו איש אל אחיו, ולא יצדק אדם לרעהו. אבל שם אדם אינו מציין נושא סתמי, רק שם העצם. אם לא כשבא מגביל נגד מה שאינו אדם. כמו ויוכח לגבר עם אלוה ובן אדם לרעהו (איוב י"ז): (ו) ששם איש בא על הכללות: איש מכם, איש מזרעך, או בא בכפל איש איש מבני ישראל, איש איש מזרע אהרן, לא כן שם אדם לא נמצא על הכללות, רק פה שבא לדרוש כמ"ש בפנים. ומן הכללים האלה יפוזו נחלים רבים, כמו שכתבתי (מצורע ס' מ"ג) שבמקום שבא לחבר התואר אל המתואר אינו ממעט אשה. וכן בארתי בפ' צו (ס' פ"ז) שבמקום שבא ליחס הקנין אל הקונה אינו ממעט אשה. וכן בארתי (צו ס' צ"ג קדושים ס' כה נא בהר ס' ל"ב צ"ח) שבמקום שבא לציין נושא סתמי אינו ממעט אשה. וכן בארתי (קדושים ס' ג') ובכ"מ שבמקום שבא שם איש על הכללות אינו ממעט אשה, ויש בכל אחד גבולים ידועים יתבאר כ"א במקומו, הארתי חשכו וגליתי טעמו, לכו לחמו בלחמו ושתו יינו ומימו: (ז) מן הגדר הזה הוציאו חז"ל לפעמים לדרוש שם אדם על אדם הראשון: כמ"ש במד' הביאותיו בפנים אדם כי יקריב מה אה"ר וכו'. וחרשי' המה מאדם מאדם הראשון (ב"ר פכ"ד): בנגעי בני אדם בנוי דאדם קדמאה (שם), אשר בנו בני אדם, בנוי דאדם קדמאה (ב"ר פל"ח ובזהר נח דף ס': ודף ע"ה). ולא ישב אדם שם זה אה"ר (ברכות לא). ולא בינת אדם לי זה אה"ר (סנהדרין ע' רבה במדבר פ"י): והמה כאדם עברו ברית כאה"ר (סנהדרין ל"ח ב' ב"ר פי"ט מד' איכה א'). אכן כאדם תמותון כאה"ר (שמות רבה פל"ב במדבר רבה פ"ו): גאות אדם תשפילנו זה אה"ר (פסקתא פ' זיין במד' רבה פי"ג): ויחכם מכל האדם זה אה"ר (במד' רבה פי"ט פסקתא פי"ד ומד' קהלת): לא אביט אדם עוד זה אה"ר (במד' רבה פ' ו זהר נח דף ס"ו). וכשתעיין תראה כי רוב אלה הדרשות ציינו שם אדם שהוא שם המין כולו ר"ל מין האדם. ויחסוהו אל צור מחצבתם שהוא אה"ר שכלל בעצמו המין כולו, כמו שהמליצו זאת במאמרם אה"ר מסוף העולם עד סופו היה, ר"ל שהיה כולל שלמיות ותכונות המין כולו, וע"ז פי' בנגעי בני אדם ר"ל נגעים הדבוקים במין האדם, וחרשים המה מאדם שהאומניות שתול בטבע השכל המעשי, אכן כאדם תמותון שהמיתה כרוכה בטבע האדם, ולא ישב אדם שם שאין המקום ראוי לישוב מצד טבע האדם הכולל כמו ארץ ציה וצלמות אויר ארסי ומעופש, ומזה תדמה על השאר. או שפי' לפעמים דרך דרוש שהוא שם העצם, כמו גאות אדם שהיל"ל גאות איש, כי סמיכת הקנין יחובר תמיד בשם איש (כנ"ל ד') ודרשוהו על אדם הראשון שנשפל ע"י גאותו, ומזה תקיש על השאר: (ח) עוד כללו רבותינו דקברי עובדי מזלות וככבים אין מטמאין באהל (לדעת ר"ש) דכתיב אדם אתם אתם קרואים אדם וכו', (יבמות ס"א ב"מ קיד ב' כריתות דף ואו:), ושם דהסך משמן המשחה ע"ג כותי עובד מזלות פטור מה"ט, דכתיב על בשר אדם לא יסך וכ"ה רבה במדבר (פ' יוד) ודברים רבה (פ"א) ב"ר (פ' ל"ד) זהר בראשית (דף כ), ובהקדמת הזהר (דף ז) נגד בני אדם צדיקיא, ובפסיקתא הובא בילקוט תשא וישח אדם אלו ישראל: וכלל הזה הי' אבן מעמסה אל הנושאים אותו. שהלא אומר אמחה את האדם (וכו') מאדם עד בהמה (בראשית ו) ותהי הכינם באדם ובהמה (שמות ח׳:י״ג) שחין וכ' באדם ובבהמה (שם ט), בהפרידו בני אדם (דברים ל״ב:ח׳), יצא אדם לפעלו (תהלות קד), בקום עלינו אדם (שם קכד), ומצרים אדם ולא אל (ישעיהו ל״א:ג׳), ואתן אדם תחתיך (שם מג), ודומיהם רבים. וכבר התפלאו בזה בתוס' (יבמות סא עכו"ם ג' ב"ק ל"ח. ב"ב נ"ח. סנהדרין נ"ט). עיין שם: ועתה אחוך שמע לי, כבר אמרנו כי שם אדם נבדל מן שם איש, במה שמורה על גדרו המיוחד מצד שהוא אדם לא מצד שהוא יש ונמצא כיתר בע"ח שע"ז מורה שם איש, והנה המציאות הזה שבעבורו יקרא בשם אדם יהיה לפעמים מצד גופו, כמו שיבדלו המינים שור או כשב או עז איל וצבי ויחמור מצד בנין גופם שלפיהו כ"א בשם מיוחד יקרא, כן יקרא אדם מצד גופו שהוא בעל שתי ידים ניצב הקומה וכדומה שכבר יבדל בזה מיתר הבע"ח: ולפעמים יקבוהו בשם אדם מצד עצמות צורתו ונפשו האלהי' שבו ישכיל ויבחר לעשות טוב וצדק שמצד זה יקרא אדם באמת, כי מצד גופו הוא בהמה בתואר האדם, כמ"ש המורה כי חומר האדם הקרוב הוא חומר בע"ח הקרוב. ועתה בכל הציויים שבתורה שפרטה שם אדם כמו גבי צרעת וטומאת מת וסיכת שמן המשחה וכדומה, יפול ספק אם בא שם אדם בהבנתו המדויקת וכיון רק על מי שהוא אדם באמת כפי תנאי האדם שומר תורה ומצות ה', או בא בהבנה מורחבת כל שאינו בהמה שיקרא ג"כ בשם אדם בשלוח, אולם בזה כבר שמנו חק ולא יעבור כי התורה לא חתמה דבריה ומסתם נאמר שדברה בדיוק (כמ"ש באילת השחר כלל פ"ט עיי"ש), ור"ל אדם באמת, ולכן גדרו אתם קרואים אדם ואין וכו', שמי שאין לו דת אלקי ויתעב לעבוד גלולים וחמנים אינו רק בהמה בצורת אדם. אולם כל זה במקום שנוכל להסתפק שבא שם אדם בדוקא, אבל במקום שאנו רואים שדבר בדרך שלוח ושלא בדוקא כמו במקום שבא שם אדם מגביל נגד שם בהמה, מבואר שאינו מדבר רק הגבלת המין, ומכוין בשם אדם הפך הבהמה, וכל מי שאינו הולך על ארבע יכלול בשם אדם. כי הלא תראה שבכל אלה המקומות אומר תמיד אדם ובהמה ולא יאמר איש ובהמה, כי שם איש אינו מגביל נגד שם בהמה רק שם אדם (כנ"ל ג'), רק שני מקומות יצאו מן הכלל, לא יחרץ כלב לשונו למאיש ועד בהמה (שמות י"א ז'), אם בהמה אם איש לא יחי' (שם י"ט ג'), ושם אמרו חז"ל שמלאכי השרת נמצאו עמהם ביציאתם ממצרים, ועם ה' במתן תורה, ושם איש כולל גם המלאכים כנ"ל, ולכן בכ"מ שאומר אדם מגביל נגד בהמה, יכלול כל מי שאינו בהמה ולא ידבר מצד עצמות האדם רק בבחינת גופו, וכלל זה בארוהו רבותינו עצמם, שביבמות (שם) ובכריתות (שם) מקשה על הכלל דאין כתיים עובדי ככבים בכלל שם אדם. והכתיב ונפש אדם ששה עשר אלף. משום בהמה. והכתיב אשר יש בה הרבה משתים עשרה רבוא אדם, משום בהמה. ר"ל דכיון דכתיב אדם ובהמה רבה. בא אדם רק מגביל נגד בהמה, ובזה תבין מ"ש בספרא (פ' ערכין הובא בגיטין ל"ח ב') כל חרם אשר יחרם מאדם ובהמה. מאדם אלו עבדו ושפחתו הכנענים. שכיון דכתיב אדם ובהמה, בא אדם על כל מי שאינו בהמה וגם העבד הכנעני בכלל, ועי' בתוס' (נדה דף נז סד"ה ובנה), וכן בכ"מ שבא שם אדם בהגבלה. כמו ואתה אדם ולא אל. ומצרים אדם ולא אל. לולא ה' שהיה לנו בקום עלינו אדם, הוא רק מגביל אדם שאינו אל רק יצור אדמה. ובמד' (ב"ר פל"ג) פי' עיר קטנה וכ' ומצא בה איש מסכן וחכם וכ' על דור המבול ונח. ואדם לא זכר את המסכן. אמר הקב"ה לית אתון מנהרין לי' אנא מנהר לי'. שנא' ויזכר אלקים את נח, מישב שקרא בני דור ההוא בשם אדם בהגבלה נגד אלקי' שהוא זכרו. וכן במקום שבא על שם המין כולו כמו אשר יעשה אותם האדם וחי בהם. דרש בספרא (אחרי פרק י"ג משנה ב') ובסנהדרין (דף נ"ט) אפי' כותי ועוסק בתורה הרי הוא ככ"ג. כי הענין מוכח שבא על המין כולו, וכן ואתן אדם תחתך מבואר מן הענין שבא בהרחבה, אבל בכ"מ שאין הוכחה שבא בדרך השלוח אמרינן שבא בדוקא. ולכן אמר בזהר נשא דדחיל חטאין נקרא אדם, ובפ' יתרו מי שהוא בעל מצות נקרא אדם, ושם (דף קנג) ובמדבר (דף ר"מ) ודברים (עמוד רל"ז) ת"ח נקראו אדם, וכ"ז כשבא סתם אמרינן שבא בגדרו האמיתי אם הוא אדם כפי עצמותו האמיתי. ודברי חכמים כדרבונות, כל יקר בם צפונות. אמרו בחולין (דף ה') מן הבהמה להביא בני אדם שדומים לבהמה מכאן אמרו מקבלים קרבנות מפושעי ישראל וכו', ושם (ע"ב) וכל היכא דכתיב בהמה גריעותא הוא והכתיב אדם ובהמה תושיע ה' ואמר ר"י אמר רב אלו ב"א שהם ערומים בדעת כאדם ומשימים עצמם כבהמה, התם כתיב אדם ובהמה הכא בהמה לחודא כתיב. וכל היכא דכתיב אדם ובהמה מעליותא היא והא כתיב וזרעתי את בית ישראל זרע אדם וזרע בהמה (ופרש"י ואמר עליו בסוטה (דף כ"ב) אפילו לא קרא ולא שנה עליו הכתוב אומר וזרעתי זרע אדם וזרע בהמה), התם חלקי' קרא זרע אדם לחוד וזרע בהמה לחוד, ומי לא יתפלא על מאמר הזה שדומה כי פי' מ"ש מן הבהמה תקריבו הוא שהבהמה מביאה הקרבן והוא פושעי ישראל. וזה מביא לידי לעג. שהכתוב אומר מן הבהמה מן הבקר תקריבו שהיא תוקרב ותובא. ואיך יאמרו כדבר הזה אשר אין לו שחר. וביותר נפלא הפלפול ע"ז וכל היכא דכתיב בהמה גריעותא היא. והלא ק' פעמים ימצאו בהמה בכתוב שהוא גריעותא על בהמות שדה וחיתו יער. והקושיה השניה וכל היכא וכ' מעליותא היא והכתיב וכ' וכי לא מצאו כתובים הרבה שכתוב אדם ובהמה ביחד והוא גריעותא רק זה לבדו. אולם כל דבריהם כגחלי אש. שאחר שכתוב פה אדם כי יקריב יש לנו לאמר שכיון על שם אדם בהבנתו המדויקת רק אדם משכיל ושומר מצוה לא פושעי ישראל. וכמו שממעט מומר הי"ל למעט פושעי ישראל מן שם אדם, אך אחר ששם אדם בא פה מגביל אל שם בהמה, אדם כי יקריב מן הבהמה. שהאדם יתכפר ע"י קרבן בהמה, ממילא י"ל שגם הפושעי ישראל נכלל בשם אדם, כי נקרא אדם כל שאינו בהמה כנ"ל, וז"ש מן הבהמה מכאן שמקבלים קרבנות מפושעי ישראל. ר"ל ע"י שכתוב מן הבהמה שם אדם מוגבל נגד שם בהמה ואין ראי' למעט מן שם אדם פושעי ישראל. וכן מ"ש וזרעתי את בית ישראל זרע אדם וזרע בהמה מ"ש זרע אדם כולל כל שהוא אדם אף בלתי משכיל כל שאינו בהמה אחר שבא מגביל נגד שם בהמה. וע"ז הקשה וכל היכא דכתיב בהמה גריעותא ר"ל שע"י דכתיב בהמה בא שם אדם לגריעותא שדי כל שאינו בהמה. והכתיב אדם ובהמה תושיע ה' שג"כ שם אדם מגביל נגד שם בהמה ובכ"ז פי' רב יהודה א"ר ששם אדם זה בא למעלה שהם ערומים בדעת כאדם. ר"ל שהוא אדם באמת כפי צורתו. והשיב שרב יהודה לא מן שם אדם דריש זאת רק שהוא פי' מ"ש אדם ובהמה הוא שם מורכב. ר"ל אדם שהוא אדם ובהמה, פי' שהוא אדם אמתי מצד צורתו ומשים עצמו לענין צרכיו החומריים כבהמה שאינה מבקשת מותרות וצרכים הרבה. אדם כזה תושיע ה'. ולפ"ז מ"ש אדם ובהמה פי' אדם שהוא בהמה. והוי"ו הוא וי"ו הבאור. (כמו יין ושכר שפי' חז"ל יין בדרך שכרותו יין והוא שכר. נבלה וטרפה נבלה שיש במינה טרפה. ובב"ק (ד':) וכי תימא פרושי קמפרש מאי מבעה הבער). ומקשה שא"כ גם במ"ש וזרעתי את ב"י זרע אדם וזרע בהמה. הי"ל לפרש כן. שהוא שם מורכב זרע אדם שהוא בהמה. ומשיב שא"כ לא היה לו לכפול מלת זרע רק לכתוב זרע אדם ובהמה. וז"ש זרע חלקי' קרא: הנה הקימותי לך שמנה נסיכי בני אדם. וזאת תורת האדם. מלבד מה שבארתי עפי"ז בדרך הפשט בפי' ישעי' (ב ט יא. לא ח. מד יג) ובפי' נביאים וכתובים אשר לא ייצאו האהלה והמה בכתובים, ואם נתן לך ה' לב לדעת ועינים לראות, תראה כי דברי חז"ל שקולים בפלס ומאזנים. ואל תחצוב בורו' נשברים לשתות מי המרים אשר לא יכילו המים. כי בם תמצא מקור מים חיים:
 
 
 ###### Malbim on Leviticus, Vayikra 11:1
@@ -1331,7 +997,7 @@ footnotes:
 יקריב..קרבן: מבואר אצלנו כי בכל מקום שבא שם הפעל מוסף אל הפעל בא לדרוש. ובארנו דרכי חז"ל בתורה אור. ואחד מנתיבותיהם כי השם מורה שהדבר כבר ישנו במציאות ולכן בשם יקרא. וזה הפך הפעל, שהדבר מתנענע לצאת אל המציאות ולהתפעל. ועל כן מורה שדבר קדם לו, מציאות קודם הפעולה, שכבר הוא "קרבן" לפני ההקרבה. וזהו שפירשו שיקדים הקדשו להקרבתו. ומה שאמרו בנדרים (דף ט) שהלל היה מביא כבשתו כשהוא חולין לעזרה ומקדישה, פירש הר"ן שם שהיה מקדישה בפתח העזרה ¹
 
 footnotes:
-¹ כתב הראב"ע (פרשה שמות) וז"ל דע כי כל הפעלים עוברים או עתידים שם הפעל בכחם, פי' שם נגזר מן הפעל שהוא חסר הוא נשמע מכח הפעלים. כמו והנה ברכת ברך, וברך ולא אשיבנה. והטעם, וברך ברכה, וככה וברוב יועצים תקום, והשלם תקום עצה. וכ"כ הרד"ק במכלול (ד"פ דף מ"ד) וז"ל ואחר אשר נגזר הפעל מן השם כשיאמר הפעולה א"צ להזכיר השם, כי בפעולה הוא השם, כמו שתאמר שמר, אמר, אצ"ל השמירה והמאמר, אלא שלפעמים בא כן והוא תוספת באור, או בא כן לחזק הפעולה, כמו קצף ה' על אבותיכם קצף, ר"ל קצף גדול. וכן טבוח טבח. ומעלה מעל. יצנפך צנפה בצוע בצע. מהמטר עליו מטר. בוגדי בגד. עשקו עשק. גזלו גזל. שערו שער. יבושו בושת. ויצום דוד צום, ומשול משל. מזריע זרע. והדומים להם. עכ"ד: אבל חז"ל על דרכיהם נגה אור ולא נמשש כעור באפלה. ויש בזה גדרים מיוחדים מיוסדים על יסודי המליצה:דרך א: הנה יש הבדל בין השם ובין הפעל. כי הפעל מורה שהפועל עוסק להוציא הדבר אל המציאות. והשם מורה שהדבר כבר נמצא במציאות ונקרא בשם. ולפ"ז בעת הפעולה א"א שיקרא בשם. וכשימצא השם עם הפעולה מורה שכבר היה לו מציאות קודם הפעולה. כמ"ש בברכות (דף י"ח) יומת המת. חי הוא, אלא המת מעיקרא. ובירושלמי (פרק היה קורא) כי לא אחפץ במות המת וכי המת מת, אלא אלו הרשעים שקרוים מתים, כי בעת פעולת המיתה לא יצדק לקראו כבר בשם מת. ובשבת (דף ל"ב) כי יפול הנופל ראוי זה ליפול מששת ימי בראשית שהרי עדיין לא נפל וקראו נופל. ומהר"ש ארקוואלטי בספר ערוגת הבושם (פרק כ"ד) כתב. ופעמים ינתן שם ותואר מה לנושא ע"ש סופו. עפ"י שני עדים יומת המת. ובגדי ערומים תפשיט. ותקח הבצק ותלש. קחי ריחים וטחני קמח. אבל חז"ל תפסו את הפשט בכ"מ, כמבואר אצלינו שיסודי הדרוש נשענים על פשטות הפשט. ואמר במד' איכה (פ' ממרום שלח אש) קחי ריחים וטחני קמח הא כל עמא טחנין חטין וא"א וטחני קמח וכו', אלא קמחא טחינא טחנית קרתא יקידתא אוקידתא וכו', והובא בסנהדרין דף צ"ו ובברכות (דף נ"ה) אר"י אין הקב"ה נותן חכמה אלא למי שיש בו חכמה שנא' יהב חכמתא לחכימין, וכן במד' קהלת (פ' כל הנחלים) לא הוה צריך קרא למימר אלא יהב חכמתא ללא חכימין וכו', וע"ז נבנה גם הדרוש בספרא פה, אחר שאמר יקריב קרבן מורה שכבר הוא קרבן ר"ל הקדש קודם הקרבתו. ובחולין (דף צ"א) וטבוח טבח פרע להם בית השחיטה. פירשו טבוח שנית ופרע את הטבח ר"ל בית השחיטה הטבוח. ובנדרים (דף י"ג) כי ידור נדר עד שידור בדבר הנדור. ושם (דף ג') נזיר להזיר שהנזירות חל על נזירות. ושם (דף ל"ט) אם בריאה יברא ה' אם בריאה מוטב ואם לאו יברא ה'. ובספרא אמור (פ"ד מ"ד) ויבמות (דף כ"ף) ושמרו את משמרתי עשו משמרת למשמרתי. וישב ממנו שבי (במדבר כ"ף) פרש"י עפ"י המד' אינה אלא שפחה אחת, ר"ל ששבו מה שהיה שבי כבר. ובב"ר (פ' ס"ב) ולבני הפלגשים נתן אברהם מתנות שם טומאה מסר להם. ר"ל נתן דבר שעומד לתתו ושלא לעכבה אצלו. ושם (פס"ו) ויזד יעקב נזיד תבשיל של עדשים לנחם אבל. ר"ל העומד לנזיד ומיוחד לכך. כל אלה הדרשות מיוסדות על כלל הזה, שהשם מורה על דבר העומד במציאות טרם העשות הפעל לא על הדבר המתהוה בעת עסק הפעולה שזה עומד בין המציאות וההעדר ושמו פלאי עדיין עד גמר הפעולה:דרך ב: לפעמים יפרשו שבא השם להגביל את הפעל ולתת בו גבול וגדר, וזה בכמה אופנים:(א) לפעמים בא להגביל כמות הפעל, וזה בפעלים הבלתי מוגבלים בכמות ויצויר יעשו פעם אחר פעם, ובא השם לבאר שיעשו רק פעם אחד. כמ"ש בספרא (צו פרק ט"ז מ"ב) להניף תנופה, אחת ולא שתים. כי פעל הניף אינו גודר כמה פעמים יניף, והשם היחיד גודר שיהיה רק תנופה אחת. וכן אמרו בספרא (אמור פ"א מ"א) ובמכות (ד כ) לא יקרחו קרחה לחייב על כל קרחה וקרחה, ובספרא (שם) לא ישרטו שרטת לחייב ע"כ שריטה ושריטה.(ב) ולפעמים בא השם להגביל איכות הפעל, שלפעמים מושג הפעל רחב וכולל יותר מן השם, כמ"ש בספרא (אמור פרשה יו"ד משנה ד') וקצרתם את קצירה ולא הקטניות ולא השחת. שפעל קוצר כולל כל שעושה בו פעולת הקצירה אבל בשם קציר לא נקראת רק התבואה לבד. ובגמ' (סוטה כ"ג ב"ק לח: הוריות יוד) אר"י אין הקב"ה מקפח שכר בריה וכו' דאלו בכירה וכו' אמר הקב"ה אל תתגר בם מלחמה מלחמה הוא דלא הא אנגריא עביד בהו. צעירה וכו' אמר אל תתגר בם כלל אפי' אנגריא לא, ובביצה (דף י"ט) וחגותם אותו חג לה' ממעט לב"ש עולת ראי', שפעל וחגותם כולל, ושם חג פורט רק החגיגה:דרך ג: ובמקום שהשם והפעל שוים בגדרם פי' תמיד שהשם בא להוסיף ולרבות איזה דבר, כמ"ש בספרא (בהר פ"ג מ"א) וכי תמכרו א"ל אלא קרקעות מנין לרבות כל דבר ת"ל ממכר, ושם (ויקרא דבורא דחובה פרשה י"א משנה ה' ו' ז') כי תמעול מעל ריבה, ושם (פכ"ב משנה ט') תשלומי כפל וכ' מנין ת"ל ומעלה מעל ריבה. ובספרי זוטא הובא בילקוט נשא ומעלה מעל דגזל הגר לרבות הנשבע בשם לשקר והמקלל. ובנדרים (דף ג). נזיר להזיר לעשות כנויי נזירות כנזירות וידות נזירות כנזירות, וכן לקמן סי' כף, ובכ"מ: וכ"ש במקום שבא איזה גדר בהשם שאז מדרך הלשון שיבא השם עם הפעל לבארו, וינגע ה' את פרעה נגעים גדולים. וירח את ריח בגדיו. ויחרד יצחק חרדה גדולה. ויצעק צעקה גדולה. ואראה את המראה הגדול הזה. וכדומה. ואמרו חז"ל (ספרי פ' תצא ובב"מ דף קט"ו) כי תשיא א"ל אלא מלוה מנין לרבות שכר שכיר והקפת חנות, ת"ל משאת מאומה. וכן כשבא השם בכינוי כמ"ש ביומא (דף פ"א) א"ל (שמוסיפים מחול אל הקדש) אלא יוהכ"פ שבתות ויו"ט מנין, ת"ל תשבתו שבתכם הא למדת כ"מ שנאמר שבת מוסיפים מחול על הקדש. ואמר בספרי (תבא ס' ש"ב) א"ל אלא מעשר עני שבו דבר הכתוב שאר מעשרות מנין ת"ל את כל מעשר תבואתך ריבה. ולפעמים קבלו בו איזה היקש, כמ"ש (בספרי תצא ס' רס"ד ור"ה דף ה') כי תדור נדר נדבה מנין נאמר כאן נדר ונאמר להלן נדר וכו'. ובספרא פ' ערכין (פרשה ג' משנה ג') עיי"ש: ולפעמים ידרשו בו דרושים אגדיים, וישטחו להם שטוח מענין שחיטה (יומא דף ע"ה). וידר יעקב נדר לאמר, לאמר לדורות שיהיו נודרים בעת צרה. (ב"ר פ' ע'), פי' לאמר נדר, לאמר שינדרו, (ועיין באילת השחר ס' ל"ו ל"ז ציינתי דרושי הספרא בזה) ושמת לבך בכללים שבארתי בענין קדימת המקור אל הפעל, שהגם שהוא דרך הלשון בכ"ז דרשוהו כפי משמעותו, וזה תלוי בפלוגתא אי דברה תורה כלשון בני אדם כמ"ש שם בפרטות וכן כאן. כמ"ש בנדרים (דף ג') מ"ש גבי נזירות דכתיב נזיר להזיר גבי נדרים נמי הא כתיב לנדור נדר אי כתב נדר לנדור כמו דכתיב נזיר להזיר כדקאמרת. השתא דכתיב לנדור נדר ד"ת כלשון ב"א. הניחא למ"ד ד"ת כלשון ב"א אלא למ"ד לא ד"ת כלשון ב"א וכו' דריש לה לעשות ידות נדרים כנדרים. ונזיר להזיר דרש שהנזירות חל על נזירות::
+¹ כתב הראב"ע (פרשה שמות) וז"ל דע כי כל הפעלים עוברים או עתידים שם הפעל בכחם, פי' שם נגזר מן הפעל שהוא חסר הוא נשמע מכח הפעלים. כמו והנה ברכת ברך, וברך ולא אשיבנה. והטעם, וברך ברכה, וככה וברוב יועצים תקום, והשלם תקום עצה. וכ"כ הרד"ק במכלול (ד"פ דף מ"ד) וז"ל ואחר אשר נגזר הפעל מן השם כשיאמר הפעולה א"צ להזכיר השם, כי בפעולה הוא השם, כמו שתאמר שמר, אמר, אצ"ל השמירה והמאמר, אלא שלפעמים בא כן והוא תוספת באור, או בא כן לחזק הפעולה, כמו קצף ה' על אבותיכם קצף, ר"ל קצף גדול. וכן טבוח טבח. ומעלה מעל. יצנפך צנפה בצוע בצע. מהמטר עליו מטר. בוגדי בגד. עשקו עשק. גזלו גזל. שערו שער. יבושו בושת. ויצום דוד צום, ומשול משל. מזריע זרע. והדומים להם. עכ"ד: אבל חז"ל על דרכיהם נגה אור ולא נמשש כעור באפלה. ויש בזה גדרים מיוחדים מיוסדים על יסודי המליצה: דרך א: הנה יש הבדל בין השם ובין הפעל. כי הפעל מורה שהפועל עוסק להוציא הדבר אל המציאות. והשם מורה שהדבר כבר נמצא במציאות ונקרא בשם. ולפ"ז בעת הפעולה א"א שיקרא בשם. וכשימצא השם עם הפעולה מורה שכבר היה לו מציאות קודם הפעולה. כמ"ש בברכות (דף י"ח) יומת המת. חי הוא, אלא המת מעיקרא. ובירושלמי (פרק היה קורא) כי לא אחפץ במות המת וכי המת מת, אלא אלו הרשעים שקרוים מתים, כי בעת פעולת המיתה לא יצדק לקראו כבר בשם מת. ובשבת (דף ל"ב) כי יפול הנופל ראוי זה ליפול מששת ימי בראשית שהרי עדיין לא נפל וקראו נופל. ומהר"ש ארקוואלטי בספר ערוגת הבושם (פרק כ"ד) כתב. ופעמים ינתן שם ותואר מה לנושא ע"ש סופו. עפ"י שני עדים יומת המת. ובגדי ערומים תפשיט. ותקח הבצק ותלש. קחי ריחים וטחני קמח. אבל חז"ל תפסו את הפשט בכ"מ, כמבואר אצלינו שיסודי הדרוש נשענים על פשטות הפשט. ואמר במד' איכה (פ' ממרום שלח אש) קחי ריחים וטחני קמח הא כל עמא טחנין חטין וא"א וטחני קמח וכו', אלא קמחא טחינא טחנית קרתא יקידתא אוקידתא וכו', והובא בסנהדרין דף צ"ו ובברכות (דף נ"ה) אר"י אין הקב"ה נותן חכמה אלא למי שיש בו חכמה שנא' יהב חכמתא לחכימין, וכן במד' קהלת (פ' כל הנחלים) לא הוה צריך קרא למימר אלא יהב חכמתא ללא חכימין וכו', וע"ז נבנה גם הדרוש בספרא פה, אחר שאמר יקריב קרבן מורה שכבר הוא קרבן ר"ל הקדש קודם הקרבתו. ובחולין (דף צ"א) וטבוח טבח פרע להם בית השחיטה. פירשו טבוח שנית ופרע את הטבח ר"ל בית השחיטה הטבוח. ובנדרים (דף י"ג) כי ידור נדר עד שידור בדבר הנדור. ושם (דף ג') נזיר להזיר שהנזירות חל על נזירות. ושם (דף ל"ט) אם בריאה יברא ה' אם בריאה מוטב ואם לאו יברא ה'. ובספרא אמור (פ"ד מ"ד) ויבמות (דף כ"ף) ושמרו את משמרתי עשו משמרת למשמרתי. וישב ממנו שבי (במדבר כ"ף) פרש"י עפ"י המד' אינה אלא שפחה אחת, ר"ל ששבו מה שהיה שבי כבר. ובב"ר (פ' ס"ב) ולבני הפלגשים נתן אברהם מתנות שם טומאה מסר להם. ר"ל נתן דבר שעומד לתתו ושלא לעכבה אצלו. ושם (פס"ו) ויזד יעקב נזיד תבשיל של עדשים לנחם אבל. ר"ל העומד לנזיד ומיוחד לכך. כל אלה הדרשות מיוסדות על כלל הזה, שהשם מורה על דבר העומד במציאות טרם העשות הפעל לא על הדבר המתהוה בעת עסק הפעולה שזה עומד בין המציאות וההעדר ושמו פלאי עדיין עד גמר הפעולה: דרך ב: לפעמים יפרשו שבא השם להגביל את הפעל ולתת בו גבול וגדר, וזה בכמה אופנים: (א) לפעמים בא להגביל כמות הפעל, וזה בפעלים הבלתי מוגבלים בכמות ויצויר יעשו פעם אחר פעם, ובא השם לבאר שיעשו רק פעם אחד. כמ"ש בספרא (צו פרק ט"ז מ"ב) להניף תנופה, אחת ולא שתים. כי פעל הניף אינו גודר כמה פעמים יניף, והשם היחיד גודר שיהיה רק תנופה אחת. וכן אמרו בספרא (אמור פ"א מ"א) ובמכות (ד כ) לא יקרחו קרחה לחייב על כל קרחה וקרחה, ובספרא (שם) לא ישרטו שרטת לחייב ע"כ שריטה ושריטה. (ב) ולפעמים בא השם להגביל איכות הפעל, שלפעמים מושג הפעל רחב וכולל יותר מן השם, כמ"ש בספרא (אמור פרשה יו"ד משנה ד') וקצרתם את קצירה ולא הקטניות ולא השחת. שפעל קוצר כולל כל שעושה בו פעולת הקצירה אבל בשם קציר לא נקראת רק התבואה לבד. ובגמ' (סוטה כ"ג ב"ק לח: הוריות יוד) אר"י אין הקב"ה מקפח שכר בריה וכו' דאלו בכירה וכו' אמר הקב"ה אל תתגר בם מלחמה מלחמה הוא דלא הא אנגריא עביד בהו. צעירה וכו' אמר אל תתגר בם כלל אפי' אנגריא לא, ובביצה (דף י"ט) וחגותם אותו חג לה' ממעט לב"ש עולת ראי', שפעל וחגותם כולל, ושם חג פורט רק החגיגה: דרך ג: ובמקום שהשם והפעל שוים בגדרם פי' תמיד שהשם בא להוסיף ולרבות איזה דבר, כמ"ש בספרא (בהר פ"ג מ"א) וכי תמכרו א"ל אלא קרקעות מנין לרבות כל דבר ת"ל ממכר, ושם (ויקרא דבורא דחובה פרשה י"א משנה ה' ו' ז') כי תמעול מעל ריבה, ושם (פכ"ב משנה ט') תשלומי כפל וכ' מנין ת"ל ומעלה מעל ריבה. ובספרי זוטא הובא בילקוט נשא ומעלה מעל דגזל הגר לרבות הנשבע בשם לשקר והמקלל. ובנדרים (דף ג). נזיר להזיר לעשות כנויי נזירות כנזירות וידות נזירות כנזירות, וכן לקמן סי' כף, ובכ"מ: וכ"ש במקום שבא איזה גדר בהשם שאז מדרך הלשון שיבא השם עם הפעל לבארו, וינגע ה' את פרעה נגעים גדולים. וירח את ריח בגדיו. ויחרד יצחק חרדה גדולה. ויצעק צעקה גדולה. ואראה את המראה הגדול הזה. וכדומה. ואמרו חז"ל (ספרי פ' תצא ובב"מ דף קט"ו) כי תשיא א"ל אלא מלוה מנין לרבות שכר שכיר והקפת חנות, ת"ל משאת מאומה. וכן כשבא השם בכינוי כמ"ש ביומא (דף פ"א) א"ל (שמוסיפים מחול אל הקדש) אלא יוהכ"פ שבתות ויו"ט מנין, ת"ל תשבתו שבתכם הא למדת כ"מ שנאמר שבת מוסיפים מחול על הקדש. ואמר בספרי (תבא ס' ש"ב) א"ל אלא מעשר עני שבו דבר הכתוב שאר מעשרות מנין ת"ל את כל מעשר תבואתך ריבה. ולפעמים קבלו בו איזה היקש, כמ"ש (בספרי תצא ס' רס"ד ור"ה דף ה') כי תדור נדר נדבה מנין נאמר כאן נדר ונאמר להלן נדר וכו'. ובספרא פ' ערכין (פרשה ג' משנה ג') עיי"ש: ולפעמים ידרשו בו דרושים אגדיים, וישטחו להם שטוח מענין שחיטה (יומא דף ע"ה). וידר יעקב נדר לאמר, לאמר לדורות שיהיו נודרים בעת צרה. (ב"ר פ' ע'), פי' לאמר נדר, לאמר שינדרו, (ועיין באילת השחר ס' ל"ו ל"ז ציינתי דרושי הספרא בזה) ושמת לבך בכללים שבארתי בענין קדימת המקור אל הפעל, שהגם שהוא דרך הלשון בכ"ז דרשוהו כפי משמעותו, וזה תלוי בפלוגתא אי דברה תורה כלשון בני אדם כמ"ש שם בפרטות וכן כאן. כמ"ש בנדרים (דף ג') מ"ש גבי נזירות דכתיב נזיר להזיר גבי נדרים נמי הא כתיב לנדור נדר אי כתב נדר לנדור כמו דכתיב נזיר להזיר כדקאמרת. השתא דכתיב לנדור נדר ד"ת כלשון ב"א. הניחא למ"ד ד"ת כלשון ב"א אלא למ"ד לא ד"ת כלשון ב"א וכו' דריש לה לעשות ידות נדרים כנדרים. ונזיר להזיר דרש שהנזירות חל על נזירות::
 
 
 ###### Malbim on Leviticus, Vayikra 14:1
@@ -4948,7 +4614,7 @@ footnotes:
 **לפני השם אל פני המזבח:** הנה בארתי בתורה אור דבכל מקום דכתיב "לפני יהו-ה" מבארים לפי הסברה; המקום היותר קרוב לפני ה' מאשר היה בתחלה. ואחר שכבר כתב בפר' מנחות "והקריבה אל הכהן והגישה אל המזבח", ולא היה צריך לשְנות הדבר פה רק לקבוע המקום (כמ"ש במנחות (דף יט:)) - ממילא הייתי מפרש שהוא במערב. כי אם פירושו במזרח המזבח לא היה צריך לשנותו פה, שזה נדע ממה שכתב "והגישה אל המזבח" שהוא לכל הפחות במזרח. ועל כרחך ש"לפני השם" דפה הוא יותר פנימי ממזרח והוא צד מערב. וממה שכתב "אל פני המזבח" משמע שיגישנה בדרום שבו הכבש כמו שבארתי זאת בויקרא (סימן סה) באורך. ועל כן אמר בספרא (מובא בזבחים (דף סג:) ומנחות (דף יט:) וסוטה (דף יד:)) שיגישנה בקרן דרומית מערבית. כי לרבנן המזבח ממוצע באמצע העזרה (כדעת ר' יהודה סתמא דספרא שאמר כן בספרא ויקרא מכלתא דנדבה פ"ז מ"א), ובזה מקיים שניהם. [ובגמרא גריס "מגישה בקרן מערבית דרומית כנגד חודה של קרן ודיו" וכן צריך לגרוס פה. ומפרש בסוטה שמה שכתוב "ודיו" רצונו לומר שאין צריך לקרב הסולת עצמו אל המזבח רק די בהגשת הכלי שבו הסולת] ודעת ר"א כר' יוסי הגלילי דכולה מזבח בצפון קאי ולדידיה גם סוף קרן דרומית הוא מגביל "לפני השם" כי הוא הקרוב יותר לצד מערב.¹
 
 footnotes:
-¹ דע שלפני ה' הנאמר בתורה אין מקומו שוה בכ"מ כי מצאנוה שמציין המקום היותר מקודש שהוא קה"ק. כמ"ש בספרא שמיני (פ"א מל"ד ובסנהדרין נב) ותצא אש מלפני ה' מבית קה"ק. ובפ' אחרי (פ"ג מ"י וביומא נג) ונתן את הקטורת על האש לפני ה' שלא יתקן מבחוץ ויכניס. ומצאנוהו על כלל ירושלים ואכלתם שם לפני ה' אלהיכם. כי אם לפני ה' אלהיך תאכלנו (דברים י״ב:י״ח) ומעשר ובכור ונר' נ נאכלים בכל העיר. וכן במעשר שני (שם יד כג) ואכלת שם לפני ה' אלהיך. למד בספרי (פסקא קו) ובתמורה (דף כא) דאינו נאכל אלא לפנים מן החומה. וברוב פעמים יכוין על ההיכל וגם בזה אינו תמיד במקום אחד. כי לפעמים ירצה כלל ההיכל בכ"מ שהוא. כמו במ"ש בבגדי כהונה ונשא אהרן את שמותם לפני ה'. (שמות כ״ח:י״ב וכן שם פסוק למד לה לח) ר"ל בהיכל. שאף לדעת הראב"ד (פ"ח מה' כלי המקדש ופ"ח מה' כלאים) שמותר ללבוש ב"כ אף שלא בשעת עבודה. מ"מ מבואר בתוספתא סוף כלאים וביומא (דף מח) דב"כ ובגדי כ"ג היוצא בהן למדינה אסור. ולפעמים יכוין על צד מזרח המזבח. כמו בתנופה שנז' תמיד לפני ה' ובאר בספרא (צו פט"ז מ"ג ומצורע פרשה ג מ"ז) ומנחות (דף סא) ובספרי נשא (פסקא) שהוא במזרח. ולפעמים יכוין על צד צפון המזבח כמו בעולה ובחמשת מיני החטאת שנז' ושחט לפני ה' והוא בצפון. ולפעמים יכוין על צד מערב המזבח. כמ"ש בספרא פה לפני ה' יכול במערב. וכן במ"ש במנורה יערך לפני ה' פי' במנחות (דף צח) ובכ"מ שהוא במערב. וכן במ"ש ולקח מלא המחתה גחלי אש מעל המזבח לפני ה' פי' בספרא אחרי (פ"ג מ"ה וביומא דף מה) שהוא מצד מערב. ולפעמים יכוין על שער המזרחי של עזרה שהוא שער נקנור שלא נתקדש בקדושת עזרה כמ"ש בסוטה (דף יד) ששם היו משקין את הסוטות ומטהרין את המצורעים דכתיב בהו לפני ה' וכן במ"ש בשני השעירים והעמיד אותם לפני ה' פי' בספרא שם בשער נקנור:ולהבנת הדבר הזה תדע כי בקדושה מדרגות מדרגות יש כמ"ש (בפ"ק דכלים) עשר קדושות וכו' ירושלים מקודש ממנו הר הבית מקודש ממנו וכו' ק"ק מקודש מכולם. ויציירו הכתובים שה' שוכן בקדש בין שני בדי הארון ומשם תתנוצץ ההארה דרך מסכים ולבושים וחלונות מדרגה אחר מדרגה וכל הקרוב יותר הוא יותר לפני ה' בערך הרחוק ממנו מבית קה"ק. ובכ"ז כבר יצדק לפני ה' על ירושלים כולה בערך כלל א"י ויצדק יותר על עזרת ישראל בערך ירושלים ועל עזרת כהנים בערך מה שאחריו וכן כולם. ומן הסברה נדרש בכ"מ לפי ענינו. וכן תמצא שעמ"ש (דברים י״ב:ז׳) ואכלתם שם לפני ה' אלהיכם אומר בספרי (פסקא סד) במחיצה. ר"ל כי שם חשב חטאת ואשמות שנאכלים בעזרה עם נו"נ שנאכלים בכל העיר. וע"כ פי' לפני ה' כ"א במחיצתו (ומיושב קו' התוס' זבחים דף נו ע"ב) ולכן בכ"מ שלולא דברי הכתוב היינו טועים שהוא בחוץ מפרשינן לפני ה' בכל העזרה כמו בסמיכה שאמר תמיד לפני ה' והוא בכ"מ בעזרה וכן בב"כ שבא להוציא שלא יהיה חוץ למקדש. וכן במצורע ידעינן שהוא בשער נקנור דאסור לכנס בטומאה. וכן בסוטה א"א שיפרע ראשה במקדש. ולכן במ"ש בזב ובא לפני ה' פתח א"מ אומר בספרא שם מלמד שטובל מבעוד יום ולא אמר שיעמד בשער נקנור אחר שאפשר להטהר. אמנם בשחיטת עולה וחטאת מפרשינן לפני ה' בצפון דאל"כ הוא מיותר דכבר נז' בכ"מ לפני ה' גבי סמיכה. ובזה תדע החילוק מדוע בהגשה דמנחה ובמנורה ובגחלי אש דיוה"כ מפרשים לפני ה' במערב ובתנופה פי' במזרח, שהעירו ע"ז התוס' במנחות (דף סא) ובזבחים (דף נה) וביומא. וההבדל מבואר. כי צד מזרח הקרוב למזבח הוא יותר לפני ה' מן צד שאצל הפתח. ולכן גבי תנופה מפרשים לפני ה' צד מזרח ר"ל סמוך למזבח לאפוקי אצל הפתח אחר שאין לנו הכרח לקרבה יותר לצד מערב. לא כן במנחה שכתוב אל פני המזבח וכן בגחלי אש כתוב מעל המזבח ומדוע הוצרך להוסיף לפני ה' ואם לאפוקי צד דרום הלא דרום הוא לפני ה' יותר ממזרח ובהכרח הוא צד מערב שהוא לפני ה' נגד צד דרום (והגם שבגמ' אומר הטעם דקרן מזרחית לא היה לו יסוד הוא להוסיף טעם על הציוי עצמה מדוע צוה שיהיה במערב לא במזרח כמו בתנופה) ובזה תבין מ"ש בספרי על והניף לפני ה' כ"מ שאומר לפני ה' הוא במזרח ר"ל בתנופה וכוותיה שידעינן שהוא בעזרה שבזה לפני ה' הוא מדרגה ראשונה אחר כלל ההיכל במזרח המזבח וכדומה מ"ש בירושלמי (פ"א דסוטה ה"ה) כ"מ שנא' לפני ה' הוא בשער נקנור הוא בסוטה ומצורע ודכוותיה וההבדל בין תנופה להגשה מבואר בכתוב מפורש במנחת סוטה והניף את המנחה לפני ה' והקריב אותה אל המזבח (במדבר ה׳:כ״ה) מבואר שההגשה לפנים מן התנופה ובמ"ש (ויקרא כד א) יערוך אותו אהרן ובניו לפני ה' פי' חז"ל על נר מערבי ועמש"ש (פסיק ב' על המנורה הטהורה יערך את הנרות לפני ה' פי' בספרא שם לא יתקן מבחוץ ויכניס מבואר שכ"א לפי ענינו. בהדלקה פי' נר מערבי הסמוך יותר לפני ה'. ובהערכה ממעט חוץ. ובמקום שי"ל הכרח מפרש קה"ק. כמו ונתן את הקטרת לפני ה' מבואר שהוא בקה"ק. וכן ותצא אש מלפני ה' והם היו בהיכל מקטירים קטורת וכיון שיצא מלפני ה' ממקום יותר פנימי ע"כ היה מקה"ק. ודעת לנבון נקל:
+¹ דע שלפני ה' הנאמר בתורה אין מקומו שוה בכ"מ כי מצאנוה שמציין המקום היותר מקודש שהוא קה"ק. כמ"ש בספרא שמיני (פ"א מל"ד ובסנהדרין נב) ותצא אש מלפני ה' מבית קה"ק. ובפ' אחרי (פ"ג מ"י וביומא נג) ונתן את הקטורת על האש לפני ה' שלא יתקן מבחוץ ויכניס. ומצאנוהו על כלל ירושלים ואכלתם שם לפני ה' אלהיכם. כי אם לפני ה' אלהיך תאכלנו (דברים י״ב:י״ח) ומעשר ובכור ונר' נ נאכלים בכל העיר. וכן במעשר שני (שם יד כג) ואכלת שם לפני ה' אלהיך. למד בספרי (פסקא קו) ובתמורה (דף כא) דאינו נאכל אלא לפנים מן החומה. וברוב פעמים יכוין על ההיכל וגם בזה אינו תמיד במקום אחד. כי לפעמים ירצה כלל ההיכל בכ"מ שהוא. כמו במ"ש בבגדי כהונה ונשא אהרן את שמותם לפני ה'. (שמות כ״ח:י״ב וכן שם פסוק למד לה לח) ר"ל בהיכל. שאף לדעת הראב"ד (פ"ח מה' כלי המקדש ופ"ח מה' כלאים) שמותר ללבוש ב"כ אף שלא בשעת עבודה. מ"מ מבואר בתוספתא סוף כלאים וביומא (דף מח) דב"כ ובגדי כ"ג היוצא בהן למדינה אסור. ולפעמים יכוין על צד מזרח המזבח. כמו בתנופה שנז' תמיד לפני ה' ובאר בספרא (צו פט"ז מ"ג ומצורע פרשה ג מ"ז) ומנחות (דף סא) ובספרי נשא (פסקא) שהוא במזרח. ולפעמים יכוין על צד צפון המזבח כמו בעולה ובחמשת מיני החטאת שנז' ושחט לפני ה' והוא בצפון. ולפעמים יכוין על צד מערב המזבח. כמ"ש בספרא פה לפני ה' יכול במערב. וכן במ"ש במנורה יערך לפני ה' פי' במנחות (דף צח) ובכ"מ שהוא במערב. וכן במ"ש ולקח מלא המחתה גחלי אש מעל המזבח לפני ה' פי' בספרא אחרי (פ"ג מ"ה וביומא דף מה) שהוא מצד מערב. ולפעמים יכוין על שער המזרחי של עזרה שהוא שער נקנור שלא נתקדש בקדושת עזרה כמ"ש בסוטה (דף יד) ששם היו משקין את הסוטות ומטהרין את המצורעים דכתיב בהו לפני ה' וכן במ"ש בשני השעירים והעמיד אותם לפני ה' פי' בספרא שם בשער נקנור: ולהבנת הדבר הזה תדע כי בקדושה מדרגות מדרגות יש כמ"ש (בפ"ק דכלים) עשר קדושות וכו' ירושלים מקודש ממנו הר הבית מקודש ממנו וכו' ק"ק מקודש מכולם. ויציירו הכתובים שה' שוכן בקדש בין שני בדי הארון ומשם תתנוצץ ההארה דרך מסכים ולבושים וחלונות מדרגה אחר מדרגה וכל הקרוב יותר הוא יותר לפני ה' בערך הרחוק ממנו מבית קה"ק. ובכ"ז כבר יצדק לפני ה' על ירושלים כולה בערך כלל א"י ויצדק יותר על עזרת ישראל בערך ירושלים ועל עזרת כהנים בערך מה שאחריו וכן כולם. ומן הסברה נדרש בכ"מ לפי ענינו. וכן תמצא שעמ"ש (דברים י״ב:ז׳) ואכלתם שם לפני ה' אלהיכם אומר בספרי (פסקא סד) במחיצה. ר"ל כי שם חשב חטאת ואשמות שנאכלים בעזרה עם נו"נ שנאכלים בכל העיר. וע"כ פי' לפני ה' כ"א במחיצתו (ומיושב קו' התוס' זבחים דף נו ע"ב) ולכן בכ"מ שלולא דברי הכתוב היינו טועים שהוא בחוץ מפרשינן לפני ה' בכל העזרה כמו בסמיכה שאמר תמיד לפני ה' והוא בכ"מ בעזרה וכן בב"כ שבא להוציא שלא יהיה חוץ למקדש. וכן במצורע ידעינן שהוא בשער נקנור דאסור לכנס בטומאה. וכן בסוטה א"א שיפרע ראשה במקדש. ולכן במ"ש בזב ובא לפני ה' פתח א"מ אומר בספרא שם מלמד שטובל מבעוד יום ולא אמר שיעמד בשער נקנור אחר שאפשר להטהר. אמנם בשחיטת עולה וחטאת מפרשינן לפני ה' בצפון דאל"כ הוא מיותר דכבר נז' בכ"מ לפני ה' גבי סמיכה. ובזה תדע החילוק מדוע בהגשה דמנחה ובמנורה ובגחלי אש דיוה"כ מפרשים לפני ה' במערב ובתנופה פי' במזרח, שהעירו ע"ז התוס' במנחות (דף סא) ובזבחים (דף נה) וביומא. וההבדל מבואר. כי צד מזרח הקרוב למזבח הוא יותר לפני ה' מן צד שאצל הפתח. ולכן גבי תנופה מפרשים לפני ה' צד מזרח ר"ל סמוך למזבח לאפוקי אצל הפתח אחר שאין לנו הכרח לקרבה יותר לצד מערב. לא כן במנחה שכתוב אל פני המזבח וכן בגחלי אש כתוב מעל המזבח ומדוע הוצרך להוסיף לפני ה' ואם לאפוקי צד דרום הלא דרום הוא לפני ה' יותר ממזרח ובהכרח הוא צד מערב שהוא לפני ה' נגד צד דרום (והגם שבגמ' אומר הטעם דקרן מזרחית לא היה לו יסוד הוא להוסיף טעם על הציוי עצמה מדוע צוה שיהיה במערב לא במזרח כמו בתנופה) ובזה תבין מ"ש בספרי על והניף לפני ה' כ"מ שאומר לפני ה' הוא במזרח ר"ל בתנופה וכוותיה שידעינן שהוא בעזרה שבזה לפני ה' הוא מדרגה ראשונה אחר כלל ההיכל במזרח המזבח וכדומה מ"ש בירושלמי (פ"א דסוטה ה"ה) כ"מ שנא' לפני ה' הוא בשער נקנור הוא בסוטה ומצורע ודכוותיה וההבדל בין תנופה להגשה מבואר בכתוב מפורש במנחת סוטה והניף את המנחה לפני ה' והקריב אותה אל המזבח (במדבר ה׳:כ״ה) מבואר שההגשה לפנים מן התנופה ובמ"ש (ויקרא כד א) יערוך אותו אהרן ובניו לפני ה' פי' חז"ל על נר מערבי ועמש"ש (פסיק ב' על המנורה הטהורה יערך את הנרות לפני ה' פי' בספרא שם לא יתקן מבחוץ ויכניס מבואר שכ"א לפי ענינו. בהדלקה פי' נר מערבי הסמוך יותר לפני ה'. ובהערכה ממעט חוץ. ובמקום שי"ל הכרח מפרש קה"ק. כמו ונתן את הקטרת לפני ה' מבואר שהוא בקה"ק. וכן ותצא אש מלפני ה' והם היו בהיכל מקטירים קטורת וכיון שיצא מלפני ה' ממקום יותר פנימי ע"כ היה מקה"ק. ודעת לנבון נקל:
 
 
 ###### Malbim on Leviticus, Tzav 27:1

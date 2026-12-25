@@ -14,9 +14,9 @@ Location: Tanakh/Rishonim on Tanakh/Rabbeinu Bahya
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Al alazar hakohen  (Segments: 5567, License: unknown)
+Version (He): Rabbeinu Behaye, Rimini, 1524 (Segments: 5567, License: unknown)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5453)
+Version (En): Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5453)
 
 > **Note**: Partial section of Rabbeinu Bahya (chapters 6–6 of 6).
 
@@ -12326,7 +12326,7 @@ Location: Tanakh/Rishonim on Tanakh/Ba'al HaTurim/Torah
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): בעל הטורים (Segments: 12, License: unknown)
+Version (He): Baal Haturim Gen 16:8 (Segments: 12)
 
 Version (En): Sefaria Community Translation (Segments: 8)
 
@@ -12504,7 +12504,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Bekhor Shor, HaTzofeh LeHokhmat Yisrael VIII, Budapest, 1928 (Segments: 3933, License: Public Domain)
 
-Version (En): Translated by Rb. Eliyahu Munk (Segments: 142)
+Version (En): Sefaria Community Translation; Translated by Rb. Eliyahu Munk; abbreviated (Segments: 142)
 
 
 ## Genesis
@@ -35069,33 +35069,33 @@ They were hoping for a little compassion from Edom, their brother.
 **נפל וגלוי עינים.** [כלו' בשעה שהוא נופל ושוכב, גם בשעה שהוא גלוי עינים כלו' גם ביום גם בלילה אני רואה המראות]:
 
 
-###### Bekhor Shor, Numbers 24:5:1
+###### Bekhor Shor, Numbers 24:6:1
 
-[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:1)
+[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:1](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:1)
 
 
 **כנחלים נטיו** זה הלשון של נטה שייך באהלים ובנחלים כדכתי' "אשר נטה אהלו" וכתי' "הנני נוטה אליה כנהר שלום וגו'" כנחלים נטיו [כמו שהנחלים נטין ומתפשטין לכאן ולכאן כשהם גדולים, כן יתפשטו האהלים לכאן ולכאן שיפרו וירבו ויהיו צריכים לפשט האהלים ולהרחיבן לכאן ולכאן כמו שכת' "הרחיבי מקום אהלך ויריעות משכנותיך יטו":
 
 
-###### Bekhor Shor, Numbers 24:5:2
+###### Bekhor Shor, Numbers 24:6:2
 
-[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:2)
+[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:2](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:2)
 
 
 [**כגנת עלי נהר.** שגדילים הגנות ומתרחבין:
 
 
-###### Bekhor Shor, Numbers 24:5:3
+###### Bekhor Shor, Numbers 24:6:3
 
-[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:3](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:3)
+[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:3](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:3)
 
 
 **כאהלים נטע ה'.** [אהלים ושנטע הק' בגן עדן כדכתי' "ויטע ה' גן בעדן מקדם" שגדילין ומתברכין] ובאהלים נמי שייך לשון נטיעה כדכתי' "ויטע אהלי אפדנו":
 
 
-###### Bekhor Shor, Numbers 24:5:4
+###### Bekhor Shor, Numbers 24:6:4
 
-[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:4](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:5:4)
+[https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:4](https://torahapp.org/share/book/Bekhor%20Shor/s/Numbers/r/24:6:4)
 
 
 **כארזים עלי מים** שגדילין והולכין כן ישראל יפרו וירבו ויגדלו אהליהם:

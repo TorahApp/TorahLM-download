@@ -16,6 +16,8 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zholkva, 1864 (Segments: 9639, License: Public Domain)
 
+Version (En): Sefaria Community Translation (Segments: 33)
+
 > **Note**: Partial section of Mikdash Melekh on Zohar (chapters 3–3 of 3).
 
 ## Volume 3

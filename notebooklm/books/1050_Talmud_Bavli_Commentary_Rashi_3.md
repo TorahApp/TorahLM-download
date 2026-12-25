@@ -69976,7 +69976,7 @@ Is he contributing (lit. connected) with the payment? - (to be read) interrogati
 [https://torahapp.org/share/book/Rashi%20on%20Ketubot/r/48a:8:3](https://torahapp.org/share/book/Rashi%20on%20Ketubot/r/48a:8:3)
 
 
-לא ניחא ליה דתינוול - אע"פ שלא צוה בלכתו עבדינן ולא נראה דאדמר עוקבא קיימי דאמר מי שנשתטה יורדין לנכסיו וזנין כו' וד"א ואיפכא גרסינן מ"ד צדקה כ"ש תכשיט ומ"ד תכשיט אבל צדקה לא התם היינו טעמא דלא ניחא ליה דתינוול:
+לא ניחא ליה דתינוול - אע"פ שלא צוה בלכתו עבדינן ולי נראה דאדמר עוקבא קיימי דאמר מי שנשתטה יורדין לנכסיו וזנין כו' וד"א ואיפכא גרסינן מ"ד צדקה כ"ש תכשיט ומ"ד תכשיט אבל צדקה לא התם היינו טעמא דלא ניחא ליה דתינוול:
 
 
 
@@ -140776,7 +140776,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 2421, License: Public Domain)
 
-Version (En): Rashi on Sotah 21b:1:2 (Segments: 201)
+Version (En): Sefaria Community Translation; Rashi on Sotah 21b:1:2 (Segments: 201)
 
 
 ## Daf 2a
