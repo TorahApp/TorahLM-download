@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 3721, License: unknown)
 
-Version (En): Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981; Sefaria Community Translation; The Standard Prayer Book, tr. by Simeon Singer, [1915]; Mishnah Yomit by Dr. Joshua Kulp; Mourner’s Kaddish in Aramaic Transliteration; Siddur sha'ar zahav (Segments: 1974)
+Version (En): Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981; Sefaria Community Translation; The Standard Prayer Book, tr. by Simeon Singer, [1915]; Mourner’s Kaddish in Aramaic Transliteration; Siddur sha'ar zahav (Segments: 1967)
 
 
 ## Weekday
@@ -14078,18 +14078,12 @@ footnotes:
 בַּמֶּה מַדְלִיקִין וּבַמָּה אֵין מַדְלִיקִין. אֵין מַדְלִיקִין לֹא בְלֶכֶשׁ, וְלֹא בְחֹסֶן, וְלֹא בְכָלָךְ, וְלֹא בִפְתִילַת הָאִידָן, וְלֹא בִפְתִילַת הַמִּדְבָּר, וְלֹא בִירוֹקָה שֶׁעַל פְּנֵי הַמָּיִם. וְלֹא בְזֶפֶת, וְלֹא בְשַׁעֲוָה, וְלֹא בְשֶׁמֶן קִיק, וְלֹא בְשֶׁמֶן שְׂרֵפָה, וְלֹא בְאַלְיָה, וְלֹא בְחֵלֶב. נַחוּם הַמָּדִי אוֹמֵר, מַדְלִיקִין בְּחֵלֶב מְבֻשָּׁל. וַחֲכָמִים אוֹמְרִים, אֶחָד מְבֻשָּׁל וְאֶחָד שֶׁאֵינוֹ מְבֻשָּׁל, אֵין מַדְלִיקִין בּוֹ:
 
 
-With what may they kindle [the Shabbat light] and with what may they not kindle them?They may not kindle with cedar fiber, uncarded flax, a raw silk, willow strands, a desert wick, or seaweed, And not with pitch, wax, castor oil, [terumah] oil [which must be] burnt, tail fat, or tallow. Nahum the Mede says: they may kindle with melted tallow. And the sages say: whether melted or not, they may not kindle with it.
-
-
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 2
 
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/2](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/2)
 
 
 אֵין מַדְלִיקִין בְּשֶׁמֶן שְׂרֵפָה בְּיוֹם טוֹב. רַבִּי יִשְׁמָעֵאל אוֹמֵר, אֵין מַדְלִיקִין בְּעִטְרָן, מִפְּנֵי כְבוֹד הַשַּׁבָּת. וַחֲכָמִים מַתִּירִין בְּכָל הַשְּׁמָנִים, בְּשֶׁמֶן שֻׁמְשְׁמִין, בְּשֶׁמֶן אֱגוֹזִים, בְּשֶׁמֶן צְנוֹנוֹת, בְּשֶׁמֶן דָּגִים, בְּשֶׁמֶן פַּקּוּעוֹת, בְּעִטְרָן וּבְנֵפְט. רַבִּי טַרְפוֹן אוֹמֵר, אֵין מַדְלִיקִין אֶלָּא בְשֶׁמֶן זַיִת בִּלְבָד:
-
-
-They may not kindle [the Shabbat light] with [terumah] oil [which must be] burnt on festivals. Rabbi Ishmael says: they may not light with tar, because of the honor of the Shabbat. But the sages permit with all oils: with sesame oil, nut oil, radish oil, fish oil, gourd oil, tar and naphtha. Rabbi Tarfon says: they don’t light with anything but olive oil.
 
 
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 3
@@ -14100,18 +14094,12 @@ They may not kindle [the Shabbat light] with [terumah] oil [which must be] burnt
 כָּל הַיּוֹצֵא מִן הָעֵץ אֵין מַדְלִיקִין בּוֹ אֶלָּא פִשְׁתָּן. וְכָל הַיּוֹצֵא מִן הָעֵץ אֵינוֹ מִטַּמֵּא טֻמְאַת אֹהָלִים אֶלָּא פִשְׁתָּן. פְּתִילַת הַבֶּגֶד שֶׁקִּפְּלָהּ וְלֹא הִבְהֲבָהּ, רַבִּי אֱלִיעֶזֶר אוֹמֵר, טְמֵאָה, וְאֵין מַדְלִיקִין בָּהּ. רַבִּי עֲקִיבָא אוֹמֵר, טְהוֹרָה, וּמַדְלִיקִין בָּהּ:
 
 
-Whatever comes from a tree they may not light [the Shabbat light] except for flax. And whatever comes from a tree cannot be defiled with tent-uncleanness except linen. A wick made of cloth which was twisted but not singed: Rabbi Eliezer says: it is unclean, and one may not light with it; Rabbi Akiva says: it is clean and one may light with it.
-
-
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 4
 
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/4](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/4)
 
 
 לֹא יִקֹּב אָדָם שְׁפוֹפֶרֶת שֶׁל בֵּיצָה וִימַלְאֶנָּה שֶׁמֶן וְיִתְּנֶנָּה עַל פִּי הַנֵּר בִּשְׁבִיל שֶׁתְּהֵא מְנַטֶּפֶת, אֲפִלּוּ הִיא שֶׁל חֶרֶס. וְרַבִּי יְהוּדָה מַתִּיר. אֲבָל אִם חִבְּרָהּ הַיּוֹצֵר מִתְּחִלָּה, מֻתָּר, מִפְּנֵי שֶׁהוּא כְלִי אֶחָד. לֹא יְמַלֵּא אָדָם אֶת הַקְּעָרָה שֶׁמֶן וְיִתְּנֶנָּה בְצַד הַנֵּר וְיִתֵּן רֹאשׁ הַפְּתִילָה בְתוֹכָהּ, בִּשְׁבִיל שֶׁתְּהֵא שׁוֹאֶבֶת. וְרַבִּי יְהוּדָה מַתִּיר:
-
-
-One may not pierce an egg shell, fill it with oil, and place it over the mouth of a lamp, in order that it should drip, and even if it is of clay. And Rabbi Judah permits it. But if the potter connects it beforehand it is permitted, because it is one utensil. One may not fill a dish of oil, place it at the side of a lamp, and put the wick end in it in order that it should draw. And Rabbi Judah permits it.
 
 
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 5
@@ -14122,9 +14110,6 @@ One may not pierce an egg shell, fill it with oil, and place it over the mouth o
 הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גוֹיִם, מִפְּנֵי לִסְטִים, מִפְּנֵי רוּחַ רָעָה, וְאִם בִּשְׁבִיל הַחוֹלֶה שֶׁיִּישַׁן, פָּטוּר. כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה, חַיָּב. וְרַבִּי יוֹסֵי פּוֹטֵר בְּכֻלָּן חוּץ מִן הַפְּתִילָה, מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם:
 
 
-One who extinguishes the lamp because he is afraid of non-Jews, robbers, or an evil spirit, or so that a sick person may sleep, he is exempt. If [he does so because] he wants to spare the lamp, the oil, or the wick, he is liable. Rabbi Yose exempts in all cases, except for the wick, because he makes charcoal.
-
-
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 6
 
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/6](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/6)
@@ -14133,18 +14118,12 @@ One who extinguishes the lamp because he is afraid of non-Jews, robbers, or an e
 עַל שָׁלשׁ עֲבֵרוֹת נָשִׁים מֵתוֹת בִּשְׁעַת לֵדָתָן, עַל שֶׁאֵינָן זְהִירוֹת בַּנִּדָּה וּבַחַלָּה וּבְהַדְלָקַת הַנֵּר:
 
 
-For three sins women die in childbirth: because they are not observant of [the laws of] niddah, hallah, and the kindling of the [Shabbat] lights.
-
-
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 7
 
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/7](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Kabbalat%20Shabbat,_Bameh%20Madlikin/r/7)
 
 
 שְׁלשָׁה דְבָרִים צָרִיךְ אָדָם לוֹמַר בְּתוֹךְ בֵּיתוֹ עֶרֶב שַׁבָּת עִם חֲשֵׁכָה. עִשַּׂרְתֶּם. עֵרַבְתֶּם. הַדְלִיקוּ אֶת הַנֵּר. סָפֵק חֲשֵׁכָה סָפֵק אֵין חֲשֵׁכָה, אֵין מְעַשְּׂרִין אֶת הַוַּדַּאי, וְאֵין מַטְבִּילִין אֶת הַכֵּלִים, וְאֵין מַדְלִיקִין אֶת הַנֵּרוֹת, אֲבָל מְעַשְּׂרִין אֶת הַדְּמַאי, וּמְעָרְבִין, וְטוֹמְנִין אֶת הַחַמִּין:
-
-
-A person must say three things in his house on the eve of Shabbat just before night: Have you separated tithes? Have you prepared the ‘eruv? Kindle the [Shabbat] lamp. If it is doubtful, whether it is night or not, they do not tithe that which is certainly [untithed], they do not immerse utensils, and they do not kindle the lights. But they can tithe doubtfully tithed produce, and they can set up an eruv, and they can store hot food.
 
 
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Bameh Madlikin 8

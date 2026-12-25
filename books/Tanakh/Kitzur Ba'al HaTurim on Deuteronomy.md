@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 621, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 16)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 15)
 
 
 ## Chapter 1
@@ -2033,9 +2033,6 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 
 
 **אל המקום** בא"ת ב"ש ת"כ צידפ"י בגי' זהו ירושלים:
-
-
-To the place – When one transforms the letters of this phrase through atbash (a code which substitutes the last letter of the alphabet for the first, the second last for the second, etc…) the resultant word has the numeric value of ‘this is Jerusalem’ (Sifre). The numeric value of place (makom) is the same as to Zion (l’tzion).
 
 
 ###### Kitzur Ba'al HaTurim on Deuteronomy 12:5:2

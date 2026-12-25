@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Shaliehsaboo Edition (Segments: 3380, License: CC0)
 
-Version (En): Sefaria Community Translation; Wikipedia, by Musashiaharon; Koren Jerusalem Bible; Tanakh: The Holy Scriptures, published by JPS (Segments: 683)
+Version (En): Sefaria Community Translation; Wikipedia, by Musashiaharon; Koren Jerusalem Bible (Segments: 682)
 
 
 ## Preparatory Prayers
@@ -1553,9 +1553,6 @@ Blessed is He Who spoke the world was [formed]. Blessed is He. Blessed is He Who
 
 
 **מִזְמ֥וֹר** (תהילים ק׳:א׳-ב׳) לְתוֹדָ֑ה הָרִ֥יעוּ לַ֝יהֹוָ֗ה כׇּל־הָאָֽרֶץ׃ עִבְד֣וּ אֶת־יְהֹוָ֣ה בְּשִׂמְחָ֑ה בֹּ֥אוּ לְ֝פָנָ֗יו בִּרְנָנָֽה׃ דְּע֗וּ כִּֽי־יְהֹוָה֮ ה֤וּא אֱלֹ֫הִ֥ים הֽוּא־עָ֭שָׂנוּ ולא [וְל֣וֹ] אֲנַ֑חְנוּ עַ֝מּ֗וֹ וְצֹ֣אן מַרְעִיתֽוֹ׃ בֹּ֤אוּ שְׁעָרָ֨יו ׀ בְּתוֹדָ֗ה חֲצֵרֹתָ֥יו בִּתְהִלָּ֑ה הוֹדוּ־ל֗֝וֹ בָּרְכ֥וּ שְׁמֽוֹ׃ כִּי־ט֣וֹב יְ֭הֹוָה לְעוֹלָ֣ם חַסְדּ֑וֹ וְעַד־דֹּ֥ר וָ֝דֹ֗ר אֱמוּנָתֽוֹ׃
-
-
-A psalm for praise. Raise a shout for the LORD, all the earth; Worship the LORD in gladness; come into His presence with shouts of joy. Acknowledge that the LORD is God; He made us and we are His, His people, the flock He tends. Enter His gates with praise, His courts with acclamation. Praise Him! Bless His name! For the LORD is good; His steadfast love is eternal; His faithfulness is for all generations.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 4

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1043, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 5)
 
 
 ## Chapter 1
@@ -1525,9 +1525,6 @@ How do you know- Maybe from assumption, maybe from a rumor.
 **כי אם הסירך וגו׳.** אמר בדרך הפלגה וגוזמא, לא תוכל לבוא הנה כי אם מקודם יהיה הסירך מפה כל אנשים, ואף העורים והפסחים, כי אם ישאר מי מהם, היכולת בידם לעכב ביאתך הנה, בעבור גודל חוזק המקום:
 
 
-unless you remove – This was said as an exaggeration. Meaning that one cannot enter the citadel unless they remove every single person, even the blind and the lame, because if even one person is left they will be able to hold off invaders because of the size and strength of the place.
-
-
 ###### Metzudat David on II Samuel 5:6:4
 
 [https://torahapp.org/share/book/Metzudat%20David%20on%20II%20Samuel/r/5:6:4](https://torahapp.org/share/book/Metzudat%20David%20on%20II%20Samuel/r/5:6:4)
@@ -1545,9 +1542,6 @@ unless you remove – This was said as an exaggeration. Meaning that one cannot 
 
 
 **מצודת ציון.** שם מבצר חזק, סמוך למקום יבוס:
-
-
-the stronghold of Zion – This is the name of a strong fortress next to Jebus.
 
 
 ###### Metzudat David on II Samuel 5:7:2

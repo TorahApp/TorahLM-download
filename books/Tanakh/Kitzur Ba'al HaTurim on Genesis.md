@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 626, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 Source:; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 181)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 Source: (Segments: 180)
 
 
 ## Chapter 1
@@ -3833,9 +3833,6 @@ The small "kaf" signifies that Abraham cried, but not too much because she was e
 
 
 **ויפגע במקום** ג"פ כתיב מקום בפסוק רמז לג' רגלים שיעלו בניו למקום ההוא:
-
-
-And he arrived at the place – the word place is used three times in this verse, which is a hint to the three pilgrimage holy days on which his children would come up to that place in the future (see Chullin 91b)
 
 
 ###### Kitzur Ba'al HaTurim on Genesis 28:11:2

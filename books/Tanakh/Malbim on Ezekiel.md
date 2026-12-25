@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1054, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 6)
+Version (En): Sefaria Community Translation (Segments: 0)
 
 
 ## Introduction
@@ -787,9 +787,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translati
 
 
 **קח לך לבנה** הורה בזה כי ירושלים אין הוייתה ומציאותה רק ע"י השגחת ה' ורצונו, כי היא בעצמה זולתו היא לבנה היולאנית גולמיית בלי שום צורה, רק ע"י שתתן אותה לפניך שזה רמז על ששם ה' אותה לפניו וישים עיני השגחתו עליה, עי"כ וחקות עליה עיר נבנית על תילה עליה עיר מושב ולהיותה ירושלים קרית מלך רב:
-
-
-take a brick for yourself – This instruction teaches that the reality and existence of Jerusalem comes solely at the hands of the Lord, and through His will, because in and of herself she is just a raw, amorphous brick without any form. By placing it before you, you hint at the fact that the Lord has placed her before Him and keeps His eyes and providence upon her. Through this ‘and engrave upon it a city’ she will be rebuilt a settled city upon her mound. Then Jerusalem will be “the city of a great king.” (Psalms 48:3)
 
 
 
@@ -4445,9 +4442,6 @@ take a brick for yourself – This instruction teaches that the reality and exis
 **שים פניך דרך תימנה,** שימת פנים הוא מה שמכין א"ע לאיזה צד ינבא והוא על הנבואה שנבא על מצור ירושלים מפסוק י"ג והלאה, שבו ספר איך קסם נבוכדנצר קסמים אם ללכת לצד שמאל לרבת בני עמון, או לצד ימין לירושלים, ובא הגורל דרך תימנה, היינו שילך לצד ימין, כמ"ש בימינו היה הקסם ירושלים:
 
 
-set your face southward – Setting one’s face indicates that the prophet is preparing himself towards whichever side he will prophecy. This verse is referring to the prophecy which he spoke concerning the siege of Jerusalem from verse thirteen and on. There he described how Nevuchadnezzar used divinations to determine if he should go left toward Rabbat Bnei Amon or right toward Jerusalem. The lot fell on the southern path, meaning that he should go to the right, as it says “At his right was the divination to Jerusalem…” (Ezekiel 21:27):
-
-
 ###### Malbim on Ezekiel 21:2:2
 
 [https://torahapp.org/share/book/Malbim%20on%20Ezekiel/r/21:2:2](https://torahapp.org/share/book/Malbim%20on%20Ezekiel/r/21:2:2)
@@ -4456,18 +4450,12 @@ set your face southward – Setting one’s face indicates that the prophet is p
 **והטף אל דרום,** ההטפה היא נבואה קטנה וקצרה, והוא מה שינבא בקיצור על חורבן בהמ"ק, כמ"ש האנח בשברון מתנים וכו' וקראו דרום שצד דרום נקרא כן על שהוא ברום הכדור נגד צפון שהוא בעמק, לדעת הקדמונים שהשמש שולט יותר בדרום, וכן המקדש עומד ברום הכדור במרום הרים ובדרום א"י:
 
 
-and speak to the south – this speaking (hatafah) is a small, brief prophecy which in this case is his succinct prophecy on the destruction of the Holy Temple, as it says “…sigh, with the breaking of the loins…” (21:11) The Temple is called south (darom) because south (darom) derives its name from its position at the height (rom) of the globe opposite the north, which is in the depth. This is according to the understanding of the ancients who believed that the sun was stronger in the south. So too the Temple stands at the height (rom) of the globe, on the heights of the mountains in the south (darom) of the land of Israel:
-
-
 ###### Malbim on Ezekiel 21:2:3
 
 [https://torahapp.org/share/book/Malbim%20on%20Ezekiel/r/21:2:3](https://torahapp.org/share/book/Malbim%20on%20Ezekiel/r/21:2:3)
 
 
 **והנבא אל יער השדה נגב,** היא הנבואה על ההרג שיהיה בכלל א"י, כמ"ש ואמרת ליער הנגב ומפרש ואמרת לאדמת ישראל ודמהו ליער שמלא עצים שונים כן היה מלא אנשים, וקראו נגב שצד דרום נקרא כן על שהוא נגוב ויבש יותר מרוב החום, וחלק ארץ יהודה היה בנגב א"י:
-
-
-prophesy to the forest of the field in the south – This refers to the prophecy on the slaughter which will be throughout the land of Israel, as it says “And you shall say to the forest of the south…” (Ezekiel 21:3) and then says explicitly “And you shall say to the land of Israel…” (Ezekiel 21:8) He compares it to a forest which is full of varied trees, just as the land is filled with people. He called it south (negev) because the south is arid (naguv) and dry due to the abundant heat. The portion of the tribe of Yehudah is in the south of the land of Israel:
 
 
 
@@ -4845,9 +4833,6 @@ prophesy to the forest of the field in the south – This refers to the prophecy
 
 
 **עיר שפכת דם** שעקר הגז"ד בא ע"י הדם ששפכו בתוכה שעי"כ בא עתה וזמן כליונה, וחוץ מזה עשתה גלולים ויתר תועבות לטמאה כמו שיפרש:
-
-
-O city that sheds blood – The primary sealing of judgment came through the blood that was spilled in the midst of the city, through which ‘her time is approaching’ and the time of her extinction. Aside from this bloodshed, she worshiped idols and did other abominations to make herself unclean, as will be explained:
 
 
 
@@ -6001,9 +5986,6 @@ O city that sheds blood – The primary sealing of judgment came through the blo
 
 
 **יען אשר אמרה צר,** צור היתה תמיד בברית עם ירושלים בימי דוד ושלמה, ולא שמחו על מפלתם משנאה רק מפני שחשבו שעי"כ יגיע להם תועלת, וז"ש שאמרו **האח נשברה דלתות העמים,** שירושלים היתה עיר מרכולת וכל העמים הביאו שם סחורתם, וקראה דלתות העמים שכולם נכנסו אל הדלת הזה, ועי"כ **נסבה אלי** ויהיה כל המסחר בצור, וגם י"ל שקראה דלתות העמים מפני שהיתה חוצצת בפני העמים שישבו בדרום ומזרח וצפון שהיה דרכם לצור דרך א"י וסביבה, כדלת סגורה שאין יכולים ליכנס עד שיפתח הדלת, ועתה שנפתח הדלת ע"י חורבנה **נסבה אלי,** זאת שנית **אמלאאה החרבה** שמלאו בתיהם מחורבן ירושלים כמ"ש וגם מה אתם לי צור וצדון וכל גלילות פלשת אשר כספי וזהבי לקחתם ומחמדי הטובים הבאתם להיכליכם ובני יהודה מכרתם וכו' ששללו ובזזו ואספו כסף ועבדים ונתמלאו מן החורבן והשלל:
-
-
-because Tyre said – Tyre had a covenant with Jerusalem all the days of David and Shlomo and was not rejoicing over its fall out of hatred, rather they rejoiced because they thought that they would derive benefit from it. This is why the verse says ‘Aha! The doors of the peoples have been broken,’ because Jerusalem was the market city and all the peoples brought their wares there. It was called ‘the doors of the peoples’ because they all entered this door. Through this breaking ‘it has turned to me,’ and all the commerce will be in Tyre. One can also say that Jerusalem was called ‘the doors of the peoples’ because it stood before the peoples who lived in the south, east and north, whose path to Tyre was via the land of Israel and its surroundings. It was like a closed door, through which one cannot enter until it is opened. Now that the door has been opened through its destruction ‘it has turned to me.’ This second explanation fits the end of the verse ‘I shall become full from the destroyed city,’ that their houses were filled from the destruction of Jerusalem. This is as it is written “And also, what are you to Me, Tyre and Sidon and all the regions of Philistia… For My silver and My gold you took, and My goodly treasures you have brought into your temples. And the children of Judah and the children of Jerusalem you have sold…” (Joel 4:4-6) They despoiled, plundered and gathered silver and slaves and filled themselves from the destruction and the spoils.
 
 
 

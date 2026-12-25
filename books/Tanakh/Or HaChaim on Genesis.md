@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 1575, License: Public Domain)
 
-Version (En): Or Hachayim, trans. Eliyahu Munk; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 1519)
+Version (En): Or Hachayim, trans. Eliyahu Munk; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 1519)
 
 
 ## Introduction
@@ -9560,7 +9560,7 @@ When Jacob said: יש השם במקום הזה, that G'd is in this place, he me
 **וַיִּירָא וַיֹּאמַר וְגוֹ׳.** פֵּרוּשׁ: הִרְגִּישׁ בְּלִבּוֹ שֶׁהָיָה יָרֵא מֵעַצְמוֹ, וְאָמַר כַּמָּה מוֹרָא בַּמָּקוֹם הַזֶּה, וְנָתַן טַעַם בְּאָמְרוֹ **אֵין זֶה כִּי אִם בֵּית אֱלֹהִים**, דִּקְדֵּק לוֹמַר שֵׁם אֱלֹהִים כִּי הוּא מְקוֹר הַמּוֹרָא, דִּכְתִיב (קהלת ג:יד) ״וְהָאֱלֹהִים עָשָׂה שֶׁיִּירְאוּ״ וְגוֹ׳, וְדָבָר יָדוּעַ כִּי שֵׁם אֱלֹהִים יַפְחִיד לְבַב אֱנוֹשׁ.
 
 
-"Shaken, he said..." He felt that his heart was moved to fear on its own, and gave a reason for this when he said "this is none other than the abode of God." He was careful to use the Divine name Elohim, because this is the source of fear, as it is written "...and God (Elohim) made it so that they fear Him." (Kohelet 3:14) It is known that the name Elohim strikes fear in the heart of man.
+**ויירא ויאמר, He was afraid and said: etc.** He noticed that he experienced an unaccountable feeling of fear. This prompted him to exclaim: "how awesome is this place, etc." He then explained this unaccountable feeling of fear by concluding that this site must be "the house of G'd." He now used the name אלוקים, (though G'd had appeared to him in the guise of Hashem, i.e. the attribute of Mercy) seeing that G'd in His capacity of the attribute of Justice is the source of all fear as we know from Kohelet 3,14: והאלוקים עשה שיראו מלפניו, "and G'd has acted so that (man) should stand in awe before Him." It is a well known fact that G'd's name inspires trepidation in man.
 
 
 ###### Or HaChaim on Genesis 28:17:2
@@ -9571,7 +9571,7 @@ When Jacob said: יש השם במקום הזה, that G'd is in this place, he me
 וְאָמְרוֹ **וְזֶה שַׁעַר** וְגוֹ׳, פֵּרוּשׁ: מָקוֹם הַמְכֻוָּן כְּנֶגְדּוֹ לְמַעְלָה הוּא שַׁעַר הַשָּׁמַיִם, וְלָזֶה אָמַר פַּעַם שְׁנִיָּה ״וְזֶה״.
 
 
-When Yaakov said "this is the gate..." he meant that the place aligned with it above is the gate of heaven. This is why he used the word 'this' (zeh) twice.
+Jacob continued: וזה שער השמים, and this is the gateway to heaven. He meant that the corresponding site in the heavens was the gate to heaven. This accounts for him repeating the word זה, this.
 
 
 ###### Or HaChaim on Genesis 28:17:3
@@ -9582,7 +9582,7 @@ When Yaakov said "this is the gate..." he meant that the place aligned with it a
 עוֹד נִתְכַּוֵּן לָתֵת טַעַם לְמַעֲלַת הַמָּקוֹם שֶׁנִּשְׁתַּנָּה לְמַעְלָה ״אֵין זֶה כִּי אִם בֵּית אֱלֹהִים״ אֲשֶׁר קָדְמָה אֵלָיו הַיְּדִיעָה כִּי בָּחַר לוֹ יָהּ בַּיִת לִשְׁכּוֹן שָׁמָּה, וְאָמַר כִּי הוּא זֶה הַמָּקוֹם. וְהוֹכִיחַ עוֹד כִּי הוּא זֶה בֵּית הַבְּחִירָה, כְּאָמְרוֹ ״וְזֶה שַׁעַר הַשָּׁמָיִם״, כִּי רָאָה שֶׁהָיוּ מַלְאָכִים עוֹלִים וְיוֹרְדִים, וְקָדְמָה הַיְדִיעָה אֶצְלוֹ כִּי הַמָּקוֹם הַמְּקֻדָּשׁ הוּא מְכֻוָּן כְּנֶגֶד שַׁעַר הַשָּׁמַיִם.
 
 
-He also intended to explain the lofty status of the place by saying that this is the House of God, a physical place preceded by the knowledge that God had chosen a place to cause His name to dwell. He said 'this is that place!' He proved further that this was the chosen place when he said 'this is the gate of heaven.' Yaakov said this because he saw angels rising and descending, and he already knew that the sacred place below was aligned with the gate of heaven:
+Jacob may also have intended to explain why he came to the conclusion that a) there was going to be a Sanctuary of G'd on earth and b) why this would be its site. He had learned all this by observing the angels ascending and descending in that location. This could only be because this site on earth was parallel to the corresponding gate of the celestial Sanctuary.
 
 
 

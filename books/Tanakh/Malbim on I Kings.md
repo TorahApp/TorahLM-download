@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 656, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 4)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Chapter 1
@@ -2665,18 +2665,12 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translati
 **השאלות:** מ"ש האומנם ישב אלהים על הארץ אין לו באור שאין המשך מזה אל מ"ש ופנית אל תפלת עבדך:
 
 
-The question: This phrase ‘But will God indeed dwell on the earth’ has no explanation because there is no continuity between this and the next verse ‘And You shall turn toward Your servant's prayer.’
-
-
 ###### Malbim on I Kings 8:27:2
 
 [https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/8:27:2](https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/8:27:2)
 
 
 **כי האומנם ישב אלהים על הארץ** הוסיף עוד טענה עפמ"ש בפירוש תהלות (סי' פ"ט) שבהמ"ק ומלכות בית דוד היו שניהם סבה זל"ז, שה' בחר לשכן שכינתו בבית הנבחר ע"י זכות דוד, ואחר שבחר בציון וקבע שכינתו שם, שוב השגיח לקיים בית דוד בשביל הבית, כמ"ש קומה ה' למנוחתך וכו' בעבור דוד עבדך וכו' שזה מה שהיה זכות דוד סבה אל שכינת ה' בהבית, וחזר ואמר גם בניהם עדי עד ישבו לכסא לך כי בחר ה' בציון, שהוא מה שע"י שבחר בציון ראה לקיים מלכות בית דוד, וז"ש יאמן נא דברך אשר דברת לדוד כי האומנם ישב אלקים על הארץ, אחר שמעתה הוא דבר מאומן וקיים שישב אלהים בקביעות על הארץ, וזה תלוי במלכות ב"ד, **הנה השמים** וכו' אמנם באר שלא תחשוב שישיבת ה' על הארץ הוא כפי מחשבות ההמון שיושב וחונה במעון ובמקום, שזה דבר בטל כי הנה השמים ושמי השמים לא יכלכלוך כי הוא מקומו של עולם ואין העולם מקומו ומכ"ש שלא ישכן בבית בנוי בידי אדם, רק ישיבתו על הארץ הוא כינוי להשגחתו שם בקביעות לשמוע תפלות ולהשגיח בהשגחה פרטית על צרכי עמו, וז"ש **ופנית אל תפלת עבדך** וכו', להיות עיניך פקוחות וכו':
-
-
-But will God indeed dwell on the earth – This is adding another argument to what I said in explanation of Tehillim 89 that the Holy Temple and kingship of the house of David are each causes of one another. Gd chose to rest His Presence on the house which was chosen through the merit of David, and after He chose Zion and established His Presence there He once again exerted His providence to maintain the house of David in the merit of the Temple, as it says “Arise, O Lord, to Your resting place…For the sake of David Your servant…” (Tehillim 132:8-10) This teaches that David’s merit caused the Divine Presence to dwell in the Temple. Then it says further on “…also their sons will sit on your throne forever. For the Lord has chosen Zion…” (Tehillim 132:12-13) which teaches that Gd saw fit to sustain the kingship of the house of David because He had chosen Zion. This is what our verse means – please affirm Your word which You spoke to David because ‘God will indeed dwell on the earth’. From this moment it is real and believable that Gd will have an established dwelling place on earth, and this is dependent on the kingship of the house of David. ...
 
 
 
@@ -3790,9 +3784,6 @@ But will God indeed dwell on the earth – This is adding another argument to wh
 
 
 **רק את כל הממלכה לא אקרע** וזה לא יהיה מצד שדוד הוא אביך שזה אינו מועיל רק לשלמה עצמו כנ"ל רק **למען דוד עבדי** מצד שהיה עבדי וכסאו כשמש נגדי, **ולמען ירושלים אשר בחרתי** כמ"ש גם בניהם עדי עד ישבו לכסא לך כי בחר ה' בציון, שע"י בחירת ציון יראה שישאר כסא דוד שם שהוא בנה את ציון וכמ"ש בפי' תהלות שם:
-
-
-But I shall not tear the entire kingdom away – This will not be because David is your father, because this would only help Shlomo himself. Rather I will do this for the sake of ‘David My servant,’
 
 
 

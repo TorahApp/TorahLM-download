@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 908, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 21)
+Version (En): Sefaria Community Translation (Segments: 15)
 
 
 ## Chapter 1
@@ -661,9 +661,6 @@ And he continued his nevuah **IN the days of Yehoyakim**, during which the gener
 
 
 **בעת ההיא, כסא ה',** שתחת שעתה ה' בשמים הכין כסאו, שמלכותו והנהגתו נראית בשמים שמנהיג הכל ע"פ חקות הטבע אז תתראה מלכות ה' והנהגתו בירושלים בהנהגה נסיית למעלה מן הטבע, שיודמה ששם יושב ה' ומנהיג ומשגיח ומולך, ולכן יקוו אליה כל הגוים ולא למלחמה עליה או לאכול מפריה רק לשם ה' וגם לירושלים בעבור חשיבות העיר, ולא ילכו עוד אחרי שרירות לבם, כי יכירו כולם מלכות ה' ואחדותו דרכיו ותורתו:
-
-
-At that time, The Throne of the Lord – Now “The Lord established His throne in the heavens…” (Psalms 103:19) and His kingship and rule are seen in the heavens, in that He directs everything according to the laws of nature. But then His kingship and rule will be seen in Jerusalem through miraculous direction above the laws of nature. Then it will be as if the Lord sits there guiding, watching over and ruling all. Therefore ‘all nations shall gather to it’ and not for the sake of making war against her or to eat from her fruits, but rather ‘in the name of the Lord’ and also ‘to Jerusalem’ for the sake of the importance of the city: and they shall no longer follow the idea of their evil heart – Because they will all recognize the kingship of the Lord, His unity, His ways and His Torah:
 
 
 
@@ -1878,9 +1875,6 @@ At that time, The Throne of the Lord – Now “The Lord established His throne 
 
 
 **ונתתי** ר"ל רק על ההרים ועל נאות מדבר אשא קינה, לא על ירושלים וערי יהודה שאתן אותם בעצמי שממה, כמ"ש אם בגוי אשר כזה לא תתנקם נפשי:
-
-
-And I will make – That is to say – Only on the mountains and the pastures of the wilderness will I lament, not on Jerusalem and the cities of Yehudah which I myself will make a desolation. This is as it says “…or for such a nation shall My soul not take vengeance?” (Jeremiah 5:29)
 
 
 
@@ -3502,9 +3496,6 @@ And I will make – That is to say – Only on the mountains and the pastures of
 **כה אמר ה' אלי,** אחר שהחליט ה' גזרתו חזר מדת הרחמים ונתן להם תרופה קלה שלא תוחרב ירושלים, והוא אם ישמרו את השבת מחללו, וזה כמ"ש חז"ל שכל השומר שבת כהלכתו אפילו עע"א כדור אנוש מוחלין לו, כי שמירת השבת תעיד על אמונת החידוש וההשגחה ומכחיש את עבודת אלילים, וא"כ א"א שחטא ע"א יגרום החורבן אחר שבשמירת השבת מעיד בהפך שה' ברא העולם ומשדד את המערכה, וכבר אמרו שאם שמרו ישראל שתי שבתות מיד נגאלים (וכ"ש שיועיל זכות השבת שלא תחרב ירושלים) **אשר יבואו מלכי יהודה** להתרות בגדולים תחלה, **ואשר יצאו בו** להתרות כמה פעמים בבואם ובצאתם, **ובכל שערי ירושלים** להתרות בכל העם:
 
 
-So said the Lord to me – After the Lord had decided on His decree, the attribute of mercy came back and gave them a simple solution in order that Jerusalem not be destroyed. It was that they keep Shabbat free of all desecration, as the Sages wrote ‘anyone who keeps Shabbat according to the law, even if they worshipped idols like the generation of Enoch, they will be forgiven.’ (Shabbat 118b) This is because keeping Shabbat testifies to a faith in creation ex nihilo and Divine providence, and contradicts the worship of idols. Therefore it is impossible that the sin of idolatry would cause the destruction since through the keep of Shabbat they were testifying to its opposite – that God created the world and rules over all its systems. They already said there in the gemara that if Israel would keep Shabbat twice they would be immediately redeemed (and all the more so that the merit of Shabbat would be effective in preventing the destruction of Jerusalem):
-
-
 
 ### Verse 21
 
@@ -4429,9 +4420,6 @@ It means to say, "when it is yet still morning." Meaning, before the trouble and
 
 
 **בימיו,** (ונגד העם) אומר, שבימי המשיח תושע יהודה, כי בימי בית שני לא נושעו כי היו תחת מלכי פרס יון ורומי, וישראל שהם עשרת השבטים ישכן לבטח, כי בימי בית שני לא שבו העשרת השבטים, ושמו אשר יקראו לישראל יקרא אז בשם ה' צדקנו, שצדקנו הוא ה' כמו אלהי צדקי, שצדקי יהיה מה', וכמו שהוא קיים כן יהיה ישראל צדיק ונושע בה', ונבואה זאת נכפלה לקמן (ל"ג ט"ו) ושם יש שנוים, אצמיח לדוד צמח צדקה, ולא נזכר ומלך מלך והשכיל, ושם כתוב בימים ההם תושע יהודה וירושלים תשכן לבטח וזה אשר יקרא לה ה' צדקנו, כי יש שני אופנים אל הגאולה זכו אחישנה לא זכו בעתה, ואמרו עוד זכו וארו עם ענני שמיא כבר אנש אתה, לא זכו עני ורוכב על החמור, ופה מדבר על הצד שיזכו ועז"א והקימותי לדוד צמח צדיק שיהיה צדיק מצד הזכות, ושם מדבר על הצד שלא יזכו לכן אמר שם בימים ההם ובעת ההיא אצמיח לדוד צמח צדקה, שהצדקה העליונה לא תשקיף על מעשה הצדק והזכות רק תעשה מצד החסד ומצד אתערותא דלעילא כמ"ש בפי' ישעיה (סי' נ"ט) ולכן לא אמר והקימותי לדוד רק אצמיח לדוד, כי יהיה צמח חדש, משא"כ בצד הזכות אמר והקמותי, כי כבר יהיה הצמח מעצמו בזכות מעשיו רק ה' יקימהו ממפלתו, והוסיף שם בימים ההם ובעת ההיא כי אם לא יזכו צריך להמתין על העת המיועד, משא"כ בכאן לא אמר בעת ההיא כי זכו אחישנה, ולכן לא אמר שם ומלך מלך והשכיל, כי אם לא יזכו לא ימלוך תיכף כי יהיה עני ורוכב על החמור, ולכן לא אמר שם וישראל ישכן לבטח, כי אם לא יזכו לא יתקבצו השבטים תיכף רק שבט יהודה לבדו וירושלים יושעו, והקיבוץ יתאחר עד תבנה ירושלים תחלה, ולא אמר שם וזה שמה, כי לא יהיה לה שם זה מכבר כי לא זכו, רק כן יקרא לירושלים מעתה, (שמש"ש אשר יקרא לה ר"ל לירושלים) אבל פה שמדבר מצד הזכות אמר וזה שמו כי כבר יקנה שם זה מכבר ע"פ זכות:
-
-
-In his days – It says that in the days of the Messiah ‘Yehudah will be saved’, for in the time of the Second Temple they were not really saved because they were subjugated by Persia, Greece and Rome. And Israel, which refers to the ten tribes, ‘shall dwell safely’ because in the time of the Second Temple the ten tribes did not return: his name that he shall be called He will then be called ‘the Lord is our righteousness’ because our righteousness is the Lord, as it says “…O God of my righteousness…” (Tehillim 4:2) meaning that my righteousness will come from God – just as He exists so too Israel will be righteous and saved by God. This prophecy is repeated further on in 33:15, with some changes. It says ‘I will cause to grow for David a plant of righteousness’ but does not mention ‘and he shall reign a king and prosper.’ There it is written ‘In those days, Judah shall be saved, and Jerusalem shall dwell securely and this is the name that He shall call it, the Lord is our righteousness.’ This is because there are two manners of redemption. If it comes through our merit ‘I will hurry it,’ if it is not through our merit ‘in its time’ (see Isaiah 60:22 and gem. Sanhedrin 98a). It further says there in the gemara: if it is through our merit ‘and behold with the clouds (ananei) of the heaven, one like a man was coming’ (Daniel 7:13) and if not ‘humble (ani), and riding a donkey.’ (Zechariah 9:9) Here in chapter 23 the prophet is speaking about redemption that comes through merit, which is why is says ‘I will set up of David a righteous shoot,’ meaning that he will be righteous through his merit. In chapter 33 the prophet is speaking about redemption which comes not through our merit, which is why it says ‘In those days and in that time I will cause to grow for David a plant of righteousness,’ because the supernal righteousness will not look at the acts of righteousness and merit, but rather will act out of generous kindness and through an arousal from above, as I explained in Yeshayahu 29. Therefore it does not say ‘I will set up of David,’ but rather ‘I will cause to grow for David,’ because it will be a new growth. This is not the case for redemption brought on through merit, there it says ‘I will set up’ because the growth will exist already through the merit of his actions and God will simply lift it up from its fallen state. Further in chapter 33 the prophet adds ‘In those days and in that time’ because if it is not through merit we will have to wait until the appointed time. This is not the case here in chapter 23, it does not say ‘in that time’ because ‘I will hurry it.’ So too it does not say in chapter 33 ‘and he shall reign a king and prosper’ because if it is not through merit then he will not reign right away, but rather he will be ‘humble, and riding a donkey.’ Further, it doesn’t say there ‘and Israel shall dwell safely’ because if we do not merit the tribes will not be gathered in right away, rather only Yehudah and Jerusalem will be saved. The ingathering will be delayed until Jerusalem is rebuilt first. It does not say in chapter 33 ‘and this is its name’ in reference to Jerusalem because it will not have this name already due to our lack of merit, ‘this is the name that He shall call it’ Jerusalem from now forward. But here in chapter 23 where it describes redemption through our merit it says ‘and this is his name’ because he will have already acquired this name through his merit.
 
 
 
@@ -5730,9 +5718,6 @@ In his days – It says that in the days of the Messiah ‘Yehudah will be saved
 **כה אמר ה',** אינה נדחה, כי הנני שב שבות אהלי יעקב, ואח"כ ישכנו במשכנות קבועים ומשכנותיו ארחם, ואח"כ ונבנתה עיר על תלה, ר"ל תחלה ישבו שם באהלים, ואח"כ יבנו משכנות, ואח"כ תבנה ציון כמו שהיתה לפנים, ואח"כ יבנה המקדש ובית המלך וארמון על משפטו ישב כפי משפטיו וחקתיו כי בנין המקדש צריך להיות כפי אשר בכתב מיד ה' השכיל. **ויצא מהם תודה** הודאה על הנסים שנעשו להם **וקול משחקים** מרוב טוב, **והרבתים** ברוב עם, **והכבדתים** בכבוד ומשרה:
 
 
-So said the Lord – This will not be pushed off, because ‘Behold I am returning the captivity of the tents of Jacob’ and afterwards they will settle in permanent dwellings ‘and his dwellings I will pity’ and after this ‘the city shall be built on its mound’. That is to say that in the beginning they will settle there in tents, then afterwards their dwellings will be built and after this Zion will be rebuilt as it was before. After this the Temple and the King’s house will be rebuilt and the palace will be set in its proper site. This will be according to its laws and regulations because the Temple must be built as the hand of Gd has written in order to enlighten us:
-
-
 
 ### Verse 20
 
@@ -5833,9 +5818,6 @@ So said the Lord – This will not be pushed off, because ‘Behold I am returni
 
 
 **כי יש יום,** שתחת שתחלה היו מעמידים שומרים בהר אפרים בל יעלו ישראל לירושלים, יבא יום שיעמדו **נוצרים** ושומרים **ויקראו קומו ונעלה ציון,** וישמרו בהפך שכל אחד יעלה פירות נטע רבעי לירושלים לאכלם שם:
-
-
-For there is a day – Because in the beginning they placed guards on Mount Ephraim to prevent Israel from coming up to Jerusalem, and the day will come when they place watchmen and guards who will cry out ‘Rise! Let us go up to Zion.’ They will keep watch in the opposite fashion, because everyone will bring the fruits of the fourth year up to Jerusalem to eat them there.
 
 
 

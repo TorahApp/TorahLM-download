@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way - new (Segments: 1337, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Chapter 1
@@ -14213,9 +14213,6 @@ A sign to gather for war
 
 
 **נדחי ישראל יכנס.** יש הבדל בין אסף ובין כנס, שהכונס הוא לתוך מקום משומר (יחזקאל כ"ב כ"א) ובאמת הקיבוץ והאסיפה של הגליות יהיה קודם בנין ירושלים כמ"ש בכ"מ (וחז"ל נחלקו בזה באמת) רק אחר שיבנה ירושלים יכנס אותם למקום מחיצות עיר חומה דלתים ובריח, שזה ענין הכינוס:
-
-
-He will gather the outcasts of Israel – There is a difference between collect (asaf) and to gather (kanas). Gathering is into a guarded place (as in Ezekiel 22:21) and in truth the ingathering and collection of the exiles will be before the rebuilding of Jerusalem as is written in many places (and in truth the Sages were divided over this.) Only after Jerusalem is rebuilt will they be gathered into a place with walls, a walled city with doors and locks - that is what ‘gather’ means.
 
 
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 534, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 5)
 
 
 ## Chapter 1
@@ -1126,9 +1126,6 @@ Loading...
 **וילך המלך ואנשיו,** אחר שעתה התאחדו שני ממלכות ישראל, שהיו עד עתה שבט יהודה תחת דוד, ויתר השבטים ובנימין שבט שאול בראשם תחת איש בושת, ושבו כולם למלכות אחת תחת דוד, היה מן העצה, וכן הופיע רצון ה', שעיר המלוכה תהיה בגבול השייך לשני השבטים שהיו שבטי מלכות, וזה היה בירושלים שהיתה חציה ליהודה וחציה לבנימין כמ"ש בגבולי הארץ, וכמו שאמרו חכמינו זכרונם לברכה (יומא יב) רצועה היתה יוצאה מחלקו של יהודה לחלקו של בנימין ובו מזבח בנוי, וכבר בארנו (שופטים א') כי בני יהודה כבשו חלקם בירושלים רק בני בנימין לא כבשו את חלקם וישב שם היבוסי, וילך המלך ואנשיו להוריש את היבוסי מחלק בני בנימין, ויאמר לדוד לאמר לא תבא הנהכפי הפשט ערבים עלי דברי הרלב"ג, שבשער העיר עשו צלמים בדמות עורים ופסחים והיו עשויים באופן מהתחבולה שירימו ויניעו בכחם מקלות ומוטות של ברזל רבי המשקל, תנועה חזקה בענין שלא יוכל אדם לקרב שם כי יכו אותו הצלמים במקלות (ויוכל להיות שגם כן עמדו תחתיהם עורים ופסחים ממש עוזרים בהנעתם) והיו סמוכים לצנור המים באופן שהיה הצנור מוציא המים מפיו, ועל ידי הגרת המים ושטיפתם התנענעו הצלמים והמקלות כאשר יהיה ברחיים וכמו שראה תחבולות אלה בעיניו עכ"ד. וכפי זה העמידו סמוך לשער העיר שורה של צלמים בדמות עורים, ואחריה שורה של צלמים בדמות פסחים, ואחריהם הצנור מוגיר המים, ומצד השני של העיר היתה המצודה, ובין העיר ובין המצודה עמדו אנשי החיל מוכנים להלחם אל הצד שירצה האויב ליכנס, ובראשונה רצה דוד ליכנס דרך השער, ויאמרו לו לאמר לא תבא הנה כי אם הסירך העורים והפסחים רצה לומר אי אפשר שתכנס אם לא תסיר תחלה את העורים ואחר כך את הפסחים מניעי המקלות אשר לא יניחוך לעבור את השער וזה שכתוב לאמר לא תבא הנה שהם אומרים וגוזרים שלא תבא הנה (רצה לומר שימנעוך מלבא) (ויתכן כי עם התחבולה הזאת היו מיחסים לצלמים האלה כח אלהות כמו שהיו דרכי עובדי עבודה זרה הקדמונים שהיו מתקנים פסיליהם על ידי גלילים וצירים שיתנענעו וירימו כבדים במלאכה והיו מהבילים לההמון הסכלים כי זו כחו לאלהו, ובזה תשתף גם דעת חכמינו זכרונם לברכה שהיו רומזים בדמותים האלה גם שבועת אברהם או יצחק לאבימלך):
 
 
-And the king and his men went to Jerusalem – Once the two kingships within Israel had been united, because until now the tribe of Yehudah was under David and the remaining tribes (led by Shaul’s tribe Benyamin) were under Ishboshet, and they became one kingdom under David it seemed right, and appeared to be the will of God, that the royal city should lie on a boundary that was connected to both kingly tribes. This was Jerusalem, which lay half in Yehudah and half in Benyamin as is written in the description of the borders of the land, and as the Sages taught “a strip protruded from the portion of Yehudah into the portion of Benyamin and on it the altar was built.” (Yoma 12a) We already explained (on Shoftim 1:8) that the children of Yehudah conquered their portion of Jerusalem while the children of Benyamin did not, and that is where the Jebusites dwelled: And the king and his men went – to drive out the Jebusites from the portion of Benyamin: who spoke to David, saying: 'you shall not come here – In order to understand the plain meaning of the verse, the words of the Ralbag are sweetest to me. He said that they placed statues in the form of the blind and the lame at the gates which were made in such a fashion that they swung extremely heavy iron rods. Thus no one was able to approach the gates because these statues would strike them down with their powerful motions (and it is possible that actual blind and lame people stood beneath them to help the rods move). The statues were close enough to the drainage channel that when it poured out water, its flow caused the statues and their rods to move just like a water mill – as we have seen such things with our own eyes. That is what he said. According to this, up against the gate of the city they erected a line of statues in the form of blind people and after this a line of statues in the form of lame people, and after this the drainage channel, while the citadel stood on the other side of the city. Between the city and the citadel stood the warriors, ready to fight on whichever side the enemy attempted to enter. At first David wanted to go in through the gate, and they said to him ‘you shall not come here unless you remove the blind and the lame’ meaning that it was impossible to enter unless he first removes the blind and then afterwards the lame who were driving the metal rods that prevented him from passing the gate. This is what it says ‘you shall not come here,’ that they are the one declaring that you shall not enter (that is, they will stop you.) (It is also possible that aside from this strategy, they considered these status to have godly powers as the ancient idolaters often did. They made their idols from wheels and hinges able to move and lift heavy things, and thus they deceived the foolish masses into believing that they were gods. This perspective combines with the opinion of our Sages that said the form of these idols hinted at the oath which Avraham or Yitzchak made to Avimelech.)
-
-
 
 ### Verse 7
 
@@ -1138,9 +1135,6 @@ And the king and his men went to Jerusalem – Once the two kingships within Isr
 
 
 **וילכד דוד** כאשר ראה שאי אפשר לכבוש מצד שער העיר, הלך לצד השני ששם המצודה ולכד את מצודת ציון, ולכן נקראה אחר כך עיר דוד שהוא כבשה בעצמו:
-
-
-And David conquered – When he saw that it was not possible to conquer from the side of the city gate he went to the other side where the stronghold stood and conquered the stronghold of Zion. Therefore it was afterwards called the city of David, because he himself conquered it.
 
 
 

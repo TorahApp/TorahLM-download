@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 3322, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 6)
 
 
 ## Chapter 1
@@ -785,9 +785,6 @@ Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Antholo
 
 
 **כי מציון.** כי התורה האמתית היא היוצאת מציון ואין זולתה בעולם:
-
-
-For out of Zion – Because the true Torah is that which comes out of Zion. There is no other in the world.
 
 
 

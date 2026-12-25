@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 495, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 4)
-
 
 ## Chapter 1
 
@@ -571,9 +569,6 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 4)
 
 
 **ונלוו.** אז יתחברו עכו״ם רבים אל ה׳ ויהיו לו לעם להאמין בו ועכ״ז אשכון בתוכך ולא בתוך העכו״ם הרבים:
-
-
-shall join – Then many idolaters will join to the Lord and will be His nation, believing in Him. Nevertheless, I will dwell among you and not among the many idolaters: and you shall know – Then, when He causes His Presence to dwell among you alone, you will know that the Lord sent me to you. That is to say, the primary purpose and cause is spoken in regard to you:
 
 
 ###### Metzudat David on Zechariah 2:15:2
@@ -1970,9 +1965,6 @@ shall join – Then many idolaters will join to the Lord and will be His nation,
 **קנאתי לציון.** בזה ישיב על מה שהיה קטן בעיניהם בנין המקדש הזה והגאולה ההיא ואמר הנה באמת ציון אהובה לי מאד ובעבור מה שעשו לה האומות כועס אני עליהם קנאה גדולה ובחימה גדולה קנאתי על הבבליים בעבורה:
 
 
-I am jealous for Zion – This is a reply to the fact that the building of the Second Temple and that redemption were a small thing in their eyes. The prophet said that in truth Zion is very beloved to Me and because of what the Babylonians did to her I was enraged with a great jealousy. I was furiously jealous against the Babylonians for her sake:
-
-
 
 ### Verse 3
 
@@ -1982,9 +1974,6 @@ I am jealous for Zion – This is a reply to the fact that the building of the S
 
 
 **שבתי אל ציון.** הנה כבר השבתי בני הגולה אל ציון וגם אני אשכון בתוך ירושלים וזהו כאשר ישמעו בקול ה׳ כי עצם הגאולה ההיא היתה למען יהיו במקום המקודש מקום מוכן לעבוד את ה׳ ולהתפלל לפניו על גאולה כללית להיות בימיהם כמ״ש והיה אם שמוע תשמעון (לעיל ו) ור״ל הגאולה הכללית תהיה בימיכם אם תשמעון בקול ה׳:
-
-
-I will return to Zion – Behold, I have already brought the exiles back to Zion and I will also dwell in the midst of Jerusalem. This will come to be when you listen to the voice of the Lord, because the essential purpose of that redemption was in order to establish in that sacred location a place prepared for the sake of serving Gd praying before Him that the total redemption occur in their day, as it is written “And it shall come to pass if you hearken to the voice of the Lord your God.” (Zechariah 6:15) This means to say that the total redemption will be in their day if they listen to the voice of the Lord: shall be called – Then you will call Jerusalem the city of truth because at that time her inhabitants will act in truth: and the mount of the Lord of Hosts – This refers to the place of the Temple. It will then be called the holy mountain because the Divine Presence will dwell there:
 
 
 ###### Metzudat David on Zechariah 8:3:2
@@ -3861,9 +3850,6 @@ I will return to Zion – Behold, I have already brought the exiles back to Zion
 
 
 **יהיה מקור נפתח.** יהיה נובע מים מתחת מפתן הבית והוא הנחל האמור בנבואת יחזקאל והוא המעיין האמור בנבואת יואל והוא מים החיים האמור בסוף הספר:
-
-
-a spring shall be opened – Water will flow from beneath the threshold of the House. This is the river referred to in the prophecy of Ezekiel, and it is the spring spoken of in the prophecy of Yoel, and it is the living water spoken of at the end of this book.
 
 
 ###### Metzudat David on Zechariah 13:1:2

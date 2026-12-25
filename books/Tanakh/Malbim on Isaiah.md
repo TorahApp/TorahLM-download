@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way - new (Segments: 1440, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 22)
+Version (En): Sefaria Community Translation (Segments: 17)
 
 
 ## Introduction
@@ -921,9 +921,6 @@ Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Antholo
 **ציון,** אחר שחתם את הנבואה שנבא מתחלת הספר עד הנה על יהודה וירושלים, וכשתשקיף היטב תראה כי רוב התוכחה שהוכיח מתחלת הספר עד (פסוק כ"א), שהיא הנבואה המיוחדת על שבט יהודה היה על מעשים שבינם למקום, אודות הקרבנות והתשובה והתפלה, ורוב התוכחה שהוכיח מפסוק איכה היתה לזונה עד הנה היה על ענינים שבין אדם לחברו מהזיוף ואונאה ונטיית המשפט, כי בין אנשי יהודה אשר ישבו חוץ לירושלים היה רגיל יותר החטאים נגד המקום, ובעיר המלוכה ירושלים היה רגיל יותר החטאים שבין אדם לאדם, מרוב המסחר והמרכולת שמה חתם החוזה עתה דבריו לאמר, כי כל אחד בדבר אשר חטא בו בעצמו יהיה תקנתו, וע"י שיתקן עותתו ישוב על כנו.
 
 
-**Zion** – This begins a new section now that the prophet has finished the prophecy which he spoke about Yehudah and Jerusalem from the beginning of the book until now. If you look carefully you will see that the rebuke which he delivered from the beginning of the book until the twenty first verse, which is the prophecy that particularly concerns Yehudah, was about acts between the people and Gd – sacrifices, repentance and prayer. Then most of the rebuke which he gives from the verse “How has she become a harlot…” (Isaiah 1:21) is dealing with matters between people like forgery, fraud and the perversion of justice. This is because sins against Gd were more common among the people of Yehudah who lived outside of Jerusalem, but in the capitol city of Jerusalem sins between people were more common because of the amount of business and trade done there. Now the seer closed his words by saying that each one will find his reparation through the sin he himself committed, and by fixing his crookedness he will return to his place.
-
-
 ###### Malbim on Isaiah 1:27:2
 
 [https://torahapp.org/share/book/Malbim%20on%20Isaiah/r/1:27:2](https://torahapp.org/share/book/Malbim%20on%20Isaiah/r/1:27:2)
@@ -932,18 +929,12 @@ Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Antholo
 **ציון,** עיר המלוכה שחטאה בה שעותה משפט, **במשפט תפדה** עת תשוב לעשות משפט תמצא פדות והצלה.
 
 
-**Zion** – The capitol city which sinned through perverting justice. **Shall be redeemed through justice** – the moment you repent and do justice, you will be saved and redeemed.
-
-
 ###### Malbim on Isaiah 1:27:3
 
 [https://torahapp.org/share/book/Malbim%20on%20Isaiah/r/1:27:3](https://torahapp.org/share/book/Malbim%20on%20Isaiah/r/1:27:3)
 
 
 **ושביה,** שבט יהודה שישובו אל ציון מן הגולה שהיה חטאם במה שעותו צדקה בין אדם למקום, הם (יפדו) **בצדקה,** ע"י שיצדיקו מעשיהם נגד קונם ובוראם:
-
-
-**And her penitent through righteousness** – This is referring to the tribe of Yehudah who returned to Zion from the exile, whose sin was in perverting righteousness between man and Gd. **They will be redeemed through righteousness** – by showing the righteousness of their actions before their Maker and Creator.
 
 
 
@@ -1043,9 +1034,6 @@ Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Antholo
 
 
 **ושפט,** ר"ל וכאשר יבקשו כן יהיה באמת, כי השופט בעת ההיא, והוא המשיח ישפוט ויורה ויוכיח, **בין הגוים,** כי הצורך אל תכסיסי מלחמה הם שני דברים, א. בין עם לעם אחר שאין דת ממוצע בין שני עמים שדתיהם שונות בהכרח החרב תשפוט ותכריע ביניהם, ב. שמירת הממשלה והסדר תוך המדינה בל ימרדו ויפרקו עול. לעומת זה אמר כי אז יתבטלו הסבות האלה, כי בדברי ריבות הנופלים **בין הגוים** בין גוי לגוי ישפוט הוא, וכן **יוכיח** בתוכחה לבד יעצור עמים רבים ולא יעברו חק, ואחר שלא יצטרכו למלחמה ממילא וכתתו חרבותם וכו' ולא ילמדו עוד תכסיסי מלחמה כלל:
-
-
-And he will judge – That is to say - just as they request, so it will be in truth because the judge at that time will be the messiah and he will judge, instruct and rebuke: between nations – because the need for the means of war is due to two things 1) between two peoples who do not have a shared religion the sword is necessary to judge and decide between them, 2) guarding the government and order within a particular country, that people not rebel and throw off the yoke of rule. In response to this it says that in that time these reasons will be nullified, because he will judge and rebuke in the matters that cause conflict between nations, and rebuke will be sufficient to stop many peoples from transgressing the law. Then, since they no longer need to wage war, perforce the will ‘beat their swords into plowshares’ and no more learn the ways of war:
 
 
 
@@ -14190,9 +14178,6 @@ Kadkhod is the gemstone called Shoham, according to the Sages.
 
 
 **ובא לציון גואל ולשבי פשע ביעקב,** יבא הגואל לציון להחזיר עטרת ציון והמקדש והסנהדרין גם יבא אל השבים מפשע ביעקב אל בני הגולה שישובו אז בתשובה ע"י הצר הדוחק בם, וא"ת ואיך יתקיימו העם עד העת ההיא, והלא עוד חזון למועד? משיב.
-
-
-And a redeemer shall come to Zion – The redeemer will come to Zion to return the crown of Zion, the Holy Temple and the Sandhedrin. He will also come to those of Yaakov who turn from sin, to the children of exile who will then repent through the distress which presses down upon them. And if you say ‘how will the people survive until that time, isn’t there still a long wait?’ The next verse replies:
 
 
 
